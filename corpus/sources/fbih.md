@@ -481,3 +481,26 @@ certificate (curl: 'unable to get local issuer certificate'); its files are read
 | fbih | Uputstvo (Naputak) o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unapređenje šuma | 44/10 (28. 7. 2010) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf` (Croatian text) | Read as a lead, **not ingested** (MH-705); point 14 pays the state forest charge '1,0 % od osnovice' etc. |
 | fbih | Presuda Ustavnog suda FBiH U-28/10 (23. 3. 2011) | 34/11 (6. 6. 2011) | `https://www.ustavnisudfbih.ba/hr/open_page_nw.php?l=hr&pid=190` (with the decision of 6. 3. 2012 that it was not executed) | Read: the Uredba may apply six months from publication (point 2); recorded in `meta.json` notes |
 | fbih | Uredba o izmjenama i dopunama Uredbe o šumama | 60/11 (adopted 5. 9. 2011) | Ministry `…/sumarstvo-uredbe/uredba-sum-60-11.pdf` (retyped, headed '60/11'); the act list of 60/11 (14. 9. 2011) does not list it | Applied (čl. 4 st. 2-3, 31 st. 1) |
+
+## FBiH Zakon o igrama na sreću (MH-703)
+
+Needed to settle a doubt of BIH-0617 (whether the law restricts organisers of games of chance to that activity, which would
+leave no company in class 92.0 with another activity) and cited by the payment rulebook in tač. 5.1.2 to 5.1.9 (the fees for
+organising games of chance). Recipe: `scripts/corpus/tax.py --only fbih-gambling` (edits
+`scripts/corpus/amendments/fbih-zakon-o-igrama-na-srecu.json`). Searched on 2026-12-20: the Government's old register
+(`fbih_register.py list 2015 --match '(?i)igr'`: 48/15, Bosnian `2015/zakoni/5.html` and Croatian `5h.html`; no page for the
+correction 60/15); the Tax Administration's API (`https://pufbih.ba/api/regulations/public/all`, entry 'Z7 - Igre na sreću',
+`zakoni[0]`: its consolidation '48/15 i 60/15-ispravka' in Bosnian and Croatian, the original 48/15 and the correction 60/15;
+the same entry lists the rulebooks and the Uredba under the law, not ingested); the act lists of Službene novine FBiH 2015–2026
+(`gazette_toc.py --gazette fbih --match 'IGRAMA NA SRE' --match 'IGARA NA SRE' --match 'IGRAMA' --match 'KOCK'`: the law, 48/15
+of 24. 6. 2015, and the correction, 60/15 of 5. 8. 2015, and no amending or repealing act; the Ministry's rulebooks 58/15,
+91/15, 13/16, 14/16, 23/16, 40/16, 59/16, 72/16, 63/19, 49/22, 23/24, the Government's Uredba 89/15, 11/17, 87/22 and its decisions
+on the beneficiaries of the fees; issues 2018/090, 2019/059, 061, 2022/004, 005 list no act). The Government's register page
+is UTF-8, not windows-1250 as the older pages; `fbih_register.text_lines` reads it unchanged.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Zakon o igrama na sreću | 48/15 (24. 6. 2015) | Government register `https://fbihvlada.gov.ba/bosanski/zakoni/2015/zakoni/5.html` (Bosnian) | **Ingested** (MH-703) as the base text; joins and two title splits in `meta.json` notes; čl. 52 st. 3 drops 'mjesecu za prethodni mjesec.' at a line break, supplied from the copy below |
+| fbih | Zakon o igrama na sreću | 48/15 | Tax Administration `https://www.pufbih.ba/v1/public/upload/zakoni/09644-zakon-o-igrama-na-srecu-2015.pdf` (retyped, headed 'Službene novine Federacije BiH, broj 48/15', text layer) | Compared word by word: about sixty differences of case, spacing, hyphens and slips of one copy (`meta.json` notes); splits some paragraphs after a sentence where the register (and the correction's paragraph numbers) do not |
+| fbih | Ispravka Zakona o igrama na sreću (objavljenog na bosanskom jeziku) | 60/15 (5. 8. 2015) | Tax Administration `https://www.pufbih.ba/v1/public/upload/zakoni/61d96-zakon-o-igrama-nasrecu-60_15.pdf` (text layer) | Applied (52 edits: čl. 3 tač. 10 'trente', 'holdem' and the cross-references of čl. 7 … 132, numbers only where its quotes differ in punctuation) |
+| fbih | Zakon o igrama na sreću (consolidated, unofficial) | 48/15, 60/15 | Tax Administration `https://www.pufbih.ba/v1/public/upload/zakoni/026e6-zakon-o-igrama-na-srecu-preciscen-ispravan-tekst.pdf` | Read, **not followed**: agrees with every corrected reference, but omits čl. 7 st. 2 tač. 6 'promoviranje kulture' |
