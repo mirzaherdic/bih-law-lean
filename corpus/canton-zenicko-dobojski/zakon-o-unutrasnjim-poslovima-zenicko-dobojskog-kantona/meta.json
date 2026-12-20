@@ -1,0 +1,41 @@
+{
+  "title": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+  "source_urls": [
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7499",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7535",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7583",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7607",
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7697"
+  ],
+  "fetched_at": "2026-12-20T13:03:29Z",
+  "consolidated": false,
+  "articles": 91,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Zeničko-dobojski kanton adopted it (17.09.2018) and published it in 13/18 (Godina XXIII - Broj 13 ZENICA, četvrtak, 27.09.2018.god.), item 344; the amending laws were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona.json, each edit checked against the amending act's text in its issue (every inserted text found word for word).",
+    "Source: the whole issues of Službene novine Zeničko-dobojskog kantona that the Government of the canton posts on zdk.ba ('Preuzimanja → Službene novine', https://zdk.ba/preuzimanja/sluzbene-novine: one PDF per issue and language edition, Bosnian and Croatian; the files under /component/advlisting/?view=download&format=raw&fileId=N). The Bosnian edition is read. The Ministry of Internal Affairs' own site was not used: the issues are the official text.",
+    "Čl. 90 (entry into force): the law entered into force on the eighth day after its publication and applies from 01.01.2019; 6/19 čl. 2 made čl. 7, 8, 22 st. (1) tač. h), i), j), čl. 60 st. (4), 61 st. (2), 63 st. (2), 64 st. (3), 75 st. (1) and čl. 84 st. (2) tač. a) apply from 01.01.2020, and 22/19 and 21/20 moved that day to 01.01.2021 and then 01.01.2022. Čl. 6a (inserted by 6/19: the funds of the Police Administration in the Ministry's budget) speaks of the period '01.01.2021. - 01.01.2022.' after 21/20. 6/19 entered into force on the day after its publication and applies from 01.01.2019; 22/19 the day after, applying from 01.01.2020; 21/20 on the eighth day, applying from 01.01.2021; 10/21 and 8/23 on the eighth day.",
+    "10/21 čl. 1 replaced čl. 33 tač. d) and 8/23 čl. 1 replaced it again, deleted tač. i) and relettered j) to l) as i) to k); 8/23 čl. 2 inserted čl. 39 st. (4) (the former (4), as 10/21 čl. 2 changed it, is st. (5)); 10/21 čl. 3 added čl. 42 st. (1) tač. g), which 8/23 čl. 3 replaced (item f) keeps its full stop). Čl. 85 is deleted by 8/23 čl. 4 ('Član 85. briše se.') without renumbering: kept empty under 'repealed'.",
+    "The law still names the head of the Police Administration 'policijski komesar'.",
+    "Kept as printed: čl. 50 numbers its paragraphs (1), (3), (4) (no (2)); čl. 41 st. (5) cites 'odluku iz člana (4) ovog člana' (for 'stava (4)'); čl. 75 st. (2) 'Ministartvo'.",
+    "Text as extracted (scripts/corpus/zdk_internal_affairs.py, with the functions of zdk_education.py): the issue's text layer; running headers and page numbers dropped; the enacting clause above the title (and, in 4/14, the Commission's decision and the list of the consolidated acts) and the signature after the last article are left out. The issue draws č, Č, ž, Ž and đ in some fonts as 'ĉ', 'Ĉ', 'ţ', 'Ţ', 'Ċ' and, in bold type, đ as 'Ď'; corrected.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end: 9: 'kantona (u daljem tekstu:' / 'Kanton), organizacija i n'; 'kantona (u daljem tekstu:' / 'Ministarstvo), rukovođenj'; 'rolu, nadzor i zakonitost' / 'raspolaganja budžetskim s'; 'poslova (u daljem tekstu:' / 'Federalno ministarstvo) i'; 'h jedinica iz stava (1) i' / '(2) ovog člana utvrđuju s'; 'razmjena podataka i info-' / 'rmacija između Uprave pol'; 'dobojskog kantona“, broj:' / '13/17) i Poslovnika o rad'; 'dobojskog kantona“, broj:' / '12/09 i 11/10).'; čl. 33: 'člana IX stav 1.' / 'Ustava Bosne i Hercegovine;'.",
+    "Hyphens at line ends: the gazette divides words at a line end and also breaks compounds after their hyphen. Kept as the hyphen of a compound (1): Zeničko-dobojskog; dropped as a word division (23): Minist-arstva, Minista-rstva, Minista-rstvo, Minista-rstvom, bezbje-dnosnih, godi-šnje, imeno-vanjima, info-rmacija, informa-cijskog, jedi-nica, krimina-lističke, loka-lne, nadle-žnosti, namješte-nika, organiza-cionih, podrazu-mijeva, poli-cijskim, pravilni-kom, predsjeda-vajućeg, prihva-ćenim, proto-kolima, službeni-cima, unutraš-njih. A hyphen is kept where the act prints the compound with its hyphen inside a line too, dropped where it prints the joined word inside a line; the others were read on the page (lists in the recipe).",
+    "Amendment check (2026-12-20): the Assembly's yearly chronological registers in Službene novine ZDK ('Hronološki registar', on zdk.ba for 1997–2025; those of 2002–2005, 2013 and 2014 have no text layer, 2006 is not posted) were searched for 'unutrašnj', 'unutarnj' and 'policijsk' in the titles of laws (also with the words run together across line breaks), and the text of every issue of 2017–2026 on the site (to 29/26, mid-December 2026) for the laws' titles and for the gazette numbers that later acts cite them with. The registers list the law (13/18, item 344) and the amending laws 6/19 (dopune), 22/19, 21/20, 10/21 and 8/23 (the issues hold them as items 18, 544, 537, 251 and 174), and none after 8/23 in 2023–2025; bylaws and decisions cite the law as 'broj: 13/18, 6/19, 22/19, 21/20, 10/21 i 8/23' through 2024–2026 (e.g. 3/24, 12/24, 17/25, 18/26). Its čl. 89 repealed the earlier Zakon o unutrašnjim poslovima ZDK – Prečišćeni tekst (15/04, 11/05, 9/09 i 2/18). Not checked: issues after 29/26.",
+    "Edits applied: 6/19 čl. 1: insert_article čl. 6a; 6/19 čl. 2: replace čl. 90; 22/19 čl. 1: replace čl. 6a; 22/19 čl. 2: replace čl. 90; 21/20 čl. 1: replace čl. 6a; 21/20 čl. 2: replace čl. 90; 10/21 čl. 1: replace čl. 33; 10/21 čl. 2: replace čl. 39; 10/21 čl. 3: replace čl. 42; 8/23 čl. 1: replace čl. 33; 8/23 čl. 1: replace čl. 33; 8/23 čl. 1: replace čl. 33; 8/23 čl. 1: replace čl. 33; 8/23 čl. 1: replace čl. 33; 8/23 čl. 2: insert_paragraph čl. 39; 8/23 čl. 2: replace čl. 39; 8/23 čl. 3: replace čl. 42; 8/23 čl. 4: repeal čl. 85."
+  ],
+  "published": {
+    "issue": "13/18",
+    "date": "2018-09-27",
+    "source": "the issue's masthead ('Godina XXIII - Broj 13 ZENICA, četvrtak, 27.09.2018.god.')"
+  },
+  "repealed": {
+    "čl. 85": {
+      "by": "8/23 čl. 4",
+      "footnote": "Član 85. briše se."
+    }
+  }
+}

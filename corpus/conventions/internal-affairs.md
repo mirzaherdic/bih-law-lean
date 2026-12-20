@@ -49,3 +49,28 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   item named in `action` ('(item б) …'). The tables of 7/22 čl. 107 st. (2) (days of annual leave by years of service) and čl. 120
   st. (3) (fines by points) are one norm per row (`service_years_min` / `service_years_max`, `leave_days`; the MH-152 keys for
   fines). Further value keys: `service_months_min`, `term_years`, `years_in_rank_min`.
+
+- Zeničko-dobojski kanton internal affairs laws (MH-179, the Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona 13/18 …
+  8/23 and the Zakon o policijskim službenicima Zeničko-dobojskog kantona – Prečišćeni tekst 4/14 with 2/18, 1/25, 16/25; Bosnian)
+  use the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutrašnjih poslova Zeničko-dobojskog kantona)`,
+  `minister`, `secretary of the Ministry (sekretar Ministarstva)`, `Police Administration (Uprava policije)` and, in the police
+  officials law, `police body (policijski organ)`, `police commissioner (policijski komesar)` (the canton never renamed the head of
+  the Police Administration director), `head of the Uniformed Police Sector (načelnik Sektora uniformisane policije)`,
+  `government (Vlada Kantona)`, `Assembly (Skupština Kantona)`, `Independent Board (Nezavisni odbor)` and `member of the Independent
+  Board (član Nezavisnog odbora)`, `Public Complaints Office (Ured za pritužbe javnosti)`, `Police Board (policijski odbor)`,
+  `disciplinary commission (disciplinska komisija)` (in the interior law also `first-instance` / `second-instance disciplinary
+  commission`), `disciplinary prosecutor (disciplinski tužilac)`, `selection commission (Komisija za provođenje procedure javnog
+  oglašavanja za zapošljavanje)`, `promotion commission (komisija za unapređenje)`, `commission for the assignment of ranks
+  (Komisija za dodjelu činova)`, `internal control unit (organizaciona jedinica nadležna za unutrašnju kontrolu)`, `candidate for
+  police commissioner (kandidat za policijskog komesara)`, `police officer (policijski službenik)` with the MH-152 groups, `cadet
+  (kadet)`, `candidate`, `civil servant (državni službenik)`, `employee (namještenik)`. Unnumbered paragraphs after numbered ones
+  (police law čl. 24, 38, 63, 68, 105, 114, 135) are cited on the article with a quote from the paragraph, so coverage links
+  their `¶` unit. Lists with digraph or diacritic labels ('nj)', 'lj)', 'ž)': police law čl. 107 st. (1)), two-letter labels
+  ('aa)': interior law čl. 9, 19, 22), bullets '•' (čl. 123a st. (1)) or a gap in the letters (čl. 101 st. (2), 'k)', 'm)')
+  have no `tač.` form: one norm per item on the paragraph, the item named in `action`. The table of fines (police law čl. 112
+  st. (3)) is one norm per row with the MH-152 value keys. Provisions the amending laws changed carry 'as amended by' /
+  'inserted by' / 'replaced by' with the gazette number and the day of entry into force (6/19: 21. 5. 2019; 22/19: 17. 12. 2019;
+  21/20: 25. 12. 2020; 10/21: 13. 7. 2021; 8/23: 31. 5. 2023; 2/18: 1. 3. 2018; 1/25: 28. 1. 2025; 16/25: 21. 10. 2025); the
+  provisions čl. 90 of the interior law holds back to 1. 1. 2022 carry that day as a condition. Further value keys:
+  `period_from` / `period_to`, `meetings_per_month_min`, `quorum_min`, `votes_min`, `experience_years_min`, `leave_days_base`,
+  `war_service_months_min` / `_max`, `severance_months`, `absolute_deadline_years`.

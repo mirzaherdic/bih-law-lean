@@ -1,7 +1,7 @@
 # Notes on single acts: Zeničko-dobojski kanton
 
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
-for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`; the canton's education laws: `corpus/conventions/education.md`, MH-175). Each section names its
+for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`; the canton's education laws: `corpus/conventions/education.md`, MH-175; its internal affairs laws: `corpus/conventions/internal-affairs.md`, MH-179). Each section names its
 acts' directories under `corpus/`.
 
 ## Health care laws (MH-177)
@@ -118,3 +118,7 @@ Acts: `canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju`
   će odgovorni revident'; čl. 169 tač. e) and čl. 177 st. (1) '))'. Čl. 133, 138 and 140 name the decision on a
   completed building three ways ('rješenje o završetku građevine', 'uvjerenja o završetku građevine', 'rješenje o
   završenoj građevini'); čl. 55 st. (3) says 'tehničkog prijema' where the law otherwise speaks of the 'tehnički pregled'.
+
+## Internal affairs laws (MH-179)
+
+The ZDK Zakon o unutrašnjim poslovima (MH-179; 13/18 … 8/23, `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona`) and Zakon o policijskim službenicima – Prečišćeni tekst (4/14, 2/18, 1/25, 16/25, `canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona`), read for the candidate search: čl. 90 of the interior law holds back čl. 7, 8, 22 st. (1) tač. h), i), j), čl. 60 st. (4), 61 st. (2), 63 st. (2), 64 st. (3), 75 st. (1) and 84 st. (2) tač. a) to 1. 1. 2022 (after 6/19, 22/19, 21/20), and those norms carry that day as a condition; the interior law's čl. 39 st. (4) (8/23) is an exception to the police law's čl. 122 st. (2) tač. b) (retirement at 65), and its čl. 33 tač. d) was replaced twice (10/21, then 8/23 back to the 13/18 wording). As printed and worth a reader's eye: interior čl. 41 st. (5) cites 'odluku iz člana (4) ovog člana' (st. (4) meant); čl. 42 st. (1) tač. g) cites 'članom 33. stav (1) tačka d)' where čl. 33 numbers no paragraph; čl. 50 numbers its paragraphs (1), (3), (4) and its st. (3) gives the written warning only for čl. 46 tač. e). Police law: čl. 132 tač. a) gives the Government a decree on the identity card and badge citing 'član 5. stav (4)', which is the minister's rulebook on the uniform (čl. 133 tač. i) cites it so too); čl. 126 st. (5) exempts from 'three years in the rank of chief inspector' under čl. 59, which sets no such condition; čl. 75 st. (2) tač. c) joins its three criteria with 'ili'; čl. 92 st. (2) ('10-15 godina') and st. (3) ('najmanje 15') overlap at 15 years; čl. 101 st. (2) (16/25) runs its items k), m) and its bands of service overlap at their ends (3–5, 5–7, …); čl. 122 st. (2) tač. b) (2/18) reads '65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža'; čl. 130a is the transitional article of 14/13, whose 'ovog zakona' is that amending law; čl. 135 st. (3) speaks of 'ovog Zakona o izmjenama Zakona o policijskim službenicima'.

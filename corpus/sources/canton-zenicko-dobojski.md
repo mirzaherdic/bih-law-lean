@@ -129,3 +129,53 @@ joined. The penal provisions (čl. 168–186) print no article titles, so their 
 heading. The gazette divides two words at a line end ('dokume-nata', 'posto-jećih', each also printed joined) and breaks
 twenty compounds after their hyphen (kept; fifteen listed in the recipe, read on the page, five also printed inside a
 line). The citation 'član 73. stavovi' / '(1) i (3)).' in čl. 168 st. (1) is broken before the paragraph number and rejoined.
+
+## Zeničko-dobojski kanton: internal affairs laws (MH-179)
+
+Roadmap phase 5, Zeničko-dobojski kanton, internal affairs. Recipe: `scripts/corpus/zdk_internal_affairs.py` (the layout
+functions of `zdk_education.py`); edit lists `scripts/corpus/amendments/canton-zenicko-dobojski-<slug>.json`. Searched on
+2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona (Assembly, 17. 9. 2018) | Službene novine ZDK 13/18 (item 344), 6/19 (item 18), 22/19 (544), 21/20 (537), 10/21 (251), 8/23 (174) | **Ingested**, the five amending laws applied (18 edits) |
+| Zakon o policijskim službenicima Zeničko-dobojskog kantona – Prečišćeni tekst (Legislative Commission, 7. 7. 2014; of 8/06, 20/07, 9/09, 9/09, 14/13) | 4/14 (item 320), 2/18 (item 26), 1/25 (item 1), 16/25 (item 880) | **Ingested**, the three amending laws applied (26 edits); 14/13 (item 501) read for its deletion of čl. 91 |
+| Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona | 13/17, 4/22, 4/24, 16/25 (as the 2026 acts cite it, 17/26) | Not ingested: pay of police officers, filed as MH-750 |
+| Zakon o unutrašnjim poslovima ZDK – Prečišćeni tekst (15/04, 11/05, 9/09, 2/18) | various | Not ingested: repealed by 13/18 čl. 89 |
+| Zakon o nabavljanju, držanju i nošenju oružja i municije (amended 13/18), Zakon o javnom redu i miru (amended 10/21), Zakon o zaštiti od požara i vatrogastvu (amended 24/19) | various | Not ingested: weapons, public order and fire protection, outside 'internal affairs and police officials' (as for Unsko-sanski, Posavski and Tuzlanski) |
+| The Government's and the Ministry's bylaws under both laws (Uredba o plaćama, naknadama i drugim materijalnim pravima policijskih službenika and its amendments, rulebooks on testing candidates 2015, Etički kodeks 2017, rulebooks of 2026 in 18/26) | various | Not ingested (bylaws) |
+
+Files: the Bosnian edition of each whole issue, `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=N`
+(listing `https://zdk.ba/preuzimanja/sluzbene-novine`): 14/13 fileId 7335, 4/14 7347, 2/18 7451, 13/18 7475, 6/19 7499,
+22/19 7535, 21/20 7583, 10/21 7607, 8/23 7697, 1/25 7779, 16/25 7812. The issues used were the files MH-175 had read (same
+SHA-256 as a fresh download on 2026-12-20).
+
+How the current versions were found: the yearly chronological registers 1997–2025 (text layers for 2007–2012 and 2015–2025)
+searched for 'unutrašnj', 'unutarnj' and 'policijsk' in the titles of laws: 2009 lists the amendments of both earlier laws
+(9/09), 2018 the amendments of 2/18 and the new interior law 13/18, 2019–2023 its amending laws 6/19, 22/19, 21/20, 10/21,
+8/23, 2025 the police law's amending laws 1/25 and 16/25. The text of every issue of 2017–2026 (to 29/26) was searched for
+the laws' titles with the gazette numbers that cite them: the 2026 bylaws (18/26) cite the interior law as '13/18, 6/19,
+22/19, 21/20, 10/21 i 8/23' and the police law as '4/14, 2/18, 1/25 i 16/25'. 4/14 names the acts it consolidates; 2/18 and
+the decisions of 2017 cite the police law as '4/14' alone.
+
+Quirks:
+
+- **Paragraph numbers as pictures (4/14).** The paragraph numbers of čl. 48 and čl. 135 are images (2 × 2 pixels drawn
+  17.1 × 13.6 pt, the digit in a circle carried by a 142 × 113 soft mask); the text layer has no number. Read with
+  `zdk_education.PictureReader` and numbered in each article in order; the six distinct masks printed as text show (1) to (6)
+  (`zdk_internal_affairs.PICTURES_4_14`).
+- **Picture bullets (2/18).** The two conditions of the new čl. 123a st. (1) are printed after an image bullet (11 × 12 pt);
+  written '•'.
+- **Missing article (4/14).** The consolidated text goes from 'Član 90.' to 'Član 92.': 14/13 čl. 39 deleted čl. 91 ('Član
+  91. se briše.'), and the consolidation kept the numbers; an empty entry under `repealed`.
+- **Unnumbered paragraphs (4/14).** Lines that start a paragraph after a numbered one without a number (čl. 24, 38, 63,
+  68, 105, 114, 135) and the two paragraphs of čl. 50 are paragraphs of their own (`zdk_education.split_unnumbered`).
+- **Wrong code points (4/14, 2/18, 13/18).** č, Č, ž, Ž, đ drawn as 'ĉ', 'Ĉ', 'ţ', 'Ţ', 'Ċ', and in bold type đ as 'Ď'
+  ('utvrĎivanje'); corrected.
+- **Hyphens.** As in the education laws: line-end hyphens decided word by word (lists in the recipe); 4/14 also prints eight
+  word divisions inside a line (the source file's hyphens kept where the gazette set the line anew: 'unaprije-đen',
+  'viso-kog', …), joined. `zdk_education.resolve_hyphens` now matches a fragment at a line end only as a whole token
+  (an issue's ' eničko-' fragment had matched inside 'Zeničko-dobojskog'); the education laws come out unchanged.
+- **Quotations.** The amending laws close some quotations before the last full stop (2/18 čl. 123b, 1/25 čl. 65a st. (4),
+  108 st. (5), 114 st. (6), 117 st. (8)): kept as quoted, with no full stop. 16/25 prints the items of čl. 101 st. (2)
+  as k), m) (no l)).

@@ -368,7 +368,7 @@ def resolve_hyphens(lines: list[str], hyphens: list[tuple[str, str]], act: dict)
         if a.startswith("REPEATED "):
             raise SystemExit(f"{act['title']}: a hyphen repeated at the start of a line: {a[9:]}-{b}")
         head, tail = re.search(WORD + "$", a), re.match(WORD, b)
-        if head and tail and f"{a}-{b}" in text:
+        if head and tail and re.search(r"(?<!\S)" + re.escape(f"{a}-{b}"), text):   # the fragment as a whole token (MH-179)
             breaks[(head.group(0), tail.group(0))] = breaks.get((head.group(0), tail.group(0)), 0) + 1
     decided = {"compound (printed inside a line)": [], "divided (joined word inside a line)": [],
                "compound (listed)": [], "divided (listed)": []}
