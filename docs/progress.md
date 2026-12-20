@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-20 · MH-168 · Ingested and extracted the Tuzlanski kanton Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (12/25, Serbian Cyrillic, with 2/26 applied; recipe tk_health.py): 223 articles, 1 111 norms, coverage 617 paragraphs and 50 items all read; lint: no entry; follow-up MH-731 for the older founder laws (UKC Tuzla, Smoluća) and the Zavod zdravstvenog osiguranja law
 - 2026-12-20 · MH-164 · Posavski spatial planning candidate search (ZPUG 6/16, 10/19, 9/24 vs FBiH planning law, ZUP, Zakon o inspekcijama): BIH-0651 to BIH-0657 added; schedules zp-zpug-134, zp-zpug-175 searched fresh (3 raw collisions); record mh-164, leads mh-164-zp-spatial-planning.md; certify MH-728, MH-729 filed
 - 2026-12-20 · MH-725 · Cross-checked BIH-0640 to BIH-0644 blind (FBiH veterinary charge bands sharing an end point: 51/11 čl. 16, 18, 19 a; 55/12 čl. 5 a, čl. 6 st. 1 a); both formalizations agree on conditions, witness, the inclusive reading of 'od'/'do' and priority; all five certified
 - 2026-12-20 · MH-727 · Queue priority policy: scripts/backlog/queue_policy.py classifies titles; queue.py add and plan_backlog.py file ingestion, source acquisition, norm extraction and canton candidate searches at P2, certification and cross-checks keep P3 (follow-ups) / P4 (planned); plan_backlog.py --reprioritize raises Todo planned issues only (dry run: 14 would rise, not applied); tests in CI.
