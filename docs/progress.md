@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-20 · MH-190 · Ingested the BPK Goražde Zakon o prostornom uređenju i građenju (official consolidated text 7/13 with 16/13, 6/15, 7/17, 8/22, 11/24 and 7/26 applied: 198 articles, 12 edits; recipe scripts/corpus/bpk_spatial.py) and extracted 1 270 norms, every paragraph and item linked (23 covered records); linter: no new entry; the FBiH Constitutional Court judgment U-55/23 (1/25) on čl. 149 and 151 changes no text
 - 2026-12-20 · MH-187 · Closed as Canceled: Bosansko-podrinjski kanton Goražde has no health care law to search (MH-186); corpus/ holds no act of the canton. The health insurance institute's law (MH-758) is health insurance and, once ingested, enters the coverage ledger for the bulk continuations; no candidate, no screening record.
 - 2026-12-20 · MH-182 · ZDK spatial planning candidate search: BIH-0720 to BIH-0725, schedules zdk-zpug-114 (found BIH-0720) and zdk-zpug-127 (kiosk hit dropped: the čl. 114 st. 2 consent serves as the permit), record mh-182, leads file; filed MH-754 (Zakon o obrtu, deferred čl. 132 lead), MH-755/756 (certify), MH-757 (twins of BIH-0722)
 - 2026-12-20 · MH-186 · Closed as Canceled: Bosansko-podrinjski kanton Goražde has no health care law (health institutions founded by decisions; every issue of Službene novine BPK 2005–15/26 and the Assembly's and Ministry's law lists searched); the insurance institute's law (8/97, 8/99, 5/16) filed as MH-758; search recorded in corpus/sources/canton-bosansko-podrinjski.md

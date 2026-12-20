@@ -119,6 +119,8 @@ _zdk_broken = usk.broken
 
 
 def broken(a: str, b: str) -> bool:
+    if re.search(r"\bstavovi$", a) and re.match(r"^\(\d+\) i \(\d+\)", b):   # 'članu 95. stavovi' / '(2) i (3) i …' (čl. 98)
+        return True
     if a.endswith(",") and re.match(r"^\d{1,2}\.\s+(?!(i|ili|do|od|stav\w*|godine)\b)[a-zčćšžđ]{2,}", b):
         return False
     return _zdk_broken(a, b)
@@ -153,7 +155,7 @@ ACT = {
     "divided": ("urbanisti-čko", "formulis-anjem", "im-ovinskopravni", "in-žinjerskim", "mo-ntažu", "or-anu", "podniije-lo",
                 "prostornoin-formacionog", "slje-dećih", "vodosna-bdijevanje", "vodosnab-dijevanje", "za-snovanim"),
     # lines of one sentence that the layout left apart, rejoined (article, end of the line, start of the next; read in
-    # the issue): a citation going on ('br.' / '25/06)', 'tačkama b, c. i' / 'd. stava (2)', 'alineje' / '4. ovoga'),
+    # the issue): a citation or date going on ('br.' / '25/06)', 'do 10.11.' / '2000. godine', 'tačkama b, c. i' / 'd. stava (2)', 'alineje' / '4. ovoga'),
     # and a dash that goes on with the sentence, not a list item ('organizaciju' / '– Zavod', 'zemljišta' / '-
     # prostora', 'tehnologije rada' / '– ako se radi', 'nadležnim organima' / '– upravama', 'projektanata' / '-
     # inžinjerskoj komori.')
@@ -161,7 +163,7 @@ ACT = {
                ("čl. 63", "tačkama b, c. i", "d. stava (2)"), ("čl. 66", "tehnologije rada", "– ako se radi"),
                ("čl. 78", "nadležnim organima", "– upravama"), ("čl. 80", "korištenja zemljišta", "- prostora"),
                ("čl. 100", "individualnih projektanata", "- inžinjerskoj komori."),
-               ("čl. 157", "alineje", "4. ovoga")),
+               ("čl. 157", "alineje", "4. ovoga"), ("čl. 135", "do 10.11.", "2000. godine")),
     # (issue, item number of the act in the issue)
     "amendments": [("16/13", "1035"), ("6/15", "325"), ("7/17", "432"), ("8/22", "716"), ("11/24", "1298"),
                    ("7/26", "630")],
