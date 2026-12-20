@@ -1,7 +1,7 @@
 # Notes on single acts: Zeničko-dobojski kanton
 
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
-for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`). Each section names its
+for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`; the canton's education laws: `corpus/conventions/education.md`, MH-175). Each section names its
 acts' directories under `corpus/`.
 
 ## Health care laws (MH-177)
