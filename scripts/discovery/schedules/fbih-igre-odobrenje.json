@@ -1,0 +1,251 @@
+{
+  "act_dir": "fbih/zakon-o-igrama-na-srecu",
+  "act": "Zakon o igrama na sreću",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 48/15, 60/15",
+  "version": "48/15 with the correction 60/15 applied by amend.py (corpus/)",
+  "id": "fbih-igre-odobrenje",
+  "module": "FbihIgreOdobrenje",
+  "title": "FBiH Zakon o igrama na sreću čl. 8, 9, 10, 14, 19 and 48: the approval under which a game of chance is organised, by organiser (Lutrija BiH or another legal person) and kind of game (classic, tombola-bingo in closed premises, special)",
+  "situation": {
+    "name": "Organising",
+    "doc": "A legal person organising one kind of game of chance in the Federation."
+  },
+  "features": [
+    {
+      "field": "organiser",
+      "kind": "enum",
+      "type": "Organiser",
+      "name": "who organises: Lutrija BiH or another legal person registered for games of chance",
+      "evidence": {
+        "article": "čl. 1 st. 2",
+        "quote": "Priređivanje igara na sreću na teritoriji Federacije realizuje se putem Lutrije BiH i pravnih lica registrovanih za priređivanje igara na sreću."
+      },
+      "values": [
+        {
+          "ctor": "lutrija",
+          "label": "Lutrije BiH",
+          "evidence": {
+            "article": "čl. 1 st. 2",
+            "quote": "putem Lutrije BiH"
+          }
+        },
+        {
+          "ctor": "other",
+          "label": "pravnih lica registrovanih za priređivanje igara na sreću",
+          "evidence": {
+            "article": "čl. 1 st. 2",
+            "quote": "pravnih lica registrovanih za priređivanje igara na sreću"
+          }
+        }
+      ]
+    },
+    {
+      "field": "game",
+      "kind": "enum",
+      "type": "Game",
+      "name": "kind of game of chance as čl. 4 divides them",
+      "evidence": {
+        "article": "čl. 4 st. 1",
+        "quote": "Igre na sreću dijele se na: klasične (lutrijske) i posebne igre na sreću."
+      },
+      "values": [
+        {
+          "ctor": "classic",
+          "label": "Klasične igre na sreću",
+          "evidence": {
+            "article": "čl. 4 st. 2",
+            "quote": "Klasične igre na sreću su igre u kojima se unaprijed utvrđuje visina fonda dobitaka"
+          }
+        },
+        {
+          "ctor": "tombola",
+          "label": "tombola - Bingo u zatvorenom prostoru",
+          "evidence": {
+            "article": "čl. 4 st. 2 tač. 5",
+            "quote": "tombola - Bingo u zatvorenom prostoru"
+          }
+        },
+        {
+          "ctor": "special",
+          "label": "Posebne igre na sreću",
+          "evidence": {
+            "article": "čl. 4 st. 3",
+            "quote": "Posebne igre na sreću su igre u kojima se unaprijed ne utvrđuje fond dobitka"
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Regime",
+    "doc": "the approval under which the game is organised: none needed, the Ministry's, the tax authority's, or none possible (the game is reserved to Lutrija BiH)",
+    "values": [
+      {
+        "ctor": "noApproval",
+        "label": "nije potrebno"
+      },
+      {
+        "ctor": "ministry",
+        "label": "odobrenja Ministarstva"
+      },
+      {
+        "ctor": "taxAuthority",
+        "label": "odobrenja Porezne uprave"
+      },
+      {
+        "ctor": "reserved",
+        "label": "isključivo putem Lutrije BiH"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every organising of a game of chance in the Federation: čl. 1 st. 2 names the two kinds of organiser, čl. 4 st. 1 the two kinds of game (the classic ones split into tombola-bingo in closed premises, which čl. 14 treats apart, and the others)",
+    "evidence": {
+      "article": "čl. 1 st. 2",
+      "quote": "Priređivanje igara na sreću na teritoriji Federacije realizuje se putem Lutrije BiH i pravnih lica registrovanih za priređivanje igara na sreću."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 8 st. 2",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-8-2.2",
+      "given": [
+        [
+          "organiser",
+          "lutrija",
+          "Federacija prenosi na Lutriju BiH"
+        ]
+      ],
+      "when": [],
+      "out": "noApproval",
+      "evidence": "Pravo priređivanja igara na sreću iz člana 4. ovog zakona Federacija prenosi na Lutriju BiH, kojoj za priređivanje nije potrebno posebno odobrenje Ministarstva."
+    },
+    {
+      "cite": "čl. 19 st. 3",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-19-3.2",
+      "given": [
+        [
+          "organiser",
+          "lutrija",
+          "Djelatnost Lutrije BiH"
+        ]
+      ],
+      "when": [],
+      "out": "noApproval",
+      "evidence": "Djelatnost Lutrije BiH je priređivanje svih vrsta igara na sreću i igara za zabavu u skladu sa ovim zakonom i za priređivanje istih Lutriji BiH nije potrebno odobrenje Ministarstva."
+    },
+    {
+      "cite": "čl. 9",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-9",
+      "given": [],
+      "when": [],
+      "out": "ministry",
+      "evidence": "Igre na sreću iz člana 4. ovog zakona priređuju se na osnovu ovog zakona i odobrenja Ministarstva."
+    },
+    {
+      "cite": "čl. 8 st. 3",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-8-3",
+      "given": [
+        [
+          "organiser",
+          "other",
+          "Druga pravna lica"
+        ],
+        [
+          "game",
+          "special",
+          "igre iz člana 4. stav 3."
+        ]
+      ],
+      "when": [],
+      "out": "ministry",
+      "evidence": "Druga pravna lica, registrovana za priređivanje igara na sreću na teritoriji Federacije, mogu pod uslovima predviđenim ovim zakonom, na osnovu odobrenja Ministarstva, priređivati igre iz člana 4. stav 3. ovog zakona."
+    },
+    {
+      "cite": "čl. 10 st. 1 tač. 2",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-10-1-t2",
+      "given": [
+        [
+          "organiser",
+          "other",
+          "privredna društva sa sjedištem u Federaciji"
+        ],
+        [
+          "game",
+          "special",
+          "posebnih igara na sreću"
+        ]
+      ],
+      "when": [],
+      "out": "ministry",
+      "evidence": "privredna društva sa sjedištem u Federaciji koja su registrovana za priređivanje posebnih igara na sreću predviđenih ovim zakonom, na osnovu odobrenja Ministarstva."
+    },
+    {
+      "cite": "čl. 14",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-14",
+      "given": [
+        [
+          "organiser",
+          "other",
+          "isključivo putem Lutrije BiH"
+        ],
+        [
+          "game",
+          "classic",
+          "Klasične (lutrijske) igre"
+        ]
+      ],
+      "when": [],
+      "out": "reserved",
+      "evidence": "Klasične (lutrijske) igre priređuju se isključivo putem Lutrije BiH pod uslovima predviđenim ovim zakonom"
+    },
+    {
+      "cite": "čl. 48 st. 1",
+      "norm": "fbih/zakon-o-igrama-na-srecu#cl-48-1",
+      "given": [
+        [
+          "organiser",
+          "other",
+          "sportska društva i sportski savezi"
+        ],
+        [
+          "game",
+          "tombola",
+          "Tombola - Bingo u zatvorenom prostoru"
+        ]
+      ],
+      "when": [],
+      "out": "taxAuthority",
+      "evidence": "Tombola - Bingo u zatvorenom prostoru je igra na sreću koju priređuju sportska društva i sportski savezi na osnovu odobrenja Porezne uprave."
+    }
+  ],
+  "readings": [
+    "One game organised by one organiser is organised under one approval regime: two different regimes for one case clash (Outcomes.exact). Whether a duty to hold the Ministry's approval and a duty to hold the tax authority's could both be met by holding both is not asked: the act names one approving body per game, and the question here is which provision names it.",
+    "čl. 8 st. 2 and čl. 19 st. 3 speak of Lutrija BiH alone and of every game of čl. 4 (čl. 19 st. 3: 'svih vrsta igara na sreću'), so they take no game value.",
+    "čl. 9 names no organiser and every game of čl. 4, so it takes no feature value. Read against the special rules for Lutrija BiH (čl. 8 st. 2, 19 st. 3), for classic games (čl. 14) and for tombola-bingo (čl. 14, 48 st. 1), its collisions are each answered by the narrower rule (lex specialis); čl. 14 says so in words ('isključivo', 'izuzev').",
+    "Sports clubs and associations (čl. 14, 48) are among the other legal persons registered for games of chance (čl. 1 st. 2, čl. 48 st. 2 tač. 1 'registrovan za priređivanje ove vrste igre na sreću'); other legal persons who are not sports clubs and organise tombola-bingo are left to čl. 14's first words ('isključivo putem Lutrije BiH'), which the grid does not split further.",
+    "čl. 3 tač. 2 defines the organiser as a legal person holding the Ministry's approval; Lutrija BiH needs none (čl. 8 st. 2, 19 st. 3) and the act still calls it 'isključivog ovlaštenog priređivača' (čl. 30 st. 1) and 'isključivi priređivač' (čl. 95 st. 2). The definition is not a rule on who needs which approval and is not on the grid.",
+    "čl. 14's closing words ('izuzev igre na sreću tombola bingo u zatvorenom prostoru koju mogu priređivati sportska društva i sportski savezi na osnovu odobrenja Porezne uprave') give the same outcome as čl. 48 st. 1 for the same case; one rule per citation, so the case is entered once, from čl. 48 st. 1."
+  ],
+  "outside": [
+    {
+      "article": "čl. 10 st. 1 tač. 1",
+      "quote": "Lutrija BiH u skladu sa članom 8. stav 2. ovog zakona",
+      "status": "unsupported",
+      "why": "restates čl. 8 st. 2 for special games by reference; the outcome is not in its words"
+    },
+    {
+      "article": "čl. 109 st. 2",
+      "quote": "na osnovu posebnog odobrenja Ministarstva imaju privredna društva koja posjeduju odobrenje za priređivanje igara na sreću klađenja",
+      "status": "unsupported",
+      "why": "a second, separate approval for internet betting on top of the betting approval: another conduct (internet games), not a kind of game of čl. 4"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
