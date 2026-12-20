@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-20 · MH-724 · Proved BIH-0639 (FBiH veterinary charges rulebook 51/11 čl. 14 tač. 1 vs 2 at 1 tonne; also tač. 2 vs 3 at 3 tonnes) as GenuineConflict in BihLaw/Findings/Bih0639.lean on the inclusive reading of 'do N'/'od N'; lean set, still candidate; cross-check MH-726.
 - 2026-12-20 · MH-722 · Convention for a bylaw against a bylaw issued under it: outranks on the higher bylaw's norm (no Rank split), sourced to the authorising clause, the lower act's preamble and the organisation law (formalizing.md, Priority data); lemma unsettled_of_outranks; demo in BihLaw/Demo.lean. No certified finding's priority reasoning changes (BIH-0592 stays: neither rulebook issued under the other).
 - 2026-12-20 · MH-720 · Formalized BIH-0640 to BIH-0644 (FBiH veterinary charge rulebooks 51/11 čl. 16, 18, 19 tač. a and 55/12 čl. 5 tač. a, 6 st. 1 tač. a): five GenuineConflict modules on the inclusive reading of 'do N' where the next band begins 'od N', each with the exclusive-reading control; all stay candidate with lean set; cross-check filed as MH-725.
 - 2026-12-20 · MH-719 · Proved BIH-0634 to BIH-0638 (FBiH veterinary charges rulebook 51/11 čl. 8, 9, 10 tač. 5, 11 st. 1, 13: bands sharing an end point, read 'do N' and 'od N' inclusively), lean set, still candidates; cross-check MH-723; BIH-0639 left to MH-724 (5-per-issue cap)
