@@ -1,0 +1,256 @@
+{
+ "issue": "MH-185",
+ "kind": "sweep",
+ "title": "Bosansko-podrinjski kanton Goražde: find candidates in education: the three education laws of the canton (Закон о основном одгоју и образовању 5/16, 9/20, 8/23, 6/25; Закон о средњем образовању и одгоју 10/11, 5/16, 9/20, 4/24, 6/25; Закон о високом образовању 3/26) within each act, against each other and against the state framework laws on primary and secondary (18/03), secondary VET (63/08) and higher education (59/07, 59/09)",
+ "date": "2026-12-20",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "4fdb60271b62cd69cc1944ba18614d0f9223204f1a4364b9f3a2d5c6ba154ad5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+   "fingerprint": "74411f6dcd69f2af3dbe03927814a898f39fc197a0cd8c3ea378c18ea40f3c7f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "f082627c9740056fe92004fd6adb3746af0438f1c081daa4a7d263b1af952e65",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 1–113 (all entries, amendments 9/20, 8/23, 6/25 applied)",
+     "Закон о средњем образовању и одгоју čl. 1–183 with the lettered articles (all entries, amendments 5/16, 9/20, 4/24, 6/25 applied)",
+     "Закон о високом образовању čl. 1–161 (all)"
+    ],
+    "findings": [
+     "BIH-0726",
+     "BIH-0727",
+     "BIH-0728",
+     "BIH-0729",
+     "BIH-0732",
+     "BIH-0733",
+     "BIH-0734",
+     "BIH-0735",
+     "BIH-0736",
+     "BIH-0737",
+     "BIH-0738",
+     "BIH-0739",
+     "BIH-0740",
+     "BIH-0741"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md",
+     "documentation/leads/mh-184-bpk-education.md"
+    ],
+    "note": "Every entry of the three acts read in full, one reader per act, definitions, scope and the transitional and final articles first. Each act compared within itself, with the other BPK education law where they meet (hiring, staff, enrolment after primary school) and with the state framework law that binds the canton: 18/03 for the primary and secondary laws, 63/08 for vocational schools, 59/07 with 59/09 for higher education (and the state accreditation decisions and register rulebook where the act meets them); the FBiH Zakon o radu where the acts cite it. No FBiH framework law on education exists (cantonal competence), so none was missing. Every lead of documentation/leads/mh-184-bpk-education.md dispositioned in the MH-185 leads files. The session reread every proposed pair against the articles and recorded 14 conflicts: primary BIH-0726 (start age 1 September vs 1 April), BIH-0727 (two-year deferral), BIH-0728 (disciplinary transfer vs catchment school); secondary BIH-0729 (foreign-language teaching vs 63/08), BIH-0732 (entrance-exam exemption vs art schools); higher BIH-0733 to BIH-0740 (the TK shapes BIH-0662 to BIH-0669, the BPK law copying the TK law in these articles, and the new re-election shape BIH-0737) and BIH-0741 (remedy periods čl. 25 / čl. 27, the BIH-0666 shape, kept with the lex specialis doubt because čl. 25 st. 2 is not limited to the periodic check and reaches organisational units). Dropped on reading (reasons in the leads files): secondary čl. 171 st. 1 tač. 19 / čl. 172 st. 1 tač. 6 (tač. 6 narrower, ranges overlap), čl. 171 st. 1 tač. 20 / čl. 118 st. 4 (express exception inside the offence: specialis), čl. 41 st. 1 / st. 4 (a hole in the exception filled by st. 1's ban), čl. 98 st. 3 / 63/08 čl. 11 st. 2 (the exempt pupil still defends the matura paper); higher čl. 154 (both bylaw deadlines run forward; Ministry and Government can both act), čl. 23 st. 8 / čl. 29 (two latest-by deadlines), čl. 34 st. 6 / čl. 25 st. 6 / čl. 30 st. 6 (three registers), čl. 2 лл) / čl. 12 st. 2 (the lists match), čl. 151 st. 1 б) / čl. 18 and čl. 60 st. 2 / čl. 55 (wording slips, mechanical); primary čl. 49 st. 2 / čl. 6 st. 2 (compatible routes; their length beyond one year is BIH-0727), čl. 105 item ф / čl. 75 st. 1 (both deadlines can be met). Mechanical slips are listed in the leads files (section 5), not recorded."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-764",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 59 st. 2–9 (grade band × failing grades × correction exam), čl. 67 st. 2, 5 (measures × grade × remedy), čl. 28 st. 3–4",
+     "secondary čl. 77 st. 8–10 with čl. 78 st. 1 (school type × entrance exam), čl. 97–99 (school type × completion exam), čl. 132 st. 2–3 (school type × board composition), čl. 171–173 fine items",
+     "higher čl. 74–75, 81–84 (titles, periods, minimum conditions), čl. 34 st. 1, čl. 29–30 (accreditation outcomes), čl. 119 (student status), čl. 108 st. 2 (grades)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "Not searched with a tool: the three acts are printed in Cyrillic, and scripts/bulk/triage.py and scripts/discovery/run.py match Latin patterns only (quote, threshold, unit and endpoint words), so no schedule could be validated against the text. MH-732 adds Cyrillic reading to both tools; MH-764 (blocked by it) writes and searches the schedules for these acts. Read by hand meanwhile (leads files, section 4): every cell of the primary progression table has one outcome (st. 8 an express exception for grade IX); the school-type lists map no type to two exams or two boards except art schools under čl. 77 st. 9 / čl. 78 st. 1 (BIH-0732); the higher-education titles, periods and minimum conditions match the framework item by item except the departures recorded under semantic (BIH-0735, BIH-0736, BIH-0737, BIH-0740). This part is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-764",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 59 st. 2, 5, 6, 8 (failing grades), čl. 29 st. 3 (lesson caps), čl. 6 st. 1–2 and čl. 49 st. 2 (ages)",
+     "secondary čl. 41 st. 1, 4 (shares of specific contents), čl. 118 st. 2, 4, 5 with čl. 171 st. 1 tač. 20 (teachers' hours), čl. 46 with čl. 172 st. 1 tač. 1 (pupils' load), čl. 91 st. 1–4 (failing grades), čl. 90 st. 2 (average grade)",
+     "higher čl. 25 st. 2 / čl. 27 st. 2 (remedy periods), čl. 123 (ECTS), čl. 75 st. 1, 5, 6 with čl. 78 st. 4–5 (time in a title), čl. 108 st. 2 (grade bands)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "Not searched with a tool: the three acts are printed in Cyrillic, and scripts/bulk/triage.py and scripts/discovery/run.py match Latin patterns only (quote, threshold, unit and endpoint words), so no schedule could be validated against the text. MH-732 adds Cyrillic reading to both tools; MH-764 (blocked by it) writes and searches the schedules for these acts. Read by hand meanwhile (leads files, section 4): the failing-grade bands of both school laws are contiguous with no overlap; čl. 41's 20/25/35 % leaves a hole in the religious-school exception that st. 1's ban fills; the teachers' 25/30 hours are settled by specialis; the lesson caps, pupils' load and grade bands are complete and disjoint; the cross-order bands (start age, deferral length, ECTS, time in a title) and the remedy periods are recorded under semantic (BIH-0726, BIH-0727, BIH-0738, BIH-0735, BIH-0741)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary: čl. 14, 16 st. 3, 18 st. 5, 49 st. 2, 50 st. 1, 59 st. 3, 8–9, 62 st. 1, 65 st. 1, 74 st. 3, 88 st. 2, 89, 90 st. 8, 94 st. 1, 95 st. 1–2, 104, 105",
+     "secondary: every article; čl. 117a st. 1–2, 171 st. 1 tač. 7, 11, 16, 17, 19, 21, 23, 110 st. 3, 135 st. 2, 159, 160 st. 1",
+     "higher: every rule's conditions; čl. 12 st. 2, 29 st. 6, 33 st. 3, 65 st. 2, 81 st. 6, čl. 2 tač. хх with čl. 81 st. 1"
+    ],
+    "findings": [
+     "BIH-0730",
+     "BIH-0731"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "Conditions joined by 'и' against 'или'/'односно' and cross-references inside conditions read in every article. Found: secondary čl. 117a st. 1 (4/24) suspends for offences 'из члана 120. став (1)', an article that names no offence (BIH-0730; st. 2 keeps a live disciplinary branch), and čl. 171 st. 1 tač. 17 fines conduct contrary to čl. 70 st. 2, deleted by 5/16 (BIH-0731; LINT-00109 records the reference as a mechanical error). Live on reading: primary čl. 105 item а cites a non-existent čl. 29 st. 4 (LINT-00108) but its own words are self-contained; higher čl. 29 st. 6's renewed-accreditation branch is dead only through a wrong reference (mechanical; the first-request branch has cases); čl. 2 tač. хх is a garbled item that read as the act's 'и' has one satisfiable meaning; the rest have cases."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 108 st. 1–3 and every event deadline (čl. 15, 22, 28, 31 st. 4, 33, 46, 51, 60, 67, 77, 80, 91, 94)",
+     "secondary čl. 174, 180, 181, 66 st. 8, 108a st. 5 and the event deadlines (čl. 26, 43, 47, 48, 50, 58, 64, 82, 84, 89, 91, 101, 116, 119, 121, 133, 139, 144, 175)",
+     "higher čl. 154–158 and the event periods (čl. 19, 22, 23, 26, 29, 30, 43, 46, 71, 78, 86, 109, 113, 117, 131, 132, 135, 137)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "BIH-0556 pattern searched: no amending law (primary 9/20, 8/23, 6/25; secondary 5/16, 9/20, 4/24, 6/25) wrote a period counted from the entry into force 'овог Закона'; the terms of that kind are the base acts' own (primary čl. 108, secondary čl. 174, 180, 181) and were meetable when written; 4/24's 'у року од 90 дана' (secondary čl. 66 st. 8, čl. 108a st. 5) has no anchor and reads from 4/24's entry into force. The higher education law (published 19 February 2026, in force 27 February) has only forward periods (čl. 154–158) and no calendar dates. Event deadlines and documents issued later (the accreditation sequence, programme licensing at founding) read: each can be met; primary čl. 31 st. 4 (make-up of interrupted teaching) depends on choices the act gives the Ministry. None found."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 3, 6, 11, 12, 13, 16, 24, 26a, 33, 68a, 70, 80",
+     "secondary čl. 6 st. 1–12, 41a, 58, 63, 121, 127 st. 2",
+     "higher čl. 2 st. 1 (all items, by hand), čl. 2 st. 2, 7, 46, 62, 80, 81 st. 7, 98"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/*"
+    ],
+    "note": "definitions.py: 20 definitions (D001–D020), one circle (D015 'Академске слободе', multiple_meanings?) and two pairs of one term in different acts ('kurikulum', 'pripravnik': other_act, controls). D015 answered by reading: st. 1 defines the institutions' freedoms, st. 2 the individual freedom; the uses take both; satisfiable and determinate (as TK, mh-167). The tool does not parse the Cyrillic list of higher čl. 2 or most Cyrillic definitions, so each act's definitions were read by hand (listed in the leads files, section 4): every term defined once in its scope or twice compatibly (secondary 'приправник' čl. 6 st. 9 and čl. 121 st. 1 word for word, st. 2 a subset; 'школа' čl. 6 st. 1 and st. 5 satisfiable together); higher čl. 2 tač. хх garbled but satisfiable on the act's reading. None found."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 1 st. 1 (domain) with čl. 23, 59, 67, 86, 91",
+     "secondary čl. 1 st. 1 (domain) with čl. 5, 65, 80, 91, 92, 95, 99, 132, 139, 142",
+     "higher čl. 1 (domain) with čl. 15, 47, 52, 56, 63, 111"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "Each act's express domain read against its provisions and the subsidiary laws it applies (FBiH Zakon o radu, ZUP; the general law on institutions, which primary čl. 23 and higher čl. 15 apply, is not in corpus, so no gap is claimed where it would apply). Considered: an acting director after early dismissal or after the acting director's six months (primary čl. 91; subsidiary law on institutions), a pupil with three or more failing grades (secondary čl. 92, 80 st. 1: grade not completed), the completion exam of a four-year vocational pupil (left to the curriculum), adult education after 5/16 deleted division VIII (no BPK adult-education law in corpus; MH-759 ingests it), the higher-education matters left to the statute (enrolment policy, vice-rector's term): discretion or residual rules. None found."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 110, 112, 113 and the amendments 9/20, 8/23, 6/25",
+     "secondary čl. 174–182 and the amendments 5/16, 9/20, 4/24, 6/25",
+     "higher čl. 154–161"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "Each act is one version in corpus (base with its amending laws applied in MH-184), so no two norms of different versions govern the same day. Primary: in force 6 May 2016, applied from 1 September 2016 (čl. 112–113; the window is spent), amendments in force 1 August 2020, 8 July 2023, 12 June 2025; the provisions of BIH-0726 to BIH-0728 were not amended. Secondary: 10/11 in force 12 July 2011; BIH-0730 exists from 8 May 2024 (4/24), BIH-0731 from 6 May 2016 (5/16 deleted čl. 70). Higher: 3/26 in force 27 February 2026, the earlier law (2/10, 12/14, 10/17, not in corpus) repealed by čl. 159, begun elections finish under it (čl. 155 st. 2), so BIH-0733 to BIH-0741 govern elections and checks begun after it. Against the framework laws (2003, 2008, 2007/2009) posterior does not cross legal orders. The amending acts' own transitional articles are not in corpus as articles (meta.json only)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 85 (school board), 71 (parents' council), 36, 47",
+     "secondary čl. 132 (school board), 28 st. 2–3 (tripartite council), 146–149, 155",
+     "higher čl. 50 (governing board), 62 (senate), 20, 24 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-185-bpk-primary.md",
+     "documentation/leads/mh-185-bpk-secondary.md",
+     "documentation/leads/mh-185-bpk-higher.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written for them, so no tool searched them. Read: the boards meet their groups and floors together (primary 5 = 2 staff + 1 parent + 1 local community + 1 Government, with framework čl. 51; secondary 5 members in either split, the tripartite council 9 as st. 2 says; higher board 4 of 7 against the framework's one third, senate student share at least 15 % = framework); national and gender rules are 'у највећој мјери' rules on small bodies, not floors. The mixed-school board (secondary čl. 132 st. 2–3) is the closest miss, left to the founder (čl. 132 st. 5)."
+   }
+  ]
+ }
+}

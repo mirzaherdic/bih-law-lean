@@ -289,6 +289,7 @@ file is in exactly one place.
 | Cantonal education laws of Županija Posavska (MH-157: Zakon o osnovnom… | `conventions/education.md` |
 | Cantonal education laws of Tuzlanski kanton (MH-166: Zakon o osnovnom… | `conventions/education.md` |
 | Cantonal education laws of Zeničko-dobojski kanton (MH-175: Zakon o osno… | `conventions/education.md` |
+| Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Z… | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre… | `conventions/education.md` |
 | Property and inheritance laws (MH-137) use these addressees where they… | `conventions/property.md` |
 | Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B… | `conventions/property.md` |
@@ -298,6 +299,7 @@ file is in exactly one place.
 | FBiH internal affairs and appointments laws (MH-499, the Zakon o unutr… | `conventions/internal-affairs.md` |
 | Tuzlanski kanton internal affairs laws (MH-170, the Zakon o unutarnjim… | `conventions/internal-affairs.md` |
 | Zeničko-dobojski kanton internal affairs laws (MH-179, the Zakon o unu… | `conventions/internal-affairs.md` |
+| Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188, the Za… | `conventions/internal-affairs.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
@@ -319,6 +321,7 @@ file is in exactly one place.
 | The TK Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168; 12/25,… | `notes/canton-tuzlanski.md` |
 | The ZDK Zakon o prostornom uređenju i građenju (MH-181; 17/23, Bosnian edition, with 12/26 applied… | `notes/canton-zenicko-dobojski.md` |
 | The ZDK Zakon o unutrašnjim poslovima (MH-179; 13/18 … 8/23, `canton-… | `notes/canton-zenicko-dobojski.md` |
+| The BPK Zakon o unutrašnjim poslovima (MH-188; 6/15, `canton-bosansko-… | `notes/canton-bosansko-podrinjski.md` |
 | The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space,… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452… | `notes/canton-unsko-sanski.md` |

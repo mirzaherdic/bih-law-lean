@@ -1,0 +1,63 @@
+{
+  "title": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-9-20-1.pdf",
+    "https://bpkg.gov.ba/media/images/2011/07/Broj-4.pdf",
+    "https://bpkg.gov.ba/media/images/2025/06/Broj-6.pdf"
+  ],
+  "fetched_at": "2026-12-20T15:20:23Z",
+  "consolidated": false,
+  "articles": 187,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it and published it in 10/11 (Година XIV – Брoj 10, 04.јул/српањ 2011), item 431; the later amending acts were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-srednjem-obrazovanju-i-odgoju.json, each edit checked against the amending act's text in its issue (every inserted text found word for word, hyphens and spaces aside).",
+    "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue, 2005–2026). The cantonal Ministry for Education, Youth, Science, Culture and Sport (mo.bpkg.gov.ba, 'Zakoni i propisi') posts Word-made copies in Latin (the secondary law 10/11 'Osnovni tekst', the primary law 5/16, a draft of 4/24), not gazette pages; they were not used.",
+    "Language and script: the gazette prints each act in one or more of the canton's official languages, marked in its table of contents ('(српски језик)', '(босански језик)'). The Serbian edition, in Cyrillic, is read: it is the only edition of 10/11, 9/20, 8/23, 4/24 and 3/26, and 5/16 prints it first. 6/25 prints its laws in Croatian only, in Latin: the articles it adds keep its words. Article ids are Latin ('Члан 26а.' is čl. 26a); list items keep their printed letters.",
+    "Applying 5/16 (Serbian edition, Cyrillic, printed first, the Bosnian edition after it; 'Закон о измјенама и допунама Закона о средњем образовању и одгоју', item 272; in force on the eighth day after publication on 28. 4. 2016): čl. 1 (čl. 4 st. (2): item б) 'општа гимназија' added, 'досадашња тачка б) постаје тачка ц)': the list was lettered in the Cyrillic order а)–д) and now runs а), б), ц), в), г), д)), čl. 2 (čl. 41 st. (1): 'од 25%' becomes 'од 20%'; st. (4) keeps 25%), čl. 3 (čl. 43 st. (2), (3), (5) replaced; the new st. (5) is printed under the number '(4)', the Bosnian edition prints '(5)'), čl. 4 (čl. 44 st. (1), (3)), čl. 5 (čl. 50 st. (3), (4)), čl. 6 (division VIII with čl. 70–75 deleted, without renumbering: the articles are kept with their titles and emptied, meta.json 'repealed'), čl. 7 (čl. 81 st. (1): '(4,00)' deleted), čl. 8 (čl. 85 st. (1)), čl. 9 (čl. 96 st. (2)), čl. 10 (čl. 100 st. (1): two changes), čl. 11 (čl. 110 st. (3) item б)), čl. 12 (čl. 114: st. (2) replaced, new st. (3)), čl. 13 (čl. 118: new st. (5), st. (5), (6) become (6), (7); the new st. (7) still cites 'тачке (5)', which now names the new st. (5)), čl. 14 (čl. 121 st. (3): 'дванаест' becomes 'девет'), čl. 15 (čl. 122 replaced with a new title), čl. 16 (čl. 123: words added in st. (1), st. (3) replaced, new st. (5)), čl. 17 (čl. 124 st. (4): 'професора' deleted with its comma), čl. 18 (čl. 126 st. (2): words added after 'послове'), čl. 19 (čl. 127 st. (1): the words from ', а у циљу провјере' deleted; 5/16 quotes them with 'стандард' where 10/11 prints 'стандарде'), čl. 20 (čl. 128 st. (2) item б): words added after 'примјене'), čl. 21 (čl. 133 st. (4)), čl. 22 (čl. 152: new st. (4)), čl. 23 (čl. 175 st. (1) and (4): words added at the end); čl. 24 not applied.",
+    "Applying 9/20 (Serbian, Cyrillic; item 564; in force on the eighth day after publication on 24. 7. 2020): čl. 1 (čl. 44: st. (3) replaced, new st. (8)), čl. 2 (čl. 48 replaced, title kept; the article had one unnumbered paragraph, now four); čl. 3 not applied.",
+    "Applying 4/24 (Serbian, Cyrillic; item 424; in force on the eighth day after publication on 30. 4. 2024): čl. 1 (čl. 58: st. (3), (4) replaced, new st. (5); 10/11 printed st. (4) as '4) У гимназији …' at the end of st. (3), which goes with st. (3)), čl. 2 (čl. 66 replaced, title kept), čl. 3 (čl. 67 replaced, new title '(Феријална пракса)'), čl. 4 (čl. 97: st. (1) replaced, st. (3) deleted, st. (4)–(6) become (3)–(5)), čl. 5 (čl. 108 replaced, new title '(Документација и евиденција)'), čl. 6 (new čl. 108a; it prints 'уп-отребом' with a hyphen inside a line, read 'употребом'), čl. 7 (new čl. 117a), čl. 8 (new čl. 129a, printed with no title); čl. 9 not applied.",
+    "Applying 6/25 (Croatian edition, Latin; 'Zakon o dopuni Zakona o srednjem obrazovanju i odgoju', item 496; in force on the eighth day after publication on 4. 6. 2025, applied from the school year 2025/2026): čl. 1 (new čl. 41a '(Kurikulum)', in Croatian and Latin script as printed); čl. 2 not applied. 3/26 and the bylaws of 2026 cite the law as '10/11, 05/16, 09/20, 04/24, 06/25'.",
+    "Kept as printed: čl. 26 st. (1) prints its lead-in as an item 'а) Школа престаје са радом:' and its items б)–ж); čl. 57 st. (1) prints 'з) школа посебне намјене (пол-' and goes on 'и) ицијска и друга школа), …' (the label и) inside the word 'полицијска'); čl. 62 numbers its two sentences '1)' and '2 )'; čl. 6 numbers st. '(12 )' with a space (not reached as st. 12); čl. 136 item в) 'члан IX.' / '(1). Устава …' at a line end (rejoined); čl. 145 numbers its last paragraph '(5)' again; čl. 181 numbers (1), (2), (3), (5); čl. 128 st. (2) has a Latin 'j)' among Cyrillic labels; čl. 18 st. (3) and čl. 38 letter in the Latin order (ц)) inside a law otherwise lettered in the Cyrillic order.",
+    "Text as extracted (scripts/corpus/bpk_education.py): the issue's text layer; running headers, page numbers and the masthead dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Latin look-alike letters read as Cyrillic inside Cyrillic words and as the words 'а', 'о', 'је' and list labels (45 letters in the issue; bpk_education.look_alikes).",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (80).",
+    "Hyphens at line ends: the gazette divides words at line ends, so a hyphen there is kept only where it joins the two words of a compound (9: Босанско-подрињског, образовно-одгојни, образовно-одгојног, образовно-одгојном, одгојно-образовни, одгојно-образовног, одгојно-образовном, педагошко-психолошком, стручно-теоријску) and dropped where it divides a word (1648).",
+    "Amendment check (2026-12-20): every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2009 to 15/26 (257 issues) was read as text (pdf_text.py; eight issues whose layout step failed in raw mode) and searched, in Latin and Cyrillic, for every law, correction, authentic interpretation or judgment whose title names primary, secondary or higher education. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations below show that neither holds an amending act of these laws. Found for this law: 5/16 (item 272), 9/20 (item 564), 4/24 (item 424) and 6/25 (item 496), applied here. Each cites the ones before ('10/11' in 5/16, '10/11 и 5/16' in 9/20, '10/11, 5/16 и 9/20' in 4/24, '10/11, 5/16, 9/20 i 4/24' in 6/25), and 3/26 cites the law as '10/11, 05/16, 09/20, 04/24, 06/25'. The law 10/11 repealed the Zakon o srednjoj školi 5/04 (čl. 182). The Government's work programmes of 2024–2026 plan a new secondary law and amendments (drafts), not adopted in the issues read. Not checked: issues after 15/26.",
+    "Edits applied: 5/16 čl. 1: replace čl. 4; 5/16 čl. 2: replace čl. 41; 5/16 čl. 3: replace_paragraph čl. 43; 5/16 čl. 3: replace_paragraph čl. 43; 5/16 čl. 3: replace_paragraph čl. 43; 5/16 čl. 4: replace_paragraph čl. 44; 5/16 čl. 4: replace_paragraph čl. 44; 5/16 čl. 5: replace_paragraph čl. 50; 5/16 čl. 5: replace_paragraph čl. 50; 5/16 čl. 6: repeal čl. 70; 5/16 čl. 7: replace čl. 81; 5/16 čl. 8: replace_paragraph čl. 85; 5/16 čl. 9: replace čl. 96; 5/16 čl. 10: replace čl. 100; 5/16 čl. 10: replace čl. 100; 5/16 čl. 11: replace čl. 110; 5/16 čl. 12: replace_paragraph čl. 114; 5/16 čl. 12: insert_paragraph čl. 114; 5/16 čl. 13: insert_paragraph čl. 118; 5/16 čl. 13: replace čl. 118; 5/16 čl. 13: replace čl. 118; 5/16 čl. 14: replace čl. 121; 5/16 čl. 15: set_title čl. 122; 5/16 čl. 15: replace_article čl. 122; 5/16 čl. 16: replace čl. 123; 5/16 čl. 16: replace_paragraph čl. 123; 5/16 čl. 16: insert_paragraph čl. 123; 5/16 čl. 17: replace čl. 124; 5/16 čl. 18: replace čl. 126; 5/16 čl. 19: replace čl. 127; 5/16 čl. 20: replace čl. 128; 5/16 čl. 21: replace čl. 133; 5/16 čl. 22: insert_paragraph čl. 152; 5/16 čl. 23: replace čl. 175; 5/16 čl. 23: replace čl. 175; 9/20 čl. 1: replace_paragraph čl. 44; 9/20 čl. 1: insert_paragraph čl. 44; 9/20 čl. 2: replace_article čl. 48; 4/24 čl. 1: replace_paragraph čl. 58; 4/24 čl. 1: insert_paragraph čl. 58; 4/24 čl. 1: insert_paragraph čl. 58; 4/24 čl. 2: replace_article čl. 66; 4/24 čl. 3: set_title čl. 67; 4/24 čl. 3: replace_article čl. 67; 4/24 čl. 4: replace_paragraph čl. 97; 4/24 čl. 4: delete_paragraph čl. 97; 4/24 čl. 4: replace čl. 97; 4/24 čl. 4: replace čl. 97; 4/24 čl. 4: replace čl. 97; 4/24 čl. 5: set_title čl. 108; 4/24 čl. 5: replace_article čl. 108; 4/24 čl. 6: insert_article čl. 108a; 4/24 čl. 7: insert_article čl. 117a; 4/24 čl. 8: insert_article čl. 129a; 6/25 čl. 1: insert_article čl. 41a."
+  ],
+  "published": {
+    "issue": "10/11",
+    "date": "2011-07-04",
+    "source": "the issue's masthead and date line ('Година XIV – Брoj 10, 04.јул/српањ 2011')"
+  },
+  "repealed": {
+    "čl. 70": {
+      "by": "5/16 čl. 6",
+      "footnote": "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише."
+    },
+    "čl. 71": {
+      "by": "5/16 čl. 6",
+      "footnote": "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише."
+    },
+    "čl. 72": {
+      "by": "5/16 čl. 6",
+      "footnote": "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише."
+    },
+    "čl. 73": {
+      "by": "5/16 čl. 6",
+      "footnote": "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише."
+    },
+    "čl. 74": {
+      "by": "5/16 čl. 6",
+      "footnote": "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише."
+    },
+    "čl. 75": {
+      "by": "5/16 čl. 6",
+      "footnote": "Дио VIII. СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ са члановима 70,71, 72, 73, 74. и 75. се брише."
+    }
+  }
+}
