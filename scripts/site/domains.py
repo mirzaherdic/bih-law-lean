@@ -54,7 +54,7 @@ DOMAINS = [
     ("Civil and non-contentious procedure", [r"parnic", r"izvrsn\w* postup"]),
     ("Public administration, citizenship and asylum", [r"organa uprave", r"ministarstv", r"inspekcij",
                                                        r"imenovanj", r"drzavljanstv", r"\bazil"]),
-    ("Forests", [r"\bsumam?a\b", r"\bsumsk", r"\bsumarstv"]),
+    ("Forests", [r"\bsum(am)?a\b", r"\bsumsk", r"\bsumarstv"]),
     ("Sport", [r"\bsport"]),
 ]
 _COMPILED = [(name, [re.compile(p) for p in pats]) for name, pats in DOMAINS]
