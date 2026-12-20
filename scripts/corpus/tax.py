@@ -28,6 +28,8 @@
   fbih-revenues   Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine: 22/06 from the Government of FBiH's
                   register of laws with 22/09, 35/14, 94/15 (same register) and 17/22 (new register) applied by amend.py;
                   43/08, applied only until 31. 12. 2008 (its čl. 3), is not applied (MH-695).
+  fbih-gambling   Zakon o igrama na sreću: 48/15 from the Government of FBiH's register of laws with the correction 60/15
+                  (the Tax Administration's copy) applied by amend.py (MH-703).
 
 The Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/YYYY/, scripts/corpus/fbih_register.py)
 has the Bosnian text of each law as published, 2002–2018; fbih-admin is built from it and fbih-income checked against it.
@@ -495,6 +497,64 @@ FBIH_REVENUES_NOTES = [   # MH-695
     "stavu 4.', 'u članu 13. u stavu 2.'), so 'st. P' is the P-th paragraph. Lists 'a)' to 'h)', '1.' to '17.', "
     "'a.' to 'd.' and dashes stay in their paragraph.",
 ]
+FBIH_GAMBLING_NOTES = [   # MH-703
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 48/15 (24. 6. 2015), in force on the "
+    "eighth day after publication (čl. 137); it repealed the Zakon o igrama na sreću 01/02, 40/10 (čl. 136). It governs "
+    "who may organise games of chance in the Federation and how: the Lutrija BiH, a limited liability company of the "
+    "Federation, holds the right to all games (čl. 8 st. 2, 19) and alone organises the classical (lottery) games (čl. 14), "
+    "companies seated in the Federation organise casino games, betting and slot-machine games on the Ministry's approval "
+    "(čl. 10, 54, 76, 94), and internet games (čl. 109); the fees are revenue of the Federation (čl. 7). The Pravilnik o "
+    "načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH (54/20 …) cites it for the fees (tač. 5.1.2 …).",
+    "Text (MH-703): the law as published, 48/15, from the Government of FBiH's register of laws (" + FBIH_REGISTER +
+    "2015/zakoni/5.html, Bosnian, UTF-8; scripts/corpus/fbih_register.py), with the correction of 60/15 ('Ispravka Zakona o "
+    "igrama na sreću (objavljenog na bosanskom jeziku)', Službene novine FBiH 60/15, 5. 8. 2015, issued by the secretaries "
+    "of both Houses) applied by amend.py from the Tax Administration's copy (pufbih.ba API, entry 'Z7 - Igre na sreću', "
+    "61d96-zakon-o-igrama-nasrecu-60_15.pdf; the register has no page for it). These are the Government's and the Tax "
+    "Administration's copies of the texts as published, not gazette pages.",
+    "Compared word by word with the Tax Administration's copy of 48/15 (09644-zakon-o-igrama-na-srecu-2015.pdf, headed "
+    "'Službene novine Federacije BiH, broj 48/15', text layer): about sixty differences, nearly all case, spacing and "
+    "hyphens ('Ovog'/'ovog' in čl. 12, 68, 89, 92, 119, 'Stav' in čl. 11; '2%'/'2 %'; 'online'/'on-line'; 'jack-pota'/'jackpota') or slips of "
+    "one copy (that copy: čl. 17 'Ukupna vrijednog', čl. 18 'u kojma', čl. 59 'od djela', čl. 54 'drugačije uređe', čl. 89 "
+    "'podnošenja'; the register: čl. 7 st. 6 'zatim i Odboru', čl. 92 st. 5 '10-ogu', čl. 113 'obezbijediti' for "
+    "'obezbjediti'). The register is followed except in čl. 52 st. 3, where it ends the sentence at 'do dvadesetog dana u "
+    "tekućem': 'mjesecu za prethodni mjesec.' is supplied from the other copy (as čl. 6 st. 3 words the same duty).",
+    "Paragraphs are not numbered; the law and the correction cite them by position ('U članu 89. stavu 3. tački 3)', 'U članu "
+    "107. … u stavu 6.', 'U članu 116. … u stavu 3.', 'u stavu 4. u tački 10)'), so 'st. P' is the P-th paragraph. The "
+    "register's paragraphs are kept: they give the correction's numbering, where the other copy breaks some paragraphs "
+    "after a sentence (čl. 57, 63, 67, 68, 71, 89, 93, 95, 103, 104, 107, 116: 'Odobrenje se može produžiti i oduzeti …' "
+    "on its own line) or joins two (čl. 35, 84). Lines the page breaks before a capital are joined (čl. 17 st. 1, 19, 57, "
+    "78, 128). Lists '1)' stay in their paragraph; the formula line '(ULOG = UPLATA – NAKNADA 5% NA TERET IGRAČA)' under "
+    "čl. 3 tač. 19 is part of that item's paragraph. Titles printed under the heading without parentheses are `heading`; "
+    "a title stands over a group of articles ('Srećka' over čl. 41, 'Loto, keno …' over čl. 42–44).",
+    "60/15 corrects 'trrente' and 'holden' in čl. 3 tač. 10 and the cross-references of čl. 7, 52, 68, 89, 90, 92, 93, 95, "
+    "96, 102, 104, 106–110, 115–118, 125, 129–132 (the law was renumbered before publication: 'iz člana 92.' for the fees "
+    "now in čl. 91, '(čl. 110. do 120.)' for the internet games now in čl. 109 to 119; 109 st. 2 the other way, '75.' to "
+    "'76.'). Applied as the numbers and words it names. Where its quotes differ from the text in punctuation or spacing, "
+    "the text's punctuation is kept: čl. 7 st. 3 tač. 6 and čl. 131 tač. 2 '93. stav 3.;' (60/15 '93. stav 3;'), čl. 89 "
+    "st. 3 tač. 3 'iz člana 94. Ovog zakona' (60/15 'član 94. ovog zakona'), čl. 116 st. 1 'ovog zakona.' and čl. 132 'i "
+    "110. ovog zakona.' (60/15 ','), čl. 129 tač. 15 '(čl.95. do 108.)'; and where its new words change only punctuation "
+    "(čl. 115 st. 2 adds ',', čl. 116 st. 1 and čl. 118 st. 1 end the reference with '.', čl. 129 tač. 13 and čl. 131 tač. "
+    "1 drop the ',', čl. 129 tač. 16 '(član 100)'), only the number is changed, since a full stop there would end the "
+    "sentence. The Tax Administration's consolidation agrees with every number so corrected.",
+    "The Tax Administration's unofficial consolidation (026e6-zakon-o-igrama-na-srecu-preciscen-ispravan-tekst.pdf, "
+    "'48/15 i 60/15-ispravka', '- prečišćena neslužbena verzija -') was read, not followed: it leaves out čl. 7 st. 2 "
+    "tač. 6 'promoviranje kulture' (both copies of 48/15 print it) and renumbers 7) to 10) as 6) to 9), and corrects "
+    "'hold,em' in čl. 57 st. 1, which 60/15 does not.",
+    "Kept as published (both copies of 48/15): čl. 78 st. 4 'Ministarstvo finansija može u slučaju sumnje na "
+    "nepravilnosti, zatražiti provjeru slučajnosti' printed a second time, whole, as st. 5; čl. 57 st. 1 'texas hold,em "
+    "poker'; čl. 74 st. 4 'od osnovice za obračun naknade iz stava 4. ovog člana' (the base is defined in st. 5); čl. 3 "
+    "tač. 10 'chemin der fer', 'carps', 'carriben poker'; čl. 7 st. 3 tač. 6 ends 'stav 2.),' with a closing "
+    "parenthesis and no opening one; čl. 52 st. 3 'Sportska društva' with a capital.",
+    "The act lists of Službene novine FBiH 2015–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match 'IGRAMA NA "
+    "SRE' --match 'IGARA NA SRE' --match 'IGRAMA' --match 'KOCK', read 2026-12-20, MH-703) list the law ('UKAZ O PROGLAŠENJU "
+    "ZAKONA O IGRAMA NA SREĆU', 48/15, 24. 6. 2015) and its correction (60/15, 5. 8. 2015) and no amending or repealing "
+    "act; besides them the Ministry's rulebooks under the law (58/15, 91/15, 13/16, 14/16, 23/16, 40/16, 59/16, 72/16, "
+    "63/19, 49/22, 23/24), the Government's Uredba on the distribution of the fees (89/15, 11/17, 87/22) and its yearly "
+    "decisions on the beneficiaries. Issues 2018/090, 2019/059, 061, 2022/004, 005 list no act and were not checked; a "
+    "decision of the Constitutional Court of FBiH on the law would not show in these titles and was not searched.",
+]
+GAMBLING_52_4 = ("uplati mjesečne naknade dužni su dostaviti nadležnom uredu Porezne uprave najkasnije do dvadesetog dana "
+                 "u tekućem")   # čl. 52 st. 3, the page's second line
 FBIH_ADMIN_CONSOLIDATED = ("https://pufbih.ba/v1/public/upload/zakoni/"
                            "Zakon%20o%20poreznoj%20upravi%20FBiH-PRECISCEN%20TEKST%20-%20NOVI%2022.pdf")
 FBIH_ADMIN_NOTES = [
@@ -897,6 +957,73 @@ FBIH_ACTS = {
         "edits": "fbih-zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine.json",
         "notes": FBIH_REVENUES_NOTES,
     },
+    "fbih-gambling": {
+        "url": FBIH_REGISTER + "2015/zakoni/5.html",
+        "page": FBIH_REGISTER + "2015/zakoni%20registar%202015.htm",
+        "amendment_urls": [PUFBIH + "61d96-zakon-o-igrama-nasrecu-60_15.pdf", PUFBIH_API,
+                           PUFBIH + "09644-zakon-o-igrama-na-srecu-2015.pdf",
+                           PUFBIH + "026e6-zakon-o-igrama-na-srecu-preciscen-ispravan-tekst.pdf"],
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-igrama-na-srecu",
+        "title": "Zakon o igrama na sreću",
+        "gazette": "Službene novine Federacije BiH 48/15, 60/15",
+        "consolidated": False,
+        "reader": "fbih_register",
+        # čl. 3: the formula line printed under item 19) ('(ULOG = UPLATA – …)') stays in its paragraph
+        "layout": {"line_paragraphs": True, "list_item": re.compile(r"^\(ULOG = ")},
+        # printed under the article heading without parentheses (one title over a group of articles: 'Srećka' over čl. 41)
+        "titles": [
+                   "Predmet zakona", "Značenje pojedinih pojmova", "Vrste igara na sreću", "Učesnik u igri na sreću",
+                   "Naknade", "Raspodjela dijela prihoda po osnovu naknada od igara na sreću", "Priređivanje igara",
+                   "Postupak izdavanja odobrenja", "Isplata dobitaka", "Zabavne igre", "Nagradne igre",
+                   "Zabranjene aktivnosti", "Registracija i djelatnost", "Upravljanje", "Skupština", "Nadzorni odbor",
+                   "Uprava", "Odbor za reviziju", "Statut", "Pravila klasičnih lutrijskih igara na sreću",
+                   "Izvlačenje dobitaka", "Fond dobitaka", "Štampanje srećaka, listića", "Srećka",
+                   "Loto, keno i druge varijante ove igre", "Sportska prognoza – Toto", "TV tombola – Bingo",
+                   "Tombola - Bingo u zatvorenom prostoru", "Pravo priređivanja", "Vrsta i obim igara",
+                   "Prostorni, tehnički i drugi uslovi za casino", "Pravila kasina i igara na sreću u kasinima",
+                   "Preseljenje kasina na novu lokaciju", "Odobrenje za priređivanje igara na sreću u casinu",
+                   "Osnivački kapital, novčana osiguranja i naknade", "Vrsta i obim kladioničkih igara",
+                   "Primanje uplata za klađenje", "Prostorni i tehnički uslovi za kladionice",
+                   "Pravila kladionice i pravila klađenja", "Odobrenje za priređivanje kladioničkih igara",
+                   "Igre na sreću automatima i pravo priređivanja", "Sistem automata",
+                   "Vrste igara na sreću u automat klubovima",
+                   "Prostorni, tehnički i drugi uslovi za priređivanje igara na sreću na automatima",
+                   "Pravila automat klubova", "Osnivački kapital", "Dostavljanje evidencija",
+                   "Pravo priređivanja i zaprimanja uplata putem interneta",
+                   "Odobrenje za priređivanje igara na sreću u automat klubovima",
+                   "Odobrenje za priređivanje igara na sreću putem interneta",
+                   "Prostorni, tehnički i drugi uslovi za priređivanje igara putem interneta",
+                   "Sprečavanje pranja novca i finansiranja terorizma",
+                   "Tajnost podataka o igračima i njihovim dobicima",
+                   "Zabrana oglašavanja igara na sreću u štampanim i elektronskim medijima za mlade",
+                   "Obaveza usklađivanja poslovanja", "Započeti postupci", "Provedbeni propisi",
+                   "Prestanak primjene važećih propisa"],
+        "title_counts": {"Naknade": 4, "Isplata dobitaka": 2, "Pravo priređivanja": 2},
+        # the sub-section title under the part title IV is not part of it
+        "unwrap_keep": ["1. Igre u kasinima"],
+        "translate": None,
+        # sentences the page breaks before a capital ('Federacije' / 'BiH", br. 23/99 …'; 'računarskim sistemom' /
+        # 'Porezne uprave'), which unwrap() does not join
+        "join": ["Na pitanja koja nisu obuhvaćena ovim zakonom, a koja se odnose na poslovanje Lutrije BiH",
+                 "Ako se u kasinu priređuju igre na sreću na automatima, priređivač je dužan imati Centralni",
+                 # čl. 17 st. 1 ('po 1,5% Crvenom križu,' / '"Caritasu", …'; st. 5 cites st. 3, the SMS paragraph),
+                 # čl. 78 st. 1 ('(RNG Random' / 'Number Generator).'), čl. 128 st. 1 ('nalog' / 'Ministarstva.')
+                 "ne naplaćuje posebno, da se nagrade isplaćuju u proizvodima ili uslugama",
+                 "Priređivači iz člana 76. stav 1. tačka 2. ovog zakona na uplatnom mjestu na osnovu odobrenja",
+                 "Inspektori su dužni pored redovnih inspekcijskih kontrola"],
+        "replace": [(line, "") for line in ["Predsjedavajuća", "Predsjedavajući", "Doma naroda", "Predstavničkog doma",
+                                            "Parlamenta Federacije BiH", "Lidija Bradara", "Edin Mušić"]] + [
+            # čl. 52 st. 3: the page drops the sentence's last words at a line break; the Tax Administration's copy of
+            # 48/15 prints them, as čl. 6 st. 3 does
+            (GAMBLING_52_4, GAMBLING_52_4 + " mjesecu za prethodni mjesec.")],
+        # titles the page prints on one line with the article's first sentence (the Tax Administration's copy of 48/15
+        # prints them on their own line)
+        "split": [("Odobrenje za priređivanje igara na sreću u automat klubovima", "Igre na sreću na automatima"),
+                  ("Odobrenje za priređivanje igara na sreću putem interneta", "Igre na sreću klađenja putem interneta")],
+        "edits": "fbih-zakon-o-igrama-na-srecu.json",
+        "notes": FBIH_GAMBLING_NOTES,
+    },
 }
 ACTS.update(FBIH_ACTS)
 
@@ -967,10 +1094,12 @@ def build(key: str, offline: bool) -> None:
     moved = []
     for title in act.get("titles", []):   # an article title printed without parentheses on the line under the heading
         hits = [a for a in articles if not a.get("heading") and len(a["paragraphs"]) > 1 and a["paragraphs"][0] == title]
-        if len(hits) != 1:
-            raise SystemExit(f"{key}: title {title!r} opens {len(hits)} articles, expected 1")
-        hits[0]["heading"] = hits[0]["paragraphs"].pop(0)
-        moved.append(f"{hits[0]['article']} {title!r}")
+        expected = act.get("title_counts", {}).get(title, 1)   # a title several articles share ('Naknade', MH-703)
+        if len(hits) != expected:
+            raise SystemExit(f"{key}: title {title!r} opens {len(hits)} articles, expected {expected}")
+        for hit in hits:
+            hit["heading"] = hit["paragraphs"].pop(0)
+            moved.append(f"{hit['article']} {title!r}")
     if moved:
         notes.append("Article titles printed on their own line under the heading, without parentheses, kept as the "
                      "article's title: " + "; ".join(moved) + ".")

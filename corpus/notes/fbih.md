@@ -312,6 +312,33 @@ Acts: `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine`
   linter counts it unresolved); čl. 12 st. 4 and čl. 24 st. 2 print nested bands ('manje od 20%' … 'manje od 80%'), read as the
   band of the lowest bound reached; čl. 26 applies the act from January 2006, before its publication.
 
+## Zakon o igrama na sreću (MH-703)
+
+Acts: `fbih/zakon-o-igrama-na-srecu`
+
+- 48/15 from the Government's register with the correction 60/15 applied (`meta.json` notes). 60/15 fixes the cross-references
+  the renumbering before publication left (the fees 'iz člana 92.' are čl. 91, '(čl. 110. do 120.)' are čl. 109 to 119); it is
+  applied as the numbers and words it names, the text's punctuation kept where its quotes differ. No amending act to 2026.
+- Paragraphs are unnumbered and cited by position; the register's paragraphs give the correction's numbering ('čl. 89 stav 3.
+  tačka 3)', 'čl. 116 u stavu 4. u tački 10)'). Čl. 76 has one paragraph, yet the act cites 'člana 76. stav 1. tačka 2.': norms
+  cite it `čl. 76 tač. 2` and keep `čl. 76 st. 1 tač. 2` in `refs` as printed. Čl. 78 st. 4 is st. 5's opening words printed a
+  second time (a `no_norm` record). Titles stand over groups of articles ('Srećka' over čl. 41).
+- Norms (MH-703, 728): addressees `Lutrija BiH`, `organiser` (priređivač: the companies of čl. 54 st. 1 tač. 2, 76 tač. 2, 94 st. 1
+  tač. 2, 109 st. 2), `sports clubs and associations` (tombola-bingo, čl. 48-52), `Ministry`, `minister`, `government`, `tax
+  authority`, the organs of Lutrija BiH; every list item has its own norm; fines `fine_min_km`, `fine_max_km`; added value keys
+  `area_m2_min`, `distance_m_min`, `hotel_stars_min`, `hour_from`, `hour_to`, `day_of_month`, `period_months_min/max`.
+- Who may organise (BIH-0617): Lutrija BiH (čl. 8 st. 2, 19; its 'ostale prateće djelatnosti' by the Supervisory Board's
+  decision, čl. 19 st. 4) and companies seated in the Federation entered in the court register for the activity (čl. 54, 76,
+  94; internet betting only for holders of a betting approval, čl. 109 st. 2). No provision makes it their only activity; a casino
+  has a catering part (čl. 59 st. 3) and may be in a hotel (čl. 59 st. 4). The only activity denied to organisers is the technical
+  inspection of slot machines (čl. 100 st. 4).
+- Read as printed, noted by the extraction: čl. 57 st. 4 'iz stava 2.' for the kinds of games of st. 1; čl. 74 st. 4 'iz stava
+  4.' for the base of st. 5; čl. 40 st. 3 'štamparije iz stava 1.' (st. 2); čl. 119 st. 3 'naknade iz stava 1.' for the 5% fee of
+  st. 2, and no payment day for that fee while čl. 131 tač. 2 fines its late payment; čl. 104 st. 1 tač. 5 'naknade iz člana 105.
+  i 106.' (čl. 105 is the share capital); čl. 107 st. 6 'odobrenja iz člana 104.' (the approval is čl. 103); čl. 132 st. 1 'čl. 4.,
+  51. i 109.' (čl. 51 is the frequency of tombola sessions); čl. 71, 93 and 118: st. 3 'prestaje s radom' as soon as the security
+  falls, st. 4 thirty days to top it up. Leads for a candidate search, not findings.
+
 ## Dates that stay unknown (MH-358): replaced banking decisions
 
 Dates that stay unknown (MH-358):
@@ -348,5 +375,36 @@ Acts: `fbih/zakon-o-sumama`, `fbih/uredba-o-sumama`
   `scripts/discovery/schedules/fbih-uredba-sume-4.json`.
 - Screened against the payment rulebook's tač. 5.8 (`documentation/screening/mh-699.json`): BIH-0619 (tač. 5.8.6 pays 1% + 1% + 5% of
   the amount of the state forest charge), BIH-0620 (tač. 5.8.3 pays the 80% of the generally beneficial functions charge to the canton of
-  the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (not ingested, MH-705) pays the
+  the payer's seat, the Uredba to the canton where the revenue was earned). The Ministry's Naputak 44/10 (ingested in MH-705, next section) pays the
   state forest charge '1,0 % od osnovice', etc.
+
+## Naputak o načinu obračunavanja … naknada za zaštitu i unaprjeđenje šuma (MH-705)
+
+Acts: `fbih/naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma`
+
+- 44/10, the federal minister's instruction under the Uredba o šumama čl. 46 st. 5, Croatian text (the Ministry's retyped copy; the act list
+  titles it in Bosnian 'Uputstvo … unapređenje šuma'). No articles: points 1.-54., numbered once through chapters I.-VI. and the sections
+  A.-I. of chapter III, cited by number ('članka 4. ovog Naputka', point 52). Each point is an entry `čl. N` with its number taken out of the
+  text (`part` the chapter, `section` the section of III), not the payment rulebook's layout (its points are numbered per section, 3.3.10)
+  nor an entry per chapter (paragraph positions there would not match the point numbers). Items 'a)' are `tač.`; the unnumbered second
+  paragraphs of points 14 and 24 are `st. 2`. The form Obrazac ONŠ (point 53) is an image in the source and is not in corpus/.
+- Norms (MH-705, 77, every point): the payer of each charge is an `obligation` on the payer the point names (`payer of the charge
+  (obveznik uplate naknade)` where the point says only 'obveznik'); the place where the obligation arises, the base and the amount are
+  `definition` norms; who sets an amount is `competence`. Shares: `percent_federation`, `percent_canton` (100 where all goes to one budget),
+  rates `rate_percent` / `rate_percent_max`, and point 14 st. 1 tač. a-c `percent_of_base` (1,0 + 1,0 + 5,0 of the base of point 13, the
+  revenue: the 7% of st. 1, as the Uredba's čl. 47 st. 1); point 47 `day_of_month`.
+- BIH-0619 and BIH-0620 (MH-699) were rejected on temporal scope in MH-704 before this ingest, so their `explanation`s are not changed. What
+  the Naputak says on them, read here: point 14 st. 1 pays the state forest charge 'ukupno 7 % od osnovice' as '1,0 % od osnovice' to the
+  Federation, '1,0 % od osnovice' to the canton and '5,0 % od osnovice' to the municipalities where the revenue was earned, the base being
+  the revenue from wood and non-wood products (point 13): so in the Ministry's own instruction the 1 + 1 + 5 are points of the revenue, not
+  shares of the charge (for MH-709, which asks whether the payment rulebook's tač. 5.8.6 '1% iznosa' can be read as the base); point 44 pays
+  the generally beneficial functions charge 20% Federation and 80% 'proračuna kantona', the canton unnamed, the place of the obligation being
+  the municipality where the revenue was earned (point 41) and the payment following that place (point 46), as the Uredba's čl. 48 st. 2.
+- Leads, not searched (MH-711): point 40 makes 'sve osobe koje obavljaju samostalnu gospodarsku, profesionalnu i
+  drugu djelatnost' pay the generally beneficial functions charge, where the Uredba's čl. 48 st. 1 names legal persons and their parts only
+  and čl. 46 st. 5 empowers the Ministry to set the calculation, time limits and procedure; point 47 has such natural persons pay monthly
+  by the tenth, the Uredba's čl. 48 st. 2 quarterly; point 14 st. 2 splits the municipalities' 5% by the revenue 'na području općina na
+  kojima je izvršena sječa', the Uredba's čl. 47 st. 1 tač. c pays the municipality 'na čijoj teritoriji se ostvaruje prihod'; point 15 pays
+  'sukladno točki 13. ove Uredbe' (the Uredba has no points; point 13 of the Naputak is the base, 14 the payment; the linter counts it
+  unresolved, 'Uredbe' not being the act's own kind); point 9 cites 'članku 30. stavak 4.' without an act. The Naputak was issued under
+  the Uredba and no act ending it was found; whether it ended with the Uredba (six months after 34/11) is not settled here.

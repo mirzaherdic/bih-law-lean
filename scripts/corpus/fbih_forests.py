@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Ingests the old FBiH Zakon o šumama and the Uredba o šumama that replaced it (MH-699).
+"""Ingests the old FBiH Zakon o šumama and the Uredba o šumama that replaced it (MH-699), and the Uredba's payment
+instruction (MH-705).
 
-  python3 scripts/corpus/fbih_forests.py [--offline] [--only law|decree]
+  python3 scripts/corpus/fbih_forests.py [--offline] [--only law|decree|instruction]
 
   law     Zakon o šumama, Službene novine Federacije BiH 20/02, from the Government of FBiH's old register of laws
           (fbih_register.py), with 29/03 and 37/04 (same register) applied by amend.py.
@@ -9,6 +10,12 @@
           Management and Forestry's PDF of the gazette pages (text layer in the Latin YU font, decoded by
           yu_font.decode), with 26/10, 38/10 and 60/11 (the Ministry's PDFs) applied by amend.py; 33/10 was not
           found on a free official site (corpus/sources/fbih.md, MH-699).
+  instruction  Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma,
+          Službene novine Federacije BiH 44/10, issued by the federal minister under the Uredba's čl. 46 st. 5, from the
+          Ministry's PDF (Croatian text, text layer; the form Obrazac ONŠ a JPEG page, not ingested). The act has no
+          articles: points 1.-54., numbered once through chapters I.-VI. (chapter III in sections A.-I.), cited as
+          'članka 4. ovog Naputka' and 'točki 13.'; each point is an entry "čl. N" (MH-705), the chapter its "part" and
+          the section its "section".
 
 The payment rulebook (fbih/pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-…, tač. 5.8) pays the
 arrears of forest charges assessed under both acts. Neither has an official consolidated text, so "consolidated"
@@ -44,6 +51,7 @@ from yu_font import decode, decode_counts  # noqa: E402
 REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"
 COURT = "https://www.ustavnisudfbih.ba/"
 FMPVS = "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/"
+FMPVS_RULES = "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/"
 
 TITLE = re.compile(r"^\d+\.?(\d+\.)*\s?[A-ZČĆŠŽĐ]")
 CHAPTER = re.compile(r"^\d+\.?\s?[A-ZČĆŠŽĐ]")   # "2. OČUVANJE …", "4 GOSPODARENJE …" (printed without the dot)
@@ -259,6 +267,115 @@ def build_decree(offline: bool) -> None:
                      "83/09 [30.12.2009.] on sluzbenilist.ba (gazette_toc.py, MH-699)"})
 
 
+INSTRUCTION_NOTES = [
+    "Instruction (Naputak; the gazette's act list names it in Bosnian, 'UPUTSTVO O NAČINU OBRAČUNAVANJA, ROKOVIMA I "
+    "POSTUPKU PLAĆANJA NAKNADA ZA ZAŠTITU I UNAPREĐENJE ŠUMA') of the federal minister of agriculture, "
+    "water management and forestry, issued under čl. 46 st. 5 of the Uredba o šumama ('83/09, 26/10 i 38/10'), "
+    "Službene novine Federacije BiH 44/10, signed 14. 7. 2010 (broj 10-02-533-1/10, ministar Damir Ljubić), in force "
+    "on the day after publication (point 54). It sets, charge by charge, the payer, the place where the obligation "
+    "arises, the time limit, the base, the amount and the accounts of the Uredba's charges (chapter III, sections A-I), "
+    "the payment order and the form ONŠ (IV), control (V) and the arrears unpaid at its entry into force (point 52). "
+    "Point 14 pays the charge for the use of state forests '7 % od osnovice' as '1,0 % od osnovice' to the Federation "
+    "budget, '1,0 % od osnovice' to the canton and '5,0 % od osnovice' to the municipalities where the revenue was "
+    "earned; point 44 the generally beneficial functions charge, 0,07 % of total revenue, 20 % Federation and 80 % "
+    "canton, the place of the obligation being the municipality where the revenue was earned (point 41).",
+    "Text (MH-705): the Federal Ministry of Agriculture, Water Management and Forestry's PDF (" + FMPVS_RULES +
+    "naputak4410.pdf), headed 'Službene novine Federacije BiH, broj 44/10', a retyped copy with a text layer (Segoe UI; "
+    "PDF metadata of 25. 9. 2015), not the gazette page. Its text is Croatian ('Temeljem članka', 'proračun', 'točka', "
+    "'srpnja'); no Bosnian copy was found (the Ministry's WordPress media search for 'naputak', 'uputstvo', 'naknad', "
+    "'4410' and the folder Sumarstvo-pravilnici lists only this file), and the gazette's texts need a subscription. "
+    "The form Obrazac ONŠ (point 53: 'Sastavni dio ovog Naputka') is page 5 of the PDF, a JPEG image between points 48 "
+    "and 49, with no text layer: a table of the two charges of sections B and H with the columns 'Stopa (%)' (1%, 1%, "
+    "5%; 20%, 80%), 'Osnovica (KM)' and the payments per quarter. It is not ingested (a form, no provision of its own).",
+    "Layout (MH-705): the act has no articles. Its points 1.-54. are numbered once through the chapters I.-VI. and "
+    "the sections A.-I. of chapter III, and the act cites them by number ('Naknade iz članka 4. ovog Naputka', point "
+    "52; 'sukladno točki 13. ove Uredbe', point 15), so each point is an entry 'čl. N' with its number taken out of "
+    "the text, as an article heading is; 'part' is the chapter title, 'section' the section title (the titles of "
+    "D and G, printed on two lines, joined). Items 'a)' are lines of their point; a line with no number after the "
+    "items or the first sentence (points 14 and 24) is a second paragraph. The masthead line, the title and the "
+    "signature are left out; the enacting sentence is 'preambula'.",
+    "Quirks kept as printed: point 1 and point 48 end without a full stop; point 4 tač. c names the 'šumsko privrednog "
+    "područja' and point 4 tač. i cites 'članka 46. stavak 2. točka h).' without naming the Uredba; point 9 cites "
+    "'članku 30. stavak 4.' (of the Uredba, unnamed); point 15 pays the charge 'sukladno točki 13. ove Uredbe', where "
+    "point 13 of this Naputak is the base and point 14 the payment (the Uredba has no points); point 50 writes "
+    "'Poreske uprave' beside 'Porezna uprava' (51); point 46 cites the Pravilnik o načinu uplate javnih prihoda "
+    "proračuna i vanproračunskih fondova '41/09, 46/09, 56/09, 63/09, 77/09, 2/10, 10/10 i 25/10', a rulebook not in "
+    "corpus/.",
+    "Gazette and amendments (MH-705): the act lists of Službene novine Federacije BiH 2010-2026 (gazette_toc.py --gazette "
+    "fbih --match 'NAKNADA ZA ZASTITU' --match NAPUTAK --match 'UPUTSTV.*SUM' --match 'NACINU OBRACUNAVANJA, ROKOVIMA') "
+    "show 44/10 (28. 7. 2010) and no act amending or repealing it (issues 2012/072, 2018/090, 2019/059, 061 and 2022/004, "
+    "005 list no act and stay unchecked). The instruction was issued under the Uredba o šumama, which applied until six "
+    "months after the Constitutional Court's judgment U-28/10 (34/11 of 6. 6. 2011; corpus/fbih/uredba-o-sumama "
+    "meta.json notes); no act ending the instruction itself was found, so no 'validity' end is recorded.",
+]
+
+PUBLISHED_44_10 = {"issue": "44/10", "date": "2010-07-28", "source": "the act list of Službene novine Federacije BiH "
+                   "44/10 [28.7.2010.] on sluzbenilist.ba (gazette_toc.py, MH-705)"}
+
+POINT = re.compile(r"^(\d{1,2})\.\s+(\S.*)$")
+ITEM = re.compile(r"^[a-z]\)\s")
+CHAPTERS = ["I", "II", "III", "IV", "V", "VI"]
+
+
+def next_chapter(chapter: str) -> str | None:
+    if not chapter:
+        return CHAPTERS[0]
+    k = CHAPTERS.index(chapter.split(".")[0]) + 1
+    return CHAPTERS[k] if k < len(CHAPTERS) else None
+
+
+def build_instruction(offline: bool) -> None:
+    slug = "naputak-o-nacinu-obracunavanja-rokovima-i-postupku-placanja-naknada-za-zastitu-i-unaprjedjenje-suma"
+    folder = ROOT / "corpus" / "fbih" / slug
+    url = FMPVS_RULES + "naputak4410.pdf"
+    raw = read_raw(folder, url, offline)
+    lines = lines_of(raw, "naputak4410.pdf", "application/pdf")
+    head = ["Službene novine Federacije BiH, broj 44/10", "NAPUTAK",
+            "O NAČINU OBRAČUNAVANJA, ROKOVIMA I POSTUPKU PLAĆANJA NAKNADA ZA ZAŠTITU I", "UNAPRJEĐENJE ŠUMA"]
+    tail = ["Broj 10-02-533-1/10 14. srpnja 2010. godine", "Sarajevo Ministar Mr. sci. Damir Ljubić, v. r."]
+    if lines[0] != head[0] or lines[2:5] != head[1:] or lines[-2:] != tail:
+        raise SystemExit("instruction: masthead, title or signature not as expected")
+    preamble = lines[1]
+    if not preamble.startswith("Temeljem članka 46. stavak 5. Uredbe o šumama"):
+        raise SystemExit("instruction: enacting sentence not found")
+    articles: list[dict] = [{"article": "preambula", "paragraphs": [preamble]}]
+    chapter, section, sections = "", "", []
+    for line in lines[5:-2]:
+        m = POINT.match(line)
+        roman = re.match(r"^([IVX]+)\.\s+([A-ZČĆŠŽĐ].*)$", line)
+        letter = re.match(r"^([A-I])\.\s+([A-ZČĆŠŽĐ].*)$", line)
+        expected_letter = "ABCDEFGHI"[len(sections)] if chapter.startswith("III.") and len(sections) < 9 else None
+        if letter and letter.group(1) == expected_letter and line.isupper():
+            section = line
+            sections.append(line)
+        elif roman and line.isupper() and roman.group(1) == next_chapter(chapter):
+            chapter, section = line, ""
+        elif m:
+            entry = {"article": f"čl. {m.group(1)}", "part": chapter}
+            if section:
+                entry["section"] = section
+            entry["paragraphs"] = [m.group(2)]
+            articles.append(entry)
+        elif line.isupper() and section and articles[-1].get("section") != section:
+            section = section + " " + line   # "(KRČENJE ŠUME)", "ZEMLJIŠTU": the title's second line
+            sections[-1] = section
+        elif ITEM.match(line):
+            articles[-1]["paragraphs"][-1] += "\n" + line
+        else:
+            articles[-1]["paragraphs"].append(line)
+    numbers = [a["article"] for a in articles[1:]]
+    if numbers != [f"čl. {n}" for n in range(1, 55)]:
+        raise SystemExit(f"instruction: points not numbered 1-54: {numbers}")
+    if [c.split(".")[0] for c in dict.fromkeys(a["part"] for a in articles[1:])] != CHAPTERS:
+        raise SystemExit("instruction: chapters not I-VI")
+    if len(sections) != 9:
+        raise SystemExit(f"instruction: sections of chapter III not A-I: {sections}")
+    write(folder, slug, "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i "
+          "unaprjeđenje šuma", "Službene novine Federacije BiH 44/10",
+          [url], articles, INSTRUCTION_NOTES, None, rank="bylaw",
+          published=PUBLISHED_44_10)
+
+
 def read_raw(folder: Path, url: str, offline: bool) -> bytes:
     if offline:
         raws = sorted((folder / "raw").glob("*"))
@@ -274,10 +391,11 @@ def read_raw(folder: Path, url: str, offline: bool) -> bytes:
 
 
 def write(folder: Path, slug: str, title: str, gazette: str, urls: list[str], articles: list[dict],
-          notes: list[str], edits: str, rank: str = "law", published: dict | None = None) -> None:
-    edits_path = HERE / "amendments" / edits
-    log = amend.apply(articles, json.loads(edits_path.read_text(encoding="utf8")))
-    notes = notes + [f"Amendments applied (edits in scripts/corpus/amendments/{edits}): " + "; ".join(log) + "."]
+          notes: list[str], edits: str | None, rank: str = "law", published: dict | None = None) -> None:
+    if edits:
+        edits_path = HERE / "amendments" / edits
+        log = amend.apply(articles, json.loads(edits_path.read_text(encoding="utf8")))
+        notes = notes + [f"Amendments applied (edits in scripts/corpus/amendments/{edits}): " + "; ".join(log) + "."]
     meta = {
         "title": title,
         "jurisdiction": "fbih",
@@ -307,12 +425,14 @@ def write(folder: Path, slug: str, title: str, gazette: str, urls: list[str], ar
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="read the originals from the acts' raw/ folders")
-    parser.add_argument("--only", choices=["law", "decree"])
+    parser.add_argument("--only", choices=["law", "decree", "instruction"])
     args = parser.parse_args()
     if args.only in (None, "law"):
         build_law(args.offline)
     if args.only in (None, "decree"):
         build_decree(args.offline)
+    if args.only in (None, "instruction"):
+        build_instruction(args.offline)
     return 0
 
 
