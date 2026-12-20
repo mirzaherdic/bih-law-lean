@@ -218,3 +218,4 @@ file and a row here.
 | BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
 | BPK Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
 | BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
+| SBK: health care laws (MH-195) | `canton-srednjobosanski` |
