@@ -42,7 +42,7 @@ is the plan those sessions follow.
    4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay
       `candidate` with `lean` set), or rejected.
    5. *Cross-check: BIH-xxxx, …*: filed by each certify batch for the findings it proved (at most 5
-      per issue, medium priority). A fresh session formalizes them again without opening the first
+      per issue, P3 medium priority). A fresh session formalizes them again without opening the first
       modules, compares the two, and only then marks them `certified` (`docs/method/cross-check.md`, "Cross-check").
 5. **Cantons.** The same sweeps for cantonal laws in the domains cantons legislate
    (education, health, police, spatial planning), one canton per sweep, with the same coverage report for
@@ -55,13 +55,32 @@ is the plan those sessions follow.
 
 ## Keeping the queue alive
 
-The whole plan above is filed in Linear by `scripts/plan_backlog.py` (low priority, in plan
-order, each domain's stages blocking each other), so the runner always has work and runs
-domain by domain. The last planned issue, "Plan: review coverage and file the next backlog",
-extends the plan, so the queue never runs dry.
+The whole plan above is filed in Linear by `scripts/plan_backlog.py` (in plan order, each domain's
+stages blocking each other), so the runner always has work and runs domain by domain. The last
+planned issue, "Plan: review coverage and file the next backlog", extends the plan, so the queue
+never runs dry.
 
-Sessions still file follow-ups with `python3 scripts/queue.py add` (medium priority, so they run
-before the planned backlog):
+Priority policy (owner decision, MH-727): breadth and scope discovery run before certification.
+Both filing paths take an issue's priority from its title (`scripts/backlog/queue_policy.py`, with
+tests), so future planning runs follow it too:
+
+- **P2 (High)**: ingestion, source acquisition and norm extraction, also their follow-up splits
+  ("part 2", "the remaining …") and a missing framework act; and a canton's candidate search
+  ("<canton>: find candidates in …", "Find candidates: USK …").
+- **P3 (Medium)**: every other follow-up filed with `scripts/queue.py add`, certify batches and
+  cross-checks included. A title that names certification work in any clause ("… and certify
+  BIH-…", "…; cross-check …") stays P3.
+- **P4 (Low)**: every other planned issue (domain candidate searches, certify batches, maintenance,
+  the planning issue).
+
+Name issues so the policy reads them: start ingestion with "Ingest …", extraction with "Extract
+norms: …", source work with "Find and apply …" or "Find the gazette pages …", and a canton's search
+with "<canton>: find candidates in …". Filing never changes an existing issue's priority; the
+owner may raise planned issues still in Todo with `python3 scripts/plan_backlog.py --reprioritize`
+(`--dry-run` first), which never lowers a priority and never touches an issue In Progress.
+
+Sessions still file follow-ups with `python3 scripts/queue.py add` (P2 or P3 as above, so they run
+before the rest of the planned backlog):
 
 - the next certify batch when candidates remain;
 - a "Cross-check: BIH-xxxx, …" issue for the findings a certify batch proved (body from

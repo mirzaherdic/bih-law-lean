@@ -7,9 +7,16 @@ runs out of work.
   plan_backlog.py --refresh [--dry-run]
                                 rewrite the body of every planned issue still in Todo to the current template
                                 (MH-506: templates change, queued issues follow; nothing is filed)
+  plan_backlog.py --reprioritize [--dry-run]
+                                raise every planned issue still in Todo to its policy priority; never lowers one
+                                (MH-727; nothing is filed)
+
+Priorities follow the queue policy (MH-727, scripts/backlog/queue_policy.py): ingestion and norm extraction, and
+a canton's candidate search, are filed at P2 (High), so breadth and scope discovery run first; every other planned
+issue (domain candidate searches, certify batches, maintenance, the planning issue) at P4 (Low).
 
 Idempotent: an issue whose title already exists (any state, label BiH-Law) is not filed
-again, and its identifier is reused for the blocking relations. Issues are filed in plan
+again (nor its priority changed), and its identifier is reused for the blocking relations. Issues are filed in plan
 order: the runner takes the oldest unblocked issue first, so the plan runs domain by domain,
 and a stuck issue only holds up its own domain.
 
@@ -23,6 +30,9 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts/backlog"))
+from queue_policy import PLANNED_DEFAULT, priority, raised  # noqa: E402
+
 CONTRACT = json.loads((ROOT / ".agent/runner.json").read_text(encoding="utf8"))
 TEAM = CONTRACT["linear"]["teamKey"]
 LABEL = CONTRACT["linear"]["queueLabel"]
@@ -114,7 +124,8 @@ def plan() -> list[dict]:
     items: list[dict] = []
 
     def add(key, title, body, blocked_by=()):
-        items.append({"key": key, "title": title, "body": body + FOOTER, "blocked_by": list(blocked_by)})
+        items.append({"key": key, "title": title, "body": body + FOOTER, "blocked_by": list(blocked_by),
+                      "priority": priority(title, PLANNED_DEFAULT)})
 
     add("constitutions-candidates", "Find candidates: constitutions (entity vs state, competence)",
         "Phase 3 of `docs/roadmap.md`. Compare the BiH Constitution with the FBiH and RS Constitutions and the Brčko "
@@ -269,13 +280,49 @@ def refresh(items: list[dict], dry_run: bool) -> int:
     return 0
 
 
+def reprioritize(items: list[dict], dry_run: bool) -> int:
+    """Raise each planned issue still in the ready state to its policy priority (MH-727); never lower one.
+
+    Issues In Progress are left alone (a running session is not disturbed), and so is any issue whose priority is
+    already that high or higher."""
+    by_title = {item["title"].strip().lower(): item for item in items}
+    changed = 0
+    after = None
+    while True:
+        data = gql("""query($team: String!, $label: String!, $state: String!, $after: String) {
+          issues(first: 100, after: $after, filter: { team: { key: { eq: $team } },
+                 labels: { some: { name: { eq: $label } } }, state: { name: { eq: $state } } }) {
+            nodes { id identifier title priority } pageInfo { hasNextPage endCursor } } }""",
+                   {"team": TEAM, "label": LABEL, "state": READY, "after": after})["issues"]
+        for node in data["nodes"]:
+            item = by_title.get(node["title"].strip().lower())
+            new = raised(node["priority"], item["priority"]) if item else None
+            if new is None:
+                continue
+            changed += 1
+            print(f"{'Would raise' if dry_run else 'Raised'} {node['identifier']} P{node['priority']} -> P{new} "
+                  f"{node['title']}")
+            if not dry_run:
+                gql("mutation($id: String!, $input: IssueUpdateInput!) { issueUpdate(id: $id, input: $input) { success } }",
+                    {"id": node["id"], "input": {"priority": new}})
+                time.sleep(0.2)
+        if not data["pageInfo"]["hasNextPage"]:
+            break
+        after = data["pageInfo"]["endCursor"]
+    print(f"{changed} planned issue(s) in {READY} {'to raise' if dry_run else 'raised'}.")
+    return 0
+
+
 def main() -> int:
     items = plan()
     if "--refresh" in sys.argv:
         return refresh(items, "--dry-run" in sys.argv)
+    if "--reprioritize" in sys.argv:
+        return reprioritize(items, "--dry-run" in sys.argv)
     if "--dry-run" in sys.argv:
         for i, item in enumerate(items, 1):
-            print(f"{i:3}. {item['title']}" + (f"  [after {', '.join(item['blocked_by'])}]" if item["blocked_by"] else ""))
+            print(f"{i:3}. P{item['priority']} {item['title']}"
+                  + (f"  [after {', '.join(item['blocked_by'])}]" if item["blocked_by"] else ""))
         print(f"{len(items)} planned issues")
         return 0
     ids = gql("""query($team: String!, $label: String!, $project: String!) {
@@ -295,7 +342,7 @@ def main() -> int:
             by_key[item["key"]] = known
             continue
         payload = {"teamId": team["id"], "stateId": state, "labelIds": [label], "title": item["title"],
-                   "description": item["body"], "priority": 4}
+                   "description": item["body"], "priority": item["priority"]}
         if project:
             payload["projectId"] = project
         issue = gql("mutation($input: IssueCreateInput!) { issueCreate(input: $input) { issue { id identifier } } }",
@@ -308,7 +355,7 @@ def main() -> int:
                 ref = gql("query($id: String!) { issue(id: $id) { id identifier } }", {"id": blocker})["issue"]
             gql("mutation($input: IssueRelationCreateInput!) { issueRelationCreate(input: $input) { success } }",
                 {"input": {"issueId": ref["id"], "relatedIssueId": issue["id"], "type": "blocks"}})
-        print(f"Filed {issue['identifier']} {item['title']}")
+        print(f"Filed {issue['identifier']} P{item['priority']} {item['title']}")
         time.sleep(0.3)
     print(f"Done: {created} filed, {len(items) - created} already existed, {len(items)} planned.")
     return 0
