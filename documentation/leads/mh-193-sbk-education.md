@@ -1,0 +1,54 @@
+# Leads for "Srednjobosanski kanton: find candidates in education", noticed in MH-193
+
+Noticed while ingesting and extracting the norms of the Srednjobosanski kanton Zakon o visokom obrazovanju (Službene
+novine SBK 4/13, as published, the Bosnian edition). **Not checked as conflicts**: each needs the reading of scope,
+definitions and transitional articles that the candidate stage does (`docs/method.md`). Several are `mechanical` defects
+(a reference to the wrong article or paragraph) that the cross-reference linter does not catch, because the target
+exists; the linter found no entry in this act (99 chains, 98 resolved). Article numbers are those of
+`corpus/canton-srednjobosanski/zakon-o-visokom-obrazovanju/articles.jsonl`. The canton's primary and secondary school laws
+(11/01, 17/04; 11/01, 17/04, 15/12) are not in `corpus/` yet (scans only; follow-up issues).
+
+## Zakon o visokom obrazovanju (4/13)
+
+- čl. 20 st. 7: "Na odluku Vlade Kantona iz stavova (4) i (5) ovoga člana nije dopuštena žalba" — st. (4) is the Ministry's notice to the founder and st. (5) the Ministry's delivery to the Government; the Government's refusal decision is in st. (6) (and its decisions in st. 2, 3). Likely wrong cross-reference (meant st. (2)/(3)/(6)); the reference resolves, so the linter does not flag it.
+- čl. 21 st. 4: "odluka Vlade Kantona ... i Skupštine Kantona ... iz stava (2) ovoga člana bila negativna" — st. (2) only says the Assembly's decision is final; the Government's decision is in čl. 20. Reference reads loosely.
+- čl. 22 st. 2 tač. c and tač. g: the registrar commission "predlaže broj studenata za upis u prvu godinu studija" and "predlaže broj studenata za upis u prvu studijsku godinu" — the same duty listed twice (drafting slip).
+- čl. 22 st. 3: the act appointing the registrar commission contains a calendar "za donošenje akta Skupštine Kantona, o osnivanju" even where the founder (private institution) appoints the commission and adopts the founding act (st. 1, čl. 23 st. 1).
+- čl. 18 st. 4 vs čl. 20 / čl. 19: čl. 18 st. 4 makes the Ministry decide on consent to the study (60 days from delivery), while čl. 20 st. 1–3 has the Government (30 days from the expert opinion) and, for public institutions, the Assembly decide on the same study (čl. 21 st. 1: four months from the request, or by 31 July). Overlapping competences and deadlines for one decision; check whether 60 days (čl. 18 st. 4) + 30 days (čl. 20 st. 3) can fit in the four months/31 July of čl. 21 st. 1 when the request is filed by 31 March (čl. 16 st. 1) and the founder has 60 days to remedy deficiencies (čl. 16 st. 6).
+- čl. 16 st. 1 (request by 31 March) vs čl. 24 st. 5 (request for the decision on conditions six months before the academic year, i.e. ~by 1 April for an October start) and čl. 21 st. 1 (Assembly by 31 July): the founding chain (study, registrar commission, founding act, court register) cannot plausibly finish before a request due six months before the academic year — possible impossible timeline for starting in the current year.
+- čl. 15 st. 4 lists public founders (municipality, canton) while čl. 15 st. 1 allows any domestic or foreign legal or natural person; čl. 14 st. 1 says institutions are founded as "javne ustanove ili ustanove". No conflict, but "privatne" (st. 3) is not defined.
+- Misprints kept: čl. 11 st. 2 "akademske stepene sve tri ciklusa"; čl. 19 st. 4 "jednoga član iz ekspertne komisije"; čl. 13 st. 1 "visokoškolskim institucijama".
+- čl. 28 st. 2 vs čl. 39 st. 2: the ministry's time limit to remove deficiencies is "ne može biti kraći od šest mjeseci" (conditions for work, čl. 28) but "ne dulji od šest mjeseci" (licence/accreditation conditions after inspection, čl. 39); overlapping situations (an institution that ceased to meet the conditions) get a minimum and a maximum of six months: only exactly six months satisfies both. Candidate (threshold / scope overlap).
+- čl. 48 st. 1 cites "Javne isprave iz člana 47." but čl. 47 is on the nullity of diplomas; public documents are čl. 45 (possible wrong reference; the linter does not flag it since čl. 47 exists).
+- čl. 53 st. 1: the senate "predlaže" the remaining governing board members but no body is named to appoint them (gap); for public institutions the Government appoints "najmanje jednu trećinu".
+- čl. 57 st. 1 (senate elects rector/director on a public competition) vs čl. 64 st. 1 tač. f (senate elects rector, vice-rectors and director "na prijedlog upravnog odbora"): two procedures for the same election (competition vs governing board's proposal); also čl. 60 st. 1 "razriješeni ... prije isteka vremena na koje su imenovani" though they are elected.
+- čl. 67 st. 3–5: a research institute is defined as an organisational unit (st. 3), organisational units cannot be legal persons (st. 4), yet a research institute may be one (st. 5): exception, not conflict, but st. 4 is absolute in wording.
+- čl. 28 st. 5: the ministry sends the decision on permanent prohibition to the Agency "radi brisanja visokoškolske ustanove iz registra", while the Register of institutions is kept by the Ministry (čl. 26 st. 2–4).
+- čl. 31 st. 4 and čl. 32 repeat the founder's duty to let students finish elsewhere (čl. 31 st. 4 adds "bez dodatnih troškova").
+- čl. 31 st. 5: expert commission's study concerns only closing a "javne" institution though the duty is put on any founder.
+- čl. 37 st. 3 tač. a: the Ministry issues the decision on accreditation and licensing; čl. 36 st. 1 likewise — check against the state framework law (accreditation decisions by the competent authority on HEA's recommendation).
+- čl. 99 st. 2: student status for enrolment "na studijske programe iz članova 121. i 122." — čl. 121 is "Angažiranje studenta" (student engagement), not a study programme; čl. 122 (ciklusi studiranja) fits. Possible stale cross-reference (meant čl. 122 and 124?); not a lint error (target exists).
+- čl. 108: administrative dispute against "svih konačnih odluka … iz stava (2) člana 106." — čl. 106 st. 2 only says the statute sets the circumstances of striking off and appeal procedures; the reference covers decisions on striking off only. Possibly narrower than intended (compare čl. 89, 116 st. 2).
+- čl. 79 st. 1 and čl. 91 st. 3: the same rule (election of academic staff in all cases by public competition) stated twice; consistent.
+- čl. 80 st. 1: competition announced by the senate on the council's proposal; čl. 91 st. 1 employment via "javni konkurs, odnosno javni oglas" — public announcement as an alternative for non-academic staff only (čl. 91 st. 3).
+- čl. 78 st. 1 tač. b (senior assistant re-electable only with a third-cycle degree) vs čl. 84 st. 1 tač. b (election needs only the second-cycle degree): consistent but worth a check against the framework law's periods.
+- čl. 78 st. 1 tač. a, c (assistant 4 years, lector 5 years, no re-election) vs čl. 79 st. 2 (institution must conclude a new contract with every staff member elected to the same title): no clash since re-election to the same title is barred for these, but čl. 79 st. 2 presupposes re-election.
+- čl. 84 st. 1 tač. a / čl. 85 tač. a: assistant needs 240 ECTS; čl. 86 st. 1 tač. a and čl. 87 st. 1 tač. a (college) name no ECTS minimum.
+- čl. 85: the arts conditions let an associate or full professor be elected with only a first-cycle degree, a docent needs at least a second cycle (tač. c vs d, e) — lower degree for higher titles; possible inconsistency in the ladder (as printed).
+- čl. 96: full professor may stay until 75 if the yearly competition finds no candidate; compare the Zakon o radu / FBiH pension law retirement age (lead for a conflict with a federal or labour law, not in corpus check).
+- čl. 107 st. 3: disciplinary time limit "šest mjeseci od dana saznanja za povredu obaveze i studenta" (subjective) and twelve months objective.
+- čl. 77 st. 2: the second sentence ends without a full stop ("…magistarskih radova"), kept as printed.
+- čl. 86 st. 2: "lica koje imaju zvanje" (number agreement slip), kept as printed.
+- čl. 110 st. 2 tač. b: full-time status ends after renewing the same year twice; compare čl. 110 st. 1 and the statute-set periods.
+- čl. 149 st. 1 tač. a cites "član 11." for the ban on political, party or religious organising; čl. 11 is on the kinds of institutions, the ban is čl. 12 st. (2). Wrong cross-reference (exists, so no lint `broken_internal_ref`); penal norm's reference target is a reading.
+- čl. 150 st. 1 tač. a cites "stavu (3) člana 24." for starting work before entry in the court register; čl. 24 st. (3) is the Ministry's decision on conditions; the rule is čl. 26 st. (3). Wrong cross-reference.
+- čl. 149 st. 1 tač. b adds a duty to inform the competent ministry that čl. 61 (which it cites) does not state; it also adds acts damaging "društvenoj zajednici", which čl. 61 does not cover. Penal provision wider than the primary duty.
+- čl. 151 st. 1 tač. a fines a rector/director "imenovan" contrary to čl. 57, which has the senate elect ("bira") the rector; terminology mismatch only.
+- čl. 150 st. 1 tač. g fines enrolling a student "contrary to čl. 122" (cycles, ECTS); enrolment rules are čl. 98–102 (already tač. f). Possibly intended, possibly a wrong number.
+- čl. 132 st. (2) lets the study programme set pre-examination obligations between 30 and 70 points, while st. (3) fixes 70 points for activities during teaching and 30 at the final exam for every course. Internal inconsistency (candidate: contradictory norms on one ratio).
+- čl. 153 st. 1 tač. g (Ministry: criteria and standards for higher education activity) overlaps čl. 154 st. 1 (Government: standards and norms for higher education, on the Ministry's proposal; also čl. 2 tač. j). Possible competence overlap.
+- čl. 153 st. 1 tač. a, f give the Ministry the rules on the registrar commission and academic titles; čl. 22 st. (5) and čl. 123 st. (1) give them to the minister. Minor (ministry vs minister).
+- čl. 159 st. (1) grants temporary accreditation by the Ministry to all institutions of čl. 152 by law; accreditation otherwise requires an Agency (HEA) recommendation (čl. 37 st. 3). Transitional; check against the state Okvirni zakon.
+- čl. 152 st. (3): integration to be completed by 30 September 2014; st. (4): Assembly decision within six months; čl. 153, 154, 155 st. 2, 159 st. 3: one-/two-year deadlines from 2013. All long past; whether met is not in the act.
+- čl. 152 st. (1) lists Sveučilište u Mostaru and Univerzitet u Tuzli (seated in other cantons) as public institutions continuing work "na području Kantona"; čl. 154 st. (2) finances them by contract.
+- Misprints kept: čl. 123 st. (1) "u skladu s ovim zakonu"; čl. 131 st. (3) tač. f "odgovora"; čl. 131 st. (2) tač. d "prevodi se" (plural subject); čl. 160 "3/93, 24/93 13/94" (no "i"); čl. 156 st. (3) "Akademsko zvanje … izjednačeni su".

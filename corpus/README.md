@@ -290,6 +290,7 @@ file is in exactly one place.
 | Cantonal education laws of Tuzlanski kanton (MH-166: Zakon o osnovnom… | `conventions/education.md` |
 | Cantonal education laws of Zeničko-dobojski kanton (MH-175: Zakon o osno… | `conventions/education.md` |
 | Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Z… | `conventions/education.md` |
+| Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visok… | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre… | `conventions/education.md` |
 | Property and inheritance laws (MH-137) use these addressees where they… | `conventions/property.md` |
 | Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B… | `conventions/property.md` |

@@ -121,9 +121,9 @@ AMENDMENT_CHECK = {
         "Amendment check (2026-12-20, MH-193): the gazette's yearly chronological registers on the Government's site "
         "(2016, 2020, 2021, 2022, 2023, 2024 and 2025, with a text layer) list no act amending or interpreting the law; "
         "the text of every issue of 2013–2019 and of 2026 posted there (1/13, 2/13, 4/13, 5/13; 2014 and 2015 1–14 "
-        "and 1–13; 2016–2019; 1/26 to 13/26; 98 files) was searched for the law's title: the Government's and the "
+        "and 1–13; 2016–2019; 1/26 to 13/26; 104 files) was searched for the law's title: the Government's and the "
         "Ministry's acts cite it as '4/13' alone (e.g. 2/19, 14/19, 5/26, 6/26, 7/26, 8/26), the Government's work "
-        "programmes (2/17, 2/18, 5/19) plan a new or amended law that was not adopted by 13/26. Issues not on the site "
+        "programmes (2/17, 2/18, 5/19) plan an amending law that does not appear in the issues read (to 13/26). Issues not on the site "
         "(3/13, 6/13 to the end of 2013; 2017's 2/17 parts II and III, which have no text layer) were not read; the "
         "later citations show no amending act. Decisions of the Constitutional Court of the Federation published only "
         "in Službene novine FBiH were not searched."),

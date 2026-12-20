@@ -216,3 +216,4 @@ file and a row here.
 | Zeničko-dobojski kanton: internal affairs laws (MH-179) | `canton-zenicko-dobojski` |
 | Bosansko-podrinjski kanton Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
 | Bosansko-podrinjski kanton Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
+| Srednjobosanski kanton: education laws (MH-193) | `canton-srednjobosanski` |
