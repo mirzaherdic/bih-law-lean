@@ -10,7 +10,8 @@ not a finding: real findings live in `BihLaw/Findings/` and in `findings/finding
 A law fixes an 8-day appeal deadline for first-instance decisions; its implementing
 bylaw fixes 15 days for the same decisions. The second half shows the defeasible layer
 (`BihLaw.Defeasible`): the same conflict proved genuine, an exception, a *lex specialis* case
-proved settled instead of rejected by prose, and a conclusion that rests on an open term.
+proved settled instead of rejected by prose, a conclusion that rests on an open term, and a
+decree against the instruction issued under it (`outranks`, MH-722).
 `BihLaw.DefectsDemo` shows the defect kinds with a proof predicate.
 -/
 
@@ -136,5 +137,55 @@ theorem demo_open_term (h : Determined [justifiedReasons] ⟨true, false⟩) :
     ⟨Norm.applies_of_no_exceptions rfl ⟨rfl, h _ (List.Mem.head _)⟩,
       Norm.applies_of_no_exceptions rfl rfl, 9, by decide, by decide⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
+
+/-! ## A bylaw issued under another bylaw (MH-722) -/
+
+def decreeSource : Source :=
+  { jurisdiction := .fbih, rank := .bylaw, act := "DEMO Decree", gazette := "fictional", article := "Art. 3" }
+
+def instructionSource : Source :=
+  { jurisdiction := .fbih, rank := .bylaw, act := "DEMO Instruction", gazette := "fictional", article := "Point 2" }
+
+/-- The Government's decree, Art. 3: 8 days. Its Art. 10 authorises the ministry to issue an instruction executing
+it; the instruction's preamble names Art. 10. The priority that gives the decree over the instruction (in a real
+module: the authorising clause, the preamble and the organisation law, quoted) is `outranks`. -/
+def decree : Norm Case Nat :=
+  { (fixes decreeSource (fun s => s.firstInstance = true) 8).toNorm with
+    enacted := 20100101, outranks := fun src => src.act = "DEMO Instruction" }
+
+/-- The ministry's instruction, point 2, issued later under the decree: 15 days. -/
+def instruction : Norm Case Nat :=
+  { (fixes instructionSource (fun s => s.firstInstance = true) 15).toNorm with enacted := 20100601 }
+
+theorem decree_collides : Collide decree instruction ⟨true⟩ :=
+  ⟨Norm.applies_of_no_exceptions rfl rfl, Norm.applies_of_no_exceptions rfl rfl,
+    fun c h => by
+      have h₁ : c = 8 := h.1
+      have h₂ : c = 15 := h.2
+      omega⟩
+
+/-- Both are `.bylaw`; *lex posterior* points to the later instruction, *lex superior* to the decree it executes:
+neither is settled, and the instruction is unlawful where it says 15 days. -/
+theorem demo_issued_under : GenuineConflict decree instruction :=
+  ⟨⟨true⟩, decree_collides,
+    unsettled_of_outranks rfl (fun h => h) (by decide) (fun h => h.2.elim fun _ ⟨h₁, h₂⟩ => h₂ h₁)
+      (fun h => h) (fun h => h)⟩
+
+/-- Without `outranks` the framework would read the later instruction as displacing the decree it executes. -/
+theorem demo_without_outranks : Settled instruction { decree with outranks := fun _ => False } := by
+  refine ⟨⟨.posterior, rfl, rfl, rfl, (by decide : "DEMO Instruction" ≠ "DEMO Decree"), by decide, by decide⟩, ?_⟩
+  intro β hp
+  cases β with
+  | specialis => exact hp.2.2.2.elim fun _ ⟨h₁, h₂⟩ => h₂ h₁
+  | posterior => exact absurd hp.2.2.2.2 (by decide)
+  | superior =>
+    rcases hp.1 with ⟨_, h⟩ | ⟨_, h, _⟩ | h
+    · exact Nat.lt_irrefl _ h
+    · cases h
+    · exact h
+  | express =>
+    rcases hp with h | ⟨h, _⟩
+    · exact h
+    · exact h
 
 end BihLaw.Demo

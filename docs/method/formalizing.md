@@ -58,7 +58,7 @@ it shows which article removes the case.
 |---|---|---|
 | `specialis` | the norm whose `scope` is strictly narrower, same legal order and rank | `scope` |
 | `posterior` | the norm of the later act, same legal order and rank, different acts | `enacted` (`YYYYMMDD` the act entered into force) |
-| `superior` | the higher rank in one legal order; the BiH Constitution over entity and cantonal law (čl. III st. 3 tač. b, built in); a norm a constitution gives priority across orders | `source.rank`, `outranks` (e.g. the Convention and its protocols, čl. II st. 2) |
+| `superior` | the higher rank in one legal order; the BiH Constitution over entity and cantonal law (čl. III st. 3 tač. b, built in); a norm a constitution gives priority across orders; a bylaw over a bylaw issued under it (below) | `source.rank`, `outranks` (e.g. the Convention and its protocols, čl. II st. 2; a decree over the instruction executing it) |
 | `express` | the norm the other `yields` to ('ako zakonom nije drugačije određeno'), or that `overrides` a norm of its own order and rank ('bez obzira na') | `yields`, `overrides` |
 
 - `Settled a b`: `a` prevails by `specialis`, `posterior` or `express` and no rule points to `b`.
@@ -71,6 +71,28 @@ it shows which article removes the case.
   (`unsettled_of_rank_ne`: specialis and posterior do not reach across ranks).
 - Provisions of one act, amendments included once consolidated, are never ordered by
   `posterior`; give two norms of one act the same `source.act`.
+- **A bylaw against a bylaw issued under it** (MH-722): `Rank` keeps one level for all bylaws. Where one bylaw was
+  issued to execute another (a ministry's instruction or rulebook made under a clause of a Government decree, an
+  instruction made under a rulebook), give the higher one's norm `outranks` the lower act (`fun src => src.act =
+  <lower act>`), never a finer rank. Source it, quoted in its doc comment, to the higher act's authorising clause,
+  the lower act's own words naming it (its preamble, 'na osnovu člana … Uredbe'), and the legal order's law on the
+  administration where the corpus has it (FBiH: Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine,
+  Službene novine Federacije BiH 35/05, čl. 66 st. 1 'u cilju omogućavanja izvršavanja zakona i drugih propisa za koje
+  su zaduženi', čl. 67 st. 1 'samo onda kada su za to izričito ovlašteni … i u granicama ovlaštenja'; cite another
+  order's clause only once read in `corpus/`). *Lex superior* then points to the higher bylaw and does not settle,
+  so a later or more special lower bylaw is no longer read as displacing the act it executes; where the higher
+  norm is not later, not strictly narrower and no clause orders them, `unsettled_of_outranks` proves the pair
+  unsettled (BIH-0632, BIH-0633; `BihLaw/Demo.lean`, `demo_issued_under`). Prove what the pair would be without
+  `outranks` when it changes the result (`settled_without_hierarchy` in BIH-0632). Why not a finer rank: a rank
+  belongs to an act, the priority to a delegation; a ministry's rulebook issued under a law is not shown to be
+  below an unrelated decree, and splitting `.bylaw` would reclassify 477 sources without a clause for each.
+- Two bylaws of one legal order, **neither issued under the other** (two rulebooks under one law, BIH-0592), stay
+  equal: `posterior` and `specialis` apply across their issuers as across any two acts; set no `outranks`.
+- If the higher bylaw's norm is also strictly narrower than the lower one, or its act later (a new decree that keeps
+  an earlier instruction in force), the framework settles the pair for it, unlike a bylaw against its law
+  (`unsettled_of_rank_ne`). Do not reject on that `Settled` theorem alone: keep the candidate, write the doubt in its
+  `explanation` (the lower provision may be unlawful where it collides), and file a tooling issue to extend the
+  framework.
 - `specialis` compares `scope`s as written in Lean, so a restriction you add to one norm only to
   keep the model small (a case left unmodelled) can make it look special. Put such restrictions in
   the situation type, or in both norms alike.
