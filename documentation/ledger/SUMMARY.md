@@ -12,15 +12,15 @@ Acts: 324 (296 with extracted norms). Techniques: 10. Pairs: 3240.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 99 | 72 | 0 | 0 | 0 | 122 | 202 |
-| finite_case | 4 | 28 | 139 | 116 | 0 | 2 | 28 | 7 | 287 |
-| threshold_grid | 4 | 28 | 158 | 80 | 15 | 17 | 19 | 3 | 270 |
-| dead_rule | 5 | 28 | 6 | 238 | 0 | 0 | 0 | 47 | 277 |
-| impossible_duty | 5 | 28 | 6 | 240 | 0 | 0 | 0 | 45 | 279 |
-| definition_defect | 3 | 0 | 28 | 12 | 0 | 0 | 1 | 280 | 43 |
-| gap | 5 | 28 | 6 | 241 | 0 | 0 | 0 | 44 | 280 |
-| temporal_scope | 4 | 28 | 6 | 251 | 0 | 0 | 0 | 35 | 289 |
-| joint_compliance | 4 | 28 | 151 | 103 | 0 | 13 | 25 | 0 | 286 |
+| semantic | 3 | 28 | 97 | 72 | 0 | 0 | 0 | 124 | 200 |
+| finite_case | 4 | 28 | 137 | 118 | 0 | 2 | 28 | 7 | 287 |
+| threshold_grid | 4 | 28 | 156 | 80 | 17 | 17 | 19 | 3 | 268 |
+| dead_rule | 5 | 28 | 4 | 240 | 0 | 0 | 0 | 47 | 277 |
+| impossible_duty | 5 | 28 | 4 | 242 | 0 | 0 | 0 | 45 | 279 |
+| definition_defect | 3 | 0 | 26 | 12 | 0 | 0 | 1 | 282 | 41 |
+| gap | 5 | 28 | 4 | 243 | 0 | 0 | 0 | 44 | 280 |
+| temporal_scope | 4 | 28 | 4 | 253 | 0 | 0 | 0 | 35 | 289 |
+| joint_compliance | 4 | 28 | 149 | 103 | 0 | 13 | 27 | 0 | 284 |
 | amendment_regression | 2 | 0 | 62 | 0 | 0 | 103 | 131 | 26 | 64 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -40,7 +40,7 @@ Acts: 324 (296 with extracted norms). Techniques: 10. Pairs: 3240.
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 17 | 12 | 44 | 247 |
-| spatial-planning | 0 | 0 | 28 | 30 | 4 | 4 | 6 | 18 | 58 |
+| spatial-planning | 0 | 0 | 10 | 40 | 6 | 4 | 8 | 22 | 50 |
 | taxes | 0 | 96 | 61 | 154 | 0 | 16 | 12 | 61 | 311 |
 
 ## By legal order
@@ -52,7 +52,7 @@ Acts: 324 (296 with extracted norms). Techniques: 10. Pairs: 3240.
 | canton-hercegovacko-neretvanski | 0 | 0 | 0 | 1 | 0 | 1 | 2 | 6 | 1 |
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 4 | 4 | 0 | 1 | 0 | 1 | 8 |
-| canton-srednjobosanski | 0 | 0 | 21 | 7 | 1 | 2 | 2 | 7 | 28 |
+| canton-srednjobosanski | 0 | 0 | 3 | 17 | 3 | 2 | 4 | 11 | 20 |
 | canton-tuzlanski | 0 | 0 | 13 | 26 | 3 | 5 | 13 | 50 | 39 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zenicko-dobojski | 0 | 0 | 5 | 22 | 4 | 7 | 8 | 34 | 27 |
@@ -105,7 +105,9 @@ Acts: 324 (296 with extracted norms). Techniques: 10. Pairs: 3240.
 | `canton-posavski/zakon-o-visokom-obrazovanju` | searched | partial | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | unsupported |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | partial | partial | partial | pending | pending | searched | pending | pending | partial | unsupported |
+| `canton-srednjobosanski/zakon-o-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-srednjobosanski/zakon-o-prostornom-uredjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
@@ -385,6 +387,7 @@ Acts: 324 (296 with extracted norms). Techniques: 10. Pairs: 3240.
 - `documentation/screening/mh-191.json (MH-191)`
 - `documentation/screening/mh-194.json (MH-194)`
 - `documentation/screening/mh-198.json (MH-198)`
+- `documentation/screening/mh-200.json (MH-200)`
 - `documentation/screening/mh-203.json (MH-203)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
@@ -425,4 +428,4 @@ Acts: 324 (296 with extracted norms). Techniques: 10. Pairs: 3240.
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 397.
+Findings named by `searched` entries (new or related): 404.

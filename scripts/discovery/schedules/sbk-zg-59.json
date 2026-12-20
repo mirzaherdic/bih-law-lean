@@ -1,0 +1,122 @@
+{
+  "act_dir": "canton-srednjobosanski/zakon-o-gradjenju",
+  "act": "Zakon o građenju",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+  "version": "the corpus text of 10/14 with the Zakon o dopunama 1/25 applied (čl. 59 is 10/14 text, unchanged by 1/25)",
+  "id": "sbk-zg-59",
+  "module": "SbkZg59",
+  "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
+  "situation": {
+    "name": "BuildingWithoutUsePermit",
+    "doc": "A building for which no use permit (upotrebna dozvola) was issued, whose entry in the land register is sought, by the day it was built (days from 1. 1. 1900) and whether it has a building permit (odobrenje za građenje)."
+  },
+  "measures": [
+    {
+      "field": "izgradjena",
+      "name": "dan izgradnje građevine",
+      "unit": "dan od 1.1.1900",
+      "evidence": {
+        "article": "čl. 59 st. 3",
+        "quote": "građevine izgrađene do 23. maja 1974. godine"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "odobrenje",
+      "kind": "bool",
+      "name": "građevina posjeduje odobrenje za građenje",
+      "evidence": {
+        "article": "čl. 59 st. 4",
+        "quote": "uz uvjet da posjeduje odobrenje za građenje"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LandRegisterEntry",
+    "doc": "whether the building may be entered in the land register (on the document of the spatial planning authority) or not",
+    "values": [
+      {
+        "ctor": "neUpis",
+        "label": "ne može se upisati u zemljišne knjige"
+      },
+      {
+        "ctor": "upis",
+        "label": "mogu se upisati u zemljišnu knjigu na osnovu isprave"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 59 names no domain of buildings it undertakes to decide in full; st. 2 is the general rule for every building without a use permit, so a gap search would find nothing it does not already cover",
+  "rules": [
+    {
+      "cite": "čl. 59 st. 2",
+      "norm": "canton-srednjobosanski/zakon-o-gradjenju#cl-59-2",
+      "when": [],
+      "out": "neUpis",
+      "evidence": "Građevina za koju nije izdana upotrebna dozvola ne može se upisati u zemljišne knjige."
+    },
+    {
+      "cite": "čl. 59 st. 3",
+      "norm": "canton-srednjobosanski/zakon-o-gradjenju#cl-59-3",
+      "when": [
+        [
+          "le",
+          "izgradjena",
+          27170
+        ]
+      ],
+      "out": "upis",
+      "evidence": "Izuzetno od odredbi stava (2) ovoga člana, građevine izgrađene do 23. maja 1974. godine mogu se upisati u zemljišnu knjigu na osnovu isprave, izdate od nadležnog organa za prostorno uređenje, kojom se potvrđuje da je građevina izgrađena prije utvrđenog roka."
+    },
+    {
+      "cite": "čl. 59 st. 4",
+      "norm": "canton-srednjobosanski/zakon-o-gradjenju#cl-59-4",
+      "given": [
+        [
+          "odobrenje",
+          true,
+          "uz uvjet da posjeduje odobrenje za građenje"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "izgradjena",
+          27170
+        ],
+        [
+          "le",
+          "izgradjena",
+          33601
+        ]
+      ],
+      "out": "upis",
+      "evidence": "Izuzetno od odredbi spomenutog stava (2) ovoga člana, građevine izgrađene poslije 23. maja1974 a do 31. decembra 1991. godine, uz uvjet da posjeduje odobrenje za građenje mogu se upisati u zemljišnu knjigu na osnovu isprave, izdate od nadležnog organa za prostorno uređenje kojom se potvrđuje da je građevina izgrađena u utvrđenom razdoblju."
+    }
+  ],
+  "readings": [
+    "Every situation is a building for which no use permit was issued, the condition of čl. 59 st. 2 ('Građevina za koju nije izdana upotrebna dozvola'), so that condition holds in every situation and is the situation type, not a feature; st. 3 and st. 4 are written as exceptions to st. 2 and so concern the same buildings.",
+    "The day of building is counted in whole calendar days from 1. 1. 1900; 'do 23. maja 1974.' includes that day (le 27170), 'poslije 23. maja1974' excludes it (gt 27170) and 'do 31. decembra 1991.' includes the last day (le 33601). The printed '23. maja1974' (no space) is read as the date 23. 5. 1974 (corpus notes, MH-199).",
+    "The outcomes exclude each other for one building (Outcomes.exact): st. 2 forbids the entry ('ne može se upisati'); st. 3 and st. 4 allow it on the document of the spatial planning authority ('mogu se upisati'), each 'Izuzetno od odredbi stava (2)', an express exception that the grid's priority verdict (lex specialis on conditions) should confirm.",
+    "st. 3 names no building-permit condition; st. 4 does ('uz uvjet da posjeduje odobrenje za građenje'). The document's evidence list of st. 6 (which names the building permit among the proofs 'kojom se potvrđuje da su ispunjeni uvjeti iz prethodnih stavova') is read as proving the conditions of each paragraph, not as adding a permit condition to st. 3."
+  ],
+  "outside": [
+    {
+      "article": "čl. 59 st. 5",
+      "quote": "Za građevine kod kojih je došlo do odstupanja (nadogradnja, proširenje, promjena namjene) kod izgradnje u odnosu na odobrenje za građenje",
+      "status": "unsupported",
+      "why": "a procedure for buildings that departed from their permit, not an outcome on the entry; the departure is a fact the schedule does not model"
+    },
+    {
+      "article": "čl. 59 st. 6",
+      "quote": "Isprave iz stava (3) ovoga člana nadležni organ će izdati nakon provedenog postupka",
+      "status": "unsupported",
+      "why": "the procedure and proofs for the document of st. 3, not a rule on the entry"
+    }
+  ],
+  "known": []
+}
