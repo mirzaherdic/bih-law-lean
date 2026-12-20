@@ -25,6 +25,7 @@ in its issue. This recipe adds the issues and the act to tk_education's tables, 
 --offline uses the issues already in the act's raw/ folder.
 """
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -111,7 +112,72 @@ ACT = {
     "amendments": [("4/13", KEY), ("15/13", KEY), ("3/15", KEY), ("2/16", KEY), ("4/17", KEY), ("22/22", KEY),
                    ("20/23", KEY), ("7/26", KEY)],
     "check": "spatial",
+    "repealed": {"čl. 180": {"by": "15/13 čl. 31", "footnote": "Član 180. briše se."}},
+    # references the layout broke before an article or indent number, which it reads as a list item '91.' (penal
+    # provisions čl. 164, 166, 169, 171, 172; čl. 152 'alineja' / '1. do 4.'), and čl. 26 item f) broken before its
+    # dash ('posebnih obilježja' / '– urbanistički plan')
+    "rejoin": (("unutar područja posebnih obilježja", "– urbanistički plan, ako je"),
+               ("ako u odredbama alineja", "1. do 4. ovog članka"),
+               ("nije nadležan za takve slučajeve (članak", "65. stavci 1. i 2."),
+               ("promjenu investitora u propisanom roku (članak", "91. stavak 10.),"),
+               ("izvrši obvezni pregled (članak", "91. stavak 11.),"),
+               ("u određenom roku (članak", "106. stavak 3.)."),
+               ("definiranim projektom (članak", "94. stavak 5. alineja 4.),"),
+               ("građevinsku knjigu (članak", "94. stavak 5. alineja 9.),")),
+    # čl. 25 st. (1): the group titles 'B) …' and 'C) …', which the layout joins to the last indent of the group
+    # before ('- urbanistički plan B) Detaljni planski dokumenti:'); each starts a line, as 'A) Razvojni planovi:' does
+    "item_breaks": ("B) Detaljni planski dokumenti:", "C) Drugi planski dokumenti:"),
+    # Faults of the amending texts as read, corrected before the words the edits insert are checked against them
+    # (issue, as read, as printed). 15/13 čl. 18 (the new čl. 109): the issue draws each indent's dash after the first
+    # line of the indent, at the column's indent (x = 85 and 326 pt), and the '2' of 'm2' raised on the dash's line, so
+    # the text layer reads 'upotrebi -- individualnog', '30 m -- 2 i visine'; each dash is put before its indent's first
+    # line, as written '-' in 6/11. 20/23 čl. 14 prints its two new indents of čl. 114 as '“- ugovor … ili općine”, -
+    # pisana … i sl.).“': the marks are left out and the comma kept between the indents.
+    "amending_fixes": (
+        ("15/13", "nije potrebno za: pomoćne građevine namijenjene redovnoj upotrebi -- individualnog",
+         "nije potrebno za: - pomoćne građevine namijenjene redovnoj upotrebi individualnog"),
+        ("15/13", "do 10 m3; staklenik za bilje bruto površine do 30 m -- 2 i visine",
+         "do 10 m3; - staklenik za bilje bruto površine do 30 m2 i visine"),
+        ("15/13", "terena; montažne objekte i kioske površine do 12 m -- 2; dječija igrališta i temelje stabilnih "
+                  "dječijih igračaka; -- nadstrešnice za sklanjanje ljudi u javnom saobraćaju; -- reklamne panoe površine "
+                  "do 12 m -- 2; sportske terene bez tribina koji su cijelom svojom -- površinom",
+         "terena; - montažne objekte i kioske površine do 12 m2; - dječija igrališta i temelje stabilnih dječijih "
+         "igračaka; - nadstrešnice za sklanjanje ljudi u javnom saobraćaju; - reklamne panoe površine do 12 m2; - "
+         "sportske terene bez tribina koji su cijelom svojom površinom"),
+        ("15/13", "slično); radove na stubištima, hodnicima i sl., na promjeni pristupa -- građevini",
+         "slično); - radove na stubištima, hodnicima i sl., na promjeni pristupa građevini"),
+        ("15/13", "sposobnostima; radove na zamjeni i dopuni opreme, ako je to u skladu sa -- namjenom građevine; "
+                  "spomen-obilježja. -- (2)",
+         "sposobnostima; - radove na zamjeni i dopuni opreme, ako je to u skladu sa namjenom građevine; - "
+         "spomen-obilježja. (2)"),
+        ("15/13", "sljedeće zahvate: radove redovnog održavanja i sanacije oštećene -- građevine, koji se mogu smatrati "
+                  "radovima tekućeg održavanja; građenje individualne ili porodične grobnice, u skladu sa -- propisanim "
+                  "lokalnim standardima; uređenje okućnice individualnog stambenog objekta za -- koji je",
+         "sljedeće zahvate: - radove redovnog održavanja i sanacije oštećene građevine, koji se mogu smatrati radovima "
+         "tekućeg održavanja; - građenje individualne ili porodične grobnice, u skladu sa propisanim lokalnim "
+         "standardima; - uređenje okućnice individualnog stambenog objekta za koji je"),
+        ("15/13", "do 3 m; postavljanje plastenika namijenjenih isključivo -- poljoprivrednoj proizvodnji; kablovske i "
+                  "zračne priključke na niskonaponsku, PTT i -- CATV mrežu",
+         "do 3 m; - postavljanje plastenika namijenjenih isključivo poljoprivrednoj proizvodnji; - kablovske i zračne "
+         "priključke na niskonaponsku, PTT i CATV mrežu"),
+        ("20/23", "“- ugovor o zakupu", "- ugovor o zakupu"),
+        ("20/23", "grada ili općine”, - pisana", "grada ili općine, - pisana"),
+    ),
 }
+
+_amending_text = tk.amending_text
+
+
+def amending_text(raw: bytes, key: str, number: str = "") -> str:
+    """tk_education.amending_text, cut after the Assembly president's signature ('v.r.', 'с.р.'): 3/15 and 2/16 print
+    'Broj:' inside the signature line, so the text it reads runs on to a later act of the issue."""
+    text = _amending_text(raw, key, number)
+    first = min(k for k in (text.find(w) for w in ("Članak 1.", "Član 1.", "Члан 1.")) if k >= 0)
+    ends = [k for k in (text.find(" v.r.", first), text.find(" с.р.", first)) if k >= 0]
+    return text[:min(ends) + 5] if ends else text
+
+
+tk.amending_text = amending_text
 
 # The act's divisions: seven parts, each printed as a label on a line of its own ('1. dio') over a title in capitals
 # (one or two lines), most with numbered chapters ('I. NAČELA'); the first articles (čl. 1, 2) under 'OPĆE ODREDBE'
@@ -195,7 +261,101 @@ CHECK = (
     "after 8/26 (9/26–14/26 were on the Assembly's site on 2026-12-20 for MH-168 but are not captured, and the site now "
     "refuses automated requests).")
 
-NOTES: list[str] = []
+NOTES: list[str] = [
+    "The original act: Službene novine Tuzlanskog kantona 6/11 (30. 4. 2011, Croatian edition), item 126, adopted by the "
+    "Assembly on 28. 4. 2011 (Broj: 01-02-249-30/10); in force on the eighth day after publication (čl. 185). It repealed "
+    "the Zakon o prostornom uređenju 3/05 and the Zakon o građenju 3/05 (čl. 184). No consolidated text has been "
+    "published: 20/23 čl. 20 authorises the Assembly's Legislative Commission to establish one.",
+    "Applying 4/13 (Croatian; 'Zakon o izmjeni Zakona o prostornom uređenju i građenju', item 271, adopted 19. 4. 2013, "
+    "published 29. 4. 2013, in force on the eighth day): čl. 1 replaces čl. 181 st. (1) ('najkasnije do 31.12.2014. "
+    "godine'); 3/15 (item 225, adopted 30. 3. 2015, published 31. 3. 2015), 2/16 (item 205, adopted 29. 1. 2016, published "
+    "12. 2. 2016) and 4/17 (item 169, adopted 28. 2. 2017, published 6. 3. 2017), each Croatian and in force on the eighth "
+    "day, move that date to 31.12.2015, 31.12.2016 and 31.12.2017.",
+    "Applying 15/13 (Bosnian; 'Zakon o izmjenama i dopunama Zakona o prostornom uređenju i građenju', item 517, adopted "
+    "29. 10. 2013, published 18. 11. 2013, in force on the eighth day): čl. 1 (čl. 9 st. (2): words deleted with the two "
+    "commas around them), čl. 2 (čl. 13 replaced, its title kept), čl. 3 (čl. 43 st. (3), (4)), čl. 4 (čl. 46: st. (7) "
+    "deleted, st. (8)–(15) become (7)–(14), words put before 'O nacrtu detaljnog planskog dokumenta' in the new st. (10), "
+    "which keeps its capital O), čl. 5 (čl. 50 st. (3): it quotes 'pet godina' where 6/11 prints 'pet godine'), čl. 6 "
+    "(čl. 61 st. (4)), čl. 7 (čl. 62 st. (2): words in indent 4, new indents 5 and 6, words in indents 10 and 11), čl. 8 "
+    "(čl. 65), čl. 9 (čl. 67: title, st. (1), new st. (3)–(5)), čl. 10 (čl. 68 st. (6)), čl. 11 (čl. 70: words deleted; it "
+    "quotes 'itd.' where 6/11 prints 'i td.'), čl. 12 (čl. 71: title; 'zainteresovanih strana' in every case replaced by "
+    "'strankama u postupku' in the same case, and 'idejni projekt' by 'priloženu dokumentaciju'; new st. (2), st. (2)–(5) "
+    "become (3)–(6); a number in the new st. (3)), čl. 13 (čl. 83 st. (4): first sentence deleted), čl. 14 (čl. 91 st. (11) "
+    "replaced), čl. 15 (čl. 94: new st. (2), st. (2)–(7) become (3)–(8), words added to the new st. (7)), čl. 16 (čl. 98: new "
+    "first indent), čl. 17 (čl. 99: title, new st. (1), st. (1)–(3) become (2)–(4)), čl. 18 (čl. 109 replaced, its title "
+    "kept), čl. 19 (čl. 113 st. (2): indent 3 deleted), čl. 20 (čl. 115 st. (2), (3), (6)), čl. 21 (čl. 125 st. (2); it "
+    "quotes the words replaced in Bosnian), čl. 22 (čl. 127: words deleted from indent 9; quoted in Bosnian), čl. 23 "
+    "(čl. 133: st. (4) replaced, st. (7), (8) deleted, st. (9), (10) become (7), (8)), čl. 24 (čl. 134: the label '(1)' put "
+    "before its text, new st. (2)), čl. 25 (čl. 145 replaced, its title kept), čl. 26 (čl. 150 st. (5): item 1 with its "
+    "three indents replaced by the one sentence it gives), čl. 27 (čl. 162), čl. 28 (čl. 166 st. (1): indent 8 deleted, a "
+    "new indent 9), čl. 29 (čl. 172 st. (1) indent 3: it quotes 'stav (3)' where 6/11 prints 'stavak (3)'), čl. 30 (čl. "
+    "175 st. (1): words added inside the parenthesis after 'stavak 2.'), čl. 31 (čl. 180 deleted without renumbering: the "
+    "entry is kept with no text, meta.json 'repealed'); čl. 32 (entry into force) not applied. Text 15/13 writes keeps its "
+    "Bosnian ('stava', 'člana', 'uslova', 'saglasnost') inside the Croatian act.",
+    "Applying 22/22 (Bosnian; 'Zakon o dopuni …', item 1167, adopted and published 30. 12. 2022, in force on the eighth "
+    "day): čl. 1 adds indent 6 to čl. 109 st. (4) (indent 5 keeps the full stop it ends with).",
+    "Applying 20/23 (Bosnian; 'Zakon o izmjenama i dopunama …', item 1127, adopted 15. 12. 2023, published 21. 12. 2023, "
+    "in force on the eighth day): čl. 1 (čl. 2: words at the end of tač. 31, new tač. 43), čl. 2 ('/grad' or '/gradski' "
+    "after 'općina' or 'općinski' in every case form, in the provisions it lists; see the next note), čl. 3 (čl. 9 "
+    "st. (2): 'a naročito' becomes 'i to', indent 4 replaced, new indents 7 and 8 after indent 6, which keeps its full "
+    "stop), čl. 4 (čl. 50 st. (3): the full stop replaced by a comma and words added; the paragraph now ends without a "
+    "full stop, as the amending law gives none), čl. 5 (new čl. 50a), čl. 6 (čl. 51 st. (1)), čl. 7 (čl. 62 st. (2): "
+    "words added to indent 2, new indents 10 and 11), čl. 8 (čl. 69 st. (1)), čl. 9 (čl. 73: st. (2) replaced, new "
+    "st. (3)), čl. 10 ('/bachelor inženjer sa minimalno 240 ECTS bodova' after 'diplomirani inženjer' in every case form, "
+    "in the provisions it lists), čl. 11 (čl. 95 st. (1) replaced), čl. 12 (čl. 106 st. (4)), čl. 13 (čl. 109: st. (1) "
+    "indent 1 replaced; st. (4): new indent 4, indents 4–6 become 5–7, indent 5 (now 6) replaced, without the full stop it "
+    "had), čl. 14 (čl. 114: indents 6 and 7 of 'stav (1)', the article's one paragraph, which 6/11 prints without a "
+    "number, and new st. (2)–(5)), čl. 15 (čl. 117: indent 3 deleted; indent 2 keeps its semicolon), čl. 16 (čl. 119: "
+    "title, st. (2), (3) replaced, new st. (4), st. (4)–(6) become (5)–(7), words deleted from the new st. (5)), čl. 17 "
+    "(čl. 131 st. (3), (4) replaced), čl. 18 (čl. 156 st. (6) replaced); čl. 19 (procedures not finally concluded are "
+    "finished under the law as it stood before 20/23), čl. 20 (consolidated text) and čl. 21 (entry into force) not "
+    "applied.",
+    "20/23 čl. 2, read: a provision listed as 'u stavu (N)' is the paragraph's own sentences, without its indents and "
+    "lettered items, which the article names separately where it means them ('u članu 34. … u stavu (1) istog člana i u "
+    "alinejama 4., 6., 7. i 12. istog stava'; 'u članu 151. u stavu (2) i u alinejama 1., 2., 3., 4. i 6.'); an "
+    "article without numbered paragraphs (čl. 13, 15, 22, 76, 112, 162, 182) is read whole; 'u članu 25. u stavu (1) u "
+    "tački 1. u alineji 3.' is the third indent under 'A) Razvojni planovi'. The paragraph numbers are those of the text as "
+    "15/13 left it and as 20/23 found it before its own later articles: 'u članu 119. u stavovima (4) i (7)' is read so "
+    "(st. (4) as it stood before 20/23 čl. 16 renumbered it (5)); čl. 119 then had six paragraphs, so there is no "
+    "st. (7) to change. Each listed provision holds the word at least once. The case form of 'grad' is read in the "
+    "sentence of each word: 'općine/grada' (genitive singular), 'općine/gradovi' (nominative plural: 'Općine/gradovi su "
+    "dužne', čl. 181 st. (1); 'općine/gradovi nemaju mogućnost', čl. 26 st. (2); 'te općine/gradovi donošenjem', čl. 20 "
+    "st. (1)), 'općine/gradove' (accusative plural: 'od značaja za Federaciju, Kanton i općine/gradove', čl. 29 st. (1)), "
+    "'općina/gradova' (genitive plural, also after 'dvije ili više'), 'općina/grad' (nominative singular: 'općina/grad je "
+    "dužna', čl. 34 st. (5), čl. 35 st. (6); čl. 54 st. (4)), 'općini/gradu', 'općinu/grad', 'općinom/gradom', "
+    "'općinama/gradovima', and 'gradsk-' with the ending of 'općinsk-' ('općinsko/gradsko vijeće', 'općinski/gradski "
+    "načelnik', where the new čl. 50a writes 'općinski načelnik odnosno gradonačelnik'). Literal results kept: "
+    "'dužne' after 'Općine/gradovi' (čl. 181 st. (1)). Provisions 20/23 did not list keep 'općina' (e.g. čl. 6, 46 st. (6), "
+    "the indents of čl. 29 st. (1) it does not name).",
+    "20/23 čl. 10, read: '/bachelor inženjer sa minimalno 240 ECTS bodova' in the case of the word before it ('diplomiranog "
+    "inženjera/bachelor inženjera sa minimalno 240 ECTS bodova', 'diplomirane inženjere/bachelor inženjere …', "
+    "'diplomiranih inženjera/bachelor inženjera …'), after every 'diplomirani inženjer' form of čl. 92 st. (2), (3), "
+    "čl. 93 st. (2), čl. 94 st. (2), (7), čl. 95 st. (1) (then replaced by 20/23 čl. 11), čl. 131 st. (4) (then replaced by "
+    "čl. 17) and čl. 147. 'u članu 107. u stavu (1)': st. (1) of čl. 107 holds no such word (its st. (2) does: 'uposlene "
+    "diplomirane inženjere'), so nothing was changed there; st. (2) is kept as 6/11 prints it.",
+    "Applying 7/26 (Serbian, Cyrillic; 'Закон о измјенама и допунама Закона о просторном уређењу и грађењу', item 511, "
+    "adopted 28. 4. 2026, published 7. 5. 2026, in force on the eighth day): čl. 1 (čl. 62 st. (2) replaced, in Cyrillic), "
+    "čl. 2 (čl. 65 st. (1): the words 15/13 put there become 'стручни акт који'), čl. 3 (čl. 67: the words 15/13 added to "
+    "the title deleted, st. (3)–(5) deleted), čl. 4 (čl. 123: new st. (3) in Cyrillic, st. (3) becomes (4), 'и става (3)' "
+    "added after 'stavka (2)' of the Croatian text), čl. 5 (čl. 156 st. (6): the gazette citation 20/23 put there deleted; "
+    "7/26 quotes it in Cyrillic with the gazette's full name); čl. 6 (procedures not finally concluded continue under "
+    "this law) and čl. 7 (entry into force) not applied. The act thus mixes Croatian, Bosnian and, in čl. 62 st. (2), "
+    "čl. 65 st. (1), čl. 123 st. (3), (4), Serbian Cyrillic text.",
+    "Kept as printed (6/11): 'UREÐENJE' with 'Ð' (U+00D0) in the chapter titles 'II. UREÐENJE PROSTORA' and 'III. "
+    "ORGANIZACIJA SUSTAVA PROSTORNOG PLANIRANJA I UREÐENJA'; čl. 2 tač. 11 and 26 without a final full stop; čl. 46 "
+    "st. (6) 'stručnih osobe'; čl. 114's indents ending in commas; the title of čl. 15 '(Gradnja infrastrukturnih sustava )' "
+    "with a space; čl. 163–178 (penal provisions) and čl. 179–185 without titles. As the amending laws leave them: čl. 71 "
+    "st. (2) without a final full stop (15/13); čl. 71 st. (4) citing 'roku iz stavka (2)' for the 8 days that 15/13 moved "
+    "to st. (3); čl. 71 'stranka u postupku u postupku' (15/13 čl. 12 replaced 'zainteresirane strane' where 'u postupku' "
+    "followed); čl. 46 st. (10) 'Ukoliko prostorni plan općine/grada nije donesen, O nacrtu …'; čl. 133 st. (4) and čl. 150 "
+    "st. (5) item 1 without a final full stop (15/13); čl. 9 st. (2) and čl. 109 st. (4) with an indent ending in a full "
+    "stop before the indents added after it; čl. 114 with an unnumbered first paragraph before st. (2)–(5).",
+    "Layout corrections (tk_spatial.py): the division labels 'N. dio' moved from the end of the article before into `part` "
+    "('<label> <TITLE> / <chapter>'); čl. 25 st. (1): the group titles 'B) Detaljni planski dokumenti:' and 'C) Drugi "
+    "planski dokumenti:' put on lines of their own, as 'A) Razvojni planovi:' is printed (the layout joins each to the "
+    "last indent of the group before); references the layout broke before an article number rejoined (čl. 152, 164, 166, "
+    "169, 171, 172) and čl. 26 item f) rejoined before its dash.",
+]
 
 
 def main() -> int:
@@ -206,7 +366,19 @@ def main() -> int:
     tk.SOURCE_NOTES[SLUG] = SOURCE_NOTE
     tk.CHECKS["spatial"] = CHECK
     tk.NOTES[SLUG] = NOTES
-    return tk.build(SLUG, args.offline)
+    if tk.build(SLUG, args.offline):
+        return 1
+    # tk_education's note on hyphens names its own issues; and the first publication, for the linter's deadline check
+    path = tk.ROOT / "corpus" / tk.JURISDICTION / SLUG / "meta.json"
+    meta = json.loads(path.read_text(encoding="utf8"))
+    meta["notes"] = [n.replace("(in the issues 10/20 and 21/21 every line that ends in a hyphen ends in the first part "
+                               "of a compound, 'одгојно-' / 'образовни')", "(in 6/11 every line of the act that ends in "
+                               "a hyphen ends in the first part of a compound, 'urbanističko-' / 'tehnički')")
+                     for n in meta["notes"]]
+    meta["published"] = {"issue": "6/11", "date": tk.DATES["6/11"], "source": "the issue's masthead: '"
+                         + tk.ISSUES["6/11"][1] + "'"}
+    path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    return 0
 
 
 if __name__ == "__main__":

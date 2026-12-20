@@ -1,0 +1,3150 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "4/13 čl. 1",
+  "article": "čl. 181",
+  "paragraph": 1,
+  "expect": "(1) Općine su dužne donijeti svoje prostorne planove najkasnije u roku",
+  "text": "(1) Općine su dužne donijeti svoje prostorne planove najkasnije do 31.12.2014. godine."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 1",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": ", ako je predviđeno važećim prostornim planom,",
+  "new": "",
+  "note": "'riječi „ako je predviđeno važećim prostornim planom” brišu se': the words go with the two commas that set them off ('može se, ako je …, odobriti' becomes 'može se odobriti')."
+ },
+ {
+  "op": "replace_article",
+  "by": "15/13 čl. 2",
+  "article": "čl. 13",
+  "expect": "Površine namijenjene za sahranjivanje",
+  "paragraphs": [
+   "Površine namijenjene za sahranjivanje utvrđuju se prostornim planom općine ili urbanističkim planom, odnosno odlukom o provođenju istih."
+  ],
+  "note": "'Član 13. mijenja se i glasi: „Član 13. (Groblja) Površine …”': the title '(Groblja)' stays."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 3",
+  "article": "čl. 43",
+  "paragraph": 3,
+  "old": "dobivanju obavijesti",
+  "new": "isteku javnog oglašavanja"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 3",
+  "article": "čl. 43",
+  "paragraph": 4,
+  "old": "prijema obavijesti",
+  "new": "isteka javnog oglašavanja"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 7,
+  "expect": "(7) O nacrtu prostornog plana Kantona"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 7,
+  "expect": "(8) Javne rasprave",
+  "old": "(8) Javne rasprave",
+  "new": "(7) Javne rasprave",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    8
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 8,
+  "expect": "(9) Kada se",
+  "old": "(9) Kada se",
+  "new": "(8) Kada se",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    9
+   ],
+   "to": [
+    8
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 9,
+  "expect": "(10) Na nacrt",
+  "old": "(10) Na nacrt",
+  "new": "(9) Na nacrt",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    10
+   ],
+   "to": [
+    9
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 10,
+  "expect": "(11) O nacrtu",
+  "old": "(11) O nacrtu",
+  "new": "(10) O nacrtu",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    11
+   ],
+   "to": [
+    10
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 11,
+  "expect": "(12) Nacrt detaljnog",
+  "old": "(12) Nacrt detaljnog",
+  "new": "(11) Nacrt detaljnog",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    12
+   ],
+   "to": [
+    11
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 12,
+  "expect": "(13) Nosilac pripreme detaljnog",
+  "old": "(13) Nosilac pripreme detaljnog",
+  "new": "(12) Nosilac pripreme detaljnog",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    13
+   ],
+   "to": [
+    12
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 13,
+  "expect": "(14) Nosilac pripreme plana",
+  "old": "(14) Nosilac pripreme plana",
+  "new": "(13) Nosilac pripreme plana",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    14
+   ],
+   "to": [
+    13
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 14,
+  "expect": "(15) Primjedbe,",
+  "old": "(15) Primjedbe,",
+  "new": "(14) Primjedbe,",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (8), (9), (10), (11), (12), (13), (14) i (15) postaju stavovi (7), (8), (9), (10), (11), (12), (13) i (14).",
+   "unit": "paragraph",
+   "from": [
+    15
+   ],
+   "to": [
+    14
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 4",
+  "article": "čl. 46",
+  "paragraph": 10,
+  "old": "(10) O nacrtu detaljnog planskog dokumenta",
+  "new": "(10) Ukoliko prostorni plan općine nije donesen, O nacrtu detaljnog planskog dokumenta",
+  "note": "The words go before 'O nacrtu detaljnog planskog dokumenta', which keeps its capital O, as the amending law does not change it."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 5",
+  "article": "čl. 50",
+  "paragraph": 3,
+  "old": "pet godine",
+  "new": "dvije godine",
+  "note": "15/13 quotes the words as „pet godina”; 6/11 (Croatian edition) prints 'pet godine'."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 6",
+  "article": "čl. 61",
+  "paragraph": 4,
+  "old": "u roku od 15 dana",
+  "new": "u roku od 8 dana"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 6",
+  "article": "čl. 61",
+  "paragraph": 4,
+  "old": "odnosno 30 dana",
+  "new": "odnosno 20 dana"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 7",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "- građevina u zaštitnom pojasu",
+  "new": "- građevina u cestovnom i zaštitnom pojasu"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 7",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "koje su definirane zakonom,\n",
+  "new": "koje su definirane zakonom,\n- rekonstrukcije regionalnih i magistralnih cesta izvan urbanih područja,\n- građevina i izvođenja zahvata u Zaštićenom pejzažu „Konjuh“, izuzev individualnih stambeno-poslovnih i stambenih objekata, vikend objekata i pomoćnih građevina namijenjenih redovnoj upotrebi istih\n",
+  "note": "New indents 5 and 6 after indent 4; the second ends where the amending law's quotation ends ('… istih“.'), with no comma.",
+  "renumber": {
+   "clause": "Dosadašnje alineje 5., 6., 7., 8., 9., 10. i 11. postaju alineje 7., 8., 9., 10., 11., 12. i 13.",
+   "unit": "indent",
+   "from": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "to": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 7",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "mineralnih sirovina i pitke vode",
+  "new": "mineralnih sirovina i podzemnih voda",
+  "count": 2,
+  "note": "Indents 8 and 9, which became 10 and 11."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 8",
+  "article": "čl. 65",
+  "paragraph": 1,
+  "old": "stručni akt koji",
+  "new": "upravni akt koji po skraćenom postupku"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 8",
+  "article": "čl. 65",
+  "paragraph": 3,
+  "old": "- idejni projekt građevine",
+  "new": "- idejno rješenje građevine"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 8",
+  "article": "čl. 65",
+  "paragraph": 3,
+  "old": "objektu ili specifičnom zahvatu u prostoru,",
+  "new": "objektu,",
+  "note": "'iza riječi „objektu“, stavlja se zarez i brišu riječi „ili specifičnom zahvatu u prostoru“': the comma that ended the indent is the one put after 'objektu'."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 9",
+  "article": "čl. 67",
+  "old": "(Važenje lokacijske informacije)",
+  "new": "(Važenje lokacijske informacije i žalba na rješenje o lokacijskoj informaciji)",
+  "field": "heading",
+  "added": "i žalba na rješenje o lokacijskoj informaciji"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 9",
+  "article": "čl. 67",
+  "paragraph": 1,
+  "old": "planskog dokumenta, ako je njegovo donošenje predviđeno planom šireg područja.",
+  "new": "planskog dokumenta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 9",
+  "article": "čl. 67",
+  "after": 2,
+  "text": "(3) Protiv rješenja nadležne općinske službe stranka može izjaviti žalbu Ministarstvu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 9",
+  "article": "čl. 67",
+  "after": 3,
+  "text": "(4) Protiv rješenja Ministarstva može se izjaviti žalba Komisiji za drugostepeno upravno rješavanje Vlade Kantona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 9",
+  "article": "čl. 67",
+  "after": 4,
+  "text": "(5) Rok za podnošenje žalbe je tri dana od dana dostave rješenja stranci."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 10",
+  "article": "čl. 68",
+  "paragraph": 6,
+  "old": "u roku 30 dana",
+  "new": "u roku 15 dana"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 11",
+  "article": "čl. 70",
+  "paragraph": 1,
+  "old": " (idejni projekt građevine, opis predviđene tehnologije rada ako se radi o proizvodnom objektu ili specifičnom zahvatu u prostoru, okolinsku dozvolu i td.)",
+  "new": "",
+  "note": "15/13 quotes the words with 'itd.'; 6/11 prints 'i td.'."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "old": "(Sudjelovanje zainteresiranih strana u postupku)",
+  "new": "(Stranke u postupku)",
+  "field": "heading",
+  "note": "15/13 quotes the title as „(Sudjelovanje zainteresovanih strana u postupku)“ (Bosnian)."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 1,
+  "old": "zainteresiranim stranama",
+  "new": "strankama u postupku",
+  "inflected": true,
+  "note": "'riječi „zainteresovanih strana“ u različitim padežima, zamjenjuju se riječima „strankama u postupku“ u odgovarajućem padežu': the two words replaced by the three in the case of each; where 'u postupku' already followed, the literal result 'stranka u postupku u postupku' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 2,
+  "old": "zainteresirane strane",
+  "new": "stranke u postupku",
+  "inflected": true,
+  "note": "'riječi „zainteresovanih strana“ u različitim padežima, zamjenjuju se riječima „strankama u postupku“ u odgovarajućem padežu': the two words replaced by the three in the case of each; where 'u postupku' already followed, the literal result 'stranka u postupku u postupku' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 3,
+  "old": "Ako zainteresirana strana",
+  "new": "Ako stranka u postupku",
+  "inflected": true,
+  "note": "'riječi „zainteresovanih strana“ u različitim padežima, zamjenjuju se riječima „strankama u postupku“ u odgovarajućem padežu': the two words replaced by the three in the case of each; where 'u postupku' already followed, the literal result 'stranka u postupku u postupku' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 4,
+  "old": "(4) Zainteresirana strana",
+  "new": "(4) Stranka u postupku",
+  "inflected": true,
+  "note": "'riječi „zainteresovanih strana“ u različitim padežima, zamjenjuju se riječima „strankama u postupku“ u odgovarajućem padežu': the two words replaced by the three in the case of each; where 'u postupku' already followed, the literal result 'stranka u postupku u postupku' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 4,
+  "old": "o stavu zainteresirane strane",
+  "new": "o stavu stranke u postupku",
+  "inflected": true,
+  "note": "'riječi „zainteresovanih strana“ u različitim padežima, zamjenjuju se riječima „strankama u postupku“ u odgovarajućem padežu': the two words replaced by the three in the case of each; where 'u postupku' already followed, the literal result 'stranka u postupku u postupku' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 5,
+  "old": "pojedinih zainteresiranih strana",
+  "new": "pojedinih stranaka u postupku",
+  "inflected": true,
+  "note": "'riječi „zainteresovanih strana“ u različitim padežima, zamjenjuju se riječima „strankama u postupku“ u odgovarajućem padežu': the two words replaced by the three in the case of each; where 'u postupku' already followed, the literal result 'stranka u postupku u postupku' is kept."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 1,
+  "old": "idejni projekt",
+  "new": "priloženu dokumentaciju"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 2,
+  "old": "idejni projekt",
+  "new": "priloženu dokumentaciju"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 3,
+  "old": "idejni projekt",
+  "new": "priloženu dokumentaciju"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 4,
+  "old": "idejni projekt",
+  "new": "priloženu dokumentaciju"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "after": 1,
+  "text": "(2) Strankom u postupku smatra se podnosilac zahtjeva kao i vlasnik ili posjednik parcele koja neposredno graniči sa predmetnom parcelom"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 3,
+  "expect": "(2) Ministarstvo ili",
+  "old": "(2) Ministarstvo ili",
+  "new": "(3) Ministarstvo ili",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4) i (5) postaju stavovi (3), (4), (5) i (6).",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 4,
+  "expect": "(3) Ako stranka",
+  "old": "(3) Ako stranka",
+  "new": "(4) Ako stranka",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4) i (5) postaju stavovi (3), (4), (5) i (6).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 5,
+  "expect": "(4) Stranka u",
+  "old": "(4) Stranka u",
+  "new": "(5) Stranka u",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4) i (5) postaju stavovi (3), (4), (5) i (6).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 6,
+  "expect": "(5) Ako je investitor",
+  "old": "(5) Ako je investitor",
+  "new": "(6) Ako je investitor",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4) i (5) postaju stavovi (3), (4), (5) i (6).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 12",
+  "article": "čl. 71",
+  "paragraph": 3,
+  "old": "u roku od 15 dana",
+  "new": "u roku od 8 dana"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 13",
+  "article": "čl. 83",
+  "paragraph": 4,
+  "old": "Nalog za uklanjanje arhitektonskih barijera daje Ministarstvo, odnosno nadležna općinska služba, na zahtjev osobe s umanjenim tjelesnim sposobnostima ili njenog staratelja, odnosno udruge. ",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/13 čl. 14",
+  "article": "čl. 91",
+  "paragraph": 11,
+  "expect": "(11) Pored poziva nadležne inspekcije",
+  "text": "(11) Nadležna inspekcija je dužna da izvrši kontrolu ispunjenja uslova za početak radova."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "after": 1,
+  "text": "(2) Građenjem građevina mogu se baviti pravna lica registrovana za obavljanje te djelatnosti, ako u stalnom radnom odnosu imaju zaposlenog najmanje jednog diplomiranog inženjera građevinske struke ili druge odgovarajuće struke sa najmanje tri godine radnog iskustva, i najmanje sedam kvalifikovanih radnika građevinske struke ili druge odgovarajuće struke."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 3,
+  "expect": "(2) Građenjem građevina mogu se baviti fizičke",
+  "old": "(2) Građenjem građevina mogu se baviti fizičke",
+  "new": "(3) Građenjem građevina mogu se baviti fizičke",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4), (5), (6) i (7) postaju stavovi (3), (4), (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 4,
+  "expect": "(3) Ako u",
+  "old": "(3) Ako u",
+  "new": "(4) Ako u",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4), (5), (6) i (7) postaju stavovi (3), (4), (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 5,
+  "expect": "(4) Izvođač je",
+  "old": "(4) Izvođač je",
+  "new": "(5) Izvođač je",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4), (5), (6) i (7) postaju stavovi (3), (4), (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 6,
+  "expect": "(5) Izvođač imenuje",
+  "old": "(5) Izvođač imenuje",
+  "new": "(6) Izvođač imenuje",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4), (5), (6) i (7) postaju stavovi (3), (4), (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 7,
+  "expect": "(6) Voditelj građenja",
+  "old": "(6) Voditelj građenja",
+  "new": "(7) Voditelj građenja",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4), (5), (6) i (7) postaju stavovi (3), (4), (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    6
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 8,
+  "expect": "(7) Izuzetno",
+  "old": "(7) Izuzetno",
+  "new": "(8) Izuzetno",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (2), (3), (4), (5), (6) i (7) postaju stavovi (3), (4), (5), (6), (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    7
+   ],
+   "to": [
+    8
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 15",
+  "article": "čl. 94",
+  "paragraph": 7,
+  "old": "položenim stručnim ispitom.",
+  "new": "položenim stručnim ispitom, zaposlen u stalnom radnom odnosu kod izvođača.",
+  "added": "zaposlen u stalnom radnom odnosu kod izvođača."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 16",
+  "article": "čl. 98",
+  "paragraph": 1,
+  "old": "vrste projekata:\n",
+  "new": "vrste projekata:\n- idejno rješenje,\n",
+  "renumber": {
+   "clause": "Dosadašnje alineje 1., 2., 3. i 4. postaju alineje 2., 3., 4. i 5.",
+   "unit": "indent",
+   "from": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "to": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 17",
+  "article": "čl. 99",
+  "old": "(Idejni projekt)",
+  "new": "(Idejno rješenje i idejni projekt)",
+  "field": "heading",
+  "added": "Idejno rješenje i idejni projekt"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 17",
+  "article": "čl. 99",
+  "after": 0,
+  "text": "(1) Idejno rješenje je skup međusobno usklađenih nacrta kojima se daju osnove, presjeci, izgledi i gabariti (horizontalni i vertikalni) građevine, te prikaz smještaja građevine u prostoru.\nIdejno rješenje sadrži obrazloženje ideje i kratak tehnički opis sa osnovnim tehničkim pokazateljima."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 17",
+  "article": "čl. 99",
+  "paragraph": 2,
+  "expect": "(1) Idejni projekt je",
+  "old": "(1) Idejni projekt je",
+  "new": "(2) Idejni projekt je",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (1), (2) i (3) postaju stavovi (2), (3) i (4).",
+   "unit": "paragraph",
+   "from": [
+    1
+   ],
+   "to": [
+    2
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 17",
+  "article": "čl. 99",
+  "paragraph": 3,
+  "expect": "(2) Idejni projekt sadrži",
+  "old": "(2) Idejni projekt sadrži",
+  "new": "(3) Idejni projekt sadrži",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (1), (2) i (3) postaju stavovi (2), (3) i (4).",
+   "unit": "paragraph",
+   "from": [
+    2
+   ],
+   "to": [
+    3
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 17",
+  "article": "čl. 99",
+  "paragraph": 4,
+  "expect": "(3) Idejni projekt, ovisno",
+  "old": "(3) Idejni projekt, ovisno",
+  "new": "(4) Idejni projekt, ovisno",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (1), (2) i (3) postaju stavovi (2), (3) i (4).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "15/13 čl. 18",
+  "article": "čl. 109",
+  "expect": "(1) Odobrenje za građenje nije potrebno za:",
+  "paragraphs": [
+   "(1) Odobrenje za građenje nije potrebno za:\n- pomoćne građevine namijenjene redovnoj upotrebi individualnog stambenog objekta, koje se grade na parceli za koju je izdato odobrenje za građenje, što podrazumijeva: individualne garaže, spremišta, drvarnice bruto površine do 18 m2 i visine sljemena do 3 m, nadstrešnice, bunare za vodu, cisterne za vodu zapremine do 10 m3, septičke jame zapremine do 10 m3;\n- staklenik za bilje bruto površine do 30 m2 i visine vijenca do 4 m od nivoa okolnog terena;\n- montažne objekte i kioske površine do 12 m2;\n- dječija igrališta i temelje stabilnih dječijih igračaka;\n- nadstrešnice za sklanjanje ljudi u javnom saobraćaju;\n- reklamne panoe površine do 12 m2;\n- sportske terene bez tribina koji su cijelom svojom površinom oslonjeni na tlo (igrališta za tenis, nogomet i slično);\n- radove na stubištima, hodnicima i sl., na promjeni pristupa građevini i unutar građevine radi omogućavanja nesmetanog pristupa i kretanja u građevini osobama s umanjenim tjelesnim sposobnostima;\n- radove na zamjeni i dopuni opreme, ako je to u skladu sa namjenom građevine;\n- spomen-obilježja.",
+   "(2) Radovi iz stava (1) ovog člana mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi i dobivena lokacijska informacija, odnosno urbanistička saglasnost.",
+   "(3) Radovi iz stava (1) ovog člana podliježu tehničkom pregledu od strane nadležne općinske službe, na osnovu čega se izdaje rješenje o završenoj građevini.",
+   "(4) Odobrenje za građenje, kao ni urbanistička saglasnost, odnosno lokacijska informacija nisu potrebni za sljedeće zahvate:\n- radove redovnog održavanja i sanacije oštećene građevine, koji se mogu smatrati radovima tekućeg održavanja;\n- građenje individualne ili porodične grobnice, u skladu sa propisanim lokalnim standardima;\n- uređenje okućnice individualnog stambenog objekta za koji je izdato odobrenje za građenje, što podrazumijeva građenje: ograda prema susjedima, staza ili platoa, zidova visine do 0,8 m od nivoa tla, vrtnog bazena ili ribnjaka površine do 20 m2, vrtnog ognjišta površine do 1,5 m2 i visine do 3 m;\n- postavljanje plastenika namijenjenih isključivo poljoprivrednoj proizvodnji;\n- kablovske i zračne priključke na niskonaponsku, PTT i CATV mrežu, kao i priključke građevina sa važećim odobrenjem za građenje na komunalne instalacije (vodovod, kanalizacija, plin).",
+   "(5) U građenju građevina i izvođenju radova iz stavova (1) i (4) ovog člana investitor i izvođač dužni su se pridržavati svih propisa i pravila struke koji se odnose na njihovo građenje."
+  ],
+  "note": "The title '(Zahvati za koje nije potrebno odobrenje za građenje)', which 15/13 repeats, stays. The issue draws each indent's dash after the indent's first line and the '2' of 'm2' as a raised figure on the dash's line, so its text layer reads 'upotrebi -- individualnog', '30 m -- 2 i visine'; the indents are read from the positions of the dashes on the page (x = 85 and 326 pt, one before each indent's first line), the dashes written '-' as in 6/11 (amending_fixes of tk_spatial.py)."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 19",
+  "article": "čl. 113",
+  "paragraph": 2,
+  "old": "- zapisnik o iskolčavanju građevine,\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 20",
+  "article": "čl. 115",
+  "paragraph": 2,
+  "old": "u roku od 30 dana",
+  "new": "u roku od 15 dana"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 20",
+  "article": "čl. 115",
+  "paragraph": 3,
+  "old": "u roku od 15 dana",
+  "new": "u roku od 8 dana"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 20",
+  "article": "čl. 115",
+  "paragraph": 6,
+  "old": "naknadu za pogodnost i korištenje građevinskog",
+  "new": "naknadu za pogodnost građevinskog"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 20",
+  "article": "čl. 115",
+  "paragraph": 6,
+  "old": "naknada za pogodnost i naknada za korištenje građevinskog",
+  "new": "naknada za pogodnost građevinskog"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 21",
+  "article": "čl. 125",
+  "paragraph": 2,
+  "old": "te poslove povjerava pravnoj osobi registriranoj za izvođenje tih poslova",
+  "new": "pravno lice registrovano za obavljanje geodetske djelatnosti",
+  "note": "15/13 quotes the words in Bosnian ('pravnom licu registrovanom'); 6/11 prints them in Croatian."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 22",
+  "article": "čl. 127",
+  "paragraph": 1,
+  "old": "- elaborat o iskolčenju građevine izrađen od fizičke ili pravne osobe registrirane za obavljanje geodetske djelatnosti ili nadležne službe za poslove katastra,",
+  "new": "- elaborat o iskolčenju građevine,",
+  "note": "15/13 quotes the deleted words in Bosnian ('fizičkog ili pravnog lica registrovanog'); the comma put after 'građevine' is the one that ended the indent."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/13 čl. 23",
+  "article": "čl. 133",
+  "paragraph": 4,
+  "expect": "(4) Ako su zapisnikom o tehničkom pregledu",
+  "text": "(4) Ako su zapisnikom komisije za tehnički pregled utvrđeni nedostaci na građevini koje treba otkloniti, Ministarstvo, odnosno nadležna općinska služba, donijet će zaključak kojim se utvrđuje rok za otklanjanje nedostataka, a najduže 90 dana",
+  "note": "Kept as the amending law quotes it, without a final full stop („… a najduže 90 dana”.)."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "15/13 čl. 23",
+  "article": "čl. 133",
+  "paragraph": 7,
+  "expect": "(7) Ukoliko se prilikom ponovnog"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "15/13 čl. 23",
+  "article": "čl. 133",
+  "paragraph": 7,
+  "expect": "(8) Ako se tehničkim pregledom"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 23",
+  "article": "čl. 133",
+  "paragraph": 7,
+  "expect": "(9) Ministarstvo, odnosno",
+  "old": "(9) Ministarstvo, odnosno",
+  "new": "(7) Ministarstvo, odnosno",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (9) i (10) postaju stavovi (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    9
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 23",
+  "article": "čl. 133",
+  "paragraph": 8,
+  "expect": "(10) Građevina za koju",
+  "old": "(10) Građevina za koju",
+  "new": "(8) Građevina za koju",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (9) i (10) postaju stavovi (7) i (8).",
+   "unit": "paragraph",
+   "from": [
+    10
+   ],
+   "to": [
+    8
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 24",
+  "article": "čl. 134",
+  "paragraph": 1,
+  "old": "Zahtjev za izdavanje odobrenja za upotrebu odbit će se:",
+  "new": "(1) Zahtjev za izdavanje odobrenja za upotrebu odbit će se:"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 24",
+  "article": "čl. 134",
+  "after": 1,
+  "text": "(2) Ministarstvo, odnosno nadležna općinska služba, će o odbijanju zahtjeva za izdavanje odobrenja za upotrebu obavijestiti nadležnu inspekciju."
+ },
+ {
+  "op": "replace_article",
+  "by": "15/13 čl. 25",
+  "article": "čl. 145",
+  "expect": "(1) Ministarstvo, odnosno nadležna općinska služba po službenoj",
+  "paragraphs": [
+   "(1) Nadležni inspektor rješenjem određuje uklanjanje građevine ili dijela građevine za koju se utvrdi da zbog fizičke dotrajalosti, elementarnih nepogoda i većih oštećenja ne može dalje da služi svojoj namjeni ili da predstavlja opasnost po život ili zdravlje ljudi, okolne objekte i saobraćaj, kao i uslove i mjere koje je potrebno provesti, odnosno osigurati pri uklanjanju građevine ili dijela građevine.",
+   "(2) Postupak iz stava (1) ovog člana smatra se hitnim. Stranka u postupku je vlasnik građevine iz stava (1) ovog člana.",
+   "(3) Žalba protiv rješenja iz stava (1) ovog člana ne odlaže izvršenje rješenja.",
+   "(4) Organizacija uklanjanja i pripadajući troškovi obaveza su vlasnika građevine. Ukoliko je vlasnik nepoznat ili odsutan, troškovi uklanjanja građevine osiguravaju se iz kantonalnog, odnosno općinskog budžeta.",
+   "(5) Ako se u toku postupka donošenja rješenja o uklanjanju građevine ili dijela građevine utvrdi da se opasnost po život ili zdravlje ljudi, okolne građevine i saobraćaj može ukloniti i rekonstrukcijom građevine ili njenog dijela, na zahtjev vlasnika može se, prema odredbama ovog zakona, odobriti rekonstrukcija građevine ili njenog dijela, pod uslovom da se izvede u roku koji odredi nadležni inspektor."
+  ],
+  "note": "The title stays."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 26",
+  "article": "čl. 150",
+  "paragraph": 5,
+  "old": "1. Obvezni inspekcijski pregled se vrši na licu mjesta/ gradilištu, na službeni poziv investitora, najmanje tri puta:\n- u fazi iskolčenja građevine, kada provjerava fizički položaj građevine u prostoru,\n- u fazi izrade nosive konstrukcije ili odgovarajuće bitne građevinske strukture,\n- u fazi završetka objekta.",
+  "new": "1. Obavezni inspekcijski pregled vrši se na licu mjesta/ gradilištu, na poziv investitora, u fazi iskolčenja građevine, kada provjerava fizički položaj građevine u prostoru",
+  "note": "'tačka 1. mijenja se i glasi': item 1 with its three indents is replaced by the one sentence 15/13 gives, kept as it quotes it, without a final full stop."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 27",
+  "article": "čl. 162",
+  "paragraph": 1,
+  "old": "odnosno o odobrenju za građenje",
+  "new": "rješenje o odobrenju za građenje, odnosno rješenje o odobrenju za upotrebu"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 28",
+  "article": "čl. 166",
+  "paragraph": 1,
+  "old": "- ne pozove inspekciju da izvrši obvezni pregled (članak 91. stavak 11.),\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 28",
+  "article": "čl. 166",
+  "paragraph": 1,
+  "old": "(članak 108. stavak 1.),\n",
+  "new": "(članak 108. stavak 1.),\n- pristupi izvođenju radova bez pribavljene urbanističke saglasnosti, odnosno lokacijske informacije (član 109. stav 2.),\n"
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 29",
+  "article": "čl. 172",
+  "paragraph": 1,
+  "old": "članku 126. stavak (3),",
+  "new": "članku 126. stavovi (1) i (3),",
+  "note": "15/13 quotes the words replaced as „stav (3)“; 6/11 prints 'stavak (3)'."
+ },
+ {
+  "op": "replace",
+  "by": "15/13 čl. 30",
+  "article": "čl. 175",
+  "paragraph": 1,
+  "old": "(članak 155., stavak 2.)",
+  "new": "(članak 155., stavak 2. i član 156. stav 2.)",
+  "added": "i član 156. stav 2.",
+  "note": "15/13: 'iza riječi „član 155. stav 2.“ dodaju se riječi „i član 156. stav 2.“'; 6/11 prints '(članak 155., stavak 2.)'."
+ },
+ {
+  "op": "repeal",
+  "by": "15/13 čl. 31",
+  "article": "čl. 180",
+  "expect": [
+   "(1) Izuzetno, ako dokumenti iz članka 68."
+  ],
+  "note": "'Član 180. briše se.': deleted without renumbering; the entry is kept with no text."
+ },
+ {
+  "op": "replace",
+  "by": "3/15 čl. 1",
+  "article": "čl. 181",
+  "paragraph": 1,
+  "old": "do 31.12.2014. godine",
+  "new": "do 31.12.2015. godine"
+ },
+ {
+  "op": "replace",
+  "by": "2/16 čl. 1",
+  "article": "čl. 181",
+  "paragraph": 1,
+  "old": "do 31.12.2015. godine",
+  "new": "do 31.12.2016. godine"
+ },
+ {
+  "op": "replace",
+  "by": "4/17 čl. 1",
+  "article": "čl. 181",
+  "paragraph": 1,
+  "old": "do 31.12.2016. godine",
+  "new": "do 31.12.2017. godine"
+ },
+ {
+  "op": "replace",
+  "by": "22/22 čl. 1",
+  "article": "čl. 109",
+  "paragraph": 4,
+  "old": "plin).",
+  "new": "plin).\n- postavljanje solarnih panela za vlastite potrebe, na krovove građevina, čija površina ne prelazi površinu krova.",
+  "note": "New indent 6 after indent 5, which keeps its full stop."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "reklamni panoi i sl.).",
+  "new": "reklamni panoi i sl.). Privremenom građevinom u smislu ovog zakona, smatra se i građevinski objekat privremeno izgrađen ili postavljen na poljoprivrednom ili šumskom zemljištu, shodno odredbama zakona koji regulišu ove oblasti, te zahvati kojima se privremeno zauzima prostor i mijenja namjena istog (istraživanje i eksploatacija mineralnih sirovina)."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "zajedno s objektom koji se gradi.",
+  "new": "zajedno s objektom koji se gradi.\n43. Pomoćni objekti (garaže, ljetne kuhinje, ostave i slično) su građevine koje posredno služe određenoj djelatnosti ili namjeni, osiguravanjem uslova za funkciju glavnih objekata."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "- usuglašavanje prostornog uređenja općina međusobno i sa prostornim uređenjem Kantona,",
+  "new": "- usuglašavanje prostornog uređenja općina/gradova međusobno i sa prostornim uređenjem Kantona,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "(1) Skupština Tuzlanskog kantona (u daljem tekstu: Skupština Kantona), odnosno općinsko vijeće, kod donošenja odluka o pristupanju izradi, izmjeni ili dopuni detaljnih planskih dokumenata, mogu zabraniti građenje na određenim dijelovima područja kada je to neophodno za razvoj naselja, izgradnju prometnica, uređenje voda, zaštitu prirodnog i kulturno-povijesnog naslijeđa i sl.",
+  "new": "(1) Skupština Tuzlanskog kantona (u daljem tekstu: Skupština Kantona), odnosno općinsko/gradsko vijeće, kod donošenja odluka o pristupanju izradi, izmjeni ili dopuni detaljnih planskih dokumenata, mogu zabraniti građenje na određenim dijelovima područja kada je to neophodno za razvoj naselja, izgradnju prometnica, uređenje voda, zaštitu prirodnog i kulturno-povijesnog naslijeđa i sl.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "Površine namijenjene za sahranjivanje utvrđuju se prostornim planom općine ili urbanističkim planom, odnosno odlukom o provođenju istih.",
+  "new": "Površine namijenjene za sahranjivanje utvrđuju se prostornim planom općine/grada ili urbanističkim planom, odnosno odlukom o provođenju istih.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "Gradnja infrastrukturnih sustava i građevina vodne, prometne, energetske i komunalne infrastrukture vrši se sukladno planskim dokumentima općina i Kantona, odnosno Federacije i planovima odgovarajućih institucija i javnih poduzeća, te sukladno planskoj dokumentaciji propisanoj drugim zakonima (o vodama, cestama i dr.).",
+  "new": "Gradnja infrastrukturnih sustava i građevina vodne, prometne, energetske i komunalne infrastrukture vrši se sukladno planskim dokumentima općina/gradova i Kantona, odnosno Federacije i planovima odgovarajućih institucija i javnih poduzeća, te sukladno planskoj dokumentaciji propisanoj drugim zakonima (o vodama, cestama i dr.).",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 20",
+  "paragraph": 1,
+  "old": "(1) Djelotvornost prostornog planiranja i uređenje prostora Kantona osiguravaju Skupština Kantona i Vlada Tuzlanskog kantona (u daljem tekstu: Vlada Kantona), te općine donošenjem planskih dokumenata i drugih dokumenata određenih ovim zakonom.",
+  "new": "(1) Djelotvornost prostornog planiranja i uređenje prostora Kantona osiguravaju Skupština Kantona i Vlada Tuzlanskog kantona (u daljem tekstu: Vlada Kantona), te općine/gradovi donošenjem planskih dokumenata i drugih dokumenata određenih ovim zakonom.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "(2) Stručnu osnovanost dokumenata iz stavka (1) ovog članka osiguravaju Ministarstvo prostornog uređenja i zaštite okolice Tuzlanskog kantona (u daljem tekstu: Ministarstvo) i nadležni kantonalni i općinski organi osnovani radi obavljanja stručnih poslova prostornog uređenja, te pravne osobe registrirane za izradu tih dokumenata.",
+  "new": "(2) Stručnu osnovanost dokumenata iz stavka (1) ovog članka osiguravaju Ministarstvo prostornog uređenja i zaštite okolice Tuzlanskog kantona (u daljem tekstu: Ministarstvo) i nadležni kantonalni i općinski/gradski organi osnovani radi obavljanja stručnih poslova prostornog uređenja, te pravne osobe registrirane za izradu tih dokumenata.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "(1) Stručne poslove izrade planskih dokumenata osiguravaju kantonalni organi uprave, odnosno nadležne općinske službe, putem pravnih osoba registriranih za obavljanje tih poslova, osim ako nosilac izrade planskih dokumenata nije nadležni kantonalni ili općinski organ kojem su odlukom o osnivanju povjereni poslovi izrade planskih dokumenata.",
+  "new": "(1) Stručne poslove izrade planskih dokumenata osiguravaju kantonalni organi uprave, odnosno nadležne općinske/gradske službe, putem pravnih osoba registriranih za obavljanje tih poslova, osim ako nosilac izrade planskih dokumenata nije nadležni kantonalni ili općinski/gradski organ kojem su odlukom o osnivanju povjereni poslovi izrade planskih dokumenata.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "Ministarstvo je nadležno za pripremu planskih dokumenata od značaja za Kanton, kao i za njihovo provođenje, dok su općinske službe za prostorno uređenje nadležne za pripremu i provođenje planskih dokumenata od značaja za tu općinu.",
+  "new": "Ministarstvo je nadležno za pripremu planskih dokumenata od značaja za Kanton, kao i za njihovo provođenje, dok su općinske/gradske službe za prostorno uređenje nadležne za pripremu i provođenje planskih dokumenata od značaja za tu općinu/grad.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "old": "- prostorni plan općina",
+  "new": "- prostorni plan općina/gradova",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "c) za područje općine – prostorni plan općine,",
+  "new": "c) za područje općine/grada – prostorni plan općine/grada,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "d) za urbano područje općine u kome je smješteno sjedište Kantona – urbanistički plan,",
+  "new": "d) za urbano područje općine/grada u kome je smješteno sjedište Kantona – urbanistički plan,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "e) za urbano područje u kome je smješteno sjedište općine – urbanistički plan, ako je takva obveza utvrđena prostornim planom općine,",
+  "new": "e) za urbano područje u kome je smješteno sjedište općine/grada – urbanistički plan, ako je takva obveza utvrđena prostornim planom općine/grada,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "(2) U slučaju da općine nemaju mogućnost da same rade prostorni plan općine, mogu odlučiti da rade zajednički prostorni plan za dvije ili više općina.",
+  "new": "(2) U slučaju da općine/gradovi nemaju mogućnost da same rade prostorni plan općine/grada, mogu odlučiti da rade zajednički prostorni plan za dvije ili više općina/gradova.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "old": "a) zoning plan, za ostala urbana područja općine - na temelju prostornog plana općine;",
+  "new": "a) zoning plan, za ostala urbana područja općine/grada - na temelju prostornog plana općine/grada;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "old": "b) regulacioni plan, za dijelove urbanih područja na kojima predstoji intenzivna gradnja, rekonstrukcija ili urbana sanacija - na temelju prostornog plana Kantona ili općine, ili urbanističkog plana;",
+  "new": "b) regulacioni plan, za dijelove urbanih područja na kojima predstoji intenzivna gradnja, rekonstrukcija ili urbana sanacija - na temelju prostornog plana Kantona ili općine/grada, ili urbanističkog plana;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "old": "c) regulacioni plan, za vanurbana područja koje treba zaštititi i uređivati sukladno članku 9. ovog zakona – na temelju prostornog plana Kantona, prostornog plana područja posebnih obilježja Kantona ili prostornog plana općine;",
+  "new": "c) regulacioni plan, za vanurbana područja koje treba zaštititi i uređivati sukladno članku 9. ovog zakona – na temelju prostornog plana Kantona, prostornog plana područja posebnih obilježja Kantona ili prostornog plana općine/grada;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "old": "d) urbanistički projekt, za posebno značajne cjeline u urbanim područjima koje traže kreativna rješenja uređenja prostora – na temelju prostornog plana općine, urbanističkog plana, zoning plana ili regulacionog plana.",
+  "new": "d) urbanistički projekt, za posebno značajne cjeline u urbanim područjima koje traže kreativna rješenja uređenja prostora – na temelju prostornog plana općine/grada, urbanističkog plana, zoning plana ili regulacionog plana.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "- građevine i koridore magistralne i druge infrastrukture od značaja za Federaciju, Kanton i općine, sa zaštitnim infrastrukturnim pojasevima (prometna, vodoprivredna, energetska, telekomunikaciona i druga infrastruktura),",
+  "new": "- građevine i koridore magistralne i druge infrastrukture od značaja za Federaciju, Kanton i općine/gradove, sa zaštitnim infrastrukturnim pojasevima (prometna, vodoprivredna, energetska, telekomunikaciona i druga infrastruktura),",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "- drugu infrastrukturu od značaja za Federaciju, Kanton i općine (zdravstvo, naobrazba, znanost, kultura, šport, uprava, turizam, bankarstvo, usluge, snabdijevanje itd.),",
+  "new": "- drugu infrastrukturu od značaja za Federaciju, Kanton i općine/gradove (zdravstvo, naobrazba, znanost, kultura, šport, uprava, turizam, bankarstvo, usluge, snabdijevanje itd.),",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "- obveze u pogledu detaljnijeg planiranja uređenja manjih prostornih cjelina unutar Kantona (prostorni plan općine, područja posebnog obilježja, urbanistički plan i dr.),",
+  "new": "- obveze u pogledu detaljnijeg planiranja uređenja manjih prostornih cjelina unutar Kantona (prostorni plan općine/grada, područja posebnog obilježja, urbanistički plan i dr.),",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 29",
+  "paragraph": 5,
+  "old": "(5) Prije utvrđivanja prijedloga prostornog plana Kantona, Ministarstvo je dužno pribaviti mišljenje Federalnog ministarstva prostornog uređenja (u daljem tekstu: Federalno ministarstvo), kao i mišljenja općinskih vijeća.",
+  "new": "(5) Prije utvrđivanja prijedloga prostornog plana Kantona, Ministarstvo je dužno pribaviti mišljenje Federalnog ministarstva prostornog uređenja (u daljem tekstu: Federalno ministarstvo), kao i mišljenja općinskih/gradskih vijeća.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 29",
+  "paragraph": 6,
+  "old": "(6) Općinsko vijeće je dužno dostaviti mišljenje u roku od 60 dana od dana dostave prostornog plana Kantona, a u slučaju da mišljenje nije dostavljeno, smatrat će se da je dato pozitivno mišljenje, odnosno da nema primjedbi na predloženi dokument.",
+  "new": "(6) Općinsko/gradsko vijeće je dužno dostaviti mišljenje u roku od 60 dana od dana dostave prostornog plana Kantona, a u slučaju da mišljenje nije dostavljeno, smatrat će se da je dato pozitivno mišljenje, odnosno da nema primjedbi na predloženi dokument.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 30",
+  "paragraph": 1,
+  "old": "(1) Ministarstvo i nadležne općinske službe vode dokumentaciju potrebnu za praćenje stanja u prostoru, izradu i praćenje provedbe planskih dokumenata.",
+  "new": "(1) Ministarstvo i nadležne općinske/gradske službe vode dokumentaciju potrebnu za praćenje stanja u prostoru, izradu i praćenje provedbe planskih dokumenata.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 30",
+  "paragraph": 2,
+  "old": "(2) O stanju prostora na području Kantona i općina svake dvije godine radi se izvješće o stanju u prostoru.",
+  "new": "(2) O stanju prostora na području Kantona i općina/gradova svake dvije godine radi se izvješće o stanju u prostoru.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 30",
+  "paragraph": 3,
+  "old": "(3) Izvješće o stanju u prostoru sadrži analizu provođenja planskih dokumenata i drugih dokumenata, ocjenu provedenih mjera i njihove učinkovitosti na planskom korištenju prostora, na zaštiti vrijednosti prostora i okolice, te druge elemente od značaja za plansko uređenje prostora Kantona i općina.",
+  "new": "(3) Izvješće o stanju u prostoru sadrži analizu provođenja planskih dokumenata i drugih dokumenata, ocjenu provedenih mjera i njihove učinkovitosti na planskom korištenju prostora, na zaštiti vrijednosti prostora i okolice, te druge elemente od značaja za plansko uređenje prostora Kantona i općina/gradova.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 32",
+  "paragraph": 2,
+  "old": "- slivno područje hidroakumulacije za potrebe regionalnog snabdijevanja vodom dvije ili više općina;",
+  "new": "- slivno područje hidroakumulacije za potrebe regionalnog snabdijevanja vodom dvije ili više općina/gradova;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 32",
+  "paragraph": 2,
+  "old": "- područja eksploatacije mineralnih sirovina na područjima dvije ili više općina;",
+  "new": "- područja eksploatacije mineralnih sirovina na područjima dvije ili više općina/gradova;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 32",
+  "paragraph": 5,
+  "old": "(5) Prije utvrđivanja prijedloga prostornog plana iz stavka (4) ovog članka Kanton je dužan pribaviti mišljenje općina koje obuhvata taj plan prostornog uređenja.",
+  "new": "(5) Prije utvrđivanja prijedloga prostornog plana iz stavka (4) ovog članka Kanton je dužan pribaviti mišljenje općina/gradova koje obuhvata taj plan prostornog uređenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "field": "heading",
+  "old": "(Prostorni plan općine)",
+  "new": "(Prostorni plan općine/grada)",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "(1) Prostorni plan općine preuzima, prilagođava, razrađuje i kreativno dopunjava planska opredjeljenja iz prostornog plana Kantona koja se odnose na prostor općine. Prostorni plan općine utvrđuje temeljna načela planskog uređenja prostora, ciljeve prostornog razvoja, te zaštitu, korištenje i namjenu prostora, a naročito:",
+  "new": "(1) Prostorni plan općine/grada preuzima, prilagođava, razrađuje i kreativno dopunjava planska opredjeljenja iz prostornog plana Kantona koja se odnose na prostor općine/grada. Prostorni plan općine/grada utvrđuje temeljna načela planskog uređenja prostora, ciljeve prostornog razvoja, te zaštitu, korištenje i namjenu prostora, a naročito:",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "- razvoj naselja i povezivanje sa centrom općine,",
+  "new": "- razvoj naselja i povezivanje sa centrom općine/grada,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "- građevine i koridore magistralne i druge infrastrukture od značaja za Federaciju, Kanton i općinu, sa zaštitnim infrastrukturnim pojasevima (prometna, vodoprivredna, energetska, telekomunikaciona i druga infrastruktura),",
+  "new": "- građevine i koridore magistralne i druge infrastrukture od značaja za Federaciju, Kanton i općinu/grad, sa zaštitnim infrastrukturnim pojasevima (prometna, vodoprivredna, energetska, telekomunikaciona i druga infrastruktura),",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "- drugu infrastrukturu od značaja za Federaciju, Kanton i općinu (zdravstvo, naobrazba, znanost, kultura, šport, uprava, turizam, bankarstvo, usluge, snabdijevanje itd.),",
+  "new": "- drugu infrastrukturu od značaja za Federaciju, Kanton i općinu/grad (zdravstvo, naobrazba, znanost, kultura, šport, uprava, turizam, bankarstvo, usluge, snabdijevanje itd.),",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": "- obveze u pogledu detaljnijeg planiranja uređenja manjih prostornih cjelina unutar općine (detaljni planski dokumenti: zoning plan, regulacioni plan, urbanistički projekt, plan parcelacije),",
+  "new": "- obveze u pogledu detaljnijeg planiranja uređenja manjih prostornih cjelina unutar općine/grada (detaljni planski dokumenti: zoning plan, regulacioni plan, urbanistički projekt, plan parcelacije),",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "old": "(2) Izvod iz prostornog plana Kantona i odluka o provođenju prostornog plana općine, sastavni su dijelovi prostornog plana općine.",
+  "new": "(2) Izvod iz prostornog plana Kantona i odluka o provođenju prostornog plana općine/grada, sastavni su dijelovi prostornog plana općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 3,
+  "old": "(3) Prostorni plan općine može sadržavati i druge elemente koji nisu u suprotnosti sa prostornim planom Kantona.",
+  "new": "(3) Prostorni plan općine/grada može sadržavati i druge elemente koji nisu u suprotnosti sa prostornim planom Kantona.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 4,
+  "old": "(4) Prostorni plan općine donosi općinsko vijeće za period od 20 godina i objavljuje se u službenom glasilu općine.",
+  "new": "(4) Prostorni plan općine/grada donosi općinsko/gradsko vijeće za period od 20 godina i objavljuje se u službenom glasilu općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 34",
+  "paragraph": 5,
+  "old": "(5) Prije donošenja prostornog plana, općina je dužna pribaviti suglasnost Ministarstva, kojom se potvrđuje da je prostorni plan općine usuglašen sa prostornim planom Kantona i da je urađen sukladno Uredbi o jedinstvenoj metodologiji za izradu planskih dokumenata i ovom zakonu.",
+  "new": "(5) Prije donošenja prostornog plana, općina/grad je dužna pribaviti suglasnost Ministarstva, kojom se potvrđuje da je prostorni plan općine/grada usuglašen sa prostornim planom Kantona i da je urađen sukladno Uredbi o jedinstvenoj metodologiji za izradu planskih dokumenata i ovom zakonu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 35",
+  "paragraph": 1,
+  "old": "(1) Urbanistički planovi se donose za urbana područja, kako je definirano u članku 26. ovog zakona. Granice područja za koje se izrađuju urbanistički planovi definiraju se prostornim planom Kantona, odnosno općine.",
+  "new": "(1) Urbanistički planovi se donose za urbana područja, kako je definirano u članku 26. ovog zakona. Granice područja za koje se izrađuju urbanistički planovi definiraju se prostornim planom Kantona, odnosno općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 35",
+  "paragraph": 2,
+  "old": "(2) Urbanističkim planovima detaljnije se razrađuju opredjeljenja iz prostornog plana Kantona, odnosno općine, a naročito:",
+  "new": "(2) Urbanističkim planovima detaljnije se razrađuju opredjeljenja iz prostornog plana Kantona, odnosno općine/grada, a naročito:",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 35",
+  "paragraph": 5,
+  "old": "(5) Urbanistički plan donosi općinsko vijeće i objavljuje se u službenom glasilu općine.",
+  "new": "(5) Urbanistički plan donosi općinsko/gradsko vijeće i objavljuje se u službenom glasilu općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 35",
+  "paragraph": 6,
+  "old": "(6) Prije donošenja urbanističkog plana, općina je dužna pribaviti suglasnost Ministarstva, kojom se potvrđuje da je urbanistički plan usuglašen sa prostornim planom Kantona i da je urađen sukladno Uredbi o jedinstvenoj metodologiji za izradu planskih dokumenata.",
+  "new": "(6) Prije donošenja urbanističkog plana, općina/grad je dužna pribaviti suglasnost Ministarstva, kojom se potvrđuje da je urbanistički plan usuglašen sa prostornim planom Kantona i da je urađen sukladno Uredbi o jedinstvenoj metodologiji za izradu planskih dokumenata.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "(1) Zoning plan je detaljni planski dokument koji se donosi za ostala urbana područja općine, ukoliko je ta obveza utvrđena prostornim planom općine. Granice područja za koje se izrađuje zoning plan definiraju se prostornim planom općine.",
+  "new": "(1) Zoning plan je detaljni planski dokument koji se donosi za ostala urbana područja općine/grada, ukoliko je ta obveza utvrđena prostornim planom općine/grada. Granice područja za koje se izrađuje zoning plan definiraju se prostornim planom općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 36",
+  "paragraph": 3,
+  "old": "- jasno definirane procedure i kriterije odobravanja zahtjeva za uvjetno dozvoljene namjene u nadležnim organima općine;",
+  "new": "- jasno definirane procedure i kriterije odobravanja zahtjeva za uvjetno dozvoljene namjene u nadležnim organima općine/grada;",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 36",
+  "paragraph": 4,
+  "old": "(4) Lista dozvoljenih i uvjetno dozvoljenih namjena u svim definiranim zonama zoning plana mora uključiti sve namjene potrebne da se zadovolje zdravstvene, sigurnosne i socijalne potrebe stanovnika urbanog područja općine.",
+  "new": "(4) Lista dozvoljenih i uvjetno dozvoljenih namjena u svim definiranim zonama zoning plana mora uključiti sve namjene potrebne da se zadovolje zdravstvene, sigurnosne i socijalne potrebe stanovnika urbanog područja općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 38",
+  "paragraph": 1,
+  "old": "(1) Detaljne planske dokumente donosi Skupština Kantona, odnosno općinsko vijeće, u ovisnosti od nivoa nadležnosti za donošenje planskog dokumenta.",
+  "new": "(1) Detaljne planske dokumente donosi Skupština Kantona, odnosno općinsko/gradsko vijeće, u ovisnosti od nivoa nadležnosti za donošenje planskog dokumenta.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 38",
+  "paragraph": 2,
+  "old": "(2) Odluka o donošenju detaljnog planskog dokumenta i detaljni planski dokument sa odlukom o provođenju istog, objavljuju se u “Službenim novinama Tuzlanskog kantona“, odnosno službenom glasilu općine.",
+  "new": "(2) Odluka o donošenju detaljnog planskog dokumenta i detaljni planski dokument sa odlukom o provođenju istog, objavljuju se u “Službenim novinama Tuzlanskog kantona“, odnosno službenom glasilu općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 38",
+  "paragraph": 3,
+  "old": "(3) Sredstva potrebna za pripremu, izradu i praćenje provođenja prostornog plana općine, urbanističkih i detaljnih planova osiguravaju se iz proračuna općine na posebnoj proračunskoj poziciji i iz drugih izvora.",
+  "new": "(3) Sredstva potrebna za pripremu, izradu i praćenje provođenja prostornog plana općine/grada, urbanističkih i detaljnih planova osiguravaju se iz proračuna općine/grada na posebnoj proračunskoj poziciji i iz drugih izvora.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 39",
+  "paragraph": 3,
+  "old": "(3) Plan parcelacije izrađuje se na ažuriranim geodetsko-katastarskim planovima, u analognom i digitalnom obliku, ovjerenim od nadležne općinske službe.",
+  "new": "(3) Plan parcelacije izrađuje se na ažuriranim geodetsko-katastarskim planovima, u analognom i digitalnom obliku, ovjerenim od nadležne općinske/gradske službe.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 39",
+  "paragraph": 8,
+  "old": "(8) Plan parcelacije donosi općinsko vijeće.",
+  "new": "(8) Plan parcelacije donosi općinsko/gradsko vijeće.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "(1) Prije pristupanja izradi ili izmjeni planskih dokumenata Skupština Kantona ili općinsko vijeće, ovisno od nadležnosti, donosi odluku o pristupanju izradi ili izmjeni planskih dokumenata.",
+  "new": "(1) Prije pristupanja izradi ili izmjeni planskih dokumenata Skupština Kantona ili općinsko/gradsko vijeće, ovisno od nadležnosti, donosi odluku o pristupanju izradi ili izmjeni planskih dokumenata.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 4,
+  "old": "(4) Odluka o pristupanju izradi ili izmjeni planskog dokumenta, ovisno od nivoa nadležnosti, objavljuje se u “Službenim novinama Tuzlanskog kantona“, odnosno u službenom glasilu općine.",
+  "new": "(4) Odluka o pristupanju izradi ili izmjeni planskog dokumenta, ovisno od nivoa nadležnosti, objavljuje se u “Službenim novinama Tuzlanskog kantona“, odnosno u službenom glasilu općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 42",
+  "paragraph": 1,
+  "old": "(1) Nosilac pripreme za izradu planskih dokumenata (u daljem tekstu: nosilac pripreme) za čije donošenje je nadležna Skupština Kantona je Ministarstvo, a za planske dokumente za čije donošenje je nadležno općinsko vijeće, nosilac pripreme je općinska služba za poslove prostornog uređenja.",
+  "new": "(1) Nosilac pripreme za izradu planskih dokumenata (u daljem tekstu: nosilac pripreme) za čije donošenje je nadležna Skupština Kantona je Ministarstvo, a za planske dokumente za čije donošenje je nadležno općinsko/gradsko vijeće, nosilac pripreme je općinska/gradska služba za poslove prostornog uređenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 42",
+  "paragraph": 2,
+  "old": "(2) Ako su za donošenje planskih dokumenata nadležne dvije ili više općina, nosilac pripreme utvrđuje se sporazumno.",
+  "new": "(2) Ako su za donošenje planskih dokumenata nadležne dvije ili više općina/gradova, nosilac pripreme utvrđuje se sporazumno.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "(1) Izrada planskih dokumenata može se povjeriti samo pravnoj osobi registriranoj za obavljanje tih poslova ili nadležnoj kantonalnoj ili općinskoj upravnoj organizaciji, kojoj su povjereni poslovi izrade planskih dokumenata i koja ima ovlaštenje za izradu istih.",
+  "new": "(1) Izrada planskih dokumenata može se povjeriti samo pravnoj osobi registriranoj za obavljanje tih poslova ili nadležnoj kantonalnoj ili općinskoj/gradskoj upravnoj organizaciji, kojoj su povjereni poslovi izrade planskih dokumenata i koja ima ovlaštenje za izradu istih.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 45",
+  "paragraph": 5,
+  "old": "(5) Nacrt planskog dokumenta sadrži grafički i tekstualni dio, a za potrebe rasprave na skupovima i sjednicama Skupštine Kantona, odnosno općinskog vijeća, posebno se izrađuje skraćeni nacrt sa najvažnijim grafičkim i tekstualnim prilozima koji su dovoljno detaljni i informativni.",
+  "new": "(5) Nacrt planskog dokumenta sadrži grafički i tekstualni dio, a za potrebe rasprave na skupovima i sjednicama Skupštine Kantona, odnosno općinskog/gradskog vijeća, posebno se izrađuje skraćeni nacrt sa najvažnijim grafičkim i tekstualnim prilozima koji su dovoljno detaljni i informativni.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "(1) Nosilac izrade je dužan da predstavi nacrt planskog dokumenta nosiocu pripreme i savjetu plana (ako je formiran) i nakon diskusije o njemu, nacrt se prihvata zaključkom nosioca pripreme i prosljeđuje Skupštini Kantona, odnosno općinskom vijeću, u ovisnosti od nivoa nadležnosti za donošenje određenog dokumenta, na razmatranje i usvajanje. U suprotnom, nacrt se vraća nosiocu izrade sa primjedbama, sugestijama i rokom za doradu, nakon čega se ponavlja prethodna procedura.",
+  "new": "(1) Nosilac izrade je dužan da predstavi nacrt planskog dokumenta nosiocu pripreme i savjetu plana (ako je formiran) i nakon diskusije o njemu, nacrt se prihvata zaključkom nosioca pripreme i prosljeđuje Skupštini Kantona, odnosno općinskom/gradskom vijeću, u ovisnosti od nivoa nadležnosti za donošenje određenog dokumenta, na razmatranje i usvajanje. U suprotnom, nacrt se vraća nosiocu izrade sa primjedbama, sugestijama i rokom za doradu, nakon čega se ponavlja prethodna procedura.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 2,
+  "old": "(2) Skupština Kantona, odnosno općinsko vijeće razmatra nacrt planskog dokumenta i stavlja ga na javnu raspravu pod uvjetima i u trajanju utvrđenom u odluci o pristupanju izradi planskog dokumenta.",
+  "new": "(2) Skupština Kantona, odnosno općinsko/gradsko vijeće razmatra nacrt planskog dokumenta i stavlja ga na javnu raspravu pod uvjetima i u trajanju utvrđenom u odluci o pristupanju izradi planskog dokumenta.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 4,
+  "old": "(4) Obavijest iz stavka (3) ovog članka sadrži mjesto, datum, početak i trajanje javnog uvida u planskom dokumentu, mjesto i datum jedne ili više prezentacija i rasprava na skupovima te na sjednicama Skupštine Kantona, odnosno općinskog vijeća, te rok do kojeg se mogu poslati pisana mišljenja, prijedlozi i primjedbe na nacrt dokumenta.",
+  "new": "(4) Obavijest iz stavka (3) ovog članka sadrži mjesto, datum, početak i trajanje javnog uvida u planskom dokumentu, mjesto i datum jedne ili više prezentacija i rasprava na skupovima te na sjednicama Skupštine Kantona, odnosno općinskog/gradskog vijeća, te rok do kojeg se mogu poslati pisana mišljenja, prijedlozi i primjedbe na nacrt dokumenta.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 5,
+  "old": "(5) Dužina javne rasprave ovisi o vrsti dokumenta i definirana je odlukom iz članka 41. ovog zakona. Javna rasprava za dokumente prostornog uređenja iz nadležnosti Kantona ne može trajati kraće od 60 niti duže od 90 dana. Javna rasprava za planske dokumente u nadležnosti općina mogu trajati: za prostorni plan i urbanistički plan najmanje 30, a najviše 60 dana, a za detaljne planove do 30 dana.",
+  "new": "(5) Dužina javne rasprave ovisi o vrsti dokumenta i definirana je odlukom iz članka 41. ovog zakona. Javna rasprava za dokumente prostornog uređenja iz nadležnosti Kantona ne može trajati kraće od 60 niti duže od 90 dana. Javna rasprava za planske dokumente u nadležnosti općina/gradova mogu trajati: za prostorni plan i urbanistički plan najmanje 30, a najviše 60 dana, a za detaljne planove do 30 dana.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 7,
+  "old": "(7) Javne rasprave za nacrte planskih dokumenata od važnosti za Kanton organiziraju se u svim općinama u sastavu Kantona.",
+  "new": "(7) Javne rasprave za nacrte planskih dokumenata od važnosti za Kanton organiziraju se u svim općinama/gradovima u sastavu Kantona.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 8,
+  "old": "(8) Kada se na javni uvid stavlja nacrt prostornog plana općine i urbanističkog plana, njegovo izlaganje se vrši u prostorijama mjesnih zajednica i u sjedištu općine koje taj plan obuhvata.",
+  "new": "(8) Kada se na javni uvid stavlja nacrt prostornog plana općine/grada i urbanističkog plana, njegovo izlaganje se vrši u prostorijama mjesnih zajednica i u sjedištu općine/grada koje taj plan obuhvata.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 9,
+  "old": "(9) Na nacrt prostornog plana općine i urbanističkog plana pribavlja se suglasnost Ministarstva koja mora biti dostavljena u roku od 30 dana od dana prijema planskog dokumenta. Ako Ministarstvo ne dostavi svoju suglasnost kojom potvrđuje usuglašenost planskog dokumenta sa prostornim planom Kantona, smatrat će se da nema primjedbi.",
+  "new": "(9) Na nacrt prostornog plana općine/grada i urbanističkog plana pribavlja se suglasnost Ministarstva koja mora biti dostavljena u roku od 30 dana od dana prijema planskog dokumenta. Ako Ministarstvo ne dostavi svoju suglasnost kojom potvrđuje usuglašenost planskog dokumenta sa prostornim planom Kantona, smatrat će se da nema primjedbi.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 10,
+  "old": "(10) Ukoliko prostorni plan općine nije donesen, O nacrtu detaljnog planskog dokumenta nosilac pripreme pribavlja suglasnost Ministarstva da je plan usklađen sa važećim planskim dokumentima šireg područja, te da je urađen sukladno Uredbi o jedinstvenoj metodologiji za izradu planskih dokumenata. Suglasnost mora biti dostavljena u roku od 30 dana od dana prijema plana. Ako Ministarstvo ne dostavi suglasnost u propisanom roku, smatrat će se da je ista data, odnosno da nema primjedbi na nacrt plana.",
+  "new": "(10) Ukoliko prostorni plan općine/grada nije donesen, O nacrtu detaljnog planskog dokumenta nosilac pripreme pribavlja suglasnost Ministarstva da je plan usklađen sa važećim planskim dokumentima šireg područja, te da je urađen sukladno Uredbi o jedinstvenoj metodologiji za izradu planskih dokumenata. Suglasnost mora biti dostavljena u roku od 30 dana od dana prijema plana. Ako Ministarstvo ne dostavi suglasnost u propisanom roku, smatrat će se da je ista data, odnosno da nema primjedbi na nacrt plana.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 11,
+  "old": "- u prostorijama općine, odnosno nosioca pripreme planskog dokumenta,",
+  "new": "- u prostorijama općine/grada, odnosno nosioca pripreme planskog dokumenta,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 11,
+  "old": "- u prostorijama u kojima se održavaju sjednice Skupštine Kantona, odnosno općinskog vijeća ili drugim prostorima,",
+  "new": "- u prostorijama u kojima se održavaju sjednice Skupštine Kantona, odnosno općinskog/gradskog vijeća ili drugim prostorima,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 47",
+  "paragraph": 2,
+  "old": "Kompletan materijal nosilac pripreme dostavlja Skupštini Kantona, odnosno općinskom vijeću.",
+  "new": "Kompletan materijal nosilac pripreme dostavlja Skupštini Kantona, odnosno općinskom/gradskom vijeću.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "old": "(3) Prijedlog planskog dokumenta razmatra i usvaja Skupština Kantona, odnosno općinsko vijeće.",
+  "new": "(3) Prijedlog planskog dokumenta razmatra i usvaja Skupština Kantona, odnosno općinsko/gradsko vijeće.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 47",
+  "paragraph": 5,
+  "old": "(5) Elektronska verzija usvojenog planskog dokumenta postavlja se na web-stranici Kantona ili općine u cilju informiranja zainteresiranih subjekata i javnosti.",
+  "new": "(5) Elektronska verzija usvojenog planskog dokumenta postavlja se na web-stranici Kantona ili općine/grada u cilju informiranja zainteresiranih subjekata i javnosti.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 49",
+  "paragraph": 3,
+  "old": "(3) Nosilac pripreme planskog dokumenta, u smislu stavka (2) ovog članka, podnosi Skupštini Kantona, odnosno općinskom vijeću, prijedlog izmjene i dopune planskog dokumenta koji čini tekstualno obrazloženje sa grafičkim prikazom na odgovarajućem broju tematskih karata iz planskog dokumenta za koji se predlaže izmjena i dopuna. Ako se radi o planskom dokumentu užeg područja, nosilac pripreme mora prethodno pribaviti suglasnost Ministarstva o usuglašenosti izmjene i dopune sa planskim dokumentom šireg područja.",
+  "new": "(3) Nosilac pripreme planskog dokumenta, u smislu stavka (2) ovog članka, podnosi Skupštini Kantona, odnosno općinskom/gradskom vijeću, prijedlog izmjene i dopune planskog dokumenta koji čini tekstualno obrazloženje sa grafičkim prikazom na odgovarajućem broju tematskih karata iz planskog dokumenta za koji se predlaže izmjena i dopuna. Ako se radi o planskom dokumentu užeg područja, nosilac pripreme mora prethodno pribaviti suglasnost Ministarstva o usuglašenosti izmjene i dopune sa planskim dokumentom šireg područja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 49",
+  "paragraph": 4,
+  "old": "(4) Nakon provedene procedure i usvajanja izmjena i dopuna od strane Skupštine Kantona, odnosno općinskog vijeća, iste se objavljuju u „Službenim novinama Tuzlanskog kantona“, odnosno službenom glasilu općine i ugrađuju u planski dokument.",
+  "new": "(4) Nakon provedene procedure i usvajanja izmjena i dopuna od strane Skupštine Kantona, odnosno općinskog/gradskog vijeća, iste se objavljuju u „Službenim novinama Tuzlanskog kantona“, odnosno službenom glasilu općine/grada i ugrađuju u planski dokument.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "- poslanici Skupštine Kantona ili vijećnici općinskog vijeća,",
+  "new": "- poslanici Skupštine Kantona ili vijećnici općinskog/gradskog vijeća,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "- Vlada Kantona ili općinski načelnik,",
+  "new": "- Vlada Kantona ili općinski/gradski načelnik,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 50",
+  "paragraph": 4,
+  "old": "(4) Inicijativa se upućuje Ministarstvu, odnosno nadležnoj općinskoj službi koji dalje postupaju po propisanoj proceduri.",
+  "new": "(4) Inicijativa se upućuje Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi koji dalje postupaju po propisanoj proceduri.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "(1) S ciljem prikupljanja, obrade i korištenja podataka od značaja za planiranje, uređenje, korištenje i zaštitu prostora, Ministarstvo, u suradnji sa drugim ministarstvima i općinama, uspostavlja i održava jedinstveni informacioni sustav u oblasti prostornog planiranja i uređenja (GIS – Geografski informacioni sustav).",
+  "new": "(1) S ciljem prikupljanja, obrade i korištenja podataka od značaja za planiranje, uređenje, korištenje i zaštitu prostora, Ministarstvo, u suradnji sa drugim ministarstvima i općinama/gradovima, uspostavlja i održava jedinstveni informacioni sustav u oblasti prostornog planiranja i uređenja (GIS – Geografski informacioni sustav).",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 51",
+  "paragraph": 3,
+  "old": "(3) Svi subjekti jedinstvenog informacionog sustava na kantonalnom i općinskom nivou moraju raditi sukladno federalnoj Uredbi o sadržaju i nosiocima jedinstvenog informacionog sustava, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije.",
+  "new": "(3) Svi subjekti jedinstvenog informacionog sustava na kantonalnom i općinskom/gradskom nivou moraju raditi sukladno federalnoj Uredbi o sadržaju i nosiocima jedinstvenog informacionog sustava, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 51",
+  "paragraph": 4,
+  "old": "(4) Sredstva za održavanje jedinstvenog informacionog sustava u oblasti prostornog planiranja i uređenja osiguravaju se iz proračuna Kantona i proračuna općine.",
+  "new": "(4) Sredstva za održavanje jedinstvenog informacionog sustava u oblasti prostornog planiranja i uređenja osiguravaju se iz proračuna Kantona i proračuna općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 52",
+  "paragraph": 1,
+  "old": "- podatke o prostornim i urbanističkim planovima općina,",
+  "new": "- podatke o prostornim i urbanističkim planovima općina/gradova,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 52",
+  "paragraph": 1,
+  "old": "- podatke o detaljnim planovima općina,",
+  "new": "- podatke o detaljnim planovima općina/gradova,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 53",
+  "paragraph": 1,
+  "old": "(1) Nadležne općinske službe za poslove prostornog uređenja vode jedinstvenu evidenciju podataka i informacija o stanju prostora u odgovarajućim bazama i dužne su svake godine do 15. siječnja tekuće godine dostaviti Ministarstvu godišnje izvješće o stanju prostora kao i o provođenju planskih dokumenata na nivou općine za proteklu godinu, sa popunjenim jedinstvenim obrascima.",
+  "new": "(1) Nadležne općinske/gradske službe za poslove prostornog uređenja vode jedinstvenu evidenciju podataka i informacija o stanju prostora u odgovarajućim bazama i dužne su svake godine do 15. siječnja tekuće godine dostaviti Ministarstvu godišnje izvješće o stanju prostora kao i o provođenju planskih dokumenata na nivou općine/grada za proteklu godinu, sa popunjenim jedinstvenim obrascima.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 53",
+  "paragraph": 2,
+  "old": "(2) Javna poduzeća, agencije i drugi pravni subjekti koji posjeduju, prikupljaju, izrađuju ili obrađuju podatke potrebne za formiranje i ažuriranje jedinstvenog informacionog sustava iz članka 51. ovog zakona dužni su podatke i dokumentaciju redovno, a najkasnije do 5. siječnja tekuće godine za proteklu godinu, dostavljati nadležnoj općinskoj službi za prostorno uređenje.",
+  "new": "(2) Javna poduzeća, agencije i drugi pravni subjekti koji posjeduju, prikupljaju, izrađuju ili obrađuju podatke potrebne za formiranje i ažuriranje jedinstvenog informacionog sustava iz članka 51. ovog zakona dužni su podatke i dokumentaciju redovno, a najkasnije do 5. siječnja tekuće godine za proteklu godinu, dostavljati nadležnoj općinskoj/gradskoj službi za prostorno uređenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 53",
+  "paragraph": 3,
+  "old": "(3) Na zahtjev Ministarstva i općinske službe za prostorno uređenje, pravne osobe iz stavka (2) ovog članka dužne su u određenom roku da dostavljaju podatke iz članka 52. stavak (1).",
+  "new": "(3) Na zahtjev Ministarstva i općinske/gradske službe za prostorno uređenje, pravne osobe iz stavka (2) ovog članka dužne su u određenom roku da dostavljaju podatke iz članka 52. stavak (1).",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 54",
+  "paragraph": 4,
+  "old": "(4) Uređenje građevinskog zemljišta je obveza općine.",
+  "new": "(4) Uređenje građevinskog zemljišta je obveza općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 54",
+  "paragraph": 4,
+  "old": "Na nivou općine vrši se prikupljanje sredstava, financiranje i koordinacija aktivnosti planiranja, programiranja, projektiranja građevinsko-tehničkih sustava i izvođenje uređenja građevinskog zemljišta. Neke od navedenih faza aktivnosti općina može povjeriti javnim komunalnim poduzećima koje je osnovala za te poslove, ili ustupiti drugim institucijama sukladno Zakonu o javnim nabavkama Bosne i Hercegovine.",
+  "new": "Na nivou općine/grada vrši se prikupljanje sredstava, financiranje i koordinacija aktivnosti planiranja, programiranja, projektiranja građevinsko-tehničkih sustava i izvođenje uređenja građevinskog zemljišta. Neke od navedenih faza aktivnosti općina/grad može povjeriti javnim komunalnim poduzećima koje je osnovala za te poslove, ili ustupiti drugim institucijama sukladno Zakonu o javnim nabavkama Bosne i Hercegovine.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 54",
+  "paragraph": 6,
+  "old": "(6) U slučaju iz stavka (5) ovog članka, investitor odnosno nadležne općinske službe ugovorom definiraju obim radova, potrebna financijska sredstva, te obveze i međusobne odnose između investitora, nadležnog organa i javnog poduzeća nadležnog za određenu infrastrukturu.",
+  "new": "(6) U slučaju iz stavka (5) ovog članka, investitor odnosno nadležne općinske/gradske službe ugovorom definiraju obim radova, potrebna financijska sredstva, te obveze i međusobne odnose između investitora, nadležnog organa i javnog poduzeća nadležnog za određenu infrastrukturu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 57",
+  "paragraph": 2,
+  "old": "(2) Program uređenja građevinskog zemljišta usvaja općinsko vijeće na prijedlog nadležne općinske službe.",
+  "new": "(2) Program uređenja građevinskog zemljišta usvaja općinsko/gradsko vijeće na prijedlog nadležne općinske/gradske službe.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 57",
+  "paragraph": 3,
+  "old": "(3) Program uređenja zemljišta priprema i provodi nadležna općinska služba.",
+  "new": "(3) Program uređenja zemljišta priprema i provodi nadležna općinska/gradska služba.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 57",
+  "paragraph": 6,
+  "old": "(6) Javna komunalna i druga poduzeća nadležna za održavanje, rad i pružanje servisa pojedinih komunalnih i drugih usluga odgovorna su za kvalitetnu i efikasnu realizaciju projekata nove infrastrukture koji su im povjereni i moraju usuglašavati svoje planove i strategije sa nadležnom općinskom službom.",
+  "new": "(6) Javna komunalna i druga poduzeća nadležna za održavanje, rad i pružanje servisa pojedinih komunalnih i drugih usluga odgovorna su za kvalitetnu i efikasnu realizaciju projekata nove infrastrukture koji su im povjereni i moraju usuglašavati svoje planove i strategije sa nadležnom općinskom/gradskom službom.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "(1) Uređenje građevinskog zemljišta financira se iz proračuna općine, naknada za uređenje, korištenje i pogodnost građevinskog zemljišta sukladno Zakonu o građevinskom zemljištu i iz drugih izvora.",
+  "new": "(1) Uređenje građevinskog zemljišta financira se iz proračuna općine/grada, naknada za uređenje, korištenje i pogodnost građevinskog zemljišta sukladno Zakonu o građevinskom zemljištu i iz drugih izvora.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 58",
+  "paragraph": 2,
+  "old": "(2) Nadležna općinska služba, u funkciji nosioca odgovornosti za uređenje građevinskog zemljišta i izvršioca financijskog plana, podnosi općinskom vijeću izvješće o stanju realizacije programa uređenja građevinskog zemljišta i njegovim financijskim efektima najmanje jednom godišnje.",
+  "new": "(2) Nadležna općinska/gradska služba, u funkciji nosioca odgovornosti za uređenje građevinskog zemljišta i izvršioca financijskog plana, podnosi općinskom/gradskom vijeću izvješće o stanju realizacije programa uređenja građevinskog zemljišta i njegovim financijskim efektima najmanje jednom godišnje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 59",
+  "paragraph": 2,
+  "old": "(2) Iznos naknade troškova uređenja građevinskog zemljišta za svaki pojedinačan slučaj utvrđuje se posebnim aktom koji donosi nadležna općinska služba.",
+  "new": "(2) Iznos naknade troškova uređenja građevinskog zemljišta za svaki pojedinačan slučaj utvrđuje se posebnim aktom koji donosi nadležna općinska/gradska služba.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 59",
+  "paragraph": 3,
+  "old": "(3) Iznos iz stavka (2) ovog članka investitor uplaćuje nakon što je utvrđeno da ispunjava sve druge uvjete za odobrenje za građenje, o čemu ga službeno obavještava nadležna općinska služba.",
+  "new": "(3) Iznos iz stavka (2) ovog članka investitor uplaćuje nakon što je utvrđeno da ispunjava sve druge uvjete za odobrenje za građenje, o čemu ga službeno obavještava nadležna općinska/gradska služba.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 59",
+  "paragraph": 4,
+  "old": "(4) Izuzetno, nadležna općinska služba i investitor mogu ugovorom regulirati plaćanje iznosa u ratama, pri čemu cjelokupna suma mora biti uplaćena prije izdavanje odobrenja za upotrebu i početka korištenja objekta, ali ne duže od tri godine od dana izdavanja odobrenja za građenje.",
+  "new": "(4) Izuzetno, nadležna općinska/gradska služba i investitor mogu ugovorom regulirati plaćanje iznosa u ratama, pri čemu cjelokupna suma mora biti uplaćena prije izdavanje odobrenja za upotrebu i početka korištenja objekta, ali ne duže od tri godine od dana izdavanja odobrenja za građenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 61",
+  "paragraph": 3,
+  "old": "(3) Zainteresirana osoba dužna je da podnese Ministarstvu, odnosno nadležnoj općinskoj službi za prostorno uređenje zahtjev za definiranje preduvjeta za odobravanje planirane promjene u prostoru na određenoj lokaciji.",
+  "new": "(3) Zainteresirana osoba dužna je da podnese Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi za prostorno uređenje zahtjev za definiranje preduvjeta za odobravanje planirane promjene u prostoru na određenoj lokaciji.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 61",
+  "paragraph": 4,
+  "old": "(4) Ministarstvo, odnosno nadležna općinska služba su dužni da zahtjev riješe u roku od 8 dana za lokacijsku informaciju, odnosno 20 dana za urbanističku suglasnost, računajući od dana podnošenja potpunog zahtjeva.",
+  "new": "(4) Ministarstvo, odnosno nadležna općinska/gradska služba su dužni da zahtjev riješe u roku od 8 dana za lokacijsku informaciju, odnosno 20 dana za urbanističku suglasnost, računajući od dana podnošenja potpunog zahtjeva.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 62",
+  "paragraph": 1,
+  "old": "(1) Preduvjete za odobravanje planirane promjene u prostoru utvrđuje nadležna općinska služba na čijem se području zahtijeva građenje ili drugi zahvati u prostoru.",
+  "new": "(1) Preduvjete za odobravanje planirane promjene u prostoru utvrđuje nadležna općinska/gradska služba na čijem se području zahtijeva građenje ili drugi zahvati u prostoru.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "(2) Izuzetno od stavka (1) ovog članka, Ministarstvo, na temelju prethodno pribavljenog mišljenja nadležne općinske službe, utvrđuje preduvjete za odobravanje planirane promjene u prostoru u slučajevima izgradnje i vršenja zahvata:",
+  "new": "(2) Izuzetno od stavka (1) ovog članka, Ministarstvo, na temelju prethodno pribavljenog mišljenja nadležne općinske/gradske službe, utvrđuje preduvjete za odobravanje planirane promjene u prostoru u slučajevima izgradnje i vršenja zahvata:",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "- građevina i izvođenja zahvata u prostoru koji će se odvijati na području dvije ili više općina,",
+  "new": "- građevina i izvođenja zahvata u prostoru koji će se odvijati na području dvije ili više općina/gradova,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 65",
+  "paragraph": 1,
+  "old": "(1) Lokacijska informacija je upravni akt koji po skraćenom postupku izdaje Ministarstvo, odnosno nadležna općinska služba, kojim se investitoru u pismenoj formi daju urbanističko-tehnički uvjeti za projektiranje kao i drugi preduvjeti za odobravanje buduće promjene u prostoru na nekoj lokaciji, a koji se utvrđuju na temelju važećih detaljnih planskih dokumenata, ovog zakona i posebnih zakona i propisa donesenih na temelju tih zakona.",
+  "new": "(1) Lokacijska informacija je upravni akt koji po skraćenom postupku izdaje Ministarstvo, odnosno nadležna općinska/gradska služba, kojim se investitoru u pismenoj formi daju urbanističko-tehnički uvjeti za projektiranje kao i drugi preduvjeti za odobravanje buduće promjene u prostoru na nekoj lokaciji, a koji se utvrđuju na temelju važećih detaljnih planskih dokumenata, ovog zakona i posebnih zakona i propisa donesenih na temelju tih zakona.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 65",
+  "paragraph": 3,
+  "old": "- druge podatke ili dokumente koje Ministarstvo ili nadležna općinska služba utvrde kao relevantne za pripremu i izradu lokacijske informacije,",
+  "new": "- druge podatke ili dokumente koje Ministarstvo ili nadležna općinska/gradska služba utvrde kao relevantne za pripremu i izradu lokacijske informacije,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 66",
+  "paragraph": 3,
+  "old": "(3) Ministarstvo, odnosno nadležna općinska služba, u postupku utvrđivanja ostalih preduvjeta po službenoj dužnosti pribavlja mišljenje sa svim potrebnim podacima i tehničkim specifikacijama.",
+  "new": "(3) Ministarstvo, odnosno nadležna općinska/gradska služba, u postupku utvrđivanja ostalih preduvjeta po službenoj dužnosti pribavlja mišljenje sa svim potrebnim podacima i tehničkim specifikacijama.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 67",
+  "paragraph": 3,
+  "old": "(3) Protiv rješenja nadležne općinske službe stranka može izjaviti žalbu Ministarstvu.",
+  "new": "(3) Protiv rješenja nadležne općinske/gradske službe stranka može izjaviti žalbu Ministarstvu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 68",
+  "paragraph": 1,
+  "old": "(1) Urbanistička suglasnost je upravni akt koji izdaje Ministarstvo, odnosno nadležna općinska služba, kojim se definiraju preduvjeti za projektiranje i odobravanje buduće promjene u prostoru kada ne postoji detaljan planski dokument za to područje.",
+  "new": "(1) Urbanistička suglasnost je upravni akt koji izdaje Ministarstvo, odnosno nadležna općinska/gradska služba, kojim se definiraju preduvjeti za projektiranje i odobravanje buduće promjene u prostoru kada ne postoji detaljan planski dokument za to područje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 68",
+  "paragraph": 2,
+  "old": "(2) Mišljenje u postupku izdavanja urbanističke suglasnosti iz nadležnosti Ministarstva priprema službena osoba nadležne općinske službe sukladno planskim dokumentima i uvjetima propisanim ovim zakonom.",
+  "new": "(2) Mišljenje u postupku izdavanja urbanističke suglasnosti iz nadležnosti Ministarstva priprema službena osoba nadležne općinske/gradske službe sukladno planskim dokumentima i uvjetima propisanim ovim zakonom.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 68",
+  "paragraph": 3,
+  "old": "(3) Osnovi za definiranje preduvjeta u urbanističkoj suglasnosti su: prostorni plan Kantona, prostorni plan područja posebnih obilježja Kantona, prostorni plan općina i urbanistički plan, te izuzetno plan parcelacije.",
+  "new": "(3) Osnovi za definiranje preduvjeta u urbanističkoj suglasnosti su: prostorni plan Kantona, prostorni plan područja posebnih obilježja Kantona, prostorni plan općina/gradova i urbanistički plan, te izuzetno plan parcelacije.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 68",
+  "paragraph": 4,
+  "old": "(4) Urbanističko-tehničke i druge uvjete koji nisu utvrđeni planskim dokumentima iz stavka (3) ovog članka ili odlukom o njihovom provođenju, a propisani su zakonom ili propisom donesenim na temelju zakona, utvrđuje Ministarstvo, odnosno nadležna općinska služba.",
+  "new": "(4) Urbanističko-tehničke i druge uvjete koji nisu utvrđeni planskim dokumentima iz stavka (3) ovog članka ili odlukom o njihovom provođenju, a propisani su zakonom ili propisom donesenim na temelju zakona, utvrđuje Ministarstvo, odnosno nadležna općinska/gradska služba.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 68",
+  "paragraph": 5,
+  "old": "(5) Ministarstvo, odnosno nadležna općinska služba, u postupku utvrđivanja ostalih preduvjeta iz urbanističke suglasnosti po službenoj dužnosti pribavlja suglasnost javnih poduzeća i drugih nadležnih institucija, a troškove izdavanja suglasnosti snosi zainteresirana osoba.",
+  "new": "(5) Ministarstvo, odnosno nadležna općinska/gradska služba, u postupku utvrđivanja ostalih preduvjeta iz urbanističke suglasnosti po službenoj dužnosti pribavlja suglasnost javnih poduzeća i drugih nadležnih institucija, a troškove izdavanja suglasnosti snosi zainteresirana osoba.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 70",
+  "paragraph": 1,
+  "old": "- druge dokumente ili podatke koje Ministarstvo ili nadležna općinska služba utvrdi kao relevantne za pripremu i izradu urbanističke suglasnosti,",
+  "new": "- druge dokumente ili podatke koje Ministarstvo ili nadležna općinska/gradska služba utvrdi kao relevantne za pripremu i izradu urbanističke suglasnosti,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 71",
+  "paragraph": 3,
+  "old": "(3) Ministarstvo ili nadležna općinska služba će pozvati stranke u postupku da u roku od 8 dana izvrše uvid u priloženu dokumentaciju.",
+  "new": "(3) Ministarstvo ili nadležna općinska/gradska služba će pozvati stranke u postupku da u roku od 8 dana izvrše uvid u priloženu dokumentaciju.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 71",
+  "paragraph": 5,
+  "old": "(5) Stranka u postupku u postupku može svoje pravo uvida u priloženu dokumentaciju ostvariti na licu mjesta, prilikom izlaska službene osobe Ministarstva, odnosno nadležne općinske službe za izdavanje urbanističke suglasnosti na lokaciju na kojoj je predviđeno građenje, a o stavu stranke u postupku se sastavlja službena zabilješka koja se ulaže u spis.",
+  "new": "(5) Stranka u postupku u postupku može svoje pravo uvida u priloženu dokumentaciju ostvariti na licu mjesta, prilikom izlaska službene osobe Ministarstva, odnosno nadležne općinske/gradske službe za izdavanje urbanističke suglasnosti na lokaciju na kojoj je predviđeno građenje, a o stavu stranke u postupku se sastavlja službena zabilješka koja se ulaže u spis.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 72",
+  "paragraph": 3,
+  "old": "(3) Ukoliko Ministarstvo, odnosno nadležna općinska služba u postupku prikupljanja podataka i uvjeta za konkretnu lokaciju utvrdi da predložena zamisao o korištenju zemljišta nije sukladna planskim dokumentima, ili nije dobiveno pozitivno mišljenje nadležnih institucija u procesu donošenja urbanističke suglasnosti, odbit će rješenjem zahtjev za izdavanje urbanističke suglasnosti.",
+  "new": "(3) Ukoliko Ministarstvo, odnosno nadležna općinska/gradska služba u postupku prikupljanja podataka i uvjeta za konkretnu lokaciju utvrdi da predložena zamisao o korištenju zemljišta nije sukladna planskim dokumentima, ili nije dobiveno pozitivno mišljenje nadležnih institucija u procesu donošenja urbanističke suglasnosti, odbit će rješenjem zahtjev za izdavanje urbanističke suglasnosti.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 74",
+  "paragraph": 1,
+  "old": "(1) Protiv rješenja nadležne općinske službe stranka može izjaviti žalbu Ministarstvu.",
+  "new": "(1) Protiv rješenja nadležne općinske/gradske službe stranka može izjaviti žalbu Ministarstvu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 75",
+  "paragraph": 4,
+  "old": "(4) U slučaju da zbog ranijeg privođenja zemljišta trajnoj namjeni, nastane potreba da se privremena građevina ukloni prije isteka roka utvrđenog u urbanističkoj suglasnosti shodno stavku (1) ovog članka, Ministarstvo, odnosno nadležna općinska služba, dužna je po izdavanju urbanističke suglasnosti za trajnu građevinu pravovremeno obavijestiti investitora privremene građevine o potrebi i novom roku njenog uklanjanja.",
+  "new": "(4) U slučaju da zbog ranijeg privođenja zemljišta trajnoj namjeni, nastane potreba da se privremena građevina ukloni prije isteka roka utvrđenog u urbanističkoj suglasnosti shodno stavku (1) ovog članka, Ministarstvo, odnosno nadležna općinska/gradska služba, dužna je po izdavanju urbanističke suglasnosti za trajnu građevinu pravovremeno obavijestiti investitora privremene građevine o potrebi i novom roku njenog uklanjanja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "old": "Za izgradnju građevina i vršenje drugih zahvata u prostoru na građevinskim zemljištima izvan urbanih područja u naseljima mješovitog i seoskog tipa za koje se ne radi urbanistički plan, urbanistička suglasnost se utvrđuje na temelju uvjeta iz prostornog plana Kantona ili općine.",
+  "new": "Za izgradnju građevina i vršenje drugih zahvata u prostoru na građevinskim zemljištima izvan urbanih područja u naseljima mješovitog i seoskog tipa za koje se ne radi urbanistički plan, urbanistička suglasnost se utvrđuje na temelju uvjeta iz prostornog plana Kantona ili općine/grada.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 77",
+  "paragraph": 1,
+  "old": "(1) Plansko uređenje korištenja prostora u svrhu izgradnje građevina i vršenja drugih zahvata u prostoru je u nadležnosti Kantona i općina, a bazira se na politici korištenja zemljišta definiranoj prostornim planom Kantona i općina.",
+  "new": "(1) Plansko uređenje korištenja prostora u svrhu izgradnje građevina i vršenja drugih zahvata u prostoru je u nadležnosti Kantona i općina/gradova, a bazira se na politici korištenja zemljišta definiranoj prostornim planom Kantona i općina/gradova.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 91",
+  "paragraph": 8,
+  "old": "(8) Investitor je dužan Ministarstvu ili nadležnoj općinskoj službi koji su mu izdali odobrenje za građenje, kao i nadležnoj urbanističko-građevinskoj inspekciji, najkasnije osam dana prije planiranog početka radova, prijaviti početak građenja.",
+  "new": "(8) Investitor je dužan Ministarstvu ili nadležnoj općinskoj/gradskoj službi koji su mu izdali odobrenje za građenje, kao i nadležnoj urbanističko-građevinskoj inspekciji, najkasnije osam dana prije planiranog početka radova, prijaviti početak građenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 91",
+  "paragraph": 10,
+  "old": "(10) Ako se u toku građenja promijeni investitor, o nastaloj promjeni novi investitor mora obavijestiti Ministarstvo, odnosno nadležnu općinsku službu u roku od osam dana od nastale promjene.",
+  "new": "(10) Ako se u toku građenja promijeni investitor, o nastaloj promjeni novi investitor mora obavijestiti Ministarstvo, odnosno nadležnu općinsku/gradsku službu u roku od osam dana od nastale promjene.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 95",
+  "paragraph": 5,
+  "old": "(5) Akt o imenovanju nadzornog tima i koordinatora, pravna osoba je dužna dostaviti Ministarstvu, odnosno nadležnoj općinskoj službi.",
+  "new": "(5) Akt o imenovanju nadzornog tima i koordinatora, pravna osoba je dužna dostaviti Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 105",
+  "paragraph": 5,
+  "old": "(5) Ministarstvo, odnosno nadležna općinska služba koja izdaje odobrenje za građenje i odobrenje za upotrebu, dužna je da trajno, odnosno za vrijeme dok građevina postoji, čuva tehničku dokumentaciju na temelju koje je izdato odobrenje za građenje, sa ucrtanim svim izmjenama i dopunama koje su se dogodile u toku gradnje.",
+  "new": "(5) Ministarstvo, odnosno nadležna općinska/gradska služba koja izdaje odobrenje za građenje i odobrenje za upotrebu, dužna je da trajno, odnosno za vrijeme dok građevina postoji, čuva tehničku dokumentaciju na temelju koje je izdato odobrenje za građenje, sa ucrtanim svim izmjenama i dopunama koje su se dogodile u toku gradnje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 109",
+  "paragraph": 3,
+  "old": "(3) Radovi iz stava (1) ovog člana podliježu tehničkom pregledu od strane nadležne općinske službe, na osnovu čega se izdaje rješenje o završenoj građevini.",
+  "new": "(3) Radovi iz stava (1) ovog člana podliježu tehničkom pregledu od strane nadležne općinske/gradske službe, na osnovu čega se izdaje rješenje o završenoj građevini.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 110",
+  "paragraph": 3,
+  "old": "(3) Kod obnove oštećenih građevina, stupanj oštećenja svih građevina utvrđuje stručna komisija za procjenu štete koju čine stručne osobe građevinske, arhitektonske, elektro i po potrebi mašinske struke, koje imenuje nadležna općinska služba ili se koristi nalaz vještaka odgovarajuće struke.",
+  "new": "(3) Kod obnove oštećenih građevina, stupanj oštećenja svih građevina utvrđuje stručna komisija za procjenu štete koju čine stručne osobe građevinske, arhitektonske, elektro i po potrebi mašinske struke, koje imenuje nadležna općinska/gradska služba ili se koristi nalaz vještaka odgovarajuće struke.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 110",
+  "paragraph": 6,
+  "old": "(6) Ukoliko stručna komisija utvrdi da se radi o većim oštećenjima konstruktivnih dijelova građevine, nadležni organ će od investitora zahtijevati da priloži tehničku dokumentaciju za sanaciju građevine i ateste o izvršenim ispitivanjima konstrukcije građevine. U tom slučaju nadležna općinska služba na temelju priložene dokumentacije izdaje odobrenje za sanaciju, koje mora biti usklađeno sa odobrenjem za građenje na temelju kojeg je građevina izgrađena.",
+  "new": "(6) Ukoliko stručna komisija utvrdi da se radi o većim oštećenjima konstruktivnih dijelova građevine, nadležni organ će od investitora zahtijevati da priloži tehničku dokumentaciju za sanaciju građevine i ateste o izvršenim ispitivanjima konstrukcije građevine. U tom slučaju nadležna općinska/gradska služba na temelju priložene dokumentacije izdaje odobrenje za sanaciju, koje mora biti usklađeno sa odobrenjem za građenje na temelju kojeg je građevina izgrađena.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 112",
+  "paragraph": 1,
+  "old": "Odobrenje za građenje izdaje Ministarstvo, odnosno nadležna općinska služba, koja je izdala lokacijsku informaciju, odnosno urbanističku suglasnost.",
+  "new": "Odobrenje za građenje izdaje Ministarstvo, odnosno nadležna općinska/gradska služba, koja je izdala lokacijsku informaciju, odnosno urbanističku suglasnost.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 113",
+  "paragraph": 1,
+  "old": "(1) Zahtjev za izdavanje odobrenja za građenje podnosi investitor Ministarstvu, odnosno nadležnoj općinskoj službi iz članka 112. ovog zakona.",
+  "new": "(1) Zahtjev za izdavanje odobrenja za građenje podnosi investitor Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi iz članka 112. ovog zakona.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 115",
+  "paragraph": 2,
+  "old": "(2) Odobrenje za građenje je upravni akt koji izdaje Ministarstvo, odnosno nadležna općinska služba u roku od 15 dana od dana prijema urednog zahtjeva, ako se utvrdi da su ispunjeni uvjeti propisani ovim zakonom, te uvjeti iz lokacijske informacije, odnosno iz urbanističke suglasnosti.",
+  "new": "(2) Odobrenje za građenje je upravni akt koji izdaje Ministarstvo, odnosno nadležna općinska/gradska služba u roku od 15 dana od dana prijema urednog zahtjeva, ako se utvrdi da su ispunjeni uvjeti propisani ovim zakonom, te uvjeti iz lokacijske informacije, odnosno iz urbanističke suglasnosti.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 115",
+  "paragraph": 3,
+  "old": "(3) Kada Ministarstvo, odnosno nadležna općinska služba utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za građenje, dužno je o tome pismeno obavijestiti investitora, u roku od 8 dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni.",
+  "new": "(3) Kada Ministarstvo, odnosno nadležna općinska/gradska služba utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za građenje, dužno je o tome pismeno obavijestiti investitora, u roku od 8 dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 115",
+  "paragraph": 4,
+  "old": "(4) U slučajevima kada sukladno odredbama ovog zakona, po članku 106. stavak (4) revizija glavnog projekta nije obvezna, Ministarstvo, odnosno nadležna općinska služba koji izdaju odobrenje za građenje dužni su utvrditi da li je projekt kompletan, urađen sukladno urbanističko-tehničkim uvjetima i od strane pravne osobe registrirane za poslove projektiranja.",
+  "new": "(4) U slučajevima kada sukladno odredbama ovog zakona, po članku 106. stavak (4) revizija glavnog projekta nije obvezna, Ministarstvo, odnosno nadležna općinska/gradska služba koji izdaju odobrenje za građenje dužni su utvrditi da li je projekt kompletan, urađen sukladno urbanističko-tehničkim uvjetima i od strane pravne osobe registrirane za poslove projektiranja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 115",
+  "paragraph": 5,
+  "old": "(5) Prije izdavanja odobrenja za građenje, Ministarstvo, odnosno nadležna općinska služba je dužna utvrditi da li je glavni projekt izrađen sukladno uvjetima datim u lokacijskoj informaciji ili urbanističkoj suglasnosti, odnosno urbanističko tehničkim uvjetima propisanim zakonom.",
+  "new": "(5) Prije izdavanja odobrenja za građenje, Ministarstvo, odnosno nadležna općinska/gradska služba je dužna utvrditi da li je glavni projekt izrađen sukladno uvjetima datim u lokacijskoj informaciji ili urbanističkoj suglasnosti, odnosno urbanističko tehničkim uvjetima propisanim zakonom.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 115",
+  "paragraph": 6,
+  "old": "(6) U postupku izdavanja odobrenja za građenje, Ministarstvo, odnosno nadležna općinska služba kao prethodno pitanje rješava naknadu za uređenje građevinskog zemljišta, te naknadu za pogodnost građevinskog zemljišta. Po prijemu kompletnog zahtjeva, Ministarstvo, odnosno nadležna općinska služba je dužna utvrditi iznose spomenutih naknada i izdati rješenje investitoru u roku od 10 dana o obvezi i uvjetima plaćanja tih naknada. Investitor je dužan da u roku od 10 dana po prijemu rješenja dostavi dokaze da su plaćeni troškovi uređenja građevinskog zemljišta, naknada za pogodnost građevinskog zemljišta ili kopiju ugovora sa nadležnom općinskom službom o plaćanju iznosa na rate.",
+  "new": "(6) U postupku izdavanja odobrenja za građenje, Ministarstvo, odnosno nadležna općinska/gradska služba kao prethodno pitanje rješava naknadu za uređenje građevinskog zemljišta, te naknadu za pogodnost građevinskog zemljišta. Po prijemu kompletnog zahtjeva, Ministarstvo, odnosno nadležna općinska/gradska služba je dužna utvrditi iznose spomenutih naknada i izdati rješenje investitoru u roku od 10 dana o obvezi i uvjetima plaćanja tih naknada. Investitor je dužan da u roku od 10 dana po prijemu rješenja dostavi dokaze da su plaćeni troškovi uređenja građevinskog zemljišta, naknada za pogodnost građevinskog zemljišta ili kopiju ugovora sa nadležnom općinskom/gradskom službom o plaćanju iznosa na rate.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 116",
+  "paragraph": 3,
+  "old": "(3) Kada Ministarstvo izdaje odobrenje za građenje, dužno je kopiju odobrenja dostaviti nadležnoj općinskoj službi na čijoj se teritoriji gradi građevina.",
+  "new": "(3) Kada Ministarstvo izdaje odobrenje za građenje, dužno je kopiju odobrenja dostaviti nadležnoj općinskoj/gradskoj službi na čijoj se teritoriji gradi građevina.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 116",
+  "paragraph": 4,
+  "old": "(4) Glavni projekt je sastavni dio odobrenja za građenje, što na projektu mora biti naznačeno i ovjereno potpisom službenika i pečatom Ministarstva, odnosno nadležne općinske službe koja je to odobrenje izdala.",
+  "new": "(4) Glavni projekt je sastavni dio odobrenja za građenje, što na projektu mora biti naznačeno i ovjereno potpisom službenika i pečatom Ministarstva, odnosno nadležne općinske/gradske službe koja je to odobrenje izdala.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 118",
+  "paragraph": 1,
+  "old": "(1) Protiv rješenja o odobrenju za građenje nadležne općinske službe, stranka može izjaviti žalbu Ministarstvu u roku od 15 dana od dana prijema rješenja.",
+  "new": "(1) Protiv rješenja o odobrenju za građenje nadležne općinske/gradske službe, stranka može izjaviti žalbu Ministarstvu u roku od 15 dana od dana prijema rješenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 119",
+  "paragraph": 4,
+  "old": "(4) Ako se u toku građenja promijeni investitor, novi investitor dužan je u roku od 30 dana podnijeti Ministarstvu, odnosno nadležnoj općinskoj službi zahtjev za izmjenu odobrenja za građenje.",
+  "new": "(4) Ako se u toku građenja promijeni investitor, novi investitor dužan je u roku od 30 dana podnijeti Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi zahtjev za izmjenu odobrenja za građenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 123",
+  "paragraph": 3,
+  "old": "(3) Zahtjev iz stavka (2) ovog članka investitor mora podnijeti Ministarstvu, odnosno nadležnoj općinskoj službi koja je izdala ranije odobrenje za građenje, najmanje 15 dana prije prestanka važenja tog odobrenja.",
+  "new": "(3) Zahtjev iz stavka (2) ovog članka investitor mora podnijeti Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi koja je izdala ranije odobrenje za građenje, najmanje 15 dana prije prestanka važenja tog odobrenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 124",
+  "paragraph": 1,
+  "old": "(1) Investitor je dužan da Ministarstvu, odnosno nadležnoj općinskoj službi, koja mu je izdala odobrenje za građenje, kao i nadležnoj inspekciji pismeno prijavi početak radova, najkasnije u roku od osam dana prije početka radova.",
+  "new": "(1) Investitor je dužan da Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi, koja mu je izdala odobrenje za građenje, kao i nadležnoj inspekciji pismeno prijavi početak radova, najkasnije u roku od osam dana prije početka radova.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 128",
+  "paragraph": 1,
+  "old": "(1) Svaka izgrađena građevina za koju se izdaje odobrenje za građenje smije se početi koristiti odnosno staviti u pogon, te izdati rješenje za obavljanje djelatnosti po posebnom propisu, tek nakon što Ministarstvo, odnosno nadležna općinska služba, izda dozvolu za njenu upotrebu (u daljem tekstu: odobrenje za upotrebu) na temelju prethodno izvršenog tehničkog pregleda građevine.",
+  "new": "(1) Svaka izgrađena građevina za koju se izdaje odobrenje za građenje smije se početi koristiti odnosno staviti u pogon, te izdati rješenje za obavljanje djelatnosti po posebnom propisu, tek nakon što Ministarstvo, odnosno nadležna općinska/gradska služba, izda dozvolu za njenu upotrebu (u daljem tekstu: odobrenje za upotrebu) na temelju prethodno izvršenog tehničkog pregleda građevine.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 129",
+  "paragraph": 1,
+  "old": "(1) Zahtjev za izdavanje odobrenja za upotrebu, investitor podnosi Ministarstvu, odnosno nadležnoj općinskoj službi, koja je izdala odobrenje za građenje.",
+  "new": "(1) Zahtjev za izdavanje odobrenja za upotrebu, investitor podnosi Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi, koja je izdala odobrenje za građenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 130",
+  "paragraph": 8,
+  "old": "(8) Troškove obavljanja tehničkog pregleda, koji se utvrđuju za svaki konkretan slučaj na temelju kriterija iz posebne odluke Vlade Kantona, odnosno općinskog načelnika, snosi investitor.",
+  "new": "(8) Troškove obavljanja tehničkog pregleda, koji se utvrđuju za svaki konkretan slučaj na temelju kriterija iz posebne odluke Vlade Kantona, odnosno općinskog/gradskog načelnika, snosi investitor.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 131",
+  "paragraph": 1,
+  "old": "(1) Tehnički pregled obavlja komisija iz reda kvalifikovanih stručnjaka koju rješenjem, u roku od osam dana od dana prijema potpunog zahtjeva za odobrenje za upotrebu, obrazuje Ministarstvo, odnosno nadležna općinska služba koja je izdala odobrenje za građenje.",
+  "new": "(1) Tehnički pregled obavlja komisija iz reda kvalifikovanih stručnjaka koju rješenjem, u roku od osam dana od dana prijema potpunog zahtjeva za odobrenje za upotrebu, obrazuje Ministarstvo, odnosno nadležna općinska/gradska služba koja je izdala odobrenje za građenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 131",
+  "paragraph": 6,
+  "old": "(6) Ministarstvo, odnosno nadležna općinska služba koja imenuje komisije za tehnički pregled dužna je najmanje jednom u dvije godine objaviti javni oglas stručnim osobama da dostave dokaze o ispunjavanju uvjeta za učešće u komisijama. Javni oglas mora biti objavljen najmanje u jednom dnevnom listu.",
+  "new": "(6) Ministarstvo, odnosno nadležna općinska/gradska služba koja imenuje komisije za tehnički pregled dužna je najmanje jednom u dvije godine objaviti javni oglas stručnim osobama da dostave dokaze o ispunjavanju uvjeta za učešće u komisijama. Javni oglas mora biti objavljen najmanje u jednom dnevnom listu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 131",
+  "paragraph": 7,
+  "old": "(7) Provjeru ispunjavanja uvjeta iz oglasa iz stavka (6) ovog članka vrši stručna komisija koju imenuje odgovorna osoba Ministarstva, odnosno nadležne općinske službe i sastavlja listu kvalifikovanih stručnjaka.",
+  "new": "(7) Provjeru ispunjavanja uvjeta iz oglasa iz stavka (6) ovog članka vrši stručna komisija koju imenuje odgovorna osoba Ministarstva, odnosno nadležne općinske/gradske službe i sastavlja listu kvalifikovanih stručnjaka.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 133",
+  "paragraph": 2,
+  "old": "(2) Predsjednik komisije za tehnički pregled dužan je da nakon obavljenog tehničkog pregleda zapisnik o izvršenom tehničkom pregledu dostavi Ministarstvu, odnosno nadležnoj općinskoj službi najkasnije u roku od osam dana po izvršenom tehničkom pregledu.",
+  "new": "(2) Predsjednik komisije za tehnički pregled dužan je da nakon obavljenog tehničkog pregleda zapisnik o izvršenom tehničkom pregledu dostavi Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi najkasnije u roku od osam dana po izvršenom tehničkom pregledu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 133",
+  "paragraph": 4,
+  "old": "(4) Ako su zapisnikom komisije za tehnički pregled utvrđeni nedostaci na građevini koje treba otkloniti, Ministarstvo, odnosno nadležna općinska služba, donijet će zaključak kojim se utvrđuje rok za otklanjanje nedostataka, a najduže 90 dana",
+  "new": "(4) Ako su zapisnikom komisije za tehnički pregled utvrđeni nedostaci na građevini koje treba otkloniti, Ministarstvo, odnosno nadležna općinska/gradska služba, donijet će zaključak kojim se utvrđuje rok za otklanjanje nedostataka, a najduže 90 dana",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 133",
+  "paragraph": 7,
+  "old": "(7) Ministarstvo, odnosno nadležna općinska služba je dužna poslati kopiju odobrenja za upotrebu nadležnoj inspekciji.",
+  "new": "(7) Ministarstvo, odnosno nadležna općinska/gradska služba je dužna poslati kopiju odobrenja za upotrebu nadležnoj inspekciji.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 134",
+  "paragraph": 1,
+  "old": "- ako su tokom građenja izvršene izmjene i/ili dopune na građevini koje podliježu izmjeni i/ili dopuni odobrenja za građenje, a da prethodno nije zatražena izmjena i/ili dopuna odobrenja kod Ministarstva, odnosno nadležne općinske službe,",
+  "new": "- ako su tokom građenja izvršene izmjene i/ili dopune na građevini koje podliježu izmjeni i/ili dopuni odobrenja za građenje, a da prethodno nije zatražena izmjena i/ili dopuna odobrenja kod Ministarstva, odnosno nadležne općinske/gradske službe,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 134",
+  "paragraph": 2,
+  "old": "(2) Ministarstvo, odnosno nadležna općinska služba, će o odbijanju zahtjeva za izdavanje odobrenja za upotrebu obavijestiti nadležnu inspekciju.",
+  "new": "(2) Ministarstvo, odnosno nadležna općinska/gradska služba, će o odbijanju zahtjeva za izdavanje odobrenja za upotrebu obavijestiti nadležnu inspekciju.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 136",
+  "paragraph": 1,
+  "old": "(1) Ministarstvo, odnosno nadležna općinska služba može na temelju mišljenja komisije za tehnički pregled, za građevinu koja po svom tehnološkom procesu s obzirom na ugrađene instalacije, opremu i postrojenje zahtijeva probni rad, izdati odobrenje za probni rad.",
+  "new": "(1) Ministarstvo, odnosno nadležna općinska/gradska služba može na temelju mišljenja komisije za tehnički pregled, za građevinu koja po svom tehnološkom procesu s obzirom na ugrađene instalacije, opremu i postrojenje zahtijeva probni rad, izdati odobrenje za probni rad.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 138",
+  "paragraph": 1,
+  "old": "(1) Protiv rješenja o odbijanju zahtjeva za izdavanje odobrenja za upotrebu, odnosno rješenja o završetku građevine nadležne općinske službe, stranka može izjaviti žalbu Ministarstvu u roku od 15 dana.",
+  "new": "(1) Protiv rješenja o odbijanju zahtjeva za izdavanje odobrenja za upotrebu, odnosno rješenja o završetku građevine nadležne općinske/gradske službe, stranka može izjaviti žalbu Ministarstvu u roku od 15 dana.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 141",
+  "paragraph": 2,
+  "old": "(2) Odobrenje za uklanjanje izdaje Ministarstvo, odnosno nadležna općinska služba na zahtjev vlasnika građevine.",
+  "new": "(2) Odobrenje za uklanjanje izdaje Ministarstvo, odnosno nadležna općinska/gradska služba na zahtjev vlasnika građevine.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 142",
+  "paragraph": 1,
+  "old": "(1) U postupku izdavanja odobrenja za uklanjanje građevine primjenjuje se Zakon o upravnom postupku. Stranka u postupku je vlasnik građevine a zainteresirana strana, pored općine, može biti i vlasnik ili zakupac nekretnine koja neposredno graniči sa građevinom (parcelom) za koju se izdaje odobrenje za uklanjanje.",
+  "new": "(1) U postupku izdavanja odobrenja za uklanjanje građevine primjenjuje se Zakon o upravnom postupku. Stranka u postupku je vlasnik građevine a zainteresirana strana, pored općine/grada, može biti i vlasnik ili zakupac nekretnine koja neposredno graniči sa građevinom (parcelom) za koju se izdaje odobrenje za uklanjanje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 142",
+  "paragraph": 4,
+  "old": "(4) Ukoliko podnosilac zahtjeva u ostavljenom roku, a najkasnije u roku od 15 dana od dana prijema pismene obavijesti ne ispuni sve uvjete ili pismeno ne obavijesti Ministarstvo, odnosno nadležnu općinsku službu o nemogućnosti ispunjavanja potrebnih uvjeta u zadanom roku, Ministarstvo, odnosno nadležna općinska služba će zaključkom odbaciti zahtjev.",
+  "new": "(4) Ukoliko podnosilac zahtjeva u ostavljenom roku, a najkasnije u roku od 15 dana od dana prijema pismene obavijesti ne ispuni sve uvjete ili pismeno ne obavijesti Ministarstvo, odnosno nadležnu općinsku/gradsku službu o nemogućnosti ispunjavanja potrebnih uvjeta u zadanom roku, Ministarstvo, odnosno nadležna općinska/gradska služba će zaključkom odbaciti zahtjev.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 142",
+  "paragraph": 5,
+  "old": "(5) Prije izdavanja odobrenja, Ministarstvo, odnosno nadležna općinska služba je dužna da izvrši uvid na licu mjesta, zajedno sa nadležnim inspektorom i da provjeri suglasnost postavki iz projekta za uklanjanje sa stvarnim stanjem, da utvrdi eventualne rizike koji bi se mogli pojaviti prilikom uklanjanja, te da ustanovi mogući utjecaj na zainteresirane strane. O svim zapažanjima se pravi službena zabilješka i ulaže u spis.",
+  "new": "(5) Prije izdavanja odobrenja, Ministarstvo, odnosno nadležna općinska/gradska služba je dužna da izvrši uvid na licu mjesta, zajedno sa nadležnim inspektorom i da provjeri suglasnost postavki iz projekta za uklanjanje sa stvarnim stanjem, da utvrdi eventualne rizike koji bi se mogli pojaviti prilikom uklanjanja, te da ustanovi mogući utjecaj na zainteresirane strane. O svim zapažanjima se pravi službena zabilješka i ulaže u spis.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 143",
+  "paragraph": 1,
+  "old": "- obvezu stranke da prijavi početak izvođenja radova Ministarstvu, odnosno nadležnoj općinskoj službi koji izdaje odobrenje i nadležnoj inspekciji osam dana prije otpočinjanja radova,",
+  "new": "- obvezu stranke da prijavi početak izvođenja radova Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi koji izdaje odobrenje i nadležnoj inspekciji osam dana prije otpočinjanja radova,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 143",
+  "paragraph": 2,
+  "old": "(2) Ministarstvo, odnosno nadležna općinska služba dužna je poslati kopiju odobrenja za uklanjanje nadležnoj inspekciji.",
+  "new": "(2) Ministarstvo, odnosno nadležna općinska/gradska služba dužna je poslati kopiju odobrenja za uklanjanje nadležnoj inspekciji.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 143",
+  "paragraph": 3,
+  "old": "(3) Kada Ministarstvo izdaje odobrenje za građenje, dužno je kopiju odobrenja dostaviti nadležnoj inspekciji u općini na čijoj se teritoriji gradi građevina.",
+  "new": "(3) Kada Ministarstvo izdaje odobrenje za građenje, dužno je kopiju odobrenja dostaviti nadležnoj inspekciji u općini/gradu na čijoj se teritoriji gradi građevina.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 143",
+  "paragraph": 4,
+  "old": "(4) Projekt uklanjanja je sastavni dio odobrenja za uklanjanje, što na projektu mora biti naznačeno i ovjereno potpisom službenika i pečatom Ministarstva, odnosno nadležne općinske službe koja je izdala to odobrenje.",
+  "new": "(4) Projekt uklanjanja je sastavni dio odobrenja za uklanjanje, što na projektu mora biti naznačeno i ovjereno potpisom službenika i pečatom Ministarstva, odnosno nadležne općinske/gradske službe koja je izdala to odobrenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 144",
+  "paragraph": 1,
+  "old": "(1) Protiv rješenja općinske službe za prostorno uređenje u postupku izdavanja odobrenja za uklanjanje, stranka može izjaviti žalbu Ministarstvu u roku od 15 dana.",
+  "new": "(1) Protiv rješenja općinske/gradske službe za prostorno uređenje u postupku izdavanja odobrenja za uklanjanje, stranka može izjaviti žalbu Ministarstvu u roku od 15 dana.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 145",
+  "paragraph": 4,
+  "old": "(4) Organizacija uklanjanja i pripadajući troškovi obaveza su vlasnika građevine. Ukoliko je vlasnik nepoznat ili odsutan, troškovi uklanjanja građevine osiguravaju se iz kantonalnog, odnosno općinskog budžeta.",
+  "new": "(4) Organizacija uklanjanja i pripadajući troškovi obaveza su vlasnika građevine. Ukoliko je vlasnik nepoznat ili odsutan, troškovi uklanjanja građevine osiguravaju se iz kantonalnog, odnosno općinskog/gradskog budžeta.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 146",
+  "paragraph": 2,
+  "old": "(2) Inspekcijski nadzor nad provođenjem ovog zakona i propisa donesenih na temelju ovog zakona obavlja kantonalna i općinska urbanističko-građevinska inspekcija.",
+  "new": "(2) Inspekcijski nadzor nad provođenjem ovog zakona i propisa donesenih na temelju ovog zakona obavlja kantonalna i općinska/gradska urbanističko-građevinska inspekcija.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 146",
+  "paragraph": 3,
+  "old": "(3) Poslove urbanističko-građevinske inspekcije obavlja kantonalni i općinski urbanističko-građevinski inspektor (u daljem tekstu: inspektor)",
+  "new": "(3) Poslove urbanističko-građevinske inspekcije obavlja kantonalni i općinski/gradski urbanističko-građevinski inspektor (u daljem tekstu: inspektor)",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 151",
+  "paragraph": 2,
+  "old": "(2) Općinski inspektor obavlja inspekcijski nadzor nad:",
+  "new": "(2) Općinski/gradski inspektor obavlja inspekcijski nadzor nad:",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 151",
+  "paragraph": 2,
+  "old": "- izradom planskih dokumenata na nivou općine,",
+  "new": "- izradom planskih dokumenata na nivou općine/grada,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 151",
+  "paragraph": 2,
+  "old": "- ostvarivanjem i provođenjem planskih dokumenata na nivou općine,",
+  "new": "- ostvarivanjem i provođenjem planskih dokumenata na nivou općine/grada,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 151",
+  "paragraph": 2,
+  "old": "- stručnom ocjenom na temelju koje se donose urbanističko-tehnički uvjeti za građevine za koje je nadležna općinska služba,",
+  "new": "- stručnom ocjenom na temelju koje se donose urbanističko-tehnički uvjeti za građevine za koje je nadležna općinska/gradska služba,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 151",
+  "paragraph": 2,
+  "old": "- usuglašenosti lokacijske informacije odnosno urbanističke suglasnosti sa planskim dokumentima i stručnom ocjenom, za građevine za koje je nadležna općinska služba,",
+  "new": "- usuglašenosti lokacijske informacije odnosno urbanističke suglasnosti sa planskim dokumentima i stručnom ocjenom, za građevine za koje je nadležna općinska/gradska služba,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 151",
+  "paragraph": 2,
+  "old": "- izgradnjom i korištenjem građevina i drugih zahvata u prostoru za koje odobrenje za građenje izdaje nadležna općinska služba,",
+  "new": "- izgradnjom i korištenjem građevina i drugih zahvata u prostoru za koje odobrenje za građenje izdaje nadležna općinska/gradska služba,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 152",
+  "paragraph": 1,
+  "old": "- prijaviti slučaj povrede zakona i propisa od strane subjekata prostornog planiranja Ministarstvu, odnosno nadležnoj općinskoj službi za prostorno planiranje,",
+  "new": "- prijaviti slučaj povrede zakona i propisa od strane subjekata prostornog planiranja Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi za prostorno planiranje,",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 156",
+  "paragraph": 6,
+  "old": "(6) Ministarstvo, odnosno nadležna općinska služba dužni su svake godine shodno Zakonu o javnim nabavkama BiH izvršiti izbor pravne osobe iz stavka (4) ovog članka, čije usluge će se koristiti za izvršenje rješenja građevinske inspekcije.",
+  "new": "(6) Ministarstvo, odnosno nadležna općinska/gradska služba dužni su svake godine shodno Zakonu o javnim nabavkama BiH izvršiti izbor pravne osobe iz stavka (4) ovog članka, čije usluge će se koristiti za izvršenje rješenja građevinske inspekcije.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 156",
+  "paragraph": 7,
+  "old": "(7) Do naplate od investitora, sredstva za troškove izvršenja inspekcijskog rješenja putem pravne osobe registrirane za poslove građenja, osiguravaju se iz kantonalnog, odnosno općinskog proračuna.",
+  "new": "(7) Do naplate od investitora, sredstva za troškove izvršenja inspekcijskog rješenja putem pravne osobe registrirane za poslove građenja, osiguravaju se iz kantonalnog, odnosno općinskog/gradskog proračuna.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 161",
+  "paragraph": 2,
+  "old": "(2) Na rješenje kantonalnog i općinskog inspektora iz stavka (1) ovog članka može se izjaviti žalba u roku od osam dana od dana prijema rješenja. Žalba ne odlaže izvršenje rješenja.",
+  "new": "(2) Na rješenje kantonalnog i općinskog/gradskog inspektora iz stavka (1) ovog članka može se izjaviti žalba u roku od osam dana od dana prijema rješenja. Žalba ne odlaže izvršenje rješenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 162",
+  "paragraph": 1,
+  "old": "Ukoliko inspektor smatra da rješenje o urbanističkoj suglasnosti, rješenje o odobrenju za građenje, odnosno rješenje o odobrenju za upotrebu sadrži nepravilnosti koje su zakonom predviđene kao razlog ništavosti, poništenja ili ukidanja rješenja, dužan je obavijestiti Ministarstvo, odnosno nadležnu općinsku službu.",
+  "new": "Ukoliko inspektor smatra da rješenje o urbanističkoj suglasnosti, rješenje o odobrenju za građenje, odnosno rješenje o odobrenju za upotrebu sadrži nepravilnosti koje su zakonom predviđene kao razlog ništavosti, poništenja ili ukidanja rješenja, dužan je obavijestiti Ministarstvo, odnosno nadležnu općinsku/gradsku službu.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 164",
+  "paragraph": 1,
+  "old": "(1) Novčanom kaznom u iznosu od 1.000 do 3.000 KM kaznit će se za prekršaj odgovorna osoba u Ministarstvu, odnosno nadležnoj općinskoj službi ako:",
+  "new": "(1) Novčanom kaznom u iznosu od 1.000 do 3.000 KM kaznit će se za prekršaj odgovorna osoba u Ministarstvu, odnosno nadležnoj općinskoj/gradskoj službi ako:",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 181",
+  "paragraph": 1,
+  "old": "(1) Općine su dužne donijeti svoje prostorne planove najkasnije do 31.12.2017. godine.",
+  "new": "(1) Općine/gradovi su dužne donijeti svoje prostorne planove najkasnije do 31.12.2017. godine.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 181",
+  "paragraph": 3,
+  "old": "(3) Na području općina koje ne donesu prostorni plan u propisanom roku, ne mogu se izdavati rješenja o urbanističkoj suglasnosti i odobrenja za građenje.",
+  "new": "(3) Na području općina/gradova koje ne donesu prostorni plan u propisanom roku, ne mogu se izdavati rješenja o urbanističkoj suglasnosti i odobrenja za građenje.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 2",
+  "article": "čl. 182",
+  "paragraph": 1,
+  "old": "Ako je upravni postupak pokrenut pred Ministarstvom, odnosno nadležnom općinskom službom do dana stupanja na snagu ovog zakona, a do toga dana nije doneseno prvostupanjsko rješenje, ili je rješenje bilo poništeno i vraćeno prvostupanjsko organu na ponovni postupak, postupak će se nastaviti prema odredbama ovog zakona.",
+  "new": "Ako je upravni postupak pokrenut pred Ministarstvom, odnosno nadležnom općinskom/gradskom službom do dana stupanja na snagu ovog zakona, a do toga dana nije doneseno prvostupanjsko rješenje, ili je rješenje bilo poništeno i vraćeno prvostupanjsko organu na ponovni postupak, postupak će se nastaviti prema odredbama ovog zakona.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": "a naročito:",
+  "new": "i to:",
+  "added": "i to"
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": "- stambene i privredne građevine poljoprivrednog proizvođača za potrebe poljoprivredne proizvodnje ili seoskog turizma, uključujući melioracione sustave i sustave navodnjavanja,",
+  "new": "- stambene i privredne građevine za potrebe poljoprivredne proizvodnje, poljoprivrednog proizvođača, kojem je poljoprivreda osnovna djelatnost, uključujući melioracione sisteme i sisteme navodnjavanja,"
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": "spomen obilježja i sl.).",
+  "new": "spomen obilježja i sl.).\n- građevine i postrojenja za zahvatanje i pripremu pitke vode, prikupljanje, tretman i ispuštanje tehnoloških i drugih otpadnih voda,\n- solarne elektrane na poljoprivrednom zemljištu svih bonitetnih kategorija, pod uslovom da se ne mijenja namjena poljoprivrednog zemljišta i da je građenje na stubovima visine 2,5m i međusobnim razmakom minimalno 4m na period eksploatacije solarne energije do 30 godine.",
+  "note": "New indents 7 and 8 after indent 6, which keeps its full stop."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 4",
+  "article": "čl. 50",
+  "paragraph": 3,
+  "old": "dopuna predlaže.",
+  "new": "dopuna predlaže, osim u slučaju kada je utvrđen javni interes za izgradnju građevina organa uprave i upravnih organizacija",
+  "added": "osim u slučaju kada je utvrđen javni interes za izgradnju građevina organa uprave i upravnih organizacija",
+  "note": "'na kraju teksta briše se tačka, stavlja se zarez i dodaju riječi „…“': the paragraph now ends without a full stop, as the amending law gives none."
+ },
+ {
+  "op": "insert_article",
+  "by": "20/23 čl. 5",
+  "after": "čl. 50",
+  "article": {
+   "article": "čl. 50a",
+   "heading": "(Produženje važenja planskih dokumenata)",
+   "paragraphs": [
+    "(1) Period važenja prostornog plana Kantona može se odlukom Skupštine Kantona produžiti za određeni period, najviše 10 godina, ukoliko u okviru perioda važenja prostornog plana Kantona, Ministarstvo uradi analizu, a Vlada Kantona predloži njegovo produženje.",
+    "(2) Period važenja prostornog plana općine/grada može se odlukom općinskog/gradskog vijeća produžiti za određeni period, najviše 10 godina, ukoliko u okviru perioda važenja prostornog plana općine/grada, općinska/gradska služba za poslove prostornog uređenja uradi analizu, a općinski načelnik odnosno gradonačelnik predloži njegovo produženje, te ukoliko prostorni plan nije u suprotnosti sa prostornim planom Kantona.",
+    "(3) Važenje detaljnih planskih dokumenata može se produžiti do donošenja novog detaljnog planskog dokumenta, po proceduri iz stavova (1) i (2) ovog člana, ukoliko isti nije u suprotnosti sa planskim dokumentom višeg reda."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 6",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": "prikupljanja, obrade i korištenja",
+  "new": "prikupljanja, obrade, pohrane, održavanja i korištenja",
+  "added": "pohrane, održavanja"
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 7",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "od posebnog značaja za Kanton,",
+  "new": "od posebnog značaja za Kanton, a koji su kao takvi, utvrđeni aktom Skupštine Kantona,"
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 7",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "snage do 1 MW,\n",
+  "new": "snage do 1 MW,\n- solarnih elektrana instalirane snage od 5 MW do 30 MW sa pripadajućim građevinama,\n- vjetroparkova do 3 vjetroturbine\n",
+  "note": "New indents 10 and 11 after indent 9; the second ends where the quotation ends ('… vjetroturbine”.').",
+  "renumber": {
+   "clause": "Dosadašnje alineje 10., 11., 12. i 13. postaju alineje 12., 13., 14. i 15.",
+   "unit": "indent",
+   "from": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "to": [
+    12,
+    13,
+    14,
+    15
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 8",
+  "article": "čl. 69",
+  "paragraph": 1,
+  "old": "dodijeliti na korištenje",
+  "new": "opteretiti pravom građenja u skladu sa Zakonom o stvarnim pravima („Službene novine Federacije BiH“, br. 66/13, 100/13 i 32/19-OUS), odnosno prodati"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 9",
+  "article": "čl. 73",
+  "paragraph": 2,
+  "expect": "(2) Važenje urbanističke suglasnosti",
+  "text": "(2) Važenje urbanističke saglasnosti može se produžiti za još jednu godinu, ako se nije promijenio planski dokument na osnovu kojeg je izdata urbanistička saglasnost."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "20/23 čl. 9",
+  "article": "čl. 73",
+  "after": 2,
+  "text": "(3) Zahtjev za produženje važenja urbanističke saglasnosti mora se podnijeti Ministarstvu, odnosno nadležnoj općinskoj/ gradskoj službi, prije isteka važenja te saglasnosti."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 92",
+  "paragraph": 2,
+  "old": "(2) Projektiranjem građevina i drugih zahvata u prostoru može se baviti pravna osoba registrirana za tu djelatnost, ako pored ispunjavanja općih uvjeta, u radnom odnosu ima najmanje po jednog diplomiranog inženjera sa položenim stručnim ispitom i najmanje pet godina radnog iskustva odgovarajuće struke za svaku vrstu projekta koji radi (arhitektonski, građevinski, mašinski, elektro itd) ili da, ukoliko nema uposlene projektante za svaku vrstu projekta koje radi, osigura sklapanjem poslovnih ugovora, angažiranje projektanata, diplomiranih inženjera sa položenim stručnim ispitom i odgovarajućim stažom, odnosno angažiranje pravnih osoba registriranih za obavljanja djelatnosti projektiranja.",
+  "new": "(2) Projektiranjem građevina i drugih zahvata u prostoru može se baviti pravna osoba registrirana za tu djelatnost, ako pored ispunjavanja općih uvjeta, u radnom odnosu ima najmanje po jednog diplomiranog inženjera/bachelor inženjera sa minimalno 240 ECTS bodova sa položenim stručnim ispitom i najmanje pet godina radnog iskustva odgovarajuće struke za svaku vrstu projekta koji radi (arhitektonski, građevinski, mašinski, elektro itd) ili da, ukoliko nema uposlene projektante za svaku vrstu projekta koje radi, osigura sklapanjem poslovnih ugovora, angažiranje projektanata, diplomiranih inženjera/bachelor inženjera sa minimalno 240 ECTS bodova sa položenim stručnim ispitom i odgovarajućim stažom, odnosno angažiranje pravnih osoba registriranih za obavljanja djelatnosti projektiranja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 92",
+  "paragraph": 3,
+  "old": "(3) Projektant, diplomirani inženjer sa položenim stručnim ispitom, može na temelju sklopljenog poslovnog ugovora sa pravnim osobama registriranim za obavljanje djelatnosti projektiranja, obavljati poslove projektiranja iz oblasti za koje ima visoku stručnu spremu i položen stručni ispit.",
+  "new": "(3) Projektant, diplomirani inženjer/bachelor inženjer sa minimalno 240 ECTS bodova sa položenim stručnim ispitom, može na temelju sklopljenog poslovnog ugovora sa pravnim osobama registriranim za obavljanje djelatnosti projektiranja, obavljati poslove projektiranja iz oblasti za koje ima visoku stručnu spremu i položen stručni ispit.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 93",
+  "paragraph": 2,
+  "old": "(2) Reviziju određene faze – dijela projekta može obavljati diplomirani inženjer odgovarajuće struke s najmanje pet godina radnog iskustva u struci i položenim stručnim ispitom uposlen kod pravne osobe iz stavka (1) ovog članka, ili pravna osoba mora, ukoliko nema uposlene diplomirane inženjere koji mogu biti revidenti za sve dijelove projekta, osigurati poslovnim ugovorima angažiranje revidenata koji ispunjavaju propisane uvjete.",
+  "new": "(2) Reviziju određene faze – dijela projekta može obavljati diplomirani inženjer/bachelor inženjer sa minimalno 240 ECTS bodova odgovarajuće struke s najmanje pet godina radnog iskustva u struci i položenim stručnim ispitom uposlen kod pravne osobe iz stavka (1) ovog članka, ili pravna osoba mora, ukoliko nema uposlene diplomirane inženjere/bachelor inženjere sa minimalno 240 ECTS bodova koji mogu biti revidenti za sve dijelove projekta, osigurati poslovnim ugovorima angažiranje revidenata koji ispunjavaju propisane uvjete.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 94",
+  "paragraph": 2,
+  "old": "(2) Građenjem građevina mogu se baviti pravna lica registrovana za obavljanje te djelatnosti, ako u stalnom radnom odnosu imaju zaposlenog najmanje jednog diplomiranog inženjera građevinske struke ili druge odgovarajuće struke sa najmanje tri godine radnog iskustva, i najmanje sedam kvalifikovanih radnika građevinske struke ili druge odgovarajuće struke.",
+  "new": "(2) Građenjem građevina mogu se baviti pravna lica registrovana za obavljanje te djelatnosti, ako u stalnom radnom odnosu imaju zaposlenog najmanje jednog diplomiranog inženjera/bachelor inženjera sa minimalno 240 ECTS bodova građevinske struke ili druge odgovarajuće struke sa najmanje tri godine radnog iskustva, i najmanje sedam kvalifikovanih radnika građevinske struke ili druge odgovarajuće struke.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 94",
+  "paragraph": 7,
+  "old": "(7) Voditelj građenja i voditelj pojedinih radova mora biti diplomirani inženjer sa najmanje tri godine radnog iskustva ili inženjer sa najmanje pet godina radnog iskustva na poslovima građenja i položenim stručnim ispitom, zaposlen u stalnom radnom odnosu kod izvođača.",
+  "new": "(7) Voditelj građenja i voditelj pojedinih radova mora biti diplomirani inženjer/bachelor inženjer sa minimalno 240 ECTS bodova sa najmanje tri godine radnog iskustva ili inženjer sa najmanje pet godina radnog iskustva na poslovima građenja i položenim stručnim ispitom, zaposlen u stalnom radnom odnosu kod izvođača.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 95",
+  "paragraph": 1,
+  "old": "(1) Nadzor nad građenjem u ime investitora, može obavljati pravna osoba registrirana za poslove projektiranja i/ili građenja, uz uvjet da u radnom odnosu ima uposleno najmanje po jednog diplomiranog inženjera sa najmanje pet godina radnog iskustva i položenim stručnim ispitom za svaku vrstu radova za koje obavlja nadzor (građevinsko-zanatski, konstruktivni, elektro, mašinski itd.), ili da, ukoliko nema uposlene diplomirane inženjere za sve vrste radova za koje obavlja nadzor, osigura angažiranje diplomiranih inženjera sa najmanje pet godina radnog iskustva i položenim stručnim ispitom, sklapanjem poslovnih ugovora sa pravnim ili fizičkim osobama registriranim za poslove projektiranja i/ili građenja.",
+  "new": "(1) Nadzor nad građenjem u ime investitora, može obavljati pravna osoba registrirana za poslove projektiranja i/ili građenja, uz uvjet da u radnom odnosu ima uposleno najmanje po jednog diplomiranog inženjera/bachelor inženjera sa minimalno 240 ECTS bodova sa najmanje pet godina radnog iskustva i položenim stručnim ispitom za svaku vrstu radova za koje obavlja nadzor (građevinsko-zanatski, konstruktivni, elektro, mašinski itd.), ili da, ukoliko nema uposlene diplomirane inženjere/bachelor inženjere sa minimalno 240 ECTS bodova za sve vrste radova za koje obavlja nadzor, osigura angažiranje diplomiranih inženjera/bachelor inženjera sa minimalno 240 ECTS bodova sa najmanje pet godina radnog iskustva i položenim stručnim ispitom, sklapanjem poslovnih ugovora sa pravnim ili fizičkim osobama registriranim za poslove projektiranja i/ili građenja.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 131",
+  "paragraph": 4,
+  "old": "(4) Članovi komisije mogu biti diplomirani inženjeri odgovarajuće struke sa pet godina radnog iskustva, položenim stručnim ispitom i iskustvom u projektiranju ili izvođenju građevina sličnih izgrađenoj građevini.",
+  "new": "(4) Članovi komisije mogu biti diplomirani inženjeri/bachelor inženjeri sa minimalno 240 ECTS bodova odgovarajuće struke sa pet godina radnog iskustva, položenim stručnim ispitom i iskustvom u projektiranju ili izvođenju građevina sličnih izgrađenoj građevini.",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 10",
+  "article": "čl. 147",
+  "paragraph": 1,
+  "old": "Za inspektora se postavlja diplomirani inženjer arhitektonske ili građevinske struke sa najmanje tri godine radnog iskustva u struci i položenim stručnim ispitom propisanim člankom 97., koji ispunjava i druge uvjete propisane zakonom i pravilnikom o unutarnjoj organizaciji.",
+  "new": "Za inspektora se postavlja diplomirani inženjer/bachelor inženjer sa minimalno 240 ECTS bodova arhitektonske ili građevinske struke sa najmanje tri godine radnog iskustva u struci i položenim stručnim ispitom propisanim člankom 97., koji ispunjava i druge uvjete propisane zakonom i pravilnikom o unutarnjoj organizaciji.",
+  "inflected": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 11",
+  "article": "čl. 95",
+  "paragraph": 1,
+  "expect": "(1) Nadzor nad građenjem u ime investitora",
+  "text": "(1) Nadzor nad građenjem u ime investitora, može obavljati pravno lice registrovano za poslove projektovanja i/ili građenja, uz uslov da u radnom odnosu ima zaposlenog najmanje po jednog diplomiranog inženjera/bachelor inženjera sa minimalno 240 ECTS bodova, sa najmanje pet godina radnog iskustva i položenim stručnim ispitom za svaku vrstu radova za koje obavlja nadzor (građevinsko-zanatski, konstruktivni, elektro, mašinski itd.), ili da, ukoliko nema zaposlene diplomirane inženjere/bachelor inženjere sa minimalno 240 ECTS bodova, za sve vrste radova za koje obavlja nadzor, osigura sklapanjem poslovnih ugovora, angažovanje diplomiranih inženjera/ bachelor inženjera sa minimalno 240 ECTS bodova, sa najmanje pet godina radnog iskustva i položenim stručnim ispitom, odnosno angažovanje pravnih ili fizičkih lica registrovanih za poslove projektovanja i/ili građenja."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 12",
+  "article": "čl. 106",
+  "paragraph": 4,
+  "old": "do 300 m2 i jednostavne",
+  "new": "do 300 m2, pomoćne objekte i jednostavne",
+  "added": "pomoćne objekte"
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 13",
+  "article": "čl. 109",
+  "paragraph": 1,
+  "old": "- pomoćne građevine namijenjene redovnoj upotrebi individualnog stambenog objekta, koje se grade na parceli za koju je izdato odobrenje za građenje, što podrazumijeva: individualne garaže, spremišta, drvarnice bruto površine do 18 m2 i visine sljemena do 3 m, nadstrešnice, bunare za vodu, cisterne za vodu zapremine do 10 m3, septičke jame zapremine do 10 m3;",
+  "new": "- pomoćne građevine namijenjene redovnoj upotrebi individualnog stambenog objekta, koje se grade na parceli za koju je izdato odobrenje za građenje, što podrazumijeva: individualne garaže, spremišta, drvarnice, bruto površine do 18 m2 i visine sljemena do 3 m, dogradnju ulaznog stepeništa u objekat, nadstrešnice, bunare za vodu, cisterne za vodu zapremine do 10 m3, septičke jame zapremine do 10 m3;"
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 13",
+  "article": "čl. 109",
+  "paragraph": 4,
+  "old": "visine do 3 m;\n",
+  "new": "visine do 3 m;\n- ograđivanje neizgrađenih parcela građevinskog zemljišta i zemljišta drugih namjena, a koje podrazumijeva građenje zidova visine do 0,80 m od nivoa tla ili postavljanje ograda, izuzimajući ograđivanje prema javnim površinama iz člana 2. tačka 40. ovog zakona;\n",
+  "renumber": {
+   "clause": "Dosadašnje alineje 4., 5. i 6. postaju alineje 5., 6. i 7.",
+   "unit": "indent",
+   "from": [
+    4,
+    5,
+    6
+   ],
+   "to": [
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 13",
+  "article": "čl. 109",
+  "paragraph": 4,
+  "old": "- kablovske i zračne priključke na niskonaponsku, PTT i CATV mrežu, kao i priključke građevina sa važećim odobrenjem za građenje na komunalne instalacije (vodovod, kanalizacija, plin).",
+  "new": "- kablovske i zračne priključke na niskonaponsku, PTT i CATV mrežu, kao i priključke građevina sa važećim odobrenjem za građenje na komunalne instalacije (vodovod, kanalizacija, plin i instalacije za snabdijevanje toplotnom energijom)",
+  "note": "Indent 5, which became 6, replaced as the amending law quotes it, without the full stop it had."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 14",
+  "article": "čl. 114",
+  "paragraph": 1,
+  "old": "svih suvlasnika nekretnine,",
+  "new": "svih suvlasnika nekretnine,\n- ugovor o zakupu ili pravo služnosti za privremene građevine, zahvate u prostoru ili za privremene namjene na poljoprivrednom ili šumskom zemljištu u vlasništvu države, Federacije, kantona, grada ili općine,\n- pisana i ovjerena saglasnost vlasnika nekretnine preko koje prelazi planirani infrastrukturni objekat (vodovod, kanalizacioni vod, elektro vod, CATV vod, plinovod i sl.).",
+  "note": "'U članu 114. u stavu (1) iza alineje 5. dodaju se nove alineje 6. i 7.': the article's one paragraph, which 6/11 prints without a number. The amending law prints the two indents as '“- ugovor … ili općine”, - pisana … plinovod i sl.).“', the closing mark of the first inside the quotation; the indents are written with the comma between them, without the marks (amending_fixes of tk_spatial.py)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "20/23 čl. 14",
+  "article": "čl. 114",
+  "after": 1,
+  "text": "(2) Za katastarske općine za koje nadležni zemljišnoknjižni ured nije uspostavio zemljišne knjige, nadležna općinska/ gradska služba u postupku izdavanja odobrenja za građenje, raspravit će pravo građenja kao prethodno pitanje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "20/23 čl. 14",
+  "article": "čl. 114",
+  "after": 2,
+  "text": "(3) U postupku utvrđivanja prava građenja kao prethodnog pitanja, kao dokazi mogu se smatrati posjedovni list sa upisanim posjedom na predmetnoj parceli u korist investitora, na kojoj se gradi objekat, historijat upisa parcele izdat od ureda koji je ranije vodio zemljišnoknjižnu evidenciju, ugovori, presude, odluke nadležnih organa i drugi dokazi."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "20/23 čl. 14",
+  "article": "čl. 114",
+  "after": 3,
+  "text": "(4) Odgovornost za utvrđivanje prava građenja prema odredbama stavova (2) i (3) ovog člana, snosi investitor i nadležna općinska/gradska služba. Odredbe stavova (2) i (3) ovog člana primjenjivat će se do 31.12.2026. godine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "20/23 čl. 14",
+  "article": "čl. 114",
+  "after": 4,
+  "text": "(5) Utvrđivanje prava građenja iz stavova (2) i (3) ovog člana ne odnosi se na građevine i zahvate iz člana 62. stav (2) Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 15",
+  "article": "čl. 117",
+  "paragraph": 1,
+  "old": "\n- ako se uviđajem na terenu utvrdi da se stvarno stanje na građevinskoj parceli ne podudara sa glavnim projektom.",
+  "new": "",
+  "note": "Indent 2 keeps the semicolon it ends with."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "old": "(Izmjena i/ili dopuna odobrenja za građenje)",
+  "new": "(Izmjena i/ ili dopuna odobrenja za građenje, urbanističke saglasnosti ili lokacijske informacije)",
+  "field": "heading"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "paragraph": 2,
+  "expect": "(2) Ukoliko planirane izmjene",
+  "text": "(2) Ako se izmjene i dopune odnose na promjenu položaja, promjenu namjene, zaštitu životne sredine, dimenzije i spoljni izgled objekta, investitor prethodno podnosi zahtjev za izmjenu ili dopunu urbanističke saglasnosti, odnosno lokacijske informacije, prije isteka važenja te urbanističke saglasnosti, odnosno lokacijske informacije."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "paragraph": 3,
+  "expect": "(3) Zahtjev za izmjenu",
+  "text": "(3) Izmjene i dopune odobrenja za građenje, odnosno urbanističke saglasnosti ili lokacijske informacije, vrše se u skladu sa odredbama zakona koje se odnose na izdavanje odobrenja za građenje, odnosno urbanističke saglasnosti ili lokacijske informacije."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "after": 3,
+  "text": "(4) U slučaju iz stava (1) ovog člana kada investitor tokom građenja želi izvršiti izmjene u odnosu na izdato odobrenje za građenje, odnosno glavni projekat, dužan je da obustavi radove do pribavljanja izmjene i/ili dopune odobrenja za građenje."
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "paragraph": 5,
+  "expect": "(4) Ako se u toku",
+  "old": "(4) Ako se u toku",
+  "new": "(5) Ako se u toku",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (4), (5) i (6), postaju stavovi (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    4
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "paragraph": 6,
+  "expect": "(5) Novi investitor",
+  "old": "(5) Novi investitor",
+  "new": "(6) Novi investitor",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (4), (5) i (6), postaju stavovi (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    5
+   ],
+   "to": [
+    6
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "paragraph": 7,
+  "expect": "(6) Promjena investitora",
+  "old": "(6) Promjena investitora",
+  "new": "(7) Promjena investitora",
+  "renumber": {
+   "clause": "Dosadašnji stavovi (4), (5) i (6), postaju stavovi (5), (6) i (7).",
+   "unit": "paragraph",
+   "from": [
+    6
+   ],
+   "to": [
+    7
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "20/23 čl. 16",
+  "article": "čl. 119",
+  "paragraph": 5,
+  "old": " u roku od 30 dana",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 17",
+  "article": "čl. 131",
+  "paragraph": 3,
+  "expect": "(3) Izuzetno od stavka (2)",
+  "text": "(3) Izuzetno od stava (2) ovog člana komisiju za tehnički pregled zahvata u prostoru definisanog članom 109. stav (1) ovog zakona, sačinjavaju dvije osobe odgovarajuće tehničke struke."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 17",
+  "article": "čl. 131",
+  "paragraph": 4,
+  "expect": "(4) Članovi komisije",
+  "text": "(4) Članovi komisije mogu biti diplomirani inženjeri/ bachelor inženjeri sa minimalno 240 ECTS bodova odgovarajuće struke, sa pet godina radnog iskustva u struci i položenim stručnim ispitom."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "20/23 čl. 18",
+  "article": "čl. 156",
+  "paragraph": 6,
+  "expect": "(6) Ministarstvo, odnosno nadležna",
+  "text": "(6) Kantonalna uprava za inspekcijske poslove, odnosno općinska/gradska služba nadležna za inspekcijske poslove, dužni su svake godine shodno Zakonu o javnim nabavkama („Službeni glasnik BiH“, br. 39/14 i 59/22), izvršiti izbor lica iz stava (4) ovog člana, čije usluge će se koristiti za izvršenje rješenja građevinske inspekcije."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/26 čl. 1",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "expect": "(2) Izuzetno od stavka (1)",
+  "text": "(2) Изузетно од става (1) овог члана, Министарство, на основу претходно прибављеног мишљења надлежне општинске/градске службе, утврђује предуслове за одобравање планиране промјене у простору у случајевима изградње и вршења захвата:\n- грађевина и извођења захвата у простору који ће се одвијати на подручју двије или више општина/градова,\n- грађевина и извођења захвата који су од посебног значаја за Кантон, а који су као такви, утврђени актом Скупштине Кантона,\n- производних објеката преко 4000 m2,\n- грађевина у цестовном и заштитном појасу магистралних и регионалних цеста изван урбаних подручја које су дефинисане законом,\n- реконструкције цестовних објеката и раскрсница магистралних цеста обухвата реконструкције до 500 m, изван урбаних подручја,\n- реконструкције регионалних цеста изван урбаних подручја,\n- грађевина и извођења захвата у Заштићеном пејзажу „Коњух“, изузев индивидуалних стамбено-пословних и стамбених објеката, викенд објеката и помоћних грађевина намијењених редовној употреби истих,\n- пилана и бренти,\n- асфалтних база,\n- постројења за производњу електричне енергије инсталиране снаге од 10 МW до 50 МW, са припадајућим грађевинама,\n- истраживање минералних сировина и подземних вода,\n- експлоатације минералних сировина и подземних вода,\n- грађевина и захвата које у цијелости финансира Влада Кантона.",
+  "note": "The paragraph in the Serbian edition's Cyrillic, as 7/26 prints it (Latin 'm2', 'm' and 'МW' kept as printed)."
+ },
+ {
+  "op": "replace",
+  "by": "7/26 čl. 2",
+  "article": "čl. 65",
+  "paragraph": 1,
+  "old": "upravni akt koji po skraćenom postupku",
+  "new": "стручни акт који",
+  "note": "7/26 quotes the words replaced in Cyrillic („управни акт који по скраћеном поступку“); the Latin words 15/13 put there are replaced."
+ },
+ {
+  "op": "replace",
+  "by": "7/26 čl. 3",
+  "article": "čl. 67",
+  "old": " i žalba na rješenje o lokacijskoj informaciji",
+  "new": "",
+  "field": "heading",
+  "note": "7/26 quotes the words deleted in Cyrillic."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "7/26 čl. 3",
+  "article": "čl. 67",
+  "paragraph": 3,
+  "expect": "(3) Protiv rješenja"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "7/26 čl. 3",
+  "article": "čl. 67",
+  "paragraph": 3,
+  "expect": "(4) Protiv rješenja"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "7/26 čl. 3",
+  "article": "čl. 67",
+  "paragraph": 3,
+  "expect": "(5) Rok za podnošenje"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/26 čl. 4",
+  "article": "čl. 123",
+  "after": 2,
+  "text": "(3) Ако је инвеститор уговорни орган, дефинисан Законом о јавним набавкама („Службени гласник Босне и Херцеговине“, бр. 39/14, 59/22 и 50/24), на основу става (2) овог члана продужио важење одобрења за грађење, важење одобрења за грађење може се посебним рјешењем, по захтјеву инвеститора, продужити за још једну годину након истека продужења важења одобрења за грађење из става (2) овог члана, ако се нису промијенили услови према којима је издано раније одобрење за грађење."
+ },
+ {
+  "op": "replace",
+  "by": "7/26 čl. 4",
+  "article": "čl. 123",
+  "paragraph": 4,
+  "expect": "(3) Zahtjev iz",
+  "old": "(3) Zahtjev iz",
+  "new": "(4) Zahtjev iz",
+  "renumber": {
+   "clause": "Досадашњи став (3) постаје став (4).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    4
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "7/26 čl. 4",
+  "article": "čl. 123",
+  "paragraph": 4,
+  "old": "iz stavka (2) ovog članka",
+  "new": "iz stavka (2) и става (3) ovog članka",
+  "note": "'иза ријечи „става (2)“ додају се ријечи „и става (3)“': after 'stavka (2)' of the Croatian text, in Cyrillic."
+ },
+ {
+  "op": "replace",
+  "by": "7/26 čl. 5",
+  "article": "čl. 156",
+  "paragraph": 6,
+  "old": " („Službeni glasnik BiH“, br. 39/14 i 59/22)",
+  "new": "",
+  "note": "7/26 quotes the words deleted in Cyrillic and with the gazette's full name („Службени гласник Босне и Херцеговине“, бр. 39/14 и 59/22); 20/23 printed them as '(„Službeni glasnik BiH“, br. 39/14 i 59/22)'."
+ }
+]
