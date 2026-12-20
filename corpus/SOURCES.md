@@ -216,4 +216,5 @@ The sections per ingest issue (URLs, file names and source quirks of single acts
 | BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
 | BPK Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
 | BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
+| SBK: health care laws (MH-195) | `canton-srednjobosanski` |
 | SBK: education laws (MH-193) | `canton-srednjobosanski` |
