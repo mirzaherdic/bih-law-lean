@@ -817,10 +817,15 @@ import BihLaw.Findings.Bih0638
 import BihLaw.Findings.Bih0638CrossCheck
 import BihLaw.Findings.Bih0639
 import BihLaw.Findings.Bih0640
+import BihLaw.Findings.Bih0640CrossCheck
 import BihLaw.Findings.Bih0641
+import BihLaw.Findings.Bih0641CrossCheck
 import BihLaw.Findings.Bih0642
+import BihLaw.Findings.Bih0642CrossCheck
 import BihLaw.Findings.Bih0643
+import BihLaw.Findings.Bih0643CrossCheck
 import BihLaw.Findings.Bih0644
+import BihLaw.Findings.Bih0644CrossCheck
 
 /-!
 # BihLaw.Findings
