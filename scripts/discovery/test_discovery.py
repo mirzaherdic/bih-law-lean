@@ -841,6 +841,7 @@ class Answers(unittest.TestCase):
         ("fbih-vet-naknade-16", "čl. 16 tač. 2", "čl. 16 tač. 3"): "MH-714: the end-point question of BIH-0640 at 50 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-16", "čl. 16 tač. 3", "čl. 16 tač. 4"): "MH-714: the end-point question of BIH-0640 at 100 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-18", "čl. 18 tač. 2", "čl. 18 tač. 3"): "MH-714: the end-point question of BIH-0641 at 25 t; recorded in its explanation, not one by one",
+        ("zzh-zpu-50", "čl. 50 st. 2", "čl. 50 st. 3 tač. a"): "MH-218: recorded as BIH-0817, which also cites the Zakon o građenju čl. 46–47 (another act), so it is matched as related, not as a duplicate",
     }
 
     def test_no_new_candidates(self):

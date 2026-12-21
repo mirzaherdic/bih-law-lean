@@ -1,0 +1,132 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+ "act": "Zakon o prostornom uređenju",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+ "version": "the corpus text of 7/24 with the Zakon o izmjenama i dopunama 23/25 applied (not an official consolidated text; čl. 50 as 23/25 čl. 3 replaced it, in force 29. 10. 2025)",
+ "id": "zzh-zpu-50",
+ "module": "ZzhZpu50",
+ "title": "ŽZH Zakon o prostornom uređenju čl. 50 st. 1–3 tač. a: which body issues the location permit, by whether the work is planned in the area of several municipalities and whether it is a building for which the Ministry issues the building permit (Zakon o građenju čl. 47)",
+ "situation": {
+  "name": "LocationPermitRequest",
+  "doc": "A request for a location permit for an intervention in space (zahvat u prostoru) in Županija Zapadnohercegovačka that is not a mining or geological work of čl. 50 st. 3 tač. b, and for which the Ministry has not transferred its competence under čl. 50 st. 5, by whether the intervention is planned in the area of several municipalities (čl. 50 st. 2) and whether it is a building for which the Ministry issues the building permit (čl. 50 st. 3 tač. a, with the list of the Zakon o građenju čl. 47)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "vise",
+   "kind": "bool",
+   "name": "zahvat u prostoru koji se planira izvesti na području više općina",
+   "evidence": {
+    "article": "čl. 50 st. 2",
+    "quote": "za zahvate u prostoru koji se planiraju izvesti na području više općina"
+   }
+  },
+  {
+   "field": "ministarstvo",
+   "kind": "bool",
+   "name": "objekt za koji građevnu dozvolu izdaje Ministarstvo",
+   "evidence": {
+    "article": "čl. 50 st. 3 tač. a",
+    "quote": "za objekte za koje građevnu dozvolu izdaje Ministarstvo"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "IssuingBody",
+  "doc": "the body that issues the location permit: the city/municipal service on whose area the intervention is planned, the city/municipal service to which the request was submitted (in agreement with the services of the other units), or the Ministry",
+  "values": [
+   {
+    "ctor": "sluzbaPodrucja",
+    "label": "na čijem se području planira zahvat u prostoru"
+   },
+   {
+    "ctor": "sluzbaZahtjeva",
+    "label": "kojoj je podnesen zahtjev za izdavanje lokacijske dozvole"
+   },
+   {
+    "ctor": "ministarstvo",
+    "label": "Ministarstvo"
+   }
+  ]
+ },
+ "no_domain_why": "čl. 50 st. 1 is the general rule for every location permit ('ako ovim ili posebnim zakonom nije drugačije određeno'), so every request has a body by st. 1 unless an exception applies; a gap search over the two features would list no case st. 1 does not reach",
+ "rules": [
+  {
+   "cite": "čl. 50 st. 1",
+   "norm": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju#cl-50-1",
+   "given": [],
+   "when": [],
+   "out": "sluzbaPodrucja",
+   "evidence": "Lokacijsku dozvolu izdaje gradska odnosno općinska služba uprave nadležna za poslove prostornog uređenja na čijem se području planira zahvat u prostoru (u daljnjem tekstu: nadležna gradska odnosno općinska služba), ako ovim ili posebnim zakonom nije drugačije određeno.",
+   "unless": [
+    {
+     "field": "vise",
+     "is": true,
+     "cite": "čl. 50 st. 2",
+     "words": "Lokacijsku dozvolu za zahvate u prostoru koji se planiraju izvesti na području više općina izdaje nadležna gradska odnosno općinska služba, kojoj je podnesen zahtjev",
+     "reading": "st. 1 yields to what 'ovim ili posebnim zakonom' determines otherwise; st. 2 names the body for interventions planned in the area of several municipalities, so st. 1 governs the interventions in one municipality only"
+    },
+    {
+     "field": "ministarstvo",
+     "is": true,
+     "cite": "čl. 50 st. 3",
+     "words": "Iznimno od stavka (1) ovog članka Ministarstvo",
+     "reading": "st. 3 says expressly that it is an exception from st. 1 ('Iznimno od stavka (1)'), so st. 1 does not govern the buildings of st. 3 tač. a"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 50 st. 2",
+   "norm": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju#cl-50-2",
+   "given": [
+    [
+     "vise",
+     true,
+     "za zahvate u prostoru koji se planiraju izvesti na području više općina"
+    ]
+   ],
+   "when": [],
+   "out": "sluzbaZahtjeva",
+   "evidence": "Lokacijsku dozvolu za zahvate u prostoru koji se planiraju izvesti na području više općina izdaje nadležna gradska odnosno općinska služba, kojoj je podnesen zahtjev za izdavanje lokacijske dozvole, u suglasnosti s nadležnim službama ostalih jedinica lokalne samouprave na području kojih se planira zahvat u prostoru."
+  },
+  {
+   "cite": "čl. 50 st. 3 tač. a",
+   "norm": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju#cl-50-3-ta",
+   "given": [
+    [
+     "ministarstvo",
+     true,
+     "za objekte za koje građevnu dozvolu izdaje Ministarstvo"
+    ]
+   ],
+   "when": [],
+   "out": "ministarstvo",
+   "evidence": "a) za objekte za koje građevnu dozvolu izdaje Ministarstvo,"
+  }
+ ],
+ "readings": [
+  "Every situation is a request for a location permit for an intervention that is not a mining or geological work of st. 3 tač. b (another list, with the 25 ha bound and the reservation for works 'regulirani drugim propisima') and for which the Ministry has not used its power of st. 5 to transfer its competence for a single intervention; these restrictions apply to every rule alike.",
+  "Whether the intervention is planned in several municipalities and whether it is a building whose building permit the Ministry issues (the Zakon o građenju čl. 47 st. 1–2, e.g. a regional road, a power line of 35 to 220 kV, a regional gas pipeline) are yes/no features with the paragraphs' own words. The two cross: a regional road or a power line commonly runs through several municipalities, a sports aerodrome or a power plant of 10 MW may lie in one, and a local road may cross a municipal boundary.",
+  "The outcomes exclude each other for one location permit (Outcomes.exact): each paragraph names the one body that issues it ('izdaje'). st. 2 gives the permit to the city/municipal service to which the request was submitted, in agreement with the other services; st. 3 gives it to the Ministry, after the opinion of the competent city/municipal service.",
+  "st. 3 is an exception from st. 1 only ('Iznimno od stavka (1) ovog članka'); it names no exception from st. 2, and st. 2 names no exception for the buildings of st. 3. Both paragraphs stand in čl. 50 as 23/25 replaced it, so neither is later. Whether st. 2 is a part of the municipal competence of st. 1 that the exception of st. 3 reaches is a reading the text does not settle (as in BIH-0547, where the USK law excepted from one item only)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 50 st. 3 tač. b",
+   "quote": "za geološka istraživanja u svrhu eksploatacije mineralnih sirovina do 25 hektara",
+   "status": "unsupported",
+   "why": "mining and geological works are another list (hectares are not a unit the grid takes, and works 'regulirani drugim propisima' are excepted); not in the situation type"
+  },
+  {
+   "article": "čl. 50 st. 5",
+   "quote": "Ministarstvo može prenijeti nadležnost za izdavanje lokacijske dozvole nadležnoj gradskoj odnosno općinskoj službi",
+   "status": "unsupported",
+   "why": "a power of the Ministry for single interventions, which decides the body by its own act; transferred cases are left out of the situation type"
+  }
+ ],
+ "known": []
+}

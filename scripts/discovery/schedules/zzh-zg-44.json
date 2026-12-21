@@ -1,0 +1,111 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-gradjenju",
+ "act": "Zakon o građenju",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+ "version": "the corpus text of 7/24 with the Zakon o izmjenama i dopunama 23/25 applied (not an official consolidated text; čl. 44 st. 1 tač. i and st. 2 and čl. 55 are 7/24 text, 23/25 only added item s) and st. (9) to (11) to čl. 44)",
+ "id": "zzh-zg-44",
+ "module": "ZzhZg44",
+ "title": "ŽZH Zakon o građenju čl. 44 st. 1 tač. i with st. 2 and čl. 55 st. 1–2: whether a montage object may be built on a final location permit without a building permit or only on a building permit for temporary buildings, by whether it is up to 20 m2 and whether it is a temporary montage object",
+ "situation": {
+  "name": "MontageObject",
+  "doc": "A montage object (montažni objekt; a kiosk of finished construction among them) to be placed on a parcel, by whether it is a montage object or kiosk of finished construction of up to 20 m2 (čl. 44 st. 1 tač. i) and whether it is a temporary montage object (privremeni montažni objekt, čl. 55 st. 1)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "do20",
+   "kind": "bool",
+   "name": "montažni objekt ili kiosk gotove konstrukcije do 20 m²",
+   "evidence": {
+    "article": "čl. 44 st. 1 tač. i",
+    "quote": "za montažne objekte do 20 m² i kioske gotove konstrukcije do 20 m²"
+   }
+  },
+  {
+   "field": "privremeni",
+   "kind": "bool",
+   "name": "privremeni montažni objekt",
+   "evidence": {
+    "article": "čl. 55 st. 1",
+    "quote": "privremeni montažni objekti"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "PermitNeed",
+  "doc": "whether the object may be built on a final location permit without a building permit, or set up only on the basis of a building permit for temporary buildings",
+  "values": [
+   {
+    "ctor": "lokacijska",
+    "label": "nije potrebna"
+   },
+   {
+    "ctor": "privremena",
+    "label": "samo na temelju građevne dozvole za privremene građevine"
+   }
+  ]
+ },
+ "no_domain_why": "the general rule for building is čl. 43 st. 1 (outside); neither čl. 44 nor čl. 55 names a domain of montage objects it undertakes to decide in full, so a gap search here would only list the objects čl. 43 st. 1 governs",
+ "rules": [
+  {
+   "cite": "čl. 44 st. 1 tač. i",
+   "norm": "canton-zapadnohercegovacki/zakon-o-gradjenju#cl-44-1-ti",
+   "given": [
+    [
+     "do20",
+     true,
+     "za montažne objekte do 20 m² i kioske gotove konstrukcije do 20 m²"
+    ]
+   ],
+   "when": [],
+   "out": "lokacijska",
+   "evidence": "i) za montažne objekte do 20 m² i kioske gotove konstrukcije do 20 m²,"
+  },
+  {
+   "cite": "čl. 55 st. 2",
+   "norm": "canton-zapadnohercegovacki/zakon-o-gradjenju#cl-55-2",
+   "given": [
+    [
+     "privremeni",
+     true,
+     "Objekti iz stavka (1) ovog članka"
+    ]
+   ],
+   "when": [],
+   "out": "privremena",
+   "evidence": "Objekti iz stavka (1) ovog članka mogu se postavljati samo na temelju građevne dozvole za privremene građevine."
+  }
+ ],
+ "readings": [
+  "Every situation is a montage object (the subject both rules share: 'montažne objekte … i kioske gotove konstrukcije' in čl. 44 st. 1 tač. i, 'privremeni montažni objekti' in čl. 55 st. 1), so that is the situation type, not a feature; a kiosk of finished construction is taken with the montage objects, as čl. 44 st. 1 tač. i names them together.",
+  "The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 44 st. 1 tač. i names an area ('do 20 m²', for both montage objects and kiosks). No unit is converted. Temporariness is a yes/no feature with the words of čl. 55 st. 1 ('privremeni montažni objekti'); čl. 44 st. 1 tač. i names no duration, and čl. 44 st. 4 ('Za građevine i zahvate iz stavka (1) ovog članka koje su privremenog karaktera kao dokaz da investitor ima pravo graditi smatra se i ugovor o zakupu') shows that the works of st. 1 include works of a temporary character.",
+  "čl. 44 st. 1 says the building permit is not needed ('Građevna dozvola nije potrebna:') for the montage objects and kiosks of item i), and st. 2 says how they are built: 'Za građevine i zahvate iz stavka (1) ovog članka investitor može pristupiti građenju na temelju pravomoćne lokacijske dozvole.' The rule of item i) is cited on the item, its outcome read with st. 2 (a permission to build on the location permit alone).",
+  "čl. 55 st. 2 says the objects of st. 1 (buildings for fairs and public events and temporary montage objects) 'mogu se postavljati samo na temelju građevne dozvole za privremene građevine' ('samo': a prohibition of setting them up without that permit), which čl. 47 st. 2 gives to the Ministry ('kao i za privremene građevine iz članka 55. ovog Zakona').",
+  "The outcomes exclude each other for one object (Outcomes.exact): built on the location permit without a building permit, or set up only on a building permit for temporary buildings. Neither rule names the other as its exception: čl. 43 st. 1 excepts the cases of čl. 44 from the duty to have a building permit for 'Građenju nove građevine, rekonstrukciji, dogradnji, nadogradnji i sanaciji postojeće građevine', but čl. 55 st. 2 names no exception, and čl. 44 st. 1 tač. i names no exception for temporary objects."
+ ],
+ "outside": [
+  {
+   "article": "čl. 55 st. 1",
+   "quote": "građevine za potrebe sajmova i javnih manifestacija",
+   "status": "unsupported",
+   "why": "buildings for fairs and public events are another subject than montage objects (not in the situation type); no item of čl. 44 st. 1 names them"
+  },
+  {
+   "article": "čl. 43 st. 1",
+   "quote": "može se pristupiti samo na temelju pravomoćne građevne dozvole",
+   "status": "unsupported",
+   "why": "the general duty to have a building permit, with čl. 44 as its express exception ('i slučajevima iz članka 44. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 55, so it is not a value of this schedule"
+  },
+  {
+   "article": "čl. 54 st. 1",
+   "quote": "Privremene građevine i pripremni radovi za potrebe gradilišta",
+   "status": "unsupported",
+   "why": "temporary buildings for the needs of a construction site are another subject (the site of a building with its own permit); read by hand in the MH-218 leads file"
+  }
+ ],
+ "known": []
+}
