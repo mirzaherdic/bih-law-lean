@@ -1,0 +1,25 @@
+{
+  "title": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 43/09",
+  "source_urls": [
+    "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf"
+  ],
+  "fetched_at": "2026-12-21T07:23:14Z",
+  "consolidated": false,
+  "articles": 24,
+  "published": {
+    "issue": "43/09",
+    "date": "2009-06-02",
+    "source": "running header of the gazette pages (https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf)"
+  },
+  "notes": [
+    "Text: the gazette pages of Službeni glasnik BiH 43/09 (Utorak, 2. 6. 2009, pages 31-34), item 217, Croatian edition, as the University of Sarajevo posts them under 'Propisi' ('Okvirni zakon NIR BiH.pdf', linked from https://www.unsa.ba/index.php/o-univerzitetu/propisi/okvirni-zakon-o-osnovama-naucno-istrazivacke-djelatnosti-i-koordinaciji). The pages are set in the old Latin YU font CC-TimesRoman (yu_fonts.py: latin-yu), decoded with yu_font.decode. The copy holds the end of item 216, the whole Croatian edition of item 217 and the start of its Serbian edition (Cyrillic YU font Times-C); the Bosnian edition is not in it. sluzbenilist.ba gives no free text of 43/09 (the issue page lists titles only, the issue PDF needs a subscription), and the Parliamentary Assembly's page of the law (parlament.ba /law/LawDetails?lawId=890: Vijeće ministara BiH, adopted by the House of Representatives 29. 4. 2009 and the House of Peoples 20. 5. 2009, 'Broj službenog glasnika BiH 43/09') links no document. (MH-730)",
+    "Title: the Croatian edition's title as printed. The Bosnian edition's title, as the act list of 43/09 on sluzbenilist.ba and the Parliamentary Assembly name the law: 'Okvirni zakon o osnovama naučnoistraživačke djelatnosti i koordinaciji unutrašnje i međunarodne naučnoistraživačke saradnje Bosne i Hercegovine'. The start of the Serbian edition (čl. 1 to čl. 3 st. 2 tač. f) in the copy agrees with the Croatian text in substance.",
+    "Not used as the text: the retyped Bosnian text posted by the Ministry of Education of the Bosansko-podrinjski kanton Goražde (http://www.mo.bpkg.gov.ba/media/uploads_mo/2013/02/Okvirni-zakon-o-osnovama-naučno-istraživačke-djelatnosti-i-koordinaciji.pdf, linked from http://mo.bpkg.gov.ba/nauka/1482/nauka-page). It has the same 24 articles and signature (PSBiH, broj 358/09), but its wording differs from the gazette's editions (čl. 3 st. 1 'se ostvaruje na povezanosti osnovnih, primjenjenih i razvojnih istraživanja, osposobljavanjem' where the Serbian edition prints 'ostvaruje se povezivanjem osnovnih, primijenjenih i razvojnih istraživanja, kroz osposobljavanje'), and it hyphenates 'naučno-istraživačke'.",
+    "Paragraphs and list items were rebuilt from the line positions (scripts/corpus/state_research.py, paragraph_lines, the reading of state_medicines.py): the gazette sets paragraphs '(1)' and items 'a)' with a hanging indent, so a line starts a new paragraph at a label, after a line that ends short of the column edge, or at the first-line indent after a sentence end. The page headers were dropped.",
+    "Kept as printed: čl. 11 st. 1 tač. k 'znansveno-tehnološkoj' (for 'znanstveno-'), and čl. 12 'znanstvenotehnološke djelatnosti' where čl. 11 st. 1 tač. d names the same rulebook '… za obavljanje znanstvenoistraživačke djelatnosti'.",
+    "Words the typesetter letter-spaced, which the text layer gives in pieces, were joined (only the spaces inside the word removed; pieces as extracted): 'stu pa' (1×), 'pat ent' (1×), 'znanstvenoistra živačk' (2×), 'znanstve noistraživačk' (1×), 'konferen cijama' (1×)."
+  ]
+}

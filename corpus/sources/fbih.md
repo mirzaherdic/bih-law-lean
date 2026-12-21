@@ -547,3 +547,25 @@ intermediate certificate; its files are read without checking the chain (as `fbi
 | fbih | Pravilnik o izmjenama i dopunama Pravilnika o visini naknade … | 5/16 (22. 1. 2016), no. 107 | Ministry `…/Veterinarstvo-pravilnici/vet-prav516a.pdf` (gazette page 121) | Applied (čl. 3 alineja 2, 24 st. 2, new st. 3) |
 | fbih | Pravilnik o izmjenama Pravilnika o visini i načinu raspodjele sredstava … (title without 'naknade') | 62/21 (6. 8. 2021) | Ministry `https://fmpvs.gov.ba/wp-content/uploads/2021/08/vet-prav6221.pdf` (two gazette pages; the first cut by the crop box, the second holds the act in three languages) | Applied (čl. 27 alineja 2 deleted, čl. 28 replaced); čl. 3-4 change the forms, not applied. Not cited by the payment rulebook |
 | fbih | Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja | 55/12 (27. 6. 2012), no. 1213 | Ministry `…/Veterinarstvo-pravilnici/vet-prav5512.pdf` (gazette pages 76-, three languages; the Bosnian text agrees line for line with the copy in `vet-prav5512a.pdf`) | **Ingested** (MH-707) as published; the table of čl. 3 set back to its rows by the baselines of the page |
+
+## State framework law on scientific research (MH-730)
+
+No FBiH law on scientific research binds the cantons: none exists. The state framework law (Službeni glasnik BiH 43/09)
+is in `corpus/state/`; its record is in `corpus/sources/state.md` under the same title.
+- **Act lists.** Službene novine FBiH 2001–2026 were searched with gazette_toc.py: first `--match 'NAU.NOISTRA' --match
+  'ZNANSTVENOISTRA' --match 'NAU.NO-ISTRA' --match 'ZNANSTVENO-ISTRA' --match 'NAU.NOM RADU' --match 'NAU.NI RAD'`, then
+  on the same cache `--match '^ZAKON.*(NAUK|NAU.N|ZNANOST|ZNANSTVEN|ISTRA.IVA)' --match '^UREDB.*(NAUK|ZNANOST|NAU.N)'`.
+  2,459 issues were read on 2026-12-21; issues 2012/072, 2018/090, 2019/059, 2019/061 and 2022/004–005 are unchecked,
+  and the lists before 2001 are not free. They show no FBiH law on research. The only federal acts found are the
+  Government's decrees on federal science awards (66/20, 18/23, 32/26) and the Zakon o geološkim istraživanjima (9/10,
+  mining).
+- **Ministry work plan.** The Federal Ministry of Education and Science's three-year work plan 2025–2027 ('Trogodišnji
+  plan rada Federalnog ministarstva obrazovanja i nauke za period 2025-2027. godina', May 2024,
+  `https://fmon.gov.ba/Upload/Dokumenti/c9427a54-37a4-44cb-beea-508ac1b7224c_Trogodisnji%20plan%20rada%202025%202027_radna%20verzija.pdf`)
+  lists its legal framework. The list includes the state framework laws (among them 'Okvirni zakon o osnovama
+  naučno-istraživačke djelatnosti … („Službeni glasnik BiH“, broj: 43/09)') and no FBiH law on research. The plan also
+  schedules '4.16. Izrada Zakona o naučno-istraživačkom radu u Federaciji Bosne i Hercegovine' (IV kvartal 2025–2027,
+  result 'Izrađen nacrt Zakona o naučnoistraživačkom radu').
+- **Who regulates research.** The state framework law (čl. 21: the entities, cantons and Brčko District regulate by their
+  own laws what it leaves open) and the cantonal laws: USK 4/21 and TK 14/17 are in `corpus/`; ZDK 11/17 and KS 26/16 were
+  seen in the registers.

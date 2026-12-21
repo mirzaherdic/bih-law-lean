@@ -558,3 +558,14 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   'nadpolovična većina'), `reelections_max`, `period_months_min_exclusive`, `in_force_days_after_publication`. Provisions
   of 8/10, 7/11 and 13/24 carry 'inserted by' / 'as replaced by' / 'numbered … by' with the law's entry into force; the
   transitional čl. 42–44 carry the transitional period. Leads: `documentation/leads/mh-701-tk-university.md`.
+
+- The state framework law on scientific research (MH-730: Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti …
+  Bosne i Hercegovine, Službeni glasnik BiH 43/09, Croatian edition: 'Članak', 'stavak') uses `ministry (Ministarstvo
+  civilnih poslova BiH)`, `minister (ministar civilnih poslova BiH)`, `government (Vijeće ministara BiH)`, `council
+  (Vijeće za znanost BiH)` and `council member (Vijeće za znanost BiH)`, `entities, cantons and Brčko District (entiteti,
+  kantoni i Brčko Distrikt BiH)` where a duty falls on them as legal orders (čl. 12 st. 2, čl. 21), `competent research
+  ministry (ministarstva odgovorna za znanstvenoistraživačku djelatnost u entitetima, kantonima i Brčko Distriktu)` (čl. 14),
+  `research organisation (znanstvenoistraživačka organizacija)`, `project coordinator`; the proposers of čl. 10 st. 3 each
+  get a `competence` norm with `count`. The principles (čl. 3 st. 2), aims (čl. 7), the Council's competences (čl. 11
+  st. 1) and the co-financing plan's items (čl. 17 st. 2) are one norm per item; the results of research (čl. 5 st. 1)
+  one norm. Keys `count_members`, `count_president`, `count_per_year`, `count_per_year_min`.
