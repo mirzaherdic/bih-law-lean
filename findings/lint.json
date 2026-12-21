@@ -2111,5 +2111,24 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.Canton10ZakonOUnutarnjimPoslovimaKantona10.lint_00131",
   "found_in": "MH-233"
+ },
+ {
+  "id": "LINT-00132",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-prostornom-uredjenju",
+  "article": "čl. 37",
+  "quote": "članka 19. stavak 2. točka a) ovog Zakona",
+  "target": "čl. 19 st. 2 tač. a",
+  "target_act": "canton-10/zakon-o-prostornom-uredjenju",
+  "target_article": "čl. 19",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "letter",
+   "label": "a"
+  },
+  "evidence": "canton-10/zakon-o-prostornom-uredjenju čl. 19 st. 2 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOProstornomUredjenju.lint_00132",
+  "found_in": "MH-235"
  }
 ]
