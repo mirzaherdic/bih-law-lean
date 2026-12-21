@@ -2,7 +2,11 @@
 
 Records of the sources of particular acts of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (`canton-zapadnohercegovacki`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## ŽZH: education laws (MH-211)
+## ŽZH: education, health (MH-211, MH-213)
+
+One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (as for HNK, MH-206); each issue's record is a subsection.
+
+### ŽZH: education laws (MH-211)
 
 Roadmap phase 5, Zapadnohercegovački kanton, education. Recipe: `scripts/corpus/zzh_education.py` (reader
 `scripts/corpus/zzh_reader.py`, glyph table `scripts/corpus/outline_glyphs/zzh-narodne-novine-education.json`). Searched
@@ -55,3 +59,66 @@ hyphen joins a compound, listed per act in the notes.
 For the higher education law the Ministry posts the 10/09 file alone; the later education laws it posts do not cite
 it with amendments, and a web search found no amending act. The gazette's lists of acts were not available (login), so
 neither check covers the gazette's registers; the 2025–2026 issues were not read.
+
+### ŽZH: health care laws (MH-213)
+
+Roadmap phase 5, Zapadnohercegovački kanton, health. Recipe: `scripts/corpus/zzh_health.py`; edit list
+`scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-zdravstvenoj-zastiti.json` (36 edits). Searched on
+2026-12-20.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o zdravstvenoj zaštiti | Narodne novine Županije Zapadnohercegovačke 3/13 of 8. 2. 2013 (item 27, pp. 38–73; Assembly, 8. 2. 2013, Broj: 01-02-1-XXIV-136/13); Zakoni o izmjenama i dopuni / dopunama 21/17 (item 481, Broj: 01-02-1-XXVIII-1218/17), 23/20 (item 372, Broj: 01-02-1-XVIII-868/20), 19/22 (item 469, Broj: 01-02-1-XXX-696/22) | **Ingested**, the three amending laws applied by amend.py; 209 articles (čl. 61a inserted, čl. 202 deleted), 994 norms. It ended the application of the earlier law 7/99 (čl. 207; not ingested) |
+| Zakon o ljekarničkoj djelatnosti | 6/21 of 31. 3. 2021 (item 195, pp. 370–382; Assembly, 31. 3. 2021, Broj: 01-02-1-XXII-336/21) | **Ingested**, as published (no amending law); 69 articles, 328 norms |
+| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | adopted 20. 10. 2023 (11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws adopted 23. 1. 2025 (20th session); gazette numbers not read | Not ingested: laws on single health institutions whose gazette text was not found on a free official site (the Assembly posts only the proposals; the Ministry, the Zavod za javno zdravstvo and the insurance institute do not list them); filed as MH-796 |
+| Zakon o zdravstvenom osiguranju (cantonal) | on the insurance institute's site (zzozzh.com, 'Zakoni': 'ZAKON-O-ZDRAVSTVENOM-OSIGURANJU-sa-izmjenama.pdf') | Not ingested: health insurance, not health care (as MH-168, MH-177 left the cantonal insurance laws) |
+
+**Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
+(`skupstina-zzh.ba`); its archive ('E - Narodne novine', `/NarodneNovineApp/nn.aspx`) needs a subscriber's login. The
+**Ministry of Health, Labour and Social Welfare** (Ministarstvo zdravstva, rada i socijalne skrbi ŽZH,
+`https://mzrss-zzh.com`, Joomla) posts the sector's acts on its page 'Propisi' (`/index.php/propisi1`), grouped by sector
+('Sektor zdravstva → Zakoni ŽZH', 'Pravilnici ŽZH', 'Mrtvozorstvo'; 'Sektor rada', 'Sektor socijalne skrbi'), each file
+under `/propisi/sektor-zdravstva/zakoni-zzh/<file name>` (file names with spaces and diacritics, URL-encoded). Its health
+laws: the Zakon o zdravstvenoj zaštiti 3/13 and its three amending laws, and the Zakon o ljekarničkoj djelatnosti 6/21;
+its rulebooks are the canton's pharmacy rulebook and its amendments and the federal rulebook on examining the dead
+(not ingested). The insurance institute (`zzozzh.com`, WordPress, page 'Zakoni') posts the same 3/13 issue, the
+federal health laws and the cantonal Zakon o zdravstvenom osiguranju; the Zavod za javno zdravstvo (`zjz-zzh.ba`,
+'Propisi') posts federal and older laws only.
+
+**Files read** (SHA-256 checked in the recipe; read 2026-12-20):
+
+- `Zakon o zdravstvenoj zaštiti ZZH 3-13.pdf` (590 659 bytes, SHA-256
+  `c251f6fdf2884397404e2755480ba5a3425f1a5ac033c6661916aa5add6442e1`): the whole issue 3/13 (masthead 'GODIŠTE XVIII,
+  BROJ 3. ŠIROKI BRIJEG 8. VELJAČE 2013.'), the law on pp. 38–73;
+- `Zakon o zdravstvenoj zaštiti ZZH 21-17.pdf` (188 226 bytes, `5ff7f2a28658937e0b219659e2eb9b10d17814c8ca672c7f1a549f386dbb6d4d`):
+  pp. 1049–1050 of 21/17 (24. 11. 2017; the end of item 480, item 481, items 482–483);
+- `Zakon o zdravstvenoj zaštiti ZZH 23-20.pdf` (188 478 bytes, `1b833d87c3a47d50cf106fd8c05b8d236bf6057c396d02878a7e876f229b293a`):
+  pp. 594–595 of 23/20 (18. 9. 2020; the end of item 371, item 372, the start of item 373 drawn inside it);
+- `Zakon o zdravstvenoj zaštiti ZZH 19-22.pdf` (278 846 bytes, `568ed6725c51f00df0071b2a39ec14e56df04500141467a5a8a2e87123d32932`):
+  pp. 1020 ff. of 19/22 (8. 7. 2022; items 468–470);
+- `Zakon o ljekarničkoj djelatnosti.pdf` (17 110 881 bytes, `73ed2fffd28313e9e1be53a96e9ee78c0bd71d77d9e0108d635f02bc9b3182fe`):
+  the whole issue 6/21 (316 pages, masthead 'GODIŠTE XXVI, BROJ 6. ŠIROKI BRIJEG 31. OŽUJKA 2021.'), the law on pp.
+  370–382.
+
+**The issues' text layer.** Two columns of 10-point text with ToUnicode, running header 'STRANICA N - BROJ N …' /
+'NARODNE NOVINE' / 'Ž U P A N I J E Z A P A D N O H E R C E G O V A Č K E'. Each list item's label ('a)', 'b)', …) is drawn
+after the item's first line on the same baseline, so `pdf_text` reads it as a line of its own after that line; the recipe
+puts it back in front (449 labels in 3/13, 322 in 6/21). The item number above each act's enacting clause is a bare number
+in the margin that `pdf_text` drops as a page number, so the recipe cuts each act from its title. Paragraph and point
+numbers cited at the start of a line ('iz stavka' / '(1) ovoga članka', 'točka a) i' / 'c) ovoga Zakona', 'iz članka' /
+'77. stavak (3)') are rejoined to the line before. The issues divide no word at a line end; every line-end hyphen joins a
+compound (14 in 3/13, 3 in 6/21, 1 in 21/17). Words printed without a space ('kojuna', 'točkac)', 'članka59.' in 6/21)
+have no space glyph and no gap in the text layer and are kept as printed; the only gaps between 0.1 and 0.2 em are the
+letter-spaced first lines of the enacting clauses.
+
+**Amendment check.** Each amending law of the Zakon o zdravstvenoj zaštiti cites those before it ('3/13 i 21/17' in 23/20,
+'3/13, 21/17 i 23/20' in 19/22). The Assembly's site was read for later ones: its pages 'Poziv na sjednice' (61 session
+invitations, 20. 11. 2018 to 16. 12. 2026), 'Priopćenja' (58), 'Zapisnici sa sjednica' (47) and 'Izvješća o radu Skupštine'
+(the work reports for 2020, 2021, 2022, 2023 and 2025; none for 2024), listed through the pages' 'load more' postback and
+read as text (`Opsirnije.aspx?id=N`). They show the 2020 and 2022 amending laws adopted (sessions 18 and 30), the
+pharmacy law adopted on 31. 3. 2021 (session 22; withdrawn from the agenda of session 18 in September 2020, and a motion to withdraw it again rejected), and, in the work report for 2025, a 'Zakon o
+izmjenama i dopunama Zakona o zdravstvenoj zaštiti' and a 'Zakon o izmjenama i dopunama Zakona o ljekarničkoj djelatnosti'
+among the Ministry's planned laws, both 'Nije razmatrano' (not considered). No later amending law of either act. The
+gazette's own lists need a login and were not read; decisions of the Constitutional Court of the Federation published only
+in Službene novine FBiH were not searched. The same pages show the five health institution laws of 2023 and their 2025
+amendments (table above).

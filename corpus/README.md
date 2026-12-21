@@ -333,6 +333,7 @@ file is in exactly one place.
 | The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452… | `notes/canton-unsko-sanski.md` |
 | The ZDK health care laws (MH-177; the Zakon o uvjetima koje treba ispunjava… | `notes/canton-zenicko-dobojski.md` |
+| The ŽZH health care laws (MH-213; the Zakon o zdravstvenoj zaštiti, Narodne… | `notes/canton-zapadnohercegovacki.md` |
 | The BPK Zakon o prostornom uređenju i građenju (MH-190; the official consolidated text 7/13 with 16/13, 6/15, 7/17,… | `notes/canton-bosansko-podrinjski.md` |
 | The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199; 11/14 and 10/14, each with its amending law 1/25… | `notes/canton-srednjobosanski.md` |
 | The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
