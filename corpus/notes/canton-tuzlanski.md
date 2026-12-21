@@ -188,3 +188,41 @@ Acts: `canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzla
   prints pay provisions. čl. 11 st. (4) (criminal police, 35%, 8/26) and čl. 11 st. (1)–(3) are separate grounds; the text
   does not say whether they add up. čl. 16 and 21 st. (4) define their family member by čl. 22.
 
+
+## Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (MH-740)
+
+Acts: `canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina`
+
+- The official consolidated text 3/26 (Croatian text, with Bosnian words of the amending laws kept: 'rekonstruisana',
+  'izdato', 'dejstvo') numbers its paragraphs '(1)' and its lists 'a)' (čl. 7 st. (3), čl. 8, čl. 17: `tač. a` …); čl. 7
+  st. (1) lists two documents with dashes (one norm per indent on the paragraph, "(indent 1)", "(indent 2)"); čl. 28 lists
+  the eleven consolidated laws '1.' to '11.' (one norm and a `covered` record). čl. 2 prints its four definitions as
+  unnumbered lines of one paragraph: four norms on `čl. 2` (`#cl-2`, `#cl-2.2` …), "(definition N)" at the start of
+  `action`. čl. 8 (the conditions of legalisation) is a `definition` norm on the article and one per item.
+- Addressees, with the MH-172 words above: `Ministry or competent municipal/city authority (Ministarstvo odnosno nadležni
+  općinski/gradski organ uprave)` (the cantonal Ministarstvo prostornog uređenja i zaštite okolice, čl. 4, or the
+  municipal/city authority, as the text names both nearly everywhere); `competent authority (Ministry or competent
+  municipal/city authority)` where a passive provision names no body ('Neće se legalizirati …', čl. 3; čl. 9 st. (1),
+  10, 17); `owner of the illegally built building (vlasnik bespravno izgrađene građevine)`; `party` (appeals, čl. 13;
+  the applicant, čl. 15 st. (1), 21 st. (4)); `competent inspection (nadležna inspekcija)`; `service providers (pravni
+  subjekti ovlašteni za pružanje usluga)` (connections to electricity, water, sewerage, čl. 6); `minister of spatial
+  planning and environmental protection`, `mayor or municipal head (općinski načelnik/gradonačelnik)`, `government (Vlada
+  Kantona)`, `municipal/city council (općinsko/gradsko vijeće)`; the fined `legal person (pravna osoba)`, `responsible
+  person in the legal person (odgovorna osoba kod pravne osobe)` and `natural person (fizička osoba)` (čl. 22, 23: one
+  `prohibition` per paragraph, `fine_min_km` / `fine_max_km`).
+- Value keys besides the usual: `deadline_date` ("2026-12-31", the request for legalisation, čl. 5 st. (1)); `cutoff_date`
+  ("1974-06-01", the buildings built before 1 June 1974, čl. 7 st. (5), 8 tač. d), 14 st. (5)); `cutoff_orthophoto_year`
+  (2022: buildings begun or built before the orthophoto images of FBiH of 2022 were made, čl. 3 st. (1), 6 st. (3), 24
+  st. (2)); `applies_from_date` ("2026-02-26", čl. 29).
+- No validity conditions: the amending laws the text consolidates were not read, so no norm says which law wrote its
+  provision. čl. 25 and 26 count from the entry into force of the amending law 5/08 (`deadline_from`), not read.
+- For the candidate stage: čl. 5 st. (1) sets the deadline for requests at 31. 12. 2026 (with fines for a legal person
+  that misses it, čl. 22, and a dismissal as untimely, čl. 5 st. (4)); čl. 3 st. (1) and 24 st. (2) use the 2022
+  orthophoto images as the cut-off, while čl. 6 st. (3) still allows, 'until the orthophoto images are finally published',
+  a confirmation that the building was begun 'before the day this law entered into force' (words of an earlier amending
+  law, its day not stated in the text). čl. 9 st. (1) cites 'članka 8. stavak (1) točke a), c) i d)' though čl. 8 has no
+  numbered paragraph (scripts/lint reads '(1)' of an article with one unnumbered paragraph as that paragraph and reports
+  nothing). čl. 6 st. (3) cites the FBiH Zakon o upravnom postupku as '2/98 i 48/99', and čl. 13 st. (3) the Zakon o
+  upravnom postupku without a gazette. čl. 27 refers questions the law does not regulate to the Zakon o prostornom
+  uređenju i građenju (`canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju`), whose own provisions on illegal
+  building and removal apply to buildings not legalised (čl. 5 st. (5)).

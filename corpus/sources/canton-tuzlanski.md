@@ -369,3 +369,39 @@ Quirks:
   line end.
 - 16/22's masthead prints 'IZDANJE NA BOSANSKOM ЈЕZIKU' with a Cyrillic 'Ј' and 'Е' (kept in `published`).
 - 8/26's čl. 2 also changes čl. 13 st. (1) ('30%' → '50%'), which MH-170's note did not mention.
+
+## Tuzlanski kanton: Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (MH-740)
+
+Follow-up of MH-172. Recipe: `scripts/corpus/tk_legalization.py` (reads the issue with `tk_education.py`'s layout
+functions); no edit list (an official consolidated text with no later amending law). Searched on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (prečišćeni tekst; Legislative Commission, 13. 2. 2026, Broj: 02-02-95-2/26) | Službene novine TK 3/26 (item 260, pp. 261–265, Croatian text, 26. 2. 2026); it covers 3/06, 1/07, 5/08, 10/11, 7/17, 11/18, 8/20, 10/21, 16/22, 17/23 and 5/25 (its čl. 28) | **Ingested** as published (official consolidated text); 29 articles, 87 norms |
+
+File: `https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_3-2026.pdf`, downloaded from the
+Assembly's site on 2026-12-21 (SHA-256 `ec0710c7feca1885190fe201ef4ba1ea626a7e4eed04966b23d117b6002df7cf`); the
+Wayback Machine's capture of the same URL (`https://web.archive.org/web/20260520042410id_/…`), which the issue named,
+is the same file byte for byte. The site, which answered with its ALTCHA 'Security Check Required' page on 2026-12-20
+(MH-172, MH-731, MH-737), answered normally on 2026-12-21 (its page 'Službene novine TK' lists 1/26 to 14/26 for 2026).
+
+How the version was found: MH-172's search of the chronological registers 2006–2025 (the law and ten amending laws;
+1/07, which čl. 28 lists, was not among the register entries MH-172 noted) and the consolidated text's own list
+(čl. 28). The issues 1/26–14/26, all downloaded from the Assembly's site on 2026-12-21, were read in full text and
+searched for 'legalizac', 'легализац', 'bespravno izgr' and 'бесправно изгр': only 3/26 holds the law; 4/26 (programmes
+of housing aid naming the 'komisija za legalizaciju'), 5/26 (a 'rješenje o legalizaciji' of weapons) and 6/26 (a
+school's 'provođenje postupka legalizacije' in a budget table) mention the word otherwise. The laws the issues' tables of
+contents list (2/26 items 134–136, 3/26 items 257–260, 7/26 item 511, 8/26 items 532, 533, 537, 10/26 items 693, 694)
+include no other law on legalisation. 2/26, which MH-172 could not open (cut capture), opened from the site. Not read:
+the amending laws themselves (the consolidated text is official), the issues after 14/26 (not posted on 2026-12-21).
+
+Quirks:
+- The first page of 3/26 prints no masthead in its text layer (no image either); the date is the running head of the
+  act's pages ('SLUŽBENE NOVINE TUZLANSKOG KANTONA Četvrtak, 26.02.2026. god.'), and the edition is not stated in the
+  text layer (the issue's acts are in Croatian).
+- The layout step joins the title's lines and the first division title 'I. Opće odredbe' into one line: the recipe
+  checks the printed lines and gives čl. 1 and 2 that `part`. It breaks čl. 7 st. (2) before '8. i 9. ovog zakona',
+  which would read as a list item '8.' (`rejoin`); four other breaks (čl. 6 st. (3), 9 st. (2), 21 st. (2), 26) are
+  rejoined by tk_education's rules. The text of articles.jsonl equals the issue's text word for word from 'I. Opće
+  odredbe' to the end of čl. 29.
+- čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
