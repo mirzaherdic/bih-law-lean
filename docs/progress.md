@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-21 · MH-232 · Kanton 10 health care candidate search: 13 candidates (BIH-0875–0887) in the Zakon o zdravstvenoj zaštiti 11/05, 10/22, within the act and against the FBiH Zakon o zdravstvenoj zaštiti; record mh-232, leads mh-232-hbz-health; certify batches MH-829–831
 - 2026-12-21 · MH-230 · Kanton 10 education candidate search: 13 candidates BIH-0862 to BIH-0874 (primary 3, secondary 2, higher 8, the higher ones twins of ŽZH BIH-0790 to 0797), schedules k10-os-50 and k10-ss-83 (no overlap; run.py reads 'predmet' counts and 'upućuje se'), check_findings accepts 'canton:10', record mh-230
 - 2026-12-21 · MH-233 · Kanton 10 internal affairs laws ingested from Narodne novine HBŽ 11/23 (InDesign text layer, the gazette's OCR-source slips kept as printed; scripts/corpus/hbz_internal_affairs.py): Zakon o unutarnjim poslovima Kantona 10 (89 articles, 494 norms) and Zakon o policijskim službenicima Kantona 10 (136 articles, 913 norms), full paragraph and item coverage; no amending act in 1/24–10/25; 2 lint entries (LINT-00130, LINT-00131); follow-up MH-828 (police pay and civil service laws)
 - 2026-12-21 · MH-231 · Ingested and extracted the Kanton 10 / Hercegbosanska županija Zakon o zdravstvenoj zaštiti (Narodne novine HBŽ 11/05 with 10/22 applied, recipe scripts/corpus/hbz_health.py): 142 entries, 642 norms, 312/312 paragraphs linked; 10 lint entries (LINT-00120 to LINT-00129); the canton's only health care law (tables of contents of every free issue 12/05–10/25 searched)

@@ -1,0 +1,214 @@
+{
+  "issue": "MH-232",
+  "kind": "sweep",
+  "title": "Kanton 10: find candidates in health care — the Zakon o zdravstvenoj zaštiti (Narodne novine HBŽ 11/05, 10/22), within the act and against the FBiH Zakon o zdravstvenoj zaštiti (46/10, 75/13) and the federal Pravilnik 5/20, 1/26",
+  "date": "2026-12-21",
+  "acts": [
+    {
+      "dir": "canton-10/zakon-o-zdravstvenoj-zastiti",
+      "fingerprint": "d879b50f5770ed64de698eb589fb61486199f167e8705258fae64bb27dae4852",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "found",
+        "whole_act": true,
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 1–141 (all)"
+        ],
+        "findings": [
+          "BIH-0875",
+          "BIH-0876",
+          "BIH-0877",
+          "BIH-0878",
+          "BIH-0879",
+          "BIH-0880",
+          "BIH-0882",
+          "BIH-0883",
+          "BIH-0884",
+          "BIH-0885",
+          "BIH-0886",
+          "BIH-0887"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "Ordinary pairwise reading, definitions, scope and transitional articles first (čl. 1, 4 st. 3, 5, 33 st. 1, 38 st. 2, 72, 75, 77, 78, 81, 87; čl. 135–141). Every entry read in full, within the act and against the FBiH Zakon o zdravstvenoj zaštiti 46/10, 75/13 (čl. 1, 35–39, 47, 49–77, 96–100, 134–136, 137–161, 162–180, 181–190, 191–210, 221–249) and the federal Pravilnik 5/20, 1/26 čl. 149; the Posavski, ŽZH and TK health searches used as a map. Found: municipal board composition (BIH-0875), dismissal body (BIH-0876), internship of Bologna graduates (BIH-0877), suspension of private practice against its offence (BIH-0878), epidemiological autopsy against the waiver (BIH-0879), waiver against the federal 24-hour autopsy (BIH-0880), coroners' appointing body (BIH-0882), specialisation approval body (BIH-0883), general hospital without paediatrics (BIH-0884), municipal hospitals (BIH-0885, a contrario), unsupervised nursing (BIH-0886), disjoint fine ranges (BIH-0887). About 40 leads dropped with reasons in the leads file, among them the director's qualification (bars add up, as MH-541), foreign private practitioners and the private-practice bans (settled by čl. 92 st. 1 'i važećim propisima'), consents (cumulative), chambers and inspection. Not compared, not in corpus: FBiH Zakon o prekršajima, Zakon o pravima pacijenata, the mental-health law, 29/97, the federal regulations on specialisations and health management, the cantonal Zakon o zdravstvenom osiguranju 12/05."
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "unsupported",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 33 st. 2–5",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 79",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 104",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 123"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "The act's small categories: founders against kinds of institution (čl. 33), level of education against internship length (čl. 79), activities barred from private practice (čl. 104), chambers by professional title (čl. 123, triage's finite lead). Each provision sorts its categories alone (one rule per category, so nothing inside the act can overlap); the collisions are with the federal counterparts (FBiH čl. 53, 142, 51/178, 221), and one schedule holds one act of one legal order. No schedule written, not searched with a tool; read by hand (leads file): BIH-0885 and BIH-0877 recorded, čl. 104 settled by čl. 92 st. 1, chamber memberships not exclusive."
+      },
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 1–32, 34–78, 80–103, 105–141"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "The rest holds no yes/no features or small categories that sort cases into fixed values: its lists name measures, rights, tasks, powers and grounds (čl. 6, 15, 19, 21, 24, 43a, 47 st. 2, 69, 102, 111–114, 125), each read under semantic."
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "unsupported",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 127 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 127 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 128",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 129",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 130"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "Fine ranges are outcomes (lower and upper bounds in KM for one conduct), not thresholds sorting cases, and their pairs with FBiH čl. 225–230 span two legal orders; no schedule takes them. Read by hand: the institution's ranges are disjoint from the federal ones (BIH-0887), the responsible person's meet at 500 KM, the private practitioner's and the health worker's overlap."
+      },
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 27, 43 st. 9, 45 st. 2, 7–9, 46 st. 3, 74, 79, 84, 88 st. 1–2, 100 st. 1, 102 st. 1, 110 st. 2–3, 120, 132–134, 136, 138, 140"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "Triage: 10 groups, none eligible; each period, count or age stands in one provision with one rule (čl. 45 term four years, 46 six months, 51 three members, 74 six months, 84, 88 age 35 and two years, 100 30 working days, 102 six months and three months, 120 24–48 hours). No two rules of the act sort one measure, so a grid has nothing to compare; the cross-order pairs (internship length, burial hours, notice days) were read under semantic."
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "found",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 127 st. 1 alineja 6",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 33 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 61",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 127 st. 1 alineja 4, 8, 11",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 127 st. 3",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 88 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 102 st. 1"
+        ],
+        "findings": [
+          "BIH-0881"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "command": [
+          "python3 scripts/bulk/reading_leads.py --text corpus/canton-10/zakon-o-zdravstvenoj-zastiti"
+        ],
+        "note": "Every joined condition and every reference that is part of a condition read. Found: alineja 6 'suprotno odredbi članka 47. federalnog Zakona', on the dynamic reading of 'federalni Zakon' (46/10 čl. 47 is alternative medicine), as BIH-0578 (BIH-0881). Not dead: čl. 61 (wrong reference to čl. 55, the prohibition reaches more, not nothing), alineja 4 (no consent duty in the cited articles, but the conduct can occur), alineja 8 and st. 3 (the bracket names an institutions' duty; the conduct can occur), čl. 88 st. 1 (age under 35 with two years of work: can hold), čl. 102 st. 1 alineja 4 (loss of citizenship: a foreigner never had it, a citizen can lose it). The exclusive-and lead čl. 33 st. 1 ('Federacija ..., Županija, općina te ... osobe') lists founders as alternatives."
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 132 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 133 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 134 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 136 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 138",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 140 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 43 st. 9",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 45 st. 2, 7",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 27 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 110 st. 3"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "command": [
+          "python3 scripts/bulk/reading_leads.py --text corpus/canton-10/zakon-o-zdravstvenoj-zastiti"
+        ],
+        "note": "The six deadlines counted from entry into force are 11/05 text (reading_leads: none amended), so they ran from 28. 12. 2005 and were meetable; 10/22 inserted only event-based terms (public announcement 60 days before a mandate ends, čl. 43 st. 9, 45 st. 2; 24 months from appointment, čl. 45 st. 7; acting director up to six months, čl. 46 st. 3), all meetable. čl. 27 st. 2 (three days for the director's decision) is short, not impossible; čl. 45 st. 7 depends on whether the federally organised education is offered, a fact (leads file). No duty requires a document issued only later."
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 1 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 4 st. 3",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 5",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 33 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 57 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 72 st. 2, 4",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 75",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 77",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 78 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 87"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-zdravstvenoj-zastiti"
+        ],
+        "note": "definitions.py: 1 definition (čl. 57 st. 2, supply of medicines), 7 aliases, no circle, no same-scope pair. Read by hand beyond the tool: health care (čl. 1 st. 2), health worker and associate (čl. 75, 77), internship (čl. 78 st. 2), on-call and standby (čl. 72 st. 2, 4), specialisation (čl. 87): one definition each, no circle. 'ministarstvo zdravstva' (čl. 4 st. 3) is the cantonal ministry; 'federalni Zakon' (čl. 33 st. 1) is named by title only, whose static or dynamic reading is a question of reference (BIH-0881), not of a definition no meaning satisfies."
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 1 st. 1",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 39 st. 2",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 43–47",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 109–116"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "command": [
+          "python3 scripts/bulk/reading_leads.py --text corpus/canton-10/zakon-o-zdravstvenoj-zastiti"
+        ],
+        "note": "Express domain: čl. 1 st. 1 ('načela, način organizacije i provedbe zdravstvene zaštite'), very wide. Matters it names without an outcome in the act are governed by the federal framework law or subsidiary rules: the rješenje on conditions for canton-owned institutions (čl. 39 st. 2 names only čl. 33 st. 3–5; FBiH čl. 57 st. 3), appeals against inspectors and ministry decisions (FBiH čl. 202, ZUP), leasing (FBiH čl. 134–136). So no gap."
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 43, 43a, 45, 46 (10/22)",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 135–141"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "One cantonal version read: 11/05 (in force 28. 12. 2005) with 10/22 (čl. 43, 43a, 45, 46 replaced or inserted, čl. 44 deleted; applies from 21. 9. 2022). Its transitional duties (čl. 136–140) are spent. The federal law 46/10 applies since 10. 8. 2010 (75/13 changed only čl. 53 st. 5) and the Pravilnik since 5/20 (1/26 changes from 2027 do not touch čl. 149). Every recorded pair governs together from 10. 8. 2010 (BIH-0875 from 21. 9. 2022; BIH-0885 with the 75/13 wording of čl. 53 st. 5): no pair with windows that do not meet. Lex posterior does not order two legal orders. Federal transitional clauses read: čl. 243 (health-management condition, leads file), čl. 245 (coroners, BIH-0882), čl. 247 st. 4 (specialisations, a doubt in BIH-0883), čl. 248 (29/97 ends, BIH-0881)."
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "unsupported",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 43 st. 2, 5",
+          "Zakon o zdravstvenoj zaštiti HBŽ 11/05, 10/22 čl. 51 st. 2"
+        ],
+        "evidence": [
+          "documentation/leads/mh-232-hbz-health.md"
+        ],
+        "note": "Triage's composition leads: the board of five (čl. 43 st. 2, 10/22) with equal representation of both sexes (st. 5) against FBiH čl. 64 st. 4–5 and 10; the private board of at least three (čl. 51 st. 2). No Collective/Shares module written, so the tool did not search them. Read: for canton-owned institutions the quotas agree (3 + 2) and each floor fits; for municipal ones the totals differ (5 against 3), a pairwise conflict recorded as BIH-0875; equal representation is an open term no tool takes; the private board has no federal composition rule."
+      }
+    ]
+  }
+}
