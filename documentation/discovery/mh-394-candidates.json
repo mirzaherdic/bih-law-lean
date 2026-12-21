@@ -8796,6 +8796,112 @@
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
+    },
+    {
+      "schedule": "zzh-zg-44",
+      "pair": [
+        "čl. 44 st. 1 tač. i",
+        "čl. 55 st. 2"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "do20": true,
+          "privremeni": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZg44",
+        "theorem": "BihLaw.Discovery.ZzhZg44.genuine_c44_1_i_c55_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ŽZH Zakon o građenju čl. 44 st. 1 tač. i with st. 2 and čl. 55 st. 1–2: čl. 44 st. 1 tač. i and čl. 55 st. 2 both apply at  (do20 = true, privremeni = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o građenju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+            "article": "čl. 44 st. 1 tač. i",
+            "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+            "quote": "i) za montažne objekte do 20 m² i kioske gotove konstrukcije do 20 m²,"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o građenju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+            "article": "čl. 55 st. 2",
+            "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+            "quote": "Objekti iz stavka (1) ovog članka mogu se postavljati samo na temelju građevne dozvole za privremene građevine."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zg-44: at  (do20 = true, privremeni = true) both čl. 44 st. 1 tač. i and čl. 55 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a montage object (the subject both rules share: 'montažne objekte … i kioske gotove konstrukcije' in čl. 44 st. 1 tač. i, 'privremeni montažni objekti' in čl. 55 st. 1), so that is the situation type, not a feature; a kiosk of finished construction is taken with the montage objects, as čl. 44 st. 1 tač. i names them together. The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 44 st. 1 tač. i names an area ('do 20 m²', for both montage objects and kiosks). No unit is converted. Temporariness is a yes/no feature with the words of čl. 55 st. 1 ('privremeni montažni objekti'); čl. 44 st. 1 tač. i names no duration, and čl. 44 st. 4 ('Za građevine i zahvate iz stavka (1) ovog članka koje su privremenog karaktera kao dokaz da investitor ima pravo graditi smatra se i ugovor o zakupu') shows that the works of st. 1 include works of a temporary character. čl. 44 st. 1 says the building permit is not needed ('Građevna dozvola nije potrebna:') for the montage objects and kiosks of item i), and st. 2 says how they are built: 'Za građevine i zahvate iz stavka (1) ovog članka investitor može pristupiti građenju na temelju pravomoćne lokacijske dozvole.' The rule of item i) is cited on the item, its outcome read with st. 2 (a permission to build on the location permit alone). čl. 55 st. 2 says the objects of st. 1 (buildings for fairs and public events and temporary montage objects) 'mogu se postavljati samo na temelju građevne dozvole za privremene građevine' ('samo': a prohibition of setting them up without that permit), which čl. 47 st. 2 gives to the Ministry ('kao i za privremene građevine iz članka 55. ovog Zakona'). The outcomes exclude each other for one object (Outcomes.exact): built on the location permit without a building permit, or set up only on a building permit for temporary buildings. Neither rule names the other as its exception: čl. 43 st. 1 excepts the cases of čl. 44 from the duty to have a building permit for 'Građenju nove građevine, rekonstrukciji, dogradnji, nadogradnji i sanaciji postojeće građevine', but čl. 55 st. 2 names no exception, and čl. 44 st. 1 tač. i names no exception for temporary objects. Not modelled: čl. 55 st. 1 (buildings for fairs and public events are another subject than montage objects (not in the situation type); no item of čl. 44 st. 1 names them); čl. 43 st. 1 (the general duty to have a building permit, with čl. 44 as its express exception ('i slučajevima iz članka 44. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 55, so it is not a value of this schedule); čl. 54 st. 1 (temporary buildings for the needs of a construction site are another subject (the site of a building with its own permit); read by hand in the MH-218 leads file).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zpu-50",
+      "pair": [
+        "čl. 50 st. 2",
+        "čl. 50 st. 3 tač. a"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "vise": true,
+          "ministarstvo": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZpu50",
+        "theorem": "BihLaw.Discovery.ZzhZpu50.genuine_c50_2_c50_3_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "ŽZH Zakon o prostornom uređenju čl. 50 st. 1–3 tač. a: čl. 50 st. 2 and čl. 50 st. 3 tač. a both apply at  (vise = true, ministarstvo = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+            "article": "čl. 50 st. 2",
+            "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+            "quote": "Lokacijsku dozvolu za zahvate u prostoru koji se planiraju izvesti na području više općina izdaje nadležna gradska odnosno općinska služba, kojoj je podnesen zahtjev za izdavanje lokacijske dozvole, u suglasnosti s nadležnim službama ostalih jedinica lokalne samouprave na području kojih se planira zahvat u prostoru."
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+            "article": "čl. 50 st. 3 tač. a",
+            "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+            "quote": "a) za objekte za koje građevnu dozvolu izdaje Ministarstvo,"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zpu-50: at  (vise = true, ministarstvo = true) both čl. 50 st. 2 and čl. 50 st. 3 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for a location permit for an intervention that is not a mining or geological work of st. 3 tač. b (another list, with the 25 ha bound and the reservation for works 'regulirani drugim propisima') and for which the Ministry has not used its power of st. 5 to transfer its competence for a single intervention; these restrictions apply to every rule alike. Whether the intervention is planned in several municipalities and whether it is a building whose building permit the Ministry issues (the Zakon o građenju čl. 47 st. 1–2, e.g. a regional road, a power line of 35 to 220 kV, a regional gas pipeline) are yes/no features with the paragraphs' own words. The two cross: a regional road or a power line commonly runs through several municipalities, a sports aerodrome or a power plant of 10 MW may lie in one, and a local road may cross a municipal boundary. The outcomes exclude each other for one location permit (Outcomes.exact): each paragraph names the one body that issues it ('izdaje'). st. 2 gives the permit to the city/municipal service to which the request was submitted, in agreement with the other services; st. 3 gives it to the Ministry, after the opinion of the competent city/municipal service. st. 3 is an exception from st. 1 only ('Iznimno od stavka (1) ovog članka'); it names no exception from st. 2, and st. 2 names no exception for the buildings of st. 3. Both paragraphs stand in čl. 50 as 23/25 replaced it, so neither is later. Whether st. 2 is a part of the municipal competence of st. 1 that the exception of st. 3 reaches is a reading the text does not settle (as in BIH-0547, where the USK law excepted from one item only). Exceptions read: čl. 50 st. 1 unless čl. 50 st. 2 (st. 1 yields to what 'ovim ili posebnim zakonom' determines otherwise; st. 2 names the body for interventions planned in the area of several municipalities, so st. 1 governs the interventions in one municipality only); čl. 50 st. 1 unless čl. 50 st. 3 (st. 3 says expressly that it is an exception from st. 1 ('Iznimno od stavka (1)'), so st. 1 does not govern the buildings of st. 3 tač. a). Not modelled: čl. 50 st. 3 tač. b (mining and geological works are another list (hectares are not a unit the grid takes, and works 'regulirani drugim propisima' are excepted); not in the situation type); čl. 50 st. 5 (a power of the Ministry for single interventions, which decides the body by its own act; transferred cases are left out of the situation type).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
     }
   ]
 }
