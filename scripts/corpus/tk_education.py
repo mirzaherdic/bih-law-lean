@@ -527,7 +527,7 @@ def build(slug: str, offline: bool) -> int:
             f"it joins two words of a compound ({len(report['kept'])}: "
             + ", ".join(report["kept"]) + f"); dropped where it divides a word ({len(report['divided'])}: "
             + ", ".join(report["divided"]) + ")." + DIVIDED_NOTES.get(slug, ""),
-            CHECKS.get(act.get("check"), AMENDMENT_CHECK),
+            CHECKS.get(act.get("check"), AMENDMENT_CHECK) + recheck(act.get("check")),
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     if act.get("repealed"):
@@ -634,6 +634,38 @@ CHECKS = {
               "bylaws of 2026 cite the law as '14/17, 8/21, 16/22, 9/23, 3/24, 2/25 i 18/25' (3/26, 6/26, 14/26). 18/25 "
               "čl. 3 authorises the Legislative Commission to establish a consolidated text; none is in 1/26–14/26."),
 }
+
+
+# MH-741: the re-check of 2026's issues to the latest one the Assembly's site posts, appended to every Tuzlanski kanton
+# act's amendment check (tk_education, tk_health, tk_internal_affairs, tk_legalization; tk_spatial's CHECK says it in its
+# own words). RECHECK_KEYS holds the acts whose earlier check read the registers only, not the issues of 2026.
+_RECHECK_TAIL = (
+    "and their tables of contents for every law, correction, consolidated text and judgment: the only laws of 9/26 to "
+    "14/26 are 10/26 items 693 (Zakon o izmjenama i dopunama Zakona o oružju i municiji) and 694 (the amending law of "
+    "the Zakon o policijskim službenicima Tuzlanskog kantona, applied to that law), and the Constitutional Court of the "
+    "Federation's opinion U-35/25 (10/26) and judgment U-27/26 (13/26) concern no act of the canton. 14/26 (14. 10. "
+    "2026) is the latest issue the site posts on 2026-12-21; 15/26 and later return 404.")
+RECHECK_MH741 = (
+    "Re-check (2026-12-21, MH-741): the text of the issues 9/26 to 14/26, downloaded again from the Assembly's site that "
+    "day, was searched for the titles of every Tuzlanski kanton act in corpus/ in Latin and Cyrillic, " + _RECHECK_TAIL)
+RECHECK_KEYS = {
+    "ukc": "the institution is named in 1/26, 2/26, 5/26 and 6/26 (programmes, the Government's work programme, a "
+           "consent to a financing contract), and no act amends or repeals the law",
+    "smoluca": "8/26 names the institution in a programme of grants, and no act amends or repeals the law",
+    "zzo": "6/26 cites the law as '14/99, 15/13, 7/15 i 14/16' and 7/26 as '14/99, 15/13, 17/15 и 14/16' (17/15 for "
+           "7/15), and no act amends or repeals it",
+}
+
+
+def recheck(key: str | None) -> str:
+    """The MH-741 sentence for an act whose amendment check is CHECKS[key] (empty for the spatial law)."""
+    if key == "spatial":
+        return ""
+    if key in RECHECK_KEYS:
+        return (" Re-check (2026-12-21, MH-741): the text of every issue of 2026 (1/26 to 14/26, downloaded from the "
+                "Assembly's site that day) was searched for the law's title and the institution's name in Latin and "
+                "Cyrillic (" + RECHECK_KEYS[key] + "), " + _RECHECK_TAIL)
+    return " " + RECHECK_MH741
 
 NOTES = {
     "zakon-o-univerzitetu-u-tuzli": [

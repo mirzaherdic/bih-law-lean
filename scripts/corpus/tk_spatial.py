@@ -14,10 +14,11 @@ hyphen at a line end kept, the act cut from its title ('Z A K O N') to the next 
 or page end rejoined, the articles split, and every text an edit inserts checked word for word against the amending act
 in its issue. This recipe adds the issues and the act to tk_education's tables, and two things of its own:
 
-  * Source. Since December 2026 the Assembly's site (skupstinatk.gov.ba) answers with a proof-of-work check page
-    ('Security Check Required', ALTCHA) and resets requests for the gazette files; the check is not bypassed. The
+  * Source. On 2026-12-20 the Assembly's site (skupstinatk.gov.ba) answered with a proof-of-work check page
+    ('Security Check Required', ALTCHA) and reset requests for the gazette files; the check was not bypassed. The
     issues are read from the Wayback Machine's captures of the Assembly's own file URLs (web.archive.org/web/<time>id_/
-    <url>, the file as the site served it); meta.json names both.
+    <url>, the file as the site served it); meta.json names both. The site answered normally again on 2026-12-21,
+    and its file of 7/26 is the capture byte for byte (MH-741).
   * 2/16 draws its text in fonts without a usable ToUnicode map (as 9/15 does, tk_education GLYPH_ISSUES): glyph id
     + 29 is the ASCII character, and the Croatian letters and quotation marks of the amending law are read from their
     words (GLYPHS_216).
@@ -25,8 +26,10 @@ in its issue. This recipe adds the issues and the act to tk_education's tables, 
 --offline uses the issues already in the act's raw/ folder.
 """
 import argparse
+import hashlib
 import json
 import sys
+import urllib.error
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -76,11 +79,39 @@ def issue_url(number: str) -> str:
     return _issue_url(number)
 
 
+# SHA-256 of the files MH-172 read (corpus/sources/canton-tuzlanski.md). MH-741 (2026-12-21): the Wayback Machine now
+# serves 2/16 cut at 5 MiB, and the Assembly's site, open again, serves all nine files byte for byte as captured.
+SHA256 = {
+    "6/11": "bad3e287e0484a5a3d8c746fb2dd4a753e8381a80d1b9c8c1dac2f58e52e4f59",
+    "4/13": "30df2c82b6be1df7d0ba7475387ef762b7f5ef23fc956958d766b5ece943690b",
+    "15/13": "a5abe63a6f94102df1a71294c096b3c5197aa23edaf78cbd40aa1ec749722a1c",
+    "3/15": "080cf149075db8c1301a2e8b2e7a7eea9d2756bbcb80688add39f76294ef56c8",
+    "2/16": "e10d31d7a8c4ef3f2aecf0535aa40349cb990008f792b5f4ab8bcd53f65c1d35",
+    "4/17": "a8b07df95c9e149a8a20332ee6c6960914e02e27bc368117c909e00fcdbd28de",
+    "22/22": "989da917ba5b3ad0d2079236eacd91ddee1c8bb5d7217f798e8480d26db3ea93",
+    "20/23": "d4b7e8a2868686fdcc0156ae3656f18bc40a21e009b40bfb4a06a54be6f8edd5",
+    "7/26": "c2938abe6f0d6599fbb076fa61559346e884102adb339fed1f8aadbdef0840bd",
+}
+
+
 def fetch(number: str, folder: Path, offline: bool) -> bytes:
+    """The issue from its Wayback capture; where that fails or is not the file MH-172 read (a cut capture), from the
+    Assembly's own URL, which must then be that file."""
     url = issue_url(number)
     if number in WAYBACK_TIMES:   # 'id_': the file as captured, without the archive's banner
         url = url.replace(WAYBACK_TIMES[number] + "/", WAYBACK_TIMES[number] + "id_/", 1)
-    return usk.fetch(url, folder / "raw" / tk.raw_name(number), offline)
+    path = folder / "raw" / tk.raw_name(number)
+    try:
+        raw = usk.fetch(url, path, offline)
+    except urllib.error.URLError as error:   # the archive refusing (429) or failing (500)
+        print(f"{number}: capture not read ({error}); the Assembly's file", file=sys.stderr)
+        raw = b""
+    if offline or hashlib.sha256(raw).hexdigest() == SHA256.get(number, hashlib.sha256(raw).hexdigest()):
+        return raw
+    raw = usk.fetch(_issue_url(number), path, offline)
+    if hashlib.sha256(raw).hexdigest() != SHA256[number]:
+        sys.exit(f"{number}: neither the capture nor the Assembly's file is the file read in MH-172")
+    return raw
 
 
 tk.issue_url = issue_url
@@ -243,9 +274,10 @@ SOURCE_NOTE = (
     "Source: the whole issues of Službene novine Tuzlanskog kantona as the Assembly of Tuzlanski kanton posts them "
     "(skupstinatk.gov.ba, 'Službene novine TK', files under /Dokumenti/sl_novine/<year>/), read from the Wayback "
     "Machine's captures of those URLs (source_urls: web.archive.org/web/<capture time>/<the Assembly's URL>; the files "
-    "fetched with 'id_', as the site served them): since December 2026 the Assembly's site answers automated requests "
-    "with a proof-of-work check page ('Security Check Required') and resets requests for the files, and the check was "
-    "not bypassed (corpus/SOURCES.md). The Government's list 'zakoni-tk' (vladatk.gov.ba) links a file "
+    "fetched with 'id_', as the site served them): on 2026-12-20 the Assembly's site answered automated requests "
+    "with a proof-of-work check page ('Security Check Required') and reset requests for the files, and the check was "
+    "not bypassed (corpus/SOURCES.md); on 2026-12-21 it answered normally again, and its file of 7/26 is the capture "
+    "byte for byte (MH-741). The Government's list 'zakoni-tk' (vladatk.gov.ba) links a file "
     "'6_Zakon o prostornom uredjenju i gradjenju.pdf' that returns 404. 6/11, 4/13, 3/15, 2/16 and 4/17 are Croatian "
     "editions, 15/13, 22/22 and 20/23 Bosnian, 7/26 Serbian (Cyrillic); the words each amending law inserts keep its "
     "wording.")
@@ -261,9 +293,15 @@ CHECK = (
     "Wayback Machine's captures; 2/26 is captured only in part and was not read) was searched for 'prostornom uređenju "
     "i građenju' / 'просторном уређењу и грађењу': 7/26 (item 511) amends the law; 3/26 (the Zakon o uvjetima i "
     "postupku legalizacije bespravno izgrađenih građevina, prečišćeni tekst, čl. 26) and 7/26 cite it as '6/11, 4/13, "
-    "15/13, 3/15, 2/16, 4/17, 22/22 i 20/23', so no amending law was published before them. Not checked: the issues "
-    "after 8/26 (9/26–14/26 were on the Assembly's site on 2026-12-20 for MH-168 but are not captured, and the site now "
-    "refuses automated requests).")
+    "15/13, 3/15, 2/16, 4/17, 22/22 i 20/23', so no amending law was published before them. MH-741 (2026-12-21) "
+    "downloaded the issues 1/26 to 14/26 from the Assembly's site, which answered normally again (its 7/26 and 8/26 are "
+    "the captures byte for byte; 2/26 opened in full), and searched the text of 2/26 and 9/26 to 14/26 for the same "
+    "words and their case forms and the tables of contents of 9/26 to 14/26 for every law, correction, consolidated text "
+    "and judgment: 2/26 names the law only in the Government's work programme for 2026, which plans the amending law "
+    "published in 7/26; 9/26 to 14/26 neither cite nor amend it (their only laws are 10/26 items 693 and 694, on weapons "
+    "and police officers; the Constitutional Court of the Federation's opinion U-35/25 in 10/26 and judgment U-27/26 in "
+    "13/26 concern fines on the Corridor 5c motorway and acts of the Assembly of Unsko-sanski kanton). Not checked: issues "
+    "after 14/26 (the latest the site posts on 2026-12-21; 15/26 and later return 404).")
 
 NOTES: list[str] = [
     "The original act: Službene novine Tuzlanskog kantona 6/11 (30. 4. 2011, Croatian edition), item 126, adopted by the "

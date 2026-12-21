@@ -351,7 +351,7 @@ def build(slug: str, offline: bool) -> int:
              f"compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + ".")
             if report["kept"] else
             f"Hyphens at line ends: no line of the act in {base} ends in a hyphen.",
-            CHECKS[slug],
+            CHECKS[slug] + tk.recheck(None),
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
     if act.get("repealed"):
