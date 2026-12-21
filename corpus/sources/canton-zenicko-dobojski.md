@@ -2,7 +2,11 @@
 
 Records of the sources of particular acts of Zeničko-dobojski kanton (`canton-zenicko-dobojski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## ZDK: education laws (MH-175)
+## ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181)
+
+One section for the canton's sweeps, as `corpus/SOURCES.md` has room for few index rows (its size is capped; as for HNK, MH-206, and ŽZH, MH-211; merged by MH-220); each issue's record is a subsection, unchanged.
+
+### ZDK: education laws (MH-175)
 
 Roadmap phase 5, Zeničko-dobojski kanton, education. Recipe: `scripts/corpus/zdk_education.py`; edit list
 `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-visokom-obrazovanju.json`. Searched on 2026-12-20.
@@ -52,7 +56,7 @@ Quirks:
   education with an amending law 13/18; Zakon o naučnoistraživačkoj djelatnosti 11/17; the University of Zenica law,
   amended 9/17): not ingested here.
 
-## ZDK: health care laws (MH-177)
+### ZDK: health care laws (MH-177)
 
 Roadmap phase 5, Zeničko-dobojski kanton, health. Recipe: `scripts/corpus/zdk_health.py` (reads the issues with
 `usk_education.py`'s functions); edit list
@@ -96,7 +100,7 @@ scans (JBIG2 images) that `pdf_text.py` cannot read; the issues of 2007–2011 w
 text layer and were read). The Ministry of Health's download page (`/downloads/category/59-zdravstvo`, sub-category
 'Pravilnici') holds bylaws only (the Ministry's rulebook on its health council and federal rulebooks); the 'Propisi'
 list (`/preuzimanja/propisi/category/2-zakoni-i-drugi-propisi`) holds no health law.
-## ZDK: spatial planning and construction (MH-181)
+### ZDK: spatial planning and construction (MH-181)
 
 Roadmap phase 5, Zeničko-dobojski kanton, spatial planning and construction. Recipe: `scripts/corpus/zdk_spatial.py`
 (reads the issues with `zdk_education.py`); edit list
@@ -130,7 +134,7 @@ heading. The gazette divides two words at a line end ('dokume-nata', 'posto-jeć
 twenty compounds after their hyphen (kept; fifteen listed in the recipe, read on the page, five also printed inside a
 line). The citation 'član 73. stavovi' / '(1) i (3)).' in čl. 168 st. (1) is broken before the paragraph number and rejoined.
 
-## ZDK: internal affairs laws (MH-179)
+### ZDK: internal affairs laws (MH-179)
 
 Roadmap phase 5, Zeničko-dobojski kanton, internal affairs. Recipe: `scripts/corpus/zdk_internal_affairs.py` (the layout
 functions of `zdk_education.py`); edit lists `scripts/corpus/amendments/canton-zenicko-dobojski-<slug>.json`. Searched on

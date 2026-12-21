@@ -1,0 +1,51 @@
+[
+ {
+  "op": "replace_article",
+  "by": "28/25 čl. 1",
+  "article": "čl. 31",
+  "expect": "(1) Na prijedlog senata, upravni odbor",
+  "paragraphs": [
+   "(1) Na prijedlog senata, upravni odbor uz prethodnu saglasnost Vlade, utvrđuje visinu školarine, upisnine i drugih naknada koje su studenti obavezni plaćati za usluge koje visokoškolske ustanove i članice univerziteta pružaju studentima u svim statusima i na svim ciklusima studija.",
+   "(2) Visina školarine iz stava (1) ovog člana može biti različita za članice javne visokoškolske ustanove i u okviru njih za različite studijske programe.",
+   "(3) Studenti iz kategorije djece šehida i poginulih boraca, djece ratnih vojnih invalida, djece dobitnika ratnih priznanja i odlikovanja, kao i djece bez oba roditelja, a koji imaju prijavljeno prebivalište u Kantonu Sarajevo, oslobođeni su troškova plaćanja školarine, odnosno školuju se na teret Budžeta Kantona Sarajevo, do navršenih 26 godina života.",
+   "(4) Student iz stava (3) ovog člana gubi pravo na oslobađanje od troškova plaćanja školarine ukoliko drugi put zaredom obnovi istu godinu studija.",
+   "(5) Lice sa utvrđenim stoprocentnim invaliditetom ima pravo upisati se na javnu visokoškolsku ustanovu u statusu studenta oslobođenog od troškova plaćanja školarine, bez mogućnosti da ovaj status izgubi, na bilo kojem studijskom programu svih ciklusa studija pod uslovom da je:\na) položilo prijemni ispit;\nb) sposobno obavljati praktične zadatke u nastavi;\nc) steklo pravo upisa na odgovarajući ciklus studija;\nd) dostavilo dokaz nadležne institucije o statusu lica sa invaliditetom i procentu invaliditeta.",
+   "(6) Redovan samofinansirajući student prvog ciklusa studija, drugog ciklusa studija i integrisanog studija koji je prvi put upisan u tekuću studijsku godinu, a koji je položio sve ispite iz tekuće studijske godine i prema ostvarenoj prosječnoj ocjeni iz tekuće studijske godine spada u 20% najbolje rangiranih studenata na svom studijskom programu u toj godini studija, oslobađa se obaveze troškova plaćanja školarine za nastavak studija.",
+   "(7) Rangiranje studenata iz stava (6) ovog člana vrši se prema postignutoj prosječnoj ocjeni zadnjeg dana akademske godine, odnosno 30. septembra.",
+   "(8) U slučaju da je prilikom rangiranja studenata u skladu sa st. (6) i (7) ovog člana:\na) broj studenata na rang listi jednak ili manji od pet, troškova plaćanja školarine oslobađa se prvi student sa rang liste;\nb) broj studenata na rang listi između šest i 10, troškova plaćanja školarine oslobađaju se prva dva studenta sa rang liste;\nc) ukoliko 20% najbolje rangiranih studenata nije cijeli broj, broj studenata koji se oslobađaju troškova plaćanja školarine zaokružuje se na naredni cijeli broj;\nd) ukoliko se na posljednjem mjestu rang liste sa istim prosjekom nalazi veći broj studenata, koji su ostvarili pravo na oslobađanje troškova plaćanja školarine, nakon rangiranja iz tač. a), b) i c) iz ovog stava, svi ti studenti se oslobađaju plaćanja troškova školarine.",
+   "(9) Nakon rangiranja studenata u skladu sa st. (6), (7) i (8) ovog člana student koji je oslobođen troškova plaćanja školarine stiče status redovnog studenta i taj status zadržava na način i pod uslovima iz člana 3. tačka aaa) ovog zakona.",
+   "(10) Najkasnije 30 dana prije početka upisa u novu studijsku godinu, Skupština, na prijedlog Vlade, svojim zaključkom može utvrditi dodatne kriterije i uslove za oslobađanje troškova plaćanja školarine ili gubitak statusa studenta oslobođenog od troškova plaćanja školarine za studente prvog ciklusa studija, drugog ciklusa studija i integrisanog studija, koji se realizuju u okviru javne visokoškolske ustanove."
+  ],
+  "note": "'član 31. mijenja se i glasi': the article as the amending law quotes it, with its title (unchanged: '(Školarine i druge naknade na javnim visokoškolskim ustanovama)'); the paragraphs (1)-(10) and the items of st. (5) and (8) on their own lines as the gazette prints them"
+ },
+ {
+  "op": "insert_article",
+  "by": "28/25 čl. 2",
+  "after": "čl. 172",
+  "article": {
+   "article": "čl. 172a",
+   "heading": "(Normativi i standardi)",
+   "paragraphs": [
+    "(1) Na prijedlog Ministarstva, Vlada donosi Normative i standarde za obavljanje djelatnosti visokog obrazovanja na području Kantona Sarajevo.",
+    "(2) Na prijedlog Ministarstva, Vlada imenuje komisiju za tumačenje Normativa i standarda iz stava (1) ovog člana, na period od jedne godine.",
+    "(3) Komisiju iz stava (2) ovog člana obavezno čine predstavnici Ministarstva i predstavnici visokoškolskih ustanova na području Kantona Sarajevo."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "28/25 čl. 3 st. 1",
+  "article": "čl. 175",
+  "paragraph": 5,
+  "expect": "(5) Lica koja su započela postdiplomski studij",
+  "text": "(5) Lica koja su započela postdiplomski studij za stjecanje stepena magistra nauka/umjetnosti i doktora nauka imaju pravo steći naučni stepen magistra nauka/umjetnosti, odnosno doktora nauka zaključno sa 30.09.2028. godine."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "28/25 čl. 3 st. 2",
+  "article": "čl. 175",
+  "paragraph": 11,
+  "expect": "(11) Student koji je započeo studij po predbolonjskom",
+  "text": "(11) Student koji je započeo studij po predbolonjskom sistemu studija ima pravo, u skladu sa zakonom, isti okončati do 30.09.2028. godine."
+ }
+]

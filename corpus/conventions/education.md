@@ -340,6 +340,48 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `kinship_degree_max`, `percent_above`, `period_days_max`, `duration_years_min`, `grade_average_max`, `fraction`,
   `fraction_min`, `fraction_below` (strings, '2/3'), `waiting_period_years`, `period_school_years_max`. Leads noticed
   while reading: `documentation/leads/mh-211-zzh-education.md`.
+- Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u
+  Kantonu Sarajevo 27/24, as published, one law for primary and secondary schools; Zakon o visokom obrazovanju 36/22
+  with the amending law 28/25 applied; Bosnian, Latin) use the MH-144, MH-148 and MH-175 addressees with the canton's
+  bodies named: in the school law `ministry (Ministarstvo za odgoj i obrazovanje Kantona Sarajevo)`, `minister
+  (ministar za odgoj i obrazovanje)`, `government (Vlada Kantona Sarajevo)`, `Assembly (Skupština Kantona Sarajevo)`,
+  `canton (Kanton Sarajevo; its budget)`, `pedagogical institute (Institut za razvoj preduniverzitetskog obrazovanja
+  Kantona Sarajevo)`, `educational inspector (prosvjetni inspektor)`, `local self-government unit (općina/grad)`;
+  school organs `school (director; direktor)`, `school (assistant director; pomoćnik direktora)`, `school (acting
+  director; vršilac dužnosti direktora)`, `school (school board; školski odbor)`, `school (teachers' council;
+  nastavničko vijeće)`, `school (class council; odjeljensko vijeće)`, `school (subject-teachers' group; stručni
+  aktiv)`, `school (parents' council; vijeće roditelja)`, `school (pupils' council; vijeće učenika)`, `school
+  (secretary)`, the kind `school (primary; osnovna škola)`, `school (secondary; srednja škola)`, `school (public)`,
+  `school (private)`, `centre (Centar: public institution for pupils with difficulties in development and pupils with
+  disabilities)`, `school community (zajednica škola)`, `pupils' residence (dom učenika)`; `teacher (nastavnik)`,
+  `teacher (class teacher; razrednik)`, `professional associate (stručni saradnik)`, `teaching assistant (asistent u
+  nastavi)`, `trainee teacher (pripravnik)`, `educator (odgajatelj)` (pupils' residence), `school employee (radnik
+  škole)`, `pupil`, `pupil (with difficulties in development; učenik sa teškoćama)`, `pupil (with disability)`, `pupil
+  (adult; vanredni učenik)`, `parent` (roditelj/staratelj/usvojitelj, which čl. 8 st. (6) calls 'roditelj'), `founder
+  (osnivač)`, `trade union (sindikat)`, `employer` (practical training); in the higher education law `ministry
+  (Ministarstvo za nauku, visoko obrazovanje i mlade Kantona Sarajevo)`, `minister`, `government (Vlada Kantona
+  Sarajevo)`, `Assembly (Skupština Kantona Sarajevo)`, `canton (its budget)`, `council (Savjet ministarstva za visoko
+  obrazovanje Kantona Sarajevo)`, `accreditation agency (Agencija za razvoj visokog obrazovanja i osiguranje
+  kvaliteta, HEA)`, `higher education institution (visokoškolska ustanova)` with `(public)`, `(private)`,
+  `(accredited)` where the text says so, `university (univerzitet)`, `University of Sarajevo (Univerzitet u
+  Sarajevu)`, `college (visoka škola)`, `member unit (članica: fakultet, akademija, visoka škola, institut)` or
+  `faculty`, `academy`, `institute` where the text names one, the organs `higher education institution (governing
+  board; upravni odbor)`, `(senate; senat)`, `(rector; rektor)`, `(vice-rector; prorektor)`, `member unit (council;
+  vijeće članice)`, `member unit (dean; dekan)`, `member unit (director)`, `university (rector) / college (director)`,
+  `higher education institution (ethics council; etički savjet)`, `member unit (ethics board; etički odbor)`, `academic staff member (<title>)` (`(full professor; redovni
+  profesor)`, `(associate professor; vanredni profesor)`, `(docent)`, `(senior assistant; viši asistent)`,
+  `(assistant; asistent)`, `(lector; lektor)`, `(professor emeritus)`), `associate (saradnik)`, `student`, `student
+  (first cycle)`, `student (part-time; vanredni student)`, `student (self-financing; samofinansirajući)`, `students'
+  representative body (studentski parlament)`, `candidate for enrolment`, `candidate for appointment`, `selection
+  committee (komisija za izbor)`, `Rectors' Conference`, `educational inspector`, `any person`. Lists lettered "a)" …
+  "z)" are cited `tač. a`, lists "1)" `tač. 1`; a list that goes on with doubled or tripled letters ("aa)", "aaa)",
+  the school law čl. 1 st. (4) and čl. 115, the higher education law čl. 3, 39, 69, 162) has no `tač.` form beyond "z)": every such item is a further norm on the paragraph,
+  the item named at the start of `action` ("(item aa) …") and its `quote` copied from the item's own words; lists
+  printed "1." or with dashes get one norm per item on the paragraph (MH-144). Sentences printed on a line of their
+  own inside a paragraph or item (no number of their own) belong to that paragraph or item. Provisions 28/25 replaced
+  or inserted (čl. 31, čl. 172a, čl. 175 st. (5) and (11)) carry a condition "as replaced by 28/25 (in force 25. 7.
+  2025)" or "inserted by 28/25 (in force 25. 7. 2025)". Value keys are the MH-144, MH-148 and MH-175 ones. Leads
+  noticed while reading: `documentation/leads/mh-220-ks-education.md`.
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
