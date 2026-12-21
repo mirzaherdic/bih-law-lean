@@ -287,6 +287,28 @@ TABLE_101_ROWS = ["Godine radnog iskustva | Radni dani", "od 6 mjeseci do 3 godi
                   "preko 25 godina | 30"]
 
 
+# čl. 112 third paragraph: the table of fines (three columns over two pages, read on the page), one row per line
+TABLE_112_HEAD = "3) Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tabeli:"
+TABLE_112_ROWS = [
+    "Bodovi | Minimalna mjera utemeljena na postotku osnovne jednomjesečne plaće | Maksimalna mjera utemeljena na "
+    "postotku osnovne jednomjesečne plaće",
+    "od 5 do 9 | kazna od 15 % za 2 mjeseca | kazna od 15% za 3 mjeseca",
+    "od 10 do 14 | kazna od 15 % za 3 mjeseca | kazna od 20% za 4 mjeseca",
+    "od 15 do 19 | kazna od 20% za 4 mjeseca | kazna od 30% za 5 mjeseci",
+    "od 20 do 24 | kazna od 20% za 5 mjeseci | kazna od 30% za 6 mjeseci",
+    "od 25 ili više | kazna od 20% za 6 mjeseci | prestanak radnog odnosa",
+]
+
+
+def table(article: dict, index: int, head: str, rows: list[str]) -> None:
+    """Writes a table printed in columns as rows (cells joined by ' | '), after checking that the rows hold exactly the
+    words the reader gave for the paragraph, in that order."""
+    flat = " ".join(" ".join([head] + rows).replace(" | ", " ").split())
+    if " ".join(article["paragraphs"][index].split()) != flat:
+        raise SystemExit(f"{article['article']}: unexpected table paragraph {article['paragraphs'][index]!r}")
+    article["paragraphs"][index] = "\n".join([head] + rows)
+
+
 def zps_base(raw: bytes) -> tuple[list[dict], object]:
     rows = zg.rows(raw)
     cut = zg.cut_act(rows, ZPS["title_start"])
@@ -300,6 +322,7 @@ def zps_base(raw: bytes) -> tuple[list[dict], object]:
         raise SystemExit("čl. 101: the table rows do not give the printed words")
     built.words = check_words(cut, articles)
     a["paragraphs"][1] = "\n".join([head] + TABLE_101_ROWS)
+    table(next(x for x in articles if x["article"] == "čl. 112"), 2, TABLE_112_HEAD, TABLE_112_ROWS)
     return articles, built
 
 

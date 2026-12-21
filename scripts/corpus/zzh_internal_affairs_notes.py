@@ -119,7 +119,8 @@ ZPS_NOTES = [
     "section title 'Odjeljak 2 – Imenovanje i razrješenjepolicijskog komesara' (no space in the text layer); čl. 101 "
     "prints its first two paragraphs without labels and then '3)' … '8)', and its second paragraph ends in a table of "
     "two columns ('Godine radnog iskustva | Radni dani', one row per line, cells joined by ' | '), which 21/21 čl. 6 "
-    "replaces row by row; 'za promicanju u čin' (čl. 76, 13/08); 'po prestaku mandata' and no closing parenthesis in "
+    "replaces row by row; čl. 112 third paragraph ends in a table of three columns (points, minimum and maximum "
+    "measure) printed across pp. 19–20, written so too; 'za promicanju u čin' (čl. 76, 13/08); 'po prestaku mandata' and no closing parenthesis in "
     "the title of čl. 62b, 'rukoditelja' (čl. 62b, 4/18); 'ocjenjen' (čl. 75, 4/18); čl. 59 st. 1 ended 'u tom činu..' "
     "before 12/15 replaced it.",
     "Amendments read where their words leave a choice: 16/07 čl. 1 deletes item h) of čl. 46 (item g) keeps its "
