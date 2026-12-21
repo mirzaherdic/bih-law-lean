@@ -120,3 +120,48 @@ Acts: `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju`
   law wrote carry the condition "as amended by 15/13 (in force 26. 11. 2013)" (or "as inserted by", "as replaced by"):
   4/13 in force 7. 5. 2013, 15/13 26. 11. 2013, 3/15 8. 4. 2015, 2/16 20. 2. 2016, 4/17 14. 3. 2017, 22/22 7. 1. 2023,
   20/23 29. 12. 2023, 7/26 15. 5. 2026 (each the eighth day after publication, the day of publication not counted).
+
+## Health institutions and the health insurance institute (MH-731)
+
+Acts: `canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla`,
+`canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca`,
+`canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona`
+
+- The UKC founder law (9/97 with 1/98 and 6/02, Bosnian text) and the Zakon o Zavodu zdravstvenog osiguranja (14/99 with
+  15/13, 7/15 and 14/16) number no paragraph and cite them by position ('stava 1. ovog člana'): `st. P` is the P-th entry
+  of `paragraphs` (`paragraphs_by_position`), an article of one paragraph is cited `čl. N`. Their dash lists have no
+  `tač.` form: the competences of the boards, the director and the expert council (UKC čl. 16, 18, 20; Zavod čl. 6, 17,
+  19), the board's composition and the uses of budget funds (Zavod čl. 9 st. 2, 16 st. 2) and the grounds of dismissal
+  (Zavod čl. 18a) are one norm per item on the paragraph, the item named at the start of `action` ("(indent 3) …"); the
+  UKC's list of activities (čl. 6, class titles with their items), its sources of funds (čl. 10a) and the contents of
+  each statute (UKC čl. 22 st. 4, Zavod čl. 22 st. 2) are one norm and a `covered` record. The Smoluća law (9/12,
+  Cyrillic) numbers its paragraphs '(1)' and its 40 activities '1)' (čl. 5: one norm and a `covered` record).
+- Addressees, with the TK health words of MH-168 above: `health care institution (university clinical centre;
+  Univerzitetski klinički centar Tuzla)` and its organs `(governing board; upravni odbor)`, `(director; direktor)`,
+  `(expert council; stručno vijeće)`, `(organisational unit; organizaciona jedinica)`; `cantonal health insurance
+  institute (Zavod zdravstvenog osiguranja Tuzlanskog kantona)` and its `(governing board …)`, `(director …)`, `(expert
+  service; stručna služba)`, `(branch office; poslovnica)`; `public institution (JU Centar za rehabilitaciju ovisnika o
+  psihoaktivnim supstancama; JU CROPS)`; `Islamic Community in Bosnia and Herzegovina (Islamska zajednica u Bosni i
+  Hercegovini)` (the co-founder of the Smoluća centre); `founder (osnivač)`, `Assembly (Skupština Kantona)`, `government
+  (Vlada Kantona)`, `ministry (Ministarstvo zdravstva Kantona)`, `minister (ministar zdravstva)`, `canton (Kanton)` (what
+  the cantonal budget bears). A passive provision that names no body (Zavod čl. 18 st. 2, 18a, as 7/15 wrote them) gets
+  the government, which appoints the director (čl. 18 st. 3), with a condition saying the text names none.
+- Validity conditions: a provision an amending law wrote carries "as replaced by 1/98 (in force 6. 2. 1998)", "as
+  amended / inserted / replaced by 6/02 (in force 21. 5. 2002)", "… 15/13 (in force 19. 11. 2013)", "… 7/15 (in force
+  7. 7. 2015)", "… 14/16 (in force 27. 12. 2016)". The UKC law entered into force on 29. 7. 1997, the Zavod law on
+  16. 11. 1999 (each the eighth day after publication); the Smoluća law on 11. 8. 2012 and applies from 1. 1. 2013.
+  Transitional duties counted from entry into force carry `deadline_from` "entry into force of the law (…)"; UKC čl.
+  25a, which 1/98 inserted, counts its 30 days from 1/98's entry into force (a reading, in its conditions). Value keys
+  besides the usual: `diameter_mm` (seals), `count_min_ministry`, `count_insured`, `count_per_year_min`, `ects_min`,
+  `ects_min_medicine`, `experience_min_years`, `deadline_days_other_acts` (Zavod čl. 26).
+- Status of the UKC law (for the candidate stage): no law repeals it, but the Assembly's decision of 2013 (12/13, item
+  398) took over the founder's rights with the Federation under the FBiH Zakon o zdravstvenoj zaštiti 46/10, renamed the
+  institution 'JZU Univerzitetsko-klinička bolnica Tuzla' and referred its organs to the federal law; that decision was
+  repealed in 2023 (9/23, item 597); 12/25 čl. 221 st. (2), (3) keeps the name 'JZU Univerzitetski klinički centar Tuzla'
+  and the management 'as established on the day of entry into force' of 12/25 until the founder's rights are taken
+  over. Its norms carry no condition of their own for this (only čl. 1 st. 1 names it); a candidate that sets a norm of
+  the 1997 law against 12/25 or the federal law should first settle whether the 1997 law still governs the point
+  (for instance the director's appointment, čl. 16 indent 7 and čl. 17 st. 2, against 12/25's rules on directors).
+- Kept as printed (meta.json notes): Zavod čl. 18 st. 2 'именује са' (7/15, for 'se'); the paragraphs and indents 6/02
+  and 7/15 print without a closing mark; UKC čl. 25 'Pravila Kliničkog centra' (6/02 replaced the word only in čl. 16
+  and 22).

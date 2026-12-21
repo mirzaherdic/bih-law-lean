@@ -1,0 +1,109 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "15/13 čl. 1",
+  "article": "čl. 18",
+  "after": 2,
+  "text": "Za direktora Kantonalnog zavoda može se imenovati lice koje pored općih uslova utvrđenih Zakonom ima završen medicinski ili ekonomski fakultet i najmanje tri godine iskustva u struci.",
+  "renumber": "Dosadašnji stavovi 3. i 4. postaju stavovi 4. i 5."
+ },
+ {
+  "op": "insert_article",
+  "by": "15/13 čl. 2",
+  "after": "čl. 18",
+  "article": {
+   "article": "čl. 18a",
+   "paragraphs": [
+    "Direktor Kantonalnog zavoda može biti razriješen dužnosti i prije isteka mandata na koji je imenovan, iz razloga ako:\n- direktor to lično zahtijeva,\n- nastane neki od razloga koji, po posebnim propisima ili propisima kojima se uređuju radni odnosi, dovode do prestanka ugovora o radu,\n- ne izvršava ugovorne i druge obaveze prema osiguranicima, zdravstvenim ustanovama i zavodima zdravstvenog osiguranja Federacije BiH,\n- ne provodi finansijski plan i program rada i druge planske dokumente Kantonalnog zavoda koje donose Upravni odbor, Vlada Kantona i Skupština Kantona,\n- u obavljanju djelatnosti Kantonalnog zavoda nastane neopravdani gubitak,\n- u svom radu krši propise i opće akte Kantonalnog zavoda ili neopravdano ne izvršava odluke Upravnog odbora, Vlade Kantona i Skupštine Kantona ili postupa u suprotnosti s njima,\n- svojim nesavjesnim ili nepravilnim radom prouzrokuje zdravstvenim ustanovama na području Kantona veću štetu, zanemaruje ili nemarno vrši svoju dužnost tako da su nastale ili mogu nastati veće smetnje u obavljanju djelatnosti Kantonalnog zavoda ili zdravstvenih ustanova koje Kantonalni zavod finansira,\n- je nalazom nadležne inspekcije ustanovljena povreda propisa i općih akata iz oblasti radnih odnosa, zdravstvenog osiguranja i zdravstvene zaštite ili drugih nepravilnosti u radu direktora,\n- Skupština Kantona i Vlada Kantona ne prihvate izvještaj o poslovanju Kantonalnog zavoda za prethodni izvještajni period.",
+    "Protiv rješenja iz stava 1. ovog člana nije dopuštena žalba, ali se može pokrenuti spor pred nadležnim sudom."
+   ]
+  },
+  "note": "15/13 čl. 3 (the institute aligns its general acts within 30 days) and čl. 4 (entry into force on the day after publication) are not part of the text."
+ },
+ {
+  "op": "replace",
+  "by": "7/15 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "- vrši obračun dugovanja i potraživanja troškova zdravstvenog osiguranja,",
+  "new": "- vrši obračun dugovanja i potraživanja troškova zdravstvenog osiguranja и друге послове у складу са међународним уговорима о социјалном осигурању у дијелу који се односи на обавезно здравствено осигурање,",
+  "words": "и друге послове у складу са међународним уговорима о социјалном осигурању у дијелу који се односи на обавезно здравствено осигурање,",
+  "note": "7/15 čl. 1: in indent 8 of st. 1 the comma at the end is deleted and the new words (Serbian edition, Cyrillic) are added; they end in a comma, as printed."
+ },
+ {
+  "op": "replace",
+  "by": "7/15 čl. 2",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "old": "veća od 50.000. KM,",
+  "new": "већа од 50.000,00 КМ са припадајућим порезима,",
+  "note": "7/15 čl. 2 replaces 'veća od 50.000. KM' with words that end in a comma: read as taking the comma that follows 'KM' in 14/99 in, so that the sentence keeps one comma."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "7/15 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "expect": "Kantonalni zavod obavlja preglede"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "7/15 čl. 4",
+  "article": "čl. 18",
+  "after": 1,
+  "text": "Директор Кантоналног завода именује са на основу јавног конкурса у складу са законом",
+  "note": "As 7/15 prints it ('именује са', no full stop)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/15 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 4,
+  "expect": "Za direktora Kantonalnog zavoda može se imenovati",
+  "text": "За директора Кантоналног завода може се именовати лице које поред општих услова утврђених законом има ВСС/VII степен стручне спреме, завршен правни, економски или медицински факултет или високо образовање према Болоњском систему студирања које се вреднује са најмање 240 ЕЦТС бодова за правни и економски факултет, односно 360 ЕЦТС бодова за медицински факултет и најмање пет година искуства у струци",
+  "renumber": "Dosadašnji stavovi 2., 3., 4. i 5. postaju stavovi 3., 4., 5. i 6.",
+  "note": "'Dosadašnji stav 3.' is the paragraph 15/13 inserted (now the fourth, after the new st. 2); as printed, no full stop."
+ },
+ {
+  "op": "replace_article",
+  "by": "7/15 čl. 5",
+  "article": "čl. 18a",
+  "expect": "Direktor Kantonalnog zavoda može biti razriješen",
+  "paragraphs": [
+   "Директор Кантоналног завода може бити разријешен дужности и прије истека мандата на који је именован ако:\n- директор то лично захтијева,\n- се утврди да је одговоран за незаконит и неуспјешан рад Кантоналног завода,\n- се утврди да има личне и друге интересе који су у супротности са интересима Кантоналног завода и у другом случају постојања сукоба интереса,\n- испуњава законске услове за престанак уговора о раду, и\n- у другим случајевима утврђеним законом и статутом Кантоналног завода."
+  ],
+  "note": "7/15 čl. 5 replaces čl. 18a with one paragraph: the second paragraph of 15/13 (no appeal against the decision) is not in the new text."
+ },
+ {
+  "op": "replace",
+  "by": "7/15 čl. 6",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "- zastupanju i predstavljanju,\n",
+  "new": "- zastupanju i predstavljanju,\n- дјелатности кантоналног завода\n",
+  "words": "- дјелатности кантоналног завода",
+  "note": "The new indent 4, as printed (no closing comma)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/16 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 3,
+  "expect": "Ukoliko Vlada Kantona utvrdi da su gubici",
+  "text": "Ukoliko Vlada Kantona utvrdi da je višak rashoda nad prihodima nastao iz objektivnih razloga i da se nije mogao podmiriti iz redovnih prihoda i rezerve Kantonalnog zavoda, pokrit će se iz budžeta Kantona u skladu sa raspoloživim sredstvima u budžetu Kantona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "14/16 čl. 1",
+  "article": "čl. 12",
+  "after": 3,
+  "text": "Pod objektivnim razlozima iz stava 3. ovog člana, podrazumijevaju se okolnosti na koje Kantonalni zavod nije mogao uticati, a nastale su usljed stanja prirodne nesreće i/ ili elementarne nepogode proglašenih od strane nadležnih organa u skladu sa zakonom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "14/16 čl. 1",
+  "article": "čl. 12",
+  "after": 4,
+  "text": "Skupština Kantona ovlašćuje Kantonalni zavod i Vladu Kantona za zaključivanje pismenih sporazuma o otpustu obaveza i/ili potraživanja, izuzev obaveza i potraživanja nastalih po osnovu doprinosa za zdravstveno osiguranje."
+ }
+]
