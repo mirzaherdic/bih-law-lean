@@ -3156,6 +3156,325 @@
       }
     },
     {
+      "schedule": "ks-zps-97",
+      "pair": [
+        "čl. 97 st. 2 tač. b",
+        "čl. 97 st. 2 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZps97",
+        "theorem": "BihLaw.Discovery.KsZps97.genuine_c97_2_b_c97_2_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0853",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: čl. 97 st. 2 tač. b and čl. 97 st. 2 tač. c both apply at radni staž (godina) = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. b",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od tri do pet godina - 21 radni dan"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. c",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od pet do sedam godina - 22 radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zps-97: at radni staž (godina) = 5 godina both čl. 97 st. 2 tač. b and čl. 97 st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only. The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi'). Not modelled: čl. 97 st. 2 tač. a (the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding); čl. 97 st. 1 (a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zps-97",
+      "pair": [
+        "čl. 97 st. 2 tač. c",
+        "čl. 97 st. 2 tač. d"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZps97",
+        "theorem": "BihLaw.Discovery.KsZps97.genuine_c97_2_c_c97_2_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: čl. 97 st. 2 tač. c and čl. 97 st. 2 tač. d both apply at radni staž (godina) = 7 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. c",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od pet do sedam godina - 22 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. d",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od sedam do 10 godina - 23 radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zps-97: at radni staž (godina) = 7 godina both čl. 97 st. 2 tač. c and čl. 97 st. 2 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only. The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi'). Not modelled: čl. 97 st. 2 tač. a (the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding); čl. 97 st. 1 (a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zps-97",
+      "pair": [
+        "čl. 97 st. 2 tač. d",
+        "čl. 97 st. 2 tač. e"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZps97",
+        "theorem": "BihLaw.Discovery.KsZps97.genuine_c97_2_d_c97_2_e"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: čl. 97 st. 2 tač. d and čl. 97 st. 2 tač. e both apply at radni staž (godina) = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. d",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od sedam do 10 godina - 23 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. e",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 10 do 12 godina - 24 radna dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zps-97: at radni staž (godina) = 10 godina both čl. 97 st. 2 tač. d and čl. 97 st. 2 tač. e apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only. The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi'). Not modelled: čl. 97 st. 2 tač. a (the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding); čl. 97 st. 1 (a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zps-97",
+      "pair": [
+        "čl. 97 st. 2 tač. e",
+        "čl. 97 st. 2 tač. f"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZps97",
+        "theorem": "BihLaw.Discovery.KsZps97.genuine_c97_2_e_c97_2_f"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: čl. 97 st. 2 tač. e and čl. 97 st. 2 tač. f both apply at radni staž (godina) = 12 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. e",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 10 do 12 godina - 24 radna dana"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. f",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 12 do 15 godina - 25 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zps-97: at radni staž (godina) = 12 godina both čl. 97 st. 2 tač. e and čl. 97 st. 2 tač. f apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only. The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi'). Not modelled: čl. 97 st. 2 tač. a (the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding); čl. 97 st. 1 (a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zps-97",
+      "pair": [
+        "čl. 97 st. 2 tač. f",
+        "čl. 97 st. 2 tač. g"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZps97",
+        "theorem": "BihLaw.Discovery.KsZps97.genuine_c97_2_f_c97_2_g"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: čl. 97 st. 2 tač. f and čl. 97 st. 2 tač. g both apply at radni staž (godina) = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. f",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 12 do 15 godina - 25 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. g",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 15 do 20 godina - 27 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zps-97: at radni staž (godina) = 15 godina both čl. 97 st. 2 tač. f and čl. 97 st. 2 tač. g apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only. The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi'). Not modelled: čl. 97 st. 2 tač. a (the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding); čl. 97 st. 1 (a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zps-97",
+      "pair": [
+        "čl. 97 st. 2 tač. g",
+        "čl. 97 st. 2 tač. h"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZps97",
+        "theorem": "BihLaw.Discovery.KsZps97.genuine_c97_2_g_c97_2_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: čl. 97 st. 2 tač. g and čl. 97 st. 2 tač. h both apply at radni staž (godina) = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. g",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 15 do 20 godina - 27 radnih dana"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+            "article": "čl. 97 st. 2 tač. h",
+            "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+            "quote": "za radni staž od 20 do 25 godina - 29 radnih dana"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zps-97: at radni staž (godina) = 20 godina both čl. 97 st. 2 tač. g and čl. 97 st. 2 tač. h apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only. The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi'). Not modelled: čl. 97 st. 2 tač. a (the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding); čl. 97 st. 1 (a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "ks-zpu-48",
       "pair": [
         "čl. 48 st. 1 tač. a",

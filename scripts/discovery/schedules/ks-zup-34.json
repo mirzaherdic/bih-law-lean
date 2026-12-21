@@ -1,0 +1,169 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo",
+  "act": "Zakon o unutrašnjim poslovima Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 1/16, 26/19, 31/19, 39/20, 18/26",
+  "version": "the corpus text of 1/16 with 26/19, 31/19, 39/20 and 18/26 applied; čl. 34 st. (8) as worded by 18/26 čl. 9, taken from the Government's proposal (the gazette page was not read, meta.json; MH-819 looks for it)",
+  "id": "ks-zup-34",
+  "module": "KsZup34",
+  "title": "Kanton Sarajevo Zakon o unutrašnjim poslovima čl. 34 st. 8–9: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
+  "situation": {
+    "name": "BoardDecision",
+    "doc": "One decision put to the vote of the Independent Board of Kanton Sarajevo (seven members, čl. 26 st. 1), with the number of members who voted for it and whether it is a decision on the selection, the proposal for dismissal, the annual evaluation or the disciplinary responsibility of the police commissioner (čl. 34 st. 9)."
+  },
+  "measures": [
+    {
+      "field": "votes",
+      "name": "broj članova koji su glasali za odluku",
+      "unit": "član",
+      "evidence": {
+        "article": "čl. 34 st. 8",
+        "quote": "za koje je glasalo najmanje četiri člana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "commissioner",
+      "kind": "bool",
+      "name": "the decision is one on the selection, the proposal for dismissal, the annual evaluation or the disciplinary responsibility of the police commissioner (čl. 34 st. 9)",
+      "evidence": {
+        "article": "čl. 34 st. 9",
+        "quote": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Adoption",
+    "doc": "whether the decision is adopted",
+    "values": [
+      {
+        "ctor": "donesena",
+        "label": "donosi",
+        "spellings": [
+          "donosi",
+          "je donesena"
+        ]
+      },
+      {
+        "ctor": "nijeDonesena",
+        "label": "ne donosi odluku"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every decision of the Independent Board put to the vote: st. 8 speaks of the decisions of regular sessions in general, st. 9 of the decisions on four matters concerning the police commissioner",
+    "evidence": {
+      "article": "čl. 34 st. 8",
+      "quote": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje je glasalo najmanje četiri člana."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 34 st. 8",
+      "norm": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo#cl-34-8",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "votes",
+          4
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje je glasalo najmanje četiri člana.",
+      "unless": [
+        {
+          "field": "commissioner",
+          "is": true,
+          "cite": "čl. 34 st. 9",
+          "words": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara",
+          "reading": "st. 9 names the decisions on four matters concerning the police commissioner and sets them a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 8 governs the other decisions only"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 34 st. 8 (a contrario)",
+      "norm": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo#cl-34-8",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "votes",
+          4
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Na redovnim sjednicama Nezavisni odbor donosi odluke, za koje je glasalo najmanje četiri člana.",
+      "contrario": {
+        "of": "donesena",
+        "words": "za koje je glasalo najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision for which fewer than four members voted is not adopted"
+      }
+    },
+    {
+      "cite": "čl. 34 st. 9",
+      "norm": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo#cl-34-9",
+      "given": [
+        [
+          "commissioner",
+          true,
+          "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "votes",
+          5
+        ]
+      ],
+      "out": "donesena",
+      "evidence": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara je donesena, ako je za nju glasalo najmanje pet članova."
+    },
+    {
+      "cite": "čl. 34 st. 9 (a contrario)",
+      "norm": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo#cl-34-9",
+      "given": [
+        [
+          "commissioner",
+          true,
+          "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "votes",
+          5
+        ]
+      ],
+      "out": "nijeDonesena",
+      "evidence": "Odluka o izboru, prijedlogu o smjeni, godišnjoj ocjeni rada policijskog komesara i disciplinskoj odgovornosti policijskog komesara je donesena, ako je za nju glasalo najmanje pet članova.",
+      "contrario": {
+        "of": "donesena",
+        "words": "ako je za nju glasalo najmanje",
+        "reading": "a voting majority states the condition of adoption: a decision on the commissioner for which fewer than five members voted is not adopted"
+      }
+    }
+  ],
+  "readings": [
+    "The measure is the number of members who voted for the decision ('glasalo najmanje četiri člana', 'glasalo najmanje pet članova'), a whole count; 'najmanje' is at least (ge). The Board has seven members (čl. 26 st. 1); counts above seven do not occur, and the grid's answers hold for every count.",
+    "Both paragraphs are read as stating the condition of adoption (a contrario rules): below the majority the decision is not adopted. Two different outcomes clash (Outcomes.exact).",
+    "St. 9 is read as an exception to st. 8 for the decisions it names (the unless of the st. 8 rule); the noexc variant drops that reading. St. 8 says 'Na redovnim sjednicama'; a decision on the commissioner may be taken at a regular session, so the two are not kept apart by the kind of session alone."
+  ],
+  "outside": [
+    {
+      "article": "čl. 34 st. 7",
+      "quote": "Nezavisni odbor ima kvorum ukoliko je pet od sedam članova prisutno.",
+      "status": "unsupported",
+      "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; read: a session with a quorum of five can reach both majorities"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
