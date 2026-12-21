@@ -134,3 +134,50 @@ layer as one run of cells and are kept so.
 1/24 to 10/24 and 1/25 to 10/25 (the archive's last free issue, 26. 11. 2025). None holds an act amending either law;
 later acts cite both as '11/23' (the last in 8/25; one decision of 4/25 cites the police law as '4/07, 8/08, 7/18 i 11/23').
 The issues of 2026 need a subscription and were not read.
+
+## Kanton 10: spatial planning and construction laws (MH-235)
+
+Roadmap phase 5, Kanton 10, spatial planning and construction. Recipe: `scripts/corpus/hbz_spatial.py`. Searched and
+read on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o prostornom uređenju | Narodne novine Hercegbosanske županije 12/14 of 25. 7. 2014 (item 284, pp. 850–879; Assembly session of 3. 7. 2014; 'Broj: 01-02-51.2/14 Tomislavgrad, 07. 07. 2014. godine'; in force on the eighth day after publication, čl. 116) | **Ingested**, as published; 116 articles, 745 norms |
+| Zakon o građenju | 3/16 of 9. 5. 2016 (item 79, pp. 183–197; Assembly session of 29. 2. 2016; 'Broj: 01-02-59.2/15 Tomislavgrad, 02. ožujak 2016. godine'; in force on the eighth day after publication, čl. 101) | **Ingested**, as published; 101 articles, 664 norms |
+| Zakon o prostornom uređenju 14/98, Zakon o građenju 14/98 | — | Repealed by 12/14 čl. 115 and 3/16 čl. 100; not ingested |
+| Zakon o uvjetima i postupku legaliziranja bespravno izgrađenih građevina i građevina privremenog karaktera (and its amending law, the Ministry's file of 2026/07), Zakon o komunalnim djelatnostima (13/17), Zakon o korištenju, upravljanju i održavanju zajedničkih dijelova i uređaja zgrada (9/17), Zakon o najmu stana, Zakon o zaštiti od buke (10/26), the Ministry's bylaws (Pravilnik o tehničkom pregledu građevine, Pravilnik o jednostavnim građevinama … 2/25, Uredba of 2026 on the buildings for which the Ministry issues the location permit, …) and the Prostorni plan Hercegbosanske županije (8/23) | on the Ministry's page | Outside "the law on spatial planning and construction" as the earlier canton sweeps read it (legalisation, communal and housing laws and the bylaws were left there too); not ingested |
+
+**Where the texts are.** The whole issues in the Government's gazette archive (`https://www.vladahbz.com/narodne-novine/`):
+12/14 `https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf` (57 pages, SHA-256 2cec3b82…; the
+law on the file's pages 2–31) and 3/16 `https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf`
+(47 pages, SHA-256 3119845d…; the law on the file's pages 2–16). The cantonal Ministry of Construction, Reconstruction, Spatial
+Planning and Environmental Protection (Ministarstvo graditeljstva, obnove, prostornog uređenja i zaštite okoliša) lists
+its laws under 'Propisi ministarstva'
+(`https://www.vladahbz.com/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/propisi-ministarstva/`,
+by field: 'Oblast građenja', 'Oblast prostornog uređenja', …): 'Zakon o građenju' links
+`/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/2016/Zakon%20o%20%20gra%C4%91enju%20Hercegbosanske%20%C5%BEupanije%203-16.pdf`
+(38 pages made from the Assembly's text, closing 'Zakon je objavljen u "Narodnim novinama Hercegbosanske županije" broj 3/16
+od 9. svibnja 2016.godine.'; not the gazette page, not used) and 'Zakon o prostornom uređenju' links
+`…/zakon_o_prostornom_uredenju_hbz.pdf` (the issue 12/14 from its p. 850, the first pages cut off).
+
+**How the texts were read.** 12/14 is a Word file printed to PDF (Acrobat Distiller 9.0; Times New Roman, a real text
+layer, two columns per A4 page, words divided at line ends). 3/16 is an InDesign CS6 file whose pages after the first are
+spreads: two A4 pages side by side on one 1190.55-pt page, four columns, the text frames drawn in no reading order (the
+title block of p. 183 before the end of the table of contents on p. 182); `hbz_spatial.spread_pages` gives each glyph to
+the half it is drawn in and takes each half's lines column by column. Lines are joined as in the other Kanton 10 recipes
+(`usk_education.joined_lines`, `rejoin`), each line-end hyphen decided by `zdk_health.dehyphenate` from the words printed
+inside lines of the issue and of the other acts in `corpus/` (six read in their sentences and listed in the recipe), the
+citations broken before a number that would read as a list item rejoined by a listed start (9 and 13), the act cut from
+its title to the signature block and checked word for word. 12/14 sets its lettered section titles ('a) Razvojni planovi
+prostornog uređenja', …) and 3/16 its numbered sub-titles ('1. Investitor', '1.1. Mehanička otpornost i stabilnost', …) in
+bold between articles; both are each article's `section`, listed in the recipe. Paragraphs printed with a wrong or
+repeated number, or inside the line before, are entries of their own (meta.json notes). 3/16's text was typeset from an
+OCR-like source: its slips ('si.' for 'sl.', 'daje' for 'da je', 'l.Temeljni', units 'm' with a space where m² is meant)
+are kept as printed.
+
+**Amendment check.** All issues of the archive 2014–2025 were read in their text layers (the copies downloaded in MH-231,
+the two used here downloaded again and identical): no act amending, correcting or interpreting either law appears in a
+table of contents or text; later acts cite them as '12/14' (to 8/24) and '3/16' (to 8/25). The Assembly's work
+programme in 5/18 lists a 'Prijedlog izmjene i dopune Zakona o građenju HBŽ' and a conclusion of the Assembly in 8/24
+asks the Ministry to start amending the Zakon o prostornom uređenju; neither led to a published act by 10/25. The issues
+of 2026 need a subscription and were not read; the Ministry's list (with 2026 entries) links the two laws alone.

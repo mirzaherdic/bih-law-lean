@@ -67,18 +67,19 @@ ZPU = "zakon-o-prostornom-uredjenju"
 ZGR = "zakon-o-gradjenju"
 ACTS = {
     ZPU: {"title": "Zakon o prostornom uređenju", "issue": "12/14", "item": "284", "pages": "850-879",
+          "evidence": "published in 12/14 of 25. 7. 2014 as item 284",
           "file_pages": range(1, 31), "start": ("ZAKON", "o prostornom uređenju"), "signature": "Broj: 01-02-51.2/14",
           "expected": 116,
-          # read in their sentences: 'izvanur-banim' (čl. 7 st. (2) tač. c: 'u izvanurbanim područjima'),
-          # 'produ-ljene' (čl. 64 st. (3): 'čije je važenje produljeno'), divisions; 'plano-dnosi.' (čl. 50 st. (12)
-          # tač. d: 'na koje se plano-' / 'dnosi.', the page's slip for 'plan odnosi', divided by the typesetting
-          # inside the run 'planodnosi' and kept as that run)
+          # read in their sentences: 'izvanur-banim' (čl. 8 tač. c: 'u izvanurbanim područjima'), 'produ-ljene'
+          # (čl. 113: 'lokacijske dozvole koje su produljene'), divisions; 'plano-dnosi.' (čl. 42 st. (12) tač. d:
+          # 'na koje se plano-' / 'dnosi.', the page's slip for 'plan odnosi', divided by the typesetting inside the
+          # run 'planodnosi' and kept as that run)
           "compounds": (), "divisions": ("izvanur-banim", "plano-dnosi.", "produ-ljene"),
           # lettered section titles, printed in bold between articles (12/14 pp. 853-861); every other lettered line
           # is a list item (usk_education.mask)
           # citations broken at a line end before a number or letter that would read as a list item (each read on
-          # the page: the sentence goes on): čl. 9 st. (3), 34 st. (8), 36 st. (3), 38 st. (2), 62 st. (2), 65 st.
-          # (6), 103 st. (1), 108 tač. 4 and 8
+          # the page: the sentence goes on): čl. 6 st. (3), 32 st. (3), 36 st. (4), 37 st. (5), 62 st. (2), 68 st.
+          # (6), 102, 109 st. (1) (twice)
           "continues": ("1. ovoga članka podrazumijeva", "35. ovog Zakona.", "1. točka d) ovoga zakona)",
                         "a) ovog Zakona i programa rada.", "16. stavak 1. točka a) ovog Zakona",
                         "2. stavak 1. točka 26. ovog Zakona", "b) do f) ovoga članka", "39. ovoga Zakona),",
@@ -95,14 +96,15 @@ ACTS = {
                        "c) Pomoćni planovi prostornog uređenja", "a) Priprema izrade dokumenta prostornog uređenja",
                        "b) Izrada i usvajanje dokumenta prostornog uređenja", "c) Mjere zaštita prostora")},
     ZGR: {"title": "Zakon o građenju", "issue": "3/16", "item": "79", "pages": "183-197",
+          "evidence": "published in 3/16 of 9. 5. 2016 as item 79",
           "file_pages": range(1, 16), "start": ("ZAKON o građenju",), "signature": "Broj: 01-02-59.2/15",
           "expected": 101, "sections": (),
-          # read in their sentences: 'na-dozidu', 'na-dozida' (čl. 2 tač. 13 and 14: 'nadozid', the knee wall of an
-          # attic) and 'sk-lopila' (čl. 25: 'pod uvjetom daje sklopila ugovor'), divisions
+          # read in their sentences: 'na-dozidu', 'na-dozida' (čl. 2 items 27.5 and 27.7: 'nadozid', the knee wall of
+          # an attic) and 'sk-lopila' (čl. 21 st. (2) tač. b: 'pod uvjetom daje sklopila ugovor'), divisions
           "compounds": (), "divisions": ("na-dozidu", "na-dozida", "sk-lopila"),
           # citations broken at a line end before a number or letter that would read as a list item (each read on
-          # the page: the sentence goes on): čl. 10 st. (4), 42 st. (2), 50 st. (1), 62 st. (5), (6), 70 tač. b,
-          # 80 st. (1) tač. d, 83, 85, 87 st. (1) tač. 2 and 16, 89 st. (1) tač. 1, 91 st. (1) tač. 16
+          # the page: the sentence goes on): čl. 10 st. (6), 45 st. (5), 52 st. (1), 63 st. (4), (6), 68, 81 st. (1)
+          # tač. d, 84, 85 st. (1), 87 st. (1) items 2 and 16, 91 st. (1) item 1, 92 st. (1)
           "continues": ("3. ovoga članka propisuje", "1. i 2. ovog članka smatra", "2. točka 5. ovoga Zakona, izdaje",
                         "62. ovoga Zakona.", "3. ovoga članka moraju", "49. ovoga Zakona",
                         "1. ovoga Zakona nisu otklonjeni", "41. ovog Zakona.", "a) i e) i članka 82.",
@@ -110,7 +112,7 @@ ACTS = {
                         "81. ovoga Zakona)"),
           # items of čl. 2 tač. 27 printed '27.2. …' to '27.8. …', each on a line of its own (the layout step joins an
           # item to the one before where that ends without a full stop), and items printed with no space after their
-          # number, each on a line of its own (čl. 5 '8.zaštita', čl. 91 st. (1) '11.bako'; čl. 87 st. (1) prints
+          # number, each on a line of its own (čl. 5 '8.zaštita', čl. 92 st. (1) '11.bako'; čl. 87 st. (1) prints
           # '12.ako' inside the last line of item 11, kept so)
           "breaks": tuple(f"27.{n}. " for n in range(2, 9)) + ("8.zaštita od štetnog", "11.bako koristi"),
           # sub-titles printed in bold between articles (3/16 pp. 184-196): numbered titles under each division, the
@@ -415,7 +417,7 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
         "consolidated": True,
         "consolidation": {"status": "as_published", "by": f"{GAZETTE_NAME} {act['issue']}",
                           "by_bs": f"{GAZETTE_NAME} {act['issue']}",
-                          "evidence": f"published in {act['issue']} as item {act['item']}"},
+                          "evidence": act["evidence"]},
         "articles": count_articles(articles),
         "notes": NOTES.get(slug, []) + [
             f"Text as extracted (scripts/corpus/hbz_spatial.py) from the whole issue {act['issue']} in the Government's "
@@ -433,6 +435,8 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
           + ([f"Article headings whose number the page sets on the next line: " + ", ".join(report["headings"]) + "."]
              if report["headings"] else []),
     }
+    if not any(act["evidence"] in note for note in meta["notes"]):
+        raise SystemExit(f"{act['title']}: the consolidation evidence is not in the notes")
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:
@@ -477,6 +481,28 @@ NOTES: dict[str, list[str]] = {
         "'(3)' (its paragraphs are numbered (1), (2), (4)). Čl. 64 prints its heading over two lines ('Članak' / '64. "
         "(Zahtjev za izdavanje lokacijske dozvole)'), čl. 30 and 59 print 'Članak 30' and 'Članak 59' without the full "
         "stop. Čl. 17 tač. c ends 'za područja od značaja za Županij' as the text layer has it.",
+        "Printed as in the gazette (not corrected; the norms quote them and give the evident sense): 'kulturnog- "
+        "povijesnog' (čl. 2 item 5), 'svima i podjednakim uvjetima' (čl. 2 item 21), 'park- šume' (čl. 2 item 22), "
+        "'dokumentima prostornog uređenjima' (čl. 5), 'građevine za opskrba' (čl. 8 tač. d), 'utvrđuje se zajedno ili "
+        "više naselja' (čl. 9 st. (2)), 'za općinsko sjedišta' (čl. 17 tač. d), 'važna za Županija' (čl. 20 st. (2)), "
+        "'Prostorni plan prostora s posebnim obilježjima' (čl. 25 st. (1)), 'tri godina' (čl. 30 st. (3)), 'unutra tih "
+        "zona' (čl. 31 st. (3) tač. b), 'drugo pravna ili fizička osoba' (čl. 38 st. (4)), 'na sjednicama Skupštini "
+        "Županije' (čl. 42 st. (3)), 'planodnosi' (čl. 42 st. (12) tač. d), 'urbano područja' (čl. 52 st. (5)), 'i si.' "
+        "(čl. 54, čl. 58 st. (1) tač. e), 'ipo potrebi' (čl. 71 tač. i), 'privrememe', 'ststuss' (čl. 74 st. (8)), "
+        "'lokacij skoj' / 'lokacij skom' (čl. 83, 84, 92), 'sukladno Zakonom' (čl. 94 st. (1)), 'daje' for 'da je' (čl. 42, "
+        "96, 104), 'na općinskom razini' (čl. 103 st. (2)), 'odgovorno osoba' and 'Za prijestup' (čl. 108 st. (2)).",
+        "References that do not resolve as printed (the norms encode them as printed, with the presumable reading in "
+        "their conditions): čl. 27 st. (1) 'člankom 17. stavak 1. točka e)' (čl. 17 numbers no paragraph; tač. d, the "
+        "urban plans, seems meant); čl. 36 st. (4) 'članak 8. stavak 1. točka d)' and čl. 62 st. (2) 'članka 16. stavak 1. "
+        "točka a)' (čl. 8 and 16 number no paragraph); čl. 37 st. (5) 'članka 19. stavak 2. točka a)' (čl. 19 st. (2) "
+        "has no points; findings/lint.json LINT-00132); čl. 68 st. (3) 'iz stavka 3. ovog članka' (its own paragraph); "
+        "čl. 68 st. (6) 'članka 2. stavak 1. točka 26.' (čl. 2 numbers no paragraph and its item 26 is the floor area "
+        "ratio; the site survey is item 24); čl. 74 st. (8) 'u smislu 1. i 2. ovoga članka'; čl. 102 tač. a 'točaka od b) "
+        "do f)' (the list ends at e)); čl. 103 st. (1) tač. a '(članak 24. ovoga zakona)', čl. 108 st. (1) tač. b "
+        "'(članak 35. i 44. ovoga Zakona)', čl. 109 st. (1) tač. d '(članak 47. ovoga Zakona)' and tač. f '(članak 95. "
+        "ovoga Zakona)', which cite articles that "
+        "do not hold the duty named (čl. 23, 46, 96 seem meant); čl. 23 st. (3) 'sukladno članku 40.' (the public debate "
+        "is čl. 42).",
         AMENDMENT_NOTE.format(cites="'12/14', the last in 8/24; a conclusion of the Assembly in 8/24 asks the Ministry "
                               "to start amending it"),
     ],
@@ -498,8 +524,36 @@ NOTES: dict[str, list[str]] = {
         "građevinu su:'; 'Novi proizvodi' before čl. 18) are the 'section' of the articles from the one after them to the "
         "next sub-title or division. Lists as printed: čl. 5 prints item 8 with no space after its number "
         "('8.zaštita od štetnog djelovanja …', on a line of its own after item 7, which ends with no punctuation), "
-        "čl. 87 st. (1) prints item '12.ako …' inside the last line of item 11 (kept there), čl. 91 st. (1) "
+        "čl. 87 st. (1) prints item '12.ako …' inside the last line of item 11 (kept there), čl. 92 st. (1) "
         "prints item 11 as '11.bako …'.",
+        "Units of area and volume: the text layer prints 'm' followed by a space where m² or m³ is meant ('maksimalne "
+        "bruto površine do 400 m uključujući', čl. 2 item 26; '400 m .', item 25; 'do 30 m ,', 'do 20 m', čl. 41 st. (1); "
+        "'750 m', čl. 63 st. (8)) and draws no glyph '2' or '3' there (no superscript or small glyph on these pages); "
+        "čl. 37 st. (7) prints 'do 750 m2'. Kept as printed; the norms read m² (m³ in čl. 41 st. (1) tač. h) and say so. "
+        "Not checked on a rendering of the page.",
+        "Printed as in the gazette (not corrected; the norms quote them and give the evident sense), besides those "
+        "above: 'i si.' for 'i sl.' (čl. 2 items 5, 10, 19, 24; čl. 8 tač. a; čl. 41 st. (1) tač. n; čl. 59 st. (9)), "
+        "'daje' for 'da je' (čl. 2 item 27.2, čl. 10, 21, 33, 36, 37, 45, 48, 65, 67, 82, 86), 'okoliš^ odnosno' (čl. 13), "
+        "'u daljem tekstu' (čl. 19, 27), 's pet godine' (čl. 23 st. (2)), 'za obavljanje poslove' (čl. 24), 'usklađenih "
+        "projekta' (čl. 35 st. (1)), 'iz stava 1. ovog člana' (čl. 38 st. (6)), 'građevne dozvole' (čl. 43 st. (3), "
+        "elsewhere 'građevinske'), item l) printed '1)' (čl. 41 st. (1); the list therefore has no tač. form and its items "
+        "are norms on the paragraph), 'zahtijevati' (čl. 67 st. (1)), 'za izrađenu građevinu' (čl. 74 st. (3)), "
+        "'pravomoćnim rješenje', 'pomoću drugog osobe' (čl. 82), 'takovu' (čl. 86 st. (1)), '1000,00 KM' without the "
+        "thousands point (čl. 88–90), 'stavka l.ovog' (čl. 90 st. (3)), 'osim l.,2. i 8.' (čl. 92 st. (3)), 'u novčanom "
+        "kaznom iznosu' (čl. 93 st. (5)); čl. 58 st. (2) names a 'mjerodavnoj urbanističko-građevinskoj inspekciji', an "
+        "office the law does not otherwise know.",
+        "References that do not resolve as printed (the norms encode them as printed, with the presumable reading in "
+        "their conditions): čl. 2 item 3 'iz točke 2. ovoga stavka' (the article numbers no paragraph); čl. 10 st. (6) "
+        "'iz stavka 3.' (simple adaptation is st. (2)); čl. 24 st. (5) 'Pravna osoba iz stavka 1.'; čl. 41 st. (1) tač. n "
+        "'članka 2. toč. 13., 14., 15., 16. i 17.' (reconstruction, item 12, not cited); čl. 69 st. (2) 'Rješenje iz 61. "
+        "65., 67. i 68.' and st. (3) 'iz CL 65.'; čl. 74 st. (2) 'odredbe 51. 40. do 55.' (čl. 40 to 55 read) and st. (3) "
+        "'iz članka 40.' for the proof of legal interest (čl. 45); čl. 75 st. (5) 'i stavka 1.'; čl. 85 st. (3) 'mjerama iz "
+        "stavka 2.' (the measures are ordered in st. (1)); čl. 87 st. (1) item 9 cites čl. 41 for building without a "
+        "location permit, item 11 cites čl. 59 st. (5) for occupying neighbouring land (st. (6), as čl. 92 item 11 "
+        "cites), item 15 'uvjerenja o završenom objektu' (čl. 61 st. (3) says 'rješenje'); čl. 89 st. (1) item 2 cites "
+        "čl. 23 st. (3) for the engineer's qualifications (st. (2), (9)); čl. 91 st. (1) item 5 cites čl. 36 st. (3) for "
+        "marking (st. (1)); čl. 93 st. (5) fines the responsible person in a legal person also for the offences of st. "
+        "(1), which auditors commit as natural persons.",
         AMENDMENT_NOTE.format(cites="'3/16', the last in 8/25; the Assembly's work programme in 5/18 lists a 'Prijedlog "
                               "izmjene i dopune Zakona o građenju HBŽ', which was not published"),
     ],
