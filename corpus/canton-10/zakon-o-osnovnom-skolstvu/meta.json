@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o osnovnom školstvu",
+  "jurisdiction": "canton-10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+  "source_urls": [
+    "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+    "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2004/NN_07_2004.pdf",
+    "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf"
+  ],
+  "fetched_at": "2026-12-21T05:11:01Z",
+  "consolidated": false,
+  "articles": 100,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Hercegbosanska županija adopted it on 30. 11. 2004 and published it in 12/04 (Broj: 01-02-146.5/04; the Ministry's pages do not include the issue's list of contents, so the item number is not given; masthead '31. prosinca 2004. NARODNE NOVINE HERCEGBOSANSKE ŽUPANIJE Str. 327 - Broj 12'), read as described below; the Zakon o izmjenama i dopunama 12/08 (item 325, Broj: 01-02-78.2/08) was applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-10-zakon-o-osnovnom-skolstvu.json, each inserted text checked against the amending law's text layer (edits marked 'unquoted' write what it states without quoting it).",
+    "Source: the gazette pages of 12/04 and 12/08 as the Ministry of Science, Education, Culture and Sport of Hercegbosanska županija (Ministarstvo znanosti, prosvjete, kulture i športa) posts them ('Propisi ministarstva', vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/…): 12/04 is a scan (CCITT images) with an invisible OCR layer (Adobe Acrobat) that drops most č, ć and đ; 12/08 has a text layer. The Government's gazette archive (vladahbz.com/narodne-novine) has 12/04 as images only and 7/04, 12/08 and 9/09 with a text layer. The text is that of 7/04, where the High Representative's Decision enacted the law 'na privremenom temelju, sve dok ga Skupština Kantona 10 ne usvoji u istom obliku', with every difference of the Assembly's 12/04 text read on the 12/04 scan and applied as an edit (scripts/corpus/hbz_readings/<slug>.json, each with its page); the result is aligned with the 12/04 OCR layer and each difference left is an OCR misreading listed after it was checked on the scan (scripts/corpus/hbz_education.py, step 2). Diacritics: where a word of 12/04 matches 7/04 with č, ć, đ folded, the 7/04 spelling is used (the OCR cannot tell č from ć from c); words 12/04 adds were read on the scan.",
+    "Printed as published in 12/04 (read on the scan): stray full stops ('razvitka;.', 'razloga. budu', 'Osnovna. škola', 'osnovna škola. se', 'potreba. za', 'osnovnog. obrazovanja', 'za. studente', 'razreda. koji', 'u roku. od', 'obrazovnim. potrebama. stječu', 'razreda. izvode', 'izabrana. osoba', 'oblika. usavršavanja'), 'poslovnu-sposobnost', 'Broj učenika 1 razrednih odjela' (čl. 17), 'do 3,49,dovoljan' (čl. 47), 'Odluku a tome' (čl. 36), 'Nastavu od 1. do IX. razreda.' (čl. 66), 'Novčanom kaznom do 500,00 - 2000,00 KM' (čl. 95). 7/04 numbers two articles 'Članak 62.'; 12/04 numbers them 62 and 63, and every later article one higher (100 articles).",
+    "Hyphens at line ends of 12/04 kept as compounds where the act prints the compound with its hyphen inside a line: 'odgojno-obrazovnim' (čl. 55), 'obrazovno-odgojnog' and 'obrazovno-odgojnom' (čl. 87, 88).",
+    "12/08 is applied by edits that name its articles; it amends by phrases such as 'umjesto riječi … dodaju se riječi …' and 'mijenja se i glasi' without always quoting the new text: each edit writes what the article states, and where 12/08 quotes no paragraph number for a new sentence the edit says so in its 'note'. 12/08 čl. 19 is its own final article (not applied to the text).",
+    "Readings of 12/04 applied to the 7/04 text: 109; OCR misreadings checked and listed: 135 (scripts/corpus/hbz_readings/zakon-o-osnovnom-skolstvu.json).",
+    "Edits applied: 12/08 čl. 1: replace_article čl. 2; 12/08 čl. 2: replace čl. 3; 12/08 čl. 2: replace čl. 3; 12/08 čl. 3: replace_paragraph čl. 5; 12/08 čl. 4: replace čl. 23; 12/08 čl. 4: insert_paragraph čl. 23; 12/08 čl. 5: replace čl. 24; 12/08 čl. 6: replace_paragraph čl. 34; 12/08 čl. 7: replace čl. 36; 12/08 čl. 7: replace čl. 36; 12/08 čl. 8: replace_paragraph čl. 41; 12/08 čl. 8: replace_paragraph čl. 41; 12/08 čl. 8: insert_paragraph čl. 41; 12/08 čl. 8: delete_paragraph čl. 41; 12/08 čl. 9: replace_article čl. 44; 12/08 čl. 10: replace_paragraph čl. 45; 12/08 čl. 11: replace čl. 46; 12/08 čl. 12: replace čl. 50; 12/08 čl. 12: replace čl. 50; 12/08 čl. 12: replace čl. 50; 12/08 čl. 12: replace čl. 50; 12/08 čl. 13: replace_paragraph čl. 58; 12/08 čl. 13: replace čl. 58; 12/08 čl. 14: replace_article čl. 72; 12/08 čl. 15: replace_paragraph čl. 81; 12/08 čl. 15: replace_paragraph čl. 81; 12/08 čl. 16: replace_article čl. 82; 12/08 čl. 17: replace_paragraph čl. 84; 12/08 čl. 17: replace_paragraph čl. 84; 12/08 čl. 17: replace_paragraph čl. 84; 12/08 čl. 18: replace čl. 88."
+  ],
+  "published": {
+    "issue": "12/04",
+    "date": "2004-12-31",
+    "source": "the masthead of the issue's pages ('31. prosinca 2004. NARODNE NOVINE HERCEGBOSANSKE ŽUPANIJE Str. 327 - Broj 12')"
+  },
+  "paragraphs_by_position": true
+}

@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS = ROOT / "corpus"
 FIXTURE = json.loads((Path(__file__).parent / "corpus_sources_blocks.json").read_text(encoding="utf8"))
-SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call)
+SOURCES_MAX_CHARS = 56_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call); MH-229: 56k, the index grows by a row per canton sweep
 INDEX_HEADING = "## Source records of particular acts (index)"
 RECORDS = ("para", "row")
 
@@ -144,9 +144,9 @@ class CorpusSourcesSplit(unittest.TestCase):
         index = text[text.index(INDEX_HEADING):]
         rows = {}
         for line in index.splitlines():
-            m = re.match(r"\| (.+?) \| ((?:`[a-z-]+`(?:, )?)+) \|$", line)
+            m = re.match(r"\| (.+?) \| ((?:`[a-z0-9-]+`(?:, )?)+) \|$", line)   # digits: `canton-10` (MH-229)
             if m:
-                rows.setdefault(m.group(1), []).append(re.findall(r"`([a-z-]+)`", m.group(2)))
+                rows.setdefault(m.group(1), []).append(re.findall(r"`([a-z0-9-]+)`", m.group(2)))
         sections = moved_sections()
         for heading in set(rows) - set(sections):   # sections added after the split
             self.assertEqual(len(rows[heading]), 1, heading)

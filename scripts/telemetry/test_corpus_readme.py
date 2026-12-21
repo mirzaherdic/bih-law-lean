@@ -91,7 +91,7 @@ class CorpusReadmeSplit(unittest.TestCase):
     def test_readme_index_names_every_moved_block_and_file(self):
         readme = self.files["README.md"]
         index = readme[readme.index("## Conventions for kinds of act and notes on single acts"):]
-        listed = set(re.findall(r"`((?:conventions|notes)/[a-z-]+\.md)`", index))
+        listed = set(re.findall(r"`((?:conventions|notes)/[a-z0-9-]+\.md)`", index))   # digits: notes/canton-10.md (MH-229)
         self.assertEqual(listed, {n for n in self.files if n != "README.md"})
         for entry in FIXTURE:
             if entry["file"] != "README.md" and entry["lead"] not in SHARED_LEADS:

@@ -382,6 +382,50 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   or inserted (čl. 31, čl. 172a, čl. 175 st. (5) and (11)) carry a condition "as replaced by 28/25 (in force 25. 7.
   2025)" or "inserted by 28/25 (in force 25. 7. 2025)". Value keys are the MH-144, MH-148 and MH-175 ones. Leads
   noticed while reading: `documentation/leads/mh-220-ks-education.md`.
+- Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o
+  srednjem školstvu, Narodne novine HBŽ 12/04 with their Zakon o izmjenama i dopunama 12/08 applied, and Zakon o visokom
+  obrazovanju 9/09, as published; Croatian, ijekavian, Latin script; `canton-10/…`) use the MH-144, MH-148, MH-157 and
+  MH-211 addressees with the canton's bodies named: `ministry (Ministarstvo znanosti, prosvjete, kulture i športa)` (the
+  acts' 'Ministarstvo', 'nadležno ministarstvo' with a condition quoting it), `minister`, `government (Vlada Kantona)` or
+  `government (Vlada Županije)` as the text names it, `Assembly (Skupština)`, `canton (Kanton; its budget)` / `canton
+  (Županija; its budget)`, `municipality (općina)` and `local self-government unit (municipal council; općinsko vijeće)`,
+  `(municipal administration body for education; općinsko tijelo uprave …)`, `pedagogical institute (Zavod za
+  školstvo)`, `educational inspector (prosvjetni inspektor)`, `competent inspection (nadležna inspekcija)` (higher
+  education), `founder (osnivač)`; school organs in their Croatian names (`school (director; ravnatelj)`, `(acting
+  director; vršitelj dužnosti ravnatelja)`, `(school board; školski odbor)`, `(teachers' council; učiteljsko vijeće)` in
+  the primary and `(teachers' council; nastavničko vijeće)` in the secondary law, `(class council; razredno vijeće)`,
+  `(parents' council; roditeljsko vijeće)`, `(statute)`, `(rules; pravila … škole)`), the school's kind (`school
+  (primary; osnovna škola)`, `(secondary; srednja škola)`, `(gymnasium; gimnazija)`, `(vocational; strukovna škola)`,
+  `(art; umjetnička škola)`, `(private; privatna škola s pravom javnosti)`, `(special; posebna škola)`), `teacher
+  (učitelj)` / `teacher (nastavnik)`, `teacher (class teacher; razrednik)`, `teacher (vocational teacher; stručni
+  učitelj)`, `teacher (religious education teacher; vjeroučitelj)`, `professional associate (stručni suradnik)`, `trainee
+  (pripravnik)`, `school employee (djelatnik škole)`, `pupils' residence (učenički dom)`, `adult education provider
+  (organizator obrazovanja odraslih)`, `adult learner (polaznik)`, `candidate for enrolment (kandidat za upis)`,
+  `responsible person (ravnatelj škole ili druga odgovorna osoba)`; in higher education the MH-211 forms
+  (`higher education institution (visokoškolska ustanova)` and its organs, `university (Sveučilište u Mostaru)`,
+  `organisational unit (ustrojbena jedinica)`, `registrar commission (povjerenstvo matičara)`, `students' representative
+  body (studentsko predstavničko tijelo)`, `student ombudsman (studentski pravobranitelj)`, `electoral commission
+  (izborno povjerenstvo)`). The school laws number no paragraph and cite them by position ('stavka 2. ovog članka'):
+  `čl. N st. P` is the P-th entry of `paragraphs` (meta.json `paragraphs_by_position`), an article of one entry `čl. N`;
+  items 'a)' are `tač. a`, items '1.' and dashes one norm per item on the paragraph ("(item 3) …"). The higher education
+  law prints '(1)' …: `st. P` is the printed number; a paragraph no `st.` reaches (čl. 118 '2)', the second '(2)' of čl.
+  145) is cited on the article with a condition naming it. Provisions 12/08 wrote, changed or inserted carry "as amended
+  by" / "as replaced by" / "inserted by 12/08 (in force 2008-12-16)" (on the norm of the piece it changed where it
+  changed a word or added an item); in the secondary law, whose čl. 16–119 12/08 renumbered 15–118, renumbered-only
+  articles carry none, and references left at their 12/04 numbers are quoted as printed with a condition naming the
+  provision they seem to mean. Printing slips are quoted as printed (meta.json notes list them). Contents of a founding
+  act, statute, enrolment decision or notice, register, information system or study programme are one norm and a
+  `covered` record. Penal provisions follow MH-119 (the school laws fine only the director or other responsible person).
+  Further value keys: `applies_from_school_year`, `deadline_month_day` / `deadline_day_month` (a string, 'MM-DD' /
+  'DD-MM' as written), `distance_km_min` / `distance_km_above`, `grade_level_max_class_teaching`, `shifts_above`,
+  `count_teachers`, `count_parents` (a board's members by who elects them), `retention_years`, `age_years_below`,
+  `duration_years_max`, `duration_months_min` / `_max`, `teaching_weeks_min_final_grades`, `average_below`,
+  `extension_fraction`; in higher education `study_programmes_min`, `scientific_fields_min`, `arts_fields_min`,
+  `count_min_founder_representatives`, `deadline_months_max`, `renewals_count`, `period_academic_years`,
+  `last_study_period_years`, `sessions_per_month_min`, `members_fraction`, `checks_per_year`, `days_before_election_min`,
+  `voting_hours_min`, `ects_credits_per_semester`, `hours_per_credit_min` / `_max`, `letter_grade`, `points_total`,
+  `points_teaching`, `points_final_exam`, `teaching_weeks_min_trimester`. Notes on the acts: `corpus/notes/canton-10.md`.
+
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
   conventions of MH-70, MH-76, MH-113 and MH-126 (Cyrillic quotes stay Cyrillic, copied from `articles.jsonl` by script
