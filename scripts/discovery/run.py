@@ -138,7 +138,7 @@ def articles(act_dir: str, root: Path = ROOT) -> dict:
 # MH-714: a lettered sub-item of a numbered item ('čl. 10 tač. 1 c': item '1.', its sub-item 'c)')
 # MH-198: a numbered sub-item of a lettered item ('čl. 101 st. 2 tač. b 3': item 'b)', its sub-item '3)')
 CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-9]+))?(?: tač\. ([a-zčćšđž]+(?: [0-9]+)?|[0-9]+(?: [a-zčćšđž])?))?(?: sentence ([0-9]+))?"
-                  r"(?: clause ([0-9]+))?( \(a contrario\))?$")
+                  r"(?: clause ([0-9]+))?( \(a contrario\))?(?: row ([0-9]+))?$")
 # MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
 # the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)
 CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti|odnosno)\s+")
@@ -264,7 +264,17 @@ def locate(arts: dict, cite: str) -> str | None:
         cs = clauses(text)
         n = int(m.group(5))
         text = cs[n - 1] if 1 <= n <= len(cs) and len(cs) > 1 else None
+    if m.group(7) and text is not None:
+        text = table_row(text, int(m.group(7)))
     return text
+
+
+def table_row(text: str, n: int) -> str | None:
+    """MH-216: row N of a table printed in a paragraph as lines of cells joined by ' | ' (the ŽZH police officers'
+    law čl. 101 st. 2, 'Godine radnog iskustva | Radni dani'): the N-th line with cells after the first, which is the
+    header. None if the paragraph has no such row."""
+    rows = [ln.strip() for ln in text.split("\n") if " | " in ln]
+    return rows[n] if 1 <= n < len(rows) else None
 
 
 # MH-508: '2.000.000, 00 KM' as printed (a space after the comma); MH-531: whole amounts without decimals
@@ -1206,7 +1216,8 @@ def ident(cite: str) -> str:
     """A Lean identifier for a citation: 'čl. 108 st. 1 tač. f' -> 'c108_1_f'; a section 'čl. 9.6 st. 4' -> 'c9d6_4'."""
     m = CITE.match(cite)
     parts = [m.group(1)[4:].replace(".", "d")] + [g for g in m.groups()[1:3] if g] + ([f"s{m.group(4)}"] if m.group(4) else []) + \
-        ([f"k{m.group(5)}"] if m.group(5) else []) + (["ac"] if m.group(6) else [])
+        ([f"k{m.group(5)}"] if m.group(5) else []) + (["ac"] if m.group(6) else []) + \
+        ([f"r{m.group(7)}"] if m.group(7) else [])
     tr = str.maketrans("čćšđž", "ccsdz")
     return "c" + "_".join(p.replace(" ", "").translate(tr) for p in parts)
 
@@ -1581,9 +1592,9 @@ def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict,
         # schedule as 'tač. b 1'
         arts = [re.sub(r"(tač\. [a-zčćšđž]+) podtač\. ([0-9]+)$", r"\1 \2", n["article"])
                 for n, ok in zip(f["norms"], same) if ok]
-        # A finding cites a paragraph, not a sentence (MH-156): a sentence or clause of the pair is matched by its
-        # paragraph, and two sentences of one paragraph need that paragraph cited once for each.
-        want = Counter(re.sub(r" (?:sentence|clause) [0-9]+", "", c) for c in pair)
+        # A finding cites a paragraph, not a sentence (MH-156): a sentence or clause of the pair (MH-216: or a table
+        # row) is matched by its paragraph, and two sentences of one paragraph need that paragraph cited once for each.
+        want = Counter(re.sub(r" (?:sentence|clause|row) [0-9]+", "", c) for c in pair)
         if all(Counter(arts)[c] >= k for c, k in want.items()):
             out.append(({"id": f["id"], "status": f["status"], "kind": f["kind"], "scope": f.get("scope")}, all(same)))
     return out
