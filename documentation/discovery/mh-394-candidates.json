@@ -8817,8 +8817,15 @@
         "theorem": "BihLaw.Discovery.ZzhZg44.genuine_c44_1_i_c55_2"
       },
       "constraints_broken": [],
-      "duplicate_of": [],
-      "new": true,
+      "duplicate_of": [
+        {
+          "id": "BIH-0815",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
       "finding_draft": {
         "title": "ŽZH Zakon o građenju čl. 44 st. 1 tač. i with st. 2 and čl. 55 st. 1–2: čl. 44 st. 1 tač. i and čl. 55 st. 2 both apply at  (do20 = true, privremeni = true)",
         "kind": "duty_conflict",

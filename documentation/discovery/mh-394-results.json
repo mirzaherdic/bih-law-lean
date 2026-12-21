@@ -15833,7 +15833,14 @@
                 "point": []
               },
               "constraints_broken": [],
-              "duplicates": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0815",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
               "related": []
             }
           ]
@@ -16209,7 +16216,14 @@
               },
               "constraints_broken": [],
               "duplicates": [],
-              "related": []
+              "related": [
+                {
+                  "id": "BIH-0817",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ]
             }
           ]
         },
@@ -16247,7 +16261,14 @@
               "y_not_x": null,
               "constraints_broken": [],
               "duplicates": [],
-              "related": []
+              "related": [
+                {
+                  "id": "BIH-0817",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ]
             },
             {
               "pair": [
@@ -16275,7 +16296,14 @@
               "y_not_x": null,
               "constraints_broken": [],
               "duplicates": [],
-              "related": []
+              "related": [
+                {
+                  "id": "BIH-0817",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ]
             },
             {
               "pair": [
@@ -16310,7 +16338,14 @@
               },
               "constraints_broken": [],
               "duplicates": [],
-              "related": []
+              "related": [
+                {
+                  "id": "BIH-0817",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ]
             }
           ]
         }
