@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (`canton-zapadnohercegovacki`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## ŽZH: education, health (MH-211, MH-213)
+## ŽZH: education, health, spatial planning and construction (MH-211, MH-213, MH-217)
 
 One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (as for HNK, MH-206); each issue's record is a subsection. The internal affairs laws (MH-215) are a subsection too; the heading keeps its name, as `corpus/SOURCES.md` has no room for a longer index row.
 
@@ -186,3 +186,66 @@ gazette divides no word at a line end in these issues.
 **Amendment check.** See the acts' `meta.json` notes: the citations in the latest amending acts and in the Assembly's acts of
 2025–2026, the Assembly's yearly reports 2020–2023 and its session agendas of 2024 – December 2026. Not checked: the gazette's
 own archive (login), issues after mid-December 2026.
+
+### ŽZH: spatial planning and construction (MH-217)
+
+Roadmap phase 5, Zapadnohercegovački kanton, spatial planning and construction. Recipe: `scripts/corpus/zzh_spatial.py`
+(reader `scripts/corpus/zzh_reader.py`, glyph table `scripts/corpus/outline_glyphs/zzh-narodne-novine-7-24.json`); edit
+lists `scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-gradjenju.json` (21 edits) and
+`…-zakon-o-prostornom-uredjenju.json` (8 edits). Searched on 2026-12-21. **The canton has two laws** (as HNK, MH-208):
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o građenju | Narodne novine Županije Zapadnohercegovačke 7/24 of 22. 3. 2024 (item 266, pp. 274–298; Assembly, 14th session, 22. 3. 2024, Broj: 01-02-2-XIV-343/24), Zakon o izmjenama i dopunama 23/25 of 21. 10. 2025 (item 662, Broj: 01-02-1-XXIII-1228/25) | **Ingested**, 23/25 applied by amend.py; 100 articles (čl. 93a inserted), 726 norms |
+| Zakon o prostornom uređenju | 7/24 (item 267, pp. 298–318; Broj: 01-02-1-XIV-342/24), Zakon o izmjenama i dopunama 23/25 (item 663, Broj: 01-02-1-XXIII-1229/25) | **Ingested**, 23/25 applied; 91 articles (čl. 48a inserted), 595 norms. Čl. 89 ends the earlier Zakon o prostornom uređenju 4/99, 15/01, 10/03, 18/11 (not ingested) |
+
+**Where the texts are.** The gazette's archive (`skupstina-zzh.ba/NarodneNovineApp/nn.aspx`) needs a subscriber's login.
+A web search (2026-12-21) led to the canton's inspection administration; the site of the Ministry of Spatial Planning,
+Construction and Environmental Protection was not searched. The canton's **inspection administration** (Uprava za inspekcijske poslove Županije Zapadnohercegovačke,
+`https://uip-zzh.com`, page 'Legislativa' `/legistativa`, its sector pages `/zakoni-detaljno?id=N`) posts the laws its
+inspectors apply: under id=3 (construction, spatial planning, mining, forestry, water) 'Zakon o građenju („Narodne novine
+Županije Zapadnohercegovačke“, broj: 7/24 i 23/25)' and 'Zakon o prostornom uređenju (… 7/24 i 23/25)', each number a
+link to a PDF.
+
+**Files read** (SHA-256 checked in the recipe; read 2026-12-21):
+
+- `https://uip-zzh.com/files/zakoni/202410/7-24.pdf` (21 499 087 bytes, 25 pages, SHA-256
+  `d3ce41cc6542da4763bc5d8135f46397c92c1b8e0b439b18bef16b463457adce`): pages 274–298 of 7/24 (masthead 'STRANICA 274 - BROJ 7
+  … PETAK 22. OŽUJKA 2024.'): the end of the issue's table of contents, the Zakon o građenju (item 266) and, on page 298, the
+  start of item 267;
+- `https://uip-zzh.com/files/zakoni/202410/7-24a.pdf` (18 429 874 bytes, 21 pages,
+  `b8814fd9274a80b6acd31e7e32a20f69f4a65614fd4d464836f0a62158588054`): pages 298–318 of 7/24, the Zakon o prostornom uređenju
+  (item 267) to its signature;
+- `https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1332_izmjene-i-dopune-zakona-o-gradjenju.pdf` (177 263 bytes, 3 pages,
+  `84935f32dfcad14263b5ddaf3ab2627f5b500c778d87a3f98b5665151ab69598`) and
+  `…/3_20251117_1330_izmjene-i-dopune-zakona-o-prostornom-uredjenju-23-25.pdf` (177 974 bytes, 3 pages,
+  `2a64fc5b8d6c2663e038937cad208209781461292b8b9bf2d1530f33daf1229b`): the same pages 1966 ff. of 23/25 ('STRANICA 1966 -
+  BROJ 23 UTORAK 21. LISTOPADA 2025.'), items 662 and 663 and the start of item 664 (Zakon o izmjenama i dopunama Zakona o
+  radu), a text layer with ToUnicode (pdf_text.py).
+
+**The 7/24 files** are 'Microsoft: Print To PDF' copies (title 'Pregledaj.ashx', 4. 10. 2024) of scanned gazette pages traced
+to filled paths, the same trace as the education laws of MH-211: no text layer, no font, every glyph one path. 201 of the 222
+shapes of each file are in the MH-211 table; the others are the masthead's letters (left out) and 14 the body uses (bold 'Đ',
+'²', '³', 'W', 'w', 'q', the item numbers' bold '2' and '7', the larger bold 'ZAKON' of item 267, and a stray mark inside
+'osigu¬ravaju'), labelled from crops of the lines that hold them. Both quotation styles occur ('„…“' and '“…”'): the closing
+'”' and the opening '„' are one shape, so the recipe reads a '„' after a character other than a space or '(' as '”'. Checked:
+every word not in the corpus's vocabulary and every word pair the corpus joins or word it splits (ad hoc scripts; results read
+on renderings of the page): kept as printed 'uvijeti', 'kulturno-povjesne', 'sadržavat i', 'arhitektonskourbanističkog',
+'urbanističko - tehničkim', 'prostorno - informacijskog', 'iskorištenosti,definirani', 'za Županija', 'uvijete'; read over
+(FIXES) the heading of the Zakon o prostornom uređenju čl. 24 dividing 'j' / 'edinicu' at a line end without a hyphen, the
+stray mark, a citation of points wrapped to a new line (Zakon o građenju čl. 44 st. (1) item l)) and a dash item wrapped from
+item o) (Zakon o prostornom uređenju čl. 7 st. (2)). Line-end hyphens join compounds only (six in the Zakon o građenju, three
+in the Zakon o prostornom uređenju; listed in each act's notes).
+
+**The 23/25 files.** Two columns of Times New Roman with ToUnicode; list labels drawn after their item's first line (put back
+by `zzh_health.relabel`, 20 labels in the new čl. 47 of the Zakon o građenju); the running header of each page dropped. The
+new čl. 93a prints '81.,82.,83.,84. i 85.ovog' (read on the page: no gaps).
+
+**Amendment check.** 23/25 cites each base law as '7/24' alone. The Assembly's session invitations and press releases
+('Poziv na sjednice', 'Priopćenja'; `Opsirnije.aspx?id=N`) from the 18th session (2. 12. 2024) to the invitation to the 3rd
+session of the new term (16. 12. 2026) were read as text: the 23rd session (21. 10. 2025) adopted both amending laws in the
+short procedure (its press release names the articles changed, as applied here); no session after it has a law on
+construction or spatial planning on its agenda (the 25th session, 9. 4. 2026, adopted a decision on the commission for
+expert opinions under the Zakon o prostornom uređenju and heard a draft Zakon o zaštiti prirode). The gazette's own lists
+need a login and were not read.
+

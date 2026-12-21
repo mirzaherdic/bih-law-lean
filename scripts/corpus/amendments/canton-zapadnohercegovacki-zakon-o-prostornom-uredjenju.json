@@ -1,0 +1,103 @@
+[
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 1",
+  "article": "čl. 32",
+  "expect": "(1) Za prostorne cjeline",
+  "paragraphs": [
+   "(1) Za prostorne cjeline za koje nije propisano donošenje detaljnih dokumenata prostornog uređenja, plan parcelacije se može donijeti kao pomoćni dokument namijenjen za definiranje pojedinačnih građevinskih parcela, sukladno prostornom planu, planu područja posebne namjene i urbanističkom planu.",
+   "(2) Za prostorne cjeline za koje se kasni s izradom detaljnih dokumenata prostornog uređenja, a potrebe zahtijevaju hitnost rješavanja, plan parcelacije se može donijeti kao pomoćni dokument namijenjen za definiranje pojedinačnih građevinskih parcela, sukladno prostornom planu, planu područja posebne namjene, urbanističkom planu, odnosno detaljnom planu višeg reda.",
+   "(3) Za područje za koje postoji usvojen detaljni plan prostornog uređenja može se donijeti plan parcelacije kojim bi se izvršilo definiranje prometnih i drugih javnih površina, i definiranje novih građevinskih parcela ako isto nije u suprotnosti sa usvojenim detaljnim planom.",
+   "(4) Plan parcelacije izrađuje gradska odnosno općinska služba uprave nadležna za poslove prostornog uređenja na ažuriranim geodetsko-katastarskim planovima ovjerenim od gradske odnosno općinske službe za upravu koja je nadležna za geodetske poslove i katastar.",
+   "(5) Plan parcelacije može izrađivati gradska odnosno općinska služba uprave nadležna za poslove prostornog uređenja samostalno ili putem ugovora s pravnim osobama registriranim za obavljanje tih poslova koja ispunjava uvjete iz stavka (6) ovoga članka ili upravna organizacija kojoj su odlukom o osnivanju, povjereni poslovi izrade dokumenata prostornog uređenja, odnosno drugih dokumenata, a koja ispunjava uvjete navedene u stavku (6) ovog članka.",
+   "(6) Stručne poslove izrade plana parcelacije, stručnih podloga za njihovu izradu i drugih dokumenata, može obavljati pravna osoba registrirana za obavljanje tih poslova ako pored općih uvjeta ispunjava i uvjet da u radnom odnosu ima najmanje jednog zaposlenika diplomiranog inženjera arhitekture ili građevinarstva sa završenim VII stupnjem stručne spreme odnosno sa završenim visokim obrazovanjem najmanje drugog ciklusa bolonjskog sustava studiranja koji se vrednuje sa 300 ECTS bodova, s najmanje pet godina radnog iskustva u struci i položenim stručnim ispitom i najmanje dva zaposlenika ili vanjska suradnika temeljem ugovora, slijedeće kvalifikacijske strukture: završen VII stupanj stručne spreme odnosno sa završenim visokim obrazovanjem najmanje drugog ciklusa bolonjskog sustava studiranja koji se vrednuje sa 300 ECTS bodova iz oblasti građevinarstva, geografije, hortikulture, strojarstva, elektrotehnike, prometa ili ekonomije.",
+   "(7) Planom parcelacije utvrđuje se: veličina, oblik i položaj parcele, pristup parcelama, regulacijske i građevinske crte i površine za javne namjene.",
+   "(8) Plan parcelacije mora sadržavati: situacijski plan s regulacijskim i građevinskim crtama, granicama parcela (starih i novih), podatke o vlasnicima, odnosno korisnicima građevinskog zemljišta s oznakama katastarskih parcela i obračunom površina, kao i planove prometa, komunalne, energetske i telekomunikacijske infrastrukture.",
+   "(9) Veličine i položaj parcela definiraju se sukladno odredbama prostornog plana, plana područja posebne namjene, urbanističkog plana, odnosno zoning plana.",
+   "(10) Svaka parcela mora imati izlaz na prometnicu i riješene priključke na komunalnu i drugu infrastrukturu.",
+   "(11) Plan parcelacije se, po pravilu, donosi za prostornu cjelinu na kojoj se vrši građenje. Ako plan parcelacije ne pokriva potpuno jednu prostornu cjelinu, parcelacija se mora izvršiti tako da se na preostalom dijelu omogući obrazovanje druge ili drugih građevinskih parcela.",
+   "(12) Plan parcelacije za područja koja su obuhvaćena Planom područja posebne namjene Županije donosi Skupština Županije, a za ostala područja vijeće jedinice lokalne samouprave.",
+   "(13) Sredstva za pripremu i izradu plana parcelacije osiguravaju se iz proračuna Županije, odnosno jedinice lokalne samouprave, ovisno u čijoj nadležnosti je donošenje Plana parcelacije."
+  ],
+  "note": "the new article keeps the heading '(Plan parcelacije)'"
+ },
+ {
+  "op": "insert_article",
+  "by": "23/25 čl. 2",
+  "after": "čl. 48",
+  "article": {
+   "article": "čl. 48a",
+   "heading": "(Izmjena i/ili dopuna lokacijske dozvole)",
+   "paragraphs": [
+    "(1) Investitor je dužan podnijeti zahtjev za izmjenu i/ili dopunu lokacijske dozvole ako prije podnošenja zahtjeva za izdavanjem građevne dozvole ili tijekom građenja odnosno korištenja namjerava na građevini ili zahvatu u prostoru učiniti bilo kakve zahvate kojima se odstupa od uvjeta danih u lokacijskoj dozvoli, a da se pritom ne mijenja njihova usklađenost s dokumentom prostornog uređenja na temelju kojeg je izdana lokacijska dozvola.",
+    "(2) Ako se nakon izdane lokacijske dozvole promijeni investitor, novi investitor može, ukoliko mu je potrebno, od tijela nadležnog za izdavanje lokacijske dozvole zatražiti izmjenu lokacijske dozvole u vezi s promjenom investitora.",
+    "(3) Promjena investitora može se zatražiti do izdavanja građevne dozvole.",
+    "(4) Na postupke izmjene i/ili dopune lokacijske dozvole iz stavka (1) i (3) ovog članka, na odgovarajući se način primjenjuju odredbe ovog Zakona koje se odnose na izdavanje lokacijske dozvole.",
+    "(5) Zahtjevu za izmjenu i/ili dopunu lokacijske dozvole iz stavka (1) ovog članka prilaže se samo dokumentacija na koju izmjena i/ili dopuna ima utjecaja."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 3",
+  "article": "čl. 50",
+  "expect": "(1) Lokacijsku dozvolu izdaje",
+  "paragraphs": [
+   "(1) Lokacijsku dozvolu izdaje gradska odnosno općinska služba uprave nadležna za poslove prostornog uređenja na čijem se području planira zahvat u prostoru (u daljnjem tekstu: nadležna gradska odnosno općinska služba), ako ovim ili posebnim zakonom nije drugačije određeno.",
+   "(2) Lokacijsku dozvolu za zahvate u prostoru koji se planiraju izvesti na području više općina izdaje nadležna gradska odnosno općinska služba, kojoj je podnesen zahtjev za izdavanje lokacijske dozvole, u suglasnosti s nadležnim službama ostalih jedinica lokalne samouprave na području kojih se planira zahvat u prostoru.",
+   "(3) Iznimno od stavka (1) ovog članka Ministarstvo, po pribavljenom mišljenju nadležne gradske odnosno općinske službe, izdaje lokacijsku dozvolu:\na) za objekte za koje građevnu dozvolu izdaje Ministarstvo,\nb) za geološka istraživanja u svrhu eksploatacije mineralnih sirovina do 25 hektara, za eksploataciju mineralnih sirovina do 25 hektara i za rudarske objekte i postrojenja, osim za zahvate iz oblasti rudarstva i geoloških istraživanja koji su regulirani drugim propisima.",
+   "(4) Provedbi zahvata u prostoru iz stavka (3) točka b) ovog članka, njihovoj uporabi i uklanjanju pristupa se na temelju akata određenih posebnim propisima iz oblasti rudarstva i geoloških istraživanja.",
+   "(5) Za pojedinačne zahvate u prostoru iz stavka (3) ovog članka Ministarstvo može prenijeti nadležnost za izdavanje lokacijske dozvole nadležnoj gradskoj odnosno općinskoj službi."
+  ],
+  "note": "the new article keeps the heading '(Nadležnost za izdavanje lokacijske dozvole)'; it changes st. (3) item b) ('5 hektara' → '25 hektara', twice)"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 4",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "old": "o susjednim parcelama,",
+  "new": "o susjednim parcelama, izuzev za građevine prometa",
+  "note": "'iza riječi „parcelama,“ dodaju se riječi „izuzev za građevine prometa“': added after the comma as stated, so item a) ends without one"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 5 st. 1",
+  "article": "čl. 78",
+  "paragraph": 2,
+  "old": "a) izradom dokumenata prostornog uređenja koje",
+  "new": "a) izradom dokumenata prostornog uređenja i plana parcelacije koje"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 5 st. 2",
+  "article": "čl. 78",
+  "paragraph": 3,
+  "old": "a) izradom dokumenata prostornog uređenja koje",
+  "new": "a) izradom dokumenata prostornog uređenja i plana parcelacije koje"
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 6",
+  "article": "čl. 86",
+  "expect": "Ako je upravni postupak",
+  "paragraphs": [
+   "Ako je upravni postupak pokrenut pred nadležnim tijelom do dana stupanja na snagu ovog Zakona, postupak će se završit prema odredbama Zakona koji je bio na snazi u vrijeme pokretanja postupka."
+  ],
+  "note": "the new article keeps the heading '(Nastavak upravnog postupka)'"
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 7",
+  "article": "čl. 88",
+  "expect": "(1) Legalizacija",
+  "paragraphs": [
+   "(1) Legalizacija građevina koje su bespravno izgrađene u roku od tri godine od dana stupanja na snagu ovog Zakona i koje ne posjeduju sve dozvole propisane za građenje i korištenje građevine provest će se sukladno odredbama posebnog propisa o legalizaciji.",
+   "(2) Do donošenja posebnog propisa o legalizaciji iz stavka (1) ovog članka nadležno tijelo uprave će za objekte, koji su izgrađeni u roku od tri godine od dana stupanja na snagu ovog Zakona i bez lokacijske, odnosno građevne dozvole, na zahtjev investitora izdati lokacijsku dozvolu o zadržavanju objekta u prostoru ukoliko se ti objekti mogu uklopiti u dokumente prostornog uređenja, odnosno usuglasiti s odredbama ovog Zakona i podzakonskim propisima, te odredbama posebnih zakona kojima je predviđeno izdavanje posebnih suglasnosti, uvjeta, potvrda ili mišljenja.",
+   "(3) Legalizacija građevina za koje lokacijsku dozvolu izdaje Ministarstvo koje su bespravno izgrađene u roku od tri godine od dana stupanja na snagu ovog Zakona i koje ne posjeduju sve dozvole propisane za građenje i korištenje građevine provest će se sukladno odredbama posebnog propisa koji će donijeti Skupština Županije.",
+   "(4) Legalizacija građevina za koje lokacijsku dozvolu izdaje gradsko odnosno općinsko tijelo uprave nadležno za poslove građenja, koje su bespravno izgrađene u roku od tri godine od dana stupanja na snagu ovog Zakona i koje ne posjeduju sve dozvole propisane za građenje i korištenje građevine provest će se sukladno odredbama posebnog propisa koji će donijeti gradsko odnosno općinsko vijeće.",
+   "(5) Za izdavanje lokacijske dozvole o zadržavanju objekta iz stavka (2) ovog članka u prostoru na odgovarajući način se primjenjuju odredbe ovog Zakona."
+  ],
+  "note": "the new article keeps the heading '(Legalizacija)'"
+ }
+]
