@@ -20,7 +20,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
 - Sets of conducts and permissions (MH-383): with `outcome.kind = "set"` each value is quoted from the article
   that establishes it and the list as a whole has a `universe` (its quotes and the reading that it is the act's
   whole list). A rule names a set (`members` with the words for each, `all_except` for 'izuzev …', `articles`
-  for 'iz čl. 25.-35.') and a `stance` with its words ('može' is a permission; 'dužan', 'obavez…', 'provodi' a
+  for 'iz čl. 25.-35.') and a `stance` with its words ('može' is a permission; 'dužan', 'obavez…', 'provodi', 'mora' (not 'ne mora', MH-209) a
   duty; it must agree with the norm's modality). The search uses `PermOutcomes.oneOf`: two duties clash when no
   conduct is in both sets, a permission and a duty when the permission allows a member the duty does not list,
   two permissions never. A permission that names a duty's cases and allows other conduct there ('može za
@@ -75,7 +75,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   'član', 'lice' for lice/osoba, 'učenik', 'glas', …) or a date as days from an epoch written in the unit ('dan od
   1.1.2000'); a threshold is a count in digits ('180', '1.000') or number words ('deset', 'dvadeset i pet') just
   before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
-  number shares the unit word), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
+  number shares the unit word; digits restated in words in brackets, 'najmanje 3 (tri) godine', are the count, MH-209), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
   add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
   od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), with the accusative 'stariju od'/'mlađu od' read like 'stariji od'/'mlađi od' (MH-548) and the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri mjeseca') like 'duže od'/'kraće od' (MH-167; Cyrillic text is not read, so a Cyrillic provision stays `unsupported`), 'ne'/'nije' just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
   after the count when none stands before it ('za 15 godina penzijskog staža i više' is ge). Units are never
