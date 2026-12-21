@@ -1,0 +1,296 @@
+{
+ "issue": "MH-212",
+ "kind": "sweep",
+ "title": "Zapadnohercegovački kanton: find candidates in education: the three education laws of the canton (Zakon o odgoju i obrazovanju u osnovnoj školi 20/17, 11/24; Zakon o odgoju i obrazovanju u srednjoj školi 20/17, 11/24; Zakon o visokom obrazovanju 10/09) within each act, against each other and against the state framework laws on primary and secondary (18/03), secondary VET (63/08) and higher education (59/07, 59/09)",
+ "date": "2026-12-21",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+   "fingerprint": "4bba102ed61899aea173227ef7eaadebc040bc5e5526191d981e59111b765ea8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+   "fingerprint": "7d030ee60730e17716e31113dd1455bdce765eab68bbfc2595ff7d6b57545e2e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju",
+   "fingerprint": "91b0a31876573315740a15a7bd4a02eb5fbd685213232dedfa54908d5ae28db5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o odgoju i obrazovanju u osnovnoj školi čl. 1–106 with the articles 11/24 inserted (all entries, 11/24 applied)",
+     "Zakon o odgoju i obrazovanju u srednjoj školi čl. 1–115 with the articles 11/24 inserted (all entries, 11/24 applied)",
+     "Zakon o visokom obrazovanju čl. 1–166 (all)",
+     "against the state Okvirni zakon o osnovnom i srednjem obrazovanju (18/03) čl. 1–61, Okvirni zakon o srednjem stručnom obrazovanju i obuci (63/08) and Okvirni zakon o visokom obrazovanju (59/07, 59/09) čl. 1–66"
+    ],
+    "findings": [
+     "BIH-0781",
+     "BIH-0782",
+     "BIH-0783",
+     "BIH-0784",
+     "BIH-0785",
+     "BIH-0786",
+     "BIH-0787",
+     "BIH-0788",
+     "BIH-0789",
+     "BIH-0790",
+     "BIH-0791",
+     "BIH-0792",
+     "BIH-0793",
+     "BIH-0794",
+     "BIH-0795",
+     "BIH-0796",
+     "BIH-0797"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md",
+     "documentation/leads/mh-211-zzh-education.md"
+    ],
+    "note": "Every entry of the three acts read in full, one reader per act, definitions, scope and the transitional and final articles first. Each act compared within itself, with the other ŽZH school law where they meet (staff moves, hiring, enrolment) and with the state framework law that binds the canton: 18/03 for the school laws, 63/08 for vocational schools, 59/07 with 59/09 for higher education; the FBiH Zakon o radu and ZUP where the acts cite them. No FBiH framework law on education exists (cantonal competence), so none was missing; the ŽZH VET law of 2025 is not in corpus (MH-794) and no pair was claimed against it. Every MH-211 lead dispositioned in the MH-212 leads files (section 3). 22 pairs proposed, each reread by the parent session; 17 recorded: primary BIH-0781 (start age, BIH-0289 shape), BIH-0782 (disciplinary transfer, BIH-0728 shape), BIH-0783 (catchment area, BIH-0298 shape), BIH-0784 (religious education, BIH-0555 twin), BIH-0785 (board without a local-community seat); secondary BIH-0786 (final-exam exemption, BIH-0559 shape), BIH-0787 (board), BIH-0788 (domestic founders only), BIH-0789 (religious education); higher BIH-0790 (re-election once), BIH-0791 (institute a legal person), BIH-0792 (arts university), BIH-0793 (contract term), BIH-0794 (30–70 vs 70/30 points), BIH-0795 (content of public documents), BIH-0796 (licensed institution and public documents), BIH-0797 (teaching plans by the councils). Dropped on rereading, reasons in the leads files' 'Parent session's decisions': primary progression čl. 34 vs čl. 68 st. 5 tač. a and čl. 69 (express 'bez obzira na utvrđene ocjene' and 'ne ponavlja razred'), the minister's acting director (an interim office the framework does not regulate), the 63/08 world-language permission (conditional on the cantonal Ministry's approval)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "primary čl. 34 st. 1–2, čl. 68 st. 1, 5, čl. 69 (grade band × failing grades × exam × difficulties × request)",
+     "secondary čl. 76 st. 1, 5 (failing grades × exam)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md"
+    ],
+    "note": "The progression rules sort cases by a count of failing grades written in forms scripts/discovery/run.py does not read ('tri ili više zaključnih ocjena nedovoljan (1)': 'zaključnih' stands between the count and the unit words; 'iz najviše dva nastavna predmeta' counts subjects, no counted unit), so no features schedule could be validated against the text; not searched by a tool. Read by hand (primary leads file, section 5 and the parent's decisions): every cell has one outcome once čl. 34 st. 1 ('bez obzira na utvrđene ocjene') and čl. 69 ('ne ponavlja razred') are read as the express carve-outs they are; secondary 1–2 and ≥ 3 meet without overlap or hole."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "the other closed lists: school kinds, pedagogical measures with imposing and appeal bodies, qualifications by post, who leads the school, board compositions, teaching days (primary čl. 30, 71, 76, 91, 93; secondary čl. 16, 18, 79–81, 86, 100, 102); kinds of institution, titles, election periods, minimum conditions, grounds of dismissal, student status, accreditation outcomes, grades (higher čl. 10, 30, 49, 55, 69–70, 77–80, 101, 134–135); triage's finite leads"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "Enumerated by hand: each list gives one outcome per case, or lists rights, powers and contents rather than categories two norms map to different values; the lists that copy the framework laws were compared with them under semantic (one legal order per schedule). No features schedule written, so this is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 68 st. 1, 5 tač. a and secondary čl. 76 st. 1, 5 tač. a (failing grades)",
+     "primary čl. 91 st. 7 and secondary čl. 100 st. 7 (acting director: a term of at most six months, renewal of at most six; competition three months before the end)",
+     "primary čl. 32 st. 1 with čl. 31 st. 2; secondary čl. 41 st. 1, 3 with čl. 40 st. 2 (weekly and daily hours)",
+     "higher čl. 135 st. 2, 6, 7, 8–10 (points and percentages), čl. 23 st. 2 / čl. 32 st. 2 (remedy periods)",
+     "primary čl. 64 st. 4, 6 and secondary čl. 72 st. 4 (general success by average)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "Grid-shaped, but no schedule here takes them: the failing-grade counts are written in forms run.py does not read (see finite_case); the acting terms, hours and remedy periods are bounds on an outcome (a term, a load, a period), which the grid takes only in KM; čl. 135's counts stand without their unit word or with 'obrazovnih' between ('manje od 30 ni više od 70 bodova', '70, a … 30 obrazovnih bodova'), percentages are no counted unit and are in tenths; averages are computed values. Not searched by the tool. Read by hand (leads files, section 5, and the parent's decisions): failing-grade bands meet without overlap; the acting terms meet at six months (a hole beyond the renewal is left to the subsidiary institutions law, not in corpus); the hour caps are settled by the express exception (čl. 31 st. 2, čl. 40 st. 2) and the special rule for practical teaching (čl. 41 st. 3); six months meets both remedy bounds; the 30–70 vs 70/30 points are BIH-0794 (semantic); the averages' holes are rounding, as MH-158 decided."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "the other provisions with ages, counts, periods, dates, amounts and percentages of the three acts (leads files, section 5): triage's remaining groups (primary čl. 12, 32, 53, 70, 76; secondary čl. 14, 52, 61, 79, 100 st. 1 tač. b; higher čl. 23, 32, 57, 73, 74, 116), single thresholds, ages and mandates of different persons, fine ranges by addressee"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "One rule per measure, steps of one procedure on different measures (higher čl. 116: 30, 10, 8 days, ordered consistently), floors that never clash (higher čl. 73–74), values equal to the framework's (another legal order), or fine ranges for different offences: nothing for a grid."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "conjunctions and cross-references of every article; in particular primary čl. 15 st. 8, 10, 11, 54, 58 st. 4, 72 st. 9, 79 st. 2, 83 st. 6, 91 st. 1, 92 st. 1, 93 st. 8, 102 tač. f; secondary čl. 62, 81 st. 9, 86 st. 4 tač. d, 87 st. 4–5, 103 st. 2, 111 tač. f, 114 st. 6; higher čl. 10 st. 2–4, 19 st. 4–5, 20 st. 4, 70 st. 1 tač. b, 87, 99, 128 st. 1, 151 st. 1 tač. b, 152 st. 1 tač. b–c"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "Read for conditions that can never hold together. The wrong references (primary čl. 15, 83 st. 6; secondary čl. 86 st. 4 tač. d, 87 st. 4–5, 114 st. 6; higher čl. 10 st. 3, 19 st. 4–5, 41, 90, 152, 155 tač. e) leave each rule's own words live: mechanical, not findings (leads files, section 6). Primary čl. 102 tač. f is dead in one limb on one of three readings and live through its other limb: not a dead rule. None found."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "primary event deadlines and transitional periods (čl. 15, 20, 21, 29, 30, 45, 47, 60, 68, 72, 78, 79, 81, 91 st. 7, 93 st. 4, 17, 103–105)",
+     "secondary (čl. 21 st. 3, 6, 8, 28, 38, 39, 53, 68, 76, 81, 84, 86, 87, 90, 94, 100 st. 7, 10, 102 st. 4, 17, 103, 112–114)",
+     "higher (čl. 16, 19, 20 st. 5, 25, 30, 98, 111, 116, 154–163; the founding, licensing and accreditation sequence)"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "BIH-0556 pattern searched: 11/24 inserted no time limit counted from 'stupanja na snagu ovog Zakona' (its own transitional articles, 11/24 čl. 20–24 and 22–26, are not in corpus); the school laws' own transitional periods (from 24 November 2017) and the higher education law's (from 14 July 2009) were meetable when written and are spent. The proposed impossible duty of the acting director's competition (primary čl. 91 st. 7, secondary čl. 100 st. 7, a deadline three months before the end of a term the minister may set shorter) was dropped: the act takes the term as six months and nothing forbids announcing a director's competition before the vacancy. Higher čl. 20 st. 4 against čl. 39 st. 2 is two duties, recorded as BIH-0796 (duty_conflict). The 'novi propisi' periods of higher čl. 154 and 161 rest on a date not in corpus. None found."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "definitions.py D001–D010: primary čl. 91 st. 10; secondary čl. 100 st. 10; higher čl. 28, 29, 76 st. 1, 103 st. 2 tač. a–b, 130, 144, 159",
+     "by hand: primary čl. 1, 2 st. 3, 13 st. 1, 5, 22, 33, 38, 46, 51, 74, 76 st. 6, 78 st. 1, 80 st. 2, 95; secondary čl. 1, 2 st. 3, 15 st. 2, 16, 18, 24, 56, 59, 83, 85, 87, 89, 104; higher čl. 9–10, 61, 65, 69 and the undefined 'visoko učilište', 'sastavnice', 'studentski zbor'"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "definitions.py: 10 definitions, no circle, one pair of one term in two acts ('Ocjena rada ravnatelja', primary čl. 91 st. 10 and secondary čl. 100 st. 10: other_act, a control, the same words). The definitions it does not parse were read by hand: secondary 'Ministarstvo' defined twice with the same words (čl. 2 st. 3, čl. 15 st. 2): one meaning; 'neraspoređeni zaposlenici' the same words in both school laws; 'Učenici s teškoćama' and the pupils on adapted programmes are different terms; higher terms used and not defined ('visoko učilište', 'sastavnice', 'studentski zbor', 'upravni odbor' for 'upravno vijeće') are drafting slips, not definitions that fail. No term has definitions no meaning satisfies or several meanings the act cannot choose between."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "primary čl. 1 st. 1 (express domain, items a–k) with čl. 34, 45, 68, 71, 79, 91, 94",
+     "secondary čl. 1 st. 1 (express domain) with čl. 73, 76–77, 79, 86–88, 100, 102–103",
+     "higher čl. 1 (express domain) with čl. 15, 47–58, 89–118"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli corpus/canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "Each act's express domain read against its provisions and the subsidiary laws it applies (the cantonal institutions law, čl. 1 st. 4 of both school laws, not in corpus, so no gap is claimed where it would apply; ZUP through čl. 2; the FBiH Zakon o radu). Considered: progression cells (all have an outcome); an acting director beyond the renewal (subsidiary law); the appeal period for pedagogical measures (ZUP); moves of staff between schools after 11/24 replaced secondary čl. 88 (primary čl. 79 covers secondary staff too); the exam type of special schools (delegated, čl. 73 st. 6); who adopts the general curriculum after 11/24 (a competence question; 11/24's transitional articles unread); higher-education matters left to the statute (election procedure, čl. 52 st. 3). None is a gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "primary čl. 103–106 and the 11/24 edits",
+     "secondary čl. 112–115 and the 11/24 edits",
+     "higher čl. 154–166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "Each school law is one version in corpus (20/17, in force 24 November 2017, with 11/24 applied, in force 5 June 2024), so all its provisions govern together; pairs of a 2017 and a 2024 provision read (primary čl. 31 st. 2 / 32 st. 1 express; čl. 75 st. 2 / 77 st. 6 express; secondary čl. 40 st. 2 / 41 st. 1 express exception kept by 11/24): settled or not colliding. The recorded findings rest on 20/17 text 11/24 did not change (BIH-0783: čl. 45 st. 4–5, 11/24 replaced st. 6 only; BIH-0785, BIH-0787: st. 1, 3 of the board articles). The transitional periods are spent; the repealed laws (Zakon o osnovnom / srednjem školstvu) are not in corpus. The higher education law is one version (10/09, in force 14 July 2009). The framework laws (2003, 2008, 2007/2009) are earlier and of another legal order: no posterior. Pending: the ŽZH VET law (2025, MH-794), later and special for vocational schools (BIH-0786)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "primary čl. 93 st. 1, 3, 8, 13–16; secondary čl. 102 st. 1, 3, 8, 13–16, čl. 21 st. 5, 10, čl. 103 st. 2, čl. 85 st. 7; higher čl. 48 st. 1–2 (governing board), čl. 57 (senate, 15 % students), čl. 16 st. 7, 19 st. 2, 73, 74, 116 st. 4, 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-212-zzh-primary.md",
+     "documentation/leads/mh-212-zzh-secondary.md",
+     "documentation/leads/mh-212-zzh-higher.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written for them, so no tool searched them. Read: the school boards add up within each act (1 + 1 + 2 + 1 public, 2 + 1 + 2 private) and the exclusions only narrow pools; against framework čl. 51 st. 3 the public boards leave the local community out, recorded as BIH-0785 and BIH-0787 (duty_conflict of the board article with the framework, not a joint conflict); the higher-education board (seven to eleven, at least a third for the founder) and senate (15 % students) meet the framework; national and gender rules are open terms. Nothing to report as a joint conflict."
+   }
+  ]
+ }
+}
