@@ -519,6 +519,29 @@ class Mh714(unittest.TestCase):
         self.assertTrue(run.validate(t))
 
 
+class Mh216(unittest.TestCase):
+    """MH-216: 'čl. 101 st. 2 row N' cites row N of a table printed as lines of cells (the ŽZH police officers' leave
+    table); the header, row 0 and a row past the end are not taken (negative controls)."""
+
+    ZPS = "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke"
+
+    def test_table_rows(self):
+        arts = run.articles(self.ZPS)
+        self.assertEqual(run.locate(arts, "čl. 101 st. 2 row 1"), "Od 6 mjeseci do 3 godine | 20")
+        self.assertEqual(run.locate(arts, "čl. 101 st. 2 row 9"), "Preko 25 godina | 30")
+        self.assertIsNone(run.locate(arts, "čl. 101 st. 2 row 0"))
+        self.assertIsNone(run.locate(arts, "čl. 101 st. 2 row 10"))
+        self.assertIsNone(run.locate(arts, "čl. 101 st. 1 row 1"))  # a paragraph without a table
+        self.assertEqual(run.ident("čl. 101 st. 2 row 3"), "c101_2_r3")
+        self.assertEqual(run.cite_parts("čl. 101 st. 2 row 3"), ("čl. 101", "2"))
+
+    def test_schedule_validates(self):
+        self.assertEqual(run.validate(schedule("zzh-zps-101")), [])
+        t = copy.deepcopy(schedule("zzh-zps-101"))
+        rule(t, "čl. 101 st. 2 row 3")["out"] = "d21"  # the row gives 22 days
+        self.assertTrue(run.validate(t))
+
+
 class Mh647(unittest.TestCase):
     """MH-647: an item's text runs to the next item, `given` words and an item's outcome may come from the lead-in of
     its list, outcome spellings are matched as whole words, and 'st. N' of an article without numbered paragraphs is

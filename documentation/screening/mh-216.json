@@ -1,0 +1,266 @@
+{
+ "issue": "MH-216",
+ "kind": "sweep",
+ "title": "Find candidates: Zapadnohercegovački kanton internal affairs laws (Zakon o unutarnjim poslovima 12/03 … 15/21; Zakon o policijskim službenicima ŽZH 8/07 … 2/25), within each act, with each other and against the FBiH laws that bind the canton; the 2026 pay law and the canton's civil service laws are not in corpus/ (MH-797, MH-804)",
+ "date": "2026-12-21",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "65f1181d54083af5dd4ded42064f20b7446753e2d74f5509f97171457cb80354",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+   "fingerprint": "6419b2ffea2c850e50c8523633fc578107c1e587e067a564219430c1132e2728",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUP čl. 1–42 (all, with 12a, 15a, 15b)",
+     "ZPS čl. 1–139 (all, with 62a, 62b, 104a, 104b, 126a)",
+     "FBiH Zakon o unutrašnjim poslovima čl. 1–9, 102, 103",
+     "FBiH Zakon o upravnom postupku čl. 1, 2, 222, 227",
+     "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 2, 36–38, 40, 45, 46",
+     "FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1, 3, 6, 8, 9, 12",
+     "FBiH Zakon o radu čl. 1"
+    ],
+    "findings": [
+     "BIH-0803",
+     "BIH-0805",
+     "BIH-0806",
+     "BIH-0807",
+     "BIH-0808",
+     "BIH-0809",
+     "BIH-0810"
+    ],
+    "related": [
+     "BIH-0780",
+     "BIH-0404",
+     "BIH-0401",
+     "BIH-0402",
+     "BIH-0403",
+     "BIH-0400",
+     "BIH-0390",
+     "BIH-0393",
+     "BIH-0760",
+     "BIH-0711",
+     "BIH-0761",
+     "BIH-0743",
+     "BIH-0712",
+     "BIH-0603",
+     "BIH-0687",
+     "BIH-0762",
+     "BIH-0744",
+     "BIH-0713",
+     "BIH-0604",
+     "BIH-0763",
+     "BIH-0745",
+     "BIH-0714",
+     "BIH-0605",
+     "BIH-0764",
+     "BIH-0715",
+     "BIH-0690",
+     "BIH-0396",
+     "BIH-0606",
+     "BIH-0381",
+     "BIH-0765",
+     "BIH-0747",
+     "BIH-0716",
+     "BIH-0607",
+     "BIH-0399"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Every entry of both acts read in order, scope, definitions and transitional articles first; each act compared within itself, the two with each other (commissioner's conditions, appointment, mandate and dismissal; personnel powers of the minister and the commissioner) and both with the federal provisions listed, the other cantons' interior and police-officials findings read as controls. Candidates: BIH-0803 (ZUP čl. 9 vs 81/14 čl. 6: the cantonal minister's interim decision until the Federal Government decides vs the federal minister's until the Constitutional Court decides), BIH-0805 (ZPS čl. 92 st. 2 vs 3, severance at 15 years), BIH-0806 (čl. 31 st. 2 vs 28 st. 2, firearm against a fleeing vessel), BIH-0807 and BIH-0808 (čl. 104a st. 2, 104b of 4/18 vs ZPIO), BIH-0809 (čl. 63 st. 3 tač. b, eight days vs FBiH ZUP čl. 227, 15 days), BIH-0810 (čl. 125 st. 3 vs the appointments law). Read and dropped with reasons in the leads file: the commissioner's conditions (ZUP čl. 24 st. 4 and ZPS čl. 59, 126a: cumulative), the dismissal grounds (ZUP čl. 26 st. 2 tač. 7, 29 vs ZPS čl. 62: route and grounds, both honoured), the Independent Board (as BIH-0401–0403), the 1991 census (one census in both acts), personnel powers (ZUP čl. 18 excepts the commissioner's staff), probation re-evaluation (as BIH-0393), the time limits of the disciplinary procedure (nested, all can be met), the fine table against the mandatory terminations, firearms specialis pairs; the reference slips are mechanical."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZPS čl. 84–96, 98–99, 115 against the ŽZH Zakon o plaćama i naknadama policijskih službenika (2026, not in corpus/)",
+     "ZUP čl. 30 st. 3–4, 31, 33 against the ŽZH Zakon o državnim službenicima u tijelima državne službe and Zakon o namještenicima (not in corpus/)",
+     "ZUP čl. 2 al. 8, čl. 10 al. 21 against the state laws on identity cards and personal names (not in corpus/)"
+    ],
+    "issue": "MH-804",
+    "note": "The 2026 pay law repeals the ZPS's pay provisions 'ako su drugačije uređene ovim Zakonom' from 12. 12. 2026 without naming articles (meta.json); MH-797 ingests it and MH-804 (blocked by MH-797) compares it with the ZPS and checks BIH-0805; MH-804 also takes the ŽZH civil service laws behind ZUP čl. 30–31, 33 and the state laws behind čl. 2 al. 8 and 10 al. 21 (a competence question, candidate only, cf. BIH-0400)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 2, 10, 15, 18 st. 3, 23, 26 st. 2 (lists)",
+     "ZUP čl. 20, 22 st. 2, 28, 29",
+     "ZPS čl. 10, 11, 16, 21, 22, 34, 106, 107 st. 1, 122 st. 1 (lists)",
+     "ZPS čl. 28–31",
+     "ZPS čl. 42, 46 tač. b–c, 63 st. 3, 69–71, 81 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Read for categories that two norms map to values. The lists (competences, tasks, police powers, records, breaches, grounds for the end of employment) sort nothing. The category-shaped provisions: who replaces the minister (čl. 20) and the commissioner (čl. 22 st. 2), the Government's and the Board's decisions on the commissioner (čl. 28–29: one outcome per step, the Board's final word), firearms by target (ZPS čl. 28–31: minors, other persons' lives, vehicles, vessels; the vessel rule is BIH-0806, read, not a category the other rules map differently), entry ranks by education (čl. 42, 46, 70: one rank per level), probation grades (čl. 63 st. 3: 'zadovoljava' or higher vs 'ne zadovoljava', complete) and ranks (čl. 69, 71). No category gets two outcomes from two norms that no priority rule orders, beyond BIH-0806; nothing for a finite-case search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPS čl. 101 st. 2 (table rows 2–9)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zzh-zps-101.json",
+     "BihLaw/Discovery/ZzhZps101.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zzh-zps-101"
+    ],
+    "findings": [
+     "BIH-0804"
+    ],
+    "note": "The leave table by years of working experience (rows of 8/07, days of 21/21): fresh Lean search, overlaps at 5, 7, 10, 12, 15 and 20 years on the inclusive reading of 'Od … do', no gap from 3 years; reread and recorded once as BIH-0804 (the other points named in it). Rows are cited 'čl. 101 st. 2 row N' (run.py since MH-216)."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPS čl. 101 st. 2 row 1",
+     "ZPS čl. 92 st. 2–3",
+     "ZPS čl. 112 st. 3, 6–7",
+     "ZPS čl. 86 tač. 2",
+     "ZPS čl. 87 st. 3–4, 88 st. 1",
+     "ZUP čl. 31 st. 2",
+     "ZPS čl. 90",
+     "ZPS čl. 106 tač. 4, 107 st. 1 tač. 4, 20, 122 st. 1 tač. a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md",
+     "scripts/discovery/schedules/zzh-zps-101.json"
+    ],
+    "note": "Material the grid does not take: the first leave row counts months and years (read: shares 3 years with the next row, named in BIH-0804); '10-15 godina' has no endpoint words (read: BIH-0805); the fine table sorts points plus a fifth of past points, a computed total (read: BIH-0811); čl. 86 tač. 2 is computed (0,5 % a year, at most 20 %); the supplements 'do 30%' have no ceiling words run.py reads and one provision per measure; overtime by hour across midnight; days of absence counted in a month, in a year and consecutively are three measures."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 24 st. 4, 6, 25 st. 2–3, 28 st. 1, 3, 38, 39, 42",
+     "ZPS čl. 15 st. 2, 16 st. 2, 18 st. 2, 32, 46 tač. b, d, 48, 49 st. 2, 51 st. 1, 52 st. 1, 53 st. 1, 61, 62a st. 3, 62b, 63 st. 1, 64 st. 2, 4, 65 st. 1, 67 st. 3, 76, 78, 85, 91 st. 1, 93, 98, 100, 102, 103, 104, 104a, 108, 111, 113, 115, 116, 117, 122 st. 1 tač. c, g, 123, 124 st. 4–5, 125 st. 3, 127–134, 136, 137"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "No other group: each measure is named by one provision, or the numbers are outcomes (time limits, terms, ages, durations, distances, percentages of pay), not conditions sorting cases. The 60 km of čl. 64 st. 2 and 91 st. 1 is one threshold with different outcomes that can all be given; čl. 122 st. 1 tač. c (65 years and 15 of insurance or 20 of pension service, or 40 of insurance) is one rule; the time limits of the selection, appeal and disciplinary procedures run on separate or nested stretches that can all be met."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 1–42 (all, with 12a, 15a, 15b)",
+     "ZPS čl. 1–139 (all, with 62a, 62b, 104a, 104b, 126a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Every joined condition and in-text reference read. ZPS čl. 31 st. 2, 104a st. 1, 78 st. 1–3 can hold; čl. 126a held once (spent); ZUP čl. 41 and ZPS čl. 135–136 are spent by their own terms (UN mission, IPTF). The wrong references (ZPS čl. 76 st. 5, 133, 136 st. 1 tač. c; ZUP čl. 25 st. 4, 29 st. 5) are slips for the lint, not findings. No rule whose own conditions can never hold."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUP čl. 38, 39 st. 1–2, 42 (with 16/08 čl. 27, 28, 32)",
+     "ZPS čl. 127 st. 1, 131–134, 137 st. 2",
+     "ZPS čl. 32 st. 1–4, 62b, 108 st. 3, 111, 123 st. 1"
+    ],
+    "findings": [
+     "BIH-0812"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Every time limit dated to the act that wrote it. ZUP čl. 39 (replaced whole by 16/08, adopted 3. 11. 2008, in force 11. 11. 2008) gives the minister three months 'od dana stupanja na snagu ovog Zakona' for bylaws of articles 16/08 wrote; on the literal reading of BIH-0409/0410/0517 the period ended on 8 April 2004: BIH-0812 (the instruction of čl. 15a and the decision of čl. 31). Not recorded: the rulebooks of čl. 35 and 12a, whose subjects the 2003 text had; čl. 38 (regulation on čl. 5, text of 12/03). The ZPS periods run from 8/07 for duties of 8/07; no later amending law added items under them. The officers' and bodies' periods (reports on force, forwarding complaints, discharge, return after a mandate) can be met; čl. 32 st. 4 rests on an opinion of the body's own internal control, which can be given in time."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima corpus/canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke"
+    ],
+    "note": "definitions.py: 2 definitions (ZPS čl. 105 ¶3, a sentence taken for one; čl. 106 heading), 9 aliases, no circle, no pair of one term in one scope. Read by hand besides: ZUP čl. 2 (unutarnji poslovi), 24 st. 4 (rukovodno radno mjesto), 30 st. 2–4 (policijski službenici, državni službenici, namještenici); ZPS čl. 2 st. 2 (policijski službenici), 38 st. 3 (članovi uže obitelji), 104a st. 1 (the person defined by ZPIO čl. 2, which refers back to the special law: one meaning), 128 st. 2, 130 st. 2 ('u smislu ovog članka': narrower scopes, controls). 'Policijski službenik' is defined in each act, consistently (two acts). No unsatisfiable or indeterminate definition."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPS čl. 112 st. 3, 6, 7",
+     "ZPS čl. 107 st. 2",
+     "ZUP čl. 1, 20–22, 28",
+     "ZPS čl. 1, 76 st. 1, 101 st. 2, 105 st. 1"
+    ],
+    "findings": [
+     "BIH-0811"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Express domains read against the provisions. The fine table (čl. 112 st. 3) has no row for totals with a fraction that st. 6's factor 0,2 makes from minor points: BIH-0811 (as BIH-0602/0686). The point groups of čl. 107 st. 2 cover every item once; who leads the Ministry and the Police Administration has an outcome (čl. 20, 22 st. 2); the commissioner's appointment after a Government refusal ends in the Board's final decision (čl. 28 st. 4–5); time in rank covers every promotion step; the leave table covers every length from six months; three non-consecutive days of absence in a month fall under no breach, which is the act's silence on a conduct it does not list (čl. 105 st. 1), not a situation without an outcome."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 1–42 (all, with 12a, 15a, 15b)",
+     "ZPS čl. 1–139 (all, with 62a, 62b, 104a, 104b, 126a)",
+     "FBiH Zakon o unutrašnjim poslovima čl. 102, 103"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Both acts in layers (ZUP 12/03, 16/08, 14/16, 15/21; ZPS 8/07 to 2/25, 27/23 read from the bill); every pair read governs together today: BIH-0803 (ZUP čl. 9 of 12/03, untouched, and 81/14, in force on the eighth day after publication, which replaced 49/05 and 75/13, čl. 102); BIH-0804 (one table); BIH-0805, 0806, 0809, 0810, 0811 (8/07); BIH-0807, 0808 (4/18 and ZPIO 13/18 as amended). BIH-0812 rests on dates (12/03 in force 8. 1. 2004; 16/08 in force 11. 11. 2008) and is recorded under impossible_duty. The 2026 pay law (from 12. 12. 2026) may end some ZPS pay provisions (BIH-0805); it is deferred to MH-804. No pair that cannot govern at the same time."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZUP čl. 25 st. 3",
+     "ZPS čl. 48 st. 1, 77 st. 3, 110 st. 2–3, 125 st. 1–2, 129 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written, so no tool searched them. Read: the Independent Board's seven members are two Ministry representatives and five experts (2 + 5 = 7); the selection, promotion, disciplinary, police-board and rank commissions' rules can each be met together (the lawyer can be any of the named members)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 1–42 (all, with 12a, 15a, 15b)",
+     "ZPS čl. 1–139 (all, with 62a, 62b, 104a, 104b, 126a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-216-zzh-internal-affairs.md"
+    ],
+    "note": "Read in full: apart from the composition rules, the acts lay no several duties on parts of one whole (čl. 102 st. 1 of the ZPS is a ceiling over entitlements; the pay supplements are single entitlements)."
+   }
+  ]
+ }
+}
