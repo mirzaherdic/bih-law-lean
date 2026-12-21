@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o visokom obrazovanju",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+  "source_urls": [
+    "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf"
+  ],
+  "fetched_at": "2026-12-20T23:31:29Z",
+  "consolidated": false,
+  "articles": 166,
+  "notes": [
+    "The law as the Assembly of Županija Zapadnohercegovačka adopted it and published it in 10/09 (pages 906–931, item 309; masthead 'STRANICA 906 - BROJ 10 … PONEDJELJAK, 6. SRPNJA 2009.'); no amending act found (amendment check below).",
+    "Source: the gazette pages of the act's issue as the Ministry of Education, Science, Culture and Sport of Županija Zapadnohercegovačka (Ministarstvo obrazovanja, znanosti, kulture i športa) posts them in its WordPress media library (mozkszzh.gov.ba, /wp-content/uploads/…; listed by /wp-json/wp/v2/media?search=zakon). The gazette's own archive (skupstina-zzh.ba, NarodneNovineApp) needs a subscriber's login. The base law's file is a 'Microsoft: Print To PDF' copy of the scanned pages traced to filled paths, with no text layer and no font: read glyph by glyph (scripts/corpus/zzh_reader.py) with each shape labelled once from drawings of it (scripts/corpus/outline_glyphs/zzh-narodne-novine-education.json, tied to the files' SHA-256). Every word of the reading not in the corpus's vocabulary, and every pair of words the corpus joins (or word it splits), was checked on renderings of the page; the reader's fixes are listed in the recipe (FIXES).",
+    "Printed as published: čl. 61 numbers its paragraphs (1), (3), (4), (5), (6); čl. 113 (1) to (6), (8), (9); čl. 122 '1)' and (2); čl. 124 (1), (2), (1), (2); čl. 142 (1), (2), (2), (3); čl. 80 lists items d) to f) only; čl. 131 prints two lists, a) to f) and a) to k), in one paragraph; čl. 46, 151 to 153, 163 and 164 have no heading; čl. 136 prints '(2 )Studijski' (whitespace normalised to '(2) Studijski'). The final article cites the repealed law with mixed quotation marks ('«Narodne novine Županije Zapadnohercegovačke br: 6/04)').",
+    "Amendment check: the Ministry posts the law alone (with no amending act, 2026-12-20), the laws of 2023–2025 it posts beside it name no amendment of it, and a web search (2026-12-20) found none; the gazette's lists of acts could not be read (the gazette's archive needs a login). Taken as unamended; not verified against the gazette's registers.",
+    "Text as read (scripts/corpus/zzh_education.py): the running header dropped; the enacting clause above the title and the signature after the last article left out; printed lines joined into paragraphs and list items.",
+    "Hyphens at line ends: kept as the hyphen of a compound (7): ekspertno-konzultantsku, samo-vrednovanja, umjetničko-nastavno, umjetničko-nastavnog, znanstveno-istraživačkog, znanstveno-nastavna, znanstveno-nastavnog. A hyphen is kept where the acts print the compound with its hyphen inside a line, dropped where they print the joined word inside a line; the others are listed in the recipe (the issues divide no other word at a line end)."
+  ],
+  "published": {
+    "issue": "10/09",
+    "date": "2009-07-06",
+    "source": "the masthead of the issue's pages ('STRANICA 906 - BROJ 10 … PONEDJELJAK, 6. SRPNJA 2009.')"
+  }
+}
