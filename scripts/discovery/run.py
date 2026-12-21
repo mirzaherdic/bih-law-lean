@@ -265,16 +265,50 @@ def locate(arts: dict, cite: str) -> str | None:
         n = int(m.group(5))
         text = cs[n - 1] if 1 <= n <= len(cs) and len(cs) > 1 else None
     if m.group(7) and text is not None:
-        text = table_row(text, int(m.group(7)))
+        base = cite[:cite.rindex(" row ")]
+        text = table_row(text, int(m.group(7)), arts.get(TABLE_ROWS, {}).get(base))
     return text
 
 
-def table_row(text: str, n: int) -> str | None:
+# MH-234: the rows a schedule declares for a table printed as one run of cells (`table_rows`), kept with the articles
+TABLE_ROWS = "\x00table_rows"
+
+
+def table_row(text: str, n: int, declared: list[str] | None = None) -> str | None:
     """MH-216: row N of a table printed in a paragraph as lines of cells joined by ' | ' (the ŽZH police officers'
     law čl. 101 st. 2, 'Godine radnog iskustva | Radni dani'): the N-th line with cells after the first, which is the
-    header. None if the paragraph has no such row."""
+    header. MH-234: a table the text layer gave as one run of cells (the Kanton 10 police officers' law čl. 101 st. 2,
+    'Godine radnog staža Radni dani od 6 mjeseci do 2 godine 20 …') has no such lines; its rows are those the schedule
+    declares (`table_rows`, checked by `declare_table_rows` to make up the run exactly). None if the paragraph has no
+    such row."""
     rows = [ln.strip() for ln in text.split("\n") if " | " in ln]
+    if not rows and declared:
+        rows = declared
     return rows[n] if 1 <= n < len(rows) else None
+
+
+def declare_table_rows(sch: dict, arts: dict) -> list[str]:
+    """MH-234: `table_rows` names a paragraph whose table is one run of cells, its header and its rows in order. The
+    header and the rows, joined by spaces, must be exactly the paragraph's last line (whitespace aside), and the
+    paragraph may have no row printed as cells joined by ' | '; then 'row N' cites the N-th declared row."""
+    problems, declared = [], {}
+    for t in sch.get("table_rows", []):
+        label = f"{sch['id']}: table_rows {t.get('article')}"
+        m = CITE.match(t.get("article", ""))
+        text = locate(arts, t.get("article", "")) if m and not m.group(7) else None
+        if text is None:
+            problems.append(f"{label}: not a paragraph of the act")
+            continue
+        lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
+        if any(" | " in ln for ln in lines):
+            problems.append(f"{label}: the table is printed as lines of cells; cite its rows without table_rows")
+        elif not t.get("rows") or norm_ws(" ".join([t.get("header", "")] + t["rows"])) != norm_ws(lines[-1]):
+            problems.append(f"{label}: header and rows do not make up the paragraph's last line")
+        else:
+            declared[t["article"]] = [t["header"]] + t["rows"]
+    if declared:
+        arts[TABLE_ROWS] = declared
+    return problems
 
 
 # MH-508: '2.000.000, 00 KM' as printed (a space after the comma); MH-531: whole amounts without decimals
@@ -1092,6 +1126,7 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
     """Every link between the schedule and the corpus, checked mechanically."""
     problems = []
     arts = articles(sch["act_dir"], root)
+    problems += declare_table_rows(sch, arts)
     meta = json.loads((root / "corpus" / sch["act_dir"] / "meta.json").read_text(encoding="utf8"))
     for key in ("act", "jurisdiction", "rank", "gazette"):
         want = meta["title"] if key == "act" else meta[key]

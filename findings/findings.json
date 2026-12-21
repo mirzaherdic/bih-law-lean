@@ -49315,5 +49315,546 @@
     "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search) by reading the act's dates (impossible_duty and temporal_scope); the BIH-0409/BIH-0410/BIH-0812 shape (an item added under a lead-in whose period runs from the original act). Text rebuilt in corpus/ (no consolidated text; MH-224 applied 26/19, 31/19, 39/20 and 18/26 to 1/16 with scripts/corpus/amend.py). The Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 appeared on 7. 1. 2016 and entered into force on the eighth day (čl. 99): 15. 1. 2016; čl. 94 st. 1 obliges the minister, 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona', on the commissioner's proposal, to adopt the bylaws it lists. The amending law 39/20 (adopted 28. 9. 2020, published 1. 10. 2020, in force 9. 10. 2020, meta.json) rewrote čl. 20 tač. c (čl. 4: the Police Administration's criminal-intelligence work, 'što će ministar bliže urediti posebnim propisom na prijedlog policijskog komesara'; the 2016 item, 'prikupljanja i analize informacija i podataka iz tačke b) ovog člana, kao i o ukupnoj sigurnosnoj situaciji u Kantonu;', called for no regulation) and added under the lead-in of čl. 94 st. 1 the item 'f) propis iz člana 20. tačka c) ovog zakona.' (čl. 11; edit list scripts/corpus/amendments/canton-sarajevo-zakon-o-unutrasnjim-poslovima-kantona-sarajevo.json). On the literal reading on which BIH-0409, BIH-0410 and BIH-0517 were certified, the item's period is the lead-in's, counted from 1/16's entry into force: it ended on 15. 4. 2016, while the regulation's legal basis and the duty exist only from 9. 10. 2020. Witness: the minister on 9. 10. 2020 without the regulation; compliance means adopting it on čl. 20 tač. c as worded by 39/20 on a day no later than 15. 4. 2016 and not before 28. 9. 2020; no day does. Not recorded: čl. 94 st. 2 (the internal-organisation rulebook within six months), which 39/20 also rewrote but whose duty the 2016 text already had and which could be met in 2016; the other items of st. 1, all of 1/16. Doubt: (1) the evident intent is three months from 39/20's entry into force; if the certify session holds that reading it rejects the finding, as it would BIH-0409; (2) meta.json records that 39/20 čl. 12, one of its own final articles (not part of the act, not in corpus/), sets nine months for the bylaws; its words were not read here; if it covers this regulation, a reader may take it as the period that governs, which strengthens the purposive reading but does not change the words of čl. 94 st. 1. Whether the regulation exists is not verified (no bylaw of this act is in corpus/). Severity low: one implementing regulation.",
     "found_in": "MH-225",
     "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0890",
+    "title": "Annual leave of a Kanton 10 police officer with exactly four years of service: 22 working days 'od 2 do 4 godine' vs 24 'od 4 do 6 godina' (K10 Zakon o policijskim službenicima čl. 101 st. 2, table); the rows also share 2, 6, 8, 10, 12, 15, 18, 20 and 23 years",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 101 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … od 2 do 4 godine 22"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 101 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … od 4 do 6 godina 24"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 101 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … od 6 mjeseci do 2 godine 20"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 101 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Policijski službenici imaju pravo na najmanje 20, a najviše 36 dana plaćenog godišnjeg odmora, ovisno od dužine radnog staža."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 101 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Trajanje i raspored godišnjih odmora za narednu godinu utvrđuju se prije kraja tekuće godine."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 97",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Zakon o radu Federacije Bosne i Hercegovine, Zakon o radu Hercegbosanske županije, ostali zakoni i Kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drukčije određeno ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search) by the threshold-grid search of schedule k10-zps-101 (BihLaw.Discovery.K10Zps101: overlaps at 4, 6, 8, 10, 12, 15, 18, 20 and 23 years, no gap from 2 years) and reread against the article; the Kanton 10 counterpart of BIH-0853 (Sarajevo), BIH-0804 (ŽZH), BIH-0759 (SBK), BIH-0742 (BPK), BIH-0710 (ZDK), BIH-0601 (Posavski) and BIH-0685 (Tuzlanski). Text: čl. 101 of 11/23 as published (no amending act found; meta.json); the text layer gives the table of st. 2 as one run of cells ('Godine radnog staža Radni dani od 6 mjeseci do 2 godine 20 od 2 do 4 godine 22 …'), read as the header and twelve rows of years and working days (the schedule declares them, and run.py checks that they make up the run). Addressee: the police body, which fixes each officer's leave for the next year before the end of the current one (st. 5). St. 2 fixes the leave 'kako slijedi u tabeli': 'od 6 mjeseci do 2 godine' 20, 'od 2 do 4 godine' 22, 'od 4 do 6 godina' 24, 'od 6 do 8 godina' 25, 'od 8 do 10 godina' 26, 'od 10 do 12 godina' 27, 'od 12 do 15 godina' 28, 'od 15 do 18 godina' 29, 'od 18 do 20 godina' 30, 'od 20 do 23 godina' 32, 'od 23 do 25 godina' 34 and 'preko 25 godina' 36 working days. Witness: an officer with exactly four years of service when the leave for the year is fixed. Read 'od … do' as both ends inclusive (the method's reading of 'od' and 'do'), the rows give 22 and 24 working days; the rows are alternatives and fix one length, so no decision honours both. Priority: one act and one paragraph; neither row contains the other; no clause decides: the law has no more-favourable-right clause, and the labour laws apply to police officers only 'ukoliko nije drukčije određeno ovim Zakonom' (čl. 97; the Zakon o radu Hercegbosanske županije it names is not in corpus/ and was not read). The same holds at 6, 8, 10, 12, 15, 18, 20 and 23 years (grid) and at 2 years between the first and second rows (read by hand: the first row counts months and years, which the grid does not convert); they are not recorded one by one. Doubt: 'do 4 godine' may be read as exclusive where the next row begins with the same number ('od 4'), which removes every collision; the text does not say which. St. 1 (20 to 36 days) agrees with every row. Severity low: one or two days of leave at ten points of a career.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0891",
+    "title": "Firearm against a vessel that does not stop when chased: permitted on waterways (K10 Zakon o policijskim službenicima čl. 32 st. 2) vs firearms may not be used 'samo iz razloga da bi se spriječio bijeg osobe' unless it is the only defence against a direct attack or danger (čl. 29 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 32 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Tijekom izvršavanja policijskih zadataka na plovnim putovima, policijski službenik ima pravo uporabiti vatreno oružje ako se plovilo za kojim se vrši potjera ne zaustavi nakon što mu je upućen vidljiv ili čujan signal da se zaustavi i to sa razdaljine s koje je nedvojbeno moguće primiti i razumjeti takav signal."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 29 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Vatreno i specijalno oružje ne može se koristiti samo iz razloga da bi se spriječio bijeg osobe, osim ukoliko je to jedini način obrane od izravnoga napada ili opasnosti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 30 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Policijski službenik može upotrijebiti vatreno oružje ako nema drugog načina da:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Primjenjujući članak 9. ovoga Zakona policijski službenik može uporabiti vatreno oružje ako su već uporabljena sredstva prisile bila neučinkovita, ili ako uporaba drugih sredstava prisile ne jamči uspjeh."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 28 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Ukoliko nije drugačije određeno ovim Zakonom, sredstva prisile, kao što su fizička sila uključujući borilačke vještine, palica, sredstva za vezivanje, uređaj za prisilno zaustavljanje osoba ili vozila, kemijska sredstva, vatreno oružje, službeni psi, vodeni topovi, specijalna vozila, specijalne vrste oružja i eksplozivne naprave, mogu se uporabiti kada je to potrebno za zaštitu ljudskih života, odbijanje napada, svladavanje otpora te sprečavanje bijega."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 32 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Policijski službenik ne smije uporabiti vatreno oružje protiv vozila u pokretu, osim ako se to vozilo koristi kao sredstvo izravnog napada za nanošenje ozljeda policijskim službenicima ili drugim osobama, ili ako je to prijeko potrebno radi sprečavanja ozbiljnih ili smrtonosnih povreda nanijetih pucanjem iz vozila na policijske službenike ili na druge osobe."
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search); the Kanton 10 counterpart of BIH-0854 (Sarajevo), BIH-0806 (ŽZH), BIH-0761 (SBK), BIH-0743 (BPK), BIH-0712 (ZDK), BIH-0603 (Posavski) and BIH-0687 (Tuzlanski). Text: čl. 28–32 of 11/23 as published. Addressee: a police officer chasing a vessel on a waterway. Čl. 32 st. 2: during police tasks on waterways the officer 'ima pravo uporabiti vatreno oružje' if the chased vessel does not stop after a visible or audible signal given from a distance at which it can be received and understood; the paragraph names no danger, attack or offence: its only condition is the failure to stop, i.e. the flight. Čl. 29 st. 2: firearms and special weapons may not be used only to prevent a person's escape, unless that is the only defence against a direct attack or danger. Čl. 28 st. 2 lists the prevention of escape among the purposes of the means of coercion 'Ukoliko nije drugačije određeno ovim Zakonom', so it yields to čl. 29 st. 2 and adds no permission. Witness: a boat carrying a person suspected of a minor offence is chased on a waterway, signalled to stop, ignores the signal and sails away; nobody is attacked or endangered. Čl. 32 st. 2 permits firing at the vessel; čl. 29 st. 2 forbids it, since the only reason is to stop the flight. Priority: one act and one date; čl. 32 st. 2 is narrower in its setting (waterways, a chase, a signal), čl. 29 st. 2 in its reason; neither contains the other, so specialis does not settle the pair as written; no clause orders them (čl. 32 st. 1, on vehicles, keeps an exception for attacks; st. 2 does not). Doubt: a reader may take čl. 32 st. 2 as a special rule for vessels that displaces čl. 29 st. 2 (specialis by subject matter), or read into it the general conditions of čl. 30 (st. 1: other means of coercion ineffective, in application of the proportionality of čl. 9; st. 2: 'ako nema drugog načina da' protect life or prevent a serious offence), which would remove the collision; the text of čl. 32 st. 2 sets no such condition. Whether the canton has waterways on which the Police Administration works is a fact, not a condition of the text. Severity medium: the use of firearms.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0892",
+    "title": "Pension of a Kanton 10 police officer: the personal coefficient from the five most favourable annual salaries earned as a police officer (K10 Zakon o policijskim službenicima čl. 105 st. 2) vs the sum of all annual personal coefficients divided by the period for which they were calculated (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 45 st. 1, 46 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 105 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Policijskom službeniku iz stavka (1) ovog članka osobni koeficijent za ostvarivanje prava na mirovinu utvrdit će se na temelju pet godišnjih plaća ostvarenih u svojstvu policijskog službenika koje su za policijskog službenika najpovoljnije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 45 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Lični koeficijent osiguranika utvrđuje se tako što se zbir godišnjih ličnih koeficijenata podijeli sa periodom za koji su obračunati."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 46 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Godišnji lični koeficijent utvrđuje se tako što se ukupan iznos plaća, odnosno osnovica osiguranja osiguranika, počev od 1. januara 1970. godine"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 105 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Policijski službenik je u smislu umirovljenja osoba definirana u članku 2. Zakona o mirovinskom i invalidskom osiguranju i pravo na mirovinu ostvaruje pod uvjetima utvrđenim Zakonom o mirovinskom i invalidskom osiguranju i ovim Zakonom, pod uvjetom daje:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 2 tač. k",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Policijski službenik, u smislu ovog zakona, je lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja"
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search); the Kanton 10 counterpart of BIH-0855 (Sarajevo), BIH-0807 (ŽZH), BIH-0762 (SBK), BIH-0744 (BPK), BIH-0713 (ZDK), BIH-0688 (Tuzlanski) and BIH-0604 (Posavski); read BIH-0604's explanation for the priority question, which is the same here. Text: čl. 105 of 11/23 as published (in force 30. 12. 2023, after the FBiH ZPIO 13/18 and its amendments to 19/22); the K10 law names the federal act by its Croatian title, 'Zakon o mirovinskom i invalidskom osiguranju', read as the FBiH Zakon o penzijskom i invalidskom osiguranju (the canton has no pension law of its own). Addressee: the pension insurer (Federalni zavod za penzijsko i invalidsko osiguranje) deciding the old-age pension of a Kanton 10 police officer who meets čl. 105 st. 1 (at least 15 years of uninterrupted insurance service as a police officer and the status at retirement). Čl. 105 st. 2: his personal coefficient is set on the basis of the five annual salaries earned as a police officer that are most favourable to him (st. 3 extends it to an officer declared a category I invalid after an injury on duty). FBiH ZPIO čl. 45 st. 1: the insured person's personal coefficient is the sum of the annual personal coefficients divided by the period for which they were calculated; čl. 46 st. 1: annual coefficients run from 1 January 1970. ZPIO čl. 2 tač. k leaves the definition of a police officer to the special law, not the calculation of the pension. Witness: an officer with 30 years of insurance service whose five best years differ from his average; the two rules give different coefficients, and one pension is decided. Priority: different legal orders; the canton has no competence for pension insurance (a federal law, binding cantons), so lex superior points to the federal law and leaves the conflict genuine (BIH-0604). Doubt: whether ZPIO elsewhere lets a special law set the coefficient for police officers (BIH-0604 read čl. 2, 34, 36–40, 43–46 and found no such clause); if the certify session finds one, the pair is settled. Severity medium: the amount of a pension.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0893",
+    "title": "Appeal of a Kanton 10 police officer dismissed after a negative probation grade: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt of the dismissal decision (K10 Zakon o policijskim službenicima čl. 71 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 71 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Otpušteni policijski službenik ima pravo podnijeti žalbu Policijskom odboru u roku od osam dana po primitku rješenja o otpuštanju."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 71 st. 3 tač. b",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "U slučaju da ocjena rada bude: … “ne zadovoljava” - policijsko tijelo otpušta policijskoga službenika koji gubi svoj status, bez prava na naknadu zbog otpuštanja iz službe."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 71 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Po preuzimanju dužnosti policijski službenik je na probnom radu. Probni rad policijskih službenika obuhvaća uvođenje u posao i radno razdoblje koje ukupno traje 12 mjeseci, osim ako nije drugačije određeno ovim Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Ovaj Zakon primjenjuje se na policijske službenike uposlene u Upravi policije Ministarstva unutarnjih poslova Kantona 10 (u daljnjem tekstu i za potrebe ovog Zakona: policijsko tijelo)."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 126 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Odluke policijskog odbora su konačne, s tim što mogu biti predmetom sudskoga preispitivanja sukladno važećim zakonima i dostavljaju se podnositelju žalbe u roku od osam dana od dana donošenja."
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search). The Kanton 10 counterpart of BIH-0857 (Sarajevo), BIH-0809 (ŽZH), BIH-0764 (SBK), BIH-0715 (ZDK), BIH-0690 (Tuzlanski), BIH-0396 (USK), BIH-0606 (Posavski) and BIH-0746 (BPK) and of the question of BIH-0381; read BIH-0396's explanation for the priority question, which is the same here. As in Sarajevo, ŽZH, SBK, Tuzlanski and ZDK, the Kanton 10 law gives 15 days for the appeal against the disciplinary decision (čl. 115 st. 1) and against suspension (čl. 116 st. 8), so the BIH-0396/BIH-0606 pair does not arise; eight days remain for the other appeals to the police board, and the pair is recorded once, on the dismissal after probation. Text: čl. 71 of 11/23 as published. Addressee: the police board (Policijski odbor, set up by the Government, čl. 126 st. 1, 127), deciding an appeal against the decision by which the police body dismisses an officer graded 'ne zadovoljava' at the end of the 12-month probation (čl. 71 st. 1, 3 tač. b; čl. 124 st. 1 tač. c). Čl. 71 st. 4: the dismissed officer may appeal to the board 'u roku od osam dana po primitku rješenja o otpuštanju'. FBiH ZUP čl. 227 st. 1: 'Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno'; čl. 1 st. 1 binds 'organi uprave kantona' deciding in administrative matters, and the police body is the Uprava policije, an administration within the cantonal Ministry of Internal Affairs (ZPS čl. 2 st. 1; Zakon o unutarnjim poslovima Kantona 10 čl. 9 st. 1). Witness: the decision is delivered on day 0 and the officer appeals on day 10: late under the ZPS, timely under the federal ZUP. Priority: different legal orders; whether a cantonal law is a 'zakon' that may set another period is open (against: čl. 2, 'posebnim federalnim zakonom', and čl. 1 st. 2; for: čl. 222 st. 2), as in BIH-0381 and BIH-0396; a certify session that decides BIH-0381 decides this one too. The ZPS sets eight days also for the appeals against the decision on additional paid work (čl. 48 st. 6), the list of excluded applicants (čl. 63 st. 2), the list of selected candidates (čl. 65 st. 1), an internal transfer (čl. 75 st. 3), the decision on surplus (čl. 80 st. 4), the list of promoted officers (čl. 90 st. 3) and the performance grade (čl. 92 st. 4); they are not recorded one by one. Doubt beyond the precedence question: whether a decision on a police officer's employment status is an 'upravna stvar'; the ZPS treats it as one (a 'rješenje', a second instance, judicial review of the board's final decisions, čl. 126 st. 4). Severity medium: the officer loses his post and the appeal on days 9–15.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0894",
+    "title": "Members of the Kanton 10 police board: appointed by the Government from the candidates the Ministry and the police body propose (K10 Zakon o policijskim službenicima čl. 127 st. 3) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 127 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Ministarstvo predlaže Vladi Županije dva državna službenika za kandidate u Policijski odbor. Policijsko tijelo predlaže Vladi Županije četiri policijska službenika za kandidate u Policijski odbor. Vlada Županije od predloženih kandidata imenuje članove Policijskog odbora na mandat od dvije godine, s mogućnošću drugog uzastopnog mandata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 126 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Policijski odbor uspostavlja Vlada Županije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search); the Kanton 10 counterpart of BIH-0716 (ZDK), BIH-0765 (SBK), BIH-0747 (BPK), BIH-0691 (Tuzlanski), BIH-0607 (Posavski) and BIH-0399 (USK), on the same federal provisions and the same open override (čl. 9 st. 3). Text: čl. 126–127 of 11/23 as published. Addressee: the Government of Hercegbosanska županija, which sets up the police board (čl. 126 st. 1) and appoints its members, and so is the responsible public official (appointments law čl. 2 st. 1 tač. 1.6). Čl. 127: the board has two police officers of the rank of samostalni inspektor or higher and one civil servant of the Ministry (st. 1); the Ministry proposes two civil servants and the police body four police officers, and 'od predloženih kandidata' the Government appoints the members for two years, with the possibility of a second consecutive mandate (st. 3). No vacancy notice or competition is provided. The appointments law applies at all levels of government, cantons included (čl. 1), to final appointments to a regulated body by an open selection procedure; the board is one on BIH-0399's reading. A final appointment may not be made unless the principles of čl. 3 are respected (st. 1), the official must ensure none is made without applying the law (čl. 6 st. 1), the vacancy 'obavezno mora' be advertised (čl. 8 st. 1), and the first-ranked candidate is appointed (čl. 12 st. 3). Unlike the ZDK law, neither Kanton 10 act refers to the appointments law (the Independent Board, the Office for public complaints and the police board alike; the Independent Board and the Office are read in MH-234's leads as BIH-0401 read the USK Board: the acts are silent on the competition and can be honoured together with the federal law). Witness: a police officer of the rank of glavni inspektor who is not among the four the police body proposed applies to an advertised vacancy and is ranked first. The appointments law requires the Government to appoint him; ZPS čl. 127 st. 3 lets it appoint only from the proposed candidates. No conduct of the Government honours both. Priority: different legal orders. Appointments law čl. 9 st. 3: if the law on whose basis the body was established prescribes 'posebni postupak izbora', that law is followed; whether the ZPS's proposal procedure is such a special procedure, and whether čl. 9 st. 3 dispenses with the competition, is the question BIH-0399 left open; a certify session decides them together. Doubt: the Ministry and the police body could select their proposals by an open competition, and a Government that appoints the first-ranked of such lists honours both; the collision rests on a witness outside the proposals. Severity low: the composition of one appeals body.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0895",
+    "title": "Disciplinary sanction for a severe breach of čl. 109 st. 1 tač. l or m (20 points; on the printed 'i)' also tač. i–k, 15 points) committed with intent and without mitigating circumstances: termination of employment is mandatory (K10 Zakon o policijskim službenicima čl. 114 st. 6) vs for 20 to 24 points the heaviest sanction is a 30% cut of the basic salary for six months (čl. 114 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 6",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Stegovna sankcija prekida radnog odnosa obvezno se izriče za teže povrede službene dužnosti iz članka 109. stavka (1) točke i), do hh). ovoga Zakona, ako je povreda počinjena s namjerom ili uslijed krajnje nepažnje, a nisu utvrđene olakotne okolnosti u prilog policijskom službeniku."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tablici: … od 20 do 24 kazna od 20% za 5 mjeseci kazna od 30% za 6 mjeseci"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 109 st. 2 tač. d",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Teže povrede službene dužnosti iz stavka (1) ovoga članka stupnjuju se bodovima na sljedeći način; … povrede iz točki I) i m) - 20 bodova;"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 109 tač. l",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Teže povrede službene dužnosti su: … prikrivanje činjenica o načinu izvršavanja službenih radnji, primjeni policijskih ovlaštenja, naročito o uporabi sile ili vatrenog oružja (vlastitom ili drugog policijskog službenika), a očigledno postoje osnovi sumnje da se radi o povredi službene dužnosti;"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tablici: … od 15 do 19 kazna od 20% za 4 mjeseca kazna od 30% za 5 mjeseci"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 109 st. 2 tač. c",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Teže povrede službene dužnosti iz stavka (1) ovoga članka stupnjuju se bodovima na sljedeći način; … povrede iz točki od h) do k) - 15 bodova;"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tablici: … od 25 ili više Kazna od 20% za 6 mjeseci Prestanak radnog odnosa"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Za teže povrede službene dužnosti propisane u članku 109. ovoga Zakona mogu se izreći sljedeće stegovne sankcije:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Ako se policijski službenik tereti za dvije ili više povreda proisteklih iz istoga događaja, stegovna odgovornost utvrđuje se za svaku povredu zasebno, a izriče se jedinstvena stegovna mjera za sve povrede."
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search), by reading the sanction table against the point groups; the Kanton 10 counterpart of BIH-0858 (Sarajevo), whose 2018 model the K10 law follows in čl. 109 and 114. Text: čl. 109 and 114 of 11/23 as published. Addressee: the disciplinary commission (Stegovno povjerenstvo, čl. 111 st. 2, 112), which imposes the sanction for a severe breach, and the police board on appeal (čl. 115). Čl. 109 st. 2 gives the breaches of st. 1 'I) i m)' (printed 'I)' for 'l)'; meta.json: the source prints 'I' for 'l') 20 points (tač. d) and those 'od h) do k)' 15 points (tač. c). Čl. 114 st. 3: 'Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tablici' (one run of cells in the text layer): for 15 to 19 points the minimum is a 20% cut of the basic salary for four months and the maximum a 30% cut for five months; for 20 to 24 points a 20% cut for five months and a 30% cut for six months; termination appears only as the maximum for 25 points or more. Čl. 114 st. 6: termination 'obvezno se izriče' for the severe breaches of čl. 109 st. 1 'točke i), do hh).' committed with intent or gross negligence where no mitigating circumstances are found. Witness: an officer who intentionally conceals that a colleague used a firearm unlawfully (tač. l, 20 points), no mitigating circumstance found, no other breach in the same event (so st. 5 adds nothing). St. 6 requires termination; st. 3 caps the sanction for 20 points at a fine (with the suspension of promotion that st. 4 adds from 20 points, a further measure, not termination). No sanction honours both. On the printed 'i)' the same holds for the 15-point breaches tač. i), j) and k) (e.g. refusing help to a fellow officer who needs it for his tasks, tač. k), whose row caps the sanction at a 30% cut for five months; if 'i)' is a misprint of 'l)' (the Sarajevo model reads 'od l) do hh)', and the K10 source misprints 'l' elsewhere), the collision is confined to tač. l) and m). Priority: one act and one article of one date; st. 6 and the rows of st. 3 for 15–24 points cross (st. 6 reaches the 25- and 30-point breaches outside those rows, the rows the breaches without intent or with mitigation); neither is the special rule (the BIH-0394 shape, certified), and no clause orders them. For tač. n) to hh) (25 and 30 points) st. 6 lies within the top row, whose maximum is termination, so no collision arises there. Doubt: a reader may take st. 6 as an exception to the table ('obvezno' marking a rule that overrides the ranges), or read st. 3 as fixing only the amount of a fine; the words of st. 3 ('te prestanak radnoga odnosa izriču se prema sljedećoj tablici') place termination in the table. Severity medium: dismissal against a fine.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0896",
+    "title": "Disciplinary sanction for a severe breach of five points of a Kanton 10 police officer whose points of the last five years reach 60: termination of employment is mandatory (K10 Zakon o policijskim službenicima čl. 114 st. 7) vs for 5 to 9 points the heaviest sanction is a 15% cut of the basic salary for three months (čl. 114 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 7",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Stegovna sankcija prekida radnog odnosa obvezno se izriče kada policijski službenik sakupi 60 ili više bodova za povredu po kojoj se postupa i ranije povrede službene dužnosti u proteklih pet godina."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tablici: … od 5 do 9 kazna od 15 % za 2 mjeseca kazna od 15% za 3 mjeseca"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 109 st. 2 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Teže povrede službene dužnosti iz stavka (1) ovoga članka stupnjuju se bodovima na sljedeći način; … povrede iz točki od a) do c) - 5 bodova;"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Ako se policijski službenik tereti za dvije ili više povreda proisteklih iz istoga događaja, stegovna odgovornost utvrđuje se za svaku povredu zasebno, a izriče se jedinstvena stegovna mjera za sve povrede. Odluku o jedinstvenoj stegovnoj snakciji donosi stegovno povjerenstvo prema povredi kojoj se pripisuje najviše bodova"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 114 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti te prestanak radnoga odnosa izriču se prema sljedećoj tablici: … od 25 ili više Kazna od 20% za 6 mjeseci Prestanak radnog odnosa"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 11/23",
+        "article": "čl. 119 st. 8",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+        "quote": "Ako policijski službenik u roku od pet godina od dana pravomoćnosti rješenja kojim mu je izrečena stegovna sankcija za težu povredu službene dužnosti ne učini novu povredu, izrečena sankcija se briše iz evidencije."
+      }
+    ],
+    "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search), by reading the sanction table against the cumulative rule; the Kanton 10 counterpart of BIH-0859 (Sarajevo) and the companion of BIH-0895. Text: čl. 109 st. 2, 114 and 119 of 11/23 as published. Addressee: the disciplinary commission (čl. 111 st. 2, 112) and the police board on appeal (čl. 115). Čl. 114 st. 3 sets the fine or termination for a severe breach by its points ('od 5 do 9' …, a table printed as one run of cells), and st. 5 makes the breach with the most points decide the single sanction for several breaches of one event: the rows count the points of the breach being decided, not past ones. For 5 to 9 points the heaviest sanction is a 15% cut of the basic salary for three months; termination appears only as the maximum for 25 points or more. Čl. 114 st. 7: termination 'obvezno se izriče' when the officer collects 60 or more points for the breach in question and his earlier breaches of the past five years. Witness: an officer fined twice within five years for breaches of čl. 109 st. 1 tač. n)–u) (25 points each, mitigating circumstances found, so st. 6 did not apply; fines under the top row) and earlier for a breach of tač. b) (5 points), whose sanctions are not yet erased (čl. 119 st. 8: five years without a new breach); he now commits a breach of tač. a) (5 points): 25 + 25 + 5 + 5 = 60. St. 7 requires termination; the row for 5–9 points caps the sanction at a fine. No sanction honours both. The same holds for a new breach of 10, 15 or 20 points, whose rows' maxima are fines. Priority: one act and one article of one date; st. 7 (60 points over five years, any current breach) and the row for 5–9 points (any breach of 5–9 points) cross, neither is the special rule, and no clause orders them. Doubt: a reader may take st. 7 as an exception to the table ('obvezno'), or count the past points into the row of st. 3 (as the ŽZH, Posavski and Tuzlanski laws add a fifth of the past points, BIH-0811, BIH-0602, BIH-0686); the Kanton 10 text adds no past points to the rows. Whether 'ranije povrede' counts the points of sanctions already erased is a further question that does not arise in the witness. Severity medium: dismissal against a fine.",
+    "found_in": "MH-234",
+    "found_at": "2026-12-21"
   }
 ]
