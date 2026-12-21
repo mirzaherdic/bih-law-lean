@@ -68,7 +68,14 @@ ACTS = {
           # a line in čl. 43) are divisions; 'drugiH-poslova' (čl. 25: 'obavljanje drugiH-' / 'poslova') is the page's
           # one token 'drugiHposlova' divided by the typesetting (no space before or after the hyphen), kept as one token
           "compounds": (), "divisions": ("glaso-vanju", "jrolici-jski", "drugiH-poslova"),
-          "continues": (), "breaks": ()},
+          "continues": (), "breaks": (),
+          # section titles the layout step put at the end of a paragraph (čl. 36 st. (10): 'javnosti' / 'Odjeljak B.
+          # Postupak izbora, …', the title printed in bold over two lines after the paragraph's last word) or that the
+          # splitter kept in the paragraph before because the title ends with a full stop (after čl. 75)
+          "sections": ("Odjeljak B. Postupak izbora, imenovanje i mandat policijskog komesara",
+                       "Odjeljak B. Međusobni odnosi i suradnja u kaznenim stvarima Uprave policije s drugim policijskim "
+                       "tijelima i agencijama za provođenje zakona u Bosni i Hercegovini."),
+          "rejoin": ()},
     ZPS: {"title": "Zakon o policijskim službenicima Kantona 10", "item": "506", "pages": "1199-1237",
           "start": "O POLICIJSKIM SLUŽBENICIMA", "signature": "Broj: 01-02-43.2/23",
           # read in their sentences: '(benifici-rani staž)' and 'pravedan i trans-parenlan.' (the page's slip for
@@ -76,7 +83,9 @@ ACTS = {
           # employment of a candidate for public office) keeps the hyphen the page prints with no space around it: the
           # typesetting breaks a line at a hyphen in the text, never between two words
           "compounds": ("Hercegovini-danom",), "divisions": ("(benifici-rani", "trans-parenlan."),
-          "continues": (), "breaks": ()},
+          "continues": (), "breaks": (), "sections": (),
+          # a citation broken at a line end before '(a)' (čl. 5 st. (2): 'članku III. I.' / '(a) Ustava Federacije …')
+          "rejoin": (("članku III. I.", "(a) Ustava Federacije"),)},
 }
 
 RUNNING = re.compile(r"^(NARODNE NOVINE|HERCEGBOSANSKE ŽUPANIJE|Str\. \d+ - Broj \d+|\d{1,2}\. prosinca 2023\.)$")
@@ -178,6 +187,70 @@ def set_headings(articles: list[dict], titles: list[tuple[int, list[str]]], act:
     return moved
 
 
+def join_title_divisions(lines: list[str]) -> tuple[list[str], list[str]]:
+    """A chapter title in capitals divided at a line end ('POGLAVLJE V - DISCIPLINSKA ODGOVO-' / 'RNOST POLICIJSKOG
+    KOMESARA', the interior law before čl. 48): the next line is joined to it without the hyphen."""
+    out, joined = [], []
+    for line in lines:
+        if out and re.match(r"^POGLAVLJE\b.*[A-ZČĆŽŠĐ]-$", out[-1]) and re.match(r"^[A-ZČĆŽŠĐ]{2,}", line):
+            joined.append(f"{out[-1][-25:]!r} / {line[:25]!r} (a chapter title, hyphen dropped)")
+            out[-1] = out[-1][:-1] + line
+        else:
+            out.append(line)
+    return out, joined
+
+
+def split_sections(lines: list[str], act: dict) -> list[str]:
+    """Each listed section title printed at the end of a paragraph line goes on a line of its own."""
+    out = []
+    for line in lines:
+        for title in act["sections"]:
+            if line.endswith(" " + title):
+                out.append(line[:-len(title) - 1])
+                line = title
+                break
+        out.append(line)
+    return out
+
+
+def move_sections(articles: list[dict], act: dict) -> list[str]:
+    """A listed section title the splitter left as the last line of an article's last paragraph becomes the last
+    part ('Odjeljak …') of the articles after it, until the next title of a division."""
+    moved = []
+    for i, a in enumerate(articles):
+        if not a["paragraphs"]:
+            continue
+        last = a["paragraphs"][-1].split("\n")
+        if last[-1] not in act["sections"]:
+            continue
+        title = last[-1]
+        a["paragraphs"][-1] = "\n".join(last[:-1])
+        old = a.get("part", "")
+        for b in articles[i + 1:]:
+            if b.get("part", "") != old:
+                break
+            parts = b["part"].split(" / ")
+            b["part"] = " / ".join((parts[:-1] if parts[-1].startswith("Odjeljak") else parts) + [title])
+        moved.append(f"{a['article']}: {title}")
+    for title in act["sections"]:
+        if not any(title in m for m in moved) and not any(a.get("part", "").endswith(title) for a in articles):
+            raise SystemExit(f"{act['title']}: section title {title!r} not placed")
+    return moved
+
+
+def rejoin_listed(articles: list[dict], act: dict) -> list[str]:
+    """Line breaks listed in the act's "rejoin" (each read on the page: a sentence that goes on) are joined."""
+    joined = []
+    for a_end, b_start in act["rejoin"]:
+        found = [(a, k) for a in articles for k, p in enumerate(a["paragraphs"]) if f"{a_end}\n{b_start}" in p]
+        if len(found) != 1:
+            raise SystemExit(f"{act['title']}: no single line break {a_end!r} / {b_start!r}")
+        a, k = found[0]
+        a["paragraphs"][k] = a["paragraphs"][k].replace(f"{a_end}\n{b_start}", f"{a_end} {b_start}")
+        joined.append(f"{a['article']}: {a_end[-25:]!r} / {b_start[:25]!r}")
+    return joined
+
+
 # A citation broken at a line end before a paragraph number ('iz članka 23. stavak' / '(1) točka b) ovog Zakona', the
 # interior law čl. 11, 21, 25; the police officials law čl. 87, 119, 130, 131): the next line opens with '(N)' and was
 # read as a paragraph or a line of its own.
@@ -272,7 +345,12 @@ def act_articles(raw: bytes, act: dict, dump: bool) -> tuple[list[dict], dict]:
     decided = {"divisions": divisions, "compounds": compounds}
     if dump:
         print("\n".join(lines))
+    lines, title_joins = join_title_divisions(lines)
+    joined += title_joins
+    lines = split_sections(lines, act)
     articles = usk.unmask(split_articles(usk.mask(lines)))
+    sections = move_sections(articles, act)
+    joined += rejoin_listed(articles, act)
     numbers = [int(a["article"][4:]) for a in articles if re.fullmatch(r"čl\. \d+", a["article"])]
     runs = [run for run in titles if [n for n, _ in run] == numbers]
     if len(runs) != 1:
@@ -285,7 +363,8 @@ def act_articles(raw: bytes, act: dict, dump: bool) -> tuple[list[dict], dict]:
     problems = check_sequence(articles)
     if problems:
         print(f"{act['title']}: sequence: {problems[:8]}", file=sys.stderr)
-    return articles, {"joined": joined, "hyphens": decided, "headings": headings, "dropped": dropped}
+    return articles, {"joined": joined, "hyphens": decided, "headings": headings, "dropped": dropped,
+                      "sections": sections}
 
 
 def build(slug: str, offline: bool, dump: bool) -> int:
@@ -323,7 +402,9 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
              if any(report["hyphens"].values()) else [])
           + ([f"Article titles printed without parentheses in bold and read by the layout step onto the text after them, "
               f"moved to the heading by the bold face: " + ", ".join(report["headings"]) + "."]
-             if report["headings"] else []),
+             if report["headings"] else [])
+          + ([f"Section titles the splitter kept in the paragraph before them, made the section of the articles after "
+              f"them: " + "; ".join(report["sections"]) + "."] if report["sections"] else []),
     }
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
