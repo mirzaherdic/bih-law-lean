@@ -50,6 +50,32 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   st. (3) (fines by points) are one norm per row (`service_years_min` / `service_years_max`, `leave_days`; the MH-152 keys for
   fines). Further value keys: `service_months_min`, `term_years`, `years_in_rank_min`.
 
+- Tuzlanski kanton police salaries law (MH-737, the Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona 16/22
+  with 8/26; Bosnian, the paragraph 8/26 inserted in Serbian Cyrillic) uses the MH-170 addressees with the act's terms: `police
+  officer (policijski službenik)` with the group the provision singles out (`(assigned to the Special Support Police Unit)`,
+  `(member of the criminal police; …)`, `(declared surplus)`, `(temporarily unable to work)`, `(on maternity leave)`, `(moved to
+  a post 60 km or more away)`, `(working in shifts; turnusi-smjene)`, `(holding the rank of general inspector of police)`),
+  `director of the Police Administration (direktor Uprave policije)`, `Police Administration (Uprava policije)` (the payer),
+  `minister (ministar unutrašnjih poslova Tuzlanskog kantona)`, `ministry (Ministarstvo unutrašnjih poslova Tuzlanskog
+  kantona)`, `Ministry of Finance (Ministarstvo finansija Tuzlanskog kantona)`, `government (Vlada Kantona)`, `Police Union
+  (Sindikat policije Ministarstva unutrašnjih poslova Tuzlanskog kantona; Sindikat)`, `canton (Kanton)` (the budget), `family
+  supported by the deceased police officer`, `member of the immediate family (član uže porodice)`, `this Law`, and the term
+  itself for a definition (`basic salary (osnovna plaća)`, `coefficient (koeficijent)`, `pay grade (platni razred)`, …). Lists
+  lettered 'a)' are cited `tač.` (čl. 2, 4, 18 st. (1), 19 st. (1), 21 st. (1), 33, 36); a lead-in that says more than 'the
+  following' (čl. 4, 18 st. (1), 19 st. (1), 21 st. (1), 33, 36) has a norm of its own on the paragraph; the dash list of čl. 22
+  is one norm per indent on the article, the indent named in `action`. The table of čl. 10 is one norm per row (`pay_grade`, a
+  string, and `coefficient`). The penal items (čl. 33) are `prohibition` norms with `fine_min_km` / `fine_max_km`. Value keys:
+  `base_percent` (the base as a share of the federal calculation, čl. 6), `percent_min_of_average_net_salary`,
+  `percent_of_average_net_salary` (an allowance as a share of the average net salary in the Federation), `average_net_salaries`
+  (a payment counted in average net salaries), `allowance_percent` / `allowance_percent_max` (of the basic salary),
+  `increase_percent`, `increase_percent_night_overtime` / `increase_percent_day_overtime`, `increase_percent_per_year` /
+  `increase_percent_max` (seniority), `salary_multiplier`, `severance_months`, `service_years_max` / `service_years_above`,
+  `sick_leave_days_max` / `sick_leave_days_above`, `times_per_year` / `times_per_year_max`, `hours_per_week`, `start_hour` /
+  `end_hour`, `distance_km_min`, `period_days_max`, `deadline_days_max`, `count`, `count_max`, `age_years_max` /
+  `age_years_max_schooling`, and the strings `applies_from`, `period`, `date`. Conditions: 'inserted by 8/26 (in force 9. 6.
+  2026)', 'renumbered from st. (4) to st. (5) by 8/26 …', 'as amended by 8/26 …'; the norms of čl. 6 and 7 carry the Assembly's
+  authentic interpretation 7/24 (its point named); passive provisions name the body that acts with 'the text names no actor'.
+
 - Zeničko-dobojski kanton internal affairs laws (MH-179, the Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona 13/18 …
   8/23 and the Zakon o policijskim službenicima Zeničko-dobojskog kantona – Prečišćeni tekst 4/14 with 2/18, 1/25, 16/25; Bosnian)
   use the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutrašnjih poslova Zeničko-dobojskog kantona)`,

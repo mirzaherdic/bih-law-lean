@@ -209,6 +209,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
 | Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
+| Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
 | BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
