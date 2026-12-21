@@ -242,8 +242,8 @@ NOTES.update({
         "Zakon o predškolskom odgoju i obrazovanju ('broj: 7/10 i 8/12'); it enters into force on the eighth day after "
         "its publication (čl. 87).",
         "Kept as printed: čl. 3 lists its definitions a) to z), then aa) to an); item 'ab)' is printed with no space "
-        "after its label ('ab)Vijeće roditelja'). Item 'ae)' begins page 1282; the layout step had joined it to item "
-        "'ad)', split again (MH-744).",
+        "after its label ('ab)Vijeće roditelja'), on a line of its own. The layout step had joined it to item 'aa)', "
+        "and item 'ae)', which begins page 1282, to item 'ad)': both split again (MH-744).",
     ],
     "zakon-o-obrazovanju-odraslih": [
         "The law of 5/14 (Assembly, 60th session, 13. 8. 2014, Broj: 01-02-16113/14); it enters into force on the "
@@ -304,7 +304,7 @@ ACTS.update({
         "compounds": ("Zeničko-dobojskog", "Zeničko-dobojskom", "administrativno-finansijsko", "odgojno-obrazovnim",
                       "pedagoško-metodičke", "socio-emocionalnog"),
         "divided": (),
-        "breaks": (("čl. 3", "radne sedmice.", "ae) Godišnji"),),
+        "breaks": (("čl. 3", "u predškolskoj ustanovi.", "ab)Vijeće roditelja"), ("čl. 3", "radne sedmice.", "ae) Godišnji")),
         "amendments": [], "check": "preschool",
     },
     "zakon-o-obrazovanju-odraslih": {

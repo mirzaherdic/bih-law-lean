@@ -183,3 +183,51 @@ Quirks:
 - **Quotations.** The amending laws close some quotations before the last full stop (2/18 čl. 123b, 1/25 čl. 65a st. (4),
   108 st. (5), 114 st. (6), 117 st. (8)): kept as quoted, with no full stop. 16/25 prints the items of čl. 101 st. (2)
   as k), m) (no l)).
+
+## ZDK: preschool, adult education and research laws (MH-744)
+
+Roadmap phase 5, Zeničko-dobojski kanton, education (follow-up of MH-175). Recipe: `scripts/corpus/zdk_education.py`
+(the MH-175 recipe, extended); edit lists `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-obrazovanju-odraslih.json`
+(37 edits) and `…-zakon-o-naucnoistrazivackoj-djelatnosti.json` (2 edits). Searched on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju | Službene novine ZDK 12/26 (item 473; Assembly, 51st session, 20. 5. 2026, Broj: 01-02-10262/26; in force 6. 6. 2026) | **Ingested**, as adopted (no amending act to 29/26); 87 articles, 404 norms. A new law: its čl. 86 repeals the law of 7/10 and 8/12 |
+| Zakon o predškolskom odgoju i obrazovanju | 7/10 (register 2010, item 7), 8/12 (Zakon o izmjenama i dopuni, register 2012, item 9) | Not ingested: repealed by 12/26 čl. 86 (the issue named in the MH-744 issue text) |
+| Zakon o obrazovanju odraslih | 5/14 (item 376; Assembly, 60th session, 13. 8. 2014; in force 8. 11. 2014, applies from 1. 4. 2015), 13/18 (item 346, Zakon o izmjenama i dopunama; in force 5. 10. 2018) | **Ingested**, the amending law applied; 60 articles (čl. 20a, 42a–42e inserted), 261 norms |
+| Zakon o naučnoistraživačkoj djelatnosti | 11/17 (item 336; Assembly, 47th session, 20. 9. 2017; in force 7. 10. 2017), 16/22 (item 458, Zakon o izmjenama; in force 3. 9. 2022) | **Ingested**, the amending law applied; 45 articles, 248 norms. Čl. 44 repeals the law of 03/99 |
+| Zakon o Javnoj ustanovi Univerzitet u Zenici (6/05 … 6/16, 9/17) | registers | Not ingested: the University's founding law, outside this issue (as MH-175 noted) |
+
+Files: the Bosnian edition of each whole issue on zdk.ba (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=N`,
+listing `https://zdk.ba/preuzimanja/sluzbene-novine`): 5/14 fileId 7349 (SHA-256 `c2bd922e68c4afec47904a24f46b89b8606bc0aeb293d80727929a66df473b29`),
+13/18 7475 (`758894b77e95796eea4f2f2e9b5384f8a707486b9e161bac0910ffa333edac2a`), 11/17 7439
+(`ec70fa5f0bdde57e72ccbcce50e1f5a2d2f3613f261b2bb510a081145c4c14d7`), 16/22 7659
+(`edf6ea42f258eb739b6081c47e11f036739e6f1c70da06352282edc049cac72a`), 12/26 7856 (the MH-181 file,
+`eccc05e563486678abd6718f572f12739154233badf9cc51c62035f9f095f85f`).
+
+How the current versions were found: the yearly chronological registers 2007–2025 (text layers except 2013 and 2014)
+searched for law titles with 'predškol', 'odrasl', 'naučnoistraž' and 'istraživačk', the words also run together across
+line breaks: 2010 lists the preschool law 7/10, 2012 its amending law 8/12, 2017 the research law 11/17, 2018 the adult
+education amending law 13/18, 2022 the research amending law 16/22. The base adult education law is in no register with a
+text layer: the text of every issue of 2013 and 2014 was searched and found it in 5/14 (the work programmes 2/13 and 2/14
+list it as planned). The text of every issue of 2026 (1/26–29/26) holds the new preschool law 12/26 (the work programme
+5/26 lists it; 6/26 still cites '7/10 i 8/12'), and the decisions 19/26 and 22/26 cite the research law as '11/17 i
+16/22'. The text of every issue of 2015–2025 (223 issues) was searched for amending laws and citations: the adult
+education law is cited '5/14' and, after 2018, '5/14 i 13/18'; the research law '11/17 i 16/22' (and the repealed
+'03/99'); the work programme 14/17 lists the adult education amending law. Not read: the issues after 29/26.
+
+Quirks:
+
+- **No 'Član 1.' (5/14).** The two lines between 'DIO I. OPĆE ODREDBE' and '(Predmet Zakona)' are blank in the issue
+  (spaces only in the text layer, no image there); the recipe supplies 'Član 1.' (`insert`). The signature begins with
+  'ZAMJENIK' on the line above 'Broj:' (`signature_above`).
+- **Wrong code points (5/14, 11/17, 13/18).** č, Č, ž, Ž, đ drawn as 'ĉ', 'Ĉ', 'ţ', 'Ţ', 'Ċ'; corrected, also in the
+  amending law's text that each edit's inserted words are checked against.
+- **Word divisions inside a line (11/17).** About fifty hyphens of the source file stand inside printed lines
+  ('dje-latnosti', 'tehnološ-kog', 'naučnoistraži-vačke'): joined word by word (`inline_divided`, read on the page); the
+  compounds the act prints with a hyphen ('naučno-istraživački' beside 'naučnoistraživački', 'istraživačko-razvojni')
+  are kept. 5/14 and 13/18 divide words at line ends (decided word by word; 13/18's divisions joined before the edits'
+  check, `divides`).
+- **Items joined by the layout step (12/26).** Čl. 3 item 'ab)' is printed with no space after its label and item
+  'ae)' begins page 1282: both had been joined to the item before and are split again (`breaks`).
+- Čl. 16 of the research law ends its list at item m) with a semicolon (as printed, read on the page).

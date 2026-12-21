@@ -122,3 +122,32 @@ Acts: `canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju`
 ## Internal affairs laws (MH-179)
 
 The ZDK Zakon o unutrašnjim poslovima (MH-179; 13/18 … 8/23, `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona`) and Zakon o policijskim službenicima – Prečišćeni tekst (4/14, 2/18, 1/25, 16/25, `canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona`), read for the candidate search: čl. 90 of the interior law holds back čl. 7, 8, 22 st. (1) tač. h), i), j), čl. 60 st. (4), 61 st. (2), 63 st. (2), 64 st. (3), 75 st. (1) and 84 st. (2) tač. a) to 1. 1. 2022 (after 6/19, 22/19, 21/20), and those norms carry that day as a condition; the interior law's čl. 39 st. (4) (8/23) is an exception to the police law's čl. 122 st. (2) tač. b) (retirement at 65), and its čl. 33 tač. d) was replaced twice (10/21, then 8/23 back to the 13/18 wording). As printed and worth a reader's eye: interior čl. 41 st. (5) cites 'odluku iz člana (4) ovog člana' (st. (4) meant); čl. 42 st. (1) tač. g) cites 'članom 33. stav (1) tačka d)' where čl. 33 numbers no paragraph; čl. 50 numbers its paragraphs (1), (3), (4) and its st. (3) gives the written warning only for čl. 46 tač. e). Police law: čl. 132 tač. a) gives the Government a decree on the identity card and badge citing 'član 5. stav (4)', which is the minister's rulebook on the uniform (čl. 133 tač. i) cites it so too); čl. 126 st. (5) exempts from 'three years in the rank of chief inspector' under čl. 59, which sets no such condition; čl. 75 st. (2) tač. c) joins its three criteria with 'ili'; čl. 92 st. (2) ('10-15 godina') and st. (3) ('najmanje 15') overlap at 15 years; čl. 101 st. (2) (16/25) runs its items k), m) and its bands of service overlap at their ends (3–5, 5–7, …); čl. 122 st. (2) tač. b) (2/18) reads '65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža'; čl. 130a is the transitional article of 14/13, whose 'ovog zakona' is that amending law; čl. 135 st. (3) speaks of 'ovog Zakona o izmjenama Zakona o policijskim službenicima'.
+
+## Preschool, adult education and research laws (MH-744)
+
+Acts: `canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih`, `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti`
+
+- Versions and dates: the preschool law is the new law of 12/26 (published 29. 5. 2026, in force 6. 6. 2026, čl. 87
+  'osam dana od dana objavljivanja'), which repeals the law of 7/10 and 8/12 (čl. 86); the adult education law is 5/14
+  (published 31. 10. 2014, in force 8. 11. 2014, applies from 1. 4. 2015, čl. 54) with 13/18 (published 27. 9. 2018, in
+  force 5. 10. 2018); the research law is 11/17 (published 29. 9. 2017, in force 7. 10. 2017) with 16/22 (published
+  26. 8. 2022, in force 3. 9. 2022). Provisions 13/18 or 16/22 wrote carry "inserted by" / "as amended by" / "as replaced
+  by" with that day; paragraphs only renumbered carry "numbered (N) by 13/18". Deadlines counted from a law's entry into
+  force carry it in `deadline_from`; čl. 42e of the adult education law (inserted by 13/18) counts from 13/18's.
+- Lists: two-letter items of the preschool law's čl. 3 (aa) to an)) are further norms on the article, the item named at
+  the start of `action`; the adult education law's čl. 2 tač. n) holds sub-items 1) and 2), both in the item's norm.
+  Contents of rules, plans, registers, notices, documentation and requests are one norm with a `covered` record
+  (preschool čl. 18 st. (2), 37 st. (1), 40 st. (3), 68 st. (1), (2), 69 st. (2), 78 st. (2); adult education čl. 20,
+  24 st. (4) a) to f) and h), 40 st. (1), 42a st. (2); research čl. 7 st. (2), 9 st. (2), 11 st. (4), 24 st. (1), 33 st.
+  (1), (2)).
+- Read and kept as printed (worth a reader's eye): adult education čl. 51 sets a deadline for the rulebooks of 'člana 11.
+  stav (5)' (since 13/18 st. (8); st. (5) is now the deemed withdrawal of a request) and 'člana 33. stav (2)' (deleted by
+  13/18; `findings/lint.json`); 13/18 put 'reprezentativna' after 'Komore' in the title of čl. 18 and after 'Obrtničke
+  komore Kantona' in čl. 39 tač. a), where čl. 18 st. (1) and (2) read 'reprezentativna udruženja poslodavaca'; 13/18
+  left čl. 16 st. (5) and čl. 21 st. (1) without a full stop; čl. 50 st. (3) gives a protective measure in the passive
+  (norm on `court`). Preschool čl. 42 st. (6) lets the Ministry decide disputes on the qualification of 'stava (4)'
+  (carers) only; čl. 44 says 'ovog propisa'; čl. 80 st. (1) tač. a) cites čl. 14 (the founding act) for the general
+  acts, which are in čl. 18; čl. 81 st. (1) tač. d) cites čl. 49 st. (3) (sanitary booklets) for publishing health
+  data, whose rule is čl. 49 st. (6); čl. 82 fines a parent for not enrolling the child in the compulsory programme
+  citing čl. 29, which states no such duty in words. Research čl. 16 ends its list at m) with a semicolon; čl. 27 st.
+  (2) still chooses the founder's board members under the FBiH appointments law, which 16/22 took out of čl. 14 st. (1).
