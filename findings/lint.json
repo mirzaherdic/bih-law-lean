@@ -1861,5 +1861,35 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117",
   "found_in": "MH-215"
+ },
+ {
+  "id": "LINT-00118",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-visokom-obrazovanju",
+  "article": "čl. 89",
+  "quote": "traje traje",
+  "target": "'traje' twice",
+  "word": "traje",
+  "paragraph": 3,
+  "offset": 57,
+  "evidence": "'traje traje' in čl. 89 st. 3, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00118",
+  "found_in": "MH-220"
+ },
+ {
+  "id": "LINT-00119",
+  "category": "repeated_word",
+  "act": "canton-sarajevo/zakon-o-visokom-obrazovanju",
+  "article": "čl. 127",
+  "quote": "listi listi",
+  "target": "'listi' twice",
+  "word": "listi",
+  "paragraph": 2,
+  "offset": 777,
+  "evidence": "'listi listi' in čl. 127 st. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00119",
+  "found_in": "MH-220"
  }
 ]

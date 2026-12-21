@@ -10182,7 +10182,7 @@ Found in MH-218 (reading of the ŽZH Zakon o građenju čl. 63–99); the shape 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **75** · reference to a deleted provision: **16** · repeated word: **25**
+Total: broken reference to another act: **1** · broken internal reference: **75** · reference to a deleted provision: **16** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -10304,6 +10304,13 @@ broken internal reference: 4 · repeated word: 4
 repeated word: 1
 
 - LINT-00082 (probable, repeated word) čl. 159: “u u”. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082`
+
+### corpus/canton-sarajevo/zakon-o-visokom-obrazovanju
+
+repeated word: 2
+
+- LINT-00118 (probable, repeated word) čl. 89: “traje traje”. 'traje traje' in čl. 89 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00118`
+- LINT-00119 (probable, repeated word) čl. 127: “listi listi”. 'listi listi' in čl. 127 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00119`
 
 ### corpus/canton-srednjobosanski/zakon-o-gradjenju
 
