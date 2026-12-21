@@ -44666,5 +44666,259 @@
     "explanation": "Found in MH-207 (documentation/leads/mh-207-hnk-internal-affairs.md). Text: HNK čl. 8 is in the Ministry of Internal Affairs' unofficial consolidated text to 6/08 (the gazette issues 2/98 … 6/08 were not read; neither 5/22 nor 12/25 touched čl. 8), so the wording rests on that consolidation (corpus/notes/canton-hercegovacko-neretvanski.md); the federal law is 81/14 as published, not amended, in force on the eighth day after publication (čl. 103). Addressee: the HNK Ministry of Internal Affairs, which has to know whether an interim decision of the federal minister still binds it. HNK čl. 8: in a conflict of competence between the Ministry and the Federal Ministry, where urgent action is needed, the federal minister's decision applies 'do odluke Vlade Federacije', i.e. until the Government of the Federation decides. FBiH čl. 6: a conflict of competence between the Federal Ministry and a cantonal ministry over the tasks of čl. 3 st. 2 and 3 (shared tasks: citizenship, personal names, registers, security agencies, fire-protection inspection, explosives and dangerous goods …) is decided by the Constitutional Court of the Federation (st. 1); where urgent action is needed to prevent irreparable harm, the minister's decision applies until the Court's decision (st. 2). The FBiH Constitution gives disputes between a canton and the federal authorities to the Constitutional Court (čl. IV.C.10 st. 1 tač. b), and the FBiH Zakon o upravnom postupku gives conflicts of competence in administrative procedure between federal and cantonal bodies to the Supreme Court (čl. 28 tač. 4); no provision read gives the Government of the Federation this decision. Witness: the HNK Ministry and the Federal Ministry both claim a shared task of čl. 3 st. 2 (say, a licence under the law on security agencies); the federal minister adopts an urgent interim decision assigning it to the Federal Ministry; the Constitutional Court then decides that the HNK Ministry is competent; the Government of the Federation has adopted nothing. Under FBiH čl. 6 st. 2 the interim decision applied only until the Court's decision and no longer binds; under HNK čl. 8 it applies until a decision of the Government that has not come, so the HNK Ministry must keep applying it. No conduct of the HNK Ministry honours both (the reverse witness: the Government 'decides' before the Court, ending the interim decision under HNK čl. 8 while FBiH čl. 6 st. 2 keeps it). Priority: different legal orders (a cantonal and a federal law), so specialis and posterior do not order them; lex superior points to the federal law and leaves the conflict genuine (the cantonal provision is unlawful where it collides). Overlap: only for shared tasks (FBiH čl. 6 covers no other conflict; HNK čl. 8 covers every conflict, cf. BIH-0404, where the USK article repeated the federal rule and was rejected for want of a collision). Doubts for the certify session: (1) 'do odluke Vlade Federacije' may be a remnant of an earlier federal law (the 1996 or 49/05 laws were not read) rather than a rule meant to survive 81/14; that explains the collision, it does not remove it; (2) one may read the Court's decision as binding on its own constitutional force (Ustav FBiH), so that the HNK Ministry follows it whatever čl. 8 says: that is lex superior, which decides which norm to apply but does not settle (docs/method/formalizing.md); (3) the witness needs an interim decision of the federal minister that outlives the Court's decision under the cantonal text, a rare, procedural case: severity low.",
     "found_in": "MH-207",
     "found_at": "2026-12-20"
+  },
+  {
+    "id": "BIH-0798",
+    "title": "Re-appointment of the director of a health institution: the same person may be re-appointed after the mandate expires, with no limit since 23/20 deleted ', ali najviše za još jedno mandatno razdoblje' (ŽZH Zakon o zdravstvenoj zaštiti čl. 61 st. 8) vs 'ali najviše za još jedan mandatni period' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 12)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 61 st. 8",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf (with https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%2023-20.pdf)",
+        "quote": "Po isteku mandata ista osoba može, na temelju javnoga oglasa, ponovno biti imenovana za ravnatelja u istoj zdravstvenoj ustanovi."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 61 st. 7",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Mandat ravnatelja traje četiri godine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 66 st. 12",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Po isteku mandata isto lice može, na osnovu javnog oglasa, ponovo biti imenovano za direktora u istoj zdravstvenoj ustanovi, ali najviše za još jedan mandatni period."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 66 st. 4",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Direktora zdravstvene ustanove čiji je osnivač kanton, imenuje upravni odbor zdravstvene ustanove, uz prethodnu saglasnost kantonalnog ministra."
+      }
+    ],
+    "explanation": "Found in MH-214; same shape as the certified BIH-0462 (Županija Posavska). Situation: in 2027 the second consecutive four-year mandate (cantonal čl. 61 st. 7, federal čl. 66 st. 11) of the director of a health institution founded by the Županija Zapadnohercegovačka ends; the director is a doctor with more than five years' experience in the profession. After a public announcement the governing board, with the Minister's prior consent (cantonal čl. 61 st. 3), appoints the same person a third time. Why it collides: cantonal čl. 61 st. 8, as 23/20 čl. 3 left it from 26. 9. 2020 (the words ', ali najviše za još jedno mandatno razdoblje' deleted), allows 'po isteku mandata' the re-appointment of the same person in the same institution with no limit; federal čl. 66 st. 12 allows it 'ali najviše za još jedan mandatni period' and so forbids the third. Federal čl. 66 names directors of institutions founded by a canton (st. 4). Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: cantonal st. 8 is the sentence that carried the limit until 23/20 struck it, so it now expressly takes in the re-appointment of a director whose second mandate has expired; reading it as only saying that the cantonal text does not forbid (so that the federal bar still applies and the two add up, BIH-0402) would make the 2020 amendment change nothing where it was meant to. That reading decides the claim. The federal 'najviše za još jedan mandatni period' is read a contrario as a prohibition of a further appointment of a person who has served two consecutive mandates in the same institution (the narrowest reading). 'Ministar' is the cantonal minister of health (the act has no definition clause; it contrasts 'Ministar' with 'federalni ministar', e.g. čl. 52 st. 2-3). Controls: no collision for a first re-appointment; before 26. 9. 2020 (3/13 text with the limit) the two never collided. Dates: 3/13 in force 16. 2. 2013 (čl. 208), 23/20 in force 26. 9. 2020; federal čl. 66 is the 46/10 text. Doubts: none on the texts; whether a cantonal law contrary to the federal law in a shared competence is void is a constitutional question not encoded. Severity low.",
+    "found_in": "MH-214",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0799",
+    "title": "Qualification of the director of a health institution: a graduate of a social-sciences faculty may be director, with a deputy holding a health degree (ŽZH Zakon o zdravstvenoj zaštiti čl. 61 st. 5 tač. a with čl. 61a st. 1, inserted by 23/20) vs the director 'mora imati medicinski, stomatološki odnosno farmaceutski fakultet' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 6)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 61 st. 5 tač. a",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Ravnatelj zdravstvene ustanove mora imati: … završen medicinski, stomatološki, farmaceutski odnosno fakultet društvenog smjera"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 61a st. 1",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf (with https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%2023-20.pdf)",
+        "quote": "Ukoliko je u zdravstvenoj ustanovi izabran ravnatelj koji nema završen fakultet zdravstvenog usmjerenja treba se imenovati zamjenik ravnatelja sa završenim fakultetom zdravstvenog usmjerenja te najmanje pet godina radnog iskustva u struci."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 66 st. 6",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Direktor zdravstvene ustanove mora imati medicinski, stomatološki odnosno farmaceutski fakultet, najmanje pet godina radnog iskustva u struci"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 66 st. 4",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Direktora zdravstvene ustanove čiji je osnivač kanton, imenuje upravni odbor zdravstvene ustanove, uz prethodnu saglasnost kantonalnog ministra."
+      }
+    ],
+    "explanation": "Found in MH-214. Situation: in 2027 the governing board of a health institution founded by the Županija Zapadnohercegovačka (a dom zdravlja) appoints as director, after a public announcement and with the Minister's prior consent (cantonal čl. 61 st. 1-3), a graduate of a faculty of economics (a 'fakultet društvenog smjera' of the VII degree, 300 ECTS) with more than five years' experience in the profession, and appoints a doctor as deputy director (čl. 61a st. 1, 4). Why it collides: cantonal čl. 61 st. 5 tač. a admits as director a graduate of a medical, dental or pharmaceutical faculty 'odnosno fakultet društvenog smjera', and čl. 61a st. 1 (inserted by 23/20 čl. 4, in force 26. 9. 2020) provides for the very case 'Ukoliko je u zdravstvenoj ustanovi izabran ravnatelj koji nema završen fakultet zdravstvenog usmjerenja' by requiring a deputy with a health degree; federal čl. 66 st. 6 requires that the director 'mora imati medicinski, stomatološki odnosno farmaceutski fakultet', which the economist does not have. Federal čl. 66 names the directors of institutions founded by a canton (st. 4); the faculty condition is not among those st. 8 suspends (only the health-management knowledge is required 'tek nakon donošenja podzakonskog akta'). Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: two qualification bars normally add up (a board meets both by appointing a doctor), and a list of admissible degrees can be read as saying only what the cantonal text does not bar. Here it cannot: čl. 61a st. 1, written in 2020, regulates the consequences of electing a director without a health degree, so the cantonal law expressly takes the appointment of such a director as lawful; read with the federal bar added, čl. 61a st. 1 would have no lawful case. So čl. 61 st. 5 tač. a with čl. 61a st. 1 is read as a permission to appoint a social-sciences graduate. That reading decides the claim. 'izabran' in čl. 61a st. 1 is read as 'appointed under čl. 61' (the deputy is appointed by the same board). The other cantonal differences (21/17 deleted the health-management condition from čl. 61 st. 5; the federal st. 9 specialisation for directors of specialist, hospital and public-health institutions has no cantonal counterpart) are bars the cantonal text leaves out, not permissions, and are not claimed. Dates: čl. 61 st. 5 tač. a is the 3/13 text (in force 16. 2. 2013); čl. 61a from 26. 9. 2020; federal čl. 66 is the 46/10 text. Doubts: a certifier may read čl. 61a st. 1 as a rule for directors appointed before the federal law was applied or unlawfully, which would let the bars add up; no such limitation is in its words. Severity medium: it decides who may run the canton's public health institutions.",
+    "found_in": "MH-214",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0800",
+    "title": "Appeal against a decision of the cantonal health inspector of the Županija Zapadnohercegovačka: lodged with the cantonal Ministry, whose decision is final (ŽZH Zakon o zdravstvenoj zaštiti čl. 172 st. 1, 3) vs lodged with the director of the Federal Inspection Administration (FBiH Zakon o zdravstvenoj zaštiti čl. 202 st. 1; for decisions under federal law also Zakon o inspekcijama FBiH čl. 137 st. 2 and Zakon o upravnom postupku FBiH čl. 224 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 172 st. 1",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Protiv rješenja Županijskog zdravstvenog inspektora dopuštena je žalba koja se podnosi Ministarstvu u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 172 st. 3",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Rješenje Ministarstva donijeto po žalbi protiv rješenja Županijskog zdravstvenog inspektora je konačno u upravnome postupku i protiv njega se može pokrenuti upravni spor sukladno propisima o upravnim sporovima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 202 st. 1",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Protiv rješenja kantonalnog zdravstvenog inspektora dopuštena je žalba koja se podnosi direktoru Federalne uprave za inspekcijske poslove u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 137 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 224 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Found in MH-214; same shape as the certified BIH-0461 (Županija Posavska). Situation: in 2027 the cantonal health inspector of the Županija Zapadnohercegovačka finds a doctor in a private practice in Široki Brijeg working without a licence of the chamber and forbids him to work, under federal čl. 199 st. 1 tač. 1 and st. 3 (cantonal čl. 169 st. 1 tač. a and st. 3 say the same). The doctor appeals within eight days. Why both govern: the federal law gives health inspection to federal and cantonal health inspectors and the cantonal inspector supervises institutions of the canton, municipalities and private persons and private practice (čl. 194 st. 2-3), and its čl. 202 st. 1 names the appeal against 'rješenja kantonalnog zdravstvenog inspektora'; the Zakon o inspekcijama FBiH sets the single inspection procedure in the Federation and the relations with the cantonal inspection bodies (čl. 1) and gives the Federal Administration the appeals against cantonal inspectors' decisions taken under federal regulations (čl. 18 tač. 19, čl. 137 st. 2, čl. 139); the Zakon o upravnom postupku FBiH sends the appeal against a cantonal body's first-instance decision taken under federal law to the federal body (čl. 224 st. 4). The cantonal law has its inspector apply the inspection regulations 'u Županiji, Federaciji Bosne i Hercegovine i propisa o upravnom postupku' (čl. 170). A decision taken under federal law is under all of them. Why it collides: cantonal čl. 172 st. 1 (3/13 text) sends the appeal to the cantonal Ministry, whose decision is final (st. 3); the federal texts send it to the director of the Federal Inspection Administration. One appeal cannot be decided by both as the one second-instance body; each text names one body, so each is a duty on who decides the appeal, and no conduct honours both. Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: the witness decision rests on federal law, which is where federal čl. 202 st. 1, Zakon o inspekcijama čl. 137 st. 2 (no proviso, unlike st. 1 and 3) and ZUP čl. 224 st. 4 agree; for a decision resting only on the cantonal law, ZUP čl. 222 st. 2 and čl. 224 st. 1 leave the appeal to cantonal law and only federal čl. 202 st. 1 would still collide. Competence is read as exclusive (one appeal, one second-instance body). Dates: cantonal čl. 172 is the 3/13 text (in force 16. 2. 2013), untouched by 21/17, 23/20 and 19/22; federal čl. 202 is the 46/10 text; the Zakon o inspekcijama is 73/14, later than the cantonal law, but lex posterior does not reach across legal orders. Severity medium: every appeal against a cantonal health inspector's decision is affected.",
+    "found_in": "MH-214",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0801",
+    "title": "Lease of part of a health institution's premises and equipment to another health institution founded by the Županija: by decision of the governing board 'bez javnog natječaja' (ŽZH Zakon o zdravstvenoj zaštiti čl. 114 st. 2) vs only after the director's public announcement collecting offers (FBiH Zakon o zdravstvenoj zaštiti čl. 136 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 114 st. 2",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Davanje u najam dijela zdravstvenih ustanova drugim zdravstvenim ustanovama čiji je osnivač Županija obavlja se, nakon pribavljenog pozitivnog mišljenja Ministra, odlukom upravnoga vijeća zdravstvene ustanove iz članka 112. stavka (2) i (3) ovoga Zakona, bez javnog natječaja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 112 st. 1",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u najam (u daljnjem tekstu: jedinica najma), ukoliko to ne remeti obavljanje njezine registrirane djelatnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 136 st. 1",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Nakon pribavljenog mišljenja nadležnog ministra zdravstva i odluke upravnog odbora zdravstvene ustanove iz člana 134. st. 2. i 3. ovog zakona, direktor zdravstvene ustanove raspisuje javni oglas kojim oglašava prikupljanje ponuda za davanje u zakup jedinica zakupa, u skladu s ovim zakonom, propisima donijetim na osnovu ovog zakona, kao i propisima o javnim nabavkama Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 134 st. 3",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Odluka upravnog odbora zdravstvene ustanove iz stava 2. ovog člana donosi se uz prethodno pribavljeno pozitivno mišljenje kantonalnog ministra za zdravstvene ustanove primarne zdravstvene zaštite i kantonalne zdravstvene zavode"
+      }
+    ],
+    "explanation": "Found in MH-214. Situation: in 2027 a dom zdravlja founded by the Županija Zapadnohercegovačka has surplus space, which its governing board has determined for the year with the Minister's positive opinion (cantonal čl. 112 st. 2-3, federal čl. 134 st. 2-3: for a primary-care institution the opinion is the cantonal minister's under both). It leases a surgery with its equipment to the Zavod za javno zdravstvo Županije, another institution the Županija founded, by decision of the board and without any public call. Why it collides: cantonal čl. 114 st. 2 provides that such a lease to another institution founded by the Županija is made by the board's decision 'bez javnog natječaja', so it permits the lease without a public call; federal čl. 136 st. 1 requires that after the minister's opinion and the board's decision 'direktor zdravstvene ustanove raspisuje javni oglas kojim oglašava prikupljanje ponuda za davanje u zakup jedinica zakupa', with no exception for lessees founded by the same founder, so it forbids a lease of a unit not preceded by a public call. The federal lease chapter (čl. 134-136) covers the canton's institutions (čl. 134 st. 3 names the cantonal minister's opinion for primary-care institutions and cantonal institutes). Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: the cantonal 'najam' / 'jedinica najma' and the federal 'zakup' / 'jedinica zakupa' are the same thing (part of an institution's premises and equipment let to another; the cantonal penal clause čl. 194 st. 1 tač. j itself says 'daje u zakup jedinice zakupa' for čl. 112-114), and the cantonal 'javni natječaj' and the federal 'javni oglas' are the same public call for offers. Cantonal čl. 114 st. 2 is read as a permission (the narrower claim); read as a duty not to call for offers it would collide as a duty conflict too. Control: a lease to a private institution or practitioner needs a public call under both (cantonal čl. 114 st. 1), no collision. Dates: both are original texts (3/13 in force 16. 2. 2013; 46/10). Doubts: whether a lease between two public institutions of one founder is a 'zakup' the federal public-call rule was meant to reach; its words make no exception. Severity low.",
+    "found_in": "MH-214",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0802",
+    "title": "Recognition of an internship (vježbenički staž) done abroad by a health worker with secondary education: by rješenje of the cantonal Minister (ŽZH Zakon o zdravstvenoj zaštiti čl. 124 st. 1-2) vs by rješenje of the federal minister (FBiH Zakon o zdravstvenoj zaštiti čl. 146 st. 1-2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 124 st. 1",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Ministar može vježbenički staž obavljen u inozemstvu zdravstvenih djelatnika srednje stručne spreme priznati u cijelosti ili djelomice ako program vježbeničkog staža proveden u inozemstvu bitno ne odstupa od programa koji su važeći na teritoriju Federacije."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+        "article": "čl. 124 st. 2",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+        "quote": "Ministar utvrđuje rješenjem priznavanje vježbeničkog staža iz stavka (1) ovoga članka koje je konačno u upravnom postupku i protiv kojeg se može pokrenuti upravni spor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 146 st. 1",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Federalni ministar može pripravnički staž obavljen u inostranstvu priznati u cjelosti ili djelimično, ako program pripravničkog staža proveden u inostranstvu bitno ne odstupa od programa koji su važeći na teritoriji Federacije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 146 st. 2",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Federalni ministar utvrđuje rješenjem priznavanje pripravničkog staža iz stava 1. ovog člana koje je konačno u upravnom postupku i protiv kojeg se može pokrenuti upravni spor."
+      }
+    ],
+    "explanation": "Found in MH-214. Situation: in 2027 a nurse resident in Široki Brijeg, who finished a secondary nursing school in Croatia (diploma recognised) and did the internship there, asks for the internship to be recognised so that she may take the professional exam before the cantonal ministry's commission (cantonal čl. 123 st. 1, federal čl. 145 st. 1). Why it collides: cantonal čl. 124 st. 1-2 give the recognition of an internship done abroad by a health worker with secondary education to the 'Ministar' (the cantonal minister of health: the act contrasts 'Ministar' with 'federalni ministar', e.g. čl. 52 st. 2-3, čl. 131 st. 2), by a rješenje that is final in the administrative procedure; federal čl. 146 st. 1-2 give the recognition of every internship done abroad, with no distinction of the level of education, to the federal minister, by a rješenje of the same kind. Recognising one internship is one rješenje issued by the competent body; each text names one body, so each is a duty on who issues it, and no conduct honours both (the shape of the certified BIH-0463). Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: competence read as exclusive, as in BIH-0463: both texts make the minister's rješenje the recognition and final, and neither speaks of a second recognition. On a cumulative reading (each minister recognises for his own purposes and the worker needs both) the two duties could both be met and nothing collides; nothing in either text points to it. The federal law leaves the cantonal ministry the professional exam of secondary-level workers (čl. 145 st. 1) but not the recognition of their internship; the federal rulebook on recognition (čl. 146 st. 5) is not in corpus/ and was not read. Dates: both are original texts (3/13 in force 16. 2. 2013; 46/10). Doubts: MH-541 left the Posavski counterpart (ZP čl. 77a against federal čl. 146) as a note on the cantonal mandate rather than a candidate; this candidate puts the question to a certify session. Severity low.",
+    "found_in": "MH-214",
+    "found_at": "2026-12-21"
   }
 ]
