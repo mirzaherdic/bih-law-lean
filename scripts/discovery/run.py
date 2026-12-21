@@ -353,6 +353,9 @@ COUNTED_UNITS = {
     # nedovoljan (1)', 'tri i više nedovoljnih ocjena', 'dvije nedovoljne zaključne brojčane ocjene')
     "nedovoljna ocjena": r"ocjen(?:a|e|u|i|ama)\s+nedovoljan|nedovoljn(?:a|e|ih|u|im|ima)\s+"
                          r"(?:(?:zaključn|brojčan)\w*\s+){0,2}ocjen(?:a|e|u|i|ama)",
+    # MH-230: school subjects as the Kanton 10 school laws count failing ones ('iz najviše dva predmeta', 'iz tri ili
+    # više predmeta', 'iz najviše jednog nastavnog predmeta', 'iz najviše dva nastavna predmeta')
+    "predmet": r"(?:nastavn(?:i|a|og|ih|im|ima)\s+)?predmet(?:a|i|u|e|om|ima)?",
 }
 EPOCH_UNIT = re.compile(r"^dan od (\d{1,2})\.(\d{1,2})\.(\d{4})$")  # a date: days counted from the stated epoch
 NUM_ONES = {"jedan": 1, "jedna": 1, "jedno": 1, "jednog": 1, "jednu": 1, "jedne": 1, "jednoj": 1, "jednom": 1,
@@ -605,7 +608,10 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
 
 PERMISSION_WORDS = re.compile(r"(?<!\bne )\bmo(že|gu)\b")
 # MH-209: 'mora'/'moraju' ('investitor mora povjeriti') state a duty; 'ne mora' (need not) does not
-DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b|(?<!\bne )\bmora(ju)?\b")
+# MH-230: 'upućuje se' / 'upućuju se' ('upućuju se na popravni ispit': the pupil is sent to the exam) state a duty,
+# as the present indicative of 'provodi' does
+DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju|upućuj[eu] se)\b"
+                        r"|(?<!\bne )\bmora(ju)?\b")
 PROHIBITION_WORDS = re.compile(r"\bne (može|mogu|smije|smiju)\b|\bneće\b|\b[Zz]abranjeno je\b")  # MH-538: 'Zabranjeno je'
 # MH-538: 'može biti najviše do 15%' sets a maximum: a ceiling with a prohibition's modality, read as a duty, not a permission
 MAXIMUM_WORDS = re.compile(r"\bmo(že|gu) biti najviše\b")

@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-10/zakon-o-srednjem-skolstvu",
+  "act": "Zakon o srednjem školstvu",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+  "version": "the corpus text of 12/04 with the Zakon o izmjenama i dopunama 12/08 applied (čl. 83 st. 5 is 12/08 text; st. 1 and 4 are 12/04 text, cited in the renumbering of 12/08)",
+  "id": "k10-ss-83",
+  "module": "K10Ss83",
+  "title": "Kanton 10 Zakon o srednjem školstvu čl. 83 st. 1 and 4: make-up exam or no enrolment in the higher grade, by the number of subjects graded 'nedovoljan' at the end of the teaching year",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A regular secondary-school pupil at the end of the teaching year, by the number of subjects in which the pupil is graded 'nedovoljan'."
+  },
+  "measures": [
+    {
+      "field": "neg",
+      "name": "broj predmeta ocijenjenih ocjenom nedovoljan na kraju nastavne godine",
+      "unit": "predmet",
+      "evidence": {
+        "article": "čl. 83 st. 1",
+        "quote": "ocijenjen iz najviše dva predmeta ocjenom nedovoljan"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Decision",
+    "doc": "what the end of the teaching year leads to for a pupil with failing grades",
+    "values": [
+      {
+        "ctor": "popravni",
+        "label": "polaže popravni ispit"
+      },
+      {
+        "ctor": "neupisuje",
+        "label": "niti se u narednoj godini može upisati u viši razred"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 83 names no domain of pupils it undertakes to decide in full; a pupil graded positively in every subject enrols in the next grade under čl. 84 st. 1, which counts nothing, so a gap search over the count would only find that pupil",
+  "rules": [
+    {
+      "cite": "čl. 83 st. 1",
+      "norm": "canton-10/zakon-o-srednjem-skolstvu#cl-83-1",
+      "when": [
+        ["le", "neg", 2]
+      ],
+      "out": "popravni",
+      "evidence": "Redoviti učenik koji je na kraju nastave ocijenjen iz najviše dva predmeta ocjenom nedovoljan polaže popravni ispit."
+    },
+    {
+      "cite": "čl. 83 st. 4",
+      "norm": "canton-10/zakon-o-srednjem-skolstvu#cl-83-4",
+      "when": [
+        ["ge", "neg", 3]
+      ],
+      "out": "neupisuje",
+      "evidence": "Učenik koji je na kraju nastavne godine ocijenjen negativnom ocjenom iz tri ili više predmeta, kao i učenik koji je na popravnom ispitu ocijenjen negativnom ocjenom nema pravo polagati razredni ispit u tekućoj školskoj godini u matičnoj kao ni u drugim školama, niti se u narednoj godini može upisati u viši razred."
+    }
+  ],
+  "readings": [
+    "Measure: the number of subjects in which the pupil is graded 'nedovoljan' (st. 1) or 'negativnom ocjenom' (st. 4; the negative grade of čl. 85 is 'nedovoljan (1)'), a whole count. 'iz najviše dva predmeta' is at most two (le 2), 'iz tri ili više predmeta' at least three (ge 3).",
+    "'na kraju nastave' (st. 1) and 'na kraju nastavne godine' (st. 4) are read as one moment, the end of the teaching year at which the final grades are given.",
+    "St. 1 'ocijenjen iz najviše dva predmeta ocjenom nedovoljan' presupposes at least one failing grade; the grid takes its words as at most two, so at the point 0 it gives the make-up exam, which is read as the pupil with no failing grade who enrols under čl. 84 st. 1 (no collision with st. 4 there either).",
+    "The outcome is what the year's end leads to: the make-up exam (st. 1) or no right to a class exam this year and no enrolment in the higher grade next year (st. 4); the two clash for one pupil (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 83 st. 4",
+      "quote": "kao i učenik koji je na popravnom ispitu ocijenjen negativnom ocjenom",
+      "status": "unsupported",
+      "why": "the second limb: the result of the make-up exam is not a count; it follows st. 1"
+    },
+    {
+      "article": "čl. 83 st. 5",
+      "quote": "Učenik koji izgubi status redovitog učenika ne može ponovo steći status redovitog učenika.",
+      "status": "unsupported",
+      "why": "the loss of regular status is not a count of failing grades; read in the record (secondary leads file, section 4)"
+    },
+    {
+      "article": "čl. 84 st. 2",
+      "quote": "može tijekom savladavanja programa dva puta ponavljati razred",
+      "status": "unsupported",
+      "why": "how many times a pupil has repeated, another measure (a limit on repeating), read in the record"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
