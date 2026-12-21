@@ -1,0 +1,241 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+  "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+  "version": "the corpus text of 38/18 with the amending laws 26/19, 39/20 and 18/26 applied (čl. 97 unchanged since 38/18)",
+  "id": "ks-zps-97",
+  "module": "KsZps97",
+  "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: a police officer's paid annual leave by length of service (radni staž)",
+  "situation": {
+    "name": "AnnualLeave",
+    "doc": "A police officer's paid annual leave for a year (čl. 97 st. 1), by the officer's service (radni staž) in completed years, for the rows of st. 2 tač. b–i."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "radni staž (godina)",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 97 st. 2 tač. b",
+        "quote": "za radni staž od tri do pet godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeaveDays",
+    "doc": "the length of the paid annual leave in working days that st. 2 fixes for each band of service",
+    "values": [
+      {
+        "ctor": "d21",
+        "label": "21 radni dan"
+      },
+      {
+        "ctor": "d22",
+        "label": "22 radna dana"
+      },
+      {
+        "ctor": "d23",
+        "label": "23 radna dana"
+      },
+      {
+        "ctor": "d24",
+        "label": "24 radna dana"
+      },
+      {
+        "ctor": "d25",
+        "label": "25 radnih dana"
+      },
+      {
+        "ctor": "d27",
+        "label": "27 radnih dana"
+      },
+      {
+        "ctor": "d29",
+        "label": "29 radnih dana"
+      },
+      {
+        "ctor": "d30",
+        "label": "30 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of service: st. 2 fixes the length of the leave 'kako slijedi', and its rows in whole years begin at three years (tač. b); tač. a ('od šest mjeseci do tri godine') counts months and years and is outside (read by hand)",
+    "evidence": {
+      "article": "čl. 97 st. 2",
+      "quote": "Dužina trajanja godišnjeg odmora iz stava (1) ovog člana, utvrđuje se kako slijedi:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 97 st. 2 tač. b",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-tb",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d21",
+      "evidence": "za radni staž od tri do pet godina - 21 radni dan"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. c",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-tc",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          7
+        ]
+      ],
+      "out": "d22",
+      "evidence": "za radni staž od pet do sedam godina - 22 radna dana"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. d",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-td",
+      "when": [
+        [
+          "ge",
+          "years",
+          7
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d23",
+      "evidence": "za radni staž od sedam do 10 godina - 23 radna dana"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. e",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-te",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d24",
+      "evidence": "za radni staž od 10 do 12 godina - 24 radna dana"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. f",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-tf",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d25",
+      "evidence": "za radni staž od 12 do 15 godina - 25 radnih dana"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. g",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-tg",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d27",
+      "evidence": "za radni staž od 15 do 20 godina - 27 radnih dana"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. h",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-th",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d29",
+      "evidence": "za radni staž od 20 do 25 godina - 29 radnih dana"
+    },
+    {
+      "cite": "čl. 97 st. 2 tač. i",
+      "norm": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo#cl-97-2-ti",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d30",
+      "evidence": "za radni staž preko 25 godina - 30 radnih dana"
+    }
+  ],
+  "readings": [
+    "Service (radni staž) in completed years. 'od tri do pet godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means.",
+    "tač. i 'preko 25 godina' is above 25 (gt, MH-508); tač. h ends at 25 inclusive, so 25 years falls in tač. h only.",
+    "The outcome is the length of the leave in working days; two different lengths for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one band), each fixing the whole length ('utvrđuje se kako slijedi')."
+  ],
+  "outside": [
+    {
+      "article": "čl. 97 st. 2 tač. a",
+      "quote": "za radni staž od šest mjeseci do tri godine - 20 radnih dana",
+      "status": "unsupported",
+      "why": "the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding"
+    },
+    {
+      "article": "čl. 97 st. 1",
+      "quote": "Policijski službenici imaju pravo na najmanje 20, a najviše 30 radnih dana plaćenog godišnjeg odmora, zavisno od dužine radnog staža.",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days"
+    }
+  ],
+  "known": []
+}

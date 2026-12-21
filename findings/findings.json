@@ -48729,5 +48729,591 @@
     "explanation": "Found in MH-227 (reading of the KS Zakon o prostornom uređenju čl. 85–131 against the FBiH Zakon o upravnom postupku as amended by 61/22, which wrote čl. 14 and čl. 158). A new shape. Situation: the owner of a dilapidated house in Ilidža asks the municipal service for a removal permit (čl. 127 st. (1)–(2)) and does not enclose the copy of the cadastral plan with the data on the users of the parcel and the neighbouring parcels that čl. 127 st. (3) tač. a) lists. Under čl. 128 st. (4) the service must tell him in writing within three days that the prescribed documents are missing and call on him to complete the request; under st. (5), if he does not within 15 days, it dismisses the request by conclusion. The removal permit is an administrative act (čl. 128 st. (2)) decided in an administrative procedure (čl. 176). Under ZUP čl. 158 st. (4) a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records, and such data are obtained ex officio (also čl. 14). The cadastre, and the cadastral plan with the users it records, are official records kept by the cadastral administrative bodies; the KS act itself treats the cadastral extracts and the copy of the cadastral plan as data the Centar obtains ex officio in the urban planning consent, building permit and use permit procedures (čl. 134 st. (2), (3), (5)), but for the removal permit the Centar obtains only the consents of čl. 127 st. (3) tač. d) (čl. 134 st. (6)). The service cannot both call for and dismiss for want of the copy and refrain from requiring it. Priority: ZUP binds municipal services (čl. 1 st. 1); cantonal rules must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2); the 61/22 text is also the later. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as BIH-0818). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and whether the users of parcels are recorded in it, is not in corpus/; that the copy is a public document on facts kept in official records rests on its nature and on KS čl. 134; (2) a 'kopija katastarskog plana' may be read as a plan sheet rather than a certificate ('uvjerenje i druge javne isprave'), though it is issued by the cadastral body as a public document; (3) the Centar exists only where the competent body formed it (čl. 2 tač. a)). The use permit (čl. 117 st. (2) tač. a)) and the building permit (čl. 73) list the same kind of document, but there čl. 134 has the Centar obtain it ex officio, so no collision is recorded for them. Severity low: an applicant can usually obtain the copy, and the clash only decides a dismissal. Text: corpus/canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo (Službene novine KS 24/17, in force 30. 6. 2017, with the Zakon o izmjeni i dopunama 1/18, in force 12. 1. 2018, applied in MH-226; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
     "found_in": "MH-227",
     "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0853",
+    "title": "Annual leave of a Kanton Sarajevo police officer with exactly five years of service: 21 working days 'od tri do pet godina' vs 22 'od pet do sedam godina' (KS Zakon o policijskim službenicima čl. 97 st. 2 tač. b, c); the rows also share 3, 7, 10, 12, 15 and 20 years",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 97 st. 2 tač. b",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Dužina trajanja godišnjeg odmora iz stava (1) ovog člana, utvrđuje se kako slijedi: … za radni staž od tri do pet godina - 21 radni dan,"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 97 st. 2 tač. c",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Dužina trajanja godišnjeg odmora iz stava (1) ovog člana, utvrđuje se kako slijedi: … za radni staž od pet do sedam godina - 22 radna dana,"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 97 st. 2 tač. a",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Dužina trajanja godišnjeg odmora iz stava (1) ovog člana, utvrđuje se kako slijedi: … za radni staž od šest mjeseci do tri godine - 20 radnih dana,"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 97 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Policijski službenici imaju pravo na najmanje 20, a najviše 30 radnih dana plaćenog godišnjeg odmora, zavisno od dužine radnog staža."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 97 st. 5",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Trajanje i raspored godišnjih odmora za narednu godinu utvrđuju se prije kraja tekuće godine."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 93",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Zakon o radu Federacije Bosne i Hercegovine, ostali zakoni, podzakonski akti i kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike, ukoliko nije drugačije određeno ovim zakonom."
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search) by the threshold-grid search of schedule ks-zps-97 (BihLaw.Discovery.KsZps97: overlaps at 5, 7, 10, 12, 15 and 20 years, no gap from 3 years) and reread against the article; the Kanton Sarajevo counterpart of BIH-0804 (ŽZH), BIH-0759 (SBK), BIH-0742 (BPK), BIH-0710 (ZDK), BIH-0601 (Posavski) and BIH-0685 (Tuzlanski). Text: čl. 97 of 38/18, not amended (the edit list of MH-224 holds no edit of čl. 97). Addressee: the police body, which fixes each officer's leave for the next year before the end of the current one (čl. 97 st. 5). St. 2 fixes the length of the leave 'kako slijedi' in nine rows: 'od šest mjeseci do tri godine - 20', 'od tri do pet godina - 21', 'od pet do sedam godina - 22', 'od sedam do 10 godina - 23', 'od 10 do 12 godina - 24', 'od 12 do 15 godina - 25', 'od 15 do 20 godina - 27', 'od 20 do 25 godina - 29' and 'preko 25 godina - 30' working days. Witness: an officer with exactly five years of service when the leave for the year is fixed. Read 'od … do' as both ends inclusive (the method's reading of 'od' and 'do'), the rows give 21 and 22 working days; the rows are alternatives and fix one length, so no decision honours both. Priority: one act and one paragraph; neither row contains the other; no clause decides: the law has no more-favourable-right clause, and the FBiH Zakon o radu applies to police officers only 'ukoliko nije drugačije određeno ovim zakonom' (čl. 93). The same holds at 7, 10, 12, 15 and 20 years (grid) and at 3 years between tač. a and b (read by hand: tač. a counts months and years, which the grid does not convert); they are not recorded one by one. Doubt: 'do pet godina' may be read as exclusive where the next row begins with the same number ('od pet'), which removes every collision; the text does not say which. St. 1 (20 to 30 days) agrees with every row. Severity low: one day of leave at seven points of a career.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0854",
+    "title": "Firearm against a vessel that does not stop when chased: permitted on waterways (KS Zakon o policijskim službenicima čl. 31 st. 2) vs firearms may not be used 'samo iz razloga da bi se spriječio bijeg lica' unless it is the only defence against a direct attack or danger or the person fleeing is deprived of liberty or a convict escaping from a prison (čl. 28 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 31 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "U toku izvršavanja policijskih zadataka na plovnim putevima, policijski službenik ima pravo upotrijebiti vatreno oružje ako se plovilo za kojim se vrši potjera ne zaustavi nakon što mu je upućen vidljiv ili čujan signal da se zaustavi i to sa razdaljine sa koje je nedvojbeno moguće primiti i razumjeti takav signal."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 28 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Vatreno oružje i specijalne vrste oružja ne mogu se koristiti samo iz razloga da bi se spriječio bijeg lica, osim ukoliko je to jedini način odbrane od izravnog napada ili opasnosti ili se radi o bijegu lica lišenog slobode ili osuđenog lica koje bježi iz ustanove za izvršavanje krivičnih sankcija."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 29 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Policijski službenik može upotrijebiti vatreno oružje ako nema drugog načina da:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 31 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Policijski službenik ne smije upotrijebiti vatreno oružje prema vozilu u pokretu, osim ako se to vozilo koristi kao sredstvo izravnog napada za nanošenje povreda policijskim službenicima ili drugim licima, ili ako je to neophodno radi sprečavanja nanošenja ozbiljnih ili smrtonosnih povreda pucanjem iz vozila na policijske službenike ili na drugo lice."
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search); the Kanton Sarajevo counterpart of BIH-0806 (ŽZH), BIH-0761 (SBK), BIH-0743 (BPK), BIH-0712 (ZDK), BIH-0603 (Posavski) and BIH-0687 (Tuzlanski). Text: čl. 28 and 31 of 38/18, not amended. Addressee: a police officer chasing a vessel on a waterway. Čl. 31 st. 2: during police tasks on waterways the officer 'ima pravo upotrijebiti vatreno oružje' if the chased vessel does not stop after a visible or audible signal given from a distance at which it can be received and understood; the paragraph names no danger, attack or offence: its only condition is the failure to stop, i.e. the flight. Čl. 28 st. 2: firearms and special weapons may not be used only to prevent a person's escape, unless that is the only defence against a direct attack or danger, or the person escaping is deprived of liberty or a convict escaping from an institution for the execution of criminal sanctions (the Kanton Sarajevo text adds this last exception to the model's). Witness: a boat carrying a person suspected of a minor offence (not deprived of liberty, not a convict) is chased on a waterway, signalled to stop, ignores the signal and sails away; nobody is attacked or endangered. Čl. 31 st. 2 permits firing at the vessel; čl. 28 st. 2 forbids it, since the only reason is to stop the flight. Priority: one act and one date; čl. 31 st. 2 is narrower in its setting (waterways, a chase, a signal), čl. 28 st. 2 in its reason; neither contains the other, so specialis does not settle the pair as written; no clause orders them (čl. 31 st. 1, on vehicles, keeps an exception for attacks; st. 2 does not). Doubt: a reader may take čl. 31 st. 2 as a special rule for vessels that displaces čl. 28 st. 2 (specialis by subject matter), or read into it the general conditions of čl. 29 st. 2 ('ako nema drugog načina da' protect life or prevent a serious offence), which would remove the collision; the text of st. 2 sets no such condition. Whether the canton has waterways on which the Police Administration works is a fact, not a condition of the text. Severity medium: the use of firearms.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0855",
+    "title": "Pension of a Kanton Sarajevo police officer: the personal coefficient from the five most favourable annual salaries earned as a police officer (KS Zakon o policijskim službenicima čl. 122 st. 2) vs the sum of all annual personal coefficients divided by the period for which they were calculated (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 45 st. 1, 46 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 122 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Policijskom službeniku iz stava (1) ovog člana lični koeficijent za ostvarivanje prava na penziju utvrdit će se na osnovu pet godišnjih plaća ostvarenih u svojstvu policijskog službenika, koje su za policijskog službenika najpovoljnije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 45 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Lični koeficijent osiguranika utvrđuje se tako što se zbir godišnjih ličnih koeficijenata podijeli sa periodom za koji su obračunati."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 46 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Godišnji lični koeficijent utvrđuje se tako što se ukupan iznos plaća, odnosno osnovica osiguranja osiguranika, počev od 1. januara 1970. godine"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 122 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Policijski službenik je lice definisano u članu 2. Zakona o penzijskom i invalidskom osiguranju i pravo na penziju ostvaruje pod uslovima utvrđenim Zakonom o penzijskom i invalidskom osiguranju i ovim zakonom, pod uslovom da je:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Policijski službenik, u smislu ovog zakona, je lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja"
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search); the Kanton Sarajevo counterpart of BIH-0807 (ŽZH), BIH-0762 (SBK), BIH-0744 (BPK), BIH-0713 (ZDK), BIH-0688 (Tuzlanski) and BIH-0604 (Posavski); read BIH-0604's explanation for the priority question, which is the same here. Text: čl. 122 of 38/18 (in force on the eighth day after its publication of 13. 9. 2018: 21. 9. 2018), not amended; it was enacted after the FBiH ZPIO 13/18. Addressee: the pension insurer (Federalni zavod za penzijsko i invalidsko osiguranje) deciding the old-age pension of a Kanton Sarajevo police officer who meets čl. 122 st. 1 (at least 15 years of uninterrupted insurance service as a police officer and the status at retirement). Čl. 122 st. 2: his personal coefficient is set on the basis of the five annual salaries earned as a police officer that are most favourable to him (st. 3 extends it to an officer declared a category I invalid after an injury on duty). FBiH ZPIO čl. 45 st. 1: the insured person's personal coefficient is the sum of the annual personal coefficients divided by the period for which they were calculated; čl. 46 st. 1: annual coefficients run from 1 January 1970. ZPIO čl. 2 st. 1 leaves the definition of a police officer to the special law, not the calculation of the pension. Witness: an officer with 30 years of insurance service whose five best years differ from his average; the two rules give different coefficients, and one pension is decided. Priority: different legal orders; the canton has no competence for pension insurance (a federal law, binding cantons), so lex superior points to the federal law and leaves the conflict genuine (BIH-0604). Doubt: whether ZPIO elsewhere lets a special law set the coefficient for police officers (BIH-0604 read čl. 2, 34, 36–40, 43–46 and found no such clause); if the certify session finds one, the pair is settled. Severity medium: the amount of a pension.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0856",
+    "title": "Special service (time in the defence of BiH) of a Kanton Sarajevo police officer counted, in single duration, into insurance service with his written consent (KS Zakon o policijskim službenicima čl. 123) vs special service 'ne čini staž osiguranja' and counts only into pension service (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 37, 38 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 123",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Poseban staž iz Zakona o penzijskom i invalidskom osiguranju u jednostrukom trajanju uračunava se u staž osiguranja za policijskog službenika iz člana 122 stav (1) ovog zakona, samo uz pismenu saglasnost lica na kojeg se ta saglasnost odnosi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 37",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Poseban staž iz člana 36. ovog zakona, ne čini staž osiguranja, bez obzira na to da li je unesen u matičnu evidenciju nosioca osiguranja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 38 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Poseban staž iz člana 36. stav (1) ovog zakona uračunat će se u penzijski staž samo uz pismenu saglasnost lica na koga se taj staž odnosi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 36 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "u penzijski staž, kao poseban staž u dvostrukom trajanju, računa se vrijeme koje su proveli u pripremama za odbranu odnosno u odbrani BiH u periodu od 18. septembra 1991. godine do 23. decembra 1995. godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o penzijskom i invalidskom osiguranju",
+        "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+        "article": "čl. 40",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+        "quote": "Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 118 st. 1 tač. d",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Radni odnos policijskog službenika prestaje u sljedećim uslovima: … kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života,"
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search); the Kanton Sarajevo counterpart of BIH-0808 (ŽZH), BIH-0763 (SBK), BIH-0745 (BPK), BIH-0714 (ZDK), BIH-0689 (Tuzlanski) and BIH-0605 (Posavski); read BIH-0605's explanation for the priority question, which is the same here. Text: čl. 123 of 38/18, not amended; enacted after the FBiH ZPIO 13/18. Addressee: the pension insurer and the police body, which count an officer's insurance service (staž osiguranja), among other things for the end of employment by law at 40 years of insurance service (čl. 118 st. 1 tač. d) and for the right to an old-age pension (ZPIO čl. 40). Čl. 123: the special service of the ZPIO (time in the preparations for defence or in the defence of BiH, 18. 9. 1991 – 23. 12. 1995, ZPIO čl. 36 st. 1) is counted in single duration into the insurance service of a police officer of čl. 122 st. 1, with his written consent. ZPIO čl. 37: special service 'ne čini staž osiguranja', whether or not entered in the insurer's register; čl. 38 st. 1: it counts into pension service (penzijski staž) with the person's written consent. Witness: an officer with 37 years of insurance service and three years of special service who has consented: under čl. 123 he has 40 years of insurance service (his employment ends by law and he has a right to an old-age pension regardless of age); under ZPIO čl. 37 he has 37 and neither follows. Priority: different legal orders; the canton has no competence for pension insurance, so lex superior points to the federal law and leaves the conflict genuine (BIH-0605). Doubt: 'staž osiguranja' in čl. 123 may have been meant as pension service (penzijski staž), which ZPIO čl. 38 st. 1 allows; the words say insurance service. Severity medium: a pension and the end of employment.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0857",
+    "title": "Appeal of a Kanton Sarajevo police officer whose employment ends after a negative probation grade: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt of the decision (KS Zakon o policijskim službenicima čl. 67 st. 3 tač. b)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 67 st. 3 tač. b",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "U slučaju da ocjena rada bude: … \"ne zadovoljava\" policijski organ donosi rješenje o prestanku radnog odnosa policijskom službeniku bez prava na nadoknadu. Policijski službenik ima pravo izjaviti žalbu policijskom odboru iz člana 120. ovog zakona u roku od osam dana po prijemu rješenja o prestanku radnog odnosa."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 67 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Po preuzimanju dužnosti policijski službenik je na probnom radu. Probni rad policijskih službenika obuhvata uvođenje u posao i radni period koji ukupno traje 12 mjeseci, osim ako nije drugačije određeno ovim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 2 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Ovaj zakon primjenjuje se na policijske službenike zaposlene u Upravi policije Ministarstva unutrašnjih poslova Kantona Sarajevo (u daljnjem tekstu: policijski organ)."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 120 st. 4",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Odluke policijskog odbora zasnivaju se na zakonu i na potpuno i pravilno utvrđenim činjenicama. Odluke policijskog odbora su konačne, s tim da mogu biti predmet sudskog preispitivanja u skladu sa važećim zakonima i dostavljaju se podnosiocu žalbe u roku od osam dana od dana donošenja."
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search). The Kanton Sarajevo counterpart of BIH-0809 (ŽZH), BIH-0764 (SBK), BIH-0715 (ZDK), BIH-0690 (Tuzlanski), BIH-0396 (USK), BIH-0606 (Posavski) and BIH-0746 (BPK) and of the question of BIH-0381; read BIH-0396's explanation for the priority question, which is the same here. As in ŽZH, SBK, Tuzlanski and ZDK, the Kanton Sarajevo law gives 15 days for the appeal against the disciplinary decision (čl. 109 st. 1) and against suspension (čl. 110 st. 8), so the BIH-0396/BIH-0606 pair does not arise; eight days remain for the other appeals to the police board, and the pair is recorded once, on the end of employment after probation. Text: čl. 67 st. 3 of 38/18 (18/26 čl. 12 added st. 4, on the meaning of the probation grade; st. 3 untouched). Addressee: the police board (policijski odbor, appointed by the Government, čl. 120 st. 1, 121), deciding an appeal against the decision on the end of employment ('rješenje o prestanku radnog odnosa') by which the police body ends the employment of an officer graded 'ne zadovoljava' at the end of the 12-month probation (čl. 67 st. 1, 3 tač. b; čl. 118 st. 1 tač. c). Čl. 67 st. 3 tač. b: the officer may appeal to the board 'u roku od osam dana po prijemu rješenja o prestanku radnog odnosa'. FBiH ZUP čl. 227 st. 1: 'Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno'; čl. 1 st. 1 binds 'organi uprave kantona' deciding in administrative matters, and the police body is the Uprava policije, a cantonal administration within the cantonal Ministry of Internal Affairs (ZPS čl. 2 st. 1; KS Zakon o unutrašnjim poslovima čl. 5 st. 1). Witness: the decision is delivered on day 0 and the officer appeals on day 10: late under the ZPS, timely under the federal ZUP. Priority: different legal orders; whether a cantonal law is a 'zakon' that may set another period is open (against: čl. 2, 'posebnim federalnim zakonom', and čl. 1 st. 2; for: čl. 222 st. 2), as in BIH-0381 and BIH-0396; a certify session that decides BIH-0381 decides this one too. The ZPS sets eight days also for the appeals against the rejection of an application (čl. 57 st. 2), the list of results (čl. 60 st. 1), an internal transfer (čl. 73 st. 3), the decision on surplus (čl. 77 st. 4), the list of promoted officers (čl. 87 st. 3), the performance grade (čl. 89 st. 4) and the decision on damages (čl. 116 st. 2); they are not recorded one by one. Doubt beyond the precedence question: whether a decision on a police officer's employment status is an 'upravna stvar'; the ZPS treats it as one (a 'rješenje', a second instance, judicial review of the board's final decisions, čl. 120 st. 4). Severity medium: the officer loses his post and the appeal on days 9–15.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0858",
+    "title": "Disciplinary sanction for a severe breach of čl. 103 st. 1 tač. l or m (20 points) committed with intent and without mitigating circumstances: termination of employment is mandatory (KS Zakon o policijskim službenicima čl. 108 st. 6) vs for 20 to 24 points the heaviest sanction is a 30% cut of the basic salary for six months (čl. 108 st. 3 tač. d)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 6",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Disciplinska sankcija prestanka radnog odnosa obavezno se izriče za teže povrede službene dužnosti iz člana 103. stav (1) tač. od l) do hh) ovog zakona, ako je povreda učinjena sa umišljajem ili uslijed krajnje nepažnje, a nisu utvrđene olakšavajuće okolnosti u prilog policijskom službeniku."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 3 tač. d",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti, te prestanak radnog odnosa izriču se kako slijedi: … za 20 do 24 kaznenih bodova minimalna kazna, umanjenje osnovne jednomjesečne plaće od 20% na period od pet mjeseci, odnosno maksimalna kazna, umanjenje osnovne jednomjesečne plaće od 30% na period od šest mjeseci,"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 103 st. 2 tač. d",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Teže povrede službene dužnosti iz stava (1) ovog člana stepenuju se bodovima na sljedeći način: … povrede iz tačke l) i m) - 20 bodova;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 103 st. 1 tač. l",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Teže povrede službene dužnosti su: … prikrivanje činjenica o načinu izvršavanja službenih radnji, primjeni policijskih ovlaštenja, naročito o upotrebi sile ili vatrenog oružja (vlastitom ili drugog policijskog službenika), a očigledno postoje osnovi sumnje da se radi o povredi službene dužnosti;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 3 tač. e",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti, te prestanak radnog odnosa izriču se kako slijedi: … za 25 ili više kaznenih bodova minimalna kazna, umanjenje osnovne jednomjesečne plaće od 20% na period od šest mjeseci, odnosno maksimalna kazna, \"prestanak radnog odnosa\"."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Za teže povrede službene dužnosti propisane u članu 103. ovog zakona mogu se izreći sljedeće disciplinske sankcije:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 5",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Ako se policijski službenik tereti za dvije ili više povreda proisteklih iz istog događaja, disciplinska odgovornost utvrđuje se za svaku povredu zasebno, a izriče se jedinstvena disciplinska sankcija za sve povrede."
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search), by reading the sanction table against the point groups. Text: čl. 103 and 108 of 38/18; 39/20 čl. 16 and 18 added tač. hh) (ill-treatment of a person deprived of liberty) to čl. 103 st. 1 and extended the groups of čl. 103 st. 2 tač. f and of čl. 108 st. 6 from 'gg)' to 'hh)'; the 20-point group of tač. l) and m) and the rows of čl. 108 st. 3 are 38/18 text. Addressee: the disciplinary commission (čl. 105 st. 2, 106), which imposes the sanction for a severe breach, and the police board on appeal (čl. 109). Čl. 103 st. 2 tač. d gives the breaches of st. 1 tač. l) (concealing facts on the use of force or firearms where there are obvious grounds for suspecting a breach) and m) (an act or omission leading to the disclosure of classified data) 20 points. Čl. 108 st. 3: 'Novčana kazna za teže povrede službene dužnosti, te prestanak radnog odnosa izriču se kako slijedi': for 20 to 24 points (tač. d) the minimum is a 20% cut of the basic salary for five months and the maximum a 30% cut for six months; termination appears only as the maximum of tač. e, 25 points or more. Čl. 108 st. 6: termination 'obavezno se izriče' for the severe breaches of čl. 103 st. 1 tač. l) to hh) committed with intent or gross negligence where no mitigating circumstances are found. Witness: an officer who intentionally conceals that a colleague used a firearm unlawfully (tač. l), no mitigating circumstance found, no other breach in the same event (so st. 5 adds nothing). St. 6 requires termination; st. 3 tač. d caps the sanction for 20 points at a fine (with the suspension of promotion that st. 4 adds from 20 points, a further measure, not termination). No sanction honours both. Priority: one act and one article of one date; st. 6 (tač. l)–hh), intent or gross negligence, no mitigation) and st. 3 tač. d (any breach of 20–24 points) cross: st. 6 reaches the 25- and 30-point breaches outside tač. d, tač. d the breaches of l) and m) without intent or with mitigation; neither is the special rule (the BIH-0394 shape, certified), and no clause orders them. For tač. n) to hh) (25 and 30 points) st. 6 lies within tač. e, whose maximum is termination, so the other cantons' readings ('the mandatory cases lie in the rows whose maximum is termination', MH-171, MH-180, MH-198, MH-216) hold there and the collision is confined to l) and m). Doubt: a reader may take st. 6 as an exception to the table ('obavezno' marking a rule that overrides the ranges), or read st. 3 as fixing only the amount of a fine (as MH-162 read the Posavski table); the words of st. 3 ('te prestanak radnog odnosa izriču se kako slijedi') place termination in the table. Severity medium: dismissal against a fine.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0859",
+    "title": "Disciplinary sanction for a severe breach of five or ten points of a Kanton Sarajevo police officer whose points of the last five years reach 60: termination of employment is mandatory (KS Zakon o policijskim službenicima čl. 108 st. 7) vs for 5 to 9 points the heaviest sanction is a 15% cut of the basic salary for three months (čl. 108 st. 3 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 7",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Disciplinska sankcija prestanka radnog odnosa obavezno se izriče kada policijski službenik sakupi 60 ili više bodova za povredu po kojoj se postupa i ranije povrede službene dužnosti u proteklih pet godina."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 3 tač. a",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti, te prestanak radnog odnosa izriču se kako slijedi: … za pet do devet kaznenih bodova minimalna kazna, umanjenje osnovne jednomjesečne plaće od 15% na period od dva mjeseca, odnosno maksimalna kazna, umanjenje osnovne jednomjesečne plaće od 15% na period od tri mjeseca,"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 103 st. 2 tač. a",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Teže povrede službene dužnosti iz stava (1) ovog člana stepenuju se bodovima na sljedeći način: … povrede iz tački od a) do c) - pet bodova;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 5",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Ako se policijski službenik tereti za dvije ili više povreda proisteklih iz istog događaja, disciplinska odgovornost utvrđuje se za svaku povredu zasebno, a izriče se jedinstvena disciplinska sankcija za sve povrede. Odluku o jedinstvenoj disciplinskoj sankciji disciplinska komisija donosi prema povredi kojoj se pripisuje najviše bodova"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 108 st. 3 tač. e",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Novčana kazna za teže povrede službene dužnosti, te prestanak radnog odnosa izriču se kako slijedi: … za 25 ili više kaznenih bodova minimalna kazna, umanjenje osnovne jednomjesečne plaće od 20% na period od šest mjeseci, odnosno maksimalna kazna, \"prestanak radnog odnosa\"."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 113 st. 7",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Ako policijski službenik u roku od pet godina od dana pravosnažnosti rješenja kojim mu je izrečena disciplinska sankcija za težu povredu službene dužnosti ne učini novu povredu, izrečena sankcija se briše iz evidencije."
+      }
+    ],
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search), by reading the sanction table against the cumulative rule; the companion of BIH-0858. Text: čl. 103 st. 2 and 108 of 38/18 (39/20 changed only the letters of the last groups). Addressee: the disciplinary commission (čl. 105 st. 2) and the police board on appeal (čl. 109). Čl. 108 st. 3 sets the sanction for a severe breach by its points ('za pet do devet kaznenih bodova' …), and st. 5 makes the breach with the most points decide the single sanction for several breaches of one event: the rows count the points of the breach being decided, not past ones. For 5 to 9 points (tač. a) the heaviest sanction is a 15% cut of the basic salary for three months; termination appears only in tač. e (25 points or more). Čl. 108 st. 7: termination 'obavezno se izriče' when the officer collects 60 or more points for the breach in question and his earlier breaches of the past five years. Witness: an officer fined twice within five years for breaches of čl. 103 st. 1 tač. n)–u) (25 points each, mitigating circumstances found, so st. 6 did not apply; fines under tač. e) and earlier for a breach of tač. b) (5 points), whose sanctions are not yet erased (čl. 113 st. 7: five years without a new breach); he now commits a breach of tač. a) (5 points): 25 + 25 + 5 + 5 = 60. St. 7 requires termination; st. 3 tač. a caps the sanction at a fine. No sanction honours both. The same holds for a new breach of 10, 15 or 20 points (tač. b–d), whose maxima are fines. Priority: one act and one article of one date; st. 7 (60 points over five years, any current breach) and st. 3 tač. a (any breach of 5–9 points) cross, neither is the special rule, and no clause orders them. Doubt: a reader may take st. 7 as an exception to the table ('obavezno'), or count the past points into the row of st. 3 (as the ŽZH, Posavski and Tuzlanski laws add a fifth of the past points, BIH-0811, BIH-0602, BIH-0686); the Kanton Sarajevo text adds no past points to the rows. Whether 'ranije povrede' counts the points of sanctions already erased is a further question that does not arise in the witness. Severity medium: dismissal against a fine.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0860",
+    "title": "Government to appoint the police board 'u skladu sa uvjetima propisanim ovim zakonom' 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona' (KS Zakon o policijskim službenicima čl. 129 st. 2, as replaced by 26/19): read in the act, the period ended on 21 December 2018, half a year before 26/19 wrote the board's new composition and selection (5 July 2019)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 129 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+        "quote": "U roku od tri mjeseca od dana stupanja na snagu ovog zakona, Vlada Kantona će imenovati Policijski odbor u skladu sa uvjetima propisanim ovim zakonom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 134",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Kantona Sarajevo\"."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 121 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+        "quote": "Policijski odbor se osniva kao nezavisno tijelo koje čini pet članova, od kojih jedan član ima saglasnost Sindikata policije, jedan član iz reda aktivnih policijskih službenika pri Upravi policije Kantona Sarajevo, jedan član u statusu penzionisanog policijskog službenika, te dva člana iz reda građana."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 121 st. 2",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf",
+        "quote": "Članove Policijskog odbora imenuje Vlada Kantona Sarajevo, a biraju se putem javnog konkursa koji raspisuje Vlada Kantona Sarajevo."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "article": "čl. 129 st. 1",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "quote": "Članovima policijskog odbora imenovanim na tu poziciju u skladu sa zakonima i drugim propisima koji su bili na snazi prije stupanja na snagu ovog zakona prestaje mandat sa danom stupanja na snagu ovog zakona."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The Government of Kanton Sarajevo on 5 July 2019, the day 26/19 entered into force, with the police board appointed under the 2018 composition (three police officers and two civil servants, from the police body's proposals) in office. Čl. 129 st. 2 (as 26/19 čl. 20 replaced it) obliges it to appoint the board 'u skladu sa uvjetima propisanim ovim zakonom' 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona'; inside the act 'ovaj zakon' is the Zakon o policijskim službenicima, published on 13 September 2018 and in force on the eighth day (čl. 134): 21 September 2018, so the period ended on 21 December 2018. The conditions are those of čl. 121 as 26/19 čl. 17 wrote it (five members: one with the police union's consent, one active and one retired police officer, two citizens; public competition), adopted on 19 June 2019, published on 27 June 2019 and in force on 5 July 2019.",
+      "why_impossible": "Complying means appointing a board that meets the conditions of čl. 121 as worded by 26/19 on a day no later than 21 December 2018 and not before the Assembly adopted those conditions (19 June 2019: a board cannot be appointed under conditions that are not yet a law's text); no day meets both. A board appointed in 2018 under the 2018 čl. 121 does not meet them (its members were police officers and civil servants chosen from proposals, not a union-consented member, a retired officer and two citizens chosen by competition)."
+    },
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search) by reading the act's dates (impossible_duty and temporal_scope); the BIH-0409/BIH-0410/BIH-0812 shape (a period counted from the act's entry into force, written by an amending law for a duty that exists only from that law). Text rebuilt in corpus/ (no consolidated text; MH-224 applied 26/19, 39/20 and 18/26 to 38/18 with scripts/corpus/amend.py). The Zakon o policijskim službenicima Kantona Sarajevo 38/18 appeared on 13. 9. 2018 and entered into force on the eighth day (čl. 134): 21. 9. 2018. As enacted, čl. 129 st. 2 read 'Vlada Kantona će nakon stupanja na snagu ovog zakona imenovati novi policijski odbor.' (no period) and čl. 121 made the board three police officers of at least the rank of samostalni inspektor and two civil servants of the Ministry, appointed by the Government from candidates the police body proposes (read in the 38/18 gazette pages the Ministry posts, the file meta.json names, through scripts/corpus/ks_internal_affairs.py --lines 38/18; the edit list's 'expect' fields quote the first words of both). The amending law 26/19 (adopted 19. 6. 2019, published 27. 6. 2019, in force 5. 7. 2019, meta.json) replaced čl. 121 whole (čl. 17: five members, one with the police union's consent, one active and one retired police officer and two citizens, all experts in law, chosen by public competition, the appointments law applying) and čl. 129 st. 2 (čl. 20): 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona, Vlada Kantona će imenovati Policijski odbor u skladu sa uvjetima propisanim ovim zakonom.' On the literal reading on which BIH-0409, BIH-0410 and BIH-0517 were certified (words an amending act writes into the act speak as the act), 'ovog zakona' is the Zakon o policijskim službenicima and the three months ran from 21. 9. to 21. 12. 2018, while the conditions the board must meet are those of čl. 121 as 26/19 wrote it, which exist only from 5. 7. 2019 (and were adopted on 19. 6. 2019). Witness: the Government on 5. 7. 2019, the board then in office appointed under the 2018 composition; compliance means appointing a board that meets the 26/19 conditions (a union-consented member, an active and a retired officer, two citizens, a public competition) on a day no later than 21. 12. 2018 and not before 19. 6. 2019; no day does. A board appointed in 2018 under the old čl. 121 (three officers, two civil servants, from proposals) cannot meet the new conditions, so compliance in 2018 is not compliance with the paragraph as it stands. Doubt: (1) the evident intent is three months from 26/19's entry into force (to 5. 10. 2019); if the certify session holds that reading it rejects the finding, as it would BIH-0409; (2) 26/19's own final articles (not part of the act, not in corpus/) were not read; one may set a period of its own for the board, which would strengthen the purposive reading but not change the words of čl. 129 st. 2. Whether and when the Government appointed a board under the 26/19 conditions is not verified. Severity low: a deadline for an appointment.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0861",
+    "title": "Minister to adopt the regulation on criminal-intelligence work (čl. 20 tač. c) 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona' (KS Zakon o unutrašnjim poslovima čl. 94 st. 1 tač. f, added by 39/20): read in the act, the period ended on 15 April 2016, four and a half years before the duty and its legal basis existed (9 October 2020)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/16, 26/19, 31/19, 39/20, 18/26",
+        "article": "čl. 94 st. 1 tač. f",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjenama_i_dopunama_zakona_o_unutrasnjim_poslovima_ks_39-20_0.pdf",
+        "quote": "U roku od tri mjeseca od dana stupanja na snagu ovog zakona, ministar će na prijedlog policijskog komesara donijeti slijedeće podzakonske propise: … propis iz člana 20. tačka c) ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/16, 26/19, 31/19, 39/20, 18/26",
+        "article": "čl. 20 tač. c",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_izmjenama_i_dopunama_zakona_o_unutrasnjim_poslovima_ks_39-20_0.pdf",
+        "quote": "U okviru poslova iz člana 8. ovog zakona, Uprava policije preko svojih organizacionih jedinica, obavlja slijedeće poslove: … kriminalističko-obavještajni poslovi prikupljanja i analize informacija i podataka iz tačke b) ovog člana, kao i o ukupnoj sigurnosnoj situaciji u Kantonu, što će ministar bliže urediti posebnim propisom na prijedlog policijskog komesara."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 1/16, 26/19, 31/19, 39/20, 18/26",
+        "article": "čl. 99",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_unutr._poslovima.pdf",
+        "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Kantona Sarajevo\"."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The minister of internal affairs of Kanton Sarajevo on 9 October 2020, the day 39/20 entered into force, without the regulation of čl. 20 tač. c. Čl. 94 st. 1 tač. f (added by 39/20 čl. 11) obliges him to adopt it, on the commissioner's proposal, 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona'; inside the act 'ovaj zakon' is the Zakon o unutrašnjim poslovima, published on 7 January 2016 and in force on the eighth day (čl. 99): 15 January 2016, so the period ended on 15 April 2016. The regulation's legal basis, the clause 'što će ministar bliže urediti posebnim propisom na prijedlog policijskog komesara' of čl. 20 tač. c, was written by 39/20 čl. 4 (adopted 28 September 2020, published 1 October 2020, in force 9 October 2020).",
+      "why_impossible": "Complying means adopting a regulation on the legal basis of čl. 20 tač. c as worded by 39/20 on a day no later than 15 April 2016 and not before the Assembly adopted that wording (28 September 2020: a regulation cannot be adopted on a legal basis that is not yet a law's text); no day meets both."
+    },
+    "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search) by reading the act's dates (impossible_duty and temporal_scope); the BIH-0409/BIH-0410/BIH-0812 shape (an item added under a lead-in whose period runs from the original act). Text rebuilt in corpus/ (no consolidated text; MH-224 applied 26/19, 31/19, 39/20 and 18/26 to 1/16 with scripts/corpus/amend.py). The Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 appeared on 7. 1. 2016 and entered into force on the eighth day (čl. 99): 15. 1. 2016; čl. 94 st. 1 obliges the minister, 'U roku od tri mjeseca od dana stupanja na snagu ovog zakona', on the commissioner's proposal, to adopt the bylaws it lists. The amending law 39/20 (adopted 28. 9. 2020, published 1. 10. 2020, in force 9. 10. 2020, meta.json) rewrote čl. 20 tač. c (čl. 4: the Police Administration's criminal-intelligence work, 'što će ministar bliže urediti posebnim propisom na prijedlog policijskog komesara'; the 2016 item, 'prikupljanja i analize informacija i podataka iz tačke b) ovog člana, kao i o ukupnoj sigurnosnoj situaciji u Kantonu;', called for no regulation) and added under the lead-in of čl. 94 st. 1 the item 'f) propis iz člana 20. tačka c) ovog zakona.' (čl. 11; edit list scripts/corpus/amendments/canton-sarajevo-zakon-o-unutrasnjim-poslovima-kantona-sarajevo.json). On the literal reading on which BIH-0409, BIH-0410 and BIH-0517 were certified, the item's period is the lead-in's, counted from 1/16's entry into force: it ended on 15. 4. 2016, while the regulation's legal basis and the duty exist only from 9. 10. 2020. Witness: the minister on 9. 10. 2020 without the regulation; compliance means adopting it on čl. 20 tač. c as worded by 39/20 on a day no later than 15. 4. 2016 and not before 28. 9. 2020; no day does. Not recorded: čl. 94 st. 2 (the internal-organisation rulebook within six months), which 39/20 also rewrote but whose duty the 2016 text already had and which could be met in 2016; the other items of st. 1, all of 1/16. Doubt: (1) the evident intent is three months from 39/20's entry into force; if the certify session holds that reading it rejects the finding, as it would BIH-0409; (2) meta.json records that 39/20 čl. 12, one of its own final articles (not part of the act, not in corpus/), sets nine months for the bylaws; its words were not read here; if it covers this regulation, a reader may take it as the period that governs, which strengthens the purposive reading but does not change the words of čl. 94 st. 1. Whether the regulation exists is not verified (no bylaw of this act is in corpus/). Severity low: one implementing regulation.",
+    "found_in": "MH-225",
+    "found_at": "2026-12-21"
   }
 ]

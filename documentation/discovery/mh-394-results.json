@@ -5626,6 +5626,240 @@
       "known": []
     },
     {
+      "id": "ks-zps-97",
+      "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: a police officer's paid annual leave by length of service (radni staž)",
+      "module": "BihLaw.Discovery.KsZps97",
+      "rules": 8,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 97 st. 2 tač. a",
+          "status": "unsupported",
+          "why": "the band counts months and years ('od šest mjeseci do tri godine'); the grid does not convert units. Read by hand: it shares three years with tač. b (20 and 21 days), named in the finding"
+        },
+        {
+          "article": "čl. 97 st. 1",
+          "status": "unsupported",
+          "why": "a floor and a ceiling on the whole leave, outcomes rather than conditions on service. Read: every row of st. 2 lies between 20 and 30 days"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 97 st. 2 tač. b",
+                "čl. 97 st. 2 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  3
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0853",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 97 st. 2 tač. c",
+                "čl. 97 st. 2 tač. d"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  8
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 97 st. 2 tač. d",
+                "čl. 97 st. 2 tač. e"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  7
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 97 st. 2 tač. e",
+                "čl. 97 st. 2 tač. f"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  13
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 97 st. 2 tač. f",
+                "čl. 97 st. 2 tač. g"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  12
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 97 st. 2 tač. g",
+                "čl. 97 st. 2 tač. h"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  20
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  15
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  21
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-zpu-48",
       "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: to which body the request for an urban planning consent goes, by the area of the works (one municipality, several municipalities of the Grad, several municipalities outside the Grad, or a municipality and the Grad), whether they are transport, communal or energy infrastructure, of significance for the Canton or of interest for the Grad",
       "module": "BihLaw.Discovery.KsZpu48",
@@ -6150,6 +6384,153 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-zup-22",
+      "title": "Kanton Sarajevo Zakon o unutrašnjim poslovima čl. 22: who performs the function of the minister when the minister is prevented, by the length of the absence",
+      "module": "BihLaw.Discovery.KsZup22",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 22 st. 1",
+          "status": "unsupported",
+          "why": "the secretary's attendance at Government sessions without a vote: another conduct, with no threshold of its own"
+        },
+        {
+          "article": "čl. 22 st. 2",
+          "status": "unsupported",
+          "why": "the end of the substitution, an event, not a threshold"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-zup-34",
+      "title": "Kanton Sarajevo Zakon o unutrašnjim poslovima čl. 34 st. 8–9: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
+      "module": "BihLaw.Discovery.KsZup34",
+      "rules": 4,
+      "features": [
+        {
+          "field": "commissioner",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 34 st. 9"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 34 st. 8",
+          "exception": "čl. 34 st. 9",
+          "when": {
+            "commissioner": true
+          },
+          "reading": "st. 9 names the decisions on four matters concerning the police commissioner and sets them a majority of its own (five members); it is read as the special rule for those decisions, so the general majority of st. 8 governs the other decisions only"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 34 st. 7",
+          "status": "unsupported",
+          "why": "the quorum counts the members present, another measure than the votes for a decision, and gives no outcome on adoption; read: a session with a quorum of five can reach both majorities"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 34 st. 8",
+                "čl. 34 st. 9 (a contrario)"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "commissioner": true
+                },
+                "point": [
+                  4
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "commissioner": false
+                },
+                "point": [
+                  4
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "commissioner": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 34 st. 8",
+            "čl. 34 st. 9 (a contrario)"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "commissioner": true
+            },
+            "point": [
+              4
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
       "known": []
     },
     {

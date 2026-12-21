@@ -1,0 +1,97 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo",
+  "act": "Zakon o unutrašnjim poslovima Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 1/16, 26/19, 31/19, 39/20, 18/26",
+  "version": "the corpus text of 1/16 with 26/19, 31/19, 39/20 and 18/26 applied (čl. 22 unchanged since 1/16)",
+  "id": "ks-zup-22",
+  "module": "KsZup22",
+  "title": "Kanton Sarajevo Zakon o unutrašnjim poslovima čl. 22: who performs the function of the minister when the minister is prevented, by the length of the absence",
+  "situation": {
+    "name": "MinisterAbsence",
+    "doc": "The minister of internal affairs of Kanton Sarajevo cannot perform the function, by the length of the absence in calendar days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje spriječenosti ministra (dana)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 22 st. 1",
+        "quote": "U slučaju privremene spriječenosti ministra do 30 dana"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Substitute",
+    "doc": "who performs the function of the minister",
+    "values": [
+      {
+        "ctor": "sekretar",
+        "label": "funkciju ministra vrši sekretar ministarstva"
+      },
+      {
+        "ctor": "clanVlade",
+        "label": "funkciju ministra vrši član Vlade Kantona kojeg odredi premijer"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every absence of the minister: čl. 22 is titled 'Zamjena ministra' and its two paragraphs together speak of the minister prevented for up to 30 days and for longer than 30 days",
+    "evidence": {
+      "article": "čl. 22 st. 2",
+      "quote": "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršiti svoju funkciju duže od 30 dana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 22 st. 1",
+      "norm": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo#cl-22-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "sekretar",
+      "evidence": "U slučaju privremene spriječenosti ministra do 30 dana, funkciju ministra vrši sekretar ministarstva"
+    },
+    {
+      "cite": "čl. 22 st. 2",
+      "norm": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo#cl-22-2",
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "clanVlade",
+      "evidence": "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršiti svoju funkciju duže od 30 dana, funkciju ministra vrši član Vlade Kantona kojeg odredi premijer"
+    }
+  ],
+  "readings": [
+    "The absence in calendar days ('30 dana'). 'do 30 dana' is up to and including 30 (le); 'duže od 30 dana' is above 30 (gt). St. 1 speaks of a temporary prevention, st. 2 of absence or other factual or legal reasons; both are read as the minister's inability to perform the function, so the measure is the same.",
+    "The outcome is the person who performs the function; two different persons clash (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 22 st. 1",
+      "quote": "a kada se razmatraju materijali iz nadležnosti Ministarstva sjednicama Vlade Kantona prisustvuje sekretar bez prava glasa",
+      "status": "unsupported",
+      "why": "the secretary's attendance at Government sessions without a vote: another conduct, with no threshold of its own"
+    },
+    {
+      "article": "čl. 22 st. 2",
+      "quote": "dok on ne bude u stanju da ponovo preuzme funkciju ili dok se ne imenuje novi ministar",
+      "status": "unsupported",
+      "why": "the end of the substitution, an event, not a threshold"
+    }
+  ],
+  "known": []
+}
