@@ -2,9 +2,9 @@
 
 Records of the sources of particular acts of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (`canton-zapadnohercegovacki`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## ŽZH: education, health care, internal affairs (MH-211, MH-213, MH-215)
+## ŽZH: education, health (MH-211, MH-213)
 
-One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (as for HNK, MH-206); each issue's record is a subsection.
+One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (as for HNK, MH-206); each issue's record is a subsection. The internal affairs laws (MH-215) are a subsection too; the heading keeps its name, as `corpus/SOURCES.md` has no room for a longer index row.
 
 ### ŽZH: education laws (MH-211)
 
