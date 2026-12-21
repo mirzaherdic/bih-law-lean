@@ -307,6 +307,7 @@ file is in exactly one place.
 | Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o p… | `conventions/internal-affairs.md` |
 | Hercegovačko-neretvanski kanton internal affairs law (MH-206, the Zakon o unutrašnjim poslovima… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215, the Zakon o unutarnjim poslovima 12/03… | `conventions/internal-affairs.md` |
+| Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
