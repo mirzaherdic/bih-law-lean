@@ -229,3 +229,4 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Kanton 10: internal affairs laws (MH-233) | `canton-10` |
 | Kanton 10: spatial planning and construction laws (MH-235) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
+| ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |

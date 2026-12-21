@@ -194,6 +194,38 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   inserted carry a condition "as amended by 5/25" / "as replaced by 5/25" / "inserted by 12/26" (entry into force: 5/25
   on 2025-04-15, 12/26 on 2026-06-06, 19/26 on 2026-09-12); paragraphs only renumbered carry none. Penal provisions
   follow MH-119; a transitional provision carries its period as a condition.
+- Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744: Zakon o predškolskom
+  odgoju i obrazovanju 12/26, Zakon o obrazovanju odraslih 5/14 with 13/18, Zakon o naučnoistraživačkoj djelatnosti 11/17
+  with 16/22; Bosnian, Latin) use the MH-175 cantonal bodies (`ministry (Ministarstvo za obrazovanje, nauku, kulturu i
+  sport ZDK)`, `minister`, `government (Vlada Kantona)`, `Assembly (Skupština Kantona)`, `canton (Kanton)`, `pedagogical
+  institute (Pedagoški zavod)`) with the MH-418/MH-422 preschool and adult education addressees and the MH-428 research
+  ones. Preschool: `preschool institution (predškolska ustanova)`, `(public; founded by a city or municipality)`, its
+  organs `preschool institution (director; direktor)`, `(acting director; vršilac dužnosti direktora)`, `(governing board;
+  upravni odbor)`, `(professional council; stručno vijeće)`, `(professional group; stručni aktiv)`, `(professional team;
+  stručni tim)`, `(parents' council; vijeće roditelja)`, `preschool institution employee (radnik predškolske ustanove)`,
+  `educator (odgajatelj)`, `carer (njegovatelj)`, `professional associate (stručni saradnik)`, `trainee (pripravnik)`,
+  `coordinator of the compulsory programme (koordinator)`, `founder (osnivač) of a preschool institution`, `local
+  self-government unit (city or municipal council; gradsko/općinsko vijeće)` and `(executive organ; izvršni organ
+  grada/općine)`, `directors' group (aktiv direktora)`, `special preschool institution (posebna predškolska ustanova)`,
+  `school (primary; osnovna škola)` (the compulsory programme), `educational inspector (Inspekcija za oblast obrazovanja
+  Ministarstva)`, `parent (roditelj-staratelj)`, `user of services (korisnik usluga; parent)`, `child`. Adult education:
+  `adult education provider (organizator obrazovanja odraslih)`, `adult education institution (ustanova za obrazovanje
+  odraslih)`, `adult education centre (centar za obrazovanje odraslih)`, `founder (osnivač) of an adult education centre`,
+  `Adult Education Council (Vijeće za obrazovanje odraslih)`, `andragogical staff member (andragoški zaposlenik)`, `adult
+  (odrasli)`, `adult learner (polaznik)`, `employee as adult learner (zaposleni polaznik)`, `chambers and employers'
+  associations (Privredna komora, Obrtnička komora i reprezentativna udruženja poslodavaca ZDK)`, `employer` (rapid
+  training, čl. 42a), `court` for the protective measure stated in the passive. Research: `council (Vijeće za nauku)` and
+  `council member`, `research institute (naučnoistraživački institut)`, `research institute as an institution` with its
+  `(governing board; upravni odbor)`, `(director)`, `(scientific council; naučno vijeće)`, `founder (osnivač) of a
+  research institute as an institution`, `registrar commission (komisija matičara)`, `professional commission (stručna
+  komisija)`, `expert commission (ekspertna komisija)`, `research staff member (<title>)` with the titles in English and
+  Bosnian, `candidate for <title>`, `innovator (inovator)`, `inspection (Inspektorat za obrazovanje i nauku)`. Value keys
+  besides the MH-144/MH-148/MH-422/MH-428 ones: `deadline_annual` (a yearly date, '15 September'),
+  `in_force_days_after_publication`, `percent_special_interest`, `count_scientists` / `count_founder` /
+  `count_inspector`, `count_from_researchers`, `deadline_days_response`, `period_months_grades_1_5` / `_6_9`,
+  `years_less_than_regular`, `days_per_year_min`, `count_per_year_kitchen`, `education_level_min` (a string, 'VI'),
+  `deadline_months_before_term_end`, `service_years_above`, `first_day` / `last_day` (the pedagogical year). Two-letter
+  items (preschool čl. 3 aa) to an)) are further norms on the article, the item named at the start of `action`.
 - Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Zakon o osnovnom odgoju i obrazovanju 5/16
   with 9/20, 8/23 and 6/25, Zakon o srednjem obrazovanju i odgoju 10/11 with 5/16, 9/20, 4/24 and 6/25, and Zakon o
   visokom obrazovanju 3/26; the Serbian edition, in Cyrillic, ijekavian, the articles 6/25 adds (čl. 26a, 41a) in

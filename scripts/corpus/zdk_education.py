@@ -61,9 +61,13 @@ LISTING = "https://zdk.ba/preuzimanja/sluzbene-novine"
 
 # Each issue: the file id of its Bosnian edition on zdk.ba, its file name there and its date (the masthead).
 ISSUES = {
+    "5/14": (7349, "slzdk-05-2014-bs.pdf", "2014-10-31", "Godina XIX - Broj 5 ZENICA, petak, 31.10.2014."),
     "9/17": (7435, "slzdk-09-2017-bs.pdf", "2017-08-07", "Godina XXII - Broj 9 ZENICA, ponedjeljak, 07.08.2017.god."),
+    "11/17": (7439, "slzdk-11-2017-bs.pdf", "2017-09-29", "Godina XXII - Broj 11 ZENICA, petak, 29.09.2017.god."),
     "3/18": (7453, "slzdk-03-2018-bs.pdf", "2018-03-02", "Godina XXIII - Broj 3 ZENICA, petak, 02.03.2018.god."),
+    "13/18": (7475, "slzdk-13-2018-bs.pdf", "2018-09-27", "Godina XXIII - Broj 13 ZENICA, četvrtak, 27.09.2018.god."),
     "12/22": (7651, "slzdk-12-2022-bs.pdf", "2022-07-07", "Godina XXVII - Broj 12 ZENICA, četvrtak, 07.07.2022.god."),
+    "16/22": (7659, "slzdk-16-2022-bs.pdf", "2022-08-26", "Godina XXVII - Broj 16 ZENICA, petak, 26.08.2022.god."),
     "15/24": (7755, "slzdk-15-2024-bs.pdf", "2024-08-08", "Godina XXIX - Broj 15 ZENICA, četvrtak, 08.08.2024.god."),
     "5/25": (7787, "slzdk-05-2025-bs.pdf", "2025-04-07", "Godina XXX - Broj 5 ZENICA, ponedjeljak, 07.04.2025.god."),
     "12/26": (7856, "slzdk-12-2026-bs.pdf", "2026-05-29", "Godina XXXI - Broj 12 ZENICA, petak, 29.05.2026.god."),
@@ -232,6 +236,115 @@ ACTS = {
 }
 
 
+NOTES.update({
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": [
+        "The new law of 12/26 (Assembly, 51st session, 20. 5. 2026, Broj: 01-02-10262/26); čl. 86 repeals the earlier "
+        "Zakon o predškolskom odgoju i obrazovanju ('broj: 7/10 i 8/12'); it enters into force on the eighth day after "
+        "its publication (čl. 87).",
+        "Kept as printed: čl. 3 lists its definitions a) to z), then aa) to an); item 'ab)' is printed with no space "
+        "after its label ('ab)Vijeće roditelja'), on a line of its own. The layout step had joined it to item 'aa)', "
+        "and item 'ae)', which begins page 1282, to item 'ad)': both split again (MH-744).",
+    ],
+    "zakon-o-obrazovanju-odraslih": [
+        "The law of 5/14 (Assembly, 60th session, 13. 8. 2014, Broj: 01-02-16113/14); it enters into force on the "
+        "eighth day after its publication and applies from 1. 4. 2015 (čl. 54).",
+        "The issue prints no 'Član 1.': between the part title 'DIO I. OPĆE ODREDBE' and the article title '(Predmet "
+        "Zakona)' its two lines are left blank (only spaces in the text layer); the first article is read as čl. 1, "
+        "as čl. 2 follows it.",
+        "13/18 (Zakon o izmjenama i dopunama, Assembly, 66th session, 17. 9. 2018, Broj: 01-02-14164/18; in force on "
+        "the eighth day after publication, čl. 17) applied as written: čl. 1 deletes '(za javnu ustanovu);' with its "
+        "semicolon from čl. 11 st. (2) tač. b); čl. 4 st. (2) deletes the full stop of čl. 16 st. (5) and adds words "
+        "without one, and čl. 7 st. (1) quotes the new čl. 21 st. (1) without one; čl. 5 st. (1) puts "
+        "'reprezentativna' after 'Komore' in the title of čl. 18 ('(Komore reprezentativna i udruženja "
+        "poslodavaca)'), and čl. 13 after 'Obrtničke Komore Kantona' in čl. 39 tač. a) ('Obrtničke komore Kantona "
+        "reprezentativna, udruženja poslodavaca'), where st. (1) and (2) of čl. 18 read 'reprezentativna udruženja "
+        "poslodavaca'. Čl. 6 inserts 'Član 20.a' (čl. 20a); čl. 15 adds the part 'VIII.a OBUKA ODRASLIH S CILJEM "
+        "ODGOVORA NA HITNE POTREBE TRŽIŠTA RADA' with čl. 42a to 42e.",
+    ],
+    "zakon-o-naucnoistrazivackoj-djelatnosti": [
+        "The law of 11/17 (Assembly, 47th session, 20. 9. 2017, Broj: 01-02-12948/17); it enters into force on the "
+        "eighth day after its publication. 16/22 (Zakon o izmjenama, Assembly, 48th session, 24. 8. 2022, Broj: "
+        "01-02-12799/22; in force on the eighth day after publication, čl. 2) deletes from čl. 14 st. (1) the words "
+        "on choosing the members among distinguished scientists under the FBiH Zakon o ministarskim, vladinim i drugim "
+        "imenovanjima (the act prints 'broj 12/03' where 16/22 quotes 'broj: 12/03') and replaces čl. 14 st. (3) tač. "
+        "b) (one member representing the Ministry instead of an innovator).",
+        "The issue prints many word divisions inside a line ('dje-latnosti', 'tehnološ-kog', 'naučnoistraži-vačke'; a "
+        "hyphen of the source file kept where the gazette set the line anew): joined (the list "
+        "'inline_divided' in the recipe, each read on the page); the compounds it prints with a hyphen "
+        "('naučno-istraživački', beside 'naučnoistraživački' in the title, 'istraživačko-razvojni', "
+        "'društveno-ekonomski') are kept.",
+    ],
+})
+_CHECK2 = (
+    "Amendment check (2026-12-21, MH-744): the Assembly's yearly chronological registers on zdk.ba ('Hronološki "
+    "registar', 2007–2025 with a text layer except 2013 and 2014) were searched for every law whose title names "
+    "preschool education, adult education or scientific research ('predškol', 'odrasl', 'naučnoistraž', "
+    "'istraživačk', the words also run together across line breaks), and the text of every issue of 2013, 2014 and "
+    "2026 (to 29/26) for those titles and for citations of the laws. {found} Not checked: issues after 29/26.")
+CHECKS.update({
+    "preschool": _CHECK2.format(found=(
+        "The registers list the earlier law (7/10, item 7) and its Zakon o izmjenama i dopuni (8/12, item 9) and no "
+        "other act; issue 12/26 holds this law (item 473), whose čl. 86 repeals the earlier one, and no later issue "
+        "to 29/26 amends it (the Government's work programme 5/26 lists it as planned; 6/26 still cites '7/10 i "
+        "8/12').")),
+    "adult": _CHECK2.format(found=(
+        "The law is in issue 5/14 (item 376; the work programmes 2/13 and 2/14 list it as planned), the register "
+        "2018 lists the Zakon o izmjenama i dopunama 13/18 (item 346), and no other register or issue an act amending "
+        "it; the issues of 2015–2025 were also searched for citations of the law.")),
+    "research": _CHECK2.format(found=(
+        "The registers list this law (11/17, item 336) and the Zakon o izmjenama 16/22 (item 458) and no other act; "
+        "the decisions of 2026 cite the law as 'broj: 11/17 i 16/22' (19/26, 22/26).")),
+})
+
+
+ACTS.update({
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": {
+        "title": "Zakon o predškolskom odgoju i obrazovanju",
+        "issue": "12/26", "item": "473.", "expected": 87,
+        "compounds": ("Zeničko-dobojskog", "Zeničko-dobojskom", "administrativno-finansijsko", "odgojno-obrazovnim",
+                      "pedagoško-metodičke", "socio-emocionalnog"),
+        "divided": (),
+        "breaks": (("čl. 3", "u predškolskoj ustanovi.", "ab)Vijeće roditelja"), ("čl. 3", "radne sedmice.", "ae) Godišnji")),
+        "amendments": [], "check": "preschool",
+    },
+    "zakon-o-obrazovanju-odraslih": {
+        "title": "Zakon o obrazovanju odraslih",
+        "issue": "5/14", "item": "376.", "expected": None,
+        "translate": WRONG_CODE_POINTS,
+        # 5/14 prints no 'Član 1.': the two lines between the part title and the article title are left blank
+        # (spaces only); the article heading is supplied before its title
+        "insert": (("DIO I. OPĆE ODREDBE", "Član 1."),), "signature_above": ("ZAMJENIK",),
+        "compounds": ("Zeničko-dobojskog", "dopisno-konsultativnom", "savjetodavno-instruktivnu"),
+        "divided": ("Jedin-stvenog", "dokvali-fikaciji", "informal-nom", "isprav-ama", "komuni-kacionih",
+                    "konti-nuiranog", "obezbje-đenje", "organi-zirane", "potvrđi-vanje", "pretho-dnih",
+                    "profesiona-lne", "raspisi-vanja", "razumije-vanjem", "ugovo-rom", "utvrđi-vanje", "zapo-slene",
+                    "završe-tkom"),
+        "amendments": [("13/18", "346.")], "divides": ("13/18",), "check": "adult",
+    },
+    "zakon-o-naucnoistrazivackoj-djelatnosti": {
+        "title": "Zakon o naučnoistraživačkoj djelatnosti",
+        "issue": "11/17", "item": "336.", "expected": None,
+        "translate": WRONG_CODE_POINTS,
+        "compounds": ("Zeničko-dobojskog",),
+        "divided": ("inova-cionog", "medi-cinskih", "obave-zan", "objavlji-vanjem", "obezbje-đivanje", "obezbje-đuje",
+                    "poten-cijala"),
+        # word divisions the issue prints inside a line (read on the page; the act prints each word joined elsewhere
+        # or it is no compound); the compounds printed so (naučno-istraživački, istraživačko-razvojni,
+        # društveno-ekonomski, odgojno-obrazovni, Zeničko-dobojski) are kept
+        "inline_divided": (
+            "Pravilni-kom", "Strate-gijom", "aka-ta", "dje-latnosti", "falsifika-ta", "ime-novanja", "insti-tuta",
+            "interdisci-plinarnih", "ispunje-nosti", "istraži-vačkih", "izbo-rom", "izvo-đenjem", "kandi-data",
+            "međuna-rodnog", "nad-zorne", "naj-manje", "nau-ke", "naučnoistra-živačke", "naučnoistra-živački",
+            "naučnoistra-živačkoj", "naučnoistraži-vačke", "naučnoistraži-vačkim", "naučnoistraživač-kog",
+            "obrazova-nja", "odgojno-obrazov-nim", "odgovara-juću", "odgovaraju-ću", "općeprih-vaćeni", "ostva-renih",
+            "paten-tnom", "podrža-vati", "postu-pak", "prepo-ruke", "pro-vedu", "registro-vane", "sjed-nici",
+            "spozna-jama", "sta-tutom", "teh-nološkog", "tehnolo-gije", "tehnološ-kog", "univerzi-teta",
+            "usklađi-vanja", "usta-nove", "ustano-va", "usva-janje", "visoko-školske", "zako-nom", "zani-manja"),
+        "amendments": [("16/22", "458.")], "check": "research",
+    },
+})
+
+
 def picture_hash(xobject) -> str:
     data = xobject.get_data()
     if "/SMask" in xobject:
@@ -342,7 +455,8 @@ def broken(a: str, b: str) -> bool:
 
 usk.broken = broken
 
-TITLES = ("ZAKON", "ZAKON O SREDNJOJ ŠKOLI", "ZAKON O VISOKOM OBRAZOVANJU")
+TITLES = ("ZAKON", "Z A K O N", "ZAKON O SREDNJOJ ŠKOLI", "ZAKON O VISOKOM OBRAZOVANJU", "ZAKON O PREDŠKOLSKOM ODGOJU I",
+          "ZAKON O OBRAZOVANJU ODRASLIH")
 SIGNATURE = re.compile(r"^Broj:")
 
 
@@ -351,6 +465,9 @@ def cut(lines: list[str], act: dict) -> list[str]:
     item = lines.index(act["item"])
     start = next(i for i in range(item, len(lines)) if lines[i] in TITLES)
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
+    # 5/14 prints the signatory's title 'ZAMJENIK' (of 'ZAMJENIK PREDSJEDAVAJUĆEG') on the line above 'Broj:'
+    if lines[end - 1] in act.get("signature_above", ()):
+        end -= 1
     return lines[start:end]
 
 
@@ -527,6 +644,11 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
     pictures = {} if act.get("pictures") else None
     lines, hyphens = issue_text(raw, act, pictures)
     lines = cut(lines, act)
+    for after, line in act.get("insert", ()):
+        if lines.count(after) != 1:
+            raise SystemExit(f"{act['title']}: {after!r} not found once")
+        k = lines.index(after)
+        lines.insert(k + 1, line)
     lines, dropped, joined = usk.rejoin(lines, hyphens)
     lines, decided = resolve_hyphens(lines, hyphens, act)
     # a compound broken after its hyphen behind a digit ('40-' / 'časovne'), which join() takes for two words:
@@ -536,6 +658,20 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
             raise SystemExit(f"{act['title']}: {wrong!r} not found once")
         lines = [line.replace(wrong, right) for line in lines]
         joined.append(f"{wrong!r} read as {right!r}")
+    # word divisions printed inside a line (a hyphen of the source file kept where the gazette set the line anew,
+    # 11/17): each joined wherever it occurs as a whole token, and each must occur (read on the page)
+    for word in act.get("inline_divided", ()):
+        pattern = re.compile(r"(?<![^\W\d_])" + re.escape(word) + r"(?![^\W\d_])")
+        if not any(pattern.search(line) for line in lines):
+            raise SystemExit(f"{act['title']}: inline division {word!r} not found")
+        lines = [pattern.sub(word.replace("-", "", 1) if word.count("-") == 1 else word.rsplit("-", 1)[0]
+                             + word.rsplit("-", 1)[1], line) for line in lines]
+        joined.append(f"{word!r} read as one word")
+        # a line-end break of the same word was decided before the inline join: it is a division too
+        for kind in ("compound (printed inside a line)", "compound (listed)"):
+            if word in decided[kind]:
+                decided[kind].remove(word)
+                decided["divided (joined word inside a line)"].append(word)
     if pictures is not None:
         lines = split_markers(lines)
     articles = usk.unmask(split_articles(usk.mask(lines)))
@@ -550,6 +686,15 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
             raise SystemExit(f"{act['title']}: no line break {a_end!r} / {b_start!r} in {article}")
         a["paragraphs"][found[0]] = a["paragraphs"][found[0]].replace(f"{a_end}\n{b_start}", f"{a_end} {b_start}")
         joined.append(f"{article}: {a_end!r} / {b_start!r}")
+    # the reverse: a list item the layout step joined to the item before across a page break (12/26 čl. 3 'ae)',
+    # first line of page 1282): (article, end of the item before, start of the item)
+    for article, a_end, b_start in act.get("breaks", ()):
+        a = next(a for a in articles if a["article"] == article)
+        found = [k for k, p in enumerate(a["paragraphs"]) if f"{a_end} {b_start}" in p]
+        if len(found) != 1:
+            raise SystemExit(f"{act['title']}: no {a_end!r} {b_start!r} in {article}")
+        a["paragraphs"][found[0]] = a["paragraphs"][found[0]].replace(f"{a_end} {b_start}", f"{a_end}\n{b_start}")
+        joined.append(f"{article}: {a_end!r} / {b_start!r} split again (a new item)")
     check_words(lines, articles, act)
     problems = check_sequence(articles)
     if problems:
@@ -558,14 +703,27 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
                       "unnumbered": unnumbered}
 
 
-def amending_text(raw: bytes, item: str) -> str:
+def amending_text(raw: bytes, item: str, number: str = "", divides: bool = False) -> str:
     """The amending act (or authentic interpretation) in its issue, from its item number to its signature
-    ('Broj:'), whitespace collapsed."""
-    lines, hyphens = usk.joined_lines(page_lines(raw, None, None))
+    ('Broj:'), whitespace collapsed. Issues before 2019 (13/18) get their wrong code points corrected."""
+    translate = WRONG_CODE_POINTS if number and int(number.split("/")[1]) < 19 else None
+    lines, hyphens = usk.joined_lines(page_lines(raw, None, translate))
     start = lines.index(item)
     end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
     body, _, _ = usk.rejoin(lines[start:end], hyphens)
-    return " ".join(" ".join(body).split())
+    text = " ".join(" ".join(body).split())
+    # 13/18 divides words at line ends ('pro-' / 'grami'; the act's "divides"): a line-end hyphen is kept only where
+    # the issue prints the same compound with its hyphen inside a line too, otherwise the word is joined (a wrong join
+    # makes an edit's check fail, it cannot pass one wrongly)
+    for a, b in set(hyphens) if divides else ():
+        head, tail = re.search(WORD + "$", a), re.match(WORD, b)
+        if not (head and tail):
+            continue
+        word = f"{head.group(0)}-{tail.group(0)}"
+        pattern = re.compile(r"(?<![^\W\d_])" + re.escape(word) + r"(?![^\W\d_])")
+        if len(pattern.findall(text)) <= sum(1 for x, y in hyphens if (x, y) == (a, b)):
+            text = pattern.sub(head.group(0) + tail.group(0), text)
+    return text
 
 
 def build(slug: str, offline: bool) -> int:
@@ -577,7 +735,8 @@ def build(slug: str, offline: bool) -> int:
         raise SystemExit(f"{slug}: {count_articles(articles)} articles, expected {act['expected']}")
     if act.get("pictures") and report["pictures"] != PICTURES:
         raise SystemExit(f"{slug}: the paragraph-number pictures differ from PICTURES (read the sheet again)")
-    texts = {number: amending_text(fetch(number, folder, offline), item) for number, item in act["amendments"]}
+    texts = {number: amending_text(fetch(number, folder, offline), item, number, number in act.get("divides", ()))
+             for number, item in act["amendments"]}
     log: list[str] = []
     edits_path = HERE / "amendments" / f"{JURISDICTION}-{slug}.json"
     if edits_path.exists():
@@ -621,7 +780,7 @@ def build(slug: str, offline: bool) -> int:
         ] + NOTES[slug] + [
             "Text as extracted (scripts/corpus/zdk_education.py): the issue's text layer; running headers and page "
             "numbers dropped; the enacting clause above the title and the signature after the last article are left "
-            "out." + (" Issue 3/18 draws č, Č, ž, Ž and đ in some fonts as 'ĉ', 'Ĉ', 'ţ', 'Ţ' and 'Ċ'; corrected."
+            "out." + (f" Issue {act['issue']} draws č, Č, ž, Ž and đ in some fonts as 'ĉ', 'Ĉ', 'ţ', 'Ţ' and 'Ċ'; corrected."
                       if act.get("translate") else ""),
             f"Lines rejoined where the layout step broke a paragraph at a column or page end: {len(report['joined'])}"
             + (" (the issue's text layer gives every printed line as a line of its own)" if len(report["joined"]) > 500
