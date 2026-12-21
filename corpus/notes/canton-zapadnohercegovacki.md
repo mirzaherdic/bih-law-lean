@@ -1,7 +1,7 @@
 # Notes on single acts: Zapadnohercegovački kanton
 
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
-for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`). Each section names its
+for kinds of act in `corpus/conventions/` (health care laws: `corpus/conventions/health.md`; internal affairs laws: `corpus/conventions/internal-affairs.md`, MH-215). Each section names its
 acts' directories under `corpus/`.
 
 ## Health care laws (MH-213)
@@ -49,3 +49,7 @@ Acts: `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti`, `canton-zapadno
   like; the replacement of 'općina' by 'općina/grad' throughout (21/17 čl. 1) gets no condition. Deadlines counted from
   the law's entry into force carry `deadline_from` "entry into force of the law (16. 2. 2013)" (pharmacy law: "(8. 4.
   2021)").
+
+## Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215)
+
+The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15/21, `canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima`) is the law as published with its amending acts applied; 16/08 deleted chapters IV, V and VII to X (56 articles) and renumbered the rest, so its čl. 21–29 are the 2003 čl. 24–32, čl. 36–42 the 2003 čl. 86–93 (89 deleted), and čl. 30–35 are new. Some cross-references were not updated: čl. 25 st. 4 cites 'članka 27. stavak 2. i 3.' (the candidate conditions, now čl. 24), čl. 15 cites 'članka 2. stavka 1. točaka 1 do 7' where čl. 2 is one paragraph of eight indents, and čl. 29 st. 5 cites 'stavka 3.' for the explanation in st. 4; the norms read them as meant and say so. The 2003 text layer draws ž and Ž with one code: each case was set by the word and checked on the scan (the act's `meta.json` notes). The ŽZH Zakon o policijskim službenicima (8/07 … 2/25, `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke`) prints its paragraphs '1)', '2)', the ones the amending laws wrote '(1)', '(2)'; where an article mixes the two (čl. 51, 59, 70, 76), coverage reads the '1)' paragraphs as `¶` units and they are cited on the article with a quote. Its 27/23 provisions (čl. 122 st. 1 tač. c, čl. 124 st. 2 tač. d and e, st. 5, čl. 125 st. 3) are the Government's bill as adopted, not the gazette text, and their norms say so. Cross-references read as meant: čl. 76 st. 5 'Iznimno od stavka 3.' (after 21/21 the rule it qualifies is st. 4), čl. 72 st. 1 'članka 71. stavka 3.' (the loss of rank is in st. 2), čl. 136 st. 1 tač. c 'članak 134' (meant: čl. 135), čl. 133 'članak 75. stavak 6.' (čl. 75 has four paragraphs; lint LINT-00116). The Zakon o plaćama i naknadama policijskih službenika ŽZH (June 2026, not ingested) repeals from 12. 12. 2026 the provisions on pay 'ako su drugačije uređene ovim Zakonom'; the text and norms of čl. 84–94 and the other pay provisions are kept as they stand.

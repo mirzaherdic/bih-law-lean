@@ -1,0 +1,769 @@
+[
+ {
+  "op": "replace",
+  "by": "1/04",
+  "article": "čl. 41",
+  "old": "Zakonu o kaznenom postupku, policajci",
+  "new": "Zakonu o kaznenom postupku i Zakonu o prekršajima, policajci"
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 1",
+  "article": "čl. 1",
+  "expect": "Ovim Zakonom se uređuju",
+  "paragraphs": [
+   "Ovim Zakonom uređuju se: unutarnji poslovi iz nadležnosti Županije Zapadnohercegovačke (u daljnjem tekstu: Županija), nadležnost ustroj i rukovođenje Ministarstvom unutarnjih poslova Županije Zapadnohercegovačke (u daljnjem tekstu: Ministarstvo) uključujući ustroj rukovođenje i nadležnost Uprave policije u sastavu Ministarstva, kao policijskog tijela Županije (u daljnjem tekstu: Uprava policije), imenovanje, sastav i funkcioniranje Nezavisnog odbora, međusobne odnose Ministarstva s drugim županijskim ministarstvima unutarnjih poslova i policijskim tijelima u Bosni i Hercegovini, te druga pitanja od značenja za organizaciju, rad i ostvarivanje funkcije Ministarstva."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 2",
+  "article": "čl. 4",
+  "expect": "Građani, gospodarska društva",
+  "paragraphs": [
+   "Svi propisi koje donosi Ministarstvo kao i sve radnje Ministarstva i njegovih uposlenika moraju biti sukladni međunarodno prihvaćenim principima policijske službe predviđenim u Sporazumu o reorganizaciji policije u Federaciji BiH, kojeg su vlasti Federacije potpisale u Bonn-Petersbergu 25.04.1996. godine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 3",
+  "article": "čl. 11",
+  "expect": "U sastavu Ministarstva",
+  "paragraphs": [
+   "Ministarstvo se sastoji od Uprave policije i temeljnih ustrojbenih jedinica Ministarstva."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 4",
+  "article": "čl. 12",
+  "expect": "Policijske postaje su dužne",
+  "paragraphs": [
+   "Temeljne ustrojbene jedinice Ministarstva su:\n- Kabinet ministra\n- Sektor administracije\n- Sektor potpore.",
+   "U sastavu temeljne ustrojbene jedinice Sektora administracije, iz stavka 1. točke 2. ovog članka, uspostavljaju se odsjeci upravnih poslova, kao područne unutarnje ustrojbene jedinice, u općinama: Grude, Ljubuški, Posušje i Široki Brijeg."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 5",
+  "after": "čl. 12",
+  "article": {
+   "article": "čl. 12a",
+   "paragraphs": [
+    "Pravilnik o unutarnjem ustrojstvu Ministarstva donosi ministar uz suglasnost Vlade Županije.",
+    "Dio Pravilnika o unutarnjem ustrojstvu, koji se odnosi na Upravu policije, ministar utvrđuje na prijedlog policijskog komesara.",
+    "Pravilnik iz stavka 1. ovog članka mora biti sukladan odredbama ovoga Zakona i Uredbe o načelima za utvrđivanje unutarnjeg ustrojstva županijskih tijela uprave i županijskih upravnih organizacija („Narodne novine Županije Zapadnohercegovačke“, broj:9/07)."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "16/08 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 3,
+  "expect": "Protiv rješenja iz stavka 1.",
+  "text": "Rješenje iz stavka 1. ovog članka je konačno i može biti predmet sudskog preispitivanja."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "16/08 čl. 6",
+  "article": "čl. 13",
+  "paragraph": 4,
+  "expect": "Žalba ne odlaže"
+ },
+ {
+  "op": "set_title",
+  "by": "16/08 čl. 7",
+  "article": "čl. 14",
+  "through": "čl. 17",
+  "field": "part",
+  "text": "II.a UPRAVA POLICIJE"
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 7",
+  "article": "čl. 14",
+  "expect": "Unutarnje poslove iz članka 2.",
+  "paragraphs": [
+   "Uprava policije je policijsko tijelo koje obavlja policijske zadatke i ima operativnu samostalnost."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 8",
+  "article": "čl. 15",
+  "expect": "Poslove iz ovlasti Županije",
+  "paragraphs": [
+   "Uprava policije u obavljanju poslova i zadaća iz članka 2. stavka 1. točaka 1 do 7 ovoga Zakona ima nadležnost:\n- zaštite života,\n- zaštite imovine,\n- sprječavanje, otkrivanje i istrage kaznenih djela i prekršaja iz nadležnosti Županije,\n- prikupljanja i analize informacija i podataka o kaznenim djelima i prekršajima kao i ukupnoj sigurnosnoj situaciji u Županiji,\n- održavanja javnog reda i mira,\n- za poslove i zadatke koji se odnose na održavanje javnih okupljanja,\n- za poslove koji se odnose na sigurnost, kontrolu i regulaciju prometa na cestama Županije, te druge poslove u oblasti prometa utvrđene zakonom,\n- za poslove kontrole, nabavke, držanja i nošenja oružja i streljiva i vođenja propisanih evidencija,\n- za vođenje evidencija o nabavljenoj kriminalističko-tehničkoj opremi, drugoj opremi, odorama i njihovom korištenju,\n- za vođenje statističkih i operativnih evidencija potrebnih za obavljanje zadataka iz nadležnosti Uprave policije u skladu s relevantnim zakonima i propisima,\n- razmjene informacija s tužiteljstvima, pravosudnim i dugim policijskim tijelima u Bosni i Hercegovini,\n- pružanja stručne pomoći drugim policijskim i relevantnim tijelima,\n- pružanje pomoći tijelima uprave i pravnim osobama,\n- druge poslove i zadatke određene zakonom."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 9",
+  "after": "čl. 15",
+  "article": {
+   "article": "čl. 15a",
+   "paragraphs": [
+    "Uprava policije pruža pomoć drugim tijelima uprave, poduzećima i drugim pravnim osobama, kojima su povjerena javna ovlaštenja, radi osiguranja izvršenja poslova iz njihove nadležnosti ako se prilikom izvršenja tih poslova i zadaća naiđe na fizički otpor ili se takav otpor može utemeljeno očekivati.",
+    "O načinu i opsegu pružanja pomoći i zaštite u smislu stavka 1. ovog članka odlučuje rukovodni policijski službenik nadležne ustrojbene jedinice Uprave policije.",
+    "Kada prosudi da se prilikom pružanja i zaštite iz stavka 1. ovog članka može očekivati organizirani masovni fizički otpor ili upotreba oružja, nadležni rukovodni policijski službenik organizacijske jedinice je dužan, prije donošenja odluke iz stavka 2. ovog članka, pribaviti pismenu suglasnost policijskog komesara.",
+    "Način i opseg pružanja pomoći, kao i postupanje policijskih službenika detaljnije će propisati instrukcija koju, na prijedlog policijskog komesara, donosi ministar."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 10",
+  "after": "čl. 15a",
+  "article": {
+   "article": "čl. 15b",
+   "paragraphs": [
+    "Uprava policije pruža pomoć tijelima uprave, jedinicama lokalne samouprave, pravnim i fizičkim osobama i u slučajevima opće opasnosti uzrokovane prirodnim nepogodama, epidemijama i drugim izvanrednim okolnostima."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 11",
+  "article": "čl. 16",
+  "expect": "Uprava policije je odgovorna",
+  "paragraphs": [
+   "U Upravi policije uspostavljaju se temeljne ustrojbene jedinice, i to:\n- Sektor uniformirane policije,\n- Sektor kriminalističke policije,\n- Policijske uprave,\n- Ured policijskog komesara,\n- Odjel za profesionalne standarde."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 12",
+  "article": "čl. 17",
+  "expect": "Uprava administracije i potpore",
+  "paragraphs": [
+   "Policijske uprave su područne temeljne ustrojbene jedinice koje se uspostavljaju za područje općina Grude, Ljubuški, Posušje i Široki Brijeg."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 13",
+  "article": "čl. 19",
+  "expect": "U rukovođenju Ministarstvom",
+  "paragraphs": [
+   "Ministar može prenijeti svoja ovlaštenja za obavljanje nekih od svojih poslova propisanih ovim i drugim zakonima tajniku Ministarstva i rukovodnim državnim službenicima temeljnih ustrojbenih jedinica."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "16/08 čl. 14",
+  "article": "čl. 20",
+  "field": "part",
+  "text": "III. RUKOVOĐENJE MINISTARSTVOM"
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 14",
+  "article": "čl. 20",
+  "expect": "Kabinetom ministra",
+  "paragraphs": [
+   "U slučaju odsustva ministra ili ukoliko zbog drugih stvarnih ili pravnih razloga ministar ne može vršiti svoju funkciju, tajnik Ministarstva ga mijenja dok ministar ne bude u stanju da ponovno preuzme funkciju ili dok se ne imenuje novi ministar.",
+   "U situacijama iz stavka 1. ovog članka, za vrijeme dok mijenja ministra u njegovom odsustvu, tajnik Ministarstva ima sva prava, obveze i ovlaštenja ministra propisana u članku 18. ovog Zakona i drugim zakonima."
+  ]
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 15",
+  "article": "čl. 21"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 15",
+  "article": "čl. 22"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 15",
+  "article": "čl. 23"
+ },
+ {
+  "op": "set_title",
+  "by": "16/08 čl. 16",
+  "article": "čl. 24",
+  "through": "čl. 32",
+  "field": "part",
+  "text": "IV. RUKOVOĐENJE UPRAVOM POLICIJE"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 24",
+  "to": "čl. 21"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 25",
+  "to": "čl. 22"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 26",
+  "to": "čl. 23"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 27",
+  "to": "čl. 24"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 28",
+  "to": "čl. 25"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 29",
+  "to": "čl. 26"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 30",
+  "to": "čl. 27"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 31",
+  "to": "čl. 28"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 16",
+  "article": "čl. 32",
+  "to": "čl. 29"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 33"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 34"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 35"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 36"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 37"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 38"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 39"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 40"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 41"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 42"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 43"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 44"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 45"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 46"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 47"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 48"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 49"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 50"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 51"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 17",
+  "article": "čl. 52"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 53"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 54"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 55"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 56"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 57"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 58"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 59"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 60"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 18",
+  "article": "čl. 61"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 62"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 63"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 64"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 65"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 66"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 67"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 68"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 69"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 70"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 71"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 72"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 73"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 74"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 75"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 76"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 77"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 78"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 79"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 80"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 81"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 82"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 83"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 84"
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 19",
+  "article": "čl. 85"
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 20",
+  "after": "čl. 29",
+  "article": {
+   "article": "čl. 30",
+   "paragraphs": [
+    "Poslove i zadatke Ministarstva obavljaju policijski službenici, državni službenici i namještenici.",
+    "Policijski službenici su oni uposlenici čiji je radnopravni status propisan Zakonom o policijskim službenicima Županije Zapadnohercegovačke („Narodne novine Županije Zapadnohercegovačke“, br. 8/07 i 16/07).",
+    "Državni službenici su oni uposlenici čiji je radnopravni status propisan Zakonom o državnoj službi u Federaciji Bosne i Hercegovine („Službene novine Federacije BiH“, br. 29/03, 23/04, 39/04, 54/04, 67/05 i 8/06).",
+    "Namještenici su oni uposlenici čiji je radnopravni status propisan Zakonom o namještenicima u tijelima državne službe u Federaciji BiH („Službene novine Federacije BiH“, broj: 49/05).",
+    "Radna mjesta policijskih službenika, državnih službenika i namještenika utvrđuju se Pravilnikom o unutarnjem ustrojstvu.",
+    "U Ministarstvu bit će proporcionalno zastupljeni konstitutivni narodi i pripadnici ostalih prema popisu stanovništva iz 1991.godine sve do potpune provedbe Aneksa 7. Općeg okvirnog sporazuma za mir kao i nakon toga sukladno Ustavu Federacije Bosne i Hercegovine."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "16/08 čl. 20",
+  "article": "čl. 30",
+  "field": "part",
+  "text": "V. UPOSLENICI MINISTARSTVA, TEMELJNA OBUKA I STRUČNO OSPOSOBLJAVANJE"
+ },
+ {
+  "op": "delete_title",
+  "by": "16/08 čl. 20",
+  "article": "čl. 30",
+  "field": "section",
+  "expect": "b) Postupak izbora komesara policije"
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 21",
+  "after": "čl. 30",
+  "article": {
+   "article": "čl. 31",
+   "paragraphs": [
+    "Pravilnikom o unutarnjem ustrojstvu može se odrediti ograničen broj radnih mjesta za državne službenike i namještenike koji zahtijevaju visok stupanj stručnosti, odgovornosti i neovisnosti u određenom djelokrugu rada značajnim za efikasan rad temeljnih ustrojbenih jedinica Ministarstva i Uprave policije.",
+    "Državni službenici i namještenici koji su raspoređeni na radna mjesta iz stavka 1. ovog članka, pored prava na plaću i naknade utvrđene drugim zakonima imaju pravo, dok obavljaju poslove tog radnog mjesta, na dodatak uz plaću, u visini do 30% osnovne plaće.",
+    "Dodatak iz stavka 2. ovog članka određuje ministar posebnim aktom."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 22",
+  "after": "čl. 31",
+  "article": {
+   "article": "čl. 32",
+   "paragraphs": [
+    "Svi uposlenici Ministarstva su obvezni da se stručno osposobljavaju i usavršavaju."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 23",
+  "after": "čl. 32",
+  "article": {
+   "article": "čl. 33",
+   "paragraphs": [
+    "Pripravnici se primaju u Ministarstvo prema postupku propisanom zakonima koji reguliraju radne odnose državnih službenika i namještenika."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 24",
+  "after": "čl. 33",
+  "article": {
+   "article": "čl. 34",
+   "paragraphs": [
+    "Uprava policije odabire kadete za pohađanje obuke za policijske službenike prema postupku propisanom Zakonom o policijskim službenicima Županije Zapadnohercegovačke.",
+    "Obuka kadeta za potrebe Uprave policije regulira se posebnim ugovorom između Ministarstva i institucije koja osigurava obuku."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "16/08 čl. 25",
+  "after": "čl. 34",
+  "article": {
+   "article": "čl. 35",
+   "paragraphs": [
+    "Ustrojbenim jedinicama i uposlenicima Ministarstva mogu biti dodijeljena priznanja, pohvale i druge nagrade za posebno uložene napore i postignuti uspjeh u obavljanju poslova i zadataka.",
+    "Priznanja, pohvale i druge nagrade iz stavka 1. ovog članka dodjeljuje ministar, a za ustrojbene jedinice i uposlenike Uprave policije dodjeljuje se na prijedlog policijskog komesara.",
+    "O priznanjima, pohvalama i nagradama iz stavka 1. ovog članka ministar donosi pravilnik."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "16/08 čl. 26",
+  "article": "čl. 86",
+  "through": "čl. 87",
+  "field": "part",
+  "text": "VI. ODNOSI I SURADNJA MINISTARSTVA SA DRUGIM TIJELIMA ZA PROVEDBU ZAKONA"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 26",
+  "article": "čl. 86",
+  "to": "čl. 36"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 26",
+  "article": "čl. 87",
+  "to": "čl. 37"
+ },
+ {
+  "op": "set_title",
+  "by": "16/08 čl. 27",
+  "article": "čl. 88",
+  "through": "čl. 93",
+  "field": "part",
+  "text": "VII. PRIJELAZNE I ZAVRŠNE ODREDBE"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 27",
+  "article": "čl. 88",
+  "to": "čl. 38"
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 27",
+  "article": "čl. 38",
+  "expect": "Do donošenja odgovarajućih zakona",
+  "paragraphs": [
+   "U roku tri mjeseca od dana stupanja na snagu ovog Zakona Vlada će donijeti Uredbu o osobama i objektima koji se posebno osiguravaju (članak 5.)."
+  ]
+ },
+ {
+  "op": "delete_article",
+  "by": "16/08 čl. 28",
+  "article": "čl. 89",
+  "expect": "Vlada na prijedlog ministra"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 28",
+  "article": "čl. 90",
+  "to": "čl. 39"
+ },
+ {
+  "op": "replace_article",
+  "by": "16/08 čl. 28",
+  "article": "čl. 39",
+  "expect": "Ministar će u roku od 90 dana",
+  "paragraphs": [
+   "U roku tri mjeseca od dana stupanja na snagu ovog Zakona ministar će donijeti sljedeće podzakonske propise:\nInstrukciju o pružanju pomoći drugim tijelima uprave i pravnim osobama (članak 15. a),\nOdluku o dodatku na plaću za državne službenike i namještenike (članak 31).\nPravilnik o priznanjima, pohvalama i nagradama (članak 35.).",
+   "U roku mjesec dana od dana stupanja na snagu ovog Zakona ministar će donijeti Pravilnik o unutarnjem ustrojstvu (članak 12. a)."
+  ]
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 29",
+  "article": "čl. 91",
+  "to": "čl. 40"
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 30",
+  "article": "čl. 92",
+  "to": "čl. 41"
+ },
+ {
+  "op": "replace",
+  "by": "16/08 čl. 30",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "- osobe koje su odabrane na mjesto komesara policije i direktora administracije i potpore moraju dobiti potvrdu Međunarodnih policijskih snaga.",
+  "new": "- Osoba koja je odabrana na mjesto komesara policije mora dobiti potvrdu Međunarodnih policijskih snaga."
+ },
+ {
+  "op": "renumber_article",
+  "by": "16/08 čl. 31",
+  "article": "čl. 93",
+  "to": "čl. 42"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/16 čl. 1",
+  "article": "čl. 12a",
+  "paragraph": 3,
+  "expect": "Pravilnik iz stavka 1.",
+  "text": "Pravilnik iz stavka (1) ovog članka mora biti sukladan odredbama ovoga Zakona i Uredbe o načelima za utvrđivanje unutarnjeg ustrojstva županijskih i općinskih tijela uprave i županijskih upravnih organizacija (“Narodne novine Županije Zapadnohercegovačke”, br: 13/08 i 21/12)."
+ },
+ {
+  "op": "replace",
+  "by": "14/16 čl. 2",
+  "article": "čl. 24",
+  "paragraph": 2,
+  "old": "policijskog komesara kao i osobe protiv kojih je izdato izvješće o nesuradnji od strane međunarodnih policijskih snaga.",
+  "new": "policijskog komesara."
+ },
+ {
+  "op": "replace",
+  "by": "14/16 čl. 3",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "\n- izdavanje izvješća o nesuradnji od strane međunarodnih policijskih snaga.",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/16 čl. 4",
+  "article": "čl. 30",
+  "paragraph": 3,
+  "expect": "Državni službenici su",
+  "text": "Državni službenici su oni uposlenici čiji je radnopravni status propisan Zakonom o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj (“Narodne novine Županije Zapadnohercegovačke”, br: 16/08, 7/09, 8/12 i 8/13)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "14/16 čl. 4",
+  "article": "čl. 30",
+  "paragraph": 4,
+  "expect": "Namještenici su",
+  "text": "Namještenici su oni uposlenici čiji je radnopravni status propisan Zakonom o namještenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj (“Narodne novine Županije Zapadnohercegovačke”, br: 16/08 i 14/13)."
+ },
+ {
+  "op": "replace_article",
+  "by": "15/21 čl. 1",
+  "article": "čl. 12",
+  "expect": "Temeljne ustrojbene jedinice",
+  "paragraphs": [
+   "(1) Ministarstvo poslove iz svoje nadležnosti obavlja u okviru temeljnih ustrojbenih jedinica koje se utvrđuju Pravilnikom o unutarnjem ustrojstvu ministarstva.",
+   "(2) Unutar temeljnih ustrojbenih jedinica, ministar može utvrditi unutarnje ustrojbene jedinice kako bi se na adekvatan i učinkovit način osiguralo vršenje poslova iz nadležnosti rada temeljnih ustrojbenih jedinica."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/21 čl. 2",
+  "article": "čl. 12a",
+  "paragraph": 3,
+  "expect": "Pravilnik iz stavka (1)",
+  "text": "(3) Pravilnik iz stavka 1. ovog članka mora biti donesen u skladu sa ovim Zakonom i drugim propisima."
+ },
+ {
+  "op": "replace_article",
+  "by": "15/21 čl. 3",
+  "article": "čl. 16",
+  "expect": "U Upravi policije uspostavljaju",
+  "paragraphs": [
+   "(1) Uprava policije poslove iz svoje nadležnosti obavlja u okviru temeljnih ustrojbenih jedinica koje se utvrđuju Pravilnikom o unutarnjem ustrojstvu ministarstva.",
+   "(2) Unutar temeljnih ustrojbenih jedinica ministar na prijedlog policijskog komesara utvrđuje unutarnje ustrojbene jedinice kako bi se na adekvatan i učinkovit način osiguralo vršenje poslova iz nadležnosti rada temeljnih ustrojbenih jedinica Uprave policije."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "15/21 čl. 4",
+  "article": "čl. 17",
+  "expect": "Policijske uprave su",
+  "paragraphs": [
+   "Policijske uprave su područne temeljne ustrojbene jedinice koje se uspostavljaju za područje gradova odnosno općina: Široki Brijeg, Ljubuški, Posušje i Grude."
+  ]
+ }
+]

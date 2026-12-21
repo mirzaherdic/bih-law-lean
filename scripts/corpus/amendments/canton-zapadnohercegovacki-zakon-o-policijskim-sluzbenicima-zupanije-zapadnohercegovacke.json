@@ -1,0 +1,352 @@
+[
+ {
+  "op": "replace",
+  "by": "16/07 čl. 1",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "\nh) da joj nije odbijena certifikacija ili da joj privremena ovlast nije oduzeta od IPTF-a.",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "16/07 čl. 2",
+  "article": "čl. 135",
+  "expect": "1) U skladu s međunarodnim obvezama",
+  "paragraphs": [
+   "(1) Ukoliko ovim Zakonom nije drugačije propisano i u skladu sa međunarodnim obvezama Bosne i Hercegovine, nijedna osoba, ni pod kojim okolnostima, ne može biti u radnom odnosu po osnovi ovoga Zakona, ako su joj međunarodne policijske snage (u daljnjem tekstu: UE/IPTF) odbile certifikaciju ili joj je UN/IPTF ukinuo ovlaštenje za vršenje policijskih ovlasti.",
+   "(2) Ukoliko ovim Zakonom nije drugačije propisano, u skladu s međunarodnim obvezama Bosne i Hercegovine i pored osnova koji su propisani ovim Zakonom u pogledu prekida radnog odnosa policijskog službenika, radni odnos policijskog službenika se prekida i ne produljuje ni u kom obliku, niti na bilo koji način, i ni pod kojim okolnostima, ako je tom policijskom službeniku UN/IPTF odbio certifikaciju, odnosno ako mu je UN/IPTF ukinuo ovlaštenje za vršenje policijskih ovlasti.",
+   "(3) Stavci 1. i 2. ovoga članka ne primjenjuju se na osobe kojima je UN/IPTF odbio certifikaciju, a koje će sukladno odredbama ovoga Zakona biti zaposlene u policijskom tijelu, nakon stupanja na snagu ovoga Zakona.",
+   "(4) Osobe iz stavka 3. ovoga članka izuzimaju se od primjene točke b) članka 46. ovoga Zakona.",
+   "(5) Kako bi se smatrala “osobom kojoj je UN/IPTF odbio certifikaciju” u smislu odredbe stavka 3. ovoga članka, osoba je u vrijeme podnošenja prijave za prijem u radni odnos dužna iznijeti činjenicu o tome da joj je UN/IPTF odbio certifikaciju.",
+   "(6) Iznošenje činjenice iz stavka 5. ovoga članka smatra “traženu dokumentaciju” u smislu odredbe iz stavka 1. članka 51. ovoga Zakona.",
+   "Navedena činjenica iznosi se:\n- u pismenoj formi i\n- uz nju se podnosi primjerak relevantnog dokumenta UN/IPTF kojim se potvrđuje odbijanje certifikacije."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/08 čl. 1",
+  "article": "čl. 76",
+  "paragraph": 2,
+  "expect": "2) Pored najkraćeg vremena",
+  "text": "2) Pored najkraćeg vremena potrebitog za promicanje iz stavka 1. točke 4. ovog članka, za promicanju u čin samostalnog inspektora policijski službenik mora imati najmanje VI. stupanj školske spreme, a za promicanje u čin glavnog inspektora policijski službenik mora imati najmanje VII stupanj školske spreme."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/08 čl. 2",
+  "article": "čl. 93",
+  "after": 3,
+  "expect": "3) Obitelj koju",
+  "text": "4) Za slučaj prirodne smrti policijskog službenika, uža obitelj iz članka 38. stavka 3. ovoga Zakona, koju je preminuli policijski službenik uzdržavao, ima pravo na ukopne troškove iz točaka a),b) i d) stavka 2. ovog članka i jednokratnu financijsku pomoć u iznosu posljednje neto plaće koju je policijski službenik ostvario, uvećane četiri puta."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/08 čl. 3",
+  "article": "čl. 94",
+  "paragraph": 2,
+  "expect": "2) Za slučaj prirodne smrti"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "17/08 čl. 1",
+  "article": "čl. 126",
+  "paragraph": 4,
+  "expect": "4) Prvo imenovanje"
+ },
+ {
+  "op": "insert_article",
+  "by": "17/08 čl. 2",
+  "after": "čl. 126",
+  "article": {
+   "article": "čl. 126a",
+   "paragraphs": [
+    "Iznimno od odredbi članka 59. ovog Zakona, nakon isteka mandata, smjene ili ostavke policijskog komesara imenovanog po propisima koji su bili na snazi prije stupanja na snagu ovog Zakona, za prvo imenovanje policijskog komesara po ovom Zakonu kandidat mora ispunjavati sljedeće uvjete:\na) najmanje čin samostalnog inspektora,\nb) VII/I stupanj školske spreme,\nc) druge uvjete propisane Zakonom o unutarnjim poslovima (“Narodne novine Županije Zapadnohercegovačke”, broj: 12/03 i 16/08)."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "12/15 čl. 1",
+  "article": "čl. 42",
+  "paragraph": 1,
+  "old": "2. u činu mlađeg inspektora - kao druga razina pristupa za kandidate s najmanje VI. stupnjem školske spreme.",
+  "new": "2. u činu mlađeg inspektora - kao druga razina pristupa za kandidate s najmanje VI. stupnjem stručne spreme, odnosno najmanje prvim ciklusom visokog obrazovanja Bolonjskog sustava studiranja."
+ },
+ {
+  "op": "replace",
+  "by": "12/15 čl. 2",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "c) najmanje IV stupanj školske spreme za čin policajca a najmanje VI stupanj školske spreme za čin mlađeg inspektora;",
+  "new": "c) najmanje IV stupanj školske spreme za čin policajca a najmanje VI stupanj stručne spreme odnosno najmanje prvi ciklus visokog obrazovanja Bolonjskog sustava studiranja za čin mlađeg inspektora."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/15 čl. 3",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "expect": "1) Kandidati za mjesto",
+  "text": "(1) Kandidati za mjesto policijskog komesara moraju imati VII stupanj stručne spreme odnosno prvi ciklus (koji se vrednuje sa 240 ECTS bodova), drugi ili treći ciklus visokog obrazovanja Bolonjskog sustava studiranja, čin glavnog inspektora i najmanje tri godine rada u tom činu."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/15 čl. 4",
+  "article": "čl. 70",
+  "paragraph": 2,
+  "expect": "2) Policijski službenik s najmanje VI.",
+  "text": "(2) Policijski službenik s najmanje VI. stupnjem stručne spreme odnosno najmanje prvim ciklusom visokog obrazovanja Bolonjskog sustava studiranja dobiva početni čin mlađeg inspektora."
+ },
+ {
+  "op": "replace",
+  "by": "12/15 čl. 5",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "old": "3. Za promicanje iz čina mlađeg inspektora do čina višeg inspektora – četiri godine u svakom činu za policijske službenike sa VI stupnjem školske spreme i dvije godine u svakom činu za policijske službenike s VII stupnjem školske spreme;",
+  "new": "3. Za promicanje iz čina mlađeg inspektora do čina višeg inspektora – četiri godine u svakom činu za policijske službenike sa VI. stupnjem stručne spreme odnosno prvim ciklusom visokog obrazovanja Bolonjskog sustava studiranja i dvije godine u svakom činu za policijske službenike sa VII. stupnjem stručne spreme odnosno prvim ciklusom (koji se vrednuje sa 240 ECTS bodova), drugim ili trećim ciklusom visokog obrazovanja Bolonjskog sustava studiranja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/15 čl. 5",
+  "article": "čl. 76",
+  "paragraph": 2,
+  "expect": "2) Pored najkraćeg vremena",
+  "text": "(2) Pored najkraćeg vremena potrebnog za promicanje iz stavka 1. točke 4. ovog članka za promicanje u čin samostalnog inspektora policijski službenik mora imati najmanje VI. stupanj stručne spreme odnosno najmanje prvi ciklus visokog obrazovanja Bolonjskog sustava studiranja a za promicanje u čin glavnog inspektora policijski službenik mora imati najmanje VII. stupanj stručne spreme odnosno najmanje prvi ciklus (koji se vrednuje sa 240 ECTS bodova) visokog obrazovanja Bolonjskog sustava studiranja."
+ },
+ {
+  "op": "replace",
+  "by": "4/18 čl. 1",
+  "article": "čl. 48",
+  "paragraph": 1,
+  "old": "s činom samostalnog inspektora",
+  "new": "s činom višeg inspektora"
+ },
+ {
+  "op": "insert_article",
+  "by": "4/18 čl. 2",
+  "after": "čl. 62",
+  "article": {
+   "article": "čl. 62a",
+   "heading": "(Mirovanje prava iz radnog odnosa u slučaju imenovanja na mandatnu poziciju u drugo policijsko tijelo u BIH)",
+   "paragraphs": [
+    "(1) Policijskom službeniku koji je imenovan za rukovoditelja ili zamjenika rukovoditelja drugog policijskog tijela u BIH, prava i obveze iz radnog odnosa u policijskom tijelu iz kojeg dolazi po sili zakona miruju od dana imenovanja za rukovoditelja ili zamjenika rukovoditelja policijskog tijela.",
+    "(2) Rješenje o mirovanju prava i obveza iz radnog odnosa donosi rukovoditelj policijskog tijela po prijemu odluke o imenovanju policijskog službenika za rukovoditelja ili zamjenika rukovoditelja policijskog tijela.",
+    "(3) Mirovanje prava iz radnog odnosa može trajati najduže dva uzastopna mandata."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "4/18 čl. 2",
+  "after": "čl. 62a",
+  "article": {
+   "article": "čl. 62b",
+   "heading": "(vraćanje u policijsko tijelo po prestaku mandata (ili razrješenja sa mjesta rukovoditelja odnosno zamjenika rukovoditelja) u drugom policijskom tijelu",
+   "paragraphs": [
+    "(1) U roku od 30 dana po prestanku mandata (ili razrješenja sa mjesta rukoditelja, odnosno zamjenika rukovoditelja), policijski službenik koji je imenovan za rukovoditelja ili zamjenika rukovoditelja drugog policijskog tijela u BIH, podnosi zahtjev rukoditelju policijskog tijela za vraćanje u policijsko tijelo u kome je radio prije imenovanja na mjesto koje odgovara njegovom činu.",
+    "(2) Rješenje o vraćanju u policijsko tijelo donosi rukovoditelj policijskog tijela u roku od 8 dana od dana prijema zahtjeva iz stavka (1) ovog članka."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "4/18 čl. 3",
+  "article": "čl. 63",
+  "paragraph": 1,
+  "old": "ukupno traje 12 mjeseci",
+  "new": "ukupno traje 6 mjeseci"
+ },
+ {
+  "op": "replace",
+  "by": "4/18 čl. 4",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "old": "2. da je bio ocijenjen ocjenom “dobar” ili višom ocjenom za svoj rad u posljednje tri godine;",
+  "new": "2. da je u zadnje dvije ocjene za svoj rad bio ocjenjen ocjenom “dobar” ili višom ocjenom, sukladno ovom Zakonu."
+ },
+ {
+  "op": "insert_article",
+  "by": "4/18 čl. 5",
+  "after": "čl. 104",
+  "article": {
+   "article": "čl. 104a",
+   "heading": "(Uvjeti za stjecanje prava na mirovinu policijskog službenika)",
+   "paragraphs": [
+    "(1) Policijski službenik je osoba definirana u članku 2. Zakona o mirovinskom i invalidskom osiguranju i pravo na mirovinu ostvaruje pod uvjetima utvrđenim Zakonom o mirovinskom i invalidskom osiguranju Federacije Bosne i Hercegovine i ovim Zakonom pod uvjetom da je:\na) imao neprekidno najmanje 15 godina staža osiguranja u svojstvu policijskog službenika i\nb) u vrijeme stjecanja prava na mirovinu ima svojstvo policijskog službenika.",
+    "(2) Policijskom službeniku iz stavka (1) ovog članka osobni koeficijent za ostvarivanje prava na mirovinu utvrdit će se na osnovu pet godišnjih plaća ostvarenih u svojstvu policijskog službenika koje su za policijskog službenika najpovoljnije.",
+    "(3) Odredbe stavka (2) ovog članka odnose se i na policijskog službenika koji uslijed zadobivenih povreda na radu uzrokovanih neposrednim izvršenjem službenih poslova i zadataka proglašen invalidom 1. kategorije."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "4/18 čl. 5",
+  "after": "čl. 104a",
+  "article": {
+   "article": "čl. 104b",
+   "heading": "(Pravo na ostvarivanje posebnog staža policijskog službenika)",
+   "paragraphs": [
+    "Poseban staž iz Zakona o mirovinskom i invalidskom osiguranju u jednostrukom trajanju uračunava se u staž osiguranja za policijskog službenika iz članka 104a. stavak (1) ovog Zakona samo uz pismenu suglasnost osobe na kojeg se ta suglasnost odnosi."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "4/18 čl. 5",
+  "article": "čl. 104a",
+  "through": "čl. 104b",
+  "field": "part",
+  "text": "DIO TREĆI RADNI ODNOSI POLICIJSKIH SLUŽBENIKA / POGLAVLJE Xa UMIROVLJENJE POLICIJSKIH SLUŽBENIKA"
+ },
+ {
+  "op": "replace",
+  "by": "4/18 čl. 6",
+  "article": "čl. 125",
+  "paragraph": 1,
+  "old": "s činom samostalnog inspektora",
+  "new": "s činom višeg inspektora"
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 1",
+  "article": "čl. 27",
+  "paragraph": 2,
+  "old": "eksplozivne naprave, mogu",
+  "new": "eksplozivne naprave, električni uređaji za privremeno onesposobljavanje, mogu"
+ },
+ {
+  "op": "replace_article",
+  "by": "21/21 čl. 2",
+  "article": "čl. 47",
+  "expect": "Pored općih uvjeta",
+  "paragraphs": [
+   "Pored općih uvjeta, zbog prirode posla, posebni uvjeti za radna mjesta policijskih službenika koji se odnose na vrstu i stupanj školske spreme utvrđuju se Odlukom koju donosi ministar na prijedlog policijskog komesara uz suglasnost Vlade Županije, a ostali posebni uvjeti utvrđuju se Pravilnikom o unutarnjem ustrojstvu."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "21/21 čl. 3",
+  "article": "čl. 51",
+  "paragraph": 2,
+  "expect": "2) Kandidati koji ispunjavaju",
+  "text": "(2) Kandidati koji ispunjavaju uvjete iz stavka (1) ovoga članka testiraju se po navedenom redoslijedu:\na) test općeg znanja, uključujući pismeni rad;\nb) test tjelesne sposobnosti;\nc) drugi test koji policijsko tijelo smatra potrebnim ili opravdanim;\nd) liječnički pregled;\ne) psihološki pregled, uključujući test i razgovor."
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 4",
+  "article": "čl. 60",
+  "old": "rukovođenje i i mjerodavnost",
+  "new": "rukovođenje i mjerodavnost"
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 4",
+  "article": "čl. 60",
+  "old": "policijskog tijela koje će",
+  "new": "policijskog tijela utvrđuje se postupak i mjerodavno tijelo koje će"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "21/21 čl. 5",
+  "article": "čl. 76",
+  "after": 1,
+  "expect": "1) Najkraće vrijeme",
+  "text": "(2) Ako policijski službenik sa VI stupnjem stručne spreme odnosno prvim ciklusom visokog obrazovanja Bolonjskog sustava studiranja koji se vrednuje sa 180 ECTS bodova tijekom vremena provedenog na dužnosti u policijskom tijelu stekne diplomu visokog obrazovanja prvog ciklusa obrazovanja Bolonjskog sustava studiranja koji se vrednuje s 240 ECTS bodova, odnosno drugog ili trećeg ciklusa Bolonjskog sustava studiranja, najkraće vrijeme provedeno u prethodnom činu iz stavka (1) ovog članka, računa se od dana stjecanja diplome koji se vrednuje s 240 ECTS bodova, odnosno drugog ili trećeg ciklusa Bolonjskog sustava studiranja ili ako je za policijskog službenika povoljnije vrijeme provedeno u činu s diplomom VI stupnja odnosno s prvim ciklusom visokog obrazovanja Bolonjskog sustava studiranja koji se vrednuje sa 180 ECTS bodova."
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 5",
+  "article": "čl. 76",
+  "paragraph": 3,
+  "old": "(2) Pored",
+  "new": "(3) Pored",
+  "renumber": "Dosadašnji stavci (2), (3) i (4) postaju stavci (3), (4) i (5)."
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 5",
+  "article": "čl. 76",
+  "paragraph": 4,
+  "old": "3) Pri računanju",
+  "new": "(4) Pri računanju"
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 5",
+  "article": "čl. 76",
+  "paragraph": 5,
+  "old": "4) Iznimno od stavka 2.",
+  "new": "(5) Iznimno od stavka 3."
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 6",
+  "article": "čl. 101",
+  "paragraph": 1,
+  "old": "najmanje 18 a",
+  "new": "najmanje 20 a"
+ },
+ {
+  "op": "replace",
+  "by": "21/21 čl. 6",
+  "article": "čl. 101",
+  "paragraph": 2,
+  "old": "od 6 mjeseci do 3 godine | 18\nod 3 do 5 godina | 20\nod 5 do 7 godina | 22\nod 7 do 10 godina | 23\nod 10 do 12 godina | 24\nod 12 do 15 godina | 25\nod 15 do 20 godina | 27\nod 20 do 25 godina | 29\npreko 25 godina | 30",
+  "new": "Od 6 mjeseci do 3 godine | 20\nOd 3 do 5 godina | 21\nOd 5 do 7 godina | 22\nOd 7 do 10 godina | 23\nOd 10 do 12 godina | 24\nOd 12 do 15 godina | 25\nOd 15 do 20 godina | 27\nOd 20 do 25 godina | 29\nPreko 25 godina | 30"
+ },
+ {
+  "op": "replace",
+  "by": "29/21 čl. 1",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "old": "Bolonjskog sustava studiranja, čin glavnog inspektora i najmanje tri godine rada u tom činu.",
+  "new": "Bolonjskog sustava studiranja i čin glavnog inspektora."
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 1",
+  "article": "čl. 122",
+  "paragraph": 1,
+  "old": "c) kada navrši 65 godina života i zakonom propisani mirovinski staž ili 40 godina mirovinskog staža",
+  "new": "c) kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina mirovinskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 2",
+  "article": "čl. 124",
+  "paragraph": 2,
+  "old": "c) Ministarstva u čijem sastavu je policijsko tijelo.",
+  "new": "c) Ministarstva u čijem sastavu je policijsko tijelo.\nd) osobe kojoj je prestao status policijskog službenika koji smatra da je oštećen osporavanom odlukom, poduzimanjem ili nepoduzimanjem radnje,\ne) osobe koja u skladu sa ovim zakonom ima pravo da podnese žalbu."
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 2",
+  "article": "čl. 124",
+  "paragraph": 5,
+  "old": "u roku od 20 dana",
+  "new": "u roku od 30 dana"
+ },
+ {
+  "op": "replace",
+  "by": "27/23 čl. 3",
+  "article": "čl. 125",
+  "paragraph": 3,
+  "old": "na mandat od dvije godine",
+  "new": "na mandat od četiri godine"
+ },
+ {
+  "op": "replace",
+  "by": "2/25 čl. 1",
+  "article": "čl. 77",
+  "paragraph": 2,
+  "old": "o pokretanju postupka za promaknuće.",
+  "new": "o pokretanju postupka za promaknuće, a nakon što prethodno zatraži i dobije pismenu suglasnost ministra.",
+  "words": "a nakon što prethodno zatraži i dobije pismenu suglasnost ministra."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/25 čl. 1",
+  "article": "čl. 77",
+  "paragraph": 3,
+  "expect": "3) Temeljem odluke",
+  "text": "3) Na temelju odluke iz stavka (2) ovog članka policijski komesar imenuje jedno ili više povjerenstava za promicanje sastavljeno od pet članova, koju čine:\na) tri policijska službenika koje imenuje policijski komesar, čiji su činovi jednaki ili viši od činova koji se zahtijevaju za radno mjesto za koje se kandidati razmatraju za promicanje, a imaju najmanje čin višeg inspektora;\nb) dva državna službenika zaposlena u Ministarstvu unutarnjih poslova Županije Zapadnohercegovačke, koji imaju najmanje poziciju stručnog savjetnika, a koji moraju biti predloženi od strane ministra."
+ }
+]

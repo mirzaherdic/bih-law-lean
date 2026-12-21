@@ -9872,7 +9872,7 @@ Found in MH-214. Situation: in 2027 a nurse resident in Široki Brijeg, who fini
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **74** · reference to a deleted provision: **16** · repeated word: **24**
+Total: broken reference to another act: **1** · broken internal reference: **75** · reference to a deleted provision: **16** · repeated word: **25**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -10057,6 +10057,18 @@ repeated word: 2
 
 - LINT-00067 (probable, repeated word) čl. 96: “godine godine”. 'godine godine' in čl. 96, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00067`
 - LINT-00068 (probable, repeated word) čl. 115: “i i”. 'i i' in čl. 115, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00068`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke
+
+broken internal reference: 1
+
+- LINT-00116 (probable, broken internal reference) čl. 133: “(članak 75. stavak 6.)” → čl. 75 st. 6. canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke čl. 75 has 4 paragraph(s) (numbered 1 to 4). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPolicijskimSluzbenicimaZupani.lint_00116`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima
+
+repeated word: 1
+
+- LINT-00117 (certain, repeated word) čl. 23: “na na”. 'na na' in čl. 23, the same word twice in a row. Checked: the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item 5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215). Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju
 

@@ -135,3 +135,26 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   Etički kodeks (entry `Dodatak`) is not a numbered article and has no norms. Further value keys: `consecutive_renewals_max`,
   `members_ministry`, `members_civil_society`, `imprisonment_months_min`, `increase_percent`, `months_worked` /
   `months_counted`, `age_years`, `service_years`, `salary_months`, `duration_months_min` / `_max`, `duration_months`.
+
+- Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215, the Zakon o unutarnjim poslovima 12/03
+  with 1/04, 16/08, 14/16, 15/21 and the Zakon o policijskim službenicima Županije Zapadnohercegovačke 8/07 … 2/25; Croatian) use
+  the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutarnjih poslova Županije Zapadnohercegovačke)`, `minister
+  (ministar unutarnjih poslova)`, `secretary of the Ministry (tajnik Ministarstva)`, `Police Administration (Uprava policije)` in
+  the interior law and `police body (policijsko tijelo: Uprava policije)` in the police law, `police commissioner (policijski
+  komesar / komesar policije)` (never renamed director), `head of the police body (rukovoditelj policijskog tijela)` (čl. 62a,
+  62b), `government (Vlada Županije)`, `Assembly (Skupština Županije)`, `Commission for Election and Appointment (Komisija za
+  izbor i imenovanje)`, `Independent Board (Nezavisni odbor)`, `Police Board (policijski odbor)`, `selection commission
+  (povjerenstvo za izbor)`, `promotion commission (povjerenstvo za promicanje)`, `disciplinary commission (stegovno
+  povjerenstvo)`, `internal control (unutarnja kontrola)`, `immediate superior (izravno nadređeni)`, `police officer
+  (policijski službenik)` with the MH-152 groups, `cadet (kadet)`, `candidate (kandidat)`, `candidate for police commissioner`,
+  `civil servant (državni službenik)`, `employee (namještenik)`, `trainee (pripravnik)`. The interior law numbers no paragraph
+  (`paragraphs_by_position`); the police law prints '1)', and where an amending law wrote '(N)' beside them the '1)' paragraphs
+  are `¶` units, cited on the article with a quote. Lists printed '1.' or with dashes, and lists coverage gives no `tač.` form
+  (police law čl. 94, 122: items of a paragraph labelled '1)'; interior law čl. 26 st. 2, which has no item 8), are one norm per
+  item on the paragraph, the item named in `action`. The tables of the police law (čl. 101 st. 2, leave days by years of service;
+  čl. 112 st. 3, fines by points; cells joined by ' | ') are one norm per row with the MH-152 and TK value keys. Provisions the
+  amending acts wrote carry 'as amended by' / 'inserted by' / 'replaced by' with the gazette number and the day of entry into
+  force (16/08: 11. 11. 2008; 14/16: 15. 7. 2016; 15/21: 8. 7. 2021; 16/07: 11. 12. 2007; 13/08: 13. 9. 2008; 17/08: 11. 12. 2008;
+  12/15: 30. 5. 2015; 4/18: 27. 3. 2018; 21/21: 18. 9. 2021; 29/21: 21. 12. 2021; 2/25: 31. 1. 2025); those of 27/23 say that the
+  text is the Government's bill as adopted (the gazette not read). Passive provisions name the body that acts with the condition
+  "the text names no actor". Further value keys: `deputies_total`, `service_months_min`, `leave_days`.
