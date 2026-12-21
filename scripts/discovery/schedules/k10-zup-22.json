@@ -1,0 +1,98 @@
+{
+  "act_dir": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+  "act": "Zakon o unutarnjim poslovima Kantona 10",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 11/23",
+  "version": "the corpus text of 11/23 as published (no amending act found to 10/25)",
+  "id": "k10-zup-22",
+  "module": "K10Zup22",
+  "title": "Kanton 10 Zakon o unutarnjim poslovima čl. 22: who performs the duty of the minister when the minister is prevented, by the length of the absence",
+  "situation": {
+    "name": "MinisterAbsence",
+    "doc": "The minister of internal affairs of Kanton 10 cannot perform the duty, by the length of the absence in calendar days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje spriječenosti ministra (dana)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 22 st. 1",
+        "quote": "U slučaju privremene spriječenosti ministra do 30 dana"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Substitute",
+    "doc": "who performs the duty of the minister",
+    "values": [
+      {
+        "ctor": "pomocnik",
+        "label": "dužnost ministra vrši pomoćnik ministra"
+      },
+      {
+        "ctor": "osobaVlade",
+        "label": "dužnost ministra vrši osoba koju imenuje Vlada"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every absence of the minister: čl. 22 is titled 'Zamjena ministra' and its two paragraphs together speak of the minister prevented for up to 30 days and for longer than 30 days",
+    "evidence": {
+      "article": "čl. 22",
+      "quote": "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršili svoju dužnost duže od 30 dana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 22 st. 1",
+      "norm": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10#cl-22-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "pomocnik",
+      "evidence": "U slučaju privremene spriječenosti ministra do 30 dana, dužnost ministra vrši pomoćnik ministra"
+    },
+    {
+      "cite": "čl. 22",
+      "norm": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10#cl-22",
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "osobaVlade",
+      "evidence": "Ukoliko ministar, zbog odsustva ili drugih stvarnih ili pravnih razloga, ne može vršili svoju dužnost duže od 30 dana, dužnost ministra vrši osoba koju imenuje Vlada"
+    }
+  ],
+  "readings": [
+    "The absence in calendar days ('30 dana'). 'do 30 dana' is up to and including 30 (le); 'duže od 30 dana' is above 30 (gt). St. 1 speaks of a temporary prevention, the second paragraph of absence or other factual or legal reasons; both are read as the minister's inability to perform the duty, so the measure is the same.",
+    "The second paragraph is printed '(.2)' (a misprinted '(2)'; meta.json) and is an entry of its own that coverage reads as 'čl. 22 ¶2'; run.py finds no paragraph '(2)', so the rule cites the article 'čl. 22', whose text holds the quote once. The text prints 'vršili' for 'vršiti'.",
+    "The outcome is the person who performs the duty; two different persons clash (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 22 st. 1",
+      "quote": "a kada se razmatraju materijali iz nadležnosti Ministarstva, na sjednicama Vlade prisustvuje pomoćnik ministra bez prava glasa",
+      "status": "unsupported",
+      "why": "the assistant minister's attendance at Government sessions without a vote: another conduct, with no threshold of its own"
+    },
+    {
+      "article": "čl. 22",
+      "quote": "dok ministar ne bude u stanju da ponovo preuzme dužnost ih dok se ne imenuje novi ministar",
+      "status": "unsupported",
+      "why": "the end of the substitution, an event, not a threshold"
+    }
+  ],
+  "known": []
+}

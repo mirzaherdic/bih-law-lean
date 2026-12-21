@@ -1,0 +1,328 @@
+{
+  "act_dir": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+  "act": "Zakon o policijskim službenicima Kantona 10",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 11/23",
+  "version": "the corpus text of 11/23 as published (no amending act found to 10/25)",
+  "id": "k10-zps-101",
+  "module": "K10Zps101",
+  "title": "Kanton 10 Zakon o policijskim službenicima čl. 101 st. 2 (table): a police officer's annual leave in working days by years of service (godine radnog staža), from 2 years",
+  "situation": {
+    "name": "AnnualLeave",
+    "doc": "A police officer's paid annual leave for a year (čl. 101 st. 1), by the officer's length of service in completed years, for the rows of the table of st. 2 from 'od 2 do 4 godine'."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "godine radnog staža",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 101 st. 2 row 2",
+        "quote": "od 2 do 4 godine 22"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeaveDays",
+    "doc": "the number of working days of paid annual leave the table of st. 2 gives",
+    "values": [
+      {
+        "ctor": "d22",
+        "label": "22"
+      },
+      {
+        "ctor": "d24",
+        "label": "24"
+      },
+      {
+        "ctor": "d25",
+        "label": "25"
+      },
+      {
+        "ctor": "d26",
+        "label": "26"
+      },
+      {
+        "ctor": "d27",
+        "label": "27"
+      },
+      {
+        "ctor": "d28",
+        "label": "28"
+      },
+      {
+        "ctor": "d29",
+        "label": "29"
+      },
+      {
+        "ctor": "d30",
+        "label": "30"
+      },
+      {
+        "ctor": "d32",
+        "label": "32"
+      },
+      {
+        "ctor": "d34",
+        "label": "34"
+      },
+      {
+        "ctor": "d36",
+        "label": "36"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        2
+      ]
+    ],
+    "doc": "every officer with at least two years of service: the table of st. 2 fixes the leave 'kako slijedi u tabeli' by years of service; its first row ('od 6 mjeseci do 2 godine', 20 days) counts months and years and is outside the grid, so the domain starts at 2 years, where the second row begins",
+    "evidence": {
+      "article": "čl. 101 st. 2",
+      "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli:"
+    }
+  },
+  "table_rows": [
+    {
+      "article": "čl. 101 st. 2",
+      "header": "Godine radnog staža Radni dani",
+      "rows": [
+        "od 6 mjeseci do 2 godine 20",
+        "od 2 do 4 godine 22",
+        "od 4 do 6 godina 24",
+        "od 6 do 8 godina 25",
+        "od 8 do 10 godina 26",
+        "od 10 do 12 godina 27",
+        "od 12 do 15 godina 28",
+        "od 15 do 18 godina 29",
+        "od 18 do 20 godina 30",
+        "od 20 do 23 godina 32",
+        "od 23 do 25 godina 34",
+        "preko 25 godina 36"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "cite": "čl. 101 st. 2 row 2",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          2
+        ],
+        [
+          "le",
+          "years",
+          4
+        ]
+      ],
+      "out": "d22",
+      "evidence": "od 2 do 4 godine 22"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 3",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          4
+        ],
+        [
+          "le",
+          "years",
+          6
+        ]
+      ],
+      "out": "d24",
+      "evidence": "od 4 do 6 godina 24"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 4",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          6
+        ],
+        [
+          "le",
+          "years",
+          8
+        ]
+      ],
+      "out": "d25",
+      "evidence": "od 6 do 8 godina 25"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 5",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          8
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d26",
+      "evidence": "od 8 do 10 godina 26"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 6",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.7",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d27",
+      "evidence": "od 10 do 12 godina 27"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 7",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.8",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d28",
+      "evidence": "od 12 do 15 godina 28"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 8",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.9",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          18
+        ]
+      ],
+      "out": "d29",
+      "evidence": "od 15 do 18 godina 29"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 9",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.10",
+      "when": [
+        [
+          "ge",
+          "years",
+          18
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d30",
+      "evidence": "od 18 do 20 godina 30"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 10",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.11",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          23
+        ]
+      ],
+      "out": "d32",
+      "evidence": "od 20 do 23 godina 32"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 11",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.12",
+      "when": [
+        [
+          "ge",
+          "years",
+          23
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d34",
+      "evidence": "od 23 do 25 godina 34"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 12",
+      "norm": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10#cl-101-2.13",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d36",
+      "evidence": "preko 25 godina 36"
+    }
+  ],
+  "readings": [
+    "Length of service (godine radnog staža) in completed years. 'od 2 do 4 godine' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (4, 6, 8, 10, 12, 15, 18, 20 and 23 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means.",
+    "'preko 25 godina' is above 25 (gt, MH-508); 'od 23 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only.",
+    "The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). St. 1 ('najmanje 20, a najviše 36 dana') bounds the table and agrees with every row.",
+    "The text layer gives the table as one run of cells (meta.json: 'come out of the text layer as one run of cells and are kept so'); the rows are declared in `table_rows` (header 'Godine radnog staža Radni dani', then each row's years and days), which run.py checks make up the run exactly (MH-234), and cited 'čl. 101 st. 2 row N'; a finding cites the paragraph 'čl. 101 st. 2' and quotes the row."
+  ],
+  "outside": [
+    {
+      "article": "čl. 101 st. 2 row 1",
+      "quote": "od 6 mjeseci do 2 godine 20",
+      "status": "unsupported",
+      "why": "the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 2 godine' and 'od 2', exactly two years falls in this row (20 days) and in the next (22 days), the same question as the shared ends the grid searches; named in the same finding, not apart"
+    },
+    {
+      "article": "čl. 101 st. 1",
+      "quote": "Policijski službenici imaju pravo na najmanje 20, a najviše 36 dana plaćenog godišnjeg odmora, ovisno od dužine radnog staža",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 36, so st. 1 and the table agree (read); the grid takes no bound on the outcome here"
+    }
+  ],
+  "known": []
+}

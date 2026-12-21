@@ -583,6 +583,40 @@ class Mh216(unittest.TestCase):
         self.assertTrue(run.validate(t))
 
 
+class Mh234(unittest.TestCase):
+    """MH-234: a table the text layer gave as one run of cells (the Kanton 10 police officers' leave table, čl. 101
+    st. 2) is cited by row through the rows its schedule declares (`table_rows`), which must make up the run exactly;
+    rows that do not, a table already printed as lines of cells, and a row cited without the declaration are refused
+    (negative controls)."""
+
+    ZPS = "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10"
+
+    def test_declared_rows(self):
+        s = schedule("k10-zps-101")
+        arts = run.articles(self.ZPS)
+        self.assertIsNone(run.locate(arts, "čl. 101 st. 2 row 2"))  # no lines of cells: nothing without the declaration
+        self.assertEqual(run.declare_table_rows(s, arts), [])
+        self.assertEqual(run.locate(arts, "čl. 101 st. 2 row 2"), "od 2 do 4 godine 22")
+        self.assertEqual(run.locate(arts, "čl. 101 st. 2 row 12"), "preko 25 godina 36")
+        self.assertIsNone(run.locate(arts, "čl. 101 st. 2 row 13"))
+        self.assertIsNone(run.locate(arts, "čl. 101 st. 1 row 1"))
+
+    def test_declaration_checked(self):
+        self.assertEqual(run.validate(schedule("k10-zps-101")), [])
+        t = copy.deepcopy(schedule("k10-zps-101"))
+        t["table_rows"][0]["rows"][1] = "od 2 do 5 godina 22"  # not the printed row
+        self.assertTrue(any("do not make up" in p for p in run.validate(t)))
+        t = copy.deepcopy(schedule("k10-zps-101"))
+        del t["table_rows"][0]["rows"][-1]  # a row left out
+        self.assertTrue(any("do not make up" in p for p in run.validate(t)))
+        t = copy.deepcopy(schedule("k10-zps-101"))
+        del t["table_rows"]  # rows cited without the declaration
+        self.assertTrue(run.validate(t))
+        z = copy.deepcopy(schedule("zzh-zps-101"))
+        z["table_rows"] = [{"article": "čl. 101 st. 2", "header": "Godine radnog iskustva | Radni dani", "rows": ["x"]}]
+        self.assertTrue(any("lines of cells" in p for p in run.validate(z)))
+
+
 class Mh647(unittest.TestCase):
     """MH-647: an item's text runs to the next item, `given` words and an item's outcome may come from the lead-in of
     its list, outcome spellings are matched as whole words, and 'st. N' of an article without numbered paragraphs is
