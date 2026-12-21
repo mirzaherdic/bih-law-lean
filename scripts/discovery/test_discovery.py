@@ -466,6 +466,32 @@ class Mh176(unittest.TestCase):
         self.assertTrue(any("canton_name" in p for p in run.validate(t)))
 
 
+class Mh230(unittest.TestCase):
+    """MH-230: failing subjects counted ('iz najviše dva predmeta', 'iz tri ili više predmeta', 'iz najviše jednog
+    nastavnog predmeta') and 'upućuju se' as a duty's words; each with a negative control."""
+
+    def test_subject_counts(self):
+        unit = "predmet"
+        def got(q):
+            return [(v, run.endpoint_at(q, p, unit)) for v, p in run.counted_amounts(q, unit)]
+        self.assertEqual(got("ocijenjen iz najviše dva predmeta ocjenom nedovoljan"), [(2, "le")])
+        self.assertEqual(got("negativnom ocjenom iz tri ili više predmeta, kao i"), [(3, "ge")])
+        self.assertEqual(got("iz najviše jednog nastavnog predmeta imaju ocjenu"), [(1, "le")])
+        self.assertEqual(got("iz najviše dva nastavna predmeta upućuju se"), [(2, "le")])
+        self.assertEqual(got("ima tri ocjene odličan"), [])  # not subjects
+        self.assertEqual(run.validate(schedule("k10-ss-83")), [])
+        t = copy.deepcopy(schedule("k10-ss-83"))
+        rule(t, "čl. 83 st. 4")["when"] = [["gt", "neg", 3]]  # the words say 'tri ili više' (ge)
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+
+    def test_uputiti_is_a_duty(self):
+        self.assertEqual(run.validate(schedule("k10-os-50")), [])
+        q = "Učenici predmetne nastave … upućuju se na popravni ispit."
+        self.assertEqual(run.check_stance({"stance": "duty", "stance_words": "upućuju se"}, q, "x"), [])
+        self.assertTrue(run.check_stance({"stance": "permission", "stance_words": "upućuju se"}, q, "x"))
+        self.assertTrue(run.check_stance({"stance": "duty", "stance_words": "na popravni"}, q, "x"))
+
+
 class Mh221(unittest.TestCase):
     """MH-221: students counted in the genitive plural ('za preko 100 studenata'), with a negative control."""
 

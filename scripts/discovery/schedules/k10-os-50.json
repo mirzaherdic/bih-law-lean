@@ -1,0 +1,165 @@
+{
+  "act_dir": "canton-10/zakon-o-osnovnom-skolstvu",
+  "act": "Zakon o osnovnom školstvu",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+  "version": "the corpus text of 12/04 with the Zakon o izmjenama i dopunama 12/08 applied (čl. 50 st. 1 as 12/08 widened it from I.–IV. to I.–V. razreda)",
+  "id": "k10-os-50",
+  "module": "K10Os50",
+  "title": "Kanton 10 Zakon o osnovnom školstvu čl. 50 st. 1 and čl. 51 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of subjects graded 'nedovoljan (1)' at the end of the teaching year",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A primary-school pupil at the end of the teaching year, by the grade band (class teaching I–V or subject teaching VI–IX) and the number of subjects graded 'nedovoljan (1)'."
+  },
+  "measures": [
+    {
+      "field": "neg",
+      "name": "broj nastavnih predmeta s ocjenom nedovoljan (1) na kraju nastavne godine",
+      "unit": "predmet",
+      "evidence": {
+        "article": "čl. 51 st. 1",
+        "quote": "imaju ocjenu nedovoljan (1) iz najviše dva nastavna predmeta"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "band",
+      "kind": "enum",
+      "type": "Band",
+      "name": "razredna (I.–V.) ili predmetna (VI.–IX.) nastava",
+      "evidence": {
+        "article": "čl. 34 st. 2",
+        "quote": "Za učenike od I. do V. razreda nastava se organizira kao razredna, a za učenike od VI. do IX. razreda kao predmetna."
+      },
+      "values": [
+        {
+          "ctor": "razredna",
+          "label": "od I. do V. razreda",
+          "evidence": {
+            "article": "čl. 34 st. 2",
+            "quote": "Za učenike od I. do V. razreda nastava se organizira kao razredna"
+          }
+        },
+        {
+          "ctor": "predmetna",
+          "label": "predmetna",
+          "evidence": {
+            "article": "čl. 34 st. 2",
+            "quote": "za učenike od VI. do IX. razreda kao predmetna"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "set",
+    "type": "YearEnd",
+    "doc": "what the end of the teaching year leads to for a pupil with a failing grade",
+    "universe": {
+      "reading": "the ways the act gives for a pupil with a failing grade at the end of the teaching year: moving up to the higher grade notwithstanding the grade (čl. 50 st. 1) or being sent to the make-up exam (čl. 51 st. 1); repeating follows the make-up exam (čl. 51 st. 2) or the absence of positive grades in every subject (čl. 48), which counts nothing, and is read outside the grid.",
+      "evidence": [
+        {
+          "article": "čl. 50 st. 1",
+          "quote": "u viši razred mogu prijeći i učenici od I. do V. razreda."
+        },
+        {
+          "article": "čl. 51 st. 1",
+          "quote": "upućuju se na popravni ispit"
+        }
+      ]
+    },
+    "values": [
+      {
+        "ctor": "prelazi",
+        "label": "u viši razred mogu prijeći",
+        "evidence": {
+          "article": "čl. 50 st. 1",
+          "quote": "u viši razred mogu prijeći i učenici od I. do V. razreda."
+        }
+      },
+      {
+        "ctor": "popravni",
+        "label": "upućuju se na popravni ispit",
+        "evidence": {
+          "article": "čl. 51 st. 1",
+          "quote": "upućuju se na popravni ispit"
+        }
+      }
+    ]
+  },
+  "no_domain_why": "čl. 50 and 51 name no domain of pupils they undertake to decide in full; a pupil of grades I.–V. with two or more failing grades does not move up under čl. 48 (positive grades in every subject), which counts nothing, so a gap search over the count would only find that pupil",
+  "rules": [
+    {
+      "cite": "čl. 50 st. 1",
+      "norm": "canton-10/zakon-o-osnovnom-skolstvu#cl-50-1",
+      "stance": "permission",
+      "stance_words": "mogu prijeći",
+      "given": [
+        ["band", "razredna", "od I. do V. razreda"]
+      ],
+      "when": [
+        ["le", "neg", 1]
+      ],
+      "out": {
+        "members": [
+          ["prelazi", "u viši razred mogu prijeći"]
+        ]
+      },
+      "evidence": "Iznimno od odredbe članka 46. ovog Zakona u viši razred mogu prijeći i učenici od I. do V. razreda. koji na kraju nastavne godine iz najviše jednog nastavnog predmeta imaju ocjenu nedovoljan (1)."
+    },
+    {
+      "cite": "čl. 51 st. 1",
+      "norm": "canton-10/zakon-o-osnovnom-skolstvu#cl-51-1",
+      "stance": "duty",
+      "stance_words": "upućuju se",
+      "given": [
+        ["band", "predmetna", "Učenici predmetne nastave"]
+      ],
+      "when": [
+        ["le", "neg", 2]
+      ],
+      "out": {
+        "members": [
+          ["popravni", "upućuju se na popravni ispit"]
+        ]
+      },
+      "evidence": "Učenici predmetne nastave koji na kraju nastavne godine imaju ocjenu nedovoljan (1) iz najviše dva nastavna predmeta upućuju se na popravni ispit."
+    }
+  ],
+  "readings": [
+    "Measure: the number of subjects graded 'nedovoljan (1)' at the end of the teaching year, a whole count. 'iz najviše jednog nastavnog predmeta' is at most one (le 1), 'iz najviše dva nastavna predmeta' at most two (le 2). Both presuppose at least one failing grade; at the point 0 the grid applies them, which is read as the pupil with positive grades in every subject who moves up under čl. 48.",
+    "Grade bands: čl. 34 st. 2 makes grades I.–V. class teaching and VI.–IX. subject teaching; čl. 50 st. 1 names 'od I. do V. razreda' (12/08 widened it from I.–IV.), čl. 51 st. 1 'Učenici predmetne nastave'. Grade I is graded descriptively (čl. 45 st. 1) and cannot repeat (čl. 50 st. 2); it stays in the class-teaching band, as čl. 50 st. 1 names it.",
+    "'Iznimno od odredbe članka 46.' in čl. 50 st. 1 is read as the exception to the positive-grades rule of čl. 48 (the 12/04 numbering of the cross-reference is mechanical, not searched here). Čl. 50 st. 1 is a permission ('mogu prijeći', decided by the teachers' council, st. 3); čl. 51 st. 1 a duty ('upućuju se'). A permission clashes with a duty where it allows a conduct the duty does not make lawful."
+  ],
+  "outside": [
+    {
+      "article": "čl. 48",
+      "quote": "Učenici koji na kraju školske godine imaju pozitivne ocjene iz svakog nastavnog predmeta prelaze u viši razred.",
+      "status": "unsupported",
+      "why": "no count is written (positive grades in every subject); read: it is the case of no failing grade, which neither rule of the grid governs once their presupposition is read"
+    },
+    {
+      "article": "čl. 50 st. 5",
+      "quote": "Učenici od I. do V. razreda s teškoćama u razvoju ne ponavljaju razred",
+      "status": "unsupported",
+      "why": "pupils with developmental difficulties on an adapted programme, a condition the grid does not count; within the class-teaching band it gives moving up, the outcome čl. 50 st. 1 permits"
+    },
+    {
+      "article": "čl. 51 st. 2",
+      "quote": "Učenici koji ne pristupe polaganju popravnog ispita ili ne polože popravni ispit ponavljaju razred.",
+      "status": "unsupported",
+      "why": "the result of the make-up exam is not a count; it follows st. 1"
+    },
+    {
+      "article": "čl. 51 st. 5",
+      "quote": "Učenik završenog razreda koji na kraju nastavne godine ima ocjenu nedovoljan (1) iz jednog predmeta može polagati popravni ispit nakon proteka 15 dana od dana kada mu je priopćen opći uspjeh.",
+      "status": "unsupported",
+      "why": "a date counted from the notice of general success (a computed date) for a pupil of the final grade; within the subject-teaching band it gives the make-up exam, the outcome of st. 1"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -184579,6 +184579,127 @@
       ]
     }
   },
+  "k10-os-50": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c51_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c50_1 c51_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c51_1 c50_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "k10-ss-83": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c83_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c83_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c83_1 c83_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c83_4 c83_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
   "k10-zps-101": {
     "text": {
       "overlaps": [

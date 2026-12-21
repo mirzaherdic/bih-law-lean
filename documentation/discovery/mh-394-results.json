@@ -5589,6 +5589,104 @@
       "known": []
     },
     {
+      "id": "k10-os-50",
+      "title": "Kanton 10 Zakon o osnovnom školstvu čl. 50 st. 1 and čl. 51 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of subjects graded 'nedovoljan (1)' at the end of the teaching year",
+      "module": "BihLaw.Discovery.K10Os50",
+      "rules": 2,
+      "features": [
+        {
+          "field": "band",
+          "kind": "enum",
+          "values": [
+            "razredna",
+            "predmetna"
+          ],
+          "article": "čl. 34 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "stances": {
+        "čl. 50 st. 1": "permission",
+        "čl. 51 st. 1": "duty"
+      },
+      "widenings": [],
+      "outside": [
+        {
+          "article": "čl. 48",
+          "status": "unsupported",
+          "why": "no count is written (positive grades in every subject); read: it is the case of no failing grade, which neither rule of the grid governs once their presupposition is read"
+        },
+        {
+          "article": "čl. 50 st. 5",
+          "status": "unsupported",
+          "why": "pupils with developmental difficulties on an adapted programme, a condition the grid does not count; within the class-teaching band it gives moving up, the outcome čl. 50 st. 1 permits"
+        },
+        {
+          "article": "čl. 51 st. 2",
+          "status": "unsupported",
+          "why": "the result of the make-up exam is not a count; it follows st. 1"
+        },
+        {
+          "article": "čl. 51 st. 5",
+          "status": "unsupported",
+          "why": "a date counted from the notice of general success (a computed date) for a pupil of the final grade; within the subject-teaching band it gives the make-up exam, the outcome of st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "k10-ss-83",
+      "title": "Kanton 10 Zakon o srednjem školstvu čl. 83 st. 1 and 4: make-up exam or no enrolment in the higher grade, by the number of subjects graded 'nedovoljan' at the end of the teaching year",
+      "module": "BihLaw.Discovery.K10Ss83",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 83 st. 4",
+          "status": "unsupported",
+          "why": "the second limb: the result of the make-up exam is not a count; it follows st. 1"
+        },
+        {
+          "article": "čl. 83 st. 5",
+          "status": "unsupported",
+          "why": "the loss of regular status is not a count of failing grades; read in the record (secondary leads file, section 4)"
+        },
+        {
+          "article": "čl. 84 st. 2",
+          "status": "unsupported",
+          "why": "how many times a pupil has repeated, another measure (a limit on repeating), read in the record"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-zps-101",
       "title": "Kanton 10 Zakon o policijskim službenicima čl. 101 st. 2 (table): a police officer's annual leave in working days by years of service (godine radnog staža), from 2 years",
       "module": "BihLaw.Discovery.K10Zps101",
