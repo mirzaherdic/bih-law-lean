@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-21 · MH-236 · Kanton 10 spatial planning and construction candidate search (ZPU 12/14, ZG 3/16 against the FBiH planning law and ZUP): BIH-0897 to BIH-0902 (building ban of three years, detailed-plan amendment after three years, shortened amendment procedure, professional exam, cadastral extract with the location-permit request, self-supervising investor); schedules k10-zg-20 and k10-zg-41; record mh-236; certify batches MH-837, MH-838
 - 2026-12-21 · MH-235 · Ingested and extracted the Kanton 10 spatial planning and construction laws (Zakon o prostornom uređenju 12/14, Zakon o građenju 3/16, both as published; scripts/corpus/hbz_spatial.py); 1409 norms (745 + 664), every paragraph and item linked; 1 lint entry (LINT-00132)
 - 2026-12-21 · MH-234 · Kanton 10 internal affairs candidate search (ZUP and ZPS 11/23): 7 candidates BIH-0890 to BIH-0896 (leave table from k10-zps-101, vessel firearm, pension, eight-day appeal, police board appointments, two sanction-table collisions); schedules k10-zps-101, k10-zup-22, k10-zup-36; run.py reads one-run tables through declared table_rows; record mh-234; certify MH-833, MH-834; part 2 MH-832 after MH-828
 - 2026-12-21 · MH-232 · Kanton 10 health care candidate search: 13 candidates (BIH-0875–0887) in the Zakon o zdravstvenoj zaštiti 11/05, 10/22, within the act and against the FBiH Zakon o zdravstvenoj zaštiti; record mh-232, leads mh-232-hbz-health; certify batches MH-829–831

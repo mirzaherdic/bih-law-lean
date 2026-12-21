@@ -1,0 +1,200 @@
+{
+ "issue": "MH-236",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton 10 Zakon o prostornom uređenju (12/14) and Zakon o građenju (3/16) within each act, against each other and against the FBiH Zakon o prostornom planiranju i korištenju zemljišta (2/06 … 72/24), Zakon o upravnom postupku and the state Zakon o javnim nabavkama",
+ "date": "2026-12-21",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-prostornom-uredjenju",
+   "fingerprint": "8fca3c575a8653381afa236363401a98d814ace1fb2699b82874bfd866af2fa9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-gradjenju",
+   "fingerprint": "cdb04db4065643b318107b15c55eabe5e3455ba9cb135364ded936b46e802ab4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "both acts whole: ZPU čl. 1–116 and ZG čl. 1–101; subjects (ZPU čl. 1, ZG čl. 1), definitions (ZPU čl. 2, ZG čl. 2) and transitional and final provisions (ZPU čl. 110–116, ZG čl. 94–101) read first",
+     "ZPU čl. 11–58 against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 1, 6–33, 116a and the state Zakon o javnim nabavkama as ZPU čl. 39 st. 2 cites it",
+     "ZPU čl. 59–109 and ZG čl. 40–93 against FBiH čl. 34 and FBiH Zakon o upravnom postupku čl. 1, 2, 11, 12, 14, 158, 260–261",
+     "ZG čl. 19–39 against FBiH čl. 30; the two acts against each other wherever they cross-refer (ZPU čl. 59–96, 101–107 against ZG čl. 2, 40–56, 76–86)"
+    ],
+    "findings": [
+     "BIH-0897",
+     "BIH-0898",
+     "BIH-0899",
+     "BIH-0900",
+     "BIH-0901"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "whole_act": true,
+    "note": "Every article read in this session pairwise for norms whose situations overlap, against the other act and against the federal provisions that bind the canton; every lead reread against the articles. Five candidates by reading: the building ban of up to three years (ZPU čl. 36 st. 4 vs FBiH čl. 23 st. 4, BIH-0897, twin of BIH-0767/0813), the amendment of a detailed plan after three years (ZPU čl. 30 st. 3 vs FBiH čl. 22 st. 4, five years, BIH-0898, a new shape), the shortened amendment procedure (ZPU čl. 44 st. 2–3 vs FBiH čl. 23 st. 5, 29 st. 3, BIH-0899, twin of BIH-0722/0768/0849), the professional exam without the federal exemption (ZG čl. 21, 22, 23, 24, 26, ZPU čl. 14 vs FBiH čl. 30 st. 3, BIH-0900) and the cadastral extract the applicant for a location permit or information must supply (ZPU čl. 65 st. 1 tač. c, st. 2, čl. 80 st. 2 tač. a vs ZUP čl. 158 st. 4, BIH-0901, twin of BIH-0852). BIH-0902 was found by schedule k10-zg-20 (finite_case) and reread. The leads weighed and dropped (the kiosk pair decided by čl. 40 st. 1, the Zavod as plan maker, the narrower plan, public debates, appeals, annulment by right of supervision, the commission of ZG čl. 63 st. 8 as special rule, the building-permit request's geodetic base, mechanical references) and the twin-shape table are in the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZG čl. 20 st. 2, 4 and 9: who supervises the building, by whether the investor is a natural person building an individual residential building for own needs with the qualifications of st. 9 and whether the investor is also designer and contractor (schedule k10-zg-20, 4 feature assignments)"
+    ],
+    "findings": [
+     "BIH-0902"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zg-20.json",
+     "BihLaw/Discovery/K10Zg20.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-zg-41 k10-zg-20"
+    ],
+    "acts": [
+     "canton-10/zakon-o-gradjenju"
+    ],
+    "note": "Fresh Lean search over every assignment. čl. 20 st. 2 collides with st. 9 at assignment 2, settled (st. 9 strictly narrower); st. 4 collides with st. 9 at assignment 3 (both features true), verdict genuine, crossing conditions. Reread: neither paragraph names the other; the purpose reading that st. 9 assumes another builder is not in the text: BIH-0902, the doubt written. Penal čl. 88 st. 2 and the qualification of čl. 23 st. 9 are outside."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZG čl. 41 st. 1 tač. k with st. 2, čl. 52 st. 1 and čl. 40 st. 1: whether a montage object or kiosk is set up on a location permit or information without a building permit or only on a building permit for temporary buildings, by whether it is up to 20 m2 and whether it is a temporary object of čl. 2 tač. 5 (schedule k10-zg-41, 4 feature assignments, with the noexc variant)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zg-41.json",
+     "BihLaw/Discovery/K10Zg41.lean",
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-zg-41 k10-zg-20"
+    ],
+    "acts": [
+     "canton-10/zakon-o-gradjenju"
+    ],
+    "note": "Fresh Lean search over every assignment: with the exception of čl. 40 st. 1 ('osim u slučajevima iz članka 41.', read as excepting the čl. 41 cases from every building permit, the temporary one included) no collision; the noexc variant collides at assignment 3 and the module proves the pair apart with the exception (apart_c41_1_k_c52_1). Reread: čl. 52 st. 1 says which permit is issued ('izdaje se'), with no 'samo na temelju' as in the ŽZH, TK, BPK and Posavski twins (BIH-0815, 0693, 0750, 0653), and no offence or inspection measure reaches a čl. 41 object on its location permit; the exception reading holds. No candidate."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPU čl. 66 st. 2–3 with čl. 79 (Ministry or municipal service by territory, significance, environmental effect and heritage), ZG čl. 43 st. 1–3, čl. 78 st. 2–3 (which body or inspector)",
+     "ZG čl. 41 st. 1 items a)–n), čl. 51, 61 st. 3, 84 (which works need a building, location or use permit)",
+     "ZPU čl. 69, 82, 105 and ZG čl. 47, 69, 85 (appeal routes by authority); ZG čl. 63 st. 6–9 (commission by kind of building)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "note": "Category-shaped but not taken by a schedule here: ZPU čl. 66 st. 2 mixes territory, a Government list and open terms ('u znatnoj mjeri'); the permit lists of ZG čl. 41 sort works by m2, m3 and kinds; appeal routes and commission rules are one rule per kind of body or building with a residual rule. Read instead (leads file): one body or route for each case, and the commission of čl. 63 st. 8 as the special rule. Not searched by a tool, so nothing is said here about a defect."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "areas, heights, volumes and shares: ZG čl. 2 tač. 12 (70%), 14 (50%), 21 (50%), 25–26 (400 m2), 27.3, 27.5, 27.6 (1,5, 1,40, 0,60 m), čl. 15 (3%, 0,30 m), čl. 37 st. 7 and 63 st. 8 (750 m2, 6 m), čl. 41 st. 1 (0,8 m, 30 m2, 10 m3, 24 m2 and 4 m, 30 m3, 20 m2, 12 m2); ZPU čl. 20 st. 2 (2000 ha), čl. 74 st. 2 (2 m2), čl. 90 st. 2 (1 m)",
+     "fine ranges 'od … do … KM' of ZPU čl. 108–109 and ZG čl. 87–93",
+     "cross-order periods: ZPU čl. 36 st. 4 (three years) vs FBiH čl. 23 st. 4 (two years); ZPU čl. 30 st. 3 (three years) vs FBiH čl. 22 st. 4 (five years); ZPU čl. 42 st. 4 (days) vs FBiH čl. 29 st. 3 (months)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "note": "m, m2, m3, ha and percentages are not units run.py takes and units are never converted (the 20 m2 bound entered k10-zg-41 as a yes/no feature); a fine 'od X do Y KM' is a range with a floor, while a bound outcome takes only a ceiling; a schedule holds one act and legal order, so the cantonal periods cannot be set against the federal ones on one grid. Read by hand: the period pairs gave BIH-0897 and BIH-0898; the public debates are a ceiling in days against a ceiling in months (leads file); overlapping offences of one person carry intersecting ranges. Not searched by a tool, so nothing is said here about a defect."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the rest of both acts"
+    ],
+    "note": "Apart from the provisions above, no two rules of one act sort cases on one measure against constant thresholds: counts and dates are the single condition or the outcome of one rule (deadlines and durations: ZPU čl. 21 st. 1, 23 st. 1, 30 st. 3, 38 st. 1, 3–4, 42 st. 2, 8, 10–11, 45 st. 3, 65 st. 2, 74 st. 3, 75, 77, 82 st. 1, 85, 99 st. 1, 105 st. 3, 6, 110, 111 st. 1; ZG čl. 10 st. 3, 20 st. 5, 8, 47 st. 2, 6, 52 st. 3, 53 st. 2, 55, 57, 63 st. 1, 4, 13, 67 st. 4, 72, 85 st. 3, 6–7, 86 st. 5, 95, 96, 97), and experience floors are conditions of single permissions (ZG čl. 20 st. 9, 21 st. 2, 10–11, 22 st. 2, 7, 23 st. 2, 9, 24 st. 2, 63 st. 6, 8); ZG čl. 10 st. 2 (ten flats, one in twenty) and čl. 2 tač. 20, 25 (more than three, at most three units) are one rule and two definitions of different objects. ZPU čl. 30 st. 3 against čl. 45 st. 3 are an adoption and an initiative (compatible)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every cross-reference of both acts (ZPU čl. 18, 23, 27, 37, 41, 42, 62, 65, 67, 68, 70, 74, 78, 79, 103, 104, 107–114; ZG čl. 10, 21, 22, 24, 34, 40, 41, 43, 45, 49, 61–64, 69, 71, 72, 74, 78, 81–85, 87–93, 97) and the penal references",
+     "every condition joined by 'i' / 'ili' or by a relative clause (ZPU čl. 8 tač. d, 39 st. 2, 46 st. 2, 51, 52, 59 st. 2, 62 st. 1–3, 64 st. 3, 66 st. 2, 74 st. 6–8, 77 st. 3, 79, 85 st. 3, 88 st. 3, 113; ZG čl. 20 st. 9, 21 st. 11, 37 st. 7, 41 st. 1, 42, 51 st. 2, 63 st. 8, 82 st. 1, 84)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "note": "Read for conditions that can never hold together and references that leave a rule without a case. None: the misnumbered references MH-235 kept as printed (ZPU čl. 27 st. 1, 37 st. 5, 68 st. 3, 6; ZG čl. 10 st. 6, 74 st. 2–3, 88) still name an object (mechanical, not defects); ZPU čl. 61 st. 1 (conservation listed and excepted) is decided by the exception; the exception of ZPU čl. 39 st. 2 (the Zavod as holder of preparation) can hold by agreement under čl. 37 st. 4, and an exception with few cases does not make its rule dead; ZPU čl. 77 st. 3 and 85 st. 3 (extended after the period) and ZG čl. 82 st. 1 tač. a (no building permit and the location permit refused) can hold."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "time limits: ZPU čl. 38 st. 1, 3, 42 st. 2, 8, 10–11, 65 st. 2, 75, 82 st. 1, 99 st. 1, 110 st. 1, 5, 111 st. 1; ZG čl. 10 st. 3, 20 st. 5–6, 8, 47 st. 2, 53 st. 2, 57, 63 st. 1, 4, 13, 85 st. 3, 95, 96, 97",
+     "documents to be enclosed or kept: ZPU čl. 65, 80; ZG čl. 36 st. 4, 44, 45, 50 st. 3, 60, 62, 64, 74 st. 3, 75 st. 3",
+     "duties that presuppose another act: ZG čl. 44 st. 2 (audit report) with čl. 33 st. 3 tač. k and 37 st. 7; ZG čl. 59 st. 9 with ZPU čl. 74 st. 5; ZG čl. 63 st. 4 with čl. 62"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "note": "Read for duties some situation in their scope cannot meet. None found: the audit report listed for every building-permit request can be had by a voluntary audit where none is required (BIH-0549 logic); the periods counted from the entry into force or adoption (ZG čl. 10 st. 3 to 17. 5. 2018; čl. 95 six months from adoption on 29. 2. 2016, after the entry into force on 17. 5. 2016; ZPU čl. 110) ran forward, not the BIH-0440/0569 shape; the commission decision of ZG čl. 63 st. 4 follows the complete request of čl. 62; the documents asked can be obtained before the request (the cadastral extract's clash with ZUP is BIH-0901, a duty_conflict)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZG čl. 2 tač. 1–35; ZPU čl. 2 tač. 1–27, čl. 10 st. 1–2, 60 st. 2, 61 st. 1, 73, 74 st. 1–2, 87 st. 3"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-gradjenju corpus/canton-10/zakon-o-prostornom-uredjenju"
+    ],
+    "whole_act": true,
+    "note": "52 definitions (24 ZG, 28 ZPU), 21 aliases, one circle, one same-scope pair. Circle C1: 'Ministarstvo' (ZG čl. 2 tač. 34) names the ministry by its title: harmless. Pair 'višestambena' (ZG čl. 2 tač. 20, 21): two terms the tool truncates, the second defined through the first; harmless. Weighed by reading: 'izvođenje drugih zahvata u prostoru' defined twice in ZPU (čl. 2 tač. 15 and čl. 60 second st. 2) with the same words, examples added in the first: one meaning; 'privremena građevina' (ZPU čl. 74 st. 1, site buildings, with 'privremena namjena' for kiosks in st. 2) and ZG čl. 2 tač. 5 (kiosks included): two acts, two scopes; 'građevinska crta' (ZPU čl. 2 tač. 18, čl. 73 st. 4) and 'uređeno građevinsko zemljište' (čl. 2 tač. 11, čl. 87 st. 3): the same meaning; 'plan parcelacije' (čl. 2 tač. 7, čl. 34 st. 1–2): compatible characterisations. Satisfiable and determined; no defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "domains ZPU čl. 1 (principles, organisation, documents, their making and adoption, implementation, supervision, penalties) and ZG čl. 1 (properties, participants, design, building permit, site, use permit, use, maintenance, removal, supervision, sanctions)",
+     "ZPU čl. 16–34, 36–37 (who adopts and prepares each document), čl. 62–86 (location permit and information), čl. 101–107; ZG čl. 40–56 (building permit and its exemptions), čl. 61–72 (use permit), čl. 75–86 (removal, inspection), čl. 94–98"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "note": "Read for a case of the express domain no norm gives an outcome for. None recorded: every document has its adopting body and holder of preparation (ZPU čl. 21–34, 37, the parcellation plan by the body the Government or council names, čl. 34 st. 9); every location permit or information and building permit has a body (ZPU čl. 66 st. 3 and ZG čl. 43 st. 1 as residual rules); every building has an inspector (ZG čl. 78 st. 3 residual); a building without a building permit whose investor never asked for a location permit gets the suspension and closure of ZG čl. 81 (an outcome, though no removal under čl. 82 st. 1 tač. a); pending procedures fall under ZPU čl. 112 and ZG čl. 94."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPU 12/14 (in force 2. 8. 2014) and ZG 3/16 (in force 17. 5. 2016), each as published with no amending act; ZPU čl. 110–116 and ZG čl. 94–101 (bodies, bylaws, plans and procedures under the earlier laws, repeal of the laws 14/98)",
+     "the federal texts in force: FBiH Zakon o prostornom planiranju i korištenju zemljišta (2/06 … 72/24) and ZUP (2/98, 48/99, 61/22)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-236-k10-spatial-planning.md"
+    ],
+    "note": "Read for norms that may not govern at the same time. The pairs of the findings govern together today: BIH-0897, 0898, 0899 set ZPU 12/14 text against the FBiH law in force; BIH-0900 ZG 3/16 and ZPU 12/14 text against FBiH čl. 30; BIH-0901 ZPU 12/14 text against ZUP čl. 14 and 158 as 61/22 wrote them (in force since 2022, the later text); BIH-0902 is 3/16 text on both sides. Whether FBiH čl. 22 st. 4 was in force when 12/14 was adopted was not checked (BIH-0898, written there); both govern now. ZPU čl. 113 applies čl. 77 st. 3 to permits extended under the law 14/98 (not in corpus/); ZPU čl. 61 st. 2 refers to the cantonal construction law, now ZG 3/16. Neither act has a validity block in meta.json, so no generated validity module was used."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No several duties on parts of one whole: the technical inspection commission of ZG čl. 63 st. 5–8 (one member per kind of works, each a qualified engineer; two for small buildings), the plan council of ZPU čl. 37 st. 6 and the expert commission of ZPU čl. 62 st. 3 each have one composition rule, with no shares or quotas to sum."
+   }
+  ]
+ }
+}

@@ -51216,5 +51216,470 @@
     "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search), by reading the sanction table against the cumulative rule; the Kanton 10 counterpart of BIH-0859 (Sarajevo) and the companion of BIH-0895. Text: čl. 109 st. 2, 114 and 119 of 11/23 as published. Addressee: the disciplinary commission (čl. 111 st. 2, 112) and the police board on appeal (čl. 115). Čl. 114 st. 3 sets the fine or termination for a severe breach by its points ('od 5 do 9' …, a table printed as one run of cells), and st. 5 makes the breach with the most points decide the single sanction for several breaches of one event: the rows count the points of the breach being decided, not past ones. For 5 to 9 points the heaviest sanction is a 15% cut of the basic salary for three months; termination appears only as the maximum for 25 points or more. Čl. 114 st. 7: termination 'obvezno se izriče' when the officer collects 60 or more points for the breach in question and his earlier breaches of the past five years. Witness: an officer fined twice within five years for breaches of čl. 109 st. 1 tač. n)–u) (25 points each, mitigating circumstances found, so st. 6 did not apply; fines under the top row) and earlier for a breach of tač. b) (5 points), whose sanctions are not yet erased (čl. 119 st. 8: five years without a new breach); he now commits a breach of tač. a) (5 points): 25 + 25 + 5 + 5 = 60. St. 7 requires termination; the row for 5–9 points caps the sanction at a fine. No sanction honours both. The same holds for a new breach of 10, 15 or 20 points, whose rows' maxima are fines. Priority: one act and one article of one date; st. 7 (60 points over five years, any current breach) and the row for 5–9 points (any breach of 5–9 points) cross, neither is the special rule, and no clause orders them. Doubt: a reader may take st. 7 as an exception to the table ('obvezno'), or count the past points into the row of st. 3 (as the ŽZH, Posavski and Tuzlanski laws add a fifth of the past points, BIH-0811, BIH-0602, BIH-0686); the Kanton 10 text adds no past points to the rows. Whether 'ranije povrede' counts the points of sanctions already erased is a further question that does not arise in the witness. Severity medium: dismissal against a fine.",
     "found_in": "MH-234",
     "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0897",
+    "title": "Building ban adopted with the decision to make a detailed plan in Kanton 10: applies until the plan is adopted, at most three years from the decision (Kanton 10 Zakon o prostornom uređenju čl. 36 st. 4, with čl. 8 tač. d) vs a building ban applies until the planning document is adopted, at most two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 36 st. 4",
+        "quote": "Odluka o zabrani građenja primjenjuje se do donošenja detaljnog plana uređenja, a najdulje tri godine od dana donošenja odluke o pristupanju izradi detaljnoga plana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 23 st. 4",
+        "quote": "Donošenjem odluke o pristupanju izradi planskog dokumenta zakonodavna tijela iz stava 1. ovog člana, po potrebi, donose i odluku o zabrani građenja na prostoru ili dijelu prostora za koji se plan izrađuje. Odluka o zabrani građenja primjenjuje se do donošenja planskog dokumenta a najduže u trajanju od dvije godine."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 8 tač. d",
+        "quote": "Na tim područjima ne dopušta se nikakva izgradnja građevina i uređaja"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 36 st. 1",
+        "quote": "Prije pristupanja izradi ili izmjeni dokumenta prostornog uređenja Skupština Županije, odnosno općinsko vijeće donosi odluku o pristupanju izradi ili izmjeni dokumenta prostornog uređenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 23 st. 1",
+        "quote": "Odluku o pristupanju izradi planskog dokumenta donosi Parlament, zakonodavno tijelo kantona ili općinsko vijeće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 7 tač. 7",
+        "quote": "Obavezno je donošenje sljedećih planskih dokumenata: … za područja za koja je takva obaveza utvrđena planom šireg područja - regulacioni plan, urbanistički projekt i zoning plan."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-236 (comparison of the Kanton 10 Zakon o prostornom uređenju with the FBiH framework law); the twin of BIH-0767 (SBK) and BIH-0813 (ŽZH). Situation: a municipal council in Kanton 10 (say Livno) adopts the decision to make a regulation plan and, with it, a decision banning building in the plan's area (čl. 36 st. (4): 'Donošenjem odluke o pristupanju izradi detaljnoga plana prostornog uređenja, organ mjerodavan za njegovo donošenje donosi, po potrebi, i odluku o zabrani građenja'); two years and a month later the plan is not adopted and an owner asks for a location permit for a new house in the area. Under čl. 36 st. (4) the ban still applies until three years from the decision to make the plan, and in the area 'ne dopušta se nikakva izgradnja građevina i uređaja' (čl. 8 tač. d)); under FBiH čl. 23 st. 4, which ties the ban to the same moment and binds the cantonal legislature and the municipal council (st. 1), the ban applies 'najduže u trajanju od dvije godine' and has ceased. The cantonal law lets the ban run into the third year; the federal law forbids a ban beyond two years. Detailed plans are planning documents of the FBiH law (čl. 7 tač. 7). Priority: two legal orders, no clause of either yields; the federal framework law may prevail in the shared competence, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne, as in BIH-0722 and BIH-0767); FBiH čl. 116a obliges the cantons to align their laws. Doubts, as in BIH-0767: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), though čl. 23 names the cantonal legislature and the municipal council; (2) the cantonal period runs 'od dana donošenja odluke o pristupanju izradi', the federal one as the ban's duration; both decisions are adopted together under both laws, so the clash covers at least the third year; (3) the ban is adopted 'po potrebi' and a council may limit its own ban to two years, but čl. 36 st. (4) fixes its duration by law. čl. 8 tač. d) names a building-ban regime also for areas of significance for future development 'određena odlukom', with no time limit; this finding rests on the ban adopted with a detailed plan. Severity medium: it decides whether owners may build in the third year of a plan's making. Texts: corpus/canton-10/zakon-o-prostornom-uredjenju (Narodne novine Hercegbosanske županije 12/14, in force 2. 8. 2014) and corpus/canton-10/zakon-o-gradjenju (3/16, in force 17. 5. 2016), both as published (no amending act found; MH-235); FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501).",
+    "found_in": "MH-236",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0898",
+    "title": "Amendment of a detailed planning document in Kanton 10: may be adopted from three years after the plan's adoption (Kanton 10 Zakon o prostornom uređenju čl. 30 st. 3) vs may be adopted at the earliest five years after the plan's adoption (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 22 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 30 st. 3",
+        "quote": "Izmjena detaljnog plana prostornog uređenja može se donijeti najranije tri godina nakon donošenja detaljnog plana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 22 st. 4",
+        "quote": "Izmjena detaljnog plana uređenja može se donijeti najranije pet godina nakon donošenja detaljnog plana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 22 st. 5",
+        "quote": "Sredstva potrebna za pripremu, izradu i praćenje provođenja detaljnih planova osiguravaju se iz budžeta Federacije za područja od značaja za Federaciju, iz budžeta kantona kada je obaveza njihovog donošenja utvrđena planskim dokumentom šireg područja kojeg donosi kanton"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 45 st. 3",
+        "quote": "Najraniji rok za pokretanje inicijative za izmjenu planskog dokumenta je tri godine od dana stupanja na snagu tog planskog dokumenta."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 36 st. 1",
+        "quote": "Prije pristupanja izradi ili izmjeni dokumenta prostornog uređenja Skupština Županije, odnosno općinsko vijeće donosi odluku o pristupanju izradi ili izmjeni dokumenta prostornog uređenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-236 by reading (comparison of the Kanton 10 Zakon o prostornom uređenju with the FBiH framework law). A new shape: no other canton's act in corpus/ sets a period for the adoption of an amendment (the USK, TK, ZDK, BPK and SBK acts set one for the initiative only, which MH-155 to MH-200 found compatible with FBiH čl. 22 st. 4, since an initiative is not the adoption). Situation: a municipal council in Kanton 10 adopted a regulation plan in 2021; in 2025, four years later, it adopts an amendment of the plan for one block, after a decision to amend it (čl. 36 st. (1)). čl. 30 st. (3) lets an amendment of a detailed plan be adopted 'najranije tri godina nakon donošenja detaljnog plana', and čl. 45 st. (3) lets the initiative start three years after the plan's entry into force; FBiH čl. 22 st. 4 says an amendment of a detailed plan 'može se donijeti najranije pet godina nakon donošenja detaljnog plana'. Between three and five years the cantonal law allows the adoption and the federal law forbids it. The cantonal period is a permission from the third year on (a contrario of 'najranije', read with the council's power to amend its plans, čl. 36 st. (1), čl. 44); written in the norms' terms, the council may adopt the amendment under čl. 30 st. (3) and may not under FBiH čl. 22 st. 4. FBiH čl. 22 reaches cantonal and municipal detailed plans: its st. 2 and 5 speak of the plans whose obligation a cantonal plan or the cantonal law sets and of the municipal budget. Priority: two legal orders, no clause of either yields; the federal framework law may prevail (unsettled_of_order_ne, as BIH-0722, BIH-0767); FBiH čl. 116a obliges the cantons to align. Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), and čl. 22 st. 3, the sentence before st. 4, speaks of the detailed plans the Parliament adopts, so st. 4 may be read as about those only (MH-173 left the question open); (2) whether FBiH st. 4 was in force when the cantonal law was adopted (12/14) was not checked against the amending laws; both govern today. Severity medium: it decides whether a detailed plan may be amended in its fourth and fifth year. Texts: corpus/canton-10/zakon-o-prostornom-uredjenju (Narodne novine Hercegbosanske županije 12/14, in force 2. 8. 2014) and corpus/canton-10/zakon-o-gradjenju (3/16, in force 17. 5. 2016), both as published (no amending act found; MH-235); FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501).",
+    "found_in": "MH-236",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0899",
+    "title": "Amendment of a cantonal or municipal planning document in Kanton 10 that does not essentially change its basic concept: allowed by a shortened procedure, the proposal going straight to the Assembly or council (Kanton 10 Zakon o prostornom uređenju čl. 44 st. 2–3) vs an amendment is made by the procedure for making and adopting that document (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 5, with the public debate of every document after its draft, čl. 29 st. 3)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 44 st. 2",
+        "quote": "Izuzetno od odredbe prethodnog stavka, izmjena i dopuna planskog dokumenta može se vršiti po skraćenom postupku, ako se izmjenom i dopunom plana bitno ne mijenja osnovni koncept plana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 23 st. 5",
+        "quote": "Izmjena planskog dokumenta vrši se po postupku i na način predviđen za izradu i donošenje tog dokumenta."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 44 st. 3",
+        "quote": "Nositelj pripreme plana podnosi Skupštini Županije, odnosno općinskom vijeću, prijedlog izmjene i dopune plana koji čini tekstualno obrazloženje s grafičkim prikazom na odgovarajućem broju tematskih karata iz planskog dokumenta za koji se predlaže izmjena i dopuna."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 29 st. 3",
+        "quote": "Nakon usvajanja nacrta svaki dokument prostornog uređenja stavlja se na javnu raspravu pod uvjetima i u trajanju utvrđenom u odluci o pristupanju izradi dokumenta prostornog uređenja a najduže u trajanju od tri mjeseca."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 44 st. 1",
+        "quote": "Izmjena i dopuna planskog dokumenta vrši se po postupku i na način predviđen za izradu i donošenje tog planskog dokumenta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 23 st. 1",
+        "quote": "Odluku o pristupanju izradi planskog dokumenta donosi Parlament, zakonodavno tijelo kantona ili općinsko vijeće."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 29 st. 2",
+        "quote": "Postupak donošenja planskog dokumenta iz nadležnosti kantona utvrdit će kanton svojim propisom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-236 (comparison of the Kanton 10 Zakon o prostornom uređenju with the FBiH framework law); the twin of BIH-0722 (ZDK), BIH-0768 (SBK) and BIH-0849 (KS); the Kanton 10 wording of čl. 44 st. (2) is nearly that of SBK čl. 43 st. (2). Situation: a municipal council in Kanton 10 amends its regulation plan for one block without essentially changing the plan's basic concept. čl. 44 st. (1) and čl. 36 st. (5) repeat the federal rule that an amendment follows the procedure for making and adopting the document (for which čl. 40–43 provide the pre-draft, the draft, its public inspection and debate of 30 to 90 days by kind of document, čl. 42 st. (4), and the opinions and consents), but čl. 44 st. (2) allows, 'Izuzetno', a shortened procedure where the amendment does not essentially change the plan's basic concept, and st. (3) has the holder of preparation submit the proposal of the amendment (a written explanation with maps) to the Assembly or the council (for a narrower plan after the Ministry's consent on its harmony with the wider plan), so without a draft and the public debate that follows it. The second sentence of st. (2) adds a shortened procedure, by a rulebook, for detailed plans for the urgent housing of people from destroyed or flooded areas. FBiH čl. 23 st. 5 says, without exception, that an amendment is made by the procedure for making and adopting that document; čl. 29 st. 3 puts every planning document on public debate after its draft is adopted. Chapter III of the FBiH law reaches cantonal and municipal plans (čl. 23 st. 1), and čl. 116a obliges the cantons to harmonise their laws. The council may, under the cantonal law, adopt the amendment by the shortened procedure; under the federal law it may not. Within the act, čl. 44 st. (2) against st. (1) and čl. 36 st. (5) is settled by lex specialis ('Izuzetno od odredbe prethodnog stavka'). Priority across the legal orders: none in the text; unsettled_of_order_ne as in BIH-0722. Doubts, as in BIH-0768: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), though čl. 23 names cantonal and municipal bodies; (2) FBiH čl. 29 st. 2 leaves the adoption procedure of cantonal plans to the canton, which may be read as letting the canton shape the amendment procedure, but čl. 23 st. 5 and čl. 29 st. 3 speak of every document; (3) the act does not say in words what the shortened procedure leaves out, and unlike SBK čl. 43 st. (3) ('u smislu stava (2)') Kanton 10 st. (3) does not say it describes the shortened procedure; it is read so because it is the only procedure the article describes and a proposal with explanation and maps straight to the council is what a shortened procedure would be; if st. (3) applies to every amendment, the shortened procedure is undefined and the clash rests on its name only. Severity medium: it decides whether the public is heard on an amendment of a plan. Texts: corpus/canton-10/zakon-o-prostornom-uredjenju (Narodne novine Hercegbosanske županije 12/14, in force 2. 8. 2014) and corpus/canton-10/zakon-o-gradjenju (3/16, in force 17. 5. 2016), both as published (no amending act found; MH-235); FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501).",
+    "found_in": "MH-236",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0900",
+    "title": "Professional exam of designers, contractors' engineers, supervising engineers, auditors and technical inspection commission members in Kanton 10: a passed exam is a condition for each, with no exemption (Kanton 10 Zakon o građenju čl. 21 st. 10–11, čl. 22 st. 2 and 7, čl. 23 st. 2, čl. 24 st. 2, čl. 26; Zakon o prostornom uređenju čl. 14), while the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 30 st. 3) exempts doctors and masters of science in planning and building from the exam",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 21 st. 10",
+        "quote": "Projektant, projektant voditelj i koordinator projekta može biti samo diplomirani inženjer s radnim iskustvom od pet godina i s položenim stručnim ispitom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 3",
+        "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 26",
+        "quote": "Inženjeri koji obavljaju poslove projektiranja, kontrole projekata, građenja, nadzora nad građenjem i održavanja građevine,te građevinski inspektori moraju imati položen stručni ispit propisan posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 30 st. 1",
+        "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 22 st. 7",
+        "quote": "Voditelj građenja i voditelj pojedinih radova može biti diplomirani inženjer s najmanje tri godine radnoga iskustva i položenim stručnim ispitom ili inženjer s najmanje pet godina radnoga iskustva i položenim stručnim ispitom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 24 st. 2",
+        "quote": "Kontrolu projekta može obavljati: a) pravna osoba registrirana za obavljanje poslove projektiranja ako pored općih uvjeta ispunjava i uvjet da u radnom odnosu ima najmanje jednog diplomiranog inženjera s položenim stručnim ispitom i najmanje pet godina radnog iskustva."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 36 st. 4",
+        "quote": "Uz projekt mora biti uvezan akt o važećoj registraciji pravne ili fizičke osobe koja je izradila projekt, dokaz o položenom stručnom ispitu projektanta voditelja i projektanata pojedinih faza projekta"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 14",
+        "quote": "Stručnjaci iz oblasti urbanizma, arhitekture, građevinarstva, strojarstva, elektrotehnike i prometa, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit propisan posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "article": "čl. 116a",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-236 (comparison of the two Kanton 10 laws with the FBiH framework law); the twin of BIH-0550 (USK), BIH-0656 (Posavski), BIH-0696 (TK), BIH-0721 (ZDK), BIH-0752 (BPK), BIH-0769 (SBK), BIH-0777 (HNK), BIH-0814 (ŽZH) and BIH-0850 (KS). Situation: an engineer with a doctorate in civil engineering in the field, who has not taken the professional exam, is to be the designer (or the lead designer) of a building in Tomislavgrad. FBiH čl. 30 st. 1 requires the exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja' from taking it. The Kanton 10 Zakon o građenju makes the passed exam a condition of the designer, lead designer and coordinator ('može biti samo diplomirani inženjer … i s položenim stručnim ispitom', čl. 21 st. (10); st. (11) for engineers with ten years), of the engineer a contractor must employ and of the site manager (čl. 22 st. (2), (7)), of the supervising engineers (čl. 23 st. (2), (9)), of the auditors (čl. 24 st. (2)), of the investor who designs and supervises his own house (čl. 20 st. (9)) and of the technical inspection commission (čl. 63 st. (6), (8)), and requires the proof of the passed exam to be bound with the design (čl. 36 st. (4)); čl. 26 and the Zakon o prostornom uređenju čl. 14 require every such engineer and planner to have passed the exam 'propisan posebnim zakonom'. None names an exemption. The engineer may do the work under the federal law and may not under the cantonal one. The second limb of FBiH st. 3 (an exam passed elsewhere in BiH) raises no conflict: the Kanton 10 laws ask only for a passed exam. Two legal orders; neither yields in the text, so a formalization would use unsettled_of_order_ne (FBiH čl. 116a obliges the cantons to align their laws). Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550 and BIH-0769, and its exemption may be read as one from the federal duty only; (2) čl. 26 and ZPU čl. 14 require the exam 'propisan posebnim zakonom', which may import the special law's exemptions (FBiH čl. 30 st. 3; the federal rulebook 41/18 exempts only doctors and masters whose thesis is in the field, MH-636), but an exemption is still not a 'položen' exam, and the conditions of čl. 21, 22, 23, 24 and 63 and the proof of čl. 36 st. (4) name no special law. Severity low: a narrow group of engineers. Texts: corpus/canton-10/zakon-o-prostornom-uredjenju (Narodne novine Hercegbosanske županije 12/14, in force 2. 8. 2014) and corpus/canton-10/zakon-o-gradjenju (3/16, in force 17. 5. 2016), both as published (no amending act found; MH-235); FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501).",
+    "found_in": "MH-236",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0901",
+    "title": "Request for a location permit or location information in Kanton 10 without an extract from the cadastral plan: the request must contain it and the competent body must call on the applicant to complete it (Kanton 10 Zakon o prostornom uređenju čl. 65 st. 1 tač. c, st. 2; čl. 80 st. 2 tač. a) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 65 st. 1 tač. c",
+        "quote": "Zahtjev za izdavanje lokacijske dozvole sadrži: … c) izvod iz katastarskog plana i situacijski snimak terena/grafički prikaz, s brojevima parcele/parcela i podacima o postojećoj građevini,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 65 st. 2",
+        "quote": "Mjerodavni organi uprave iz članka 66. ovog Zakona dužni su u roku od 15 dana od dana primitka zahtjeva pisanom obavijesti izvijestiti podnositelja zahtjeva o potrebi dopune istog."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 80 st. 2 tač. a",
+        "quote": "Uz zahtjev za izdavanje lokacijske informacije prilaže se: a) izvod iz katastarskog plana,"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegbosanske županije 12/14",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+        "article": "čl. 69 st. 1",
+        "quote": "Postupak rješavanja zahtjeva za izdavanje lokacijske dozvole provodi se sukladno odredbama Federalnog zakona o upravnom postupku i ovog Zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 1",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-236 (reading of the Kanton 10 Zakon o prostornom uređenju čl. 59–96 against the FBiH Zakon o upravnom postupku as amended by 61/22, which wrote čl. 14 and čl. 158); the twin of BIH-0852 (KS, the removal permit). Situation: an owner asks the municipal service in Drvar for a location permit for a house and does not enclose the extract from the cadastral plan. Under čl. 65 st. (1) tač. c) the request 'sadrži … izvod iz katastarskog plana', and under st. (2) the body must, within 15 days, notify the applicant in writing that the request has to be completed; the request for location information likewise encloses 'izvod iz katastarskog plana' (čl. 80 st. (2) tač. a)). The location permit and information are administrative acts decided under ZUP and the act (čl. 62 st. (1), čl. 69 st. (1), čl. 78 st. (2), čl. 82 st. (2)). Under ZUP čl. 158 st. 4 a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records, and such data are obtained ex officio (also čl. 14). The cadastral plan is an official record kept by the municipal cadastral services, whose extract is a public document; the Kanton 10 act has no clause by which the body obtains it itself. The body cannot both call for the extract and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); only a special federal law may depart (čl. 2); the 61/22 text is also the later. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as BIH-0818 and BIH-0852). Not part of the finding: the proof of ownership or legal interest (čl. 65 st. (1) tač. d), a land-register extract kept by the courts, not by administrative bodies); the Zakon o građenju čl. 44 st. (2) asks for 'izvod iz katastarskog plana, odnosno ažurnu geodetsku podlogu mjesta građenja', which an applicant can meet with a surveyor's base, not a public document; its čl. 50 st. (3) (the principled building permit) asks for the cadastral extract with the situation drawn on it, the same shape, not recorded separately. Doubts, as in BIH-0852: (1) the cadastre law, which says which body keeps the cadastral plan, is not in corpus/; that the extract is a public document on facts kept in official records rests on its nature; (2) an 'izvod iz katastarskog plana' may be read as a plan sheet rather than a certificate, though it is issued by the cadastral body as a public document; (3) the act does not say that a request left incomplete is dismissed (ZUP's general rules on incomplete submissions apply), so the clash lies in the requirement and the call to complete. Severity low: an applicant can usually obtain the extract. Texts: corpus/canton-10/zakon-o-prostornom-uredjenju (Narodne novine Hercegbosanske županije 12/14, in force 2. 8. 2014) and corpus/canton-10/zakon-o-gradjenju (3/16, in force 17. 5. 2016), both as published (no amending act found; MH-235); FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-236",
+    "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0902",
+    "title": "Natural person who builds an individual residential building for own needs, designs it and is its contractor, an engineer with the experience and exam of čl. 20 st. 9: may supervise the building himself (Kanton 10 Zakon o građenju čl. 20 st. 9) vs an investor who is also designer and contractor must entrust supervision to another person (čl. 20 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 20 st. 9",
+        "quote": "Fizička osoba koja je investitor individualnog stambenog objekta ili individualnog stambeno-poslovnog objekta za svoje potrebe može sama projektirati i obavljati nadzor građenja iz oblasti za koju ima visoku stručnu spremu ili višu stručnu spremu, ako je diplomirani inženjer s radnim iskustvom od pet godina ili inženjer s radnim iskustvom od deset godina i s položenim stručnim ispitom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 20 st. 4",
+        "quote": "Investitor može biti ujedno projektant i izvođač, ali nadzor mora povjeriti drugoj pravnoj ili fizičkoj osobi koje ispunjava uvjete za nadzor prema ovom Zakonu."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 20 st. 2",
+        "quote": "Projektiranje, kontrolu projekta, građenje i nadzor nad građenjem investitor mora povjeriti osobama registriranim za obavljanje tih djelatnosti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 22 st. 3",
+        "quote": "Fizičke osobe registrirane za obavljanje djelatnosti građenja i izvođenja radova na građevini, mogu sudjelovati u građenju, samostalno ili preko pravne osobe registrirane za poslove građenja na temelju sklopljenih ugovora, samo u granicama svoje stručne osposobljenosti i u dijelu svoje registrirane djelatnosti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "article": "čl. 88 st. 2",
+        "quote": "Novčanom kaznom u iznosu od 100,00 KM do 1.500,00 KM kaznit će se za prekršaj fizička osoba koja gradi za račun nepoznatog kupca ako nadzor ne povjeri drugoj pravnoj ili fizičkoj osobi registriranoj za obavljanje nadzora (članak 20. stavak 4. ovoga Zakona)."
+      }
+    ],
+    "explanation": "Found in MH-236 by schedule k10-zg-20 (finite_case; raw collision of čl. 20 st. (4) and st. (9) at the assignment where the investor meets st. (9) and is also designer and contractor, verdict genuine, crossing conditions; the collision of st. (2) with st. (9) is settled, st. (9) being the narrower rule), then reread. The shape of BIH-0778 (HNK), here between the investor's two own rules rather than an experience threshold. Situation: a graduate civil engineer with six years of experience and the exam, registered as a natural person for building works (čl. 22 st. (1), (3)), builds a family house for himself in Kupres; he designs it (st. (9)) and carries out the works himself as the contractor. čl. 20 st. (9) lets the natural person who invests in an individual residential building for own needs 'sama projektirati i obavljati nadzor građenja' with those qualifications; st. (4) lets an investor be 'ujedno projektant i izvođač, ali nadzor mora povjeriti drugoj pravnoj ili fizičkoj osobi'. Supervising himself is allowed by st. (9) and forbidden by st. (4). Neither paragraph names the other as its exception; each is special on another axis (st. (9) by the investor, the building and the qualifications, st. (4) by the investor being designer and contractor), so neither condition contains the other, and both are 3/16 text. The fine of čl. 88 st. (2) names only the builder for an unknown buyer, so the clash is not sanctioned for the own-house builder; it is a clash of the rules on who supervises. Doubt: a reader may take st. (9) as written for the investor who leaves the works to a contractor and supervises that contractor, so that st. (4) still governs the investor who also builds (the purpose of separating builder and supervisor); the text does not say so. Severity low: few investors are both registered builders and qualified engineers. Text: corpus/canton-10/zakon-o-gradjenju (Narodne novine Hercegbosanske županije 3/16, in force 17. 5. 2016, as published; MH-235). Search evidence: scripts/discovery/schedules/k10-zg-20.json, BihLaw/Discovery/K10Zg20.lean (BihLaw.Discovery.K10Zg20.genuine_c20_4_c20_9).",
+    "found_in": "MH-236",
+    "found_at": "2026-12-21"
   }
 ]

@@ -5687,6 +5687,271 @@
       "known": []
     },
     {
+      "id": "k10-zg-20",
+      "title": "Kanton 10 Zakon o građenju čl. 20 st. 2, 4 and 9: who may carry out the supervision of the building, by whether the investor is a natural person building an individual residential or residential-business building for own needs with the qualifications of st. 9, and whether the investor is also the designer and the contractor",
+      "module": "BihLaw.Discovery.K10Zg20",
+      "rules": 3,
+      "features": [
+        {
+          "field": "vlastiti",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 9"
+        },
+        {
+          "field": "izvodjac",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 4"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "stances": {
+        "čl. 20 st. 2": "duty",
+        "čl. 20 st. 4": "duty",
+        "čl. 20 st. 9": "permission"
+      },
+      "widenings": [],
+      "outside": [
+        {
+          "article": "čl. 88 st. 2",
+          "status": "unsupported",
+          "why": "a penal provision whose outcome is a fine, not who supervises; it names only the builder for an unknown buyer and cites čl. 20 st. 4; read by hand (leads file)"
+        },
+        {
+          "article": "čl. 23 st. 9",
+          "status": "unsupported",
+          "why": "a qualification of the supervising engineer (who may be chosen), not a rule on who the investor entrusts; read by hand (leads file)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 20 st. 2",
+                "čl. 20 st. 9"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "vlastiti": true,
+                  "izvodjac": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 20 st. 9",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "vlastiti": false,
+                  "izvodjac": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0902",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 20 st. 4",
+                "čl. 20 st. 9"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "vlastiti": true,
+                  "izvodjac": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "vlastiti": false,
+                  "izvodjac": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "vlastiti": true,
+                  "izvodjac": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0902",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "k10-zg-41",
+      "title": "Kanton 10 Zakon o građenju čl. 41 st. 1 tač. k with st. 2, čl. 52 st. 1 and čl. 40 st. 1: whether a montage object or kiosk may be set up on a location permit or location information without a building permit or only on a building permit for temporary buildings, by whether it is up to 20 m2 and whether it is a temporary object of čl. 2 tač. 5",
+      "module": "BihLaw.Discovery.K10Zg41",
+      "rules": 2,
+      "features": [
+        {
+          "field": "do20",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 41 st. 1 tač. k"
+        },
+        {
+          "field": "privremeni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 52 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 52 st. 1",
+          "exception": "čl. 40 st. 1",
+          "when": {
+            "do20": true
+          },
+          "reading": "the building permit for temporary buildings is a building permit ('građevinska dozvola za privremene građevine'); čl. 40 st. 1 lets building and other interventions begin 'samo na temelju pravomoćne građevinske dozvole, osim u slučajevima iz članka 41.', so the cases of čl. 41 st. 1 (tač. k among them) are excepted from every building permit, the temporary one included. čl. 52 st. 1 has no duty of its own ('izdaje se', not 'samo na temelju' as in the ŽZH, TK, BPK and Posavski twins): it says which permit is issued for temporary objects that need one, and neither the offences (čl. 87 st. 1 tač. 8, čl. 92 st. 1 tač. 9, against čl. 40) nor the inspection measures (čl. 81, 82 st. 1 tač. a) reach a čl. 41 object set up on its location permit"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 40 st. 1",
+          "status": "unsupported",
+          "why": "the general duty to have a building permit, with čl. 41 as its express exception; its outcome is a building permit, not the permit for temporary buildings, so it is not a value of this schedule (used as the source of the exception of čl. 52 st. 1)"
+        },
+        {
+          "article": "čl. 51 st. 2",
+          "status": "unsupported",
+          "why": "temporary buildings for the needs of a construction site are another subject (the site of a building with its own permit); read by hand in the MH-236 leads file"
+        },
+        {
+          "article": "čl. 41 st. 1",
+          "status": "unsupported",
+          "why": "advertising panels are another subject than montage objects (not in the situation type); printed '1)', read by hand with the same result (leads file)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 41 st. 1 tač. k",
+                "čl. 52 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "do20": true,
+                  "privremeni": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "do20": true,
+                  "privremeni": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "do20": false,
+                  "privremeni": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 41 st. 1 tač. k",
+            "čl. 52 st. 1"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "do20": true,
+              "privremeni": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "k10-zps-101",
       "title": "Kanton 10 Zakon o policijskim službenicima čl. 101 st. 2 (table): a police officer's annual leave in working days by years of service (godine radnog staža), from 2 years",
       "module": "BihLaw.Discovery.K10Zps101",
