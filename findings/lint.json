@@ -1831,5 +1831,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOGradjenju.lint_00115",
   "found_in": "MH-199"
+ },
+ {
+  "id": "LINT-00116",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+  "article": "čl. 133",
+  "quote": "(članak 75. stavak 6.)",
+  "target": "čl. 75 st. 6",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+  "target_article": "čl. 75",
+  "target_paragraph": 6,
+  "evidence": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke čl. 75 has 4 paragraph(s) (numbered 1 to 4). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPolicijskimSluzbenicimaZupani.lint_00116",
+  "found_in": "MH-215"
+ },
+ {
+  "id": "LINT-00117",
+  "category": "repeated_word",
+  "act": "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+  "article": "čl. 23",
+  "quote": "na na",
+  "target": "'na' twice",
+  "word": "na",
+  "paragraph": 1,
+  "offset": 420,
+  "evidence": "'na na' in čl. 23, the same word twice in a row. Checked: the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item 5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117",
+  "found_in": "MH-215"
  }
 ]

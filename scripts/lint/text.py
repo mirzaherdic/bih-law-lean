@@ -69,6 +69,10 @@ GAZETTE_CHECKED = {
     ("canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje", "čl. 30", "kabineta kabineta"):
         "the gazette page of Službeni glasnik Unsko-sanskog kantona 20/24 (page 33, left column) prints 'plana rada "
         "Senzornog kabineta kabineta' on one line (the issue from www.sluzbeniglasnikusk.com, read in MH-444)",
+    ("canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima", "čl. 23", "na na"):
+        "the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item "
+        "5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry "
+        "of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):
