@@ -5626,6 +5626,533 @@
       "known": []
     },
     {
+      "id": "ks-zpu-48",
+      "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: to which body the request for an urban planning consent goes, by the area of the works (one municipality, several municipalities of the Grad, several municipalities outside the Grad, or a municipality and the Grad), whether they are transport, communal or energy infrastructure, of significance for the Canton or of interest for the Grad",
+      "module": "BihLaw.Discovery.KsZpu48",
+      "rules": 6,
+      "features": [
+        {
+          "field": "podrucje",
+          "kind": "enum",
+          "values": [
+            "jedna",
+            "viseGrad",
+            "viseVan",
+            "opcinaGrad"
+          ],
+          "article": "čl. 48 st. 4 tač. b"
+        },
+        {
+          "field": "infra",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 48 st. 1 tač. b"
+        },
+        {
+          "field": "kanton",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 48 st. 4 tač. a"
+        },
+        {
+          "field": "grad",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 48 st. 2 tač. b"
+        }
+      ],
+      "assignments": 32,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 48 st. 4 tač. d",
+          "status": "unsupported",
+          "why": "works on existing buildings by who permitted them: another question than new construction, left out of the situation type"
+        },
+        {
+          "article": "čl. 141 st. 1 tač. a",
+          "status": "unsupported",
+          "why": "the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid"
+        },
+        {
+          "article": "čl. 48 st. 4 tač. c",
+          "status": "unsupported",
+          "why": "buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)"
+        },
+        {
+          "article": "čl. 141 st. 1 tač. c",
+          "status": "unsupported",
+          "why": "with st. 4 tač. c (above), read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. a",
+                "čl. 48 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 48 st. 2 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. a",
+                "čl. 48 st. 4 tač. a"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": true,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 48 st. 4 tač. a",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 2 tač. b",
+                "čl. 48 st. 4 tač. a"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": true,
+                  "grad": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": true,
+                  "grad": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0847",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. b",
+                "čl. 48 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0847",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. b",
+                "čl. 48 st. 4 tač. a"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": true,
+                  "kanton": true,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": true,
+                  "grad": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0847",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. a",
+                "čl. 48 st. 2 tač. a"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "podrucje": "viseGrad",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 48 st. 2 tač. a",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 2 tač. a",
+                "čl. 48 st. 4 tač. a"
+              ],
+              "witness": {
+                "assignment": 10,
+                "features": {
+                  "podrucje": "viseGrad",
+                  "infra": false,
+                  "kanton": true,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 8,
+                "features": {
+                  "podrucje": "viseGrad",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": true,
+                  "grad": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0848",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. b",
+                "čl. 48 st. 2 tač. a"
+              ],
+              "witness": {
+                "assignment": 12,
+                "features": {
+                  "podrucje": "viseGrad",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 8,
+                "features": {
+                  "podrucje": "viseGrad",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. a",
+                "čl. 48 st. 4 tač. b"
+              ],
+              "witness": {
+                "assignment": 16,
+                "features": {
+                  "podrucje": "viseVan",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 48 st. 4 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 2 tač. b",
+                "čl. 48 st. 4 tač. b"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "podrucje": "viseVan",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "podrucje": "viseVan",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 48 st. 1 tač. b",
+                "čl. 48 st. 4 tač. b"
+              ],
+              "witness": {
+                "assignment": 20,
+                "features": {
+                  "podrucje": "viseVan",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 4,
+                "features": {
+                  "podrucje": "jedna",
+                  "infra": true,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 16,
+                "features": {
+                  "podrucje": "viseVan",
+                  "infra": false,
+                  "kanton": false,
+                  "grad": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "msr-klase-aktivna-davanje",
       "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 17 st. 2 and čl. 19 (Pravila 9 and 11): the class of an active device for supplying or exchanging energy and of one for administering medicines or other substances to the body or removing them",
       "module": "BihLaw.Discovery.MsrKlaseAktivnaDavanje",

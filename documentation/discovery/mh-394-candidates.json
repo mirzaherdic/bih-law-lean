@@ -3156,6 +3156,639 @@
       }
     },
     {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. a",
+        "čl. 48 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "podrucje": "jedna",
+          "infra": false,
+          "kanton": false,
+          "grad": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.settled_c48_1_a_c48_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. a and čl. 48 st. 2 tač. b both apply at  (podrucje = jedna, infra = false, kanton = false, grad = true)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i vršenje drugih zahvata na području općine;"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina i vršenje radova od interesa za Grad."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = jedna, infra = false, kanton = false, grad = true) both čl. 48 st. 1 tač. a and čl. 48 st. 2 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 48 st. 2 tač. b is strictly narrower): not a candidate. Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. a",
+        "čl. 48 st. 4 tač. a"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "podrucje": "jedna",
+          "infra": false,
+          "kanton": true,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.settled_c48_1_a_c48_4_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. a and čl. 48 st. 4 tač. a both apply at  (podrucje = jedna, infra = false, kanton = true, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i vršenje drugih zahvata na području općine;"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i infrastrukture od značaja za Kanton;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = jedna, infra = false, kanton = true, grad = false) both čl. 48 st. 1 tač. a and čl. 48 st. 4 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 48 st. 4 tač. a is strictly narrower): not a candidate. Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 2 tač. b",
+        "čl. 48 st. 4 tač. a"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "podrucje": "jedna",
+          "infra": false,
+          "kanton": true,
+          "grad": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_2_b_c48_4_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0847",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 2 tač. b and čl. 48 st. 4 tač. a both apply at  (podrucje = jedna, infra = false, kanton = true, grad = true)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina i vršenje radova od interesa za Grad."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i infrastrukture od značaja za Kanton;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = jedna, infra = false, kanton = true, grad = true) both čl. 48 st. 2 tač. b and čl. 48 st. 4 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. b",
+        "čl. 48 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "podrucje": "jedna",
+          "infra": true,
+          "kanton": false,
+          "grad": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_1_b_c48_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0847",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. b and čl. 48 st. 2 tač. b both apply at  (podrucje = jedna, infra = true, kanton = false, grad = true)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina i vršenje radova od interesa za Grad."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = jedna, infra = true, kanton = false, grad = true) both čl. 48 st. 1 tač. b and čl. 48 st. 2 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. b",
+        "čl. 48 st. 4 tač. a"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "podrucje": "jedna",
+          "infra": true,
+          "kanton": true,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_1_b_c48_4_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0847",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. b and čl. 48 st. 4 tač. a both apply at  (podrucje = jedna, infra = true, kanton = true, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i infrastrukture od značaja za Kanton;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = jedna, infra = true, kanton = true, grad = false) both čl. 48 st. 1 tač. b and čl. 48 st. 4 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. a",
+        "čl. 48 st. 2 tač. a"
+      ],
+      "witness": {
+        "assignment": 8,
+        "features": {
+          "podrucje": "viseGrad",
+          "infra": false,
+          "kanton": false,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.settled_c48_1_a_c48_2_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. a and čl. 48 st. 2 tač. a both apply at  (podrucje = viseGrad, infra = false, kanton = false, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i vršenje drugih zahvata na području općine;"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina na području dvije ili više općina u sastavu Grada;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = viseGrad, infra = false, kanton = false, grad = false) both čl. 48 st. 1 tač. a and čl. 48 st. 2 tač. a apply and fix different outcomes. Priority: settled by lex specialis (čl. 48 st. 2 tač. a is strictly narrower): not a candidate. Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 2 tač. a",
+        "čl. 48 st. 4 tač. a"
+      ],
+      "witness": {
+        "assignment": 10,
+        "features": {
+          "podrucje": "viseGrad",
+          "infra": false,
+          "kanton": true,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_2_a_c48_4_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0848",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 2 tač. a and čl. 48 st. 4 tač. a both apply at  (podrucje = viseGrad, infra = false, kanton = true, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina na području dvije ili više općina u sastavu Grada;"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i infrastrukture od značaja za Kanton;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = viseGrad, infra = false, kanton = true, grad = false) both čl. 48 st. 2 tač. a and čl. 48 st. 4 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. b",
+        "čl. 48 st. 2 tač. a"
+      ],
+      "witness": {
+        "assignment": 12,
+        "features": {
+          "podrucje": "viseGrad",
+          "infra": true,
+          "kanton": false,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_1_b_c48_2_a"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. b and čl. 48 st. 2 tač. a both apply at  (podrucje = viseGrad, infra = true, kanton = false, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina na području dvije ili više općina u sastavu Grada;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = viseGrad, infra = true, kanton = false, grad = false) both čl. 48 st. 1 tač. b and čl. 48 st. 2 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. a",
+        "čl. 48 st. 4 tač. b"
+      ],
+      "witness": {
+        "assignment": 16,
+        "features": {
+          "podrucje": "viseVan",
+          "infra": false,
+          "kanton": false,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.settled_c48_1_a_c48_4_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. a and čl. 48 st. 4 tač. b both apply at  (podrucje = viseVan, infra = false, kanton = false, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. a",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "a) izgradnju građevina i vršenje drugih zahvata na području općine;"
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina na područjima dvije ili više općina koje nisu u sastavu Grada ili na području općine i Grada;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = viseVan, infra = false, kanton = false, grad = false) both čl. 48 st. 1 tač. a and čl. 48 st. 4 tač. b apply and fix different outcomes. Priority: settled by lex specialis (čl. 48 st. 4 tač. b is strictly narrower): not a candidate. Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 2 tač. b",
+        "čl. 48 st. 4 tač. b"
+      ],
+      "witness": {
+        "assignment": 17,
+        "features": {
+          "podrucje": "viseVan",
+          "infra": false,
+          "kanton": false,
+          "grad": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_2_b_c48_4_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 2 tač. b and čl. 48 st. 4 tač. b both apply at  (podrucje = viseVan, infra = false, kanton = false, grad = true)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 2 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina i vršenje radova od interesa za Grad."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina na područjima dvije ili više općina koje nisu u sastavu Grada ili na području općine i Grada;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = viseVan, infra = false, kanton = false, grad = true) both čl. 48 st. 2 tač. b and čl. 48 st. 4 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "ks-zpu-48",
+      "pair": [
+        "čl. 48 st. 1 tač. b",
+        "čl. 48 st. 4 tač. b"
+      ],
+      "witness": {
+        "assignment": 20,
+        "features": {
+          "podrucje": "viseVan",
+          "infra": true,
+          "kanton": false,
+          "grad": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZpu48",
+        "theorem": "BihLaw.Discovery.KsZpu48.genuine_c48_1_b_c48_4_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2 and 4 tač. a–b: čl. 48 st. 1 tač. b and čl. 48 st. 4 tač. b both apply at  (podrucje = viseVan, infra = true, kanton = false, grad = false)",
+        "kind": "competence",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 1 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+            "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+            "article": "čl. 48 st. 4 tač. b",
+            "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+            "quote": "b) izgradnju građevina na područjima dvije ili više općina koje nisu u sastavu Grada ili na području općine i Grada;"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zpu-48: at  (podrucje = viseVan, infra = true, kanton = false, grad = false) both čl. 48 st. 1 tač. b and čl. 48 st. 4 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for an urban planning consent for new construction of a building whose useful area does not exceed 10 000 m2; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) and the buildings over 10 000 m2 (st. 4 tač. c, with the exception of čl. 141 st. 1 tač. c giving them to the municipal mayor) are left out and read by hand. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs name. čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis). čl. 48 st. 1 tač. b has two limbs, infrastructure on the area of one municipality and 'dio infrastrukture koji se odnosi na područje općine' (the part, in one municipality, of infrastructure that crosses municipal boundaries); together they reach every transport, communal or energy infrastructure, whatever its area, so the rule tests the infrastructure feature only. Its collisions with st. 2 tač. a and st. 4 tač. b (works on several municipalities) are reread: the second limb is written for exactly the infrastructure that crosses municipal boundaries and would have no case if those items took it. 'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works. The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6). Not modelled: čl. 48 st. 4 tač. d (works on existing buildings by who permitted them: another question than new construction, left out of the situation type); čl. 141 st. 1 tač. a (the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid); čl. 48 st. 4 tač. c (buildings over 10 000 m2 go to the Ministry by st. 4 tač. c and to the municipal mayor, with the Ministry's consent, by čl. 141 st. 1 tač. c ('izuzetno d odredbi člana 48. stav (4)'); the probe with this feature and the exception (128 assignments, two variants) exceeded the Lean kernel's recursion limit, so the category was left out and read by hand (leads file: st. 2 tač. a against čl. 141 st. 1 tač. c)); čl. 141 st. 1 tač. c (with st. 4 tač. c (above), read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "msr-klase-aktivna-davanje",
       "pair": [
         "čl. 19 tač. a",

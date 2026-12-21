@@ -857,6 +857,9 @@ class Answers(unittest.TestCase):
         ("fbih-vet-naknade-16", "čl. 16 tač. 3", "čl. 16 tač. 4"): "MH-714: the end-point question of BIH-0640 at 100 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-18", "čl. 18 tač. 2", "čl. 18 tač. 3"): "MH-714: the end-point question of BIH-0641 at 25 t; recorded in its explanation, not one by one",
         ("zzh-zpu-50", "čl. 50 st. 2", "čl. 50 st. 3 tač. a"): "MH-218: recorded as BIH-0817, which also cites the Zakon o građenju čl. 46–47 (another act), so it is matched as related, not as a duplicate",
+        ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 2 tač. a"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 2 tač. a took it",
+        ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 4 tač. b took it",
+        ("ks-zpu-48", "čl. 48 st. 2 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: works on municipalities outside the Grad are outside the Grad's area; the mayor's list of st. 3 cannot reach them",
     }
 
     def test_no_new_candidates(self):
