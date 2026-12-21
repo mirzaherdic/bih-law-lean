@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health (MH-220, MH-222)
+## KS: education, health, internal affairs (MH-220, MH-222, MH-224)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md` has room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -126,3 +126,67 @@ How it was searched:
 
 Not searchable: the 64 issues whose act lists are empty on sluzbenilist.ba (above); the texts of the gazette need a
 subscription and were not read.
+
+### Kanton Sarajevo: internal affairs laws (MH-224)
+
+Roadmap phase 5, Kanton Sarajevo, internal affairs. Recipe: `scripts/corpus/ks_internal_affairs.py`; edit lists
+`scripts/corpus/amendments/canton-sarajevo-<slug>.json`. Searched on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o unutrašnjim poslovima Kantona Sarajevo (Assembly, 29. 12. 2015, Broj 01-02-33323/15) | Službene novine Kantona Sarajevo 1/16 of 7. 1. 2016; Zakon o izmjenama i dopunama 26/19 (27. 6. 2019), 31/19 (1. 8. 2019), 39/20 (1. 10. 2020), 18/26 (7. 5. 2026); Autentično tumačenje člana 47. 6/19 (7. 2. 2019) | **Ingested**, the four amending laws applied (105 edits; 18/26 čl. 8–18 from the Government's proposal, below); 100 articles, 491 norms |
+| Zakon o policijskim službenicima Kantona Sarajevo (Assembly, 6. 9. 2018, Broj 01-02-31665/18) | 38/18 of 13. 9. 2018; Zakon o izmjenama i dopunama 26/19, 39/20, 18/26 | **Ingested**, the three amending laws applied (116 edits); 138 entries (čl. 130a empty, deleted by 39/20), 811 norms |
+| Zakon o unutrašnjim poslovima Kantona Sarajevo (9/96, 13/99, 14/00; 22/00 – Prečišćeni tekst, 15/02 and 28/02 decisions of the High Representative, 18/02) | act lists | Repealed by 1/16 čl. 98; not ingested |
+| Zakon o policijskim službenicima Kantona Sarajevo (25/06, 4/08) | act lists | Repealed by 38/18 čl. 133, except its pay provisions (čl. 84–96), kept until a law on the pay of police officers; no such law in the act lists 2018–50/26 (`--match 'PLA[ĆCT]AMA.*POLICIJSK'`); not ingested |
+| Zakon o nabavljanju, držanju i nošenju oružja i municije (18/26, replacing 1/18, 13/18, 30/19), Zakon o javnom redu i miru (18/07, 34/20), Zakon o izvršenju sanksija u Kantonu Sarajevo (27/07, 36/15) | Ministry's list | Not ingested: weapons, public order and sanctions, outside 'internal affairs and police officials' (as for the other cantons) |
+| The Government's and the Ministry's bylaws under both laws (uredbe on ranks 18/21, badge and card 52/23 and 30/25, rulebooks on discipline 45/20 and 43/26, promotion 45/20, testing 38/26, …) | Ministry's list | Not ingested (bylaws) |
+
+**Where the texts are.** The Ministry of Internal Affairs (`https://mup.ks.gov.ba/propisi_svi?page=0` … `14`, list
+'Propisi MUP', Drupal; rows of a title or a gazette number linking `/sites/default/files/<YYYY-MM>/<file>.pdf`) posts the
+gazette pages of both laws and their amending laws, one file per row, some files holding the pages of both acts'
+amending laws: 1/16 `2023-05/zakon_o_unutr._poslovima.pdf`; 26/19 `2023-05/zakon_o_unutrasnjim_poslovima_ks_26-19.pdf`
+and `2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf`; 31/19 `2023-05/31-19_0.pdf`; 39/20
+`2023-05/zakon_o_izmjenama_i_dopunama_zakona_o_unutrasnjim_poslovima_ks_39-20_0.pdf` and
+`2023-05/zakon_o_izmjenama_i_dopunama_zakona_o_policijskim_sluzbenicima_ks_0.pdf`; 6/19
+`2023-05/autenticno_tumacenje_clana_47._zakona_o_unutrasnjim_poslovima_kantona_sarajevo.pdf`; 38/18
+`2023-05/zakon_o_policijskim_sluzbenicima.pdf` (the whole issue). SHA-256 of each copy read: in the recipe.
+
+- **18/26.** The list's two rows of September 2026 (`2026-09/Zakon i izmjenama i dopunama zakona o unutrašnjim poslovima
+  Kantona Sarajevo.pdf`, `2026-09/Zakon o izmjenama i dopunama Zakona o policijskim službenicima Kantona Sarajevo.pdf`)
+  answer 404 (as does every file of that month, also under `/sites/mup.ks.gov.ba/files/`), though files of other months
+  answer. The Wayback Machine holds the second (`web.archive.org/web/20261028153427id_/…`, 5 pages: the end of the weapons
+  law, the police officials law's amending law complete, and the interior law's amending law from its title to the
+  middle of čl. 8 tačka b)); not the first. sluzbenilist.ba's PDF of issue 18/26 needs a subscription ('PdfDownload'
+  answers with the login page).
+- **The rest of the interior law's 18/26** (čl. 8 to 18) is read in the Government's proposal (Prijedlog Zakona o
+  izmjenama i dopunama Zakona o unutrašnjim poslovima Kantona Sarajevo, with its statement of reasons; the Assembly's page
+  'Prijedlog Zakona o izmjenama i dopunama Zakona o unutrašnjim poslovima Kantona Sarajevo',
+  `https://skupstina.ks.gov.ba/sites/default/files/2026-04/zakon-unutrasnji-poslovi.pdf`, SHA-256 in the recipe). The
+  Assembly set the draft on 6. 3. 2026 (29th working session) and adopted the law on 5. 5. 2026 (30th). In the 673 words
+  both give, the gazette differs from the proposal once: 'koja djeluje' for 'koje djeluju' (čl. 3, the new čl. 18 st.
+  (2)), so the Assembly's text may differ in wording elsewhere too. The minutes of the 30th session were not on the
+  Assembly's site (its archive of minutes reaches 2025). The edits taken from the proposal carry `"source": "prijedlog"`,
+  and their norms say so.
+
+**How the current versions were found.** The act lists of every issue of Službene novine Kantona Sarajevo 1996–50/26
+(`python3 scripts/corpus/gazette_toc.py --gazette ks --from 1996 --to 2026 --match 'UNUTRA[SŠ]NJIM POSLOVIMA' --match
+'UNUTARNJIM POSLOVIMA' --match 'POLICIJSKIM SLU'`; 1 308 issues; unchecked, no act listed and no conclusive PDF: 6/00,
+25/01, 9 and 21/03, 12/05, 15/06, 9/07, 18/08, 14, 15 and 17/09, 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46, 49/15,
+28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21) show the interior law 9/96 with its amending acts to 2002, the
+new law 1/16, the interpretation 6/19 and the amending laws 26/19, 31/19, 39/20 and 18/26; the police officials law 25/06,
+4/08, the new law 38/18 and its amending laws 26/19, 39/20 and 18/26; nothing after 18/26 (7. 5. 2026). The Ministry's
+list posts the same acts; a web search found Paragraf's (paid) consolidations citing the same gazette numbers. The
+Assembly's site also has a 2024 draft of a new Zakon o unutrašnjim poslovima (`2024-08/nacrt_mup.pdf`), never adopted.
+
+Quirks:
+
+- **Old YU font (1/16, 6/19, 38/18, 26/19, 31/19).** 'CC-TimesRoman', a Latin face (`yu_fonts.py`: latin-yu): '~' č,
+  '`' ž, '{' š, '}' ć, '|' đ, '^' Č, '@' Ž, '[' Š, ']' Ć, '\' Đ; nj, lj, dž in two letters. Justified columns need word gaps
+  from 0.08 em; one sentence of 38/18 (čl. 89 st. (2)) has none at all and is written with its spaces.
+- **Wrong code points (39/20).** č, Č, ž, Ž, đ drawn as 'ĉ', 'Ĉ', 'ţ', 'Ţ', 'Ċ'; corrected.
+- **Layout.** Running headers sit low on the 2016 pages and are dropped by pattern; 38/18 draws its masthead inside čl. 5;
+  1/16's chapter title 'POGLAVLJE IX - …' (five lines) and items labelled 'š)', 'ž)' were read onto the line before;
+  citations broken at a line end ('iz st.' / '(1) i (2) ovog člana') were read as paragraphs; all put right by the recipe
+  and listed in `meta.json`.
+- **Signatures run on.** In 26/19, 31/19 and 39/20 the interior law's signature ('Broj 01-02-24857/19' …) is printed on
+  the line of the entry-into-force sentence; the recipe cuts there.

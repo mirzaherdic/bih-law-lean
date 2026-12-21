@@ -158,3 +158,31 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   12/15: 30. 5. 2015; 4/18: 27. 3. 2018; 21/21: 18. 9. 2021; 29/21: 21. 12. 2021; 2/25: 31. 1. 2025); those of 27/23 say that the
   text is the Government's bill as adopted (the gazette not read). Passive provisions name the body that acts with the condition
   "the text names no actor". Further value keys: `deputies_total`, `service_months_min`, `leave_days`.
+
+- Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,
+  39/20, 18/26 and the Zakon o policijskim službenicima Kantona Sarajevo 38/18 with 26/19, 39/20, 18/26; Bosnian) use the
+  MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutrašnjih poslova Kantona Sarajevo)`, `minister`,
+  `Police Administration (Uprava policije)` in the interior law and `police body (policijski organ: Uprava policije)` in the
+  police law, `police commissioner (policijski komesar)` (never renamed director), `government (Vlada Kantona)`, `Assembly
+  (Skupština Kantona)`, `Commission for Election and Appointments (Komisija za izbor i imenovanja)`, `Assembly working body for
+  security (radno tijelo Skupštine Kantona nadležno za sigurnost)`, `ad hoc body (ad hoc tijelo)`, `Independent Board
+  (Nezavisni odbor)` and `member of the Independent Board`, `candidate for police commissioner`, `Public Complaints Board (Odbor
+  za žalbe javnosti)` and its members, `Police Board (Policijski odbor)` and its members, `selection commission (komisija za
+  izbor)`, `promotion commission (komisija za unapređenje)`, `disciplinary commission (disciplinska komisija)` (first- and
+  second-instance where the text says so), `disciplinary prosecutor (disciplinski tužilac)`, `internal control unit
+  (organizaciona jedinica nadležna za unutrašnju kontrolu)`, `auxiliary police (pomoćna policija)` and `auxiliary police member
+  (pripadnik pomoćne policije)` (18/26), `Helicopter Unit of the Ministry (Helikopterska jedinica Ministarstva)` (18/26),
+  `police officer (policijski službenik)` with the MH-152 groups, `cadet (kadet)`, `candidate`, `civil servant (državni
+  službenik)`, `employee (namještenik)`. Lists with a diacritic label ('š)', 'ž)': interior law čl. 8, čl. 23 st. (3)), two-letter
+  labels ('aa)': interior law čl. 8; police law čl. 39 st. (1), čl. 103 st. (1)) or a gap left by an item deleted without
+  relettering (interior law čl. 35 after 18/26; police law čl. 126, čl. 127 after 18/26) have no `tač.` form there: one norm per
+  item on the paragraph or article, the item named in `action`. Unnumbered paragraphs (interior law čl. 18, whose first
+  paragraph 18/26 left unnumbered before its new st. (2) and (3)) and unnumbered second sentences printed on a line of their own
+  are cited with a quote from them. Provisions the amending laws wrote carry 'as amended by' / 'inserted by' / 'replaced by' with
+  the gazette number and the day of entry into force (26/19: 5. 7. 2019; 31/19: 2. 8. 2019; 39/20: 9. 10. 2020; 18/26: 15. 5.
+  2026); those of the interior law's 18/26 taken from the Government's proposal add 'text of the Government's proposal; the
+  gazette page was not read'. The norms of čl. 47 of the interior law carry the authentic interpretation 6/19 as a condition.
+  Passive provisions name the body that acts with the condition "the text names no actor". Further value keys: `census_year`,
+  `chair_experience_years_min`, `increase_percent_max`, `deadline_month` / `deadline_day`, `extension_months_max`,
+  `age_years_min` / `_max`, `rank_order`, `mark_order`, `fraction_min`, `fine_percent` / `fine_months`, `salary_percent`,
+  `pension_service_years_min`, `insurance_years_alone`, `leave_days_min` / `_max`, `parts_max`, `paid_leave_days`.
