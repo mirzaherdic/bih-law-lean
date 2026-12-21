@@ -1,0 +1,184 @@
+{
+ "issue": "MH-227",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo Zakon o prostornom uređenju (24/17, 1/18; planning and construction) within the act and against the FBiH Zakon o prostornom planiranju i korištenju zemljišta (2/06 … 72/24), the FBiH Zakon o upravnom postupku, the FBiH Zakon o inspekcijama and the state Zakon o javnim nabavkama",
+ "date": "2026-12-21",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "the whole act: čl. 1–183 (178a included); subject (čl. 1), definitions (čl. 2) and transitional and final provisions (čl. 176–183) read first",
+     "čl. 3–46 against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 1–33, 47–50, 111–118, the state Zakon o javnim nabavkama čl. 10–10d and FBiH Zakon o upravnom postupku čl. 1–3",
+     "čl. 47–84 and 141–142 against FBiH čl. 34–66, 81c–81g, 100 and ZUP čl. 1–12, 48, 92, 216–228, 264–266",
+     "čl. 85–131 against FBiH čl. 30, 34–35, 40, 58–81g, 100, ZUP čl. 1–3, 14, 158, 223–228, 264–266 and the FBiH exam rulebook čl. 27–28",
+     "čl. 132–175 against FBiH čl. 1, 34, 82–107, ZUP čl. 1–2, 11, 85, 92, 201–202, 216–228 and the FBiH Zakon o inspekcijama čl. 1–3, 136–140"
+    ],
+    "findings": [
+     "BIH-0849",
+     "BIH-0850",
+     "BIH-0851",
+     "BIH-0852"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "whole_act": true,
+    "note": "Every article read pairwise for norms whose situations overlap, against the rest of the act by cross-reference and against the federal provisions that bind the canton (four ranges by helper sessions of MH-227, every lead reread here against the articles). Four candidates by reading: the shortened amendment of detailed planning documents (čl. 39 st. 2–3 vs FBiH čl. 23 st. 5, 29 st. 3, BIH-0849, twin of BIH-0722/0768), the professional exam without the federal exemption (čl. 98 st. 10, 108–110, 119 st. 3 vs FBiH čl. 30 st. 3, BIH-0850), the appeal period against an unknown investor running from the posting (čl. 157 st. 2 vs ZUP čl. 92, 227 st. 2, BIH-0851, twin of BIH-0818) and the cadastral-plan copy a removal applicant must supply (čl. 127 st. 3 tač. a, 128 st. 4–5 vs ZUP čl. 158 st. 4, čl. 14, BIH-0852, new shape). BIH-0847 and BIH-0848 were found by schedule ks-zpu-48 (finite_case) and reread. The leads weighed and dropped (narrower plan vs FBiH čl. 28, no municipal spatial plan, Ilidža and Vogošća in the Grad, UC amendment deadlines, grace period vs removal, documents on site, removal on an inspector's order, use permits, fines) and the twin-shape table are in the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 48 st. 1 tač. a–b, st. 2 tač. a–b, st. 4 tač. a–b: to which body the request for an urban planning consent goes, by the area of the works (one municipality, several municipalities of the Grad, several outside the Grad, a municipality and the Grad), infrastructure, of significance for the Canton, of interest for the Grad (schedule ks-zpu-48, 32 feature assignments)"
+    ],
+    "findings": [
+     "BIH-0847",
+     "BIH-0848"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-zpu-48.json",
+     "BihLaw/Discovery/KsZpu48.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only ks-zpu-48"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "note": "Fresh Lean search over every assignment. Eleven raw collisions: four settled (st. 1 tač. a, the residual rule, against the narrower items); st. 1 tač. b vs st. 4 tač. a (assignment 6) and vs st. 2 tač. b (assignment 5), genuine: BIH-0847; st. 2 tač. a vs st. 4 tač. a (assignment 10), genuine: BIH-0848; st. 2 tač. b vs st. 4 tač. a (assignment 3) matched to BIH-0847, not a candidate of its own (two coordinated open-term lists); st. 1 tač. b vs st. 2 tač. a and vs st. 4 tač. b, and st. 2 tač. b vs st. 4 tač. b, dropped on reading (REVIEWED in test_discovery.py; leads file). Buildings over 10 000 m2 (st. 4 tač. c with čl. 141 st. 1 tač. c) and st. 4 tač. d are outside: the probe with that feature and its exception exceeded the Lean kernel's recursion limit; read by hand (BIH-0848)."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 48 st. 4 tač. c and d with čl. 141 st. 1 tač. a and c (buildings over 10 000 m2; works on buildings the Ministry permitted; the transferred tasks)",
+     "čl. 47 st. 2, 51, 54–55, 65 with čl. 2 tač. p and uu and čl. 7 tač. a–d (location information or urban planning consent, by simple or complex building, detailed plan and building regime)",
+     "čl. 69 st. 1 tač. a–f, čl. 70, 84, 116, 122, 124, 153 (which works need a building or use permit; inspection measures by permit status), čl. 147 (which inspector), čl. 25, 26, 32 (which body adopts or prepares which planning document)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "note": "Category-shaped but not taken by a schedule here: the >10 000 m2 category with its exception overflowed the probe; the location-information and consent choice turns on areas in m2 and on whether a detailed plan exists and which regime a plan sets; the permit lists sort works by m2 and kinds; the planning bodies turn on the kind of document and the area with reservations for documents of cantonal significance. Read instead (leads file): BIH-0848's >10 000 m2 limb and the dropped leads. Not searched by a tool, so nothing is said here about a defect."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "areas and shares: čl. 2 tač. b (50%, 1,5 m), c (50%), p (400 m2), rr (60%), uu (400 m2), ggg (200 m2), čl. 7 (5 ha), čl. 48 st. 4 tač. c (10.000 m2), čl. 69 st. 1 (30 m2), čl. 109 st. 3–4 (400 and 200 m2)",
+     "fine ranges 'od … do … KM' of čl. 160–175"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "note": "m, m2, ha and percentages of a building are not units run.py takes; a fine 'od X do Y KM' is a range with a floor, while a bound outcome takes only a ceiling. Read by hand: the simple and complex building definitions overlap and leave a residue but no consequences collide (leads file); no two fine ranges for one person and one act are disjoint. Not searched by a tool, so nothing is said here about a defect."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the rest of the act"
+    ],
+    "note": "Apart from the provisions above, no two rules sort cases on one measure against constant thresholds: counts and dates are the single condition or the outcome of one rule (deadlines and durations: čl. 11 st. 2, 17, 18 st. 4, 22, 28 st. 2, 29 st. 2, 30, 33, 34 st. 4, 37 st. 4, 6, 39 st. 2, 47 st. 4, 51 st. 4, 53, 54 st. 5, 58, 61, 62, 63, 75, 76, 78, 80, 81, 82, 83, 84, 90 st. 2, 98, 102, 104, 107, 112, 118, 119, 121, 124, 126, 128, 131, 137, 142, 154 st. 3), and experience floors are conditions of single permissions (čl. 104 st. 5, 7, 105 st. 2, 109 st. 2, 8, 110 st. 2–3, 119 st. 3). The public inspection of čl. 37 st. 6 (60–90 days, up to 30 days) against FBiH čl. 29 st. 3 (at most three months) sets days against months (units never converted; leads file)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every cross-reference of the act, those 1/18 wrote (čl. 2 tač. rr, 152 st. 1 tač. e, 177, 178a) and the penal references of čl. 160–175",
+     "every condition joined by 'i' / 'ili' or a relative clause (čl. 2 tač. c, p, rr, uu, ggg, čl. 7, 17 st. 3 with 22 st. 4, 28 st. 2, 33 st. 2, 39 st. 2, 48, 69, 70, 84, 104 st. 2, 109 st. 3–4, 141 st. 1 tač. c, 151, 152, 153)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "note": "Read for conditions that can never hold together and references that leave a rule without a case. None: čl. 48 st. 4 tač. c is emptied only by the exception of čl. 141 st. 1 tač. c (exceptions do not make a dead rule); čl. 33 st. 2 ('ukoliko je nosilac izrade … Zavod') holds outside urban projects; čl. 17 st. 3 with čl. 22 st. 4 is satisfiable. The wrong references (čl. 26 st. 1, 54 st. 2, 128 st. 3 to 'član 7. stav (1)'; čl. 33 st. 7, 109 st. 7, 110 st. 4, 131 st. 2, 164 st. 1 tač. f) still name an object (mechanical, not defects; leads file).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "time limits of procedures: čl. 33, 37, 39 st. 2, 47 st. 4, 51 st. 4, 54 st. 5, 58, 61–63, 75, 78, 80–84, 118–121, 124, 128, 154 st. 3, 177 st. 1",
+     "documents to be enclosed or kept: čl. 56, 73, 98 st. 10, 102, 115, 117, 127 st. 3",
+     "duties that presuppose another act or body: čl. 36 st. 2 (Savjet plana), čl. 57, 62 st. 2 with 81 st. 1, 70 st. 2, 82 st. 3, 83 st. 6, 115 st. 1 tač. d and j, 117 st. 2 tač. d, 127 st. 3 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "note": "Read for duties some situation in their scope cannot meet. None recorded: čl. 36 st. 2 is conditioned by čl. 37 st. 1 ('ako je formiran'); the documents of čl. 115 st. 1 tač. d and j are kept from the time they exist (purposive reading, the closest miss); the UC amendment after the permit is governed by čl. 81 with its own deadline; čl. 177 st. 1 (1/18) sets no deadline; the energy certificate and environmental permit rest on laws not in corpus/ and are conditional ('u skladu sa posebnim zakonom'). The cadastral copy of čl. 127 st. 3 tač. a is a duty_conflict with ZUP (BIH-0852), not an impossible duty.",
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 115 st. 1 tač. a with čl. 109 st. 1, 3 and čl. 170 st. 1 tač. d, st. 2 (a 'rješenje o upisu u sudski registar' on site for every contractor, craftsmen included; only the self-builder of čl. 109 st. 4 excepted, čl. 115 st. 2)"
+    ],
+    "issue": "MH-754",
+    "note": "The KS twin of the ZDK lead (ZDK čl. 132 tač. a) and the ŽZH one (MH-218): whether a craftsman can be entered in the court register depends on the FBiH Zakon o obrtu i srodnim djelatnostima, not in corpus/; MH-754 ingests it and decides the lead, and a comment there names this twin."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 2 tač. a–mmm, čl. 9 st. 3, 6, čl. 85 st. 3, 93 st. 2, čl. 144 st. 1 and the headings the tool reads as definitions (čl. 22, 51, 54, 68, 97–99, 104–105, 107–108)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "whole_act": true,
+    "note": "64 definitions, 13 aliases, four circles, no same-scope pair. C1 'građevinsko zemljište' names 'gradsko građevinsko zemljište' (a narrower compound); C2 'naseljeno mjesto' refers to itself as the thing defined; C3 'okoliš' lists its components in brackets; C4 'sigurnost' names 'sigurnost u slučaju požara' in its own list (the ordinary word in a compound): harmless, one meaning each. Weighed by reading: 'jednostavna građevina' (tač. p) and 'složena građevina' (tač. uu) overlap for small connected buildings and leave a residue, but are two terms with no colliding consequences; 'dogradnja' (tač. c, at most 50%) leaves larger extensions to 'građenje' (tač. f); 'projektant' (čl. 108, legal and natural persons) is the rejected BIH-0194/0419 shape. Satisfiable and determined; no defect."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "domain čl. 1 (planning principles, documents, their making and adoption, implementation, building land, location information, urban planning consent, building permit, technical properties, participants, site, use and maintenance, information system, inspection)",
+     "čl. 17–28, 32–40 (who adopts and prepares each document), čl. 47–84 and 141–142 (location information, consent, permit and their bodies), čl. 116–131 (use permit, removal), čl. 144–158 (inspection), čl. 176–179"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "note": "Read for a case of the express domain no norm gives an outcome for. None recorded: every consent request has a body by čl. 48 st. 1 tač. a (the residual rule); plans over three municipalities have a holder named by the decision to start (čl. 34 st. 2); the missing municipal spatial plan is silence on what FBiH requires (a failure to align, leads file); an old request annulled after 30. 6. 2017 falls under the only law in force; the renta (čl. 45) is governed by the FBiH Zakon o građevinskom zemljištu, not in corpus/; appeals and removal of dilapidated buildings have outcomes (čl. 142, 158, 152 st. 1 tač. e).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "1/18 (in force 12. 1. 2018) against the 24/17 provisions (in force 30. 6. 2017): čl. 2 tač. rr, 152 st. 1 tač. e, 177 st. 1, 178a",
+     "čl. 28 st. 2 (the exception until three years after the act's adoption), čl. 177–179, 182 (plans and procedures under the 7/05 law, legalisation, federal bylaws, repeal)",
+     "the federal texts in force against the 2017 cantonal text: FBiH 85/21, 92/21, 72/24 and ZUP 61/22"
+    ],
+    "evidence": [
+     "documentation/leads/mh-227-ks-spatial-planning.md"
+    ],
+    "note": "Read for norms that may not govern at the same time. The pairs of the findings govern together: BIH-0847, 0848 are 24/17 text on both sides (čl. 48, čl. 141 unchanged by 1/18); BIH-0849, 0850 set 24/17 text against FBiH provisions in force since 2/06 and 4/10 (92/21 changed only čl. 30 st. 1); BIH-0851 sets 24/17 text against ZUP čl. 92 and 227 (2/98); BIH-0852 sets 24/17 text against ZUP čl. 158 st. 4 and čl. 14 as 61/22 wrote them, the later and higher norm. čl. 28 st. 2's exception expired on 24. 5. 2020 (counted from adoption), which removed the narrower-plan lead's earlier case. The act has no validity block in meta.json, so no generated validity module was used.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No several duties on parts of one whole: the technical inspection commission (čl. 119 st. 3: every member an engineer with five years and the exam, st. 5 exclusions), the Savjet plana (čl. 32 st. 6, optional, no composition) and the staffing conditions of contractors, supervisors and auditors (čl. 104, 109 st. 2, 110 st. 2: at least one engineer each) each have one composition rule, with no shares or quotas to sum."
+   }
+  ]
+ }
+}
