@@ -466,6 +466,21 @@ class Mh176(unittest.TestCase):
         self.assertTrue(any("canton_name" in p for p in run.validate(t)))
 
 
+class Mh221(unittest.TestCase):
+    """MH-221: students counted in the genitive plural ('za preko 100 studenata'), with a negative control."""
+
+    def test_students_genitive_plural(self):
+        def got(q):
+            return [(v, run.endpoint_at(q, p, "student")) for v, p in run.counted_amounts(q, "student")]
+        self.assertEqual(got("u roku od 8 radnih dana za preko 100 studenata, koji izlaze"), [(100, "gt")])
+        self.assertEqual(got("u roku 5 radnih dana do 50 studenta, koji izlaze"), [(50, "le")])
+        self.assertEqual(got("za preko 100 učenika"), [])  # pupils are not students
+        self.assertEqual(run.validate(schedule("ks-vo-97")), [])
+        t = copy.deepcopy(schedule("ks-vo-97"))
+        rule(t, "čl. 97 st. 8 clause 2")["when"] = [["ge", "students", 100]]  # the words say 'preko' (gt)
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+
+
 class Mh714(unittest.TestCase):
     """MH-714: mass and volume counted in their own units (kg, tona, litra), items numbered '1.' and their lettered
     sub-items ('čl. 10 tač. 1 c'), and the upper end of a range 'od 50 - 100 t'; each with a negative control."""

@@ -72,7 +72,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   it, is read as the amount; 'preko X' is above X, MH-508; 'ne prelazi iznos od X' is at most X, MH-683; whole amounts without decimals, 'preko 30.000 KM', MH-531;
   the currency written out, '800 konvertibilnih maraka', MH-538). Counted measures (MH-525) take a unit of `COUNTED_UNITS`
   in `run.py` ('dan', 'radni dan', 'sedmica', 'mjesec', 'godina', 'sat' for sat/čas, 'radnik' for radnik/zaposleni,
-  'član', 'lice' for lice/osoba, 'učenik', 'glas', …) or a date as days from an epoch written in the unit ('dan od
+  'član', 'lice' for lice/osoba, 'učenik', 'student' (also 'studenata', MH-221), 'glas', …) or a date as days from an epoch written in the unit ('dan od
   1.1.2000'); a threshold is a count in digits ('180', '1.000') or number words ('deset', 'dvadeset i pet') just
   before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
   number shares the unit word; digits restated in words in brackets, 'najmanje 3 (tri) godine', are the count, MH-209), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts

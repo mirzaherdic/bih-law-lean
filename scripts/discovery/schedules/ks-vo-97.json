@@ -1,0 +1,98 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-visokom-obrazovanju",
+  "act": "Zakon o visokom obrazovanju",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+  "version": "36/22 with 28/25 applied (corpus meta.json); čl. 97 not changed by 28/25",
+  "id": "ks-vo-97",
+  "module": "KsVo97",
+  "title": "KS Zakon o visokom obrazovanju čl. 97 st. 8: the period for publishing the results of a final written exam, by the number of students who sit it",
+  "situation": {
+    "name": "Exam",
+    "doc": "A final written exam at a member unit of a higher education institution in Kanton Sarajevo, by the number of students who sit it."
+  },
+  "measures": [
+    {
+      "field": "students",
+      "name": "broj studenata koji izlaze na ispit",
+      "unit": "student",
+      "evidence": {
+        "article": "čl. 97 st. 8 clause 2",
+        "quote": "u roku od 8 radnih dana za preko 100 studenata, koji izlaze na ispit"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Period",
+    "doc": "the period, in working days, within which the results must be published",
+    "values": [
+      {
+        "ctor": "fiveDays",
+        "label": "u roku 5 radnih dana"
+      },
+      {
+        "ctor": "eightDays",
+        "label": "u roku od 8 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "students",
+        1
+      ]
+    ],
+    "doc": "every final written exam that at least one student sits; st. 8 names no band between 50 and 100, and the outer limit 'najkasnije do 4 dana prije novog termina' governs every exam (read in the record)",
+    "evidence": {
+      "article": "čl. 97 st. 8",
+      "quote": "Rezultati završnih pisanih ispita moraju biti objavljeni"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 97 st. 8 clause 1",
+      "norm": "canton-sarajevo/zakon-o-visokom-obrazovanju#cl-97-8",
+      "when": [
+        [
+          "le",
+          "students",
+          50
+        ]
+      ],
+      "out": "fiveDays",
+      "evidence": "u roku 5 radnih dana do 50 studenta, koji izlaze na ispit"
+    },
+    {
+      "cite": "čl. 97 st. 8 clause 2",
+      "norm": "canton-sarajevo/zakon-o-visokom-obrazovanju#cl-97-8",
+      "when": [
+        [
+          "gt",
+          "students",
+          100
+        ]
+      ],
+      "out": "eightDays",
+      "evidence": "u roku od 8 radnih dana za preko 100 studenata, koji izlaze na ispit"
+    }
+  ],
+  "readings": [
+    "Measure: the number of students who sit the final written exam, a whole count. 'do 50 studenta' is at most 50 (le 50), 'za preko 100 studenata' more than 100 (gt 100).",
+    "The outcome is the band's period for publication (5 or 8 working days); the two clash for one exam (Outcomes.exact). The sentence's last clause (clause 3, after ', a '), 'najkasnije do 4 dana prije novog termina za polaganje ispita', is a second limit for every exam, counted back from the next exam date (a computed date), outside the grid."
+  ],
+  "outside": [
+    {
+      "article": "čl. 97 st. 8 clause 3",
+      "quote": "najkasnije do 4 dana prije novog termina za polaganje ispita",
+      "status": "unsupported",
+      "why": "a date counted back from the next exam date (a computed value), not a threshold on the number of students"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
