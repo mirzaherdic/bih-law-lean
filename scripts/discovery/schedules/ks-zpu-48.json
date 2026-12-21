@@ -1,0 +1,355 @@
+{
+ "act_dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+ "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+ "jurisdiction": "canton-sarajevo",
+ "canton_name": "Sarajevo",
+ "rank": "law",
+ "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+ "version": "the corpus text of 24/17 with the Zakon o izmjeni i dopunama 1/18 applied (not an official consolidated text; čl. 48 and čl. 141 st. 1 as printed in 24/17, which 1/18 left unchanged)",
+ "id": "ks-zpu-48",
+ "module": "KsZpu48",
+ "title": "KS Zakon o prostornom uređenju čl. 48 st. 1, 2, 4 tač. a–c and čl. 141 st. 1 tač. c: to which body the request for an urban planning consent goes, by the area of the works (one municipality, several municipalities of the Grad, several municipalities outside the Grad or a municipality and the Grad), whether they are transport, communal or energy infrastructure, of significance for the Canton or of interest for the Grad, and whether their useful area exceeds 10 000 m2",
+ "situation": {
+  "name": "UrbanConsentRequest",
+  "doc": "A request for an urban planning consent (urbanistička saglasnost) for the construction of a building or infrastructure in Kanton Sarajevo that is not a reconstruction, extension, upgrade, repair, conservation or change of use of a building the Ministry permitted (čl. 48 st. 4 tač. d), by the area of the works, whether they are transport, communal or energy infrastructure (st. 1 tač. b), of significance for the Canton (st. 4 tač. a, as the Assembly's act of st. 5 lists them), of interest for the Grad (st. 2 tač. b, as the mayor's regulation of st. 3 lists them) and whether their useful area exceeds 10 000 m2 (st. 4 tač. c, čl. 141 st. 1 tač. c)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "podrucje",
+   "kind": "enum",
+   "type": "Area",
+   "name": "the area of the works: one municipality, two or more municipalities of the Grad, two or more municipalities outside the Grad, or a municipality and the Grad",
+   "evidence": {
+    "article": "čl. 48 st. 4 tač. b",
+    "quote": "izgradnju građevina na područjima dvije ili više općina koje nisu u sastavu Grada ili na području općine i Grada"
+   },
+   "values": [
+    {
+     "ctor": "jedna",
+     "label": "na području općine",
+     "evidence": {
+      "article": "čl. 48 st. 1 tač. b",
+      "quote": "izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine"
+     }
+    },
+    {
+     "ctor": "viseGrad",
+     "label": "na području dvije ili više općina u sastavu Grada",
+     "evidence": {
+      "article": "čl. 48 st. 2 tač. a",
+      "quote": "izgradnju građevina na području dvije ili više općina u sastavu Grada"
+     }
+    },
+    {
+     "ctor": "viseVan",
+     "label": "na područjima dvije ili više općina koje nisu u sastavu Grada",
+     "evidence": {
+      "article": "čl. 48 st. 4 tač. b",
+      "quote": "na područjima dvije ili više općina koje nisu u sastavu Grada"
+     }
+    },
+    {
+     "ctor": "opcinaGrad",
+     "label": "na području općine i Grada",
+     "evidence": {
+      "article": "čl. 48 st. 4 tač. b",
+      "quote": "na području općine i Grada"
+     }
+    }
+   ]
+  },
+  {
+   "field": "infra",
+   "kind": "bool",
+   "name": "transport, communal or energy infrastructure",
+   "evidence": {
+    "article": "čl. 48 st. 1 tač. b",
+    "quote": "izgradnju saobraćajne, komunalne i energetske infrastrukture"
+   }
+  },
+  {
+   "field": "kanton",
+   "kind": "bool",
+   "name": "buildings or infrastructure of significance for the Canton (listed by the Assembly's act of st. 5)",
+   "evidence": {
+    "article": "čl. 48 st. 4 tač. a",
+    "quote": "izgradnju građevina i infrastrukture od značaja za Kanton"
+   }
+  },
+  {
+   "field": "grad",
+   "kind": "bool",
+   "name": "buildings or works of interest for the Grad (listed by the mayor's regulation of st. 3)",
+   "evidence": {
+    "article": "čl. 48 st. 2 tač. b",
+    "quote": "izgradnju građevina i vršenje radova od interesa za Grad"
+   }
+  },
+  {
+   "field": "preko",
+   "kind": "bool",
+   "name": "a building whose useful area exceeds 10 000 m2",
+   "evidence": {
+    "article": "čl. 48 st. 4 tač. c",
+    "quote": "izgradnju građevina čija je korisna površina preko 10.000 m2"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "Body",
+  "doc": "the body to which the request for the urban planning consent is submitted and which decides it (čl. 48 st. 6: the competent body in the sense of the act)",
+  "values": [
+   {
+    "ctor": "nacelnik",
+    "label": "općinskom načelniku",
+    "spellings": [
+     "općinskog načelnika"
+    ]
+   },
+   {
+    "ctor": "gradonacelnik",
+    "label": "gradonačelniku"
+   },
+   {
+    "ctor": "ministarstvo",
+    "label": "Ministarstvu"
+   }
+  ]
+ },
+ "no_domain_why": "čl. 48 st. 1 tač. a gives every construction on the area of a municipality to the municipal mayor (every building lies on some municipality's area), so a gap search over the features would list no case without a body",
+ "rules": [
+  {
+   "cite": "čl. 48 st. 1 tač. a",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-1",
+   "given": [],
+   "when": [],
+   "out": "nacelnik",
+   "evidence": "a) izgradnju građevina i vršenje drugih zahvata na području općine;"
+  },
+  {
+   "cite": "čl. 48 st. 1 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-1.2",
+   "given": [
+    [
+     "infra",
+     true,
+     "izgradnju saobraćajne, komunalne i energetske infrastrukture"
+    ],
+    [
+     "podrucje",
+     "jedna",
+     "na području općine"
+    ]
+   ],
+   "when": [],
+   "out": "nacelnik",
+   "evidence": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+  },
+  {
+   "cite": "čl. 48 st. 1 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-1.2",
+   "given": [
+    [
+     "infra",
+     true,
+     "izgradnju saobraćajne, komunalne i energetske infrastrukture"
+    ],
+    [
+     "podrucje",
+     "viseGrad",
+     "dio infrastrukture koji se odnosi na područje općine"
+    ]
+   ],
+   "when": [],
+   "out": "nacelnik",
+   "evidence": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+  },
+  {
+   "cite": "čl. 48 st. 1 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-1.2",
+   "given": [
+    [
+     "infra",
+     true,
+     "izgradnju saobraćajne, komunalne i energetske infrastrukture"
+    ],
+    [
+     "podrucje",
+     "viseVan",
+     "dio infrastrukture koji se odnosi na područje općine"
+    ]
+   ],
+   "when": [],
+   "out": "nacelnik",
+   "evidence": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+  },
+  {
+   "cite": "čl. 48 st. 1 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-1.2",
+   "given": [
+    [
+     "infra",
+     true,
+     "izgradnju saobraćajne, komunalne i energetske infrastrukture"
+    ],
+    [
+     "podrucje",
+     "opcinaGrad",
+     "dio infrastrukture koji se odnosi na područje općine"
+    ]
+   ],
+   "when": [],
+   "out": "nacelnik",
+   "evidence": "b) izgradnju saobraćajne, komunalne i energetske infrastrukture na području općine ili za dio infrastrukture koji se odnosi na područje općine."
+  },
+  {
+   "cite": "čl. 48 st. 2 tač. a",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-2",
+   "given": [
+    [
+     "podrucje",
+     "viseGrad",
+     "na području dvije ili više općina u sastavu Grada"
+    ]
+   ],
+   "when": [],
+   "out": "gradonacelnik",
+   "evidence": "a) izgradnju građevina na području dvije ili više općina u sastavu Grada;"
+  },
+  {
+   "cite": "čl. 48 st. 2 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-2.2",
+   "given": [
+    [
+     "grad",
+     true,
+     "od interesa za Grad"
+    ]
+   ],
+   "when": [],
+   "out": "gradonacelnik",
+   "evidence": "b) izgradnju građevina i vršenje radova od interesa za Grad."
+  },
+  {
+   "cite": "čl. 48 st. 4 tač. a",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-4",
+   "given": [
+    [
+     "kanton",
+     true,
+     "od značaja za Kanton"
+    ]
+   ],
+   "when": [],
+   "out": "ministarstvo",
+   "evidence": "a) izgradnju građevina i infrastrukture od značaja za Kanton;",
+   "unless": [
+    {
+     "field": "preko",
+     "is": true,
+     "cite": "čl. 141 st. 1 tač. c",
+     "words": "izuzetno d odredbi člana 48. stav (4) ovog zakona i za izgradnju građevina čija je korisna površina preko 10 000 m2",
+     "reading": "čl. 141 st. 1 tač. c gives the urban planning consent for buildings with a useful area over 10 000 m2 to the municipal mayor, with the Ministry's prior consent, and says it does so by way of exception from čl. 48 st. (4) as a whole ('izuzetno d[o]d odredbi člana 48. stav (4)'); it is read as an exception from every item of st. (4) for such buildings, not from st. (1) or (2)"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 48 st. 4 tač. b",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-4.2",
+   "given": [
+    [
+     "podrucje",
+     "viseVan",
+     "na područjima dvije ili više općina koje nisu u sastavu Grada"
+    ]
+   ],
+   "when": [],
+   "out": "ministarstvo",
+   "evidence": "b) izgradnju građevina na područjima dvije ili više općina koje nisu u sastavu Grada ili na području općine i Grada;",
+   "or": [
+    {
+     "given": [
+      [
+       "podrucje",
+       "opcinaGrad",
+       "na području općine i Grada"
+      ]
+     ],
+     "when": [],
+     "evidence": "b) izgradnju građevina na područjima dvije ili više općina koje nisu u sastavu Grada ili na području općine i Grada;"
+    }
+   ],
+   "unless": [
+    {
+     "field": "preko",
+     "is": true,
+     "cite": "čl. 141 st. 1 tač. c",
+     "words": "izuzetno d odredbi člana 48. stav (4) ovog zakona i za izgradnju građevina čija je korisna površina preko 10 000 m2",
+     "reading": "čl. 141 st. 1 tač. c gives the urban planning consent for buildings with a useful area over 10 000 m2 to the municipal mayor, with the Ministry's prior consent, and says it does so by way of exception from čl. 48 st. (4) as a whole ('izuzetno d[o]d odredbi člana 48. stav (4)'); it is read as an exception from every item of st. (4) for such buildings, not from st. (1) or (2)"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 48 st. 4 tač. c",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-48-4.3",
+   "given": [
+    [
+     "preko",
+     true,
+     "čija je korisna površina preko 10.000 m2"
+    ]
+   ],
+   "when": [],
+   "out": "ministarstvo",
+   "evidence": "c) izgradnju građevina čija je korisna površina preko 10.000 m2;",
+   "unless": [
+    {
+     "field": "preko",
+     "is": true,
+     "cite": "čl. 141 st. 1 tač. c",
+     "words": "izuzetno d odredbi člana 48. stav (4) ovog zakona i za izgradnju građevina čija je korisna površina preko 10 000 m2",
+     "reading": "čl. 141 st. 1 tač. c gives the urban planning consent for buildings with a useful area over 10 000 m2 to the municipal mayor, with the Ministry's prior consent, and says it does so by way of exception from čl. 48 st. (4) as a whole ('izuzetno d[o]d odredbi člana 48. stav (4)'); it is read as an exception from every item of st. (4) for such buildings, not from st. (1) or (2)"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 141 st. 1 tač. c",
+   "norm": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo#cl-141-1.3",
+   "given": [
+    [
+     "preko",
+     true,
+     "čija je korisna površina preko 10 000 m2"
+    ]
+   ],
+   "when": [],
+   "out": "nacelnik",
+   "evidence": "c) donošenje urbanističke saglasnosti, odobrenja za građenje i upotrebne dozvole, izuzetno d odredbi člana 48. stav (4) ovog zakona i za izgradnju građevina čija je korisna površina preko 10 000 m2, po prethodno pribavljenoj saglasnosti Ministarstva"
+  }
+ ],
+ "readings": [
+  "Every situation is a request for an urban planning consent for new construction; the works of čl. 48 st. 4 tač. d (reconstruction and the like of buildings the Ministry permitted) are another question and are left out. Location information (st. 1 and 2 name it, st. 4 does not) is left out: the schedule compares the urban planning consent only, which all three paragraphs and čl. 141 st. 1 tač. c name.",
+  "čl. 48 st. 1 tač. a ('na području općine') is read as the residual rule for every construction, since every building lies on the area of some municipality; the more special items of st. 1, 2 and 4 are compared with it by their conditions (lex specialis).",
+  "čl. 48 st. 1 tač. b has two limbs: infrastructure on the area of one municipality, and 'dio infrastrukture koji se odnosi na područje općine', the part of infrastructure that crosses municipal boundaries which lies in one municipality; the second limb is written as one rule per area of several municipalities, so that it is compared with st. 2 tač. a and st. 4 tač. b by its conditions.",
+  "'od značaja za Kanton' (st. 4 tač. a) and 'od interesa za Grad' (st. 2 tač. b) are yes/no features fixed by the acts of st. 5 (the Assembly) and st. 3 (the mayor, after the Government's opinion), neither in corpus/; they are open terms, and every collision that rests on them holds only as those acts list the works.",
+  "The outcomes exclude each other for one request (Outcomes.exact): each item names the one body to which the request is submitted ('podnosi se') and which decides it (st. 6).",
+  "čl. 141 st. 1 tač. c is an exception from čl. 48 st. 4 ('izuzetno d[o]d odredbi člana 48. stav (4)'), read as reaching every item of st. 4 for buildings over 10 000 m2 and no item of st. 1 or 2."
+ ],
+ "outside": [
+  {
+   "article": "čl. 48 st. 4 tač. d",
+   "quote": "rekonstrukciju, dogradnju, nadziđivanje, sanaciju, konzervaciju, promjenu namjene za građevine za koje je postupak odobravanja građenja provelo Ministarstvo",
+   "status": "unsupported",
+   "why": "works on existing buildings by who permitted them: another question than new construction, left out of the situation type"
+  },
+  {
+   "article": "čl. 141 st. 1 tač. a",
+   "quote": "donošenje lokacijske informacije, urbanističke saglasnosti, odobrenja za građenje i upotrebne dozvole za izgradnju građevina",
+   "status": "unsupported",
+   "why": "the list of the cantonal tasks transferred to the municipal mayor, read with čl. 48 st. 1 (whose cases it transfers), not as a rule giving every construction to the mayor; not a separate rule of the grid"
+  }
+ ],
+ "known": []
+}
