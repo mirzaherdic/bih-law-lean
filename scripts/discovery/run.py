@@ -417,9 +417,14 @@ _QUAL = r"(?:(?:navršen|pun)\w*\s+)?"
 _INFIX = r"(?:(?:i|ili)\s+(više|manje)\s+)?"
 
 
+# MH-209: a count in digits restated in words in brackets ('najmanje 3 (tri) godine iskustva'); the digits are the count
+_RESTATED = rf"(?:\s*\((?:{NUMBER_DIGITS}|{NUMBER_WORDS})\))?"
+
+
 def count_re(unit: str) -> re.Pattern:
-    """A count of a counted unit: a number, then (after 'navršenih'/'punih') a word naming the unit."""
-    return re.compile(rf"(?<![\w.,]){_NUM}\s+{_INFIX}{_QUAL}(?:{COUNTED_UNITS[unit]})\b", re.I)
+    """A count of a counted unit: a number (its words in brackets may follow, '3 (tri)'), then (after
+    'navršenih'/'punih') a word naming the unit."""
+    return re.compile(rf"(?<![\w.,]){_NUM}{_RESTATED}\s+{_INFIX}{_QUAL}(?:{COUNTED_UNITS[unit]})\b", re.I)
 
 
 def range_re(unit: str) -> re.Pattern:
@@ -589,7 +594,8 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
 
 
 PERMISSION_WORDS = re.compile(r"(?<!\bne )\bmo(že|gu)\b")
-DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b")
+# MH-209: 'mora'/'moraju' ('investitor mora povjeriti') state a duty; 'ne mora' (need not) does not
+DUTY_WORDS = re.compile(r"\b(dužan|dužna|dužni|obavez\w*|provodi|provode|primjenjuje|primjenjuju)\b|(?<!\bne )\bmora(ju)?\b")
 PROHIBITION_WORDS = re.compile(r"\bne (može|mogu|smije|smiju)\b|\bneće\b|\b[Zz]abranjeno je\b")  # MH-538: 'Zabranjeno je'
 # MH-538: 'može biti najviše do 15%' sets a maximum: a ceiling with a prohibition's modality, read as a duty, not a permission
 MAXIMUM_WORDS = re.compile(r"\bmo(že|gu) biti najviše\b")
