@@ -219,4 +219,4 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | SBK: spatial planning and construction (MH-199) | `canton-srednjobosanski` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
-| KS: education (MH-220) | `canton-sarajevo` |
+| KS: education, health (MH-220, MH-222) | `canton-sarajevo` |
