@@ -114,7 +114,7 @@ class CorpusReadmeSplit(unittest.TestCase):
         paths = [ROOT / "CLAUDE.md", ROOT / ".claude/skills/deliver-issue/SKILL.md", *(ROOT / "docs").rglob("*.md"),
                  *self_and_corpus_docs(), *(ROOT / "scripts").rglob("*.py"), ROOT / "documentation/telemetry/README.md"]
         for path in paths:
-            for name in re.findall(r"corpus/((?:conventions|notes)/[A-Za-z-]+\.md)", path.read_text(encoding="utf8")):
+            for name in re.findall(r"corpus/((?:conventions|notes)/[A-Za-z0-9-]+\.md)", path.read_text(encoding="utf8")):
                 self.assertTrue((CORPUS / name).exists(), f"{path}: corpus/{name}")
 
 

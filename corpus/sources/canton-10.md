@@ -57,3 +57,42 @@ layer, in which no 'Zakon o izmjenama …' of these laws appears, and every late
 12/08.' (more than 70 citations, the last in 2025) and '9/09'; three issues are scans with no text (2010/3, 2010/8 and
 a copy filed under 2022/12 of 2/06) and were not read; the 2026 issues need a subscription. The ministry's law list
 (2021, still on the page with 2026 entries) names 12/04 and 12/08 and 9/09 only.
+
+## Kanton 10: health care laws (MH-231)
+
+Roadmap phase 5, Kanton 10, health care. Recipe: `scripts/corpus/hbz_health.py`; edit list
+`scripts/corpus/amendments/canton-10-zakon-o-zdravstvenoj-zastiti.json`. Searched on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o zdravstvenoj zaštiti | Narodne novine Hercegbosanske županije 11/05 (item 232), 10/22 (item 379, Zakon o izmjenama i dopuni) | **Ingested**, the amending law applied (5 edits) |
+| Zakon o zdravstvenom osiguranju | 12/05 | Not ingested: health insurance, not health care (as MH-168, MH-177, MH-213 left the cantonal insurance laws) |
+| The federal health laws the Ministry lists (Zakon o zdravstvenoj zaštiti 46/10, 75/13; Zakon o pravima, obavezama i odgovornostima pacijenata; Zakon o ljekarničkoj djelatnosti; …) | Službene novine FBiH | Not cantonal |
+| The Ministry's bylaws (Pravilnik o ljekarnama 11/17, 2/19; Pravilnik o početku, završetku i rasporedu radnog vremena u ljekarnama 8/17; the coroners' decisions; …) | Narodne novine HBŽ | Not ingested: bylaws, outside "laws" |
+
+Files: the whole issues from the Government's gazette archive (https://www.vladahbz.com/narodne-novine/, one link per
+issue; 1996–2025 free, 2026 for subscribers only): 11/05
+`https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf` (SHA-256 9242d509…), 10/22
+`https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf` (SHA-256 ddda9d94…). The issues to 2020
+are under `/sadrzaj/dokumenti/narodne-novine/YYYY/` with varying names (`NN_11_2005.pdf`, `BROJ_3_2013.pdf`, `NARODNE_NOVINE_BR_1-2016.pdf`,
+`narodne novine 10.pdf`, `Narodne novine broj 1.pdf`, `Narodne novine br 1.pdf`); from 2021 under
+`/sadrzaj/slike/objave/YYYY/MM/` (the upload month), with a separate 'oglasni dio' (notices) file per issue. The
+archive page's HTML lists each year under a heading 'Narodne novine HBŽ – YYYY. godina'. The cantonal Ministry of Labour,
+Health, Social Welfare and Displaced Persons posts its laws under 'Propisi ministarstva → Sektor zdravstva'
+(https://www.vladahbz.com/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/propisi-ministarstva/): the cantonal
+health law as 'Zakon o zdravstvenoj zastiti HBz.pdf' (pp. 342–365 of 11/05: the archive's pages 18–41, the same text layer line for line) and 10/22 as
+`/sadrzaj/slike/objave/2026/11/Narodne-novine-broj-10-22.pdf` (three pages of the issue).
+
+Text: the issues 2005–2025 are PDFs made from Word (Acrobat PDFMaker 7.0 in 11/05) with a text layer whose spaces are space
+glyphs; many issues of 2013–2025 add scanned pages (statutes and decisions of institutions), and 5/05, 2/06 and 3/10 are
+scans throughout. 11/05 sets two columns (x = 56.7 and 315.4), a paragraph's first line indented by 17 pt, a list item
+by 14 pt and its further lines by 31 pt, and divides words at line ends (450 in the law; 9 line-end hyphens are a
+compound's); its sub-titles ('DOM ZDRAVLJA', '2. Ljekarna') are set at the column's edge like body lines. 10/22 sets
+its columns at x = 56.7 and 314.6 with paragraph indents of 8.5 pt. (The canton's row in `corpus/SOURCES.md`, 'scanned … sample 1/2025', is MH-52's sample: 1/25 is mostly scanned pages, but most issues of 2005–2025 have a text layer.)
+
+How the current version was found: the act lists (tables of contents) and texts of every free issue from 12/05 to 10/25
+were read in their text layers and searched for the law's title and 'izmjen…/dopun…/ispravk… Zakona o zdravstvenoj
+zaštiti': the only amending law is 10/22; later acts cite the law as '11/05 i 10/22' (to 10/25). Every issue prints its
+table of contents in the text layer except 3/10 (not read); 2/06 is read in the archive's register for 2006. The issues
+of 2026 (subscription) were not read; the Ministry's register lists '11/05, 10/22' (2026-12-21). The titles of all laws
+in the issues name no other cantonal law on health care, health institutions, pharmacies or infectious diseases.
