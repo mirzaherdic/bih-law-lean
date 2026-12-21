@@ -77,3 +77,22 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   indications, one per bullet; `refs` the articles of the column 'Члан из Правилника'; the quote is the whole row. The
   column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
   hand in the data file; a passive note that names no body gets the Fund with a condition saying so.
+
+- The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231; `canton-10/zakon-o-zdravstvenoj-zastiti`,
+  Narodne novine HBŽ 11/05 with 10/22 applied; Croatian text, 'članak', 'stavak', 'točka'; paragraphs not numbered and
+  cited by position, `paragraphs_by_position`) uses the MH-125 addressees and names the canton's bodies with the Croatian
+  in parentheses: `canton (Županija; Hercegbosanska županija)`, `cantonal ministry of health (ministarstvo zdravstva /
+  županijsko ministarstvo zdravstva)`, `cantonal minister of health (ministar zdravstva / županijski ministar)`,
+  `government (Vlada Županije)`, `municipality (općina)`, `municipal council (općinsko vijeće)`, `governing board
+  (Upravno vijeće / upravno vijeće)`, `head of health care institution (ravnatelj)`, `acting head of health care
+  institution (vršitelj dužnosti ravnatelja)`, `health worker (zdravstveni djelatnik)`, `health associate (zdravstveni
+  suradnik)`, `private health worker (privatni zdravstveni djelatnik)`, `citizen (građanin)`, `cantonal health
+  insurance institute (županijski Zavod zdravstvenog osiguranja)`, `cantonal institute of public health (županijski
+  Zavod za javno zdravstvo)`, `chamber (komora; …)`; 'federalni Zakon' is cited as "Zakon o zdravstvenoj zaštiti
+  (Službene novine FBiH)". Its dash lists, including a statute's contents (čl. 50, 126 st. 2), have one norm per item
+  ("(item k) …", counted within the paragraph). The provisions 10/22 wrote (čl. 43, 43a, 45, 46) carry "as replaced by
+  10/22 (in force 21. 9. 2022)" (čl. 43a "as inserted …") and `applies_from` "2022-09-21". The references that do not
+  resolve as printed (meta.json notes; points cited by number in dash lists, wrong article or paragraph numbers) are
+  quoted and cited as printed with a condition "reference as printed: … (… presumably meant …)". Value keys besides
+  those above: `hours`, `hours_per_day`, `period_working_days`, `period_months_max`, `private_practice_years_min`,
+  `age_years_min` / `age_years_max`, `count_max` (a further term of office).

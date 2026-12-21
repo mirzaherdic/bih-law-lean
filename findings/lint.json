@@ -1891,5 +1891,187 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOVisokomObrazovanju.lint_00119",
   "found_in": "MH-220"
+ },
+ {
+  "id": "LINT-00120",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 20",
+  "quote": "članka 19. stavak 2. točka 8. ovog Zakona",
+  "target": "čl. 19 st. 2",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 19",
+  "target_paragraph": 2,
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 19 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00120",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00121",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 20",
+  "quote": "članka 19. stavka 2. točka 9. ovog Zakona",
+  "target": "čl. 19 st. 2",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 19",
+  "target_paragraph": 2,
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 19 has 1 paragraph(s) (a single paragraph, unnumbered).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00121",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00122",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 96",
+  "quote": "članku 90. stavak 1. točke 1. i 7. ovog Zakona",
+  "target": "čl. 90 st. 1 tač. 1",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 90",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 90 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 8 indents (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00122",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00123",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 96",
+  "quote": "članku 90. stavak 1. točke 1. i 7. ovog Zakona",
+  "target": "čl. 90 st. 1 tač. 7",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 90",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "7"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 90 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 7; its list has 8 indents (1, 2, 3, 4, 5, 6, 7, 8). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00123",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00124",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 121",
+  "quote": "stavka 2. točke 2. ovog članka",
+  "target": "čl. 121 st. 2 tač. 2",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 121",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 121 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00124",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00125",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 130",
+  "quote": "(članak 114. stavak 1. točka 2.)",
+  "target": "čl. 114 st. 1 tač. 2",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 114",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 114 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 9 indents (1, 2, 3, 4, 5, 6, 7, 8, 9). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00125",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00126",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 130",
+  "quote": "(članak 114. stavak 1. točka 4.)",
+  "target": "čl. 114 st. 1 tač. 4",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 114",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "4"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 114 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 9 indents (1, 2, 3, 4, 5, 6, 7, 8, 9). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00126",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00127",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 130",
+  "quote": "(članak 114. stavak 1. točka 6.)",
+  "target": "čl. 114 st. 1 tač. 6",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 114",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "6"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 114 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 6; its list has 9 indents (1, 2, 3, 4, 5, 6, 7, 8, 9). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act (a parenthesis in a penal provision); read as this act.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00127",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00128",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 134",
+  "quote": "članak 103. stavak 2. točka 5. i članak 125. stavak 1. točka 11. ovog Zakona",
+  "target": "čl. 103 st. 2 tač. 5",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 103",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "number",
+   "label": "5"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 103 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 5; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00128",
+  "found_in": "MH-231"
+ },
+ {
+  "id": "LINT-00129",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "article": "čl. 134",
+  "quote": "članak 103. stavak 2. točka 5. i članak 125. stavak 1. točka 11. ovog Zakona",
+  "target": "čl. 125 st. 1 tač. 11",
+  "target_act": "canton-10/zakon-o-zdravstvenoj-zastiti",
+  "target_article": "čl. 125",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "11"
+  },
+  "evidence": "canton-10/zakon-o-zdravstvenoj-zastiti čl. 125 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 11; its list has 11 indents (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00129",
+  "found_in": "MH-231"
  }
 ]

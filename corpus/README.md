@@ -281,6 +281,7 @@ file is in exactly one place.
 | Banking and AML bylaws (MH-120) use the banking and AML addressees of… | `conventions/banking.md` |
 | Health insurance and health care laws (MH-125) use these addressees wh… | `conventions/health.md` |
 | Health insurance bylaws (MH-126) use the MH-125 addressees and the byl… | `conventions/health.md` |
+| The cantonal health care law of Kanton 10 / Hercegbosanska županija (MH-231; `canton-10/… | `conventions/health.md` |
 | Pension and disability insurance laws (MH-131) use these addressees wh… | `conventions/pensions.md` |
 | Pension and disability insurance bylaws (MH-132: the four RS bylaws in… | `conventions/pensions.md` |
 | Education laws (MH-144) use these addressees where they fit: `school`… | `conventions/education.md` |

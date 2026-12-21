@@ -187,7 +187,7 @@ class CorpusSourcesSplit(unittest.TestCase):
             if not path.exists():
                 continue
             text = path.read_text(encoding="utf8")
-            for name in re.findall(r"corpus/(sources/[A-Za-z-]+\.md)", text):
+            for name in re.findall(r"corpus/(sources/[A-Za-z0-9-]+\.md)", text):
                 self.assertTrue((CORPUS / name).exists(), f"{rel}: corpus/{name}")
             for m in cite.finditer(text):
                 name = m.group(1).split(" (")[0]   # a section is cited with or without its issue numbers

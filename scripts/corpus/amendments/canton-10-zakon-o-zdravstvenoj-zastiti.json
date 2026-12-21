@@ -1,0 +1,70 @@
+[
+ {
+  "op": "replace_article",
+  "by": "10/22 čl. 1",
+  "article": "čl. 43",
+  "expect": "Zdravstvenim ustanovama upravlja Upravno vijeće.",
+  "paragraphs": [
+   "Zdravstvenom ustanovom upravlja upravno vijeće.",
+   "Upravno vijeće zdravstvene ustanove u vlasništvu Županije, odnosno općine ima pet članova i čine ga predstavnici:\n- osnivača - tri člana, od kojih jedan mora biti u ime županijskoga ministarstva zdravstva,\n- stručnih djelatnika zdravstvenih ustanova - dva člana, od kojih jedan mora biti iz reda zdravstvenih djelatnika.",
+   "Predsjednika i članove upravnoga vijeća zdravstvene ustanove iz stavka 2. ovoga članka imenuje i razrješava Vlada Županije na prijedlog županijskoga ministra zdravstva, odnosno općinsko vijeće na prijedlog općinskog načelnika.",
+   "Bliže kriterije za imenovanje u upravna vijeća zdravstvenih ustanova:\n- u vlasništvu Županije utvrđuje Vlada Županije, na prijedlog županijskoga ministra\n- u vlasništvu općine utvrđuje općinsko vijeće, na prijedlog općinskoga načelnika.",
+   "Članstvo u upravnim vijećima iz st. 2.ovoga članka odražavat će ravnopravnu zastupljenost oba spola.",
+   "Mjesečnu naknadu za rad predsjednika i članova upravnoga vijeća zdravstvene ustanove iz stavka 2.ovoga članka utvrđuje Vlada županije na prijedlog županijskoga ministra, a odnosno općinsko vijeće na prijedlog općinskog načelnika.",
+   "Naknada za rad predsjednika i članova upravnog vijeća isplaćuje se iz sredstava ustanove.",
+   "Predsjednici i članovi upravnih vijeća zdravstvenih ustanova iz ovoga članka imenuju sena temelju javnog oglasa sukladno Zakonu o ministarskim, vladinim i drugim imenovanjima u Federaciji.",
+   "Javni oglas se mora raspisati i objaviti najkasnije 60 dana prije isteka mandata članova upravnog vijeća.",
+   "Način izbora, opoziva i mandat članova upravnoga vijeća zdravstvene ustanove vrši se sukladno propisima o ustanovama, ako ovim zakonom nije drukčije određeno.",
+   "Predsjednik i članovi upravnoga vijeća zdravstvenih ustanova nakon isteka mandata nastavljaju obavljati poslove sukladno Zakonu i statutu zdravstvene ustanove do konačnog imenovanja novog saziva upravnog vijeća."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "10/22 čl. 2",
+  "after": "čl. 43",
+  "article": {
+   "article": "čl. 43a",
+   "paragraphs": [
+    "Djelokrug upravnoga vijeća zdravstvenih ustanova u vlasništvu Županije ili općine podrazumijeva sljedeće:\n- donošenje statuta zdravstvene ustanove,\n- imenovanje i razrješavanje ravnatelja odnosno v.d. ravnatelja zdravstvene ustanove,\n- utvrđivanje planova rada i razvitka zdravstvene ustanove, utvrđivanje godišnjeg programa rada,\n- donošenje financijskoga plana i usvajanje godišnjeg obračuna,\n- donošenje općih akata o unutarnjem uređenju i sistematizaciji poslova odnosno radnih mjesta uz suglasnost županijskog ministra,\n- donošenje drugih općih akata sukladno zakonu i statutu zdravstvene ustanove,\n- odlučivanje o svim pitanjima obavljanja djelatnosti radi kojih je zdravstvena ustanova osnovana, ako zakonom nije određeno da o određenim pitanjima odlučuje drugo tijelo zdravstvene ustanove,\n- usmjeravanje, kontroliranje i ocjenjivanje rada ravnatelja, rješavanje svih pitanja odnosa s osnivačem,\n- odlučivanje o korištenju sredstava preko iznosa utvrđenog statutom zdravstvene ustanove,\n- odgovaranje osnivaču za rezultate rada zdravstvene ustanove, odlučivanje o prigovoru uposlenika na rješenje kojim je drugo tijelo, određeno statutom zdravstvene ustanove, odlučilo o pravu, obvezi i odgovornosti uposlenika iz radnoga odnosa,\n- podnošenje osnivaču najmanje jedanput godišnje izvješća o poslovanju zdravstvene ustanove,\n- obavljanje i drugih poslova sukladno zakonu i statutu zdravstvene ustanove."
+   ]
+  }
+ },
+ {
+  "op": "repeal",
+  "by": "10/22 čl. 3",
+  "article": "čl. 44",
+  "expect": [
+   "Ravnatelja zdravstvene ustanove u vlasništvu Županije ili općine imenuje"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "10/22 čl. 4",
+  "article": "čl. 45",
+  "expect": "Za ravnatelja zdravstvene ustanove imenuje se osoba",
+  "paragraphs": [
+   "Ravnatelj zdravstvene ustanove imenuje se na temelju javnoga oglasa sukladno Zakonu o ministarskim, vladinim i drugim imenovanjima Federacije.",
+   "Javni oglas se mora raspisati i objaviti najkasnije 60 dana prije isteka mandata ravnatelja.",
+   "Ravnatelja zdravstvene ustanove imenuje i razrješava upravno vijeće.",
+   "Ravnatelja zdravstvene ustanove čiji je osnivač Županija imenuje upravno vijeće zdravstvene ustanove, uz prethodnu suglasnost Vlade Hercegbosanske županije.",
+   "Ravnatelja zdravstvene ustanove čiji je osnivač općina imenuje upravno vijeće zdravstvene ustanove, uz prethodnu suglasnost općinskoga vijeća.",
+   "Ravnatelj zdravstvene ustanove mora imati VSS/VII stupanj stručne spreme, zdravstvenog, pravnog ili ekonomskog usmjerenja, znanje o zdravstvenom menadžmentu koje dokazuje certifikatom o obavljenoj edukaciji iz zdravstvenog menadžmenta, odnosno završenoj specijalizaciji iz zdravstvenog menadžmenta ili završenom postdiplomskom studiju iz zdravstvenog menadžmenta, najmanje pet godina radnog iskustva u struci, te ispunjavati i druge uvjete propisane aktom o osnivanju, odnosno statutom.",
+   "Za ravnatelja zdravstvene ustanove može biti izabrana i osoba koja nema znanje o zdravstvenom menadžmentu ali je obvezna isto znanje steći u roku od 24 mjeseca, računajući od dana imenovanja na poziciju ravnatelja.",
+   "Mandat ravnatelja traje četiri godine.",
+   "Po isteku mandata ista osoba može, na temelju javnoga oglasa, ponovno biti imenovana za ravnatelja u istoj zdravstvenoj ustanovi, ali najviše za još jedno mandatno razdoblje.",
+   "Koeficijent za obračun plaće ravnatelju zdravstvene ustanove utvrđuje Vlada Županije na prijedlog županijskoga ministra zdravstva, odnosno općinsko vijeće na prijedlog općinskog načelnika."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "10/22 čl. 5",
+  "article": "čl. 46",
+  "expect": "Ako ravnatelj nije imenovan",
+  "paragraphs": [
+   "Po isteku mandata ravnatelja, ukoliko nije okončana natječajna procedura, odluku o postavljenju vršitelja dužnosti ravnatelja donosi upravno vijeće zdravstvene ustanove danom isteka mandata ravnatelja.",
+   "Za vršitelja dužnosti ravnatelja postavlja se osoba koja ispunjava uvjete iz članka 45. stavka 6. ovoga zakona osim znanja o zdravstvenom menadžmentu.",
+   "Vršitelj dužnosti ravnatelja postavlja se najdulje na razdoblje do šest mjeseci.",
+   "Vršitelj dužnosti ravnatelja ima sva prava i dužnosti ravnatelja."
+  ]
+ }
+]
