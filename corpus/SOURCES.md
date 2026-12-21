@@ -222,3 +222,4 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | KS: education, health, internal affairs (MH-220, MH-222, MH-224) | `canton-sarajevo` |
 | Kanton 10: education laws (MH-229) | `canton-10` |
 | Kanton 10: health care laws (MH-231) | `canton-10` |
+| Kanton 10: internal affairs laws (MH-233) | `canton-10` |

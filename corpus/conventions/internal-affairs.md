@@ -186,3 +186,26 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `chair_experience_years_min`, `increase_percent_max`, `deadline_month` / `deadline_day`, `extension_months_max`,
   `age_years_min` / `_max`, `rank_order`, `mark_order`, `fraction_min`, `fine_percent` / `fine_months`, `salary_percent`,
   `pension_service_years_min`, `insurance_years_alone`, `leave_days_min` / `_max`, `parts_max`, `paid_leave_days`.
+
+- Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the
+  Zakon o policijskim službenicima Kantona 10, both Narodne novine Hercegbosanske županije 11/23 as published; Croatian) use
+  the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutarnjih poslova Kantona 10)`, `minister (ministar
+  unutarnjih poslova)`, `Police Administration (Uprava policije)` in the interior law and `police body (policijsko tijelo:
+  Uprava policije)` in the police law, `police commissioner (policijski komesar)` (never renamed director), `government (Vlada
+  Hercegbosanske županije)` (the police law's 'Vlada Županije'), `Assembly (Skupština Hercegbosanske županije)`, `Commission
+  for Election and Appointments of the Assembly (Povjerenstvo za izbor i imenovanja)`, `Independent Board (Neovisni odbor za
+  izbor i reviziju)` and `member of the Independent Board`, `candidate for police commissioner`, `Public Complaints Office
+  (Ured za pritužbe javnosti)` and `member of the Public Complaints Office (član Ureda)`, `Police Board (policijski odbor)`,
+  `selection commission (Povjerenstvo za izbor)`, `promotion commission (povjerenstvo za promicanje)`, `disciplinary
+  commission (stegovno povjerenstvo)`, `disciplinary prosecutor (stegovni tužitelj)`, `internal control unit (ustrojbena
+  jedinica nadležna za unutarnju kontrolu)`, `police officer (policijski službenik)` with the MH-152 groups, `cadet (kadet)`,
+  `candidate (kandidat)`, `civil servant (državni službenik)`, `employee (namještenik)`, `worker (zaposlenik)`. Lists whose
+  labels run into two letters (interior law čl. 12; police law čl. 40 st. (1), čl. 109), print a wrong or repeated label (interior
+  law čl. 37, 59; police law čl. 60 st. (4)), print two items on one line (police law čl. 92 st. (1), čl. 126 st. (2)) or use
+  dashes (police law čl. 102, 129–131) have no `tač.` form: one norm per item on the paragraph or article, the item named in
+  `action`. Paragraphs whose printed number is misprinted ('(l)', '(.2)', '(5 )'; `corpus/notes/canton-10.md`) are cited on
+  the article with a quote from them. The tables (police law čl. 101 st. (2), leave days by years of service; čl. 114 st.
+  (3), fines by points), printed as one run of cells, are one norm per row with the MH-152 and TK value keys. Quotes copy the
+  page's slips as printed. Passive provisions name the body that acts with the condition "the text names no actor".
+  Further value keys: `reports_per_year`, `reports_per_quarter_min`, `absence_days_min`, `allowance_percent`,
+  `paid_leave_days_max`, `unpaid_leave_days_max`, `day` / `month` (Dan policije).

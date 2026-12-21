@@ -10905,7 +10905,7 @@ Found in MH-225 (Kanton Sarajevo internal affairs candidate search) by reading t
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **85** · reference to a deleted provision: **16** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **87** · reference to a deleted provision: **16** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -10965,6 +10965,18 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00047 (probable, repeated word) čl. 71: “za za”. 'za za' in čl. 71, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.BrckoZakonOZdravstvenomOsiguranjuBrckoDistriktaBosneIHercego.lint_00047`
+
+### corpus/canton-10/zakon-o-policijskim-sluzbenicima-kantona-10
+
+broken internal reference: 1
+
+- LINT-00130 (probable, broken internal reference) čl. 58: “stavka (1) točke 1) ovog članka” → čl. 58 st. 1 tač. 1. canton-10/zakon-o-policijskim-sluzbenicima-kantona-10 čl. 58 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 8 lettered points (a, b, c, d, e, f, g, h). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10ZakonOPolicijskimSluzbenicimaKantona10.lint_00130`
+
+### corpus/canton-10/zakon-o-unutarnjim-poslovima-kantona-10
+
+broken internal reference: 1
+
+- LINT-00131 (probable, broken internal reference) čl. 25: “stavka (3) točka 1) ovog članka” → čl. 25 st. 3 tač. 1. canton-10/zakon-o-unutarnjim-poslovima-kantona-10 čl. 25 st. 3 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 22 lettered points (a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10ZakonOUnutarnjimPoslovimaKantona10.lint_00131`
 
 ### corpus/canton-10/zakon-o-zdravstvenoj-zastiti
 

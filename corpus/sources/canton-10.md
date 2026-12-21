@@ -96,3 +96,41 @@ zaštiti': the only amending law is 10/22; later acts cite the law as '11/05 i 1
 table of contents in the text layer except 3/10 (not read); 2/06 is read in the archive's register for 2006. The issues
 of 2026 (subscription) were not read; the Ministry's register lists '11/05, 10/22' (2026-12-21). The titles of all laws
 in the issues name no other cantonal law on health care, health institutions, pharmacies or infectious diseases.
+
+## Kanton 10: internal affairs laws (MH-233)
+
+Roadmap phase 5, Kanton 10, internal affairs. Recipe: `scripts/corpus/hbz_internal_affairs.py`. Searched and read on
+2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o unutarnjim poslovima Kantona 10 | Narodne novine Hercegbosanske županije 11/23 of 22. 12. 2023 (item 505, pp. 1179–1199; preamble: Assembly session of 22. 11. 2023; signature 'Broj: 01-02-40.2/23 Tomislavgrad, 26. rujna 2023. godine', as printed; in force on the eighth day after publication, čl. 89) | **Ingested**, as published; 89 articles, 494 norms |
+| Zakon o policijskim službenicima Kantona 10 | 11/23 (item 506, pp. 1199–1237; 'Broj: 01-02-43.2/23 Tomislavgrad, 22. studenog 2023. godine'; in force on the eighth day after publication, čl. 136) | **Ingested**, as published; 136 articles, 913 norms |
+| Zakon o unutarnjim poslovima Kantona 10 (3/02, 6/03, 11/03, 1/05, 7/18) and Zakon o policijskim službenicima Kantona 10 (4/07, 8/08, 7/18) | — | Repealed by 11/23 (čl. 88 and čl. 134); not ingested |
+| Zakon o plaćama i naknadama policijskih službenika Kantona 10 (8/22, 1/24) and the civil service, labour, fire protection, explosives and public order laws on the Ministry's list | — | Outside "internal affairs and police officials" as the earlier canton sweeps read it (the police pay laws are follow-up issues there, e.g. MH-797, MH-822); not ingested |
+
+**Where the text is.** The whole issue 11/23 in the Government's gazette archive (`https://www.vladahbz.com/narodne-novine/`,
+filed under 2024/01: `https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf`, 164 pages, SHA-256
+1886e964…; masthead 'GODIŠTE XXVIII BROJ 11 LIVNO, 22. PROSINCA 2023. godine'). The Ministry of Internal Affairs of
+Kanton 10 (Ministarstvo unutarnjih poslova) has no law files of its own: its 'Propisi ministarstva' link opens the
+organisational chart, and its 'Dokumenti' page (`/ministarstvo-unutarnjih-poslova/dokumenti/`) links two lists of the
+laws it applies: `…/2024/02/Propisi-MUP-K10-2.docx`, whose head names both laws as '11/23' (a list further down still
+names the earlier laws), and an older `…/ministarstvo-unutarnjih-poslova/popis_propisa_konacno.pdf`.
+
+**How the text was read.** 11/23 is an InDesign file (Times New Roman as Identity-H CID fonts with ToUnicode maps; no page
+image on the laws' pages). The glyph ids are the font's standard ones (glyph id + 29 is the ASCII code of every Latin
+letter and digit, checked on the maps of the laws' pages), so the text layer is what the page prints. The laws' text
+was typeset from an OCR-like source, and the page prints its slips: 'Bili' for 'BiH' (glyphs B, i, l, i), 'I Icrcegovini'
+and 'i lercegovinc' for 'Hercegovini/-e', 'ureduju', 'Upravc', 'stavka (I)' for '(1)', first paragraphs numbered '(l)',
+'1)' or '(1 )', paragraphs numbered '(.2)', '(3 ' and '(5 )', 'Hercegbosanske upanije' with no glyph for 'Ž' (čl. 89).
+They are kept as printed. Lines are joined as in the other cantonal recipes; the page divides words at line ends without
+regard to syllables ('certifikac-iju'), and each hyphen is decided by the words printed inside lines of the laws' pages
+and of the other acts in `corpus/` (as the Kanton 10 health recipe, MH-231), the act's own spelling first ('radnopravni'),
+six read in their sentences (listed in the recipe). The police officials law prints its article titles in bold without
+parentheses; they are taken by the bold face. Tables (police law čl. 101 st. (2), čl. 114 st. (3)) come out of the text
+layer as one run of cells and are kept so.
+
+**Amendment check.** The act lists (tables of contents, all in the text layer) of every free issue after 11/23 were read:
+1/24 to 10/24 and 1/25 to 10/25 (the archive's last free issue, 26. 11. 2025). None holds an act amending either law;
+later acts cite both as '11/23' (the last in 8/25; one decision of 4/25 cites the police law as '4/07, 8/08, 7/18 i 11/23').
+The issues of 2026 need a subscription and were not read.

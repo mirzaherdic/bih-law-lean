@@ -99,6 +99,10 @@ TWO_WORDS = {
     ("fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine", "čl. 85", "prijavi prijavi"):
         "'Lice koje u svojoj poreznoj prijavi prijavi poreznu obavezu …': the noun 'prijava' (locative, 'in its tax "
         "return') followed by the verb 'prijaviti' ('reports'); MH-288",
+    ("canton-10/zakon-o-policijskim-sluzbenicima-kantona-10", "čl. 133", "i i"):
+        "'… sukladno međunarodnim obvezama Bosne i i lercegovinc, nijedna osoba …': the conjunction 'i' followed by the "
+        "page's slip 'i lercegovinc' for 'Hercegovine' (the act prints 'H' as 'I I' or 'i l' elsewhere: 'I Icrcegovini', "
+        "'I lercegovinc'); not a word repeated. Glyph ids read in the issue's PDF (11/23); MH-233",
 }
 
 
