@@ -75,7 +75,10 @@ ACTS = {
           "sections": ("Odjeljak B. Postupak izbora, imenovanje i mandat policijskog komesara",
                        "Odjeljak B. Međusobni odnosi i suradnja u kaznenim stvarima Uprave policije s drugim policijskim "
                        "tijelima i agencijama za provođenje zakona u Bosni i Hercegovini."),
-          "rejoin": ()},
+          "rejoin": (),
+          # a paragraph whose printed number is misprinted '(.2)' (čl. 22; read on the page: a line of its own after
+          # st. (1)), so the splitter kept it in st. (1); an entry of its own
+          "paragraphs": (("čl. 22", "(.2) Ukoliko ministar"),)},
     ZPS: {"title": "Zakon o policijskim službenicima Kantona 10", "item": "506", "pages": "1199-1237",
           "start": "O POLICIJSKIM SLUŽBENICIMA", "signature": "Broj: 01-02-43.2/23",
           # read in their sentences: '(benifici-rani staž)' and 'pravedan i trans-parenlan.' (the page's slip for
@@ -85,7 +88,10 @@ ACTS = {
           "compounds": ("Hercegovini-danom",), "divisions": ("(benifici-rani", "trans-parenlan."),
           "continues": (), "breaks": (), "sections": (),
           # a citation broken at a line end before '(a)' (čl. 5 st. (2): 'članku III. I.' / '(a) Ustava Federacije …')
-          "rejoin": (("članku III. I.", "(a) Ustava Federacije"),)},
+          "rejoin": (("članku III. I.", "(a) Ustava Federacije"),),
+          # paragraphs whose printed number is misprinted '(3 ' (čl. 69) and '(5 )' (čl. 80), each on a line of its own
+          # after the paragraph before, so the splitter kept them in it; entries of their own
+          "paragraphs": (("čl. 69", "(3 Policijski službenici sudjeluju"), ("čl. 80", "(5 )Vlada će"))},
 }
 
 RUNNING = re.compile(r"^(NARODNE NOVINE|HERCEGBOSANSKE ŽUPANIJE|Str\. \d+ - Broj \d+|\d{1,2}\. prosinca 2023\.)$")
@@ -238,6 +244,22 @@ def move_sections(articles: list[dict], act: dict) -> list[str]:
     return moved
 
 
+def split_paragraphs(articles: list[dict], act: dict) -> list[str]:
+    """A line listed in the act's "paragraphs" (a paragraph whose printed number is misprinted, on a line of its own)
+    starts an entry of its own."""
+    done = []
+    for article, start in act.get("paragraphs", ()):
+        a = next(a for a in articles if a["article"] == article)
+        found = [k for k, p in enumerate(a["paragraphs"]) if f"\n{start}" in p]
+        if len(found) != 1:
+            raise SystemExit(f"{act['title']}: no single line {start!r} in {article}")
+        k = found[0]
+        head, tail = a["paragraphs"][k].split(f"\n{start}", 1)
+        a["paragraphs"][k:k + 1] = [head, start + tail]
+        done.append(f"{article}: '{start[:12]}…'")
+    return done
+
+
 def rejoin_listed(articles: list[dict], act: dict) -> list[str]:
     """Line breaks listed in the act's "rejoin" (each read on the page: a sentence that goes on) are joined."""
     joined = []
@@ -351,6 +373,7 @@ def act_articles(raw: bytes, act: dict, dump: bool) -> tuple[list[dict], dict]:
     articles = usk.unmask(split_articles(usk.mask(lines)))
     sections = move_sections(articles, act)
     joined += rejoin_listed(articles, act)
+    split = split_paragraphs(articles, act)
     numbers = [int(a["article"][4:]) for a in articles if re.fullmatch(r"čl\. \d+", a["article"])]
     runs = [run for run in titles if [n for n, _ in run] == numbers]
     if len(runs) != 1:
@@ -364,7 +387,7 @@ def act_articles(raw: bytes, act: dict, dump: bool) -> tuple[list[dict], dict]:
     if problems:
         print(f"{act['title']}: sequence: {problems[:8]}", file=sys.stderr)
     return articles, {"joined": joined, "hyphens": decided, "headings": headings, "dropped": dropped,
-                      "sections": sections}
+                      "sections": sections, "split": split}
 
 
 def build(slug: str, offline: bool, dump: bool) -> int:
@@ -390,8 +413,9 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
         "source_urls": [ISSUE["url"]],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": True,
-        "consolidation": {"status": "as_published", "by": "Assembly of Hercegbosanska županija (as published)",
-                          "by_bs": "Skupština Hercegbosanske županije (objavljeni tekst)"},
+        "consolidation": {"status": "as_published", "by": f"{GAZETTE_NAME} {ISSUE['number']}",
+                          "by_bs": f"{GAZETTE_NAME} {ISSUE['number']}",
+                          "evidence": f"published in 11/23 as item {act['item']}"},
         "articles": count_articles(articles),
         "notes": NOTES.get(slug, []) + [
             f"Text as extracted (scripts/corpus/hbz_internal_affairs.py) from the whole issue {ISSUE['number']} in the "
@@ -403,6 +427,9 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
           + ([f"Article titles printed without parentheses in bold and read by the layout step onto the text after them, "
               f"moved to the heading by the bold face: " + ", ".join(report["headings"]) + "."]
              if report["headings"] else [])
+          + ([f"Paragraphs whose printed number is misprinted, each on a line of its own, made entries of their own "
+              f"(kept as printed; coverage reads them as unnumbered paragraphs): " + "; ".join(report["split"]) + "."]
+             if report["split"] else [])
           + ([f"Section titles the splitter kept in the paragraph before them, made the section of the articles after "
               f"them: " + "; ".join(report["sections"]) + "."] if report["sections"] else []),
     }
@@ -419,7 +446,50 @@ def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
     old.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
-NOTES: dict[str, list[str]] = {}
+SOURCE_NOTE = (
+    "Source: the whole issue Narodne novine Hercegbosanske županije 11/23 of 22. 12. 2023 in the Government's gazette "
+    "archive (https://www.vladahbz.com/narodne-novine/; the issues of 1996-2025 are free, 2026 needs a subscription). The "
+    "Ministry of Internal Affairs of Kanton 10 posts no law files; its list of the laws it applies (Dokumenti, "
+    "Propisi-MUP-K10-2.docx, 2024) names both laws as '11/23'. The issue is an InDesign file (Times New Roman as CID fonts "
+    "with ToUnicode maps, no page image on the laws' pages) whose glyph ids are the font's standard ones, so the text layer "
+    "is what the page prints.")
+SLIPS_NOTE = (
+    "The text was typeset from an OCR-like source and the page prints its slips; they are kept as printed (corpus/README.md: "
+    "text exactly as published) and norms give the intended word where it matters: e.g. 'Bili' for 'BiH' (the glyphs B, i, "
+    "l, i), 'I Icrcegovini' / 'I lercegovinc' / 'i lercegovinc' for 'Hercegovini/-e', 'ureduju' for 'uređuju', 'Upravc', "
+    "'l Iprave' for 'Uprave', 'stavka (I)' for 'stavka (1)', 'jrolicijski' for 'policijski', 'ćc sc' for 'će se'.")
+AMENDMENT_NOTE = (
+    "Current version: no amending act was found. The act lists of every free issue after 11/23 (1/24 to 10/24, 1/25 to "
+    "10/25, read on 2026-12-21 in their text layers) hold none, and later acts cite the law as '11/23' (the last in 8/25). "
+    "The issues of 2026 need a subscription and were not read.")
+NOTES: dict[str, list[str]] = {
+    ZUP: [
+        "As published: Zakon o unutarnjim poslovima Kantona 10, adopted by the Assembly of Hercegbosanska županija at its "
+        "session of 22. 11. 2023 (preamble), published in 11/23 as item 505 (pp. 1179-1199). The signature reads 'Broj: "
+        "01-02-40.2/23 Tomislavgrad, 26. rujna 2023. godine', as printed (the preamble names the session of 22. 11. 2023).",
+        SOURCE_NOTE, SLIPS_NOTE,
+        "Paragraph numbers as printed: čl. 22 prints its second paragraph '(.2)'; it is an entry of its own, read as an "
+        "unnumbered paragraph (coverage 'čl. 22 ¶2'). The final article prints 'Hercegbosanske upanije' with no glyph for "
+        "'Ž'.",
+        "Entry into force: čl. 89, 'osmog dana od dana objavljivanja' (11/23 of 22. 12. 2023: 30. 12. 2023). Čl. 88 repeals "
+        "the Zakon o unutarnjim poslovima Kantona 10 ('3/02. 6/03, 11/03. 1/05, i 7/18'), which is not in corpus/.",
+        AMENDMENT_NOTE,
+    ],
+    ZPS: [
+        "As published: Zakon o policijskim službenicima Kantona 10, adopted by the Assembly of Hercegbosanska županija at its "
+        "session of 22. 11. 2023, published in 11/23 as item 506 (pp. 1199-1237; 'Broj: 01-02-43.2/23 Tomislavgrad, 22. "
+        "studenog 2023. godine').",
+        SOURCE_NOTE, SLIPS_NOTE,
+        "Paragraph numbers as printed: the first paragraph of čl. 43, 59, 88, 109, 111 and 115 is printed '(l)', of čl. 80 "
+        "'1)' and of čl. 116 '(1 )'; čl. 69 prints its third paragraph '(3 ' and čl. 80 its fifth '(5 )' (entries of their "
+        "own); these are read as unnumbered paragraphs (coverage '¶'). Čl. 133 prints its paragraphs '1)' to '6)' and is one "
+        "entry. The tables of čl. 101 st. (2) (annual leave) and čl. 114 st. (3) (fines by points) come out of the text "
+        "layer as one run of cells and are kept so.",
+        "Entry into force: čl. 136, 'osmog dana od dana objave' (11/23 of 22. 12. 2023: 30. 12. 2023). Čl. 134 repeals the "
+        "Zakon o policijskim službenicima Kantona 10 (4/07, 8/08 i 7/18), which is not in corpus/.",
+        AMENDMENT_NOTE,
+    ],
+}
 
 
 def main() -> int:

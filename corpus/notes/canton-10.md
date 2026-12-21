@@ -20,3 +20,19 @@ Acts: `canton-10/zakon-o-osnovnom-skolstvu`, `canton-10/zakon-o-srednjem-skolstv
   and the heading 'Članak 8.', missing from the layer, is restored. Its text follows the same template as the ŽZH Zakon o
   visokom obrazovanju 10/09 (`canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju`), with different article numbers
   (our čl. N+3 is often ŽZH čl. N) and wording in many places.
+
+## Internal affairs laws (MH-233)
+
+Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10`
+
+- The Kanton 10 internal affairs laws (MH-233; Zakon o unutarnjim poslovima Kantona 10 and Zakon o policijskim
+  službenicima Kantona 10, both 11/23, as published) print the slips of the OCR-like source they were typeset from ('Bili'
+  for 'BiH', 'I Icrcegovini', 'stavka (I)', 'ureduju', 'jrolicijski', 'Hercegbosanske upanije'); `articles.jsonl` keeps
+  them, quotes copy them, and norms give the intended word in `action` or `conditions` where it matters. Paragraph
+  numbers misprinted '(l)', '1)' or '(1 )' (police law čl. 43, 59, 80, 88, 109, 111, 115, 116: the first paragraph) and
+  '(.2)', '(3 ', '(5 )' (interior law čl. 22; police law čl. 69, 80) are not read as numbers: those paragraphs are `¶` units,
+  cited on the article. The police law's čl. 133 prints its paragraphs '1)' to '6)' and is one entry. Internal references
+  that do not resolve as printed (interior law čl. 11 st. (1) 'članka 23. stavak (1)', čl. 25 st. (4)–(5) 'stavka (3)
+  točka 1)' for tač. l, čl. 85 tač. c 'članak 53.' for čl. 54; police law čl. 58 st. (2) 'točke 1)', čl. 89 st. (1)
+  'stavaka (3), (4) i (5) ovog članka', čl. 133 item 4 'članka 58. stavak (I) točka b)') are encoded as printed with the
+  reading in the norm's conditions. The police officials law sets its article titles without parentheses (in `heading`).
