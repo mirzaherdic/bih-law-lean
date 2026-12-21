@@ -15749,6 +15749,100 @@
       "known": []
     },
     {
+      "id": "zzh-zg-44",
+      "title": "ŽZH Zakon o građenju čl. 44 st. 1 tač. i with st. 2 and čl. 55 st. 1–2: whether a montage object may be built on a final location permit without a building permit or only on a building permit for temporary buildings, by whether it is up to 20 m2 and whether it is a temporary montage object",
+      "module": "BihLaw.Discovery.ZzhZg44",
+      "rules": 2,
+      "features": [
+        {
+          "field": "do20",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 44 st. 1 tač. i"
+        },
+        {
+          "field": "privremeni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 55 st. 1"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 55 st. 1",
+          "status": "unsupported",
+          "why": "buildings for fairs and public events are another subject than montage objects (not in the situation type); no item of čl. 44 st. 1 names them"
+        },
+        {
+          "article": "čl. 43 st. 1",
+          "status": "unsupported",
+          "why": "the general duty to have a building permit, with čl. 44 as its express exception ('i slučajevima iz članka 44. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 55, so it is not a value of this schedule"
+        },
+        {
+          "article": "čl. 54 st. 1",
+          "status": "unsupported",
+          "why": "temporary buildings for the needs of a construction site are another subject (the site of a building with its own permit); read by hand in the MH-218 leads file"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 44 st. 1 tač. i",
+                "čl. 55 st. 2"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "do20": true,
+                  "privremeni": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "do20": true,
+                  "privremeni": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "do20": false,
+                  "privremeni": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zzh-zps-101",
       "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): a police officer's annual leave in working days by years of working experience (godine radnog iskustva), from 3 years",
       "module": "BihLaw.Discovery.ZzhZps101",
@@ -16015,6 +16109,244 @@
         }
       ],
       "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zzh-zpu-50",
+      "title": "ŽZH Zakon o prostornom uređenju čl. 50 st. 1–3 tač. a: which body issues the location permit, by whether the work is planned in the area of several municipalities and whether it is a building for which the Ministry issues the building permit (Zakon o građenju čl. 47)",
+      "module": "BihLaw.Discovery.ZzhZpu50",
+      "rules": 3,
+      "features": [
+        {
+          "field": "vise",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 50 st. 2"
+        },
+        {
+          "field": "ministarstvo",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 50 st. 3 tač. a"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 50 st. 1",
+          "exception": "čl. 50 st. 2",
+          "when": {
+            "vise": true
+          },
+          "reading": "st. 1 yields to what 'ovim ili posebnim zakonom' determines otherwise; st. 2 names the body for interventions planned in the area of several municipalities, so st. 1 governs the interventions in one municipality only"
+        },
+        {
+          "rule": "čl. 50 st. 1",
+          "exception": "čl. 50 st. 3",
+          "when": {
+            "ministarstvo": true
+          },
+          "reading": "st. 3 says expressly that it is an exception from st. 1 ('Iznimno od stavka (1)'), so st. 1 does not govern the buildings of st. 3 tač. a"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 50 st. 3 tač. b",
+          "status": "unsupported",
+          "why": "mining and geological works are another list (hectares are not a unit the grid takes, and works 'regulirani drugim propisima' are excepted); not in the situation type"
+        },
+        {
+          "article": "čl. 50 st. 5",
+          "status": "unsupported",
+          "why": "a power of the Ministry for single interventions, which decides the body by its own act; transferred cases are left out of the situation type"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 50 st. 2",
+                "čl. 50 st. 3 tač. a"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "vise": true,
+                  "ministarstvo": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "vise": true,
+                  "ministarstvo": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vise": false,
+                  "ministarstvo": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 50 st. 1",
+                "čl. 50 st. 3 tač. a"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "vise": false,
+                  "ministarstvo": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 50 st. 3 tač. a",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "vise": false,
+                  "ministarstvo": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 50 st. 1",
+                "čl. 50 st. 2"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "vise": true,
+                  "ministarstvo": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 50 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "vise": false,
+                  "ministarstvo": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 50 st. 2",
+                "čl. 50 st. 3 tač. a"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "vise": true,
+                  "ministarstvo": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "vise": true,
+                  "ministarstvo": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "vise": false,
+                  "ministarstvo": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 50 st. 1",
+            "čl. 50 st. 3 tač. a"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "vise": false,
+              "ministarstvo": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 50 st. 1",
+            "čl. 50 st. 2"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "vise": true,
+              "ministarstvo": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
       "known": []
     }
   ]
