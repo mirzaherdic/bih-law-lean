@@ -348,12 +348,30 @@ NOTES = {
         "(čl. 165 st. (1): ' i položenim stručnim inspektorskim ispitom' deleted). Its čl. 4 (the Minister's bylaw on "
         "new employment in public health institutions, within a year) is a provision of the amending law, not "
         "inserted into the act.",
+        "Printed as in the gazette (not corrected; read in the text layer, where the words carry no space glyph and no "
+        "gap): 'pod zakonskih akata' / 'pod zakonskim aktima' (čl. 7 st. (1) item b), čl. 8 st. (1) item a), čl. 50 "
+        "st. (4), čl. 158, čl. 198 st. (1) item c)), 'uvjerenja seksualne orijentacije' (čl. 14), 'diplomirana "
+        "medicinske sestr' (čl. 29 st. (3)), 'regulirat' (čl. 38 st. (2)), 'članka 48 stavka(3)' (čl. 52 st. (3)), "
+        "the label of čl. 64 st. (2) item f) printed twice ('f) f)svojim nesavjesnim …': the gazette sets the label and "
+        "types 'f)' again at the start of the item), 'Etičkog vijeće' (heading of čl. 69), 'iz članka stavka (3)' "
+        "(čl. 77 st. (4)), 'peritonalne' (čl. 89 st. (1)), 'u članku. 56.' (čl. 101), 'iz članka. 30.' (čl. 103 st. "
+        "(4)), 'jede ili više županija' (čl. 108 st. (1)), 'suzbijanju i suzbijanju' (čl. 142 st. (1) item b)), 'iz "
+        "članka. 132.' (čl. 135), 'nadležne komora' (čl. 146 st. (2) item e)), 'Županijskog Zavod' (čl. 149 st. (2)).",
     ],
     "zakon-o-ljekarnickoj-djelatnosti": [
         "Original text, the current version: Narodne novine Županije Zapadnohercegovačke 6/21 (31 March 2021, item 195, "
         "pp. 370–382; adopted by the Assembly at its 22nd session on 31. 3. 2021 under čl. 26 of the Constitution of "
         "the canton and čl. 96 of its Rules of Procedure; Broj: 01-02-1-XXII-336/21); in force on the eighth day after "
         "publication (čl. 69). No amending law (see the amendment check).",
+        "Printed as in the gazette (not corrected; read in the text layer, where the words carry no space glyph and no "
+        "gap): 'stavku(2)' (čl. 7 st. (4)), 'standardima,kao' (čl. 12 st. (1) item e)), 'stavka(1)' (čl. 15 st. "
+        "(3)), 'kao i - njihove zlouporabe' (čl. 24 st. (1) item d)), 'vele prometnika' (čl. 25 items j) and k), "
+        "where čl. 27 prints 'veleprometnika'), 'stavka (1)točke c)' (čl. 32 st. (2)), 'kojuna prijedlog federalnog "
+        "ministra zdravstvautvrđuje' (čl. 43 st. (1)), 'synonimapharmaceutica' (čl. 48 st. (1) item f)), "
+        "'točkac)', 'točkem)', 'članka59.' (čl. 61 st. (1) items c), h), i)), 'točkaa)' (čl. 61 st. (4), čl. 62 st. "
+        "(4)), 'točkaa), e)., f)' (čl. 62 st. (4)), 'točkan)', 'točkag)' (čl. 62 st. (1) item a)), the brackets "
+        "opened and not closed in čl. 64 items a), c), f) and čl. 66 st. (1) items a), b), 'mjesecaod' (čl. 66 st. "
+        "(1)).",
     ],
 }
 
