@@ -1,0 +1,119 @@
+{
+ "act_dir": "canton-10/zakon-o-gradjenju",
+ "act": "Zakon o građenju",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 3/16",
+ "version": "the corpus text of 3/16 as published (no amending act found)",
+ "id": "k10-zg-41",
+ "module": "K10Zg41",
+ "title": "Kanton 10 Zakon o građenju čl. 41 st. 1 tač. k with st. 2, čl. 52 st. 1 and čl. 40 st. 1: whether a montage object or kiosk may be set up on a location permit or location information without a building permit or only on a building permit for temporary buildings, by whether it is up to 20 m2 and whether it is a temporary object of čl. 2 tač. 5",
+ "situation": {
+  "name": "MontageObject",
+  "doc": "A montage object (montažni objekt; a kiosk of finished construction among them) to be set up on a parcel, by whether it is a montage object or kiosk of finished construction of up to 20 m2 (čl. 41 st. 1 tač. k) and whether it is a temporary object of čl. 2 tač. 5 (a montage object set up for the needs of a construction site, fairs, public events and the like: kiosks, telephone booths, summer terraces, advertising panels)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "do20",
+   "kind": "bool",
+   "name": "montažni objekt ili kiosk gotove konstrukcije do 20 m²",
+   "evidence": {
+    "article": "čl. 41 st. 1 tač. k",
+    "quote": "montažne objekte do 20 m i kioske gotove konstrukcije do 20 m"
+   }
+  },
+  {
+   "field": "privremeni",
+   "kind": "bool",
+   "name": "privremeni objekt iz članka 2. točka 5.",
+   "evidence": {
+    "article": "čl. 52 st. 1",
+    "quote": "Za postavljanje privremenih objekata iz članka 2. točka 5. ovoga Zakona"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "PermitNeed",
+  "doc": "whether the object may be set up on a final location permit or location information without a building permit, or only on a building permit for temporary buildings",
+  "values": [
+   {
+    "ctor": "lokacijska",
+    "label": "nije potrebna"
+   },
+   {
+    "ctor": "privremena",
+    "label": "građevinska dozvola za privremene građevine"
+   }
+  ]
+ },
+ "no_domain_why": "the general rule for building is čl. 40 st. 1 (outside); neither čl. 41 nor čl. 52 names a domain of montage objects it undertakes to decide in full, so a gap search here would only list the objects čl. 40 st. 1 governs",
+ "rules": [
+  {
+   "cite": "čl. 41 st. 1 tač. k",
+   "norm": "canton-10/zakon-o-gradjenju#cl-41-1.12",
+   "given": [
+    [
+     "do20",
+     true,
+     "montažne objekte do 20 m i kioske gotove konstrukcije do 20 m"
+    ]
+   ],
+   "when": [],
+   "out": "lokacijska",
+   "evidence": "k) montažne objekte do 20 m i kioske gotove konstrukcije do 20 m"
+  },
+  {
+   "cite": "čl. 52 st. 1",
+   "norm": "canton-10/zakon-o-gradjenju#cl-52-1",
+   "given": [
+    [
+     "privremeni",
+     true,
+     "Za postavljanje privremenih objekata iz članka 2. točka 5. ovoga Zakona"
+    ]
+   ],
+   "when": [],
+   "out": "privremena",
+   "evidence": "Za postavljanje privremenih objekata iz članka 2. točka 5. ovoga Zakona, izdaje se građevinska dozvola za privremene građevine.",
+   "unless": [
+    {
+     "field": "do20",
+     "is": true,
+     "cite": "čl. 40 st. 1",
+     "words": "osim u slučajevima iz članka 41.ovog Zakona",
+     "reading": "the building permit for temporary buildings is a building permit ('građevinska dozvola za privremene građevine'); čl. 40 st. 1 lets building and other interventions begin 'samo na temelju pravomoćne građevinske dozvole, osim u slučajevima iz članka 41.', so the cases of čl. 41 st. 1 (tač. k among them) are excepted from every building permit, the temporary one included. čl. 52 st. 1 has no duty of its own ('izdaje se', not 'samo na temelju' as in the ŽZH, TK, BPK and Posavski twins): it says which permit is issued for temporary objects that need one, and neither the offences (čl. 87 st. 1 tač. 8, čl. 92 st. 1 tač. 9, against čl. 40) nor the inspection measures (čl. 81, 82 st. 1 tač. a) reach a čl. 41 object set up on its location permit"
+    }
+   ]
+  }
+ ],
+ "readings": [
+  "Every situation is a montage object (the subject both rules share: 'montažne objekte … i kioske gotove konstrukcije' in čl. 41 st. 1 tač. k, the montage object set up for fairs, public events and the like, with kiosks named among them, in čl. 2 tač. 5, to which čl. 52 st. 1 refers), so that is the situation type, not a feature.",
+  "The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 41 st. 1 tač. k names an area ('do 20 m', the text layer printing no '²'; read as m2, corpus/notes/canton-10.md). Temporariness is a yes/no feature with the words of čl. 52 st. 1 ('privremenih objekata iz članka 2. točka 5.'). The list of čl. 41 st. 1 prints its item l) as '1)', so norms.jsonl cites the paragraph; the item is read here as the line 'k)'.",
+  "čl. 41 st. 1 says the building permit is not needed ('Građevinska dozvola nije potrebna:') for the objects of item k), and st. 2 says how they are built: 'Izvođenju radova iz stavka 1. ovoga članka može se pristupiti na temelju pravomoćne lokacijske dozvole ili lokacijske informacije.'",
+  "The outcomes exclude each other for one object (Outcomes.exact): set up on the location permit or information without a building permit, or only on a building permit for temporary buildings. The exception of čl. 52 st. 1 for the cases of čl. 41 is the reading stated in its unless; the noexc variant drops it."
+ ],
+ "outside": [
+  {
+   "article": "čl. 40 st. 1",
+   "quote": "može se pristupiti samo na temelju pravomoćne građevinske dozvole",
+   "status": "unsupported",
+   "why": "the general duty to have a building permit, with čl. 41 as its express exception; its outcome is a building permit, not the permit for temporary buildings, so it is not a value of this schedule (used as the source of the exception of čl. 52 st. 1)"
+  },
+  {
+   "article": "čl. 51 st. 2",
+   "quote": "građevinska dozvola potrebna je za privremene građevine i pripremne radove koji mogu biti opasni",
+   "status": "unsupported",
+   "why": "temporary buildings for the needs of a construction site are another subject (the site of a building with its own permit); read by hand in the MH-236 leads file"
+  },
+  {
+   "article": "čl. 41 st. 1",
+   "quote": "za reklamni pano, oglasne površine do 12 m2",
+   "status": "unsupported",
+   "why": "advertising panels are another subject than montage objects (not in the situation type); printed '1)', read by hand with the same result (leads file)"
+  }
+ ],
+ "known": []
+}

@@ -1,0 +1,160 @@
+{
+ "act_dir": "canton-10/zakon-o-gradjenju",
+ "act": "Zakon o građenju",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 3/16",
+ "version": "the corpus text of 3/16 as published (no amending act found)",
+ "id": "k10-zg-20",
+ "module": "K10Zg20",
+ "title": "Kanton 10 Zakon o građenju čl. 20 st. 2, 4 and 9: who may carry out the supervision of the building, by whether the investor is a natural person building an individual residential or residential-business building for own needs with the qualifications of st. 9, and whether the investor is also the designer and the contractor",
+ "situation": {
+  "name": "Supervision",
+  "doc": "The supervision of the building of one building, by whether its investor is a natural person who invests in an individual residential or residential-business building for own needs and is a graduate engineer with five years or an engineer with ten years of experience and the professional exam in the field (čl. 20 st. 9), and whether the investor is at the same time the designer and the contractor (čl. 20 st. 4)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "vlastiti",
+   "kind": "bool",
+   "name": "fizička osoba investitor individualnog stambenog ili stambeno-poslovnog objekta za svoje potrebe, s uvjetima iz stavka 9.",
+   "evidence": {
+    "article": "čl. 20 st. 9",
+    "quote": "Fizička osoba koja je investitor individualnog stambenog objekta ili individualnog stambeno-poslovnog objekta za svoje potrebe"
+   }
+  },
+  {
+   "field": "izvodjac",
+   "kind": "bool",
+   "name": "investitor je ujedno projektant i izvođač",
+   "evidence": {
+    "article": "čl. 20 st. 4",
+    "quote": "Investitor može biti ujedno projektant i izvođač"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "set",
+  "type": "Supervisor",
+  "doc": "who carries out the supervision of the building",
+  "universe": {
+   "reading": "the two ways the act gives for the supervision of the building: entrusted to another legal or natural person registered and qualified for supervision (čl. 20 st. 2 and 4, čl. 23 st. 1–2), or carried out by the investor himself or herself (čl. 20 st. 9). The act knows no third way.",
+   "evidence": [
+    {
+     "article": "čl. 20 st. 4",
+     "quote": "nadzor mora povjeriti drugoj pravnoj ili fizičkoj osobi"
+    },
+    {
+     "article": "čl. 20 st. 9",
+     "quote": "može sama projektirati i obavljati nadzor građenja"
+    }
+   ]
+  },
+  "values": [
+   {
+    "ctor": "povjereno",
+    "label": "povjeriti",
+    "evidence": {
+     "article": "čl. 20 st. 4",
+     "quote": "nadzor mora povjeriti drugoj pravnoj ili fizičkoj osobi"
+    }
+   },
+   {
+    "ctor": "sam",
+    "label": "sama projektirati i obavljati nadzor građenja",
+    "evidence": {
+     "article": "čl. 20 st. 9",
+     "quote": "može sama projektirati i obavljati nadzor građenja"
+    }
+   }
+  ]
+ },
+ "no_domain_why": "the article names no domain of investors it undertakes to decide in full beyond čl. 20 st. 2, the general duty of every investor; a gap search would find nothing that duty does not already cover",
+ "rules": [
+  {
+   "cite": "čl. 20 st. 2",
+   "norm": "canton-10/zakon-o-gradjenju#cl-20-2",
+   "stance": "duty",
+   "stance_words": "mora povjeriti",
+   "given": [],
+   "when": [],
+   "out": {
+    "members": [
+     [
+      "povjereno",
+      "povjeriti"
+     ]
+    ]
+   },
+   "evidence": "Projektiranje, kontrolu projekta, građenje i nadzor nad građenjem investitor mora povjeriti osobama registriranim za obavljanje tih djelatnosti."
+  },
+  {
+   "cite": "čl. 20 st. 4",
+   "norm": "canton-10/zakon-o-gradjenju#cl-20-4.2",
+   "stance": "duty",
+   "stance_words": "nadzor mora povjeriti",
+   "given": [
+    [
+     "izvodjac",
+     true,
+     "Investitor može biti ujedno projektant i izvođač"
+    ]
+   ],
+   "when": [],
+   "out": {
+    "members": [
+     [
+      "povjereno",
+      "povjeriti"
+     ]
+    ]
+   },
+   "evidence": "Investitor može biti ujedno projektant i izvođač, ali nadzor mora povjeriti drugoj pravnoj ili fizičkoj osobi koje ispunjava uvjete za nadzor prema ovom Zakonu."
+  },
+  {
+   "cite": "čl. 20 st. 9",
+   "norm": "canton-10/zakon-o-gradjenju#cl-20-9",
+   "stance": "permission",
+   "stance_words": "može",
+   "given": [
+    [
+     "vlastiti",
+     true,
+     "Fizička osoba koja je investitor individualnog stambenog objekta ili individualnog stambeno-poslovnog objekta za svoje potrebe"
+    ]
+   ],
+   "when": [],
+   "out": {
+    "members": [
+     [
+      "sam",
+      "sama projektirati i obavljati nadzor građenja"
+     ]
+    ]
+   },
+   "evidence": "Fizička osoba koja je investitor individualnog stambenog objekta ili individualnog stambeno-poslovnog objekta za svoje potrebe može sama projektirati i obavljati nadzor građenja iz oblasti za koju ima visoku stručnu spremu ili višu stručnu spremu, ako je diplomirani inženjer s radnim iskustvom od pet godina ili inženjer s radnim iskustvom od deset godina i s položenim stručnim ispitom."
+  }
+ ],
+ "readings": [
+  "The feature 'vlastiti' takes every condition of čl. 20 st. 9 together (a natural person, the investor of an individual residential or residential-business building, for own needs, a graduate engineer with five years or an engineer with ten years of experience and the exam, supervising in the field of his or her degree); the years of experience are not a measure here, since no other rule of the schedule names them.",
+  "'Investitor može biti ujedno projektant i izvođač, ali nadzor mora povjeriti drugoj …' (čl. 20 st. 4) is read as a duty on the investor who is at the same time designer and contractor; its first clause is a permission (norm cl-20-4) that this schedule does not take. An investor of st. 9 who designs the building himself is its designer; he is its contractor where he builds it himself as a person registered for building (čl. 22 st. 1, 3).",
+  "čl. 20 st. 2 is every investor's general duty to entrust supervision to registered persons ('mora'); čl. 20 st. 9 ('može') is a permission to carry it out oneself. A permission clashes with a duty where it allows a conduct the duty does not make lawful; two duties with the same member never clash.",
+  "Neither st. 4 nor st. 9 names the other as its exception; each raw collision's priority verdict is reread against the article (leads file of MH-236)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 88 st. 2",
+   "quote": "kaznit će se za prekršaj fizička osoba koja gradi za račun nepoznatog kupca ako nadzor ne povjeri",
+   "status": "unsupported",
+   "why": "a penal provision whose outcome is a fine, not who supervises; it names only the builder for an unknown buyer and cites čl. 20 st. 4; read by hand (leads file)"
+  },
+  {
+   "article": "čl. 23 st. 9",
+   "quote": "može vršiti nadzor iz svoje struke za objekte za koje nije predviđena kontrola projekta",
+   "status": "unsupported",
+   "why": "a qualification of the supervising engineer (who may be chosen), not a rule on who the investor entrusts; read by hand (leads file)"
+  }
+ ],
+ "known": []
+}
