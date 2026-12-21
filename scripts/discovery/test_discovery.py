@@ -860,6 +860,11 @@ class Answers(unittest.TestCase):
         ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 2 tač. a"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 2 tač. a took it",
         ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 4 tač. b took it",
         ("ks-zpu-48", "čl. 48 st. 2 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: works on municipalities outside the Grad are outside the Grad's area; the mayor's list of st. 3 cannot reach them",
+        ("ks-zps-97", "čl. 97 st. 2 tač. c", "čl. 97 st. 2 tač. d"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 7 years; recorded in its explanation, not one by one",
+        ("ks-zps-97", "čl. 97 st. 2 tač. d", "čl. 97 st. 2 tač. e"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 10 years; recorded in its explanation, not one by one",
+        ("ks-zps-97", "čl. 97 st. 2 tač. e", "čl. 97 st. 2 tač. f"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 12 years; recorded in its explanation, not one by one",
+        ("ks-zps-97", "čl. 97 st. 2 tač. f", "čl. 97 st. 2 tač. g"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 15 years; recorded in its explanation, not one by one",
+        ("ks-zps-97", "čl. 97 st. 2 tač. g", "čl. 97 st. 2 tač. h"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 20 years; recorded in its explanation, not one by one",
     }
 
     def test_no_new_candidates(self):
