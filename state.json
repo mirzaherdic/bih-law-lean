@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "failures": {
   "github_search": 0,
   "lean_law_map": 0,
@@ -132,12 +132,41 @@
      "versions"
     ]
    },
+   "australia-conflicts-matteomekhail": {
+    "h": {
+     "approach": "10b92a374acf",
+     "corpus": "05975b6b3ce8",
+     "derived_projects": "97d170e1550e",
+     "id": "4a100c1e8aa0",
+     "jurisdiction": "0ecd33be5884",
+     "kind": "835df9df5902",
+     "legal_domain": "75f2725a5b09",
+     "posts": "4da14ed98aa8",
+     "replication": "2e4d07f218d6",
+     "repo": "e45fda19ca99",
+     "sources": "47457a6fb6aa",
+     "techniques": "dcbf723726cb",
+     "title": "615ce3db5065",
+     "who": "96daa215c301"
+    },
+    "n": {
+     "approach.bommarito_level": "L3 (conditional, under stated readings)",
+     "approach.route": "C",
+     "corpus.size": "README: 40,755 legislative documents (baseline); 2,914 source files and 290,786 classified fragments (territories); 14,582 .lean files incl. imported upstream",
+     "replication.ci": "none"
+    },
+    "t": [
+     "conflicts",
+     "open-texture",
+     "proved-vs-read"
+    ]
+   },
    "australia-federal": {
     "h": {
      "approach": "38aa359a7399",
      "audit": "7321fda8917a",
      "corpus": "213526611df7",
-     "derived_projects": "97d170e1550e",
+     "derived_projects": "037001542e4b",
      "id": "e0864079cc04",
      "jurisdiction": "13e20fdb84ca",
      "kind": "835df9df5902",
@@ -480,7 +509,7 @@
    "bosnia-bih-law-lean-herdic": {
     "h": {
      "approach": "738f00c75e9b",
-     "audit": "c43bba67e21d",
+     "audit": "1c930ad4663f",
      "corpus": "0d884bac6b5f",
      "id": "4cedb90f8bff",
      "jurisdiction": "80be17b540c7",
@@ -497,7 +526,7 @@
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "C",
-     "audit.faults_proved": 347,
+     "audit.faults_proved": 352,
      "corpus.size": "10 certified conflicts, 22 candidates, 37 rejected (FINDINGS.md, 14 Dec 2026)",
      "replication.ci": "green"
     },
@@ -1600,7 +1629,7 @@
    "china-lean-cn-law": {
     "h": {
      "approach": "5c12c0c8e98b",
-     "audit": "8e1348e549e6",
+     "audit": "fac5f0257605",
      "corpus": "7cca5b71a632",
      "derived_projects": "97d170e1550e",
      "id": "6b8036e8177f",
@@ -1619,7 +1648,7 @@
      "approach.bommarito_level": "L1 + L3 (boundary rules)",
      "approach.route": "A+B",
      "audit.confirmed": 16,
-     "audit.faults_proved": 514,
+     "audit.faults_proved": 515,
      "audit.units": 23256,
      "corpus.size": "300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles)",
      "replication.ci": "green"
@@ -1982,7 +2011,7 @@
      "jurisdiction": "5ac1fe2302f1",
      "kind": "05c78576f4a6",
      "legal_domain": "ad677fb7b003",
-     "posts": "51a411e95d04",
+     "posts": "232d10da5a64",
      "replication": "9b49453cff2f",
      "repo": "2be88ca4242c",
      "sources": "97d170e1550e",
@@ -2201,7 +2230,7 @@
    "cyprus-north-kktc": {
     "h": {
      "approach": "71725cca2789",
-     "audit": "49322e3f4f52",
+     "audit": "0835e625275b",
      "corpus": "25c734a70069",
      "derived_projects": "97d170e1550e",
      "id": "d30c04d51c4a",
@@ -2221,7 +2250,7 @@
      "approach.route": "A",
      "audit.confirmed": 5,
      "audit.faults_proved": 178,
-     "audit.units": 53900,
+     "audit.units": 53924,
      "corpus.size": "4,724 documents; 53,373 articles; 6,408 references; 79 Lean files (7.2 MB)",
      "replication.ci": "green"
     },
@@ -2819,7 +2848,7 @@
      "jurisdiction": "ccd6793bf893",
      "kind": "835df9df5902",
      "legal_domain": "9b93b700488a",
-     "posts": "6cefadaae6a3",
+     "posts": "66942ced5997",
      "replication": "ba9715046c67",
      "repo": "babd429e1295",
      "sources": "6433d99d95f1",
@@ -3678,7 +3707,7 @@
    "hong-kong-salvaluslaw-education": {
     "h": {
      "approach": "a2fce1549d16",
-     "audit": "6cfcbf4c70f3",
+     "audit": "7ade30dd4ac9",
      "corpus": "c19c6e34f5e3",
      "derived_projects": "97d170e1550e",
      "id": "cad366d3fdd8",
@@ -3696,7 +3725,7 @@
     "n": {
      "approach.bommarito_level": "L3",
      "approach.route": "A+B",
-     "audit.units": 9,
+     "audit.units": 10,
      "corpus.size": "9 chapters (phase 1); 7 .lean files",
      "replication.ci": "green"
     },
@@ -4536,7 +4565,7 @@
      "jurisdiction": "da9dd11d7d0e",
      "kind": "835df9df5902",
      "legal_domain": "2292974bf9e1",
-     "posts": "8b66029b6c42",
+     "posts": "43fd75ab9261",
      "replication": "ba9715046c67",
      "repo": "fdd26649f96e",
      "sources": "9d03d00a8d7e",
@@ -6442,7 +6471,7 @@
      "jurisdiction": "6355945f7072",
      "kind": "835df9df5902",
      "legal_domain": "bffde8cdb4f2",
-     "posts": "75dc879ac5f5",
+     "posts": "10967baf6cdf",
      "replication": "ba9715046c67",
      "repo": "2d331cb9daed",
      "sources": "b9ef53138764",
@@ -6713,6 +6742,71 @@
      "ref-resolve",
      "source-fidelity",
      "versions"
+    ]
+   },
+   "netherlands-nl-tax-evgastap": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "corpus": "c653e25b65d0",
+     "derived_projects": "97d170e1550e",
+     "id": "a29ee7ebeda3",
+     "jurisdiction": "92e5d0266856",
+     "kind": "835df9df5902",
+     "legal_domain": "7fb0e2fefd0b",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "d38c877b930d",
+     "sources": "efdf52f830ab",
+     "techniques": "fb342cf60765",
+     "title": "29ffa26c5b64",
+     "who": "bfc2f11bd4ab"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "corpus.size": "52 .lean files",
+     "replication.ci": "none"
+    },
+    "t": [
+     "calc-properties",
+     "differential",
+     "open-texture",
+     "source-fidelity"
+    ]
+   },
+   "new-zealand-djbooth": {
+    "h": {
+     "approach": "05205b332f83",
+     "audit": "6054e54063e0",
+     "corpus": "c6bc7e026399",
+     "derived_projects": "97d170e1550e",
+     "id": "029051a4fc5d",
+     "jurisdiction": "3a018a967d15",
+     "kind": "835df9df5902",
+     "legal_domain": "a7858ff55ecf",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "2419d0718260",
+     "sources": "ecb737186a91",
+     "techniques": "9141e955cae5",
+     "title": "7137a5357804",
+     "who": "cc6f0550472b"
+    },
+    "n": {
+     "approach.bommarito_level": "L1",
+     "approach.route": "A",
+     "audit.faults_proved": 9032,
+     "audit.refs_checked": 414195,
+     "audit.units": 8890,
+     "corpus.size": "8,890 instruments (2,992 Acts, 5,898 secondary); 414,195 cross-references; 17,796 generated Lean modules (outside the repo)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "differential",
+     "in-force",
+     "multilingual",
+     "proved-vs-read",
+     "ref-resolve"
     ]
    },
    "new-zealand-employment": {
@@ -7451,7 +7545,7 @@
      "jurisdiction": "355d503a9a42",
      "kind": "835df9df5902",
      "legal_domain": "dcde30107673",
-     "posts": "f4ab2326d25f",
+     "posts": "ae869d822427",
      "replication": "ba9715046c67",
      "repo": "9850d8069374",
      "sources": "97d170e1550e",
@@ -7479,7 +7573,7 @@
    "portugal-portugalean": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "cbb614d53f05",
+     "audit": "33fe1f02ff96",
      "corpus": "650f5e68df55",
      "derived_projects": "97d170e1550e",
      "id": "cf8c038eb80f",
@@ -7499,7 +7593,7 @@
      "approach.route": "A",
      "audit.faults_proved": 22,
      "audit.faults_read": 12,
-     "audit.refs_checked": 12813,
+     "audit.refs_checked": 12809,
      "audit.units": 28467,
      "corpus.size": "9 instruments, 28,467 provisions, 12,812 references extracted (9,406 resolved)",
      "replication.ci": "green"
@@ -9712,7 +9806,7 @@
      "legal_domain": "7b196a454c30",
      "posts": "97d170e1550e",
      "replication": "2e4d07f218d6",
-     "repo": "4ffd998bb9d2",
+     "repo": "17bd72f8ae0e",
      "sources": "0d84cb24252c",
      "techniques": "cec3387cda7f",
      "title": "1d1bc2a3bc83",
@@ -9791,6 +9885,36 @@
      "versions"
     ]
    },
+   "usa-ecra-juanaroig": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "corpus": "f07d314343c4",
+     "derived_projects": "97d170e1550e",
+     "id": "725e06d361b1",
+     "jurisdiction": "ff4f42b12e81",
+     "kind": "835df9df5902",
+     "legal_domain": "2f82abffafc9",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "bf5181776d1f",
+     "sources": "e290f68247b7",
+     "techniques": "03c5968f77c4",
+     "title": "8a0713b1f0a4",
+     "who": "db60045394cb"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "corpus.size": "71 named theorems in four modules; 8 .lean files",
+     "replication.ci": "green"
+    },
+    "t": [
+     "calc-properties",
+     "differential",
+     "procedure",
+     "three-valued"
+    ]
+   },
    "usa-immigration-niw-tingrubato": {
     "h": {
      "approach": "70e04868e372",
@@ -9820,6 +9944,35 @@
      "source-fidelity",
      "three-valued",
      "versions"
+    ]
+   },
+   "usa-massachusetts-reaganm99": {
+    "h": {
+     "approach": "cb12e3e5c417",
+     "corpus": "c2114eb9bb54",
+     "derived_projects": "97d170e1550e",
+     "id": "16f41cf391c4",
+     "jurisdiction": "e01619226a91",
+     "kind": "835df9df5902",
+     "legal_domain": "1debc6c5ccd8",
+     "posts": "97d170e1550e",
+     "replication": "2e4d07f218d6",
+     "repo": "59d564daaa0b",
+     "sources": "4da609962303",
+     "techniques": "44b3e0c4db7a",
+     "title": "97ae3aec4bf9",
+     "who": "f2dd164ad8d0"
+    },
+    "n": {
+     "approach.bommarito_level": "L3 (selected provisions)",
+     "approach.route": "B",
+     "corpus.size": "README: 45,338 inventory records (42,986 with text); 1,395 of 2,336 units with at least one registered proof; 1,274 registered theorems; 650 .lean files",
+     "replication.ci": "none"
+    },
+    "t": [
+     "procedure",
+     "proved-vs-read",
+     "source-fidelity"
     ]
    },
    "usmca-santiberis": {
@@ -10144,9 +10297,10 @@
    "richardsondx/lean-toronto-law",
    "rkever2000/kerala-police-manual-lean",
    "ronak14p/avon-fe-public-goods-pivotal-lean4",
+   "sntnthb/hlth-20050-global-health-law-lean4",
    "zharia/legal-za-domestic-violence-act"
   ],
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "vocabulary": [
    "calc-properties",
    "conflicts",
@@ -11457,6 +11611,7 @@
   "aaronher1030-glitch/lean-ph-law": "2026-12-19",
   "activetk/hourei-lean": "2026-12-19",
   "advocu/lean-indian-constitution": "2026-12-19",
+  "ae-hackathons/longest-overlap": "2026-12-21",
   "ai-yang/china-law-lean-atlas": "2026-12-19",
   "aidxhxr/atazanlean": "2026-12-19",
   "aidxhxr/zakonlean": "2026-12-19",
@@ -11527,6 +11682,7 @@
   "devskale/lean4austrianlaw": "2026-12-19",
   "dg996/dvns-law": "2026-12-19",
   "dhrupo/bangladesher-songbidhan": "2026-12-19",
+  "dj-booth/lean-nz-law": "2026-12-21",
   "djcopp/nz-law-lean": "2026-12-19",
   "docceri/finnishlawlean": "2026-12-19",
   "doomdagadiggiedahdah/lean-california-law": "2026-12-19",
@@ -11546,6 +11702,7 @@
   "esnorki2008/lean-guatemalan-law": "2026-12-19",
   "essamgouda97/lean-egyptian-law": "2026-12-19",
   "evengrey/canadian-tax-lean": "2026-12-19",
+  "evgastap/nl-tax-lean": "2026-12-21",
   "eytanrozenblum/loi_francaise_lean": "2026-12-19",
   "faustus-faber/statemachinebd": "2026-12-19",
   "felixgraeber/leanrecht": "2026-12-19",
@@ -11568,6 +11725,7 @@
   "gustavfredrikson/lean-eu-law": "2026-12-19",
   "gustavfredrikson/lean-swedish-law": "2026-12-19",
   "guustgoossens/belgian-law-formal": "2026-12-19",
+  "gxh2932/sharp-circular-law": "2026-12-21",
   "haibo18/doubao-nobel-llsv-legal-origin-investor-protection-corporate-finance-skill": "2026-12-19",
   "haibo18/doubao-nobel-state-capacity-besley-persson-skill": "2026-12-19",
   "hamiltoneyeinc/p07-thermal-mgd-dose-law": "2026-12-19",
@@ -11598,6 +11756,7 @@
   "jnmarti/lean-tax-sv": "2026-12-19",
   "joangorting/lean-danish-law": "2026-12-19",
   "johnb8005/lean-swiss-law": "2026-12-19",
+  "juanaroig/lean-electoral-count-reform-act": "2026-12-21",
   "juck-kurohasu/law-jp-lean": "2026-12-19",
   "julibd/lean-german-law": "2026-12-19",
   "jurisatlas/ba-legal-mcp": "2026-12-19",
@@ -11612,6 +11771,7 @@
   "kds5601/korean_law_lean": "2026-12-19",
   "khaliloukarl/normvm": "2026-12-19",
   "kingsley1116/macau-law-lean": "2026-12-19",
+  "kkostrzewa/ear-ala": "2026-12-21",
   "kkris0/lean-slovenian-law": "2026-12-19",
   "klaw-lean4/klaw-lean4": "2026-12-19",
   "kledghq/law": "2026-12-19",
@@ -12925,7 +13085,10 @@
   "matanyall/lean-ketubah": "2026-12-19",
   "mateuszkardas/polish-law-lean": "2026-12-19",
   "mathdiscoveries/cheese-cut-4d-law": "2026-12-19",
+  "mathdiscoveries/displacement-law-for-lattice-tetrahedra-in-the-c": "2026-12-21",
+  "mathdiscoveries/doubling-anagram-count-law-a-k-1-39551-10-k-k-9": "2026-12-21",
   "mati46p/pl-law-verify": "2026-12-19",
+  "matteomekhail/australia-lean": "2026-12-21",
   "meetr1912/lean-halifax-law": "2026-12-19",
   "mehdievaltimes/legalean": "2026-12-19",
   "mejiasd3v/spanish-law-lean": "2026-12-19",
@@ -12989,6 +13152,7 @@
   "ragbase/lean-code-du-travail": "2026-12-19",
   "raphaelmans/ph-compliance-lean": "2026-12-19",
   "reaganm99/china-local-law-in-lean": "2026-12-19",
+  "reaganm99/massachusetts-law-in-lean": "2026-12-21",
   "remorses/stone-lang": "2026-12-19",
   "renjie22122-maker/multi_jurisdictional_formal_legal_reasoning": "2026-12-19",
   "renoirvieir4/lean-brazilian-civil-code": "2026-12-19",
@@ -13037,6 +13201,7 @@
   "sirmacke/sweden-agency-regulations": "2026-12-19",
   "sk1122/pramana": "2026-12-19",
   "slj1618/lean_law": "2026-12-19",
+  "sntnthb/hlth-20050-global-health-law-lean4": "2026-12-21",
   "solarity-ai/quran-in-lean": "2026-12-19",
   "solarity-ai/torah-in-lean": "2026-12-19",
   "srpnt/leanlaw": "2026-12-19",
@@ -13075,6 +13240,7 @@
   "wontycz/zakonik-serveru": "2026-12-19",
   "world-autoformalization-project/korean-law": "2026-12-19",
   "yanadsl/tw-law-lean": "2026-12-19",
+  "yasen-sotirov/zakoni-arh": "2026-12-21",
   "ycmath/exchange-law-and-gate-typing": "2026-12-19",
   "yeonwoosung/lean-law": "2026-12-19",
   "yezilong11/china-law-lean": "2026-12-19",
