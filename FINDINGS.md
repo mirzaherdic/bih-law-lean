@@ -11594,7 +11594,7 @@ Found in MH-236 by schedule k10-zg-20 (finite_case; raw collision of čl. 20 st.
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **88** · reference to a deleted provision: **16** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **89** · reference to a deleted provision: **16** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11831,6 +11831,12 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00117 (certain, repeated word) čl. 23: “na na”. 'na na' in čl. 23, the same word twice in a row. Checked: the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item 5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215). Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117`
+
+### corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih
+
+broken internal reference: 1
+
+- LINT-00133 (probable, broken internal reference) čl. 51: “člana 9. stav (4), člana 10. stav (2), člana 11. stav (5), člana 13. stav (2), člana 18. stav (3), člana 21. stav (5), člana 27. stav (2), člana 31. stav (3), člana 33. stav (2) i člana 34. stav (2) ovoga Zakona” → čl. 33 st. 2. canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih čl. 33 has 1 paragraph(s) (a single paragraph, numbered (1)). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOObrazovanjuOdraslih.lint_00133`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju
 
