@@ -1,0 +1,345 @@
+[
+ {
+  "op": "replace",
+  "by": "13/18 čl. 1 st. (1)",
+  "article": "čl. 11",
+  "paragraph": 2,
+  "old": "osnivanja (za javnu ustanovu);\nc)",
+  "new": "osnivanja\nc)",
+  "note": "'u članu 11. stav (2), tačka b) riječi „(za javnu ustanovu);“ brišu se': the words and the semicolon they quote are deleted, so item b) ends without a semicolon"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 1 st. (2)",
+  "article": "čl. 11",
+  "old": "(5) Postupak utvrđivanja",
+  "new": "(8) Postupak utvrđivanja",
+  "note": "'Dosadašnji stavovi (3), (4) i (5) postaju stavovi (6), (7) i (8).'"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 1 st. (2)",
+  "article": "čl. 11",
+  "old": "(4) Troškove postupka",
+  "new": "(7) Troškove postupka",
+  "note": "'Dosadašnji stavovi (3), (4) i (5) postaju stavovi (6), (7) i (8).'"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 1 st. (2)",
+  "article": "čl. 11",
+  "old": "(3) Ispunjenost uvjeta",
+  "new": "(6) Ispunjenost uvjeta",
+  "note": "'Dosadašnji stavovi (3), (4) i (5) postaju stavovi (6), (7) i (8).'"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 1 st. (2)",
+  "article": "čl. 11",
+  "after": 2,
+  "text": "(3) Ministarstvo obavještava osnivača o urednosti i usklađenosti sa zakonom dostavljenog zahtjeva i određuje rok za otklanjanje eventualno utvrđenih nedostataka."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 1 st. (2)",
+  "article": "čl. 11",
+  "after": 3,
+  "text": "(4) Rok za otklanjanje nedostataka iz stava (3) ovog člana ne može biti duži od 30 dana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 1 st. (2)",
+  "article": "čl. 11",
+  "after": 4,
+  "text": "(5) Smatra se da je osnivač odustao od zahtjeva ukoliko u roku od 30 dana, od dana dostavljanja obavijesti iz stava (3) ovog člana, ne otkloni utvrđene nedostatke."
+ },
+ {
+  "op": "replace_article",
+  "by": "13/18 čl. 2",
+  "article": "čl. 12",
+  "expect": "Ministar rješenjem imenuje posebnu komisiju",
+  "paragraphs": [
+   "Ministar rješenjem imenuje posebnu komisiju koja utvrđuje ispunjenost uvjeta za izvođenje programa za obrazovanje odraslih i u slučajevima kada postojeće obrazovne ustanove žele da se bave i obrazovanjem odraslih u skladu sa ovim zakonom."
+  ],
+  "note": "'Član 12. mijenja se i glasi' (the new article title follows)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 2",
+  "article": "čl. 12",
+  "field": "heading",
+  "old": "( Uvjeti za izvođenje nastavnog plana i programa za obrazovanje odraslih)",
+  "new": "(Uvjeti za izvođenje Programa za obrazovanje odraslih)",
+  "note": "the title of the article as čl. 2 prints it in the new text"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 3",
+  "article": "čl. 13",
+  "after": 4,
+  "text": "(5) Na osnovu pozitivnog izvještaja komisije iz stava (4) ovog člana, ministar donosi rješenje o ispunjenosti uvjeta za upis u Registar."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 3",
+  "article": "čl. 13",
+  "after": 5,
+  "text": "(6) Na osnovu rješenja iz stava (5) ovog člana, ustanova se upisuje u Sudski registar i danom upisa stiče status pravnog lica."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 4 st. (1)",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "old": "za manje složene poslove",
+  "new": "za manje složene poslove za uključivanje u rad nakon završene osnovne škole.",
+  "note": "'u tački g), iza riječi: „poslove“ dodaje se dio teksta koji glasi: „za uključivanje u rad nakon završene osnovne škole.“'"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 4 st. (2)",
+  "article": "čl. 16",
+  "paragraph": 5,
+  "old": "donosi Ministarstvo.",
+  "new": "donosi Ministarstvo na prijedlog Pedagoškog zavoda",
+  "words": "na prijedlog Pedagoškog zavoda",
+  "note": "'U stavu (5), iza riječi: „Ministarstvo.“, briše se tačka … i dodaju riječi: „na prijedlog Pedagoškog zavoda“': the words are quoted without a full stop, so the paragraph ends without one"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 4 st. (3)",
+  "article": "čl. 16",
+  "paragraph": 6,
+  "old": "uz prethodnu saglasnost Ministarstva.",
+  "new": "uz saglasnost Ministarstva a na osnovu prethodno pribavljenog mišljenja Pedagoškog zavoda.",
+  "added": "a na osnovu prethodno pribavljenog mišljenja Pedagoškog zavoda.",
+  "note": "'U stavu (6), iza riječi: „uz“ briše se riječ „prethodnu“, a iza riječi: „Ministarstva“, briše se tačka … i dodaju se riječi …' (no comma before 'a', as quoted)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 4 st. (6)",
+  "article": "čl. 16",
+  "paragraph": 8,
+  "old": "(8) Programi neformalnog obrazovanja, koji su od posebnog interesa za Kanton, mogu postati javno važeći programi ukoliko budu odobreni od strane Ministarstva.",
+  "new": "(9) Izuzetno, ako na tržištu rada nema lica koja imaju potrebne/tražene kvalifikacije i kompetencije, programi neformalnog obrazovanja odraslih (programi osposobljavanja i usavršavanja) mogu biti, od strane Vlade, na prijedlog Ministarstva, proglašeni programima od posebnog interesa za Kanton i kroz postupak donošenja/odobravanja od strane Ministarstva, postati javno važeći programi.",
+  "added": "Izuzetno, ako na tržištu rada nema lica koja imaju potrebne/tražene kvalifikacije i kompetencije, programi neformalnog obrazovanja odraslih (programi osposobljavanja i usavršavanja) mogu biti, od strane Vlade, na prijedlog Ministarstva, proglašeni programima od posebnog interesa za Kanton i kroz postupak donošenja/odobravanja od strane Ministarstva, postati javno važeći programi.",
+  "note": "'Dosadašnji stav (8), postaje stav (9), mijenja se i glasi' (applied before the renumbering of st. (7))"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 4 st. (5)",
+  "article": "čl. 16",
+  "paragraph": 7,
+  "old": "(7) Programe iz stava (3)",
+  "new": "(8) Programe iz stava (3)",
+  "note": "'Dosadašnji stav (7), postaje stav (8).'"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 4 st. (4)",
+  "article": "čl. 16",
+  "after": 6,
+  "text": "(7) Program obrazovanja odraslih će biti prilagođen individualnim sposobnostima i mogućnostima odraslih osoba sa posebnim obrazovnim potrebama, (odrasle osobe sa teškoćama u učenju te odrasle osobe sa invaliditetom), koji na obrazložen prijedlog Pedagoškog zavoda odobrava Ministarstvo.",
+  "note": "'Iza stava (6), dodaje se novi stav (7)' (the amending law opens the quotation and does not close it)"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 5 st. (1)",
+  "article": "čl. 18",
+  "field": "heading",
+  "old": "(Komore i udruženja poslodavaca)",
+  "new": "(Komore reprezentativna i udruženja poslodavaca)",
+  "added": "reprezentativna",
+  "note": "'U nazivu člana 18. iza riječi : „Komore“, dodaje se riječ: “reprezentativna“': applied as written (the word follows 'Komore'); st. (1) and (2) put it before 'udruženja poslodavaca'"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 5 st. (2)",
+  "article": "čl. 18",
+  "old": "Obrtnička komora i udruženja",
+  "new": "Obrtnička komora i reprezentativna udruženja",
+  "count": 2,
+  "note": "'U stavovima (1) i (2), iza riječi: „Obrtnička komora i“ dodaje se riječ: „reprezentativna“'"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 6",
+  "after": "čl. 20",
+  "article": {
+   "article": "čl. 20a",
+   "heading": "(Godišnji program rada)",
+   "paragraphs": [
+    "(1) Na osnovu Programa obrazovanja odraslih iz člana 20. ovog zakona, centri za obrazovanje odraslih, prilikom osnivanja, donose prijedlog Godišnjeg programa rada.",
+    "(2) Centri za obrazovanje odraslih dostavljaju Godišnji program rada za svaku školsku godinu prema utvrđenoj metodologiji koji donosi Pedagoški zavod, a najkasnije 30 dana nakon završenog upisa polaznika."
+   ]
+  },
+  "note": "'Iza člana 20. dodaje se novi član 20.a' (printed 'Član 20.a', id čl. 20a)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/18 čl. 7 st. (1)",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "expect": "(1) Zahtjev za odobravanje izvođenja programa",
+  "text": "(1) Za odobravanje izvođenja programa u sistemu formalnog obrazovanja institucija registrovana za tu djelatnost Zahtjev podnosi Ministarstvu",
+  "note": "'Član 21. stav (1) mijenja se i glasi: „(1) … podnosi Ministarstvu“.': the full stop stands outside the quotation, so the paragraph ends without one"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 7 st. (2)",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "old": "a) programi obrazovanja;",
+  "new": "a) programi obrazovanja odraslih koji prethodno nisu proglašeni javno važećim;",
+  "added": "odraslih koji prethodno nisu proglašeni javno važećim;",
+  "note": "'U stavu (2) tačka a) iza riječi: „obrazovanja“ briše se interpunkcijski znak “ ; “ i dodaje tekst …'"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 8",
+  "article": "čl. 24",
+  "after": 5,
+  "text": "(6) Upis polaznika može se izvršiti i na osnovu sporazuma koji se na zahtjev poslodavca zaključuje sa ustanovom za obrazovanje odraslih."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 9",
+  "article": "čl. 28",
+  "paragraph": 4,
+  "old": "200 sati",
+  "new": "120 nastavnih sati"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 10",
+  "article": "čl. 32",
+  "paragraph": 2,
+  "old": "za svako zanimanje donosi",
+  "new": "za svako zanimanje na prijedlog Pedagoškog zavoda donosi"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "13/18 čl. 11",
+  "article": "čl. 33",
+  "paragraph": 2,
+  "expect": "(2) Sadržaj, oblik te način vođenja",
+  "note": "'U članu 33. stav (2) se briše.'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "13/18 čl. 12",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "expect": "(2) Sadržaj i način vođenja evidencija",
+  "text": "(2) Sadržaj, oblik te način vođenja i čuvanja andragoške dokumentacije i evidencije propisuje Ministarstvo."
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 13",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "za period od jedne godine",
+  "new": "za period od tri godine",
+  "note": "'U članu 39. tačka a) riječ: „jedne“ zamjenjuje se riječju: „tri“'"
+ },
+ {
+  "op": "replace",
+  "by": "13/18 čl. 13",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "Obrtničke komore Kantona, udruženja",
+  "new": "Obrtničke komore Kantona reprezentativna, udruženja",
+  "added": "reprezentativna",
+  "note": "'a iza riječi „Obrtničke Komore Kantona“ dodaje se riječ: „reprezentativna“': applied as written, after 'Kantona' (the act prints 'komore' in lower case); meant, as in čl. 18, for the employers' associations that follow"
+ },
+ {
+  "op": "replace_article",
+  "by": "13/18 čl. 14",
+  "article": "čl. 42",
+  "expect": "U provođenju Plana obrazovanja odraslih",
+  "paragraphs": [
+   "Pri donošenju Godišnjeg programa rada iz člana 20.a, i provođenju Plana obrazovanja odraslih iz člana 40., ovog zakona Pedagoški zavod:\na) daje saglasnost na Godišnji program rada Centra za obrazovanje odraslih;\nb) prati izvođenje programa obrazovanja i poduzima mjere koje su potrebne za njihovo izvođenje;\nc) obavlja pedagoško-stručni nadzor i savjetodavno instruktivnu djelatnost u oblasti obrazovanja odraslih."
+  ],
+  "note": "'Član 42. mijenja se i glasi' (same title)"
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 15",
+  "after": "čl. 42",
+  "article": {
+   "article": "čl. 42a",
+   "heading": "(Zahtjev za organizovanje brze obuke)",
+   "paragraphs": [
+    "(1) S ciljem odgovora na hitne potrebe tržišta rada poslodavac može Ministarstvu podnijeti zahtjev za organizovanje brze obuke.",
+    "(2) Uz zahtjev je potrebno dostaviti slijedeće podatke:\na) potreban broj kandidata za obuku;\nb) vrsta obuke;\nc) trajanje obuke;\nd) obrazloženje potrebe za hitnom obukom."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 15",
+  "after": "čl. 42a",
+  "article": {
+   "article": "čl. 42b",
+   "heading": "(Obaveze Ministarstva)",
+   "paragraphs": [
+    "(1) Ministarstvo će cijeniti zahtjev o hitnosti potrebe tržišta rada, te u slučaju da ocijeni da je isti opravdan, a u skladu sa postojećim resursima, donijeti rješenje o ispunjavanju uslova te preduzeti slijedeće aktivnosti, i to:\na) U roku 10 dana od dana dostavljenog zahtjeva ostvariti saradnju sa Službom za zapošljavanje, te definisati potrebnu strukturu kandidata sa kojima raspolaže Služba za zapošljavanje, odnosno utvrditi potencijalni broj kandidata za pristupanje obuci;\nb) U roku od 30 dana od dana dostavljenog zahtjeva donijeti program za obrazovanje odraslih, a koji će biti pripremljen u saradnji sa poslodavcem, u skladu sa potrebnim ishodima učenja.\nc) U roku od 30 dana od dana dostavljanja zahtjeva odrediti obrazovnu ustanovu koja će vršiti stručno teorijsku nastavu, a koja je upisana u Registar ministarstva.",
+    "(2) Protiv rješenja iz stava (1) ovog člana, može se izjaviti žalba Drugostepenoj komisiji Vlade Zeničkodobojskog kantona u roku od 15 dana od dana prijema istog."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 15",
+  "after": "čl. 42b",
+  "article": {
+   "article": "čl. 42c",
+   "heading": "(Trajanje obuke)",
+   "paragraphs": [
+    "(1) Obuka iz prethodnog člana ne može biti kraća od 70 sati (teorijske i praktične nastave) niti duža od 120 sati (teorijske i praktične nastave).",
+    "(2) Trajanje obuke će se utvrditi u programu za obrazovanje odraslih za svaku vrstu obuke posebno."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 15",
+  "after": "čl. 42c",
+  "article": {
+   "article": "čl. 42d",
+   "heading": "(Polaganje ispita i certificiranje)",
+   "paragraphs": [
+    "(1) Obrazovna ustanova koja vrši obuku, organizira polaganje ispita u skladu sa ovim zakonom.",
+    "(2) Kandidatima koji uspješno polože ispit obrazovna ustanova izdaje javnu ispravu koja je propisana od strane Ministarstva."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "13/18 čl. 15",
+  "after": "čl. 42d",
+  "article": {
+   "article": "čl. 42e",
+   "heading": "(Pravilnik o uslovima i načinu obuke odraslih s ciljem odgovora na hitne potrebe tržišta rada)",
+   "paragraphs": [
+    "Ministarstvo će u roku od 6 mjeseci od dana stupanja na snagu ovog zakona, donijeti Pravilnik o uslovima i načinu obuke odraslih s ciljem odgovora na hitne potrebe tržišta rada."
+   ]
+  }
+ },
+ {
+  "op": "set_title",
+  "by": "13/18 čl. 15",
+  "article": "čl. 42a",
+  "through": "čl. 42e",
+  "field": "part",
+  "text": "VIII.a OBUKA ODRASLIH S CILJEM ODGOVORA NA HITNE POTREBE TRŽIŠTA RADA",
+  "note": "'Iza člana 42. dodaje se novi dio: „VIII.a OBUKA ODRASLIH S CILJEM ODGOVORA NA HITNE POTREBE TRŽIŠTA RADA' (printed over three lines)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "13/18 čl. 16",
+  "article": "čl. 44",
+  "after": 2,
+  "text": "(3) Sva sredstva iz budžeta Kantona planirana u budžetima ministarstava ili kao transferi iz kojih se finansira obrazovanje, osposobljavanje i usavršavanje odraslih lica u svrhu zapošljavanja ili razvijanja kompetencija zaposlenih mogu biti dodjeljivana u skladu sa Planom obrazovanja odraslih."
+ }
+]

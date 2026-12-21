@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o predškolskom odgoju i obrazovanju",
+  "jurisdiction": "canton-zenicko-dobojski",
+  "rank": "law",
+  "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+  "source_urls": [
+    "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856"
+  ],
+  "fetched_at": "2026-12-21T11:31:47Z",
+  "consolidated": false,
+  "articles": 87,
+  "notes": [
+    "The law as the Assembly of Zeničko-dobojski kanton adopted it and published it in 12/26 (Godina XXXI - Broj 12 ZENICA, petak, 29.05.2026.god.), item 473; no act has amended it (amendment check below).",
+    "Source: the whole issues of Službene novine Zeničko-dobojskog kantona that the Government of the canton posts on zdk.ba ('Preuzimanja → Službene novine', https://zdk.ba/preuzimanja/sluzbene-novine: one PDF per issue and language edition, Bosnian and Croatian, from 1996; the files under /component/advlisting/?view=download&format=raw&fileId=N). The Bosnian edition is read; the Croatian edition of each issue used here carries the same text of the act. The Government's list of laws on zdk.ba ('Propisi → Zakoni i drugi propisi', and the Ministry of Education's 'Zakoni') posts only older versions (Zakon o visokom obrazovanju 6/09, Zakon o osnovnoj školi of 2004) and the secondary law 9/17.",
+    "The new law of 12/26 (Assembly, 51st session, 20. 5. 2026, Broj: 01-02-10262/26); čl. 86 repeals the earlier Zakon o predškolskom odgoju i obrazovanju ('broj: 7/10 i 8/12'); it enters into force on the eighth day after its publication (čl. 87).",
+    "Kept as printed: čl. 3 lists its definitions a) to z), then aa) to an); item 'ab)' is printed with no space after its label ('ab)Vijeće roditelja'). Item 'ae)' begins page 1282; the layout step had joined it to item 'ad)', split again (MH-744).",
+    "Text as extracted (scripts/corpus/zdk_education.py): the issue's text layer; running headers and page numbers dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end: 5: 'kantona (u daljem tekstu:' / 'Ministarstvo), a u koji s'; ' u predškolskoj ustanovi.' / 'ab)Vijeće roditelja je ti'; 'ovitih razvojnih programa' / 'za predškolski odgoj i ob'; 'u školu (u daljem tekstu:' / 'Obavezni program) namijen'; čl. 3: 'radne sedmice.' / 'ae) Godišnji' split again (a new item).",
+    "Hyphens at line ends: the gazette divides words at a line end and also breaks compounds after their hyphen. Kept as the hyphen of a compound (9): Zeničko-dobojskog, Zeničko-dobojskom, administrativno-finansijsko, odgojno-obrazovni, odgojno-obrazovnih, odgojno-obrazovnim, odgojno-obrazovnog, pedagoško-metodičke, socio-emocionalnog; dropped as a word division (0): . A hyphen is kept where the act prints the compound with its hyphen inside a line too, dropped where it prints the joined word inside a line; the others were read on the page (lists in the recipe).",
+    "Amendment check (2026-12-21, MH-744): the Assembly's yearly chronological registers on zdk.ba ('Hronološki registar', 2007–2025 with a text layer except 2013 and 2014) were searched for every law whose title names preschool education, adult education or scientific research ('predškol', 'odrasl', 'naučnoistraž', 'istraživačk', the words also run together across line breaks), and the text of every issue of 2013, 2014 and 2026 (to 29/26) for those titles and for citations of the laws. The registers list the earlier law (7/10, item 7) and its Zakon o izmjenama i dopuni (8/12, item 9) and no other act; issue 12/26 holds this law (item 473), whose čl. 86 repeals the earlier one, and no later issue to 29/26 amends it (the Government's work programme 5/26 lists it as planned; 6/26 still cites '7/10 i 8/12'). Not checked: issues after 29/26."
+  ],
+  "published": {
+    "issue": "12/26",
+    "date": "2026-05-29",
+    "source": "the issue's masthead ('Godina XXXI - Broj 12 ZENICA, petak, 29.05.2026.god.')"
+  }
+}
