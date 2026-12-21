@@ -1,0 +1,192 @@
+{
+  "issue": "MH-209",
+  "kind": "sweep",
+  "title": "Find candidates: Hercegovačko-neretvanski kanton Zakon o gradnji (4/13, 16/25) within the act and against the FBiH Zakon o prostornom planiranju i korištenju zemljišta (2/06 … 72/24), Zakon o upravnom postupku and Zakon o inspekcijama; the canton's Zakon o prostornom uređenju (not in corpus/) deferred to MH-789",
+  "date": "2026-12-20",
+  "acts": [
+    {
+      "dir": "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+      "fingerprint": "88349b0f8f352e241df2c70c0d747ffd04350040edfdf9f3ab3f3e6600c66f99",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "found",
+        "provisions": [
+          "ZG: the whole act, čl. 1–91 (subject čl. 1, definitions čl. 2 and transitional and final provisions čl. 88–91 read first)",
+          "ZG against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 1–5, 30, 34, 38, 40, 47–101, 111–118, FBiH Zakon o upravnom postupku čl. 1, 2, 11, 222–224 and FBiH Zakon o inspekcijama čl. 1–3, 136–139"
+        ],
+        "findings": [
+          "BIH-0777",
+          "BIH-0778",
+          "BIH-0779"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "whole_act": true,
+        "note": "Every article of the act read pairwise for norms whose situations overlap, by cross-reference and against the federal provisions that bind the canton. Three conflicts: the professional exam, doctors and masters relieved only of its professional part (ZG čl. 22 st. 1–2) vs exempt (FBiH čl. 30 st. 3), BIH-0777 (twin of BIH-0550/0656/0696/0721/0752/0769); self-supervision of an engineer-investor's own small residential building without three years of experience allowed by čl. 20 st. 4 vs the duty of čl. 17 st. 2 with its exception st. 4 and the fine of čl. 82 st. 3, BIH-0778 (also from schedule hnk-zg-17); appeal to the minister against the cantonal inspector's decision on an appeal from a municipal inspector (čl. 77 st. 4–5 with st. 7) vs ZUP čl. 11 st. 4, BIH-0779. Leads weighed and dropped (disjoint fines of čl. 80 and čl. 81 st. 1 tač. f settled by specialis, competence boundaries against FBiH čl. 54–98 as in MH-155/164/173/182/191/200, the fence and roof items of čl. 30, the use-permit route for exempt works, appeals under čl. 37, mechanical references) and the twin table are in the leads file."
+      },
+      {
+        "state": "deferred",
+        "provisions": [
+          "the canton's Zakon o prostornom uređenju (Narodne novine HNŽ 4/04, 4/14, 16/25), not in corpus/ (MH-786, MH-787), within itself, against the ZG (the urban planning consent of čl. 24 st. 2, 30 st. 4, 33 st. 2–3, 36, 37 st. 5 tač. c, 41 st. 3, 42 st. 5, 43 st. 4, 69) and against the FBiH law"
+        ],
+        "issue": "MH-789",
+        "note": "The issue names both laws; only the ZG is in corpus/. MH-789 (blocked by MH-787) searches the planning law with every technique, including the twin shapes of the planning chapters (BIH-0655, 0695, 0722, 0724, 0725, 0753, 0767, 0768, 0771, 0772)."
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ZG čl. 17 st. 2, st. 4 and čl. 20 st. 4: the stances (duty, permission) and the set of two ways of supervising (schedule hnk-zg-17)"
+        ],
+        "evidence": [
+          "scripts/discovery/schedules/hnk-zg-17.json",
+          "BihLaw/Discovery/HnkZg17.lean",
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "command": [
+          "\"$BIH_BURST_ROOT/bin/lake\" build",
+          "python3 scripts/discovery/run.py --search --only hnk-zg-17"
+        ],
+        "note": "The schedule has no yes/no feature (the situation type is restricted to the investor both permissions describe); its categories are the outcome set {entrusted, the investor himself}. Fresh Lean search: see threshold_grid; the collisions found are recorded there (BIH-0778). Nothing else of the act sorts cases by small categories in a way a schedule takes (next entry)."
+      },
+      {
+        "state": "unsupported",
+        "provisions": [
+          "ZG čl. 29–30 with čl. 2 tač. 10, 14, 18 (works needing a permit or none, by kind and by m2, m3 and m bounds)",
+          "ZG čl. 31–32, 69 st. 1–2 (which body permits and inspects, by the Government's Uredba on buildings 'od značaja za Županiju')",
+          "ZG čl. 37 st. 7–10, čl. 70, čl. 77 st. 4–8 (remedies by issuing body and inspector level)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "note": "Category-shaped but not taken by a schedule: the exempt works of čl. 30 are bounded in m2, m3 and m (units the grid does not take) and named by kind; the competence split rests on a Government regulation not in corpus/ and on 'ako ovim Zakonom ili drugim posebnim zakonom nije određen neki drugi organ'; the remedies turn on instance and on the ZUP, another act (one act per schedule). Read instead: BIH-0779 and the leads file. Not searched by a tool, so nothing is said here about a defect."
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "found",
+        "provisions": [
+          "ZG čl. 17 st. 2, st. 4 ('najmanje 3 (tri) godine iskustva u struci', unit 'godina') and čl. 20 st. 4 (schedule hnk-zg-17)"
+        ],
+        "findings": [
+          "BIH-0778"
+        ],
+        "evidence": [
+          "scripts/discovery/schedules/hnk-zg-17.json",
+          "BihLaw/Discovery/HnkZg17.lean",
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "command": [
+          "\"$BIH_BURST_ROOT/bin/lake\" build",
+          "python3 scripts/discovery/run.py --search --only hnk-zg-17"
+        ],
+        "note": "Fresh Lean search: raw collisions čl. 17 st. 2 with čl. 20 st. 4 at every count of years (collide_c17_2_c20_4; same conditions within the situation type, no priority verdict by conditions) and čl. 17 st. 2 with čl. 17 st. 4 from three years on (settled_c17_2_c17_4, lex specialis). The first, reread, is BIH-0778; the second is the express exception. Two permissions never clash. No gap domain (čl. 17 st. 2 is the general duty). čl. 82 st. 3 and the m2 bounds are in the schedule's outside."
+      },
+      {
+        "state": "unsupported",
+        "provisions": [
+          "areas, storeys, volumes, heights: ZG čl. 2 tač. 14 (400 m2, P+3), čl. 17 st. 4 (300 m2, 600 m2, P+2), čl. 19 st. 6 (250 m2, P+1), čl. 20 st. 4 (300 m2, P+2), čl. 30 st. 2 (0,8 m, 12 m2, 4 m, 10 m3), čl. 33 st. 3 (neto 200 m2); damage 'prelazi 70%' (čl. 2 tač. 17)",
+          "fine ranges 'od … do … KM' of ZG čl. 80–87",
+          "ZG čl. 62 st. 1–2 (deemed use permit: built 'do 31.05.1974.', permit issued 'do travnja 1992.')"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "note": "m2, m, m3, storeys and a percentage of damage are not units run.py takes, and units are never converted; a fine 'od X do Y KM' is a range with a floor, while a bound outcome takes only a ceiling; čl. 62 has two rules with one outcome and no rule with another (nothing to compare), and its second date is a month, not a day. Read by hand: the 300 m2 rules of čl. 17 st. 4 and čl. 20 st. 4 are BIH-0778 (on years); the 200 m2 list of čl. 33 st. 3 is the special list; the disjoint fines of čl. 80 st. 1 and čl. 81 st. 1 tač. f are settled by specialis (leads file). Not searched by a tool, so nothing is said here about a defect."
+      },
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "the rest of the act"
+        ],
+        "note": "Apart from the provisions above, no two rules sort cases on one measure against constant thresholds: experience floors in qualifications (čl. 18 st. 2, 19 st. 5–6, 20 st. 1–2, 21 st. 2, 51 st. 4, 69 st. 3) are single conditions of one rule each; periods are outcomes, not conditions (čl. 17 st. 5, 7, 37 st. 2–4, 7, 9–10, 38, 42 st. 9–10, 44 st. 2, 46 st. 1, 51 st. 1, 3, 7, 52 st. 4, 53 st. 1, 56, 57 st. 4, 59 st. 1, 77 st. 3, 5, 79 st. 1, 89, 91) or a single condition (čl. 46 st. 2, 'duži od tri mjeseca'; čl. 54 st. 1 tač. c, 90 days, read with čl. 53 in the leads file)."
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "every cross-reference of the act (čl. 3, 8 st. 2–3, 15 st. 1, 18 st. 10–11, 19 st. 4, 21 st. 5, 24 st. 5, 8, 27 st. 2, 28 st. 2, 29 st. 1, 30 st. 1–2, 4, 33 st. 4, 34, 37 st. 1, 5 tač. a, 39 st. 2, 40 st. 3, 42 st. 7–8, 44 st. 3, 47 st. 8, 48 tač. g, 50 st. 2 tač. d, 52 st. 2, 54 st. 2, 56, 64 st. 2–5, 65, 66 st. 2–3, 67 st. 1–2, 73 st. 3, 74 st. 2–3, 5, 75 st. 1 tač. a, b, e, st. 3–4, 76 st. 1, 77 st. 1, 5–8, 78, 79 st. 1, 80–87)",
+          "every condition joined by 'i' / 'ili' or by a relative clause (čl. 2 tač. 14, 16, 17, 19, 21, čl. 13 st. 1, 17 st. 4, 19 st. 6, 20 st. 4, 30 st. 2, 33 st. 3, 42 st. 7, 10, 44 st. 3, 57 st. 2, 62 st. 1–2, 75 st. 1 tač. a–b, st. 4)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "note": "Read for conditions that can never hold together and references that leave a rule without a case. None: the last item of čl. 30 st. 2 keeps its cases although its references to čl. 2 tač. 14 and 18 take nothing away (exempt under st. 1) and tač. 15 names no works; čl. 8 st. 2 ('u roku utvrđenom iz stavka 3.') cites a paragraph with no period, a mechanical slip that leaves the duty (čl. 89); the renumbered čl. 30 st. 4 (16/25) still cites st. 1 and 2, which still hold works; čl. 62 st. 1–2 and čl. 42 st. 10 can be met. The other references (čl. 24 st. 5, 40 st. 3, 64 st. 5, 83 st. 1 tač. a) are mechanical and still name an object."
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "time limits and transitional periods: ZG čl. 8 st. 2–3, 17 st. 5, 7, 37 st. 3, 44 st. 2, 46, 77 st. 3, 79 st. 1, 88–91",
+          "documents to be enclosed or issued: ZG čl. 24 st. 2, 33 st. 2–4, 40 st. 2, 41 st. 4–6, 42 st. 2, 5, 50 st. 2, 52 st. 2, 62 st. 3–4, 64 st. 3, 66 st. 1–2",
+          "duties to remove or restore: ZG čl. 41 st. 2, 43 st. 3, 47 st. 8, 63 st. 3, 75 st. 2"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "note": "Read for duties some situation in their scope cannot meet. None: the removal of a building that had no permit (čl. 41 st. 2 with čl. 65–66) goes to the body čl. 31–32 make competent (the relative clause 'koji je izdao odobrenje' read as identifying it); the urban-consent conditions of čl. 24 st. 2 and čl. 52 st. 2 tač. b are empty where čl. 41 st. 3 dispenses with the consent; the use ban of čl. 49 st. 1 for exempt works is met by not using; čl. 89's six months ran from 2013 and 16/25 wrote no period (no BIH-0440/0569 shape). The BIH-0772 shape turns on the planning law (MH-789)."
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "ZG čl. 2 tač. 1–22 (22 definitions, 16 of them read by hand: the tool reads 6), čl. 4 st. 2, 17 st. 1, 18 st. 1, 19 st. 1, 21 st. 1, 24 st. 1, 28 st. 1"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji"
+        ],
+        "whole_act": true,
+        "note": "6 definitions found by the tool, one circle (C1, 'Građevna (bruto) površina' and 'Iskolčenje građevine' through the word 'građevne' in 'građevne čestice': a spurious mention, harmless), no same-term pair; the 16 items written 'smatra se' read by hand. 'Rekonstrukcija' (tač. 16, 17) is additive and tač. 10 and tač. 16's second sentence carve cases out: one meaning satisfies all. 'Sanacija' (tač. 13) and 'rekonstrukcija' (tač. 17) are two terms that can both apply. The restated terms (investitor, projektant, izvođač, revident, glavni projekt, nostrifikacija, sigurnost) have one definition each. No defect."
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "domain ZG čl. 1 (technical documentation, building, the building and use permit procedures, supervision, maintenance, technical properties)",
+          "ZG čl. 29–48 (permits and special cases), čl. 49–62 (use permit), čl. 65–67 (removal), čl. 68–79 (inspection), čl. 88–91"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "note": "Read for a case of the express domain no norm gives an outcome for. None: every permit goes to the municipal service (čl. 31 st. 1) unless the Ministry (čl. 32) or another law's body issues it; the use permit and removal permit go to the body that issued (or would issue) the building permit; every administrative decision without an appeal clause has one under ZUP čl. 11 and 222–224 (čl. 37 st. 6, 61 st. 1, 79 st. 2); the use of exempt works and of old buildings is governed (the ban of čl. 49 st. 1, the deeming of čl. 62)."
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "searched_no_defect",
+        "provisions": [
+          "the amending law 16/25 (čl. 30 st. 3 inserted, st. 3 renumbered st. 4) against the 4/13 text",
+          "ZG čl. 88–91 (pending procedures, bylaws, the earlier law 5/04 ceasing, entry into force), čl. 8 st. 3, čl. 62 st. 1–2 (1974, 1992)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-209-hnk-spatial-planning.md"
+        ],
+        "note": "Read for norms that may not govern at the same time. The pairs of the findings govern together: BIH-0778 is 4/13 text on both sides; BIH-0777 and BIH-0779 set 4/13 text no amending law touched against the FBiH law and the ZUP in force. 16/25 only adds an exemption and renumbers a paragraph whose references still hold. The earlier law 5/04 ceased with 4/13 (čl. 90), its bylaws kept only where not contrary; čl. 88 sends pending procedures to the new law. The act carries no validity data, and no candidate turns on a date."
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "ZG čl. 51 st. 4–6, čl. 59 (the technical-inspection commission), čl. 18 st. 2–3, 20 st. 1–2 (staffing of design and supervision firms)"
+        ],
+        "note": "No several duties on parts of one whole: the commission has one composition rule (one member per kind of works, the representatives of other bodies, an incompatibility) with no shares or quotas to sum, and the firms' staffing rules ask at least one engineer per kind of project or works, a floor per kind that one hire per kind meets."
+      }
+    ]
+  }
+}

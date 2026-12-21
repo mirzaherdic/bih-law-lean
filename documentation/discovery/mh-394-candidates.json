@@ -3038,6 +3038,124 @@
       }
     },
     {
+      "schedule": "hnk-zg-17",
+      "pair": [
+        "čl. 17 st. 2",
+        "čl. 20 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          0
+        ]
+      },
+      "verdict": "same_conditions",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZg17",
+        "theorem": "BihLaw.Discovery.HnkZg17.settled_c17_2_c20_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0778",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o gradnji čl. 17 st. 2 and 4, čl. 20 st. 4: čl. 17 st. 2 and čl. 20 st. 4 both apply at godine iskustva investitora u struci = 0 godina",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o gradnji",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+            "article": "čl. 17 st. 2",
+            "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+            "quote": "Projektiranje, kontrolu i nostrifikaciju projekata, gradnju i stručni nadzor nad gradnjom investitor mora povjeriti pravnim ili fizičkim osobama registriranim za obavljanje tih djelatnosti."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o gradnji",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+            "article": "čl. 20 st. 4",
+            "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+            "quote": "Fizička osoba koja je investitor stambene ili stambeno- poslovne zgrade čija je građevna (bruto) površina do 300 m2 i katnosti do P+2, za svoje potrebe može sama projektirati i obavljati stručni nadzor gradnje ako je diplomirani inženjer odgovarajuće struke ili inženjer odgovarajuće struke I ima položen stručni ispit."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zg-17: at godine iskustva investitora u struci = 0 godina both čl. 17 st. 2 and čl. 20 st. 4 apply and one allows a conduct the other does not make lawful. Priority: the two rules have the same conditions: review by hand. Readings taken as input: The measure is the investor's experience in the profession in whole years ('najmanje 3 (tri) godine iskustva u struci'); 'najmanje' is at least (ge 3). The printed '3 (tri)' restates the count in words. The situation type is the investor both permissions describe: a natural person building for his or her own needs a residential or residential-business building of up to 300 m2 gross area and up to P+2, a graduate engineer or engineer of the appropriate profession with the professional exam. Čl. 17 st. 4 says 'individualnog stambenog ili stambeno-poslovnog objekta', čl. 20 st. 4 'stambene ili stambeno- poslovne zgrade'; an individual residential building is one of the latter, and the type takes it. The agricultural buildings of čl. 17 st. 4 (up to 600 m2) are outside the type (čl. 20 st. 4 does not name them). Čl. 17 st. 2 is the investor's general duty to entrust the professional supervision to registered persons ('mora'); čl. 17 st. 4 ('Izuzetno', 'može') and čl. 20 st. 4 ('može') are permissions to carry it out oneself. A permission clashes with a duty where it allows a conduct the duty does not make lawful; two permissions never clash. The grid compares the rules' conditions within the restricted type: there čl. 17 st. 2 and čl. 20 st. 4 have the same conditions, while in the act čl. 17 st. 2 binds every investor. Each raw collision's priority verdict is reread against the articles (leads file of MH-209). Not modelled: čl. 82 st. 3 (a penal provision (the natural-person investor who does not entrust the supervision is fined, except in the cases of čl. 17 st. 4); its outcome is a fine, not who supervises, so it is not on the grid; read with the collision of čl. 17 st. 2 and čl. 20 st. 4 (leads file)); čl. 17 st. 4 (the areas in m2 (300, 600) and the storeys (P+2) are not units the grid takes; the type is restricted to the residential building both permissions describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zg-17",
+      "pair": [
+        "čl. 17 st. 2",
+        "čl. 17 st. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          3
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZg17",
+        "theorem": "BihLaw.Discovery.HnkZg17.settled_c17_2_c17_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0778",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o gradnji čl. 17 st. 2 and 4, čl. 20 st. 4: čl. 17 st. 2 and čl. 17 st. 4 both apply at godine iskustva investitora u struci = 3 godina",
+        "kind": "permission_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o gradnji",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+            "article": "čl. 17 st. 2",
+            "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+            "quote": "Projektiranje, kontrolu i nostrifikaciju projekata, gradnju i stručni nadzor nad gradnjom investitor mora povjeriti pravnim ili fizičkim osobama registriranim za obavljanje tih djelatnosti."
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o gradnji",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+            "article": "čl. 17 st. 4",
+            "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+            "quote": "Izuzetno, fizička osoba koja je investitor individualnog stambenog ili stambeno-poslovnog objekta čija je građevna (bruto) površina do 300 m2 i katnosti do P+2, ili poljoprivredne građevine čija je građevna (bruto) površina do 600 m2, može sama projektirati i obavljati stručni nadzor gradnje u okviru svoje struke, ako je diplomirani inženjer ili inženjer odgovarajuće struke, ima najmanje 3 (tri) godine iskustva u struci i položen stručni ispit, i ako gradi za svoje potrebe."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zg-17: at godine iskustva investitora u struci = 3 godina both čl. 17 st. 2 and čl. 17 st. 4 apply and one allows a conduct the other does not make lawful. Priority: settled by lex specialis (čl. 17 st. 4 is strictly narrower): not a candidate. Readings taken as input: The measure is the investor's experience in the profession in whole years ('najmanje 3 (tri) godine iskustva u struci'); 'najmanje' is at least (ge 3). The printed '3 (tri)' restates the count in words. The situation type is the investor both permissions describe: a natural person building for his or her own needs a residential or residential-business building of up to 300 m2 gross area and up to P+2, a graduate engineer or engineer of the appropriate profession with the professional exam. Čl. 17 st. 4 says 'individualnog stambenog ili stambeno-poslovnog objekta', čl. 20 st. 4 'stambene ili stambeno- poslovne zgrade'; an individual residential building is one of the latter, and the type takes it. The agricultural buildings of čl. 17 st. 4 (up to 600 m2) are outside the type (čl. 20 st. 4 does not name them). Čl. 17 st. 2 is the investor's general duty to entrust the professional supervision to registered persons ('mora'); čl. 17 st. 4 ('Izuzetno', 'može') and čl. 20 st. 4 ('može') are permissions to carry it out oneself. A permission clashes with a duty where it allows a conduct the duty does not make lawful; two permissions never clash. The grid compares the rules' conditions within the restricted type: there čl. 17 st. 2 and čl. 20 st. 4 have the same conditions, while in the act čl. 17 st. 2 binds every investor. Each raw collision's priority verdict is reread against the articles (leads file of MH-209). Not modelled: čl. 82 st. 3 (a penal provision (the natural-person investor who does not entrust the supervision is fined, except in the cases of čl. 17 st. 4); its outcome is a fine, not who supervises, so it is not on the grid; read with the collision of čl. 17 st. 2 and čl. 20 st. 4 (leads file)); čl. 17 st. 4 (the areas in m2 (300, 600) and the storeys (P+2) are not units the grid takes; the type is restricted to the residential building both permissions describe).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "msr-klase-aktivna-davanje",
       "pair": [
         "čl. 19 tač. a",

@@ -1,0 +1,146 @@
+{
+  "act_dir": "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+  "act": "Zakon o gradnji",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "canton_name": "Hercegovačko-neretvanski",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+  "version": "the corpus text of 4/13 with the Zakon o dopuni 16/25 applied (čl. 17 and čl. 20 are 4/13 text, unchanged by 16/25)",
+  "id": "hnk-zg-17",
+  "module": "HnkZg17",
+  "title": "HNK Zakon o gradnji čl. 17 st. 2 and 4, čl. 20 st. 4: who may carry out the professional supervision of the building of a small residential building that an engineer builds for his or her own needs, by the engineer's years of experience in the profession",
+  "situation": {
+    "name": "OwnHouseSupervision",
+    "doc": "A natural person who is the investor of a residential (or residential-business) building of up to 300 m2 gross area and up to P+2, built for his or her own needs, and who is a graduate engineer or engineer of the appropriate profession with the professional exam passed; the measure is his or her years of experience in the profession. The situation type is restricted so for every rule alike (the area, storeys, own needs, profession and exam are conditions of čl. 17 st. 4 and čl. 20 st. 4 that every situation meets)."
+  },
+  "measures": [
+    {
+      "field": "iskustvo",
+      "name": "godine iskustva investitora u struci",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 17 st. 4",
+        "quote": "ima najmanje 3 (tri) godine iskustva u struci"
+      }
+    }
+  ],
+  "features": [],
+  "outcome": {
+    "kind": "set",
+    "type": "Supervision",
+    "doc": "who carries out the professional supervision of the building",
+    "universe": {
+      "reading": "the two ways the act gives for the professional supervision of the building of such a building: entrusted to a legal or natural person registered for supervision (čl. 17 st. 2, čl. 20 st. 1), or carried out by the investor himself or herself (čl. 17 st. 4, čl. 20 st. 4). The act knows no third way.",
+      "evidence": [
+        {
+          "article": "čl. 17 st. 2",
+          "quote": "stručni nadzor nad gradnjom investitor mora povjeriti pravnim ili fizičkim osobama registriranim za obavljanje tih djelatnosti"
+        },
+        {
+          "article": "čl. 17 st. 4",
+          "quote": "može sama projektirati i obavljati stručni nadzor gradnje u okviru svoje struke"
+        }
+      ]
+    },
+    "values": [
+      {
+        "ctor": "povjereno",
+        "label": "povjeriti pravnim ili fizičkim osobama registriranim",
+        "evidence": {
+          "article": "čl. 17 st. 2",
+          "quote": "stručni nadzor nad gradnjom investitor mora povjeriti pravnim ili fizičkim osobama registriranim za obavljanje tih djelatnosti"
+        }
+      },
+      {
+        "ctor": "sam",
+        "label": "sama projektirati i obavljati stručni nadzor gradnje",
+        "evidence": {
+          "article": "čl. 17 st. 4",
+          "quote": "može sama projektirati i obavljati stručni nadzor gradnje u okviru svoje struke"
+        }
+      }
+    ]
+  },
+  "no_domain_why": "the articles name no domain of investors they undertake to decide in full beyond čl. 17 st. 2, which is the general duty for every investor; a gap search would find nothing that duty does not already cover",
+  "rules": [
+    {
+      "cite": "čl. 17 st. 2",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-gradnji#cl-17-2",
+      "stance": "duty",
+      "stance_words": "mora povjeriti",
+      "given": [],
+      "when": [],
+      "out": {
+        "members": [
+          [
+            "povjereno",
+            "povjeriti pravnim ili fizičkim osobama registriranim"
+          ]
+        ]
+      },
+      "evidence": "Projektiranje, kontrolu i nostrifikaciju projekata, gradnju i stručni nadzor nad gradnjom investitor mora povjeriti pravnim ili fizičkim osobama registriranim za obavljanje tih djelatnosti."
+    },
+    {
+      "cite": "čl. 17 st. 4",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-gradnji#cl-17-4",
+      "stance": "permission",
+      "stance_words": "može",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "iskustvo",
+          3
+        ]
+      ],
+      "out": {
+        "members": [
+          [
+            "sam",
+            "sama projektirati i obavljati stručni nadzor gradnje"
+          ]
+        ]
+      },
+      "evidence": "Izuzetno, fizička osoba koja je investitor individualnog stambenog ili stambeno-poslovnog objekta čija je građevna (bruto) površina do 300 m2 i katnosti do P+2, ili poljoprivredne građevine čija je građevna (bruto) površina do 600 m2, može sama projektirati i obavljati stručni nadzor gradnje u okviru svoje struke, ako je diplomirani inženjer ili inženjer odgovarajuće struke, ima najmanje 3 (tri) godine iskustva u struci i položen stručni ispit, i ako gradi za svoje potrebe."
+    },
+    {
+      "cite": "čl. 20 st. 4",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-gradnji#cl-20-4",
+      "stance": "permission",
+      "stance_words": "može",
+      "given": [],
+      "when": [],
+      "out": {
+        "members": [
+          [
+            "sam",
+            "sama projektirati i obavljati stručni nadzor gradnje"
+          ]
+        ]
+      },
+      "evidence": "Fizička osoba koja je investitor stambene ili stambeno- poslovne zgrade čija je građevna (bruto) površina do 300 m2 i katnosti do P+2, za svoje potrebe može sama projektirati i obavljati stručni nadzor gradnje ako je diplomirani inženjer odgovarajuće struke ili inženjer odgovarajuće struke I ima položen stručni ispit."
+    }
+  ],
+  "readings": [
+    "The measure is the investor's experience in the profession in whole years ('najmanje 3 (tri) godine iskustva u struci'); 'najmanje' is at least (ge 3). The printed '3 (tri)' restates the count in words.",
+    "The situation type is the investor both permissions describe: a natural person building for his or her own needs a residential or residential-business building of up to 300 m2 gross area and up to P+2, a graduate engineer or engineer of the appropriate profession with the professional exam. Čl. 17 st. 4 says 'individualnog stambenog ili stambeno-poslovnog objekta', čl. 20 st. 4 'stambene ili stambeno- poslovne zgrade'; an individual residential building is one of the latter, and the type takes it. The agricultural buildings of čl. 17 st. 4 (up to 600 m2) are outside the type (čl. 20 st. 4 does not name them).",
+    "Čl. 17 st. 2 is the investor's general duty to entrust the professional supervision to registered persons ('mora'); čl. 17 st. 4 ('Izuzetno', 'može') and čl. 20 st. 4 ('može') are permissions to carry it out oneself. A permission clashes with a duty where it allows a conduct the duty does not make lawful; two permissions never clash.",
+    "The grid compares the rules' conditions within the restricted type: there čl. 17 st. 2 and čl. 20 st. 4 have the same conditions, while in the act čl. 17 st. 2 binds every investor. Each raw collision's priority verdict is reread against the articles (leads file of MH-209)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 82 st. 3",
+      "quote": "osim za slučajeve iz članka 17. stavak 4. ovoga Zakona",
+      "status": "unsupported",
+      "why": "a penal provision (the natural-person investor who does not entrust the supervision is fined, except in the cases of čl. 17 st. 4); its outcome is a fine, not who supervises, so it is not on the grid; read with the collision of čl. 17 st. 2 and čl. 20 st. 4 (leads file)"
+    },
+    {
+      "article": "čl. 17 st. 4",
+      "quote": "ili poljoprivredne građevine čija je građevna (bruto) površina do 600 m2",
+      "status": "unsupported",
+      "why": "the areas in m2 (300, 600) and the storeys (P+2) are not units the grid takes; the type is restricted to the residential building both permissions describe"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
