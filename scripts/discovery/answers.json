@@ -177366,5 +177366,68 @@
         ]
       }
     }
+  },
+  "ks-vo-97": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c97_8_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c97_8_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                101
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c97_8_k1 c97_8_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c97_8_k2 c97_8_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                101
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "found",
+          "points": [
+            [
+              51
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

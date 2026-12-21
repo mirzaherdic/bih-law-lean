@@ -334,7 +334,7 @@ COUNTED_UNITS = {
     "član": r"član(?:a|ova|ovi|u|om|ove)?",
     "lice": r"lic(?:e|a|u|ima)|osob(?:a|e|u|i|ama)",
     "učenik": r"učeni(?:k|ka|ke|ci|cima)",
-    "student": r"student(?:a|i|e|ima)?",
+    "student": r"student(?:a|i|e|ima)?|studenata",  # MH-221: the genitive plural ('za preko 100 studenata')
     "predstavnik": r"predstavni(?:k|ka|ke|ci|cima)",
     "glas": r"glas(?:a|ova|ovi)?",
     "poslanik": r"poslani(?:k|ka|ke|ci|cima)",

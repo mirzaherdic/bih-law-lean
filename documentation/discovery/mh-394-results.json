@@ -5589,6 +5589,43 @@
       "known": []
     },
     {
+      "id": "ks-vo-97",
+      "title": "KS Zakon o visokom obrazovanju čl. 97 st. 8: the period for publishing the results of a final written exam, by the number of students who sit it",
+      "module": "BihLaw.Discovery.KsVo97",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 97 st. 8 clause 3",
+          "status": "unsupported",
+          "why": "a date counted back from the next exam date (a computed value), not a threshold on the number of students"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                51
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "msr-klase-aktivna-davanje",
       "title": "State Pravilnik o medicinskim sredstvima (4/10, 21/22) čl. 17 st. 2 and čl. 19 (Pravila 9 and 11): the class of an active device for supplying or exchanging energy and of one for administering medicines or other substances to the body or removing them",
       "module": "BihLaw.Discovery.MsrKlaseAktivnaDavanje",

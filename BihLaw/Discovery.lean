@@ -57,6 +57,7 @@ import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
 import BihLaw.Discovery.HnkZg17
+import BihLaw.Discovery.KsVo97
 import BihLaw.Discovery.MsrKlaseAktivnaDavanje
 import BihLaw.Discovery.MsrKlaseAktivnaDijagnostika
 import BihLaw.Discovery.MsrKlaseIvd
