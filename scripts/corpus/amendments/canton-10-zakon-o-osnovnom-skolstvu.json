@@ -1,0 +1,278 @@
+[
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 1",
+  "article": "čl. 2",
+  "expect": "Svrha je osnovnog",
+  "paragraphs": [
+   "Svrha je osnovnog obrazovanja da kroz optimalni, umni, moralni i društveni razvitak pojedinca, sukladno njegovim mogućnostima i sposobnostima, doprinese stvaranju društva utemeljenog na poštivanju zakona i ljudskih prava, njegovom ekonomskom razvitku koji će osigurati najbolji životni standard za sve građane."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 2",
+  "article": "čl. 3",
+  "old": "demokracije i vladavine zakona;",
+  "new": "demokracije i zakona;",
+  "count": 1,
+  "paragraph": 2,
+  "unquoted": true,
+  "note": "12/08 deletes the word 'vladavina', which the item prints in the genitive ('vladavine zakona'): the genitive is deleted; 12/08 cites 'točki c. stavak 2.' (the list is in st. 2)"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 2",
+  "article": "čl. 3",
+  "old": "trpeljivost",
+  "new": "uvažavanje",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 3",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "expect": "Osnovno školovanje traje najmanje",
+  "text": "Osnovno školovanje traje devet godina"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 4",
+  "article": "čl. 23",
+  "old": "do 30. rujna",
+  "new": "do početka školske godine",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 4",
+  "article": "čl. 23",
+  "after": 2,
+  "text": "Osnovna škola je dužna dostaviti godišnji program rada Ministarstvu najkasnije do 30. rujna tekuće godine"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 5",
+  "article": "čl. 24",
+  "old": "trećeg",
+  "new": "četvrtog",
+  "count": 1,
+  "paragraph": 3
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 6",
+  "article": "čl. 34",
+  "paragraph": 2,
+  "expect": "Za učenike od I.",
+  "text": "Za učenike od I. do V. razreda nastava se organizira kao razredna, a za učenike od VI. do IX. razreda kao predmetna."
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 7",
+  "article": "čl. 36",
+  "old": "I. do IV. razreda",
+  "new": "I. do V. razreda",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 7",
+  "article": "čl. 36",
+  "old": "od V. – IX. razreda",
+  "new": "od VI. do IX. razreda",
+  "count": 1,
+  "paragraph": 2,
+  "unquoted": true,
+  "note": "12/08 writes 'umjesto V. do IX. razreda, dodaje se VI. do IX. razreda'; st. 2 prints 'od V. – IX. razreda'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 8",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "expect": "U prvi razred",
+  "text": "U prvi razred osnovne škole upisuju se djeca s navršenih šest godina života."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 8",
+  "article": "čl. 41",
+  "paragraph": 4,
+  "expect": "Ministarstvo može na inicijativu",
+  "text": "Ministarstvo može, na inicijativu ili uz suglasnost roditelja, staratelja, i usvojitelja (u daljnjem tekstu: roditelji) i uz konzultacije s drugim stručnim i nadležnim institucijama, dozvoliti raniji ili odgođeni početak obveznog obrazovanja, ukoliko je to u najboljem interesu djece.",
+  "note": "12/08 says 'Članak 41. stavak 3.'; the text it gives replaces the paragraph 'Ministarstvo može na inicijativu …', st. 4 by position (st. 3 is on the Povjerenstvo)"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 8",
+  "article": "čl. 41",
+  "after": 4,
+  "text": "Dobnu granicu upisa utvrdit će Ministarstvo posebnim aktom.",
+  "note": "printed on its own line after the new text of the paragraph"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/08 čl. 8",
+  "article": "čl. 41",
+  "paragraph": 6,
+  "expect": "Za učenike koji upisuju",
+  "note": "'Stavak 5. članka 41. briše se': the former st. 5, now in sixth place after the paragraph inserted above"
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 9",
+  "article": "čl. 44",
+  "expect": "Učenik osnovne škole",
+  "paragraphs": [
+   "učenik prelazi iz jedne u drugu osnovnu školu na temelju svjedodžbe prijevodnice.",
+   "Osnovna škola iz koje učenik odlazi izdaje svjedodžbu prijevodnicu i ispisuje učenika u roku sedam dana od dana primitka obavijesti o upisu učenika u drugu osnovnu školu"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 10",
+  "article": "čl. 45",
+  "paragraph": 1,
+  "expect": "Učenici se ocjenjuju",
+  "text": "Učenici se ocjenjuju iz svakog nastavnog predmeta i iz vladanja. Ocjene iz nastavnog predmeta utvrđuju opisno u prvom razredu, a brojčano od drugog polugodišta II. razreda do IX. razreda. Ocjena iz vladanja utvrđuje se opisno."
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 11",
+  "article": "čl. 46",
+  "old": "Ocjena učenika u pojedinim",
+  "new": "Brojčana ocjena učenika u pojedinim",
+  "count": 1,
+  "paragraph": 1,
+  "unquoted": true,
+  "note": "'ispred riječi \"ocjena\" dodaje se riječ \"brojčana\"': the paragraph's first word, so 'Brojčana ocjena'"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 12",
+  "article": "čl. 50",
+  "old": "učenici od I do IV razreda.",
+  "new": "učenici od I. do V. razreda.",
+  "count": 1,
+  "paragraph": 1,
+  "unquoted": true,
+  "note": "12/08 writes 'umjesto od I. do IV. razreda dodaje se od I. do V. razreda'; st. 1 prints 'od I do IV razreda.'"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 12",
+  "article": "čl. 50",
+  "old": "iz istog predmeta.",
+  "new": "iz istog predmeta. Učenik prvog razreda ne može ponavljati razred.",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 12",
+  "article": "čl. 50",
+  "old": "od I. do IV. razreda",
+  "new": "od I. do V. razreda",
+  "count": 1,
+  "paragraph": 5
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 12",
+  "article": "čl. 50",
+  "old": "od V. do IX. razreda",
+  "new": "od VI. do IX. razreda",
+  "count": 1,
+  "paragraph": 5
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 13",
+  "article": "čl. 58",
+  "paragraph": 4,
+  "expect": "Protiv izrečenih pedagoških mjera",
+  "text": "Protiv izrečenih pedagoških mjera nezadovoljna stranka ima pravo žalbe Ministarstvu"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 13",
+  "article": "čl. 58",
+  "old": "Na mjeru premještaja u drugu školu, roditelj, odnosno staratelj učenika, može podnijeti žalbu Ministarstvu.",
+  "new": "Protiv izrečene mjere premještaja u drugu školu nezadovoljna stranka ima pravo žalbe Ministarstvu.",
+  "count": 1,
+  "paragraph": 5
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 14",
+  "article": "čl. 72",
+  "expect": "Učitelju i stručnom suradniku",
+  "paragraphs": [
+   "Učitelju i stručnom suradniku prestaje radni odnos sukladno zakonu o radu"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 15",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "expect": "Za ravnatelja osnovne škole",
+  "text": "Za ravnatelja OŠ može biti izabrana osoba koja ima VSS ili VŠS; najmanje 5 godina radnog iskustva u nastavi ili drugim poslovima usko vezanim za djelatnost obrazovanja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 15",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "expect": "Ravnatelj se bira",
+  "text": "Ravnatelj osnovne škole bira se na temelju javnog natječaja koji raspisuje Školski odbor tri mjeseca prije isteka mandata ravnatelja škole"
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 16",
+  "article": "čl. 82",
+  "expect": "Ako prijedlog za imenovanje",
+  "paragraphs": [
+   "Ako prijedlog za imenovanje ravnatelja ne bude dostavljen Ministarstvu na suglasnost najkasnije 30 dana od isteka natječajnog roka, kada Ministarstvo ili osnivač uskrati suglasnost, te u slučaju duže sprječenosti ravnatelja, iz opravdanih razloga, da obavlja svoju dužnost ministar će imenovati vršitelja dužnosti ravnatelja na rok koji ne može biti duži od godinu dana"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 17",
+  "article": "čl. 84",
+  "paragraph": 1,
+  "expect": "Školski odbor broji",
+  "text": "Školski odbor broji 5 članova"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 17",
+  "article": "čl. 84",
+  "paragraph": 4,
+  "expect": "Jedna trećina članova",
+  "text": "Dva člana školskog odbora biraju se iz reda učitelja i stručnih suradnika, dva člana bira osnivač po proceduri koja je predviđena zakonskim propisima, a jednog člana biraju roditelji iz reda roditelja učenika"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 17",
+  "article": "čl. 84",
+  "paragraph": 5,
+  "expect": "Članovi školskog odbora biraju se temeljem",
+  "text": "Član školskog odbora iz reda osnivača bira se temeljem javnog natječaja kojeg raspisuje osnivač. Članovi školskog odbora iz reda učitelja i stručnih suradnika biraju se na način predviđen Statutom škole. Članovi školskog odbora iz reda roditelja učenika bira Vijeće roditelja po proceduri predviđenoj Naputkom Ministarstva. Članovi školskog odbora se biraju na četiri godine a odluke donose izjašnjavanjem većine članova školskog odbora"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 18",
+  "article": "čl. 88",
+  "old": "razredni starješina",
+  "new": "razrednik",
+  "count": 1,
+  "paragraph": 2,
+  "unquoted": true,
+  "note": "'umjesto riječi \"razredni starješina\" mijenja se riječju \"razrednik\"'"
+ }
+]

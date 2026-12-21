@@ -1,0 +1,1065 @@
+[
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 1",
+  "article": "čl. 3",
+  "expect": "Svrha obrazovanja je",
+  "paragraphs": [
+   "Svrha je srednjeg obrazovanja da kroz optimalni, umni, moralni i društveni razvitak pojedinca, sukladno njegovim mogućnostima i sposobnostima, doprinese stvaranju društva utemeljenog na poštivanju zakona i ljudskih prava, njegovom ekonomskom razvitku koji će osigurati najbolji životni standard za sve građane."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 2",
+  "article": "čl. 4",
+  "old": "demokracije i vladavine zakona;",
+  "new": "demokracije i zakona;",
+  "count": 1,
+  "paragraph": 2,
+  "unquoted": true,
+  "note": "12/08 deletes the word 'vladavina', which the item prints in the genitive ('vladavine zakona'): the genitive is deleted; 12/08 cites 'točki c. stavak 2.'"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 2",
+  "article": "čl. 4",
+  "old": "trpeljivost",
+  "new": "uvažavanje",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 4",
+  "article": "čl. 21",
+  "expect": "Bliži propis o sadržaju",
+  "paragraphs": [
+   "Sadržaj i način polaganja prijamnog ispita i mature u gimnaziji propisuje Ministarstvo Pravilnikom"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 5",
+  "article": "čl. 28",
+  "expect": "Organizacija provjere znanja",
+  "paragraphs": [
+   "Organizacija provjere znanja i sposobnosti učenika na prijamnom i završnom ispitu u strukovnim školama propisuje Škola Pravilnikom"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 6",
+  "article": "čl. 29",
+  "expect": "Bliži propis o sadržaju",
+  "paragraphs": [
+   "Sadržaj i način polaganja prijamnog i završnog ispita u strukovnim školama propisuje Ministarstvo Pravilnikom"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 7",
+  "article": "čl. 35",
+  "expect": "Organizacija provjere znanja",
+  "paragraphs": [
+   "Organizacija provjere znanja i sposobnosti učenika na prijamnom i završnom ispitu u umjetničkim školama propisuju Škola Pravilnikom"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 8",
+  "article": "čl. 36",
+  "expect": "Bliži propis o sadržaju",
+  "paragraphs": [
+   "Sadržaj i način polaganja prijamnog i završnog ispita u umjetničkim školama propisuje Ministarstvo Pravilnikom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 9",
+  "article": "čl. 37",
+  "old": "do 30. rujna",
+  "new": "do početka školske godine",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 9",
+  "article": "čl. 37",
+  "after": 2,
+  "text": "Srednja škola je dužna dostaviti godišnji program rada Ministarstvu najkasnije do 30. rujna tekuće godine"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 10",
+  "article": "čl. 38",
+  "paragraph": 3,
+  "expect": "Knjižničar u srednjoj školi",
+  "text": "Knjižničar u srednjoj školi može biti osoba visoke ili više stručne spreme nastavnika jednog od službenih jezika BiH ili osoba bibliotekarskog smjera."
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 11",
+  "article": "čl. 40",
+  "old": "najviše",
+  "new": "najmanje",
+  "count": 2,
+  "paragraph": 1,
+  "note": "'riječ \"najviše\" zamjenjuju se riječju \"najmanje\"': both occurrences in st. 1"
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 12",
+  "article": "čl. 45",
+  "expect": "Srednja škola može obavljati",
+  "paragraphs": [
+   "Srednja škola može biti vježbaonica za studente nastavničkih fakulteta. Uvjete način rada i mrežu vježbaonica, na prijedlog nastavničkog fakulteta propisuje Ministarstvo."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 13",
+  "article": "čl. 47",
+  "after": 2,
+  "text": "Programi usavršavanja i osposobljavanja izvode se na temelju nastavnog plana i programa u trajanju od jedne godine"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 14",
+  "article": "čl. 61",
+  "paragraph": 1,
+  "expect": "Školski odbor broji",
+  "text": "Školski odbor broji 5 članova"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 14",
+  "article": "čl. 61",
+  "paragraph": 4,
+  "expect": "Jedna trećina članova",
+  "text": "Dva člana školskog odbora biraju se iz reda učitelja i stručnih suradnika, dva člana bira osnivač po proceduri koja je predviđena zakonskim propisima, jednog člana biraju roditelji iz reda roditelja učenika"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 14",
+  "article": "čl. 61",
+  "paragraph": 5,
+  "expect": "Članovi školskog odbora biraju se temeljem",
+  "text": "Član školskog odbora iz reda osnivača bira se temeljem javnog natječaja kojeg raspisuje osnivač. Članovi školskog odbora iz reda učitelja i stručnih suradnika biraju se na način predviđen Statutom škole. Članovi školskog odbora iz reda roditelja učenika bira Vijeće roditelja po proceduri predviđenoj Naputkom Ministarstva. Članovi školskog odbora se biraju na četiri godine a odluke donose izjašnjavanjem većine članova školskog odbora"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 15",
+  "article": "čl. 62",
+  "old": "najduže šest mjeseci",
+  "new": "najduže tri mjeseci",
+  "count": 1,
+  "paragraph": 3
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 16",
+  "article": "čl. 64",
+  "paragraph": 1,
+  "expect": "Ravnatelja srednje škole kao javne",
+  "text": "Ravnatelja srednje škole kao javne ustanove imenuje i razrješava školski odbor srednje škole. Ravnatelj srednje škole bira se na temelju javnog natječaja koji se raspisuje tri mjeseca prije isteka mandata ravnatelja škole, a imenuje na temelju stručnog mišljenja Ministarstva i uz suglasnost Vlade HBŽ.",
+  "note": "12/08 prints the new st. 1 on two lines, the second with stray quotation marks ('… ravnatelja škole\", a imenuje … Vlade HBŽ\".'); read as one paragraph, since 12/08 then amends 'stavak 2.' as the paragraph 'Ako prijedlog …'"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 16",
+  "article": "čl. 64",
+  "paragraph": 2,
+  "expect": "Ako prijedlog za imenovanje",
+  "text": "Ako prijedlog za imenovanje ravnatelja ne bude dostavljen Vladi Županije na suglasnost najkasnije 30 dana od isteka natječajnog roka, kada Osnivač uskrati suglasnost, te u slučaju duže spriječenosti ravnatelja, iz opravdanih razloga, da obavlja svoju dužnost, ministar će imenovati vršitelja dužnosti ravnatelja na rok koji ne može biti duži od godinu dana"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 17",
+  "article": "čl. 65",
+  "old": "usko vezanim za djelatnost obrazovanja.",
+  "new": "usko vezanim za djelatnost obrazovanja.\n- ima položen stručni ispit za rad u nastavi",
+  "count": 1,
+  "paragraph": 1,
+  "unquoted": true,
+  "note": "'dodaje se točka 3. koja glasi \"ima položen stručni ispit za rad u nastavi\"': st. 1 lists its items with dashes, so a third dash item"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 18",
+  "article": "čl. 67",
+  "old": "utvrđene obveze.",
+  "new": "utvrđene obveze. U slučaju da se steknu uvjeti za razrješenje, a školski odbor ne razriješi ravnatelja, ministar će razriješiti ravnatelja",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 19",
+  "article": "čl. 68",
+  "old": "pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 2
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 20",
+  "article": "čl. 70",
+  "old": "pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 2,
+  "note": "12/08 cites 'stavku 1. u točci 18.': the word is in the eighteenth dash item of the list (st. 2 by position)"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 21",
+  "article": "čl. 71",
+  "old": "pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 2,
+  "note": "12/08 cites 'stavku 1. u točci 8.': the word is in the eighth dash item of the list (st. 2 by position)"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 22",
+  "article": "čl. 72",
+  "old": "pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 23",
+  "article": "čl. 77",
+  "paragraph": 5,
+  "expect": "O izvršenom upisu",
+  "text": "O izvršenom upisu redovnih i izvanrednih učenika nakon svakog upisnog roka, srednja škola je obvezna izviješće dostaviti Ministarstvu. Učenik tijekom iste školske godine ne može imati status redovnog i izvanrednog učenika."
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 24",
+  "article": "čl. 82",
+  "old": "ministar posebnim propisom",
+  "new": "Ministarstvo posebnim pravilnikom",
+  "count": 1,
+  "paragraph": 3,
+  "unquoted": true,
+  "note": "'riječi \"ministar posebnim propisom\" se zamjenjuje riječima \"Ministarstvo posebnim pravilnikom\"'"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 25",
+  "article": "čl. 84",
+  "after": 3,
+  "text": "Učenik koji je na kraju nastavne godine ocijenjen negativnom ocjenom iz tri ili više predmeta, kao i učenik koji je na popravnom ispitu ocijenjen negativnom ocjenom nema pravo polagati razredni ispit u tekućoj školskoj godini u matičnoj kao ni u drugim školama, niti se u narednoj godini može upisati u viši razred."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 25",
+  "article": "čl. 84",
+  "after": 4,
+  "text": "Učenik koji izgubi status redovitog učenika ne može ponovo steći status redovitog učenika.",
+  "note": "printed on its own line after the new st. 4: read as a paragraph of its own"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 26",
+  "article": "čl. 87",
+  "old": "Pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 4,
+  "note": "12/08 writes the word in lower case ('pravilima'); st. 4 begins with it"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 27",
+  "article": "čl. 89",
+  "old": "Pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 2,
+  "note": "as above"
+ },
+ {
+  "op": "replace",
+  "by": "12/08 čl. 28",
+  "article": "čl. 95",
+  "old": "pravilima",
+  "new": "Aktima",
+  "count": 1,
+  "paragraph": 3
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 29",
+  "article": "čl. 97",
+  "paragraph": 3,
+  "expect": "Za nastavnika može biti izabrana",
+  "text": "Za nastavnika može biti izabrana osoba koja pored općih uvjeta ima odgovarajuću stručnu spremu, pedagoško psihološko obrazovanje i položen stručni ispit za rad u nastavi"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "12/08 čl. 30",
+  "article": "čl. 100",
+  "paragraph": 2,
+  "expect": "Za stručnog učitelja",
+  "text": "Za stručnog učitelja može biti izabrana osoba koja je završila odgovarajući studij više školske spreme i ima potrebno pedagoško-psihološko obrazovanje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/08 čl. 30",
+  "article": "čl. 100",
+  "after": 2,
+  "text": "Za stručnog učitelja koji može samostalno izvoditi Praktičnu nastavu može biti izabrana osoba koja ima položen majstorski ispit (V-stupanj), pet godina radnog iskustva u struci i ako ima potrebno pedagoško-psihološko obrazovanje te položen stručni ispit a što se utvrđuje Nastavnim planom i programom.",
+  "note": "printed on its own line after the new text of st. 2 ('Članak 100. stavak 2. mijenja se glasi:'): read as a new paragraph, since the former st. 3 (on the 'suradnik u nastavi') is not replaced"
+ },
+ {
+  "op": "replace_article",
+  "by": "12/08 čl. 31",
+  "article": "čl. 108",
+  "expect": "Nastavniku i stručnom suradniku",
+  "paragraphs": [
+   "Nastavniku i stručnom suradniku prestaje radni odnos sukladno Zakonu o radu"
+  ]
+ },
+ {
+  "op": "delete_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 15",
+  "expect": "Programi usavršavanja",
+  "note": "applied after the other edits: 12/08's other articles cite the numbers of 12/04 (its čl. 4 replaces 'Članak 21.' on the mature, its čl. 12 'Članak 45.')"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 16",
+  "to": "čl. 15",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 17",
+  "to": "čl. 16",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 18",
+  "to": "čl. 17",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 19",
+  "to": "čl. 18",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 20",
+  "to": "čl. 19",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 21",
+  "to": "čl. 20",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 22",
+  "to": "čl. 21",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 23",
+  "to": "čl. 22",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 24",
+  "to": "čl. 23",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 25",
+  "to": "čl. 24",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 26",
+  "to": "čl. 25",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 27",
+  "to": "čl. 26",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 28",
+  "to": "čl. 27",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 29",
+  "to": "čl. 28",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 30",
+  "to": "čl. 29",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 31",
+  "to": "čl. 30",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 32",
+  "to": "čl. 31",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 33",
+  "to": "čl. 32",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 34",
+  "to": "čl. 33",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 35",
+  "to": "čl. 34",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 36",
+  "to": "čl. 35",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 37",
+  "to": "čl. 36",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 38",
+  "to": "čl. 37",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 39",
+  "to": "čl. 38",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 40",
+  "to": "čl. 39",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 41",
+  "to": "čl. 40",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 42",
+  "to": "čl. 41",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 43",
+  "to": "čl. 42",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 44",
+  "to": "čl. 43",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 45",
+  "to": "čl. 44",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 46",
+  "to": "čl. 45",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 47",
+  "to": "čl. 46",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 48",
+  "to": "čl. 47",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 49",
+  "to": "čl. 48",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 50",
+  "to": "čl. 49",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 51",
+  "to": "čl. 50",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 52",
+  "to": "čl. 51",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 53",
+  "to": "čl. 52",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 54",
+  "to": "čl. 53",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 55",
+  "to": "čl. 54",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 56",
+  "to": "čl. 55",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 57",
+  "to": "čl. 56",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 58",
+  "to": "čl. 57",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 59",
+  "to": "čl. 58",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 60",
+  "to": "čl. 59",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 61",
+  "to": "čl. 60",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 62",
+  "to": "čl. 61",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 63",
+  "to": "čl. 62",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 64",
+  "to": "čl. 63",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 65",
+  "to": "čl. 64",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 66",
+  "to": "čl. 65",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 67",
+  "to": "čl. 66",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 68",
+  "to": "čl. 67",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 69",
+  "to": "čl. 68",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 70",
+  "to": "čl. 69",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 71",
+  "to": "čl. 70",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 72",
+  "to": "čl. 71",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 73",
+  "to": "čl. 72",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 74",
+  "to": "čl. 73",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 75",
+  "to": "čl. 74",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 76",
+  "to": "čl. 75",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 77",
+  "to": "čl. 76",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 78",
+  "to": "čl. 77",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 79",
+  "to": "čl. 78",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 80",
+  "to": "čl. 79",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 81",
+  "to": "čl. 80",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 82",
+  "to": "čl. 81",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 83",
+  "to": "čl. 82",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 84",
+  "to": "čl. 83",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 85",
+  "to": "čl. 84",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 86",
+  "to": "čl. 85",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 87",
+  "to": "čl. 86",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 88",
+  "to": "čl. 87",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 89",
+  "to": "čl. 88",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 90",
+  "to": "čl. 89",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 91",
+  "to": "čl. 90",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 92",
+  "to": "čl. 91",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 93",
+  "to": "čl. 92",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 94",
+  "to": "čl. 93",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 95",
+  "to": "čl. 94",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 96",
+  "to": "čl. 95",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 97",
+  "to": "čl. 96",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 98",
+  "to": "čl. 97",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 99",
+  "to": "čl. 98",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 100",
+  "to": "čl. 99",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 101",
+  "to": "čl. 100",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 102",
+  "to": "čl. 101",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 103",
+  "to": "čl. 102",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 104",
+  "to": "čl. 103",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 105",
+  "to": "čl. 104",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 106",
+  "to": "čl. 105",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 107",
+  "to": "čl. 106",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 108",
+  "to": "čl. 107",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 109",
+  "to": "čl. 108",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 110",
+  "to": "čl. 109",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 111",
+  "to": "čl. 110",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 112",
+  "to": "čl. 111",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 113",
+  "to": "čl. 112",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 114",
+  "to": "čl. 113",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 115",
+  "to": "čl. 114",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 116",
+  "to": "čl. 115",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 117",
+  "to": "čl. 116",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 118",
+  "to": "čl. 117",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ },
+ {
+  "op": "renumber_article",
+  "by": "12/08 čl. 3",
+  "article": "čl. 119",
+  "to": "čl. 118",
+  "renumber": "postojeći članci 16 do 119. postaju članci 15 do 118"
+ }
+]
