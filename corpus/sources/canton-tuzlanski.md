@@ -177,7 +177,7 @@ Roadmap phase 5, Tuzlanski kanton, internal affairs. Recipe: `scripts/corpus/tk_
 |---|---|---|
 | Zakon o unutarnjim poslovima Tuzlanskog kantona (Assembly, 30. 3. 2010) | Službene novine TK 4/10 (item 62, Croatian edition), 5/11 (106, Croatian), 14/11 (492, Bosnian), 2/12 (65, Croatian), 8/13 (302, Serbian), 10/14 (405, Serbian), 9/15 (487, Serbian), 13/16 (904, Bosnian), 14/17 (551, Bosnian), 11/18 (526, Serbian), 14/18 (671, Bosnian) | **Ingested**, the ten amending laws applied (94 edits); 411 norms |
 | Zakon o policijskim službenicima Tuzlanskog kantona – prečišćeni tekst (Legislative Commission, 28. 3. 2022; of 6/06, 11/07, 16/11, 14/16, 14/18, 22/21) | 7/22 (item 344, Croatian), 17/23 (Bosnian), 10/26 (item 694, Serbian) | **Ingested**, the two amending laws applied (76 edits); 918 norms |
-| Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona | 16/22 (item 854), 7/24, 11/24 (item 446, Autentično tumačenje čl. 6 and 7), 8/26 (item 533) | Not ingested: filed as MH-737 (seen only in the registers and in 2026 citations) |
+| Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona | 16/22 (item 854), 7/24 (item 446, Autentično tumačenje čl. 6 and 7; noted here first as '7/24, 11/24', corrected in MH-737), 8/26 (item 533) | Not ingested here: filed as MH-737, which ingested it (section below) |
 | Zakon o unutarnjim poslovima Tuzlanskog kantona of 1997 (6/97, 1/98, 2/98, 5/02, 9/02, 16/02, 5/03, 12/03) | various | Not ingested: repealed by 4/10 čl. 87 |
 | Zakon o oružju i municiji (3/25, 10/26), Zakon o javnom redu i miru (9/01 … 5/21), Zakon o javnom okupljanju (1/12), Zakon o sprečavanju nasilja i nedoličnog ponašanja na sportskim priredbama (13/16), Zakon o zaštiti od požara i vatrogastvu (1/12, 3/16) | various | Not ingested: weapons, public order, assembly, sports events and fire protection, outside 'internal affairs and police officials' (as for Unsko-sanski, MH-152, and Posavski, MH-161) |
 | The Government's and the minister's bylaws under both laws (Uredba o Odboru za žalbe građana 10/11, 6/12, 9/17; rulebooks of 2026 on weapons; the collective agreement for police officers 3/26 with its annex 13/26) | various | Not ingested (bylaws and agreements) |
@@ -328,3 +328,44 @@ Quirks:
   'Број:' after the President's name, so the amending text is cut after 'с.р.'.
 - 9/12 sets its laws in TimesNewRomanPSMT with a ToUnicode map (Cyrillic as printed); its masthead and running heads are
   in Cyrillic YU fonts ('IZDAWE' for 'ИЗДАЊЕ').
+
+## Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737)
+
+Follow-up of MH-170. Recipe: `scripts/corpus/tk_internal_affairs.py` (ACTS entry, `WAYBACK_TIMES`; `--only
+zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona`); edit list
+`scripts/corpus/amendments/canton-tuzlanski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona.json` (3
+edits). Searched on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona (Assembly, 30. 8. 2022, Broj: 01-02-360-9/22) | Službene novine TK 16/22 (item 854, p. 1693, Bosnian edition), 8/26 (item 533, p. 986, Zakon o izmjeni i dopuni …, Serbian edition, Cyrillic; adopted 20. 5. 2026) | **Ingested**, the amending law applied; 38 articles, 123 norms |
+| Autentično tumačenje članova 6. i 7. Zakona o plaćama i naknadama policijskih službenika Tuzlanskog kantona (Assembly, 29. 4. 2024, Broj: 01-02-230-4/24) | 7/24 (item 446, p. 978, Serbian edition) | Read; listed in `gazette` and in the notes, a condition of the norms of čl. 6 and 7 (as tk_education.py records 22/21); not an edit. MH-170 had written '11/24': the register 2024 prints the entry above it ('… 11/1429') on the same line |
+| Uredba o plaćama i naknadama plaća policijskih službenika Tuzlanskog kantona | 14/06, 4/07, 6/07, 2/08, 4/08, 11/09, 4/12, 5/18, 5/19, 8/19 | Not ingested: ended by the law's čl. 36 tač. b) |
+| Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona | 2/25 (item 166, Croatian edition) | Read for the status only: it governs elected officials, executive office holders, advisers, appointed persons, civil servants and employees (čl. 1) and repeals the two laws its čl. 45 names, not this one; not ingested (another domain: civil service pay) |
+| Pravilnik o plaćama i naknadama policijskih službenika (čl. 30), the Government's regulation on internal transfer (čl. 19), the collective agreement for police officers (3/26) and the yearly agreements on the base (1/26 and earlier) | various | Not ingested (bylaws and agreements) |
+
+Files (each the Wayback Machine's capture of `https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>`, fetched as
+`https://web.archive.org/web/<time>id_/<url>`): 2022/SluzenenovineTKbr162022.pdf (20240809102026), 2024/SluzbenenovineTKBR.7-2024.pdf
+(20240809015917), 2026/Sluzbene_novine_TK_BR_8-2026.pdf (20260818144015; the same file MH-697 downloaded from the site); read for
+the status: 2025/Sluzbene_novine_TK_BR_2-2025.pdf (20251029144327). SHA-256 of the files read: 16/22
+`15669ce57896106b124e776c2a77d021bbeee8dc0a2c084627d33495f1fdd345`, 7/24 `98fbfe6d02a939eaf83ab6dc3564c014877f6df2b80658a870d97212e5cbf101`, 8/26 `b91415bc277586e496355f581786de51ccee3a284b44198667b2015d9f3d3641`.
+
+Why not another source: the Assembly's site still answers with its 'Security Check Required' page (not bypassed, as in MH-172
+and MH-731); the Ministry of Interior's page 'Zakoni i propisi UP' (muptk.ba), from which MH-170 took the other police laws,
+does not list this law (MH-170, 2026-12-20).
+
+How the version was found: the Assembly's chronological registers 2022–2025 (the copies MH-168 and MH-172 downloaded on
+2026-12-20) searched for 'plaćam', 'платам', 'polic', 'полиц' and 'tumačenj': 2022 lists the law (item 854, 16/1693), 2024 the
+authentic interpretation (item 446, 7/978), 2023 and 2025 nothing on it; the text of the issues 1/26–14/26 (MH-697) searched for
+the title in Latin and Cyrillic: the agreement on the base for 2026 (1/26) cites čl. 6 as '16/22', the Government's work
+programme for 2026 (2/26) plans an amending law, and 8/26 amends the law, citing it as '16/22 и 7/24'. Not read: issues after
+14/26.
+
+Quirks:
+- 16/22 prints the table of čl. 10 (pay grades I–X, ranks, coefficients) with a header on three lines; the text layer gives the
+  rows as one run of cells. The recipe joins the header and puts each grade on a line of its own (`reshape`, whitespace only).
+- 16/22's text layer breaks three lines inside a sentence ('broj:' / '7/22, …' in čl. 2 tač. a; '(u daljem tekstu:' /
+  'Sindikat)' in čl. 6; 'odnosno do' / '26. godine' in čl. 22), rejoined by tk_education's layout step; it divides no word at a
+  line end.
+- 16/22's masthead prints 'IZDANJE NA BOSANSKOM ЈЕZIKU' with a Cyrillic 'Ј' and 'Е' (kept in `published`).
+- 8/26's čl. 2 also changes čl. 13 st. (1) ('30%' → '50%'), which MH-170's note did not mention.

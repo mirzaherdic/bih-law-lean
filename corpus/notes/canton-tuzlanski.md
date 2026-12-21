@@ -165,3 +165,26 @@ Acts: `canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstven
 - Kept as printed (meta.json notes): Zavod čl. 18 st. 2 'именује са' (7/15, for 'se'); the paragraphs and indents 6/02
   and 7/15 print without a closing mark; UKC čl. 25 'Pravila Kliničkog centra' (6/02 replaced the word only in čl. 16
   and 22).
+
+## Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona (MH-737)
+
+Acts: `canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona`
+
+- The law (16/22, Bosnian edition, with 8/26 applied) numbers its paragraphs '(1)' and its lists 'a)'; čl. 22 lists the members of
+  the immediate family with dashes; čl. 10 prints a table (pay grade, rank, coefficient), here one line per grade. Norm
+  conventions: `corpus/conventions/internal-affairs.md` (MH-737 block).
+- Validity: published 8. 9. 2022, in force 16. 9. 2022 (čl. 38, the eighth day); 8/26 published 1. 6. 2026, in force 9. 6. 2026
+  (its čl. 3). 8/26 inserted čl. 11 st. (4) (35% special supplement for the criminal police, Cyrillic), renumbered the former
+  st. (4) as st. (5), and raised the civilian-clothes allowance of čl. 13 st. (1) from 30% to 50% of the average net salary.
+  Deadlines counted from entry into force (čl. 30, 34) carry `deadline_from` "entry into force of the law (16. 9. 2022)".
+- The Assembly's authentic interpretation of čl. 6 and 7 (7/24, item 446) applies from the day the law applies (its point IV):
+  the signed agreement between the Government and the Union is the sole ground for each year's base (I); the base of čl. 7 st.
+  (1) is the one agreed and signed by 31 December of the current year (II); the base of čl. 7 st. (2) is the previous year's
+  for at most 90 days, after which, without an agreement, the base of čl. 6 applies (III). The norms of čl. 6 and 7 carry it.
+  Point III reads 'the base of čl. 6' as a fallback, although čl. 6 itself only says the Government sets the base (90% of the
+  federal calculation) by agreement with the Union; what that fallback amount is, without an agreement, is not settled here.
+- For the candidate stage: čl. 36 tač. a) ends the provisions of the Zakon o policijskim službenicima on pay only 'where this
+  Law regulates them differently'; the police officials law (`zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona`) still
+  prints pay provisions. čl. 11 st. (4) (criminal police, 35%, 8/26) and čl. 11 st. (1)–(3) are separate grounds; the text
+  does not say whether they add up. čl. 16 and 21 st. (4) define their family member by čl. 22.
+

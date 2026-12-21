@@ -7,7 +7,10 @@
     edition), with the ten amending laws 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18 and 14/18 applied
     by amend.py (no consolidated text exists);
   * Zakon o policijskim službenicima Tuzlanskog kantona: the consolidated text the Assembly's Legislative Commission
-    established (7/22 – prečišćeni tekst, Croatian edition), with the amending laws 17/23 and 10/26 applied.
+    established (7/22 – prečišćeni tekst, Croatian edition), with the amending laws 17/23 and 10/26 applied;
+  * Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona (MH-737): the law as published in 16/22
+    (Bosnian edition), with the amending law 8/26 (Serbian, Cyrillic) applied; the Assembly's authentic interpretation
+    of čl. 6 and 7 (7/24) is listed with the gazettes and in the notes, not applied as an edit.
 
 Source: the cantonal Ministry of Interior (muptk.ba, 'Zakoni i propisi MUP' and 'Zakoni i propisi UP') posts each act
 as a PDF of the gazette pages that print it (cut from the issue; several hold the acts printed before and after).
@@ -17,6 +20,10 @@ written (2026-12-20); the pages are the same gazette pages.
 The texts are read as tk_education reads them (usk_education.joined_lines, rejoin, fetch_act.split_articles; 9/15
 and 13/16 draw their text in fonts without a ToUnicode map and are read by glyph id). Each amending text is cut from
 its title to the 'Broj:' of its signature, and every text an edit inserts is checked to be in it word for word.
+MH-737 reads its three issues from the Wayback Machine's captures of the Assembly's whole issues (the Ministry's site
+does not post this law, and the Assembly's site answers with a proof-of-work check page, not bypassed; tk_spatial.py,
+tk_health.py): WAYBACK_TIMES.
+
 --offline uses the files already in each act's raw/ folder.
 """
 import argparse
@@ -72,7 +79,19 @@ ISSUES = {
               "Petak, 03.11.2023. god. SLUŽBENE NOVINE TUZLANSKOG KANTONA Broj 17", "2023-11-03"),
     "10/26": (POLICE + "Službene novine Tuzlanskog kantona 10 26.pdf",
               "Петак, 10.7.2026. год. СЛУЖБЕНЕ НОВИНЕ ТУЗЛАНСКОГ КАНТОНА Број 10", "2026-07-10"),
+    # MH-737: the Assembly's whole issues (paths under tk_education.SITE), read from the Wayback Machine's captures
+    "16/22": ("2022/SluzenenovineTKbr162022.pdf",
+              "GODINA 29 • TUZLA, ČETVRTAK, 08. SEPTEMBAR 2022. GODINE • IZDANJE NA BOSANSKOM ЈЕZIKU • BROJ 16",
+              "2022-09-08"),
+    "7/24": ("2024/SluzbenenovineTKBR.7-2024.pdf",
+             "ГОДИНА 31 • ТУЗЛА, ЧЕТВРТАК, 09. МАЈ 2024. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ 7", "2024-05-09"),
+    "8/26": ("2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+             "ГОДИНА 33 • ТУЗЛА, ПОНЕДЈЕЉАК, 1. ЈУНИ 2026. ГОДИНЕ • ИЗДАЊЕ НА СРПСКОМ ЈЕЗИКУ • БРОЈ 8", "2026-06-01"),
 }
+# The Wayback Machine's capture of each issue the Assembly posts (web.archive.org/web/<time>/<the Assembly's URL>);
+# the file is fetched with 'id_', as the site served it.
+WAYBACK = "https://web.archive.org/web/"
+WAYBACK_TIMES = {"16/22": "20240809102026", "7/24": "20240809015917", "8/26": "20260818144015"}
 
 # 13/16 sets its text in the same Type0 fonts without a ToUnicode map as 9/15 (subsets of TimesNewRomanPSMT and
 # TimesNewRomanPS-BoldMT, Identity-H): glyph id + 29 is the ASCII character, and the Latin letters with diacritics and
@@ -107,6 +126,22 @@ ACTS = {
             ("rows", "čl. 120", 3, ["od 5 do 9 ", "od 10 do 14 ", "od 15 do 19 ", "od 20 do 24 ", "od 25 ili više "]),
         ],
         "amendments": [("17/23", "POLICIJSKIM"), ("10/26", "POLICIJSKIM")],
+    },
+    "zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona": {
+        "title": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+        "issue": "16/22", "item": "854", "next": "855", "end": "Bosna i Hercegovina -Federacija",
+        "expected": 38, "consolidated_base": False,
+        "reshape": [
+            # the table of čl. 10 (pay grades, ranks, coefficients): the header, printed on three lines, joined to one,
+            # and one row per line, cells joined by spaces as the text layer gives them
+            ("join", "čl. 10", "RAZREDI"), ("join", "čl. 10", "ČINOVI KOEFICIJENTI"),
+            ("rows", "čl. 10", 1, ["II Glavni inspektor", "III Samostalni inspektor", "IV Viši inspektor",
+                                   "V Inspektor", "VI Mlađi inspektor", "VII Stariji narednik", "VIII Narednik",
+                                   "IX Stariji policajac", "X Policajac"]),
+        ],
+        # 7/24 is the Assembly's authentic interpretation of čl. 6 and 7: read (its text is checked to be found), no
+        # edit; 8/26 amends čl. 11 and 13
+        "amendments": [("7/24", "AUTENTIČNO TUMAČENJE"), ("8/26", "PLATAMA")],
     },
 }
 
@@ -143,21 +178,29 @@ def unligature(text: str) -> str:
 
 
 def url(number: str) -> str:
+    if number in WAYBACK_TIMES:
+        return f"{WAYBACK}{WAYBACK_TIMES[number]}/{tk.SITE}{urllib.parse.quote(ISSUES[number][0])}"
     return MUP + urllib.parse.quote(ISSUES[number][0])
 
 
 def fetch(number: str, folder: Path, offline: bool) -> bytes:
     n, y = number.split("/")
+    if number in WAYBACK_TIMES:   # 'id_': the file as captured, without the archive's banner
+        time = WAYBACK_TIMES[number]
+        return usk.fetch(url(number).replace(time + "/", time + "id_/", 1),
+                         folder / "raw" / f"Sluzbene_novine_TK_{n}-20{y}.pdf", offline)
     return usk.fetch(url(number), folder / "raw" / f"muptk_{n}-20{y}.pdf", offline)
 
 
 def amending_text(raw: bytes, key: str, number: str) -> str:
     """The amending law in the Ministry's pages, from its title ('Z A K O N' / 'З А К О Н' with the key words in the
-    four lines after it, transliterated, in capitals) to the 'Broj:' / 'Број:' of its signature, which the layout
-    may read inside the line of the signature block; whitespace collapsed."""
+    four lines after it, transliterated, in capitals; or the title 'AUTENTIČNO TUMAČENJE' / 'АУТЕНТИЧНО ТУМАЧЕЊЕ' of
+    the Assembly's authentic interpretation) to the 'Broj:' / 'Број:' of its signature, which the layout may read
+    inside the line of the signature block; whitespace collapsed."""
     lines, hyphens = tk.issue_lines(raw, number)
     upper = [tk.latin(line).upper() for line in lines]
-    start = next(i for i, line in enumerate(lines) if line in tk.TITLE and key in " ".join(upper[i:i + 4]))
+    start = next(i for i, line in enumerate(lines) if (line in tk.TITLE or upper[i] == "AUTENTIČNO TUMAČENJE")
+                 and key in " ".join(upper[i:i + 4]))
     end = next(k for k in range(start, len(lines)) if re.search(r"(Број|Broj):", lines[k]))
     body, _, _ = usk.rejoin(lines[max(0, start - 3):end + 1], hyphens)
     text = " ".join(" ".join(body).split())
@@ -278,7 +321,8 @@ def build(slug: str, offline: bool) -> int:
     print(f"{slug}: {count_articles(articles)} articles; joined {len(report['joined'])}; suffixed {report['suffixed']}; "
           f"{len(log)} edits")
     base = act["issue"]
-    numbers = [base + (" – prečišćeni tekst" if act["consolidated_base"] else "")] + [a[0] for a in act["amendments"]]
+    numbers = [base + (" – prečišćeni tekst" if act["consolidated_base"] else "")] + [
+        a[0] + (" – autentično tumačenje" if a[1].startswith("AUTENTIČNO") else "") for a in act["amendments"]]
     meta = {
         "title": act["title"],
         "jurisdiction": JURISDICTION,
@@ -290,7 +334,7 @@ def build(slug: str, offline: bool) -> int:
         "articles": count_articles(articles),
         "published": {"issue": base, "date": ISSUES[base][2], "source": f"the issue's masthead ('{ISSUES[base][1]}')"},
         "notes": NOTES[slug] + [
-            SOURCE_NOTE,
+            SOURCE_NOTES.get(slug, SOURCE_NOTE),
             tk.EDITIONS_NOTE,
             "Text as extracted (scripts/corpus/tk_internal_affairs.py, the layout functions of tk_education.py): the "
             "pages' text layer; running headers and page numbers dropped; " + (
@@ -303,8 +347,10 @@ def build(slug: str, offline: bool) -> int:
             f"Line breaks moved where the text layer breaks a citation, a table or a paragraph otherwise than the page "
             f"(whitespace only; scripts/corpus/tk_internal_affairs.py reshape) ({len(report['reshaped'])}): "
             + "; ".join(report["reshaped"]) + ".",
-            "Hyphens at line ends were kept: the gazette divides no word at a line end, so a hyphen there is the "
-            f"compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + ".",
+            ("Hyphens at line ends were kept: the gazette divides no word at a line end, so a hyphen there is the "
+             f"compound's. Compounds so joined ({len(report['kept'])}): " + ", ".join(report["kept"]) + ".")
+            if report["kept"] else
+            f"Hyphens at line ends: no line of the act in {base} ends in a hyphen.",
             CHECKS[slug],
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
@@ -331,6 +377,8 @@ SOURCE_NOTE = (
     "source_urls). The Assembly's site (skupstinatk.gov.ba, 'Službene novine TK'), which posts the whole issues, "
     "refused every connection from the runner while the act was ingested (2026-12-20, after its yearly registers had "
     "been read), so its copies were not compared.")
+
+SOURCE_NOTES = {}   # per act, where it differs from SOURCE_NOTE (MH-737, below)
 
 CHECKS = {
     "zakon-o-unutarnjim-poslovima-tuzlanskog-kantona": (
@@ -381,6 +429,57 @@ NOTES = {
         "keeps the language and script of its amending act.",
     ],
 }
+
+
+SLUG_737 = "zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona"
+SOURCE_NOTES[SLUG_737] = (
+    "Source: the whole issues 16/22 (Bosnian edition), 7/24 and 8/26 (Serbian editions, Cyrillic) of Službene novine "
+    "Tuzlanskog kantona as the Assembly posts them (skupstinatk.gov.ba, 'Službene novine TK', files under "
+    "/Dokumenti/sl_novine/<year>/), read from the Wayback Machine's captures of those URLs (source_urls: "
+    "web.archive.org/web/<capture time>/<the Assembly's URL>; the files fetched with 'id_', as the site served them): "
+    "since December 2026 the Assembly's site answers automated requests with a proof-of-work check page ('Security "
+    "Check Required'), which was not bypassed (corpus/SOURCES.md), and the Ministry of Interior's page of laws "
+    "(muptk.ba, 'Zakoni i propisi UP'), the source of the canton's other police laws, does not list this law.")
+CHECKS[SLUG_737] = (
+    "Amendment check (2026-12-21, MH-737): the Assembly's chronological registers of Službene novine TK for 2022–2025 "
+    "(copies downloaded from the site on 2026-12-20) were searched for 'plaćam', 'платам', 'полиц', 'polic' and "
+    "'tumačenj': the register 2022 lists the law (item 854, 16/1693), the register 2024 the Autentično tumačenje "
+    "članova 6. i 7. (item 446, 7/978; MH-170 had noted it as 11/24, the issue of the entry above it), the registers "
+    "2023 and 2025 no act on the law (the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona, 2/25, item "
+    "166, governs elected officials, executive office holders, appointed persons and civil servants and employees, and "
+    "repeals only the two laws named in its čl. 45; read in 2/25). The text of every issue of 2026 on the site (1/26 to "
+    "14/26, downloaded in MH-697) was searched for the law's title in Latin and Cyrillic: the Government's and the police "
+    "union's agreement on the base for 2026 (1/26, item 12) cites its čl. 6 as '16/22', the Government's work programme for 2026 (2/26) plans a 'Zakon o "
+    "izmjenama i dopunama Zakona o plaćama i naknadama policijskih službenika Tuzlanskog kantona' (proposal in April "
+    "2026), and 8/26 (item 533, adopted 20. 5. 2026) amends it, citing it as '16/22 и 7/24'; it is applied here. "
+    "čl. 36 ended the Uredba o plaćama i naknadama plaća policijskih službenika Tuzlanskog kantona (14/06 … 8/19) and "
+    "the provisions of the Zakon o policijskim službenicima on pay that this law regulates otherwise. Not checked: "
+    "issues after 14/26.")
+NOTES[SLUG_737] = [
+    "No consolidated text: the base is the law as the Assembly of Tuzlanski kanton adopted it (30. 8. 2022, Broj: "
+    "01-02-360-9/22) and published it in Službene novine TK 16/22 (8. 9. 2022, Bosnian edition), item 854; the "
+    "amending law 8/26 (Zakon o izmjeni i dopuni …, item 533, adopted 20. 5. 2026, Serbian edition, Cyrillic) was "
+    "applied by scripts/corpus/amend.py from "
+    "scripts/corpus/amendments/canton-tuzlanski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona"
+    ".json, each inserted text checked against the amending act's text in its issue: čl. 1 inserts čl. 11 st. (4) "
+    "(the special allowance of 35% for the criminal police) and makes the former st. (4) st. (5); čl. 2 replaces "
+    "'30%' by '50%' in čl. 13 st. (1); čl. 3 (entry into force on the eighth day after publication, 9. 6. 2026) is not "
+    "part of the text. The inserted paragraph keeps its Serbian wording and Cyrillic script.",
+    "7/24 is not an amendment: the Assembly's authentic interpretation of čl. 6 and 7 (item 446, Broj: 01-02-230-4/24 "
+    "of 29. 4. 2024, Serbian edition): I. the agreement signed by the Government and the Union on the base is the "
+    "sole legal ground for the base of each fiscal year in the sense of čl. 6; II. the base of čl. 7 st. (1) is the "
+    "one agreed and signed before the budget for the next fiscal year is adopted, within the budget deadlines of the "
+    "FBiH Zakon o budžetima, that is by 31 December of the current year at the latest; III. the base of čl. 7 st. (2) "
+    "is the previous year's base for at most 90 days of the next year, and where no agreement is reached and signed "
+    "after those 90 days either, the base of čl. 6 applies; IV. it applies from the day the law applies. It is listed "
+    "with the gazettes and its words are not inserted into the text; the norms of čl. 6 and 7 carry it as a "
+    "condition.",
+    "Kept as printed: 'u iznosi od 35%' (čl. 11 st. (3)), 'uobičajne' (čl. 21 st. (1) tač. d), 'noćni rad 40% ,' "
+    "(čl. 18 st. (1) tač. b), čl. 4 tač. a) without a comma, the quotation marks '“…”' around 'Službene novine "
+    "Federacije BiH' (čl. 6), 'IZDANJE NA BOSANSKOM ЈЕZIKU' in the masthead of 16/22 (a Cyrillic 'Ј' and 'Е'). The "
+    "table of čl. 10 (pay grades I–X, ranks, coefficients) is one header line and one line per grade, its cells "
+    "joined by spaces.",
+]
 
 
 def main() -> int:

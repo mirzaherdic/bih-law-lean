@@ -1,0 +1,5 @@
+[
+  {"op": "insert_paragraph", "by": "8/26 čl. 1", "article": "čl. 11", "after": 3, "expect": "(3) Policijski službenik, pripadnik", "text": "(4) Полицијски службеник припадник Сектора криминалистичке полиције, Одјељења криминалистичке полиције у полицијским управама и Одсјека криминалистичке полиције у полицијским станицама има право на посебан додатак на плату у износу од 35% од основне плате полицијског службеника.", "note": "8/26 čl. 1: 'иза става (3) додаје се нови став (4)' (Serbian edition, Cyrillic; the new paragraph keeps its wording and script)."},
+  {"op": "replace", "by": "8/26 čl. 1", "article": "čl. 11", "paragraph": 5, "expect": "(4) Uz dodatak", "old": "(4) Uz dodatak", "new": "(5) Uz dodatak", "renumber": {"clause": "Досадашњи став (4) постаје став (5).", "unit": "paragraph", "from": [4], "to": [5]}},
+  {"op": "replace", "by": "8/26 čl. 2", "article": "čl. 13", "paragraph": 1, "expect": "(1) Policijski službenik koji je rješenjem", "old": "u iznosu od 30% od", "new": "u iznosu od 50% od", "note": "8/26 čl. 2: 'ријечи „30%“, замјењују се ријечима „50%“'."}
+]
