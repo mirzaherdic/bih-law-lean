@@ -1,0 +1,230 @@
+{
+  "issue": "MH-214",
+  "kind": "sweep",
+  "title": "Zapadnohercegovački kanton: find candidates in health care — the Zakon o zdravstvenoj zaštiti (3/13, 21/17, 23/20, 19/22) and the Zakon o ljekarničkoj djelatnosti (6/21), within each act and against the FBiH Zakon o zdravstvenoj zaštiti (46/10, 75/13), the Zakon o inspekcijama FBiH, the Zakon o upravnom postupku FBiH and the state Zakon o lijekovima i medicinskim sredstvima",
+  "date": "2026-12-21",
+  "acts": [
+    {
+      "dir": "canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti",
+      "fingerprint": "ee1ae063b18340d7456dfe1ce84f44c0a67bbe160072913499669c17236b51fa",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti",
+      "fingerprint": "b1d543ef494f46f72636d2d8bb77168e92b91f061022fadaf3995113bee8ba75",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "found",
+        "whole_act": true,
+        "acts": [
+          "canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti"
+        ],
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)"
+        ],
+        "findings": [
+          "BIH-0798",
+          "BIH-0799",
+          "BIH-0800",
+          "BIH-0801",
+          "BIH-0802"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Ordinary pairwise reading, definitions, scope and transitional articles first (čl. 1-5, 22 st. 1, 26, 27, 41 st. 1, 115, 119, 151 st. 2-6, 201-208). Every entry read in full, dated by the 36 edits of the amendment list, within the act and against what binds the canton: the FBiH Zakon o zdravstvenoj zaštiti 46/10, 75/13 (table of all 249 articles; čl. 1, 13, 14, 46, 47, 51-73, 75, 77, 79, 81, 84, 90, 91, 93, 95, 96, 99, 100, 104-106, 127-129, 134-236 in full), the Zakon o inspekcijama FBiH (čl. 1, 18, 137, 139), the Zakon o upravnom postupku FBiH (čl. 12, 222, 224), the Zakon o ministarskim, vladinim i drugim imenovanjima FBiH (čl. 1-3) and the FBiH Constitution čl. III.2-3. The cantonal law copies the federal one article by article; every departure was compared. Found: director re-appointment without limit since 23/20 (BIH-0798, as certified BIH-0462), a social-sciences graduate as director with a health-degree deputy (BIH-0799), the appeal body against the cantonal health inspector (BIH-0800, as certified BIH-0461), leasing to the canton's institutions without a public call (BIH-0801), and the recognition of internships done abroad by secondary-level workers (BIH-0802). Dropped after rereading, each with its reason in the leads file: čl. 143/197 tač. g (word for word the federal pair rejected as BIH-0166), 64 st. 4 (two remedies), 52 st. 4-6 (19/22; bars add up), 131 st. 2, 190 st. 6 and 192 (chambers: two acts by two bodies), 112-113 (opinions add up), 61 st. 5 and 165 (deleted bars), 151 st. 8, 59 st. 12; penal provisions identical to the federal ones. Not compared, not in corpus: the cantonal inspections and appointments laws, the federal rulebooks the act refers to."
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "provisions": [
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all) — within the act and against the state Zakon o lijekovima i medicinskim sredstvima and the cantonal Zakon o zdravstvenoj zaštiti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Every article read in full, definitions (čl. 5) and scope (čl. 1, 3) first, within the act, against the cantonal health care law it defers to (čl. 1 st. 2, 13, 19, 22, 41, 52, 56) and against the state Zakon o lijekovima i medicinskim sredstvima 58/08 (čl. 2, 62, 70, 74, 82, 83, 107, 109-111, 124). No candidate: depo and ogranak descriptions (čl. 5 / 15; a founding condition and a reference slip), recept (čl. 5 tač. g / 45: a list without 'samo'), depots and psychotropic substances (čl. 46 st. 2, stricter), overlapping offences (čl. 61-65, a fine meeting both exists; private practitioner ranges special to the health law čl. 197), 'izuzev ako se ne radi' (idiom), čl. 43 st. 3 against state čl. 83, state čl. 62 st. 2 and 124 st. 4 ('propisom entiteta', shared competence), čl. 59 st. 3 (defers to the cantonal inspections law, not in corpus). The comparison with the federal framework law is the next entry (deferred)."
+      },
+      {
+        "state": "deferred",
+        "acts": [
+          "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "issue": "MH-803",
+        "provisions": [
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all) — against the FBiH Zakon o apotekarskoj djelatnosti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "The FBiH framework law on pharmacies (Zakon o apotekarskoj djelatnosti, believed 40/10) is not in corpus/; filed for ingestion as MH-802, and the comparison of the cantonal pharmacy law with it as MH-803 (blocked by MH-802). Not searched here, so no 'no defect' is claimed for it."
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "unsupported",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 14",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 30 st. 2",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 50 st. 1 tač. d",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 88 st. 4",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 117 st. 4",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 155 st. 1",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 190 st. 1",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 12 st. 1 tač. c",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 24 st. 1 tač. c",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 66 st. 2"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Triage's finite leads: each category (a ground of discrimination, a registered activity, a profession's chamber, a kind of medical device) maps to a list of duties or conditions that all apply, not to one value or one of several lawful conducts, so neither a features schedule (fixed values) nor a set outcome (alternatives) takes them. No schedule written; read by hand (leads file), no collision."
+      },
+      {
+        "state": "unsupported",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 48 st. 2-6",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 52 st. 2-4",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 59 st. 4-5",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 124 st. 1",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 147 st. 1",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 172 st. 1-2"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "The categories that sort outcomes (founder category → which minister decides on conditions and who appoints the board; level of education → who recognises an internship abroad; which decisions go on appeal to the Federal Ministry or to the cantonal Ministry) have one outcome per category within the act; their collisions are with federal law (BIH-0800, BIH-0802), and a discovery schedule holds one act of one legal order. Not searched with a tool; read by hand."
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "not_applicable",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "command": [
+          "python3 scripts/bulk/triage.py corpus/canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti corpus/canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "note": "Triage: 12 groups in the health law and 2 in the pharmacy law, none eligible ('one provision with … conditions, nothing in the act to compare on a grid'). Every number (five years' experience, v.d. at most six months, committee sizes, 30 working days, one third of full time, deadlines in days, months and hours, the one-month stock, fine ranges) is a single rule on its measure with no second rule of the same act sorting that measure; deadlines counted from events are computed values; the fine ranges equal the federal ones, and two legal orders do not go in one schedule. Read by hand (leads file): no overlap or gap."
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "searched_no_defect",
+        "whole_act": true,
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all)"
+        ],
+        "command": [
+          "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti corpus/canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Every joined condition and every in-text reference that is part of a condition read: health čl. 34 st. 4, 52 st. 2-4, 53, 61 st. 5, 61a, 62 st. 4, 64 st. 2-3, 72 st. 4, 77 st. 4, 92 st. 1, 95 st. 3, 103 st. 4, 105 st. 3, 114 st. 1-2, 134 st. 2, 138 st. 6, 145 st. 1 tač. e, 147 st. 1, 179 st. 2, 182 st. 3, 194-200 (each point with its citation); pharmacy čl. 15 st. 2, 16 st. 2, 17 st. 4, 18 st. 2, 20, 25 tač. b, 36 st. 3, 49 st. 2, 59 st. 1 tač. a, l, m, o, 61-64, 68. None can never hold; čl. 52 st. 4 'rješenjem Ministra' read with st. 3; reference slips (čl. 92 st. 1, pharmacy čl. 15 st. 1) are mechanical."
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "searched_no_defect",
+        "whole_act": true,
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all)"
+        ],
+        "command": [
+          "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti corpus/canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Time limits and presupposed documents: health čl. 201 st. 1, 3 (24 months from 16. 2. 2013), 206 (6 months), 163 st. 3, 171 st. 5, 173 st. 1, 177, 182 st. 1, 61a st. 1 (no time limit); 21/17, 23/20 and 19/22 wrote no new time limit (reading_leads: 0 amended event deadlines); pharmacy čl. 66 (3 months), 67 (16 months), 68 (the AKAZ condition applies once AKAZ defines the standards). All meetable; health čl. 50 st. 1 tač. e depends on a fact (AKAZ's standards) not in the texts."
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "searched_no_defect",
+        "whole_act": true,
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all)"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti corpus/canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "definitions.py: 37 definitions, 17 aliases, four circles (licenca/magistar farmacije harmless_recursion? and multiple_meanings?; galenski laboratorij no_meaning?; farmaceutski otpad needs_interpretation; obvezna dokumentacija multiple_meanings?) and one same-scope pair (bolnička ljekarna, čl. 5 st. 2 tač. d / čl. 17 st. 1). Answered by reading: the licence/magistar circle has its usual least meaning; the 'negation' is 'isključivo'; the waste catalogue is an outside reference with one meaning; čl. 49 is a list; the two hospital-pharmacy definitions say the same. By hand: depo and ogranak (čl. 5 / 15) one meaning each (the place is a founding condition; a reference slip); 'Ministar'/'Ministarstvo' in the health law undefined, read as the cantonal minister and ministry (contrasted with 'federalni ministar')."
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "whole_act": true,
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all)"
+        ],
+        "command": [
+          "python3 scripts/bulk/reading_leads.py --text corpus/canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti corpus/canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Express domains: health čl. 1, pharmacy čl. 1 st. 1. Matters named there and not ruled in the acts (specialisation, licences, conditions of space and staff, private practice details) are delegated to federal rulebooks or governed by the federal law the cantonal law refers to (čl. 3 st. 1, 42 st. 3, 80 st. 5, 81 st. 5, 117 st. 2, 131 st. 2), and the pharmacy law defers to the health care and state laws (čl. 1 st. 2, 13, 19, 22): a subsidiary rule covers them, so no gap."
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "searched_no_defect",
+        "whole_act": true,
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 1–208 (all 209 entries, incl. 61a; 202 deleted)",
+          "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all)"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Health law: 3/13 (in force 16. 2. 2013) with 21/17 (2. 12. 2017), 23/20 (26. 9. 2020) and 19/22 (16. 7. 2022) applied and dated edit by edit; BIH-0798 and BIH-0799 govern with the federal provisions from 26. 9. 2020, BIH-0800 to BIH-0802 from 16. 2. 2013 (Zakon o inspekcijama from 73/14). The earlier cantonal law 7/99 (čl. 207) is not in corpus; transitional duties (čl. 201, 204-206) are spent. Pharmacy law: one version (6/21, in force 8. 4. 2021), čl. 67 spent on 8. 8. 2022. No pair of norms with windows that do not meet."
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "unsupported",
+        "provisions": [
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 59 st. 2",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 59 st. 3",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 68 st. 2",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 72 st. 2",
+          "Zakon o zdravstvenoj zaštiti 3/13, 21/17, 23/20, 19/22 čl. 74 st. 2"
+        ],
+        "evidence": [
+          "documentation/leads/mh-214-zzh-health.md"
+        ],
+        "note": "Triage's composition leads. No Collective/Shares module written, so the tool did not search them. Read: each rule is the federal one word for word (FBiH čl. 64 st. 4-5, 10; 75 st. 2; 79 st. 2; 81 st. 2), and the floors fit inside the totals (board 3 + 2 = 5 with one ministry member among the founder's three; ethics council 9 ≥ 1 non-medical + 2 outsiders); 'jednakopravna zastupljenost oba spola' is an open term no tool takes. The pharmacy law has no composition rule."
+      }
+    ]
+  }
+}
