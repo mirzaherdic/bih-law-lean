@@ -12,15 +12,15 @@ Acts: 335 (307 with extracted norms). Techniques: 10. Pairs: 3350.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 101 | 75 | 0 | 0 | 0 | 128 | 207 |
-| finite_case | 4 | 28 | 141 | 121 | 0 | 4 | 30 | 7 | 294 |
-| threshold_grid | 4 | 28 | 160 | 80 | 18 | 20 | 22 | 3 | 272 |
-| dead_rule | 5 | 28 | 8 | 242 | 0 | 0 | 0 | 52 | 283 |
-| impossible_duty | 5 | 28 | 8 | 244 | 0 | 0 | 0 | 50 | 285 |
-| definition_defect | 3 | 0 | 30 | 13 | 0 | 0 | 1 | 288 | 46 |
-| gap | 5 | 28 | 8 | 245 | 0 | 0 | 0 | 49 | 286 |
-| temporal_scope | 4 | 28 | 8 | 255 | 0 | 0 | 0 | 40 | 295 |
-| joint_compliance | 4 | 28 | 153 | 108 | 0 | 14 | 28 | 0 | 293 |
+| semantic | 3 | 28 | 99 | 77 | 0 | 0 | 0 | 128 | 207 |
+| finite_case | 4 | 28 | 139 | 121 | 0 | 4 | 32 | 7 | 292 |
+| threshold_grid | 4 | 28 | 158 | 80 | 20 | 20 | 22 | 3 | 270 |
+| dead_rule | 5 | 28 | 6 | 244 | 0 | 0 | 0 | 52 | 283 |
+| impossible_duty | 5 | 28 | 6 | 246 | 0 | 0 | 0 | 50 | 285 |
+| definition_defect | 3 | 0 | 28 | 15 | 0 | 0 | 1 | 288 | 46 |
+| gap | 5 | 28 | 6 | 247 | 0 | 0 | 0 | 49 | 286 |
+| temporal_scope | 4 | 28 | 6 | 257 | 0 | 0 | 0 | 40 | 295 |
+| joint_compliance | 4 | 28 | 151 | 108 | 0 | 16 | 28 | 0 | 291 |
 | amendment_regression | 2 | 0 | 71 | 0 | 0 | 103 | 133 | 26 | 73 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,7 +34,7 @@ Acts: 335 (307 with extracted norms). Techniques: 10. Pairs: 3350.
 | education | 10 | 0 | 121 | 261 | 1 | 23 | 46 | 178 | 392 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 72 | 145 | 1 | 17 | 47 | 123 | 242 |
-| internal-affairs | 0 | 0 | 27 | 69 | 9 | 13 | 17 | 15 | 96 |
+| internal-affairs | 0 | 0 | 9 | 81 | 11 | 15 | 19 | 15 | 90 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 10 | 24 | 61 | 115 | 1 | 14 | 26 | 79 | 210 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -55,7 +55,7 @@ Acts: 335 (307 with extracted norms). Techniques: 10. Pairs: 3350.
 | canton-srednjobosanski | 0 | 0 | 3 | 17 | 3 | 2 | 4 | 11 | 20 |
 | canton-tuzlanski | 0 | 0 | 13 | 26 | 3 | 5 | 13 | 50 | 39 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
-| canton-zapadnohercegovacki | 0 | 0 | 43 | 8 | 0 | 5 | 5 | 29 | 51 |
+| canton-zapadnohercegovacki | 0 | 0 | 25 | 20 | 2 | 7 | 7 | 29 | 45 |
 | canton-zenicko-dobojski | 0 | 0 | 5 | 22 | 4 | 7 | 8 | 34 | 27 |
 | fbih | 18 | 96 | 86 | 287 | 1 | 29 | 37 | 126 | 487 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
@@ -142,6 +142,8 @@ Acts: 335 (307 with extracted norms). Techniques: 10. Pairs: 3350.
 | `canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti` | partial | partial | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
@@ -401,6 +403,7 @@ Acts: 335 (307 with extracted norms). Techniques: 10. Pairs: 3350.
 - `documentation/screening/mh-209.json (MH-209)`
 - `documentation/screening/mh-212.json (MH-212)`
 - `documentation/screening/mh-214.json (MH-214)`
+- `documentation/screening/mh-216.json (MH-216)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -440,4 +443,4 @@ Acts: 335 (307 with extracted norms). Techniques: 10. Pairs: 3350.
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
 
-Findings named by `searched` entries (new or related): 431.
+Findings named by `searched` entries (new or related): 441.

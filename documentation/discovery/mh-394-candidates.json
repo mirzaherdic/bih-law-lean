@@ -8798,29 +8798,35 @@
       }
     },
     {
-      "schedule": "zzh-zg-44",
+      "schedule": "zzh-zps-101",
       "pair": [
-        "čl. 44 st. 1 tač. i",
-        "čl. 55 st. 2"
+        "čl. 101 st. 2 row 2",
+        "čl. 101 st. 2 row 3"
       ],
       "witness": {
-        "assignment": 3,
-        "features": {
-          "do20": true,
-          "privremeni": true
-        },
-        "point": []
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
       },
       "verdict": "genuine",
       "lean": {
-        "module": "BihLaw.Discovery.ZzhZg44",
-        "theorem": "BihLaw.Discovery.ZzhZg44.genuine_c44_1_i_c55_2"
+        "module": "BihLaw.Discovery.ZzhZps101",
+        "theorem": "BihLaw.Discovery.ZzhZps101.genuine_c101_2_r2_c101_2_r3"
       },
       "constraints_broken": [],
-      "duplicate_of": [],
-      "new": true,
+      "duplicate_of": [
+        {
+          "id": "BIH-0804",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
       "finding_draft": {
-        "title": "ŽZH Zakon o građenju čl. 44 st. 1 tač. i with st. 2 and čl. 55 st. 1–2: čl. 44 st. 1 tač. i and čl. 55 st. 2 both apply at  (do20 = true, privremeni = true)",
+        "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): čl. 101 st. 2 row 2 and čl. 101 st. 2 row 3 both apply at godine radnog iskustva = 5 godina",
         "kind": "duty_conflict",
         "scope": "intra_act",
         "status": "candidate",
@@ -8829,51 +8835,57 @@
           {
             "jurisdiction": "canton:Zapadnohercegovački",
             "rank": "law",
-            "act": "Zakon o građenju",
-            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
-            "article": "čl. 44 st. 1 tač. i",
-            "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
-            "quote": "i) za montažne objekte do 20 m² i kioske gotove konstrukcije do 20 m²,"
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 2",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 3 do 5 godina | 21"
           },
           {
             "jurisdiction": "canton:Zapadnohercegovački",
             "rank": "law",
-            "act": "Zakon o građenju",
-            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
-            "article": "čl. 55 st. 2",
-            "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
-            "quote": "Objekti iz stavka (1) ovog članka mogu se postavljati samo na temelju građevne dozvole za privremene građevine."
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 3",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 5 do 7 godina | 22"
           }
         ],
-        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zg-44: at  (do20 = true, privremeni = true) both čl. 44 st. 1 tač. i and čl. 55 st. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a montage object (the subject both rules share: 'montažne objekte … i kioske gotove konstrukcije' in čl. 44 st. 1 tač. i, 'privremeni montažni objekti' in čl. 55 st. 1), so that is the situation type, not a feature; a kiosk of finished construction is taken with the montage objects, as čl. 44 st. 1 tač. i names them together. The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 44 st. 1 tač. i names an area ('do 20 m²', for both montage objects and kiosks). No unit is converted. Temporariness is a yes/no feature with the words of čl. 55 st. 1 ('privremeni montažni objekti'); čl. 44 st. 1 tač. i names no duration, and čl. 44 st. 4 ('Za građevine i zahvate iz stavka (1) ovog članka koje su privremenog karaktera kao dokaz da investitor ima pravo graditi smatra se i ugovor o zakupu') shows that the works of st. 1 include works of a temporary character. čl. 44 st. 1 says the building permit is not needed ('Građevna dozvola nije potrebna:') for the montage objects and kiosks of item i), and st. 2 says how they are built: 'Za građevine i zahvate iz stavka (1) ovog članka investitor može pristupiti građenju na temelju pravomoćne lokacijske dozvole.' The rule of item i) is cited on the item, its outcome read with st. 2 (a permission to build on the location permit alone). čl. 55 st. 2 says the objects of st. 1 (buildings for fairs and public events and temporary montage objects) 'mogu se postavljati samo na temelju građevne dozvole za privremene građevine' ('samo': a prohibition of setting them up without that permit), which čl. 47 st. 2 gives to the Ministry ('kao i za privremene građevine iz članka 55. ovog Zakona'). The outcomes exclude each other for one object (Outcomes.exact): built on the location permit without a building permit, or set up only on a building permit for temporary buildings. Neither rule names the other as its exception: čl. 43 st. 1 excepts the cases of čl. 44 from the duty to have a building permit for 'Građenju nove građevine, rekonstrukciji, dogradnji, nadogradnji i sanaciji postojeće građevine', but čl. 55 st. 2 names no exception, and čl. 44 st. 1 tač. i names no exception for temporary objects. Not modelled: čl. 55 st. 1 (buildings for fairs and public events are another subject than montage objects (not in the situation type); no item of čl. 44 st. 1 names them); čl. 43 st. 1 (the general duty to have a building permit, with čl. 44 as its express exception ('i slučajevima iz članka 44. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 55, so it is not a value of this schedule); čl. 54 st. 1 (temporary buildings for the needs of a construction site are another subject (the site of a building with its own permit); read by hand in the MH-218 leads file).",
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zps-101: at godine radnog iskustva = 5 godina both čl. 101 st. 2 row 2 and čl. 101 st. 2 row 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'Od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means (the table as 21/21 čl. 6 set its days; the row bounds are those of 8/07). 'Preko 25 godina' is above 25 (gt, MH-508); 'Od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units (a month is not a twelfth of a year for run.py), so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 3 godine' and 'Od 3', exactly three years falls in this row (20 days) and in the next (21 days), the same question as the shared ends the grid searches; recorded in the same finding's explanation, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }
     },
     {
-      "schedule": "zzh-zpu-50",
+      "schedule": "zzh-zps-101",
       "pair": [
-        "čl. 50 st. 2",
-        "čl. 50 st. 3 tač. a"
+        "čl. 101 st. 2 row 3",
+        "čl. 101 st. 2 row 4"
       ],
       "witness": {
-        "assignment": 3,
-        "features": {
-          "vise": true,
-          "ministarstvo": true
-        },
-        "point": []
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
       },
       "verdict": "genuine",
       "lean": {
-        "module": "BihLaw.Discovery.ZzhZpu50",
-        "theorem": "BihLaw.Discovery.ZzhZpu50.genuine_c50_2_c50_3_a"
+        "module": "BihLaw.Discovery.ZzhZps101",
+        "theorem": "BihLaw.Discovery.ZzhZps101.genuine_c101_2_r3_c101_2_r4"
       },
       "constraints_broken": [],
-      "duplicate_of": [],
-      "new": true,
+      "duplicate_of": [
+        {
+          "id": "BIH-0804",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
       "finding_draft": {
-        "title": "ŽZH Zakon o prostornom uređenju čl. 50 st. 1–3 tač. a: čl. 50 st. 2 and čl. 50 st. 3 tač. a both apply at  (vise = true, ministarstvo = true)",
+        "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): čl. 101 st. 2 row 3 and čl. 101 st. 2 row 4 both apply at godine radnog iskustva = 7 godina",
         "kind": "duty_conflict",
         "scope": "intra_act",
         "status": "candidate",
@@ -8882,23 +8894,259 @@
           {
             "jurisdiction": "canton:Zapadnohercegovački",
             "rank": "law",
-            "act": "Zakon o prostornom uređenju",
-            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
-            "article": "čl. 50 st. 2",
-            "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
-            "quote": "Lokacijsku dozvolu za zahvate u prostoru koji se planiraju izvesti na području više općina izdaje nadležna gradska odnosno općinska služba, kojoj je podnesen zahtjev za izdavanje lokacijske dozvole, u suglasnosti s nadležnim službama ostalih jedinica lokalne samouprave na području kojih se planira zahvat u prostoru."
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 3",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 5 do 7 godina | 22"
           },
           {
             "jurisdiction": "canton:Zapadnohercegovački",
             "rank": "law",
-            "act": "Zakon o prostornom uređenju",
-            "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
-            "article": "čl. 50 st. 3 tač. a",
-            "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
-            "quote": "a) za objekte za koje građevnu dozvolu izdaje Ministarstvo,"
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 4",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 7 do 10 godina | 23"
           }
         ],
-        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zpu-50: at  (vise = true, ministarstvo = true) both čl. 50 st. 2 and čl. 50 st. 3 tač. a apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a request for a location permit for an intervention that is not a mining or geological work of st. 3 tač. b (another list, with the 25 ha bound and the reservation for works 'regulirani drugim propisima') and for which the Ministry has not used its power of st. 5 to transfer its competence for a single intervention; these restrictions apply to every rule alike. Whether the intervention is planned in several municipalities and whether it is a building whose building permit the Ministry issues (the Zakon o građenju čl. 47 st. 1–2, e.g. a regional road, a power line of 35 to 220 kV, a regional gas pipeline) are yes/no features with the paragraphs' own words. The two cross: a regional road or a power line commonly runs through several municipalities, a sports aerodrome or a power plant of 10 MW may lie in one, and a local road may cross a municipal boundary. The outcomes exclude each other for one location permit (Outcomes.exact): each paragraph names the one body that issues it ('izdaje'). st. 2 gives the permit to the city/municipal service to which the request was submitted, in agreement with the other services; st. 3 gives it to the Ministry, after the opinion of the competent city/municipal service. st. 3 is an exception from st. 1 only ('Iznimno od stavka (1) ovog članka'); it names no exception from st. 2, and st. 2 names no exception for the buildings of st. 3. Both paragraphs stand in čl. 50 as 23/25 replaced it, so neither is later. Whether st. 2 is a part of the municipal competence of st. 1 that the exception of st. 3 reaches is a reading the text does not settle (as in BIH-0547, where the USK law excepted from one item only). Exceptions read: čl. 50 st. 1 unless čl. 50 st. 2 (st. 1 yields to what 'ovim ili posebnim zakonom' determines otherwise; st. 2 names the body for interventions planned in the area of several municipalities, so st. 1 governs the interventions in one municipality only); čl. 50 st. 1 unless čl. 50 st. 3 (st. 3 says expressly that it is an exception from st. 1 ('Iznimno od stavka (1)'), so st. 1 does not govern the buildings of st. 3 tač. a). Not modelled: čl. 50 st. 3 tač. b (mining and geological works are another list (hectares are not a unit the grid takes, and works 'regulirani drugim propisima' are excepted); not in the situation type); čl. 50 st. 5 (a power of the Ministry for single interventions, which decides the body by its own act; transferred cases are left out of the situation type).",
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zps-101: at godine radnog iskustva = 7 godina both čl. 101 st. 2 row 3 and čl. 101 st. 2 row 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'Od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means (the table as 21/21 čl. 6 set its days; the row bounds are those of 8/07). 'Preko 25 godina' is above 25 (gt, MH-508); 'Od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units (a month is not a twelfth of a year for run.py), so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 3 godine' and 'Od 3', exactly three years falls in this row (20 days) and in the next (21 days), the same question as the shared ends the grid searches; recorded in the same finding's explanation, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 4",
+        "čl. 101 st. 2 row 5"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZps101",
+        "theorem": "BihLaw.Discovery.ZzhZps101.genuine_c101_2_r4_c101_2_r5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0804",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): čl. 101 st. 2 row 4 and čl. 101 st. 2 row 5 both apply at godine radnog iskustva = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 4",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 7 do 10 godina | 23"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 5",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 10 do 12 godina | 24"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zps-101: at godine radnog iskustva = 10 godina both čl. 101 st. 2 row 4 and čl. 101 st. 2 row 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'Od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means (the table as 21/21 čl. 6 set its days; the row bounds are those of 8/07). 'Preko 25 godina' is above 25 (gt, MH-508); 'Od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units (a month is not a twelfth of a year for run.py), so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 3 godine' and 'Od 3', exactly three years falls in this row (20 days) and in the next (21 days), the same question as the shared ends the grid searches; recorded in the same finding's explanation, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 5",
+        "čl. 101 st. 2 row 6"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZps101",
+        "theorem": "BihLaw.Discovery.ZzhZps101.genuine_c101_2_r5_c101_2_r6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0804",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): čl. 101 st. 2 row 5 and čl. 101 st. 2 row 6 both apply at godine radnog iskustva = 12 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 5",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 10 do 12 godina | 24"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 6",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 12 do 15 godina | 25"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zps-101: at godine radnog iskustva = 12 godina both čl. 101 st. 2 row 5 and čl. 101 st. 2 row 6 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'Od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means (the table as 21/21 čl. 6 set its days; the row bounds are those of 8/07). 'Preko 25 godina' is above 25 (gt, MH-508); 'Od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units (a month is not a twelfth of a year for run.py), so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 3 godine' and 'Od 3', exactly three years falls in this row (20 days) and in the next (21 days), the same question as the shared ends the grid searches; recorded in the same finding's explanation, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 6",
+        "čl. 101 st. 2 row 7"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZps101",
+        "theorem": "BihLaw.Discovery.ZzhZps101.genuine_c101_2_r6_c101_2_r7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0804",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): čl. 101 st. 2 row 6 and čl. 101 st. 2 row 7 both apply at godine radnog iskustva = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 6",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 12 do 15 godina | 25"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 7",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 15 do 20 godina | 27"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zps-101: at godine radnog iskustva = 15 godina both čl. 101 st. 2 row 6 and čl. 101 st. 2 row 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'Od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means (the table as 21/21 čl. 6 set its days; the row bounds are those of 8/07). 'Preko 25 godina' is above 25 (gt, MH-508); 'Od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units (a month is not a twelfth of a year for run.py), so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 3 godine' and 'Od 3', exactly three years falls in this row (20 days) and in the next (21 days), the same question as the shared ends the grid searches; recorded in the same finding's explanation, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 7",
+        "čl. 101 st. 2 row 8"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZps101",
+        "theorem": "BihLaw.Discovery.ZzhZps101.genuine_c101_2_r7_c101_2_r8"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0804",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ZZH Zakon o policijskim službenicima čl. 101 st. 2 (table, 21/21): čl. 101 st. 2 row 7 and čl. 101 st. 2 row 8 both apply at godine radnog iskustva = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 7",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 15 do 20 godina | 27"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+            "article": "čl. 101 st. 2 row 8",
+            "url": "https://mupzzh.gov.ba/zakoni-i-propisi/",
+            "quote": "Od 20 do 25 godina | 29"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zps-101: at godine radnog iskustva = 20 godina both čl. 101 st. 2 row 7 and čl. 101 st. 2 row 8 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'Od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means (the table as 21/21 čl. 6 set its days; the row bounds are those of 8/07). 'Preko 25 godina' is above 25 (gt, MH-508); 'Od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units (a month is not a twelfth of a year for run.py), so the row cannot be put on the measure 'godina'. Read: on the inclusive reading of 'do 3 godine' and 'Od 3', exactly three years falls in this row (20 days) and in the next (21 days), the same question as the shared ends the grid searches; recorded in the same finding's explanation, not apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 20 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

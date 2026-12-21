@@ -40,7 +40,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   a prohibition of one paragraph with the same conditions ('može zahtijevati …' / '… ne može se zahtijevati u
   iznosu većem od 10%') are read together (`limited_by`, with its reading): read apart they collide and no
   priority rule orders them. The `noexc` variant drops the limit and the module proves the pair `apart_…`. A
-  citation may name an item numbered '1)' (`čl. 73 st. 1 tač. 1`, MH-548), a numbered sub-item of a lettered item (`čl. 101 st. 2 tač. b 3`, MH-198; a finding cites it 'tač. b podtač. 3', matched to it as a duplicate), a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
+  citation may name an item numbered '1)' (`čl. 73 st. 1 tač. 1`, MH-548), a numbered sub-item of a lettered item (`čl. 101 st. 2 tač. b 3`, MH-198; a finding cites it 'tač. b podtač. 3', matched to it as a duplicate), a row of a table printed as cells joined by ' | ' (`čl. 101 st. 2 row 3`, the N-th line of cells after the header, MH-216; a finding cites the paragraph and quotes the row), a sentence (`čl. 61 st. 2 sentence 2`) or a clause of one (`čl. 94 st. 4 clause 2`, split at
   ', a ' and ', niti ', MH-394, and ', odnosno ', MH-683). Ceiling words also include 'ne smije prelaziti', 'ne smije biti veći od', 'ne može
   biti veće od', 'ne može preći', 'ne može … imati … koji prelazi' and 'Zabranjeno je … ima … učešće … koje prelazi'
   (MH-538; 'Zabranjeno je' is a prohibition); 'može biti najviše do 15%' sets a maximum and is read as a duty, never a
