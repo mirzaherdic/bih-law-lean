@@ -1,0 +1,356 @@
+#!/usr/bin/env python3
+"""Ingests the internal affairs laws of Kanton 10 / Hercegbosanska županija (roadmap phase 5; MH-233).
+
+  python3 scripts/corpus/hbz_internal_affairs.py [--offline] [--only SLUG] [--dump]
+
+The canton's laws on internal affairs and police officials, each in its current version (corpus/sources/canton-10.md,
+"Kanton 10: internal affairs laws (MH-233)"):
+
+  * Zakon o unutarnjim poslovima Kantona 10, Narodne novine Hercegbosanske županije 11/23 (22 December 2023, item 505,
+    pp. 1179-1199), as published: no amending act in the free issues 1/24 to 10/25;
+  * Zakon o policijskim službenicima Kantona 10, 11/23 (item 506, pp. 1199-1237), as published.
+
+Both replaced earlier laws (Zakon o unutarnjim poslovima Kantona 10, 3/02 … 1/05; Zakon o policijskim službenicima
+Kantona 10, 4/07, 8/08, 7/18), which are not ingested.
+
+Source: the whole issue in the Government's gazette archive (https://www.vladahbz.com/narodne-novine/; the issues of
+1996-2025 are free, 2026 needs a subscription). The issue is an InDesign file (Times New Roman, Identity-H with a
+ToUnicode map) whose glyph ids are the font's standard ones (glyph id + 29 = the ASCII code for every Latin letter and
+digit), so the text layer is what the page prints. The laws' text was typeset from an OCR-like source: the page prints
+slips such as 'Bili' for 'BiH', 'I Icrcegovini' for 'Hercegovini', 'stavka (I)' for 'stavka (1)', 'ureduju' for
+'uređuju'; they are kept as printed (corpus/README.md: text exactly as published) and listed in meta.json notes.
+
+Reading: pdf_text.page_lines on the issue's pages 95-153 (pp. 1179-1237), lines joined as in the other cantonal
+recipes (usk_education.joined_lines, rejoin; zdk_education.resolve_hyphens decides each hyphen at a line end), the act
+cut from its title to its signature ('Broj: 01-02-…'), split into articles and checked word for word against the cut
+text (zdk_education.check_words).
+
+--offline uses the issue already in the act's raw/ folder; --dump prints the cut lines before splitting.
+"""
+import argparse
+import collections
+import datetime as dt
+import hashlib
+import io
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+sys.path.insert(0, str(HERE))
+
+import pdf_text  # noqa: E402  (loads the vendored pypdf)
+import usk_education as usk  # noqa: E402
+import zdk_education as zdk  # noqa: E402
+import zdk_health  # noqa: E402
+import fetch_act  # noqa: E402
+from fetch_act import check_sequence, count_articles, split_articles  # noqa: E402
+from pypdf import PdfReader, PdfWriter  # noqa: E402
+
+JURISDICTION = "canton-10"
+GAZETTE_NAME = "Narodne novine Hercegbosanske županije"
+ARCHIVE = "https://www.vladahbz.com/narodne-novine/"
+ISSUE = {"number": "11/23", "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+         "file": "Narodne-novine-11-2023.pdf", "date": "2023-12-22",
+         "sha256": "1886e964c9779c70a5a216e5faf978dc8b1c1de85b5dc900888d57bb1d615fbf",
+         "dated_by": "the masthead, 'GODIŠTE XXVIII BROJ 11 LIVNO, 22. PROSINCA 2023. godine'"}
+# The laws' pages in the file (0-based page indexes of the issue's pp. 1179-1237).
+PAGES = range(94, 153)
+
+ZUP = "zakon-o-unutarnjim-poslovima-kantona-10"
+ZPS = "zakon-o-policijskim-sluzbenicima-kantona-10"
+ACTS = {
+    ZUP: {"title": "Zakon o unutarnjim poslovima Kantona 10", "item": "505", "pages": "1179-1199",
+          "start": "O UNUTARNJIM POSLOVIMA", "signature": "Broj: 01-02-40.2/23",
+          # read in their sentences: 'glaso-vanju' (čl. 32), 'jrolici-jski' (čl. 39, the page's slip for 'policijski', printed 'jrolicijski' inside
+          # a line in čl. 43) are divisions; 'drugiH-poslova' (čl. 25: 'obavljanje drugiH-' / 'poslova') is the page's
+          # one token 'drugiHposlova' divided by the typesetting (no space before or after the hyphen), kept as one token
+          "compounds": (), "divisions": ("glaso-vanju", "jrolici-jski", "drugiH-poslova"),
+          "continues": (), "breaks": ()},
+    ZPS: {"title": "Zakon o policijskim službenicima Kantona 10", "item": "506", "pages": "1199-1237",
+          "start": "O POLICIJSKIM SLUŽBENICIMA", "signature": "Broj: 01-02-43.2/23",
+          # read in their sentences: '(benifici-rani staž)' and 'pravedan i trans-parenlan.' (the page's slip for
+          # 'transparentan') are divisions; 'u Bosni i Hercegovini-' / 'danom saznanja' (the item on the end of the
+          # employment of a candidate for public office) keeps the hyphen the page prints with no space around it: the
+          # typesetting breaks a line at a hyphen in the text, never between two words
+          "compounds": ("Hercegovini-danom",), "divisions": ("(benifici-rani", "trans-parenlan."),
+          "continues": (), "breaks": ()},
+}
+
+RUNNING = re.compile(r"^(NARODNE NOVINE|HERCEGBOSANSKE ŽUPANIJE|Str\. \d+ - Broj \d+|\d{1,2}\. prosinca 2023\.)$")
+
+
+def fetch(folder: Path, offline: bool) -> bytes:
+    raw = usk.fetch(ISSUE["url"], folder / "raw" / ISSUE["file"], offline)
+    digest = hashlib.sha256(raw).hexdigest()
+    if digest != ISSUE["sha256"]:
+        raise SystemExit(f"{ISSUE['number']}: SHA-256 {digest}, expected {ISSUE['sha256']}")
+    return raw
+
+
+def law_pages(raw: bytes) -> bytes:
+    """The issue's pages with the two laws, as a PDF of their own (reading the whole 164-page issue is slow)."""
+    reader, writer = PdfReader(io.BytesIO(raw)), PdfWriter()
+    for i in PAGES:
+        writer.add_page(reader.pages[i])
+    out = io.BytesIO()
+    writer.write(out)
+    return out.getvalue()
+
+
+def lines_of(raw: bytes) -> tuple[list[str], list[tuple[str, str]], collections.Counter, list]:
+    """The joined lines, the line-end hyphens kept by usk_education.join, and the words printed inside a line of the
+    laws' pages (zdk_health.inline_words), and the bold article titles (bold_headings)."""
+    pages = pdf_text.page_lines(law_pages(raw), skip_white=True)
+    pages = [(top, bottom, [line for line in lines if not RUNNING.match(line.text.strip())])
+             for top, bottom, lines in pages]
+    lines, hyphens = usk.joined_lines(pages)
+    return lines, hyphens, zdk_health.inline_words(pages), bold_headings(pages)
+
+
+ARTICLE_LINE = re.compile(r"^Članak (\d+) ?\.$")
+
+
+def bold(line) -> bool:
+    return "Bold" in line.font_start and "Bold" in line.font_end
+
+
+def bold_headings(pages: list) -> list[list[tuple[int, list[str]]]]:
+    """The article titles as the pages set them: the bold lines right after each bold 'Članak N.' line, as words. The
+    police officials law prints its titles without parentheses ('Predmet Zakona'), so the layout step joins a title to
+    the first line of the text after it; the bold face tells them apart. Returns one list per run of articles numbered
+    from 1 (the acts on the pages, in order), each a list of (N, the title's words); act_articles takes the one run
+    whose numbers are the act's."""
+    runs: list[list[tuple[int, list[str]]]] = []
+    current = None
+    for _top, _bottom, lines in pages:
+        for line in lines:
+            if line.y > 760:   # the running header, over which a title continues onto the next page (čl. 69)
+                continue
+            m = ARTICLE_LINE.match(line.text.strip())
+            if m and bold(line):
+                if int(m.group(1)) == 1 or not runs:
+                    runs.append([])
+                runs[-1].append((int(m.group(1)), []))
+                current = runs[-1][-1][1]
+            elif current is not None and bold(line) and not fetch_act.DIVISION.match(line.text):
+                current.extend(re.findall(r"[^\W_]+", line.text))
+            else:
+                current = None
+    return runs
+
+
+def set_headings(articles: list[dict], titles: list[tuple[int, list[str]]], act: dict) -> list[str]:
+    """Each article's title (bold_headings) becomes its heading: a heading split_articles already took (a title in
+    parentheses) must hold the same words; otherwise the title's words are taken from the start of the first paragraph
+    (a line of its own, or joined to the text). Returns the articles whose title was taken from the text."""
+    numbered = [a for a in articles if re.fullmatch(r"čl\. \d+", a["article"])]
+    if [n for n, _ in titles] != [int(a["article"][4:]) for a in numbered]:
+        raise SystemExit(f"{act['title']}: the bold titles do not match the articles")
+    moved = []
+    for a, (_n, words) in zip(numbered, titles):
+        if not words:
+            raise SystemExit(f"{act['title']}: {a['article']} has no bold title")
+        if "heading" in a:
+            if "".join(re.findall(r"[^\W_]+", a["heading"])) != "".join(words):   # a title may divide a word
+                raise SystemExit(f"{act['title']}: {a['article']} heading {a['heading']!r} is not the bold title {words}")
+            continue
+        first = a["paragraphs"][0]
+        target, got, cut_at = "".join(words), "", None
+        for m in re.finditer(r"[^\W_]+", first):   # the words of the text up to the title's letters (a title may divide a word)
+            got += m.group(0)
+            if not target.startswith(got):
+                break
+            if got == target:
+                cut_at = m.end()
+                break
+        if cut_at is None:
+            raise SystemExit(f"{act['title']}: {a['article']} does not open with its title {words}: {first[:80]!r}")
+        heading, rest = first[:cut_at].strip(), first[cut_at:].strip()
+        if "\n" in heading:
+            raise SystemExit(f"{act['title']}: {a['article']} title runs over a list line")
+        paragraphs = a.pop("paragraphs")
+        a["heading"] = heading
+        a["paragraphs"] = ([rest] if rest else []) + paragraphs[1:]
+        moved.append(a["article"])
+    return moved
+
+
+# A citation broken at a line end before a paragraph number ('iz članka 23. stavak' / '(1) točka b) ovog Zakona', the
+# interior law čl. 11, 21, 25; the police officials law čl. 87, 119, 130, 131): the next line opens with '(N)' and was
+# read as a paragraph or a line of its own.
+CITATION_END = re.compile(r"\b(stav(ak|ka|ku|kom|ci|aka|cima|kama)|st\.)$")
+
+
+def rejoin_citations(articles: list[dict]) -> list[str]:
+    joined = []
+    for a in articles:
+        paragraphs = a["paragraphs"]
+        k = 0
+        while k < len(paragraphs) - 1:
+            if CITATION_END.search(paragraphs[k]) and re.match(r"\(\d+\)", paragraphs[k + 1]):
+                joined.append(f"{a['article']}: {paragraphs[k][-25:]!r} / {paragraphs[k + 1][:25]!r}")
+                paragraphs[k] = paragraphs[k] + " " + paragraphs.pop(k + 1)
+            else:
+                k += 1
+        for k, p in enumerate(paragraphs):
+            lines = p.split("\n")
+            m = 0
+            while m < len(lines) - 1:
+                if CITATION_END.search(lines[m]) and re.match(r"\(\d+\)", lines[m + 1]):
+                    joined.append(f"{a['article']}: {lines[m][-25:]!r} / {lines[m + 1][:25]!r}")
+                    lines[m] = lines[m] + " " + lines.pop(m + 1)
+                else:
+                    m += 1
+            paragraphs[k] = "\n".join(lines)
+    return joined
+
+
+_CORPUS_WORDS: list = []
+
+
+def corpus_words() -> collections.Counter:
+    """Every word of the other acts in corpus/ (their texts are dehyphenated), counted as zdk_health.inline_words
+    counts the issue's: lower case, outer punctuation stripped, and under '#' each part of a hyphenated word. A
+    hyphenated word whose joined form those acts print more often is left out as a whole word (a division left in
+    another text). As the Kanton 10 health recipe reads 11/05 (MH-231): the pages alone settle few of the divisions."""
+    if _CORPUS_WORDS:
+        return _CORPUS_WORDS[0]
+    tokens = collections.Counter()
+    for path in sorted((ROOT / "corpus").glob("*/*/articles.jsonl")):
+        if path.parent.parent.name == JURISDICTION and path.parent.name in ACTS:
+            continue
+        for line in path.read_text(encoding="utf8").splitlines():
+            for paragraph in json.loads(line)["paragraphs"]:
+                for token in paragraph.split():
+                    tokens[token.strip(zdk_health.PUNCTUATION).lower()] += 1
+    words = collections.Counter()
+    for token, n in tokens.items():
+        if "-" not in token.strip("-") or tokens[token.replace("-", "")] <= n:
+            words[token] += n
+        for part in token.split("-"):
+            words["#" + part] += n
+    _CORPUS_WORDS.append(words)
+    return words
+
+
+def combined_words(words: collections.Counter, hyphens: list[tuple[str, str]]) -> collections.Counter:
+    """The issue's words and the corpus's; where the issue itself prints one form of a word divided at a line end
+    inside a line and not the other ('radnopravni', čl. 39 and 63, where other acts print 'radno-pravni' too), the
+    corpus's count of the other form is left out: the act's own spelling decides."""
+    combined = words + corpus_words()
+    for a, b in hyphens:
+        hyphenated = f"{a}-{b}".strip(zdk_health.PUNCTUATION).lower()
+        joined = (a + b).strip(zdk_health.PUNCTUATION).lower()
+        if words[joined] and not words[hyphenated]:
+            combined[hyphenated] = 0
+        elif words[hyphenated] and not words[joined]:
+            combined[joined] = 0
+    return combined
+
+
+def cut(lines: list[str], act: dict) -> list[str]:
+    starts = [i for i in range(1, len(lines)) if lines[i] == act["start"] and lines[i - 1] == "ZAKON"]
+    if len(starts) != 1:
+        raise SystemExit(f"{act['title']}: {len(starts)} starts")
+    start = starts[0] - 1
+    end = next(i for i in range(start, len(lines)) if lines[i].startswith(act["signature"]))
+    block = end - 2   # the signature block, joined into one line by the layout step, and 'SKUPŠTINA'
+    if lines[block] != "Bosna i Hercegovina Federacija Bosne i Hercegovine Hercegbosanska županija" or (
+            lines[end - 1] != "SKUPŠTINA"):
+        raise SystemExit(f"{act['title']}: no signature block above {act['signature']!r}: {lines[block:end]}")
+    return lines[start:block]
+
+
+def act_articles(raw: bytes, act: dict, dump: bool) -> tuple[list[dict], dict]:
+    lines, hyphens, words, titles = lines_of(raw)
+    lines = cut(lines, act)
+    lines, dropped, joined = usk.rejoin(lines, hyphens, act["continues"], act["breaks"])
+    lines, divisions, compounds = zdk_health.dehyphenate(lines, hyphens, combined_words(words, hyphens), act)
+    decided = {"divisions": divisions, "compounds": compounds}
+    if dump:
+        print("\n".join(lines))
+    articles = usk.unmask(split_articles(usk.mask(lines)))
+    numbers = [int(a["article"][4:]) for a in articles if re.fullmatch(r"čl\. \d+", a["article"])]
+    runs = [run for run in titles if [n for n, _ in run] == numbers]
+    if len(runs) != 1:
+        raise SystemExit(f"{act['title']}: {len(runs)} runs of bold titles match the articles")
+    headings = set_headings(articles, runs[0], act)
+    joined += rejoin_citations(articles)
+    first = next(i for i, line in enumerate(lines) if line.startswith(("DIO ", "POGLAVLJE", "Članak")))
+    # check_words reads 'Član N.' and from the first such line on, so a dummy one goes before the first chapter title
+    zdk.check_words(["Član 0."] + [re.sub(r"^Članak\b", "Član", line) for line in lines[first:]], articles, act)
+    problems = check_sequence(articles)
+    if problems:
+        print(f"{act['title']}: sequence: {problems[:8]}", file=sys.stderr)
+    return articles, {"joined": joined, "hyphens": decided, "headings": headings, "dropped": dropped}
+
+
+def build(slug: str, offline: bool, dump: bool) -> int:
+    act = ACTS[slug]
+    folder = ROOT / "corpus" / JURISDICTION / slug
+    articles, report = act_articles(fetch(folder, offline), act, dump)
+    print(f"{slug}: {count_articles(articles)} articles; joined {len(report['joined'])}; "
+          f"headings {len(report['headings'])}", file=sys.stderr)
+    if dump:
+        return 0
+    write(slug, act, articles, report)
+    return 0
+
+
+def write(slug: str, act: dict, articles: list[dict], report: dict) -> None:
+    folder = ROOT / "corpus" / JURISDICTION / slug
+    meta = {
+        "title": act["title"],
+        "jurisdiction": JURISDICTION,
+        "rank": "law",
+        "gazette": f"{GAZETTE_NAME} {ISSUE['number']}",
+        "published": {"issue": ISSUE["number"], "date": ISSUE["date"], "source": f"{ARCHIVE} ({ISSUE['dated_by']})"},
+        "source_urls": [ISSUE["url"]],
+        "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "consolidated": True,
+        "consolidation": {"status": "as_published", "by": "Assembly of Hercegbosanska županija (as published)",
+                          "by_bs": "Skupština Hercegbosanske županije (objavljeni tekst)"},
+        "articles": count_articles(articles),
+        "notes": NOTES.get(slug, []) + [
+            f"Text as extracted (scripts/corpus/hbz_internal_affairs.py) from the whole issue {ISSUE['number']} in the "
+            f"Government's gazette archive, pp. {act['pages']} (item {act['item']}).",
+            f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])}): "
+            + "; ".join(report["joined"]) + ".",
+        ] + ([f"Hyphens at line ends: " + "; ".join(f"{k}: {', '.join(v)}" for k, v in report["hyphens"].items() if v) + "."]
+             if any(report["hyphens"].values()) else [])
+          + ([f"Article titles printed without parentheses in bold and read by the layout step onto the text after them, "
+              f"moved to the heading by the bold face: " + ", ".join(report["headings"]) + "."]
+             if report["headings"] else []),
+    }
+    folder.mkdir(parents=True, exist_ok=True)
+    with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
+        for a in articles:
+            f.write(json.dumps(a, ensure_ascii=False) + "\n")
+    old = folder / "meta.json"
+    if old.exists():
+        previous = json.loads(old.read_text(encoding="utf8"))
+        for key in ("norms_partial", "validity"):
+            if key in previous and key not in meta:
+                meta[key] = previous[key]
+    old.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+
+
+NOTES: dict[str, list[str]] = {}
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--offline", action="store_true")
+    parser.add_argument("--only", choices=sorted(ACTS))
+    parser.add_argument("--dump", action="store_true")
+    args = parser.parse_args()
+    for slug in ([args.only] if args.only else ACTS):
+        build(slug, args.offline, args.dump)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
