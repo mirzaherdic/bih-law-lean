@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o prostornom uređenju",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+  "source_urls": [
+    "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1330_izmjene-i-dopune-zakona-o-prostornom-uredjenju-23-25.pdf"
+  ],
+  "fetched_at": "2026-12-21T01:37:25Z",
+  "consolidated": false,
+  "articles": 91,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Županija Zapadnohercegovačka adopted it on 22. 3. 2024 (14th session) and published it in 7/24 (pages 298–318, item 267, Broj: 01-02-1-XIV-342/24; masthead 'STRANICA 298 - BROJ 7 … PETAK 22. OŽUJKA 2024.'); the Zakon o izmjenama i dopunama 23/25 (item 663, Broj: 01-02-1-XXIII-1229/25, masthead 'STRANICA 1966 - BROJ 23 UTORAK 21. LISTOPADA 2025.') was applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-prostornom-uredjenju.json, each inserted text checked against the amending law's text layer (quotation marks and whitespace aside).",
+    "Source: the gazette pages as the canton's inspection administration (Uprava za inspekcijske poslove Županije Zapadnohercegovačke, uip-zzh.com, page 'Legislativa') posts them. The gazette's own archive (skupstina-zzh.ba, NarodneNovineApp) needs a subscriber's login. The 7/24 file is a 'Microsoft: Print To PDF' copy of the scanned pages traced to filled paths, with no text layer and no font (the same trace as the education laws of MH-211): read glyph by glyph (scripts/corpus/zzh_reader.py) with each shape labelled once (scripts/corpus/outline_glyphs/zzh-narodne-novine-7-24.json, tied to the files' SHA-256). Every word of the reading not in the corpus's vocabulary, and every pair of words the corpus joins (or word it splits), was checked on renderings of the page; the reader's fixes are listed in the recipe (FIXES). The amending law of 23/25 is read from its text layer (pdf_text.py).",
+    "Printed as published (each read on the page): 'arhitektonskourbanističkog' (čl. 30 st. (1) item c), beside 'arhitektonsko-urbanističkog' in st. (2)); 'urbanističko - arhitektonskih' with spaces (čl. 55 st. (1) item j)); čl. 7 st. (2) lists items a) to r) with 'q)'; chapter IX is titled 'POGLAVLJE IX. NADZOR' on one line. Read over (FIXES): a stray mark inside 'osigu¬ravaju' (čl. 5 st. (1)); the heading of čl. 24 dividing 'j' / 'edinicu' at a line end without a hyphen; item o) of čl. 7 st. (2) wrapping before its dash.",
+    "23/25 (Zakon o izmjenama i dopunama Zakona o prostornom uređenju): čl. 1 replaces čl. 32 (plan parcelacije; 11 paragraphs become 13); čl. 2 inserts čl. 48a; čl. 3 replaces čl. 50 (st. (3) item b): '5 hektara' → '25 hektara', twice); čl. 4 adds 'izuzev za građevine prometa' after 'parcelama,' in čl. 51 st. (2) item a) (after the comma, as the amending law says); čl. 5 adds 'i plana parcelacije' after 'uređenja' in čl. 78 st. (2) and (3) item a); čl. 6 and 7 replace čl. 86 and 88 (their headings kept); čl. 8 is its own entry into force. The new čl. 86 and 88 count 'u roku od tri godine od dana stupanja na snagu ovog Zakona', 'ovog Zakona' being, read in the text, the Zakon o prostornom uređenju 7/24.",
+    "Čl. 89 ends the earlier Zakon o prostornom uređenju ('Narodne novine Županije Zapadnohercegovačke', broj 4/99, 15/01, 10/03 i 18/11; not ingested). Amendment check as for the Zakon o građenju: the inspection administration lists '7/24 i 23/25', 23/25 cites '7/24' alone, and the Assembly's session pages (2. 12. 2024 to 16. 12. 2026) show no other amending law; the gazette's own lists need a login and were not read.",
+    "Text as read (scripts/corpus/zzh_spatial.py): the running header dropped; the enacting clause above the title and the signature after the last article left out; printed lines joined into paragraphs and list items; 3 closing quotation marks '”' read where the reader gives '„' (one shape; the issue prints both '„…“' and '“…”', and a mark right after a word closes a quotation).",
+    "Hyphens at line ends: kept as the hyphen of a compound (3): kulturno-povijesnih, kulturno-povijesnim, prostorno-informacijskog. A hyphen is kept where the acts print the compound with its hyphen inside a line, dropped where they print the joined word inside a line; the others are listed in the recipe.",
+    "Edits applied: 23/25 čl. 1: replace_article čl. 32; 23/25 čl. 2: insert_article čl. 48a; 23/25 čl. 3: replace_article čl. 50; 23/25 čl. 4: replace čl. 51; 23/25 čl. 5 st. 1: replace čl. 78; 23/25 čl. 5 st. 2: replace čl. 78; 23/25 čl. 6: replace_article čl. 86; 23/25 čl. 7: replace_article čl. 88."
+  ],
+  "published": {
+    "issue": "7/24",
+    "date": "2024-03-22",
+    "source": "the masthead of the issue's pages ('STRANICA 298 - BROJ 7 … PETAK 22. OŽUJKA 2024.')"
+  }
+}

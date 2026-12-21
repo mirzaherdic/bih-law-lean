@@ -1,0 +1,182 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "23/25 čl. 1",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "expect": "(1) Građenju nove građevine",
+  "text": "(1) Građenju nove građevine, rekonstrukciji, dogradnji, nadogradnji i sanaciji postojeće građevine, može se pristupiti samo na temelju pravomoćne građevne dozvole, izuzev radova redovnog održavanja i sanacije oštećene građevine koji se mogu smatrati radovima tekućeg održavanja i slučajevima iz članka 44. ovog Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 2 st. 1",
+  "article": "čl. 44",
+  "paragraph": 1,
+  "old": "r) ostala infrastruktura u funkciji primarne poljoprivredne proizvodnje.",
+  "new": "r) ostala infrastruktura u funkciji primarne poljoprivredne proizvodnje.\ns) za AC ili AC/DC punionice montažno-demontažnog tipa za maksimalno dva električna vozila.",
+  "note": "'iza točke r) dodaje se nova točka s)': item r) keeps its full stop as printed"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 2 st. 2",
+  "article": "čl. 44",
+  "after": 8,
+  "text": "(9) Za postavljanje fotonaponskih elektrana čija površina ne prelazi površinu krova građevine koja ima uporabnu dozvolu, nisu potrebne lokacijska dozvola, građevna dozvola kao ni uporabna dozvola."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 2 st. 2",
+  "article": "čl. 44",
+  "after": 9,
+  "text": "(10) U građenju građevina i izvođenju radova iz stavka (9) ovog članka investitor i izvođač dužni su pridržavati se svih propisa, pravila struke, te osobito odredbi ovog Zakona koje se odnose na ispunjenost svih temeljnih zahtjeva za građenje fotonaponskih elektrana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 2 st. 2",
+  "article": "čl. 44",
+  "after": 10,
+  "text": "(11) Investitor je dužan nadležnom tijelu uprave koje je izdalo uporabnu dozvolu za građevinu na kojoj će se postavljati fotonaponska elektrana priložiti ovjerenu izjavu o pridržavanju svih propisa i pravila struke, odredbi Zakona o ispunjenosti svih temeljnih zahtjeva za građenje fotonaponskih elektrana i o preuzimanju odgovornosti za izgradnju i održavanje istih."
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 3",
+  "article": "čl. 47",
+  "expect": "(1) Ministarstvo izdaje",
+  "paragraphs": [
+   "(1) Ministarstvo izdaje građevnu dozvolu za sljedeće građevine\na) GRAĐEVINE PROMETA I VEZA:\n1) regionalnu cestu (gornji i donji stroj) s pripadajućim objektima (mostovi, vijadukti, tuneli, galerije, odvodnja i sl.), rekonstrukciju cestovnih objekata i raskrižja na magistralnoj cesti (obuhvat rekonstrukcije duljine do 500 metara),\n2) željezničku prugu od značaja za Županiju (gornji i donji stroj) s pripadajućim objektima (mostovi, vijadukti, tuneli, pogonska mreža, signalni uređaji, odvodnja i sl.), osim kolodvora i pružnih postrojenja na kolodvorima i industrijskih kolosijeka,\n3) športski i poljoprivredni aerodrom,\n4) građevinu međumjesnih telekomunikacijskih kapaciteta i objekte radija i televizije.\nb) ENERGETSKE GRAĐEVINE:\n1) elektranu instalirane ukupne snage od 5 do 50 MW,\n2) dalekovod od 35 do 220 kV s trafostanicama i rasklopnim postrojenjima na tom dalekovodu,\n3) regionalni cjevovod za transport plina, nafte i naftnih derivata, magistralni naftovod i plinovod, s pripadajućim uređajima i postrojenjima\n4) vjetroparkovi do 4 vjetroturbine,\n5) podzemno skladište prirodnog plina kapaciteta do 50.000 tona,\n6) skladište ukapljenog naftnog plina koje je samostalni objekt kapaciteta ispod 10.000 tona.\nc) VODOPRIVREDNE GRAĐEVINE:\n1) regulacijsku i zaštitnu vodnu građevinu na vodama II (drugog) reda,\n2) brana s akumulacijom ili retencijskim prostorom sa pripadajućim građevinama koje zadovoljavaju kriterije malih brana,\n3) vodna građevina za zaštitu voda kapaciteta od 30.000 do 100.000 ekvivalentnih stanovnika,\n4) građevina od značajnijeg utjecaja na širi prostor površine sliva ispod 80 km2,\n5) zaštitni i regulacijski objekti kojima se vrši utjecaj na područje druge županije bez obzira na veličinu i kapacitet.\nd) SPORTSKE GRAĐEVINE:\n1) sportski i rekreacijski centri površine od 5 do 10 ha,\n2) igralište za golf s pratećim sadržajima površine 5 do 10 ha,\n3) sportski objekti županijskog značaja koje kao takve proglasi Vlada Županije.\ne) OSTALE GRAĐEVINE:\n1) objekti obrazovanja, kulture i zdravstva županijskog značaja, koje kao takve proglasi Vlada Županije,\n2) toplinsko-lječilišni kompleksi površine 5 do 10 ha.",
+   "(2) Ministarstvo izdaje građevnu dozvolu i za privremene građevine i pripremne radove za potrebe gradilišta, za koje je propisano izdavanje građevne dozvole prema članku 54. ovog Zakona, ukoliko se radi o gradilištu građevine za koju građevnu dozvolu izdaje Ministarstvo kao i za privremene građevine iz članka 55. ovog Zakona.",
+   "(3) Federalno ministarstvo prostornog uređenja izdaje građevnu dozvolu za građevine i zahvate određene posebnim propisom."
+  ],
+  "note": "the new article keeps the heading '(Nadležnost Ministarstva)'; it changes st. (1) (no colon after 'građevine', item a) 1) extended, item b) 1) '30 MW' → '50 MW'); st. (2) and (3) as before"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 4",
+  "article": "čl. 56",
+  "after": 6,
+  "text": "(7) Investitor je dužan podnijeti zahtjev za izmjenu i/ili dopunu građevne dozvole ako tijekom građenja namjerava na građevini učiniti izmjene kojima se odstupa od rješenja danog glavnim (izvedbenim) projektom na osnovu kojeg je izdana građevna dozvola."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 4",
+  "article": "čl. 56",
+  "after": 7,
+  "text": "(8) U slučaju iz stavka (7) ovoga članka izmjena i/ili dopuna građevne dozvole vrši se na osnovu izmijenjene i/ili dopunjene lokacijske dozvole."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 4",
+  "article": "čl. 56",
+  "after": 8,
+  "text": "(9) Na postupke izmjene i/ili dopune građevne dozvole iz stavka (7) ovog članka na odgovarajući se način primjenjuju odredbe ovog Zakona koje se odnose na izdavanje građevne dozvole."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 4",
+  "article": "čl. 56",
+  "after": 9,
+  "text": "(10) Zahtjevu za izmjenu i/ili dopunu građevne dozvole iz stavka (7) ovog članka prilaže se samo dokumentacija relevantna za namjeravanu izmjenu."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 5 st. 1",
+  "article": "čl. 65",
+  "paragraph": 5,
+  "old": "kao člana povjerenstva.",
+  "new": "kao člana povjerenstva ukoliko prema odredbama posebnih zakona trebaju sudjelovati u radu povjerenstva.",
+  "note": "'iza riječi „člana povjerenstva” dodaju se riječi “ukoliko … povjerenstva.“': the full stop closes the paragraph"
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 5 st. 2",
+  "article": "čl. 65",
+  "paragraph": 7,
+  "old": "koji",
+  "new": "ukoliko",
+  "word": true
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 6",
+  "article": "čl. 81",
+  "after": 2,
+  "text": "(3) Inspektor može narediti hitne mjere osiguranja do izvršenja naloga iz stavka (1) i (2) ovog članka kada je to potrebno."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 7 st. 1",
+  "article": "čl. 82",
+  "paragraph": 1,
+  "old": "odnosno koja ne ispunjava posebne uvjete propisane ovim Zakonom.",
+  "new": "odnosno koja ne ispunjava posebne uvjete propisane ovim Zakonom.\nh) se građevina gradi, odnosno rekonstruira ili je izgrađena bez ishođene građevne dozvole, te odrediti primjeren rok za ishođenje građevne dozvole,\ni) se građevina uklanja bez ishođene dozvole za uklanjanje građevine.",
+  "note": "'iza točke g) dodaju se nove točke h) i i)': item g) keeps its full stop as printed"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 7 st. 2",
+  "article": "čl. 82",
+  "after": 3,
+  "text": "(4) Rješenjem o obustavi građenja investitor se ujedno upozorava da će se narediti uklanjanje građevine ili njezinog dijela, koji se izgradi za vrijeme dok je na snazi obustava daljnjeg građenja."
+ },
+ {
+  "op": "replace",
+  "by": "23/25 čl. 8",
+  "article": "čl. 83",
+  "paragraph": 1,
+  "old": "ugroženi životi ljudi ili okoliš.",
+  "new": "ugroženi životi ljudi ili okoliš.\nd) ako se nakon obustave građenja nastavi s gradnjom, odnosno izvođenjem pojedinih radova, za dio građevine dok je na snazi obustava daljnjeg građenja,\ne) inspektor može kada je to potrebno narediti i hitne mjere osiguranja do izvršenja naloga u slučajevima iz točaka a), b), c) i d) ovog stavka.",
+  "note": "'iza točke c) dodaju se nove točke d) i e)': item c) keeps its full stop as printed"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "23/25 čl. 9 st. 1",
+  "article": "čl. 86",
+  "paragraph": 1,
+  "expect": "(1) Inspektor, izuzetno",
+  "text": "(1) Inspektor, izuzetno može usmeno narediti izvršenje mjera iz članka 82. stavak (1) i članka 83. stavak (1) i (2) ovoga Zakona radi otklanjanja neposredne opasnosti za život i zdravlje ljudi te za imovinu, te naređene mjere unijeti u zapisnik."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "23/25 čl. 9 st. 2",
+  "article": "čl. 86",
+  "after": 7,
+  "text": "(8) Žalba iz stavaka (6) i (7) ovog članka ne odgađa izvršenje rješenja."
+ },
+ {
+  "op": "insert_article",
+  "by": "23/25 čl. 10",
+  "after": "čl. 93",
+  "article": {
+   "article": "čl. 93a",
+   "heading": "(Prekršaji za nepoštivanje naloga inspektora)",
+   "paragraphs": [
+    "(1) Novčanom kaznom od 500,00 KM do 5.000,00 KM kaznit će se za prekršaj pravna osoba ako ne postupi po nalogu inspektora iz članaka 81.,82.,83.,84. i 85.ovog Zakona.",
+    "(2) Za radnje iz stavka (1) ovog članka kaznit će se za prekršaj i odgovorna osoba u pravnoj osobi novčanom kaznom od 300,00 KM do 1.500,00 KM.",
+    "(3) Za radnje iz stavka (1) ovog članka kaznit će se za prekršaj fizička osoba novčanom kaznom od 300,00 KM do 1.500,00 KM."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 11",
+  "article": "čl. 94",
+  "expect": "Ako je upravni postupak",
+  "paragraphs": [
+   "Ako je upravni postupak pokrenut pred nadležnim tijelom do dana stupanja na snagu ovog Zakona, postupak će se završit prema odredbama Zakona koji je bio na snazi u vrijeme pokretanja postupka."
+  ],
+  "note": "the new article keeps the heading '(Nastavak upravnog postupka)'"
+ },
+ {
+  "op": "replace_article",
+  "by": "23/25 čl. 12",
+  "article": "čl. 97",
+  "expect": "(1) Legalizacija",
+  "paragraphs": [
+   "(1) Legalizacija građevina za koje građevnu dozvolu izdaje Ministarstvo koje su bespravno izgrađene u roku od tri godine od dana stupanja na snagu ovog Zakona i koje ne posjeduju sve dozvole propisane za građenje i korištenje građevine provest će se sukladno odredbama Odluke koju će donijeti Skupština Županije Zapadnohercegovačke.",
+   "(2) Legalizacija građevina za koje građevnu dozvolu izdaje gradsko odnosno općinsko tijelo uprave nadležno za poslove građenja, koje su bespravno izgrađene u roku od tri godine od dana stupanja na snagu ovog Zakona i koje ne posjeduju sve dozvole propisane za građenje i korištenje građevine provest će se sukladno odredbama Odluke koju će donijeti gradsko odnosno općinsko vijeće.",
+   "(3) Do donošenja propisa o legalizaciji iz stavka (1) i (2) ovog članka nadležno tijelo uprave će za objekte, koji su izgrađeni u posebnim okolnostima, u roku od tri godine od dana stupanja na snagu ovog Zakona i bez građevne dozvole, na zahtjev investitora, ukoliko se ti objekti mogu uklopiti u dokumente prostornog uređenja, odnosno usuglasiti s odredbama ovog Zakona, Zakona o prostornom uređenju, podzakonskim propisima, te odredbama posebnih zakona kojima je predviđeno izdavanje posebnih suglasnosti, uvjeta, potvrda ili mišljenja, na temelju prethodno izdane lokacijske dozvole o zadržavanju objekta u prostoru izdati građevnu, odnosno uporabnu dozvolu.",
+   "(4) Za izdavanje građevne i uporabne dozvole za objekte iz stavka (3) ovog članka na odgovarajući način se primjenjuju odredbe ovog Zakona."
+  ],
+  "note": "the new article keeps the heading '(Legalizacija)'"
+ }
+]
