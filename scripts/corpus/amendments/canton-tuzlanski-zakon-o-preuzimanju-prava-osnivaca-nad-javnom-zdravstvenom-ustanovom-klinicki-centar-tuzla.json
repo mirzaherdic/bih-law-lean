@@ -1,0 +1,194 @@
+[
+ {
+  "op": "replace_article",
+  "by": "1/98 čl. 1",
+  "article": "čl. 6",
+  "expect": "Djelatnost Kliničkog centra je:",
+  "paragraphs": [
+   "Djelatnost Kliničkog centra je:\nDjelatnost bolnica.\nOvaj razred obuhvata:\n- djelatnost hospitalizacije:\n- medicinsku njegu i hirurške tehničke djelatnosti, kao što su dijagnostika, liječenje, operacije, analize, hitne intervencije,\n- djelatnost zbrinjavanja (smještaj, obroke...);\nDjelatnost medicinske prakse.\nOvaj razred obuhvata:\n- medicinsko savjetovanje i liječenje u području specijalističke medicine koju obavljaju ljekari, specijalisti i hirurzi;\nOstala zdravstvena zaštita ljudi.\nOvaj razred obuhvata:\n- djelatnost zdravstvene zaštite ljudi koju ne obavljaju bolnice, ljekari, već drugi medicinski praktičari, legalno priznati za obradu pacijenata.\n- učešće u višem ili visokom obrazovanju,\n- učešće u višem obrazovanju koje ne vodi univerzitetskom ili odgovarajućem obrazovanju,\n- učešće u višem i visokom obrazovanju koje vodi univerzitetskom ili odgovarajućem obrazovanju,\n- učešće u obrazovanju odraslih osoba itd.,\n- učešće u obrazovanju koje nije definisano stepenima obrazovanja.\nDjelatnosti, kojima Klinički centar učestvuje u višem i visokom obrazovanju, vršit će se u skladu sa Zakonom o Univerzitetu, Zakonom o naučnoistraživačkoj djelatnosti i drugima propisima iz oblasti obrazovanja i nauke.\nIstraživanje i eksperimentalni razvoj u prirodnim naukama (medicina, biologija)\n- Istraživanje i eksperimentalni razvoj u prirodnim naukama (medicina, biologija).\nTehničko ispitivanje i analiza.\nOvaj razred obuhvata:\n- mjerenje u vezi sa čistoćom vode ili vazduha, mjerenje radioaktivnosti i sl.\n- analiza mogućih zagađivača kao što su dim ili otpadne vode,\n- ispitivanje higijene hrane.\nIzdavanje časopisa i periodičnih publikacija izdavanje knjiga.\nOvaj razred obuhvata:\n- izdavanje knjiga, brošura, prospekata i sl. publikacija,\nProizvodnja osnovnih farmaceutskih sirovina.\nOvaj razred obuhvata:\n- proizvodnju, istraživanje i usavršavanje medicinskih aktivnih supstanci koje se koriste u proizvodnji farmaceutskih preparata zbog njihovih farmakoloških svojstava\n- preradu krvi.\nNabavka farmaceutskih proizvoda za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla.\nOvaj razred obuhvata:\n- nabavku medicinskih instrumenata i opreme za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla,\n- nabavku ortopedskih pomagala za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla,\n- nabavku medicinskih preparata za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla.\nApoteke, izdavanje i spravljanje lijekova po recepturi.\nProizvodnja gasova za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla.\n- Proizvodnja tečnog i komprimovanog zraka za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla.\nKantine (menze).\nOvaj razred obuhvata:\n- prodaju hrane i pića, obično po nižim cijenama, grupama osoba koje su najčešće vezane profesionalno za rad u Javnoj zdravstvenoj ustanovi Univerzitetski Klinički centar Tuzla (menze, radnički restorani itd.).\nPrijevoz putnika u drumskom saobraćaju.\nOvaj razred obuhvata:\n- prijevoz u drumskom saobraćaju osoba zaposlenih u Javnoj zdravstvenoj ustanovi Univerzitetski Klinički centar Tuzla za potrebe Javne zdravstvene ustanove Univerzitetski Klinički centar Tuzla."
+  ],
+  "note": "1/98 čl. 1 replaces čl. 6. Its list of classes (each a title line, 'Ovaj razred obuhvata:' and dash items) is one paragraph, as in 9/97; the title 'Istraživanje i eksperimentalni razvoj u prirodnim naukama (medicina, biologija)', broken at the column edge, is one line. Words divided at a line end ('specijalisti-čke', 'zdrav-stvene') are joined."
+ },
+ {
+  "op": "insert_article",
+  "by": "1/98 čl. 2",
+  "after": "čl. 25",
+  "article": {
+   "article": "čl. 25a",
+   "paragraphs": [
+    "Ministarstvo zdravstva Kantona će u roku od 30 ( trideset ) dana od dana stupanja na snagu ovog Zakona donijeti Uputstvo o primjeni odredaba ovog Zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/02 čl. 1",
+  "article": "čl. 3",
+  "after": 1,
+  "text": "Klinički centar se sastoji od organizacionih jedinica, koje imaju određena ovlaštenja u pravnom prometu i poseban obračun rezultata poslovanja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/02 čl. 1",
+  "article": "čl. 3",
+  "after": 2,
+  "text": "Organizacione jedinice iz stava 2. nemaju svojstvo pravnog lica."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/02 čl. 1",
+  "article": "čl. 3",
+  "after": 3,
+  "text": "Statutom Kliničkog centra utvrđuju se naziv, djelatnost i ovlaštenja organizacionih jedinica u pravnom prometu, način obračuna rezultata poslovanja i druga pitanja od značaja za njihov rad i poslovanje."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/02 čl. 2",
+  "article": "čl. 4",
+  "expect": "Klinički centar ima pečat kružnog oblika prečnika 50 mm",
+  "paragraphs": [
+   "Klinički centar ima pečat kružnog oblika prečnika 30 mm sa slijedećim tekstom ispisanim latinicom u koncentričnom krugu:\nJavna zdravstvena ustanova Univerzitetski klinički centar.\nTuzla (u sredini).",
+   "Organizacione jedinice imaju pečat kružnog oblika prečnika 30 mm koji, u koncentričnim krugovima, sadrži puni naziv Kliničkog centra i naziv organizacione jedinice, kao i sjedište (u sredini).",
+   "Pored pečata iz stavaka 1. i 2. ovog člana, Klinički centar i organizacione jedinice imaju i pečate istog sadržaja prečnika 20 mm."
+  ],
+  "note": "The two lines of the seal's text are lines of st. 1, as 'stavaka 1. i 2.' of the third paragraph counts them."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 3",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "\n- učešće u višem ili visokom obrazovanju,\n- učešće u višem obrazovanju koje ne vodi univerzitetskom ili odgovarajućem obrazovanju,\n- učešće u višem i visokom obrazovanju koje vodi univerzitetskom ili odgovarajućem obrazovanju,\n- učešće u obrazovanju odraslih osoba itd.,\n- učešće u obrazovanju koje nije definisano stepenima obrazovanja.",
+  "new": "\nOvaj razred takođe obuhvata i:\n- djelatnost medicinskih laboratorija;\n- djelatnost prikupljanja i čuvanja krvi, sperme, organa za transplataciju;\n- ambulantni prijevoz pacijenata",
+  "note": "6/02 čl. 3: in the class 'Ostala zdravstvena zaštita ljudi' the indents 2 to 6 (the five on participation in education) are deleted and the text 'Ovaj razred takođe obuhvata i: …' is added; it is put after the class's remaining indent 1, before the sentence 'Djelatnosti, kojima Klinički centar učestvuje u višem i visokom obrazovanju, …', which 6/02 neither deletes nor moves (a reading: 6/02 says only 'dodaje se tekst')."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 3",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "- ambulantni prijevoz pacijenata\n",
+  "new": "- ambulantni prijevoz pacijenata\nObrazovanje Ovaj odjeljak obuhvata:\n- učešće u srednjem, višem i visokom obrazovanju,\n- učešće u obrazovanju odraslih lica i ostalo obrazovanje na drugom mjestu ne pomenuto\n",
+  "note": "6/02 čl. 3: the section 'Obrazovanje' is added 'iza razreda Ostala zdravstvena zaštita ljudi': after the class's items, before the sentence on participation in higher education that 1/98 printed after them (a reading). 'Obrazovanje Ovaj odjeljak obuhvata:' is one line as the issue's text layer reads it."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/02 čl. 4",
+  "article": "čl. 10",
+  "expect": "Imovinu Kliničkog centra čine pokretne i nepokretne stvari nad",
+  "paragraphs": [
+   "Imovinu Kliničkog centra čine pokretne i nepokretne stvari, prava i novac.",
+   "Imovina iz prethodnog stava je državna svojina, odnosno svojina osnivača.",
+   "Prodaju i davanje u zakup kapaciteta ili dijela kapaciteta Kliničkog centra, kao i zasnivanje prava zaloga na pokretnim, nepokretnim stvarima i pravima, vrši osnivač."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/02 čl. 5",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "paragraphs": [
+    "Sredstva za rad Kliničkog centra osiguravaju se:\n- ugovorima sa kantonalnim zavodima zdravstvenog osiguranja;\n- ugovorima sa Federalnim zavodom zdravstvenog osiguranja i reosiguranja;\n- ugovorima sa Ministarstvom zdravstva Federacije i kantonalnim ministarstvima zdravstva;\n- iz sredstava budžeta Federacije i Kantona;\n- ugovorima po osnovu dobrovoljnog osiguranja;\n- iz sredstava osnivača saglasno aktu o osnivanju;\n- iz ličnog učešća korisnika zdravstvene zaštite;\n- drugih izvora u skladu sa Zakonom."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 6",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "- donosi pravila Kliničkog centra;",
+  "new": "- donosi Statut Kliničkog centra;",
+  "note": "6/02 čl. 6 replaces the word 'Pravila' after 'donosi' in indent 1, which 9/97 prints in lower case ('pravila')."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 6",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "- imenuje i razrješava direktora Kliničkog centra uz saglasnost ministra zdravstva;",
+  "new": "- imenuje i razrješava direktora i vršioca dužnosti direktora Kliničkog centra",
+  "note": "Indent 7 as 6/02 prints it, without a closing semicolon."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 6",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "- daje osnivaču i direktoru prijedloge i mišljenja o pojedinim pitanjima;",
+  "new": "- imenuje i razrješava rukovodioce - direktore organizacionih jedinica koje imaju određena ovlaštenja u pravnom prometu\n- daje osnivaču i direktoru prijedloge i mišljenja o pojedinim pitanjima;",
+  "note": "The new indent 8 (as printed, without a closing semicolon); the former indent 8 becomes indent 9."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 6",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "\n- donosi odluke u drugom stepenu u predmetima kojima se odlučuje o pravima radnika iz radnog odnosa;",
+  "new": "",
+  "note": "'Dosadašnja alineja 8. postaje alineja 9. Alineja 9. briše se.': read as deleting the former indent 9 (second-instance decisions on workers' rights), since the clause before has just given its number to the former indent 8, which is kept; the former indent 10 ('obavlja i druge pravilima propisane poslove.') stays."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 7",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "- predlaže Upravnom odboru unutrašnju organizaciju i sistematizaciju poslova i osnova plana rada i razvoja,",
+  "new": "- predlaže Upravnom odboru unutrašnju organizaciju i sistematizaciju poslova i osnova plana rada i razvoja,\n- predlaže Upravnom odboru ostale opće akte koje usvaja Upravni odbor;\n- predlaže Upravnom odboru plan rada i podnosi izvještaj o izvršenju plana rada."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/02 čl. 8",
+  "article": "čl. 19",
+  "expect": "Organ kontrole poslovanja",
+  "paragraphs": [
+   "Savjetodavni organ direktora je Stručno vijeće Kliničkog centra.",
+   "Stručno vijeće imenuje direktor i čine ga direktori organizacionih jedinica.",
+   "U radu Stručnog vijeća mogu učestvovati i zdravstveni saradnici."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/02 čl. 9",
+  "article": "čl. 20",
+  "expect": "Nadzorni odbor:",
+  "paragraphs": [
+   "Stručno vijeće iz prethodnog člana:\n- raspravlja i odlučuje o pitanjima iz područja stručnog rada;\n- predlaže stručna rješenja u sklopu djelatnosti;\n- predlaže stručne osnove za program rada i razvoja zdravstvene ustanove;\n- daje direktoru stručna mišljenja i prijedloge u pogledu organizacije rada i uslova za razvoj zdravstvene djelatnosti;\n- brine o provođenju unutrašnjeg nadzora nad stručnim radom zaposlenika ustanove;\n- obavlja i druge poslove propisane Statutom;\n- utvrđuje prijedlog članova Upravnog odbora zdravstvene ustanove iz reda zaposlenih."
+  ],
+  "note": "'zdrav-stvene' (divided at a line end) joined."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/02 čl. 10",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "expect": "Osnovni opći akt",
+  "text": "Statut je osnovni opšti akt Kliničkog centra",
+  "note": "As 6/02 prints it, without a full stop."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 10",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "i Pravilima Kliničkog centra.",
+  "new": "i Statutom Kliničkog centra."
+ },
+ {
+  "op": "replace",
+  "by": "6/02 čl. 10",
+  "article": "čl. 22",
+  "paragraph": 3,
+  "old": "na Pravila Kliničkog centra.",
+  "new": "na Statut Kliničkog centra."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/02 čl. 10",
+  "article": "čl. 22",
+  "paragraph": 4,
+  "expect": "Pravila Kliničkog centra sadrže",
+  "text": "Statutom Kliničkog centra uređuje se:\n- organizacija Kliničkog centra;\n- utvrđivanje ovlaštenja organizacionih jedinica u pravnom prometu;\n- statusne promjene;\n- vrste i način donošenja planova i izvještaja;\n- način odlučivanja Upravnog odbora i direktora;\n- način na koji direktor donosi odluke u vezi sa poslovanjem Kliničkog centra;\n- druga prava i obaveze Upravnog odbora i direktora;\n- izbor, imenovanje i razrješenje drugih zaposlenika sa posebnim ovlaštenjima i odgovornostima;\n- organizacija i rad Stručnog vijeća;\n- odnos prema korisnicima usluga;\n- poslovna tajna;\n- vrste opštih akata koji se donose i način njegovog donošenja;\n- druga pitanja u vezi sa obavljanjem djelatnosti, radom i poslovanjem Kliničkog centra."
+ }
+]
