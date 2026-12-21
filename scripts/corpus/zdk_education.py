@@ -667,6 +667,11 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
         lines = [pattern.sub(word.replace("-", "", 1) if word.count("-") == 1 else word.rsplit("-", 1)[0]
                              + word.rsplit("-", 1)[1], line) for line in lines]
         joined.append(f"{word!r} read as one word")
+        # a line-end break of the same word was decided before the inline join: it is a division too
+        for kind in ("compound (printed inside a line)", "compound (listed)"):
+            if word in decided[kind]:
+                decided[kind].remove(word)
+                decided["divided (joined word inside a line)"].append(word)
     if pictures is not None:
         lines = split_markers(lines)
     articles = usk.unmask(split_articles(usk.mask(lines)))
@@ -775,7 +780,7 @@ def build(slug: str, offline: bool) -> int:
         ] + NOTES[slug] + [
             "Text as extracted (scripts/corpus/zdk_education.py): the issue's text layer; running headers and page "
             "numbers dropped; the enacting clause above the title and the signature after the last article are left "
-            "out." + (" Issue 3/18 draws č, Č, ž, Ž and đ in some fonts as 'ĉ', 'Ĉ', 'ţ', 'Ţ' and 'Ċ'; corrected."
+            "out." + (f" Issue {act['issue']} draws č, Č, ž, Ž and đ in some fonts as 'ĉ', 'Ĉ', 'ţ', 'Ţ' and 'Ċ'; corrected."
                       if act.get("translate") else ""),
             f"Lines rejoined where the layout step broke a paragraph at a column or page end: {len(report['joined'])}"
             + (" (the issue's text layer gives every printed line as a line of its own)" if len(report["joined"]) > 500
