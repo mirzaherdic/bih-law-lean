@@ -405,3 +405,71 @@ Quirks:
   rejoined by tk_education's rules. The text of articles.jsonl equals the issue's text word for word from 'I. Opće
   odredbe' to the end of čl. 29.
 - čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
+
+## Tuzlanski kanton: Službene novine TK 9/26 to 14/26, amendment check of the canton's acts (MH-741)
+
+Follow-up of MH-172, whose issues after 8/26 were unreadable while the Assembly's site answered with its ALTCHA
+'Security Check Required' page. Searched on 2026-12-21. No act found that amends, corrects, consolidates or annuls a
+Tuzlanski kanton act in `corpus/canton-tuzlanski/`, so no text or norm changed; every act's amendment-check note now
+says it was checked to 14/26 (recipes `tk_education.py` `recheck`, `tk_health.py`, `tk_internal_affairs.py`,
+`tk_spatial.py` `CHECK`, `tk_legalization.py`, rerun to write `meta.json`).
+
+Access on 2026-12-21: `https://skupstinatk.gov.ba/sluzbene-novine-tk` answered with the fetcher's user agent
+(`fetch_act.USER_AGENT`) and no proof-of-work page; it lists 1/26 to 14/26 for 2026. All fourteen files
+(`/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_<n>-2026.pdf`) downloaded; 15/26 to 18/26 return 404. The Wayback
+Machine's CDX index (`url=skupstinatk.gov.ba/Dokumenti/sl_novine/2026/*`) holds 1/26 to 8/26 only. The Government's page
+(`vladatk.gov.ba/sluzbene-novine-tk`) links the Assembly's page and its own copies of older issues (to 2016), none of 2026.
+
+| Issue | Date, edition | SHA-256 |
+|---|---|---|
+| 2/26 | Croatian edition; opened in full (MH-172's capture is cut at 5 MiB) | `dcfa771166d60aebe7e3b5746c672535eea2b8b4255402bb44499531f69f9656` |
+| 7/26 | the capture MH-172 read, byte for byte | `c2938abe6f0d6599fbb076fa61559346e884102adb339fed1f8aadbdef0840bd` |
+| 8/26 | the capture MH-737 read, byte for byte | `b91415bc277586e496355f581786de51ccee3a284b44198667b2015d9f3d3641` |
+| 9/26 | 15. 6. 2026, Serbian (Cyrillic) | `0296c06b0440a0458ff97052621d23ae1f579efd750489a385d8c39ec6813cee` |
+| 10/26 | 10. 7. 2026, Serbian (Cyrillic) | `d7cb1bc0286f582750164fd977c5b6ac9ea76c838899a8eba2e43e94a53a4ceb` |
+| 11/26 | 4. 8. 2026, Serbian (Cyrillic) | `b249e7de9c457a54a61f82e1a1e31df951ccbf8942ef3f0598bfb53acd7e02fd` |
+| 12/26 | 27. 8. 2026, Serbian (Cyrillic) | `3af7a0a12161aa72a5b9a10d9d18a0eba3ac332666bca54d4b9bf7e889512ebf` |
+| 13/26 | 24. 9. 2026, Bosnian | `50d4e501fcb9b77a9c1eb312807eedfcb5e6b44fbdf9697f1a89ad84eae39f6f` |
+| 14/26 | 14. 10. 2026, Bosnian | `a11da2e9c7d267f3098008cb1fc19f6be59a5d243d99ce1965eeab982a30c98d` |
+
+How it was searched: each issue's text (`pdf_text.py`) was searched for the titles of the sixteen acts in Latin and
+Cyrillic, with their case forms ('prostorn… uređenj… i građenj…', 'здравственој заштити', 'основном одгој…', 'средњем
+образовањ…', 'високом образовањ…', 'предшколск… одгој', 'образовању одраслих' / 'naobrazbi odraslih',
+'научноистраживачк… рад', 'Универзитету у Тузли', 'унутрашњим пословима Тузланск…' / 'unutarnjim poslovima', 'полицијским
+службеницима', 'платама и накнадама полицијск…', 'Заводу здравственог осигурањ…', 'Клинички центар' / 'права оснивача',
+'Смолућ…', 'легализациј…' / 'бесправно изгр…'), 9/26 to 14/26 for all of them, 2/26 for the spatial law (the issue MH-172
+could not open), and 1/26 to 8/26 for the three acts of MH-731, whose earlier check read the registers only (the UKC,
+Smoluća and Zavod laws). Each issue's table of contents ('САДРЖАЈ' / 'SADRŽAJ') was read for every law, correction,
+consolidated text, authentic interpretation and judgment.
+
+What was found:
+- 9/26 to 14/26 publish two laws, both in 10/26: item 693, Zakon o izmjenama i dopunama Zakona o oružju i municiji (not in
+  `corpus/`, outside internal affairs and police officials as MH-170 decided), and item 694, the Zakon o izmjenama i
+  dopunama Zakona o policijskim službenicima Tuzlanskog kantona, which MH-170 applied from the Ministry of Interior's
+  pages. Its words in Cyrillic that the edit list inserts (31 runs) were all found in the Assembly's 10/26, two of them
+  without the punctuation the base text carries after them ('и задржавање', 'изузев прекида из члана 124. став (3) овог
+  закона'); the law has 23 articles, čl. 1–21 amending (each an edit) and čl. 22–23 transitional and final.
+- No correction ('Ispravka'), consolidated text of a law or authentic interpretation in 9/26 to 14/26; 10/26 item 696 is
+  the consolidated text of a decision (the Odluka o proširenom obimu prava iz oblasti zdravstvene zaštite branilaca).
+- Judgments and opinions of the Constitutional Court of the Federation printed for all cantons: U-35/25 (opinion, 10/26
+  item 738: fines from radars on the Corridor 5c motorway belong to the cantons' budgets), U-27/26 (judgment, 13/26 item
+  974: vital interest, acts of the Assembly of Unsko-sanski kanton), and in 5/26 U-21/24 (Zakon o poljoprivrednom zemljištu
+  u Posavskom kantonu 14/23: čl. 49 st. 3 and words of čl. 98 st. 1 and the term 'županija' not in conformity with the
+  FBiH Constitution). None concerns a Tuzlanski kanton act.
+- The citations agree with the gazettes applied: primary education '10/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 12/23'
+  and longer lists (9/26 to 14/26), secondary '… 9/23, 12/23, 5/25' (with 18/25 in 9/26), higher '21/21, 22/21, 5/22,
+  11/22, 16/22, 5/25 i 14/25' (9/26, 12/26, 14/26), research '14/17, 8/21, 16/22, 9/23, 3/24, 2/25 i 18/25' (14/26),
+  preschool '10/20, 5/22, 5/25' (11/26, 12/26), interior '4/10, … 11/18 i 14/18' (10/26, 13/26), police '7/22 i 17/23'
+  (10/26, before its amendment); the Zavod law '14/99, 15/13, 7/15 i 14/16' (6/26) and '14/99, 15/13, 17/15 и 14/16'
+  (7/26, '17/15' for 7/15). The spatial law is cited in none of 9/26 to 14/26; 2/26 names it only in the Government's work
+  programme for 2026 (the amending law published in 7/26).
+
+The recipe of the spatial law, rerun, found the Wayback Machine's capture of 2/16 now cut at 5 MiB (5 242 880 bytes) and
+the archive answering 429 to repeated requests; the Assembly's own files of the nine issues it reads (6/11 … 7/26, the URLs
+in its `ISSUES`) are byte for byte the captures MH-172 read (SHA-256 above), so `tk_spatial.fetch` now checks each file
+against those hashes and falls back to the Assembly's URL when the capture fails or differs. The rerun gives the same
+`articles.jsonl`; so do the reruns of the other recipes, whose `meta.json` changed only in the amendment-check note (and,
+for the two MH-170 laws, the hyphen note the MH-737 recipe change had left stale).
+
+Not read: issues after 14/26 (not posted on 2026-12-21; 14/26 is dated 14. 10. 2026, so later issues of 2026 may exist and
+are to be checked when the site posts them).

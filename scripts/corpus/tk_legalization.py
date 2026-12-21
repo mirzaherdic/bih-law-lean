@@ -121,7 +121,7 @@ def build(offline: bool) -> int:
                 "no line of the act in 3/26 ends in a hyphen inside a word." if not report["kept"] else
                 "kept, the gazette divides no word at a line end; compounds so joined "
                 f"({len(report['kept'])}): " + ", ".join(report["kept"]) + "."),
-            CHECK,
+            CHECK + tk.recheck(None),
         ],
     }
     folder.mkdir(parents=True, exist_ok=True)
