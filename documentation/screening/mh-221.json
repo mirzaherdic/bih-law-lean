@@ -39,12 +39,6 @@
      "Zakon o visokom obrazovanju čl. 1–180 and 172a (all; 28/25 applied)"
     ],
     "findings": [
-     "BIH-0813",
-     "BIH-0814",
-     "BIH-0815",
-     "BIH-0816",
-     "BIH-0817",
-     "BIH-0818",
      "BIH-0819",
      "BIH-0820",
      "BIH-0821",
@@ -64,15 +58,21 @@
      "BIH-0835",
      "BIH-0836",
      "BIH-0837",
+     "BIH-0838",
      "BIH-0839",
-     "BIH-0840"
+     "BIH-0840",
+     "BIH-0841",
+     "BIH-0842",
+     "BIH-0843",
+     "BIH-0845",
+     "BIH-0846"
     ],
     "evidence": [
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md",
      "documentation/leads/mh-220-ks-education.md"
     ],
-    "note": "Every entry of both acts read in full, one reader per act, definitions, scope and the transitional and final articles first (the higher education law with the 28/25 edit list). Each act compared within itself, with the other KS act where they meet (teaching practice, the external matura: no collision), with the state framework laws that bind the canton (18/03 and 63/08 in full for the school law, 88/07 where it touches preschool; 59/07 with 59/09 in full, the state accreditation decision and the state register rulebook for the higher education law), with the FBiH ZUP for the school law's appeal periods and with the FBiH Zakon o radu where the acts cite it. No FBiH framework law on education exists (cantonal competence), so none was missing. Every lead of documentation/leads/mh-220-ks-education.md dispositioned in the MH-221 leads files. The parent session reread every proposed pair against the articles and recorded 27 conflicts (school BIH-0813 to BIH-0823; higher education BIH-0824 to BIH-0837, BIH-0839, BIH-0840). Dropped on reading (reasons in the leads files): the director's licence condition čl. 109 st. 15 / čl. 137 st. 3 (read together), 'viši lektor' (an advancement within the post), tuition čl. 31 st. 1 / čl. 106 st. 6 (one composite act of the Government), the 60-ECTS second cycle after a 180-ECTS first cycle (the sum decides which cycles combine), the report deadlines čl. 124 / čl. 126 (jointly met), and the school law's MH-220 leads listed in section 3 of its file. inverted_rule: the school law's aims article (čl. 3 st. 1) weighed against čl. 129 st. 2 and čl. 94 st. 2 tač. f; not proposed. Mechanical slips are listed in the leads files, not recorded."
+    "note": "Every entry of both acts read in full, one reader per act, definitions, scope and the transitional and final articles first (the higher education law with the 28/25 edit list). Each act compared within itself, with the other KS act where they meet (teaching practice, the external matura: no collision), with the state framework laws that bind the canton (18/03 and 63/08 in full for the school law, 88/07 where it touches preschool; 59/07 with 59/09 in full, the state accreditation decision and the state register rulebook for the higher education law), with the FBiH ZUP for the school law's appeal periods and with the FBiH Zakon o radu where the acts cite it. No FBiH framework law on education exists (cantonal competence), so none was missing. Every lead of documentation/leads/mh-220-ks-education.md dispositioned in the MH-221 leads files. The parent session reread every proposed pair against the articles and recorded 27 conflicts (school BIH-0819 to BIH-0829; higher education BIH-0830 to BIH-0843, BIH-0845, BIH-0846). Dropped on reading (reasons in the leads files): the director's licence condition čl. 109 st. 15 / čl. 137 st. 3 (read together), 'viši lektor' (an advancement within the post), tuition čl. 31 st. 1 / čl. 106 st. 6 (one composite act of the Government), the 60-ECTS second cycle after a 180-ECTS first cycle (the sum decides which cycles combine), the report deadlines čl. 124 / čl. 126 (jointly met), and the school law's MH-220 leads listed in section 3 of its file. inverted_rule: the school law's aims article (čl. 3 st. 1) weighed against čl. 129 st. 2 and čl. 94 st. 2 tač. f; not proposed. Mechanical slips are listed in the leads files, not recorded."
    }
   ],
   "finite_case": [
@@ -89,7 +89,7 @@
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md"
     ],
-    "note": "Triage leads read (finite: school 58, higher 14). The readers enumerated the closed lists by hand: the progression cells of school čl. 88 (grade I descriptive, II–III, IV–VIII, IX, secondary non-final and final, parallel music schools, by failing grades) each have one outcome (unlike ZDK BIH-0698, the repeat rule st. 10 is limited to grades IV–IX and secondary); the other lists name rights, powers and contents rather than categories two norms map to different values; where a KS list departs from the framework's it is recorded under semantic (BIH-0827, BIH-0828, BIH-0825). No features schedule was written, so this part is reading, not a tool search."
+    "note": "Triage leads read (finite: school 58, higher 14). The readers enumerated the closed lists by hand: the progression cells of school čl. 88 (grade I descriptive, II–III, IV–VIII, IX, secondary non-final and final, parallel music schools, by failing grades) each have one outcome (unlike ZDK BIH-0698, the repeat rule st. 10 is limited to grades IV–IX and secondary); the other lists name rights, powers and contents rather than categories two norms map to different values; where a KS list departs from the framework's it is recorded under semantic (BIH-0833, BIH-0834, BIH-0831). No features schedule was written, so this part is reading, not a tool search."
    }
   ],
   "threshold_grid": [
@@ -127,7 +127,7 @@
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md"
     ],
-    "note": "Grid-shaped, but no schedule here takes them: the caps of čl. 47, 98 and 29 are upper bounds of the outcome in lessons or percentages of a plan (bound outcomes are taken only in KM) for categories that partition the cases with express exceptions ('Izuzetno', čl. 47 st. 10, čl. 98 st. 5); ordinals are not counts in run.py; the start-age, ECTS, period and term groups pair a canton act with a state law (one schedule holds one act of one legal order) and the measure is the conduct the rule fixes, not a condition sorting cases; čl. 160 st. 1 tač. f counts from another event than čl. 122 (a computed date). Read by hand instead: the caps are consistent; the start age is BIH-0813, BIH-0814, BIH-0815; the competition periods BIH-0839; periods, re-elections, ECTS and terms BIH-0826 to BIH-0832, BIH-0837 (recorded under semantic)."
+    "note": "Grid-shaped, but no schedule here takes them: the caps of čl. 47, 98 and 29 are upper bounds of the outcome in lessons or percentages of a plan (bound outcomes are taken only in KM) for categories that partition the cases with express exceptions ('Izuzetno', čl. 47 st. 10, čl. 98 st. 5); ordinals are not counts in run.py; the start-age, ECTS, period and term groups pair a canton act with a state law (one schedule holds one act of one legal order) and the measure is the conduct the rule fixes, not a condition sorting cases; čl. 160 st. 1 tač. f counts from another event than čl. 122 (a computed date). Read by hand instead: the caps are consistent; the start age is BIH-0819, BIH-0820, BIH-0821; the competition periods BIH-0845; periods, re-elections, ECTS and terms BIH-0832 to BIH-0838, BIH-0843 (recorded under semantic)."
    },
    {
     "state": "not_applicable",
@@ -178,7 +178,7 @@
      "event deadlines and transitional periods of both acts (leads files, section 5); higher čl. 45 st. 1 with čl. 40 st. 2, čl. 3 tač. e, čl. 53, 78 st. 1, 81 st. 2"
     ],
     "findings": [
-     "BIH-0838"
+     "BIH-0844"
     ],
     "command": [
      "python3 scripts/bulk/reading_leads.py --text corpus/canton-sarajevo/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo corpus/canton-sarajevo/zakon-o-visokom-obrazovanju"
@@ -187,7 +187,7 @@
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md"
     ],
-    "note": "The school law (27/24) was never amended; its periods count from its adoption (9 July 2024), its entry into force (19 July 2024) or events, all ending after they arose, so the BIH-0409/BIH-0556 pattern cannot occur; weighed and dropped: the preschool certificate for enrolment (čl. 65 st. 2: the issuing rules are not in corpus and a foreign certificate may count), boards whose mandate ended just after application (čl. 106 st. 11 applies ex nunc), the professional exam period (čl. 101 st. 7, 'odnosno' read as the later event). In the higher education law 28/25 inserts no period counted from 'stupanja na snagu ovog zakona' and moved the 2025 dates of čl. 175 st. 5, 11 to 2028 before they ran out. Found: čl. 45 st. 1 requires the founder of a university to enclose proof of accreditation of five programmes, which a founder admitted by čl. 40 st. 2 that is not a higher education institution cannot obtain (BIH-0838, low, with the implied-eligibility reading as its doubt)."
+    "note": "The school law (27/24) was never amended; its periods count from its adoption (9 July 2024), its entry into force (19 July 2024) or events, all ending after they arose, so the BIH-0409/BIH-0556 pattern cannot occur; weighed and dropped: the preschool certificate for enrolment (čl. 65 st. 2: the issuing rules are not in corpus and a foreign certificate may count), boards whose mandate ended just after application (čl. 106 st. 11 applies ex nunc), the professional exam period (čl. 101 st. 7, 'odnosno' read as the later event). In the higher education law 28/25 inserts no period counted from 'stupanja na snagu ovog zakona' and moved the 2025 dates of čl. 175 st. 5, 11 to 2028 before they ran out. Found: čl. 45 st. 1 requires the founder of a university to enclose proof of accreditation of five programmes, which a founder admitted by čl. 40 st. 2 that is not a higher education institution cannot obtain (BIH-0844, low, with the implied-eligibility reading as its doubt)."
    }
   ],
   "definition_defect": [
@@ -208,7 +208,7 @@
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md"
     ],
-    "note": "definitions.py: 87 definitions, six circles, three same-scope pairs. Circles: 'stručni nadzor' / 'Nadzor' (school čl. 1 st. 4 tač. hh, čl. 131 st. 1) harmless, a genus listing three kinds and one of them; 'Zajednica škola' a harmless self-mention (čl. 26 st. 2 gives the same content); higher akademija / članica / fakultet / institut / organizaciona jedinica a genus-and-species recursion over the units each statute names, whose least meaning is the intended one; 'akreditacija', 'dodatak diplomi' / 'Javne isprave', 'Autonomija' a mention, a listing and an open list. Same-scope pairs: 'kurikulum' and 'školski odbor' the same words; 'vijeće roditelja' agree (čl. 119 adds when it is elected). Read by hand: 'Centar' (school čl. 1 st. 4 tač. a, public institutions, against čl. 22 st. 7, which a private founder may also found) read as describing the public centres, not closing the term (čl. 79 st. 3, heading of čl. 80); 'integrisani studij' (higher čl. 3 tač. s, exactly 300/360) against čl. 89 st. 3 ('najmanje') is a doubt of BIH-0833, not a second definition. No definition defect."
+    "note": "definitions.py: 87 definitions, six circles, three same-scope pairs. Circles: 'stručni nadzor' / 'Nadzor' (school čl. 1 st. 4 tač. hh, čl. 131 st. 1) harmless, a genus listing three kinds and one of them; 'Zajednica škola' a harmless self-mention (čl. 26 st. 2 gives the same content); higher akademija / članica / fakultet / institut / organizaciona jedinica a genus-and-species recursion over the units each statute names, whose least meaning is the intended one; 'akreditacija', 'dodatak diplomi' / 'Javne isprave', 'Autonomija' a mention, a listing and an open list. Same-scope pairs: 'kurikulum' and 'školski odbor' the same words; 'vijeće roditelja' agree (čl. 119 adds when it is elected). Read by hand: 'Centar' (school čl. 1 st. 4 tač. a, public institutions, against čl. 22 st. 7, which a private founder may also found) read as describing the public centres, not closing the term (čl. 79 st. 3, heading of čl. 80); 'integrisani studij' (higher čl. 3 tač. s, exactly 300/360) against čl. 89 st. 3 ('najmanje') is a doubt of BIH-0839, not a second definition. No definition defect."
    }
   ],
   "gap": [
@@ -229,7 +229,7 @@
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md"
     ],
-    "note": "Each act's express domain read against its provisions. Searched and none claimed: a pupil at exactly 2 km (school čl. 76 st. 4–5; no right is an outcome); progression of a pupil of a primary centre (čl. 88 st. 1 gives the outcome); remedies against reprimands and appeal periods the act does not name (ZUP čl. 222 st. 2, čl. 227 residual); exam results for 51–100 students (higher čl. 97 st. 8: the outer four-day limit; schedule ks-vo-97); the dean's dismissal if the rector does not act (statute, čl. 71 st. 13; BIH-0840); the senate's procedure for the rector (statute); employment matters (Zakon o radu subsidiarily, higher čl. 139 st. 2, 142 st. 1, 144 st. 1); correction of diplomas (ZUP). The law on institutions is not in corpus, so no gap is claimed where it would apply. None is a gap."
+    "note": "Each act's express domain read against its provisions. Searched and none claimed: a pupil at exactly 2 km (school čl. 76 st. 4–5; no right is an outcome); progression of a pupil of a primary centre (čl. 88 st. 1 gives the outcome); remedies against reprimands and appeal periods the act does not name (ZUP čl. 222 st. 2, čl. 227 residual); exam results for 51–100 students (higher čl. 97 st. 8: the outer four-day limit; schedule ks-vo-97); the dean's dismissal if the rector does not act (statute, čl. 71 st. 13; BIH-0846); the senate's procedure for the rector (statute); employment matters (Zakon o radu subsidiarily, higher čl. 139 st. 2, 142 st. 1, 144 st. 1); correction of diplomas (ZUP). The law on institutions is not in corpus, so no gap is claimed where it would apply. None is a gap."
    }
   ],
   "temporal_scope": [
@@ -264,7 +264,7 @@
      "documentation/leads/mh-221-ks-school.md",
      "documentation/leads/mh-221-ks-higher.md"
     ],
-    "note": "Composition rules read. No Collective/Shares module was written for them, so the tool did not search them. Read: fixed totals that add up (school boards four seats, one per group; higher board 11 = 4 + 6 + 1 student, at least a third resident in BiH) and floors with free totals (senate students ≥ 15 % from each cycle; council part-time teachers ≤ 1/3); the school board majority with the bound parent and worker members (čl. 108 st. 5, 109 st. 13) may deadlock but is not impossible; the deadline chain čl. 124 / 126 can be met together. The ethnic and gender composition rules rest on open terms no tool takes. Against framework čl. 51 st. 3 the religious-school board fails on its own (BIH-0819, semantic). Nothing to report as a joint conflict."
+    "note": "Composition rules read. No Collective/Shares module was written for them, so the tool did not search them. Read: fixed totals that add up (school boards four seats, one per group; higher board 11 = 4 + 6 + 1 student, at least a third resident in BiH) and floors with free totals (senate students ≥ 15 % from each cycle; council part-time teachers ≤ 1/3); the school board majority with the bound parent and worker members (čl. 108 st. 5, 109 st. 13) may deadlock but is not impossible; the deadline chain čl. 124 / 126 can be met together. The ethnic and gender composition rules rest on open terms no tool takes. Against framework čl. 51 st. 3 the religious-school board fails on its own (BIH-0825, semantic). Nothing to report as a joint conflict."
    }
   ]
  }

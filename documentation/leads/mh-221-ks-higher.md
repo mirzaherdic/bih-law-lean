@@ -697,10 +697,10 @@ norm lines without a quote only point back to a norm quoted earlier ('as C1', 'a
 The parent session reread every proposed candidate against `show.py article` for the KS act and the framework law,
 and `scripts/check_findings.py` checked every quote verbatim.
 
-- Recorded as candidates (`found_in` MH-221, jurisdiction `canton:Sarajevo`): C1 → BIH-0824, C2 → BIH-0825,
-  C3 → BIH-0826, C4 → BIH-0827, C5 → BIH-0828, C6 → BIH-0829, C7 → BIH-0830, C8 split as for RS (BIH-0328/0329):
-  second cycle → BIH-0831, third cycle and semester → BIH-0832; C9 → BIH-0833, C10 → BIH-0834, C11 → BIH-0835,
-  C12 → BIH-0836, C13 → BIH-0837, C15 → BIH-0838 (impossible_duty), C16 → BIH-0839, C18 → BIH-0840.
+- Recorded as candidates (`found_in` MH-221, jurisdiction `canton:Sarajevo`): C1 → BIH-0830, C2 → BIH-0831,
+  C3 → BIH-0832, C4 → BIH-0833, C5 → BIH-0834, C6 → BIH-0835, C7 → BIH-0836, C8 split as for RS (BIH-0328/0329):
+  second cycle → BIH-0837, third cycle and semester → BIH-0838; C9 → BIH-0839, C10 → BIH-0840, C11 → BIH-0841,
+  C12 → BIH-0842, C13 → BIH-0843, C15 → BIH-0844 (impossible_duty), C16 → BIH-0845, C18 → BIH-0846.
 - Dropped: C14 ('napredovanje u višeg lektora'): 'napredovanje' reads naturally as an advancement within the lector's
   post (pay grade or work place under the institution's acts), not the award of a new academic title; the title list of
   čl. 111 st. 2 is untouched. Kept as a mechanical oddity. C17 (tuition, čl. 31 st. 1 / čl. 106 st. 6): the

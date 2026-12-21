@@ -833,9 +833,9 @@ Ambiguous provisions:
 The parent session reread every proposed candidate against `show.py article` for the KS act, 18/03, 63/08 and the
 FBiH ZUP, and `scripts/check_findings.py` checked every quote verbatim.
 
-- Recorded as candidates (`found_in` MH-221, jurisdiction `canton:Sarajevo`): C1 → BIH-0813, C2 → BIH-0814, C3 → BIH-0815,
-  C4 → BIH-0816, C5 → BIH-0817, C6 → BIH-0818, C7 → BIH-0819, C8 → BIH-0820, C9 → BIH-0821, C10 → BIH-0822 (low),
-  C12 → BIH-0823 (low). C3, C10 and C12 carry their deciding doubt in the explanation; BIH-0821 waits for the same
+- Recorded as candidates (`found_in` MH-221, jurisdiction `canton:Sarajevo`): C1 → BIH-0819, C2 → BIH-0820, C3 → BIH-0821,
+  C4 → BIH-0822, C5 → BIH-0823, C6 → BIH-0824, C7 → BIH-0825, C8 → BIH-0826, C9 → BIH-0827, C10 → BIH-0828 (low),
+  C12 → BIH-0829 (low). C3, C10 and C12 carry their deciding doubt in the explanation; BIH-0827 waits for the same
   reading of ZUP čl. 227 st. 1 as BIH-0381.
 - Dropped: C11 (čl. 109 st. 15 / čl. 137 st. 3). 'po donošenju propisa' reads as 'not before the rulebook is adopted';
   the transitional čl. 137 st. 3 then fixes the moment the condition applies, two years after adoption, and the two
