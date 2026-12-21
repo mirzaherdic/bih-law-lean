@@ -36,3 +36,37 @@ Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-po
   točka 1)' for tač. l, čl. 85 tač. c 'članak 53.' for čl. 54; police law čl. 58 st. (2) 'točke 1)', čl. 89 st. (1)
   'stavaka (3), (4) i (5) ovog članka', čl. 133 item 4 'članka 58. stavak (I) točka b)') are encoded as printed with the
   reading in the norm's conditions. The police officials law sets its article titles without parentheses (in `heading`).
+
+## Spatial planning and construction laws (MH-235)
+
+Acts: `canton-10/zakon-o-prostornom-uredjenju`, `canton-10/zakon-o-gradjenju`
+
+- The Kanton 10 spatial planning and construction laws (MH-235; Zakon o prostornom uređenju 12/14 and Zakon o građenju
+  3/16, both as published; Croatian text: 'članak', 'stavak', 'točka') use the norm conventions of the ŽZH laws (MH-217,
+  `corpus/notes/canton-zapadnohercegovacki.md`): lettered items are `tač. a`; lists printed '1.', with dashes or with
+  sub-items '27.1.' (Zakon o građenju čl. 2, the definitions; čl. 5; the penal provisions čl. 87–93) have no `tač.` form
+  and are further norms on the paragraph, one per item, the item named in `action`; numbered sub-items '1)' under a
+  lettered item of the spatial law (čl. 16) are further norms on the item. The Zakon o građenju čl. 41 st. (1) prints its
+  item l) as '1)', so that list has no `tač.` form either. Paragraphs printed with a wrong or repeated number (spatial
+  law čl. 60 second '(2)', čl. 69 and 74 '2)') are cited on the article (coverage '¶'). Addressees as MH-217, with the
+  Kanton 10 bodies: `Ministry (Ministarstvo)` (Ministarstvo graditeljstva, obnove, prostornog uređenja i zaštite
+  okoliša), `government (Vlada Hercegbosanske županije)`, `Assembly (Skupština Županije)`, `Cantonal Institute (Županijski
+  zavod)` (not yet formed: spatial law čl. 114), `competent municipal service (mjerodavna općinska služba)`, `municipal
+  council (općinsko vijeće)`, `urban-planning inspector (urbanistički inspektor)`, `building inspector (građevinski
+  inspektor)`, `Chamber (Inženjerska komora)`. Value keys besides MH-217's: `area_below_ha`, `scale_denominator_min` /
+  `_max`, `duration_max_years`, `width_min_m`, `reports_min_per_year` (spatial law); `extension_max_percent`,
+  `dwelling_units_more_than`, `business_share_max_percent`, `flats_min`, `flats_max`, `storeys_above_ground_max`,
+  `storeys_max`, `buried_max_percent`, `knee_wall_max_m`, `adaptable_one_per_flats`, `tolerance_percent`,
+  `tolerance_max_m`, `span_max_m` (construction law). Deadlines counted from entry into force carry `deadline_from`
+  "entry into force of the law (2. 8. 2014)" (12/14 of 25. 7. 2014) or "(17. 5. 2016)" (3/16 of 9. 5. 2016).
+- Read in MH-235 and kept as printed (meta.json notes list the slips and the references that do not resolve; the norms
+  quote them and give the presumable reading in `conditions`). The Zakon o građenju's units: the text layer prints 'm'
+  and a space where m² or m³ is meant (čl. 2 items 25–26, čl. 41 st. (1), čl. 63 st. (8)) and draws no glyph there; the
+  norms read m² (m³ for volumes) and say so; not checked on a rendering. Readings of unclear provisions, each stated in
+  the norm: spatial law čl. 18 st. (3) 'godišnjih izvješća' (the yearly report is čl. 99 st. (1)); čl. 42 st. (2), (7),
+  (9), (10), (13) name no actor (read as the holder of preparation, as st. (5), (6), (11)); čl. 61 st. (1) lists
+  conservation of a building as an intervention and excludes it in the same sentence; čl. 111 st. (1) counts its two
+  years from the entry into force of the canton's spatial plan; construction law čl. 37 st. (7) ('izdaje Ministarstvo i
+  mjerodavni organ': each for the permits it issues; the limits '750 m2 … raspona do 6 m' read as applying to all three
+  kinds of building); čl. 95 st. (1) counts six months from the law's adoption ('od dana donošenja'), not its entry into
+  force.
