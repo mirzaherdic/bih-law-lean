@@ -395,3 +395,5 @@ was not traced.
 
 Reread the closest calls against the articles and agreed: no candidate in either act. The comparison of the research
 law with the state framework law on research waits for MH-730, which ingests it.
+
+MH-730 ingested the framework law (`corpus/state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine`, Službeni glasnik BiH 43/09) and filed the comparison as MH-835.
