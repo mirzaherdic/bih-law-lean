@@ -14666,7 +14666,7 @@ Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape o
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **32**
+Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **33**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -15251,3 +15251,9 @@ broken internal reference: 2
 
 - LINT-00042 (certain, broken internal reference) čl. 65: “članom 65. stav (4) ovog zakona” → čl. 65 st. 4. state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti čl. 65 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuPranjaNovcaIFinansiranjaTeroristickihA.lint_00042`
 - LINT-00043 (certain, broken internal reference) čl. 100: “članom 10. st. (6) i (7) ovog zakona” → čl. 10 st. 7. state/zakon-o-sprecavanju-pranja-novca-i-finansiranja-teroristickih-aktivnosti čl. 10 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.StateZakonOSprecavanjuPranjaNovcaIFinansiranjaTeroristickihA.lint_00043`
+
+### corpus/state/zakon-o-strancima
+
+repeated word: 1
+
+- LINT-00159 (certain, repeated word) čl. 119: “o o”. 'o o' in čl. 119 st. 8, the same word twice in a row. Checked: the act page of Službeni glasnik BiH 88/15 on sluzbenilist.ba prints 'i rješenje o o izuzetnom produženju nadzora' (MH-878). Lean: `BihLaw.Lint.Generated.StateZakonOStrancima.lint_00159`
