@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-839 · Searched the Tuzlanski kanton police pay law (16/22, 8/26) within itself, against the pay provisions of the police officials law and the FBiH labour and health insurance laws; 1 candidate (BIH-0933, dead_rule: night overtime of čl. 18); schedules tk-zpnps-11, -20, -25; filed MH-896 (ingest the FBiH police pay law 45/10) and MH-897 (certify)
 - 2026-12-22 · MH-791 · Hercegovačko-neretvanski kanton internal affairs candidate search, part 2 (Zakon o policijskim službenicima within itself, against the interior law and federal law): BIH-0912 to BIH-0920, schedule hnk-zps-101, record mh-791; the pair with the interior law is settled by ZPS čl. 136; certify MH-876, MH-877; state laws on aliens and the border MH-878, comparison MH-880; the 60-point rule in the other cantons MH-879
 - 2026-12-22 · MH-828 · Ingested the Kanton 10 Zakon o plaćama i naknadama policijskih službenika (8/22 with 1/24; 35 articles, 130 norms) and Zakon o državnim službenicima i namještenicima u tijelima državne službe (1/14 with 5/16, 1/22, 10/22; 119 articles, 567 norms); every paragraph and item linked; LINT-00152
 - 2026-12-22 · MH-803 · Compared the Zapadnohercegovački kanton Zakon o ljekarničkoj djelatnosti (6/21) with the FBiH Zakon o apotekarskoj djelatnosti (40/10) and searched the federal law with every technique; 3 candidates (BIH-0921–0923), record mh-803 closing MH-214's deferral

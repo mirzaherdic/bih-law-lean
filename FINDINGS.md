@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **335** · Rejected: **226**
+Certified: **352** (cross-checked: **352**) · Candidates: **336** · Rejected: **226**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -11773,6 +11773,25 @@ Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: t
   > Bliže uslove u pogledu prostora, opreme i kadra, kao i kriterije za osnivanje i obavljanje apotekarske djelatnosti u apotekama zdravstvenim ustanovama i apotekama u privatnoj praksi, iz stava 1. ovog člana pravilnikom utvrđuje federalni ministar.
 - **Federation of BiH**, Zakon o apotekarskoj djelatnosti, čl. 11 st. 2 (Službene novine Federacije BiH 40/10) [source](https://uip-zzh.com/files/zakoni/2305/40-10.pdf)
   > Kantonalnim propisima može se bliže odrediti osnivanje apoteke kao zdravstvene ustanove na primarnom nivou zdravstvene zaštite, saglasno propisima o zdravstvenoj zaštiti.
+
+### BIH-0933 · Increase of 40% for a Tuzlanski police officer's overtime 'u periodu od 22,00 do 07,00 sati' (TK Zakon o plaćama i naknadama policijskih službenika čl. 18 st. 1 tač. a): all work between 22 and 07 is night work (čl. 2 tač. g) and 'u prekovremeni rad ne ulazi noćni rad' (čl. 18 st. 4), so no overtime falls in that period
+
+Severity: low · Kind: dead rule · Scope: intra act
+
+Found in MH-839 (documentation/leads/mh-839-tk-police-pay.md). Čl. 18 st. 1 tač. a gives two increases for overtime: 40% between 22,00 and 07,00 and 30% between 07,00 and 22,00. Only the first clause is claimed to be dead; the second is alive. Čl. 2 defines night work by the clock alone (tač. g) and overtime as work longer than full working time (tač. h); st. 4 then says that night work does not enter into overtime. Read as a definition, st. 4 leaves no overtime between 22 and 07. The Zakon o policijskim službenicima čl. 96 has the same 40% and 30% without a rule like st. 4, so the clause was alive there. Doubt, which decides the finding: st. 4 can also be read as a rule against counting the same hours twice (hours of regular night duty are not also overtime), and tač. a itself shows that the act thinks of overtime at night; on that reading the clause applies to work beyond full working time done at night and is not dead. The text does not say which reading is meant. Effect small: night work also carries 40% (st. 1 tač. b), so the rate is the same on both readings; what changes is whether the hours are overtime at all (the decision čl. 31 st. 1 requires for tač. a).
+
+- Condition no situation meets: prekovremeni rad u periodu od 22,00 do 07,00 sati
+- in: Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona, čl. 18 st. 1 tač. a
+- Why: the clause needs work that is overtime and is done between 22,00 and 07,00; by čl. 2 tač. g all work between 22 and 07 is night work, with no condition that it be regular or scheduled, and by čl. 18 st. 4 night work does not enter into overtime, so work done in that period is never overtime
+
+- **Canton Tuzlanski**, Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona, čl. 18 st. 1 tač. a (Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26) [source](https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf)
+  > prekovremeni rad u periodu od 22,00 do 07,00 sati 40%
+- **Canton Tuzlanski**, Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona, čl. 18 st. 4 (Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26) [source](https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf)
+  > U prekovremeni rad ne ulazi noćni rad.
+- **Canton Tuzlanski**, Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona, čl. 2 tač. g (Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26) [source](https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf)
+  > „noćni rad“ je rad između 22 sata uvečer i 07 sati ujutro
+- **Canton Tuzlanski**, Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona, čl. 2 tač. h (Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26) [source](https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf)
+  > „prekovremeni rad“ je rad duži od punog radnog vremena, utvrđen Zakonom o policijskim službenicima
 
 ## Rejected candidates
 
