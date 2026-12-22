@@ -1,0 +1,139 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+  "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+  "version": "16/22 with 8/26 applied (corpus/, MH-737)",
+  "id": "tk-zpnps-11",
+  "module": "TkZpnps11",
+  "title": "TK Zakon o plaćama i naknadama policijskih službenika čl. 11 st. 1–3: the special supplement by unit",
+  "situation": {
+    "name": "SpecialSupplement",
+    "doc": "The special supplement (čl. 11) of one police officer, by the unit the officer belongs to; the criminal police (st. 4, Cyrillic) is outside."
+  },
+  "features": [
+    {
+      "field": "unit",
+      "kind": "enum",
+      "type": "PoliceUnit",
+      "name": "the unit the officer belongs to",
+      "evidence": {
+        "article": "čl. 11 st. 2",
+        "quote": "Policijski službenik raspoređen na poslove i zadatke u Jedinici policije za specijalnu podršku ima pravo na poseban dodatak na plaću u iznosu od 40% od osnovne plaće policijskog službenika."
+      },
+      "values": [
+        {
+          "ctor": "other",
+          "label": "Policijski službenik",
+          "evidence": {
+            "article": "čl. 11 st. 1",
+            "quote": "Policijski službenik ima pravo na poseban dodatak na plaću u iznosu od 30% od osnovne plaće policijskog službenika."
+          }
+        },
+        {
+          "ctor": "special",
+          "label": "Jedinici policije za specijalnu podršku",
+          "evidence": {
+            "article": "čl. 11 st. 2",
+            "quote": "Policijski službenik raspoređen na poslove i zadatke u Jedinici policije za specijalnu podršku ima pravo na poseban dodatak na plaću u iznosu od 40% od osnovne plaće policijskog službenika."
+          }
+        },
+        {
+          "ctor": "order",
+          "label": "Jedinice policije za sprječavanje narušavanja javnog reda i mira u većem obimu",
+          "evidence": {
+            "article": "čl. 11 st. 3",
+            "quote": "Policijski službenik, pripadnik Jedinice policije za sprječavanje narušavanja javnog reda i mira u većem obimu, ima pravo na poseban dodatak na plaću u iznosi od 35% od osnovne plaće policijskog službenika."
+          }
+        }
+      ]
+    }
+  ],
+  "measures": [],
+  "outcome": {
+    "kind": "enum",
+    "type": "Supplement",
+    "doc": "the special supplement as a share of the officer's basic salary",
+    "values": [
+      {
+        "ctor": "p30",
+        "label": "30%"
+      },
+      {
+        "ctor": "p35",
+        "label": "35%"
+      },
+      {
+        "ctor": "p40",
+        "label": "40%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer: st. 1 gives the supplement to each",
+    "evidence": {
+      "article": "čl. 11 st. 1",
+      "quote": "Policijski službenik ima pravo na poseban dodatak na plaću u iznosu od 30% od osnovne plaće policijskog službenika."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 11 st. 1",
+      "norm": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona#cl-11-1",
+      "when": [],
+      "out": "p30",
+      "evidence": "Policijski službenik ima pravo na poseban dodatak na plaću u iznosu od 30% od osnovne plaće policijskog službenika."
+    },
+    {
+      "cite": "čl. 11 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona#cl-11-2",
+      "given": [
+        [
+          "unit",
+          "special",
+          "Jedinici policije za specijalnu podršku"
+        ]
+      ],
+      "when": [],
+      "out": "p40",
+      "evidence": "Policijski službenik raspoređen na poslove i zadatke u Jedinici policije za specijalnu podršku ima pravo na poseban dodatak na plaću u iznosu od 40% od osnovne plaće policijskog službenika."
+    },
+    {
+      "cite": "čl. 11 st. 3",
+      "norm": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona#cl-11-3",
+      "given": [
+        [
+          "unit",
+          "order",
+          "pripadnik Jedinice policije za sprječavanje narušavanja javnog reda i mira u većem obimu"
+        ]
+      ],
+      "when": [],
+      "out": "p35",
+      "evidence": "Policijski službenik, pripadnik Jedinice policije za sprječavanje narušavanja javnog reda i mira u većem obimu, ima pravo na poseban dodatak na plaću u iznosi od 35% od osnovne plaće policijskog službenika."
+    }
+  ],
+  "readings": [
+    "One officer has one special supplement, so two different percentages clash.",
+    "An officer belongs to one of the units: the feature has one value per officer. The text does not say what an officer in two named units would get.",
+    "st. 1 names every police officer and no exception, so it is written with no condition; st. 2 and 3 are narrower, and their collisions with st. 1 are decided by lex specialis within one article."
+  ],
+  "outside": [
+    {
+      "article": "čl. 11 st. 5",
+      "quote": "Taj dodatak iznosi 10% od osnovne plaće policijskog službenika.",
+      "status": "unsupported",
+      "why": "a further supplement 'uz dodatak iz stava (1)' for posts the director or the minister names; it is added to st. 1, not set against it"
+    },
+    {
+      "article": "čl. 11 st. 4",
+      "quote": "35% од основне плате",
+      "status": "unsupported",
+      "why": "printed in Cyrillic, which run.py does not read (MH-732); read by hand: 35% for the criminal police, narrower than st. 1 and the same percentage as st. 3"
+    }
+  ],
+  "known": []
+}
