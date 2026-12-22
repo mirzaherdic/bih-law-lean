@@ -160,8 +160,9 @@ Acts: `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici`
   12/26 applied) numbers no paragraph and cites them by position (`paragraphs_by_position`), so `st. P` is the P-th entry;
   its bullet items ('•', cited 'alineja') have no `tač.` form and get one norm each on their paragraph, in order. The 45
   activities (čl. 12 st. 1) and the 20 matters of the Statute (čl. 23 st. 2) are one norm and a `covered` record each.
-- Dates: 1/18 was published on 2. 2. 2018 (a consolidated text; the entry into force of 6/05 was not read, the issue
-  being a scan); 10/18 (čl. 6a) in force 21. 7. 2018; 13/21 (čl. 11, 11a) 26. 8. 2021; 12/26 (čl. 6 st. 1 first item, 17
+- Dates: 1/18 was published on 2. 2. 2018 (a consolidated text); 6/05 was published on 27. 5. 2005 (read from the scan in
+  MH-842; in force 4. 6. 2005, its čl. 35) and 6/09 on 27. 4. 2009 (in force 5. 5. 2009; it wrote čl. 17, 21, 21a–21i, 23,
+  27 and 28); 10/18 (čl. 6a) in force 21. 7. 2018; 13/21 (čl. 11, 11a) 26. 8. 2021; 12/26 (čl. 6 st. 1 first item, 17
   st. 5, 17a, 19 st. 2, 19a, 19b, 20, 24; čl. 18 deleted) 6. 6. 2026. Norms on those provisions carry the condition. 12/26
   čl. 10 (align the Statute and general acts within three months of its entry into force) is not in the consolidated text.
 - 'stupanja na snagu ovog zakona' in čl. 21b st. 5, 21e st. 5, 27, 28 and 30 does not say which law's entry into force is
