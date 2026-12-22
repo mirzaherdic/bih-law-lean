@@ -33,6 +33,9 @@ recipe
      edit list, checking that every text an edit inserts is in the amending act it names, and writes
      corpus/canton-zenicko-dobojski/<slug>/{meta.json,articles.jsonl}.
 
+MH-744 added the preschool, adult education and research laws; MH-745 the Zakon o Javnoj ustanovi Univerzitet u Zenici
+(the official consolidated text 1/18 with 10/18, 13/21 and 12/26 applied).
+
 --offline uses the issues already in each act's raw/ folder.
 """
 import argparse
@@ -64,6 +67,9 @@ ISSUES = {
     "5/14": (7349, "slzdk-05-2014-bs.pdf", "2014-10-31", "Godina XIX - Broj 5 ZENICA, petak, 31.10.2014."),
     "9/17": (7435, "slzdk-09-2017-bs.pdf", "2017-08-07", "Godina XXII - Broj 9 ZENICA, ponedjeljak, 07.08.2017.god."),
     "11/17": (7439, "slzdk-11-2017-bs.pdf", "2017-09-29", "Godina XXII - Broj 11 ZENICA, petak, 29.09.2017.god."),
+    "1/18": (7449, "slzdk-01-2018-bs.pdf", "2018-02-02", "Godina XXIII - Broj 1 ZENICA, petak,02.02.2018.god."),
+    "10/18": (7469, "slzdk-10-2018-bs.pdf", "2018-07-13", "Godina XXIII - Broj 10 ZENICA, petak, 13.07.2018.god."),
+    "13/21": (7613, "slzdk-13-2021-bs.pdf", "2021-08-18", "Godina XXVI - Broj 13 ZENICA, srijeda, 18.08.2021.god."),
     "3/18": (7453, "slzdk-03-2018-bs.pdf", "2018-03-02", "Godina XXIII - Broj 3 ZENICA, petak, 02.03.2018.god."),
     "13/18": (7475, "slzdk-13-2018-bs.pdf", "2018-09-27", "Godina XXIII - Broj 13 ZENICA, četvrtak, 27.09.2018.god."),
     "12/22": (7651, "slzdk-12-2022-bs.pdf", "2022-07-07", "Godina XXVII - Broj 12 ZENICA, četvrtak, 07.07.2022.god."),
@@ -345,6 +351,96 @@ ACTS.update({
 })
 
 
+
+NOTES.update({
+    "zakon-o-javnoj-ustanovi-univerzitet-u-zenici": [
+        "The base is the consolidated text (Prečišćeni tekst) that the Legislative Commission (Zakonodavno-pravna "
+        "komisija) of the Assembly established at its 51st session on 16. 1. 2018 (Broj: 01-02-494-1/18) under čl. 2 of "
+        "the amending law 13/17, of the Zakon o Javnoj ustanovi Univerzitet u Zenici 6/05 and the amending laws 11/06, "
+        "6/09, 10/11, 16/11, 15/12, 13/13, 6/16, 9/17 and 13/17 ('u kojima su označeni dani stupanja na snagu tih "
+        "zakona': the consolidation names no date of its own); it keeps the original's numbering with the inserted "
+        "articles 17a, 19a, 19b and 21a to 21i, and its čl. 31 is the original's entry into force ('osmog dana od dana "
+        "objavljivanja'). The consolidated provisions keep the wording of the law that wrote them: čl. 21b, 21e ('od "
+        "dana stupanja na snagu ovog zakona') and čl. 27 to 30 speak of 'ovaj zakon' without saying which law's entry "
+        "into force is meant.",
+        "10/18 (Zakon o dopuni, Assembly, 61st session, 28. 6. 2018, Broj: 01-02-10665/18; published 13. 7. 2018, in force "
+        "on the eighth day after publication, its čl. 2) inserts čl. 6a (the public health institutions that are the "
+        "Medical Faculty's teaching base); its paragraphs are unnumbered, and st. 2 and 3 cite 'stava (1)'. 13/21 (Zakon "
+        "o izmjeni i dopuni, Assembly, 36th session, 30. 7. 2021, Broj: 01-02-10709/21; published 18. 8. 2021, in force "
+        "on the eighth day after publication, its čl. 3) replaces čl. 11 (associated members and members with special "
+        "status) and inserts čl. 11a (the Islamski pedagoški fakultet as a member with special status); the titles "
+        "'(Izmjena člana 11.)' and '(Novi član 11a.)' are the amending articles' own, not the law's.",
+        "12/26 (Zakon o izmjenama i dopuni, item 472, Assembly, 51st session, 20. 5. 2026, Broj: 01-02-10261/26; published "
+        "29. 5. 2026, in force on the eighth day after publication, its čl. 12) replaces the first item of čl. 6, adds čl. "
+        "17 st. 5, replaces čl. 17a, 19 st. 2, 19a, 19b, 20 and 24, and deletes čl. 18 ('Član 18. se briše.') without "
+        "renumbering: kept empty under 'repealed'. Its čl. 10 (the University must align its Statute and other general "
+        "acts within three months of 12/26's entry into force) and čl. 11 (a new consolidated text) are provisions of the "
+        "amending law only, not applied; no new consolidated text was found to 29/26. It prints its list bullets as a "
+        "Symbol glyph (U+F0B7), written '•'.",
+        "List items: 1/18 prints every list item after a picture bullet (a Word picture bullet: a 2 × 2 pixel image "
+        "whose 76 × 102 soft mask is a round dot, drawn 162 times on the act's pages), with no character in the text "
+        "layer; the recipe reads each as a marker (zdk_education.PictureReader) and writes it '•' (as the 2/18 bullets "
+        "of the police law, MH-179). 15/12 cites such an item as 'alineja' ('u članu 6., stav 1. alineja 3.').",
+        "Paragraphs: the law numbers no paragraph and cites them by position ('iz stava 1. ovog člana', čl. 9, 27); "
+        "each entry is one paragraph as the issue prints it (a first line indented), the list items joined to the "
+        "paragraph that introduces them. Čl. 2 and 9 print the quoted name and the seal's text as paragraphs of their "
+        "own ('„Javna ustanova Univerzitet u Zenici -Universitas studiorum Zenicaensis“.'), so the seal's text that čl. 9 "
+        "st. 5 cites as 'stava 1.' is in st. 2. Articles the amending laws inserted are printed 'Član 17.a', 'Član "
+        "19.b', 'Član 21.c' …: read as čl. 17a, 19b, 21c.",
+        "Kept as printed: čl. 12 'Ostalo obrazovanje i podučavanje;d.n.;'; čl. 21d 'izabaran'; čl. 21e the item ending 'u zemlji i inostranstvu:' with a "
+        "colon; čl. 21g '(redovni profesor vanredni profesor, docent)'; čl. 21h 'za svoj rad odgovora rektoru'; "
+        "čl. 11a (13/21) 'sa ostalim organizacionim jedinicima'; čl. 5 'Javna ustanova Pedagoški fakultet' (the "
+        "former faculty, which 15/12 renamed 'Filozofski' in čl. 6) and its registration dates.",
+    ],
+})
+CHECKS.update({
+    "university": (
+        "Amendment check (2026-12-21, MH-745): the Assembly's yearly chronological registers on zdk.ba ('Hronološki "
+        "registar', 2007–2025 with a text layer except 2013 and 2014; those of 2004 and 2005 are scans, 2006 is not "
+        "posted) were searched for every law whose title names the University ('UNIVERZITET', 'JU Univerzitet', the "
+        "words also run together across line breaks), and the text of every issue of 2017–2026 (to 29/26) for the "
+        "law's title and for the gazette numbers later acts cite it with. {found} Not checked: issues after 29/26.").format(found=(
+            "The registers list the amending laws 6/09, 10/11, 16/11, 15/12, 6/16, 9/17 and 13/17, the consolidated text "
+            "1/18 (item 4), and after it 10/18 (item 206) and 13/21 (item 372), and none in 2022–2025; issue 12/26 holds the "
+            "amending law of 2026 (item 472). Later acts cite the law as '1/18 i 10/18' (18/19 to 23/20) and '1/18 - "
+            "Prečišćeni tekst, 10/18, 13/21 i 12/26' (17/26, 21/26).")),
+})
+
+
+# MH-745: the University of Zenica's founding law, in the official consolidated text 1/18 with the two later amending
+# laws applied
+ACTS.update({
+    "zakon-o-javnoj-ustanovi-univerzitet-u-zenici": {
+        "title": "Zakon o Javnoj ustanovi Univerzitet u Zenici",
+        "issue": "1/18", "item": "4.", "expected": None, "issue_label": " – prečišćeni tekst",
+        "translate": WRONG_CODE_POINTS,
+        # the list bullet of 1/18 (PictureReader): SHA-256 prefix of the picture's pixels and soft mask (a round dot,
+        # read on the mask printed as text, MH-745)
+        "bullets": {"947956fa64d3f518": "•"},
+        "unnumbered_lines": True, "letter_after_dot": True,
+        "starts": ("I OPĆE ODREDBE",),
+        # line-end hyphens of compounds the act prints nowhere else inside a line ('naučno-nastavno', '-nastavnom' are
+        # printed with their hyphen inside lines)
+        "compounds": ("Zeničko-dobojskog", "naučno-nastavna", "naučno-nastavnog"),
+        "divided": (),
+        "amendments": [("10/18", "206."), ("13/21", "372."), ("12/26", "472.")],
+        "repealed": {"čl. 18": {"by": "12/26 čl. 4", "footnote": "Član 18. se briše."}},
+        "hyphen_forms": ("10/18",),
+        "source_note": SOURCE_NOTE.split(" The Bosnian edition is read;")[0].rstrip() + (
+            " The Bosnian edition is read; the Croatian edition of each issue, in Croatian wording, was not compared."),
+        "check": "university", "meta": {"paragraphs_by_position": True},
+        "base": (
+            "Not an official consolidated text as a whole: the base is the consolidated text (Prečišćeni tekst) the "
+            "Legislative Commission (Zakonodavno-pravna komisija) of the Assembly of Zeničko-dobojski kanton established "
+            "on 16.01.2018 under čl. 2 of the amending law 13/17, of the law 6/05 and the amending laws 11/06, 6/09, "
+            "10/11, 16/11, 15/12, 13/13, 6/16, 9/17 and 13/17, published in 1/18 (" + ISSUES["1/18"][3] + "), item 4; "
+            "the amending laws 10/18, 13/21 and 12/26 were applied by scripts/corpus/amend.py from "
+            "scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-javnoj-ustanovi-univerzitet-u-zenici.json, each "
+            "edit checked against the amending act's text in its issue (every inserted text found word for word)."),
+    },
+})
+
+
 def picture_hash(xobject) -> str:
     data = xobject.get_data()
     if "/SMask" in xobject:
@@ -614,7 +710,8 @@ def check_words(lines: list[str], articles: list[dict], act: dict) -> None:
     """Every word of the cut text is in the articles, in order (ids, titles, headings and paragraphs)."""
     def words(text):
         return re.findall(r"[^\W_]+", text.replace("Član", " ").replace("Ĉlan", " "))
-    first = next(i for i, line in enumerate(lines) if line.startswith(("DIO ", "Član ", "Ĉlan ")))   # after the title
+    starts = ("DIO ", "Član ", "Ĉlan ") + tuple(act.get("starts", ()))
+    first = next(i for i, line in enumerate(lines) if line.startswith(starts))   # after the title
     expected = [w for w in words(" ".join(lines[first:])) if not MARKER.fullmatch(f"#{w}#")]
     got = []
     seen_parts: list[str] = []
@@ -640,10 +737,43 @@ def check_words(lines: list[str], articles: list[dict], act: dict) -> None:
         raise SystemExit(f"{act['title']}: the articles do not hold the cut text word for word")
 
 
+# 1/18 prints the articles the amending laws inserted as 'Član 17.a', 'Član 19.b', 'Član 21.c' (fetch_act.ARTICLE
+# reads 'Član 17a.'): the heading line is read as 'Član 17a.' (the article's id is ours, the words are the same)
+LETTER_AFTER_DOT = re.compile(r"^(Član )(\d+)\.([a-z])$")
+
+
+def bullet_lines(lines: list[str], pictures: dict, bullets: dict) -> list[str]:
+    """1/18 prints its list items after a picture bullet (a Word picture bullet: a 2 × 2 pixel image whose soft mask is
+    a round dot), with no character in the text layer; PictureReader reads it as a marker line '#k#' before the item.
+    Each such marker of a picture in `bullets` ({SHA-256 prefix: character}) becomes that character and a space at
+    the start of the next line."""
+    marks = {f"#{k}#": bullets[h] for h, k in pictures.items() if h in bullets}
+    if len(marks) != len(bullets):
+        raise SystemExit(f"bullet pictures not found in the issue: {sorted(set(bullets) - set(pictures))}")
+    out: list[str] = []
+    pending = None
+    for line in lines:
+        if line in marks:
+            if pending:
+                raise SystemExit("two bullets with no item between them")
+            pending = marks[line]
+            continue
+        out.append(f"{pending} {line}" if pending else line)
+        pending = None
+    return out
+
+
 def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
-    pictures = {} if act.get("pictures") else None
+    pictures = {} if act.get("pictures") or act.get("bullets") else None
     lines, hyphens = issue_text(raw, act, pictures)
+    if act.get("bullets"):
+        lines = bullet_lines(lines, pictures, act["bullets"])
+        pictures = None
     lines = cut(lines, act)
+    if act.get("bullets") and any(MARKER.search(line) for line in lines):
+        raise SystemExit(f"{act['title']}: a picture other than the list bullet in the act")
+    if act.get("letter_after_dot"):
+        lines = [LETTER_AFTER_DOT.sub(r"\1\2\3.", line) for line in lines]
     for after, line in act.get("insert", ()):
         if lines.count(after) != 1:
             raise SystemExit(f"{act['title']}: {after!r} not found once")
@@ -737,6 +867,16 @@ def build(slug: str, offline: bool) -> int:
         raise SystemExit(f"{slug}: the paragraph-number pictures differ from PICTURES (read the sheet again)")
     texts = {number: amending_text(fetch(number, folder, offline), item, number, number in act.get("divides", ()))
              for number, item in act["amendments"]}
+    # an amending act that divides one word at a line end and breaks compounds after their hyphen at others (10/18:
+    # 'naučno-' / 'istraživačke', 'Zeničko-' / 'dobojskog'): its text with the line-end hyphens kept and with the
+    # divisions joined, so that each inserted paragraph is found word for word in one of them (MH-745)
+    if act.get("bullets"):   # 12/26 prints its list bullets as a Symbol glyph (U+F0B7)
+        texts = {number: text.replace("\uf0b7", "•") for number, text in texts.items()}
+    for number, item in act["amendments"]:
+        if number in act.get("hyphen_forms", ()):
+            raw_number = fetch(number, folder, offline)
+            texts[number] = (amending_text(raw_number, item, number) + " ||| "
+                             + amending_text(raw_number, item, number, True))
     log: list[str] = []
     edits_path = HERE / "amendments" / f"{JURISDICTION}-{slug}.json"
     if edits_path.exists():
@@ -753,7 +893,7 @@ def build(slug: str, offline: bool) -> int:
     print(f"{slug}: {count_articles(articles)} articles; joined {len(report['joined'])}; "
           f"hyphens {[(k, len(v)) for k, v in report['hyphens'].items()]}; pictures {len(report['pictures'])}; "
           f"{len(log)} edits")
-    numbers = [act["issue"]] + [n + (" – autentično tumačenje" if n in act.get("interpretations", ()) else "")
+    numbers = [act["issue"] + act.get("issue_label", "")] + [n + (" – autentično tumačenje" if n in act.get("interpretations", ()) else "")
                                 for n, _ in act["amendments"]]
     hyphens = report["hyphens"]
     kept = sorted(set(hyphens["compound (printed inside a line)"] + hyphens["compound (listed)"]))
@@ -769,14 +909,14 @@ def build(slug: str, offline: bool) -> int:
         "consolidated": False,
         "articles": count_articles(articles),
         "notes": [
-            (f"No consolidated text: the base is the law as the Assembly of Zeničko-dobojski kanton adopted it and "
+            act.get("base") or (f"No consolidated text: the base is the law as the Assembly of Zeničko-dobojski kanton adopted it and "
              f"published it in {act['issue']} ({issue[3]}), item {act['item'].rstrip('.')}; the later acts were applied "
              f"by scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit checked "
              "against the amending act's text in its issue (every inserted text found word for word)."
              if act["amendments"] else
              f"The law as the Assembly of Zeničko-dobojski kanton adopted it and published it in {act['issue']} "
              f"({issue[3]}), item {act['item'].rstrip('.')}; no act has amended it (amendment check below)."),
-            SOURCE_NOTE,
+            act.get("source_note") or SOURCE_NOTE,
         ] + NOTES[slug] + [
             "Text as extracted (scripts/corpus/zdk_education.py): the issue's text layer; running headers and page "
             "numbers dropped; the enacting clause above the title and the signature after the last article are left "
@@ -798,6 +938,7 @@ def build(slug: str, offline: bool) -> int:
     }
     if act.get("repealed"):
         meta["repealed"] = act["repealed"]
+    meta.update(act.get("meta", {}))
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:

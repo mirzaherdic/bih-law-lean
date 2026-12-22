@@ -231,3 +231,36 @@ Quirks:
 - **Items joined by the layout step (12/26).** Čl. 3 item 'ab)' is printed with no space after its label and item
   'ae)' begins page 1282: both had been joined to the item before and are split again (`breaks`).
 - Čl. 16 of the research law ends its list at item m) with a semicolon (as printed, read on the page).
+
+## ZDK: University of Zenica law (MH-745)
+
+Roadmap phase 5, Zeničko-dobojski kanton, higher education (follow-up of MH-175). Recipe: `scripts/corpus/zdk_education.py`;
+edit list `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-javnoj-ustanovi-univerzitet-u-zenici.json` (12 edits). Searched on 2026-12-21.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o Javnoj ustanovi Univerzitet u Zenici – Prečišćeni tekst | Službene novine ZDK 1/18 (item 4, p. 121; Legislative Commission, 16. 1. 2018, Broj: 01-02-494-1/18; of 6/05, 11/06, 6/09, 10/11, 16/11, 15/12, 13/13, 6/16, 9/17, 13/17) | **Ingested**, the base text |
+| its amending laws | 10/18 (item 206), 13/21 (item 372), 12/26 (item 472) | **Applied**; 45 articles (čl. 18 deleted), 227 norms |
+| the original law and its ten amending laws 6/05 … 13/17 | registers; 6/05 and 11/06 are scans | Not ingested: consolidated by 1/18 |
+
+Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=N`): 1/18 fileId 7449 (SHA-256
+`6ad92a26e4c3c257ef186d64683becd81b00f0a79d2cf829287225964ba0566f`), 10/18 7469
+(`17693328b80c1309aecc1491baf49d7b2d8abf575502ff2c7a69fdfe655d2666`), 13/21 7613
+(`820b734dcd2d8698bd6741f05ced1f5d21ccc834bcea52c79bee86c87788ea05`), 12/26 7856 (the MH-181 file,
+`eccc05e563486678abd6718f572f12739154233badf9cc51c62035f9f095f85f`).
+
+How the current version was found: the yearly chronological registers 2007–2025 (text layers except 2013 and 2014) searched
+for law titles with 'Univerzitet': they list 6/09, 10/11, 16/11, 15/12, 6/16, 9/17, 13/17, the consolidated text 1/18, 10/18
+and 13/21, and none in 2022–2025. The text of every issue of 2017–2026 on the site (225 issues, to 29/26) searched for the
+law's title found one more, 12/26, and the citations: '1/18 i 10/18' in 2019 and 2020 (18/19 to 23/20), '1/18 - Prečišćeni
+tekst, 10/18, 13/21 i 12/26' in 17/26 and 21/26. Not read: the issues after 29/26.
+
+Quirks:
+
+- **List bullets as pictures (1/18).** Every list item starts with an image (2 × 2 pixels, a 76 × 102 soft mask showing a
+  round dot; 162 on the act's pages, as many as items read) and no character in the text layer. Read with
+  `zdk_education.PictureReader` and written '•' (`bullets`); 12/26 prints the same bullets as a Symbol glyph (U+F0B7).
+- **'Član 17.a' (1/18, 12/26).** The suffix letter follows the full stop; read as 'Član 17a.' (`letter_after_dot`).
+- **Wrong code points (1/18, 10/18)**, as in the canton's other issues before 2019; corrected.
+- **Line-end hyphen (10/18).** 'naučno-' / 'istraživačke' is read as one word, the law's form elsewhere; the text layer
+  cannot show which was meant.
