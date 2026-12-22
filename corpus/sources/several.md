@@ -1,6 +1,6 @@
 # Sources: records that cover several legal orders
 
-Blocks of the per-issue source records that concern several legal orders at once (the lead paragraph of a sweep over every level: what was searched, where, with which recipe), moved unchanged from `corpus/SOURCES.md` by MH-642. Each sits under its issue's heading; the same heading in the legal orders' files (`corpus/sources/<jurisdiction>.md`) holds the rows and notes on that legal order's acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
+Blocks of the per-issue source records that concern several legal orders at once (the lead paragraph of a sweep over every level: what was searched, where, with which recipe), moved unchanged from `corpus/SOURCES.md` by MH-642. Each sits under its issue's heading; the same heading in the legal orders' files (`corpus/sources/<jurisdiction>.md`) holds the rows and notes on that legal order's acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. Words such as 'above', 'below', 'next section' or 'the RS table' refer to the order of the old single file: look the section up in that index.
 
 ## Administrative procedure bylaws (MH-58)
 
