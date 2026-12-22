@@ -20,8 +20,8 @@ one in force in 1999 and 2016. The doubt is written in both candidates.
 
 | Id | Kind | Provisions | Weakest point |
 |---|---|---|---|
-| BIH-1010 | duty_conflict, medium | čl. 13 st. 2 (nine members); čl. 14 st. 2 (3 + 2 + 1 + 1 = 7) | 'sastoji se od' as a complete list, not a minimum; 8/99 read in a typescript |
-| BIH-1011 | duty_conflict, low | čl. 14 st. 2; ZZO čl. 101 st. 2 (3 + 2 + 4 = 9) | the same reading; falls if BIH-1010 does |
+| BIH-1020 | duty_conflict, medium | čl. 13 st. 2 (nine members); čl. 14 st. 2 (3 + 2 + 1 + 1 = 7) | 'sastoji se od' as a complete list, not a minimum; 8/99 read in a typescript |
+| BIH-1021 | duty_conflict, low | čl. 14 st. 2; ZZO čl. 101 st. 2 (3 + 2 + 4 = 9) | the same reading; falls if BIH-1020 does |
 
 Already recorded: čl. 15 st. 1 indent 8 (the board decides in second instance on beneficiaries' rights) against Pravilnik čl. 41
 (the Federal Ministry, for rights paid by the solidarity fund). The cantonal provision only repeats the two instances of ZZO
@@ -51,11 +51,11 @@ Already recorded: čl. 15 st. 1 indent 8 (the board decides in second instance o
 
 - **finite_case, threshold_grid.** `scripts/bulk/triage.py`: no eligible group (one lone percentage, čl. 19, the 5 % of ZZO
   čl. 106). By reading, the Cyrillic parts included: each period and count stands in one provision, but for the board's size
-  (BIH-1010), which has no condition a grid could sort.
+  (BIH-1020), which has no condition a grid could sort.
 - **dead_rule.** No condition is joined with one it excludes (čl. 12 st. 2, 14 st. 1, 17 st. 2, 23 st. 2–3).
 - **impossible_duty.** Every time limit read (čl. 15 indent 15, 24, 25): see the lead on čl. 25 above.
 - **definition_defect.** `definitions.py`: no definition, two short names ('osnivač', 'Zavod'); 'Zavod' is introduced twice
   (čl. 1, 6 st. 1) for the same institute.
 - **gap.** The law founds one institute and names no domain it regulates in full.
 - **temporal_scope.** One version, one set of dates per provision; the question that matters is ZZO čl. 128, above.
-- **joint_compliance.** A composition rule (čl. 13, 14); no tool searched it. By hand: 3 + 2 + 1 + 1 = 7, not 9 (BIH-1010).
+- **joint_compliance.** A composition rule (čl. 13, 14); no tool searched it. By hand: 3 + 2 + 1 + 1 = 7, not 9 (BIH-1020).

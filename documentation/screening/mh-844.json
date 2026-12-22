@@ -25,11 +25,11 @@
     "evidence": [
      "documentation/leads/mh-844-bpk-health-insurance-institute.md"
     ],
-    "note": "The act read in full within itself and against the FBiH health insurance law (articles listed in the leads file), the mentions of the cantonal institutes in the health care law, the rulebook on exercising rights, the appointments and contributions laws. Found: the board's nine members against a composition of seven (BIH-1010) and that composition against the federal one (BIH-1011). Already recorded for every cantonal institute: the second instance for rights paid by the solidarity fund (BIH-0160). Dropped with reasons: the two consents of čl. 15 and 23, the use of the reserve, cover of losses, omitted consents. The doubt from the health insurance law čl. 128 is written in both candidates. Not compared, not in corpus: the Zakon o ustanovama, the canton's seal law, the institute's Statute.",
+    "note": "The act read in full within itself and against the FBiH health insurance law (articles listed in the leads file), the mentions of the cantonal institutes in the health care law, the rulebook on exercising rights, the appointments and contributions laws. Found: the board's nine members against a composition of seven (BIH-1020) and that composition against the federal one (BIH-1021). Already recorded for every cantonal institute: the second instance for rights paid by the solidarity fund (BIH-0160). Dropped with reasons: the two consents of čl. 15 and 23, the use of the reserve, cover of losses, omitted consents. The doubt from the health insurance law čl. 128 is written in both candidates. Not compared, not in corpus: the Zakon o ustanovama, the canton's seal law, the institute's Statute.",
     "whole_act": true,
     "findings": [
-     "BIH-1010",
-     "BIH-1011"
+     "BIH-1020",
+     "BIH-1021"
     ],
     "related": [
      "BIH-0160"
@@ -61,7 +61,7 @@
     "evidence": [
      "documentation/leads/mh-844-bpk-health-insurance-institute.md"
     ],
-    "note": "Triage gives no eligible group: one lone percentage (čl. 19). By reading, each period and count stands in one provision, but for the size of the board (čl. 13, 14), two unconditional numbers with nothing for a grid to sort; compared by reading (BIH-1010).",
+    "note": "Triage gives no eligible group: one lone percentage (čl. 19). By reading, each period and count stands in one provision, but for the size of the board (čl. 13, 14), two unconditional numbers with nothing for a grid to sort; compared by reading (BIH-1020).",
     "whole_act": true,
     "command": [
      "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja"
@@ -119,7 +119,7 @@
     "evidence": [
      "documentation/leads/mh-844-bpk-health-insurance-institute.md"
     ],
-    "note": "The law founds one institute and names no wider domain it regulates in full. The two board seats nobody is named for are the conflict BIH-1010, not a gap.",
+    "note": "The law founds one institute and names no wider domain it regulates in full. The two board seats nobody is named for are the conflict BIH-1020, not a gap.",
     "whole_act": true
    }
   ],
@@ -146,7 +146,7 @@
     "evidence": [
      "documentation/leads/mh-844-bpk-health-insurance-institute.md"
     ],
-    "note": "A composition rule; no Collective/Shares module was written, so no tool searched it. By hand the parts add up to seven, not nine (BIH-1010)."
+    "note": "A composition rule; no Collective/Shares module was written, so no tool searched it. By hand the parts add up to seven, not nine (BIH-1020)."
    }
   ]
  }
