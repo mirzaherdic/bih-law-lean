@@ -1,0 +1,99 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona",
+  "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+  "version": "16/22 with 8/26 applied (corpus/, MH-737)",
+  "id": "tk-zpnps-20",
+  "module": "TkZpnps20",
+  "title": "TK Zakon o plaćama i naknadama policijskih službenika čl. 20: severance of a police officer dismissed as surplus, by insurance service and by insurance service as a police officer",
+  "situation": {
+    "name": "SurplusSeverance",
+    "doc": "The severance of one police officer whose employment ends because of surplus (čl. 20 st. 1), by the officer's whole insurance service and the part of it completed as a police officer, in completed years."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "staž osiguranja",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 20 st. 1",
+        "quote": "U slučaju da do prestanka radnog odnosa policijskog službenika dolazi zbog prekobrojnosti, takav policijski službenik koji ima do 15 godina staža osiguranja ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kada je proglašen prekobrojnim, uvećane devet puta."
+      }
+    },
+    {
+      "field": "police",
+      "name": "staž osiguranja kao policijski službenik",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 20 st. 2",
+        "quote": "Otpremnina iz stava (1) ovog člana iznosi 12 mjesečnih plaća za policijske službenike koji imaju preko 15 godina staža osiguranja kao policijski službenici."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SeveranceSalaries",
+    "doc": "the number of monthly salaries of severance čl. 20 gives",
+    "values": [
+      {
+        "ctor": "m9",
+        "label": "devet"
+      },
+      {
+        "ctor": "m12",
+        "label": "12"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer whose employment ends because of surplus: st. 1 opens with that case",
+    "evidence": {
+      "article": "čl. 20 st. 1",
+      "quote": "U slučaju da do prestanka radnog odnosa policijskog službenika dolazi zbog prekobrojnosti, takav policijski službenik koji ima do 15 godina staža osiguranja ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kada je proglašen prekobrojnim, uvećane devet puta."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 20 st. 1",
+      "norm": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona#cl-20-1",
+      "when": [
+        [
+          "le",
+          "service",
+          15
+        ]
+      ],
+      "out": "m9",
+      "evidence": "U slučaju da do prestanka radnog odnosa policijskog službenika dolazi zbog prekobrojnosti, takav policijski službenik koji ima do 15 godina staža osiguranja ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kada je proglašen prekobrojnim, uvećane devet puta."
+    },
+    {
+      "cite": "čl. 20 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona#cl-20-2",
+      "when": [
+        [
+          "gt",
+          "service",
+          15
+        ],
+        [
+          "gt",
+          "police",
+          15
+        ]
+      ],
+      "out": "m12",
+      "evidence": "Otpremnina iz stava (1) ovog člana iznosi 12 mjesečnih plaća za policijske službenike koji imaju preko 15 godina staža osiguranja kao policijski službenici."
+    }
+  ],
+  "readings": [
+    "'do 15 godina' is at most 15 (le); 'preko 15 godina' is above 15 (gt): at exactly 15 years only st. 1 applies.",
+    "st. 1 counts 'staž osiguranja' without qualification, st. 2 'staž osiguranja kao policijski službenici': two measures. Service as a police officer is part of the whole service, so an officer with more than 15 years of the second has more than 15 of the first; the grid takes no constraint between measures, so the rule of st. 2 states both, which only leaves out points no officer can be at.",
+    "The gap points (more than 15 years of insurance service, at most 15 of them as a police officer) are outcomes čl. 20 does not give. They are not outcomes the legal order leaves open: ZPS čl. 98 st. 3 gives 12 salaries above 15 years of 'radni staž' and is ended by čl. 36 tač. a only where the pay law regulates the matter differently, and otherwise ZPS čl. 103 applies FBiH Zakon o radu čl. 111. The raw gap is a lead, not a finding (documentation/leads/mh-839-tk-police-pay.md)."
+  ],
+  "outside": [],
+  "known": []
+}

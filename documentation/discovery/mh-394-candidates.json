@@ -8874,6 +8874,214 @@
       }
     },
     {
+      "schedule": "tk-zpnps-11",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 11 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "unit": "special"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZpnps11",
+        "theorem": "BihLaw.Discovery.TkZpnps11.settled_c11_1_c11_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o plaćama i naknadama policijskih službenika čl. 11 st. 1–3: čl. 11 st. 1 and čl. 11 st. 2 both apply at  (unit = special)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 11 st. 1",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik ima pravo na poseban dodatak na plaću u iznosu od 30% od osnovne plaće policijskog službenika."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 11 st. 2",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik raspoređen na poslove i zadatke u Jedinici policije za specijalnu podršku ima pravo na poseban dodatak na plaću u iznosu od 40% od osnovne plaće policijskog službenika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zpnps-11: at  (unit = special) both čl. 11 st. 1 and čl. 11 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 2 is strictly narrower): not a candidate. Readings taken as input: One officer has one special supplement, so two different percentages clash. An officer belongs to one of the units: the feature has one value per officer. The text does not say what an officer in two named units would get. st. 1 names every police officer and no exception, so it is written with no condition; st. 2 and 3 are narrower, and their collisions with st. 1 are decided by lex specialis within one article. Not modelled: čl. 11 st. 5 (a further supplement 'uz dodatak iz stava (1)' for posts the director or the minister names; it is added to st. 1, not set against it); čl. 11 st. 4 (printed in Cyrillic, which run.py does not read (MH-732); read by hand: 35% for the criminal police, narrower than st. 1 and the same percentage as st. 3).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zpnps-11",
+      "pair": [
+        "čl. 11 st. 1",
+        "čl. 11 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "unit": "order"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZpnps11",
+        "theorem": "BihLaw.Discovery.TkZpnps11.settled_c11_1_c11_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o plaćama i naknadama policijskih službenika čl. 11 st. 1–3: čl. 11 st. 1 and čl. 11 st. 3 both apply at  (unit = order)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 11 st. 1",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik ima pravo na poseban dodatak na plaću u iznosu od 30% od osnovne plaće policijskog službenika."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 11 st. 3",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik, pripadnik Jedinice policije za sprječavanje narušavanja javnog reda i mira u većem obimu, ima pravo na poseban dodatak na plaću u iznosi od 35% od osnovne plaće policijskog službenika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zpnps-11: at  (unit = order) both čl. 11 st. 1 and čl. 11 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 11 st. 3 is strictly narrower): not a candidate. Readings taken as input: One officer has one special supplement, so two different percentages clash. An officer belongs to one of the units: the feature has one value per officer. The text does not say what an officer in two named units would get. st. 1 names every police officer and no exception, so it is written with no condition; st. 2 and 3 are narrower, and their collisions with st. 1 are decided by lex specialis within one article. Not modelled: čl. 11 st. 5 (a further supplement 'uz dodatak iz stava (1)' for posts the director or the minister names; it is added to st. 1, not set against it); čl. 11 st. 4 (printed in Cyrillic, which run.py does not read (MH-732); read by hand: 35% for the criminal police, narrower than st. 1 and the same percentage as st. 3).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zpnps-25",
+      "pair": [
+        "čl. 25 st. 1",
+        "čl. 25 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "unit": "special"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZpnps25",
+        "theorem": "BihLaw.Discovery.TkZpnps25.settled_c25_1_c25_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o plaćama i naknadama policijskih službenika čl. 25 st. 1–3: čl. 25 st. 1 and čl. 25 st. 2 both apply at  (unit = special)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 25 st. 1",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik ima pravo na naknadu za ishranu u toku rada (topli obrok) u iznosu od 1% prosječne neto plaće u Federaciji prema posljednjem objavljenom statističkom podatku."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 25 st. 2",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Izuzetno od stava (1), policijski službenik raspoređen u Jedinicu policije za specijalnu podršku ima pravo na naknadu za ishranu (topli obrok) i naknadu za pojačanu ishranu u toku rada u iznosu od 2% prosječne neto plaće u Federaciji prema posljednjem objavljenom statističkom podatku."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zpnps-25: at  (unit = special) both čl. 25 st. 1 and čl. 25 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 25 st. 2 is strictly narrower): not a candidate. Readings taken as input: One officer has one meal allowance, so two different percentages clash. An officer belongs to one of the units: the feature has one value per officer. The text does not say what an officer in two named units would get. st. 2 opens 'Izuzetno od stava (1)'; st. 3 does not, but is as narrow. st. 1 is written with no condition, so both collide with it and lex specialis decides both. Not modelled: čl. 25 st. 4 (ends every rule of the schedule alike on days of absence; the situation is an officer at work).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zpnps-25",
+      "pair": [
+        "čl. 25 st. 1",
+        "čl. 25 st. 3"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "unit": "order"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZpnps25",
+        "theorem": "BihLaw.Discovery.TkZpnps25.settled_c25_1_c25_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "TK Zakon o plaćama i naknadama policijskih službenika čl. 25 st. 1–3: čl. 25 st. 1 and čl. 25 st. 3 both apply at  (unit = order)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 25 st. 1",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik ima pravo na naknadu za ishranu u toku rada (topli obrok) u iznosu od 1% prosječne neto plaće u Federaciji prema posljednjem objavljenom statističkom podatku."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+            "gazette": "Službene novine Tuzlanskog kantona 16/22, 7/24 – autentično tumačenje, 8/26",
+            "article": "čl. 25 st. 3",
+            "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+            "quote": "Policijski službenik raspoređen u Jedinicu policije za sprječavanje narušavanja javnog reda i mira u većem obimu ima pravo na naknadu za ishranu (topli obrok) i naknadu za pojačanu ishranu u toku rada u iznosu od 1,5% prosječne neto plaće u Federaciji prema posljednjem objavljenom statističkom podatku."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zpnps-25: at  (unit = order) both čl. 25 st. 1 and čl. 25 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 25 st. 3 is strictly narrower): not a candidate. Readings taken as input: One officer has one meal allowance, so two different percentages clash. An officer belongs to one of the units: the feature has one value per officer. The text does not say what an officer in two named units would get. st. 2 opens 'Izuzetno od stava (1)'; st. 3 does not, but is as narrow. st. 1 is written with no condition, so both collide with it and lex specialis decides both. Not modelled: čl. 25 st. 4 (ends every rule of the schedule alike on days of absence; the situation is an officer at work).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "tk-zpug-106",
       "pair": [
         "čl. 93 st. 7",
