@@ -588,7 +588,7 @@ the act lists of Službene novine FBiH 2004–2026 (`gazette_toc.py --gazette fb
 | fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije | 33/07 (21. 5. 2007), 84/10 (15. 12. 2010) | Free on the same page: 33/07 as gazette pages (52 pages, most of them forms), `2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`, unofficial consolidation `precisceni/Uredba-informacioni-sistem-PT.doc` | Not ingested: long; filed as an issue |
 | fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja arhitektonsko-urbanističkih prepreka … (replaced 10/04) | 48/09, 99/14 (5. 12. 2014) | See "FBiH accessibility decree (MH-847)" below | **Ingested** (MH-847) |
 
-## FBiH accessibility decree (MH-847)
+### FBiH accessibility decree (MH-847)
 
 The decree on architectural barriers the cantonal spatial planning and building laws cite. Recipe: `scripts/corpus/fbih_accessibility.py` (edits
 `scripts/corpus/amendments/fbih-uredba-o-prostornim-standardima.json`, annex

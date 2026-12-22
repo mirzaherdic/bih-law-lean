@@ -24616,187 +24616,6 @@
     }
   },
   {
-    "id": "BIH-0448",
-    "title": "Request for deferred payment of indirect taxes with a principal debt of exactly 30.000 KM: neither the Odsjek za prinudnu naplatu (debt 'preko 30.000 KM') nor the regional Grupe za prinudnu naplatu (debt 'ispod 30.000 KM') is made competent to decide it (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1)",
-    "kind": "gap",
-    "scope": "intra_act",
-    "status": "candidate",
-    "severity": "low",
-    "norms": [
-      {
-        "jurisdiction": "state",
-        "rank": "bylaw",
-        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
-        "gazette": "Službeni glasnik BiH 35/20",
-        "article": "čl. 24 st. 1",
-        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-        "quote": "Organizacione jedinice za prinudnu naplatu nadležne su za donošenje odluke o zahtjevu za odgođeno plaćanje, i to:"
-      },
-      {
-        "jurisdiction": "state",
-        "rank": "bylaw",
-        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
-        "gazette": "Službeni glasnik BiH 35/20",
-        "article": "čl. 24 st. 1 tač. a",
-        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-        "quote": "Odsjek za prinudnu naplatu - kada je glavni dug preko 30.000 KM"
-      },
-      {
-        "jurisdiction": "state",
-        "rank": "bylaw",
-        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
-        "gazette": "Službeni glasnik BiH 35/20",
-        "article": "čl. 24 st. 1 tač. b",
-        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-        "quote": "Grupe za prinudnu naplatu - kada je glavni dug ispod 30.000 KM"
-      },
-      {
-        "jurisdiction": "state",
-        "rank": "bylaw",
-        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
-        "gazette": "Službeni glasnik BiH 35/20",
-        "article": "čl. 25 st. 1",
-        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-        "quote": "Zahtjev za odgođeno plaćanje podnosi se nadležnoj organizacionoj jedinici za prinudnu naplatu"
-      },
-      {
-        "jurisdiction": "state",
-        "rank": "bylaw",
-        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
-        "gazette": "Službeni glasnik BiH 35/20",
-        "article": "čl. 2 tač. b",
-        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
-        "quote": "\"organizacione jedinice za prinudnu naplatu\" - Odsjek za prinudnu naplatu u Središnjem uredu i grupe za prinudnu naplatu u regionalnim centrima UIO"
-      }
-    ],
-    "defect": {
-      "domain": "every request for deferred payment (odgoda plaćanja or plaćanje u ratama, čl. 23 st. 1–2) of an obligation or debt for indirect taxes, other revenue and fees: čl. 24 st. 1 makes the organisational units for enforced collection competent to decide such requests and divides them between the two kinds of unit by the principal debt; čl. 25 st. 1 has every request lodged with 'nadležnoj organizacionoj jedinici'",
-      "domain_norm": 1,
-      "situation": "A taxpayer whose principal debt for VAT is exactly 30.000,00 KM asks for payment in instalments (čl. 23 st. 1, čl. 25). Under čl. 24 st. 1 tač. a the Odsjek za prinudnu naplatu in the Central Office decides 'kada je glavni dug preko 30.000 KM'; under tač. b the Grupe za prinudnu naplatu in the regional centres decide 'kada je glavni dug ispod 30.000 KM'. A debt of exactly 30.000 KM is neither above nor below the threshold, so the rulebook names no unit competent to decide the request, nor the unit with which it is to be lodged (čl. 25 st. 1).",
-      "searched": [
-        "the whole Pravilnik (čl. 1–95, Službeni glasnik BiH 35/20), in particular čl. 2 tač. b (the two kinds of unit), čl. 8 (units act under the competences the laws and this rulebook give), čl. 23–29 (deferred payment), čl. 37 st. 1 (enforcement reports go to the regional group), čl. 40, 84 (other competences of the group heads), čl. 94 st. 2 (repeals the earlier Odluka o nadležnosti za rješavanje zahtjeva za odgodu plaćanja i plaćanje u ratama, Službeni glasnik BiH 42/06, not in corpus/)",
-        "the discovery schedule scripts/discovery/schedules/pppnip-24.json (čl. 24 st. 1 on a grid of the principal debt): checkGaps over every request finds exactly one value with no unit, 30.000 KM (also counted in fening: 3.000.000), BihLaw/Discovery/Pppnip24.lean",
-        "Zakon o postupku indirektnog oporezivanja čl. 35 st. 1 and 7 (in corpus/, not extracted): deferral 'u skladu s odredbama propisanim podzakonskim aktima'; 'UIO je dužan donijeti rješenje … u roku od mjesec dana' (the Authority as a whole, no internal unit)",
-        "Zakon o postupku prinudne naplate indirektnih poreza (in corpus/, not extracted): no rule on which unit decides a request for deferred payment"
-      ],
-      "not_discretion": "Čl. 24 st. 1 allocates the competence itself, by a threshold, and leaves no choice to the Authority or the taxpayer; no residual rule ('u ostalim slučajevima') covers the remaining amount, and no other article of the rulebook speaks of the competence for these requests. The law makes the UIO as a whole competent (ZPIO čl. 35 st. 7), so the request will be decided by the Authority; the gap is in the rulebook's internal allocation, which also tells the taxpayer where to lodge the request (čl. 25 st. 1)."
-    },
-    "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1): the schedule pppnip-24 writes čl. 24 st. 1 tač. a and b as two bands of the principal debt ('preko 30.000 KM' strictly above, 'ispod 30.000 KM' strictly below, as the words say) with the domain of st. 1 (every request for deferred payment), and Lean's checkGaps finds one value without an outcome, 30.000 KM; counted in fening the hole is still the single amount 30.000,00 KM, so it is not a fening artefact of bands written in whole KM (contrast the holes of ZJN čl. 108 st. 1, MH-355). Addressees: the Indirect Taxation Authority's Odsjek za prinudnu naplatu (Central Office) and the grupe za prinudnu naplatu (regional centres), and taxpayers who lodge requests (čl. 25 st. 1). What a certify or review session must weigh: (1) Severity is low: the law makes the Authority as a whole competent (Zakon o postupku indirektnog oporezivanja čl. 35 st. 7), so a request of exactly 30.000 KM will be decided; the defect is the missing internal allocation and the uncertain place of lodging. (2) A reader may take one band as inclusive by practice; the text does not: 'preko' is above, 'ispod' below, and neither paragraph uses 'do' or 'od'. (3) The earlier Odluka o nadležnosti (Službeni glasnik BiH 42/06), repealed by čl. 94 st. 2, is not in corpus/ and is no longer in force. (4) A gap has no proof predicate: the finding stays a candidate (scripts/check_findings.py). Text: Službeni glasnik BiH 35/20 as published on sluzbenilist.ba (the Latin text of the act page; no amendments in corpus/), as meta.json records.",
-    "found_in": "MH-531",
-    "found_at": "2026-12-17"
-  },
-  {
-    "id": "BIH-0449",
-    "title": "Bookkeeper of a primary school found in the post with a IV-level qualification and exactly 25 years of work experience: neither the right to keep the post (more than 25 years, USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. d) nor the duty to requalify within four years (less than 25 years, tač. e) applies",
-    "kind": "gap",
-    "scope": "intra_act",
-    "status": "candidate",
-    "severity": "low",
-    "norms": [
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
-        "article": "čl. 41 st. 4 tač. d",
-        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
-        "quote": "Knjigovođa zatečen na poslovima i zadacima knjigovođe sa IV stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
-      },
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
-        "article": "čl. 41 st. 4 tač. e",
-        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
-        "quote": "Knjigovođa iz stava 4 s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
-      },
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
-        "article": "čl. 41 st. 4 tač. c",
-        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
-        "quote": "Za obavljanje poslova knjigovođe potreban je VI ili VII stepen stručne spreme ekonomskog smjera."
-      }
-    ],
-    "defect": {
-      "domain": "the bookkeepers found in the post of a primary school (zatečeni na poslovima i zadacima knjigovođe) with a IV-level qualification, below the VI or VII level the post now requires (čl. 41 st. 4 tač. c): tač. d and e settle the position of each of them by the years of work experience",
-      "domain_norm": 1,
-      "situation": "A bookkeeper of a primary school in the Una-Sana Canton holds a IV-level (secondary) qualification in economics and was in the post when the standards (20/24) took effect, with exactly 25 years of work experience. Tač. d lets a bookkeeper 'sa preko 25 godina radnog iskustva' keep the post; tač. e obliges one 's manje od 25 godina radnog iskustva' to acquire the qualification within four years. Exactly 25 years is neither more than 25 nor less than 25, so the bylaw neither lets this bookkeeper keep the post nor sets a time to requalify, while tač. c requires a VI or VII level for the post.",
-      "searched": [
-        "the whole bylaw (čl. 1–83, Službeni glasnik USK 20/24), in particular čl. 41 (administrative and financial staff), čl. 42 (the bookkeeper's tasks), čl. 13 st. 5 and čl. 18 st. 6 (other incumbents, who keep their posts without condition), čl. 82–83 (repeal of the earlier standards, entry into force)",
-        "the discovery schedule scripts/discovery/schedules/usk-pson-41.json (tač. a, b, d, e on a grid of the years of experience, per post): checkGaps over every IV-level incumbent finds exactly 25 years for the secretary and for the bookkeeper, BihLaw/Discovery/UskPson41.lean",
-        "USK Zakon o osnovnom odgoju i obrazovanju (19/23, 20/24, 5/26): čl. 167 st. 3–4 settle IV-level school secretaries (at least 30 years may stay; fewer must acquire the qualification within five years), which fills the secretary's case of tač. a–b at the level of the law (the conflict for 25 to 30 years is BIH-0285); no article of the law speaks of bookkeepers found in the post"
-      ],
-      "not_discretion": "Tač. d and e give the outcome themselves, by a threshold of years, and leave nothing to the school or the Ministry; no residual rule covers the remaining value, and the law has no transitional rule for bookkeepers. Tač. b and e use 's manje od', and tač. a and d 'sa preko', with the same number, so the hole is the single value of 25 years whatever the unit (years, months or days), not an artefact of counting."
-    },
-    "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1; counted units after MH-525): the schedule usk-pson-41 writes čl. 41 st. 4 tač. a, b (secretary) and d, e (bookkeeper) as bands of the years of work experience ('sa preko 25 godina' strictly above, 's manje od 25 godina' strictly below, as the words say; the same bylaw writes 'do' and 'od' where it means inclusive bounds, čl. 40 st. 5 and čl. 41 st. 3), and Lean's checkGaps finds 25 years without an outcome for both posts. For the secretary the law fills it (Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 4: an incumbent IV-level secretary 'koja … nemaju 30 godina radnog iskustva' must acquire the qualification within five years), so only the bookkeeper's case is recorded. Addressees: the primary schools of the Canton and their incumbent bookkeepers; the Ministry, which applies the standards. What a review session must weigh: (1) Severity is low: the case needs exactly 25 years on the relevant day, and the schools may read one band as inclusive in practice; the text does not ('preko', 'manje od'). (2) The day on which experience is counted is not stated (the incumbent 'zatečen' when the standards took effect, 20/24, in force on the day of adoption, čl. 83); a later day would move persons across the threshold but not close the hole. (3) A gap has no proof predicate: the finding stays a candidate (scripts/check_findings.py). Text: Službeni glasnik Unsko-sanskog kantona 20/24 as published (no amending act found), as meta.json records.",
-    "found_in": "MH-531",
-    "found_at": "2026-12-17"
-  },
-  {
-    "id": "BIH-0450",
-    "title": "Secretary or bookkeeper of a preschool institution found in the post with a IV- or VI-level qualification and exactly 25 years of work experience: neither the right to keep the post (more than 25 years) nor the duty to requalify within four years (less than 25 years) applies (USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5, 7–8)",
-    "kind": "gap",
-    "scope": "intra_act",
-    "status": "candidate",
-    "severity": "low",
-    "norms": [
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
-        "article": "čl. XII st. 4",
-        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
-        "quote": "Sekretar zatečen na poslovima i zadacima sekretara sa IV i VI stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
-      },
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
-        "article": "čl. XII st. 5",
-        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
-        "quote": "Sekretar iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
-      },
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
-        "article": "čl. XII st. 7",
-        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
-        "quote": "Knjigovođa zatečen na poslovima i zadacima knjigovođe sa IV i VI stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
-      },
-      {
-        "jurisdiction": "canton:Unsko-sanski",
-        "rank": "bylaw",
-        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
-        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
-        "article": "čl. XII st. 8",
-        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
-        "quote": "Knjigovođa iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
-      }
-    ],
-    "defect": {
-      "domain": "the secretaries and bookkeepers found in the post of a preschool institution with a IV- or VI-level qualification (zatečeni na poslovima i zadacima): st. 4–5 and 7–8 settle the position of each of them by the years of work experience",
-      "domain_norm": 1,
-      "situation": "A preschool institution in the Una-Sana Canton has a secretary with a IV-level qualification who was in the post when the standards took effect, with exactly 25 years of work experience (or a bookkeeper in the same position). St. 4 (st. 7) lets an incumbent 'sa preko 25 godina radnog iskustva' keep the post; st. 5 (st. 8) obliges one 's manje od 25 godina radnog iskustva' to acquire the qualification within four years. Exactly 25 years is in neither, so the standards neither let this person keep the post nor set a time to requalify.",
-      "searched": [
-        "the whole act (čl. I–XVII and the final provision; Službeni glasnik USK 27/18 with 31/21, 26/22 and 25/25 applied in corpus/, which did not change čl. XII st. 4–8), in particular čl. XII (staff and their qualifications), čl. XIII (technical staff), čl. XVII (application)",
-        "the discovery schedule scripts/discovery/schedules/usk-pspo-12.json (st. 4, 5, 7, 8 on a grid of the years of experience, per post): checkGaps over every incumbent finds exactly 25 years for the secretary and for the bookkeeper, BihLaw/Discovery/UskPspo12.lean",
-        "USK Zakon o predškolskom odgoju i obrazovanju (5/26), which keeps the act in application until new standards (čl. 96 st. 2): čl. 93 st. 2–3 speak of incumbent secretaries only (VI/VII level with at least 20 years need not pass the professional exam; IV level with at least 30 years 'mogu ostati'), which does not give an outcome for 25 years; no article speaks of incumbent bookkeepers"
-      ],
-      "not_discretion": "St. 4–5 and 7–8 give the outcome themselves, by a threshold of years, and leave nothing to the institution or the Ministry; no residual rule covers the remaining value. Both bands use the same number with strict endpoints ('sa preko', 's manje od'), so the hole is the single value of 25 years in any unit."
-    },
-    "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1; counted units after MH-525): the schedule usk-pspo-12 writes čl. XII st. 4–5 (secretary) and st. 7–8 (bookkeeper) as bands of the years of work experience ('sa preko 25 godina' strictly above, 's manje od 25 godina' strictly below, as the words say), and Lean's checkGaps finds 25 years without an outcome for both posts. The primary-school standards (20/24) repeat the wording (BIH-0449 for their bookkeepers; their secretaries are covered by the law). Addressees: the preschool institutions of the Canton and their incumbent secretaries and bookkeepers. What a review session must weigh: (1) Severity is low: the case needs exactly 25 years on the relevant day. (2) The law of 5/26 (čl. 93 st. 3) lets only IV-level secretaries with at least 30 years stay; read a contrario it may be taken to bar a IV-level secretary with 25 years from staying, but it sets no time limit, so it does not close the bylaw's hole, and it says nothing of VI-level secretaries or of bookkeepers; whether the law's rule overrides the bylaw's 'preko 25 godina' for 25 to 30 years is a separate law-versus-bylaw question not recorded here. (3) A gap has no proof predicate: the finding stays a candidate. Text: the original act 27/18 with 31/21, 26/22 and 25/25 applied by hand in corpus/ (not an official consolidated text), as meta.json records.",
-    "found_in": "MH-531",
-    "found_at": "2026-12-17"
-  },
-  {
     "id": "BIH-0440",
     "title": "Cantonal assemblies to align their spatial-planning laws 'u roku od šest mjeseci od dana stupanja na snagu ovoga zakona' (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 116a, inserted by 4/10): read in the act, the period ended on 26 July 2006, more than three years before the duty existed (2010)",
     "kind": "impossible_duty",
@@ -25218,6 +25037,187 @@
         "issue": "MH-555"
       }
     }
+  },
+  {
+    "id": "BIH-0448",
+    "title": "Request for deferred payment of indirect taxes with a principal debt of exactly 30.000 KM: neither the Odsjek za prinudnu naplatu (debt 'preko 30.000 KM') nor the regional Grupe za prinudnu naplatu (debt 'ispod 30.000 KM') is made competent to decide it (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 35/20",
+        "article": "čl. 24 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+        "quote": "Organizacione jedinice za prinudnu naplatu nadležne su za donošenje odluke o zahtjevu za odgođeno plaćanje, i to:"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 35/20",
+        "article": "čl. 24 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+        "quote": "Odsjek za prinudnu naplatu - kada je glavni dug preko 30.000 KM"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 35/20",
+        "article": "čl. 24 st. 1 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+        "quote": "Grupe za prinudnu naplatu - kada je glavni dug ispod 30.000 KM"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 35/20",
+        "article": "čl. 25 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+        "quote": "Zahtjev za odgođeno plaćanje podnosi se nadležnoj organizacionoj jedinici za prinudnu naplatu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+        "gazette": "Službeni glasnik BiH 35/20",
+        "article": "čl. 2 tač. b",
+        "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+        "quote": "\"organizacione jedinice za prinudnu naplatu\" - Odsjek za prinudnu naplatu u Središnjem uredu i grupe za prinudnu naplatu u regionalnim centrima UIO"
+      }
+    ],
+    "defect": {
+      "domain": "every request for deferred payment (odgoda plaćanja or plaćanje u ratama, čl. 23 st. 1–2) of an obligation or debt for indirect taxes, other revenue and fees: čl. 24 st. 1 makes the organisational units for enforced collection competent to decide such requests and divides them between the two kinds of unit by the principal debt; čl. 25 st. 1 has every request lodged with 'nadležnoj organizacionoj jedinici'",
+      "domain_norm": 1,
+      "situation": "A taxpayer whose principal debt for VAT is exactly 30.000,00 KM asks for payment in instalments (čl. 23 st. 1, čl. 25). Under čl. 24 st. 1 tač. a the Odsjek za prinudnu naplatu in the Central Office decides 'kada je glavni dug preko 30.000 KM'; under tač. b the Grupe za prinudnu naplatu in the regional centres decide 'kada je glavni dug ispod 30.000 KM'. A debt of exactly 30.000 KM is neither above nor below the threshold, so the rulebook names no unit competent to decide the request, nor the unit with which it is to be lodged (čl. 25 st. 1).",
+      "searched": [
+        "the whole Pravilnik (čl. 1–95, Službeni glasnik BiH 35/20), in particular čl. 2 tač. b (the two kinds of unit), čl. 8 (units act under the competences the laws and this rulebook give), čl. 23–29 (deferred payment), čl. 37 st. 1 (enforcement reports go to the regional group), čl. 40, 84 (other competences of the group heads), čl. 94 st. 2 (repeals the earlier Odluka o nadležnosti za rješavanje zahtjeva za odgodu plaćanja i plaćanje u ratama, Službeni glasnik BiH 42/06, not in corpus/)",
+        "the discovery schedule scripts/discovery/schedules/pppnip-24.json (čl. 24 st. 1 on a grid of the principal debt): checkGaps over every request finds exactly one value with no unit, 30.000 KM (also counted in fening: 3.000.000), BihLaw/Discovery/Pppnip24.lean",
+        "Zakon o postupku indirektnog oporezivanja čl. 35 st. 1 and 7 (in corpus/, not extracted): deferral 'u skladu s odredbama propisanim podzakonskim aktima'; 'UIO je dužan donijeti rješenje … u roku od mjesec dana' (the Authority as a whole, no internal unit)",
+        "Zakon o postupku prinudne naplate indirektnih poreza (in corpus/, not extracted): no rule on which unit decides a request for deferred payment"
+      ],
+      "not_discretion": "Čl. 24 st. 1 allocates the competence itself, by a threshold, and leaves no choice to the Authority or the taxpayer; no residual rule ('u ostalim slučajevima') covers the remaining amount, and no other article of the rulebook speaks of the competence for these requests. The law makes the UIO as a whole competent (ZPIO čl. 35 st. 7), so the request will be decided by the Authority; the gap is in the rulebook's internal allocation, which also tells the taxpayer where to lodge the request (čl. 25 st. 1)."
+    },
+    "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1): the schedule pppnip-24 writes čl. 24 st. 1 tač. a and b as two bands of the principal debt ('preko 30.000 KM' strictly above, 'ispod 30.000 KM' strictly below, as the words say) with the domain of st. 1 (every request for deferred payment), and Lean's checkGaps finds one value without an outcome, 30.000 KM; counted in fening the hole is still the single amount 30.000,00 KM, so it is not a fening artefact of bands written in whole KM (contrast the holes of ZJN čl. 108 st. 1, MH-355). Addressees: the Indirect Taxation Authority's Odsjek za prinudnu naplatu (Central Office) and the grupe za prinudnu naplatu (regional centres), and taxpayers who lodge requests (čl. 25 st. 1). What a certify or review session must weigh: (1) Severity is low: the law makes the Authority as a whole competent (Zakon o postupku indirektnog oporezivanja čl. 35 st. 7), so a request of exactly 30.000 KM will be decided; the defect is the missing internal allocation and the uncertain place of lodging. (2) A reader may take one band as inclusive by practice; the text does not: 'preko' is above, 'ispod' below, and neither paragraph uses 'do' or 'od'. (3) The earlier Odluka o nadležnosti (Službeni glasnik BiH 42/06), repealed by čl. 94 st. 2, is not in corpus/ and is no longer in force. (4) A gap has no proof predicate: the finding stays a candidate (scripts/check_findings.py). Text: Službeni glasnik BiH 35/20 as published on sluzbenilist.ba (the Latin text of the act page; no amendments in corpus/), as meta.json records.",
+    "found_in": "MH-531",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0449",
+    "title": "Bookkeeper of a primary school found in the post with a IV-level qualification and exactly 25 years of work experience: neither the right to keep the post (more than 25 years, USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. d) nor the duty to requalify within four years (less than 25 years, tač. e) applies",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+        "article": "čl. 41 st. 4 tač. d",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+        "quote": "Knjigovođa zatečen na poslovima i zadacima knjigovođe sa IV stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+        "article": "čl. 41 st. 4 tač. e",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+        "quote": "Knjigovođa iz stava 4 s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+        "article": "čl. 41 st. 4 tač. c",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+        "quote": "Za obavljanje poslova knjigovođe potreban je VI ili VII stepen stručne spreme ekonomskog smjera."
+      }
+    ],
+    "defect": {
+      "domain": "the bookkeepers found in the post of a primary school (zatečeni na poslovima i zadacima knjigovođe) with a IV-level qualification, below the VI or VII level the post now requires (čl. 41 st. 4 tač. c): tač. d and e settle the position of each of them by the years of work experience",
+      "domain_norm": 1,
+      "situation": "A bookkeeper of a primary school in the Una-Sana Canton holds a IV-level (secondary) qualification in economics and was in the post when the standards (20/24) took effect, with exactly 25 years of work experience. Tač. d lets a bookkeeper 'sa preko 25 godina radnog iskustva' keep the post; tač. e obliges one 's manje od 25 godina radnog iskustva' to acquire the qualification within four years. Exactly 25 years is neither more than 25 nor less than 25, so the bylaw neither lets this bookkeeper keep the post nor sets a time to requalify, while tač. c requires a VI or VII level for the post.",
+      "searched": [
+        "the whole bylaw (čl. 1–83, Službeni glasnik USK 20/24), in particular čl. 41 (administrative and financial staff), čl. 42 (the bookkeeper's tasks), čl. 13 st. 5 and čl. 18 st. 6 (other incumbents, who keep their posts without condition), čl. 82–83 (repeal of the earlier standards, entry into force)",
+        "the discovery schedule scripts/discovery/schedules/usk-pson-41.json (tač. a, b, d, e on a grid of the years of experience, per post): checkGaps over every IV-level incumbent finds exactly 25 years for the secretary and for the bookkeeper, BihLaw/Discovery/UskPson41.lean",
+        "USK Zakon o osnovnom odgoju i obrazovanju (19/23, 20/24, 5/26): čl. 167 st. 3–4 settle IV-level school secretaries (at least 30 years may stay; fewer must acquire the qualification within five years), which fills the secretary's case of tač. a–b at the level of the law (the conflict for 25 to 30 years is BIH-0285); no article of the law speaks of bookkeepers found in the post"
+      ],
+      "not_discretion": "Tač. d and e give the outcome themselves, by a threshold of years, and leave nothing to the school or the Ministry; no residual rule covers the remaining value, and the law has no transitional rule for bookkeepers. Tač. b and e use 's manje od', and tač. a and d 'sa preko', with the same number, so the hole is the single value of 25 years whatever the unit (years, months or days), not an artefact of counting."
+    },
+    "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1; counted units after MH-525): the schedule usk-pson-41 writes čl. 41 st. 4 tač. a, b (secretary) and d, e (bookkeeper) as bands of the years of work experience ('sa preko 25 godina' strictly above, 's manje od 25 godina' strictly below, as the words say; the same bylaw writes 'do' and 'od' where it means inclusive bounds, čl. 40 st. 5 and čl. 41 st. 3), and Lean's checkGaps finds 25 years without an outcome for both posts. For the secretary the law fills it (Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 4: an incumbent IV-level secretary 'koja … nemaju 30 godina radnog iskustva' must acquire the qualification within five years), so only the bookkeeper's case is recorded. Addressees: the primary schools of the Canton and their incumbent bookkeepers; the Ministry, which applies the standards. What a review session must weigh: (1) Severity is low: the case needs exactly 25 years on the relevant day, and the schools may read one band as inclusive in practice; the text does not ('preko', 'manje od'). (2) The day on which experience is counted is not stated (the incumbent 'zatečen' when the standards took effect, 20/24, in force on the day of adoption, čl. 83); a later day would move persons across the threshold but not close the hole. (3) A gap has no proof predicate: the finding stays a candidate (scripts/check_findings.py). Text: Službeni glasnik Unsko-sanskog kantona 20/24 as published (no amending act found), as meta.json records.",
+    "found_in": "MH-531",
+    "found_at": "2026-12-17"
+  },
+  {
+    "id": "BIH-0450",
+    "title": "Secretary or bookkeeper of a preschool institution found in the post with a IV- or VI-level qualification and exactly 25 years of work experience: neither the right to keep the post (more than 25 years) nor the duty to requalify within four years (less than 25 years) applies (USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 4–5, 7–8)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+        "article": "čl. XII st. 4",
+        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+        "quote": "Sekretar zatečen na poslovima i zadacima sekretara sa IV i VI stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+        "article": "čl. XII st. 5",
+        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+        "quote": "Sekretar iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+        "article": "čl. XII st. 7",
+        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+        "quote": "Knjigovođa zatečen na poslovima i zadacima knjigovođe sa IV i VI stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+        "article": "čl. XII st. 8",
+        "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+        "quote": "Knjigovođa iz prethodnog stava s manje od 25 godina radnog iskustva obavezan je u roku od četiri godine steći kvalifikaciju u skladu s ovim pedagoškim standardima."
+      }
+    ],
+    "defect": {
+      "domain": "the secretaries and bookkeepers found in the post of a preschool institution with a IV- or VI-level qualification (zatečeni na poslovima i zadacima): st. 4–5 and 7–8 settle the position of each of them by the years of work experience",
+      "domain_norm": 1,
+      "situation": "A preschool institution in the Una-Sana Canton has a secretary with a IV-level qualification who was in the post when the standards took effect, with exactly 25 years of work experience (or a bookkeeper in the same position). St. 4 (st. 7) lets an incumbent 'sa preko 25 godina radnog iskustva' keep the post; st. 5 (st. 8) obliges one 's manje od 25 godina radnog iskustva' to acquire the qualification within four years. Exactly 25 years is in neither, so the standards neither let this person keep the post nor set a time to requalify.",
+      "searched": [
+        "the whole act (čl. I–XVII and the final provision; Službeni glasnik USK 27/18 with 31/21, 26/22 and 25/25 applied in corpus/, which did not change čl. XII st. 4–8), in particular čl. XII (staff and their qualifications), čl. XIII (technical staff), čl. XVII (application)",
+        "the discovery schedule scripts/discovery/schedules/usk-pspo-12.json (st. 4, 5, 7, 8 on a grid of the years of experience, per post): checkGaps over every incumbent finds exactly 25 years for the secretary and for the bookkeeper, BihLaw/Discovery/UskPspo12.lean",
+        "USK Zakon o predškolskom odgoju i obrazovanju (5/26), which keeps the act in application until new standards (čl. 96 st. 2): čl. 93 st. 2–3 speak of incumbent secretaries only (VI/VII level with at least 20 years need not pass the professional exam; IV level with at least 30 years 'mogu ostati'), which does not give an outcome for 25 years; no article speaks of incumbent bookkeepers"
+      ],
+      "not_discretion": "St. 4–5 and 7–8 give the outcome themselves, by a threshold of years, and leave nothing to the institution or the Ministry; no residual rule covers the remaining value. Both bands use the same number with strict endpoints ('sa preko', 's manje od'), so the hole is the single value of 25 years in any unit."
+    },
+    "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1; counted units after MH-525): the schedule usk-pspo-12 writes čl. XII st. 4–5 (secretary) and st. 7–8 (bookkeeper) as bands of the years of work experience ('sa preko 25 godina' strictly above, 's manje od 25 godina' strictly below, as the words say), and Lean's checkGaps finds 25 years without an outcome for both posts. The primary-school standards (20/24) repeat the wording (BIH-0449 for their bookkeepers; their secretaries are covered by the law). Addressees: the preschool institutions of the Canton and their incumbent secretaries and bookkeepers. What a review session must weigh: (1) Severity is low: the case needs exactly 25 years on the relevant day. (2) The law of 5/26 (čl. 93 st. 3) lets only IV-level secretaries with at least 30 years stay; read a contrario it may be taken to bar a IV-level secretary with 25 years from staying, but it sets no time limit, so it does not close the bylaw's hole, and it says nothing of VI-level secretaries or of bookkeepers; whether the law's rule overrides the bylaw's 'preko 25 godina' for 25 to 30 years is a separate law-versus-bylaw question not recorded here. (3) A gap has no proof predicate: the finding stays a candidate. Text: the original act 27/18 with 31/21, 26/22 and 25/25 applied by hand in corpus/ (not an official consolidated text), as meta.json records.",
+    "found_in": "MH-531",
+    "found_at": "2026-12-17"
   },
   {
     "id": "BIH-0451",
@@ -35636,6 +35636,113 @@
     "rejected_reason": "Proved in Lean (MH-715): BihLaw.Findings.Bih0628.not_genuine (BihLaw.Findings.Bih0628.no_collision). čl. 5 st. 2 is a prohibition and states no permission; the permission for the classic games could come only from an a contrario argument (on that reading the norms collide for a 17-year-old buying a lottery ticket, collide_a_contrario), and the act read whole blocks it. čl. 132 st. 3 fines the parent, guardian or adoptive parent of a minor up to 16 'koji se zatekne u sudjelovanju u igrama na sreću', and st. 4 fines the minor of 16 to 18 found so, both without restriction to a kind of game: the act does not leave any game of chance open to minors. Where it grants a permission it says so ('Posjeta kasinu i učestvovanje u igri dopušteno je samo punoljetnim osobama', čl. 62 st. 1); nothing in čl. 5 or in the rules on classic games (čl. 30-53) says that a minor may take part. Read as written, both provisions forbid the minor's taking part, and not taking part honours both in every case: čl. 132 st. 4 is the wider ban, not a conflicting one. What remains is a drafting unevenness, not a conflict: the substantive age bans (čl. 5 st. 2, 62, 88, 97, 112) and the organiser's fine (čl. 129 st. 1 tač. 12) speak only of casinos, betting shops, slot clubs, closed tombola and the internet, so no organiser-side ban stops a minor buying a lottery ticket that the minor is fined for buying."
   },
   {
+    "id": "BIH-0629",
+    "title": "Arrears of the charge for the use of state forests (kind 722454): the payment rulebook pays '1% iznosa' to the Federation, '1% iznosa' to the canton and '5% iznosa' to the local self-government units (tač. 5.8.6) and names no account for the other 93% of each payment, now that the Uredba o šumama no longer governs it (BIH-0619 rejected)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 1 st. 1",
+        "quote": "1.1. Ovim pravilnikom propisuju se vrste javnih prihoda, depozitni računi u bankama, način uplate, pripadnosti i raspodjele javnih prihoda na teritoriji Federacije Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 5.8 st. 6",
+        "quote": "5.8.6. Prihod iz tačke 5.8.2. rbr. 4. ovog pravilnika uplaćuje se 1% iznosa na račun budžeta Federacije, 1% iznosa na račun budžeta kantona prema sjedištu obveznika i 5% iznosa na račun budžeta jedinica lokalne samouprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 5.8 st. 2",
+        "quote": "5.8.2. Vrste zaostalih naknada za šume su: … 4. Naknada za korištenje državnih šuma 722454"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 5.8 st. 1",
+        "quote": "5.8.1. Zaostali prihodi od naknada za šume uključuju reprogramirane obaveze, obaveze u postupku prinudne naplate i obaveze utvrđene u inspekcijskom nadzoru, koje su se obračunavale u skladu sa Zakonom o šumama … i Uredbom o šumama"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 5.8 st. 3",
+        "quote": "5.8.3. Prihod iz tačke 5.8.2. rbr. 1. ovog pravilnika uplaćuje se: 20% iznosa na račun budžeta Federacije i 80% iznosa na račun budžeta kantona prema sjedištu obveznika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 5.8 st. 5",
+        "quote": "5.8.5. Prihodi iz tačke 5.8.2. rbr. 3. i 5. ovog pravilnika uplaćuje se 40% iznosa na račun budžeta Federacije i 60% iznosa na račun budžeta kantona prema sjedištu obveznika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+        "article": "čl. 10 st. 2",
+        "quote": "6 Račun primaoca/primatelja: Podnosilac platnog naloga upisuje jedan od brojeva računa javnih prihoda koji su sastavni dio ovog pravilnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+        "quote": "Federalni ministar finansija donijet će propis o uplatnim računima na koje će se uplaćivati svi javni prihodi koji se ubiru na teritoriji Federacije"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+        "gazette": "Službene novine Federacije BiH 44/10",
+        "article": "čl. 14 st. 1",
+        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
+        "quote": "Visina naknade iznosi ukupno 7 % od osnovice i uplaćuje se kako slijedi: … a) 1,0 % od osnovice na podračun Proračuna Federacije;"
+      }
+    ],
+    "defect": {
+      "domain": "the manner of payment, the belonging and the distribution of the public revenues in the Federation ('način uplate, pripadnosti i raspodjele javnih prihoda', tač. 1.1), among them every kind of arrears of forest charges the rulebook lists (tač. 5.8.2), rbr. 4 the arrears of the charge for the use of state forests (722454); the rulebook is the regulation on the accounts 'na koje će se uplaćivati svi javni prihodi' that the Zakon o pripadnosti javnih prihoda čl. 7 called for",
+      "domain_norm": 1,
+      "situation": "In 2026 the cantonal forest management company pays 7.000 KM of rescheduled arrears of the charge for the use of state forests, assessed under the Uredba o šumama as 7% of 100.000 KM of revenue from wood earned in 2010: revenue of kind 722454 (tač. 5.8.1, 5.8.2 rbr. 4). Tač. 5.8.6 sends 1% of the amount (70 KM) to the Federation budget, 1% (70 KM) to the budget of the canton of the payer's seat and 5% (350 KM) to the local self-government units' budget. For the other 6.510 KM (93%) no provision of the rulebook, of the Zakon o pripadnosti javnih prihoda or of any other act that governs the payment names an account or says to whom it belongs, and the payment order may name only an account of the rulebook (tač. 10.2, field 6).",
+      "searched": [
+        "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (corpus/, the Tax Administration's consolidation to 84/26): tač. 1.1-1.4 (domain; 1.3 moves the day's deposits to the transaction accounts, no share); 5.7.1-5.7.3 (the current forest charges, 722471-722479, to the cantonal budget under the cantonal forest laws; the cantonal treasury distributes only those); 5.8.1-5.8.8 (arrears: each kind rbr. 1-15 has one payment point; 5.8.6 is the only point for rbr. 4; 5.8.8 sends only rbr. 10-15 'prema Zakonu o šumama'); every point that splits one payment into shares (2.1.3, 2.1.7, 2.2.3, 2.2.4, 3.7.5, 5.2.3, 5.5.4, 5.6.4, 5.6.9, 5.8.3, 5.8.5, 5.9.8, 5.10.2, 5.10.3.1, 5.10.3.2, 5.12.2, 5.12.5, 6.1.4, 6.1.6, 6.3.4, 7.2.3, 7.2.4: each adds to 100% of the amount paid; 2.1.7.1, 2.2.4.1 and 5.5.4.1 have a recipient pass 42% of its share on and keep the rest; 5.1.8 and 5.1.9 earmark a part of a revenue, no account); 9.1.2 (pays by the level the revenue is meant for, only the kinds of 9.1.1); 9.10.1 (unplanned payments and refunds: 'Ostale neplanirane uplate' 722791 is a kind of its own, not a remainder of another kind); 10.2 (field 6: one of the rulebook's accounts; field 10 '4 Dijeljeni prihodi': transfers between the rulebook's accounts; field 11: the kind of revenue); 11.1-11.14 (11.1: whoever introduces or changes a public revenue asks the Ministry to prescribe its payment and distribution; 11.10: refunds and wrong payments under the users' regulations); 12.1.1-12.1.3 (the accounts of the Federation, cantons and units); 13.1-13.3",
+        "the same tač. 5.8.1-5.8.8 in the Tax Administration's copy of the original 54/20 (read for MH-709 with scripts/corpus/pdf_text.py): word for word the consolidation's, so 5.8.6 has read so since 8. 8. 2020",
+        "Zakon o pripadnosti javnih prihoda u FBiH čl. 1-26 (corpus/, MH-695), in particular čl. 1, 2, 3, 4 tač. c, e, h, 5, 7, 10 tač. c, e, h, 13 st. 1 tač. c, e, h, 14, 22: it shares the single account, profit tax and income tax, and leaves charges to 'federalni propisi', 'kantonalni propisi' and the units' regulations (čl. 4 tač. c, 10 tač. c, 13 tač. c); no share and no residual holder for a charge the regulation leaves without one",
+        "Uredba o šumama čl. 33, 46, 47 st. 1, 60-62 and Zakon o šumama 20/02 (corpus/, MH-699, MH-706): the Uredba's 1,0 + 1,0 + 5,0 points of the base no longer govern a payment made after its end in December 2011 (BIH-0619 rejected_reason, BihLaw.Findings.Bih0619.not_genuine, MH-704); the law's charges are rbr. 10-15, not rbr. 4",
+        "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma 44/10 čl. 4, 9-15, 41-46, 52 (corpus/, MH-705): point 14 pays the charge '1,0 % od osnovice', '1,0 % od osnovice' and '5,0 % od osnovice' (the whole 7%); issued under the Uredba's čl. 46 st. 5 and paying the Uredba's charges, it no longer governs a payment made after the Uredba's end (doubt (2))"
+      ],
+      "not_discretion": "Not silence: the rulebook says it prescribes the 'način uplate, pripadnosti i raspodjele javnih prihoda' (tač. 1.1), lists kind 722454 as a revenue it governs (tač. 5.8.2 rbr. 4) and gives it a payment point (tač. 5.8.6); the Zakon o pripadnosti javnih prihoda čl. 7 made it the regulation on the accounts for 'svi javni prihodi'. Not a discretion: no body is empowered to decide where the rest goes; tač. 11.1 makes the drafter of a regulation that introduces a revenue ask the Ministry to prescribe its payment, a duty to amend the rulebook, not an outcome. No residual rule covers it: the rulebook has no point for revenue it does not place (9.10.1 rbr. 14 is a kind of its own, 11.10 concerns refunds and wrong payments), and the Zakon o pripadnosti gives charges to the Federation, the cantons and the units 'u skladu sa' their regulations (čl. 4 tač. c, 10 tač. c, 13 st. 1 tač. c), which sends the reader back to tač. 5.8.6 now that the Uredba no longer governs. Not a missing bylaw: the bylaw exists and speaks to this very kind."
+    },
+    "explanation": "The FBiH payment rulebook lists the arrears of the charge for the use of state forests as revenue of kind 722454 (tač. 5.8.2 rbr. 4): rescheduled obligations, obligations in enforced collection and obligations found in inspection 'koje su se obračunavale u skladu sa' the old Zakon o šumama and the Uredba o šumama (tač. 5.8.1). Tač. 5.8.6, its only point for that kind, pays '1% iznosa' to the Federation budget, '1% iznosa' to the budget of the canton of the payer's seat and '5% iznosa' to the local self-government units' budget. In the rulebook 'iznosa' is the amount of the revenue paid: the neighbouring points pay '20% iznosa … i 80% iznosa' (tač. 5.8.3) and '40% iznosa … i 60% iznosa' (tač. 5.8.5), and every other split of one payment into shares in the rulebook adds to 100% of the amount paid (searched). So read, tač. 5.8.6 places 7% of each payment of kind 722454 and says nothing of the other 93%; the payment order may name only an account of the rulebook (tač. 10.2, field 6), and no account or holder is given for the rest. Example: 7.000 KM of arrears (7% of 100.000 KM of revenue from wood) are paid in 2026; 70 KM go to the Federation, 70 KM to the canton, 350 KM to the units, and 6.510 KM have no outcome. BIH-0619 (MH-699) read this point against the Uredba o šumama čl. 47 st. 1, which pays 1,0 + 1,0 + 5,0 points of the base, i.e. the whole charge; MH-704 rejected that conflict on temporal scope (BihLaw.Findings.Bih0619.not_genuine): the Uredba governs no payment made after its end in December 2011, the rulebook's point none before 8. 8. 2020. The Uredba therefore does not fill the gap either, and the point stands alone, as BIH-0619's rejected_reason says; this finding records the gap it left open (its doubt (2)). Nothing else gives the 93% an outcome: the Zakon o pripadnosti javnih prihoda shares only the single account, profit and income tax and leaves charges to the regulations that set them (čl. 4 tač. c, 10 tač. c, 13 st. 1 tač. c), which for these arrears is now tač. 5.8.6 itself; the rulebook has no residual point (searched). Doubts: (1) The reading of 'iznosa'. The three figures are the Uredba's (čl. 47 st. 1: 'uplaćuje se u sljedećim iznosima: a) 1,0 % … b) 1,0 % … c) 5,0 %', of the revenue from wood) and the Naputak 44/10's (point 14: '1,0 % od osnovice', '1,0 % od osnovice', '5,0 % od osnovice', of 'ukupno 7 % od osnovice'), and they add to the 7% rate; most likely the drafter copied points of the base. A reader who takes 'iznosa' as that base (the forest user's revenue from wood, which tač. 5.8.1 reaches through 'obračunavale u skladu sa … Uredbom o šumama') gets a split of 1/7, 1/7 and 5/7 of each payment and no gap. Against it: the rulebook never names the base, what it pays under kind 722454 is the charge, not the revenue from wood, and its own points use 'iznosa' for the amount paid; but the purposive reading is open, and a body applying the point may follow it, so the finding stays a candidate on the literal reading. (2) The Naputak 44/10 (no repeal found, MH-705) gives the whole charge an outcome (point 14) and makes it apply to arrears unpaid at its entry into force (point 52). It was issued under the Uredba's čl. 46 st. 5 and sets the payment of the Uredba's charges; read so, it ended with the Uredba and governs no payment made today, on the ground MH-704 gave for the Uredba (MH-711's brief says both acts no longer apply; its record found no act ending the Naputak and left the question open). If a reader holds that it still governs, the 93% has an outcome there, the point and the Naputak then collide as BIH-0619 did, and this gap is to be rejected in favour of that conflict (MH-711 screened the Naputak against the Uredba, BIH-0631 to BIH-0633). (3) The 5% goes to 'račun budžeta jedinica lokalne samouprave' with no criterion for the unit (the canton's share is 'prema sjedištu obveznika'; the Naputak's point 14 st. 2 split it by the felling); the finding does not rest on that. (4) Read as 'charges established by federal regulations', the Zakon o pripadnosti čl. 4 tač. c would give the whole charge to the Federation; that reading is not taken, because the law's čl. 10 tač. h and 13 st. 1 tač. h let federal regulations give revenues to cantons and units and the rulebook splits many federal charges (tač. 5.8.3, 5.8.5, 5.6.9, 5.10.2), so 'u skladu sa federalnim propisima' sends the reader to the regulation's own split. Severity low: the kind covers only arrears of a charge last assessed in 2011, and the likely intended reading (1) closes the gap. Text: the rulebook as the Tax Administration's unofficial consolidation to 84/26 (corpus/, MH-688, MH-691); tač. 5.8.1-5.8.8 read word for word the same in its copy of 54/20 (MH-709); the earlier rulebook 33/16 … 98/19, which tač. 13.2 repealed and from which the point may have come, is not in corpus/ and was not read. Read on 2026-12-20.",
+    "found_in": "MH-709",
+    "found_at": "2026-12-20"
+  },
+  {
     "id": "BIH-0631",
     "title": "Charge for the generally beneficial functions of forests: the Ministry's Naputak 44/10 makes 'sve osobe koje obavljaju samostalnu gospodarsku, profesionalnu i drugu djelatnost' pay it, monthly (points 40 and 47), where the Uredba o šumama it implements names legal persons and their parts only (čl. 48 st. 1) and empowers the Ministry only to set the method, time limits and procedure of payment (čl. 46 st. 5)",
     "kind": "competence",
@@ -35816,113 +35923,6 @@
       }
     },
     "found_in": "MH-711",
-    "found_at": "2026-12-20"
-  },
-  {
-    "id": "BIH-0629",
-    "title": "Arrears of the charge for the use of state forests (kind 722454): the payment rulebook pays '1% iznosa' to the Federation, '1% iznosa' to the canton and '5% iznosa' to the local self-government units (tač. 5.8.6) and names no account for the other 93% of each payment, now that the Uredba o šumama no longer governs it (BIH-0619 rejected)",
-    "kind": "gap",
-    "scope": "intra_act",
-    "status": "candidate",
-    "severity": "low",
-    "norms": [
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 1 st. 1",
-        "quote": "1.1. Ovim pravilnikom propisuju se vrste javnih prihoda, depozitni računi u bankama, način uplate, pripadnosti i raspodjele javnih prihoda na teritoriji Federacije Bosne i Hercegovine"
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 5.8 st. 6",
-        "quote": "5.8.6. Prihod iz tačke 5.8.2. rbr. 4. ovog pravilnika uplaćuje se 1% iznosa na račun budžeta Federacije, 1% iznosa na račun budžeta kantona prema sjedištu obveznika i 5% iznosa na račun budžeta jedinica lokalne samouprave."
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 5.8 st. 2",
-        "quote": "5.8.2. Vrste zaostalih naknada za šume su: … 4. Naknada za korištenje državnih šuma 722454"
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 5.8 st. 1",
-        "quote": "5.8.1. Zaostali prihodi od naknada za šume uključuju reprogramirane obaveze, obaveze u postupku prinudne naplate i obaveze utvrđene u inspekcijskom nadzoru, koje su se obračunavale u skladu sa Zakonom o šumama … i Uredbom o šumama"
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 5.8 st. 3",
-        "quote": "5.8.3. Prihod iz tačke 5.8.2. rbr. 1. ovog pravilnika uplaćuje se: 20% iznosa na račun budžeta Federacije i 80% iznosa na račun budžeta kantona prema sjedištu obveznika."
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 5.8 st. 5",
-        "quote": "5.8.5. Prihodi iz tačke 5.8.2. rbr. 3. i 5. ovog pravilnika uplaćuje se 40% iznosa na račun budžeta Federacije i 60% iznosa na račun budžeta kantona prema sjedištu obveznika."
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
-        "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
-        "article": "čl. 10 st. 2",
-        "quote": "6 Račun primaoca/primatelja: Podnosilac platnog naloga upisuje jedan od brojeva računa javnih prihoda koji su sastavni dio ovog pravilnika."
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "law",
-        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
-        "article": "čl. 7",
-        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
-        "quote": "Federalni ministar finansija donijet će propis o uplatnim računima na koje će se uplaćivati svi javni prihodi koji se ubiru na teritoriji Federacije"
-      },
-      {
-        "jurisdiction": "fbih",
-        "rank": "bylaw",
-        "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
-        "gazette": "Službene novine Federacije BiH 44/10",
-        "article": "čl. 14 st. 1",
-        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
-        "quote": "Visina naknade iznosi ukupno 7 % od osnovice i uplaćuje se kako slijedi: … a) 1,0 % od osnovice na podračun Proračuna Federacije;"
-      }
-    ],
-    "defect": {
-      "domain": "the manner of payment, the belonging and the distribution of the public revenues in the Federation ('način uplate, pripadnosti i raspodjele javnih prihoda', tač. 1.1), among them every kind of arrears of forest charges the rulebook lists (tač. 5.8.2), rbr. 4 the arrears of the charge for the use of state forests (722454); the rulebook is the regulation on the accounts 'na koje će se uplaćivati svi javni prihodi' that the Zakon o pripadnosti javnih prihoda čl. 7 called for",
-      "domain_norm": 1,
-      "situation": "In 2026 the cantonal forest management company pays 7.000 KM of rescheduled arrears of the charge for the use of state forests, assessed under the Uredba o šumama as 7% of 100.000 KM of revenue from wood earned in 2010: revenue of kind 722454 (tač. 5.8.1, 5.8.2 rbr. 4). Tač. 5.8.6 sends 1% of the amount (70 KM) to the Federation budget, 1% (70 KM) to the budget of the canton of the payer's seat and 5% (350 KM) to the local self-government units' budget. For the other 6.510 KM (93%) no provision of the rulebook, of the Zakon o pripadnosti javnih prihoda or of any other act that governs the payment names an account or says to whom it belongs, and the payment order may name only an account of the rulebook (tač. 10.2, field 6).",
-      "searched": [
-        "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (corpus/, the Tax Administration's consolidation to 84/26): tač. 1.1-1.4 (domain; 1.3 moves the day's deposits to the transaction accounts, no share); 5.7.1-5.7.3 (the current forest charges, 722471-722479, to the cantonal budget under the cantonal forest laws; the cantonal treasury distributes only those); 5.8.1-5.8.8 (arrears: each kind rbr. 1-15 has one payment point; 5.8.6 is the only point for rbr. 4; 5.8.8 sends only rbr. 10-15 'prema Zakonu o šumama'); every point that splits one payment into shares (2.1.3, 2.1.7, 2.2.3, 2.2.4, 3.7.5, 5.2.3, 5.5.4, 5.6.4, 5.6.9, 5.8.3, 5.8.5, 5.9.8, 5.10.2, 5.10.3.1, 5.10.3.2, 5.12.2, 5.12.5, 6.1.4, 6.1.6, 6.3.4, 7.2.3, 7.2.4: each adds to 100% of the amount paid; 2.1.7.1, 2.2.4.1 and 5.5.4.1 have a recipient pass 42% of its share on and keep the rest; 5.1.8 and 5.1.9 earmark a part of a revenue, no account); 9.1.2 (pays by the level the revenue is meant for, only the kinds of 9.1.1); 9.10.1 (unplanned payments and refunds: 'Ostale neplanirane uplate' 722791 is a kind of its own, not a remainder of another kind); 10.2 (field 6: one of the rulebook's accounts; field 10 '4 Dijeljeni prihodi': transfers between the rulebook's accounts; field 11: the kind of revenue); 11.1-11.14 (11.1: whoever introduces or changes a public revenue asks the Ministry to prescribe its payment and distribution; 11.10: refunds and wrong payments under the users' regulations); 12.1.1-12.1.3 (the accounts of the Federation, cantons and units); 13.1-13.3",
-        "the same tač. 5.8.1-5.8.8 in the Tax Administration's copy of the original 54/20 (read for MH-709 with scripts/corpus/pdf_text.py): word for word the consolidation's, so 5.8.6 has read so since 8. 8. 2020",
-        "Zakon o pripadnosti javnih prihoda u FBiH čl. 1-26 (corpus/, MH-695), in particular čl. 1, 2, 3, 4 tač. c, e, h, 5, 7, 10 tač. c, e, h, 13 st. 1 tač. c, e, h, 14, 22: it shares the single account, profit tax and income tax, and leaves charges to 'federalni propisi', 'kantonalni propisi' and the units' regulations (čl. 4 tač. c, 10 tač. c, 13 tač. c); no share and no residual holder for a charge the regulation leaves without one",
-        "Uredba o šumama čl. 33, 46, 47 st. 1, 60-62 and Zakon o šumama 20/02 (corpus/, MH-699, MH-706): the Uredba's 1,0 + 1,0 + 5,0 points of the base no longer govern a payment made after its end in December 2011 (BIH-0619 rejected_reason, BihLaw.Findings.Bih0619.not_genuine, MH-704); the law's charges are rbr. 10-15, not rbr. 4",
-        "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma 44/10 čl. 4, 9-15, 41-46, 52 (corpus/, MH-705): point 14 pays the charge '1,0 % od osnovice', '1,0 % od osnovice' and '5,0 % od osnovice' (the whole 7%); issued under the Uredba's čl. 46 st. 5 and paying the Uredba's charges, it no longer governs a payment made after the Uredba's end (doubt (2))"
-      ],
-      "not_discretion": "Not silence: the rulebook says it prescribes the 'način uplate, pripadnosti i raspodjele javnih prihoda' (tač. 1.1), lists kind 722454 as a revenue it governs (tač. 5.8.2 rbr. 4) and gives it a payment point (tač. 5.8.6); the Zakon o pripadnosti javnih prihoda čl. 7 made it the regulation on the accounts for 'svi javni prihodi'. Not a discretion: no body is empowered to decide where the rest goes; tač. 11.1 makes the drafter of a regulation that introduces a revenue ask the Ministry to prescribe its payment, a duty to amend the rulebook, not an outcome. No residual rule covers it: the rulebook has no point for revenue it does not place (9.10.1 rbr. 14 is a kind of its own, 11.10 concerns refunds and wrong payments), and the Zakon o pripadnosti gives charges to the Federation, the cantons and the units 'u skladu sa' their regulations (čl. 4 tač. c, 10 tač. c, 13 st. 1 tač. c), which sends the reader back to tač. 5.8.6 now that the Uredba no longer governs. Not a missing bylaw: the bylaw exists and speaks to this very kind."
-    },
-    "explanation": "The FBiH payment rulebook lists the arrears of the charge for the use of state forests as revenue of kind 722454 (tač. 5.8.2 rbr. 4): rescheduled obligations, obligations in enforced collection and obligations found in inspection 'koje su se obračunavale u skladu sa' the old Zakon o šumama and the Uredba o šumama (tač. 5.8.1). Tač. 5.8.6, its only point for that kind, pays '1% iznosa' to the Federation budget, '1% iznosa' to the budget of the canton of the payer's seat and '5% iznosa' to the local self-government units' budget. In the rulebook 'iznosa' is the amount of the revenue paid: the neighbouring points pay '20% iznosa … i 80% iznosa' (tač. 5.8.3) and '40% iznosa … i 60% iznosa' (tač. 5.8.5), and every other split of one payment into shares in the rulebook adds to 100% of the amount paid (searched). So read, tač. 5.8.6 places 7% of each payment of kind 722454 and says nothing of the other 93%; the payment order may name only an account of the rulebook (tač. 10.2, field 6), and no account or holder is given for the rest. Example: 7.000 KM of arrears (7% of 100.000 KM of revenue from wood) are paid in 2026; 70 KM go to the Federation, 70 KM to the canton, 350 KM to the units, and 6.510 KM have no outcome. BIH-0619 (MH-699) read this point against the Uredba o šumama čl. 47 st. 1, which pays 1,0 + 1,0 + 5,0 points of the base, i.e. the whole charge; MH-704 rejected that conflict on temporal scope (BihLaw.Findings.Bih0619.not_genuine): the Uredba governs no payment made after its end in December 2011, the rulebook's point none before 8. 8. 2020. The Uredba therefore does not fill the gap either, and the point stands alone, as BIH-0619's rejected_reason says; this finding records the gap it left open (its doubt (2)). Nothing else gives the 93% an outcome: the Zakon o pripadnosti javnih prihoda shares only the single account, profit and income tax and leaves charges to the regulations that set them (čl. 4 tač. c, 10 tač. c, 13 st. 1 tač. c), which for these arrears is now tač. 5.8.6 itself; the rulebook has no residual point (searched). Doubts: (1) The reading of 'iznosa'. The three figures are the Uredba's (čl. 47 st. 1: 'uplaćuje se u sljedećim iznosima: a) 1,0 % … b) 1,0 % … c) 5,0 %', of the revenue from wood) and the Naputak 44/10's (point 14: '1,0 % od osnovice', '1,0 % od osnovice', '5,0 % od osnovice', of 'ukupno 7 % od osnovice'), and they add to the 7% rate; most likely the drafter copied points of the base. A reader who takes 'iznosa' as that base (the forest user's revenue from wood, which tač. 5.8.1 reaches through 'obračunavale u skladu sa … Uredbom o šumama') gets a split of 1/7, 1/7 and 5/7 of each payment and no gap. Against it: the rulebook never names the base, what it pays under kind 722454 is the charge, not the revenue from wood, and its own points use 'iznosa' for the amount paid; but the purposive reading is open, and a body applying the point may follow it, so the finding stays a candidate on the literal reading. (2) The Naputak 44/10 (no repeal found, MH-705) gives the whole charge an outcome (point 14) and makes it apply to arrears unpaid at its entry into force (point 52). It was issued under the Uredba's čl. 46 st. 5 and sets the payment of the Uredba's charges; read so, it ended with the Uredba and governs no payment made today, on the ground MH-704 gave for the Uredba (MH-711's brief says both acts no longer apply; its record found no act ending the Naputak and left the question open). If a reader holds that it still governs, the 93% has an outcome there, the point and the Naputak then collide as BIH-0619 did, and this gap is to be rejected in favour of that conflict (MH-711 screened the Naputak against the Uredba, BIH-0631 to BIH-0633). (3) The 5% goes to 'račun budžeta jedinica lokalne samouprave' with no criterion for the unit (the canton's share is 'prema sjedištu obveznika'; the Naputak's point 14 st. 2 split it by the felling); the finding does not rest on that. (4) Read as 'charges established by federal regulations', the Zakon o pripadnosti čl. 4 tač. c would give the whole charge to the Federation; that reading is not taken, because the law's čl. 10 tač. h and 13 st. 1 tač. h let federal regulations give revenues to cantons and units and the rulebook splits many federal charges (tač. 5.8.3, 5.8.5, 5.6.9, 5.10.2), so 'u skladu sa federalnim propisima' sends the reader to the regulation's own split. Severity low: the kind covers only arrears of a charge last assessed in 2011, and the likely intended reading (1) closes the gap. Text: the rulebook as the Tax Administration's unofficial consolidation to 84/26 (corpus/, MH-688, MH-691); tač. 5.8.1-5.8.8 read word for word the same in its copy of 54/20 (MH-709); the earlier rulebook 33/16 … 98/19, which tač. 13.2 repealed and from which the point may have come, is not in corpus/ and was not read. Read on 2026-12-20.",
-    "found_in": "MH-709",
     "found_at": "2026-12-20"
   },
   {
@@ -54024,6 +54024,573 @@
     },
     "explanation": "Found in MH-839 (documentation/leads/mh-839-tk-police-pay.md). Čl. 18 st. 1 tač. a gives two increases for overtime: 40% between 22,00 and 07,00 and 30% between 07,00 and 22,00. Only the first clause is claimed to be dead; the second is alive. Čl. 2 defines night work by the clock alone (tač. g) and overtime as work longer than full working time (tač. h); st. 4 then says that night work does not enter into overtime. Read as a definition, st. 4 leaves no overtime between 22 and 07. The Zakon o policijskim službenicima čl. 96 has the same 40% and 30% without a rule like st. 4, so the clause was alive there. Doubt, which decides the finding: st. 4 can also be read as a rule against counting the same hours twice (hours of regular night duty are not also overtime), and tač. a itself shows that the act thinks of overtime at night; on that reading the clause applies to work beyond full working time done at night and is not dead. The text does not say which reading is meant. Effect small: night work also carries 40% (st. 1 tač. b), so the rate is the same on both readings; what changes is whether the hours are overtime at all (the decision čl. 31 st. 1 requires for tač. a).",
     "found_in": "MH-839",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0970",
+    "title": "Losses of the cantonal health insurance institute that arose for objective reasons: covered from the cantonal budget only 'u skladu sa raspoloživim sredstvima' (TK Zakon o Zavodu zdravstvenog osiguranja čl. 12 st. 3, as replaced by 14/16) vs covered from the cantonal budget 'u iznosu koji nedostaje' (FBiH Zakon o zdravstvenom osiguranju čl. 108)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+        "article": "čl. 12 st. 3",
+        "url": "https://zzotk.ba/wp-content/uploads/2021/12/Izmjene-i-dopune-Zakona-o-zavodu-zdravstvenog-osiguranja.pdf",
+        "quote": "Ukoliko Vlada Kantona utvrdi da je višak rashoda nad prihodima nastao iz objektivnih razloga i da se nije mogao podmiriti iz redovnih prihoda i rezerve Kantonalnog zavoda, pokrit će se iz budžeta Kantona u skladu sa raspoloživim sredstvima u budžetu Kantona."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+        "article": "čl. 12 st. 4",
+        "url": "https://zzotk.ba/wp-content/uploads/2021/12/Izmjene-i-dopune-Zakona-o-zavodu-zdravstvenog-osiguranja.pdf",
+        "quote": "Pod objektivnim razlozima iz stava 3. ovog člana, podrazumijevaju se okolnosti na koje Kantonalni zavod nije mogao uticati, a nastale su usljed stanja prirodne nesreće i/ ili elementarne nepogode proglašenih od strane nadležnih organa u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 108",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "Ukoliko vlada kantona utvrdi da su gubici kantonalnog zavoda osiguranja nastali iz objektivnih okolnosti, gubici se pokrivaju iz budžeta kantona kao pomoć za likvidnost u iznosu koji nedostaje."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: after a declared natural disaster the institute ends the year with a loss that its regular income and reserve do not cover; the cantonal government finds that the loss arose for objective reasons; the funds available in the cantonal budget are smaller than the missing amount. Why it collides: the cantonal law has the budget cover the loss in accordance with the funds available, so in part; the federal law has the budget cover it in the amount that is missing, so in full. No payment is both the smaller and the full amount. The situation is a natural disaster on purpose: there the finding of 'objective' reasons is the same under both laws. The laws also part outside it: st. 4 (inserted by 14/16) limits objective reasons to declared natural disasters, while the federal law speaks of 'objektivne okolnosti' without a definition, so for a loss caused by, say, a fall in contributions beyond the institute's influence the canton pays nothing where the federal law may require cover; that part rests on an open term and is not needed for the claim. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes; the cantonal law founds the institute 'u skladu' with it (čl. 3 st. 1, čl. 9 st. 1) but has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Readings: 'u skladu sa raspoloživim sredstvima' is read as a limit on the amount, not only on its timing; 'u iznosu koji nedostaje' as the whole uncovered loss. Doubts: if the words on available funds were read as governing only when the money is paid, both could be met over several years; the federal 'pomoć za likvidnost' could be read as covering only what liquidity needs. St. 3-5 were read in the institute's scan of gazette page 1137 of 14/16, not in the Assembly's file (MH-731). Text: 14/99 with 15/13, 7/15 and 14/16 applied by scripts/corpus/amend.py (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0971",
+    "title": "Reserve of the cantonal health insurance institute lent out as a commercial loan: no use other than liquidity and losses 'bez saglasnosti ministra zdravstva' (TK Zakon o Zavodu zdravstvenog osiguranja čl. 13 st. 2) vs the reserve 'mogu biti korišćena za komercijalne pozajmice' (FBiH Zakon o zdravstvenom osiguranju čl. 107)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+        "article": "čl. 13 st. 2",
+        "url": "https://web.archive.org/web/20240808050009/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1999/sl_novine_14-1999.pdf",
+        "quote": "Sredstva rezerve služe za osiguravanje tekuće likvidnosti, za pokriće gubitaka i ne mogu biti korišćena za druge svrhe bez saglasnosti ministra zdravstva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 107",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "Sredstva rezerve služe za osiguravanje tekuće likvidnosti, za pokriće gubitaka i mogu biti korišćena za komercijalne pozajmice."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the institute's board decides to place part of the reserve as a commercial loan; the cantonal minister of health has not consented. Why it collides: the two sentences are the same up to their last clause. Where the federal one allows commercial loans, the cantonal one forbids every use other than liquidity and losses without the minister's consent, and a commercial loan is such another use. So the federal law allows what the cantonal law forbids. Federal čl. 106 st. 2 gives the supervision of the use of the reserve to the institute's own board and names no consent. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes; the cantonal law founds the institute 'u skladu' with it (čl. 3 st. 1, čl. 9 st. 1) but has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Doubts: the cantonal rule may be read as an additional safeguard within what federal law leaves open (the federal 'mogu' would then only say that the use is not excluded), in which case both are met by asking for consent; the claim rests on reading čl. 107 as a complete permission. With the minister's consent there is no collision. Text: 14/99 with 15/13, 7/15 and 14/16 applied by scripts/corpus/amend.py (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0972",
+    "title": "Obligations that arose in health insurance work after 31 December 1993 and before the cantonal institute began to work: 'Zavod ne preuzima obaveze' (TK Zakon o Zavodu zdravstvenog osiguranja čl. 23 st. 2) vs the cantonal institutes 'preuzimaju prava, obaveze i sredstva' that arose up to the day they began to work (FBiH Zakon o zdravstvenom osiguranju čl. 121 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+        "article": "čl. 23 st. 2",
+        "url": "https://web.archive.org/web/20240808050009/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1999/sl_novine_14-1999.pdf",
+        "quote": "Zavod ne preuzima obaveze nastale poslije 31. 12. 1993. godine, kao dana prestanka rada fondova zdravstvenog osiguranja, do početka rada Kantonalnog zavoda."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+        "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+        "article": "čl. 23 st. 3",
+        "url": "https://web.archive.org/web/20240808050009/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1999/sl_novine_14-1999.pdf",
+        "quote": "Obaveze iz stava 2. ovog člana, nastale u periodu kada su kantonalni organi raspolagali sredstvima doprinosa za zdravstveno osiguranje, padaju na teret kantonalnog budžeta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenom osiguranju",
+        "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+        "article": "čl. 121 st. 2",
+        "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+        "quote": "Pored sredstava iz stava 1. ovog člana kantonalni zavodi osiguranja odnosno Federalni zavod osiguranja i reosiguranja preuzimaju prava, obaveze i sredstva ostvarena tokom rada na poslovima zdravstvenog osiguranja do dana početka rada kantonalnog zavoda osiguranja odnosno Federalnog zavoda osiguranja i reosiguranja."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: a debt for health services arose in 1996, in the work of the cantonal bodies that then ran health insurance in the canton; the institute founded by the 1999 law begins to work. Why it collides: under the federal law the cantonal institute takes over the obligations that arose in health insurance work up to the day it began to work; under the cantonal law it does not take over exactly the obligations of that period (after 31 December 1993 until it began to work), which st. 3 puts on the cantonal budget. The same obligation cannot be taken over and not taken over. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes; the cantonal law founds the institute 'u skladu' with it (čl. 3 st. 1, čl. 9 st. 1) but has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Within the cantonal law there is no conflict: st. 2 is the exception to the general takeover of st. 1. Severity low: a transitional rule on old debts, of interest only for claims still open. Doubts: the federal st. 2 may be read as covering only obligations of the bodies the institute legally succeeds ('ostvarena tokom rada na poslovima zdravstvenog osiguranja' names no body), and the day an institute that already worked before the 1999 law 'began to work' is a fact outside corpus/. Text: 14/99 with 15/13, 7/15 and 14/16 applied by scripts/corpus/amend.py (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0973",
+    "title": "Governing board of the UKC Tuzla: seven members, four for the founder and three for the employees (TK founder law of the UKC čl. 14 st. 1, čl. 15 st. 1) vs five members, three for the founder and two for the professional staff, in a health institution owned by a canton (FBiH Zakon o zdravstvenoj zaštiti čl. 64 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 14 st. 1",
+        "url": "https://web.archive.org/web/20240808012219/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_9-1997.pdf",
+        "quote": "Organ upravljanja u Kliničkom centru je Upravni odbor, koji broji sedam članova od kojih je jedan predsjednik."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 15 st. 1",
+        "url": "https://web.archive.org/web/20240808012219/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_9-1997.pdf",
+        "quote": "četiri člana iz reda osnivača od kojih je jedan obavezno iz Ministarstva zdravstva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 64 st. 4",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Upravni odbor zdravstvene ustanove u svojini kantona ima pet članova i čine ga predstavnici:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 234 st. 3",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Do preuzimanja osnivačkih prava iz stava 1. ovog člana, osnivačka prava nad tim zdravstvenim ustanovama vrše organi nadležni po propisima koji su važili do dana stupanja na snagu ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the cantonal government appoints a new governing board of the UKC Tuzla, whose founder's rights the canton took over by the 1997 law (čl. 1 st. 1). Why it collides: the 1997 law fixes seven members (three employees, four for the founder); the federal law fixes five for an institution owned by a canton (three for the founder, two for the professional staff). No board has both seven and five members. If the UKC is instead treated as jointly owned with the Federation, federal čl. 64 st. 3 gives seven members too, but two of them for the Federation, two for the canton and three staff, appointed by the Federal Government (st. 6), so the 1997 composition with four members the cantonal government appoints alone (čl. 14 st. 2) departs from it as well. Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Which law binds: the federal law governs health care in the whole Federation (čl. 1). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Main doubt, which the certifying session must settle first: federal čl. 234 st. 3-4 lets the bodies competent under earlier regulations exercise the founder's rights until the founder takes them over, and has the organs appointed under the new law 'od dana preuzimanja'. If the UKC is still in that transitional state (as TK 12/25 čl. 221 st. 3 assumes after the 2023 repeal), the old composition may lawfully continue and the federal rule would not yet apply. Against that: st. 3 speaks of who exercises the founder's rights, not of how the board is composed; the takeover was due within 24 months (st. 1), as was the alignment of existing institutions' organisation (čl. 237 st. 1), and both periods ended years ago; and the canton is by its own law of 1997 already the founder. The override is unclear, so the pair is kept as a candidate. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0974",
+    "title": "Re-appointment of the director of the UKC Tuzla after the mandate: 'može biti ponovo imenovan', with no limit (TK founder law of the UKC čl. 17 st. 2) vs 'ali najviše za još jedan mandatni period' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 12)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 17 st. 2",
+        "url": "https://web.archive.org/web/20240808012219/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_9-1997.pdf",
+        "quote": "Direktora Kliničkog centra, nakon objavljenog javnog konkursa, imenuje Upravni odbor, na prijedlog ministra uz saglasnost Vlade, na period od četiri godine i može biti ponovo imenovan."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 66 st. 12",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Po isteku mandata isto lice može, na osnovu javnog oglasa, ponovo biti imenovano za direktora u istoj zdravstvenoj ustanovi, ali najviše za još jedan mandatni period."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the second consecutive four-year mandate of the director of the UKC Tuzla expires; after a public competition, on the minister's proposal and with the government's consent, the board appoints the same person for a third. Why it collides: the 1997 law allows re-appointment and sets no limit; the federal law allows it for at most one more mandate and so forbids the third. The same shape as the certified BIH-0462 (Posavina) and the candidate BIH-0798. Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Which law binds: federal čl. 66 names the directors of institutions founded by a canton (st. 4). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Inside the canton, TK 12/25 čl. 62 st. 10 has the federal limit too, but čl. 221 st. 3 keeps the earlier conditions for the UKC's management. Doubts: (1) a sentence that allows re-appointment without mentioning a number may be read as not deciding the number, so that the two add up; unlike in BIH-0462 no limit was ever deleted from it, which makes this reading stronger here; (2) the transitional rule of federal čl. 234 st. 3 (founder's rights exercised by the bodies competent under earlier regulations until the takeover) concerns bodies, not the number of mandates, but the wide reading would postpone čl. 66 for the UKC. Controls: no collision for a first re-appointment. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0975",
+    "title": "Expert council of the UKC Tuzla: made up of the directors of the organisational units (TK founder law of the UKC čl. 19 st. 2, as replaced by 6/02) vs appointed on the proposal of the heads of the units 'uz ravnopravnu zastupljenost oba pola' (FBiH Zakon o zdravstvenoj zaštiti čl. 73 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 19 st. 2",
+        "url": "https://web.archive.org/web/20240808020046/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2002/sl_novine_6-2002.pdf",
+        "quote": "Stručno vijeće imenuje direktor i čine ga direktori organizacionih jedinica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 73 st. 2",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Članove stručnog vijeća, na prijedlog šefova organizacionih jedinica zdravstvene ustanove, uz ravnopravnu zastupljenost oba pola, imenuje direktor."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the director of the UKC Tuzla appoints the expert council while all directors of the organisational units are of one sex. Why it collides: the 1997 law fixes who the members are, the directors of the organisational units, so the council then has members of one sex only; the federal law has the director appoint members proposed by the heads of units with equal representation of both sexes. No council meets both. Where the unit directors happen to be balanced, both can be met (they can propose themselves), so the collision is confined to an unbalanced group. Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Which law binds: the federal law governs every health institution in the Federation (čl. 1, čl. 73 st. 1). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Inside the canton, TK 12/25 čl. 67 st. 2 repeats the federal rule; whether the council, an advisory organ of the director, belongs to the management čl. 221 st. 3 keeps as it was is open, and čl. 221 st. 2 gives the UKC 36 months to align with the 2025 law. Doubts: 'ravnopravna zastupljenost' is not defined (an all-male or all-female council fails it on any reading, which is why the situation is chosen so); 'čine ga direktori' is read as an exclusive list; federal čl. 237 st. 1's 24 months for alignment have ended. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0976",
+    "title": "Lease of part of the capacities of the UKC Tuzla: 'vrši osnivač' (TK founder law of the UKC čl. 10 st. 3, as replaced by 6/02) vs the health institution itself 'može dio svojih … kapaciteta … izdati u zakup', by decision of its board and director (FBiH Zakon o zdravstvenoj zaštiti čl. 134 st. 1, čl. 136 st. 1-2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 10 st. 3",
+        "url": "https://web.archive.org/web/20240808020046/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2002/sl_novine_6-2002.pdf",
+        "quote": "Prodaju i davanje u zakup kapaciteta ili dijela kapaciteta Kliničkog centra, kao i zasnivanje prava zaloga na pokretnim, nepokretnim stvarima i pravima, vrši osnivač."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 134 st. 1",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u zakup (u daljnjem tekstu: jedinica zakupa), ukoliko to ne remeti obavljanje njene registrovane djelatnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zdravstvenoj zaštiti",
+        "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+        "article": "čl. 136 st. 2",
+        "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+        "quote": "Odluku o početku davanja u zakup jedinica zakupa donosi direktor zdravstvene ustanove."
+      }
+    ],
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the board of the UKC Tuzla has established surplus premises for the year with the federal minister's positive opinion (federal čl. 134 st. 2-3), the director has published the call and decides to let a unit; the founder has not let it. Why it collides: the federal law allows the institution itself to let part of its capacities and gives the decisions to its board and director; the 1997 law says that letting capacities or a part of them is done by the founder, so the institution may not do it. Which law binds: federal čl. 134 covers every health institution and names hospitals (st. 3). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Inside the canton, TK 12/25 čl. 120 and 122 repeat the federal rule for all institutions without mentioning the UKC; the 1997 law is older but special, and čl. 221 st. 3 keeps the earlier conditions only for 'право управљања и руковођења', so which of the two cantonal rules prevails is unclear; if the 2025 law does, the 1997 paragraph no longer governs and the candidate falls. Other doubts: 'vrši osnivač' is read as reserving the act to the founder, not merely as requiring its consent; the founder owns the property (čl. 10 st. 2), and an owner's rule on its own property may be seen as standing beside the federal procedure; federal čl. 234 st. 3 keeps the founder's rights with the bodies competent under earlier regulations until the takeover. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0977",
+    "title": "Cantonal ministry of health to adopt the instruction on applying the UKC founder law 'u roku od 30 (trideset) dana od dana stupanja na snagu ovog Zakona' (TK founder law of the UKC čl. 25a, inserted by 1/98): read in the act, the 30 days ended on 28 August 1997, five months before the duty existed (6 February 1998)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 25a",
+        "url": "https://web.archive.org/web/20240808010323/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1998/sl_novine_1-1998.pdf",
+        "quote": "Ministarstvo zdravstva Kantona će u roku od 30 ( trideset ) dana od dana stupanja na snagu ovog Zakona donijeti Uputstvo o primjeni odredaba ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+        "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+        "article": "čl. 26",
+        "url": "https://web.archive.org/web/20240808012219/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_9-1997.pdf",
+        "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Tuzlansko-podrinjskog kantona”."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the cantonal Ministry of Health on 6 February 1998, when 1/98 inserts čl. 25a, with no instruction on applying the law adopted",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog Zakona' is the act's entry into force under čl. 26, the eighth day after its publication in 9/97 of 21 July 1997, i.e. 29 July 1997; the 30 days ended on 28 August 1997, before 1/98 created the duty on 6 February 1998, so an instruction adopted on or after the day the duty arises is always late"
+    },
+    "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). 1/98 čl. 2 inserted čl. 25a into the law of 9/97: the Ministry is to adopt an instruction on applying the law's provisions within 30 days of the entry into force 'ovog Zakona'. Inside the act 'ovaj Zakon' is the law of 9/97 (the same sentence's 'odredaba ovog Zakona' can only mean it), in force on 29 July 1997 (čl. 26; issue of 21 July 1997); the period ended on 28 August 1997. 1/98 entered into force on the day of its publication, 6 February 1998 (its čl. 3), so the period had run out before the duty existed. The shape of the certified BIH-0429 (90 days in federal čl. 35 st. 2, as replaced by 7/02) and BIH-0425. Doubt, as there: the other reading counts from the entry into force of the amending law, evidently what was meant (to 8 March 1998), and the norm in norms.jsonl is extracted on that reading; it needs 'ovog Zakona' to name the amending law although the words stand in the amended one. The finding rests on the literal reading. Severity low: a spent transitional duty with no sanction. Text: 9/97, 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text).",
+    "found_in": "MH-836",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0960",
+    "title": "Basic salary of two Kanton 10 police officers of the same rank with different years of insurance service: 'ista osnovna plaća za isti čin' (K10 Zakon o plaćama i naknadama policijskih službenika čl. 4 tač. a) vs a basic salary raised by 0,5 % for each started year of insurance service, up to 20 % (čl. 6 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 4 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "Pri određivanju iznosa plaća i naknada za policijske službenike, poštivat će se sljedeća načela: a) ista osnovna plaća za isti čin policijskog službenika"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 6 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+        "quote": "Osnovna plaću policijskog službenika utvrđuje se množenjem osnovice za plaću iz članka 8. Zakona i boda za obračun plaće s utvrđenim koeficijentom platnog razreda iz članka 9. Zakona i tako utvrđeni iznos uvećava se za 0,5 % za svaku započetu godinu staža osiguranja, s tim da ukupno povećanje ne može biti veće od 20 % ."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "Plaća iz stavka (1) ovog članka utvrđuje se rješenjem koje donosi Ministar."
+      }
+    ],
+    "explanation": "Found in MH-832 (Kanton 10 internal affairs, part 2). The Kanton 10 counterpart of BIH-0909 (ŽZH), here on the gazette text. Addressee: the minister, who sets each officer's salary by decision (čl. 12 st. 2). Čl. 4 orders that in setting salaries the principle 'ista osnovna plaća za isti čin' 'poštivat će se'. Čl. 6 st. 1 (as amended by 1/24) puts seniority into the basic salary itself: base x point x coefficient of the rank's pay grade (čl. 9), and the amount so set is raised by 0,5 % for each started year of insurance service, up to 20 %. Witness: two full-time officers of the same rank, one in the first and one in the 21st started year of insurance service, where the product is above the floor of 70 % of the average net salary (čl. 6 st. 3–4): čl. 4 asks for one basic salary, čl. 6 st. 1 gives increases of 0,5 % and 10,5 %. No setting of the two salaries honours both. Priority: one act; both provisions cover every officer and no clause says which prevails. Doubts: čl. 4 states principles, and čl. 6 st. 1 may be read as the concrete rule that carries them out (specialis); its present words come from 1/24, later than čl. 4, so a reader may let the later text prevail; or 'ista osnovna plaća' may mean the product before the increase. For that last reading: čl. 10 st. 1 and 17 st. 2 take the seniority share out of the salary they use as a base, so the act knows it as a separate part. The text of čl. 4 and čl. 6 st. 1 says none of this.",
+    "found_in": "MH-832",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0961",
+    "title": "Special salary supplement of a Kanton 10 police officer: a right to 30 % for every officer (K10 Zakon o plaćama i naknadama policijskih službenika čl. 10 st. 1, as amended in 2024) vs the same supplement set by the minister depending on the risk, responsibility, complexity or special working conditions of particular posts (čl. 10 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 10 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+        "quote": "Zbog prirode poslova koje obavljaju, njihove složenosti, rizika, odgovornosti, ovlaštenja koja primjenjuju i poslova za čije se obavljanje izdaju posebna sigurnosna ovlaštenja policijski službenik ima pravo na poseban (trajni) dodatak na plaću od 30% na neto plaću policijskog službenika, bez minulog rada iz članka 6. stavak (1) Zakona."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 10 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "Dodatak iz stavka (1) ovog članka utvrđuje ministar unutarnjih poslova (u daljnjem tekstu: Ministar) na prijedlog policijskog komesara zavisno od rizika, odgovornosti, složenosti ili posebnih radnih uvjeta na određenim radnim mjestima."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 33 tač. b",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "ne odredi dodatak na plaću u skladu sa člankom 10. Zakona"
+      }
+    ],
+    "explanation": "Found in MH-832. The Kanton 10 counterpart of BIH-0910 (ŽZH), here on the gazette text. Addressee: the minister, who sets the supplement on the commissioner's proposal and is fined for not setting it in accordance with čl. 10 (čl. 33 tač. b). St. 1, as 1/24 worded it, gives every police officer the right to a permanent supplement of 30 %, a fixed share with no condition of post. St. 3, left as 8/22 wrote it, has the minister set 'Dodatak iz stavka (1)', the same supplement, depending on the risk, responsibility, complexity or special working conditions at particular posts. Witness: two officers outside st. 2 and 4, one at a post of low and one at a post of high risk: st. 1 gives both 30 %; a supplement set 'zavisno od rizika' differs between them, so one of the two is not 30 %. Beside it, the Zakon o policijskim službenicima (11/23) čl. 96 st. 1 and 3 has the same criteria with a ceiling, 'do 30 %', which leaves the minister an amount to set; its čl. 95 sends pay to the pay law, and 1/24 is later, so the pay law's fixed share governs. Priority inside čl. 10: one article; st. 3 covers the same supplement and the same officers as st. 1, so neither is more special. Doubts: st. 1's words are later (31. 1. 2024) than st. 3's (22. 7. 2022), so lex posterior between the paragraphs of one article may be argued, though 1/24 amended čl. 10 and left st. 3 standing; and st. 3 states no amount, so it may be read as a formal act that names the posts (čl. 10 st. 5) or confirms the 30 %, and then both can be honoured, though the criteria have nothing left to decide.",
+    "found_in": "MH-832",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0962",
+    "title": "Salary base of a Kanton 10 police officer when the Government and the union have not agreed for more than 90 days: the earlier base stays in force 'a najdulje 90 dana', and no provision gives a base afterwards (K10 Zakon o plaćama i naknadama policijskih službenika čl. 8 st. 3)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "Ovim Zakonom uređuju se plaće i naknade, platni razredi i koeficijenti za platne razrede policijskih službenika Ministarstva unutarnjih poslova Kantona 10"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 6 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+        "quote": "Osnovna plaću policijskog službenika utvrđuje se množenjem osnovice za plaću iz članka 8. Zakona i boda za obračun plaće s utvrđenim koeficijentom platnog razreda iz članka 9. Zakona"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 8 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "Visinu osnovice za obračun plaće policijskog službenika utvrđuje Vlada u dogovoru sa Sindikatom djelatnika Ministarstva unutarnjih poslova Hercegbosanske županije ( u daljnjem tekstu: Sindikat) za svaku proračunsku godinu prije donošenja Proračuna za narednu fiskalnu godinu, primjenjuje se od 01.01. za svaku narednu godinu ili Odlukom o privremenom financiranju, pri čemu visina osnovice ne može biti niža od prethodno dogovorene, odnosno važeće."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+        "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+        "article": "čl. 8 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+        "quote": "Ukoliko se Vlada i Sindikat ne dogovore o osnovici iz stavka (1) ovog članka, ranije dogovorena osnovica ostaje na snazi do dogovora Vlade i Sindikata, a najdulje 90 dana."
+      }
+    ],
+    "defect": {
+      "domain": "the pay of the police officers of the Ministry (čl. 1); within it the base for the calculation of the basic salary, which čl. 6 st. 1 needs for every officer and čl. 8 sets",
+      "domain_norm": 1,
+      "situation": "The Government and the union negotiate the base for a budget year and do not agree. The earlier base stays in force under čl. 8 st. 3. On day 91 there is still no agreement. The minister must set the officer's salary for that month (čl. 12 st. 2), and čl. 6 st. 1 asks for a base that no provision gives any more.",
+      "searched": [
+        "Pay law čl. 3 st. 2 (a uniform payout coefficient by the Government: a percentage of salaries, not a base)",
+        "čl. 6 st. 3–4 (the floor of 70 % of the average net salary: a bound on the product, which still needs a base)",
+        "čl. 8 st. 1 (the base not lower than the earlier one: binds the setting), st. 2 (the point, by the budget execution law), st. 4 (renewed negotiations at one side's request)",
+        "čl. 34 st. 2 (harmonising the Collective Agreement within 30 days)",
+        "Zakon o policijskim službenicima Kantona 10 čl. 95–97 (refer to the pay law, the agreement and labour law)",
+        "FBiH Zakon o radu čl. 75–78 (pay by collective agreement, rulebook or contract; the minimum wage)",
+        "not in corpus/ and not read: the Collective Agreement, the cantonal Zakon o radu 10/22 (MH-898), the budget users' pay law (MH-885)"
+      ],
+      "not_discretion": "St. 1 lets the Government set the base only 'u dogovoru sa Sindikatom', and st. 3 regulates the lack of agreement itself, with an end date. No provision lets the Government set the base alone after that date, so the open amount is not left to anyone's choice."
+    },
+    "explanation": "Found in MH-832. A `gap` is a candidate only. Every basic salary is a product whose first factor is the base of čl. 8 (čl. 6 st. 1). Čl. 8 st. 1 has the Government set it in agreement with the union for each budget year; st. 3 covers the case of no agreement: the earlier base stays in force until the agreement, 'a najdulje 90 dana'. When the 90 days end without agreement, the earlier base has ended and no rule names another. Doubts: the last words of st. 1 ('ne može biti niža od prethodno dogovorene, odnosno važeće') may be read as keeping the earlier amount as a floor for whatever is set, but they bind the setting and give no base while none is set; the legislator may have meant the 90 days as pressure to agree; and the start of the 90 days is not stated. The Collective Agreement and the canton's Zakon o radu (10/22, MH-898) are not in corpus/ and may hold a rule: MH-900 looks.",
+    "found_in": "MH-832",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0963",
+    "title": "Appeal of a Kanton 10 civil servant or employee against a decision on rights and duties from employment: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt of the decision (HBŽ Zakon o državnim službenicima i namještenicima čl. 28 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 28 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "Protiv rješenja iz stavka 2. ovog članka državni službenik i namještenik ima pravo u roku od osam (8) dana od dana prijema rješenja izjaviti žalbu Žalbenom vijeću Vlade Hercegbosanske županije (u daljnjem tekstu: Žalbeno vijeće), radi preispitivanja pravilnosti donesenog rješenja, ako za pojedina pitanja ovim Zakonom nije određen drugi rok i drugi organ."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 28 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "O pravima i dužnostima iz stavka 1 .ovog članka, donosi se rješenje."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 28 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "Za donošenje i dostavljanje rješenja državnom službeniku i namješteniku primjenjuju se odgovarajuće odredbe Zakona o upravnom postupku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Found in MH-832. The civil service counterpart in Kanton 10 of BIH-0893 (police officers of the same canton) and of the question of BIH-0381 and BIH-0396; read BIH-0396's explanation for the priority question, which is the same here. Addressee: the Appeals Council of the Government (Žalbeno vijeće), deciding an appeal of a civil servant or employee against the decision of the head of the body on rights and duties from employment. Čl. 28 st. 4 of the cantonal law: eight days from receipt. FBiH ZUP čl. 227 st. 1: 15 days, 'ako zakonom nije drugačije određeno'; čl. 1 st. 1 binds 'organi uprave kantona' deciding on rights and duties in administrative matters. Witness: the decision is delivered on day 0 and the servant appeals on day 10: late under the cantonal law, timely under the federal ZUP. Priority: different legal orders; whether a cantonal law is a 'zakon' that may set another period is open (against: čl. 2, 'posebnim federalnim zakonom', and čl. 1 st. 2; for: čl. 222 st. 2), so a certify session that decides BIH-0381 decides this one too. Recorded once, on the general rule. The act's other short periods are not recorded one by one: three days (čl. 37 st. 4), five days (čl. 40 st. 2, 41 st. 9) and eight days (čl. 46 st. 9 and 11, 49 st. 2, 71 st. 3, 73 st. 3, 77 st. 4, 86 st. 5, 90 st. 3); the appeal against termination has 15 days (čl. 67 st. 2) and does not clash. Doubt beyond the precedence question: whether a decision on a civil servant's employment is an 'upravna stvar'; the cantonal law treats it as one in part (a 'rješenje', and st. 3 applies the Zakon o upravnom postupku to making and serving it, without naming the appeal).",
+    "found_in": "MH-832",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0964",
+    "title": "End of employment of a Kanton 10 civil servant aged 65 (or with 40 years of pensionable service) who appeals against the decision: on the day the final ('pravomoćno') decision is delivered (HBŽ Zakon o državnim službenicima i namještenicima čl. 66 st. 1 tač. b) vs at once, because here the appeal does not delay execution (čl. 67 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 66 st. 1 tač. b",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "Državnom službeniku prestaje radni odnos u tijelu državne službe u sljedećim slučajevima: … kada navrši 65 godina života bez obzira na godine mirovinskog staža, odnosno kada navrši 40 godina mirovinskog staža bez obzira na godine života- na dan dostave pravomoćnog rješenja o prestanku radnog odnosa zbog ispunjenja navedenih uvjeta;"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 67 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "Državni službenik iz stavka 1. ovoga članka može u roku od 15 dana od primitka rješenja o prestanku radnog odnosa da podnese žalbu Odboru za žalbe. Žalba odlaže izvršenje rješenja izuzev slučajeva prestanka radnog odnosa iz članka 66. stavak (1) točka b) ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+        "article": "čl. 67 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+        "quote": "Državnom službeniku prestaje radni odnos, po prethodno pribavljenom mišljenju Agencije, o čemu rukovoditelj tijela državne službe donosi rješenje."
+      }
+    ],
+    "explanation": "Found in MH-832. Addressee: the head of the state service body, who makes the decision ending the employment (čl. 67 st. 1) and must then either keep the servant at work and on pay or end the employment. Čl. 66 st. 1 tač. b fixes the day for this one ground: 'na dan dostave pravomoćnog rješenja'. Čl. 67 st. 2 says that an appeal delays execution, except in the cases of tač. b: there the decision is carried out although an appeal is pending. Witness: a servant turns 65, receives the decision on day 0 and appeals on day 10. While the appeal is undecided the decision is not 'pravomoćno', so under čl. 66 the employment runs on; under čl. 67 st. 2 the decision is executed all the same, so the employment has ended. On day 20 the servant cannot be both employed and not employed. Priority: one act and one date (both provisions as 1/14 published them); each names exactly this ground, so neither is more special; no clause decides. Doubts: 'pravomoćno' may be a slip for a decision that can be executed, which would remove the clash, though read as 'konačno' the clash with a pending appeal remains; or čl. 67 st. 2 may be read as the special rule on the effect of the appeal and čl. 66 as fixing the day only when no appeal is filed. The text says neither.",
+    "found_in": "MH-832",
     "found_at": "2026-12-22"
   }
 ]
