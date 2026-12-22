@@ -1,7 +1,7 @@
 # Notes on single acts: Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija
 
 Notes on single acts (or a few acts) of this legal order. The general rules are in `corpus/README.md`; the conventions
-for kinds of act in `corpus/conventions/` (the canton's higher education law: `corpus/conventions/education.md`, MH-202; its internal affairs law:
+for kinds of act in `corpus/conventions/` (the canton's education laws: `corpus/conventions/education.md`, MH-202, MH-780; its internal affairs law:
 `corpus/conventions/internal-affairs.md`, MH-206).
 Each section names its acts' directories under `corpus/`.
 
@@ -101,3 +101,17 @@ reader's eye:
 - čl. 56 second paragraph lets the minister employ without a public advertisement; čl. 63 raises the salary funds by 30%,
   applied from a day the government sets (čl. 79a); čl. 63a counts 12 months of operational service as 16 months of
   insurance; čl. 79 sets deadlines of 15 days and two months from the law's entry into force (1998).
+
+## Preschool, education inspection, recognition and adult education laws (MH-780)
+
+Acts: `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju`, `…/zakon-o-prosvjetnoj-inspekciji`,
+`…/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava`,
+`…/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona`.
+
+- What the texts are: 4/18 is read from the gazette pages; 5/00 is a hand transcription of a scan of the gazette pages; 4/04 and 5/05 are the
+  Ministry's typed copies, not gazette pages: before a finding rests on their exact words, say so. 9/22 is the gazette page.
+- The laws of 5/00, 4/04 and 5/05 cite paragraphs by position (`paragraphs_by_position`). čl. 6, 7 and 8 of 4/04 are deleted (9/22, in force
+  14. 10. 2022): their text is in the act's `meta.json` notes, and čl. 36 still cites čl. 6.
+- 5/00 calls every preschool institution 'dječji vrtić' (čl. 1 st. 3), private ones 'dječji vrtić u privatnom vlasništvu' (čl. 7 st. 4).
+  Check for a new preschool law before using it: a draft was accepted on 13. 5. 2025.
+- Dates in force: 5/00 15. 8. 2000, 4/04 16. 6. 2004, 4/18 11. 5. 2018; 5/05 on the eighth day after a publication date not found.

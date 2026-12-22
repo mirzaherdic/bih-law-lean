@@ -218,7 +218,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | SBK: education laws (MH-193) | `canton-srednjobosanski` |
 | SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |
 | SBK: spatial planning and construction (MH-199) | `canton-srednjobosanski` |
-| HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
+| HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208; also MH-780) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, internal affairs (MH-220, MH-222, MH-224) | `canton-sarajevo` |
 | Kanton 10: education, health care, internal affairs, spatial planning and construction (MH-229, MH-231, MH-233, MH-235) | `canton-10` |

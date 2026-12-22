@@ -2145,5 +2145,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiZakonOObrazovanjuOdraslih.lint_00133",
   "found_in": "MH-744"
+ },
+ {
+  "id": "LINT-00134",
+  "category": "ref_to_deleted",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+  "article": "čl. 36",
+  "quote": "člana 6. ovog Zakona",
+  "target": "čl. 6",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+  "target_article": "čl. 6",
+  "target_paragraph": null,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00134",
+  "found_in": "MH-780"
  }
 ]

@@ -16,7 +16,7 @@ Roadmap phase 5, Hercegovačko-neretvanski kanton, education. Recipe: `scripts/c
 | Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu | Službene novine HNK 4/12 of 13. 4. 2012 (item 91, pp. 1–24; Assembly, 19. 3. 2012, Broj: 02-01-XII-091/12) | **Ingested**, as published (the Bosnian edition), no amending act in the Assembly's lists 1998–2024; 628 norms |
 | Zakon o osnovnom odgoju i obrazovanju | 5/00, 4/04, 5/04, 1/14, 7/16 and a 2022 Zakon o izmjenama (7/22) | Not ingested: one unofficial consolidation (to 7/16), the 2022 amendment not found; filed as MH-778 |
 | Zakon o srednjoškolskom odgoju i obrazovanju | 8/00, 4/04, 5/04, 8/06 (the Assembly's 2006 list prints the Zakon o dopunama in 7/06) | Not ingested: two unofficial consolidations that disagree in substance, no amending act found; filed as MH-779 |
-| Zakon o obrazovanju odraslih HNK (4/18), Zakon o predškolskom odgoju (5/00, a scan), Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava (5/05), Zakon o prosvjetnoj inspekciji (4/04, 9/22) | on the Ministry's register | Outside "primary, secondary and higher education"; filed as MH-780 |
+| Zakon o obrazovanju odraslih HNK (4/18), Zakon o predškolskom odgoju (5/00, a scan), Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava (5/05), Zakon o prosvjetnoj inspekciji (4/04, 9/22) | on the Ministry's register | Outside "primary, secondary and higher education"; ingested by MH-780 (below) |
 
 **Where the texts are.** The gazette (Službene novine Hercegovačko-neretvanskog kantona, Bosnian edition; Narodne novine
 Hercegovačko-neretvanske županije, Croatian edition, same numbers) has no free archive. The sector's acts are posted by
@@ -95,6 +95,30 @@ and nothing amending it; the Ministry lists it as '4/12' alone beside its bylaws
 Not used: a lawyer's site that posts consolidated texts of the canton's laws (advokat-prnjavorac.com) and paragraf.ba,
 neither an official source; the first was read only for the list of gazette numbers it gives (it lists the primary law
 as '5/2000, 4/2004, 5/2004, 1/2014, 7/2016 i 7/2022'), which the Assembly's lists confirm.
+
+### HNK: adult education, preschool, recognition and education inspection laws (MH-780)
+
+Roadmap phase 5, the canton's education laws outside MH-202. Recipe: `scripts/corpus/hnk_education_other.py`; edit list
+`scripts/corpus/amendments/canton-hercegovacko-neretvanski-zakon-o-prosvjetnoj-inspekciji.json`; transcription
+`scripts/corpus/transcribed/canton-hercegovacko-neretvanski-zakon-o-predskolskom-odgoju-5-00.txt`. Read on 2026-12-22 from the Ministry's
+register 'Propisi' (above; files `https://www.monkshnk.gov.ba/storage/propisi/<id>.pdf`, SHA-256 in the recipe).
+
+| Act | Gazette | File and status |
+|---|---|---|
+| Zakon o obrazovanju odraslih HNK | Službene novine HNK 4/18 of 3. 5. 2018 (item 145, pp. 1–14) | `01K99KS8022QBE32SA63F7HWTW` (Bosnian), `01K99KR9EG7XSYNVF79MRNC2VW` (Croatian): gazette pages, two columns, text layer. **Ingested** (Bosnian), 358 norms |
+| Zakon o predškolskom odgoju | Narodne novine HNŽ 5/00 of 7. 8. 2000 (item 57, pp. 1–11; Ukaz 25. 7. 2000) | `01M48BDRSCP6MTDF7M4AZR6WHG`: scan, one JPEG 2000 image a page (about 2120 × 3000), no text layer, clear print. **Ingested** from a hand transcription, 265 norms |
+| Zakon o prosvjetnoj inspekciji | Službene novine HNK 4/04 of 8. 6. 2004 (item 385, from p. 14), Zakon o izmjenama 9/22 of 6. 10. 2022 (item 525, p. 7) | `01K94RXXCHW703PN7SN72NHGZ0`: a typed copy, Bosnian, not the gazette pages; 9/22 `01K94SBVH7J1WTV81Z6CEQJSCX` (Bosnian), `01K94SAFNMCER7M3M861HDGH2Q` (Croatian): the gazette page. **Ingested**, 128 norms |
+| Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava | Narodne novine HNŽ 5/05 (item 106, p. 1; Assembly, 21. 6. 2005) | `01M48BK7QDA93REW5GYZMCM3PS`: a typed copy, Croatian text, not the gazette pages. **Ingested**, 44 norms; the issue's date was not found |
+
+- The runner has no JPEG 2000 decoder; the scan was rendered with the npm package `mupdf` (WebAssembly) in a temporary folder.
+- Amendment check: the Assembly's yearly lists 1998–2024 (searched for 'predško', 'odrasl', 'nostrif', 'ekvival', 'inspekcij') show
+  only 9/22. They list bylaws: Pravilnik o polaganju stručnog ispita … u predškolskim ustanovama (2/04 item 356), Pravilnik o osnovnom
+  obrazovanju odraslih osoba (2/04 item 357), Pravilnik o sadržaju i načinu vođenja Registra predškolskih ustanova (4/04 item 408),
+  Pravilnik o obavljanju stručnog nadzora u predškolskoj ustanovi, osnovnoj i srednjoj školi (6/05 item 156); not ingested. The 2000
+  list lacks issue 5/00. A draft Zakon o prosvjetnoj inspekciji was before the Assembly in 2017 (item 197); no such law followed.
+- New preschool law: the Assembly accepted the Nacrt zakona o predškolskom odgoju i obrazovanju on 13. 5. 2025 (post of that day,
+  public debate of 60 days); none of its 67 posts of 2025–2026 reports the law's adoption, so 5/00 is taken as in force. Check again
+  in each maintenance round.
 
 ### HNK: health care laws (MH-204)
 

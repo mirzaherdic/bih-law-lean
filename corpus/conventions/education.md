@@ -340,6 +340,25 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `count_ministry_representatives`, `count_eminent_scientists`, `count_university_teachers`, `age_years_max`,
   `child_age_years`, `hours_per_week`, `absence_months_above`, `in_force_days_after_publication`. The law has no amending
   act. Leads noticed while reading: `documentation/leads/mh-202-hnk-education.md`.
+  The canton's adult education, preschool, education inspection and recognition laws (MH-780: 4/18, Bosnian; 5/00, Croatian; 4/04 with
+  9/22, Bosnian; 5/05, Croatian) follow the MH-418/MH-422/MH-744 preschool and adult education and the MH-428 recognition addressees.
+  Preschool, whose law names every institution 'dječji vrtić': `preschool institution (dječji vrtić)`, `(private; dječji vrtić u privatnom
+  vlasništvu)`, `(governing board; upravno vijeće)`, `(director; ravnatelj)`, `(educators' council; odgojiteljsko vijeće)`,
+  `(professional group; stručni aktiv)`, `(competition commission; natječajno povjerenstvo)`, `founder (osnivač) of a preschool
+  institution`, `educator (odgojitelj) and professional associate (stručni suradnik)` (named together), `trainee (vježbenik)`, `local
+  self-government unit (općina)`, `(municipal council; općinsko vijeće)`, `(municipal administration competent for education; općinsko
+  tijelo uprave)`, `ministry (Ministarstvo zdravstva Županije)`, `ministry (Ministarstvo rada i socijalne skrbi Županije)`. Adult
+  education: `adult education provider (organizator obrazovanja odraslih)`, `(formal; …)`, `(non-formal; …)`, `adult education
+  institution (ustanova za obrazovanje odraslih)` and its organs, `andragogical staff member (andragoški radnik)`, `pedagogical
+  institutes (Zavod za školstvo and Pedagoški zavod)`, `commission (komisija) appointed by the minister`, `canton (Kanton; its
+  budget)`. Inspection: `educational inspector (prosvjetni inspektor and glavni prosvjetni inspektor)` ('inspektor' in the law),
+  `chief educational inspector (…)`, `inspection (prosvjetna inspekcija)`, `inspectorate (Inspektorat Ministarstva)`. Recognition:
+  `recognition authority (Ministarstvo or visokoškolska ustanova)`, `applicant (podnositelj zahtjeva)`. The three laws of 2000–2005 number no
+  paragraph: `st. P` is the P-th printed paragraph, and their lists ('1.', dashes) get one norm per item, '(item N)' in `action`. In the
+  adult education law the second '(3)' of čl. 19 and the second '(2)' of čl. 44 are cited `čl. 19`, `čl. 44`. A conduct of a penal
+  provision opens `action` with '(fined)'. A right that is also a duty ('ima pravo i dužnosti') is an `obligation` that says so.
+  Further value keys: `count_per_year_min`, `issued_until`, `work_experience_years_min_social_activities`, `count_above`. Leads:
+  `documentation/leads/mh-780-hnk-education.md`.
 - Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211: Zakon o odgoju i
   obrazovanju u osnovnoj školi and Zakon o odgoju i obrazovanju u srednjoj školi, both 20/17 with their Zakon o izmjenama i
   dopunama 11/24 applied, and Zakon o visokom obrazovanju 10/09, as published; Croatian, ijekavian, Latin script) use the
