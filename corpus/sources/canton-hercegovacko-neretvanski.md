@@ -217,7 +217,7 @@ Searched on 2026-12-20. **The canton has two laws** where most cantons have one:
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o gradnji | Narodne novine HNŽ 4/13 of 7. 5. 2013 (item 157, pp. 1–21; Assembly, 13. 3. 2013, Broj: 02-01-XXII-078/13), Zakon o dopuni Zakona o gradnji 16/25 of 5. 11. 2025 (item 730; Assembly, 28. 10. 2025, Broj: 01-02-892/25) | **Ingested**, the Croatian edition, 16/25 applied by `amend.py` (2 edits); 554 norms |
-| Zakon o prostornom uređenju | Narodne novine HNŽ 4/04 of 8. 6. 2004 (item 386, pp. 19–38), Zakon o izmjeni 4/14 of 28. 4. 2014 (item 132, p. 24: 'u članku 45. stavak 3. briše se'), Zakon o dopuni 16/25 (p. 1, after item 730; the text layer gives it no item number: a new čl. 50 st. (3), roof solar panels, charging points, low-voltage and utility connections) | Not ingested: 4/04 is posted only as a scan (see below); filed as MH-786 (transcribe and ingest) and MH-787 (extract) |
+| Zakon o prostornom uređenju | Narodne novine HNŽ 4/04 of 8. 6. 2004 (item 386, pp. 19–38), Zakon o izmjeni 4/14 of 28. 4. 2014 (item 132, p. 24: 'u članku 45. stavak 3. briše se'), Zakon o dopuni 16/25 (p. 1, after item 730; the text layer gives it no item number: a new čl. 50 st. (3), roof solar panels, charging points, low-voltage and utility connections) | **Ingested** in MH-786 from a transcription of the scan (see below), 4/14 and 16/25 applied (2 edits); norms: MH-787 |
 
 **Where the texts are.** The **Ministry of Construction and Spatial Planning** (Ministarstvo graditeljstva i prostornog uređenja
 HNŽ/K; `mgpu.hnzk.ba` redirects to `https://www.mgpu-hnk.gov.ba/hr/`, WordPress) has a page 'Propisi' (`/hr/propisi-hr/`,
@@ -248,12 +248,13 @@ amending act (they lack issue 4/13 itself, going from 5/13 to 3/13 in the 2013 l
 alone. Čl. 90 ends the application of the earlier law, which it cites as 'Zakona o gradnji (“Narodne novine HNŽ”, br.
 5/04)' (the Assembly's 2004 list: 'Zakon o građenju', item 417, p. 4 of 5/04).
 
-**Zakon o prostornom uređenju: why it was not ingested.** The Ministry's file of the base text,
+**Zakon o prostornom uređenju.** Recipe: `scripts/corpus/hnk_spatial_planning.py` (MH-786). The Ministry's file of the base text,
 `…/2026/04/2004-broj-4-Narodne-novine-19-38.pdf` (4 858 596 bytes, SHA-256
 `0b4a482717ed7f5d61088471bddee3578742ba67bf7310f0353ffd5bc6dba8ad`), is a scan of the gazette pages 19–38 of 4/04 (masthead
 'utorak, 8. lipnja 2004. … Broj 4 - Strana 19'): 20 pages, each one JPEG 1240 × 1752 pixels (/FlateDecode over /DCTDecode,
 quality 60, about 150 dpi), **scanned upside down**, no text layer. The text (two columns, small type) is legible on the
-rendered pages but would have to be transcribed by hand (`corpus/README.md`: `scripts/corpus/transcribed/`), with no other
+rendered pages and was transcribed by hand in MH-786
+(`scripts/corpus/transcribed/canton-hercegovacko-neretvanski-zakon-o-prostornom-uredjenju-4-04.txt`), each page read twice, with no other
 copy to check the transcription against: searched the Ministry's site, the Assembly's site and media library
 (`/wp-json/wp/v2/media?search=prostorn`: only the 2021 Prostorni plan HNK and its parts), the Government's site, the
 Wayback Machine for `mgpu-hnk.gov.ba`, `vlada-hnz-k.ba`, `skupstina-hnz-k.ba` and `mgpu.hnzk.ba`, and a web search. The
@@ -262,8 +263,11 @@ amending laws have a text layer: 4/14 (`…/2026/04/2014-broj-4-Narodne-novine-2
 HNŽ“, broj: 4/04), u članku 45. stavak 3. briše se.') and 16/25 (the file above; čl. 1 adds to čl. 50 after 'stavka (2)'
 a new stavak (3), 'Odredbe ovog Zakona ne primjenjuju se na:' roof solar panels for own needs, dismountable AC/DC charging
 points for at most two vehicles, and cable and overhead connections to the low-voltage and PTT network and connections of an
-existing building to the utilities). The Assembly's lists show no other amending act 1998–2024. Filed as MH-786 and MH-787.
+existing building to the utilities). The Assembly's lists show no other amending act 1998–2024; the Ministry's
+register still listed '4/04, 4/14 i 16/25' on 2026-12-22. To see the pages: the vendored pypdf gives each page's JPEG
+(`/Resources` `/XObject`, `get_data()`), `scripts/corpus/jpeg_gray.py` decodes it, and rows and columns reversed turn it upright. The site
+answers 406 to a bare 'Mozilla/5.0' user agent. The last page also holds the start of item 387, the Zakon o komunalnoj djelatnosti 4/04.
 
-Not ingested either (outside the issue's two laws, or bylaws): the Zakon o odobravanju gradnje izvan granica nacionalnih
+Not ingested (outside the issue's two laws, or bylaws): the Zakon o odobravanju gradnje izvan granica nacionalnih
 spomenika … (5/08, text layer, `…/2026/04/2008-broj-5-Narodne-novine-4.pdf`), the Government's Uredba 4/05 (a scan) and the
 Odluka 9/15 on the status of buildings built without a permit.

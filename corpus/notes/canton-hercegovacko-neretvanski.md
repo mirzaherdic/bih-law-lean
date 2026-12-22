@@ -10,8 +10,8 @@ Each section names its acts' directories under `corpus/`.
 Acts: `canton-hercegovacko-neretvanski/zakon-o-gradnji`
 
 - The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25 applied:
-  čl. 30 st. (3), (4)) is the canton's construction law; its spatial planning law (Zakon o prostornom uređenju 4/04, 4/14,
-  16/25) is not ingested (a scan only, MH-786; `corpus/sources/canton-hercegovacko-neretvanski.md`). It numbers paragraphs '(1)'
+  čl. 30 st. (3), (4)) is the canton's construction law; its spatial planning law is the Zakon o prostornom uređenju 4/04, 4/14,
+  16/25 (MH-786, below). It numbers paragraphs '(1)'
   and lists items 'a)' (`tač. a` …). Čl. 2 is one unnumbered paragraph: its lead-in is `čl. 2`, its 22 definitions
   '1)' … '22)' are `čl. 2 tač. 1` … (ids `#cl-2-t1` …); the unnumbered line after item 16) ('Zamjena instalacija i opreme …
   ne smatra se rekonstrukcijom') is a line of that item, a second norm on `čl. 2 tač. 16`. An unnumbered line after a
@@ -101,3 +101,23 @@ reader's eye:
 - čl. 56 second paragraph lets the minister employ without a public advertisement; čl. 63 raises the salary funds by 30%,
   applied from a day the government sets (čl. 79a); čl. 63a counts 12 months of operational service as 16 months of
   insurance; čl. 79 sets deadlines of 15 days and two months from the law's entry into force (1998).
+
+## Zakon o prostornom uređenju (MH-786)
+
+Acts: `canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju`
+
+- The HNK Zakon o prostornom uređenju (MH-786; Narodne novine HNŽ 4/04, the Croatian edition, transcribed from a scan, with
+  4/14 and 16/25 applied) numbers no paragraph and cites them by position (`paragraphs_by_position`): `čl. N st. P` is the
+  P-th entry. An unnumbered line in small letters after a list ('te drugi elementi …', čl. 19, 21, 23, 25, 38, 55, 71) belongs to
+  that paragraph. Only čl. 50 st. (3), added by 16/25, prints a number.
+- Lists are dashes (no `tač.` form); čl. 8 st. 2 lists 'a)' to 'd)' with dashes inside b) and d); čl. 78, 86 st. 1, 87 and 88 list
+  '1.', '2.', …
+- Čl. 9: the indent 'prostorni planovi općina' is the end of the one before it, and čl. 20 st. 2 and 3 count so: 'alineja 5.' is
+  the urban area with the canton's seat (the Assembly adopts its urban plan), 'alineja 6.' the settlements of urban type (the
+  unit's representative body adopts it). Counted as printed, alineja 5 and 6 would be the ones before: do not read a conflict or
+  a gap out of that misprint. Čl. 55 st. 2 'alineje od 2. do 9.' counts the closing line without a dash as the ninth (LINT-00138).
+- 4/14 deleted čl. 45 st. 3 (the procedure for a municipality's planning documents, which followed that for its statute); what
+  replaced it is not said.
+- `Ministarstvo` is the cantonal ministry of construction, spatial planning and the environment (čl. 7 st. 2), `Zavod` the canton's
+  planning institute, named differently in čl. 7 st. 3 and čl. 38 st. 2. 'Zakon o građenju Županije' (čl. 50 st. 2) was 5/04, since replaced by the
+  Zakon o gradnji 4/13.

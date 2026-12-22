@@ -11725,7 +11725,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **16** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **94** · reference to a deleted provision: **16** · repeated word: **28**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11849,6 +11849,13 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00110 (certain, broken internal reference) čl. 58: “ставом (5) овог члана” → čl. 58 st. 5. canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00138 (probable, broken internal reference) čl. 55: “stavka 1., alineje od 2. do 9. ovoga članka” → čl. 55 st. 1 al. 9. canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju čl. 55 st. 1 lists 8 indents (1, 2, 3, 4, 5, 6, 7, 8) and no indent 9. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00138`
+- LINT-00139 (certain, repeated word) čl. 39: “prostornog prostornog”. 'prostornog prostornog' in čl. 39, the same word twice in a row. Checked: the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, mgpu-hnk.gov.ba, read in MH-786). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00139`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
