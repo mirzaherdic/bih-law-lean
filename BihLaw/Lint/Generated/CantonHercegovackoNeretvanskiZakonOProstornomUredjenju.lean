@@ -10,15 +10,15 @@ namespace BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUre
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00138 (broken_internal_ref, probable): čl. 55 cites čl. 55 st. 1 al. 9. canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju čl. 55 st. 1 lists 8 indents (1, 2, 3, 4, 5, 6, 7, 8) and no indent 9. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed. -/
-theorem lint_00138 : BrokenRef Facts.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.act
+/-- LINT-00139 (broken_internal_ref, probable): čl. 55 cites čl. 55 st. 1 al. 9. canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju čl. 55 st. 1 lists 8 indents (1, 2, 3, 4, 5, 6, 7, 8) and no indent 9. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed. -/
+theorem lint_00139 : BrokenRef Facts.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.act
     { act := "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju", article := "čl. 55",
       quote := "stavka 1., alineje od 2. do 9. ovoga članka",
       target := .point "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju" "čl. 55" 1 .indent "9" } :=
   checkBroken_sound (by decide +kernel)
 
-/-- LINT-00139 (repeated_word, certain): čl. 39: 'prostornog prostornog'. 'prostornog prostornog' in čl. 39, the same word twice in a row. Checked: the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, mgpu-hnk.gov.ba, read in MH-786). -/
-theorem lint_00139 : RepeatedWord
+/-- LINT-00140 (repeated_word, certain): čl. 39: 'prostornog prostornog'. 'prostornog prostornog' in čl. 39, the same word twice in a row. Checked: the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, mgpu-hnk.gov.ba, read in MH-786). -/
+theorem lint_00140 : RepeatedWord
     { act := "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju", article := "čl. 39",
       quote := "prostornog prostornog",
       paragraph := "U cilju osiguranja stručnog i znanstvenog pristupa prostornom planiranju, obrazovanju i usavršavanju kadrova, razmjeni iskustava, praćenju i primjeni suvremenih kretanja u području prostornog prostornog uređenja, te primjeni dogovorenih kriterija, stručni djelatnici koji obavljaju poslove prostornog uređenja mogu osnovati strukovnu komoru. Osnivanje i rad komore uređuje se posebnim propisom.",

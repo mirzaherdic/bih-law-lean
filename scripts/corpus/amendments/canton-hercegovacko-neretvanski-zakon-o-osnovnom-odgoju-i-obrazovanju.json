@@ -1,0 +1,19 @@
+[
+ {
+  "op": "repeal",
+  "by": "4/18 čl. 60",
+  "article": "čl. 93",
+  "through": "čl. 94",
+  "expect": ["Osobe, koje nemaju završenu osnovnu školu", "Troškove osnovnog školovanja odraslih"],
+  "note": "Zakon o obrazovanju odraslih HNK čl. 60: 'prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju'."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/22 čl. 1",
+  "article": "čl. 97",
+  "paragraph": 4,
+  "expect": "Ravnatelja škole imenuje se na razdoblje od 4 (četiri) godine i po isteku prvog mandata",
+  "text": "Direktor škole imenuje se na razdoblje od 4 godine. Po isteku mandata direktora, škola je dužna osobi osigurat radno mjesto u skladu sa stručnom spremom i radnom sposobnosti.",
+  "note": "'u članku 97, stavak 4, mijenja se i glasi': the text as recorded in the Assembly's minutes of 2. 8. 2022 (Croatian version), the first letter made a capital; 'osigurat' as recorded. Not compared with the gazette page of 7/22."
+ }
+]
