@@ -12,15 +12,15 @@ Acts: 395 (367 with extracted norms). Techniques: 10. Pairs: 3950.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 139 | 81 | 0 | 0 | 0 | 144 | 251 |
-| finite_case | 4 | 28 | 179 | 126 | 0 | 5 | 45 | 8 | 337 |
-| threshold_grid | 4 | 28 | 198 | 79 | 28 | 31 | 24 | 3 | 309 |
-| dead_rule | 5 | 28 | 45 | 255 | 0 | 0 | 0 | 62 | 333 |
-| impossible_duty | 5 | 28 | 45 | 258 | 0 | 0 | 0 | 59 | 336 |
-| definition_defect | 3 | 0 | 68 | 23 | 0 | 0 | 1 | 300 | 94 |
-| gap | 5 | 28 | 45 | 259 | 0 | 0 | 0 | 58 | 337 |
-| temporal_scope | 4 | 28 | 45 | 270 | 0 | 0 | 0 | 48 | 347 |
-| joint_compliance | 4 | 28 | 191 | 113 | 0 | 22 | 37 | 0 | 336 |
+| semantic | 3 | 28 | 138 | 81 | 0 | 0 | 0 | 145 | 250 |
+| finite_case | 4 | 28 | 178 | 127 | 0 | 5 | 45 | 8 | 337 |
+| threshold_grid | 4 | 28 | 197 | 79 | 28 | 31 | 25 | 3 | 308 |
+| dead_rule | 5 | 28 | 44 | 255 | 0 | 0 | 0 | 63 | 332 |
+| impossible_duty | 5 | 28 | 44 | 258 | 0 | 0 | 0 | 60 | 335 |
+| definition_defect | 3 | 0 | 67 | 23 | 0 | 0 | 1 | 301 | 93 |
+| gap | 5 | 28 | 44 | 259 | 0 | 0 | 0 | 59 | 336 |
+| temporal_scope | 4 | 28 | 44 | 270 | 0 | 0 | 0 | 49 | 346 |
+| joint_compliance | 4 | 28 | 190 | 114 | 0 | 22 | 37 | 0 | 336 |
 | amendment_regression | 2 | 0 | 105 | 0 | 0 | 104 | 158 | 26 | 107 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 395 (367 with extracted norms). Techniques: 10. Pairs: 3950.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 314 | 265 | 4 | 26 | 62 | 209 | 589 |
+| education | 10 | 0 | 305 | 267 | 4 | 26 | 63 | 215 | 582 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 113 | 151 | 1 | 19 | 47 | 124 | 289 |
 | internal-affairs | 0 | 0 | 43 | 116 | 17 | 21 | 30 | 23 | 159 |
@@ -57,7 +57,7 @@ Acts: 395 (367 with extracted norms). Techniques: 10. Pairs: 3950.
 | canton-tuzlanski | 0 | 0 | 61 | 25 | 3 | 5 | 16 | 50 | 86 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 52 | 35 | 3 | 9 | 17 | 34 | 87 |
-| canton-zenicko-dobojski | 0 | 0 | 64 | 22 | 4 | 7 | 9 | 34 | 86 |
+| canton-zenicko-dobojski | 0 | 0 | 55 | 24 | 4 | 7 | 10 | 40 | 79 |
 | fbih | 18 | 96 | 125 | 287 | 1 | 29 | 42 | 132 | 526 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 293 | 0 | 26 | 40 | 110 | 474 |
@@ -165,6 +165,7 @@ Acts: 395 (367 with extracted norms). Techniques: 10. Pairs: 3950.
 | `canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnovnoj-skoli` | searched | searched | limited | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
@@ -479,5 +480,6 @@ Acts: 395 (367 with extracted norms). Techniques: 10. Pairs: 3950.
 - `documentation/screening/mh-803.json (MH-803)`
 - `documentation/screening/mh-804.json (MH-804)`
 - `documentation/screening/mh-835.json (MH-835)`
+- `documentation/screening/mh-842.json (MH-842)`
 
-Findings named by `searched` entries (new or related): 558.
+Findings named by `searched` entries (new or related): 563.

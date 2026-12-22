@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-842 · Searched the Zeničko-dobojski kanton University of Zenica law within itself and against the canton's higher education and research laws and the state framework law; 5 candidates (BIH-1001–1005)
 - 2026-12-22 · MH-827 · Ingested and extracted the Kanton 10 preschool (8/09), adult education (1/17), recognition (11/06, 5/09), education inspection (9/14, 10/26) and research (5/99) laws; 886 norms; 1/17 čl. 41 found to repeal articles of the two school laws (follow-up filed)
 - 2026-12-22 · MH-789 · Searched the HNK Zakon o prostornom uređenju (4/04, 4/14, 16/25) within itself, against the Zakon o gradnji and the FBiH planning, ZUP and public-revenue laws: 8 candidates (BIH-0925–0932), schedules hnk-zpu-20 and hnk-zpu-53, record mh-789.json closing the deferred entry of MH-209; certify issues MH-893, MH-894, twin search MH-895
 - 2026-12-22 · MH-835 · Tuzlanski kanton research law (14/17 … 18/25) compared with the state framework law on scientific research (43/09), the comparison MH-167 deferred: 1 candidate, BIH-0924 (framework čl. 4, no restrictions on scientific work, vs čl. 82, the employer's veto on work for third parties); leads documentation/leads/mh-835-tk-research-framework.md, record mh-835; the Ministry of Civil Affairs' instructions (47/12, 17/15, 10/18) to MH-886, certify MH-887

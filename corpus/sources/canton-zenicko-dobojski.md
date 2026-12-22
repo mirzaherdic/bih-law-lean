@@ -285,6 +285,12 @@ and 13/21, and none in 2022–2025. The text of every issue of 2017–2026 on th
 law's title found one more, 12/26, and the citations: '1/18 i 10/18' in 2019 and 2020 (18/19 to 23/20), '1/18 - Prečišćeni
 tekst, 10/18, 13/21 i 12/26' in 17/26 and 21/26. Not read: the issues after 29/26.
 
+Originals read in MH-842 to date čl. 21b, 21e and 28 (not ingested): 6/05 fileId 7036 (SHA-256
+`a0dccbe83b514f4c3d0598a3c17d1c248fdc02262c06b9679de117cf4bdf61ca`; item 112, pp. 271–274, a scan read by eye; masthead
+27. 05. 2005.) and 6/09 fileId 7171 (`bb6d60986a702f8fd31334419e22bcea04e72191be4efd0fc9e71e7630c55393`; item 80, pp. 575–580,
+text layer; masthead 27.04.2009.). 10/11 (7249), 16/11 (7261), 15/12 (7295) and 6/16 (7393): the amending laws change only
+čl. 6 and 12. 11/06 (a scan, 7074) and 13/13 (7333) were not read.
+
 Quirks:
 
 - **List bullets as pictures (1/18).** Every list item starts with an image (2 × 2 pixels, a 76 × 102 soft mask showing a
