@@ -1,0 +1,314 @@
+{
+ "issue": "MH-835",
+ "kind": "sweep",
+ "title": "Tuzlanski kanton: find candidates in research: the Zakon o naučnoistraživačkom radu (14/17 … 18/25) against the state framework law on scientific research (43/09), and the framework law within itself",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine",
+   "fingerprint": "cec1fdd904de41ee9b9b133b949b2ee32124e242b2cdec812b237627556be1fe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+   "fingerprint": "8040015b45721ddd86a3449703804246e4b4122dd7f095839b6430d00ed84dde",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu against the state framework law on scientific research (not in corpus)"
+    ],
+    "findings": [
+     "BIH-0924"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "The comparison MH-167 deferred; the provision line repeats its entry to close it, and the framework law is now in corpus (MH-730). Both acts read whole, article by article. Found: framework čl. 4 against čl. 82. Definitions, principles, results, titles, organisations, Registers, evaluation, the Council, funding and international cooperation compared and dropped, with reasons in the leads file: mostly matters the framework leaves to the cantons (čl. 21) or rules both of which can be met."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "findings": [
+     "BIH-0924"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "Read whole within itself and against the Tuzlanski kanton law only; the other cantons', the entities' and Brčko's research laws are not compared here. Nothing found within the act."
+   },
+   {
+    "state": "deferred",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine",
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)"
+    ],
+    "issue": "MH-886",
+    "note": "The instructions are not in corpus; MH-886 ingests them and compares. Leads in section 4 of the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "Triage lead čl. 9 st. 4 (reports 'ovisno o potrebi') sorts no cases. No provision maps categories to different outcomes."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "The framework law has no list of cases with outcomes to set against the cantonal titles, periods or kinds of organisation. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "Triage finds no threshold group: three deadlines (čl. 12 st. 2, 22, 23) and numbers of members (čl. 10), which are outcomes, not conditions."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "No measure is used by both acts to sort cases; the two deadlines for the classification rulebook (framework čl. 12 st. 2, cantonal čl. 110 st. 3) are upper limits both met by the earlier. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "Every article read for conditions that cannot hold together; none."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "No cantonal rule has a condition the framework law makes impossible. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "Duties read with their time limits and preconditions: čl. 12 st. 2 runs from the instructions' adoption, čl. 22 and 23 from entry into force, and the Council čl. 12 st. 1 needs is due (60 days) before the bylaws (six months)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "No cantonal duty depends on an act or document the framework law makes unavailable in time. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "definitions.py lists no definition in the act; čl. 2 ('podrazumijeva se'), which it does not recognise, was read by hand: one definition of one term, no circle.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "The run's circle and three same-term pairs are all within the cantonal law and were answered in MH-167. The two acts define research work in different legal orders, which the kind never compares. MH-167 screened the cantonal law within itself; not repeated.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine corpus/canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "The domain of čl. 1 read against the provisions; čl. 21 leaves what the act does not regulate to the entities, cantons and Brčko, a residual rule."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "The matters the framework leaves to the canton (čl. 21) were read for one it expressly names without an outcome: none; missing cantonal rulebooks are non-implementation. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Framework law čl. 1–24 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "One version, no amending act found (MH-730), one set of dates."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "The framework law (2009) and the cantonal law (2017) both apply today; neither ends the other, so no pair is excluded by dates. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 10 st. 1, 3 (composition of the Council)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "A composition rule with no Shares module written, so not searched by the tool. Read: the proposed 4 + 3 + 1 + 5 make the president and 12 members."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 1–113 against the framework law čl. 1–24"
+    ],
+    "evidence": [
+     "documentation/leads/mh-835-tk-research-framework.md"
+    ],
+    "note": "No whole is divided by rules of both acts. MH-167 screened the cantonal law within itself; not repeated."
+   }
+  ]
+ }
+}
