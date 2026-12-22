@@ -329,6 +329,30 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `_final_exam`, `percent_per_point`, `percent_below` (čl. 132), `teaching_weeks_min_semester` / `_trimester`,
   `starts_on` / `ends_on` ('MM-DD'), `in_force_days_after_publication`. The law has no amending act, so no "as amended
   by" conditions. Leads noticed while reading: `documentation/leads/mh-193-sbk-education.md`.
+- Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767: Zakon o predškolskom
+  odgoju i obrazovanju 10/17 with 11/21, Zakon o obrazovanju odraslih osoba 5/17 with 10/21, Zakon o priznavanju
+  inostranih obrazovnih isprava 8/26; Bosnian, Latin) use the MH-193 cantonal bodies with the MH-418/MH-422 preschool and
+  adult education addressees and the MH-428 recognition ones; the recognition law's 'Ministarstvo' is `ministry
+  (Ministarstvo obrazovanja, nauke, mladih, kulture i sporta)`. Preschool: `preschool institution (predškolska ustanova)`
+  with `(public)`, `(private)`, `(governing board; upravni odbor)`, `(director; direktor)`, `(professional council; vijeće
+  odgajatelja)`, `(professional group; stručni aktiv)`, `(professional team; stručni tim)`, `(parents' council; vijeće
+  roditelja)`, `founder (osnivač) of a preschool institution`, `local self-government unit (municipality; općina)` and
+  `(municipal council; općinsko vijeće)`, `educator (odgajatelj) or professional associate (stručni saradnik)` where the
+  text names both, `playroom (igraonica)`, `playroom operator (privredno društvo or samostalni poduzetnik)`, `ministry of
+  health (…)`, `party (stranka)`. Adult education: `adult education provider (organizator obrazovanja odraslih)`, `(formal;
+  organizator formalnog obrazovanja)`, `adult education institution (ustanova za obrazovanje odraslih)`, `Adult Education
+  Council`, `programme deliverer (izvođač programa)`, `andragogical staff member`, `employee as adult learner`,
+  `employers' associations`, `citizens' associations`, `government sector (vladin sektor)`. Recognition: `recognition
+  authority (nadležni organ za priznavanje)`, `applicant`, `holder of a foreign educational document`, `higher education
+  institution` with `(rector or director)` and `(senate)`. The definitions of the adult education law's čl. 3, numbered
+  "1." to "30.", are further norms on the article ("(item 3) …"); item 'lj)' of the preschool law's čl. 15 too. Contents of
+  a founding act, statute, programme, plan, competition, contract or rulebook are one norm and a `covered` record.
+  Provisions 10/21 or 11/21 wrote carry "as replaced by" / "inserted by" with the entry into force; a reference printed
+  to a wrong provision keeps the printed article with a condition naming the provision meant. Value keys besides the
+  earlier ones: `age_years_above` / `age_years_above_alt` ('više od 15', or 'starija od 18'), `deadline_days_before`,
+  `period_months_grades_1_5` / `_6_7` / `_8_9`, `groups_min`, `count_members` (`_min`, `_max`), `count_from_parents`,
+  `census_year`, `school_year`, `budget_year`, `residence_years_min`, `count_min_newspapers`, `acquired_until`. Leads:
+  `documentation/leads/mh-767-sbk-education.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary and secondary school
   laws have no reliable official text online and were not ingested, MH-778, MH-779) follow the MH-193 forms with the
