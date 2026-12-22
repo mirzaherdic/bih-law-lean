@@ -1,0 +1,152 @@
+{
+ "issue": "MH-853",
+ "kind": "sweep",
+ "title": "Zeničko-dobojski kanton: find candidates in health insurance — the founding law of the Kantonalni zavod za zdravstveno osiguranje (11/97, 2/98, 11/98), within itself and against the FBiH health insurance, health care and appointments laws and the canton's two health care laws",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje",
+   "fingerprint": "f382d9369bddece2b254c63fb4f7a200b0c9aec68017ac6c746f47b461f6d173",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "Read in full, scope and transitional articles first, within itself and against the FBiH health insurance law (articles listed in the leads file), the appointments law, and what a search for the institute returned in the FBiH health care law and the canton's two health care laws. Both ingest leads decided: the director's appointment is BIH-1050 (and BIH-1051 against the federal law), consent to the Statute is rejected as BIH-1054. Also found: cover of losses (BIH-1052), who determines the extended insurance (BIH-1053). Dropped leads with reasons in the leads file. Not in corpus: the Zakon o ustanovama and the Statute.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1050",
+     "BIH-1051",
+     "BIH-1052",
+     "BIH-1053",
+     "BIH-1054"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "Triage gives no finite-case lead; by reading, no provision sorts cases by categories into different outcomes.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "Triage gives no eligible group. By reading, each amount, period, count and percentage (čl. 9, 13, 14, 19, 24, 25) stands in one provision, with no second rule of the act on the same measure to compare.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "Every joined condition and internal reference read (čl. 12 st. 2, 15, 21 st. 3, 25, 26): each can hold.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "Both time limits read (čl. 24, 25). 2/98 changed the length and the name of the act in čl. 25 after the period of 1997 may have run, but the duty is of 1997, unlike BIH-0429 and BIH-0977, where the duty was new.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "No definition listed, four aliases, no circle and no pair to answer; by reading, čl. 2 fixes the institute's full and short name once each.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "The law founds one institute and names no domain it regulates in full; read whole for a situation without an outcome in such a domain.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje 11/97, 2/98, 11/98 čl. 1–27 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "Transitional articles and dates of the three laws read. Whether FBiH health insurance law čl. 128 ended this law is examined in the leads file; no text settles it and the doubt is written in each candidate. Čl. 26 (budget year 1997) shares no day with the federal law, in force since 2. 1. 1998.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 13 st. 2, čl. 14 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-853-zdk-health-insurance-institute.md"
+    ],
+    "note": "A composition rule is present; no Collective/Shares module was written, so no tool searched it. By hand: 3 + 2 + 4 = 9 members."
+   }
+  ]
+ }
+}
