@@ -12,15 +12,15 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 138 | 83 | 0 | 0 | 0 | 145 | 252 |
-| finite_case | 4 | 28 | 179 | 126 | 0 | 6 | 46 | 8 | 337 |
-| threshold_grid | 4 | 28 | 198 | 79 | 29 | 32 | 24 | 3 | 309 |
-| dead_rule | 5 | 28 | 45 | 255 | 0 | 0 | 0 | 64 | 333 |
-| impossible_duty | 5 | 28 | 45 | 258 | 0 | 0 | 0 | 61 | 336 |
-| definition_defect | 3 | 0 | 67 | 21 | 0 | 0 | 1 | 305 | 91 |
-| gap | 5 | 28 | 45 | 260 | 0 | 0 | 0 | 59 | 338 |
-| temporal_scope | 4 | 28 | 45 | 271 | 0 | 0 | 0 | 49 | 348 |
-| joint_compliance | 4 | 28 | 191 | 114 | 0 | 22 | 38 | 0 | 337 |
+| semantic | 3 | 28 | 137 | 84 | 0 | 0 | 0 | 145 | 252 |
+| finite_case | 4 | 28 | 178 | 126 | 1 | 6 | 46 | 8 | 336 |
+| threshold_grid | 4 | 28 | 197 | 79 | 30 | 32 | 24 | 3 | 308 |
+| dead_rule | 5 | 28 | 44 | 255 | 0 | 0 | 0 | 65 | 332 |
+| impossible_duty | 5 | 28 | 44 | 258 | 0 | 0 | 0 | 62 | 335 |
+| definition_defect | 3 | 0 | 66 | 22 | 0 | 0 | 1 | 305 | 91 |
+| gap | 5 | 28 | 44 | 261 | 0 | 0 | 0 | 59 | 338 |
+| temporal_scope | 4 | 28 | 44 | 272 | 0 | 0 | 0 | 49 | 348 |
+| joint_compliance | 4 | 28 | 190 | 114 | 0 | 22 | 39 | 0 | 336 |
 | amendment_regression | 2 | 0 | 107 | 0 | 0 | 104 | 158 | 26 | 109 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,7 +34,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | education | 10 | 0 | 334 | 265 | 4 | 26 | 62 | 209 | 609 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 113 | 151 | 1 | 19 | 47 | 124 | 289 |
-| internal-affairs | 0 | 0 | 43 | 114 | 17 | 21 | 30 | 25 | 157 |
+| internal-affairs | 0 | 0 | 34 | 118 | 19 | 21 | 31 | 27 | 152 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 10 | 24 | 175 | 120 | 1 | 16 | 39 | 95 | 329 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -54,7 +54,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 24 | 18 | 4 | 5 | 7 | 22 | 42 |
 | canton-srednjobosanski | 0 | 0 | 53 | 19 | 3 | 3 | 6 | 16 | 72 |
-| canton-tuzlanski | 0 | 0 | 52 | 25 | 3 | 7 | 17 | 56 | 77 |
+| canton-tuzlanski | 0 | 0 | 43 | 29 | 5 | 7 | 18 | 58 | 72 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 52 | 35 | 3 | 9 | 17 | 34 | 87 |
 | canton-zenicko-dobojski | 0 | 0 | 64 | 22 | 4 | 7 | 9 | 34 | 86 |
@@ -132,6 +132,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona` | partial | limited | limited | searched | searched | partial | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
@@ -483,6 +484,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 - `documentation/screening/mh-804.json (MH-804)`
 - `documentation/screening/mh-823.json (MH-823)`
 - `documentation/screening/mh-835.json (MH-835)`
+- `documentation/screening/mh-839.json (MH-839)`
 - `documentation/screening/mh-840.json (MH-840)`
 
-Findings named by `searched` entries (new or related): 565.
+Findings named by `searched` entries (new or related): 566.
