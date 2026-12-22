@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "failures": {
   "github_search": 0,
   "lean_law_map": 0,
@@ -1110,7 +1110,7 @@
    "bulgaria-alethia": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "661fc85fdfe1",
+     "audit": "9e859c1007a6",
      "corpus": "afc61b97f56f",
      "derived_projects": "97d170e1550e",
      "id": "ee6075d7ccae",
@@ -1128,8 +1128,8 @@
     "n": {
      "approach.bommarito_level": "L1",
      "approach.route": "A",
-     "audit.faults_proved": 188,
-     "audit.refs_checked": 62203,
+     "audit.faults_proved": 190,
+     "audit.refs_checked": 62522,
      "audit.units": 49,
      "corpus.size": "8 acts; 14 Lean files (0.1 MB) in kernel/",
      "replication.ci": "green"
@@ -1341,7 +1341,7 @@
      "jurisdiction": "6fe37a8da2a3",
      "kind": "835df9df5902",
      "legal_domain": "6abbe8e07774",
-     "posts": "97d170e1550e",
+     "posts": "5a268338292e",
      "replication": "ba9715046c67",
      "repo": "892f21b23c84",
      "sources": "97d170e1550e",
@@ -1481,6 +1481,37 @@
      "conflicts",
      "proved-vs-read",
      "versions"
+    ]
+   },
+   "chile-transmigrado": {
+    "h": {
+     "approach": "30ac12dcf843",
+     "corpus": "6d27deb93696",
+     "derived_projects": "97d170e1550e",
+     "id": "521a6560d973",
+     "jurisdiction": "f3b157f519b2",
+     "kind": "835df9df5902",
+     "legal_domain": "0435f59fa2af",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "3799412f0a0d",
+     "sources": "97d170e1550e",
+     "techniques": "d2fb5bf15707",
+     "title": "8ea335f0a95b",
+     "who": "91dc0e9b830f"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "B",
+     "corpus.size": "48 .lean files (0.8 MB); coverage report counts structural reading and proved semantics per article (e.g. Constitution 5 of 168 with theorems)",
+     "replication.ci": "green"
+    },
+    "t": [
+     "calc-properties",
+     "conflicts",
+     "defeasibility",
+     "in-force",
+     "open-texture"
     ]
    },
    "china-criminal-formalization": {
@@ -1629,7 +1660,7 @@
    "china-lean-cn-law": {
     "h": {
      "approach": "5c12c0c8e98b",
-     "audit": "fac5f0257605",
+     "audit": "b7e78bbf7ff5",
      "corpus": "7cca5b71a632",
      "derived_projects": "97d170e1550e",
      "id": "6b8036e8177f",
@@ -1648,7 +1679,7 @@
      "approach.bommarito_level": "L1 + L3 (boundary rules)",
      "approach.route": "A+B",
      "audit.confirmed": 16,
-     "audit.faults_proved": 515,
+     "audit.faults_proved": 518,
      "audit.units": 23256,
      "corpus.size": "300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles)",
      "replication.ci": "green"
@@ -2011,7 +2042,7 @@
      "jurisdiction": "5ac1fe2302f1",
      "kind": "05c78576f4a6",
      "legal_domain": "ad677fb7b003",
-     "posts": "232d10da5a64",
+     "posts": "689c42d2236f",
      "replication": "9b49453cff2f",
      "repo": "2be88ca4242c",
      "sources": "97d170e1550e",
@@ -2118,7 +2149,7 @@
      "legal_domain": "606128275251",
      "posts": "97d170e1550e",
      "replication": "2e4d07f218d6",
-     "repo": "e3512037e8db",
+     "repo": "bfb7d64fb5e0",
      "sources": "97d170e1550e",
      "techniques": "8a2c641c7619",
      "title": "26655a50daab",
@@ -3642,6 +3673,34 @@
      "three-valued"
     ]
    },
+   "hereby-elazarg": {
+    "h": {
+     "approach": "738f00c75e9b",
+     "corpus": "5494910de8ac",
+     "derived_projects": "97d170e1550e",
+     "id": "e8d12a351a50",
+     "jurisdiction": "6f30c7ca7c85",
+     "kind": "842ca1212b39",
+     "legal_domain": "9ceabd320329",
+     "posts": "97d170e1550e",
+     "replication": "ba9715046c67",
+     "repo": "8cf91a6f0d00",
+     "sources": "97d170e1550e",
+     "techniques": "73debfa694ba",
+     "title": "6a2c09d7bba9",
+     "who": "24387f9dc94f"
+    },
+    "n": {
+     "approach.bommarito_level": "L3",
+     "approach.route": "C",
+     "corpus.size": "399 .lean files (2.5 MB) for the language, evaluator and examples",
+     "replication.ci": "green"
+    },
+    "t": [
+     "open-texture",
+     "three-valued"
+    ]
+   },
    "hkm3-hohfeld": {
     "h": {
      "approach": "5eacbda7fa8d",
@@ -4218,7 +4277,7 @@
      "jurisdiction": "ac9fe2c3b01f",
      "kind": "835df9df5902",
      "legal_domain": "d295a057683f",
-     "posts": "9c90f4bafe06",
+     "posts": "3ae53eec6bde",
      "replication": "ba9715046c67",
      "repo": "4583123ccdcf",
      "sources": "8169042ecaf3",
@@ -4565,7 +4624,7 @@
      "jurisdiction": "da9dd11d7d0e",
      "kind": "835df9df5902",
      "legal_domain": "2292974bf9e1",
-     "posts": "43fd75ab9261",
+     "posts": "d50abe04d45c",
      "replication": "ba9715046c67",
      "repo": "fdd26649f96e",
      "sources": "9d03d00a8d7e",
@@ -5292,7 +5351,7 @@
      "jurisdiction": "5c5c23557e02",
      "kind": "835df9df5902",
      "legal_domain": "347e8fc92f63",
-     "posts": "2538877c9691",
+     "posts": "824683026464",
      "replication": "2e4d07f218d6",
      "repo": "f30e7b256bb6",
      "sources": "a1325389c22e",
@@ -7039,7 +7098,7 @@
      "jurisdiction": "60f588d43259",
      "kind": "835df9df5902",
      "legal_domain": "c86fc13d00c5",
-     "posts": "97d170e1550e",
+     "posts": "8d79292993a9",
      "replication": "ba9715046c67",
      "repo": "3230a30c3ea7",
      "sources": "97d170e1550e",
@@ -7196,7 +7255,7 @@
    "peru-leyes-pe": {
     "h": {
      "approach": "05205b332f83",
-     "audit": "bf5798fdf7f3",
+     "audit": "eb8b6721bf39",
      "corpus": "94d4c3b045ee",
      "derived_projects": "97d170e1550e",
      "id": "219693d25c1a",
@@ -7214,8 +7273,8 @@
     "n": {
      "approach.bommarito_level": "L1",
      "approach.route": "A",
-     "audit.confirmed": 79,
-     "audit.faults_proved": 122,
+     "audit.confirmed": 77,
+     "audit.faults_proved": 120,
      "audit.refs_checked": 2848,
      "audit.units": 85,
      "corpus.size": "85 norms, 11,029 articles; 401 theorems (README)",
@@ -7545,7 +7604,7 @@
      "jurisdiction": "355d503a9a42",
      "kind": "835df9df5902",
      "legal_domain": "dcde30107673",
-     "posts": "ae869d822427",
+     "posts": "470bd1fdd823",
      "replication": "ba9715046c67",
      "repo": "9850d8069374",
      "sources": "97d170e1550e",
@@ -7737,6 +7796,30 @@
      "proved-vs-read",
      "ref-resolve"
     ]
+   },
+   "rules-about-rules-alkindus": {
+    "h": {
+     "approach": "e149bd0eb383",
+     "corpus": "f2275a150268",
+     "derived_projects": "97d170e1550e",
+     "id": "f8d3b6a1e499",
+     "jurisdiction": "dd68a085a8f3",
+     "kind": "05c78576f4a6",
+     "legal_domain": "3a34e8a8c0c1",
+     "posts": "97d170e1550e",
+     "replication": "9b49453cff2f",
+     "repo": "78312b97539c",
+     "sources": "dd1d33493baf",
+     "title": "3d4ce326b318",
+     "who": "ae33875fc573"
+    },
+    "n": {
+     "approach.bommarito_level": "n/a",
+     "approach.route": "V",
+     "corpus.size": "README: all 24,471 citations Lexifina's kernel reported broken checked one by one; all 1,516 Lexifina logic faults read twice by two readers",
+     "replication.ci": "na"
+    },
+    "t": []
    },
    "russia-akulov": {
     "h": {
@@ -9003,7 +9086,7 @@
      "posts": "51359b735122",
      "replication": "ba9715046c67",
      "repo": "87205976c05e",
-     "sources": "0ac1736811e2",
+     "sources": "a52a17380394",
      "techniques": "45dd91fd7184",
      "title": "4ed09f788adf",
      "who": "11c10d6bb924"
@@ -10300,7 +10383,7 @@
    "sntnthb/hlth-20050-global-health-law-lean4",
    "zharia/legal-za-domestic-violence-act"
   ],
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "vocabulary": [
    "calc-properties",
    "conflicts",
@@ -11621,6 +11704,7 @@
   "alejoreyna/leanstitucion_mexicana": "2026-12-19",
   "alektebel/boe2lean": "2026-12-19",
   "alethialabs-io/koigonapisa": "2026-12-19",
+  "alkindus-labs/rules-about-rules": "2026-12-22",
   "allthingssecurity/leangst": "2026-12-19",
   "allthingssecurity/leanita": "2026-12-19",
   "andoseiryu-atlassupport/jp-law-lean": "2026-12-19",
@@ -11692,6 +11776,7 @@
   "edu-ap/legal-lean": "2026-12-19",
   "eidetic-arithmetic/cubic-septic-rank-transition-and-algebraic-rays": "2026-12-19",
   "eightman999/jp-law-lean": "2026-12-19",
+  "elazarg/hereby": "2026-12-22",
   "elazarg/law": "2026-12-19",
   "elazarg/normative-metatheory": "2026-12-19",
   "elcomparemaquito/chilean-law-in-lean": "2026-12-19",
@@ -11720,6 +11805,7 @@
   "futuremeng/openlaw": "2026-12-19",
   "fuyh314/sinolex": "2026-12-19",
   "gdavidss/direito-em-lean": "2026-12-19",
+  "ghoulrabbit/monitored-fermion-area-law": "2026-12-22",
   "gmann14/lean-nova-scotia-law": "2026-12-19",
   "godeloop/us-constitution-lean": "2026-12-19",
   "gustavfredrikson/lean-eu-law": "2026-12-19",
@@ -13128,6 +13214,7 @@
   "pablopc05/lean-ley-espanola": "2026-12-19",
   "palomararchive/david44hello--paper_weak-local-disorder-amoeba-ronkin-spectral-law--f2730fb1de15": "2026-12-20",
   "pascalandy/lean-corpus-template": "2026-12-19",
+  "patators-commits/nikiforov-general-blowup-power-law": "2026-12-22",
   "patrikhetfleis/zakonik-prace-rag": "2026-12-19",
   "patsantre/obligations-lean": "2026-12-19",
   "paul-cch/frlean": "2026-12-19",
@@ -13202,6 +13289,7 @@
   "sk1122/pramana": "2026-12-19",
   "slj1618/lean_law": "2026-12-19",
   "sntnthb/hlth-20050-global-health-law-lean4": "2026-12-21",
+  "sntnthb/hlth-20607-telemedicine-legal-regulation-lean4": "2026-12-22",
   "solarity-ai/quran-in-lean": "2026-12-19",
   "solarity-ai/torah-in-lean": "2026-12-19",
   "srpnt/leanlaw": "2026-12-19",
@@ -13217,11 +13305,13 @@
   "thecharter/charter": "2026-12-19",
   "themrzmaster/compilalei": "2026-12-19",
   "theonaciri/bugdeloi": "2026-12-19",
+  "theslyprofessor/palomar-c3c-v3": "2026-12-22",
   "thewulf7/lean-cz-law": "2026-12-19",
   "thoriqakbar0/hukum-id-lean": "2026-12-19",
   "tingrubato/lean-us-immigration": "2026-12-19",
   "titusng0110/hohfeld-mccarthy-calculus": "2026-12-19",
   "tomzorz/lean-hu-law": "2026-12-19",
+  "transmigrado/leyes-chile-lean": "2026-12-22",
   "trinkle23897/lean-us-ca-tax": "2026-12-19",
   "ualnt/lean-danish-law": "2026-12-19",
   "unjuno/japan-tax-law-lean": "2026-12-19",
