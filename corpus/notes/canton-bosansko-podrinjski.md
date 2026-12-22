@@ -117,3 +117,26 @@ Acts: `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju`
   će se' (čl. 174). The law also says 'građevinska dozvola' and 'upotrebna dozvola' in places (čl. 2 st. (1) def. 16,
   čl. 6 st. (5), čl. 55 st. (5), čl. 110, 115, 117, 118a, 132, 140) for its 'odobrenje za građenje' and 'odobrenje za
   upotrebu'.
+
+## Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja`
+
+- The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16 applied) numbers no
+  paragraph and cites them by position: `st. P` is the P-th entry of `paragraphs`, an article of one paragraph is `čl. N`.
+  Its dash lists have no `tač.` form: one norm per indent on the paragraph, the indent named in `action` ("(indent 3)
+  …"; čl. 6 st. 2, 14 st. 2, 15 st. 1, 16 st. 2). The words 5/16 wrote are in Cyrillic (čl. 3, 6 st. 1 and the lead-in of
+  st. 2, 17, 22), so a search for a Latin word misses them.
+- Addressees: the TK institute's words of MH-731 with this institute's name: `cantonal health insurance institute (Zavod
+  zdravstvenog osiguranja Bosansko-podrinjskog kantona Goražde)` and its `(…; governing board, Upravni odbor)`, `(…;
+  director, direktor)`; `government (Vlada Kantona)`, `canton (Kanton)` (the founder), `cantonal ministry of health
+  (Ministarstvo za socijalnu politiku, zdravstvo, raseljena lica i izbjeglice)`.
+- Validity: in force 9. 9. 1997; what 8/99 wrote carries "… by 8/99 (in force 18. 6. 1999)", what 5/16 wrote "… by 5/16 (in
+  force 6. 5. 2016)", with `applies_from` where the whole norm is theirs or its content changed.
+- For the candidate stage: čl. 13 st. 2 gives the board 9 members (8/99, formerly 7), the indents of čl. 14 st. 2 still add
+  up to 7; čl. 15 st. 1 indent 3 has the board adopt the Statute with the Assembly's consent (8/99), čl. 23 st. 3 still has the
+  government consent to the 'Pravila Zavoda', which 8/99 replaced by the Statute elsewhere; čl. 15 st. 1 indent 8 makes the
+  board second instance for 'prigovori' on the rights of insurance beneficiaries. The Statute of 2016 (6/16, not in
+  `corpus/`) requires the minister's consent to the financial plan (čl. 19), which 8/99 deleted from čl. 15 st. 1 indent 6.
+- The base text rests on hand transcriptions, 8/99's from a typescript that is not the gazette page, and one word of čl. 6
+  st. 2 indent 7 is lost: a finding that turns on a word 8/99 wrote says so.
