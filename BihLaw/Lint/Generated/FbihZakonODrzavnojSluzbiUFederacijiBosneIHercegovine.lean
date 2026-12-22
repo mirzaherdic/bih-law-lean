@@ -10,36 +10,36 @@ namespace BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercego
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00141 (ref_to_deleted, probable): čl. 22a cites čl. 46. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00141 : RefToDeleted Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
+/-- LINT-00143 (ref_to_deleted, probable): čl. 22a cites čl. 46. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00143 : RefToDeleted Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
     { act := "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine", article := "čl. 22a",
       quote := "stava 2. član 46. ovog Zakona",
       target := .article "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine" "čl. 46" } :=
   checkDeleted_sound (by decide +kernel)
 
-/-- LINT-00142 (ref_to_deleted, probable): čl. 36 cites čl. 45. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00142 : RefToDeleted Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
+/-- LINT-00144 (ref_to_deleted, probable): čl. 36 cites čl. 45. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00144 : RefToDeleted Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
     { act := "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine", article := "čl. 36",
       quote := "članom 45. ovog zakona",
       target := .article "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine" "čl. 45" } :=
   checkDeleted_sound (by decide +kernel)
 
-/-- LINT-00143 (broken_internal_ref, probable): čl. 52 cites čl. 52 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00143 : BrokenRef Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
+/-- LINT-00145 (broken_internal_ref, probable): čl. 52 cites čl. 52 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00145 : BrokenRef Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
     { act := "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine", article := "čl. 52",
       quote := "st. 1., 2., i 3. ovog člana",
       target := .paragraph "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine" "čl. 52" 3 } :=
   checkBroken_sound (by decide +kernel)
 
-/-- LINT-00144 (broken_internal_ref, probable): čl. 65 cites čl. 23 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00144 : BrokenRef Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
+/-- LINT-00146 (broken_internal_ref, probable): čl. 65 cites čl. 23 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00146 : BrokenRef Facts.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.act
     { act := "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine", article := "čl. 65",
       quote := "članu 23. stav 3. i članu 25. ovog zakona",
       target := .paragraph "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine" "čl. 23" 3 } :=
   checkBroken_sound (by decide +kernel)
 
-/-- LINT-00145 (repeated_word, probable): čl. 74: 'sankcija sankcija'. 'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page. -/
-theorem lint_00145 : RepeatedWord
+/-- LINT-00147 (repeated_word, probable): čl. 74: 'sankcija sankcija'. 'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page. -/
+theorem lint_00147 : RepeatedWord
     { act := "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine", article := "čl. 74",
       quote := "sankcija sankcija",
       paragraph := "Odredbe ovog zakona koje se odnose na državne službenike u organima državne službe shodno se primjenjuju i na državne službenike koji taj status imaju u stručnim i drugim službama organa zakonodavne vlasti, organa izvršne vlasti, ombudsmanima, organima sudske vlasti, tužilaštvima, pravobranilaštvima, ustanovama za izvršenje krivičnih sankcija sankcija, zatvorima i organima za prekršaje Federacije, ako posebnim zakonom nije drugačije određeno.",
