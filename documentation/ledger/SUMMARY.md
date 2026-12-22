@@ -12,15 +12,15 @@ Acts: 398 (370 with extracted norms). Techniques: 10. Pairs: 3980.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 129 | 87 | 0 | 0 | 0 | 151 | 247 |
-| finite_case | 4 | 28 | 170 | 127 | 1 | 6 | 54 | 8 | 329 |
-| threshold_grid | 4 | 28 | 189 | 79 | 32 | 35 | 28 | 3 | 300 |
-| dead_rule | 5 | 28 | 36 | 256 | 0 | 0 | 0 | 73 | 325 |
-| impossible_duty | 5 | 28 | 36 | 259 | 0 | 0 | 0 | 70 | 328 |
-| definition_defect | 3 | 0 | 58 | 21 | 0 | 0 | 1 | 315 | 82 |
-| gap | 5 | 28 | 36 | 264 | 0 | 0 | 0 | 65 | 333 |
-| temporal_scope | 4 | 28 | 36 | 275 | 0 | 0 | 0 | 55 | 343 |
-| joint_compliance | 4 | 28 | 182 | 119 | 0 | 24 | 41 | 0 | 333 |
+| semantic | 3 | 28 | 126 | 88 | 0 | 0 | 0 | 153 | 245 |
+| finite_case | 4 | 28 | 167 | 127 | 1 | 6 | 57 | 8 | 326 |
+| threshold_grid | 4 | 28 | 186 | 79 | 32 | 37 | 29 | 3 | 297 |
+| dead_rule | 5 | 28 | 33 | 256 | 0 | 0 | 0 | 76 | 322 |
+| impossible_duty | 5 | 28 | 33 | 259 | 0 | 0 | 0 | 73 | 325 |
+| definition_defect | 3 | 0 | 55 | 21 | 0 | 0 | 1 | 318 | 79 |
+| gap | 5 | 28 | 33 | 264 | 0 | 0 | 0 | 68 | 330 |
+| temporal_scope | 4 | 28 | 33 | 275 | 0 | 0 | 0 | 58 | 340 |
+| joint_compliance | 4 | 28 | 179 | 122 | 0 | 24 | 41 | 0 | 333 |
 | amendment_regression | 2 | 0 | 108 | 0 | 0 | 104 | 158 | 26 | 110 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 398 (370 with extracted norms). Techniques: 10. Pairs: 3980.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 307 | 267 | 4 | 30 | 65 | 227 | 584 |
+| education | 10 | 0 | 280 | 271 | 4 | 32 | 69 | 244 | 561 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 95 | 153 | 1 | 19 | 51 | 136 | 273 |
 | internal-affairs | 0 | 0 | 16 | 125 | 21 | 21 | 35 | 32 | 141 |
@@ -57,7 +57,7 @@ Acts: 398 (370 with extracted norms). Techniques: 10. Pairs: 3980.
 | canton-tuzlanski | 0 | 0 | 16 | 32 | 5 | 7 | 24 | 76 | 48 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 52 | 35 | 3 | 9 | 17 | 34 | 87 |
-| canton-zenicko-dobojski | 0 | 0 | 46 | 30 | 5 | 7 | 12 | 40 | 76 |
+| canton-zenicko-dobojski | 0 | 0 | 19 | 34 | 5 | 9 | 16 | 57 | 53 |
 | fbih | 18 | 96 | 133 | 288 | 1 | 29 | 42 | 133 | 535 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 124 | 293 | 0 | 26 | 40 | 110 | 474 |
@@ -176,10 +176,13 @@ Acts: 398 (370 with extracted norms). Techniques: 10. Pairs: 3980.
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-zdravstvenoj-zastiti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
+| `canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-institut-za-zdravlje-i-sigurnost-hrane-zenica` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnovnoj-skoli` | searched | searched | limited | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-zenicko-dobojski/zakon-o-srednjoj-skoli` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
@@ -497,8 +500,9 @@ Acts: 398 (370 with extracted norms). Techniques: 10. Pairs: 3980.
 - `documentation/screening/mh-836.json (MH-836)`
 - `documentation/screening/mh-839.json (MH-839)`
 - `documentation/screening/mh-840.json (MH-840)`
+- `documentation/screening/mh-841.json (MH-841)`
 - `documentation/screening/mh-842.json (MH-842)`
 - `documentation/screening/mh-843.json (MH-843)`
 - `documentation/screening/mh-850.json (MH-850)`
 
-Findings named by `searched` entries (new or related): 596.
+Findings named by `searched` entries (new or related): 610.
