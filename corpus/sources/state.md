@@ -303,7 +303,7 @@ them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classifi
 
 Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`unsa.ba/index.php/o-univerzitetu/propisi`) links one page per act with its file under `/sites/default/files/dodatak/<YYYY-MM>/`; some files are gazette pages, as this one is (Službeni glasnik BiH 43/09, pages 31–34, old YU fonts with a text layer). The HEA site (hea.gov.ba, its law list `/Content/Read/zakoni`) now redirects to `/bs/s/zakoni`, an empty JavaScript shell. The Ministry of Civil Affairs (mcp.gov.ba) does not answer from the runner.
 
-## State laws on road traffic safety and identity cards (MH-870)
+## Road traffic, identity cards, names (MH-870)
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
@@ -316,7 +316,7 @@ Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`
 - **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
   traffic law were not looked for.
 
-## State laws on travel documents and the unique personal number (MH-890)
+## Travel documents, JMB, registers (MH-890)
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|

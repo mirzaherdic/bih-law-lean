@@ -733,7 +733,7 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   SREDSTVIMA' --match SPECIJALIZIRAN`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). Over all the years the
   tool takes more than ten minutes; run ranges of years in parallel with a shared `--cache`.
 
-## FBiH law on personal names (MH-870)
+## Road traffic, identity cards, names (MH-870)
 
 - **Text**: Zakon o ličnom imenu, Službene novine Federacije BiH 7/12 (25. 1. 2012), from the Government's old register,
   `https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html` (Croatian `5hrv.html`, not used); a copy, not a gazette page.
@@ -741,7 +741,7 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
 - **Amendments**: none in the act lists 2011–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061,
   2022/004, 005 not conclusive).
 
-## FBiH law on registers (MH-890)
+## Travel documents, JMB, registers (MH-890)
 
 - **Text**: Zakon o matičnim knjigama, Službene novine Federacije BiH 37/12 (3. 5. 2012) and 80/14 (1. 10. 2014), from the Government's old
   register, `https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html` and `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/41.htm`
