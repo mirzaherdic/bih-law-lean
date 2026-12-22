@@ -1,0 +1,261 @@
+{
+ "issue": "MH-754",
+ "kind": "sweep",
+ "title": "Ingest and extraction of the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) and decision of the lead MH-182, MH-218 and MH-227 deferred: the 'rješenje o upisu u sudski registar' the cantonal building laws ask of every contractor, craftsmen included (ZDK, ŽZH, KS, and the same provision in TK and HNK): candidates BIH-0903 to BIH-0907; the rest of the crafts law deferred to MH-845",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-gradjenju",
+   "fingerprint": "6c6da9d2c0f30373992c53f6d397872775031cb278a803e8e0b5604b78e69492",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-gradnji",
+   "fingerprint": "88349b0f8f352e241df2c70c0d747ffd04350040edfdf9f3ab3f3e6600c66f99",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "92b5264b4295df3667cfc26d0e4abecf42cd1f882da5b35bdc54b25fa59edb8f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "čl. 132 tač. a with čl. 99 st. 1, 3 and čl. 180 st. 1 tač. d, st. 2 (a 'rješenje o upisu u sudski registar' on site for every contractor, natural persons included)"
+    ],
+    "findings": [
+     "BIH-0903"
+    ],
+    "note": "The lead MH-182 deferred. Read: the FBiH Zakon o obrtu i srodnim djelatnostima in full (craftsmen are entered only in the Obrtni registar, by the municipal or city organ: čl. 2 tač. c, h, 11, 12; the court is named only for the chambers, čl. 55 st. 2, 62 st. 3) and the FBiH Zakon o registraciji poslovnih subjekata čl. 1-8 and 13-21 (legal persons and subjects a special federal law names: čl. 3 tač. 9, 5, 6). No court decision on entry can exist for a craftsman. čl. 132 has no exception.",
+    "replaces": [
+     "MH-182"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+    ],
+    "provisions": [
+     "čl. 115 st. 1 tač. a with čl. 109 st. 1, 3 and čl. 170 st. 1 tač. d, st. 2 (a 'rješenje o upisu u sudski registar' on site for every contractor, craftsmen included; only the self-builder of čl. 109 st. 4 excepted, čl. 115 st. 2)"
+    ],
+    "findings": [
+     "BIH-0904"
+    ],
+    "note": "The KS twin MH-227 deferred. Read: the FBiH Zakon o obrtu i srodnim djelatnostima in full (craftsmen are entered only in the Obrtni registar, by the municipal or city organ: čl. 2 tač. c, h, 11, 12; the court is named only for the chambers, čl. 55 st. 2, 62 st. 3) and the FBiH Zakon o registraciji poslovnih subjekata čl. 1-8 and 13-21 (legal persons and subjects a special federal law names: čl. 3 tač. 9, 5, 6). No court decision on entry can exist for a craftsman. The exception for the self-builder shows the other natural persons are meant.",
+    "replaces": [
+     "MH-227"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "ZG čl. 62 st. 1 tač. a with čl. 24 st. 1 and 3 and čl. 92 st. 1 tač. n, st. 4 (a 'rješenje o upisu u sudski registar' on site for every contractor, craftsmen included; only the self-builder of čl. 24 st. 4 excepted, čl. 62 st. 2)"
+    ],
+    "findings": [
+     "BIH-0905"
+    ],
+    "note": "The ŽZH twin MH-218 deferred. Read: the FBiH Zakon o obrtu i srodnim djelatnostima in full (craftsmen are entered only in the Obrtni registar, by the municipal or city organ: čl. 2 tač. c, h, 11, 12; the court is named only for the chambers, čl. 55 st. 2, 62 st. 3) and the FBiH Zakon o registraciji poslovnih subjekata čl. 1-8 and 13-21 (legal persons and subjects a special federal law names: čl. 3 tač. 9, 5, 6). No court decision on entry can exist for a craftsman. The act itself names the 'obrtnik' as contractor.",
+    "replaces": [
+     "MH-218"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "čl. 127, first indent, with čl. 94 st. 1, 3 and čl. 172 st. 1-2"
+    ],
+    "findings": [
+     "BIH-0906"
+    ],
+    "note": "Seen when corpus/ was searched for 'sudski registar' (show.py search over the cantonal building laws). Read: the FBiH Zakon o obrtu i srodnim djelatnostima in full (craftsmen are entered only in the Obrtni registar, by the municipal or city organ: čl. 2 tač. c, h, 11, 12; the court is named only for the chambers, čl. 55 st. 2, 62 st. 3) and the FBiH Zakon o registraciji poslovnih subjekata čl. 1-8 and 13-21 (legal persons and subjects a special federal law names: čl. 3 tač. 9, 5, 6). No court decision on entry can exist for a craftsman. čl. 127 has no exception. Only these provisions were read again; MH-173's search of the act stands."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-gradnji"
+    ],
+    "provisions": [
+     "čl. 48 tač. a with čl. 19 st. 1 and čl. 86 st. 1 tač. l, st. 4"
+    ],
+    "findings": [
+     "BIH-0907"
+    ],
+    "note": "Seen in the same search. Read: the FBiH Zakon o obrtu i srodnim djelatnostima in full (craftsmen are entered only in the Obrtni registar, by the municipal or city organ: čl. 2 tač. c, h, 11, 12; the court is named only for the chambers, čl. 55 st. 2, 62 st. 3) and the FBiH Zakon o registraciji poslovnih subjekata čl. 1-8 and 13-21 (legal persons and subjects a special federal law names: čl. 3 tač. 9, 5, 6). No court decision on entry can exist for a craftsman. čl. 48 has no exception; the fine does not reach natural persons. Only these provisions were read again; MH-209's search of the act stands. The other cantonal building laws were looked at for the same words and give no candidate: Unsko-sanski čl. 124 (alternative document), Bosansko-podrinjski čl. 128 ('po pravilu'), Posavski čl. 139 st. 2 (small sites freed, by a decree not in corpus/); see corpus/notes/fbih.md."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law's own duties are not searched in MH-754, which reads it to decide the cantonal lead; MH-845 searches the whole act."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-845",
+    "acts": [
+     "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o obrtu i srodnim djelatnostima (75/21): every article"
+    ],
+    "note": "The crafts law is not searched with this technique in MH-754, which ingests and extracts it and decides one deferred lead; MH-845 searches the whole act with every technique. The cantonal acts are not searched again with this technique: their records (MH-182, MH-218, MH-227, MH-173, MH-209) stand."
+   }
+  ]
+ }
+}

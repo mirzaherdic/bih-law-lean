@@ -569,3 +569,20 @@ is in `corpus/state/`; its record is in `corpus/sources/state.md` under the same
 - **Who regulates research.** The state framework law (čl. 21: the entities, cantons and Brčko District regulate by their
   own laws what it leaves open) and the cantonal laws: USK 4/21 and TK 14/17 are in `corpus/`; ZDK 11/17 and KS 26/16 were
   seen in the registers.
+
+## FBiH Zakon o obrtu i srodnim djelatnostima (MH-754)
+
+Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_crafts.py`. Probed on 2026-12-22.
+
+- **Text used**: the Tax Administration's PDF, `https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf`
+  (from `https://pufbih.ba/api/regulations/public/all`, which lists no amending act; text layer in Unicode, signatures 's. r.').
+- **Checked against** the Parliament's adopted text, `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon-obrt-bos.pdf`
+  (the folder answers with a file list): the articles differ in one full stop (čl. 40 st. 1). The Federal Ministry of Development,
+  Entrepreneurship and Crafts posts a retyped copy (`https://fmrpo.gov.ba/wp-content/uploads/2025/04/1-Zakon-o-obrtu-i-srodnim-djelatnostima-u-Federaciji-Bosne-i-Hercegovine-1.pdf`)
+  with a few slips; `fbih_crafts.py --compare` prints them all.
+- **Not available**: the Government's 2021 register links `http://80.65.161.138/bosanski/zakoni/2021/Zakoni/ZAKON%2020.%20o%20obrtu-bos..htm`
+  (and `-hrv..htm`), which does not answer; the same path on fbihvlada.gov.ba, which serves other laws of that year, answers 404.
+- **Earlier law**: 35/09, 42/11, repealed by čl. 87. The Tax Administration lists it with a consolidated text, naming the amendment
+  '14/11', where the 2021 law cites 42/11. Not ingested.
+- **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
+  conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
