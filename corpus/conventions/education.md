@@ -356,7 +356,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `documentation/leads/mh-767-sbk-education.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
-  law: MH-778; the secondary one: the MH-779 block below) follow the MH-193 forms with the
+  law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary
+  one: the MH-779 block below) follow the MH-193 forms with the
   canton's bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `minister`, `government (Vlada
   Kantona)`, `canton (Kanton; its budget)`, `municipality (općina) or canton (kanton)` (founders, čl. 13),
   `registrar commission (komisija matičara)`, `expert commission (ekspertna komisija)`, `special expert commission

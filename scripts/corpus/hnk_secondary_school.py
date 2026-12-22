@@ -253,6 +253,10 @@ NOTES = [
     "dopunama 4/04 (item 384, p. 8) and 5/04 (item 425, p. 57); Zakon o dopunama of 2006, which the list places in 7/06 (item "
     "321, p. 111) and the Ministry and 4/18 čl. 60 cite as 8/06. Which of them wrote a provision was not verified; an article "
     "with a letter, and wording that is not in the 8/00 text, comes from one of them.",
+    "Amendment check (2026-12-22): the Assembly's yearly lists of adopted acts 1998–2024 (28 files, all read) name the law in "
+    "the 2000 list (item 87, p. 31) and the three amending acts above, nothing later; the Assembly's posts found by a search "
+    "for the law's title words report no later amendment. The lists end with 2024 and the gazette has no free archive, so an act of "
+    "2025 or 2026 that no post reports would not be known. Chapter III was repealed in 2018 (below).",
     "Compared with two other texts, article by article: the Croatian text of 8/00 as adopted (the Ministry, number and date "
     "left blank) and the Zavod za školstvo's Croatian 'Neslužbeni pročišćeni tekst' to 8/06 (an OCR copy, Wayback Machine). "
     "Where the two consolidations agree, the text is taken as the law; where they disagree in substance (`norms_partial`), "
