@@ -2566,5 +2566,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuINacinuRadaNau.lint_00160",
   "found_in": "MH-886"
+ },
+ {
+  "id": "LINT-00161",
+  "category": "repeated_word",
+  "act": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+  "article": "čl. 52",
+  "quote": "postupak postupak",
+  "target": "'postupak' twice",
+  "word": "postupak",
+  "paragraph": 1,
+  "offset": 234,
+  "evidence": "'postupak postupak' in čl. 52, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonPosavskiZakonODrzavnimSluzbenicimaINamjestenicimaUTije.lint_00161",
+  "found_in": "MH-934"
  }
 ]

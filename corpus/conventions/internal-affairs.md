@@ -318,6 +318,28 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `competition_ban_years_max`, `insurance_years_alone`, `insurance_years_max`, `members_civil_servants`, `members_experts`,
   `age_years_above`, `absence_days_consecutive`.
 
+- Bosansko-podrinjski kanton Goražde civil service law (MH-934, the Закон о државној служби 3/18 with 6/20, 5/24; Cyrillic, 5/24's words
+  Latin) uses the MH-822 (KS) addressees, with `civil servant (<post>)` for the post an article singles out, `appointing body (organ koji
+  vrši imenovanje)` for the persons of čl. 22, `Director of the Office for the Prevention and Fight against Corruption (…)` (5/24),
+  `mayor of the City of Goražde (gradonačelnik); municipal mayor (načelnik)`, `City Council of Goražde (Gradsko vijeće); municipal
+  council (općinsko vijeće)`, `promotion commission`, `damage commission`, `supervisor (supervizor)`. Its lists are
+  lettered in Cyrillic and have no `tač.` form: each item is a further norm on the paragraph, '(item ц)' in `action`. Čl. 73's
+  paragraphs, printed with dashes, are cited by position.
+- Županija Posavska civil service law (MH-934, the Zakon o državnim službenicima i namještenicima 9/13 with 11/13, 2/14, 6/17; Croatian;
+  one law for civil servants and employees) uses the MH-869 (ŽZH) addressees, with the canton's own bodies: `Civil Service Commission
+  of the canton (Povjerenstvo za državnu službu)`, `Civil Service Appeals Commission of the canton (Povjerenstvo državne službe za
+  prizive, …)` and their members, `commission for the public competition for employees (…)` (čl. 65), `managerial civil servant
+  (rukovodeći državni službenik)` and `other civil servant (ostali državni službenici)` (čl. 7), `volunteer (volonter)`, `cantonal
+  administrative inspector (…)`. Every list has `tač.` norms after a norm for the lead-in; numbered sub-items ('7.(1)a)1)') are further
+  norms on their letter, '(item 1)' in `action`. Čl. 74's unnumbered paragraph and its two paragraphs numbered (7) are cited on the article.
+- Both: breaches of duty and misdemeanours are `prohibition` norms; passive provisions carry 'the text names no actor (passive)';
+  provisions the amending laws wrote carry 'inserted by' / 'replaced by' / 'as amended by' / 'renumbered from' / 'relettered from' with
+  the issue and the day of entry into force (5/24 also 'applied from 1. 1. 2025'). Further value keys: `term_years`, `members_lawyers_min`,
+  `members_union_proposal`, `negative_appraisals`, `times_per_year_min` / `_max`, `times_per_month_max`, `experience_years_min`,
+  `ects_min`, `years_to_pension_max`, `lookback_years`, `retirement_age`, `prison_years_min`, `prison_months_above`, `first_part_days_min`,
+  `second_part_until`, `request_until`, `duration_months_secondary` / `_post_secondary`, `absence_days_per_month` / `_max`,
+  `ban_years`, `priority_years`, `period_months_max`, `leave_working_days_min` / `_max`.
+
 - Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo 5/19 with 40/22, 6/25, and
   čl. 84–96 of the old police law 25/06, 4/08; Bosnian) use the MH-822 addressees and the value keys of the police pay laws
   (MH-737, MH-750). Further addressees: `elected official (izabrani dužnosnik); executive office-holder (nosilac izvršne funkcije);

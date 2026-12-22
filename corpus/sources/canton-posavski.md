@@ -111,3 +111,25 @@ It was amended by 10/19 and 9/24 and is cited as '6/16, 10/19, 9/24' to 2/26. Th
 | Zakon o prostornom uređenju (5/99, 7/00) and Zakon o građenju Županije Posavske (5/99, 7/00, 5/01) | 5/99 … 5/01 | the share ('1996-1999/1999', '2000-2009/2000', '2000-2009/2001', Word files) | Not ingested: repealed by 6/16 čl. 204 |
 | Zakon o komunalnom gospodarstvu (3/17; a Zakon o stavljanju izvan snage in 11/25) and the Zakon o komunalnom gospodarstvu Županije Posavske (6/26), Zakon o poljoprivrednom zemljištu (14/23, amended 9/26), Zakon o održavanju zajedničkih dijelova zgrade u kojoj su stanovi otkupljeni (4/00, 4/03, 10/09) | various | the share | Not ingested: communal services, agricultural land and housing, outside spatial planning and construction (as for Unsko-sanski, MH-154) |
 | Bylaws of the Ministry, the Government and the Assembly under 6/16 (rulebooks on the Commissions, decisions on plans and on Commissions, e.g. 3/17, 8/17) | various | the share | Not ingested (bylaws and individual acts) |
+
+## Županija Posavska: civil service law (MH-934)
+
+Recipe: `scripts/corpus/zp_civil_service.py` (the layout functions of `zp_education.py`); edit list in `scripts/corpus/amendments/` (20 edits).
+The issues are read from the Government's Proton Drive share with `scripts/corpus/proton_drive.py`; names and SHA-256 in the act's
+`meta.json` and the recipe.
+
+| Act | Gazette | Source (folder in the share) | Status |
+|---|---|---|---|
+| Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj (Assembly, 12. 11. 2013, Broj 01-02-89/13) | 9/13 (20. 11. 2013) | '2010-2019/2013/Narodne Novine NN Broj 9-13.pdf' (text layer) | **Ingested** (MH-934) |
+| Zakon o izmjenama i dopunama (30. 12. 2013, Broj 01-02-110/13) | 11/13 (31. 12. 2013) | '2010-2019/2013/Narodne Novine NN Broj 11-13.pdf' | **Applied** (čl. 27, now 26, st. 4; čl. 63 st. 2) |
+| Zakon o izmjenama i dopunama (Broj 01-02-26/14) | 2/14 (15. 4. 2014) | '2010-2019/2014/Narodne Novine NN Broj 2-14.pdf' | **Applied** (čl. 25a, 26, 27) |
+| Zakon o izmjenama i dopunama (Broj 01-02-64/17) | 6/17 (18. 7. 2017) | '2010-2019/2017/Narodne novine ŽP broj 6_.pdf' | **Applied** (čl. 21, 31, 45, 50, 53, 56, 74, 80a) |
+| Zakon o državnim službenicima and Zakon o namještenicima (both 7/10, 5/11) | 7/10, 5/11 | the share | Not ingested: repealed by čl. 85, except their pay provisions, which 9/23 čl. 49 ended |
+| Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske | 9/23 (14. 7. 2023; applied from 1. 8. 2023), 2/25 | '2023/Narodne novine ŽP br. 9_.pdf' (text layer; fonts draw č, ž, đ wrong) | Not ingested: follow-up filed |
+
+Amendment check (2026-12-22): the text of every issue of Narodne novine Županije Posavske from 9/13 to 15/26 in the
+Government's share (the letters the fonts draw wrong mapped back) was searched for every amending law, correction,
+consolidated text or judgment on the law and for the gazette numbers later acts cite it with; the chronological
+registers of 2015 and 2018 to 2025 list none. Found: 11/13, 2/14 and 6/17, applied here. Later acts cite it as '9/13,
+11/13, 2/14, 6/17' to 12/26. The Government's work programmes (2/24, 2/25) plan a further amending law; none was
+published by 15/26. Not checked: issues after 15/26.
