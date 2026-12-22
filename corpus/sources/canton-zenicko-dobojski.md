@@ -184,6 +184,36 @@ Quirks:
   108 st. (5), 114 st. (6), 117 st. (8)): kept as quoted, with no full stop. 16/25 prints the items of čl. 101 st. (2)
   as k), m) (no l)).
 
+### ZDK: police salaries law (MH-750)
+
+Follow-up of MH-179. Recipe: `scripts/corpus/zdk_internal_affairs.py` (`--only zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona`);
+edit list `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona.json` (14 edits).
+Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona (Assembly, 29. 11. 2017, Broj: 01-02-16347/17) | Službene novine ZDK 13/17 (item 449), 4/22 (item 90, Zakon o izmjenama), 4/24 (item 163, Zakon o izmjeni), 16/25 (item 881, Zakon o izmjeni) | **Ingested**, the three amending laws applied; 38 articles, 122 norms |
+| Uredba o plaćama, naknadama i drugim materijalnim pravima policijskih službenika ZDK | 3/08, 10/09, 13/09, 2/10, 7/10, 3/12, 12/12, 14/12, 5/14, 6/14, 1/15, 3/15, 5/15 | Not ingested: ended by the law's čl. 36 st. (1) tač. b) where the law regulates the matter differently |
+| The Government's decree under čl. 30 (10/18), the acts setting the base (1/18, 3/19, 24/19, 7/21, 1/22, 3/23, 21/23, 25/24, 24/25) and the collective agreements for police officers (4/18, 5/22, 9/25) | various | Not ingested (bylaws and agreements) |
+
+Files: the Bosnian edition of each whole issue, `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=N`: 13/17
+fileId 7443, 4/22 7635, 4/24 7731, 16/25 7812.
+
+How the version was found: the chronological registers 2017–2025 searched for the pay of police officers and for authentic
+interpretations (2017: 13/17 page 1853; 2022: 4/22 page 255; 2024: 4/24 page 336; 2025: 16/25 page 2192; nothing else on this
+law), and the text of every issue of 2017–2026 (to 29/26, the last one on the site) for the law's title and its citations: 17/26
+cites it as '13/17, 4/22, 4/24 i 16/25'. The work programmes of 10/19 planned an amending law for 2019 that no issue holds. Not
+read: issues after 29/26.
+
+Quirks:
+
+- The layout step runs the rows of the table of čl. 9, the two unlabelled items of čl. 18 st. (1) and the items (b) to (e) of
+  čl. 21 (each ends in a comma) together; the recipe splits them again where the issue prints a new line (`breaks`).
+- 13/17 draws č, Č, ž, Ž, đ on wrong code points in some fonts, as the other issues before 2019; corrected. It prints one word
+  division, 'osiguravaj-ućom' (čl. 22 st. (3)), joined.
+- 4/22 replaces 'Ministarstvo' by 'Uprava policije' 'u odgovarajućem padežu': the case forms are marked `inflected` in the edit
+  list; čl. 14 st. (2) and čl. 15 keep the pronoun 'u kojem'.
+
 ## ZDK: preschool, adult education and research laws (MH-744)
 
 Roadmap phase 5, Zeničko-dobojski kanton, education (follow-up of MH-175). Recipe: `scripts/corpus/zdk_education.py`
@@ -265,32 +295,35 @@ Quirks:
 - **Line-end hyphen (10/18).** 'naučno-' / 'istraživačke' is read as one word, the law's form elsewhere; the text layer
   cannot show which was meant.
 
-## ZDK: police salaries law (MH-750)
+## ZDK: health insurance institute's founding law (MH-746)
 
-Follow-up of MH-179. Recipe: `scripts/corpus/zdk_internal_affairs.py` (`--only zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona`);
-edit list `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona.json` (14 edits).
-Searched on 2026-12-22.
+Roadmap phase 5, Zeničko-dobojski kanton, health insurance (follow-up of MH-177). Recipe:
+`scripts/corpus/zdk_health_insurance.py`; edit list
+`scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje.json`
+(21 edits). Searched on 2026-12-22.
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona (Assembly, 29. 11. 2017, Broj: 01-02-16347/17) | Službene novine ZDK 13/17 (item 449), 4/22 (item 90, Zakon o izmjenama), 4/24 (item 163, Zakon o izmjeni), 16/25 (item 881, Zakon o izmjeni) | **Ingested**, the three amending laws applied; 38 articles, 122 norms |
-| Uredba o plaćama, naknadama i drugim materijalnim pravima policijskih službenika ZDK | 3/08, 10/09, 13/09, 2/10, 7/10, 3/12, 12/12, 14/12, 5/14, 6/14, 1/15, 3/15, 5/15 | Not ingested: ended by the law's čl. 36 st. (1) tač. b) where the law regulates the matter differently |
-| The Government's decree under čl. 30 (10/18), the acts setting the base (1/18, 3/19, 24/19, 7/21, 1/22, 3/23, 21/23, 25/24, 24/25) and the collective agreements for police officers (4/18, 5/22, 9/25) | various | Not ingested (bylaws and agreements) |
+| Zakon o osnivanju javne ustanove Kantonalni zavod za zdravstveno osiguranje | Službene novine ZDK 11/97 (item 74, pp. 908–910; Assembly, 30. 7. 1997, Broj: 01-317/97), 2/98 (item 12, pp. 32–33; 18. 2. 1998, Broj 01-20/98), 11/98 (item 237, p. 379; 30. 6. 1998, Broj: 01-170/98) | **Ingested**, both amending laws applied; 27 articles, 81 norms |
 
-Files: the Bosnian edition of each whole issue, `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=N`: 13/17
-fileId 7443, 4/22 7635, 4/24 7731, 16/25 7812.
+Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>`): 11/97 fileId 6866
+('slzdk-11-1997-bs-hr'), 2/98 fileId 6874 ('slzdk-02-1998-bs-hr'), 11/98 fileId 6883 ('slzdk-11-1998-bs-hr'); one file
+holds both languages in those years. No other official copy was found: the institute's site (zzozedo.ba) only cites the
+law, and its media library holds no document.
 
-How the version was found: the chronological registers 2017–2025 searched for the pay of police officers and for authentic
-interpretations (2017: 13/17 page 1853; 2022: 4/22 page 255; 2024: 4/24 page 336; 2025: 16/25 page 2192; nothing else on this
-law), and the text of every issue of 2017–2026 (to 29/26, the last one on the site) for the law's title and its citations: 17/26
-cites it as '13/17, 4/22, 4/24 i 16/25'. The work programmes of 10/19 planned an amending law for 2019 that no issue holds. Not
-read: issues after 29/26.
+Reading the scans: each page is one /JBIG2Decode image (about 1216 x 1616 pixels, 147 dpi) coded as an immediate lossless
+generic region (template 0, arithmetic coding), so nothing in it was substituted by symbol matching.
+`scripts/corpus/jbig2.py` decodes it with the standard library (checked with the test sequence of ITU-T T.88 Annex H.2).
+The Bosnian texts were transcribed from the renderings (`scripts/corpus/transcribed/`) and compared with the Croatian
+texts of the same issues; the recipe refuses a file whose SHA-256 is not that of the file transcribed. The file of the
+1998 register (fileId 6893) is cut short on the site (451 080 bytes of 467 514) and pypdf cannot open it, but its image
+streams are whole and decode.
 
-Quirks:
-
-- The layout step runs the rows of the table of čl. 9, the two unlabelled items of čl. 18 st. (1) and the items (b) to (e) of
-  čl. 21 (each ends in a comma) together; the recipe splits them again where the issue prints a new line (`breaks`).
-- 13/17 draws č, Č, ž, Ž, đ on wrong code points in some fonts, as the other issues before 2019; corrected. It prints one word
-  division, 'osiguravaj-ućom' (čl. 22 st. (3)), joined.
-- 4/22 replaces 'Ministarstvo' by 'Uprava policije' 'u odgovarajućem padežu': the case forms are marked `inflected` in the edit
-  list; čl. 14 st. (2) and čl. 15 keep the pronoun 'u kojem'.
+Amendment check: the lists of the Assembly's laws in the registers of 1998–2005 (scans, rendered) hold 2/98 and 11/98 and
+nothing later on this law; the text of the registers of 2007–2012 and 2015–2025 and of the issues of 2007–2026 that have
+a text layer (to 29/26) holds no law amending or repealing it. Not read: the issues of 2006 (scans, no register for
+that year) and ten issues of 2007 (1–5, 7–10 and 14/07, scans; the 2007 register was read). Later acts cite the law as '11/97, 2/98 i 11/98'
+(2008, 2016, 2019, 2022, 2024 and six times in 2026), so nothing of those years amended it. The Ministry of Justice's
+registers of regulations (`https://zdk.ba/images/attachments/registar_propisa_1996__-_2015.pdf`,
+`…/registar_propisa_1996-2017.pdf`; a list by subject with gazette numbers) print '11/07, 2/98 i 11/09' and '11/97, 2/98 i
+11/09': misprints, as neither the registers nor the text of those issues has such a law.
