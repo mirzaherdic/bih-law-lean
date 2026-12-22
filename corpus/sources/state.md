@@ -291,10 +291,7 @@ conclusive). These searches find no act amending 43/09; Constitutional Court dec
   34/16, 8/17, 69/18 and 74/23;
 - the members' fee under čl. 10 st. 5: 94/10 (the High Representative), 95/11, 34/16, 63/21 and 28/26.
 
-None of these acts is ingested. MH-835 (2026-12-22) found free act pages for the four instructions on sluzbenilist.ba and read
-them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classification) and `/page/akt/jibHK9Cf85c=`
-(scientific titles; the tables of čl. 7 and 9 are missing from the page's text), 17/15 `/page/akt/LGyWRo3X1tw=`,
-10/18 `/page/akt/PaDxdHATDBI=`. The other acts are not read. Whether an FBiH framework law on research binds the cantons: none exists (`corpus/sources/fbih.md`, the section of the same title).
+The four instructions are ingested (MH-886, the section below). The other acts are not read. Whether an FBiH framework law on research binds the cantons: none exists (`corpus/sources/fbih.md`, the section of the same title).
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
@@ -303,7 +300,25 @@ them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classifi
 
 Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`unsa.ba/index.php/o-univerzitetu/propisi`) links one page per act with its file under `/sites/default/files/dodatak/<YYYY-MM>/`; some files are gazette pages, as this one is (Službeni glasnik BiH 43/09, pages 31–34, old YU fonts with a text layer). The HEA site (hea.gov.ba, its law list `/Content/Read/zakoni`) now redirects to `/bs/s/zakoni`, an empty JavaScript shell. The Ministry of Civil Affairs (mcp.gov.ba) does not answer from the runner.
 
-## State laws on road traffic safety and identity cards (MH-870)
+### Instructions under the state framework law on scientific research (MH-886)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Uputstvo … o klasifikaciji naučnih oblasti, polja i grana | 47/12 | `https://www.sluzbenilist.ba/page/akt/zLkRrro8820=` | **Ingested** (5 articles and the annex, 8 norms) |
+| state | Uputstvo … o minimalnim uvjetima za izbor u naučna zvanja | 47/12 | `https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=` | **Ingested** (12 articles, 97 norms) |
+| state | Uputstvo … o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom | 17/15 | `https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=` | **Ingested** (7 articles, 18 norms) |
+| state | Uputstvo … naučnoistraživačkog informacionog sistema u Bosni i Hercegovini | 10/18 | `https://www.sluzbenilist.ba/page/akt/PaDxdHATDBI=` | **Ingested** (8 articles, 40 norms) |
+
+Recipe: `scripts/corpus/state_research_instructions.py` (`--offline` re-splits `raw/`). The act pages are free and carry the
+Bosnian edition although they say it is not entered. The whole-issue PDFs of the three issues are free too, unlike 43/09:
+`/page/PdfDownload?BrojIzdanja=<no>&NivoIzdavanja_FK=1&GodinaIzdanja=<year>`. The texts were compared with them; `meta.json` of
+each act lists every correction. The tables of the instruction on titles (čl. 7, 9) and 'ANEX 2' of the classification are images
+on the page; `scripts/corpus/transcribed/state-research-*-47-12.txt` hold the hand transcriptions, reread against the rendered
+print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name the four instructions and no act amending them;
+a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANSTVEN`) gives the same; 64 of the
+1,389 issues could not be checked (no act listed, PDF not conclusive).
+
+## Road traffic, identity cards, names (MH-870)
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
@@ -315,6 +330,24 @@ Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`
   other 'neslužbeni prečišćeni tekst' files of parlament.ba, and check any act taken from one.
 - **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
   traffic law were not looked for.
+
+## Travel documents, JMB, registers (MH-890)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o putnim ispravama Bosne i Hercegovine | 4/97, 1/99, 9/99, 27/00, 32/00, 19/01 (two laws), 47/04, 53/07, 15/08, 33/08, 39/08, 60/13 | IDDEEA's PDFs of each act ('Zakoni vezani za rad Agencije'; URLs in `meta.json`). No consolidated text found | **Ingested** (48 articles, 177 norms), amendments applied by hand |
+| state | Zakon o jedinstvenom matičnom broju | 32/01, 63/08, 103/11, 87/13, 84/15 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst' (parlament.ba, `lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978`), without 84/15; 84/15 is `https://www.sluzbenilist.ba/page/akt/qCm85jT0tqI=` | **Ingested** (59 articles, 167 norms), 84/15 applied |
+
+- **Two laws in 19/01.** IDDEEA's page links only the shorter one. The other (no. 122) is under `wp-content/uploads/IDDEEA/PROPISI/ZAKONI/…`,
+  found by a web search; the act list of the issue shows both. Check the act list when an issue is cited once for two acts.
+- **Files under a wrong name.** IDDEEA's `…32_01_bos.pdf` of the personal number law is the Croatian edition. IDDEEA does not list 84/15.
+- **Later amendments**: none in the act lists 1997–2026 (`gazette_toc.py --gazette bih`). Not conclusive:
+  2000/025; 2007/017, 025; 2013/016; 2014/091; 2015/015, 047, 049, 064, 066; 2016/027, 050, 073; 2017/031, 061, 063, 065;
+  2018/073; 2019/018, 031, 047, 049, 051, 057, 058, 067, 071; 2020/003, 005, 009, 011, 019, 037, 042, 050; 2021/037, 055,
+  072; 2022/002, 007, 009, 020, 032, 034, 036, 048, 052, 058, 061, 063, 088; 2023/033, 067, 069, 073, 089; 2024/001, 030,
+  045, 076; 2025/019, 027, 055, 061, 080; 2026/001, 005.
+- **Bylaws not ingested**, by the act lists: travel documents 45/09 (four), 55/09 (nine), 73/13 with 59/14 and 2/17, 83/13, 86/14 (price),
+  95/14, 79/21; personal number 39/02 (three) with 2/09, 86/13, 91/13.
 
 ## Aliens, border, residence laws (MH-878)
 

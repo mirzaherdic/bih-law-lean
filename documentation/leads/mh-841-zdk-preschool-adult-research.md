@@ -77,7 +77,7 @@
 | čl. 12 st. 2 FWR (rulebooks) | Missing rulebooks are non-implementation |
 
 Deferred to MH-886: RES čl. 34 st. 2 (conditions for titles) against the Ministry of Civil Affairs' instruction under FWR čl. 12
-st. 1 (47/12), which is not in `corpus/`.
+st. 1 (47/12), which is not in `corpus/`. Done there: no conflict (`mh-886-research-instructions.md`).
 
 ## 4. Tools
 

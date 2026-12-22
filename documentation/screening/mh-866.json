@@ -1,0 +1,352 @@
+{
+ "issue": "MH-866",
+ "kind": "sweep",
+ "title": "Zapadnohercegovački kanton: find candidates in the preschool, adult education, recognition and education inspection laws: each act within itself, against the others and against the state framework laws, FBiH law and the canton's school laws where they meet",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+   "fingerprint": "8bca574174f5e9ebb4baa658fa0d4765930ef5290af23f95125af09b371e31b6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+   "fingerprint": "4c28dd4718b29593ea07bbbe9dd2ec06d94b88efdaaca919df620b8ad436c8b5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+   "fingerprint": "95a610cf20eeb656a027cdeafa13b416e64e81c902a8f6ad6118d4eb353854a6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
+   "fingerprint": "87be192b714ffec592a39d0e84491278276e9da0cf4163d1bc77865a1f7aabd5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Read whole within the act and against the state framework preschool law (read whole), the FBiH Constitution čl. I.6 and the labour and appointments laws where they meet. Every MH-795 lead has a disposition in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1180",
+     "BIH-1181",
+     "BIH-1182",
+     "BIH-1183",
+     "BIH-1184",
+     "BIH-1185",
+     "BIH-1186",
+     "BIH-1187"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Read whole within the act; against the FBiH laws on inspections, organisation of administration and administrative procedure in the articles that meet. Fines not compared with the FBiH Zakon o prekršajima (not in corpus, MH-939).",
+    "whole_act": true,
+    "findings": [
+     "BIH-1188",
+     "BIH-1189"
+    ],
+    "related": [
+     "BIH-0800"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija"
+    ],
+    "provisions": [
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Read whole within the act; against the Zakon o upravnom postupku and the canton's school and higher education laws in the articles that meet.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1190",
+     "BIH-1191"
+    ],
+    "related": [
+     "BIH-0809"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih"
+    ],
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Read whole within the act; against the state framework law on primary and secondary education, the FBiH crafts and labour laws and the canton's school and higher education laws where they meet.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1192",
+     "BIH-1193",
+     "BIH-1194"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)",
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)",
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "The triage leads (adult education law čl. 12 st. 13, 16 st. 2, 17 st. 2–3, 22 st. 1) and the other lists read: no list maps categories of cases to outcomes that a second norm of the same act maps otherwise, so no schedule was written; this is reading, not a tool search.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "inspection law čl. 3 st. 2–3, and the other provisions with amounts, counts, periods and ages of the four acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Triage finds one eligible group, inspection law čl. 3 st. 2–3 (five and three years of service): conditions of two different posts, so one person's years meet two separate rules and nothing overlaps. The other groups are single provisions. The fines are ranges of an outcome.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija"
+    ],
+    "provisions": [
+     "preschool law čl. 31 st. 2 against framework law čl. 36 st. 2 (size of the board)",
+     "inspection law čl. 29 st. 4 against Zakon o upravnom postupku čl. 212 (days)",
+     "recognition law čl. 9 st. 7 against Zakon o upravnom postupku čl. 227 st. 1 (days)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Pairs of a cantonal act with a state or federal act; a schedule takes one act of one legal order. Read by hand (BIH-1187, BIH-1189, BIH-1190)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)",
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)",
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Triage gives no lead; every article read for conditions that cannot hold together. Preschool law čl. 48 st. 1 item 3 cites čl. 11, which sets no time limit, but the 'predviđeni rok' exists in čl. 20 st. 2: a wrong reference, not a dead rule.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)",
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)",
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Duties read with their time limits and preconditions; each can be met by its addressee.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)",
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)",
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "17 definitions (adult education law 11, recognition law 4, inspection law 2, preschool law none). No circle, no same-term pair.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)",
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)",
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Read for cases a rule opens and leaves without an outcome. A regular pupil over 15 is expressly left out of adult education (čl. 2 st. 2). The appeal's missing time limit (inspection law čl. 28) is set by ZUP čl. 227. The preschool law's silence on a compulsory year is a silence without an express domain.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih",
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o predškolskom odgoju i naobrazbi čl. 1–53 (all)",
+     "Zakon o obrazovanju odraslih čl. 1–41 (all)",
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Transitional and final provisions read; none of the four acts has a known amendment (the gazette's registers were not read). Preschool law čl. 49–51 concern 1998 and are spent. The compared state and federal laws apply today.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi",
+     "canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih"
+    ],
+    "provisions": [
+     "preschool law čl. 31",
+     "adult education law čl. 12 st. 4, 10"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "Triage leads: preschool law čl. 31, adult education law čl. 12 st. 4 and 10. Read by hand, no Shares module written, so the tool did not search them. Three-member commissions and a board of five to seven can be filled; the board's clash with the framework parity is BIH-1187 (semantic).",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija",
+     "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "provisions": [
+     "Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 1–22 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–42 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-866-zzh-education.md"
+    ],
+    "note": "No composition or quota rule of the kind the tool searches, beyond single commissions; triage gives no lead.",
+    "whole_act": true
+   }
+  ]
+ }
+}
