@@ -11742,7 +11742,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **95** · reference to a deleted provision: **17** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **95** · reference to a deleted provision: **19** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11878,6 +11878,13 @@ reference to a deleted provision: 1
 broken internal reference: 1
 
 - LINT-00139 (probable, broken internal reference) čl. 131: “(članak 69. stavak 5., članak 128. stavak 6.)” → čl. 128 st. 6. canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00139`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju
+
+reference to a deleted provision: 2
+
+- LINT-00141 (certain, reference to a deleted provision) čl. 109: “člana 4, člana 8, člana 9, člana 10, člana 19, člana 20, člana 21, člana 23, člana 32, člana 42, člana 49, člana 50, člana 68, člana 75, člana 76, člana 83, člana 85, člana 91, člana 94, člana 96, člana 98. i člana 101. ovog zakona” → čl. 32. canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju čl. 32 was repealed by Zakon o obrazovanju odraslih HNK (Službene novine HNK 4/18) čl. 60, which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16) i odredbe Poglavlja III. Zakona o srednjoškolskom odgoju i obrazovanju („Službene novine HNK“, broj: 8/00, 4/04, 5/04 i 8/06).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOSrednjoskolskomOdgojuIObr.lint_00141`
+- LINT-00142 (certain, reference to a deleted provision) čl. 122: “člana 25, člana 31, člana 42, člana 51, člana 74, člana 76, člana 82, člana 83, člana 85, člana 93, člana 95, člana 97, člana 99, člana 100. i člana 104. ovog zakona” → čl. 31. canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju čl. 31 was repealed by Zakon o obrazovanju odraslih HNK (Službene novine HNK 4/18) čl. 60, which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16) i odredbe Poglavlja III. Zakona o srednjoškolskom odgoju i obrazovanju („Službene novine HNK“, broj: 8/00, 4/04, 5/04 i 8/06).'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOSrednjoskolskomOdgojuIObr.lint_00142`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
