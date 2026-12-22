@@ -12899,6 +12899,61 @@
       "known": []
     },
     {
+      "id": "sbk-os-46",
+      "title": "SBK Zakon o osnovnoj školi čl. 46 st. 3, 4: the make-up exam or repeating, by the grade band and the number of failing grades at the end of the year",
+      "module": "BihLaw.Discovery.SbkOs46",
+      "rules": 2,
+      "features": [
+        {
+          "field": "band",
+          "kind": "enum",
+          "values": [
+            "g13",
+            "g48",
+            "g9"
+          ],
+          "article": "čl. 46 st. 3"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "stances": {
+        "čl. 46 st. 3": "duty",
+        "čl. 46 st. 4": "duty"
+      },
+      "widenings": [],
+      "outside": [
+        {
+          "article": "čl. 46 st. 1",
+          "status": "unsupported",
+          "why": "a bare count ('jednu nedovoljnu ocjenu', exactly one) with no endpoint word, which the evidence check does not read. Read: grades I–III only, so never the pupil of st. 3 (IV–VIII), and one failing grade, so never the pupil of st. 4 (three or more)"
+        },
+        {
+          "article": "čl. 46 st. 2",
+          "status": "unsupported",
+          "why": "the outcome of the following year for the pupil of st. 1, not a count of failing grades. Read: a pupil moved up under st. 1 who does not complete grade II or III has a failing grade again; st. 2 as the special rule sends the pupil to repeat"
+        },
+        {
+          "article": "čl. 46 st. 5",
+          "status": "unsupported",
+          "why": "ages of a pupil already sent to repeat, another outcome (the status of pupil)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zg-59",
       "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
       "module": "BihLaw.Discovery.SbkZg59",

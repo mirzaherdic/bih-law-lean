@@ -189153,6 +189153,109 @@
       ]
     }
   },
+  "sbk-os-46": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c46_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c46_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c46_3 c46_4": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c46_4 c46_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
   "zzh-zssoo-29": {
     "text": {
       "overlaps": [
