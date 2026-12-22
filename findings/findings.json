@@ -61252,5 +61252,786 @@
     "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Addressees: the two ministers and the institution that issues the document. For the master's exam both laws give the content and form of the same document to a different minister: the cantonal minister of education and the federal minister of development, entrepreneurship and crafts (čl. 4 st. 4). Witness: a candidate passes the exam in Ljubuški and the institution must issue the document on the cantonal form and on the federal form. Doubts: (1) the cantonal minister could copy the federal form, and then the institution can obey both; the clash is over who prescribes; (2) the institution could issue two documents; (3) čl. 40 st. 2, the later federal law and the open question of competence, as for the price of the exam (čl. 23 st. 7). The assistants' exam and the exam of professional competence, also in čl. 23 st. 1, are not in the federal law's section on the master's exam and are outside the finding. Neither regulation was read. Text: corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih (17/15, gazette pages; no amending act found); corpus/fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine.",
     "found_in": "MH-866",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1240",
+    "title": "Who appoints the director of a private preschool institution in Kanton 10: the governing board with the founder's prior consent (Zakon o predškolskom odgoju i obrazovanju čl. 52 st. 2) vs the founder (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 52 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "Ravnatelja predškolske ustanove imenuje i razrješava Upravno vijeće uz prethodnu suglasnost osnivača."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 37 st. 4",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Direktora privatne predškolske ustanove imenuje osnivač."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 38 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "Način izbora odgojitelja i stručnih suradnika u privatnoj predškolskoj ustanovi uređuje se aktom o osnivanju, Statutom i drugim općim aktima predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 53 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Odredbe ovog zakona odnose se i na privatne predškolske ustanove."
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape of the certified BIH-0563 (Županija Posavska, the same words) and of BIH-1082 (Srednjobosanski kanton). Addressees: the founder and the governing board of a private preschool institution. Čl. 47 st. 1 gives every preschool institution a governing board, čl. 50 tač. e and čl. 52 st. 2 have it appoint the director; the framework has the founder of a private institution appoint. Witness: a company in Livno founds a private kindergarten and its first director is to be appointed. One appointment is the act of one organ, so no conduct honours both. Control: in a public institution the framework, too, has the board appoint (čl. 37 st. 1). Čl. 38 st. 5 shows that the act exempts private institutions where it means to. Doubts: (1) the founder's prior consent may be read as the founder's decision in substance; (2) čl. 2 st. 3 calls preschool institutions public institutions, which could be used to read čl. 52 as meant for public ones only, though čl. 10 st. 3 provides for private ones; (3) framework čl. 37 st. 1 leaves the procedure to the cantons, but st. 4 names the body. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju (8/09, no amending act found).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1241",
+    "title": "Who carries out the compulsory programme before school ('predškola') in Kanton 10: at a primary school also specially educated class teachers (Zakon o predškolskom odgoju i obrazovanju čl. 9) vs educators and the listed specialists with higher education, others only as assistants (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 29 st. 2, čl. 30)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 9",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "a provodit će ga nastavnici predškolskog odgoja, ili posebno educirani nastavnici razredne nastave ukoliko se isti realizira pri osnovnoj školi"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 29 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Različite programe predškolskog odgoja i obrazovanja u javnom i privatnom sektoru realiziraju odgajatelji, specijalizirani stručnjaci različitih profila (pedagozi, specijalni pedagozi, logopedi, psiholozi, ljekari, socijalni radnici) s visokom stručnom spremom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 30",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "U realizaciji programa odgojno-obrazovnog rada mogu učestvovati i lica s visokom, višom i srednjom stručnom spremom vaspitno-obrazovnog i medicinskog smjera u svojstvu asistenta i volontera."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 54 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "odgajatelji koji rade s djecom u odgojno-obrazovnom procesu moraju imati visoku stručnu spremu u oblasti predškolskog odgoja"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape of the certified BIH-0562 (Županija Posavska, the same words), BIH-0346 and BIH-0541. Addressees: a primary school that runs the 'predškola' programme and the class teacher who leads it. Čl. 9 allows the teacher to carry the programme out; under the framework law preschool programmes are carried out by educators and the listed specialists, and a class teacher is neither, so may take part only as an assistant. Witness: in 2026 a primary school in Glamoč has a class teacher who completed a course lead the 'predškola' group alone. Control: nothing collides when an educator leads it. Doubts: (1) 'posebno educirani' is an open term the act does not define; (2) framework čl. 29 st. 2 may bind only programmes in preschool institutions (its čl. 18 st. 1), a reading BIH-0562 rejected; (3) framework čl. 16 st. 2 leaves the programmes and duration of the compulsory year to the cantons, though not the staff; (4) the parenthesis in čl. 29 st. 2 may be read as examples. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju (8/09, no amending act found).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1242",
+    "title": "Who adopts the 'predškola' programme in Kanton 10: the preschool institution with the Ministry's consent, as every kind of programme (Zakon o predškolskom odgoju i obrazovanju čl. 31 st. 2) vs the Ministry (čl. 63 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 31 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "Sve vrste programa odgoja i obrazovanja predškolske djece donosi predškolska ustanova uz suglasnost Ministarstva"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 63 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "za realizaciju programa \"predškole\" kojeg donosi Ministarstvo"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 23",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "f) programi za djecu prije polaska u osnovnu školu ako nisu obuhvaćeni nekim oblikom predškolskog odgoja (program \"predškole\")"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 8",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "planovima i programima čije zajedničke osnove propisuje Ministarstvo, a izvedbene programe u cijelosti izraduju predškolske ustanove"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 79",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "Ministarstvo će u roku od 60 dana od dana stupanja na snagu zakona donijeti program odgojno-obrazovnog rada"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Addressees: the Ministry and a preschool institution. Čl. 23 tač. f lists the 'predškola' among the programmes used in preschool institutions, and čl. 31 st. 2 has the institution adopt 'sve vrste programa' with the Ministry's consent; čl. 63 st. 4 says the Ministry adopts the 'predškola' programme. Witness: a kindergarten in Tomislavgrad prepares its 'predškola' for the next school year and the programme is to be adopted. Čl. 78 st. 1 tač. f and čl. 79 also have the Ministry adopt 'the programme of educational work'. Priority: one act, one date; čl. 63 st. 4 is the narrower rule on the programme, but it stands in a rule on funding and names the adopting body only in passing. Doubts: (1) specialis: čl. 63 st. 4 may simply be the special rule for the 'predškola', which settles the pair; (2) čl. 8 distinguishes common foundations, set by the Ministry, from implementing programmes made by the institutions, and the two provisions can be read as speaking of these two documents; (3) the relative clause in čl. 63 st. 4 may describe and not confer a competence. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju (8/09, no amending act found).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1243",
+    "title": "Governing board of a preschool institution in Kanton 10: five to seven members (Zakon o predškolskom odgoju i obrazovanju čl. 48 st. 4) vs members appointed on the principle of parity of the founder, the parents' council and the professional staff (čl. 49 st. 1), which a board of five or seven cannot meet",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 48 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "Upravno vijeće broji 5 do 7 članova čiji mandat traje četiri godine."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 8/09",
+        "article": "čl. 49 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20pred%C5%A1kolskom%20odgoju%20i%20obrazovanju.pdf",
+        "quote": "Članovi Upravnog vijeća imenuju se prema načelu paritetne zastupljenosti osnivača, vijeća roditelja i stručnog osoblja predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 36 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Članovi upravnog odbora biraju se na osnovu javnog konkursa po principu paritetne zastupljenosti osnivača, vijeća roditelja i stručnog osoblja predškolske ustanove"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape of BIH-0567 (Županija Posavska) and BIH-0672 (Tuzlanski kanton), both candidates. Addressee: the founder, which appoints the board (čl. 47 st. 1). Three groups have equal numbers only in a board divisible by three; of the sizes čl. 48 st. 4 allows only six is. Witness: the founding act of a municipal kindergarten in Kupres fixes a board of five and the founder appoints two, two and one. Čl. 48 st. 4 allows the size, čl. 49 st. 1 no distribution of it. 'Paritetna' is read as equal numbers; MH-489 rejected BIH-0343 and its siblings on the other word, 'ravnopravna', and noted that the texts use 'paritetna' where equal numbers are meant. The framework law has the same parity rule for public institutions and no number. Priority: neither provision is narrower than the other; one act, one date. Doubts: (1) čl. 48 st. 4 may set an outer range within which the founder must choose six, which reconciles the two; (2) parity may ask only for shares as near equal as the size allows. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju (8/09, no amending act found).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1244",
+    "title": "Appeal against a Kanton 10 education inspector's decision that applies a federal or state law: decided by the cantonal Ministry (Zakon o prosvjetnoj inspekciji čl. 28 st. 1) vs by the director of the Federal Inspection Administration (FBiH Zakon o inspekcijama čl. 137 st. 2; see also Zakon o upravnom postupku čl. 224 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 28 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+        "quote": "žalba Ministarstvu znanosti, prosvjete, kulture i športa u roku od 8 (slovima: osam) dana od dana zaprimanja rješenja"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 137 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 224 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 4 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+        "quote": "provodi nadzor vezan uz primjenu zakona i drugih propisa kojima se uređuje ustroj i način rada ustanova predškolskog i školskog sustava, zasnivanje i prestanak radnoga odnosa, te ostvarivanje prava i obveza iz radnog odnosa"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "osim inspekcija koje su na drugi način organizirane u skladu sa posebnim zakonima radi vršenja inspekcijskog nadzora"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-0461 (certified), BIH-1149 and BIH-1188. Addressees: the school or employee that appeals and the two bodies named to decide. Čl. 28 st. 1 sends every appeal to the cantonal Ministry. Čl. 4 st. 1 has the education inspection supervise the founding and ending of employment and the rights from it, matters the FBiH Zakon o radu also governs. Witness: an inspector orders a school in Livno to end an employment entered into contrary to the Zakon o radu; the appeal goes to the Ministry under čl. 28 st. 1 and to the director of the Federal administration under Zakon o inspekcijama čl. 137 st. 2. Control: no clash for a decision under cantonal law (ZUP čl. 224 st. 1). Doubts: (1) Zakon o inspekcijama čl. 6 st. 1 leaves out inspections organised otherwise by special laws, and čl. 168 st. 3 lets special laws provide otherwise; if the cantonal law is one, ZUP čl. 224 st. 4 still remains; (2) whether an education inspector may found a decision on the federal Zakon o radu rests on the words of čl. 4 st. 1; (3) the cantonal law of 27 June 2014 is older than the federal one (73/14) and narrower. Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1245",
+    "title": "Oral decision of a Kanton 10 education inspector in an urgent case: written only if a party asks, within 15 days of a request that may come 60 days later (Zakon o prosvjetnoj inspekciji čl. 29 st. 4) vs a written decision must follow within eight days of the oral one (FBiH Zakon o upravnom postupku čl. 212)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 29 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+        "quote": "Na zahtjev stranke usmeno će se rješenje izdati u pisanome obliku u roku od petnaest (15) dana od dana podnošenja zahtjeva. Taj se zahtjev može podnijeti u roku od 60 dana od dana donošenja usmenoga rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 212",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "može donijeti rješenje i usmeno i narediti njegovo izvršenje bez odgađanja, s tim što je dužan donijeti pismeno rješenje najkasnije u roku od osam dana od dana donošenja usmenog rješenja"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 29 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+        "quote": "rješenje iz stavka (1) ovoga članka može se donijeti i usmeno. Usmeno se rješenje mora unijeti u zapisnik."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 4 st. 7",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+        "quote": "Zakon o upravnom postupku shodno se primjenjuje na obavljanje inspekcijskog nadzora u svim pitanjima koja nisu drugačije propisana ovim Zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Twin of BIH-1189 (Zapadnohercegovački kanton, eight days instead of fifteen). Addressee: the inspector who decides orally. Both rules cover the same urgent cases (public peace and safety, immediate danger to life, health or property). The cantonal law asks for a written decision only at a party's request, and lets it come up to 75 days after the oral one; ZUP requires it within eight days, with or without a request. Witness: on 1 March an inspector orally forbids work in a dangerous classroom and enters it in the record; nobody asks for a written decision, and on 10 March there is none. Writing the decision within eight days unasked meets both, so the clash is a permission against a duty. Doubts: (1) the permission is an a contrario reading of 'na zahtjev stranke'; (2) čl. 4 st. 7 keeps the cantonal rule where the two differ, but ZUP čl. 2 admits a departure only by a special federal law and čl. 1 st. 2 only cantonal rules that conform to it; (3) the entry in the record is written, but is no decision with reasons and instruction on appeal. The three days of Zakon o inspekcijama čl. 124 are not part of the pair (that law yields to special laws, čl. 6 st. 1). Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1246",
+    "title": "Candidate in a Kanton 10 school's competition that the education inspector annuls: no right of appeal (Zakon o prosvjetnoj inspekciji čl. 28 st. 2, from 10/26) vs a party has the right to appeal a first-instance decision, excluded only by law and only if protection is otherwise ensured (FBiH Zakon o upravnom postupku čl. 11 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 28 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-prosvjetnoj-inspekciji.pdf",
+        "quote": "Osobe koje su sudjelovale u natječajnom postupku nemaju pravo žalbe, a poništenje natječaja ne smatra se mjerom kojom se odlučuje o njihovim pravima ili obvezama niti zabranom rada"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 11 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe. Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 15",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-prosvjetnoj-inspekciji.pdf",
+        "quote": "c) poništenje natječaja, ukoliko prilikom nadzora utvrdi kako su prilikom provođenja natječajne procedure u svrhu zasnivanja radnog odnosa ustanove iz članka 7. ovog zakona , postupale suprotno propisima"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o prosvjetnoj inspekciji",
+        "gazette": "Narodne novine Hercegbosanske županije 9/14, 10/26",
+        "article": "čl. 25 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20prosvjetnoj%20inspekciji.pdf",
+        "quote": "Rješenje je inspektor dužan dostaviti stranci koja je pokrenula postupak"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 3",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "a da se žalba može isključiti samo iz naročito opravdanih razloga"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Addressees: a person who took part in the competition and the Ministry, which receives the appeal. By 10/26, in force on 26 August 2026, the inspector may annul a school's competition (čl. 15 st. 1 tač. c), and those who took part have no appeal. Witness: a teacher selected in a competition in Livno, whose rival lodged the submission that started the inspection, wants to appeal the decision that annuls it. ZUP gives the party an appeal and lets a law exclude it only where rights are protected otherwise; the cantonal law names no other protection. Doubts, which are weighty: (1) ZUP čl. 222 st. 2 leaves the right of appeal against decisions under cantonal law to the cantonal law, so the exclusion is by law, and st. 6 then opens the administrative dispute, which may be the other protection čl. 11 asks for; (2) čl. 28 st. 2 declares that the annulment does not decide on the participants' rights, so they may be no parties at all; whether a law may say so of a selected candidate is the core question; (3) čl. 28 st. 2 lets the head of the school appeal, who may defend the selection. The constitutional right to an effective remedy was not compared. Text: corpus/canton-10/zakon-o-prosvjetnoj-inspekciji (9/14 with 10/26 applied; not an official consolidated text).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1247",
+    "title": "Request for recognition of a school document in Kanton 10: the Ministry may require a birth certificate and a certificate of citizenship (Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava čl. 8 st. 2) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+        "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+        "article": "čl. 8 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+        "quote": "može, ukoliko ocijeni za potrebito, od podnositelja zahtjeva tražiti … druge relevantne dokaze važne za vođenje i okončanje postupka (rodni list, uvjerenje o državljanstvu i slično)"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 158 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 14",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+        "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+        "article": "čl. 19",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+        "quote": "primjenjuju se odredbe Zakona o upravnom postupku (\"Službene novine FBiH\", broj: 2/98. i 48/99.), ako ovim Zakonom nije drugačije određeno"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-1191 (Zapadnohercegovački kanton) and BIH-0901. Addressees: the Ministry and the applicant. Birth and citizenship are facts in registers that municipal bodies keep; the cantonal law allows the Ministry to ask the applicant for the certificates, ZUP forbids it and has the body obtain the data. Witness: a citizen born in Livno who finished secondary school in Split asks for recognition, and the Ministry asks for a birth certificate. The Ministry honours both by not using its permission. Čl. 158 st. 4 and the second sentence of čl. 14 were written by 61/22. Doubts: (1) for a person born abroad there may be no domestic register, and then nothing collides; (2) čl. 19 keeps the cantonal rule where it differs, but ZUP čl. 2 admits a departure only by a special federal law; (3) čl. 19 cites the ZUP of 2/98 and 48/99, before 61/22; read as a dynamic reference; (4) 'tražiti' could be read as asking for a certificate the applicant already holds. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava (11/06 with 5/09 applied; not an official consolidated text).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1248",
+    "title": "Child of compulsory school age who comes to Kanton 10 from a school abroad: the primary school may not enrol the child in a higher class on a document that has yet to be recognised (Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava čl. 30 st. 1) vs primary education is compulsory for all children and runs without interruption (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 1–2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+        "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+        "article": "čl. 30 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+        "quote": "Obrazovne županijske ustanove ne mogu upisivati kandidate u viši razred odnosno stupanj obrazovanja temeljem stečene obrazovne isprave, a koja podliježe postupku nostrifikacije i ekvivalencije"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 16 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Osnovno obrazovanje obavezno je za svu djecu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 16 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "traje bez prekida tokom perioda koji ne može biti kraći od osam godina"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+        "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+        "article": "čl. 20 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+        "quote": "Ministarstvo je dužno okončati postupak … u roku od 60 dana od dana podnošenja zahtjeva"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+        "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+        "article": "čl. 20 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+        "quote": "Ako se postupak iz opravdanih razloga ne okonča u predviđenom roku, a školska, odnosno akademska godina počne s radom"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o osnovnom školstvu",
+        "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+        "article": "čl. 28 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+        "quote": "omogućit će se nastavak obrazovanja na temelju uvjerenja o obrazovanju stečenom u inozemstvu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape of BIH-1090 (Srednjobosanski kanton). Addressee: the primary school. Čl. 30 st. 1 forbids enrolment in a higher class on the unrecognised document, on pain of a fine (čl. 31). The certificate for conditional enrolment (čl. 20 st. 2) is a special rule that prevails where it applies, but it is due only if the procedure is not finished in 60 days, so the witness lies outside it: a child of ten who finished the fourth class in Germany arrives in Livno in October 2026, the parents apply for recognition at once, and for up to 60 days the school may not enrol the child in the fifth class. The framework law makes schooling compulsory without interruption. The canton's own Zakon o osnovnom školstvu čl. 28 st. 1 has the continuation of schooling enabled on the foreign certificate, though its st. 2 refers the way of recognition to the nostrification law; that pair is kept here and not recorded apart. Doubts: (1) framework čl. 16 states the child's obligation and the length of schooling; the school's duty follows from the general clause of čl. 1; (2) the school could take the child in without formal enrolment, or into the class already finished; (3) the Ministry can avoid the clash by deciding at once, the school cannot; (4) 'bez prekida' may concern the design of schooling and not a gap of some weeks. Binding force: framework čl. 1 obliges the cantonal authorities and the schools to apply its norms and forbids lowering its standards; whether the State could bind the cantons in education is left open, as in the earlier canton findings. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava (11/06 with 5/09 applied; not an official consolidated text).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1249",
+    "title": "Sixteen-year-old without finished primary school in Kanton 10: participants, the employer or the employment service bear the costs of adult education, with no exception for primary education (Zakon o obrazovanju odraslih čl. 33 st. 1) vs primary education is provided free of charge to every child, a child being anyone under 18 (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 5–6)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 33 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "Troškove pohađanja obrazovanja odraslih snose polaznici, poslodavac kod kojega je uposlen ili Zavod za zapošljavanje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 16 st. 5",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Obavezno obrazovanje je besplatno. Besplatno osnovno obrazovanje osigurava se svoj djeci."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 16 st. 6",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Dijete u smislu ovog zakona je svaka osoba do navršene osamnaeste godine života."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 2 st. 2 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "odrasli su osobe starije od 15 godina koje nisu završile osnovno obrazovanje"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 10 st. 2 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "a) programi osnovnog obrazovanja odraslih"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 34",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "a) troškove praćenja, unapređivanja i razvoja obrazovanja odraslih.\nb) tekuće troškove poslovanja u svrhu obavljanja djelatnosti obrazovanja odraslih kod organizatora obrazovanja odraslih kojima je osnivač Hercegbosanska županija."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-0988, BIH-1088, BIH-1151 and BIH-1192. Those cantons fund primary education for adults for residents of a year; Kanton 10 has no such rule, so the clash reaches every participant under 18 and not only the newly arrived. Addressees: the provider of primary education for adults, which sets the fee with the Ministry's consent (čl. 33 st. 2), and the canton as educational authority. Witness: a person of 16 who left school in the eighth class enrols in Livno in primary education for adults and is charged a fee. A provider honours both by not charging, so the pair is recorded as a permission against a duty. Doubts: (1) framework čl. 20 leaves adult education to the cantons, but 'u skladu s principima i standardima' of the framework; (2) čl. 34 tač. b funds the running costs of the canton's own providers, and čl. 39 st. 1 tač. c fines charging for what public funds cover, so in a cantonal school the programme may in fact be free; (3) čl. 33 st. 1 lists other payers too, and does not say that the participant must be the one; (4) 'obavezno obrazovanje' may be over for a person past the age of compulsory schooling, though the second sentence of čl. 16 st. 5 speaks of all children. Binding force: framework čl. 1 obliges the cantonal authorities and the schools to apply its norms and forbids lowering its standards; whether the State could bind the cantons in education is left open, as in the earlier canton findings. Text: corpus/canton-10/zakon-o-obrazovanju-odraslih (1/17, as published).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1250",
+    "title": "Sixteen-year-old in Kanton 10 who finished primary school and is no longer a pupil: an adult who enrols acquires the status of participant (Zakon o obrazovanju odraslih čl. 19 st. 1 with čl. 2 st. 2 tač. a) vs a participant may only be a person over 15 without primary school or a person over 18 (čl. 19 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 19 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "Odrasli koji se upisuju u program obrazovanja za odrasle stječu status polaznika obrazovanja."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 19 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "Polaznik obrazovanja odraslih u smislu ovog Zakona može biti osoba starija od 15 godina koja nije završila osnovno obrazovanje, odnosno osoba koja je starija od 18 godina, a da pri tom nema status učenika."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 2 st. 2 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "odrasli su osobe starije od 15 godina koje nisu završile osnovno obrazovanje, odnosno osobe starije od 18 godina koje su završile osnovno obrazovanje u redovnom školovanju i druge osobe koje se obrazuju, a da pri tom nemaju status učenika"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 39 st. 1 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "a) postupi suprotno odredbama članka 19."
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). Twin of BIH-0986 (Zeničko-dobojski) and BIH-1038 (Bosansko-podrinjski), whose text is nearly the same. Addressees: the provider of adult education and the person who enrols. Čl. 2 st. 2 tač. a counts as adults, beside the two age groups, 'druge osobe koje se obrazuju, a da pri tom nemaju status učenika'; čl. 19 st. 1 gives every adult who enrols the status of participant; st. 2 admits only the two age groups, and čl. 39 st. 1 tač. a fines the provider that acts against čl. 19. Witness: a person of 16 with finished primary school, not enrolled in a secondary school, signs up for a computer course. Doubts: (1) čl. 19 st. 2 can be read as the special rule that narrows the definition for the status, so that the third group covers only persons in other forms of learning; (2) 'druge osobe' may mean persons like the first two groups, but then it adds nobody. Text: corpus/canton-10/zakon-o-obrazovanju-odraslih (1/17, as published).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1251",
+    "title": "Programme of adult education run by a secondary vocational school in Kanton 10: adopted by the provider with the Ministry's prior consent (Zakon o obrazovanju odraslih čl. 10 st. 5–6) vs adopted by the competent minister (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 21 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 10 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "Programe iz stavka (2) ovoga članka, donosiorganizator za obrazovanje odraslih uz prethodnu suglasnost Ministarstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "article": "čl. 21 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "quote": "Škole mogu organizirati obuku odraslih u okviru svojih registriranih djelatnosti, uz saglasnost nadležnih obrazovnih vlasti. Nadležni ministar donosi nastavni plan i program za obrazovanje i obuku odraslih."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 10 st. 6",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "Programe iz stavka (3) ovog članka donosi organizator obrazovanja uz prethodnu suglasnost Ministarstva."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Narodne novine Hercegbosanske županije 1/17",
+        "article": "čl. 10 st. 2 tač. e",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20obrazovanju%20odraslih.pdf",
+        "quote": "e) programi prekvalifikacije"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "article": "čl. 24",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "quote": "kantonima u Federaciji BiH i Brčko Distriktu BiH kao i drugi odgovarajući propisi kojima se uređuje organizacije srednjeg stručnog obrazovanja i osposobljavanja bit će usaglašeni sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape of BIH-1152 (Hercegovačko-neretvanski) and BIH-1039 (Bosansko-podrinjski); here the clash is wider, since the provider adopts the formal programmes too (st. 5; 'donosiorganizator' is the text layer's slip for 'donosi organizator'). Addressees: the secondary vocational school as provider and the minister. Witness: a secondary vocational school in Livno runs a retraining programme for adults and its programme is adopted. Under the cantonal law the school adopts it and the Ministry consents; under the framework law the minister adopts it. Control: a provider that is not a school lies outside framework čl. 21. Doubts: (1) the prior consent gives the Ministry the decisive word, and a body may call this adoption in substance; (2) the framework sentence can be read as covering only programmes that lead to a vocational qualification, which leaves the formal programmes of st. 5; (3) 'program obrazovanja' and 'nastavni plan i program' may not be the same document; (4) the binding force of the framework law (its čl. 24), and whether the State could bind the cantons in education, as in the earlier canton findings. Text: corpus/canton-10/zakon-o-obrazovanju-odraslih (1/17, as published).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1252",
+    "title": "Independent researcher without a scientific title in Kanton 10: a natural person may do research only with a scientific title (Zakon o znanstvenoistraživačkoj djelatnosti čl. 9 st. 2) vs scientific work is subject to no restrictions or formal requirements except those arising from standards and ethics, human rights, safety and the environment (state framework law on scientific research čl. 4)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o znanstvenoistraživačkoj djelatnosti",
+        "gazette": "Narodne novine Hercegbosanske županije 5/99",
+        "article": "čl. 9 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "Znanstvenoistraživačkim radom može se baviti i fizička osoba samostalno osobnim radom, odnosno osobnim radom i sredstvima u vlasništvu građana, ako ima znanstveno zvanje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 4",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "Znanstveni rad ne podliježe nikakvim ograničenjima ili formalnim zahtjevima, osim onih koji proizlaze iz poštovanja standarda i etičnosti u znanstvenoistraživačkom radu, zaštite ljudskih prava, zaštiti osobne i opće sigurnosti na radu, te zaštiti okoliša."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o znanstvenoistraživačkoj djelatnosti",
+        "gazette": "Narodne novine Hercegbosanske županije 5/99",
+        "article": "čl. 8",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "Znanstvenoistraživački rad obavljaju znanstvenici i istraživači, koji su izabrani u odgovarajuće znanstveno odnosno istraživačko zvanje, u skladu sa Zakonom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o znanstvenoistraživačkoj djelatnosti",
+        "gazette": "Narodne novine Hercegbosanske županije 5/99",
+        "article": "čl. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "sloboda znanstvenoistraživačkog rada"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 21",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "svojim će zakonima o znanstvenoistraživačkoj djelatnosti urediti pitanja koja nisu propisana ovim Zakonom"
+      }
+    ],
+    "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-0924 (Tuzlanski kanton). Addressees: a natural person who does research on their own and the cantonal authority. Čl. 9 st. 2 opens research to natural persons 'ako ima znanstveno zvanje', and čl. 8 names only elected scientists and researchers; read so, a person without a title may not do it. The framework law frees scientific work from formal requirements save four grounds, and a title gained by election is a formal requirement. Witness: a retired teacher in Livno with a university degree and no title carries out and publishes, at their own cost, a study of the local dialect that raises no question of ethics, safety or the environment. The framework law allows it, čl. 9 st. 2 does not. Priority: two legal orders; framework čl. 21 leaves the cantons only what the framework does not regulate. Doubts: (1) framework čl. 12 st. 2 has the cantons adopt rulebooks on minimum conditions for engaging in research, so some conditions are meant to be lawful, though they are set by rulebook under state guidelines and the law is older (5/99); (2) 'poštovanja standarda' may cover the qualification of the researcher; (3) čl. 9 st. 2 may only give access to the statute and funding of the act: čl. 45 fines no natural person; (4) čl. 2 of the same act names the freedom of research as a principle, not recorded as a pair of its own; (5) whether the State may bind the cantons in this field is left open. Text: corpus/canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti (5/99, no amending or repealing act found), paragraphs by position; the framework law as in corpus/state/ (43/09, Croatian edition).",
+    "found_in": "MH-883",
+    "found_at": "2026-12-22"
   }
 ]
