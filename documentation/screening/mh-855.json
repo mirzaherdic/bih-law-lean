@@ -1,0 +1,188 @@
+{
+ "issue": "MH-855",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: find candidates in secondary education: the Zakon o srednjoj školi (11/01, 17/04) within itself, against the state framework laws on primary and secondary (18/03) and secondary vocational education (63/08), the FBiH labour and administrative procedure laws and the canton's other education laws where they meet",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-srednjoj-skoli",
+   "fingerprint": "2e9b85c2683e8e7162ba1331200015b2f583f02686d456f79e8646a9dff4eb20",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "Every article read, scope and transitional articles first; compared within the act, with 18/03 and 63/08 (both whole), with the FBiH Zakon o radu and ZUP provisions listed in the leads file, and with the canton's primary, preschool, adult education, recognition and higher education laws where they name secondary schools. Every MH-766 lead dispositioned (leads file, sections 2 and 3). BIH-1076 (free schooling against participation in costs) is rejected at once as settled by lex specialis. The FBiH misdemeanour law the issue names is not in corpus, so the fine ranges were not compared with it.",
+    "findings": [
+     "BIH-1070",
+     "BIH-1071",
+     "BIH-1072",
+     "BIH-1073",
+     "BIH-1074",
+     "BIH-1076"
+    ],
+    "related": [
+     "BIH-0559"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "Triage gives two finite leads: čl. 60 (one permission) and čl. 118 (a list of regulations). Read by hand, the lists of the act (kinds of school čl. 2, pupils čl. 22, measures čl. 76, exams čl. 74, organs čl. 107, offences čl. 111, 112) give one outcome per case or list contents; no two provisions map one category to different values.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 67 st. 2",
+     "čl. 25 st. 1, 3",
+     "čl. 26 st. 4",
+     "čl. 47 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "An average with two decimals is not a whole count, and percentages of a curriculum are no measure of run.py, so the tool did not search them. By reading: the bands of čl. 67 st. 2 share the value 2,50 (BIH-1074, under semantic); 20 % and 40 % (čl. 25) and 30 % (čl. 26 st. 4) concern different schools.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 12, 18, 27, 28, 31, 36, 55 st. 4, 59, 61, 66, 68, 74 st. 5, 83, 86, 87, 89, 90, 97, 101, 102, 104, 111, 112, 124"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "Triage: seven groups, none eligible, each one provision with nothing in the act to compare. The other numbers (hours, weeks, periods, fines) are outcomes or single conditions.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "Read for conditions that can never hold together. Čl. 112 st. 1 item 1 fines more hours 'u toku dana, odnosno sedmice' than čl. 28 sets, which sets only a weekly limit: the weekly branch is live. Čl. 18 st. 2–4 still fit the st. 1 of 17/04. None found.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "Čl. 9a st. 1, inserted by 17/04, names the day 'ovoga zakona' entered into force. The other periods from entry into force (čl. 113–115, 117, 122) are original to 11/01 and could be met. The event periods (čl. 20, 57a, 66, 104) can be met.",
+    "findings": [
+     "BIH-1075"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "One definition (čl. 38 st. 2, school textbook) and nine short names; no circle and no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "The act has no provision that states the domain it governs (čl. 1 defines the school), so no situation of an express domain is left open. Three or more failing grades (čl. 68) and a failed make-up exam fall under čl. 59 st. 1. The governing board's term and number (čl. 99) are left to the minister's regulation. No absence is claimed as a defect, since 15/12 is missing.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoj školi čl. 1–127 with čl. 9a, 34a, 38a, 57a, 80a (all; čl. 64 and čl. 112 st. 1 item 5 as far as it cites it read, but nothing rests on them: 15/12 is missing)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "One version, 11/01 with 17/04 in force since 31 December 2004. Čl. 113–116, 122, 123 and 125 are transitional and spent, with no pair resting on them. Provisions on adult education ended on 22 April 2017 (5/17 čl. 48) and are not used. BIH-1071 (8/26, in force 4 August 2026) and BIH-1072 (10/17, in force 16 August 2017) pair provisions that govern together from those days.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 99 st. 1, 2",
+     "čl. 80 st. 2",
+     "čl. 9a st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-855-sbk-secondary.md"
+    ],
+    "note": "Composition rules read; no Collective/Shares module written, so the tool did not search them. Čl. 99 asks for equal representation of four groups and a composition reflecting the national structure, čl. 9a for a director and assistant of different peoples: no fixed shares, and by reading nothing that excludes a common solution."
+   }
+  ]
+ }
+}
