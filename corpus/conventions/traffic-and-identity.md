@@ -20,3 +20,14 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   poslova)`, `ministry (Federalno ministarstvo unutrašnjih poslova)`. Value keys: `age_over` and `age_under` (years), `validity_years`,
   `deadline_days`, `deadline_months`, `fine_min_km`, `fine_max_km`. A penal provision that fines two kinds of person names both, joined
   by 'or'.
+
+- Travel documents, the unique personal number and registers (MH-890, the state Zakon o putnim ispravama and Zakon o jedinstvenom
+  matičnom broju and the FBiH Zakon o matičnim knjigama) add: `authority issuing travel documents (organ nadležan za izdavanje
+  putnih isprava)`, `travel document holder (nosilac putne isprave)`, `competent authority for the personal number (nadležni
+  organ)`, `diplomatic and consular offices of BiH (DKP)`, `Ministry of Foreign Affairs of BiH (MVP)`, `Ministry of Security of BiH`,
+  `authority keeping the central records (organ nadležan za vođenje centralne evidencije)`, `parent, guardian or legal
+  representative of the child`, `municipal or city registry service (organ uprave općine i grada nadležan za matične knjige)`,
+  `municipality or city (općina, odnosno grad)`. Value keys: `validity_days`, `deadline_hours`, `deadline_years`, `max_years` (a
+  protective measure), `min_stay_months`, `max_stay_months`, `register_number` (the two digits of a registration area in the JMB).
+  The list of data entered in a register is one `definition` per item, its action naming each datum.
+
