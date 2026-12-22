@@ -98,3 +98,4 @@ Every section of the source records in this directory and the files that hold it
 | Aliens, border, residence laws (MH-878) | `state` |
 | BPK Goražde: civil service law (MH-934) | `canton-bosansko-podrinjski` |
 | Županija Posavska: civil service law (MH-934) | `canton-posavski` |
+| ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-zenicko-dobojski`, `canton-srednjobosanski`, `canton-hercegovacko-neretvanski` |
