@@ -302,3 +302,20 @@ them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classifi
 | state | the same law, retyped Bosnian text | 43/09 | Ministry of Education of the Bosansko-podrinjski kanton Goražde, `http://www.mo.bpkg.gov.ba/media/uploads_mo/2013/02/Okvirni-zakon-o-osnovama-naučno-istraživačke-djelatnosti-i-koordinaciji.pdf` (page `mo.bpkg.gov.ba/nauka/1482/nauka-page`) | Read, not used: same 24 articles and signature, but its wording differs from the gazette editions (čl. 3 st. 1), and it hyphenates 'naučno-istraživačke' |
 
 Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`unsa.ba/index.php/o-univerzitetu/propisi`) links one page per act with its file under `/sites/default/files/dodatak/<YYYY-MM>/`; some files are gazette pages, as this one is (Službeni glasnik BiH 43/09, pages 31–34, old YU fonts with a text layer). The HEA site (hea.gov.ba, its law list `/Content/Read/zakoni`) now redirects to `/bs/s/zakoni`, an empty JavaScript shell. The Ministry of Civil Affairs (mcp.gov.ba) does not answer from the runner.
+
+## State laws on aliens, border control, the Border Police and residence (MH-878)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o strancima | 88/15, 34/21, 63/23 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (novembar 2023.)', `https://www.parlament.ba/law/LawDetails?lawId=1210`; the three acts are act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (148 articles); norms are a follow-up issue |
+| state | Zakon o graničnoj kontroli | 7/25 | act page of sluzbenilist.ba, `/page/akt/Xj3WJohz4nh78h77Vs38U=` | **Ingested** (85 articles, 398 norms). It replaced 53/09, 54/10, 47/14, which are not ingested |
+| state | Zakon o Graničnoj policiji Bosne i Hercegovine | 50/04, 27/07, 59/09 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (april 2021.)', `https://www.parlament.ba/law/LawDetails?lawId=1181`; the three acts as PDFs of the Prosecutor's Office of BiH (`tuzilastvobih.gov.ba/files/docs/`) | **Ingested** (25 articles and 2 deleted, 116 norms) |
+| state | Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine | 32/01, 56/08, 58/15 | IDDEEA's PDFs of 32/01 and 56/08 (`iddeea.gov.ba`, 'Zakoni vezani za rad Agencije'), act page of 58/15. No consolidated text found | **Ingested** (46 articles, 141 norms), amendments applied by hand |
+
+- **Struck-through text.** The Assembly's PDF of the aliens law prints deleted words with a line drawn over them; a plain extraction
+  reads them as law. `python3 scripts/corpus/struck_text.py FILE.pdf` lists them for any parlament.ba consolidation. The PDF of the
+  Border Police law has none.
+- **parlament.ba** sends large files slowly and cuts them off: compare the size with `Content-Length` and repeat (the aliens law is
+  936,037 bytes). granpol.gov.ba (Border Police) did not answer from the runner on 2026-12-22.
+- **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law (e.g. 57/24), under the
+  border control law (21/26 temporary crossing points, 35/26 standards of crossing points) and on residence (39/02, 2/09, 10/26).

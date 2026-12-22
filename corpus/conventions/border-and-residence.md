@@ -1,0 +1,24 @@
+# Norm conventions: border control, Border Police and residence
+
+Part of the `norms.jsonl` conventions of `corpus/README.md` ("Conventions (MH-56)"). Read it, after the README, to extract norms
+from acts of this kind; notes on single acts are in `corpus/notes/` (index at the end of `corpus/README.md`).
+
+- Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) use these
+  addressees: `Border Police (Granična policija BiH)` (`…, GPBiH)` in its own law), `police officer of the Border Police
+  (policijski službenik Granične policije)` where the text names the officer, `Ministry (Ministarstvo sigurnosti BiH)`, `Council of
+  Ministers (Vijeće ministara BiH)`, `Indirect Taxation Authority (Uprava za indirektno oporezivanje, UIO)`, `Ministry of Civil
+  Affairs …`, `Ministry of Foreign Affairs …`, `Ministry of Communications and Transport …`, `operator (operater)`, `person
+  crossing the state border (lice)`, `master or skipper of a vessel (kapetan ili vođa plovila)`, `air carrier in international
+  traffic`, `natural person (fizičko lice)` and `legal person (pravno lice)` for misdemeanours, `anyone` for bans that name nobody,
+  `director of the Border Police (direktor)`, `this Law`. A passive duty is put on the body competent for the matter, with the
+  condition 'the text names no body'. Powers ('ovlašten je da') are `permission`, tasks of a body `competence`. The duty to issue
+  a bylaw is an `obligation` with `deadline_months` and `deadline_from`; čl. 82 of the border control law repeats those duties.
+  Value keys: `fine_min_km`, `fine_max_km`, `deadline_hours`, `max_distance_km`, `max_distance_m`, `min_distance_m`,
+  `period_days_max`, `period_months_max`, `period_hours_max`, `extension_hours_max`, `extension_count_max`, `period_years`.
+  Reference mistakes of the text stand in `conditions`; `refs` give the printed target and, where it is clear, the one meant.
+- Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses: `citizen of BiH (državljanin)`, `competent authority for
+  residence (nadležni organ: …)`, `Agency (Agencija za identifikaciona dokumenta, evidenciju i razmjenu podataka BiH)`, `Ministry of
+  Civil Affairs (…, MCP)`, `social welfare authority`, `diplomatic or consular mission of BiH`, `returnee (povratnik)`, `displaced
+  person (raseljeno lice)`, `authority in the pre-war residence`, `authority in the earlier temporary residence`, `responsible person in
+  the competent authority`. `prebivalište` is 'permanent residence', `boravište` 'temporary residence', `prebivalište prije sukoba`
+  'pre-war residence'.

@@ -333,8 +333,11 @@ file is in exactly one place.
 | Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25)… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika… | `conventions/internal-affairs.md` |
+| Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
+| Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
+| The state border control, Border Police, residence and aliens laws (MH-878) | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
 | The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) uses these… | `notes/fbih.md` |
 | The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15,… | `notes/fbih.md` |
