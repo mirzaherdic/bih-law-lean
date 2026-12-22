@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-896 · Ingested the FBiH Zakon o plaćama i naknadama policijskih službenika (45/10, never amended; 41 articles, 128 norms, full coverage) and compared its frame for the cantons (čl. 31–35, upheld in U-36/11) with the Tuzlanski kanton police pay law: the 90% of TK čl. 6 is taken of the federal base of čl. 8; two candidates (BIH-1270, 1271). Filed MH-975 (search of the federal law), MH-976 (certify), MH-977 (FBiH police officials law, SBK police pay law).
 - 2026-12-22 · MH-954 · One validation list for delivery sessions and CI (scripts/check_all.py: stages json, fast, tests, lean; --preflight before every push, --regenerate apart from verification), a JSON check, drift tests; screening, ledger and findings checks several times faster with unchanged results; documentation/validation.md
 - 2026-12-22 · MH-881 · Ingested the Kanton Sarajevo pay law for the authorities (5/19 with 40/22, 6/25; 50 articles, 177 norms) and the pay provisions of the old police law kept in force (25/06, 4/08 čl. 84–96; 13 articles, 49 norms; read from Word copies in the Wayback Machine), full coverage; no police pay law found to 50/26; leads for MH-892 in corpus/notes/canton-sarajevo.md
 - 2026-12-22 · MH-870 · Ingested and extracted the state laws on road traffic safety (271 articles, 1282 norms; the Assembly's July 2026 consolidation without its struck-through words) and identity cards (44, 163; four amendments applied) and the FBiH law on personal names (25, 79)
