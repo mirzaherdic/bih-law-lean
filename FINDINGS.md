@@ -12290,7 +12290,7 @@ Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). 1/98 čl
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **99** · reference to a deleted provision: **22** · repeated word: **30**
+Total: broken reference to another act: **1** · broken internal reference: **101** · reference to a deleted provision: **22** · repeated word: **30**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -12389,6 +12389,13 @@ broken internal reference: 10
 - LINT-00127 (probable, broken internal reference) čl. 130: “(članak 114. stavak 1. točka 6.)” → čl. 114 st. 1 tač. 6. canton-10/zakon-o-zdravstvenoj-zastiti čl. 114 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 6; its list has 9 indents (1, 2, 3, 4, 5, 6, 7, 8, 9). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00127`
 - LINT-00128 (probable, broken internal reference) čl. 134: “članak 103. stavak 2. točka 5. i članak 125. stavak 1. točka 11. ovog Zakona” → čl. 103 st. 2 tač. 5. canton-10/zakon-o-zdravstvenoj-zastiti čl. 103 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 5; its list has 6 indents (1, 2, 3, 4, 5, 6). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00128`
 - LINT-00129 (probable, broken internal reference) čl. 134: “članak 103. stavak 2. točka 5. i članak 125. stavak 1. točka 11. ovog Zakona” → čl. 125 st. 1 tač. 11. canton-10/zakon-o-zdravstvenoj-zastiti čl. 125 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 11; its list has 11 indents (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.Canton10ZakonOZdravstvenojZastiti.lint_00129`
+
+### corpus/canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti
+
+broken internal reference: 2
+
+- LINT-00153 (probable, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 13 st. 3. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 13 has 2 paragraph(s) (not numbered; the act cites its paragraphs by position and they are the entries of articles.jsonl, meta.json 'paragraphs_by_position'). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00153`
+- LINT-00154 (certain, broken internal reference) čl. 46: “članka 13. stavka 3., članka 34. stavka 2. i članka 36. stavka 2. ovog Zakona” → čl. 36 st. 2. canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti čl. 36 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.Canton10ZakonOZnanstvenoistrazivackojDjelatnosti.lint_00154`
 
 ### corpus/canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju
 

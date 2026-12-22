@@ -303,6 +303,7 @@ file is in exactly one place.
 | The vocational secondary education law of Županija Zapadnohercegovačka (MH-794: Zakon o srednjem… | `conventions/education.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi… | `conventions/education.md` |
 | Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o… | `conventions/education.md` |
+| The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827;… | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre… | `conventions/education.md` |
 | Property and inheritance laws (MH-137) use these addressees where they… | `conventions/property.md` |
 | Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B… | `conventions/property.md` |
@@ -378,6 +379,7 @@ file is in exactly one place.
 | The HNK Zakon o srednjoškolskom odgoju i obrazovanju (MH-779; an unofficial consolidation, disputed provisions without norms… | `notes/canton-hercegovacko-neretvanski.md` |
 | The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15/21, `canton-… | `notes/canton-zapadnohercegovacki.md` |
 | The Kanton 10 school laws (MH-229; Zakon o osnovnom školstvu and Zakon o srednjem školstvu, 12/04 with 12/08… | `notes/canton-10.md` |
+| The Kanton 10 preschool, adult education, recognition, education inspection and research laws (MH-827; 8/09, 1/17, 11/06… | `notes/canton-10.md` |
 | The Kanton 10 internal affairs laws (MH-233; Zakon o unutarnjim poslovima Kantona 10 and Zakon o… | `notes/canton-10.md` |
 | The Kanton 10 spatial planning and construction laws (MH-235; Zakon o prostornom uređenju 12/14 and Zakon o… | `notes/canton-10.md` |
 | The Kanton 10 police pay law and civil servants law (MH-828; 8/22 with 1/24, and 1/14 with 5/16, 1/22… | `notes/canton-10.md` |
