@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-881)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md` has room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -158,7 +158,7 @@ Roadmap phase 5, Kanton Sarajevo, internal affairs. Recipe: `scripts/corpus/ks_i
 | Zakon o unutrašnjim poslovima Kantona Sarajevo (Assembly, 29. 12. 2015, Broj 01-02-33323/15) | Službene novine Kantona Sarajevo 1/16 of 7. 1. 2016; Zakon o izmjenama i dopunama 26/19 (27. 6. 2019), 31/19 (1. 8. 2019), 39/20 (1. 10. 2020), 18/26 (7. 5. 2026); Autentično tumačenje člana 47. 6/19 (7. 2. 2019) | **Ingested**, the four amending laws applied (105 edits; 18/26 čl. 8–18 from the Government's proposal, below); 100 articles, 491 norms |
 | Zakon o policijskim službenicima Kantona Sarajevo (Assembly, 6. 9. 2018, Broj 01-02-31665/18) | 38/18 of 13. 9. 2018; Zakon o izmjenama i dopunama 26/19, 39/20, 18/26 | **Ingested**, the three amending laws applied (116 edits); 138 entries (čl. 130a empty, deleted by 39/20), 811 norms |
 | Zakon o unutrašnjim poslovima Kantona Sarajevo (9/96, 13/99, 14/00; 22/00 – Prečišćeni tekst, 15/02 and 28/02 decisions of the High Representative, 18/02) | act lists | Repealed by 1/16 čl. 98; not ingested |
-| Zakon o policijskim službenicima Kantona Sarajevo (25/06, 4/08) | act lists | Repealed by 38/18 čl. 133, except its pay provisions (čl. 84–96), kept until a law on the pay of police officers; no such law in the act lists 2018–50/26 (`--match 'PLA[ĆCT]AMA.*POLICIJSK'`); not ingested |
+| Zakon o policijskim službenicima Kantona Sarajevo (25/06, 4/08) | act lists | Repealed by 38/18 čl. 133, except its pay provisions (čl. 84–96), kept until a law on the pay of police officers; no such law in the act lists 2018–50/26 (`--match 'PLA[ĆCT]AMA.*POLICIJSK'`); čl. 84–96 **ingested as an excerpt in MH-881** (below), the rest not |
 | Zakon o nabavljanju, držanju i nošenju oružja i municije (18/26, replacing 1/18, 13/18, 30/19), Zakon o javnom redu i miru (18/07, 34/20), Zakon o izvršenju sanksija u Kantonu Sarajevo (27/07, 36/15) | Ministry's list | Not ingested: weapons, public order and sanctions, outside 'internal affairs and police officials' (as for the other cantons) |
 | The Government's and the Ministry's bylaws under both laws (uredbe on ranks 18/21, badge and card 52/23 and 30/25, rulebooks on discipline 45/20 and 43/26, promotion 45/20, testing 38/26, …) | Ministry's list | Not ingested (bylaws) |
 
@@ -240,7 +240,7 @@ Searched on 2026-12-22. Recipe: `scripts/corpus/ks_civil_service.py`; edit list
 | Zakon o plaćama i naknadama policijskih službenika Kantona Sarajevo | none | **Not in any act list 1996–50/26: not adopted; nothing ingested.** |
 | Zakon o državnoj službi u Kantonu Sarajevo (Assembly, 27. 7. 2016, Broj 01-02-24457/16) | 31/16 of 4. 8. 2016; Zakon o izmjenama i dopunama 45/19 (14. 11. 2019), 6/25 (13. 2. 2025) | **Ingested**, both amending laws applied (34 edits); 83 articles, 440 norms |
 | Zakon o primjeni Zakona o državnoj službi u Federaciji BiH u Kantonu Sarajevo (8/11 of 31. 3. 2011) | act lists | Repealed by 31/16 čl. 79; not ingested |
-| Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo (5/19, 40/22, 6/25; earlier 33/11, 5/13, 9/15) | mf.ks.gov.ba, mup.ks.gov.ba, mpu.ks.gov.ba | Not ingested (filed as a follow-up). Its čl. 1 covers elected and appointed officials, civil servants and employees; the text of 5/19 does not mention the police |
+| Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo (5/19, 40/22, 6/25; earlier 33/11, 5/13, 9/15) | mf.ks.gov.ba, mup.ks.gov.ba, mpu.ks.gov.ba | **Ingested in MH-881** (below). Its čl. 1 covers elected and appointed officials, civil servants and employees; the text of 5/19 does not mention the police |
 
 **The police pay law.** The Zakon o policijskim službenicima 38/18 čl. 92 and 95 st. (2) refer to it and čl. 133 st. (2) keeps
 čl. 84–96 of the law 25/06, 4/08 until it is adopted, except čl. 94 st. (1) tač. a) and i). The act lists of every issue of Službene novine Kantona Sarajevo
@@ -248,7 +248,7 @@ Searched on 2026-12-22. Recipe: `scripts/corpus/ks_civil_service.py`; edit list
 'NAMJESTENI'`) show no such law. The lists of the Ministries of Internal Affairs, Finance and Justice (all pages) do not have it
 either. A web search shows only a preliminary draft of the Ministry of Internal Affairs
 (`mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/prednacrt_zakona_o_platama_i_naknadama_pol_sluzb_ks.pdf`, now 404, not read).
-So, by čl. 133 st. (2), čl. 84–96 of 25/06 with 4/08 (without čl. 94 st. (1) tač. a) and i)) still govern the officers' pay; that text is not in `corpus/` and was not on the three lists.
+So, by čl. 133 st. (2), čl. 84–96 of 25/06 with 4/08 (without čl. 94 st. (1) tač. a) and i)) still govern the officers' pay; that text was not on the three lists; MH-881 found it in the Wayback Machine and ingested it (below).
 Issues whose act list is empty and whose PDF was not conclusive, so unchecked: 6/00, 25/01, 9 and 21/03, 12/05, 15/06, 9/07,
 18/08, 14, 15 and 17/09, 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46, 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18,
 8/19, 3/21. A pay law published in one of those after 13. 9. 2018 (43/18, 8/19, 3/21) is unlikely: the Ministry's list
@@ -262,3 +262,34 @@ Assembly's text `skupstina.ks.gov.ba/sites/default/files/2025-02/zakon-o-drzavno
 rejected as inadmissible a request to review čl. 9 st. (2), 20–23, 27 and 75 (U 20/22, 22. 9. 2022, ustavnisud.ba). The act lists
 name the judgments of the Constitutional Court of the FBiH only as 'PRESUDU', so one on this law cannot be excluded from the
 titles; a web search found none.
+
+### Kanton Sarajevo: pay laws (MH-881)
+
+Searched on 2026-12-22. Recipe: `scripts/corpus/ks_pay.py`; edit lists `scripts/corpus/amendments/canton-sarajevo-<slug>.json`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo (Assembly, 23. 1. 2019, Broj 01-02-1655/19) | 5/19 of 31. 1. 2019; Zakon o izmjeni 40/22 (6. 10. 2022), Zakon o izmjenama i dopunama 6/25 (13. 2. 2025) | **Ingested**, both amending laws applied (11 edits); 50 articles, 177 norms |
+| Zakon o policijskim službenicima Kantona Sarajevo (Assembly, 31. 8. 2006, Broj 01-02-25645/06), čl. 84–96 | 25/06 of 31. 8. 2006; Zakon o izmjenama i dopunama 4/08 (30. 1. 2008 in the act list) | **Ingested as an excerpt**: the pay provisions 38/18 čl. 133 st. (2) keeps, without čl. 94 st. (1) tač. a) and i) (3 edits); 13 articles, 49 norms |
+| Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo (33/11, 5/13, 9/15) | act lists | Repealed by 5/19 čl. 49; not ingested |
+| The Government's bylaws under both laws (rank coefficients, compensations, base) | - | Not searched, not ingested (bylaws) |
+
+**The pay law.** `https://mf.ks.gov.ba/sites/mf.ks.gov.ba/files/2023-11/` holds the gazette pages of 5/19 (`5-19.pdf`, old YU
+font; the Ministry of Internal Affairs' copy has the same text) and 40/22 (`40-22_0.pdf`, a scan: transcribed in
+`scripts/corpus/transcribed/` and read against the Ministry of Internal Affairs' print of the act from sluzbenilist.ba, which
+has 'organzacija' for the page's 'organizacija'). 6/25 is the Ministry of Internal Affairs' file of 2025-02 with a text layer;
+its page with the tables was read against the Ministry of Finance's scan. SHA-256 of each file: in the recipe.
+
+**The old police law.** The Ministry of Internal Affairs' page 'Zakon o policijskim službenicima Kantona Sarajevo' of 2017
+(Wayback Machine, 27. 3. 2017) linked two files under `mup.ks.gov.ba/sites/mup.ks.gov.ba/files/`: `Zakon o policijskim
+sluzb. K Sa 4-08 i 25-06.pdf` (25/06) and `408.pdf` (4/08). The Ministry's addresses no longer answer with the files; the
+Wayback Machine has both (snapshots of 19. 2. 2018). They are Word copies of the gazette text, not images of its pages, which
+were not found: read the gazette before relying on the exact wording in a finding.
+
+**No pay law for the police.** The Assembly's work programme for 2014 (Wayback Machine, page
+'Zakon o plaćama i naknadama policijskih službenika Kantona Sarajevo' of `skupstina.ks.gov.ba`) lists the bill as 'Nije bio na
+dnevnom redu'. The Wayback Machine also holds the Ministry's preliminary draft
+(`prednacrt_zakona_o_platama_i_naknadama_pol_sluzb_ks.pdf`, 16. 6. 2015), which was not read.
+
+**Amendments.** Taken from the act lists 1996–50/26 as MH-822 read them the same day (patterns `PLA[CT]`, `POLICIJSK`; unchecked
+issues above); not run again in MH-881, as sluzbenilist.ba answered too slowly.
