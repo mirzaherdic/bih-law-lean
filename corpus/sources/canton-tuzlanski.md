@@ -1,6 +1,6 @@
 # Sources: Tuzlanski kanton
 
-Records of the sources of particular acts of Tuzlanski kanton (`canton-tuzlanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
+Records of the sources of particular acts of Tuzlanski kanton (`canton-tuzlanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
 ## Tuzlanski kanton: education laws (MH-166)
 
@@ -406,7 +406,7 @@ Quirks:
   odredbe' to the end of čl. 29.
 - čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
 
-## TK: amendment check, 9/26 to 14/26 (MH-741)
+## Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741)
 
 Follow-up of MH-172, whose issues after 8/26 were unreadable while the Assembly's site answered with its ALTCHA
 'Security Check Required' page. Searched on 2026-12-21. No act found that amends, corrects, consolidates or annuls a

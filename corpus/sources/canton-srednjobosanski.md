@@ -1,6 +1,6 @@
 # Sources: Srednjobosanski kanton
 
-Records of the sources of particular acts of Srednjobosanski kanton / Kanton Središnja Bosna (`canton-srednjobosanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
+Records of the sources of particular acts of Srednjobosanski kanton / Kanton Središnja Bosna (`canton-srednjobosanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
 ## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773)
 

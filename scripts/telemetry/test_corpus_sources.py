@@ -11,7 +11,8 @@ A paragraph or row is in exactly one file, word for word; a heading or table hea
 is repeated in each file that holds part of the section.
 
 Sessions after the split add the source records of their acts as new sections ("## <title> (MH-…)") at the end of
-corpus/sources/<jurisdiction>.md and name them in the index (corpus/README.md, docs/method/corpus-work.md, MH-653):
+corpus/sources/<jurisdiction>.md and name them in the index, corpus/sources/README.md (docs/method/corpus-work.md,
+MH-653; moved there from the end of corpus/SOURCES.md by MH-768):
 a section whose heading the fixture does not hold is new, its blocks are not checked against the fixture, and its
 index row must name exactly the files that hold it.
 """
@@ -25,8 +26,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS = ROOT / "corpus"
 FIXTURE = json.loads((Path(__file__).parent / "corpus_sources_blocks.json").read_text(encoding="utf8"))
-SOURCES_MAX_CHARS = 56_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call); MH-229: 56k, the index grows by a row per canton sweep
-INDEX_HEADING = "## Source records of particular acts (index)"
+SOURCES_MAX_CHARS = 55_000   # one Read call (about 25k tokens; MH-642 read the 52.9k-character file in one call)
+POINTER_HEADING = "## Source records of particular acts"   # last section of SOURCES.md: one paragraph naming INDEX
+INDEX = "sources/README.md"
+INDEX_HEADING = "# Source records of particular acts (index)"
+INDEX_ROW = re.compile(r"\| (.+?) \| ((?:`[a-z0-9-]+`(?:, )?)+) \|")   # digits: `canton-10` (MH-229)
 RECORDS = ("para", "row")
 
 
@@ -121,8 +125,13 @@ class CorpusSourcesSplit(unittest.TestCase):
             for name in entry["files"]:
                 allowed.setdefault(name, set()).add((entry["kind"], entry["sha256"]))
         for name, us in self.units.items():
+            if name == INDEX:
+                continue   # test_index_file_holds_the_index_only
             if name == "SOURCES.md":
-                us = us[:next(i for i, (k, t) in enumerate(us) if t == INDEX_HEADING)]
+                at = us.index(("heading", POINTER_HEADING))
+                self.assertEqual([k for k, _ in us[at + 1:]], ["para"], f"index rows go to corpus/{INDEX}")
+                self.assertIn(f"corpus/{INDEX}", us[at + 1][1])
+                us = us[:at]
             else:
                 self.assertEqual(us[0][0], "heading", name)
                 self.assertEqual(us[1][0], "para", name)   # the file's opening: what it holds and where to look
@@ -133,18 +142,24 @@ class CorpusSourcesSplit(unittest.TestCase):
                 if kind == "heading" and text.startswith("## "):
                     in_new_section = sha(text) not in moved
                     if in_new_section:
-                        self.assertNotEqual(name, "SOURCES.md", f"new section above the index: {text}")
+                        self.assertNotEqual(name, "SOURCES.md", f"new section in the general part: {text}")
                         continue
                 if in_new_section:
                     continue
                 self.assertIn((kind, sha(text)), allowed.get(name, set()), f"{name}: {text[:80]}")
 
+    def test_index_file_holds_the_index_only(self):
+        us = self.units[INDEX]
+        self.assertEqual(us[0], ("heading", INDEX_HEADING))
+        self.assertEqual([k for k, _ in us[1:3]], ["para", "thead"])
+        for kind, text in us[3:]:
+            self.assertEqual(kind, "row", text[:80])
+            self.assertIsNotNone(INDEX_ROW.fullmatch(text), text)
+
     def test_index_names_every_moved_section_and_its_files(self):
-        text = self.files["SOURCES.md"]
-        index = text[text.index(INDEX_HEADING):]
         rows = {}
-        for line in index.splitlines():
-            m = re.match(r"\| (.+?) \| ((?:`[a-z0-9-]+`(?:, )?)+) \|$", line)   # digits: `canton-10` (MH-229)
+        for line in self.files[INDEX].splitlines():
+            m = INDEX_ROW.fullmatch(line)
             if m:
                 rows.setdefault(m.group(1), []).append(re.findall(r"`([a-z0-9-]+)`", m.group(2)))
         sections = moved_sections()
@@ -155,7 +170,7 @@ class CorpusSourcesSplit(unittest.TestCase):
         self.assertLessEqual(set(sections), set(rows))
         moved = {e["sha256"] for e in FIXTURE if e["kind"] == "heading"}
         for name, us in self.units.items():
-            if name != "SOURCES.md":
+            if name not in ("SOURCES.md", INDEX):
                 for kind, text in us[2:]:
                     if kind == "heading" and text.startswith("## ") and sha(text) not in moved:
                         self.assertIn(text[3:], rows, f"{name}: section not in the index: {text}")
@@ -163,14 +178,14 @@ class CorpusSourcesSplit(unittest.TestCase):
             self.assertEqual(len(rows[heading]), 1, heading)
             self.assertEqual({f"sources/{f}.md" for f in rows[heading][0]}, set(files), heading)
         listed = {f for found in rows.values() for f in found[0]}
-        self.assertEqual({f"sources/{f}.md" for f in listed}, {n for n in self.files if n.startswith("sources/")})
+        self.assertEqual({f"sources/{f}.md" for f in listed}, {n for n in self.files if n.startswith("sources/") and n != INDEX})
 
     def test_sources_files_are_named_by_legal_order(self):
         # A legal order is a directory of corpus/, or a canton that SOURCES.md's canton table names ("(`canton-…`)"):
         # a search that found no act to ingest is still recorded under its legal order (MH-186).
         cantons = set(re.findall(r"\(`(canton-[a-z0-9-]+)`\)", self.files["SOURCES.md"]))
         for name in self.files:
-            if name.startswith("sources/") and name != "sources/several.md":
+            if name.startswith("sources/") and name not in ("sources/several.md", INDEX):
                 stem = Path(name).stem
                 self.assertTrue((CORPUS / stem).is_dir() or stem in cantons, name)
 
