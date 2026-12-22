@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-932 · Ingest and extract the Tuzlanski kanton Zakon o državnoj službi (11/24 – prečišćeni tekst, of 7/17 … 7/24): 111 articles, 581 norms, no lint entries; four references left behind by the amendments noted for the candidate search
 - 2026-12-22 · MH-768 · Tooling: the index of the per-issue source records moved, rows unchanged (90), from the end of `corpus/SOURCES.md` to `corpus/sources/README.md`; new ingest sections add their row there. `SOURCES.md` 55,995 → 49,285 characters, its cap back at 55,000 (`scripts/telemetry/test_corpus_sources.py` checks the index in its new file and fails on a row left in `SOURCES.md`).
 - 2026-12-22 · MH-886 · Ingested the Ministry of Civil Affairs' four instructions under the state framework law on scientific research (47/12 two, 17/15, 10/18; 163 norms; the point tables of 47/12 transcribed from images) and compared them with the Tuzlanski kanton research law and čl. 34 of the Zeničko-dobojski one, closing the deferred entries of MH-835 and MH-841: 2 candidates, BIH-1264 (papers vs points for scientific titles) and BIH-1265 (staff employed vs statements of intent); LINT-00160.
 - 2026-12-22 · MH-890 · Ingested and extracted the state laws on travel documents (48 articles, 177 norms; its amending acts consolidated by hand, two laws in 19/01) and the unique personal number (59, 167; the Assembly's unofficial consolidation with 84/15 added) and the FBiH law on registers (92, 337; 80/14 applied); leads in corpus/notes
