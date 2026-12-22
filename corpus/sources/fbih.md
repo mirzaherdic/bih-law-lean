@@ -620,6 +620,26 @@ Amendment check (MH-848, 2026-12-22): the act lists of Službene novine FBiH 200
 "OBRASCIMA NA KOJIMA"`) list 33/07 and 84/10 and no later act amending or repealing the decree; issues 2012/072, 2018/090, 2019/059, 2019/061,
 2022/004 and 2022/005 list no act and stay unchecked. A decree on the environmental information system (47/22) is a different act.
 
+### FBiH building site and technical properties decrees (MH-912)
+
+The two decrees of the Government of the Federation that the building permit, site documentation and maintenance rules rest on. Recipe:
+`scripts/corpus/fbih_building_decrees.py` (edits `scripts/corpus/amendments/fbih-uredba-o-uredjenju-gradilista-….json` and
+`fbih-uredba-o-tehnickim-svojstvima-….json`; `--compare` prints the differences from the Ministry's consolidations), read on 2026-12-22 from
+`https://fmpu.gov.ba/legislativa/uredbe/`. Paths below are under `wp-content/uploads/`.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju (Government) | 25a/22 (31. 3. 2022) | `2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf`: gazette pp. 19–71, 53 PDF pages, Bosnian text on pp. 1–14, then Croatian and Serbian; the forms are JPEG2000 images (PDF pp. 15–18) | **Ingested** (MH-912), Bosnian version; Obrazac 1–4 not read and left out |
+| fbih | Uredbe o izmjenama (i dopunama) | 42/22 (1. 6. 2022), 93/22 (23. 11. 2022), 33/24 (8. 5. 2024), 59/25 (6. 8. 2025) | `2022/06/Uredba_uredjenje_gradilista-42-22.pdf`, `2022/11/Uredba_o_uredjenju_gradilista_izmjena_93-22.pdf`, `2024/05/Uredba_o_uredjenju_gradilista_izmjena-33-24.pdf`, `2025/08/Uredba-uredjenje-gradilista-59-25.pdf` | **Applied** (MH-912) |
+| fbih | The decree it replaced | 48/09 … 101/15 | Not looked for | Not in force since 8. 4. 2022; čl. 80 and 81 keep it for pending cases and earlier authorisations |
+| fbih | Uredba o tehničkim svojstvima koje građevine moraju zadovoljavati u pogledu sigurnosti te načinu korištenja i održavanja građevina (Government) | 29/07 (27. 4. 2007) | `2020/07/Uredba-o-tehničkim-svojstvima-…-SNFBiH-br-29-07-51-08-i-99-14.pdf` (the link spells č, š and ž with combining marks): the gazette pages of all three acts, YU fonts | **Ingested** (MH-912), Bosnian version |
+| fbih | Uredbe o izmjenama (i dopunama) | 51/08 (20. 8. 2008), 99/14 (5. 12. 2014) | The same PDF | **Applied** (MH-912) |
+| fbih | Unofficial consolidated texts (the Ministry) | — | `2025/08/Uredba_uredjenje_gradilista_25a-22_42-22_93-22_33-24_59_25_precisceni_tekst.docx`, `precisceni/Uredba-o-tehnickim-svojstvima-gradjevine-PT.docx` | Compared, not used |
+
+Amendment check (MH-912, 2026-12-22): the act lists of Službene novine FBiH 2007–2026 (`gazette_toc.py --gazette fbih --match GRADILI --match
+"TEHNI.KIM SVOJSTVIMA"`) list the acts above and no later act amending or repealing either decree; issues 2012/072, 2018/090, 2019/059, 2019/061,
+2022/004 and 2022/005 list no act and stay unchecked. The rulebooks on the technical properties of single building products (e.g. 38/08, 6/09, 49/09) are other acts.
+
 ## FBiH Zakon o obrtu i srodnim djelatnostima (MH-754)
 
 Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_crafts.py`. Probed on 2026-12-22.
