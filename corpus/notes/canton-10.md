@@ -70,3 +70,20 @@ Acts: `canton-10/zakon-o-prostornom-uredjenju`, `canton-10/zakon-o-gradjenju`
   mjerodavni organ': each for the permits it issues; the limits '750 m2 … raspona do 6 m' read as applying to all three
   kinds of building); čl. 95 st. (1) counts six months from the law's adoption ('od dana donošenja'), not its entry into
   force.
+
+## Police pay law and civil servants law (MH-828)
+
+Acts: `canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10`, `canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji`
+
+- The Kanton 10 police pay law and civil servants law (MH-828; 8/22 with 1/24, and 1/14 with 5/16, 1/22 and 10/22 applied) have
+  no official consolidated text; the slips kept as printed and how the amending laws were read are in each `meta.json`. The pay
+  law's norm conventions are in `corpus/conventions/internal-affairs.md`. The civil servants law uses the MH-792 words
+  (`corpus/notes/fbih.md`) with its Croatian terms: `civil servant (državni službenik)`, `employee (namještenik)`, `head of
+  civil service body (rukovoditelj tijela državne službe)`, `civil service body (tijelo državne službe)`, `Agency (Agencija za
+  državnu službu)`, `Appeals Board (Odbor državne službe za žalbe)` (the Federation's), `Appeals Council (Žalbeno vijeće)` (the
+  cantonal Government's), `disciplinary council (Stegovno vijeće)`, `Ministry (Ministarstvo pravosuđa i uprave)`, `government
+  (Vlada Hercegbosanske županije)`, `selection committee (povjerenstvo za natječaj)`, `trainee (vježbenik)`, `candidate
+  (kandidat)`, `mediator (medijator državne službe)`. Its paragraphs are printed '1.' and cited `st. 1`; the second '1.' of
+  čl. 40 and the unnumbered paragraph of čl. 56 are cited on the article; the dash lists of čl. 80 are one norm per item. The
+  norms of čl. 53, 54 and čl. 58 st. 2 and 3 carry the condition that their application ended on 1. 8. 2022.
+- Leads read at ingest, not judged: `documentation/leads/mh-828-kanton-10-pay-civil-service.md` (for MH-832).
