@@ -1,0 +1,277 @@
+{
+ "issue": "MH-840",
+ "kind": "sweep",
+ "title": "Tuzlanski kanton: find candidates in spatial planning: the Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (3/26) within itself, against the TK Zakon o prostornom uređenju i građenju, the FBiH Zakon o upravnom postupku and the FBiH spatial planning law",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina",
+   "fingerprint": "ddde49f1b1324ba189af9680997e0be557ff3be79b9c0cd5ca5f9d00358ff7eb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-upravnom-postupku",
+   "fingerprint": "817df384865d2adf3ce6bb5fb06e9cf7c607582bdbbff46aaabb137792d22118",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+   "fingerprint": "8d9ef59bd920cf1218c0f8f989dec7fdbc13b38f71142b92b10f3cfbbfbda071",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Every article read, definitions, scope and transitional articles first, then against the spatial planning law, ZUP and the federal penal provision on connections. Dropped pairs with reasons in the leads file; most of those with the spatial planning law are settled by čl. 27 (subsidiary application).",
+    "findings": [
+     "BIH-0944",
+     "BIH-0945",
+     "BIH-0946",
+     "BIH-0947"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "TK Zakon o prostornom uređenju i građenju: the provisions listed in the leads file, section 1, against the legalisation law only"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Permits, use permits, inspection, removal, penal and final provisions read against the legalisation law. The act within itself is MH-173.",
+    "findings": [
+     "BIH-0945"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-upravnom-postupku"
+    ],
+    "provisions": [
+     "FBiH Zakon o upravnom postupku: the provisions listed in the leads file, section 1, against the legalisation law only"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Preliminary questions, incomplete and late requests, evidence, time limits, appeals and enforceability read against the legalisation law only.",
+    "findings": [
+     "BIH-0944",
+     "BIH-0947"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "FBiH Zakon o prostornom planiranju čl. 1, 40, 93, 100, 116a against the legalisation law only"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Čl. 100 st. 2 against the temporary connection of čl. 6 st. 2; the inspection and use permit provisions bind federal bodies only.",
+    "findings": [
+     "BIH-0946"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "čl. 3 st. 1–6, 5 st. 5, 6 st. 2–3, 8, 9, 16, 24 st. 2 (which buildings may be legalised, connected or left to the spatial planning law)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Category-shaped but not taken by a schedule: the conditions are mostly open terms ('opći javni interes', 'uklapa se', 'ne utječe negativno'), and run.py reads no stance in 'primjenjivat će se' (čl. 5 st. 5). Not searched by a tool. Read by hand: the pair of čl. 3 st. 1 and 5 st. 5 is BIH-0945 (under semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "the rest of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "No other provisions sort cases by category to different outcomes (triage lead čl. 7 st. 3 tač. d is a list of enclosures)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "čl. 3 st. 1, 6 st. 3, 24 st. 2 (the day the 2022 orthophoto images were made)",
+     "čl. 22, 23 (fine ranges)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "The orthophoto day is not in the text, so there is no constant threshold; a fine 'od X do Y KM' has a floor, which a bound outcome does not take. Read by hand, no collision in the fines; the orthophoto cut-off is used alike in the three provisions."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "the rest of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "triage.py: three date groups (čl. 7 st. 5, 8 tač. d, 14 st. 5: 1. 6. 1974), none eligible, one provision each and compatible reliefs. Čl. 5 st. 1 and 4 split one deadline without overlap. The other periods are outcomes, not conditions."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Every joined condition and cross-reference read. Closest miss: 'uvjeti iz članaka 8. i 9.' (čl. 7 st. 2, 16), which exclude each other only if čl. 9's 'Iznimno od odredbe članka 8.' is ignored.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Duties read with their time limits and documents: čl. 5 st. 1–2, 7 st. 3, 15 st. 1, 20 st. 2, 21, 26. Closest miss: the 2026 deadline for a building begun later, which čl. 3 st. 1 takes out of legalisation.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Five definitions; one circle, 'građevina', answered: the word is taken from the spatial planning law čl. 2 tač. 25 and narrowed to buildings that need a permit. The same-term pair is with that other act, never compared. The run's other circles are in the spatial planning law (MH-173).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju corpus/fbih/zakon-o-upravnom-postupku"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "Domain čl. 1 (conditions and procedure of legalisation). Late, incomplete, refused and abandoned requests read for an outcome: čl. 5 st. 4–5, 16, the spatial planning law through čl. 27 and ZUP through čl. 13 st. 3 cover them.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "One consolidated version (čl. 29); čl. 25 and 26 are past transitional rules of 5/08. All four pairs are of provisions in force together. The amending laws were not read, so the days on which čl. 3 st. 1, 5 st. 5 and 6 st. 3 took their present words are unknown; this is a stated doubt of BIH-0945.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina"
+    ],
+    "provisions": [
+     "Zakon o uvjetima i postupku legalizacije čl. 1–29 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-840-tk-legalisation.md"
+    ],
+    "note": "The only composition rule is čl. 9 st. 3 (fields of the commission's experts), with no numbers or shares.",
+    "whole_act": true
+   }
+  ]
+ }
+}
