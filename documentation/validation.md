@@ -49,8 +49,11 @@ On the runner host (9 cores, shared; load 8 to 35, so single figures vary):
 | `ledger.py --check` | 77 s | 28 s |
 | preflight, whole | (did not exist) | 77 to 81 s; the short checks report in the first seconds |
 
-The first two columns' runs were at different loads. The steps of `fast` (three) and `tests` (two) run at the same time;
+The runs before and after were at different loads. The steps of `fast` (three) and `tests` (two) run at the same time;
 the Lean stage does not, since `lake build` uses all cores itself.
+
+On GitHub (CI run 51184598356, no Lean source changed, so `lake build` was cached): preflight 31 s, tooling tests 44 s, Lean
+stage 110 s, whole job 3 min 29 s. A cold `lake build` took 604 s on the loaded runner host.
 
 Failing commits of the audit, replayed with the new preflight (four at a time on the same host):
 
