@@ -4,7 +4,9 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education laws (MH-229)
+## Kanton 10: education, health, internal affairs, spatial planning (MH-229, MH-231, MH-233, MH-235)
+
+### Kanton 10: education laws (MH-229)
 
 Roadmap phase 5, Kanton 10, education. Recipe: `scripts/corpus/hbz_education.py` (readings of the 12/04 scan:
 `scripts/corpus/hbz_readings/<slug>.json`; edit lists of 12/08: `scripts/corpus/amendments/canton-10-<slug>.json`).
@@ -58,7 +60,7 @@ layer, in which no 'Zakon o izmjenama …' of these laws appears, and every late
 a copy filed under 2022/12 of 2/06) and were not read; the 2026 issues need a subscription. The ministry's law list
 (2021, still on the page with 2026 entries) names 12/04 and 12/08 and 9/09 only.
 
-## Kanton 10: health care laws (MH-231)
+### Kanton 10: health care laws (MH-231)
 
 Roadmap phase 5, Kanton 10, health care. Recipe: `scripts/corpus/hbz_health.py`; edit list
 `scripts/corpus/amendments/canton-10-zakon-o-zdravstvenoj-zastiti.json`. Searched on 2026-12-21.
@@ -97,7 +99,7 @@ table of contents in the text layer except 3/10 (not read); 2/06 is read in the 
 of 2026 (subscription) were not read; the Ministry's register lists '11/05, 10/22' (2026-12-21). The titles of all laws
 in the issues name no other cantonal law on health care, health institutions, pharmacies or infectious diseases.
 
-## Kanton 10: internal affairs laws (MH-233)
+### Kanton 10: internal affairs laws (MH-233)
 
 Roadmap phase 5, Kanton 10, internal affairs. Recipe: `scripts/corpus/hbz_internal_affairs.py`. Searched and read on
 2026-12-21.
@@ -135,7 +137,7 @@ layer as one run of cells and are kept so.
 later acts cite both as '11/23' (the last in 8/25; one decision of 4/25 cites the police law as '4/07, 8/08, 7/18 i 11/23').
 The issues of 2026 need a subscription and were not read.
 
-## Kanton 10: spatial planning and construction laws (MH-235)
+### Kanton 10: spatial planning and construction laws (MH-235)
 
 Roadmap phase 5, Kanton 10, spatial planning and construction. Recipe: `scripts/corpus/hbz_spatial.py`. Searched and
 read on 2026-12-21.
