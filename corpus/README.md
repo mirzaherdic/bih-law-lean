@@ -311,6 +311,7 @@ file is in exactly one place.
 | Zeničko-dobojski kanton police salaries law (MH-750, the Zakon o plaćama i naknadama policijskih službenika… | `conventions/internal-affairs.md` |
 | Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188, the Za… | `conventions/internal-affairs.md` |
 | Srednjobosanski kanton / Kanton Središnja Bosna police officials law (MH-197, the Zakon o p… | `conventions/internal-affairs.md` |
+| Srednjobosanski kanton / Kanton Središnja Bosna interior law (MH-773, the Zakon o unutarnjim poslovima 3/97 with 8/02,… | `conventions/internal-affairs.md` |
 | Hercegovačko-neretvanski kanton internal affairs law (MH-206, the Zakon o unutrašnjim poslovima… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215, the Zakon o unutarnjim poslovima 12/03… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
@@ -352,6 +353,7 @@ file is in exactly one place.
 | The BPK Zakon o prostornom uređenju i građenju (MH-190; the official consolidated text 7/13 with 16/13, 6/15, 7/17,… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16… | `notes/canton-bosansko-podrinjski.md` |
 | The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04, from scans that lack two pages: čl. 6–12 and 92–99 missing… | `notes/canton-srednjobosanski.md` |
+| The SBK Zakon o unutarnjim poslovima (MH-773; Croatian edition, 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199; 11/14 and 10/14, each with its amending law 1/25… | `notes/canton-srednjobosanski.md` |
 | The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
 | The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15/21, `canton-… | `notes/canton-zapadnohercegovacki.md` |
