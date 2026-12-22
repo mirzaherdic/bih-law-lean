@@ -3156,6 +3156,360 @@
       }
     },
     {
+      "schedule": "hnk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 2",
+        "čl. 101 st. 2 row 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZps101",
+        "theorem": "BihLaw.Discovery.HnkZps101.genuine_c101_2_r2_c101_2_r3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0912",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): čl. 101 st. 2 row 2 and čl. 101 st. 2 row 3 both apply at godine radnog iskustva = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 2",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 3 do 5 godina | 20"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 3",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 5 do 7 godina | 22"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zps-101: at godine radnog iskustva = 5 godina both čl. 101 st. 2 row 2 and čl. 101 st. 2 row 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 3",
+        "čl. 101 st. 2 row 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          7
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZps101",
+        "theorem": "BihLaw.Discovery.HnkZps101.genuine_c101_2_r3_c101_2_r4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0912",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): čl. 101 st. 2 row 3 and čl. 101 st. 2 row 4 both apply at godine radnog iskustva = 7 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 3",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 5 do 7 godina | 22"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 4",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 7 do 10 godina | 23"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zps-101: at godine radnog iskustva = 7 godina both čl. 101 st. 2 row 3 and čl. 101 st. 2 row 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 4",
+        "čl. 101 st. 2 row 5"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZps101",
+        "theorem": "BihLaw.Discovery.HnkZps101.genuine_c101_2_r4_c101_2_r5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0912",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): čl. 101 st. 2 row 4 and čl. 101 st. 2 row 5 both apply at godine radnog iskustva = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 4",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 7 do 10 godina | 23"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 5",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 10 do 12 godina | 24"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zps-101: at godine radnog iskustva = 10 godina both čl. 101 st. 2 row 4 and čl. 101 st. 2 row 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 5",
+        "čl. 101 st. 2 row 6"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          12
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZps101",
+        "theorem": "BihLaw.Discovery.HnkZps101.genuine_c101_2_r5_c101_2_r6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0912",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): čl. 101 st. 2 row 5 and čl. 101 st. 2 row 6 both apply at godine radnog iskustva = 12 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 5",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 10 do 12 godina | 24"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 6",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 12 do 15 godina | 25"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zps-101: at godine radnog iskustva = 12 godina both čl. 101 st. 2 row 5 and čl. 101 st. 2 row 6 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 6",
+        "čl. 101 st. 2 row 7"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZps101",
+        "theorem": "BihLaw.Discovery.HnkZps101.genuine_c101_2_r6_c101_2_r7"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0912",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): čl. 101 st. 2 row 6 and čl. 101 st. 2 row 7 both apply at godine radnog iskustva = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 6",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 12 do 15 godina | 25"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 7",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 15 do 20 godina | 27"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zps-101: at godine radnog iskustva = 15 godina both čl. 101 st. 2 row 6 and čl. 101 st. 2 row 7 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "hnk-zps-101",
+      "pair": [
+        "čl. 101 st. 2 row 7",
+        "čl. 101 st. 2 row 8"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          20
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.HnkZps101",
+        "theorem": "BihLaw.Discovery.HnkZps101.genuine_c101_2_r7_c101_2_r8"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0912",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): čl. 101 st. 2 row 7 and čl. 101 st. 2 row 8 both apply at godine radnog iskustva = 20 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 7",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 15 do 20 godina | 27"
+          },
+          {
+            "jurisdiction": "canton:Hercegovačko-neretvanski",
+            "rank": "law",
+            "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+            "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+            "article": "čl. 101 st. 2 row 8",
+            "url": "https://mup.hnzk.ba/bs/legislative",
+            "quote": "od 20 do 25 godina | 29"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on hnk-zps-101: at godine radnog iskustva = 20 godina both čl. 101 st. 2 row 7 and čl. 101 st. 2 row 8 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means. 'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only. The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row). A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row. Not modelled: čl. 101 st. 2 row 1 (the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart); čl. 101 st. 1 (a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "k10-zg-20",
       "pair": [
         "čl. 20 st. 2",
