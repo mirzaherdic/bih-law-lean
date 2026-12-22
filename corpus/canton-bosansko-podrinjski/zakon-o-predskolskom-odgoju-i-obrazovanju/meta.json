@@ -1,0 +1,33 @@
+{
+  "title": "Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 15/09, 7/14",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf",
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-14.pdf"
+  ],
+  "fetched_at": "2026-12-22T10:43:53Z",
+  "consolidated": false,
+  "articles": 79,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Bosansko-podrinjski kanton Goražde adopted it and published it in 15/09 (Godina XII–Broj 15, 29.decembar/prosinac 2009.), item 1329; the later amending acts were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-predskolskom-odgoju-i-obrazovanju.json, each edit checked against the amending act's text in its issue (every inserted text found word for word, hyphens and spaces aside).",
+    "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton posts on bpkg.gov.ba ('Službene novine BPK Goražde', https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/, one PDF per issue, 2005–2026). The copies on the Ministry's and the Assembly's lists of laws were not used.",
+    "Language and script: 15/09 prints the law once, in Bosnian, and 7/14 the amending law once, in Croatian, both in Latin; the words 7/14 writes keep its forms ('osoba', 'stupanj', 'utemeljitelj', 'stavka', 'točke').",
+    "Applying 7/14 (Croatian, Latin; 'Zakon o izmjenama i dopunama Zakona o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde', item 316; Assembly, 31st session, 29. 4. 2014; in force on the eighth day after publication on 30. 4. 2014): čl. 1 (čl. 19, first indent: 'najmanje dvije' becomes 'minimalno jedne'), čl. 2 (čl. 33: new item g) in st. 1, printed after the full stop of item f); st. 2 replaced), čl. 3 (čl. 47: the first three paragraphs replaced), čl. 4 (čl. 49, first paragraph replaced), čl. 5 (čl. 57 replaced, title kept), čl. 6 (čl. 78 st. 3: '20 godina' becomes '15 godina'); čl. 7 (entry into force) not applied.",
+    "Paragraphs: most articles number none and cite them by position ('stava 1. ovog člana'); some print '1.', '2.' (čl. 33, 35, 38, 40, 43, 44, 53, 63, 66, 76–78), and čl. 55 and 74 mix both. Each paragraph is one entry; list items (letters, dashes, numbers under a line ending in ':') stay with the paragraph above (bpk_education.split_plain). The titles under 'Član N.' are printed without brackets; čl. 1, 22–26, 41, 42, 59, 66, 67, 72–74 and 79 have none.",
+    "The law is in force since the day after its publication on 29. 12. 2009 (čl. 79) and repealed the Zakon o predškolskom odgoju i obrazovanju 8/99.",
+    "Kept as printed: 'stava I ovog člana' (čl. 28); misprints such as 'odgovorajućem' (čl. 6), 'konvecijom' (čl. 10), 'Standardina', 'ustavnove' (čl. 19), 'psihofiziki' (čl. 35), 'nenaslino' (čl. 38), 'Ministartsvu' (čl. 45), 'trenutnku' (čl. 55), 'oragnizaciji' (čl. 56), 'directora' (čl. 58), 'zathjev' (čl. 60), 'elektirčne' (čl. 63).",
+    "Text as extracted (scripts/corpus/bpk_education.py): the issue's text layer; running headers, page numbers and the masthead dropped; the enacting clause above the title and the signature after the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (24).",
+    "Hyphens at line ends: the gazette divides words at line ends, so a hyphen there is kept only where it joins the two words of a compound (4: Bosansko-podrinjskog, odgojno-obrazovnog, odgojno-obrazovnom, socio-ekonomske) and dropped where it divides a word (542).",
+    "Amendment check (2026-12-22): the text of every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2005 to 15/26 (and the scanned yearly files 1997–2004) was searched, transliterated to Latin, for every law, amending law, correction, authentic interpretation or judgment on preschool education or adult education and for every citation of the canton's laws on them. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations show that neither holds an amending act. Found for this law: 7/14 (item 316), applied here. Later acts cite the law as '15/09, 7/14' from 2014 on, the last in 10/26. Not checked: issues after 15/26.",
+    "Edits applied: 7/14 čl. 1: replace čl. 19; 7/14 čl. 2: replace čl. 33; 7/14 čl. 2: replace_paragraph čl. 33; 7/14 čl. 3: replace_paragraph čl. 47; 7/14 čl. 3: replace_paragraph čl. 47; 7/14 čl. 3: replace_paragraph čl. 47; 7/14 čl. 4: replace_paragraph čl. 49; 7/14 čl. 5: replace_article čl. 57; 7/14 čl. 6: replace čl. 78."
+  ],
+  "published": {
+    "issue": "15/09",
+    "date": "2009-12-29",
+    "source": "the issue's masthead and date line ('Godina XII–Broj 15, 29.decembar/prosinac 2009.')"
+  },
+  "paragraphs_by_position": true
+}
