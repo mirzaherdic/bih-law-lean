@@ -144,7 +144,7 @@ functions of `zdk_education.py`); edit lists `scripts/corpus/amendments/canton-z
 |---|---|---|
 | Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona (Assembly, 17. 9. 2018) | Službene novine ZDK 13/18 (item 344), 6/19 (item 18), 22/19 (544), 21/20 (537), 10/21 (251), 8/23 (174) | **Ingested**, the five amending laws applied (18 edits) |
 | Zakon o policijskim službenicima Zeničko-dobojskog kantona – Prečišćeni tekst (Legislative Commission, 7. 7. 2014; of 8/06, 20/07, 9/09, 9/09, 14/13) | 4/14 (item 320), 2/18 (item 26), 1/25 (item 1), 16/25 (item 880) | **Ingested**, the three amending laws applied (26 edits); 14/13 (item 501) read for its deletion of čl. 91 |
-| Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona | 13/17, 4/22, 4/24, 16/25 (as the 2026 acts cite it, 17/26) | Not ingested: pay of police officers, filed as MH-750 |
+| Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona | 13/17, 4/22, 4/24, 16/25 (as the 2026 acts cite it, 17/26) | Not ingested here: pay of police officers, filed as MH-750, which ingested it (section below) |
 | Zakon o unutrašnjim poslovima ZDK – Prečišćeni tekst (15/04, 11/05, 9/09, 2/18) | various | Not ingested: repealed by 13/18 čl. 89 |
 | Zakon o nabavljanju, držanju i nošenju oružja i municije (amended 13/18), Zakon o javnom redu i miru (amended 10/21), Zakon o zaštiti od požara i vatrogastvu (amended 24/19) | various | Not ingested: weapons, public order and fire protection, outside 'internal affairs and police officials' (as for Unsko-sanski, Posavski and Tuzlanski) |
 | The Government's and the Ministry's bylaws under both laws (Uredba o plaćama, naknadama i drugim materijalnim pravima policijskih službenika and its amendments, rulebooks on testing candidates 2015, Etički kodeks 2017, rulebooks of 2026 in 18/26) | various | Not ingested (bylaws) |
@@ -231,3 +231,33 @@ Quirks:
 - **Items joined by the layout step (12/26).** Čl. 3 item 'ab)' is printed with no space after its label and item
   'ae)' begins page 1282: both had been joined to the item before and are split again (`breaks`).
 - Čl. 16 of the research law ends its list at item m) with a semicolon (as printed, read on the page).
+
+## ZDK: police salaries law (MH-750)
+
+Follow-up of MH-179. Recipe: `scripts/corpus/zdk_internal_affairs.py` (`--only zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona`);
+edit list `scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona.json` (14 edits).
+Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona (Assembly, 29. 11. 2017, Broj: 01-02-16347/17) | Službene novine ZDK 13/17 (item 449), 4/22 (item 90, Zakon o izmjenama), 4/24 (item 163, Zakon o izmjeni), 16/25 (item 881, Zakon o izmjeni) | **Ingested**, the three amending laws applied; 38 articles, 122 norms |
+| Uredba o plaćama, naknadama i drugim materijalnim pravima policijskih službenika ZDK | 3/08, 10/09, 13/09, 2/10, 7/10, 3/12, 12/12, 14/12, 5/14, 6/14, 1/15, 3/15, 5/15 | Not ingested: ended by the law's čl. 36 st. (1) tač. b) where the law regulates the matter differently |
+| The Government's decree under čl. 30 (10/18), the acts setting the base (1/18, 3/19, 24/19, 7/21, 1/22, 3/23, 21/23, 25/24, 24/25) and the collective agreements for police officers (4/18, 5/22, 9/25) | various | Not ingested (bylaws and agreements) |
+
+Files: the Bosnian edition of each whole issue, `https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=N`: 13/17
+fileId 7443, 4/22 7635, 4/24 7731, 16/25 7812.
+
+How the version was found: the chronological registers 2017–2025 searched for the pay of police officers and for authentic
+interpretations (2017: 13/17 page 1853; 2022: 4/22 page 255; 2024: 4/24 page 336; 2025: 16/25 page 2192; nothing else on this
+law), and the text of every issue of 2017–2026 (to 29/26, the last one on the site) for the law's title and its citations: 17/26
+cites it as '13/17, 4/22, 4/24 i 16/25'. The work programmes of 10/19 planned an amending law for 2019 that no issue holds. Not
+read: issues after 29/26.
+
+Quirks:
+
+- The layout step runs the rows of the table of čl. 9, the two unlabelled items of čl. 18 st. (1) and the items (b) to (e) of
+  čl. 21 (each ends in a comma) together; the recipe splits them again where the issue prints a new line (`breaks`).
+- 13/17 draws č, Č, ž, Ž, đ on wrong code points in some fonts, as the other issues before 2019; corrected. It prints one word
+  division, 'osiguravaj-ućom' (čl. 22 st. (3)), joined.
+- 4/22 replaces 'Ministarstvo' by 'Uprava policije' 'u odgovarajućem padežu': the case forms are marked `inflected` in the edit
+  list; čl. 14 st. (2) and čl. 15 keep the pronoun 'u kojem'.

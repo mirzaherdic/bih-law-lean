@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-750 · Ingested the Zeničko-dobojski kanton Zakon o plaćama i naknadama policijskih službenika (13/17 with 4/22, 4/24, 16/25 applied, 14 edits) from the issues on zdk.ba; 38 articles, 122 norms, every paragraph and item linked; registers 2017–2025 and issues to 29/26 show no other act on it; lint: no entries; candidate search filed as MH-843
 - 2026-12-21 · MH-744 · Ingested and extracted the Zeničko-dobojski kanton Zakon o predškolskom odgoju i obrazovanju (new law 12/26, which repealed 7/10 and 8/12), Zakon o obrazovanju odraslih (5/14 with 13/18, 37 edits) and Zakon o naučnoistraživačkoj djelatnosti (11/17 with 16/22, 2 edits); 913 norms (404, 261, 248), coverage nothing unread; LINT-00133; follow-up candidate search MH-841
 - 2026-12-21 · MH-741 · Službene novine TK 1/26–14/26 read from the Assembly's site (open again on 2026-12-21; 15/26+ not posted): no amending law, correction, consolidated text or judgment on the 16 TK acts beyond those applied (10/26's police amendment matches the issue); amendment-check notes of all 16 acts now to 14/26; tk_spatial.fetch falls back to the Assembly's files (hash-checked) as Wayback cuts 2/16
 - 2026-12-21 · MH-740 · Ingested the Tuzlanski kanton Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (official consolidated text 3/26, from the Assembly's site, which answers again; no amending law in 1/26–14/26): 29 articles, 87 norms, coverage 100%, no lint entries; filed MH-840 (its candidate search)
