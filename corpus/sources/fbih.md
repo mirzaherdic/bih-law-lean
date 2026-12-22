@@ -637,7 +637,7 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
 
-## FBiH civil service, employees and pay laws (MH-792, MH-864, MH-896)
+## FBiH civil service and pay laws (MH-792, MH-864, MH-896)
 
 ### FBiH civil service and employees laws (MH-792)
 
