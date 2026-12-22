@@ -11725,7 +11725,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **16** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **17** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11849,6 +11849,12 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00110 (certain, broken internal reference) čl. 58: “ставом (5) овог члана” → čl. 58 st. 5. canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji
+
+reference to a deleted provision: 1
+
+- LINT-00138 (probable, reference to a deleted provision) čl. 36: “člana 6. ovog Zakona” → čl. 6. canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00138`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
