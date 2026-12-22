@@ -1,0 +1,313 @@
+{
+ "issue": "MH-860",
+ "kind": "sweep",
+ "title": "Hercegovačko-neretvanski kanton: find candidates in education, part 2 (adult education, preschool, education inspection and recognition laws)",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "a544e1e08600687adb8d3416031c6e113551e727751789ec3c8c502cfa686661",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+   "fingerprint": "74a1b4dd656909196e7f0fac013b15f87eb736f77324bcd5d2588e91e94cd25b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+   "fingerprint": "e6f740572253f9aab4b4d93882e7be88dce502c4904879c2a1df3620d1c3d9b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava",
+   "fingerprint": "a64f602c0ae3d07887b25dadf2983c7f98096af609c9b3261b2c1a635e06e367",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o predškolskom odgoju čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "findings": [
+     "BIH-1140",
+     "BIH-1141",
+     "BIH-1142",
+     "BIH-1143",
+     "BIH-1144",
+     "BIH-1145",
+     "BIH-1146",
+     "BIH-1147",
+     "BIH-1148"
+    ],
+    "note": "Read whole within the act and against the state framework preschool law (read whole), the FBiH Constitution čl. I.6 and the labour and appointments laws where they meet. No new preschool law was found on 22. 12. 2026 (leads file, section 1)."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o prosvjetnoj inspekciji čl. 1–39 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "findings": [
+     "BIH-1149"
+    ],
+    "note": "Read whole within the act; against the FBiH laws on inspections, organisation of administration and administrative procedure in the articles that meet. Fines not compared with the FBiH Zakon o prekršajima (not in corpus)."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "findings": [
+     "BIH-1150"
+    ],
+    "note": "Read whole within the act; against the canton's higher education law, the state framework higher education law and the Zakon o upravnom postupku in the articles that meet. The state recognition law and the Lisbon Convention are not in the corpus and were not compared."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–61 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "findings": [
+     "BIH-1151",
+     "BIH-1152"
+    ],
+    "note": "Read whole within the act; against the canton's school and higher education laws, the state framework laws and the FBiH crafts, labour, appointments and administrative procedure laws where they meet."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "adult education law čl. 11 st. 3, 16 st. 1 c, 17, 35 st. 2 a, 38 st. 1; preschool law čl. 83 (the triage leads), and the other lists of the four acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "The triage leads and other lists read: contents of contracts and competitions, organisers, staff groups. No list maps categories of cases to outcomes that a second norm of the same act maps otherwise, so no schedule was written; this is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "provisions": [
+     "preschool law čl. 44 st. 2 against framework law čl. 36 st. 2 (size of the board)",
+     "recognition law čl. 15 against Zakon o upravnom postupku čl. 216 (days)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Pairs of a cantonal act with a state or federal act; a schedule takes one act of one legal order. Read by hand (BIH-1144, BIH-1150)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "provisions": [
+     "the other provisions with amounts, counts, periods and ages of the four acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Triage finds three groups, all in the adult education law (čl. 4 and 19, period; čl. 26, percent), none eligible: nothing in the act to compare on the axis. The fines are ranges of an outcome."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–61 (all)",
+     "Zakon o predškolskom odgoju čl. 1–92 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–39 (all)",
+     "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Triage gives no lead; every article read for conditions that cannot hold together. The cumulative conditions of inspection law čl. 20 can be met."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–61 (all)",
+     "Zakon o predškolskom odgoju čl. 1–92 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–39 (all)",
+     "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Duties read with their time limits and preconditions; each can be met by its addressee. The two bodies that adopt a kindergarten's annual plan are a clash of two norms (BIH-1146, semantic)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–61 (all)",
+     "Zakon o predškolskom odgoju čl. 1–92 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–39 (all)",
+     "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona corpus/canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju corpus/canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji corpus/canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "note": "27 definitions (adult education law 26, preschool law 1). One circle, 'osposobljavanje' (čl. 4 tač. q): harmless. One same-scope pair, 'obrazovanje odraslih' (čl. 3 st. 2, čl. 4 tač. d): compatible. 'Ministarstvo' is introduced twice (čl. 4 tač. g, s) for the same body."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–61 (all)",
+     "Zakon o predškolskom odgoju čl. 1–92 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–39 (all)",
+     "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Read for cases a rule opens and leaves without an outcome. The inspectors' conditions deleted by 9/22 (inspection law čl. 6–8) are set by the FBiH Zakon o organizaciji organa uprave čl. 118. Fines only for institutions (adult education law čl. 57) and the preschool law's silence on a compulsory year are silences without an express domain."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Zakon o obrazovanju odraslih čl. 1–61 (all)",
+     "Zakon o predškolskom odgoju čl. 1–92 (all)",
+     "Zakon o prosvjetnoj inspekciji čl. 1–39 (all)",
+     "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Transitional and final provisions and the amending law 9/22 read. Preschool law čl. 81–84 concern staff in post in 2000. The later higher education law 4/12 governs where it meets recognition law čl. 6 st. 2. The compared state and federal laws apply today."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona",
+     "canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "preschool law čl. 44 st. 2–5, and the other composition rules of the four acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-860-hnk-education.md"
+    ],
+    "note": "Triage gives no lead. The composition rule was read by hand and no Shares module was written, so the tool did not search it. The board of five to nine can be filled; its clash with the framework parity is BIH-1144 (semantic)."
+   }
+  ]
+ }
+}

@@ -12,15 +12,15 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 118 | 90 | 0 | 0 | 0 | 160 | 239 |
-| finite_case | 4 | 28 | 158 | 126 | 1 | 6 | 66 | 10 | 316 |
-| threshold_grid | 4 | 28 | 177 | 78 | 28 | 40 | 41 | 3 | 287 |
-| dead_rule | 5 | 28 | 24 | 257 | 0 | 0 | 0 | 85 | 314 |
-| impossible_duty | 5 | 28 | 24 | 260 | 0 | 0 | 0 | 82 | 317 |
-| definition_defect | 3 | 0 | 47 | 22 | 0 | 0 | 1 | 326 | 72 |
-| gap | 5 | 28 | 24 | 265 | 0 | 0 | 0 | 77 | 322 |
-| temporal_scope | 4 | 28 | 24 | 278 | 0 | 0 | 0 | 65 | 334 |
-| joint_compliance | 4 | 28 | 170 | 127 | 0 | 18 | 52 | 0 | 329 |
+| semantic | 3 | 28 | 114 | 90 | 0 | 0 | 0 | 164 | 235 |
+| finite_case | 4 | 28 | 154 | 126 | 1 | 6 | 70 | 10 | 312 |
+| threshold_grid | 4 | 28 | 173 | 78 | 28 | 42 | 43 | 3 | 283 |
+| dead_rule | 5 | 28 | 20 | 257 | 0 | 0 | 0 | 89 | 310 |
+| impossible_duty | 5 | 28 | 20 | 260 | 0 | 0 | 0 | 86 | 313 |
+| definition_defect | 3 | 0 | 43 | 22 | 0 | 0 | 1 | 330 | 68 |
+| gap | 5 | 28 | 20 | 265 | 0 | 0 | 0 | 81 | 318 |
+| temporal_scope | 4 | 28 | 20 | 278 | 0 | 0 | 0 | 69 | 330 |
+| joint_compliance | 4 | 28 | 166 | 127 | 0 | 22 | 52 | 0 | 325 |
 | amendment_regression | 2 | 0 | 108 | 0 | 0 | 105 | 158 | 26 | 110 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,12 +31,12 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 226 | 277 | 6 | 36 | 75 | 280 | 513 |
+| education | 10 | 0 | 208 | 277 | 6 | 39 | 78 | 292 | 495 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 77 | 155 | 1 | 19 | 55 | 148 | 257 |
 | internal-affairs | 0 | 0 | 16 | 124 | 15 | 12 | 53 | 30 | 140 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 10 | 24 | 151 | 130 | 1 | 19 | 46 | 109 | 315 |
+| other | 10 | 24 | 133 | 130 | 1 | 22 | 49 | 121 | 297 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -50,7 +50,7 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-10 | 0 | 0 | 52 | 36 | 4 | 7 | 19 | 32 | 88 |
 | canton-bosansko-podrinjski | 0 | 0 | 13 | 36 | 2 | 5 | 11 | 23 | 49 |
-| canton-hercegovacko-neretvanski | 0 | 0 | 42 | 25 | 2 | 6 | 12 | 23 | 67 |
+| canton-hercegovacko-neretvanski | 0 | 0 | 6 | 25 | 2 | 12 | 18 | 47 | 31 |
 | canton-posavski | 0 | 0 | 9 | 11 | 2 | 3 | 34 | 91 | 20 |
 | canton-sarajevo | 0 | 0 | 24 | 18 | 4 | 5 | 7 | 22 | 42 |
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
@@ -104,9 +104,13 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 | `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-gradnji` | partial | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
+| `canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | searched | limited | searched | searched | searched | searched | partial | partial | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona` | searched | not_applicable | limited | searched | searched | partial | partial | partial | unsupported | pending |
+| `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju` | searched | partial | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
+| `canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | unsupported |
 | `canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
@@ -520,6 +524,7 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 - `documentation/screening/mh-857.json (MH-857)`
 - `documentation/screening/mh-858.json (MH-858)`
 - `documentation/screening/mh-859.json (MH-859)`
+- `documentation/screening/mh-860.json (MH-860)`
 - `documentation/screening/mh-863.json (MH-863)`
 
-Findings named by `searched` entries (new or related): 662.
+Findings named by `searched` entries (new or related): 675.
