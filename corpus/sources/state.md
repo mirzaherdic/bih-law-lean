@@ -291,7 +291,10 @@ conclusive). These searches find no act amending 43/09; Constitutional Court dec
   34/16, 8/17, 69/18 and 74/23;
 - the members' fee under čl. 10 st. 5: 94/10 (the High Representative), 95/11, 34/16, 63/21 and 28/26.
 
-None of these acts is read or ingested. Whether an FBiH framework law on research binds the cantons: none exists (`corpus/sources/fbih.md`, the section of the same title).
+None of these acts is ingested. MH-835 (2026-12-22) found free act pages for the four instructions on sluzbenilist.ba and read
+them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classification) and `/page/akt/jibHK9Cf85c=`
+(scientific titles; the tables of čl. 7 and 9 are missing from the page's text), 17/15 `/page/akt/LGyWRo3X1tw=`,
+10/18 `/page/akt/PaDxdHATDBI=`. The other acts are not read. Whether an FBiH framework law on research binds the cantons: none exists (`corpus/sources/fbih.md`, the section of the same title).
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
