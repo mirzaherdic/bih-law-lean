@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-852 · Srednjobosanski kanton primary school law candidate search: 8 candidates BIH-1060 to BIH-1067 (start age 1 June against 1 April, moves between schools, status lost at 15, director in war, special-school enrolment, average 2,50, the day in čl. 4a), schedule sbk-os-46, record mh-852
 - 2026-12-22 · MH-843 · Searched the Zeničko-dobojski kanton police pay law (13/17, 4/22, 4/24, 16/25) within itself, against the police officials law, the interior law and FBiH labour and health insurance law; 4 candidates (BIH-1010–1013); note on BIH-0711 (its article ended in 2017); certify MH-908, FBiH pay laws MH-909
 - 2026-12-22 · MH-840 · Tuzlanski kanton legalisation law (Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina) searched within itself, against the canton's spatial planning law, the FBiH ZUP and the FBiH spatial planning law's čl. 100; 4 candidates (BIH-0944 to BIH-0947), record mh-840
 - 2026-12-22 · MH-832 · Searched the Kanton 10 police pay law (8/22, 1/24) and civil servants law (1/14 … 10/22) within themselves, against the police officials and interior laws and FBiH law: 5 candidates, BIH-0960–0964 (one gap). Closes MH-234's deferrals on the two acts; schedule k10-zpnps-27 (nothing found); run.py reads 'dulje od'. The cantonal Zakon o radu exists (10/22, item 380; it ended 13/98, 7/05). Filed MH-898 (its ingest), MH-899 (state law on classified information), MH-900 (part 3), MH-901 (certify).
