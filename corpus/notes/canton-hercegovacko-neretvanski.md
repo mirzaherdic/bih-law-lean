@@ -122,6 +122,30 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju`
   planning institute, named differently in čl. 7 st. 3 and čl. 38 st. 2. 'Zakon o građenju Županije' (čl. 50 st. 2) was 5/04, since replaced by the
   Zakon o gradnji 4/13.
 
+Extracted in MH-787 (519 norms; the conventions of the Zakon o gradnji above and of the SBK and ZDK laws, MH-199 and MH-181):
+
+- One norm per indent or numbered item, on the paragraph ("(item 3) …" for the numbered lists of čl. 78 and 86–88); a closing line
+  without a dash is a norm of its own. Čl. 8 st. 2 has `tač. a` to `d`; the plans listed inside b) and d) are in the action of their item.
+  The first two paragraphs of čl. 50 (units `čl. 50 ¶1`, `¶2`) are cited `čl. 50`, the third `čl. 50 st. 3`, with the condition "as
+  inserted by 16/25 (in force 13. 11. 2025)". No review record was needed.
+- Addressees: those of the Zakon o gradnji, and `representative body of the local self-government unit (predstavničko tijelo …)`,
+  `competent service of the local self-government unit (služba uprave …)`, `Ministry or competent service of the local self-government
+  unit`, `body competent to adopt the document (Assembly or representative body …)`, `body competent to issue the urban planning consent
+  (…)`, `holder of preparation (nositelj pripreme)`, `maker of the plan (nositelj izrade)`, `Institute (Zavod …)`, `Federal Ministry
+  (Federalno ministarstvo prostornog uređenja i okoliša)`, `urban-planning inspector (urbanistički inspektor)` for both inspectors, and
+  the cantonal and the local one where the text names one.
+- Penal provisions: čl. 85 (criminal offences) `prison_months_min` 3, `prison_months_max` 36; čl. 86–88 one `prohibition` per item with
+  the fine range. Other keys: `power_max_mw`, `area_max_ha`, `vehicles_max`, `duration_max_months`, `duration_max_years`,
+  `duration_years`, `extension_years`, `period_years`, `term_years`, `deadline_annual`, `experience_min_years`,
+  `in_force_day_after_publication`. Deadlines from the law's entry into force: 16. 6. 2004.
+- Leads for MH-789, not findings: čl. 16 st. 2 cites čl. 15 for the areas čl. 14 st. 2 lists; čl. 6 st. 2 and čl. 47 st. 2 list the
+  construction allowed outside urban areas differently (communal structures only in čl. 47); čl. 38 st. 1, 2 and 4 name registered legal
+  persons, the institutes, and again registered persons 'iznimno'; čl. 76 indent 3 speaks of a consent of the unit's service given with the
+  Ministry's prior consent, which čl. 53 does not provide for (it has the reverse: the Ministry's consent after the unit's opinion); čl. 81
+  st. 5 sends the appeal against the cantonal inspector's decision to the minister of the same Ministry; čl. 87 item 7 names the
+  certificate of the body that adopts the parcellation plan, čl. 69 that of the body competent for carrying out parcellation; čl. 88
+  item 1 fines the service's responsible person for the act of the 'nadležno tijelo'.
+
 ## Police officials law (MH-784)
 
 The HNK Zakon o policijskim službenicima (`canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona`;
