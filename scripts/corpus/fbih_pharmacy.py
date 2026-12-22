@@ -71,7 +71,7 @@ NOTES = [
     "in Latin letters ('sprovođenje', 'opština', 'Savjet ministara').",
     "Amendments: none found. The act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette "
     "fbih --match APOTEKAR --match LJEKARNI, read 2026-12-22, MH-802) show the law and, under its name, only the federal "
-    "rulebook on space, equipment and staff of pharmacies 44/12 with 23/13, 27/14 and 36/19 (not ingested). Issues whose "
+    "rulebook on space, equipment and staff of pharmacies 44/12 with 23/13, 27/14 and 36/19 (ingested in MH-873). Issues whose "
     "page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, "
     "005. Judgments of the Constitutional Court of FBiH do not show in these lists under a law's title and were not searched.",
     "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); each entry of 'paragraphs' is one "
