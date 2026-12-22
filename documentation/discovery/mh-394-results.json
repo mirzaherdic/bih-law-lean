@@ -5589,6 +5589,239 @@
       "known": []
     },
     {
+      "id": "hnk-zpu-20",
+      "title": "HNK Zakon o prostornom uređenju čl. 20 st. 2–4: which body adopts an urban plan, by the kind of area (the urban area with the canton's seat, or a settlement of čl. 9) and by whether the spatial plan of a special-features area of the Županija sets the obligation to adopt it",
+      "module": "BihLaw.Discovery.HnkZpu20",
+      "rules": 3,
+      "features": [
+        {
+          "field": "podrucje",
+          "kind": "enum",
+          "values": [
+            "sjediste",
+            "naselje"
+          ],
+          "article": "čl. 9"
+        },
+        {
+          "field": "posebna",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 4"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 21 st. 4",
+          "status": "unsupported",
+          "why": "a regulation plan, another document than the urban plan of the situation type; its exception for the special-features area is written in its own sentence, so nothing collides (read by hand; čl. 22 st. 5 likewise for the urban project)"
+        },
+        {
+          "article": "čl. 20 st. 5",
+          "status": "unsupported",
+          "why": "the budget that pays, which follows the paragraph that applies; another outcome than the adopting body"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 20 st. 3",
+                "čl. 20 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "podrucje": "naselje",
+                  "posebna": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "podrucje": "naselje",
+                  "posebna": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "podrucje": "sjediste",
+                  "posebna": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "hnk-zpu-53",
+      "title": "HNK Zakon o prostornom uređenju čl. 53 st. 1–2: which body issues the urban planning consent, by whether the building or intervention is of significance for the Županija, runs over two or more local self-government units, or may considerably affect the environment",
+      "module": "BihLaw.Discovery.HnkZpu53",
+      "rules": 2,
+      "features": [
+        {
+          "field": "znacaj",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 53 st. 2"
+        },
+        {
+          "field": "vise",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 53 st. 2"
+        },
+        {
+          "field": "okolis",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 53 st. 2"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [
+        {
+          "rule": "čl. 53 st. 1",
+          "exception": "čl. 53 st. 2",
+          "when": {
+            "znacaj": true
+          },
+          "reading": "st. 2 says expressly that it is an exception from st. 1 ('Iznimno od stavka 1.'), so st. 1 does not govern the cases st. 2 lists"
+        },
+        {
+          "rule": "čl. 53 st. 1",
+          "exception": "čl. 53 st. 2",
+          "when": {
+            "vise": true
+          },
+          "reading": "st. 2 says expressly that it is an exception from st. 1 ('Iznimno od stavka 1.'), so st. 1 does not govern the cases st. 2 lists"
+        },
+        {
+          "rule": "čl. 53 st. 1",
+          "exception": "čl. 53 st. 2",
+          "when": {
+            "okolis": true
+          },
+          "reading": "st. 2 says expressly that it is an exception from st. 1 ('Iznimno od stavka 1.'), so st. 1 does not govern the cases st. 2 lists"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 76",
+          "status": "unsupported",
+          "why": "the inspector's competence, another outcome; it names a consent of the unit's service with the Ministry's prior consent, which čl. 53 does not provide for (leads file)"
+        },
+        {
+          "article": "čl. 51 st. 5",
+          "status": "unsupported",
+          "why": "whether a consent is needed at all, compared with the Zakon o gradnji (another act) by reading"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 53 st. 1",
+                "čl. 53 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "znacaj": false,
+                  "vise": false,
+                  "okolis": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 53 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "znacaj": false,
+                  "vise": false,
+                  "okolis": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 53 st. 1",
+            "čl. 53 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "znacaj": false,
+              "vise": false,
+              "okolis": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "k10-os-50",
       "title": "Kanton 10 Zakon o osnovnom školstvu čl. 50 st. 1 and čl. 51 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of subjects graded 'nedovoljan (1)' at the end of the teaching year",
       "module": "BihLaw.Discovery.K10Os50",
