@@ -188521,11 +188521,7 @@
       }
     }
   },
-<<<<<<< HEAD
-  "k10-zpnps-27": {
-=======
   "ks-zds-50": {
->>>>>>> origin/main
     "text": {
       "overlaps": [
         {
@@ -188533,76 +188529,102 @@
         }
       ],
       "reach": {
-<<<<<<< HEAD
-        "c27_3_k1": [
-=======
         "c50_1": [
->>>>>>> origin/main
           {
             "result": "found",
             "points": [
               [
-<<<<<<< HEAD
-                13
-=======
                 0
->>>>>>> origin/main
               ]
             ]
           }
         ],
-<<<<<<< HEAD
-        "c27_3_k2": [
-=======
         "c50_4": [
->>>>>>> origin/main
           {
             "result": "found",
             "points": [
               [
-<<<<<<< HEAD
-                8
-=======
                 31
->>>>>>> origin/main
               ]
             ]
           }
         ]
       },
       "incl": {
-<<<<<<< HEAD
-        "c27_3_k1 c27_3_k2": [
-=======
         "c50_1 c50_4": [
->>>>>>> origin/main
           {
             "result": "found",
             "points": [
               [
-<<<<<<< HEAD
-                13
-=======
                 0
->>>>>>> origin/main
               ]
             ]
           }
         ],
-<<<<<<< HEAD
-        "c27_3_k2 c27_3_k1": [
-=======
         "c50_4 c50_1": [
->>>>>>> origin/main
           {
             "result": "found",
             "points": [
               [
-<<<<<<< HEAD
-                8
-=======
                 31
->>>>>>> origin/main
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
+  "k10-zpnps-27": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c27_3_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c27_3_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c27_3_k1 c27_3_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c27_3_k2 c27_3_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
               ]
             ]
           }
