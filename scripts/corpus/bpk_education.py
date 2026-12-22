@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Ingests the education laws of Bosansko-podrinjski kanton Goražde (roadmap phase 5; MH-184) from Službene novine
+"""Ingests the education laws of Bosansko-podrinjski kanton Goražde (roadmap phase 5; MH-184, MH-759) from Službene novine
 Bosansko-podrinjskog kantona Goražde.
 
   python3 scripts/corpus/bpk_education.py [--offline] [--only SLUG]
 
-The canton's laws on primary, secondary and higher education, each in its current version:
+The canton's laws on primary, secondary, higher, preschool and adult education, each in its current version:
 
   * Zakon o osnovnom odgoju i obrazovanju, 5/16 (item 270, Serbian edition), with the amending laws 9/20 (item 562),
     8/23 (item 587) and 6/25 (item 494) applied by amend.py;
   * Zakon o srednjem obrazovanju i odgoju, 10/11 (item 431), with the amending laws 5/16 (item 272, Serbian edition),
     9/20 (item 564), 4/24 (item 424) and 6/25 (item 496) applied by amend.py;
-  * Zakon o visokom obrazovanju, 3/26 (item 167), as published (no amending act).
+  * Zakon o visokom obrazovanju, 3/26 (item 167), as published (no amending act);
+  * Zakon o predškolskom odgoju i obrazovanju, 15/09 (item 1329, Bosnian), with the amending law 7/14 (item 316,
+    Croatian) applied by amend.py (MH-759);
+  * Zakon o obrazovanju odraslih, 5/15 (item 264, Serbian), with the amending laws 12/19 (item 502, Serbian) and 7/26
+    (item 628, Bosnian) applied by amend.py (MH-759).
 
 Službene novine Bosansko-podrinjskog kantona Goražde prints each act in one or more of the canton's official languages:
 10/11, 9/20, 8/23, 4/24 and 3/26 print these laws in Serbian only, in Cyrillic; 5/16 prints the primary law and the
@@ -63,6 +67,21 @@ LISTING = "https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/
 # Each issue: its file on bpkg.gov.ba (the listing links it as '…/ocms/../media/images/…'), its date and masthead
 # (the first page: 'Година XIX– Брoj 5' and the date line printed on every page), and the SHA-256 of the file read.
 ISSUES = {
+    "15/09": ("https://www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf", "2009-12-29",
+              "Godina XII–Broj 15, 29.decembar/prosinac 2009.",
+              "04bdf40404d99a7918944ab37b4817e79f71eba008ff6c008af0d3fc0ef1aa15"),
+    "7/14": ("https://www.bpkg.gov.ba/media/images/2011/07/novine-07-14.pdf", "2014-04-30",
+             "Godina XVII–Broj 7, 30.april/travanj 2014.",
+             "957d0acd88a0466a19ca54db1dc717085542991f4bef3f52c18b3311bdb22a23"),
+    "5/15": ("https://www.bpkg.gov.ba/media/images/2011/07/novine-5-151.pdf", "2015-05-13",
+             "Година XVIII– Брoj 05, 13. мај /свибањ 2015.",
+             "cc6c7504809b58c0f6a2e05d01af0caa8871eb24f21479cb088696dc33acf7b1"),
+    "12/19": ("https://www.bpkg.gov.ba/media/images/2011/07/novine-12-19.pdf", "2019-09-17",
+              "Година XXII– Брoj 12, 17. септембар/рујан 2019.",
+              "1117b63146d4d274d3bd2e550c75a1ee4c498c6af363eef66e9f34ad03bc9765"),
+    "7/26": ("https://bpkg.gov.ba/media/images/2026/06/novine-7-26.pdf", "2026-06-04",
+             "Godina XXIX–Broj 7, 4. jun/lipanj 2026.",
+             "a66666cc5a2e6128edd65b8466a8ade07c1cab8cf5e51f09322514e17f6e48a6"),
     "10/11": ("https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf", "2011-07-04",
               "Година XIV – Брoj 10, 04.јул/српањ 2011",
               "f3472ca793a0ca8829982fa5ccba5bcb42f1cbe854cafc252a99040eb7a440a3"),
@@ -93,7 +112,7 @@ SIGNATURE = re.compile(r"^(Број|Broj)\s*:")
 # ('Аконтација за II квартал …'), the page line 'Број 5 – страна 821' and the date line '28. април/травањ 2016.'
 MASTHEAD = re.compile(r"^(Година|Godina) [XVIL]+\s*[–-]\s*(Бр[оo]ј|Broj) \d+$|^Г О Р А Ж Д Е$|^G O R A Ž D E$"
                       r"|^(Бр[оo]ј|Broj) \d+\s*[–-]\s*(страна|strana) \d+$"
-                      r"|^\d{1,2}\.\s?\S+/\S+\s\d{4}\.?$|^(Аконтација|Akontacija) за ")
+                      r"|^\d{1,2}\.\s?\S+ ?/\S+\s\d{4}\.?$|^(Аконтација за|Akontacija z[aа]) ")
 
 CYRILLIC = re.compile(r"[Ѐ-ӿ]")
 # (lower-case m as м too: 9/20 prints 'mинистaр', čl. 3 of its primary amendment)
@@ -239,7 +258,10 @@ def act_articles(issue: str, raw: bytes, act: dict, base: bool = True) -> tuple[
         body.remove(line)
     masthead = [line for line in body if MASTHEAD.match(line)]
     body = [line for line in body if not MASTHEAD.match(line)]
-    body, dropped, joined = usk.rejoin(body, hyphens)
+    if act.get("unnumbered"):
+        body, dropped, joined = rejoin_plain(body, hyphens)
+    else:
+        body, dropped, joined = usk.rejoin(body, hyphens)
     for a_end, b_start in act.get("rejoin", ()):
         k = next((k for k in range(len(body) - 1) if body[k].endswith(a_end) and body[k + 1].startswith(b_start)), None)
         if k is None:
@@ -270,7 +292,10 @@ def act_articles(issue: str, raw: bytes, act: dict, base: bool = True) -> tuple[
         if sum(line.count(wrong) for line in body) != 1:
             raise SystemExit(f"{act['title']}: {wrong!r} not found once")
         body = [line.replace(wrong, right) for line in body]
-    articles = usk.unmask(split_articles(usk.mask(body[1:])))
+    if act.get("unnumbered"):
+        articles = split_plain(body[1:], act.get("untitled", ()))
+    else:
+        articles = usk.unmask(split_articles(usk.mask(body[1:])))
     first_part = first_division(body, articles)
     split_paragraphs = numbered_lines(articles)
     suffixed = tk.latin_ids(articles)
@@ -280,6 +305,64 @@ def act_articles(issue: str, raw: bytes, act: dict, base: bool = True) -> tuple[
     return articles, {"dropped": dropped + masthead + drop, "joined": joined, "kept": kept, "divided": divided,
                       "suffixed": suffixed, "looked": looked, "first_part": first_part, "respaced": respaced,
                       "split_paragraphs": split_paragraphs}
+
+
+PLAIN_LABEL = re.compile(r"^([a-zčćđšž][).]\s|\d{1,2}\.\s|[-–]\s?\S)")
+PLAIN_DIVISION = re.compile(r"^DIO [IVX]+\s?[-–]\s?\S")
+
+
+def rejoin_plain(lines: list[str], hyphens: list[tuple[str, str]]) -> tuple[list[str], list[str], list[str]]:
+    """usk.rejoin for the law 15/09, whose articles print their titles with no brackets and their paragraphs with no
+    number: only a line that starts in lower case and is no list label, or a line after a hyphen, continues the line
+    before (usk.broken would join a title to the paragraph under it). split_plain checks the other breaks."""
+    merged: list[str] = []
+    joined: list[str] = []
+    for line in lines:
+        if merged and not PLAIN_LABEL.match(line) and (line[:1].islower() or merged[-1].endswith("-")):
+            joined.append(f"{merged[-1][-25:]!r} / {line[:25]!r}")
+            merged[-1] = usk.join(merged[-1], line, hyphens)
+        else:
+            merged.append(line)
+    return merged, [], joined
+
+
+def split_plain(lines: list[str], untitled: tuple[str, ...]) -> list[dict]:
+    """The articles of an act that numbers its paragraphs only in some articles and as '1.', '2.' (15/09). The line under
+    'Član N.' is the article's title unless it ends a sentence or opens a list (the act names the articles in `untitled`,
+    checked). Each line is a paragraph of its own, except list items (letters, dashes, and numbers 'N.' in a list
+    opened by a line ending in ':'), which stay with the paragraph above them; a number 'N.' that opens the article or
+    follows a finished paragraph numbers a paragraph. Every line of the text is kept."""
+    articles: list[dict] = []
+    part, found_untitled, numbered = "", [], False
+    start = next(i for i, line in enumerate(lines) if PLAIN_DIVISION.match(line))
+    for line in lines[start:]:
+        heading = re.match(r"^Član (\d+)\.$", line)
+        if PLAIN_DIVISION.match(line):
+            part = line
+            continue
+        if heading:
+            articles.append({"article": f"čl. {heading[1]}", "part": part, "paragraphs": []})
+            numbered = False
+            continue
+        a = articles[-1]
+        paragraphs = a["paragraphs"]
+        if not paragraphs and "heading" not in a and f"čl. {a['article'][4:]}" not in found_untitled:
+            if re.search(r"[.:;]$", line) or re.match(r"^1\. ", line):
+                found_untitled.append(a["article"])
+            else:
+                a["heading"] = line
+                continue
+        number = re.match(r"^(\d{1,2})\.\s", line)
+        if number and (number[1] == "1" and not (paragraphs and paragraphs[-1].endswith(":")) and not (
+                paragraphs and re.search(r"\n[a-z]\) [^\n]*:$", paragraphs[-1]))):
+            numbered = True
+        if paragraphs and PLAIN_LABEL.match(line) and not (number and numbered):
+            paragraphs[-1] += "\n" + line
+        else:
+            paragraphs.append(line)
+    if tuple(found_untitled) != tuple(untitled):
+        raise SystemExit(f"articles with no title: {found_untitled}, expected {untitled}")
+    return articles
 
 
 def numbered_lines(articles: list[dict]) -> list[str]:
@@ -404,14 +487,15 @@ def build(slug: str, offline: bool) -> int:
                 f"scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit checked against the amending act's "
                 "text in its issue (every inserted text found word for word, hyphens and spaces aside)."
                 if act["amendments"] else "; no amending act was found (see the amendment check).")),
-            SOURCE_NOTE,
-            EDITIONS_NOTE,
+            act.get("source_note", SOURCE_NOTE),
+            act.get("editions_note", EDITIONS_NOTE),
         ] + act["notes"] + [
             "Text as extracted (scripts/corpus/bpk_education.py): the issue's text layer; running headers, page numbers "
             "and the masthead dropped; the enacting clause above the title and the signature after the last article "
             "are left out.",
+        ] + ([
             f"Latin look-alike letters read as Cyrillic inside Cyrillic words and as the words 'а', 'о', 'је' and list "
-            f"labels ({report['looked']} letters in the issue; bpk_education.look_alikes).",
+            f"labels ({report['looked']} letters in the issue; bpk_education.look_alikes)."] if report["looked"] else []) + [
             f"Lines rejoined where the layout step broke a paragraph at a column or page end ({len(report['joined'])})."
             + (" Words the gazette breaks at a line end without a hyphen, or whose letters the text layer spaces apart, "
                "read as one word: " + ", ".join(f"'{w}'" for w in report["respaced"]) + "." if report["respaced"] else ""),
@@ -423,6 +507,8 @@ def build(slug: str, offline: bool) -> int:
         "published": {"issue": act["issue"], "date": ISSUES[act["issue"]][1],
                       "source": f"the issue's masthead and date line ('{ISSUES[act['issue']][2]}')"},
     }
+    if act.get("unnumbered"):
+        meta["paragraphs_by_position"] = True
     if act.get("repealed"):
         meta["repealed"] = act["repealed"]
     folder.mkdir(parents=True, exist_ok=True)
@@ -445,6 +531,10 @@ SOURCE_NOTE = (
     "Ministry for Education, Youth, Science, Culture and Sport (mo.bpkg.gov.ba, 'Zakoni i propisi') posts Word-made "
     "copies in Latin (the secondary law 10/11 'Osnovni tekst', the primary law 5/16, a draft of 4/24), not gazette "
     "pages; they were not used.")
+SOURCE_NOTE_759 = (
+    "Source: the whole issues of Službene novine Bosansko-podrinjskog kantona Goražde that the Government of the canton "
+    "posts on bpkg.gov.ba ('Službene novine BPK Goražde', " + LISTING + ", one PDF per issue, 2005–2026). The copies on "
+    "the Ministry's and the Assembly's lists of laws were not used.")
 EDITIONS_NOTE = (
     "Language and script: the gazette prints each act in one or more of the canton's official languages, marked in "
     "its table of contents ('(српски језик)', '(босански језик)'). The Serbian edition, in Cyrillic, is read: it is the "
@@ -495,6 +585,45 @@ ACTS.update({
             "Applying 6/25 (Croatian edition, Latin; 'Zakon o dopuni Zakona o srednjem obrazovanju i odgoju', item 496; in force on the eighth day after publication on 4. 6. 2025, applied from the school year 2025/2026): čl. 1 (new čl. 41a '(Kurikulum)', in Croatian and Latin script as printed); čl. 2 not applied. 3/26 and the bylaws of 2026 cite the law as '10/11, 05/16, 09/20, 04/24, 06/25'.",
             "Kept as printed: čl. 26 st. (1) prints its lead-in as an item 'а) Школа престаје са радом:' and its items б)–ж); čl. 57 st. (1) prints 'з) школа посебне намјене (пол-' and goes on 'и) ицијска и друга школа), …' (the label и) inside the word 'полицијска'); čl. 62 numbers its two sentences '1)' and '2 )'; čl. 6 numbers st. '(12 )' with a space (not reached as st. 12); čl. 136 item в) 'члан IX.' / '(1). Устава …' at a line end (rejoined); čl. 145 numbers its last paragraph '(5)' again; čl. 181 numbers (1), (2), (3), (5); čl. 128 st. (2) has a Latin 'j)' among Cyrillic labels; čl. 18 st. (3) and čl. 38 letter in the Latin order (ц)) inside a law otherwise lettered in the Cyrillic order."],
         "check": "Amendment check (2026-12-20): every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2009 to 15/26 (257 issues) was read as text (pdf_text.py; eight issues whose layout step failed in raw mode) and searched, in Latin and Cyrillic, for every law, correction, authentic interpretation or judgment whose title names primary, secondary or higher education. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations below show that neither holds an amending act of these laws. Found for this law: 5/16 (item 272), 9/20 (item 564), 4/24 (item 424) and 6/25 (item 496), applied here. Each cites the ones before ('10/11' in 5/16, '10/11 и 5/16' in 9/20, '10/11, 5/16 и 9/20' in 4/24, '10/11, 5/16, 9/20 i 4/24' in 6/25), and 3/26 cites the law as '10/11, 05/16, 09/20, 04/24, 06/25'. The law 10/11 repealed the Zakon o srednjoj školi 5/04 (čl. 182). The Government's work programmes of 2024–2026 plan a new secondary law and amendments (drafts), not adopted in the issues read. Not checked: issues after 15/26.",
+    },
+    "zakon-o-predskolskom-odgoju-i-obrazovanju": {
+        "title": "Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde",
+        "issue": "15/09", "item": "1329", "key": "PREDŠKOLSKOM", "expected": 79,
+        "amendments": [("7/14", "PREDŠKOLSKOM", 0)], "unnumbered": True,
+        "untitled": tuple(f"čl. {n}" for n in (1, 22, 23, 24, 25, 26, 41, 42, 59, 66, 67, 72, 73, 74, 79)),
+        "divided": ("obli-kom", "pregleda-na"),
+        "compounds": ("socio-ekonomske",),
+        # čl. 3: a column break before a capital; čl. 73: the sentence on the responsible person printed on the line of
+        # item 5
+        "rejoin": (("u BiH i Ustavom", "BPK-a Goražde, obavezni"),),
+        "split": (("nadzora", "Za prekršaj iz prethodnog"),),
+        "drop": ("GORAŽDE", "GORAŽDE"),
+        "source_note": SOURCE_NOTE_759,
+        "editions_note": "Language and script: 15/09 prints the law once, in Bosnian, and 7/14 the amending law once, in Croatian, both in Latin; the words 7/14 writes keep its forms ('osoba', 'stupanj', 'utemeljitelj', 'stavka', 'točke').",
+        "notes": [
+            "Applying 7/14 (Croatian, Latin; 'Zakon o izmjenama i dopunama Zakona o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde', item 316; Assembly, 31st session, 29. 4. 2014; in force on the eighth day after publication on 30. 4. 2014): čl. 1 (čl. 19, first indent: 'najmanje dvije' becomes 'minimalno jedne'), čl. 2 (čl. 33: new item g) in st. 1, printed after the full stop of item f); st. 2 replaced), čl. 3 (čl. 47: the first three paragraphs replaced), čl. 4 (čl. 49, first paragraph replaced), čl. 5 (čl. 57 replaced, title kept), čl. 6 (čl. 78 st. 3: '20 godina' becomes '15 godina'); čl. 7 (entry into force) not applied.",
+            "Paragraphs: most articles number none and cite them by position ('stava 1. ovog člana'); some print '1.', '2.' (čl. 33, 35, 38, 40, 43, 44, 53, 63, 66, 76–78), and čl. 55 and 74 mix both. Each paragraph is one entry; list items (letters, dashes, numbers under a line ending in ':') stay with the paragraph above (bpk_education.split_plain). The titles under 'Član N.' are printed without brackets; čl. 1, 22–26, 41, 42, 59, 66, 67, 72–74 and 79 have none.",
+            "The law is in force since the day after its publication on 29. 12. 2009 (čl. 79) and repealed the Zakon o predškolskom odgoju i obrazovanju 8/99.",
+            "Kept as printed: 'stava I ovog člana' (čl. 28); misprints such as 'odgovorajućem' (čl. 6), 'konvecijom' (čl. 10), 'Standardina', 'ustavnove' (čl. 19), 'psihofiziki' (čl. 35), 'nenaslino' (čl. 38), 'Ministartsvu' (čl. 45), 'trenutnku' (čl. 55), 'oragnizaciji' (čl. 56), 'directora' (čl. 58), 'zathjev' (čl. 60), 'elektirčne' (čl. 63)."],
+        "check": "Amendment check (2026-12-22): the text of every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2005 to 15/26 (and the scanned yearly files 1997–2004) was searched, transliterated to Latin, for every law, amending law, correction, authentic interpretation or judgment on preschool education or adult education and for every citation of the canton's laws on them. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations show that neither holds an amending act. Found for this law: 7/14 (item 316), applied here. Later acts cite the law as '15/09, 7/14' from 2014 on, the last in 10/26. Not checked: issues after 15/26.",
+    },
+    "zakon-o-obrazovanju-odraslih": {
+        "title": "Закон о образовању одраслих Босанско-подрињског кантона Горажде",
+        "issue": "5/15", "item": "264", "key": "ОДРАСЛИХ", "expected": 79,
+        "amendments": [("12/19", "ОДРАСЛИХ", 0), ("7/26", "ODRASLIH", 0)],
+        "divided": ("донесе-ном", "квали-фикационе", "ниво-ом", "полазник-ом", "поједин-ом", "при-ступање",
+                    "припре-мају"),
+        # čl. 73 ends '… одобрено из средстава' / 'ЕУ / ИПА.'; čl. 77 st. (3) breaks inside its list of articles
+        "rejoin": (("одобрено из средстава", "ЕУ / ИПА."), ("чланова 69, 70,", "71. 72. и 73. намијењена")),
+        "spaces": (("дјелат ности", 1), ("подр учју", 1), ("одговорн ости", 1)),
+        "source_note": SOURCE_NOTE_759,
+        "editions_note": "Language and script: 5/15 and 12/19 print their laws once, in Serbian, in Cyrillic; 7/26 prints its amending law once, in Bosnian, in Latin, and the three paragraphs it writes (čl. 4 st. (2), čl. 47 st. (2), čl. 66 st. (1)) keep its words and script. List items keep their printed letters (in the Latin order: а), б), ц), д) …).",
+        "notes": [
+            "Applying 12/19 (Serbian, Cyrillic; 'Закон о измјенама и допунама Закона о образовању одраслих Босанско-подрињског кантона Горажде', item 502; Assembly, 6th regular session, 10. 9. 2019; in force on the eighth day after publication on 17. 9. 2019): čl. 1 (čl. 8 st. (3)), čl. 2–8 (čl. 15–21 replaced, with new titles of čl. 15, 17 and 18: 'организатор образовања одраслих' for 'установа'), čl. 9 (čl. 25 st. (1)), čl. 10 (čl. 27 st. (3)), čl. 11 (čl. 28 st. (1)), čl. 12 (čl. 31: new item х) after the full stop of item г)), čl. 13 (čl. 37: announced as a replacement, worded as a substitution of 'установе које', applied so; the verbs stay in the plural), čl. 14 (čl. 47 st. (4), (5)), čl. 15 (čl. 50 st. (2)), čl. 16 (čl. 53 st. (1)), čl. 17 (čl. 54 st. (1)); čl. 18 (entry into force) not applied. In čl. 18 as replaced, a sentence on a line of its own after st. (3) has no number, so st. (5) cites the decision of st. (4) as 'става (5)'.",
+            "Applying 7/26 (Bosnian, Latin; 'Zakon o izmjenama i dopuni Zakona o obrazovanju odraslih na području Bosansko-podrinjskog kantona Goražde', item 628; Assembly, 23rd regular session, 2. 6. 2026; in force on the eighth day after publication on 4. 6. 2026): čl. 1 (čl. 4: new st. (2), after its one unnumbered paragraph), čl. 2 (čl. 47 st. (2)), čl. 3 (čl. 66 st. (1)); čl. 4 not applied.",
+            "The decree of promulgation (item 263) and 7/26 call the law 'Zakon o obrazovanju odraslih na području Bosansko-podrinjskog kantona Goražde'; the law's own title has no 'na području'.",
+            "Kept as printed: čl. 55 numbers its two sentences '1)' and '2)'; čl. 4 labels one item with a Latin 'q)'; 'Захтијев', 'кандитата', 'потебе' (čl. 55), 'кандитада' (čl. 56), 'испунајвати' (čl. 44), 'усвршавања' (čl. 34), 'регисар' (čl. 19, from 12/19); čl. 77 prints '71. 72. и 73.' without a comma."],
+        "check": "Amendment check (2026-12-22): the text of every issue of Službene novine BPK Goražde on bpkg.gov.ba from 2005 to 15/26 (and the scanned yearly files 1997–2004) was searched, transliterated to Latin, for every law, amending law, correction, authentic interpretation or judgment on preschool education or adult education and for every citation of the canton's laws on them. Two issues are mostly scanned pages with no text layer (4/16, 7/16) and could not be searched; the citations show that neither holds an amending act. Found for this law: 12/19 (item 502) and 7/26 (item 628), applied here. Later acts cite it as '5/15 i 12/19' (2020–2026) and '05/15, 12/19, 07/26' (8/26). Not checked: issues after 15/26.",
     },
     "zakon-o-visokom-obrazovanju": {
         "title": "Закон о високом образовању",
