@@ -265,9 +265,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   none. The secondary law's čl. 70–75 (division VIII, deleted by 5/16 without renumbering) have no norms (`repealed`).
   Leads noticed while reading: `documentation/leads/mh-184-bpk-education.md`.
 - Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visokom obrazovanju 4/13, as published, the
-  Bosnian edition, Latin script; the primary school law, 11/01 with 17/04, is only a
-  scan, MH-765; the secondary school law, 11/01 with 17/04 and without the missing 15/12, was transcribed from scans in
-  MH-766, `corpus/notes/canton-srednjobosanski.md`) follow the MH-148 and MH-175 higher education forms with the canton's
+  Bosnian edition, Latin script; the primary school law, 11/01 with 17/04, was
+  transcribed from scans in part, MH-765, `corpus/notes/canton-srednjobosanski.md`; the secondary one, 11/01 with
+  17/04 and without the missing 15/12, too, MH-766) follow the MH-148 and MH-175 higher education forms with the canton's
   bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)` (the law's 'Ministarstvo'; `ministry
   (nadležno ministarstvo)` where the text says 'nadležno ministarstvo'), `minister`, `government (Vlada Kantona)`,
   `Assembly (Skupština Kantona)`, `canton (Kanton; its budget)`, `council (Vijeće za visoko obrazovanje)`, `expert
