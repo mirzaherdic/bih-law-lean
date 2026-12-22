@@ -30,20 +30,20 @@ Read as governing the points on which no later cantonal rule replaces it, with t
 
 | Id | Kind | Provisions | Weakest point |
 |---|---|---|---|
-| BIH-0925 | duty_conflict, medium | Zavod čl. 12 st. 3–4; ZZO čl. 108 | 'u skladu sa raspoloživim sredstvima' as a limit on the amount, not the timing |
-| BIH-0926 | permission_conflict, low | Zavod čl. 13 st. 2; ZZO čl. 107 | the minister's consent as an added safeguard |
-| BIH-0927 | duty_conflict, low | Zavod čl. 23 st. 2–3; ZZO čl. 121 st. 2 | whose obligations the federal rule means; old debts |
-| BIH-0928 | duty_conflict, medium | UKC čl. 14 st. 1, 15 st. 1; F čl. 64 st. 4 | F čl. 234 st. 3–4 |
-| BIH-0929 | permission_conflict, low | UKC čl. 17 st. 2; F čl. 66 st. 12 | silence on the number of mandates |
-| BIH-0930 | duty_conflict, low | UKC čl. 19 st. 2; F čl. 73 st. 2 | only where the unit directors are of one sex |
-| BIH-0931 | permission_conflict, low | UKC čl. 10 st. 3; F čl. 134 st. 1, 136 st. 2 | TK čl. 120, 122 may have replaced it |
-| BIH-0932 | impossible_duty, low | UKC čl. 25a, 26 | literal reading of 'ovog Zakona', as BIH-0429 |
+| BIH-0970 | duty_conflict, medium | Zavod čl. 12 st. 3–4; ZZO čl. 108 | 'u skladu sa raspoloživim sredstvima' as a limit on the amount, not the timing |
+| BIH-0971 | permission_conflict, low | Zavod čl. 13 st. 2; ZZO čl. 107 | the minister's consent as an added safeguard |
+| BIH-0972 | duty_conflict, low | Zavod čl. 23 st. 2–3; ZZO čl. 121 st. 2 | whose obligations the federal rule means; old debts |
+| BIH-0973 | duty_conflict, medium | UKC čl. 14 st. 1, 15 st. 1; F čl. 64 st. 4 | F čl. 234 st. 3–4 |
+| BIH-0974 | permission_conflict, low | UKC čl. 17 st. 2; F čl. 66 st. 12 | silence on the number of mandates |
+| BIH-0975 | duty_conflict, low | UKC čl. 19 st. 2; F čl. 73 st. 2 | only where the unit directors are of one sex |
+| BIH-0976 | permission_conflict, low | UKC čl. 10 st. 3; F čl. 134 st. 1, 136 st. 2 | TK čl. 120, 122 may have replaced it |
+| BIH-0977 | impossible_duty, low | UKC čl. 25a, 26 | literal reading of 'ovog Zakona', as BIH-0429 |
 
 ## Leads dropped
 
 | Lead | Reason |
 |---|---|
-| UKC čl. 14 st. 2 (Government appoints the board) / F čl. 64 st. 6 (Federal Government for a jointly owned institution) | Who exercises the founder's right: F čl. 234 st. 3 leaves it to the earlier body; for an institution of the canton alone F st. 7 says the same as the 1997 law. Mentioned in BIH-0928. |
+| UKC čl. 14 st. 2 (Government appoints the board) / F čl. 64 st. 6 (Federal Government for a jointly owned institution) | Who exercises the founder's right: F čl. 234 st. 3 leaves it to the earlier body; for an institution of the canton alone F st. 7 says the same as the 1997 law. Mentioned in BIH-0973. |
 | UKC čl. 17 st. 2 (minister's proposal, Government's consent) / F čl. 66 st. 4, TK čl. 62 st. 3 (minister's prior consent) | One appointment can have the proposal, the minister's consent and the Government's consent; and the consent is a founder's right (F čl. 234 st. 3). |
 | UKC čl. 17 st. 3 (in war the Government appoints the director) / F čl. 66 st. 2 (the board) | Closest miss. A special rule for war on who exercises the founder's power (F čl. 234 st. 3); the federal regime for war is in defence regulations not in `corpus/`. |
 | UKC čl. 22 st. 3 (Government consents to the statute) / F čl. 63 st. 3, TK čl. 59 st. 3 (founder's consent; the founder is the Assembly, F čl. 54 st. 2) | The founder's own law names the Government to give it, as in čl. 14 st. 2 'u ime osnivača'. |
@@ -73,7 +73,7 @@ Read as governing the points on which no later cantonal rule replaces it, with t
   tools do not match, were read: each amount, period and credit count stands in one provision, with nothing to compare.
 - **dead_rule.** Internal references and joined conditions read (UKC čl. 3, 4, 10, 20; Smoluća čl. 4, 8, 9; Zavod čl. 7, 9, 12, 20,
   23, 24, ZZO čl. 57 st. 1 cited by Zavod čl. 9): each resolves and can hold.
-- **impossible_duty.** BIH-0932. The other periods (UKC čl. 24, 25; Zavod čl. 25, 26) run from the original laws' entry into force.
+- **impossible_duty.** BIH-0977. The other periods (UKC čl. 24, 25; Zavod čl. 25, 26) run from the original laws' entry into force.
 - **definition_defect.** `definitions.py`: one 'definition', the name of the Smoluća centre, a heading read as a self-mention.
   Zavod čl. 12 st. 4 defines 'objektivni razlozi' for st. 3 only, once.
 - **gap.** The three laws found or take over an institution; none names a wider domain it regulates in full. The nearest situations
