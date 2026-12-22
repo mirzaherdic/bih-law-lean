@@ -104,6 +104,10 @@ ZUP_NOTES = [
     "16/08), 'pravosudnim i dugim policijskim tijelima' (čl. 15), 'čl. 31).' beside 'članak 15. a),' (čl. 39), "
     "'Bonn-Petersbergu' (čl. 4).",
     _CHECK_ZUP,
+    "Ended by a later act: the Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke (14/26, in "
+    "corpus/), čl. 57 st. (1) a): 'Danom primjene ovoga Zakona prestaju važiti: a) odredbe članka 31. Zakona o unutarnjim "
+    "poslovima', applied from 1. 6. 2026 (its čl. 60). The text of čl. 31 (the salary supplement of up to 30%) is kept "
+    "and its norms carry the condition; čl. 39 still names the decision adopted under it (MH-869).",
 ]
 ZUP_EXTRA = {
     "gazette": "12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
