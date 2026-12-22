@@ -337,6 +337,7 @@ file is in exactly one place.
 | Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25)… | `conventions/internal-affairs.md` |
 | Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25)… | `conventions/internal-affairs.md` |
 | Tuzlanski kanton civil service law (MH-932, the Zakon o državnoj službi u Tuzlanskom kantonu 11/24 – prečišćeni tekst)… | `conventions/internal-affairs.md` |
+| Acts applying the FBiH civil service law (MH-935, the Zeničko-dobojski Zakon o preuzimanju 3/12 and the Hercegovačko-neretvanski… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti 5/19 with 40/22, 6/25; the kept čl. 84–96 of the police law 25/06)… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika… | `conventions/internal-affairs.md` |
@@ -421,3 +422,6 @@ file is in exactly one place.
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 … 6/25, `canton-sarajevo/zakon-o-drzavnoj-sluzbi…`… | `notes/canton-sarajevo.md` |
 | The TK Zakon o državnoj službi u Tuzlanskom kantonu (MH-932; 11/24 – prečišćeni tekst, `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu`)… | `notes/canton-tuzlanski.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881; 5/19 … 6/25; 25/06, 4/08 čl. 84–96)… | `notes/canton-sarajevo.md` |
+| The ZDK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935; 3/12)… | `notes/canton-zenicko-dobojski.md` |
+| The HNK Uredba o primjeni Zakona o državnoj službi u FBiH (MH-935; 1/12, 1/14)… | `notes/canton-hercegovacko-neretvanski.md` |
+| The SBK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935; 7/11, not found)… | `notes/canton-srednjobosanski.md` |
