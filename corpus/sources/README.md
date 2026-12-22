@@ -93,3 +93,4 @@ Every section of the source records in this directory and the files that hold it
 | State laws on road traffic safety and identity cards (MH-870) | `state` |
 | FBiH law on personal names (MH-870) | `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
+| Aliens, border, residence laws (MH-878) | `state` |
