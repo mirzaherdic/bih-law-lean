@@ -2223,17 +2223,17 @@
  },
  {
   "id": "LINT-00139",
-  "category": "ref_to_deleted",
-  "act": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
-  "article": "čl. 36",
-  "quote": "člana 6. ovog Zakona",
-  "target": "čl. 6",
-  "target_act": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
-  "target_article": "čl. 6",
-  "target_paragraph": null,
-  "evidence": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "article": "čl. 131",
+  "quote": "(članak 69. stavak 5., članak 128. stavak 6.)",
+  "target": "čl. 128 st. 6",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "target_article": "čl. 128",
+  "target_paragraph": 6,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00139",
-  "found_in": "MH-780"
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00139",
+  "found_in": "MH-784"
  }
 ]

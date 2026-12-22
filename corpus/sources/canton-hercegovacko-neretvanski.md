@@ -212,7 +212,7 @@ and `…-12-25.txt`. Searched on 2026-12-20.
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona / Zakon o unutarnjim poslovima Hercegovačko-neretvanske županije-kantona | 2/98 (item 19), 4/01 (item 131), 2/02 (HR decision, item 176), 3/02 (correction, item 198), 4/02 (HR decision, item 226), 1/03 (items 246, 247), 2/06 (item 26), 5/08 (item 88), 6/08 (correction), 5/22 (item 288, 24. 6. 2022), 12/25 (item 545, 6. 8. 2025) | **Ingested**: the Ministry's unofficial consolidated text to 6/08 (Bosnian, Word) with 5/22 and 12/25 applied (21 edits, Croatian edition, transcribed from scans); 345 norms |
-| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23 (the Assembly's 2023 list prints its item 206 under the heading 'SLUŽBENE NOVINE BROJ 5/24'), 12/25 | **Not ingested**: the base is the gazette pages of 9/07 (and 9/12) with an OCR text layer too poor to use as it stands ('cl)' for '(1)', 'sena', 'poli "js.ki_ komesar'), and the six amending laws are scans without a text layer; needs a proofread of about 28 gazette pages and the transcription of about nine; filed as MH-784 (ingest) and MH-785 (norms) |
+| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25 | Ingested later (MH-784, below); norms: MH-785 |
 | Zakon o oružju i municiji u HNK (5/17, 5/20), Zakon o javnom redu i miru (9/09), Zakon o javnom okupljanju (4/00, 13/08), Zakon o zaštiti od požara i vatrogastvu (3/23), Zakon o zapaljivim tečnostima i gasovima (3/05), Zakon o eksplozivnim materijama za privrednu upotrebu (3/05, 5/09), Zakon o sprječavanju nereda na sportskim takmičenjima (3/05, 5/09) | on the Ministry's 'Zakoni' table | Not ingested: weapons, public order, assembly, fire, explosives and sports events, outside 'internal affairs and police officials' (as for the other cantons) |
 
 **Where the texts are.** The Ministry of Internal Affairs (`https://mup.hnzk.ba`, on the Government's Next.js CMS; the old
@@ -251,13 +251,37 @@ izmjenama i dopunama Zakona o unutrašnjim poslovima HNK-a broj 86/02') and a co
 5/22, 12/25 themselves omit 2/02 and 4/02 from the list; which provisions the HR's decisions wrote, and whether the Word file
 has them as published, was not verified (the OHR posts the decisions; not read).
 
-**Files of the police officials law** (not ingested; for the follow-up): `…/20260409_11_28-asset-639113308870528646.pdf`
-('Zakon-o-policijskim-sluzbenicima-HNZ.pdf', 25.8 MB, Croatian edition) and `…/20260409_11_51-asset-639113322951583755.pdf`
-('Zakon-o-policijskim-sluzbenicima-HNK.pdf', 26.3 MB, SHA-256 `eaa842a1…ba7ab2f1`, Bosnian edition): scans of Službene novine HNK
-9/07 of 14. 11. 2007 (item 247, pp. 1–28; Assembly, 30. 10. 2007) followed by 9/12 of 31. 10. 2012 (Zakon o izmjenama i
-dopunama, Broj: 02-01-XVIII-368/12, 10. 10. 2012), with an OCR text layer; the amending laws as scans without text: '…-HNZ-K-7-19.pdf',
-'…-HNZ-K-5-22.pdf', '…-HNZ_0.pdf', 'Zakon-o-izmjeni-Zakona-o-policijskim-sluzbenicima-HNZ-K.pdf' (5/23 or 12/22) and
-'…-HNK-SN-12-25.pdf' (12/25, item 546, three pages); and a separate copy of 9/12 ('…-HNZ-K-9-12.pdf').
+### HNK: police officials law (MH-784)
+
+Recipe: `scripts/corpus/hnk_police_officials.py`; edit list
+`scripts/corpus/amendments/canton-hercegovacko-neretvanski-zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona.json`;
+transcriptions `scripts/corpus/transcribed/canton-hercegovacko-neretvanski-zakon-o-…policijskim-sluzbenicima-<issue>.txt`;
+readings `scripts/corpus/hnk_readings/zakon-o-policijskim-sluzbenicima.json`. Searched on 2026-12-22.
+
+**Ingested**: Zakon o policijskim službenicima Hercegovačko-neretvanske županije (145 article entries), the Croatian edition
+throughout, because the Ministry posts the amending laws from 7/19 on only in it. The table 'Zakoni' (second row; endpoint
+above) links eight scans under `…/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`:
+
+| File | Holds | SHA-256 |
+|---|---|---|
+| `20260409_11_28-asset-639113308870528646.pdf` ('…-HNZ.pdf') | 9/07 of 14. 11. 2007, item 247, pp. 1–29, then 9/12 of 31. 10. 2012, item 395, pp. 1–2; Croatian; OCR text layer | `94f4c65a…46d5da` |
+| `20260409_11_51-asset-639113322951583755.pdf` ('…-HNK.pdf') | the same in Bosnian; OCR text layer; not used | `eaa842a1…ba7ab2f1` |
+| `20260409_11_28-asset-639113308870527266.pdf` ('…-9-12.pdf') | 9/12 again, no text layer; not used | `cfbb28ea…96adc0` |
+| `20260409_11_28-asset-639113308870525804.pdf` ('…-7-19.pdf') | 7/19 of 28. 10. 2019, item 463, pp. 1–2 | `dde30bb7…a10286` |
+| `20260409_11_28-asset-639113308870524187.pdf` ('…-5-22.pdf') | 5/22 of 24. 6. 2022, item 289, pp. 3–4 | `711ebc08…c0b839` |
+| `20260409_11_28-asset-639113308870522786.pdf` ('…-HNZ_0.pdf') | 12/22 of 22. 12. 2022, item 745, p. 85 | `0161063b…e13682` |
+| `20260409_11_28-asset-639113308870521251.pdf` ('Zakon-o-izmjeni-…-HNZ-K.pdf') | 5/23 of 10. 5. 2023, item 206, p. 1 | `c4f20f33…18c2f5` |
+| `20260409_11_28-asset-639113308870518399.pdf` ('…-HNK-SN-12-25.pdf') | 12/25 of 6. 8. 2025, item 546, pp. 2–4 | `8294e7ac…968f07` |
+
+The scans are one JPEG a page (9/07: about 2300 × 3450), legible as they are. The OCR layer of the Croatian file is much
+better than MH-206 judged from the Bosnian one ('cl)' for '(1)', 'poli "js.ki_ komesar' are the Bosnian file's): against the
+hand transcription it differs, spaces, punctuation and diacritics aside, in 50 places, each looked up on the scan and listed in
+the readings file (more than half are the tables of čl. 101 and 112). 7/19 to 12/25 have no second text to check against. The
+page heads settle the dating the Assembly's 2023 list leaves open: item 206 is in Broj 5 of 10. 5. 2023, not in '5/24'.
+
+**Amendment check.** The Ministry's list ends with 12/25. The Assembly's posts (`/wp-json/wp/v2/posts?search=policijskim`) report
+the laws of 15. 10. 2019, 15. 6. 2022, 22. 12. 2022, 27. 4. 2023 and 31. 7. 2025; the titles of its posts from August 2025
+to 21. 12. 2026 name no later one. The gazette's issues are not free.
 
 ### HNK: spatial planning and construction (MH-208)
 
