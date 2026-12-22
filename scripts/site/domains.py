@@ -58,6 +58,7 @@ DOMAINS = [
     ("Forests", [r"\bsum(am)?a\b", r"\bsumsk", r"\bsumarstv"]),
     ("Sport", [r"\bsport"]),
     ("Games of chance", [r"\bigr\w* na srec"]),
+    ("Road traffic", [r"\bsaobracaj", r"\bpromet\w* na cest"]),
 ]
 _COMPILED = [(name, [re.compile(p) for p in pats]) for name, pats in DOMAINS]
 ORDER = [name for name, _ in DOMAINS] + [OTHER]
