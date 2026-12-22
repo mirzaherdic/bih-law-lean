@@ -2,7 +2,9 @@
 
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## BPK Goražde: health care laws (MH-186)
+## BPK Goražde: education, health care, internal affairs, spatial planning and construction (MH-184, MH-186, MH-188, MH-190)
+
+### BPK Goražde: health care laws (MH-186)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, health. **No act ingested: the canton has no health care law.**
 The issue was closed as Canceled. Searched on 2026-12-20.
@@ -51,7 +53,7 @@ Bosnian, Croatian and Serbian (Cyrillic) one after another. The issues of 2005�
 2014 nos. 5 and 15, 2015 no. 3, 2019 no. 3, 2021 no. 12 and 2022 no. 1 `pdf_text.py` stops in its footnote step
 (StopIteration) and `--raw` reads them.
 
-## BPK Goražde: education laws (MH-184)
+### BPK Goražde: education laws (MH-184)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, education. Recipe: `scripts/corpus/bpk_education.py`; edit lists
 `scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-osnovnom-odgoju-i-obrazovanju.json` (15 edits) and
@@ -118,7 +120,7 @@ Quirks:
 - **Printing slips kept** are listed in each act's `meta.json` notes (e.g. the primary law's Serbian edition numbers a
   paragraph '(5)' inside the word 'домаће' in čl. 11; the secondary law prints the label 'и)' inside 'полицијска' in čl. 57).
 
-## BPK Goražde: internal affairs laws (MH-188)
+### BPK Goražde: internal affairs laws (MH-188)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, internal affairs. Recipe: `scripts/corpus/bpk_internal_affairs.py` (the
 layout functions of `zdk_education.py` and `usk_education.py`); edit list
@@ -166,7 +168,7 @@ Quirks:
   own; three line breaks inside citations are rejoined (13/19 čl. 59, 75, 112).
 - 6/15 prints the heading of čl. 81 as '81.' (no 'Član'); 13/19 prints the titles of čl. 40 and 42 without a closing
   parenthesis, and cuts čl. 46 st. (1) tač. d) and čl. 57 st. (1) tač. b) off mid-word (what 2/21 and 7/20 correct).
-## BPK Goražde: spatial planning and construction (MH-190)
+### BPK Goražde: spatial planning and construction (MH-190)
 
 Roadmap phase 5, Bosansko-podrinjski kanton Goražde, spatial planning and construction. Recipe:
 `scripts/corpus/bpk_spatial.py` (reads the issues with `zdk_education.py`); edit list

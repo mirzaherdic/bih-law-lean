@@ -109,3 +109,24 @@ Acts: `canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canto
 - Recognition law: čl. 19 st. (2) 'Potvrda iz stava (2)' means st. (1); čl. 8 st. (2) cites čl. 2 st. (6) for academic
   recognition (st. (10)). The form printed after the law is headed 'Obrazac-POI', while čl. 6 st. (2) calls it 'O-ZOP'; it is
   not in `articles.jsonl`. The repealed nostrification law (10/02) is not in the corpus.
+
+## Zakon o osnovnoj školi (MH-765)
+
+Act: `canton-srednjobosanski/zakon-o-osnovnoj-skoli`
+
+- The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04 applied, the Bosnian edition transcribed from the Ministry's
+  scans) is **incomplete**: čl. 6–12 and 92–99 stand on gazette pages the scan lacks (`meta.json` `excerpt.left_out`).
+  Never read a missing rule as an omission of the law: the conditions for founding a school (čl. 7–12, with the Register
+  of čl. 9), the rest of the penal provisions and the transitional provisions are among them. čl. 10a (17/04) is kept.
+- The law numbers no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, an article of one entry `čl. N`. List items (dashes,
+  '1.', 'a.') have no `tač.` form: one norm per item, the item named in `action` ("(item 3) …"), except the contents of the rules
+  (čl. 32), the measures (čl. 55), supervision (čl. 69) and society's needs (čl. 86), one norm and a `covered` record.
+- Addressees and keys follow MH-144, MH-148 and MH-175. The school's governing organ is `school (governing board; upravni odbor)`: the
+  Bosnian edition says 'upravni odbor', the Croatian one 'školski odbor'. `minister` and `ministry` are kept apart as the text
+  names them. Further value keys: `lesson_minutes_special_school`, `working_weeks`, `period_working_days`, `month`.
+- Provisions 17/04 wrote carry "as replaced by 17/04 (in force 2004-12-31)" or "inserted by …"; paragraphs only renumbered (čl. 72)
+  carry none. Provisions on adults (čl. 1, 17 st. 1, 33 st. 6, 36 st. 2, 41, 42, 90 st. 1 item 9) carry the condition that they ceased
+  to apply on 2017-04-22 (Zakon o obrazovanju odraslih osoba 5/17 čl. 48, which names no article: which provisions it
+  means is this project's reading).
+- 17/04 is not worked through the whole law: čl. 19, 22, 46 and 52 still speak of grades to VIII and an eight-year school beside the
+  nine-year school of čl. 3 st. 3.

@@ -200,12 +200,12 @@ NOTES = {
 
 CHECK = {
     "zakon-o-predskolskom-odgoju-i-obrazovanju":
-        "the only amending law is 11/21; later acts cite the law as '10/17 i 11/21' (2022–2025, the latest 12/25), "
-        "7/26 as '10/17' alone.",
+        "the only amending law is 11/21; later acts cite the law as '10/17 i 11/21' (2022–2026, the latest 14/26), "
+        "some as '10/17' alone (7/26).",
     "zakon-o-obrazovanju-odraslih-osoba":
         "the only amending law is 10/21; later acts cite the law as '5/17 i 10/21' (2/25).",
     "zakon-o-priznavanju-inostranih-obrazovnih-isprava":
-        "no amending law (issues 9/26 to 13/26).",
+        "no amending law (issues 9/26 to 14/26).",
 }
 
 
@@ -247,7 +247,7 @@ def build(slug: str, offline: bool) -> None:
             + (" Line-end hyphens, each a compound's, kept: " + ", ".join(report["kept"]) + "." if report["kept"] else ""),
             f"Amendment check ({READ}, MH-767): the gazette's chronological registers on the Government's site (2016, "
             "2020–2025) and the text of the 225 issue files posted there (2013 to 13/26; 2/17 parts II and III have no "
-            "text layer) were searched for the law's title and for amending laws: " + CHECK[slug] + " Decisions of the "
+            "text layer) and of 14/26 (18. 12. 2026) were searched for the law's title and for amending laws: " + CHECK[slug] + " Decisions of the "
             "Constitutional Court of the Federation published only in Službene novine FBiH were not searched.",
         ] + (["Edits applied: " + "; ".join(log) + "."] if log else []),
     }
