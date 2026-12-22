@@ -1,0 +1,221 @@
+{
+ "issue": "MH-862",
+ "kind": "sweep",
+ "title": "Zapadnohercegovački kanton: find candidates in vocational secondary education, within the law 2/25, against the canton's secondary school law, the state framework laws 63/08 and 18/03 and the FBiH labour law",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "8e9aa69b2b7082298289951f59c9b3f94d8185a39c9377c66dde0194cd74ed7e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1–58 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "findings": [
+     "BIH-1130",
+     "BIH-1131"
+    ],
+    "related": [
+     "BIH-0786"
+    ],
+    "note": "Read whole within the act, against the ŽZH secondary school law and the two state framework laws (each read whole), and against the FBiH Zakon o radu where practical training meets it. The leads of MH-794 and the points MH-212 left are each proposed, reread or dropped with a reason in the leads file. BIH-0786 is rejected: čl. 32 and čl. 54 st. 2 settle it."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "provisions": [
+     "čl. 42 st. 3, 43 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "The pair by categories of pupils, čl. 42 st. 3 (failed pupils) and čl. 43 st. 1 (athletes, parenthood, illness, exceptional circumstances), rests on open terms ('iznimnih … prilika') that no feature can hold; read by hand and settled by the special rule. The tool did not search it."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "provisions": [
+     "čl. 18 st. 2, 24 st. 2, 40 st. 1–2 and the other lists of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "The other triage leads read: lists of pupils, a calendar and an enrolment rule. None maps categories of cases to outcomes a second norm of the act maps otherwise."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "provisions": [
+     "čl. 29 st. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md",
+     "scripts/discovery/schedules/zzh-zssoo-29.json",
+     "BihLaw/Discovery/ZzhZssoo29.lean"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zzh-zssoo-29"
+    ],
+    "note": "Who concludes the practical-training contract, by the pupil's age: fresh Lean search, no overlap at any value; raw gap at exactly 18 completed years, reread and dropped: 'stariji od 18 godina' in ordinary usage begins at the eighteenth birthday."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "provisions": [
+     "čl. 29 st. 6",
+     "čl. 12 st. 2, 5, 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "Čl. 29 st. 6: two age cases joined by 'ili' in one sentence, which a citation cannot split; the same persons as st. 5. Čl. 12: a deadline against a date plus 60 days, a computed value. Both read by hand."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "provisions": [
+     "the other provisions with amounts, counts, periods, percentages and ages"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "Triage finds seven other groups, none eligible: each is one provision with nothing in the act to compare on its axis. The fines of čl. 50–51 are ranges for listed offences; the percentages of čl. 31 st. 2 are one rate per year."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1–58 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "Triage gives no lead; every article read for conditions that cannot hold together. Čl. 27 st. 4 (an entity that cannot provide a mentor) has cases although a mentor is a condition of registration: the mentor may leave later."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1–58 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "Duties read with their time limits and preconditions. The 60 days of čl. 12 st. 5 can run past 31 March (st. 7), but filing or deciding earlier avoids it and no duty fails."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1–58 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "findings": [
+     "BIH-1132"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "note": "22 definitions; one circle (practical training, business entity, mentor, coordinator), harmless; no same-term pair in the tool's output. Čl. 27 st. 1 is outside the glossary and was compared by reading: BIH-1132. The two descriptions of vocational education (čl. 3 st. 1 tač. a, d) are compatible."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1–58 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "Read for cases the act opens and leaves without an outcome. What it does not regulate goes to the secondary school law and the adult education law (čl. 54 st. 1). Bylaws not yet adopted are non-implementation; the old ones apply meanwhile (čl. 52 st. 4)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 1–58 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "In force on 31 January 2025, applied from 1 September 2025 (čl. 58, 18 st. 1); čl. 52–57 read. The compared laws apply today. From that day čl. 32 and 54 st. 2 displace the exemption of the secondary school law, which is why BIH-0786 is rejected; before it the law 22/13 applied, which is not in corpus."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "čl. 16 st. 2, 6; čl. 12 st. 4, 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-862-zzh-vocational.md"
+    ],
+    "note": "Composition of the advisory councils and the commissions of three: seats by body, no shares of one whole and no second composition rule in the act. Read by hand; no Shares module was written, so the tool did not search them. The framework's composition rule is BIH-1131 (semantic)."
+   }
+  ]
+ }
+}
