@@ -596,3 +596,11 @@ Acts: `fbih/zakon-o-apotekarskoj-djelatnosti`
   health care institutions are in čl. 26). All of them exist in the text, so the linter reports none.
 - In force 22. 7. 2010 (published 14. 7. 2010, eighth day). Deadlines from the entry into force: čl. 70 and 72 st. 2 twelve months,
   čl. 71 sixteen months.
+
+## Zakon o ličnom imenu (MH-870)
+
+Acts: `fbih/zakon-o-licnom-imenu`
+
+- Unnumbered paragraphs cited by position. čl. 14 st. 3 has its own list, so its items are `čl. 14 st. 3 tač. 1` and `2`.
+- čl. 20 tač. 2 fines missing the 15-day limit of 'član 6. stav 4.', but st. 4 gives the guardianship authority the choice of the name
+  and st. 6 sets the limit. The reference exists, so the linter does not report it.

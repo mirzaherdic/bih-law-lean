@@ -715,3 +715,11 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
 - **Bylaws**, not ingested: the Federal Minister's rulebook on space, equipment, staff and founding criteria of pharmacies 44/12 (23. 5. 2012)
   with 23/13, 27/14 and 36/19, and the one on specialised shops for medical devices 41/12; 44/12 and 41/12 are on the Ministry's page of
   the law (`uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf`, `Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf`).
+
+## FBiH law on personal names (MH-870)
+
+- **Text**: Zakon o ličnom imenu, Službene novine Federacije BiH 7/12 (25. 1. 2012), from the Government's old register,
+  `https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html` (Croatian `5hrv.html`, not used); a copy, not a gazette page.
+  **Ingested** (25 articles, 79 norms).
+- **Amendments**: none in the act lists 2011–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061,
+  2022/004, 005 not conclusive).
