@@ -1,0 +1,31 @@
+{
+  "title": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20izmjenama%20i%20dopuni%20Zakona%20o%20namjestenicima-bos.pdf",
+    "https://www.mup.bpkg.gov.ba/media/uploads_mup/2017/08/namjestenici.pdf",
+    "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=588",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html"
+  ],
+  "fetched_at": "2026-12-22T13:18:29Z",
+  "consolidated": false,
+  "articles": 81,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 49/05, in force on the eighth day after publication (čl. 81). It governs the status of employees (namještenici) in the administrative bodies of the Federation, the cantons, cities and municipalities (čl. 1) and told the cantons to repeal their own laws on them (čl. 79). The judgment U-27/09 (34/10) of the Constitutional Court of FBiH concerns only čl. 1 st. 1 of the Zakon o državnoj službi; neither it nor 4/12 changed this law's scope.",
+    "Pay: the Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine (45/10, čl. 69) ended the application of 'odredbi Zakona o namještenicima … koje se odnose na plaće i naknade namještenika', without naming the articles (chapter VI, čl. 40 to 47, is on pay and allowances). The text is kept as it stands; the norms of čl. 40 to 47, čl. 74 tač. 10 and čl. 77 carry the condition. 45/10 is not in corpus/.",
+    "Text: the Government of FBiH's old register of laws, Bosnian page (fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm), compared word by word with the copy the Ministry of the Interior of Bosansko-podrinjski kanton posts (mup.bpkg.gov.ba/media/uploads_mup/2017/08/namjestenici.pdf): no difference but punctuation, one capital and slips of the PDF. 103/21 is applied from the Parliament's PDF of the law as adopted, not from a gazette page; consolidated by this project (scripts/corpus/fbih_civil_service.py).",
+    "The Constitutional Court of FBiH (U-31/18, 26 March 2019, 22/19 of 5 April 2019) found the provisions on corresponding application (čl. 74 of the Zakon o državnoj službi, čl. 73 of the Zakon o namještenicima) not in conformity with the Constitution as regards the Constitutional Court of the Federation; the text is unchanged.",
+    "Amendment check: the act lists of Službene novine FBiH 2003–2026 on sluzbenilist.ba (gazette_toc.py, 22 December 2026) show no other amending act; six issues list no act and stay unchecked (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). The Government's registers of laws 2003–2026 name none either.",
+    "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th paragraph.",
+    "Kept as published: 'tesktu' (čl. 15 st. 1); čl. 39 st. 4 cites čl. 47 for the severance pay čl. 46 sets; čl. 32 st. 2 speaks of employees with 'srednje školske spreme' whose service runs from acquiring 'više školske spreme'; čl. 6 cites the Zakon o državnoj službi to 54/04; čl. 70 st. 1 tač. 4) and tač. 9) as 103/21 worded them (tač. 4 holds two sentences and ends with a comma); čl. 81 ends without a full stop.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 103/21 čl. 1: replace čl. 70; 103/21 čl. 1: replace čl. 70; 103/21 čl. 2: replace čl. 71."
+  ],
+  "published": {
+    "issue": "49/05",
+    "date": "2005-08-08",
+    "source": "act list of Službene novine FBiH 49/05 on sluzbenilist.ba (gazette_toc.py, MH-792)"
+  }
+}

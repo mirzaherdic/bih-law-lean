@@ -188,6 +188,24 @@ and `2023-05/zakon_o_izmjena_i_dopunama_zakona_o_polic.sluzb__0.pdf`; 31/19 `202
   (2)), so the Assembly's text may differ in wording elsewhere too. The minutes of the 30th session were not on the
   Assembly's site (its archive of minutes reaches 2025). The edits taken from the proposal carry `"source": "prijedlog"`,
   and their norms say so.
+- **Second search for the gazette pages of the interior law's 18/26 (MH-819, 2026-12-22): not found.** The edits stay
+  as taken from the proposal. Looked at:
+  - the Ministry: the interior law's file and the police law's still answer 404 under `/sites/default/files/2026-09/` and
+    `/sites/mup.ks.gov.ba/files/2026-09/`; so do three spellings of the title (also with `_0`) in the folders 2026-05 and
+    2026-09 to 2026-12. In a reading of `propisi_svi?page=0` … `15` no row linked an 18/26 file of the interior law (the
+    pages repeat rows, so one can be missed); the police law's row still links its 18/26 file;
+  - the Wayback Machine: of the Ministry's files of 2026-05 on with 'zakon' or 'novine' in the name, it holds from
+    2026-09 only the police law's file (read in MH-224) and the weapons law's; its copies of the first page of
+    'Propisi MUP' of 11. 9., 8. 10. and 27. 11. 2026 link no 18/26 file of the interior law; nothing for the law on
+    `propisi.ks.gov.ba` or `mpu.ks.gov.ba`;
+  - the Assembly: the page of the proposal (adopted at the 30th working session, 27 for, none against) attaches only the
+    proposal; the page of minutes and transcripts ends with the 29th session (6. 3. 2026), so whether amendments were
+    adopted cannot be read there; `node/1085971` is an entry of the work programme;
+  - the Government: `node/127725` reports the adoption on 5. 5. 2026, with no text attached;
+  - `esv.ks.gov.ba` has a page with the amending law's title; the host did not answer (time-out), and the web search's
+    extract shows an entry of a 2025 work programme (deadline December 2025), without a gazette number;
+  - web searches for words of čl. 9 to 18 and for the issue: only Paragraf's paid consolidation and the pages above.
+  To look again: the Ministry's file, once its folder 2026-09 answers, and the minutes of the 30th session.
 
 **How the current versions were found.** The act lists of every issue of Službene novine Kantona Sarajevo 1996–50/26
 (`python3 scripts/corpus/gazette_toc.py --gazette ks --from 1996 --to 2026 --match 'UNUTRA[SŠ]NJIM POSLOVIMA' --match
