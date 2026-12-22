@@ -63,6 +63,16 @@
     "items_unread": 0,
     "items_ambiguous": 0
    }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine",
+   "fingerprint": "cec1fdd904de41ee9b9b133b949b2ee32124e242b2cdec812b237627556be1fe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
   }
  ],
  "techniques": {
@@ -120,7 +130,8 @@
    {
     "state": "found",
     "acts": [
-     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
     ],
     "provisions": [
      "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)"
@@ -135,7 +146,7 @@
     "related": [
      "BIH-0924"
     ],
-    "note": "The comparison MH-835 deferred; the provision line repeats its entry to close it."
+    "note": "The comparison MH-835 deferred; the provision line repeats its entry to close it. The framework law was read here only in čl. 12, 13 and 21, the basis of the instructions."
    },
    {
     "state": "searched_no_defect",
@@ -186,6 +197,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "The cantonal provisions list no kinds of work with values to set against the table of the titles instruction. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "threshold_grid": [
@@ -248,6 +272,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "The cantonal article refers to the points of a rulebook and states none. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "dead_rule": [
@@ -285,6 +322,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "No cantonal rule read here has a condition the instructions make impossible. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "impossible_duty": [
@@ -322,6 +372,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "No duty of the cantonal provisions read depends on something the instructions make unavailable in time. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "The three months of čl. 12 st. 2 run from the adoption of each instruction, so the duty can be met. Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "definition_defect": [
@@ -365,6 +428,22 @@
      "python3 scripts/corpus/definitions.py corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
     ],
     "note": "The provisions compared define no term the instructions define. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "gap": [
@@ -402,6 +481,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "Registers of projects, equipment and investments, which the information system instruction asks for, are absent from the Tuzlanski kanton law: silence and possible non-implementation, not a case it opens. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "temporal_scope": [
@@ -439,6 +531,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "The instructions of 2012 and 2015 and the cantonal laws of 2017 apply together today; the 10/18 instruction gives its own year for adaptation, long past. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "One version in force when each instruction was made. Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ],
   "joint_compliance": [
@@ -498,6 +603,19 @@
      "documentation/leads/mh-886-research-instructions.md"
     ],
     "note": "No quotas or shares in the article. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
    }
   ]
  }
