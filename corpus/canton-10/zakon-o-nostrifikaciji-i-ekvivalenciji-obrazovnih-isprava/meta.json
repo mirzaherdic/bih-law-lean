@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+  "jurisdiction": "canton-10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+  "published": {
+    "issue": "11/06",
+    "date": "2006-10-16",
+    "source": "the running header of the issue's pages ('Str. 334 - Broj 11 NARODNE NOVINE 16. listopada 2006.')"
+  },
+  "source_urls": [
+    "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf"
+  ],
+  "fetched_at": "2026-12-22T15:14:18Z",
+  "consolidated": false,
+  "articles": 34,
+  "paragraphs_by_position": true,
+  "notes": [
+    "No consolidated text: the base is 11/06 (Narodne novine Hercegbosanske županije of 16. 10. 2006, item 239, pp. 334–338; Assembly session of 29. 9. 2006, Broj: 01-02-39.4/06 of 10. 10. 2006); the Zakon o izmjenama i dopunama 5/09 (29. 6. 2009, item 86, pp. 154–155, Broj: 01-02-16.2/09 of 16. 6. 2009; in force on publication) was applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-10-zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava.json, the inserted text checked against the amending law's text layer. Its own final article, printed 'Članak 11.', is not applied.",
+    "Printing slips kept: 'uređaju', 'članka I.' (čl. 7), 'stečen obrazovne', 'kojime', 'ođređenih', 'Dunske', 'nostrifakacije', 'nostrifiksciju', 'nostrifikaciju ekvivalenciju' (čl. 27, from 5/09). Čl. 24 st. 2 cites its own article.",
+    "Text as extracted (scripts/corpus/hbz_education_other.py) from the text layer of the gazette pages the Ministry of Science, Education, Culture and Sport posts (Ministarstvo znanosti, prosvjete, kulture i športa, 'Propisi ministarstva'; SHA-256 05f10cdd675f…): lines joined by their indents, running headers dropped, the enacting clause above the title and the signature block below the last article left out. Hyphens at line ends: a word divided there is joined where its joined form is printed inside a line of these pages or of the other acts in corpus/ and the hyphenated one is not, otherwise as read in its sentence; compounds kept (0): none; words joined: 95.",
+    "Amendment check (MH-827, 2026-12-22): the 346 files of the Government's gazette archive for 1996–2025 (vladahbz.com/narodne-novine) were searched in their text for acts amending, correcting or repealing the five laws of MH-827: only 5/09 (recognition) and 10/26 (education inspection, posted by the Ministry) were found. Seventeen issues have no text layer: for sixteen (13–15/99, 1–3/2001, 10–13/2001, 7/2002, 15/2003, 5/2005, 2/2006, 3/2010, 8/2010) the first page of the list of contents was read as an image and lists no such act; some lists continue on a second page, not read; 1/99 was not read (it predates all five). Issue 7/09 was not seen (the archive's file of that name holds 8/09). The issues of 2026 need a subscription: apart from 10/26 they were not searched.",
+    "Edits applied: 5/09 čl. 1: replace_article čl. 6; 5/09 čl. 2: replace_article čl. 27."
+  ]
+}
