@@ -316,7 +316,7 @@ Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`
 - **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
   traffic law were not looked for.
 
-## State laws on aliens, border control, the Border Police and residence (MH-878)
+## State laws on aliens, border and residence (MH-878)
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
