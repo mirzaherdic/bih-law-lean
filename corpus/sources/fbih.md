@@ -633,3 +633,22 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
   professional exam), 72/04 (disciplinary procedure).
 - **Gap**: the Zakon o plaćama i naknadama u organima vlasti FBiH (45/10 with amendments), whose čl. 69 ended the pay provisions
   of both laws: REG`2010/zakoni/35bos.html`.
+
+## FBiH pharmacy law (MH-802)
+
+Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-djelatnosti`, built by `scripts/corpus/fbih_pharmacy.py`. Probed on 2026-12-22.
+
+- **Text used**: the whole gazette issue 40/10, `https://uip-zzh.com/files/zakoni/2305/40-10.pdf` (Uprava za inspekcijske poslove of
+  Županija Zapadnohercegovačka; text layer in the YU font, the law in Croatian, Serbian in Cyrillic and Bosnian; the text layer loses
+  many word spaces), with the word spaces of the Ministry of Health of Kanton Sarajevo's retyped Bosnian copy (`https://mz.ks.gov.ba/node/7699`,
+  `sites/mz.ks.gov.ba/files/2023-08/Zakon%2520o%2520apotekarskoj%2520djelatnosti%2520Sln%2520FBiH%252040-10.pdf`; the `%25` is part of the
+  file name). The two agree letter for letter except for list dashes and hyphens at line ends.
+- **Compared, not used**: the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/29bos.html` (Croatian
+  `29hrv.html`), which prints every list with dashes, so 'tačka 4) stava 1.' has no target there, and has typing slips; the Federal Ministry of
+  Health, `https://fmoh.gov.ba/zakoni/6/zakon-o-apotekarskoj-djelatnosti`, whose `Zakon_o_apotekarskoj_djelatnosti_40-10.pdf` is the Serbian
+  version in Latin letters.
+- **Amendments**: none in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARNI`; issues 2012/072,
+  2018/090, 2019/059, 061, 2022/004, 005 not conclusive); neither Ministry's page names one.
+- **Bylaws**, not ingested: the Federal Minister's rulebook on space, equipment, staff and founding criteria of pharmacies 44/12 (23. 5. 2012)
+  with 23/13, 27/14 and 36/19, and the one on specialised shops for medical devices 41/12; 44/12 and 41/12 are on the Ministry's page of
+  the law (`uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf`, `Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf`).
