@@ -2224,6 +2224,21 @@
  {
   "id": "LINT-00139",
   "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "article": "čl. 131",
+  "quote": "(članak 69. stavak 5., članak 128. stavak 6.)",
+  "target": "čl. 128 st. 6",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "target_article": "čl. 128",
+  "target_paragraph": 6,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00139",
+  "found_in": "MH-784"
+ },
+ {
+  "id": "LINT-00140",
+  "category": "broken_internal_ref",
   "act": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
   "article": "čl. 55",
   "quote": "stavka 1., alineje od 2. do 9. ovoga članka",
@@ -2237,11 +2252,11 @@
   },
   "evidence": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju čl. 55 st. 1 lists 8 indents (1, 2, 3, 4, 5, 6, 7, 8) and no indent 9. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00139",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00140",
   "found_in": "MH-786"
  },
  {
-  "id": "LINT-00140",
+  "id": "LINT-00141",
   "category": "repeated_word",
   "act": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
   "article": "čl. 39",
@@ -2252,7 +2267,7 @@
   "offset": 181,
   "evidence": "'prostornog prostornog' in čl. 39, the same word twice in a row. Checked: the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, mgpu-hnk.gov.ba, read in MH-786).",
   "certainty": "certain",
-  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00140",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00141",
   "found_in": "MH-786"
  }
 ]

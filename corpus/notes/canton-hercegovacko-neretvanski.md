@@ -115,12 +115,36 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju`
 - Čl. 9: the indent 'prostorni planovi općina' is the end of the one before it, and čl. 20 st. 2 and 3 count so: 'alineja 5.' is
   the urban area with the canton's seat (the Assembly adopts its urban plan), 'alineja 6.' the settlements of urban type (the
   unit's representative body adopts it). Counted as printed, alineja 5 and 6 would be the ones before: do not read a conflict or
-  a gap out of that misprint. Čl. 55 st. 2 'alineje od 2. do 9.' counts the closing line without a dash as the ninth (LINT-00139).
+  a gap out of that misprint. Čl. 55 st. 2 'alineje od 2. do 9.' counts the closing line without a dash as the ninth (LINT-00140).
 - 4/14 deleted čl. 45 st. 3 (the procedure for a municipality's planning documents, which followed that for its statute); what
   replaced it is not said.
 - `Ministarstvo` is the cantonal ministry of construction, spatial planning and the environment (čl. 7 st. 2), `Zavod` the canton's
   planning institute, named differently in čl. 7 st. 3 and čl. 38 st. 2. 'Zakon o građenju Županije' (čl. 50 st. 2) was 5/04, since replaced by the
   Zakon o gradnji 4/13.
+
+## Police officials law (MH-784)
+
+The HNK Zakon o policijskim službenicima (`canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona`;
+Croatian edition, 9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25), read when it was ingested, for the extraction (MH-785) and
+the candidate search. How each edit was read is in the act's `meta.json` notes. Leads, not findings; as the text stands after 12/25:
+
+- čl. 71 st. (3) takes from the commissioner and the deputy 'čin iz st. 1.', but the deputy's rank is in the new st. (2);
+  čl. 72 st. (1) allows a rank to be taken away 'u slučaju iz članka 71. stavak 3.', in 9/07 the paragraph on a commissioner
+  from another police body, since 12/22 the one on the loss of the rank.
+- Medical examination and final list: čl. 51 st. (5) and čl. 53a both send candidates to the examination, the first from
+  the 'bodovna lista', the second after the final list of čl. 53 st. (4); čl. 53b has the commission publish the final list
+  again. čl. 46 tač. d) still asks for a medical certificate.
+- čl. 47: 12/25 replaced the whole article; its unnumbered paragraph defines who is not 'dostojna'. čl. 46 tač. f) bars any
+  pending criminal proceedings (with an exception for traffic offences), čl. 47 those prosecuted ex officio.
+- čl. 59 st. (1): 12/25 deleted the three years in the rank; the interior law's čl. 19c fourth paragraph (12/25) requires three years in
+  managing positions and the rank of chief inspector.
+- čl. 61 st. (2) keeps the commissioner and the deputy in office after the term; compare the interior law's čl. 19j and 19k.
+- čl. 127 and 128 (5/22) are transitional: the extraordinary award of ranks. 12/25 deleted čl. 128a (procedure, nine months) and
+  made the bylaw of čl. 69 st. (5) optional ('može donijeti'). čl. 131 still names 'članak 128. stavak 6.' (LINT entry).
+- čl. 122 st. (1) tač. c) (7/19) and čl. 104a depend on the FBiH pension law, whose title 7/19 misprints; čl. 122 st. (3)
+  exempts the commissioner and the deputy from tač. c).
+- čl. 132 lists bylaws of the minister under provisions later changed (čl. 50, 54, 74, 75 …); 12/25 adds bases in čl. 47 st. (1)
+  and čl. 51 st. (6) that it does not list.
 
 ## Zakon o osnovnom odgoju i obrazovanju (MH-778)
 
