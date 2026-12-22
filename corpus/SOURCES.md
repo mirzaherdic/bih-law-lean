@@ -224,7 +224,6 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
 | FBiH civil service, employees and pay laws (MH-792, MH-864) | `fbih` |
 | FBiH planning decrees (MH-751, MH-848) | `fbih` |
-| FBiH building site and technical properties decrees (MH-912) | `fbih` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
 | FBiH pharmacy law (MH-802) | `fbih` |
