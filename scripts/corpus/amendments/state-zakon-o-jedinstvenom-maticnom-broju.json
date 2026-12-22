@@ -1,0 +1,7 @@
+[
+  {"op": "replace", "by": "103/11 čl. 4", "article": "čl. 23", "paragraph": 1, "old": "Ministarstvu civilnih poslova BiH – Agenciji", "new": "Agenciji"},
+  {"op": "replace", "by": "103/11 čl. 4", "article": "čl. 23", "paragraph": 2, "old": "Ministarstvo civilnih poslova BiH – Agencija", "new": "Agencija"},
+  {"op": "delete_paragraph", "by": "103/11 čl. 9", "article": "čl. 54", "paragraph": 2, "expect": "Agencija donosi podzakonski akt"},
+  {"op": "insert_paragraph", "by": "103/11 čl. 9", "article": "čl. 55", "after": 2, "text": "U roku od 90 dana od dana objavljivanja ovog zakona u \"Službenom glasniku BiH\" Agencija donosi podzakonski akt iz člana 26a. ovog zakona."},
+  {"op": "replace", "by": "84/15 čl. 1", "article": "čl. 5", "paragraph": 1, "old": "Petrovo,", "new": "Petrovo, Stanari,", "inserts": ["Stanari,"]}
+]
