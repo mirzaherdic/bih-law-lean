@@ -155,9 +155,16 @@ def theorem(e: dict, acts: dict) -> str:
 
 def render() -> dict[Path, str]:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from run import load_acts
+    from run import Act
     entries = json.loads(LINT.read_text(encoding="utf8")) if LINT.exists() else []
-    acts = {a.rel: a for a in load_acts()}
+    used = {e["act"] for e in entries} | {e["target_act"] for e in entries if e["category"] in REFS}
+    acts = {}
+    for path in sorted((ROOT / "corpus").glob("*/*/articles.jsonl")):
+        rel = str(path.parent.relative_to(ROOT / "corpus"))
+        # Only the acts an entry cites or points to are printed; indexing all of them took over two minutes (MH-954).
+        # Acts whose meta.json records repealed articles are read too: loading one checks that record.
+        if rel in used or json.loads((path.parent / "meta.json").read_text(encoding="utf8")).get("repealed"):
+            acts[rel] = Act(path)
     files: dict[Path, str] = {}
     needed = sorted({e["target_act"] for e in entries if e["category"] in REFS})
     for rel in needed:
