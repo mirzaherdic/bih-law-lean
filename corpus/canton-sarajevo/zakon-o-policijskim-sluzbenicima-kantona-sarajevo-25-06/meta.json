@@ -1,0 +1,47 @@
+{
+  "title": "Zakon o policijskim službenicima Kantona Sarajevo (25/06)",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 25/06, 4/08",
+  "source_urls": [
+    "https://web.archive.org/web/20180219193517id_/http://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/Zakon%20o%20policijskim%20sluzb.%20K%20Sa%204-08%20i%2025-06.pdf",
+    "https://web.archive.org/web/20180219191207id_/http://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/408.pdf"
+  ],
+  "fetched_at": "2026-12-22T21:18:39Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "EXCERPT AND REPEALED LAW KEPT IN PART: only čl. 84–96 (POGLAVLJE VI - PRIMANJA POLICIJSKIH SLUŽBENIKA) are ingested. The Zakon o policijskim službenicima Kantona Sarajevo 38/18 (in corpus/) repealed this law in čl. 133 st. (1) and in st. (2) keeps these articles applied 'do donošenja Zakona o platama i naknadama policijskih službenika Kantona Sarajevo, izuzev odredbi iz člana 94. stav (1) tačka a) i tačka i)'. No such pay law is in the act lists to 50/26. The gazette number in the title was added by the project to tell the two laws apart.",
+    "Base: the law as adopted on 31. 8. 2006 and published in Službene novine Kantona Sarajevo 25/06 of 31. 8. 2006 (Broj 01-02-25645/06), with the Zakon o izmjenama i dopunama 4/08 (the act list dates the issue 30. 1. 2008; Broj 01-02-2767/08) applied: of its nine articles only čl. 4 (čl. 86 tačka b), 0,5% to 0,6%) falls in the excerpt. čl. 94 st. (1) tač. a) and i) are removed by the edits named after 38/18 čl. 133 st. (2) (in force 21. 9. 2018); the other items keep their letters.",
+    "Source: the Ministry of Internal Affairs' files as its page 'Zakon o policijskim službenicima Kantona Sarajevo' linked them until the new law, read from the Wayback Machine (snapshots of 19. 2. 2018); the Ministry's site no longer has them. Both are Word copies of the gazette text (one column, the masthead and signature kept), not images of the gazette pages, which were not found: check a quotation against the gazette before relying on its exact wording.",
+    "The copy prints 'preko- vremeno' (čl. 90), a line-end division of the gazette left inside a line; written 'prekovremeno'. Kept as printed: 'netoplaće' (čl. 93, 94), 'člana 95.' cited in čl. 85 st. (4) as the bylaw.",
+    "References to articles left out: čl. 38 st. (3) (the close family, čl. 93 and 94) and čl. 64 (internal transfer, čl. 91) of the old law, repealed by 38/18.",
+    "Amendment check (2026-12-22): the act lists of every issue of Službene novine Kantona Sarajevo 1996–50/26, read in MH-822 (scripts/corpus/gazette_toc.py --gazette ks, patterns 'PLA[CT]' and 'POLICIJSK'; unchecked issues named in corpus/sources/canton-sarajevo.md), list after 25/06 only 4/08 and the new law 38/18 with its amendments.",
+    "Edits applied: 4/08 čl. 4: replace čl. 86; 38/18 čl. 133 st. (2): replace čl. 94; 38/18 čl. 133 st. (2): replace čl. 94."
+  ],
+  "published": {
+    "issue": "25/06",
+    "date": "2006-08-31",
+    "source": "the masthead the copy prints ('Godina XI - Broj 25', 'Četvrtak, 31. augusta 2006. godine') and the act list on sluzbenilist.ba (31.8.2006)"
+  },
+  "excerpt": {
+    "chapters": [
+      "DIO TREĆI - RADNI ODNOSI POLICIJSKIH SLUŽBENIKA / POGLAVLJE VI - PRIMANJA POLICIJSKIH SLUŽBENIKA / Odjeljak A. Plaće, dodaci na plaću, naknade i ostala materijalna primanja",
+      "DIO TREĆI - RADNI ODNOSI POLICIJSKIH SLUŽBENIKA / POGLAVLJE VI - PRIMANJA POLICIJSKIH SLUŽBENIKA / Odjeljak B. Plaća",
+      "DIO TREĆI - RADNI ODNOSI POLICIJSKIH SLUŽBENIKA / POGLAVLJE VI - PRIMANJA POLICIJSKIH SLUŽBENIKA / Odjeljak C. Dodaci",
+      "DIO TREĆI - RADNI ODNOSI POLICIJSKIH SLUŽBENIKA / POGLAVLJE VI - PRIMANJA POLICIJSKIH SLUŽBENIKA / Odjeljak D. Ostale naknade",
+      "DIO TREĆI - RADNI ODNOSI POLICIJSKIH SLUŽBENIKA / POGLAVLJE VI - PRIMANJA POLICIJSKIH SLUŽBENIKA / Odjeljak E. Podzakonski akt o plaćama, naknadama i platnoj listi"
+    ],
+    "left_out": [
+      [
+        1,
+        83
+      ],
+      [
+        97,
+        139
+      ]
+    ],
+    "note": "Only the pay provisions (POGLAVLJE VI, čl. 84-96) are ingested: the rest of the law was repealed by 38/18 čl. 133 st. (1). The articles numbered in 'left_out' (from, to; with čl. 38a, inserted by 4/08) are not."
+  }
+}
