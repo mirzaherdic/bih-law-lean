@@ -188520,5 +188520,63 @@
         ]
       }
     }
+  },
+  "ks-zds-50": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c50_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c50_1 c50_4": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c50_4 c50_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                31
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }
