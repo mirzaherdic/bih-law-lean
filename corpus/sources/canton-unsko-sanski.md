@@ -94,3 +94,22 @@ Pravilnik o radu školskih odbora iz člana 143. stav (8) ovog propisa'). **No s
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
 | canton-unsko-sanski | Pravilnik o radu školskih odbora (minister; Zakon o osnovnom odgoju i obrazovanju čl. 136 st. 8, Zakon o srednjem obrazovanju čl. 143 st. 8) | none found to 28/26 | — | **Not found** (MH-676): a gap, recorded here and in BIH-0275's `explanation`; look again in later issues before relying on its absence |
+
+## Unsko-sanski kanton: civil service law (MH-933)
+
+Found by the web search of MH-863; the USK Zakon o unutrašnjim poslovima čl. 73 st. 3 refers to the canton's civil service law. The
+commercial copy that search named (paragraf.ba) was not used; the texts are the gazette's. Amendment check on 2026-12-22: the text of
+the issues 14/17 (id 393) to 28/26 (id 738; ids 739–741 answer 404) was searched, in the copies MH-150 downloaded, for 'državnoj
+službi' (also in the fonts that draw 'ž' as 'ţ') near 'izmjen-', 'dopun-', 'ispravk-', 'presud-', 'van snage', 'prečišćen-',
+'autenti-', and for 'U-58/17'. No text for the ids 394–396, 402,
+406, 409, 411, 412, 415, 474, 500, 514, 567, 568 and 591–597: 394 and 395 answer 404, 396 is an archive of 2016 issues, and
+402, 406, 474, 567, 591 and 597, requested again, redirect to an empty `files/`; the issue numbers read from the running headers
+follow each other without a gap from 30/18 (id 453) to 28/26, so none of the later ids hides an issue.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| canton-unsko-sanski | Zakon o državnoj službi u Unsko-sanskom kantonu (Assembly, 21. 7. 2017) | 14/17 (item 543, 8. 8. 2017), Zakon o dopuni 15/20 (item 512, 9. 6. 2020), Zakon o izmjeni 27/25 (item 1583, 8. 12. 2025) | Whole issues, ids 393 (`files/599ab380a97e5_14.pdf`), 509 (`files/5edf65e5efda4_15.pdf`; draws č, ž, đ as 'ĉ', 'ţ', 'Ċ'), 706 (`files/69373eed24ab3_27.pdf`), text layer | **Ingested** (MH-933), `scripts/corpus/usk_civil_service.py`; amendments applied by hand (no consolidated text found) |
+| canton-unsko-sanski | Zakon o dopunama Zakona o državnoj službi USK (Assembly, 18. 9. 2017; čl. 14a, čl. 60 st. 2, end of terms) | 16/17 (item 661, 6. 10. 2017) | Whole issue, id 398 (`files/59db1e3d1bb48_16.pdf`) | **Read, not applied**: unconstitutional as a whole |
+| canton-unsko-sanski | Presuda Ustavnog suda FBiH U-58/17 (23. 10. 2018) on 16/17 | 33/18 (item 933, 6. 12. 2018); Službene novine FBiH 96/18 (cited by 18/19, not read) | Whole issue, id 456 (`files/5c08f8f0ac927_33.pdf`) | **Read**: the law was adopted by the shortened procedure in breach of the Assembly's rules |
+| canton-unsko-sanski | Zakon o prestanku važenja Zakona o dopunama Zakona o državnoj službi USK (Assembly, 12. 7. 2019) | 18/19 (item 547, 19. 7. 2019) | Whole issue, id 478 (`files/5d31acf6e4f52_18.pdf`) | **Read**: 16/17 'prestao je važiti danom objavljivanja Presude' |
+| canton-unsko-sanski | The Government's and the Ministry's bylaws under the law (e.g. decrees on kinds of posts, disciplinary liability, the Code of Ethics, exams; mostly 22/17 to 3/18) | ids 405, 407, 408, 410, 414, 417 and others | Whole issues | Not ingested (bylaws) |
