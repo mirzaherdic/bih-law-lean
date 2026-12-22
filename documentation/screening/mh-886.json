@@ -1,0 +1,619 @@
+{
+ "issue": "MH-886",
+ "kind": "sweep",
+ "title": "The Ministry of Civil Affairs' four instructions under the state framework law on scientific research (47/12, 17/15, 10/18): within each and against the Tuzlanski kanton research law and čl. 34 of the Zeničko-dobojski kanton one",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+   "fingerprint": "5556a36c8e4c9c228c43e826d3b7d4dbc3aa83500708617d8c58d8c48d5a52e2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+   "fingerprint": "02ad4d0059523f3679870dbefaf64c9727b0c102435c8610abd3a63a2816a119",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+   "fingerprint": "c3ecdbca20d85eef4b63fe2d1a647187b693aedb84aea28c44471c3cba79c332",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini",
+   "fingerprint": "3fcdbf74af99e2733f56e5617fa55beb633144bfddf2deae586aedfb5963ebf4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+   "fingerprint": "8040015b45721ddd86a3449703804246e4b4122dd7f095839b6430d00ed84dde",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti",
+   "fingerprint": "938e4a421dd02cc925b1e0ebccd3f98d73c3035663254ef413662fba3cb8c3da",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine",
+   "fingerprint": "cec1fdd904de41ee9b9b133b949b2ee32124e242b2cdec812b237627556be1fe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "findings": [
+     "BIH-1264"
+    ],
+    "note": "Read whole within itself, against the Tuzlanski kanton research law čl. 69–76, 83, 107 and the Zeničko-dobojski one čl. 34, 37. Compatible pairs in the leads file, section 3."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "findings": [
+     "BIH-1265"
+    ],
+    "note": "Read whole within itself and against the Tuzlanski kanton research law čl. 39, 41, 54, 57, 59."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Read whole within themselves and against the Tuzlanski kanton research law čl. 7 (classification) and čl. 13, 59, 87, 98 (registers, statistics). The other cantons', the entities' and Brčko's laws are not compared."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "findings": [
+     "BIH-1264",
+     "BIH-1265"
+    ],
+    "related": [
+     "BIH-0924"
+    ],
+    "note": "The comparison MH-835 deferred; the provision line repeats its entry to close it. The framework law was read here only in čl. 12, 13 and 21, the basis of the instructions."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "The comparison MH-841 deferred; the provision line repeats its entry to close it. Čl. 34 copies the instruction's conditions and requires a rulebook in accordance with it; čl. 37 st. 1 limits how often one may be re-elected, which the instruction does not regulate."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Triage leads read: classification čl. 4 st. 2; titles čl. 3, 4 st. 1, 8, 9 st. 2. The table of čl. 7 gives each kind of work one value per group of sciences and no second norm maps the same kinds otherwise; no schedule was written, this is reading, not a tool search."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)",
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "The cantonal provisions list no kinds of work with values to set against the table of the titles instruction. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja"
+    ],
+    "provisions": [
+     "titles instruction čl. 9 st. 1–3 (points per title, share by number of authors)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Authors are not a counted unit of run.py, and points and percentages are not outcomes it takes. Read by hand: one to three, four, five, six or more authors cover every number once; st. 3 is the special rule for international projects."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 70–72 (numbers of papers) against the titles instruction čl. 7 and 9 (points)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Two measures joined by a computation from the table of čl. 7. Computed by hand: BIH-1264. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "No provision sorts cases by an amount, count, period or age; the time limits (information system čl. 3 st. 1, 7) are single upper limits. Triage's only group, a period in the OECD annex, is not a norm."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "The cantonal article refers to the points of a rulebook and states none. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Triage gives no lead; every article read for conditions that cannot hold together. The minimums of titles čl. 9 can be met together (joint_compliance)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)",
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "No cantonal rule read here has a condition the instructions make impossible. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Duties read with their time limits and preconditions. The rulebooks depend only on the instructions themselves; information system čl. 7 gives a year for the acts and six months for the technical description."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)",
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "No duty of the cantonal provisions read depends on something the instructions make unavailable in time. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "The three months of čl. 12 st. 2 run from the adoption of each instruction, so the duty can be met. Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "note": "One definition (information system čl. 2 st. 2), no circle, no pair. Triage's definition signals read by hand: lists of contents and subject clauses."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)",
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "note": "The provisions compared define no term the instructions define. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana corpus/state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Read for cases a rule opens and leaves without an outcome. Kinds of work with no value for a group (R65, R91–R93) bring no points there; the instructions leave the rest to the cantonal and entity rulebooks (titles čl. 11, activity čl. 6, information system čl. 7)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)",
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Registers of projects, equipment and investments, which the information system instruction asks for, are absent from the Tuzlanski kanton law: silence and possible non-implementation, not a case it opens. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 47/12 (scientific titles) čl. 1–12 (all)",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "One version of each, no amending act found, one date of entry into force each."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu",
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)",
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "The instructions of 2012 and 2015 and the cantonal laws of 2017 apply together today; the 10/18 instruction gives its own year for adaptation, long past. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "One version in force when each instruction was made. Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-izbor-u-naucna-zvanja"
+    ],
+    "provisions": [
+     "titles instruction čl. 9 st. 1 (total and two partial minimums; at most half from R15, R16, R46, R47)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "No Shares module was written. Checked by hand: papers in top international journals (R21, 8 points) count in the total and in both partial tables of every group, so two, five and seven of them meet all three minimums of each title."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/uputstvo-o-metodoloskim-okvirima-i-principima-za-izradu-pravilnika-o-minimalnim-uvjetima-za-obavljanje-naucnoistrazivacke-djelatnosti-i-bavljenje-naucnoistrazivackim-radom",
+     "state/uputstvo-o-metodoloskom-okviru-i-principima-za-izradu-pravilnika-o-klasifikaciji-naucnih-oblasti-polja-i-grana",
+     "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "Uputstvo 17/15 (minimum conditions for research activity) čl. 1–7 (all)",
+     "Uputstvo 47/12 (classification) čl. 1–5 (all) and its annex",
+     "Uputstvo 10/18 (information system) čl. 1–8 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "No quotas, shares or composition rules."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-naucnoistrazivackom-radu"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkom radu čl. 7, 39, 41, 54, 59, 70–72, 83, 87, 98 against the Ministry of Civil Affairs' instructions under framework čl. 12 st. 1 and čl. 13 st. 3 (47/12, 17/15, 10/18)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Numbers of researchers in čl. 39, 41, 54 are minimums with no share of a whole that the instructions also divide. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o naučnoistraživačkoj djelatnosti čl. 34 st. 2 against the Ministry of Civil Affairs' instruction on minimum conditions for scientific titles (47/12)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "No quotas or shares in the article. The canton laws were screened whole within themselves in MH-167 and MH-841; not repeated."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-i-koordinaciji-unutarnje-i-medjunarodne-znanstvenoistrazivacke-suradnje-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "Framework law čl. 12, 13, 21, as the basis of the four instructions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-886-research-instructions.md"
+    ],
+    "note": "Only the basis of the instructions was read again; MH-835 screened the framework law whole within itself."
+   }
+  ]
+ }
+}

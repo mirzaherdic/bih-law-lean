@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the police pay law, the budget users' pay law and the civil servants law of Kanton 10 / Hercegbosanska županija
-(roadmap phase 5; MH-828, MH-885).
+"""Ingests the police pay law, the budget users' pay law, the civil servants law and the labour law of Kanton 10 / Hercegbosanska županija
+(roadmap phase 5; MH-828, MH-885, MH-898).
 
   python3 scripts/corpus/hbz_employment.py [--offline] [--only SLUG] [--dump]
 
@@ -9,7 +9,8 @@
   * Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije, 8/22 (item 305, pp. 764-776), corrected
     by 9/22 (item 376, p. 875) and amended by 1/24 (item 1, pp. 5-7; MH-885);
   * Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji, 1/14 (item 4,
-    pp. 4-32), amended by 5/16 (item 141), 1/22 (item 5) and 10/22 (item 378).
+    pp. 4-32), amended by 5/16 (item 141), 1/22 (item 5) and 10/22 (item 378);
+  * Zakon o radu, 10/22 (item 380, pp. 881-913; MH-898), as published: no amending act was found.
 
 No official consolidated text of any of them exists: the first publication is read from the issue and each amending law is
 applied by scripts/corpus/amend.py (edit lists scripts/corpus/amendments/canton-10-<slug>.json).
@@ -52,6 +53,7 @@ FILES = "https://www.vladahbz.com/sadrzaj/"
 
 ZPN = "zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10"
 ZPK = "zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+ZOR = "zakon-o-radu"
 ZDS = "zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
 
 # "pages": the act's 0-based pages in the file; "start": the first line of its title, after which the text is read;
@@ -88,6 +90,10 @@ ACTS = {
           "breaks": (), "lines": (), "rows": False,
           "divisions": ("arhi-var", "Herceg-Sbosanske"), "compounds": ("Administrativno-pravno",),   # read in their sentences
           "tables": ("čl. 10", "čl. 21", "čl. 22", "čl. 23", "čl. 46", "čl. 47")},
+    ZOR: {"title": "Zakon o radu", "base": "10/22", "expected": 179, "pages": range(4, 37), "start": "ZAKON",
+          "end": "Bosna i Hercegovina", "after": "o radu", "amendments": {}, "dotted": True,
+          "breaks": (("čl. 159", "Pored poslova inspekcijskog nadzora"),), "lines": (), "rows": False,
+          "divisions": ("prekvali-ficira", "sposob-nu"), "compounds": ("mirovinsko-invalidskom",)},   # read in their sentences
     ZDS: {"title": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
           "base": "1/14", "expected": 119, "pages": range(3, 32), "start": "ZAKON", "end": "Bosna i Hercegovina",
           "amendments": {"5/16": {"pages": range(1, 3), "start": "ZAKON O IZMJENI I DOPUNI",
@@ -109,12 +115,16 @@ ACTS = {
 }
 
 ARTICLE = re.compile(r"^Članak (\d+)\s?\.?<?\s*(\(.*)?$")
-DIVISION = re.compile(r"^(DIO|POGLAVLJE)\b|^[IVX]+\s?- [A-ZČĆŽŠĐ]{2}")
+DIVISION = re.compile(r"^(DIO|POGLAVLJE)\b|^[IVX]+(\s?-|\.) [A-ZČĆŽŠĐ]{2}")
 SECTION = re.compile(r"^\d\. [A-ZČĆŽŠĐ]")   # '1. Plaća', a bold title inside a division
 GRADE = re.compile(r"^([IVX]+|1)\.(\s|$)")   # čl. 21 prints its first grade '1.'
 COEFFICIENT = re.compile(r"(?:^|\s)(\d[.,]\d\d)$")
 LABEL = re.compile(r"^(\(\s?(\d+|l)\s?\)|\d{1,2}\.(?=\s|[A-ZČĆŽŠĐ])|[a-zčćžšđ]{1,2}\)|\d{1,2}\))")
 PARAGRAPH = re.compile(r"^(\(\s?(\d+|l)\s?\)|\d{1,2}\.(?=\s|[A-ZČĆŽŠĐ]))")
+
+# an act with "dotted" items: '(1)' opens a paragraph, '1.' and 'a.' are its list items
+DOTTED = re.compile(r"^(\d{1,2}|[a-zčćžšđ])\. ?(?=[^\W\d])")
+NUMBERED = re.compile(r"^\(\s?(\d+|l)\s?\)")
 
 
 def fetch(number: str, folder: Path, offline: bool) -> bytes:
@@ -165,6 +175,7 @@ def parse(lines: list, act: dict) -> tuple[list[dict], list, list[str]]:
     a paragraph with no label of its own)."""
     articles, hyphens, suspects = [], [], []
     dio, chapter, section, open_title, current = "", "", "", None, None
+    paragraph = NUMBERED if act.get("dotted") else PARAGRAPH
     for line in lines:
         text, bold = squeeze(line.text), "Bold" in line.font_start
         m = ARTICLE.match(text)
@@ -196,11 +207,15 @@ def parse(lines: list, act: dict) -> tuple[list[dict], list, list[str]]:
                 table_line(current, text, hyphens)
                 continue
             row = act["rows"] and re.match(r"^[IVX]+ [A-ZČĆŽŠĐ].* \d,\d\d$", text)
-            if not paragraphs or PARAGRAPH.match(text) and not mid_sentence(paragraphs[-1], text):
+            if act.get("dotted") and paragraphs and (follows(paragraphs[-1], text)):
+                paragraphs[-1] += "\n" + text
+            elif act.get("dotted") and paragraphs and NUMBERED.match(text) and paragraphs[-1].endswith(".,"):
+                paragraphs.append(text)   # čl. 55 of the labour law closes st. (3) with '.,'
+            elif not paragraphs or paragraph.match(text) and not mid_sentence(paragraphs[-1], text):
                 paragraphs.append(text)
             elif any(text.startswith(b) for a, b in act["breaks"] if a == current["article"]):
                 paragraphs.append(text)
-            elif row or LABEL.match(text) and not mid_sentence(paragraphs[-1], text) or text.startswith("Platni") or (
+            elif row or (LABEL.match(text) or act.get("dotted") and DOTTED.match(text)) and not mid_sentence(paragraphs[-1], text) or text.startswith("Platni") or (
                     text.startswith("- ")) or any(text.startswith(b) for a, b in act["lines"] if a == current["article"]):
                 paragraphs[-1] += "\n" + text
             else:
@@ -213,6 +228,16 @@ def parse(lines: list, act: dict) -> tuple[list[dict], list, list[str]]:
             if not a[key]:
                 del a[key]
     return articles, hyphens, suspects
+
+
+def follows(paragraph: str, text: str) -> bool:
+    """A dotted label that is the next one of the paragraph's list, also after an item that ends with ',' or 'ili'."""
+    m, lines = DOTTED.match(text), paragraph.split("\n")[1:]
+    labels = [d.group(1) for d in map(DOTTED.match, lines) if d]
+    if not m or not labels:
+        return False
+    last = labels[-1]
+    return m.group(1) == (str(int(last) + 1) if last.isdigit() else chr(ord(last) + 1))
 
 
 def table_line(article: dict, text: str, hyphens: list) -> None:
@@ -316,6 +341,8 @@ def articles_of(slug: str, offline: bool, dump: bool) -> tuple[list[dict], dict]
             print("\n".join("¶ " + p for p in a["paragraphs"]))
         print("\n".join(["", "SUSPECTS"] + suspects), file=sys.stderr)
         return articles, {}
+    if not act["amendments"]:
+        return articles, {"divisions": divisions, "compounds": compounds, "edits": 0}
     texts, read = {}, []
     for number, spec in act["amendments"].items():
         texts[number], joined, kept = amending_text(fetch(number, folder, offline), spec, number)
@@ -349,9 +376,10 @@ def build(slug: str, offline: bool, dump: bool) -> None:
             "Text as extracted (scripts/corpus/hbz_employment.py): a line that opens with a printed label starts a "
             "paragraph or list item, every other line continues the one before; every letter and digit was compared with "
             "the pages. Hyphens at line ends: " + f"{len(report['divisions'])} divided words joined, compounds kept: "
-            + (", ".join(report["compounds"]) or "none") + ". The amending laws' texts, read the same way before the "
-            "inserted words were checked against them: " + "; ".join(report["read"]) + ".",
-            f"Edits applied ({report['edits']}): " + "; ".join(report["log"]) + ".",
+            + (", ".join(report["compounds"]) or "none") + "." + (
+                " The amending laws' texts, read the same way before the inserted words were checked against them: "
+                + "; ".join(report["read"]) + "." if act["amendments"] else ""),
+            *([f"Edits applied ({report['edits']}): " + "; ".join(report["log"]) + "."] if act["amendments"] else []),
         ],
     }
     folder.mkdir(parents=True, exist_ok=True)
