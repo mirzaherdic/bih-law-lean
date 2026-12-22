@@ -4,7 +4,7 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885)
+## Kanton 10: education, health, internal affairs, spatial planning, civil service, labour (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898)
 
 ### Kanton 10: education laws (MH-229)
 
@@ -253,3 +253,22 @@ and read on 2026-12-22.
   need a subscription. The site's posts and the Ministry of Finance's list of laws (2026-12-22) name no later law; the Ministry
   posts the law as `/sadrzaj/slike/objave/2023/01/ZAKON-O-PLACAMA-I-NAKNADAMA.pdf` (not used).
 - **Tables.** The six pay grade tables are drawn cell by cell in reading order; the recipe writes a row per grade.
+
+### Kanton 10: labour law (MH-898)
+
+Recipe: `scripts/corpus/hbz_employment.py` (notes: `scripts/corpus/hbz_employment_notes.py`). Source: the Government's archive, as
+above. Read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o radu | Narodne novine Hercegbosanske županije 10/22 of 13. 9. 2022 (item 380, pp. 881–913; Assembly session of 29. 7. 2022, 'Broj: 01-02-33.2/22'; in force 21. 9. 2022) | **Ingested**, as published; 179 articles, 607 norms |
+| Zakon o radu 13/98, 7/05 | — | Ended by 10/22 čl. 178; only proceedings begun before 21. 9. 2022 are finished under it (čl. 169). Not ingested |
+
+- File: `/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf` (SHA-256 ddda9d94…; also the source of two amending laws, MH-231 and
+  MH-828). The text layer carries the whole law; its lists are printed 'a.' and '1.', which the recipe reads with the act's option `dotted`.
+- **Amendment check.** The text layers of all 73 files (issues and notices) from 10/22 to 10/25 were searched, in copies downloaded
+  earlier the same day. Issues that are mostly scans (12/22, 2/23, 2/24, 1/25, 9/25) still have their contents pages in the text layer;
+  those of every issue were read for laws and corrections, and none concerns this law. The scanned pages themselves (budgets, plans,
+  statutes) were not read. Acts cite the law as '10/22', the last in 9/25.
+- The issues of 2026 need a subscription. After 10/22 was downloaded the site refused further connections, so its posts and the Ministry of
+  Labour's list of laws were not looked at for a later amendment.

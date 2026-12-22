@@ -1,4 +1,4 @@
-"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828, MH-885), read on the issues' pages."""
+"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828, MH-885, MH-898), read on the issues' pages."""
 
 CHECK = (
     "Amendment check (MH-828, 2026-12-22): the text layers of every free issue from {first} to 10/25 were searched for an "
@@ -80,5 +80,33 @@ NOTES = {
         "'novinamaHercegbosanske' (čl. 109), 'ove-točke' (čl. 27), 'stavak l.' (čl. 53).",
         CHECK.format(first="2/14", cited="'1/14', '1/14 i 5/16', '1/14, 5/16 i 1/22', then '1/14, 5/16, 1/22 i 10/22', the last "
                      "in 8/25; some acts of 2024 and 2025 print '8/22' for '1/22'"),
+    ],
+    "zakon-o-radu": [
+        "Original text: Narodne novine Hercegbosanske županije 10/22 of 13. 9. 2022 (item 380, pp. 881-913; Assembly session of "
+        "29. 7. 2022, 'Broj: 01-02-33.2/22'); in force on the eighth day after publication (čl. 179: 21. 9. 2022). As published: no "
+        "amending act was found. It ends the Zakon o radu 13/98, 7/05 (čl. 178); proceedings begun before it are finished under "
+        "the earlier law (čl. 169), which is not in corpus/.",
+        "Its čl. 171 ends čl. 122-136 when a special law on the representativeness of trade unions and employers' associations is "
+        "adopted, and čl. 150-155 when a special law on the peaceful settlement of labour disputes is. It does not say whether a "
+        "federal law counts: the FBiH laws 103/21 and 49/21, older than this law, are not in corpus/. The provisions are kept and their norms "
+        "carry the condition.",
+        "Lists are printed 'a.' and '1.'; čl. 159 numbers neither of its paragraphs and cites the first as 'stavka 1.'. Čl. 167-179 "
+        "have no titles.",
+        "Printed as in the gazette (not corrected): 'gaje' and 'daje' for 'ga je', 'da je' (čl. 55, 106), 'i si.' for 'i sl.' (čl. 81, "
+        "108), 'rada.,' at the end of čl. 55 st. (3), 'utvrdit' (čl. 57), 'Vlade' for 'Vlada' (čl. 20 st. (5), 78 st. (1)), 'radni radnog "
+        "učinka', 'pravilnikom radu' (čl. 75), '15godina' (čl. 94), 'pojavljuje županije' (čl. 138), 'Zakona o radu Federaciji BiH' (čl. 43), "
+        "'to do' for 'i to do' (čl. 168 item 24); items 36 and 65 of čl. 168 st. (1) each hold a second offence with no number of its own.",
+        "References and texts that do not fit: čl. 46 (weekly rest) st. (3) and (4) repeat čl. 42 st. (3) and (4) on the night work of "
+        "minors, and čl. 168 st. (1) item 29 cites čl. 46 st. 3 for the denial of rest; čl. 71 st. (3) cites čl. 22 st. 4 where the change into a contract of "
+        "indefinite duration is in st. 6, and čl. 23 cites st. 4 for the interruptions of st. 6; čl. 152 st. (2) and (3) cite 'stavka 2.' for st. 1; čl. 168 "
+        "st. (1) item 49 cites čl. 74 st. 3 for the severance of st. 4, items 67, 69 and 70 cite čl. 173, 174 and 175 for čl. 172, 173 "
+        "and 174; čl. 27 st. (4) speaks of 'Glave' where the law has parts I to XXIII; čl. 158 calls 'Ekonomsko-socijalno' the "
+        "council čl. 78 calls 'Gospodarsko-socijalno vijeće'.",
+        "Amendment check (MH-898, 2026-12-22): the text layers of every free issue file from 10/22 to 10/25 (copies of the archive "
+        "downloaded earlier the same day) were searched for the law's title with a word of amending, correcting or repealing, and "
+        "the contents pages of every issue, all in the text layer, also of those whose other pages are mostly scans (12/22, 2/23, "
+        "2/24, 1/25, 9/25), were searched for laws and corrections: none concerns this law, and acts cite it as '10/22' to 9/25. The issues of 2026 need a "
+        "subscription and were not read; the site could not be reached again on that day to look for later acts. Decisions "
+        "of the Constitutional Court of the Federation were not searched.",
     ],
 }
