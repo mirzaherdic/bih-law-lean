@@ -210,6 +210,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   12/15: 30. 5. 2015; 4/18: 27. 3. 2018; 21/21: 18. 9. 2021; 29/21: 21. 12. 2021; 2/25: 31. 1. 2025); those of 27/23 say that the
   text is the Government's bill as adopted (the gazette not read). Passive provisions name the body that acts with the condition
   "the text names no actor". Further value keys: `deputies_total`, `service_months_min`, `leave_days`.
+- Zapadnohercegovački kanton / Županija Zapadnohercegovačka police salaries law (MH-797, the Zakon o plaćama i naknadama
+  policijskih službenika Županije Zapadnohercegovačke, 14/26; Croatian) uses the MH-750 (ZDK) words and value keys for the
+  same rules and the MH-215 addressees: `minister (ministar unutarnjih poslova)`, `police commissioner (policijski komesar)`,
+  `police commissioner or minister (policijski komesar, odnosno ministar)` where the text gives the act to both, `ministry
+  (Ministarstvo unutarnjih poslova)` (the payer), `government (Vlada Županije)`, `Ministry of Finance (Ministarstvo
+  financija)`, `representative union (reprezentativni sindikat)`, `cantonal administrative inspection (županijska upravna
+  inspekcija)`. 'bod' is `point`. **Its text is the Government's bill**: every norm but those of čl. 1 and čl. 2 st. (1) a) to
+  h), read in the gazette, has a condition saying so; the norms on the day of application (čl. 35, 36) also say that the
+  date is not confirmed. Remove the conditions when the gazette pages are read. New value key: `service_years_min` (čl. 25).
 
 - Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,
   39/20, 18/26 and the Zakon o policijskim službenicima Kantona Sarajevo 38/18 with 26/19, 39/20, 18/26; Bosnian) use the
