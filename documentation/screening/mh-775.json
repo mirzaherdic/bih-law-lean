@@ -1,0 +1,223 @@
+{
+ "issue": "MH-775",
+ "kind": "sweep",
+ "title": "Find candidates: Srednjobosanski kanton Zakon o unutarnjim poslovima (3/97, 8/02, 10/02, 17/02, 2/03, 4/05), within the act, against the canton's police officials law (the pair MH-198 deferred) and against the FBiH laws and the FBiH Constitution that bind the canton",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "66fdacd117a63920a29e37165958c87d862268d07cb8a0a579f9d5fe948b3a82",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna",
+   "fingerprint": "a797c8de8ee1a917048843e627448f72668f817aeb4daf14a586671f58153e3d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZUP čl. 1–81 (all, with 19a–19k, 68a) and the Code of Ethics",
+     "Ustav FBiH čl. IV.C.10, V.1, V.9, V.10, IX.7, IX.11a",
+     "FBiH Zakon o unutrašnjim poslovima čl. 1–12",
+     "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 1–5, 30–36, 40–46, 128–153",
+     "FBiH Zakon o organizaciji organa uprave čl. 46–53, 56–61",
+     "FBiH Zakon o radu čl. 1, 168",
+     "FBiH Zakon o zdravstvenom osiguranju čl. 42–47",
+     "Izborni zakon BiH čl. 1.8"
+    ],
+    "findings": [
+     "BIH-0908"
+    ],
+    "related": [
+     "BIH-0390",
+     "BIH-0391",
+     "BIH-0748",
+     "BIH-0395",
+     "BIH-0401",
+     "BIH-0402",
+     "BIH-0403",
+     "BIH-0404",
+     "BIH-0405",
+     "BIH-0406",
+     "BIH-0780",
+     "BIH-0803",
+     "BIH-0761",
+     "BIH-0762"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "Every article read in order, scope, definitions and transitional articles first; compared within the act and with the federal provisions listed; the interior-law findings of the other cantons read as controls. Candidate: BIH-0908 (čl. 64, employment ended without consent with a right to an old-age pension before the general conditions, vs the FBiH pension law čl. 4, 40, 41). Read and dropped with reasons in the leads file: čl. 17 st. 4 vs 5 (daily and all operational decisions: one line of command, else specialis), čl. 16 st. 1 (1991 census, as the Constitution), čl. 8 (Constitutional Court, as 81/14 čl. 6), the Independent Board vs the appointments law (as BIH-0401–0403), the entrusted tasks (as BIH-0405–0406), čl. 40–41 and the rest of the table. Not compared, because the acts are not in corpus/: criminal procedure, obligations, the state anti-discrimination law, the civil service laws, and the state and federal laws on identity documents, aliens and weapons."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna"
+    ],
+    "provisions": [
+     "ZPS čl. 4, 59–62, 71, 124–126 against the canton's Zakon o unutarnjim poslovima (3/97, 8/02, 10/02, 17/02, 2/03, 4/05)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "The pair MH-198 deferred to this issue, now read with the interior law (every ZUP provision with a counterpart in the ZPS, not only these articles). ZPS čl. 137 st. 1 ended the older provisions on matters the ZPS regulates, and the ZPS is the later law; čl. 60 leaves the commissioner's selection to the ZUP. Conditions (čl. 59 st. 2: cumulative), mandate (the same), dismissal (a permission beside the Board's binding decision), rank on return (no ZUP rule), the 1991 census (the same in both; no BIH-0391 split), the police board and the Independent Board (different matters): no genuine collision. Table in the leads file. Controls read: BIH-0391, BIH-0395."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "provisions": [
+     "ZUP čl. 3, 15, 17, 19b, 19h–19j, 24, 58, 61, 62, 69, 70"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "Read for categories that two norms map to values. The splits by category (commissioner's officers or other employees: čl. 17 st. 3 item 9, 62 st. 1, 70 st. 2; tasks by unit: čl. 3) are each written in one provision with one outcome per category; the lists sort nothing. The older and newer rules for police officers are settled by ZPS čl. 137."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "provisions": [
+     "ZUP čl. 64 with FBiH Zakon o penzijskom i invalidskom osiguranju čl. 40–42"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "Years of service against an age limit lowered by a computed increase, across two acts and two legal orders: a schedule takes one act and no computed threshold. Not searched by a tool; read: BIH-0908."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "provisions": [
+     "ZUP čl. 16 st. 2, 19b st. 4, 19c st. 4, 19e, 19f, 19i, 19j, 32 st. 2, 34, 35, 42, 61, 63, 65, 66, 76, 78, 80"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "No group to put on a grid: each measure is named by one provision, and the numbers are time limits, terms, cumulative conditions of eligibility or amounts, not conditions sorting cases. The act sets no majorities for the Independent Board (čl. 19g st. 1 leaves them to its rules of procedure)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZUP čl. 1–81 (all, with 19a–19k, 68a) and the Code of Ethics"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 19c st. 3 (final judgment 'i' disciplinary punishments) can hold on either reading; čl. 19h st. 2's criteria are a list of alternatives; čl. 19k and the IPTF clauses are spent in fact, not unsatisfiable. The references of čl. 76 st. 3 and 80 st. 3 are slips."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZUP čl. 1–81 (all, with 19a–19k, 68a) and the Code of Ethics"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "Every time limit dated to the act that wrote it. Čl. 80 st. 1–2 run from 14. 3. 1997 for duties of 3/97; the amending laws added no item to čl. 79 or 80 (17/02 deleted one), so no duty was written under a past period (the BIH-0812/0861 shape). Čl. 19i, 19j, 32, 35, 42, 78 st. 4 can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "the act's definitions",
+     "ZUP čl. 19c st. 4, 24 st. 1, 26 st. 1–3"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-unutarnjim-poslovima corpus/canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "definitions.py: no definition found in the ZUP, 3 in the ZPS (searched in MH-198), no circle, no pair of one term in one scope. Read by hand: 'rukovodeća pozicija u policiji' (čl. 19c st. 4), 'policajac' (24 st. 1), 'ovlaštene službene osobe' (26 st. 1–3: st. 3's rulebook applies st. 2's criterion); one meaning each."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "ZUP čl. 1–81 (all, with 19a–19k, 68a) and the Code of Ethics"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "The express domain (čl. 1) read against the provisions. The commissioner's substitution (19b st. 4), a silent minister (19i st. 1, 19j st. 1) and a Board member's resignation (19g st. 2) have outcomes; a Government that neither appoints nor explains breaches čl. 19i st. 2; the Board's procedure is left to its rules of procedure; the end of employment and leave fall back on the general laws (čl. 55)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 1–81 (all) with ZPS čl. 126, 137, 139"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "3/97 (in force 14. 3. 1997) with 8/02, 17/02 and 4/05; the ZPS 12/06 is later and its čl. 137 st. 1 ended the older provisions on matters it regulates, which settles most pairs of the two laws. No act after 4/05 amends the ZUP (meta.json). BIH-0908's norms govern together today, for employees who are not police officers. The gazette dates of 12/06, 1/08 and 12/09 are not in corpus/; no result depends on the day."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ],
+    "provisions": [
+     "ZUP čl. 16 st. 1, 19e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-775-sbk-interior-law.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written, so no tool searched them. Read: the Board's two members from the Ministry and five citizens, and proportional representation in the Ministry, can be met together."
+   }
+  ]
+ }
+}
