@@ -365,6 +365,7 @@ file is in exactly one place.
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
+| The FBiH decrees on the building site and on technical properties of buildings (MH-912; 25a/22 … 59/25, 29/07 … 99/14) | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
 | The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M… | `notes/rs.md` |
