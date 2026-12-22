@@ -1,0 +1,31 @@
+{
+  "title": "Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 33/07, 84/10",
+  "source_urls": [
+    "https://fmpu.gov.ba/wp-content/uploads/2020/07/Uredba-o-sadrz%CC%8Caju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije-SNFBiH-br-33-07.pdf",
+    "https://fmpu.gov.ba/wp-content/uploads/2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf",
+    "https://fmpu.gov.ba/legislativa/uredbe/",
+    "https://fmpu.gov.ba/wp-content/uploads/precisceni/Uredba-informacioni-sistem-PT.doc"
+  ],
+  "fetched_at": "2026-12-22T17:42:07Z",
+  "consolidated": false,
+  "articles": 22,
+  "notes": [
+    "Decree of the Government of the Federation of BiH (Vlada Federacije), Službene novine Federacije BiH 33/07, signed 12. 4. 2007 (V broj 126/07) under čl. 31 st. 3 of the Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije 2/06, in force on the eighth day after publication (čl. 22). It sets the content and the holders of the unified information system (GIS) of spatial planning at every level in the Federation, how data are collected and processed, and the record forms (čl. 1). Cantonal laws tell their bodies to follow it (ZDK 17/23 čl. 52 st. (3), BPK čl. 50 st. (3), SBK čl. 95 st. (3)).",
+    "Text (MH-848): the Federal Ministry of Spatial Planning's PDFs of the gazette pages of 33/07 and 84/10 (fmpu.gov.ba, Legislativa › Uredbe). 33/07 prints the Serbian text (Cyrillic), then the Bosnian and the Croatian; the Bosnian is taken. The Serbian text, compared with it word by word, differs only in language forms ('opština', 'opšteg', 'nivoa' / 'razine'), numbers and misprints ('DBD'); the Croatian one was not compared. Latin YU font decoded (yu_font.decode); the letters x and w of 'dxf', 'tfw' and 'DWD', which that decoding reads as dž and nj, are put back. The signatures are left out.",
+    "Annexes: 33/07 prints both as page images with no text layer. 'PRILOG BR. 1' (gazette pp. 3199–3201, the thematic areas and their holders, čl. 8 st. 3) is ingested as 'Prilog 1', transcribed by hand; the row of column numbers under its header is left out and a full stop is put after each row number. 'PRILOG BR. 2' (pp. 3202–3244, its table of contents and the blank record forms, čl. 11 st. 2 and čl. 18) is NOT ingested. 84/10 changed neither annex.",
+    "Layout: the decree numbers no paragraph and cites its paragraphs by position ('stava 2. ovog člana', čl. 19 st. 3), as here; list items are printed '1)'.",
+    "Not an official consolidated text: 33/07 with 84/10 applied by amend.py. The result was compared word by word with the Ministry's unofficial consolidated text (--compare). Beyond punctuation, spelling and automatic list numbers, the two differ in these places, where the gazette is followed: the preamble (the consolidation prints that of 84/10); čl. 3 tač. 1 and the holders in čl. 11 st. 1 'jedinstvenog informacionog sistema' (84/10 čl. 2; the consolidation leaves the word out); čl. 6 tač. 1 and 2 'institucijama i ustanovama i drugim …', 'ministarstvima i ustanovama i drugim …' (84/10 čl. 4 puts its words after the old ones; the consolidation turns the first 'i' into a comma); čl. 20 'Federacije Bosne i Hercegovine' (the consolidation 'Federacije BiH'). Prilog 1 agrees with it word for word.",
+    "Readings of 84/10: čl. 1 deletes the words 'uz uspostavljanje … u praksi' of čl. 2 st. 2 tač. 4; the comma before them goes too. čl. 2 puts 'jedinstvenog' before 'informacionog' 'u različitim padežima' in čl. 3, the titles of chapters II and III, čl. 4, čl. 6 and čl. 11 st. 1: also before the nominative 'Informacioni sistem' that opens čl. 3 and 4, and in čl. 3 tač. 1; the places that already had the word are left. The other articles (čl. 9, 10, 15, 16, 17) keep 'informacionog sistema' alone. čl. 3 and 4 delete the last items of čl. 3 and čl. 6; the item before each now ends with a full stop. čl. 8 adds 'Federacije' after 'organi' and 'grada i općine' after 'kantona' in čl. 19 st. 3; the commas the list needs are put in ('organi Federacije, kantona, grada i općine'), as the consolidation has them.",
+    "Left as printed though no longer fitting: čl. 1 st. 3 cites 'član 3. stav 8.' of the Zakon (its čl. 3 has one paragraph with items; the information system is item 9); čl. 5 'u sladu', 'prikupljanja obrade' (no comma); čl. 4 tač. 4 and Prilog 1 'obilježljima'; čl. 15 '*doc', 'DWD'; čl. 7 st. 1 'službe … dužni su'; Prilog 1 'sistemimi', 'zažtita', 'podpodručja', 'idr.', 'karakteristike razvoj turizma'.",
+    "Amendments: the act lists of Službene novine Federacije BiH 2007–2026 (gazette_toc.py --match INFORMACION --match 'OBRASCIMA NA KOJIMA', read 2026-12-22, MH-848) list 33/07 (21. 5. 2007) and 84/10 (15. 12. 2010) and no later act amending or repealing it (issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay unchecked). The Ministry's page of decrees lists the same two.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije.json): 84/10 čl. 1: replace čl. 2; 84/10 čl. 1: replace čl. 2; 84/10 čl. 1: replace čl. 2; 84/10 čl. 1: replace čl. 2; 84/10 čl. 3: replace čl. 3; 84/10 čl. 2: replace čl. 3; 84/10 čl. 2: replace čl. 3; 84/10 čl. 3: replace čl. 3; 84/10 čl. 3: replace čl. 3; 84/10 čl. 2: set_title čl. 4; 84/10 čl. 2: replace čl. 4; 84/10 čl. 2: set_title čl. 5; 84/10 čl. 2: replace čl. 6; 84/10 čl. 4: replace čl. 6; 84/10 čl. 4: replace čl. 6; 84/10 čl. 4: replace čl. 6; 84/10 čl. 4: replace čl. 6; 84/10 čl. 5: replace_article čl. 7; 84/10 čl. 6: replace čl. 8; 84/10 čl. 2: replace čl. 11; 84/10 čl. 7: replace čl. 16; 84/10 čl. 8: replace čl. 19; 84/10 čl. 9: replace_article čl. 20."
+  ],
+  "published": {
+    "issue": "33/07",
+    "date": "2007-05-21",
+    "source": "the act list of Službene novine Federacije BiH 33/07 [21.5.2007.] on sluzbenilist.ba (gazette_toc.py, MH-848), as the gazette page prints it"
+  }
+}
