@@ -9,7 +9,8 @@ Mechanical errors read from the words of a provision rather than from its refere
 * `RepeatedWord r`: a paragraph prints the same word twice in a row, separated by one space.
 
 The day, month, year and publication date are extracted from the text and `meta.json` by `scripts/lint/text.py`;
-the repeated word is checked against the whole paragraph, copied from `articles.jsonl` by `scripts/lint/gen_lean.py`.
+the repeated word is checked against the whole paragraph, copied from `articles.jsonl` by `scripts/lint/gen_lean.py`
+(of a paragraph too long for the kernel, against the line that prints it).
 Each generated theorem is `check…_sound (by decide +kernel)`: the Boolean checker runs on those facts in the kernel,
 and the soundness lemma turns its `true` into the proposition.
 -/

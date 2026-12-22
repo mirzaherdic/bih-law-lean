@@ -90,3 +90,5 @@ Every section of the source records in this directory and the files that hold it
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
 | FBiH pharmacy law (MH-802) | `fbih` |
+| State laws on road traffic safety and identity cards (MH-870) | `state` |
+| FBiH law on personal names (MH-870) | `fbih` |
