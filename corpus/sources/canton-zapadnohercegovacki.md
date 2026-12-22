@@ -18,7 +18,7 @@ on 2026-12-20.
 | Zakon o odgoju i obrazovanju u srednjoj školi | 20/17 (item 460, pp. 746–768), Zakon o izmjenama i dopunama 11/24 (item 368, Broj: 01-02-1-XV-680/24) | **Ingested**, 11/24 applied; 118 articles, 743 norms |
 | Zakon o visokom obrazovanju | 10/09 of 6. 7. 2009 (item 309, pp. 906–931; Assembly, 6. 7. 2009) | **Ingested**, as published (no amending act found); 166 articles, 796 norms |
 | Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj | 2/25 of 23. 1. 2025 | Ingested by MH-794 (its own section below) |
-| Zakon o predškolskom odgoju i naobrazbi, Zakon o obrazovanju odraslih, Zakon o priznavanju inozemnih obrazovnih kvalifikacija, Zakon o prosvjetnoj inspekciji, Zakon o udžbenicima (with its 2024 amendment) | on the Ministry's media library | Outside "primary, secondary and higher education"; MH-795: the first four ingested (own section below), the textbook law's base 3/09 not found (MH-865) |
+| Zakon o predškolskom odgoju i naobrazbi, Zakon o obrazovanju odraslih, Zakon o priznavanju inozemnih obrazovnih kvalifikacija, Zakon o prosvjetnoj inspekciji, Zakon o udžbenicima (with its 2024 amendment) | on the Ministry's media library | Outside "primary, secondary and higher education"; MH-795: the first four ingested; MH-865: the textbook law (own sections below) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
 (`skupstina-zzh.ba`); its archive (`/NarodneNovineApp/nn.aspx`) redirects to a login page (`/Login.aspx`, subscribers
@@ -73,7 +73,7 @@ table `scripts/corpus/outline_glyphs/zzh-narodne-novine-other-education.json`, t
 | Zakon o prosvjetnoj inspekciji | 7/14 of 21. 3. 2014 (item 78, pp. 542–550; Broj: 01-02-1-XL-270/14; in force 29. 3. 2014; ends the law 6/99, čl. 41) | **Ingested**, as published; 42 articles, 205 norms |
 | Zakon o obrazovanju odraslih | 17/15 of 16. 7. 2015 (item 222, pp. 370–377; Broj: 01-02-1-IX-762/15; in force 24. 7. 2015) | **Ingested**, as published; 41 articles, 206 norms |
 | Zakon o priznavanju inozemnih obrazovnih kvalifikacija | 17/18 of 28. 9. 2018 (item 339, pp. 1013–1016; Broj: 01-02-XXXV-995/18; in force 6. 10. 2018; repeals the nostrification law 6/99, 6/07, 15/11, čl. 21) | **Ingested**, as published; 22 articles, 81 norms |
-| Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Zapadnohercegovačkoj | 3/09; Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 366, p. 454 ff., Broj: 01-02-1-XV-678/24) | **Not ingested**: the base law 3/09 was not found (below) |
+| Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Zapadnohercegovačkoj | 3/09; Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 366, p. 454 ff., Broj: 01-02-1-XV-678/24) | Not found by MH-795; **ingested** by MH-865 (own section below) |
 
 **Files read** (the Ministry's media library, `https://mozkszzh.gov.ba/wp-content/uploads/…`; SHA-256 checked in the recipe):
 
@@ -93,11 +93,8 @@ table `scripts/corpus/outline_glyphs/zzh-narodne-novine-other-education.json`, t
 Checked: every word not in the corpus's vocabulary, the doubtful ones read on renderings of the page; the misprints kept are
 in the acts' `meta.json` notes. The reader's change left the five acts of MH-211 and MH-217 it also reads unchanged (rebuilt).
 
-**The textbook law.** The base law 3/09 is in none of these: the Ministry's media library and its page 'Zakoni i podzakonski
-akti', the inspection administration's 'Legislativa' (uip-zzh.com), a web search, and the Wayback Machine's listing for
-vladazzh.com (its query for mozkszzh.gov.ba returned an error). The amending law is at
-`2024/08/Zakon-o-izmjenama-i-dopunama-zakona-o-udzbenicima.pdf` (text layer, SHA-256
-`8f4f3e7d62ebba5fdc7aa6d83944325c5616f0ea8dd7ae1418ab658a39d5cd67`); without its base it is not ingested. Filed as MH-865.
+**The textbook law.** Its base 3/09 was in none of the places MH-795 searched (the Ministry's media library and page, the
+inspection administration's 'Legislativa', a web search, vladazzh.com in the Wayback Machine); found by MH-865, below.
 
 **Amendment check.** The Ministry's page and media library list no act amending the four laws. The Pravilnik o pedagoškim
 standardima predškolskog odgoja (item 209, Government session of 27. 6. 2007) cites the preschool law as 7/98 alone. The
@@ -352,6 +349,39 @@ recipe has its own assembly). The library also holds the draft of 2024 and the r
 **Amendment check.** No amending law in the Ministry's media library (searches 'strukov', 'zakon', 'izmjen', 'obuci') nor in the
 Assembly's session invitations and press releases from January 2025 to the invitation to the session of 23. 12. 2026
 (`Opsirnije.aspx?id=N`; ids 7001 and 8087 returned no text). The gazette's own lists need a login and were not read.
+
+### ŽZH: textbook law (MH-865)
+
+Recipe: `scripts/corpus/zzh_textbooks.py` (transcription
+`scripts/corpus/transcribed/canton-zapadnohercegovacki-zakon-o-udzbenicima-3-09.txt`). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Zapadnohercegovačkoj | Narodne novine Županije Zapadnohercegovačke 3/09 of 3. 3. 2009 (item 57, pp. 78–82; adopted 27. 2. 2009, Broj: 01-XXII-118/09); Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 366, Broj: 01-02-1-XV-678/24; in force 5. 6. 2024) | **Ingested**, 3/09 with 11/24 applied; 33 articles, 139 norms |
+
+**Files read** (SHA-256 checked in the recipe):
+
+- 3/09: the Government's bill of the amending law, posted by the Assembly with the call to its 15th session
+  (`https://www.skupstina-zzh.ba/Opsirnije.aspx?id=6948`, file under `Documents/2024/6948/`; 1 627 755 bytes, 23 pages,
+  `c0770c6e0e676b452ce665098c208f3e882175d448be6f3829b678388185b319`; the Wayback Machine has it too): PDF pages 9–13 are the
+  gazette pages 78–82, a scan without a text layer, transcribed by hand. The bill itself was not used for the text;
+- page 78 again: the Ministry of Justice's file of the local self-government law,
+  `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf`
+  (`e7e182db54fb5b6d841029ccf73c7b24d734f74343be04ccedb708107501235d`), whose last page of 3/09 is page 78 with an OCR layer:
+  the recipe compares it with the transcription, letter for letter;
+- 11/24: `https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-zakona-o-udzbenicima.pdf`
+  (`8f4f3e7d62ebba5fdc7aa6d83944325c5616f0ea8dd7ae1418ab658a39d5cd67`), a text layer.
+
+Pages 79–82 have no second copy to compare with: they were read once, by column, on enlarged renderings.
+
+**Also useful.** A bill's annex often holds the gazette pages of the law it amends: look at the Assembly's session files
+(`skupstina-zzh.ba/Documents/<year>/<id>/`) for other base texts. The Ministry of Justice posts the gazette's yearly
+chronological indexes 1996–2020 (`https://www.mpiuzzh.gov.ba/Kronoloska_kazala.aspx`), open without a login: the one for
+2009 (`Dokumenti/ZPP/15022023-kazalo2009-1.pdf`) gives this law at page 78 of 3/09, the next act at page 82.
+
+**Amendment check.** 11/24 cites the law as 3/09 alone; a bill of 2019 to amend it (`Documents/2019/560/`) is not cited there.
+The Ministry's media library lists no later act. The indexes of 2010–2020 were not read for it, and the gazette's own lists
+after 2020 need a login.
 
 ### ŽZH: police salaries law (MH-797)
 

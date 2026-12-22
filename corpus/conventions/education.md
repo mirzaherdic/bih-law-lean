@@ -495,6 +495,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `deadline_annual` (as MH-744), `teaching_weeks_max`, `hours_min` (a training course), `minutes_min` (daily rest),
   `interruption_years_above`, `starts_on` / `ends_on` ('MM-DD'), `applies_from_school_year`. Leads:
   `documentation/leads/mh-794-zzh-vocational.md`.
+- The textbook law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-865: Zakon o udžbenicima i drugim nastavnim
+  sredstvima za osnovne i srednje škole 3/09 with 11/24 applied; Croatian) uses the MH-211 cantonal bodies and adds: `publisher
+  (nakladnik)` with `(editor; urednik)` and `(editor-in-chief; glavni urednik)`, `textbook author (autor)`, `Council (Vijeće za
+  usklađivanje udžbeničke politike)`, `expert commission (stručno povjerenstvo)` with `(member; …)` (also where the text says
+  'stručni tim'), `reviewer (recenzent)`, `cantonal professional teams of teachers (Županijski stručni aktivi učitelja i
+  nastavnika)`, `religious community (vjerska zajednica)`, and `textbook (udžbenik)` or `textbook or teaching aid (…)` for
+  what a textbook is or must be. A passive clause that names no body is addressed to the body another provision names, with a
+  condition saying so. A calendar limit repeated each year is `deadline_annual`; the two lists of requirements in čl. 12 and 18
+  are one norm per item. Changes by 11/24 are marked as in MH-211. Leads: `documentation/leads/mh-865-zzh-textbooks.md`.
 - Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u
   Kantonu Sarajevo 27/24, as published, one law for primary and secondary schools; Zakon o visokom obrazovanju 36/22
   with the amending law 28/25 applied; Bosnian, Latin) use the MH-144, MH-148 and MH-175 addressees with the canton's
