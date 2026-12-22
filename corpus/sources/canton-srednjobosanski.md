@@ -131,6 +131,15 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt`; edit l
   schools' pages (OŠ Busovača, OŠ Kiseljak: links to the Ministry's file); web searches. The full text is only in a commercial
   database, which `corpus/SOURCES.md` excludes (not opened). The pages have to come from the Assembly, the
   Government's gazette office or a library.
+- **Looked for again on 2026-12-22 (MH-851), without result; handed back to the owner.** The Ministry's file is unchanged (same
+  SHA-256, `last-modified` 19. 7. 2023); its list 'Pravni dokumenti' and its media list (searched for `osnovn`, `skolstv`, `školi`,
+  `zakon`, `2001`, `466`, `482`, `sluzbene`) add only a second copy of the 17/04 file (`/2025/12/…-Sl.novine-KSB-br-17_2004.pdf`, same
+  SHA-256). The Assembly's 'Zakoni' pages start in 2023; the Government's gazette list starts in 2013 (`/media/documents/sluzbene/2001/`:
+  404). The union's file is still 404, its media list has no other copy of a law. The Wayback Machine's URLs of the Ministry's,
+  Assembly's and union's sites with 'osnovn', 'skolstv', 'zakon', '11-01' or '2001' (the Ministry's list was cut at 400 entries) showed no other copy.
+  Four new web searches gave only the commercial database (not opened; what the search summaries repeat of it is not used). **To
+  request:** Službene novine Srednjobosanskog kantona 11/01 of 24. 8. 2001, pages 466 and 482 (item 148), from the Government's gazette
+  office (Ured za zakonodavstvo) or the Assembly in Travnik, or a library holding the gazette; the whole issue would be better.
 - **The adult education provisions no longer apply.** Zakon o obrazovanju odraslih osoba (5/17, 14. 4. 2017, item 185, read in
   the whole issue `/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf`, Croatian edition) čl. 48: from its entry into force
   (22. 4. 2017) 'prestaju se primjenjivati odredbe Zakona o osnovnom školstvu … i Zakona o srednjem školstvu (…) koje se
