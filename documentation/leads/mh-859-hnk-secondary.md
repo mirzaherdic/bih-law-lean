@@ -7,9 +7,9 @@
   three candidates were compared with the two other texts the source record names (the Croatian text of 8/00 and the Zavod's consolidation; files
   fetched again on 2026-12-22, same SHA-256): both consolidations agree on them.
 - State framework laws: **OKV** (18/03) and **VET** (63/08), whole.
-- The canton: the education inspection law (čl. 1–35), the recognition law (čl. 1–23), the adult education law (čl. 1–3, 5–8, 12–15, 20, 24–28, 34,
+- The canton: the education inspection law (čl. 1–35), the recognition law (čl. 1–22), the adult education law (čl. 1–3, 5–8, 12–15, 20, 24–28, 34,
   36–39, 41, 54–56, 60). These and the primary and preschool laws were otherwise only searched for 'srednj'; the primary law's own candidates are MH-858's.
-- FBiH: Zakon o radu čl. 14–17, 20, 20a, 27, 72–74, 94, 105 and a word search (hiring, fixed term, trainees, hours, termination); ZUP čl. 1–3; the
+- FBiH: Zakon o radu čl. 14–17, 20, 20a, 27, 72–74, 94, 105 and a word search (hiring, fixed term, trainees, hours, termination); ZUP čl. 1–3, 227; the
   appointments law (**ZMI**, 34/03 with 65/13) čl. 1–14, 18.
 - Not in `corpus/`: the Zakon o ustanovama the issue names, the misdemeanour law, the canton's Pedagoški standard and the Ministry's bylaws. Not compared.
 
