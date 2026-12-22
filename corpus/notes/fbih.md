@@ -433,6 +433,25 @@ Acts: `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljen
   čl. 8 st. 1). This settles the raw gaps of `fbih-uplata-512` (`documentation/screening/mh-707.json`). Leads for MH-714: 51/11 čl. 22
   reaches čl. 5-18, not čl. 19 (imported consignments); weight bands with a hole (čl. 10 eggs 3.000-5.000 kg) or a shared end point.
 
+## Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata (MH-751)
+
+Acts: `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata`
+
+- 63/04 with 50/07 and 84/10 applied (`meta.json` notes). Paragraphs are unnumbered and cited by position; most lists have dashes and no
+  `tač.` form. An article of one paragraph is cited `čl. N`. 84/10 inserted čl. 56a to 56d (the zoning plan).
+- Norms (MH-751, full): a list is one norm on its paragraph whose `action` names every item, with a `covered` record; the long lists with
+  group titles (čl. 21 st. 2 and čl. 51 st. 1, the contents of the projection) have one norm per group, čl. 70 and čl. 79 st. 2 one per part.
+- Addressees: `holder of preparation (nosilac pripreme)`, `maker of the plan (nosilac izrade)`, `plan council (savjet plana)`, and the
+  document or part a content rule describes (`spatial plan (Prostorni plan)`, `spatial basis (Prostorna osnova)`, `urban basis
+  (Urbanistička osnova)`, `zoning plan`, `regulation plan (Regulacioni plan)`, `urban project (Urbanistički projekat)`, `decision on
+  implementation of … (odluka o provođenju …)`, `planning document (planski dokument)`). Values: `stage_years`, `programme_years`,
+  `report_interval_years`, `count_parts`, `count_phases`, `scale_…` (strings, čl. 73 st. 3).
+- Leads for the candidate search (read, not screened): the first stage and its programme of measures, four years in čl. 16 st. 8 and two in
+  čl. 23 st. 4, after 84/10 returned only the latter to two; the report on the state in space after four years (čl. 23 st. 5) and the duty
+  to make it and new programmes every two years (čl. 23 st. 3); 'tri dijela' before four items (čl. 19); stale references (čl. 27 to the
+  Zakon o prostornom uređenju, čl. 24 and others to the Uredba on barriers 10/04, čl. 73 st. 1 to čl. 69–74, čl. 7 st. 3 to st. 1);
+  čl. 53 'regulacionog plana' (17th indent) beside 'detaljnog planskog dokumenta' (20th).
+
 ## Zakon o obrtu i srodnim djelatnostima (MH-754)
 
 Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine`
