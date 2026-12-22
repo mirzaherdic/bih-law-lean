@@ -383,3 +383,31 @@ library), the Ministry of Finance (media library), the inspection administration
 search. The gazette's archive needs a login; none was tried. A budget execution bill of December 2026 (`Documents/2026/8089/`) says nothing on police pay.
 
 **Amendment check.** No amending law in the Assembly's posts after 10. 6. 2026 (the last is the call to the 3rd session, 16. 12. 2026).
+
+### ŽZH: civil service laws and budget users' pay law (MH-869)
+
+Recipe: `scripts/corpus/zzh_civil_service.py` (three acts: `zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj`, `zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj`, `zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke`). Searched on 2026-12-22. All three acts of
+the issue were found on free official sites.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://mfzzh.gov.ba/wp-content/uploads/2026/10/zakon-drzavni-sluzbenici-zzh-2008.pdf` (Ministry of Finance; text layer) | `202350d43d14626992eb258b82284fd5297dca6e21d7b18171c1d7cf1ea51f0b` | civil servants law, the clean text of 2008, set to the gazette's words where it differs |
+| `https://uip-zzh.com/files/zakoni/dodatni/16-08-x.pdf` (inspection administration; gazette pages 602–615 of 16/08, a scan with recognised text) | `3dc8e59cb3d9bfd60a75fb204235c9f817673e43846b8522cfb04bd208c3acf2` | the gazette text of 16/08, compared word by word (`--compare`) |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf` (Ministry of Justice and Administration; scan: 16/08 and 8/13) | `e9f6b89fe865ea67945484327d94938d9bba9b065e0b543227766ba66ae080bb` | second gazette copy of 16/08; 8/13 whole, with p. 219 |
+| `https://uip-zzh.com/files/zakoni/dodatni/7-09.pdf` | `69f4d6e44e0f1e2bbd7bb03549e0d3a77644a4232dce590cf271cdc1b2fb47cf` | amending law 7/09 |
+| `https://uip-zzh.com/files/zakoni/56/8-12-01.pdf` | `25713d11a4852df913f0b3aaa5a142a6d0602c21e94f4b8178e04feea29f64b9` | amending law 8/12 |
+| `https://uip-zzh.com/files/zakoni/76/8-13.pdf` | `f36167418ae8214553ac7f7171ba0a184a4daed6ae039987a94f54a7fe3832ee` | not used: lacks p. 219 (čl. 7 to 12 of 8/13) |
+| `https://uip-zzh.com/files/zakoni/23/6-21b.pdf` | `ef6fd79fb5301d24d946b9d1572a12acb879d11efdedb2e260384b45c4ff8858` | employees law, official consolidated text (6/21 pp. 657–667, text layer) |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon066_6_21.pdf` (scan) | `e16005bc1bde65ed4f9c3726a191ff4b60a2027ac5d94754b085ecf6227abc6f` | the decision and masthead of 6/21, p. 656 |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-003.pdf` (scan) | `7580f9ac0c77b358cf63a57eb8d6bf8f291e3d46fcb3386fe94e3bb47cc89487` | the employees law 16/08 and its amending laws, read beside the consolidated text |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf` | `ea7c7f4e197df220736ee31aee8d504ec381866f83a7704366fd7c94c40baee1` | budget users' pay law (14/26 pp. 831–846, text layer) |
+
+**Amendment check.** The inspection administration's list (`https://uip-zzh.com/zakoni-detaljno?id=6`) gives the civil servants law with 16/08, 7/09,
+8/12 and 8/13 and the employees law with 6/21; the pay law of 10. 6. 2026 cites the same issues (čl. 57 st. (1) f) and h)). A page
+of mzrss-zzh.com prints '17/09' for 7/09, a slip. The Assembly's posts after 10. 6. 2026 show no amending law (MH-797, above). The
+gazette's own lists need a login and were not read.
+
+**Not ingested, met on the way** (named by the pay law, čl. 57): Zakon o organizaciji tijela uprave (9/06, 6/20), Zakon o pravima
+izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika (8/07, 18/11, 5/17, 26/22), Zakon o pravobraniteljstvu (13/07, 17/11,
+21/17, 20/19), Zakon o županijskom Zavodu za pravnu pomoć (5/08, 4/09, 20/13, 10/17, 26/24), Zakon o inspekcijama (4/09, 12/25), Zakon o
+zaštiti i spašavanju (23/20); and the budget execution law, whose amendment (14/26 p. 831) sets the base of the salary.

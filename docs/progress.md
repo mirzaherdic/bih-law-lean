@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-869 · Ingested the Zapadnohercegovački kanton Zakon o državnim službenicima (16/08 with 7/09, 8/12, 8/13 applied; 95 articles, 414 norms), Zakon o namještenicima (6/21, official consolidated text; 69, 236) and Zakon o plaćama i naknadama korisnika Proračuna (14/26; 60, 267); interior law čl. 31 marked ended from 1. 6. 2026
 - 2026-12-22 · MH-863 · Compared the staff provisions of the cantonal interior laws (HNK, SBK, USK, TK, ZDK, BPK, Posavina; K10 and ŽZH pointers) with the FBiH Zakon o namještenicima: 9 candidates (BIH-1160–1163 HNK, BIH-1164–1168 SBK); exactly-six-years severance not recorded as a gap; identified each canton's civil service act and filed their ingest (MH-932 to MH-935), the comparison with them (MH-936) and certify batches MH-937, MH-938
 - 2026-12-22 · MH-858 · Searched the Hercegovačko-neretvanski kanton Zakon o osnovnom odgoju i obrazovanju (unofficial consolidation; 136 entries read) within itself and against the state framework law 18/03, the FBiH labour and procedure laws and the canton's other education laws: 6 candidates (BIH-1100–1105), schedule hnk-os-62 (no overlap), all MH-778 leads dispositioned; two certify batches filed
 - 2026-12-22 · MH-859 · Hercegovačko-neretvanski kanton: secondary school law searched for candidates (unofficial consolidation); 3 candidates (BIH-1110–1112), leads in documentation/leads/mh-859-hnk-secondary.md, screening record mh-859.json
