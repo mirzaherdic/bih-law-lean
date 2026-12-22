@@ -173,6 +173,28 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli-17-04.txt`; edit l
   without result: the Ministry's media list (`/wp-json/wp/v2/media?search=srednj`, `skolst`, `zakon`, `izmjen`), its old site and the
   Government's site in the Wayback Machine (CDX lists; no 2012 issue), web searches. The Assembly, the Government's gazette office or a
   library has to give the issue.
+- **Looked for again on 2026-12-22 (MH-854), without result; handed back to the owner.**
+  - *Ministry:* the media list (searched for `srednj`, `skolst`, `zakon`, `izmjen`, `ocjenj`, `vrednov`, `novine`, `2012`, `15/12`, `15-12`) and the
+    pages 'Srednje obrazovanje' and 'Pravni dokumenti' have no file of it. In 2019 the Ministry's old list (Wayback Machine,
+    `www.mozks-ksb.ba/Dokumenti/Index/113`) named one file 'Zakon o izmjenama i dopunama Zakona o srednjem školstvu (… broj: 17/04 i 15/12)',
+    `/uploads/dokumenti/4a3be6d0-1ae6-4217-ae8c-4d445df295a2.pdf`: 404 today and archived only as redirects and a 404, so whether it held
+    15/12 is unknown; the file posted now under that name has the six pages of 17/04 only. The archived Bosnian site (`bs.mozks-ksb.ba`,
+    'Obrazovanje', 2018) lists only the adult education law.
+  - *Government:* its gazette list starts in 2013 (`/media/documents/sluzbene/2012/`: 404). The Wayback Machine has one other act of the same issue,
+    `sbk-ksb.gov.ba/images/Propisi_Min.Obnove/Zakon_o_organizovanju_i_djelokrugu_…_SBK_-_SBK_SN_15_2012.pdf` (capture 20191015160754, SHA-256
+    `3c130644…8681`; today 404): the Zakon o organizovanju i djelokrugu kantonalnih ministarstava, item 473, Assembly's XVIII session of
+    30. 10. 2012, Broj: 01-02-533/12 of 2. 11. 2012. It is an extract with that act and its Ukaz only, but, if its file name is right, it dates
+    the issue 15/12 to 2. 11. 2012 or later. Whether the amending law was adopted at the same session is not known.
+  - *Assembly:* the archived URLs with 'zakon' or '2012' show laws from 2023 on.
+  - *Schools:* MSTŠ Travnik (`msts-travnik.net/wp-content/uploads/2018/11/`) and SMŠ 'Zijah Dizdarević' Fojnica (`smsfojnica.com`, 'Zakoni i
+    pravilnici') post the same two files, retyped Bosnian texts with a text layer: 11/01 (`c0744a2d…b259`; čl. 64 as of 2001) and 17/04
+    (`3983f529…d314`; Fojnica labels it '7/14', a slip: its footnote says 17/04). Useful to check the transcriptions, not gazette copies. MSŠ
+    Gornji Vakuf's site shows no law; no working site of the other schools was found by guessing addresses.
+  - *Not completed:* the Wayback Machine was partly offline; its list of the Ministry's URLs was cut at 400 entries, and that of the Government's
+    URLs with 'zakon' did not answer. Seven web searches gave only the commercial database (not opened) and the law office's page.
+  - **To request:** Službene novine Srednjobosanskog kantona 15/12 (November 2012 or later), the Zakon o izmjeni Zakona o srednjoj školi with its
+    Ukaz, from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik, the Ministry, or a library; one request can
+    also ask for 11/01 pp. 466 and 482 (MH-851).
 - **Unofficial texts seen, not used as text:** the law office's (Bosnian), compared word by word with the 11/01 transcription as a
   check of the reading; `asubih.ba` (Croatian, 'sa unesenim izmjenama': 11/01 with 17/04 only).
 - A draft Zakon o strukovnom obrazovanju i obuci (7. 11. 2025, public debate) is on the Ministry's site (`/2026/04/Nacrt-zakona-o-strukovnom-…docx`):
