@@ -101,6 +101,19 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `period_from` / `period_to`, `meetings_per_month_min`, `quorum_min`, `votes_min`, `experience_years_min`, `leave_days_base`,
   `war_service_months_min` / `_max`, `severance_months`, `absolute_deadline_years`.
 
+- Zeničko-dobojski kanton police salaries law (MH-750, the Zakon o plaćama i naknadama policijskih službenika
+  Zeničko-dobojskog kantona 13/17 with 4/22, 4/24, 16/25; Bosnian) uses the MH-179 addressees and the MH-737 (Tuzlanski
+  kanton) words and value keys for the same rules: `police commissioner (policijski komesar)` (who decides on pay since 4/22),
+  `minister (ministar unutrašnjih poslova Zeničko-dobojskog kantona)` (still in čl. 10 st. (3), (4)), `Police Administration
+  (Uprava policije)` (the payer), `prime minister of the Canton (premijer Kantona)` (čl. 22), `Police Union (sindikat)`,
+  `government (Vlada Kantona)`, `family supported by the deceased police officer`, `member of the immediate family (član uže
+  porodice)` (čl. 21), and the term itself for a definition. Items printed 'a)' or '(a)' are cited `tač. a`; the two dashes
+  of čl. 17 st. (1) (a) are in that item's norm; the two items of čl. 18 st. (1), printed with no label, are one norm each
+  on the paragraph; the table of čl. 9 is one norm per row (`pay_grade`, `coefficient`). Provisions the amending laws
+  wrote carry 'as amended by' with the gazette number, the day of entry into force (4/22: 5. 2. 2022; 4/24: 24. 2. 2024,
+  applying from 1. 1. 2024; 16/25: 21. 10. 2025) and the words replaced. Further value key: `distance_km_above` ('više od 70
+  km', čl. 28, beside `distance_km_min` for '70 km ili više', čl. 18).
+
 - Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188, the Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona
   Goražde 6/15 and the Zakon o policijskim službenicima 13/19 with 7/20, 11/21; Bosnian, with the words 11/21 wrote in Cyrillic)
   use the MH-152 addressees with the acts' terms: `ministry (Ministarstvo za unutrašnje poslove Kantona)`, `minister`, `Police
@@ -138,6 +151,19 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   point (`leave_days_added`, `service_years_min` / `service_years_max`). Provisions 9/18 or 7/24 wrote carry a condition
   'inserted by 9/18 (in force 21. 8. 2018)', 'inserted by 7/24 (in force 15. 6. 2024)', 'replaced by 7/24 (…)' or 'as
   amended by 7/24 (…)'. Further value keys: `paid_leave_days_max`, `distance_km_min`, `ects_credits_min`, `points`.
+
+- Srednjobosanski kanton / Kanton Središnja Bosna interior law (MH-773, the Zakon o unutarnjim poslovima 3/97 with 8/02, 10/02,
+  17/02, 2/03, 4/05; Croatian edition) uses the MH-197 and MH-206 addressees with the act's terms: `ministry (Ministarstvo
+  unutarnjih poslova Kantona Središnja Bosna)`, `minister (ministar unutarnjih poslova)`, `police commissioner (policijski komesar)`,
+  `Police Administration (Uprava policije)`, `police administration (policijska uprava)` (the territorial unit) and `head of the
+  police administration (načelnik policijske uprave)`, `police (policija)`, `police officer (policajac)`, `authorized official
+  (ovlaštena službena osoba)`, `employee of the Ministry (djelatnik Ministarstva)`, `Independent Board (Neovisni odbor)`, `member of
+  the Independent Board (član Neovisnog odbora)`, `candidate for police commissioner`, `government (Vlada Kantona)`, `Assembly (Sabor
+  Kantona)`, `Federal Ministry (Federalno ministarstvo unutarnjih poslova)`, `Public Complaints Office (Ured za pritužbe javnosti)`.
+  Lists ('1.', '(I.)', dashes) have no `tač.` form: one norm per item on the paragraph, the item named in `action` ('(item 4) …',
+  '(indent 2) …'). Provisions the amending laws wrote carry 'as replaced by' / 'inserted by' / 'as amended by' 8/02 (in force 20. 6.
+  2002), 17/02 (6. 12. 2002) or 4/05 (13. 5. 2005); a condition names the article of the police officials law 12/06 that regulates the
+  same matter (its čl. 137). Passive provisions name the body that acts with "the text names no actor".
 
 - Hercegovačko-neretvanski kanton internal affairs law (MH-206, the Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog
   kantona: the Ministry's unofficial consolidated text to 6/08, Bosnian, with 5/22 and 12/25 applied in their Croatian wording)

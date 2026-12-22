@@ -55,7 +55,7 @@ Roadmap phase 5, Srednjobosanski kanton, education. Recipe: `scripts/corpus/sbk_
 | Zakon o visokom obrazovanju | Službene novine Srednjobosanskog kantona 4/13 (item 105; Assembly, XXI session, 29. 1. 2013, Broj: 01-02-27/13; promulgated by the Ukaz of 30. 1. 2013, item 104) | **Ingested**, as published (no amending act to 13/26), the Bosnian edition; 163 articles; 791 norms |
 | Zakon o osnovnoj školi (Croatian edition: Zakon o osnovnom školstvu) | 11/01, 17/04 | Ingested in part in MH-765 from the scans (below, 'SBK: primary school law') |
 | Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu) | 11/01, 17/04 and a 2012 amendment cited as '15/12', '5/12' or '15/02' | Not ingested: scans only, the 2012 amendment not found; filed as MH-766 |
-| Zakon o predškolskom odgoju i obrazovanju, Zakon o obrazovanju odraslih osoba, Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava, Zakon o priznavanju inostranih obrazovnih isprava (8/26) | seen in the registers and on the Ministry's site, not read | Not ingested: outside "primary, secondary and higher education"; filed as MH-767 |
+| Zakon o predškolskom odgoju i obrazovanju, Zakon o obrazovanju odraslih osoba, Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava, Zakon o priznavanju inostranih obrazovnih isprava (8/26) | seen in the registers and on the Ministry's site, not read | Outside "primary, secondary and higher education"; ingested in MH-767 (section below), the nostrification law repealed |
 
 Files: the whole issue 4/13 on the Government's site, linked from 'Dokumenti' (`https://www.sbk-ksb.gov.ba/index.php/dokumenti`):
 `https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf` (951 158 bytes,
@@ -142,6 +142,35 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt`; edit l
   lines near the foot of many pages (`meta.json` notes list them). A second reader compared every 11/01 page with the
   transcription and found no difference.
 
+## SBK: preschool, adult education and recognition laws (MH-767)
+
+Roadmap phase 5, follow-up of MH-193. Recipe: `scripts/corpus/sbk_education_acts.py`; edit lists
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-predskolskom-odgoju-i-obrazovanju.json` (5 edits) and
+`…-zakon-o-obrazovanju-odraslih-osoba.json` (16 edits). Read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju | 10/17 (8. 8. 2017, item 523; Broj: 01-02-427/17), Zakon o izmjenama i dopunama 11/21 (23. 11. 2021, item 588; Broj: 01-02-1034/21) | **Ingested**, the amending law applied; 81 articles; 363 norms. Repealed the law of 11/01 (čl. 79) |
+| Zakon o obrazovanju odraslih osoba | 5/17 (14. 4. 2017, item 185; Broj: 01-02-169/17), Zakon o izmjenama i dopunama 10/21 (12. 10. 2021, item 543; Broj: 01-02-819/21) | **Ingested**, the amending law applied; 50 articles; 276 norms |
+| Zakon o priznavanju inostranih obrazovnih isprava | 8/26 (27. 7. 2026, item 616; Broj: 01-02-743/26) | **Ingested**, as published; 43 articles; 177 norms |
+| Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava | 10/02 | Not ingested: repealed by 8/26 čl. 38 from 4. 8. 2026; the Ministry posts a scan with no text layer |
+
+Files: the whole issues on the Government's site, their paths and SHA-256 values in the recipe (`ISSUES`): 5/17 and 10/17
+under `/media/documents/sluzbene/2017/`, 10/21 and 11/21 under `/media/documents/sluzbene/2021/`, 8/26 as
+`/images/NOVINE/NOVINE%208-26.pdf`. Pages of the Bosnian text: 5/17 105–114, 10/17 139–149, 10/21 64, 11/21 296–297, 8/26
+123–130; the Croatian edition is in the same files (5/17 1–10, 10/17 283–293, 10/21 2, 8/26 235–243). The Ministry (`https://mozks-ksb.ba/dokumenti/predskolski-odgoj/`,
+`/obrazovanje-odraslih/`) posts the Croatian texts of 5/17 and 10/17 and of 11/21 (DOCX), and the Bosnian pages of 8/26; not used.
+
+How the current versions were found: the chronological registers (2016, 2020–2025) and the text of the 225 issue files
+read for MH-199 (2013 to 13/26) and 14/26 (18. 12. 2026, `/images/NOVINE/Binder1.pdf`, new on the page), searched for the titles and for amending laws: 10/21 and 11/21 are the only ones. Later
+acts cite '10/17 i 11/21' (2022–2026, the latest 14/26; sometimes '10/17' alone, 7/26) and '5/17 i 10/21' (2/25). The Assembly's law list for 2026 shows no further law on
+them. 3/21 prints the Constitutional Court of the Federation's opinion U-41/19 (19. 1. 2021) on čl. 8 of the adult education
+law: its constitutionality not in question, its wording open to criticism; 10/21 rewrote it.
+
+Quirks: the title block of 5/17 is drawn inside čl. 2 on the first Bosnian page (dropped); '(4)Rješenje' (10/17 čl. 70) has
+no space; the title of čl. 26 of 10/17 closes with two parentheses; 8/26 prints 'Član 2' without a full stop and '(Član 13.)'
+in parentheses. No word is divided at a line end; the line-end hyphens join compounds.
+
 ## SBK: internal affairs laws (MH-197)
 
 Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corpus/sbk_internal_affairs.py`; edit list
@@ -151,7 +180,7 @@ Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corp
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o policijskim službenicima Kantona Središnja Bosna / Srednjobosanskog kantona (Sabor/Skupština, Broj: 01-02-434/06, 16. 10. 2006) | Službene novine 12/06, 1/08 (Broj: 01-02-48/08, 22. 1. 2008), 12/09 (Broj 01-02-479/09, 1. 12. 2009), 9/18 (Zakon o dopunama, XXXI session 3. 7. 2018, item 417), 7/24 (Zakon o izmjenama i dopunama, XII session 4. 6. 2024, item 775) | **Ingested** (Croatian edition): the Ministry's text of 12/06 with 1/08 and 12/09, with 9/18 and 7/24 applied (78 edits); 875 norms |
-| Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Not ingested**: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
+| Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Ingested in MH-773** (below, 'SBK: interior law'); in MH-197 not: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
 | Zakon o plaćama i naknadama policijskih službenika, Zakon o nabavci, držanju i nošenju oružja i municije (and its amending law), Zakon o mirnom okupljanju 10/24, Zakon o javnim priredbama, Zakon o prekršajima protiv javnog reda i mira, Zakon o sprječavanju nasilja … na sportskim priredbama | various (the Ministry's 'Zakoni' page) | Not ingested: pay, weapons, assembly, public events and public order, outside 'internal affairs and police officials' (as for the other cantons) |
 | The Government's and the minister's bylaws (rulebooks on testing, training, health checks, records, internal transfer; decrees on allowances; on the Ministry's page) | various | Not ingested (bylaws) |
 
@@ -186,6 +215,31 @@ the titles of čl. 104 and 134 on the line of their text; 'Članak16.'; čl. 130
 lj), nj), š) of čl. 107 st. (1) joined to the line before by the layout step; the old tables of čl. 101, 102 and 112 (replaced by
 7/24) printed as runs of text. Five edits of 7/24 quote words the Ministry's text prints otherwise (čl. 64 st. (4), 70 st. (2), 72
 st. (1), 101 st. (1), 112 st. (6)): either the Ministry's text or 7/24's quotation differs from 12/06; applied as the change named.
+## SBK: interior law (MH-773)
+
+Recipe: `scripts/corpus/sbk_interior_law.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-unutarnjim-poslovima-3-97.txt`,
+`…-zakon-o-izmjenama-i-dopunama-zakona-o-unutarnjim-poslovima-10-02.txt`, `…-2-03.txt`, `…-zakon-o-izmjenama-zakona-o-unutarnjim-poslovima-4-05.txt`;
+edit list `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-unutarnjim-poslovima.json` (88 edits); readings
+`scripts/corpus/sbk_readings/zakon-o-unutarnjim-poslovima.json`. Read on 2026-12-22.
+
+| Issue | Scan pages | What it holds |
+|---|---|---|
+| 3/97 (14. 3. 1997, item 38, pp. 117–134) | 1–18 | The law, 81 articles, and the Etički kodeks za profesionalne policajce |
+| 8/02 (12. 6. 2002, item 139, pp. 366–370) | 19–23 | Law enacted by the High Representative (Decision 192/02, 23. 5. 2002), 22 articles; the left margin of p. 368 is cut off |
+| 10/02 (16. 8. 2002, item 198, pp. 484–488) | 24–28 | The Assembly's adoption of the same 22 articles (Broj: 01-02-234/02) |
+| 17/02 (23. 12. 2002, item 336, pp. 826–830) | 29–33 | Law enacted by the High Representative (Decision 85/02, 6. 12. 2002), 32 articles |
+| 2/03 (10. 3. 2003, item 42, pp. 57–61) | 34–38 | The Assembly's adoption of the 32 articles, čl. 32 confirming 17/02 (Broj: 01-02-47/03) |
+| 4/05 (5. 5. 2005, item 120, p. 365) | 39 | Zakon o izmjenama, 8 articles (Broj: 01-02-119/05) |
+
+- **The file**: `https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf` (SHA-256
+  `6ac11878…e686`), one JPEG of about 1025 × 1407 pixels a page, legible whole. Croatian column left to 10/02, right from 17/02.
+- **The OCR layer serves as a check**: with diacritics dropped and look-alike letters folded, it agrees with the transcription except in
+  178 places, all misreadings of the layer (listed). It cannot see a wrong diacritic.
+- **'4/04' is a wrong citation**: the last amending law is on p. 365 of Broj 4 of 5. 5. 2005.
+- **OHR**: `https://www.ohr.int/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-u-unutrasnjim-poslovima-srednjebosanskog-kantona/`
+  has the Bosnian text of the Decision of 6. 12. 2002; it matches 17/02 article by article in other words, so it was read beside it and
+  not compared by letters.
+
 ## SBK: spatial planning and construction (MH-199)
 
 Roadmap phase 5, Srednjobosanski kanton, spatial planning and construction. Recipe: `scripts/corpus/sbk_spatial.py`
