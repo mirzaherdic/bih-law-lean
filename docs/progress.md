@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-940 · Searched the Zapadnohercegovački kanton textbook law (3/09, 11/24) with every technique, inside the act and against the school, inspection, framework and procedure laws: no open candidate; one collision of fine ranges rejected with a Settled theorem (BIH-1290); every MH-865 lead has a result
 - 2026-12-22 · MH-933 · Ingested the Unsko-sanski kanton Zakon o državnoj službi (14/17 with 15/20 and 27/25 applied; 99 articles, 501 norms, every paragraph and item linked); 16/17 not applied (unconstitutional, U-58/17); lint: no entry; candidate search filed
 - 2026-12-22 · MH-898 · Ingested and extracted the Kanton 10 Zakon o radu (10/22 as published, no amending act to 10/25; 179 articles, 607 norms, coverage complete, no lint errors); leads for the candidate search
 - 2026-12-22 · MH-932 · Ingest and extract the Tuzlanski kanton Zakon o državnoj službi (11/24 – prečišćeni tekst, of 7/17 … 7/24): 111 articles, 581 norms, no lint entries; four references left behind by the amendments noted for the candidate search
