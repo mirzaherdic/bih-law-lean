@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo",
+  "act": "Zakon o državnoj službi u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+  "version": "the corpus text of 31/16 with 45/19 and 6/25 applied (čl. 50 as replaced by 6/25 čl. 16)",
+  "id": "ks-zds-50",
+  "module": "KsZds50",
+  "title": "Kanton Sarajevo Zakon o državnoj službi čl. 50: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
+  "situation": {
+    "name": "UnpaidLeave",
+    "doc": "An unpaid leave of a civil servant of Kanton Sarajevo, by its length in days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje neplaćenog odsustva (dana)",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 50 st. 1",
+        "quote": "neplaćeno odsustvo do 30 dana u kalendarskoj godini"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Grounds",
+    "doc": "the list of grounds on which the leave may be granted",
+    "values": [
+      {
+        "ctor": "stav1",
+        "label": "može se odobriti neplaćeno odsustvo do 30 dana"
+      },
+      {
+        "ctor": "stav4",
+        "label": "može se odobriti neplaćeno odsustvo u trajanju dužem od 30 dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every unpaid leave: čl. 50 is titled 'Neplaćeno odsustvo' and speaks of leave up to 30 days and of leave longer than 30 days",
+    "evidence": {
+      "article": "čl. 50 st. 4",
+      "quote": "državnom službeniku u organu državne službe može se odobriti neplaćeno odsustvo u trajanju dužem od 30 dana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 50 st. 1",
+      "norm": "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo#cl-50-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "stav1",
+      "evidence": "Državnom službeniku može se odobriti neplaćeno odsustvo do 30 dana u kalendarskoj godini u slučajevima:"
+    },
+    {
+      "cite": "čl. 50 st. 4",
+      "norm": "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo#cl-50-4",
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "stav4",
+      "evidence": "Izuzetno, državnom službeniku u organu državne službe može se odobriti neplaćeno odsustvo u trajanju dužem od 30 dana u slijedećim slučajevima:"
+    }
+  ],
+  "readings": [
+    "The length in calendar days ('30 dana'). 'do 30 dana' is up to and including 30 (le); 'u trajanju dužem od 30 dana' is above 30 (gt). St. 1 counts the days of a calendar year; both are read as the length of the leave.",
+    "The outcome is the list of grounds the leave must rest on (st. 1 tač. a–e or st. 4 tač. a–b); two different lists are two different values (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 50 st. 5",
+      "quote": "ne može trajati duže od četiri godine",
+      "status": "unsupported",
+      "why": "the ceilings of four and two years by ground: another measure (years), one ceiling for each ground"
+    }
+  ],
+  "known": []
+}
