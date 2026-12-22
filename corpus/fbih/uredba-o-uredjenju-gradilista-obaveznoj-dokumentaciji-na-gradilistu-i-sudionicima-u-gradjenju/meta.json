@@ -1,0 +1,32 @@
+{
+  "title": "Uredba o uređenju gradilišta, obaveznoj dokumentaciji na gradilištu i sudionicima u građenju",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 25a/22, 42/22, 93/22, 33/24, 59/25",
+  "source_urls": [
+    "https://fmpu.gov.ba/wp-content/uploads/2022/04/Uredba_o_uredjenju_gradilista-25-22.pdf",
+    "https://fmpu.gov.ba/wp-content/uploads/2022/06/Uredba_uredjenje_gradilista-42-22.pdf",
+    "https://fmpu.gov.ba/wp-content/uploads/2022/11/Uredba_o_uredjenju_gradilista_izmjena_93-22.pdf",
+    "https://fmpu.gov.ba/wp-content/uploads/2024/05/Uredba_o_uredjenju_gradilista_izmjena-33-24.pdf",
+    "https://fmpu.gov.ba/wp-content/uploads/2025/08/Uredba-uredjenje-gradilista-59-25.pdf",
+    "https://fmpu.gov.ba/legislativa/uredbe/",
+    "https://fmpu.gov.ba/wp-content/uploads/2025/08/Uredba_uredjenje_gradilista_25a-22_42-22_93-22_33-24_59_25_precisceni_tekst.docx"
+  ],
+  "fetched_at": "2026-12-22T23:05:10Z",
+  "consolidated": false,
+  "articles": 83,
+  "notes": [
+    "Text of the gazette pages the Federal Ministry of Spatial Planning posts as PDFs (fmpu.gov.ba, Legislativa, Uredbe), Bosnian version; the amending acts applied with amend.py. The Ministry's unofficial consolidation was compared (--compare) and not used as a source.",
+    "Not ingested: Obrazac 1 (građevinska knjiga), 2 (građevinski dnevnik), 3 (designer's authorisation) and 4 (contractor's authorisation), parts of the decree. The gazette PDF has them as JPEG2000 page images, which could not be decoded on the runner; nobody has read them for this corpus. The Ministry's consolidation has 3 and 4 as text and 1 and 2 as pictures.",
+    "Entry into force on the eighth day after publication: 25a/22 on 8. 4. 2022, 42/22 on 9. 6. 2022, 93/22 on 1. 12. 2022, 33/24 on 16. 5. 2024, 59/25 on 14. 8. 2025.",
+    "Hyphens lost at line ends restored ('investiciono-tehničk…', 'urbanističko-tehničkim'); 'stu pa' read 'stupa'; 'nostrifika-ciji' of 33/24 čl. 20 joined. Two chapters are numbered VII in the gazette. Other misprints are kept.",
+    "Readings of the amendments: 93/22 changes the cycle of studies from II. to I. in five places. The heading '(Stručni odbor)' of čl. 73 is kept though 33/24 čl. 19 prints the new article without one. The second paragraph '(2)' of čl. 49 is the one replaced as st. (3). The amending acts' deletion of 'privredni subjekat' is applied where 25a/22 misprints 'privedni'. 59/25 čl. 3 leaves '3) energetika.' with a full stop before the new '4) KGH tehnika,'. 59/25 čl. 4 prints an unclosed quotation: the comma after čl. 49 st. 2 tač. c) is supplied. The comma in čl. 64 tač. a) is supplied and the full stops inside the quotations of 59/25 čl. 5 and 8 are dropped.",
+    "Differences left in the Ministry's consolidation, where the gazette text is followed here: it keeps čl. 50 st. 7, deleted by 59/25 čl. 5; čl. 65 reads 'dvije osobe' for the gazette's 'dva lica'; čl. 47, 48, 57, 62 and 64 differ in single words, punctuation or a paragraph number.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju.json): 42/22 čl. 1: insert_paragraph čl. 6; 42/22 čl. 1: replace čl. 6; 42/22 čl. 2: replace čl. 49; 42/22 čl. 3: replace čl. 50; 42/22 čl. 4: replace čl. 64; 42/22 čl. 5: insert_paragraph čl. 80; 93/22 čl. 1: replace čl. 49; 93/22 čl. 1: replace čl. 50; 93/22 čl. 1: replace čl. 51; 93/22 čl. 1: replace čl. 64; 93/22 čl. 1: replace čl. 73; 33/24 čl. 1: replace_paragraph čl. 42; 33/24 čl. 1: replace_paragraph čl. 42; 33/24 čl. 2: replace čl. 43; 33/24 čl. 3: replace_paragraph čl. 44; 33/24 čl. 3: replace čl. 44; 33/24 čl. 4: set_title čl. 47; 33/24 čl. 4: replace_article čl. 47; 33/24 čl. 5: replace_article čl. 48; 33/24 čl. 6: replace čl. 49; 33/24 čl. 6: replace čl. 49; 33/24 čl. 6: replace_paragraph čl. 49; 33/24 čl. 7: replace_paragraph čl. 51; 33/24 čl. 7: insert_paragraph čl. 51; 33/24 čl. 7: replace_paragraph čl. 51; 33/24 čl. 7: delete_paragraph čl. 51; 33/24 čl. 7: delete_paragraph čl. 51; 33/24 čl. 8: replace čl. 52; 33/24 čl. 9: replace_article čl. 53; 33/24 čl. 10: replace čl. 55; 33/24 čl. 11: replace čl. 56; 33/24 čl. 12: replace_paragraph čl. 57; 33/24 čl. 13: replace_article čl. 61; 33/24 čl. 14: replace čl. 62; 33/24 čl. 15: replace_paragraph čl. 65; 33/24 čl. 15: insert_paragraph čl. 65; 33/24 čl. 15: replace čl. 65; 33/24 čl. 15: replace čl. 65; 33/24 čl. 15: replace čl. 65; 33/24 čl. 16: replace čl. 67; 33/24 čl. 17: replace čl. 68; 33/24 čl. 18: replace_paragraph čl. 69; 33/24 čl. 19: replace_article čl. 73; 33/24 čl. 20: replace čl. 74; 59/25 čl. 1: replace čl. 44; 59/25 čl. 2: replace čl. 47; 59/25 čl. 3: replace čl. 48; 59/25 čl. 4: replace čl. 49; 59/25 čl. 4: replace čl. 49; 59/25 čl. 5: replace čl. 50; 59/25 čl. 5: delete_paragraph čl. 50; 59/25 čl. 6: replace čl. 51; 59/25 čl. 7: replace čl. 58; 59/25 čl. 8: replace čl. 62; 59/25 čl. 8: replace čl. 62; 59/25 čl. 8: replace čl. 62; 59/25 čl. 9: replace čl. 63; 59/25 čl. 10: replace čl. 64; 59/25 čl. 11: replace čl. 65; 59/25 čl. 11: replace čl. 65; 59/25 čl. 11: replace čl. 65; 59/25 čl. 12: replace čl. 70; 59/25 čl. 13: replace čl. 74."
+  ],
+  "published": {
+    "issue": "25a/22",
+    "date": "2022-03-31",
+    "source": "the act list of Službene novine Federacije BiH 25a/22 on sluzbenilist.ba (gazette_toc.py, MH-912), as the gazette page prints it"
+  }
+}

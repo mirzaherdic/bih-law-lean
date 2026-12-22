@@ -1,0 +1,28 @@
+{
+  "title": "Uredba o tehničkim svojstvima koje građevine moraju zadovoljavati u pogledu sigurnosti te načinu korištenja i održavanja građevina",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 29/07, 51/08, 99/14",
+  "source_urls": [
+    "https://fmpu.gov.ba/wp-content/uploads/2020/07/Uredba-o-tehnic%CC%8Ckim-svojstvima-koje-gra%C4%91evine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nac%CC%8Cina-koris%CC%8Ctenja-i-odrz%CC%8Cavanja-gra%C4%91evina-SNFBiH-br-29-07-51-08-i-99-14.pdf",
+    "https://fmpu.gov.ba/legislativa/uredbe/",
+    "https://fmpu.gov.ba/wp-content/uploads/precisceni/Uredba-o-tehnickim-svojstvima-gradjevine-PT.docx"
+  ],
+  "fetched_at": "2026-12-22T23:05:11Z",
+  "consolidated": false,
+  "articles": 21,
+  "notes": [
+    "Text of the gazette pages the Federal Ministry of Spatial Planning posts as PDFs (fmpu.gov.ba, Legislativa, Uredbe), Bosnian version; the amending acts applied with amend.py. The Ministry's unofficial consolidation was compared (--compare) and not used as a source.",
+    "All three acts are in one PDF. 29/07 prints Croatian, Serbian and Bosnian in YU fonts; the text layer of 99/14 has five wrong letter codes, which the recipe maps.",
+    "Entry into force on the eighth day after publication: 29/07 on 5. 5. 2007, 51/08 on 28. 8. 2008, 99/14 on 13. 12. 2014.",
+    "51/08 čl. 6 replaces 'stav 2.' of čl. 13, in all three language versions, and is applied as printed. Its sentence has the content of st. 3, so st. 2 and st. 3 now say nearly the same, and the duty of the earlier st. 2 is gone. A slip for 'stav 3.' is possible.",
+    "99/14 čl. 1 replaces the title of chapter V by 'KAZNENE ODREDBE' (the number is kept). '5.000.00' and '3.000.00 KM' are printed so in 99/14. The leading dash of 51/08 čl. 5 is dropped; the misprints 'sigurnsot', 'kretane' and 'sposobnoistima' are kept.",
+    "Differences left in the Ministry's consolidation, where the gazette text is followed here: the upper fine of čl. 19 st. 3 is 5.000 KM there and 3.000 KM in 99/14; čl. 12, 13 and 14 differ in single words or punctuation.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina.json): 51/08 čl. 1: replace čl. 2; 51/08 čl. 2: replace čl. 3; 51/08 čl. 2: insert_paragraph čl. 3; 51/08 čl. 3: insert_paragraph čl. 8; 51/08 čl. 3: insert_paragraph čl. 8; 51/08 čl. 4: replace čl. 10; 51/08 čl. 5: replace_paragraph čl. 12; 51/08 čl. 6: replace_paragraph čl. 13; 51/08 čl. 7: replace čl. 14; 51/08 čl. 8: replace čl. 16; 51/08 čl. 9: replace čl. 19; 99/14 čl. 1: replace *; 99/14 čl. 1: replace čl. 19; 99/14 čl. 1: replace čl. 19; 99/14 čl. 1: replace čl. 19; 99/14 čl. 2: replace čl. 20; 99/14 čl. 2: replace čl. 20."
+  ],
+  "published": {
+    "issue": "29/07",
+    "date": "2007-04-27",
+    "source": "the act list of Službene novine Federacije BiH 29/07 on sluzbenilist.ba (gazette_toc.py, MH-912), as the gazette page prints it"
+  }
+}

@@ -59,6 +59,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH Zakon o doprinosima (MH-665) | `fbih` |
 | Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
 | Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
+| Unsko-sanski kanton: civil service law (MH-933) | `canton-unsko-sanski` |
 | FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
 | FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih` |
 | FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih` |
@@ -82,7 +83,7 @@ Every section of the source records in this directory and the files that hold it
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-881) | `canton-sarajevo` |
-| Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885) | `canton-10` |
+| Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
