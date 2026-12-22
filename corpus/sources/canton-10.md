@@ -4,7 +4,7 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828)
+## Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885)
 
 ### Kanton 10: education laws (MH-229)
 
@@ -225,7 +225,7 @@ Recipe: `scripts/corpus/hbz_employment.py` (notes: `scripts/corpus/hbz_employmen
 |---|---|---|
 | Zakon o plaćama i naknadama policijskih službenika Kantona 10 | Narodne novine Hercegbosanske županije 8/22 of 14. 7. 2022 (item 304, pp. 758–764; in force 22. 7. 2022), 1/24 of 23. 1. 2024 (item 2, pp. 7–10; in force 31. 1. 2024) | **Ingested**, 1/24 applied (29 edits); 35 articles, 130 norms |
 | Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji | 1/14 of 13. 1. 2014 (item 4, pp. 4–32; in force 21. 1. 2014), 5/16 (item 141, pp. 390–391), 1/22 (item 5, p. 189), 10/22 (item 378, p. 879) | **Ingested**, the three laws applied (20 edits); 119 articles, 567 norms |
-| Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije | 8/22 (item 305), 1/24 (item 1) | Not ingested; its čl. 64 st. (1) a) was read (it ends the application of čl. 53, 54 and čl. 58 st. 2 and 3 of the civil servants law from 1. 8. 2022) |
+| Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije | 8/22 (item 305), 1/24 (item 1) | Not ingested here (**ingested in MH-885**, below); its čl. 64 st. (1) a) was read (it ends the application of čl. 53, 54 and čl. 58 st. 2 and 3 of the civil servants law from 1. 8. 2022) |
 
 - The Ministry's list cites '20/22' for the civil servants law: there is no such issue (2022 has 13); the act is 10/22.
 - Amendment check: the text layers of all 124 free issue files from 1/14 to 10/25 were downloaded and searched for the acts' titles
@@ -234,3 +234,22 @@ Recipe: `scripts/corpus/hbz_employment.py` (notes: `scripts/corpus/hbz_employmen
 - `corpus/SOURCES.md` calls the canton's issues scanned (sample 1/2025): the free issues 1/14–10/25 read here have a text layer.
 - The text layers print '(l)' for '(1)' often; words divided at line ends are joined by the recipe, which lists the hyphens it
   read and compares every letter with the page.
+
+### Kanton 10: budget users' pay law (MH-885)
+
+Recipe: `scripts/corpus/hbz_employment.py` (notes and edit list as MH-828). Source: the Government's archive, as above. Searched
+and read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije | Narodne novine Hercegbosanske županije 8/22 of 14. 7. 2022 (item 305, pp. 764–776; in force 22. 7. 2022, applied from 1. 8. 2022), Ispravak 9/22 of 8. 9. 2022 (item 376, p. 875), Zakon o izmjenama i dopunama 1/24 of 23. 1. 2024 (item 1, pp. 5–7; in force 31. 1. 2024) | **Ingested**, 9/22 and 1/24 applied (19 edits); 65 articles, 288 norms |
+
+- **The correction.** 9/22 (`/sadrzaj/slike/objave/2022/10/narodne-novine-broj-9.pdf`, SHA-256 0309dc11…) closes with an unsigned
+  'ISPRAVAK': the coefficient of čl. 23 grade VI is 1,85, not 2,60. The table of contents names no act, so a search of the
+  contents misses it; it was found because acts from 2023 on cite the law as '8/22, Isp 9/22 i 1/24'. Many acts leave it out.
+- **Amendment check.** All 66 files of 9/22 to 10/25 in the archive were searched in their text layers
+  for the law's title: only the correction and 1/24 change it, and the last acts (10/25) still cite those three numbers. An
+  agreement in 3/25 speaks of amendments to come. Pages printed as scans inside the issues were not read; the issues of 2026
+  need a subscription. The site's posts and the Ministry of Finance's list of laws (2026-12-22) name no later law; the Ministry
+  posts the law as `/sadrzaj/slike/objave/2023/01/ZAKON-O-PLACAMA-I-NAKNADAMA.pdf` (not used).
+- **Tables.** The six pay grade tables are drawn cell by cell in reading order; the recipe writes a row per grade.
