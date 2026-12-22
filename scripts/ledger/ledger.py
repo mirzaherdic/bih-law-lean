@@ -89,7 +89,7 @@ DOMAIN_RULES: list[tuple[str, str]] = [
     ("labour", r"zakon-o-radu|radni-odnos|mladji-radnik|radnoj-knjizici|kolektivnih-ugovora|ugovora-o-radu|"
                r"obracuna-plate|sindikalnih|prisustvu-radnika|internom-premjestaju|porodiljsko|karakter-place|"
                r"sluzbena-putovanja|zaposljavanju"),
-    ("company", r"privrednim-drustvima|preduzecima|registraciji-poslovnih"),
+    ("company", r"privrednim-drustvima|preduzecima|registraciji-poslovnih|zakon-o-obrtu"),
     ("property", r"nasljed|testament|ostavinsk|stvarn|zemljisn|katast|premjer|nepokretnost|registru-zemljista|"
                  r"vlasnistv|zemljist|legalizacij|ulozenih-ugovora|vanparnicn|vodova"),
     ("education", r"obrazovanj|skol|ucenik|matursk|nastavnik|univerzitet|akreditacij|visokoskolsk|naucnoistrazivack|"
