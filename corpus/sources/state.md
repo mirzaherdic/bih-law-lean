@@ -318,7 +318,7 @@ print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name th
 a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANSTVEN`) gives the same; 64 of the
 1,389 issues could not be checked (no act listed, PDF not conclusive).
 
-## State laws on road traffic safety and identity cards (MH-870)
+## Road traffic, identity cards, names (MH-870)
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
@@ -330,6 +330,24 @@ a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANS
   other 'neslužbeni prečišćeni tekst' files of parlament.ba, and check any act taken from one.
 - **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
   traffic law were not looked for.
+
+## Travel documents, JMB, registers (MH-890)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o putnim ispravama Bosne i Hercegovine | 4/97, 1/99, 9/99, 27/00, 32/00, 19/01 (two laws), 47/04, 53/07, 15/08, 33/08, 39/08, 60/13 | IDDEEA's PDFs of each act ('Zakoni vezani za rad Agencije'; URLs in `meta.json`). No consolidated text found | **Ingested** (48 articles, 177 norms), amendments applied by hand |
+| state | Zakon o jedinstvenom matičnom broju | 32/01, 63/08, 103/11, 87/13, 84/15 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst' (parlament.ba, `lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978`), without 84/15; 84/15 is `https://www.sluzbenilist.ba/page/akt/qCm85jT0tqI=` | **Ingested** (59 articles, 167 norms), 84/15 applied |
+
+- **Two laws in 19/01.** IDDEEA's page links only the shorter one. The other (no. 122) is under `wp-content/uploads/IDDEEA/PROPISI/ZAKONI/…`,
+  found by a web search; the act list of the issue shows both. Check the act list when an issue is cited once for two acts.
+- **Files under a wrong name.** IDDEEA's `…32_01_bos.pdf` of the personal number law is the Croatian edition. IDDEEA does not list 84/15.
+- **Later amendments**: none in the act lists 1997–2026 (`gazette_toc.py --gazette bih`). Not conclusive:
+  2000/025; 2007/017, 025; 2013/016; 2014/091; 2015/015, 047, 049, 064, 066; 2016/027, 050, 073; 2017/031, 061, 063, 065;
+  2018/073; 2019/018, 031, 047, 049, 051, 057, 058, 067, 071; 2020/003, 005, 009, 011, 019, 037, 042, 050; 2021/037, 055,
+  072; 2022/002, 007, 009, 020, 032, 034, 036, 048, 052, 058, 061, 063, 088; 2023/033, 067, 069, 073, 089; 2024/001, 030,
+  045, 076; 2025/019, 027, 055, 061, 080; 2026/001, 005.
+- **Bylaws not ingested**, by the act lists: travel documents 45/09 (four), 55/09 (nine), 73/13 with 59/14 and 2/17, 83/13, 86/14 (price),
+  95/14, 79/21; personal number 39/02 (three) with 2/09, 86/13, 91/13.
 
 ## Aliens, border, residence laws (MH-878)
 
