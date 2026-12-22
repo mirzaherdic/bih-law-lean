@@ -593,6 +593,29 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `last_study_period_years`, `sessions_per_month_min`, `members_fraction`, `checks_per_year`, `days_before_election_min`,
   `voting_hours_min`, `ects_credits_per_semester`, `hours_per_credit_min` / `_max`, `letter_grade`, `points_total`,
   `points_teaching`, `points_final_exam`, `teaching_weeks_min_trimester`. Notes on the acts: `corpus/notes/canton-10.md`.
+- The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws
+  (MH-827; Croatian, Latin script; `canton-10/…`, five acts listed in `corpus/notes/canton-10.md`) use the MH-229 addressees
+  above, and: in the preschool law `preschool institution (predškolska ustanova)` with its organs (`(director; ravnatelj)`,
+  `(governing board; upravno vijeće)`, `(professional council; stručno vijeće)`, `(professional group; stručni aktiv)`,
+  `(parents' council; vijeće roditelja)`, `(responsible person; odgovorna osoba)`), `founder (osnivač) of a preschool
+  institution`, `educator (odgojitelj)`, `ministry of health (…)`, `local self-government unit (municipal service competent
+  for social care; …)`; in the adult education law `adult education provider (organizator obrazovanja odraslih)`, `adult
+  education programme`, `adult learner (polaznik)`, `andragogical staff member (andragoški djelatnik)`; in the recognition
+  law `recognition authority (Ministry; for master's and doctoral degrees and for continuing studies the competent body of
+  Sveučilište u Mostaru)`, `applicant (podnositelj zahtjeva)`; in the inspection law `educational inspector (prosvjetni
+  inspektor)`, `Educational Inspection (Prosvjetna inspekcija)`, `supervised institution (head; rukovoditelj)`, `(director;
+  ravnatelj)`, `(employee; zaposlenik)`, `(school board or governing board; …)`, `urgent measures (hitne mjere)`; in the
+  research law `ministry (Ministarstvo društvenih djelatnosti)` (its name in 1999), `research legal person
+  (znanstvenoistraživačka pravna osoba)`, `research institute (scientific council; znanstveno vijeće)` and one `candidate
+  for …` per title. The preschool, recognition and research laws are cited by position (`paragraphs_by_position`); in the
+  other two `st. P` is the printed number, and a paragraph printed without one is cited on the article with its quote.
+  Items 'a)' are `tač. a`; items '1.' and dashes give one norm each on the paragraph ("(item 3) …", "(indent 3) …"); adult
+  education čl. 2 item l), printed '1)', is cited on the paragraph. Contents of an act, register or programme are one norm
+  and a `covered` record. Provisions 5/09 or 10/26 wrote carry "as replaced by" / "inserted by 5/09 (in force 2009-06-29)"
+  or "10/26 (in force 2026-08-26)". Further value keys: `age_years_above_completed_primary`, `duration_months_grades_1_to_5`
+  / `_6_to_9`, `measure_months_max`, `members_min` / `_max`, `year_starts_on`, `year_ends_on`, `traineeship_years`,
+  `term_months_max`, `doctors_min`, `masters_min`, `employees_max`, `elections_max_associate_assistant`,
+  `elections_max_senior_assistant_researcher`. Leads: `documentation/leads/mh-827-kanton-10-education.md`.
 
 - Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o srednjem obrazovanju i vaspitanju and the three state
   acts of the Agency for Development of Higher Education and Quality Assurance) use the MH-144 addressees and the bylaw
