@@ -118,7 +118,7 @@ PAY_NOTES = [
     "Constitution; its ruling of 9 December 2020 says the judgment has not been executed, because the words must be deleted. "
     "No later amending law was found, so the words stay in the text and the norms on them carry a condition. U-30/11 (28 "
     "February 2012) found that the words 'te primjena ovog zakona u kantonima, gradovima i općinama u Federaciji' in čl. 1 "
-    "are not contrary to the Constitution.",
+    "are not contrary to the Constitution. The Court's pages were searched only in part for the law's title (corpus/sources/fbih.md).",
     "Amendment check: the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py, 22 December 2026) "
     "show no other amending act; six issues list no act and stay unchecked (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).",
     "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th "

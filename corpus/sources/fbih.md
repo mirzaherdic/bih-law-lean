@@ -680,7 +680,9 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-30/11 (pid 234: čl. 1 not contrary to the Constitution)
   and U-31/18 (pid 588, 22/19: two posts of čl. 20 not in conformity; with the ruling of 9 December 2020 that it was not executed;
   read from the Wayback Machine's copy). The act lists title the Court's acts only 'PRESUDU', so they do not show which law a
-  judgment concerns; the Court's pages were searched for the law's title instead. **The site stops answering after many
+  judgment concerns; the Court's pages were searched for the law's title instead: pid 1–251 on the site, and part of the later pages
+  the Wayback Machine holds (it answered slowly), so a judgment on a later page could be missed. U-17/17 (pid 562) and U-25/19 (pid
+  651) only quote the law, judging the fire protection law 64/09 čl. 112, 114 and the registers law čl. 72a. **The site stops answering after many
   requests at once** (pages 1–251 were read, then nothing): fetch it slowly, or from `web.archive.org/web/2024id_/…`.
 - **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py`), no other amending act; six issues list no act
   (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). The Pravilnik o primjeni Zakona o porezu na dohodak cites the law as '45/10, 111/12, 20/17 i
