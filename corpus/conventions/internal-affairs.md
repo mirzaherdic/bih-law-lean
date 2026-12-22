@@ -271,6 +271,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   Further value keys: `reports_per_year`, `reports_per_quarter_min`, `absence_days_min`, `allowance_percent`,
   `paid_leave_days_max`, `unpaid_leave_days_max`, `day` / `month` (Dan policije).
 
+- Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika
+  Kantona 10, 8/22 with 1/24; Croatian) uses the MH-750 (ZDK) and MH-797 (ŽZH) words and value keys for the same rules and the
+  MH-233 addressees: `minister (ministar unutarnjih poslova)` (who decides on pay), `ministry (Ministarstvo unutarnjih poslova
+  Kantona 10)` (the payer), `government (Vlada Hercegbosanske županije)`, `government and union (Vlada i Sindikat)`, `head of
+  internal affairs body (minister or police commissioner)` (čl. 33, the penal items: prohibitions with `fine_min_km` /
+  `fine_max_km`). The table of čl. 9 is one norm per row (`pay_grade`, `coefficient`). Paragraphs printed '(l)' or '(4 )' and the
+  second '(5)' of čl. 20 are cited on the article. Provisions 1/24 wrote carry 'as replaced / amended / inserted by 1/24 (in
+  force 31. 1. 2024)'. Further value keys: `service_years_below`, `severance_months_per_year`, `disability_percent_min`,
+  `half_per_diem_hours_min` / `_max`, `reduction_percent`.
+
 - Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima
   9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) uses the MH-152 addressees with the act's terms: `ministry
   (Ministarstvo unutarnjih poslova Hercegovačko-neretvanske županije)`, `minister (ministar unutarnjih poslova)`, `police body

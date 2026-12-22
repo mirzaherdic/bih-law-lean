@@ -2393,5 +2393,24 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00149",
   "found_in": "MH-792"
+ },
+ {
+  "id": "LINT-00150",
+  "category": "broken_internal_ref",
+  "act": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+  "article": "čl. 105",
+  "quote": "članka 7. stavak (2) točka i) ovog Zakona",
+  "target": "čl. 7 st. 2 tač. i",
+  "target_act": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+  "target_article": "čl. 7",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "letter",
+   "label": "i"
+  },
+  "evidence": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji čl. 7 st. 2 lists 5 lettered points (a, b, c, d, e) and no point i.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.Canton10ZakonODrzavnimSluzbenicimaINamjestenicimaUTijelimaDr.lint_00150",
+  "found_in": "MH-828"
  }
 ]

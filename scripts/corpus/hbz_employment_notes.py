@@ -1,0 +1,57 @@
+"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828), read on the issues' pages."""
+
+CHECK = (
+    "Amendment check (MH-828, 2026-12-22): the text layers of every free issue from {first} to 10/25 were searched for an "
+    "act amending, correcting or repealing the law, and for the numbers later acts cite it by ({cited}). The issues of 2026 "
+    "need a subscription and were not read. Decisions of the Constitutional Court of the Federation were not searched.")
+
+NOTES = {
+    "zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10": [
+        "Original text: Narodne novine Hercegbosanske županije 8/22 of 14. 7. 2022 (item 304, pp. 758-764; Assembly session "
+        "of 20. 6. 2022, 'Broj: 01-02-20.2/22'); in force '8 dana od dana objave' (čl. 35: 22. 7. 2022). Amended by the Zakon "
+        "o izmjenama i dopunama 1/24 of 23. 1. 2024 (item 2, pp. 7-10; session of 22. 12. 2023, 'Broj: 01-02-56.2/23'; in "
+        "force on the eighth day after publication, its čl. 18: 31. 1. 2024). No official consolidated text: 1/24 is applied "
+        "here (scripts/corpus/amend.py).",
+        "How 1/24 was read: its čl. 6 replaces čl. 10 'stavci (1) i (2)' and prints the second as '(5)': it is numbered (2) "
+        "here, the paragraph it replaces, since čl. 10 keeps a st. (5) of its own. Its čl. 7 replaces the whole čl. 14 and "
+        "numbers its two paragraphs '(l)' and '(6)': kept as printed. Its čl. 13 st. (2) adds a 'stavak (5)' after st. (4) of "
+        "čl. 20, which already had a st. (5) that 1/24 neither renumbers nor deletes: both stand, the inserted one first. Its "
+        "čl. 12 puts 'policijski službenik' for 'uposlenik' in čl. 19 'u odgovarajućem padežu' (five places). Its čl. 5 "
+        "deletes 'prijedlog' from the heading row of the table of čl. 9.",
+        "Printed as in the gazette (not corrected): the first paragraph of čl. 10, 11, 12, 18, 19, 20, 22, 25 and 30 "
+        "numbered '(l)' (also čl. 14 and 23 as 1/24 prints them) and čl. 10 '(4 )', not read as numbers (coverage '¶'); "
+        "'Ministarstvo]', 'Pravilnik]', '(Osnovna plaća]', '0snovna', 'Osnovna plaću' (1/24), 'bit kaznit će se', 'statičkom', "
+        "'BIH'. Čl. 9's table is one line per row, its cells joined by spaces.",
+        "References that do not fit: čl. 6 st. (6) (1/24) takes the base 'iz članka 6.' where the base is set in čl. 8; čl. 20 "
+        "st. (5) (8/22) cites an 'Uredba' the law does not define; čl. 34 st. (1) a) ends the pay provisions of the Zakon o "
+        "policijskim službenicima 4/07, 8/08, 7/18, which 11/23 has since repealed as a whole.",
+        CHECK.format(first="9/22", cited="'8/22' until 1/24, then '8/22 i 1/24', the last in 8/25"),
+    ],
+    "zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji": [
+        "Original text: Narodne novine Hercegbosanske županije 1/14 of 13. 1. 2014 (item 4, pp. 4-32; Assembly session of 30. "
+        "12. 2013, 'Broj: 01-02-82.2/13'); in force on the eighth day after publication (čl. 119: 21. 1. 2014). Amended by "
+        "5/16 of 14. 6. 2016 (item 141; in force 22. 6. 2016), 1/22 of 7. 1. 2022 (item 5; in force 15. 1. 2022) and 10/22 of "
+        "13. 9. 2022 (item 378; in force 21. 9. 2022). The Ministry of Internal Affairs' list cites the last as '20/22': there "
+        "is no 20/22 (2022 has 13 issues). No official consolidated text: the three laws are applied here "
+        "(scripts/corpus/amend.py).",
+        "Application ended for čl. 53, čl. 54 and čl. 58 st. 2 and 3: the Zakon o plaćama i naknadama korisnika Proračuna "
+        "Hercegbosanske županije (8/22, item 305), čl. 64 st. (1) a): 'Početkom primjene ovog Zakona prestaje primjena … "
+        "odredbe članka 53., članka 54., članka 58. stavak 2. i 3.', applying from 1. 8. 2022 (its čl. 65). That law is not in "
+        "corpus/. It ends the application and does not delete the text, so the provisions stay here and their norms carry the "
+        "condition.",
+        "How the amending laws were read: 5/16 čl. 1 moves the right to strike from čl. 25 st. 1 i) to a new j) and makes j) "
+        "k). 5/16 čl. 6 gives the unlabelled first item of čl. 58 st. 1 the label a) and reletters the rest. 5/16 čl. 8 set the "
+        "deadline of čl. 117 st. 1 to '31. prosinca 2016. godine'; 1/22 čl. 4 cites those words as '01. prosinca 2016. godine' "
+        "and puts back 'u roku od šest mjeseci od dana stupanja na snagu ovog Zakona', which does not say whether 'ovog "
+        "Zakona' is 1/14 or 1/22.",
+        "The law numbers its paragraphs '1.' and cites them 'stavak 1.'. Printed as in the gazette (not corrected): čl. 10 "
+        "numbers its paragraphs 1, 3, 4; čl. 40 prints '1.' twice, so its paragraphs are numbered 1, 1, 2, 3 while čl. 40 and "
+        "42 cite them as if numbered 1 to 4; čl. 25 st. 1 labels its last item '1)' for l); čl. 27 prints its st. 2 as '(2)' "
+        "inside item d) of st. 1; čl. 56 has an unnumbered paragraph after st. 1; čl. 29 st. 3, 65 st. 3 and 90 st. 2 open "
+        "without their first word 'O' ('3. svim promjenama'); a stray 'v' after čl. 62 and before the title of čl. 109; 's iz "
+        "zetkom' (čl. 44), 'godne', 'po remenih', 'gaje' (čl. 14), 'daje' (čl. 89), 'prouzrokovan)e' (čl. 69), "
+        "'novinamaHercegbosanske' (čl. 109), 'ove-točke' (čl. 27), 'stavak l.' (čl. 53).",
+        CHECK.format(first="2/14", cited="'1/14', '1/14 i 5/16', '1/14, 5/16 i 1/22', then '1/14, 5/16, 1/22 i 10/22', the last "
+                     "in 8/25; some acts of 2024 and 2025 print '8/22' for '1/22'"),
+    ],
+}

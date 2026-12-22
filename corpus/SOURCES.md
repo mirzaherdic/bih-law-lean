@@ -223,7 +223,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, internal affairs (MH-220, MH-222, MH-224) | `canton-sarajevo` |
-| Kanton 10: education, health care, internal affairs, spatial planning and construction (MH-229, MH-231, MH-233, MH-235) | `canton-10` |
+| Kanton 10: education, health care, internal affairs, spatial planning and construction (MH-229, MH-231, MH-233, MH-235, MH-828) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
