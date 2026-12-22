@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-886 · Ingested the Ministry of Civil Affairs' four instructions under the state framework law on scientific research (47/12 two, 17/15, 10/18; 163 norms; the point tables of 47/12 transcribed from images) and compared them with the Tuzlanski kanton research law and čl. 34 of the Zeničko-dobojski one, closing the deferred entries of MH-835 and MH-841: 2 candidates, BIH-1264 (papers vs points for scientific titles) and BIH-1265 (staff employed vs statements of intent); LINT-00159.
 - 2026-12-22 · MH-881 · Ingested the Kanton Sarajevo pay law for the authorities (5/19 with 40/22, 6/25; 50 articles, 177 norms) and the pay provisions of the old police law kept in force (25/06, 4/08 čl. 84–96; 13 articles, 49 norms; read from Word copies in the Wayback Machine), full coverage; no police pay law found to 50/26; leads for MH-892 in corpus/notes/canton-sarajevo.md
 - 2026-12-22 · MH-870 · Ingested and extracted the state laws on road traffic safety (271 articles, 1282 norms; the Assembly's July 2026 consolidation without its struck-through words) and identity cards (44, 163; four amendments applied) and the FBiH law on personal names (25, 79)
 - 2026-12-22 · MH-883 · Kanton 10 preschool, adult education, recognition, education inspection and research laws searched within each act, against each other, the canton's school laws, the state framework laws and FBiH law; 13 candidates (BIH-1240 to 1252); fines not compared (MH-939)

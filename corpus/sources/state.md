@@ -291,10 +291,7 @@ conclusive). These searches find no act amending 43/09; Constitutional Court dec
   34/16, 8/17, 69/18 and 74/23;
 - the members' fee under čl. 10 st. 5: 94/10 (the High Representative), 95/11, 34/16, 63/21 and 28/26.
 
-None of these acts is ingested. MH-835 (2026-12-22) found free act pages for the four instructions on sluzbenilist.ba and read
-them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classification) and `/page/akt/jibHK9Cf85c=`
-(scientific titles; the tables of čl. 7 and 9 are missing from the page's text), 17/15 `/page/akt/LGyWRo3X1tw=`,
-10/18 `/page/akt/PaDxdHATDBI=`. The other acts are not read. Whether an FBiH framework law on research binds the cantons: none exists (`corpus/sources/fbih.md`, the section of the same title).
+The four instructions are ingested (MH-886, the section below). The other acts are not read. Whether an FBiH framework law on research binds the cantons: none exists (`corpus/sources/fbih.md`, the section of the same title).
 
 | Legal order | Act | Gazette | Source | Status |
 |---|---|---|---|---|
@@ -302,6 +299,22 @@ them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classifi
 | state | the same law, retyped Bosnian text | 43/09 | Ministry of Education of the Bosansko-podrinjski kanton Goražde, `http://www.mo.bpkg.gov.ba/media/uploads_mo/2013/02/Okvirni-zakon-o-osnovama-naučno-istraživačke-djelatnosti-i-koordinaciji.pdf` (page `mo.bpkg.gov.ba/nauka/1482/nauka-page`) | Read, not used: same 24 articles and signature, but its wording differs from the gazette editions (čl. 3 st. 1), and it hyphenates 'naučno-istraživačke' |
 
 Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`unsa.ba/index.php/o-univerzitetu/propisi`) links one page per act with its file under `/sites/default/files/dodatak/<YYYY-MM>/`; some files are gazette pages, as this one is (Službeni glasnik BiH 43/09, pages 31–34, old YU fonts with a text layer). The HEA site (hea.gov.ba, its law list `/Content/Read/zakoni`) now redirects to `/bs/s/zakoni`, an empty JavaScript shell. The Ministry of Civil Affairs (mcp.gov.ba) does not answer from the runner.
+
+### Instructions under the state framework law on scientific research (MH-886)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Uputstvo … o klasifikaciji naučnih oblasti, polja i grana | 47/12 | `https://www.sluzbenilist.ba/page/akt/zLkRrro8820=` | **Ingested** (5 articles and the annex, 8 norms) |
+| state | Uputstvo … o minimalnim uvjetima za izbor u naučna zvanja | 47/12 | `https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=` | **Ingested** (12 articles, 97 norms) |
+| state | Uputstvo … o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom | 17/15 | `https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=` | **Ingested** (7 articles, 18 norms) |
+| state | Uputstvo … naučnoistraživačkog informacionog sistema u Bosni i Hercegovini | 10/18 | `https://www.sluzbenilist.ba/page/akt/PaDxdHATDBI=` | **Ingested** (8 articles, 40 norms) |
+
+Recipe: `scripts/corpus/state_research_instructions.py` (`--offline` re-splits `raw/`). The act pages are free and carry the
+Bosnian edition although they say it is not entered. The whole-issue PDFs of the three issues are free too, unlike 43/09:
+`/page/PdfDownload?BrojIzdanja=<no>&NivoIzdavanja_FK=1&GodinaIzdanja=<year>`. The texts were compared with them; `meta.json` of
+each act lists every correction. The tables of the instruction on titles (čl. 7, 9) and 'ANEX 2' of the classification are images
+on the page; `scripts/corpus/transcribed/state-research-*-47-12.txt` hold the hand transcriptions, reread against the rendered
+print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name the four instructions and no act amending them@@TOC@@
 
 ## State laws on road traffic safety and identity cards (MH-870)
 

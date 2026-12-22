@@ -61181,5 +61181,211 @@
     "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-0924 (Tuzlanski kanton). Addressees: a natural person who does research on their own and the cantonal authority. Čl. 9 st. 2 opens research to natural persons 'ako ima znanstveno zvanje', and čl. 8 names only elected scientists and researchers; read so, a person without a title may not do it. The framework law frees scientific work from formal requirements save four grounds, and a title gained by election is a formal requirement. Witness: a retired teacher in Livno with a university degree and no title carries out and publishes, at their own cost, a study of the local dialect that raises no question of ethics, safety or the environment. The framework law allows it, čl. 9 st. 2 does not. Priority: two legal orders; framework čl. 21 leaves the cantons only what the framework does not regulate. Doubts: (1) framework čl. 12 st. 2 has the cantons adopt rulebooks on minimum conditions for engaging in research, so some conditions are meant to be lawful, though they are set by rulebook under state guidelines and the law is older (5/99); (2) 'poštovanja standarda' may cover the qualification of the researcher; (3) čl. 9 st. 2 may only give access to the statute and funding of the act: čl. 45 fines no natural person; (4) čl. 2 of the same act names the freedom of research as a principle, not recorded as a pair of its own; (5) whether the State may bind the cantons in this field is left open. Text: corpus/canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti (5/99, no amending or repealing act found), paragraphs by position; the framework law as in corpus/state/ (43/09, Croatian edition).",
     "found_in": "MH-883",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1264",
+    "title": "Election to a scientific title in Tuzlanski kanton: a doctor of science with three reviewed papers may be elected naučni saradnik (Zakon o naučnoistraživačkom radu čl. 70; likewise čl. 71–72 for the higher titles) vs only a candidate with at least 16 points, 10 of them from listed kinds of work, may be elected (state instruction on minimum conditions for scientific titles čl. 6 and 9)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 70",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "da ima objavljena najmanje tri naučna rada iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 6 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "ima minimum kvantitativih uslova predviđenih članom 9. ovog Uputstva za odgovarajuću naučnu grupaciju iz člana 5."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 9 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Naučni saradnik | — | X ukupno: od čega iz donje tabele 1 i 2 najmanje: | 16"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 9 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Naučni saradnik | 1 | R10 + R20 + R31 + R32 + R33 + R41 + R42 ≥ | 10"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Rad u naučnom časopisu | R53 | 1 | 1 | 1"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Odbranjena doktorska disertacija | R71 | 6 | 6 | 6"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 71",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "najmanje pet naučnih radova iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom objavljenih nakon sticanja zvanja naučni saradnik"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 72",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "najmanje osam naučnih radova iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom objavljenih nakon sticanja zvanja viši naučni saradnik"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 75",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "Naučno i istraživačko zvanje može se steći, u skladu sa ovim zakonom i mjerilima za sticanje naučnih i istraživačkih zvanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 11",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Na osnovu ovog Uputstva nadležna ministarstva u Bosni i Hercegovini donijet će ili uskladiti postojeće pravilnike za izbor u odgovarajuće naučno zvanje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o osnovnim elementima, sadržaju, obliku i načinu rada naučnoistraživačkog informacionog sistema u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 10/18",
+        "article": "čl. 3 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/PaDxdHATDBI=",
+        "quote": "Uvjeti izbora u naučna, akademska te istraživačka i saradnička zvanja u Bosni i Hercegovini su uređeni zakonima i odlukama na nivou entiteta, kantona i Brčko distrikta."
+      }
+    ],
+    "explanation": "Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a candidate for a scientific title in the canton and the scientific council that decides. The cantonal law asks a naučni saradnik for a doctorate and three papers in reviewed journals or collections, wherever published; the state instruction asks for a doctorate and a minimum of points from the coefficients of its čl. 7. Witness, natural sciences: a doctor of science with three single-author papers in 'naučni časopis' (R53, 1 point each) meets čl. 70. The points are 3 + 6 for the dissertation (R71) = 9 of 16, and 0 of the 10 required from table 1, which lists neither R53 nor R71. With three papers in leading national journals (R51) the total is 12, in the humanities 15: still below 16. The same holds higher up: one national monograph (R42, 5) and five papers at 1 point give 10 of 38 (čl. 71); two such monographs and eight papers 18 of 55 (čl. 72). Priority: two legal orders; framework čl. 12 st. 2 obliges the cantons to adopt rulebooks in accordance with the instructions, and čl. 21 leaves them what the framework does not regulate. Doubts: (1) the instruction addresses the ministries that draft rulebooks ('metodološki okvir i principi'), so it may bind a candidate only through a cantonal rulebook; (2) čl. 75 adds 'mjerila', and čl. 107 st. 1 tač. b a 'provedbeni propis': a cantonal rulebook may bring the points in beside the law's conditions, and then both are met by meeting the stricter one; whether one exists is not known; (3) čl. 70–72 say 'može biti izabrano' and may be read as necessary conditions only; (4) a later instruction of the same ministry (10/18 čl. 3 st. 5) says the conditions of election are regulated by laws and decisions of the entities, cantons and Brčko; (5) the instruction is a bylaw, the cantonal rule a law, and whether the State may bind the cantons in this field is left open. Text: corpus/state (47/12, Bosnian edition; the tables of čl. 7 and 9 are images, transcribed by hand and reread against the printed pages); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.",
+    "found_in": "MH-886",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1265",
+    "title": "Entering a new research organisation in the register in Tuzlanski kanton: only one that already has the required researchers employed full time (Zakon o naučnoistraživačkom radu čl. 39, 41, 54, 59) vs statements of intent to enter employment also prove the required number of researchers (state instruction on minimum conditions for research activity čl. 5)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 39 st. 1 tač. c",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje četiri naučna radnika kompetentna za oblast nauke kojom se institut bavi"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 59 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "u Registar se upisuju samo organizacije koje ispunjavaju uslove za obavljanje naučnoistraživačkog rada, u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 5 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "ugovore o radu naučnih radnika sa naučnom organizacijom ili iskaze namjere o zasnivanju radnog odnosa sa naučnom organizacijom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 2 st. 2 tač. d",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "dokaze o osiguranom potrebnom broju naučnih radnika u skladu sa članom 5. ovog uputstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 6",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "donijet će ili uskladiti postojeće propise o uvjetima za obavljanje naučne djelatnosti, u skladu sa ovim uputstvom."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 41 st. 1 tač. c",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje pet naučnih radnika kompetentnih za istraživanje i razvoj iz oblasti nauka kojom se institut bavi"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 54 st. 1 tač. b",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje tri istraživača kompetentna za istraživanje i razvoj"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+      }
+    ],
+    "explanation": "Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a research organisation applying for entry in the register and the cantonal Ministry that keeps it. The state instruction lists what is filed with the application; for the researchers it takes either their employment contracts or statements of intent to enter employment. The cantonal law enters only organisations that meet its conditions, and an institute meets them when it 'ima u radnom odnosu sa punim radnim vremenom' four researchers (five for a development institute, three for a centre). Witness: a newly founded institute in Tuzla in the natural sciences has its premises, equipment and programmes, and files signed statements of intent of four suitable researchers who will leave their present employers once the institute is entered. Under the instruction the required number is proved; under čl. 39 and 59 the Ministry must refuse the entry. Priority: two legal orders; čl. 6 of the instruction and framework čl. 12 st. 2 have the cantons bring their rules into accordance with it. Doubts: (1) the instruction concerns minimum conditions, and a canton asking for contracts may only be stricter; (2) čl. 5 is about evidence, not about the condition itself, whose number it leaves to other rules, and 'osiguran' may cover staff to come while the canton asks for staff present; (3) čl. 39 says when an institute may do research in the general interest, so an organisation could be founded, though not entered, before it employs anyone; (4) the implementing rule of čl. 59 st. 4 was not found; (5) whether the State may bind the cantons in this field is left open. Text: corpus/state (17/15, Bosnian edition, compared with the print); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.",
+    "found_in": "MH-886",
+    "found_at": "2026-12-22"
   }
 ]
