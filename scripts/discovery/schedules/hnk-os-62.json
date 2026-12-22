@@ -1,0 +1,162 @@
+{
+  "act_dir": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Zakon o osnovnom odgoju i obrazovanju",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "canton_name": "Hercegovačko-neretvanski",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+  "version": "the unofficial consolidation in corpus (to 7/16, with 7/22 from the Assembly's minutes); no gazette page read",
+  "id": "hnk-os-62",
+  "module": "HnkOs62",
+  "title": "HNK Zakon o osnovnom odgoju i obrazovanju čl. 62 st. 1 and čl. 65 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of failed subjects",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A primary-school pupil at the end of the teaching year, by the grade band čl. 62 and 65 name (I–III, IV–IX) and the number of subjects failed."
+  },
+  "measures": [
+    {
+      "field": "failed",
+      "name": "broj predmeta s ocjenom nedovoljan na kraju nastavne godine",
+      "unit": "predmet",
+      "evidence": {
+        "article": "čl. 65 st. 1",
+        "quote": "imaju ocjenu nedovoljan (I.) iz najviše dva predmeta"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "band",
+      "kind": "enum",
+      "type": "Band",
+      "name": "razred koji učenik pohađa",
+      "evidence": {
+        "article": "čl. 62 st. 1",
+        "quote": "učenici prvog (I.), drugog (II.) i trećeg (III.) razreda"
+      },
+      "values": [
+        {
+          "ctor": "g13",
+          "label": "prvog (I.), drugog (II.) i trećeg (III.) razreda",
+          "evidence": {
+            "article": "čl. 62 st. 1",
+            "quote": "učenici prvog (I.), drugog (II.) i trećeg (III.) razreda"
+          }
+        },
+        {
+          "ctor": "g49",
+          "label": "čevrtog (IV.) i petog (V.), šestog, sedmog (VII.), osmog (VIII.) i devetog (IX.)",
+          "evidence": {
+            "article": "čl. 65 st. 1",
+            "quote": "Učenici čevrtog (IV.) i petog (V.), šestog, sedmog (VII.), osmog (VIII.) i devetog (IX.)"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "set",
+    "type": "YearEnd",
+    "doc": "what the end of the teaching year leads to for a pupil with a failing grade",
+    "universe": {
+      "reading": "the ways the act gives for a pupil with a failing grade at the end of the teaching year: moving up (čl. 62 st. 1), the make-up exam (čl. 65 st. 1), repeating the grade (čl. 65 st. 2)",
+      "evidence": [
+        {
+          "article": "čl. 62 st. 1",
+          "quote": "u viši razred mogu prijeći"
+        },
+        {
+          "article": "čl. 65 st. 1",
+          "quote": "upućuju se na popravni ispit"
+        },
+        {
+          "article": "čl. 65 st. 2",
+          "quote": "ponavljaju razred"
+        }
+      ]
+    },
+    "values": [
+      {
+        "ctor": "prelazi",
+        "label": "u viši razred mogu prijeći",
+        "evidence": {
+          "article": "čl. 62 st. 1",
+          "quote": "u viši razred mogu prijeći"
+        }
+      },
+      {
+        "ctor": "popravni",
+        "label": "upućuju se na popravni ispit",
+        "evidence": {
+          "article": "čl. 65 st. 1",
+          "quote": "upućuju se na popravni ispit"
+        }
+      },
+      {
+        "ctor": "ponavlja",
+        "label": "ponavljaju razred",
+        "evidence": {
+          "article": "čl. 65 st. 2",
+          "quote": "ponavljaju razred"
+        }
+      }
+    ]
+  },
+  "no_domain_why": "čl. 62 and 65 name no domain of pupils they undertake to decide in full, and čl. 58 st. 3 and čl. 66 st. 4 leave assessment and the exams to Ministry bylaws that are not in corpus; read by hand: no article names a pupil of grades I–III with two or more failed subjects or of grades IV–IX with three or more",
+  "rules": [
+    {
+      "cite": "čl. 62 st. 1",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-62-1",
+      "stance": "permission",
+      "stance_words": "mogu prijeći",
+      "given": [["band", "g13", "učenici prvog (I.), drugog (II.) i trećeg (III.) razreda"]],
+      "when": [["le", "failed", 1]],
+      "out": {"members": [["prelazi", "u viši razred mogu prijeći"]]},
+      "evidence": "u viši razred mogu prijeći i učenici prvog (I.), drugog (II.) i trećeg (III.) razreda koji na kraju nastavne godine nisu zadovoljili, odnosno prolazno ocijenjeni iz najviše jednog predmeta."
+    },
+    {
+      "cite": "čl. 65 st. 1",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-65-1",
+      "stance": "duty",
+      "stance_words": "upućuju se",
+      "given": [["band", "g49", "Učenici čevrtog (IV.) i petog (V.), šestog, sedmog (VII.), osmog (VIII.) i devetog (IX.)"]],
+      "when": [["le", "failed", 2]],
+      "out": {"members": [["popravni", "upućuju se na popravni ispit"]]},
+      "evidence": "Učenici čevrtog (IV.) i petog (V.), šestog, sedmog (VII.), osmog (VIII.) i devetog (IX.) koji na kraju nastavne godine imaju ocjenu nedovoljan (I.) iz najviše dva predmeta upućuju se na popravni ispit."
+    }
+  ],
+  "readings": [
+    "Measure: the number of subjects failed at the end of the teaching year, a whole count. 'najviše jednog' is at most one, 'najviše dva' at most two. Both provisions speak of a pupil who has failed something; the lower end (one) is not printed as a count and is left out, which only widens the two rules, so 'no overlap' also holds for the narrower ones.",
+    "'nisu zadovoljili, odnosno prolazno ocijenjeni iz najviše jednog predmeta' (čl. 62) is read as not satisfying, or not having a passing grade, in at most one subject.",
+    "The bands are the grades the two provisions list; 'čevrtog' is a misprint of 'četvrtog', and 'šestog' is printed without its numeral.",
+    "St. 1 of čl. 65 is a duty ('upućuju se'), st. 1 of čl. 62 a permission ('mogu')."
+  ],
+  "outside": [
+    {
+      "article": "čl. 62 st. 2",
+      "quote": "ne može prijeći dva puta uzastopno viši razred",
+      "status": "unsupported",
+      "why": "a condition on the year before (the same subject failed twice), not a count of failed subjects. Read: an express limit on st. 1"
+    },
+    {
+      "article": "čl. 64 st. 1",
+      "quote": "ne ponavljaju razred, već se prevode u viši razred",
+      "status": "unsupported",
+      "why": "'prevode se' is not among the stance words the evidence check reads. Read: pupils with difficulties in grades I–IV move up whatever they failed, the express exception for them to čl. 62 st. 2 and čl. 65 (as MH-212 and MH-230 read the like rules)"
+    },
+    {
+      "article": "čl. 65 st. 2",
+      "quote": "ne pristupe polaganju popravnog ispita",
+      "status": "unsupported",
+      "why": "the result of the make-up exam is not a count; a later step for the pupil of st. 1"
+    },
+    {
+      "article": "čl. 65 st. 5",
+      "quote": "ima ocjenu nedovoljan (1) iz jednog predmeta može polagati popravni ispit nakon proteka petnaest (15) dana",
+      "status": "unsupported",
+      "why": "a bare count ('iz jednog predmeta', exactly one) with no endpoint word. Read: an earlier sitting of the same exam for a ninth-grader, the special rule to st. 3; the second consolidation says eighth grade here"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

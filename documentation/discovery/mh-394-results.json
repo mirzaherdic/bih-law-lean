@@ -5488,6 +5488,65 @@
       "known": []
     },
     {
+      "id": "hnk-os-62",
+      "title": "HNK Zakon o osnovnom odgoju i obrazovanju čl. 62 st. 1 and čl. 65 st. 1: moving up with a failing grade or the make-up exam, by the grade band and the number of failed subjects",
+      "module": "BihLaw.Discovery.HnkOs62",
+      "rules": 2,
+      "features": [
+        {
+          "field": "band",
+          "kind": "enum",
+          "values": [
+            "g13",
+            "g49"
+          ],
+          "article": "čl. 62 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "stances": {
+        "čl. 62 st. 1": "permission",
+        "čl. 65 st. 1": "duty"
+      },
+      "widenings": [],
+      "outside": [
+        {
+          "article": "čl. 62 st. 2",
+          "status": "unsupported",
+          "why": "a condition on the year before (the same subject failed twice), not a count of failed subjects. Read: an express limit on st. 1"
+        },
+        {
+          "article": "čl. 64 st. 1",
+          "status": "unsupported",
+          "why": "'prevode se' is not among the stance words the evidence check reads. Read: pupils with difficulties in grades I–IV move up whatever they failed, the express exception for them to čl. 62 st. 2 and čl. 65 (as MH-212 and MH-230 read the like rules)"
+        },
+        {
+          "article": "čl. 65 st. 2",
+          "status": "unsupported",
+          "why": "the result of the make-up exam is not a count; a later step for the pupil of st. 1"
+        },
+        {
+          "article": "čl. 65 st. 5",
+          "status": "unsupported",
+          "why": "a bare count ('iz jednog predmeta', exactly one) with no endpoint word. Read: an earlier sitting of the same exam for a ninth-grader, the special rule to st. 3; the second consolidation says eighth grade here"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "hnk-zg-17",
       "title": "HNK Zakon o gradnji čl. 17 st. 2 and 4, čl. 20 st. 4: who may carry out the professional supervision of the building of a small residential building that an engineer builds for his or her own needs, by the engineer's years of experience in the profession",
       "module": "BihLaw.Discovery.HnkZg17",
