@@ -14415,7 +14415,7 @@ Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape o
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **22** · repeated word: **31**
+Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **32**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -14966,6 +14966,13 @@ broken internal reference: 4
 broken internal reference: 1
 
 - LINT-00069 (certain, broken internal reference) čl. 55: “člana 41. (1) b), c) i d) i 41. (6) ovog zakona” → čl. 41 st. 6. state/zakon-o-azilu čl. 41 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.StateZakonOAzilu.lint_00069`
+
+### corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini
+
+reference to a deleted provision: 1 · repeated word: 1
+
+- LINT-00157 (probable, reference to a deleted provision) čl. 252: “(član 202.)” → čl. 202. state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini čl. 202 reads only '(brisano)'. Deleted by shown so in the consolidated text (Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26). The reference names no act (a parenthesis in a penal provision); read as this act. Lean: `BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00157`
+- LINT-00158 (probable, repeated word) čl. 9: “je je”. 'je je' in čl. 9, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateZakonOOsnovamaSigurnostiSaobracajaNaPutevimaUBosniIHerc.lint_00158`
 
 ### corpus/state/zakon-o-postupku-prinudne-naplate-indirektnih-poreza
 
