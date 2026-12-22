@@ -1,0 +1,58 @@
+{
+  "title": "Zakon o osnovnoj školi",
+  "jurisdiction": "canton-srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+  "source_urls": [
+    "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+    "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-izmjenama-i-dopunama-zakona-o-osnovnom-skolstvu.pdf",
+    "https://www.ohr.int/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli/"
+  ],
+  "fetched_at": "2026-12-22T11:08:18Z",
+  "consolidated": false,
+  "articles": 89,
+  "notes": [
+    "INCOMPLETE TEXT. The only copy found on a free official site, the Ministry of Education's scan of 11/01, has 17 of the law's 19 gazette pages: pages 466 and 482 are missing. Not in articles.jsonl (meta.json 'excerpt' 'left_out'): čl. 6 (its text runs on to page 466), čl. 7–12 (page 466) and čl. 92–99 (page 482). čl. 10a, which 17/04 čl. 6 inserted, is printed whole there and is kept. A missing article here is a gap of the source, never an omission of the law: do not record a defect ('no rule on …') or a broken reference from it. The title of the division čl. 100 stands in (after X. KAZNENE ODREDBE) is on page 482 too, so čl. 100 has no 'part'.",
+    "What is known of čl. 6: 17/04 čl. 5 replaced st. 1 ('Osnovnu školu može osnovati domaće ili strano pravno ili fizičko lice, u svim oblicima vlasništva, u skladu s ovim zakonom.') and added st. 5 ('Privatna škola može se osnovati u skladu s načelima i standardima utvrđenim ovim zakonom te ostalim uvjetima i kriterijima utvrđenim propisima iz oblasti obrazovanja.'), the former st. 5 and 6 becoming 6 and 7; page 465 prints st. 2 and 3 whole (the Assembly founds the public schools on the Government's proposal; a school is founded in line with the long-term programme the Assembly adopts) and the start of st. 4 ('Osnovnu školu mogu osnovati i dva ili više osnivača. Ako osnovnu školu osnivaju …'). They are in the transcription; the article is left out because an article with paragraphs missing would be read as complete.",
+    "No consolidated text: the base is the law as published in 11/01 (24. 8. 2001, item 148, pp. 465–483; adopted 23. 8. 2001, Broj: 01-38-455/01), with the Zakon o izmjenama i dopunama Zakona o osnovnoj školi 17/04 (30. 12. 2004, item 344, pp. 1213–1218; Assembly, XVI session, 9. 9. 2004, Broj: 01-02-633/04; promulgated by the Ukaz of 10. 12. 2004, item 343) applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-srednjobosanski-zakon-o-osnovnoj-skoli.json. 17/04 entered into force on the day after its publication (31. 12. 2004) and confirms (čl. 18) the amending law the High Representative enacted by the Decision 290/04 of 7. 7. 2004, published in 11/04 and in force, as 17/04 says, since 4. 8. 2004; 17/04 has the same 18 articles in slightly different words, so the Decision is not applied separately. Commercial lists that cite '11/01, 11/04, 17/04' count the Decision; the canton's own acts cite '11/01, 17/04'.",
+    "Adult education: the Zakon o obrazovanju odraslih osoba (5/17 of 14. 4. 2017, item 185, not in the corpus, MH-767) provides in čl. 48 that on its entry into force (the eighth day after publication, 22. 4. 2017) 'prestaju se primjenjivati odredbe Zakona o osnovnom školstvu (… broj 11/01; … broj 17/04) … koje se odnose na obrazovanje odraslih osoba'. It names no article. The text here is left as it stands; the provisions on adults (čl. 1 and 17 st. 1 in part, čl. 33 st. 6, čl. 36 st. 2, čl. 41, čl. 42, čl. 90 st. 1 item 9 in part) no longer apply, and their norms say so in a condition.",
+    "Source and reading: the Ministry's files (mozks-ksb.ba, 'Dokumenti → Osnovno obrazovanje') are scans of the gazette pages, one JPEG a page, no text layer, both editions side by side. The Bosnian column is transcribed by hand from renderings (scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-osnovnoj-skoli-11-01.txt and …-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt). The 17/04 transcription is compared letter by letter with the Bosnian text of the Decision 290/04 on ohr.int; each difference was looked up on the scan and is listed in scripts/corpus/sbk_readings/. The 11/01 transcription has no second text to compare with: a second reader compared it with every page and found no difference.",
+    "Lines of 11/01 the scan prints faint or cuts at the foot of a page, read with the Croatian column beside them: čl. 29 ('prirodi i drugi oblici odgojno-obrazovnog rada predviđeni'), čl. 41 st. 3 ('škole odnosno druge ustanove, daje Ministarstvo': only the tops of the letters are left), čl. 53 st. 3 ('knjižice, lista profesionalne orijentacije i načinu vođenja'), čl. 64 st. 2 ('Rezultat ocjenjivanja rada nastavnika, stručnih' and 'zvanja i napredovanje pod odgovarajućim uvjetima': tops only, 'napredovanje' may be 'napredovanja'), čl. 74 st. 1 (first line). Do not rest a finding on these words alone.",
+    "Printed so and kept: 11/01 'neposredno odgojno-obrazovni rad' (čl. 67 st. 1), 'odraslu djecu' (čl. 90 st. 1 item 5; the sense is children who have reached school age), 'Za prekršaje iz prethodnoga stava ovoga zakona' (čl. 90 st. 2), 'može stjecati prihod i:' (čl. 88), list items with no punctuation at the end; čl. 45 st. 3 gives an average of 2,50 to both 'dobar' and 'dovoljan'. 17/04 'prijekida' (čl. 3 st. 2), 'upravaljanje' (čl. 4a st. 2), 'Herecgovine' (čl. 5 st. 1), 'Herzegovini' (čl. 15a st. 1), 'izjave, koji bi' (čl. 31a st. 1). Words divided at a line end are joined, also the three printed without a hyphen ('odred' / 'eno', čl. 57; 'godiš' / 'nji', čl. 62; 'utvrđ' / 'enih', čl. 77).",
+    "The law numbers no paragraph and cites them by position ('stav 3', 'stava 2 ovoga člana'): each entry of 'paragraphs' is one printed paragraph with its list items (dashes, '1.', 'a.').",
+    "Amendment check (2026-12-22, MH-765, with MH-193's of 2026-12-20): the gazette site posts issues from 2013; the registers of 2016 and 2020–2025 and the issues of 2013–2019 and 2026 to 13/26 hold no act amending the law, and acts to 5/26 and 6/26 cite it as '11/01, 17/04'. The issues of 2002–2012 are not posted; later citations show no act of those years but 17/04.",
+    "Differences between 17/04 and the Decision 290/04 looked up and listed: 100.",
+    "Edits applied: 17/04 čl. 1: replace_article čl. 3; 17/04 čl. 2: replace_article čl. 4; 17/04 čl. 3: insert_article čl. 4a; 17/04 čl. 4: replace_article čl. 5; 17/04 čl. 6: insert_article čl. 10a; 17/04 čl. 7: replace_paragraph čl. 15; 17/04 čl. 8: insert_article čl. 15a; 17/04 čl. 9: replace_article čl. 16; 17/04 čl. 10: replace_article čl. 18; 17/04 čl. 11: insert_article čl. 31a; 17/04 čl. 12: replace_paragraph čl. 47; 17/04 čl. 13: replace_paragraph čl. 57; 17/04 čl. 13: insert_paragraph čl. 57; 17/04 čl. 14: replace_paragraph čl. 68; 17/04 čl. 15: replace_paragraph čl. 72; 17/04 čl. 15: insert_paragraph čl. 72; 17/04 čl. 15: insert_paragraph čl. 72; 17/04 čl. 16: insert_paragraph čl. 77; 17/04 čl. 17: replace_article čl. 89."
+  ],
+  "published": {
+    "issue": "11/01",
+    "date": "2001-08-24",
+    "source": "the running header of the issue's pages ('24. kolovoza/augusta 2001. godine … Broj 11 - Stranica 465')"
+  },
+  "paragraphs_by_position": true,
+  "excerpt": {
+    "chapters": [
+      "I. OPĆE ODREDBE",
+      "II. OSNIVANJE I RAD OSNOVNE ŠKOLE",
+      "III. ODGOJNO-OBRAZOVNI RAD OSNOVNE ŠKOLE",
+      "IV. UČENICI",
+      "V. NASTAVNICI, STRUČNI SARADNICI I SARADNICI",
+      "VI. NADZOR",
+      "VII. UPRAVLJANJE",
+      "VIII. STRUČNI ORGANI",
+      "IX. POTREBE I INTERESI DRUŠTVA U OSNOVNOM OBRAZOVANJU I ODGOJU",
+      "X. KAZNENE ODREDBE"
+    ],
+    "left_out": [
+      [
+        6,
+        12
+      ],
+      [
+        92,
+        99
+      ]
+    ],
+    "note": "Not a choice of chapters: the scan of 11/01 lacks the gazette's pages 466 and 482. čl. 6 (cut at the end of page 465), čl. 7–12 and čl. 92–99 are not ingested; čl. 10a (from 17/04) is."
+  }
+}
