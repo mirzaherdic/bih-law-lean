@@ -2223,6 +2223,21 @@
  },
  {
   "id": "LINT-00139",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "article": "čl. 131",
+  "quote": "(članak 69. stavak 5., članak 128. stavak 6.)",
+  "target": "čl. 128 st. 6",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "target_article": "čl. 128",
+  "target_paragraph": 6,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00139",
+  "found_in": "MH-784"
+ },
+ {
+  "id": "LINT-00140",
   "category": "ref_to_deleted",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 22a",
@@ -2233,11 +2248,11 @@
   "target_paragraph": null,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00139",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00140",
+  "id": "LINT-00141",
   "category": "ref_to_deleted",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 36",
@@ -2248,11 +2263,11 @@
   "target_paragraph": null,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00141",
+  "id": "LINT-00142",
   "category": "broken_internal_ref",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 52",
@@ -2263,11 +2278,11 @@
   "target_paragraph": 3,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00142",
+  "id": "LINT-00143",
   "category": "broken_internal_ref",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 65",
@@ -2278,11 +2293,11 @@
   "target_paragraph": 3,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00143",
+  "id": "LINT-00144",
   "category": "repeated_word",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 74",
@@ -2293,7 +2308,7 @@
   "offset": 336,
   "evidence": "'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00144",
   "found_in": "MH-792"
  }
 ]

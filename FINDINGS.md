@@ -11742,7 +11742,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **95** · reference to a deleted provision: **19** · repeated word: **28**
+Total: broken reference to another act: **1** · broken internal reference: **96** · reference to a deleted provision: **19** · repeated word: **28**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11872,6 +11872,12 @@ broken internal reference: 1
 reference to a deleted provision: 1
 
 - LINT-00138 (certain, reference to a deleted provision) čl. 118: “članka 2., 10., 21., 37., 38., 49., 50., 51., 54., 58., 66., 67., 68., 70., 84., 86., 88, 94. i 108. ovoga Zakona” → čl. 94. canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 94 was repealed by 4/18 čl. 60 (Zakon o obrazovanju odraslih Hercegovačko-neretvanskog kantona, Službene novine HNK 4/18, in force on the eighth day after publication), which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16)'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOsnovnomOdgojuIObrazovanj.lint_00138`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona
+
+broken internal reference: 1
+
+- LINT-00139 (probable, broken internal reference) čl. 131: “(članak 69. stavak 5., članak 128. stavak 6.)” → čl. 128 st. 6. canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00139`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
@@ -12068,11 +12074,11 @@ broken internal reference: 6
 
 broken internal reference: 2 · reference to a deleted provision: 2 · repeated word: 1
 
-- LINT-00139 (probable, reference to a deleted provision) čl. 22a: “stava 2. član 46. ovog Zakona” → čl. 46. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00139`
-- LINT-00140 (probable, reference to a deleted provision) čl. 36: “članom 45. ovog zakona” → čl. 45. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140`
-- LINT-00141 (probable, broken internal reference) čl. 52: “st. 1., 2., i 3. ovog člana” → čl. 52 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141`
-- LINT-00142 (probable, broken internal reference) čl. 65: “članu 23. stav 3. i članu 25. ovog zakona” → čl. 23 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142`
-- LINT-00143 (probable, repeated word) čl. 74: “sankcija sankcija”. 'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143`
+- LINT-00140 (probable, reference to a deleted provision) čl. 22a: “stava 2. član 46. ovog Zakona” → čl. 46. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140`
+- LINT-00141 (probable, reference to a deleted provision) čl. 36: “članom 45. ovog zakona” → čl. 45. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141`
+- LINT-00142 (probable, broken internal reference) čl. 52: “st. 1., 2., i 3. ovog člana” → čl. 52 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142`
+- LINT-00143 (probable, broken internal reference) čl. 65: “članu 23. stav 3. i članu 25. ovog zakona” → čl. 23 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143`
+- LINT-00144 (probable, repeated word) čl. 74: “sankcija sankcija”. 'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00144`
 
 ### corpus/fbih/zakon-o-sumama
 
