@@ -213,10 +213,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Tuzlanski kanton: Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (MH-740) | `canton-tuzlanski` |
 | Tuzlanski kanton: Službene novine TK 9/26 to 14/26, amendment check of the canton's acts (MH-741) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
-| BPK Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
-| BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
-| BPK Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
-| BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
+| BPK Goražde: education, health care, internal affairs, spatial planning and construction (MH-184, MH-186, MH-188, MH-190) | `canton-bosansko-podrinjski` |
 | SBK: health care laws (MH-195) | `canton-srednjobosanski` |
 | SBK: education laws (MH-193) | `canton-srednjobosanski` |
 | SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |
@@ -224,9 +221,10 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, internal affairs (MH-220, MH-222, MH-224) | `canton-sarajevo` |
-| Kanton 10: education, health, internal affairs, spatial planning (MH-229, MH-231, MH-233, MH-235) | `canton-10` |
+| Kanton 10: education, health care, internal affairs, spatial planning and construction (MH-229, MH-231, MH-233, MH-235) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
-| FBiH decree on the methodology of planning documents (MH-751) | `fbih` |
+| FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
+| FBiH planning methodology decree (MH-751) | `fbih` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |

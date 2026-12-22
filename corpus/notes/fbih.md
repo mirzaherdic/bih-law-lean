@@ -451,3 +451,24 @@ Acts: `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata`
   to make it and new programmes every two years (čl. 23 st. 3); 'tri dijela' before four items (čl. 19); stale references (čl. 27 to the
   Zakon o prostornom uređenju, čl. 24 and others to the Uredba on barriers 10/04, čl. 73 st. 1 to čl. 69–74, čl. 7 st. 3 to st. 1);
   čl. 53 'regulacionog plana' (17th indent) beside 'detaljnog planskog dokumenta' (20th).
+
+## Zakon o obrtu i srodnim djelatnostima (MH-754)
+
+Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine`
+
+- The FBiH Zakon o obrtu i srodnim djelatnostima (MH-754, 75/21) uses these addressees where they fit: `this Law`, `natural person
+  (fizičko lice)` (who wants to perform a craft), `craftsman (obrtnik)`, `craftsman or person performing a related activity (obrtnik
+  ili lice koje obavlja srodnu djelatnost)`, `craft manager (voditelj obrta)`, `temporary worker (privremeni radnik)`, `heir of the
+  craftsman (nasljednik)`, `competent authority (nadležni organ)` (the municipal or city organ for crafts, čl. 2 tač. h), `minister
+  (federalni ministar razvoja, poduzetništva i obrta)`, `Ministry (…)`, `cantonal chamber (kantonalna komora)`, `Chamber
+  (Obrtnička komora Federacije BiH)` (its organ after a semicolon), `association of craftsmen (udruženje obrtnika)`, `competent
+  inspectorate (nadležna inspekcija)`. Penal items are prohibitions with `fine_min_km` / `fine_max_km`; the fine's lead-in is a
+  definition. The grounds for ending a craft (čl. 37) are definitions under the authority's duty to establish the end by decision.
+- Where craftsmen are registered: in the Obrtni registar (čl. 2 tač. c, 9, 12, 38, 39), an information system of the federal Ministry in
+  which the municipal or city organ acts. The court is named only for the chambers (čl. 55 st. 2, 62 st. 3). The FBiH Zakon o registraciji
+  poslovnih subjekata (čl. 3 tač. 9, 5, 6) enters legal persons and subjects a special federal law names, so a craftsman cannot have a
+  'rješenje o upisu u sudski registar': BIH-0903 to BIH-0907 (ZDK, KS, ŽZH, TK, HNK building laws).
+- The cantonal building laws without a finding (MH-754): Unsko-sanski čl. 124 adds 'odnosno rješenje o obavljanju djelatnosti';
+  Bosansko-podrinjski čl. 128 says 'po pravilu'; Županija Posavska čl. 139 st. 2 frees 'objekte manjeg značaja i mala gradilišta' from
+  some documents, to be fixed by a decree of its Ministry that is not in `corpus/`, so whether a craftsman's site still owes
+  the court decision is open; the Srednjobosanski and Kanton 10 acts do not ask for the document.

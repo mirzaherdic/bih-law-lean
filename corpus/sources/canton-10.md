@@ -4,7 +4,7 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education, health, internal affairs, spatial planning (MH-229, MH-231, MH-233, MH-235)
+## Kanton 10: education, health care, internal affairs, spatial planning and construction (MH-229, MH-231, MH-233, MH-235)
 
 ### Kanton 10: education laws (MH-229)
 

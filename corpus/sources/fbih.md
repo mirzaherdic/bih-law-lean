@@ -570,7 +570,7 @@ is in `corpus/state/`; its record is in `corpus/sources/state.md` under the same
   own laws what it leaves open) and the cantonal laws: USK 4/21 and TK 14/17 are in `corpus/`; ZDK 11/17 and KS 26/16 were
   seen in the registers.
 
-## FBiH decree on the methodology of planning documents (MH-751)
+## FBiH planning methodology decree (MH-751)
 
 The decree the cantonal spatial planning laws leave the content and making of plans to (ZDK 17/23 čl. 27, 35–37, 41, 45, 47; TK, BPK,
 SBK, Posavina and Kanton 10 laws too). Recipe: `scripts/corpus/fbih_planning_methodology.py` (edits
@@ -587,3 +587,20 @@ the act lists of Službene novine FBiH 2004–2026 (`gazette_toc.py --gazette fb
 | fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba_o_jedinstvenoj_metodologiji_za_izradu_planskih_dokumenata-PT.docx` | Compared, not used |
 | fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije | 33/07 (21. 5. 2007), 84/10 (15. 12. 2010) | Free on the same page: 33/07 as gazette pages (52 pages, most of them forms), `2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`, unofficial consolidation `precisceni/Uredba-informacioni-sistem-PT.doc` | Not ingested: long; filed as an issue |
 | fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja arhitektonsko-urbanističkih prepreka … (replaced 10/04) | 48/09, 99/14 (5. 12. 2014) | Free on the same page: `2020/08/…-SNFBiH-br-48-09-compressed.pdf` (download timed out on 2026-12-22, not opened), `2021/07/…-SNFBiH-99-14.pdf`, unofficial consolidation `precisceni/Uredba-o-prostornim-standardima-PT.docx` (68 articles) | Not ingested: long; filed as an issue |
+
+## FBiH Zakon o obrtu i srodnim djelatnostima (MH-754)
+
+Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_crafts.py`. Probed on 2026-12-22.
+
+- **Text used**: the Tax Administration's PDF, `https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf`
+  (from `https://pufbih.ba/api/regulations/public/all`, which lists no amending act; text layer in Unicode, signatures 's. r.').
+- **Checked against** the Parliament's adopted text, `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon-obrt-bos.pdf`
+  (the folder answers with a file list): the articles differ in one full stop (čl. 40 st. 1). The Federal Ministry of Development,
+  Entrepreneurship and Crafts posts a retyped copy (`https://fmrpo.gov.ba/wp-content/uploads/2025/04/1-Zakon-o-obrtu-i-srodnim-djelatnostima-u-Federaciji-Bosne-i-Hercegovine-1.pdf`)
+  with a few slips; `fbih_crafts.py --compare` prints them all.
+- **Not available**: the Government's 2021 register links `http://80.65.161.138/bosanski/zakoni/2021/Zakoni/ZAKON%2020.%20o%20obrtu-bos..htm`
+  (and `-hrv..htm`), which does not answer; the same path on fbihvlada.gov.ba, which serves other laws of that year, answers 404.
+- **Earlier law**: 35/09, 42/11, repealed by čl. 87. The Tax Administration lists it with a consolidated text, naming the amendment
+  '14/11', where the 2021 law cites 42/11. Not ingested.
+- **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
+  conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
