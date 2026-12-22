@@ -226,6 +226,18 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `years_less_than_regular`, `days_per_year_min`, `count_per_year_kitchen`, `education_level_min` (a string, 'VI'),
   `deadline_months_before_term_end`, `service_years_above`, `first_day` / `last_day` (the pedagogical year). Two-letter
   items (preschool čl. 3 aa) to an)) are further norms on the article, the item named at the start of `action`.
+- The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst
+  with 10/18, 13/21 and 12/26; Bosnian, Latin) follows the MH-422 and MH-701 University forms with the canton's bodies:
+  `University (Univerzitet u Zenici)` and its organs `University (governing board; Upravni odbor)`, `(senate; Senat)`,
+  `(rector; rektor)`, `(vice-rector; prorektor)`, `University (Statute; Statut)` where the text only says that the Statute
+  regulates a matter, `organisational unit (organizaciona jedinica)`, `organisational unit (teaching and research council,
+  or arts and teaching council; naučno-nastavno / umjetničko-nastavno vijeće)`, `(dean; dekan)`, `(scientific council of
+  the institute; naučno vijeće instituta)`, `(director of the institute; direktor naučnog instituta)`, `Student Centre
+  (director; direktor Studentskog centra)`, `associated member (pridružena članica)`, `member with special status (članica
+  sa posebnim statusom)`, `faculty (Islamski pedagoški fakultet u Zenici)`, `public health institution (javna zdravstvena
+  ustanova)`, `Assembly (Skupština Kantona)`, `government (Vlada Kantona)`, `ministry (resorno ministarstvo)` (the law does
+  not name it). Keys `count_from_founder` / `count_from_employees` / `count_from_students`, `terms_consecutive_max`,
+  `term_years`, `count_activities`, `count_matters`, `balance_date`, `diameter_mm`, `deadline_months_before_term_end`.
 - Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Zakon o osnovnom odgoju i obrazovanju 5/16
   with 9/20, 8/23 and 6/25, Zakon o srednjem obrazovanju i odgoju 10/11 with 5/16, 9/20, 4/24 and 6/25, and Zakon o
   visokom obrazovanju 3/26; the Serbian edition, in Cyrillic, ijekavian, the articles 6/25 adds (čl. 26a, 41a) in
