@@ -33,7 +33,7 @@ DOMAINS = [
     ("Pensions and social security", [r"penzij", r"mirovinsk", r"staz osiguranja", r"profesionalnih bolesti",
                                       r"socijalnom osiguranju"]),
     ("Education", [r"obrazovanj", r"vaspitanj", r"odgoj", r"skol", r"univerzitet", r"akreditacij", r"ucenik",
-                   r"maturs", r"zvanja", r"pedagos", r"studij"]),
+                   r"maturs", r"zvanja", r"pedagos", r"studij", r"istrazivack"]),
     ("Health care and health insurance", [r"zdravstv", r"lijek", r"apotek", r"ljekarn", r"medicinsk", r"bolnic",
                                           r"participacij", r"sprijecenosti za rad", r"osiguranog lica"]),
     ("Banking and anti-money laundering", [r"\bban(k|c|ak)", r"pranja novca", r"kreditn", r"izlozenost"]),
