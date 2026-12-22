@@ -1,0 +1,194 @@
+{
+ "issue": "MH-836",
+ "kind": "sweep",
+ "title": "Tuzlanski kanton: find candidates in health care — the UKC Tuzla founder law (9/97, 1/98, 6/02), the Smoluća centre law (9/12) and the Zakon o Zavodu zdravstvenog osiguranja (14/99 … 14/16), within each act and against the cantonal and FBiH health care and health insurance laws",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla",
+   "fingerprint": "958de75f1ac1890265f67d3b38aab40f9fdaf666761be89dd00f656fbb83d54e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca",
+   "fingerprint": "823d75cfb7e8ec3d70ab9328176b118958a0f63a0884a9b89d3614216adc9d03",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona",
+   "fingerprint": "2030e5bf5243f35c0775a273240237985b5e5bffeefcf26efdc2c734da97dec8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "All three acts read in full, scope and transitional articles first, within themselves and against the TK and FBiH health care laws, the FBiH health insurance and appointments laws (articles listed in the leads file). First settled how far the UKC law still governs: not repealed, and kept for management by TK 12/25 čl. 221 st. 3; the doubt from FBiH čl. 234 st. 3–4 is written in each UKC candidate. Found: cover of the institute's losses (BIH-0970), use of its reserve (BIH-0971), inherited obligations (BIH-0972), the UKC's board (BIH-0973), its director's re-appointment (BIH-0974), expert council (BIH-0975) and lease of capacities (BIH-0976). Dropped with reasons in the leads file: who exercises the founder's rights, consents that add up, equal compositions, omissions. The Smoluća law gave none. Not compared, not in corpus: the Zakon o ustanovama and the founders' contract.",
+    "whole_act": true,
+    "findings": [
+     "BIH-0970",
+     "BIH-0971",
+     "BIH-0972",
+     "BIH-0973",
+     "BIH-0974",
+     "BIH-0975",
+     "BIH-0976"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "Triage gives no finite-case lead, and by reading no act sorts cases by categories into different outcomes; the one pair (the UKC director appointed in peace or in war, čl. 17 st. 2–3) is a rule and its express exception. The Cyrillic provisions, whose words the triage does not match, were read by hand.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla corpus/canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca corpus/canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "Triage gives no eligible group: one lone percentage (Zavod čl. 13 st. 1). By reading, the Cyrillic provisions included, each amount, period and count (50.000 KM, 5 %, four and five years, 240 and 360 ECTS) stands in one provision, with no second rule of the same act on the same measure to compare.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla corpus/canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca corpus/canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "Every internal reference and joined condition read (UKC čl. 3, 4, 10, 20; Smoluća čl. 4, 8, 9; Zavod čl. 7, 9, 12, 20, 23, 24, with the FBiH health insurance law čl. 57 st. 1 that Zavod čl. 9 cites): each resolves and can hold.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "Every time limit read. Found: UKC čl. 25a, inserted by 1/98, counts 30 days from the entry into force of the law of 1997 (BIH-0977, on the literal reading, as BIH-0429). The other periods (UKC čl. 24, 25; Zavod čl. 25, 26) stand in the original laws and run from their entry into force.",
+    "whole_act": true,
+    "findings": [
+     "BIH-0977"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "One entry listed: the name of the Smoluća centre (čl. 2), classed multiple_meanings? because the heading 'Назив установе' recurs in the sentence; it fixes a name and leaves nothing open. Zavod čl. 12 st. 4 defines 'objektivni razlozi' once, for st. 3 (read by hand).",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla corpus/canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca corpus/canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "The laws found or take over one institution each and name no wider domain they regulate in full. The nearest situations without an outcome (early dismissal of the UKC's director, no director appointed in time) have one in the FBiH health care law čl. 67, 69.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "UKC founder law 9/97, 1/98, 6/02 čl. 1–26 (all)",
+     "Smoluća centre law 9/12 čl. 1–12 (all)",
+     "Zakon o Zavodu zdravstvenog osiguranja TK 14/99, 15/13, 7/15, 14/16 čl. 1–28 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "Transitional articles and the windows of all three acts read. Whether the UKC law governs beside TK 12/25 (čl. 221) and the FBiH health care law (čl. 234, 237) is examined in the leads file; no text ends it, so no pair is rejected on dates, and the doubt is recorded in BIH-0973 to BIH-0976.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "UKC founder law čl. 14 st. 1, čl. 15 st. 1",
+     "Zakon o Zavodu zdravstvenog osiguranja TK čl. 16 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-836-tk-health-institutions.md"
+    ],
+    "note": "Composition rules present; no Collective/Shares module was written, so no tool searched them. Read: UKC 3 + 4 = 7, Zavod 3 + 2 + 4 = 9 with the president."
+   }
+  ]
+ }
+}
