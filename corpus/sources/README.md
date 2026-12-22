@@ -92,3 +92,4 @@ Every section of the source records in this directory and the files that hold it
 | FBiH pharmacy law (MH-802) | `fbih` |
 | State laws on road traffic safety and identity cards (MH-870) | `state` |
 | FBiH law on personal names (MH-870) | `fbih` |
+| FBiH pharmacy rulebooks (MH-873) | `fbih` |

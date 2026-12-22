@@ -260,6 +260,6 @@ their section), nothing else in the new files but their opening, `SOURCES.md` un
 complete, and no remaining reference that cites a moved section in `SOURCES.md`.
 
 MH-768 moved the index, which grew by a row per ingest issue until `SOURCES.md` reached its cap, to
-`corpus/sources/README.md` (88 rows, unchanged). `SOURCES.md` went from 55,936 to 49,285 characters and its cap is back at
+`corpus/sources/README.md` (89 rows, unchanged). `SOURCES.md` went from 55,982 to 49,285 characters and its cap is back at
 55,000 (MH-229 had raised it to 56,000 for the index); the test checks the index in its new file as before, and that
 neither file holds anything else.
