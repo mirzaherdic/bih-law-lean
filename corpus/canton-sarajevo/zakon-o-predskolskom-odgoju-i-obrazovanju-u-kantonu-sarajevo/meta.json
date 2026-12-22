@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+  "published": {
+    "issue": "26/08",
+    "date": "2008-07-24",
+    "source": "the running header of the issue's pages ('Četvrtak, 24. jula 2008.') and the act list of the issue on sluzbenilist.ba (24.7.2008.)"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_zakona_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_21_09.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_snks_br_33_21.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjeni_i_dopunama_zakona_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo.pdf"
+  ],
+  "fetched_at": "2026-12-22T14:40:24Z",
+  "consolidated": false,
+  "articles": 80,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Kanton Sarajevo published it in Službene novine Kantona Sarajevo 26/08 of 24. 7. 2008 (Broj 01-02-23724/08); its amending laws 21/09 (8. 7. 2009), 33/21 (19. 8. 2021) and 31/22 (4. 8. 2022) were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-sarajevo-zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo.json, each inserted text checked word for word against the amending law. 21/09 replaces čl. 68; 33/21 changes čl. 14, 22, 26, 27, 35, 37, 40, 41, 58, 59 and 67; 31/22 replaces čl. 53 and inserts čl. 53a to 53h.",
+    "Readings of the amendments: 33/21 čl. 1 replaces 'tačka a) alineja 1)' of čl. 14, applied to the item numbered 1) as named, though its words resemble item 2), which stays. 33/21 čl. 8 deletes 'Zavodu' in čl. 41 st. (3) and (4) only; st. (2) still names it, while the new čl. 40 st. (4) no longer defines 'Zavod'. 33/21 čl. 2 renames the Ministry in čl. 22 only; čl. 17, 57, 58 and 60 keep the old names. 31/22 čl. 2 announces 'čl. 53a., 53b., 54c., 53d.' (53c. is meant; the inserted article is headed 'Član 53c.').",
+    "Kept as printed: čl. 25 st. (1) opens '(1 Programi', without the closing bracket; čl. 47 has no item f); čl. 14 tač. a) and čl. 30 st. (1) have numbered items inside lettered ones; 'Pravilinik' (čl. 46 st. (7)), 'realizairanje' (čl. 57 st. (2)), 'Ministravstvo' (čl. 59 st. (2)), 'čl. iz 63. i 64.' (čl. 66), 'donosi ministar … donosi ministar' (čl. 31 st. (2)); in 31/22 the quotation before 'Electronic Management Information System' is never closed (čl. 53a st. (1)), 'odgojno-obrazovanog' (čl. 53h st. (3)).",
+    "Source: the gazette pages posted by the Ministry for Upbringing and Education of Kanton Sarajevo (Ministarstvo za odgoj i obrazovanje) in its list 'Propisi ministarstvo' (https://mo.ks.gov.ba/propisi-ministarstvo?page=12). Read 2026-12-22. SHA-256: 26/08 be1f3432371890161ff8038e41aab1e0d6121e2b78512510bb393d8502b8fc9c; 21/09 38cec23546be948e71db1cf25c5d50c03554c771c62d95ab8f3cb1934938d4fa; 33/21 28f082d5e27e43afd6d22e13d90a36fcd0cfe513c59c8acb31e79708a2be622a; 31/22 1e2096ffe5a4f82b4e059eb3650b70001402aa6612416d949a080278191334fe.",
+    "Text as extracted (scripts/corpus/ks_education_other.py): the files set their text in Type 3 fonts without Unicode maps, read by scripts/corpus/type3_text.py through a table of the glyph drawings (408 shapes, each labelled from its drawing); word spaces from the gaps between glyphs; running headers dropped; the enacting clause above the title and the signature are left out. 31/22 draws the runs with č, ć, đ, š or ž as outlines: transcribed from renderings, and the words its text layer gives found in the transcription.",
+    "Lines rejoined where the layout step broke a paragraph (6): 'ka su kriteriji kojima se' / 'definiše napredovanje i s'; 'i su posebnim kriterijima' / 'utvrditi način osiguravan'; 'rskog uvjerenja (član 18.' / 'Zakona);'; 'hovog donošenja (član 52.' / 'Zakona).'; 'bavezni program (član 17.' / 'Zakona);'; 'gled uposlenika (član 37.' / 'Zakona);'.",
+    "Hyphens at line ends kept as the hyphen of a compound (3): finansijsko-materijalnog, odgojno-obrazovni, odgojno-obrazovnog; dropped as a word division (4): medicin-skog, obezbjeđi-vanje, programi-ma, vaninstitucional-nog.",
+    "Article titles printed over two lines, moved to the heading: čl. 58, čl. 61.",
+    "Amendment check (2026-12-22, MH-808): the act lists of every issue of Službene novine Kantona Sarajevo 2008–50/26 (scripts/corpus/gazette_toc.py --gazette ks; unchecked, no act listed and no conclusive PDF: 18/08, 14, 15 and 17/09, 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46 and 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21) searched for 'PREDŠKOLSK': the law in 26/08, its amending laws 21/09, 33/21 and 31/22, and no act amending, correcting or interpreting it after 31/22 (the later hits are bylaws and Government appointments).",
+    "Edits applied: 21/09 čl. 1: replace_article čl. 68; 33/21 čl. 1: replace čl. 14; 33/21 čl. 1: replace čl. 14; 33/21 čl. 2: replace čl. 22; 33/21 čl. 3: insert_paragraph čl. 26; 33/21 čl. 4: insert_paragraph čl. 27; 33/21 čl. 5: insert_paragraph čl. 35; 33/21 čl. 6: replace čl. 37; 33/21 čl. 7: replace_paragraph čl. 40; 33/21 čl. 8: replace čl. 41; 33/21 čl. 8: replace čl. 41; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 9: replace čl. 58; 33/21 čl. 10: replace čl. 59; 33/21 čl. 10: replace čl. 59; 33/21 čl. 11: insert_paragraph čl. 67; 31/22 čl. 1: replace_article čl. 53; 31/22 čl. 1: set_title čl. 53; 31/22 čl. 2: insert_article čl. 53a; 31/22 čl. 2: insert_article čl. 53b; 31/22 čl. 2: insert_article čl. 53c; 31/22 čl. 2: insert_article čl. 53d; 31/22 čl. 2: insert_article čl. 53e; 31/22 čl. 2: insert_article čl. 53f; 31/22 čl. 2: insert_article čl. 53g; 31/22 čl. 2: insert_article čl. 53h."
+  ]
+}

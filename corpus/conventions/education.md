@@ -537,6 +537,19 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   or inserted (čl. 31, čl. 172a, čl. 175 st. (5) and (11)) carry a condition "as replaced by 28/25 (in force 25. 7.
   2025)" or "inserted by 28/25 (in force 25. 7. 2025)". Value keys are the MH-144, MH-148 and MH-175 ones. Leads
   noticed while reading: `documentation/leads/mh-220-ks-education.md`.
+- Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808: Zakon o predškolskom odgoju i obrazovanju u
+  Kantonu Sarajevo 26/08 with 21/09, 33/21, 31/22; Zakon o obrazovanju odraslih 40/15 with 40/20; Bosnian, Latin) use the
+  MH-744 addressees with the bodies as each law names them: `ministry (Ministarstvo za odgoj i obrazovanje Kantona Sarajevo)`
+  in the preschool law, `ministry (Ministarstvo za obrazovanje, nauku i mlade Kantona Sarajevo)` in the adult education law,
+  `government (Vlada Kantona Sarajevo)`, `pedagogical institute (Institut za preduniverzitetsko obrazovanje)`, `educational
+  inspector (Prosvjetna inspekcija)`. Further ones: `preschool institution (supervisory board; nadzorni odbor)`, `EMIS`, `record
+  of the child`, `record of employees`, `assistant or volunteer (asistent, volonter)`; `expert commission (ekspertna
+  komisija)`, `special expert commission`, `accreditation body`, `study on the justification of founding (elaborat)`.
+  Value keys: `year_of_life`, `count_from_ministry` / `_parents` / `_employees` / `_founder`, `area_m2_per_learner_min`,
+  `area_m2_per_workplace_min`, `computers_per_learner_min`, `count_generations`, `multiple_of_guarantee_min`. Lists with
+  dashes, and the unlabelled definitions of the adult education law's čl. 4, are one norm per item on the paragraph; the
+  contents of one document (a programme, a notice, a contract, a founding decision) are one norm with a `covered` record.
+  Leads: `documentation/leads/mh-808-ks-education.md`.
 - Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o
   srednjem školstvu, Narodne novine HBŽ 12/04 with their Zakon o izmjenama i dopunama 12/08 applied, and Zakon o visokom
   obrazovanju 9/09, as published; Croatian, ijekavian, Latin script; `canton-10/…`) use the MH-144, MH-148, MH-157 and
