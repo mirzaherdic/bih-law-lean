@@ -1,0 +1,295 @@
+[
+ {
+  "op": "replace",
+  "by": "8/99 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "Kantonalni zavod za zdravstveno osiguranje",
+  "new": "Kantonalni zavod zdravstvenog osiguranja",
+  "note": "8/99 čl. 1 replaces the words 'O nazivu Zakona … i članu' with no article number typed after 'članu'; read as čl. 1, the only article besides čl. 2 (which 8/99 čl. 2 rewrites) that has the words. The law's title is changed the same way (meta.json title)."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/99 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "expect": "Naziv Zavoda je Zavod",
+  "text": "Naziv Zavoda je: Zavod zdravstvenog osiguranja Bosansko-podrinjskog kantona Goraždžde.",
+  "note": "'Goraždžde' as typed."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/99 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 3,
+  "expect": "Skraćeni naziv je",
+  "text": "Skraćeni naziv Zavoda je Kantonalni zavod zdravstvenog osiguranja."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "prvnog lica.",
+  "new": "prvnog lica s pravima, obavezama i odgovornošćuu utvrdjenim federalnim i ovim zakonom i Statutom Zavoda.",
+  "words": "s pravima, obavezama i odgovornošćuu utvrdjenim federalnim i ovim zakonom i Statutom Zavoda.",
+  "note": "'odgovornošćuu' as typed."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 4",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "old": "Pravilima",
+  "new": "Statutom"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "u vezi sa korištenjem zdravstvene zaštite,",
+  "new": "u vezi sa korištenjem zdravstvene zaštite i naknadu za pogrebne troškove",
+  "words": "i naknadu za pogrebne troškove",
+  "note": "Indent 5. The typescript names 'članu 5.', corrected by hand to 6: čl. 5 has no indents, and čl. 6 has the words 8/99 čl. 5 amends. The comma at the indent's end is deleted and none is added, as typed."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "visinu naknade plate na teret Zavod",
+  "new": "visinu naknade plate i najviši iznos naknade plaće na teret Zavod",
+  "words": "i najviši iznos naknade plaće",
+  "note": "Indent 6: 'iza riječi \"plaće\"'; 8/97 prints 'plate' (twice in the indent). Read as the first, where the added words continue 'visinu naknade plate'."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 5",
+  "article": "čl. 6",
+  "paragraph": 1,
+  "old": "za tekuću godinu,\n- uredjuje ostala pitanja",
+  "new": "za tekuću godinu,\n- učestvuje u izradi i provodi medjunarodne ugovore o socijalnom osiguranju u djelu koji se odnosi na obavezno zdravstveno osiguranje,\n- obavlja poslove u vezi sa ostvarivanjem zdravstvene zaštite u inozemstvu, i privatnih zdravstvenih radnika, saglasno zaključenom ugovoru za tekuću godinu,\n- obavlja poslove izrade podzakonskih i općih akata u vezi ostvarivanja prava iz obaveznbog zdravstvenog osiguranja, za čije su donošenje nadležni kantonalni organi , odnosno organi Zavoda\n- uredjuje ostala pitanja",
+  "words": "- učestvuje u izradi i provodi medjunarodne ugovore o socijalnom osiguranju u djelu koji se odnosi na obavezno zdravstveno osiguranje,\n- obavlja poslove u vezi sa ostvarivanjem zdravstvene zaštite u inozemstvu, i privatnih zdravstvenih radnika, saglasno zaključenom ugovoru za tekuću godinu,\n- obavlja poslove izrade podzakonskih i općih akata u vezi ostvarivanja prava iz obaveznbog zdravstvenog osiguranja, za čije su donošenje nadležni kantonalni organi , odnosno organi Zavoda",
+  "note": "New indents 9, 10 and 11 after indent 8; the former indent 9 becomes 12. No mark at the end of indent 11, as typed."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 6",
+  "article": "čl. 7",
+  "paragraph": 1,
+  "old": "Bosansko-podrinjskom kantonu Goražde",
+  "new": "Bosansko-podrinjskom kantonu Goražde (u daljem tekstu:KANTON)",
+  "words": "(u daljem tekstu:KANTON)",
+  "note": "The full stop typed before the closing quotation mark is not part of the words added inside the sentence."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 7",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "čine nepokretne i pokretne",
+  "new": "čine stambeni fond i druge, nepokretne kao i pokretne",
+  "words": "stambeni fond i druge,"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 8",
+  "article": "čl. 13",
+  "paragraph": 2,
+  "old": "7",
+  "new": "9"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 9",
+  "article": "čl. 14",
+  "paragraph": 1,
+  "old": "4",
+  "new": "2"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 9",
+  "article": "čl. 14",
+  "paragraph": 2,
+  "old": "sastoji se od 7 članova i to:",
+  "new": "sastoji se od:",
+  "words": "7 članova i to",
+  "note": "The words '7 članova i to' are deleted and nothing put in their place; the indents still add up to seven members (čl. 13 st. 2 says nine since 8/99 čl. 8)."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 9",
+  "article": "čl. 14",
+  "paragraph": 4,
+  "old": "Pravilima",
+  "new": "Statutom"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 10",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": " na koju Ministarstvo zdravstva osnivača daje saglasnost",
+  "new": "",
+  "words": "na koju Ministarstvo zdravstva osnivača daje saglasnost",
+  "note": "The typescript says 'alineja 3.'; the words stand in indent 2."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 10",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "Pravila Zavoda uz saglasnost Vlade",
+  "new": "Statut Zavoda, uz saglasnost Skupštine Kantona"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 10",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": " uz saglasnost Ministra zdravlja",
+  "new": "",
+  "words": "uz saglasnost Ministra zdravlja"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 10",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "finansijski plan uz saglasnost Ministra i",
+  "new": "finansijski plan i",
+  "words": "uz saglasnost Ministra"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 10",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "Ustanove",
+  "new": "Zavoda",
+  "count": 2,
+  "note": "Indents 7 and 15."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/99 čl. 10",
+  "article": "čl. 15",
+  "after": 1,
+  "text": "Upravni odbor može obrazovati odbore i komisije za izvršavanje odredjenih zadataka."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/99 čl. 11",
+  "article": "čl. 16",
+  "paragraph": 2,
+  "expect": "Direktor je nadležan da:",
+  "text": "Direktor Zavoda:\n- organizuje rad i poslovanje Zavoda,\n- provodi dogovore, sporazume i ugovore koje je Zavod zaključio ili im pristupio,\n- zastupa i predstavlja Zavod pred trećim licima,\n- odgovara za zakonitost rada Zavoda,\n- stara se o blagovremenom obezbjedjenju finansijskih sredstava, njihovoj namjenskoj upotrebi i zakonitom, pravilnom i blagovremenom ostvarivanju prava osiguranih lica,\n- daje naloge za izvršavanje finansijskog plana Zavoda i drugih akata Upravnog odbora,\n- rukovodi radom Stručne službe i daje stručna upustva i smjernice u cilju zakonitog, pravilnog i blagovremenog obavljanja poslova,\n- stara se o izradi podzakonskih i općih akata iz djelokruga Zavoda za čije donošenje su nadležni organi Kantona, odnosno Zavoda,\n- obrazuje radne grupe za izradu složenih akata i materijala,\n- stara se o ostvarivanju javnosti rada,\n- rješava o pravima iz obaveznog zdravstvenog osiguranja,\n- stara se o pripremi i održavanju sjednica Upravnog odbora, te odbora i Komisija koje obrazuje Upravni odbor Zavoda,\n- predlaže Upravnom odboru mjere za efikasno i zakonito obavljanje poslova iz djelokruga Zavoda,\n- sprovodi i organizuje izvršavanje odluka, zaključaka i drugih akata Upravnog odbora i komisija,\n- odobrava nabavku materijala i drugih sredstava potrebnih za rad Stručne službe,\n- utvrdjuje unutrašnju organizaciju i sistematizaciju radnih mjesta Stručne službe i donosi Pravilnik o odredjivanju koeficijenata za utvrdjivanje plaća službenika Zavoda,\n- rasporedjuje službenike i namještenike na odgovarajuća radna mjesta, te odlučuje o njihovim pravima i odgovornostima u skladu sa zakonom i drugim propisima,\n- izvršava Plan raspodjele finansijskih sredstava,\n- vrši i druge poslove u skladu sa zakonom,\n- podzakonskim propisima, Statutom i drugim opštim aktima.",
+  "note": "The last two indents are one sentence split by a dash ('u skladu sa zakonom,' / 'podzakonskim propisima, Statutom i drugim opštim aktima.'), as typed."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/99 čl. 11",
+  "article": "čl. 16",
+  "after": 2,
+  "text": "Statutom Zavoda bliže se utvrdjuje djelokrug rada, prava i odgovornosti direktora.",
+  "renumber": "Dosadašnji stav 3. postaje stav 4."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 12",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "Bosansko-podrinjskog kantona Goražde",
+  "new": "Kantona"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 12",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "Bosansko-podrinjskog kantona Goražde",
+  "new": "Kantona"
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 13",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "Pravila",
+  "new": "Statut",
+  "note": "The verb stays 'su', as 8/99 changes the word only."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 13",
+  "article": "čl. 23",
+  "paragraph": 2,
+  "old": "pravilima",
+  "new": "Statutom",
+  "words": "Statut",
+  "note": "8/99 names the word in the nominative ('Pravila' … 'Statut'); put in the sentence's case. St. 3 ('Vlada daje sglasnost na Pravila Zavoda') is not named by 8/99 čl. 13 and stays, although čl. 15 st. 1 indent 3 now requires the Assembly's consent to the Statute."
+ },
+ {
+  "op": "replace",
+  "by": "8/99 čl. 13",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "old": "pravila Zavoda",
+  "new": "Statut Zavoda",
+  "words": "Statut"
+ },
+ {
+  "op": "replace",
+  "by": "5/16 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "Višegradska bb.",
+  "new": "1.Славне вишеградске бригаде бр. 1.",
+  "note": "The new words end in a full stop, which also closes the sentence."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/16 čl. 3",
+  "article": "čl. 6",
+  "after": 0,
+  "text": "У складу са Одлуком о класификацији дјелатности Босне и Херцеговине („Службени гласник БиХ”, број: 47/10) шифра дјелатности Завода здравственог осигурања Босанско-подрињског кантона (у даљем тексту: Завод) је:\n84.30 - обавезно социјално осигурање",
+  "renumber": "Досадашњи став 1. постаје став 2."
+ },
+ {
+  "op": "replace",
+  "by": "5/16 čl. 3",
+  "article": "čl. 6",
+  "paragraph": 2,
+  "old": "Nadležnost Zavoda je da:",
+  "new": "Завод у оквиру дјелатности из претходног става овог члана обавља сљедеће послове:"
+ },
+ {
+  "op": "replace",
+  "by": "5/16 čl. 4",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "Ministra zdravstva",
+  "new": "Ministra за социјалну политику, здравство, расељена лица и избјеглице",
+  "words": "за социјалну политику, здравство, расељена лица и избјеглице"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/16 čl. 4",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "expect": "Za direktora Zavoda može se",
+  "text": "За директора Завода може бити именовано лице које, осим општих услова утврђених законом, има VII степен стручне спреме или високу спрему болоњског процеса студирања."
+ },
+ {
+  "op": "replace",
+  "by": "5/16 čl. 5",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "Ministarstvo zdravlja",
+  "new": "Ministarstvo за социјалну политику, здравство, расељена лица и избјеглице",
+  "words": "за социјалну политику, здравство, расељена лица и избјеглице",
+  "note": "The full stop before the closing quotation mark is not taken into the sentence, which goes on ('Kantona')."
+ }
+]
