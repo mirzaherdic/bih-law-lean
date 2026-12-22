@@ -472,3 +472,24 @@ Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovi
   Bosansko-podrinjski čl. 128 says 'po pravilu'; Županija Posavska čl. 139 st. 2 frees 'objekte manjeg značaja i mala gradilišta' from
   some documents, to be fixed by a decree of its Ministry that is not in `corpus/`, so whether a craftsman's site still owes
   the court decision is open; the Srednjobosanski and Kanton 10 acts do not ask for the document.
+
+## Zakon o apotekarskoj djelatnosti (MH-802)
+
+Acts: `fbih/zakon-o-apotekarskoj-djelatnosti`
+
+- The FBiH Zakon o apotekarskoj djelatnosti (MH-802, 40/10) uses the MH-125 addressees of `corpus/conventions/health.md` in the words of
+  the ŽZH pharmacy law (MH-213), so that the two compare: `health care institution (pharmacy; apoteka zdravstvena ustanova)`, `private
+  practice (pharmacy in private practice; apoteka u privatnoj praksi)`, `health care institution (hospital pharmacy; bolnička apoteka)`,
+  `specialised shop for retail trade in medical devices (…)`, `health worker (master of pharmacy; magistar farmacije)`, `(pharmaceutical
+  technician; farmaceutski tehničar)`, `(pharmacy worker; apotekarski radnik)`, `minister (federal minister of health; …)` and `(cantonal
+  minister of health; …)`, `cantonal ministry of health`, `ministry (Federalno ministarstvo zdravstva)`, `expert commission`,
+  `pharmaceutical inspector (farmaceutski inspektor)` with `(cantonal; …)` or `(federal; …)`, `accreditation agency (AKAZ)`, `chamber`.
+- Paragraphs are cited by position. Items 'a)' and '1)' have `tač.` ids; items '1.' (čl. 4, 61, 65, 66, 68, 69, 73) and '–' (which the
+  act cites as 'alineja') are further norms on the paragraph, named "(item k) …". 'državni Zakon' is the Zakon o lijekovima i medicinskim
+  sredstvima (Službeni glasnik BiH 58/08).
+- References that seem to name another provision than the one meant are kept as printed with a condition "reference as printed: …":
+  čl. 15 st. 1 ('člana 3.', the products are in čl. 4), čl. 52 st. 4 ('st. 1. i 2.', the records are in st. 2 and 3), čl. 65 st. 1
+  item 5 ('član 25. alineja 11.', the substances for galenic medicines are item 12), čl. 66 st. 1 item 3 ('član 25.', the conditions in
+  health care institutions are in čl. 26). All of them exist in the text, so the linter reports none.
+- In force 22. 7. 2010 (published 14. 7. 2010, eighth day). Deadlines from the entry into force: čl. 70 and 72 st. 2 twelve months,
+  čl. 71 sixteen months.
