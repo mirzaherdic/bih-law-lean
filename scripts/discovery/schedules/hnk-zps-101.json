@@ -1,0 +1,242 @@
+{
+  "act_dir": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "canton_name": "Hercegovačko-neretvanski",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+  "version": "the corpus text of 9/07 with the amending laws to 12/25 applied (čl. 101 not amended)",
+  "id": "hnk-zps-101",
+  "module": "HnkZps101",
+  "title": "HNK Zakon o policijskim službenicima čl. 101 st. 2 (table): a police officer's annual leave in working days by years of working experience (godine radnog iskustva), from 3 years",
+  "situation": {
+    "name": "AnnualLeave",
+    "doc": "A police officer's paid annual leave for a year (čl. 101 st. 1), by the officer's working experience in completed years, for the rows of the table of st. 2 from 'od 3 do 5 godina'."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "godine radnog iskustva",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 101 st. 2 row 2",
+        "quote": "od 3 do 5 godina | 20"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "LeaveDays",
+    "doc": "the number of working days of paid annual leave the table of st. 2 gives",
+    "values": [
+      {
+        "ctor": "d20",
+        "label": "20"
+      },
+      {
+        "ctor": "d22",
+        "label": "22"
+      },
+      {
+        "ctor": "d23",
+        "label": "23"
+      },
+      {
+        "ctor": "d24",
+        "label": "24"
+      },
+      {
+        "ctor": "d25",
+        "label": "25"
+      },
+      {
+        "ctor": "d27",
+        "label": "27"
+      },
+      {
+        "ctor": "d29",
+        "label": "29"
+      },
+      {
+        "ctor": "d30",
+        "label": "30"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        3
+      ]
+    ],
+    "doc": "every officer with at least three years of working experience: the table of st. 2 fixes the leave 'kako slijedi u tabeli' by years of working experience; its first row ('od 6 mjeseci do 3 godine', 18 days) counts months and years and is outside the grid, so the domain starts at 3 years, where the second row begins",
+    "evidence": {
+      "article": "čl. 101 st. 2",
+      "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 101 st. 2 row 2",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          3
+        ],
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "d20",
+      "evidence": "od 3 do 5 godina | 20"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 3",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          7
+        ]
+      ],
+      "out": "d22",
+      "evidence": "od 5 do 7 godina | 22"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 4",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          7
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "d23",
+      "evidence": "od 7 do 10 godina | 23"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 5",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          12
+        ]
+      ],
+      "out": "d24",
+      "evidence": "od 10 do 12 godina | 24"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 6",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          12
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "d25",
+      "evidence": "od 12 do 15 godina | 25"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 7",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.7",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          20
+        ]
+      ],
+      "out": "d27",
+      "evidence": "od 15 do 20 godina | 27"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 8",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.8",
+      "when": [
+        [
+          "ge",
+          "years",
+          20
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "d29",
+      "evidence": "od 20 do 25 godina | 29"
+    },
+    {
+      "cite": "čl. 101 st. 2 row 9",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona#cl-101-2.9",
+      "when": [
+        [
+          "gt",
+          "years",
+          25
+        ]
+      ],
+      "out": "d30",
+      "evidence": "preko 25 godina | 30"
+    }
+  ],
+  "readings": [
+    "Working experience (godine radnog iskustva) in completed years. 'od 3 do 5 godina' is read as the method reads 'od' (from, ge) and 'do' (up to, le): both ends inclusive. On that reading each row shares its upper end with the next row's lower end (5, 7, 10, 12, 15 and 20 years). The other reading, 'do' exclusive where the next row begins with the same number, removes every collision; the text does not say which it means.",
+    "'preko 25 godina' is above 25 (gt, MH-508); 'od 20 do 25 godina' ends at 25 inclusive, so 25 years falls in that row only.",
+    "The outcome is the number of working days of leave the table fixes for the officer; two different numbers for one officer and year clash (Outcomes.exact): the rows are alternatives (an officer is in one row).",
+    "A row of the table is cited as 'čl. 101 st. 2 row N' (run.py since MH-216: the N-th line of cells after the header 'Godine radnog iskustva | Radni dani'); a finding cites the paragraph 'čl. 101 st. 2' and quotes the row."
+  ],
+  "outside": [
+    {
+      "article": "čl. 101 st. 2 row 1",
+      "quote": "od 6 mjeseci do 3 godine | 18",
+      "status": "unsupported",
+      "why": "the row counts its lower end in months and its upper end in years; the grid never converts units, so the row cannot be put on the measure 'godina'. Read: on the inclusive reading exactly three years falls in this row (18 days) and in the next (20 days), the same question as the shared ends the grid searches; named in the same finding's explanation, not recorded apart"
+    },
+    {
+      "article": "čl. 101 st. 1",
+      "quote": "Policijski službenici imaju pravo na najmanje 18, a najviše 30 radnih dana plaćenog godišnjeg odmora, ovisno od dužine radnog iskustva.",
+      "status": "unsupported",
+      "why": "a floor and a ceiling on the leave; every row of st. 2 lies between 18 and 30, so st. 1 and the table agree (read); the grid takes no bound on the outcome here"
+    }
+  ],
+  "known": []
+}

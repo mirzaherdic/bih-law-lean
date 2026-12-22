@@ -57,6 +57,7 @@ import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
 import BihLaw.Discovery.HnkZg17
+import BihLaw.Discovery.HnkZps101
 import BihLaw.Discovery.HnkZpu20
 import BihLaw.Discovery.HnkZpu53
 import BihLaw.Discovery.K10Os50
