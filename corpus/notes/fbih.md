@@ -481,6 +481,24 @@ Acts: `fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-no
     10.000 KM) and for a responsible person (up to 5.000 KM) is to be read against the Zakon o prekršajima.
   - Time limits: public and business buildings two years from 4. 8. 2009 (čl. 65 st. 1), outdoor public stairs one year (st. 2), beside čl. 51,
     which asks the conditions of existing buildings only on reconstruction. The cantonal laws give their own limits (TK čl. 83 st. 3: five years).
+## Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema … (MH-848)
+
+Acts: `fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije`
+
+- 33/07 with 84/10 applied (`meta.json` notes). Paragraphs are unnumbered and cited by position, items are printed "1)". `Prilog 1` (the
+  thematic areas and their holders) is a table cited by row (`Prilog 1 tač. 9`); `Prilog 2` (the blank record forms) is not ingested, so
+  norms that name it (čl. 11 st. 2, 18, 20) cannot be checked against its content.
+- Addressees: `holder of the information system (nosilac informacionog sistema)` (čl. 6: the Federal Ministry, the cantonal ministries, the
+  city and municipal bodies), `holder of the thematic area (nosilac tematskog područja)` (Prilog 1), `Federal Ministry of Spatial Planning
+  (Federalno ministarstvo prostornog uređenja)`, `cantonal ministry of spatial planning (…)`, `municipal service for spatial planning
+  (općinska služba)`. Passive duties whose bearer the decree does not name (čl. 12 st. 1 and 3, 13, 14) are given to both kinds of holder; the
+  studies of čl. 19 st. 2 to the executive bodies of st. 3. Values: `deadline_date`, `count_backup_copies`.
+- Leads for the candidate search (read, not screened): čl. 7 repeats čl. 33 st. 1 and 4 of the Zakon o prostornom planiranju and binds
+  municipal services and cantonal ministries (compare the reporting dates and periods of the cantonal laws, and what 'sadržaj' ZDK čl. 53,
+  BPK čl. 51 and SBK čl. 96 give the system); the holders of čl. 6 against čl. 31 st. 1 of the Zakon; the deadline of čl. 20 (31. 12. 2013)
+  has passed; čl. 1 st. 3 cites 'član 3. stav 8.' of the Zakon, whose čl. 3 has one paragraph with items, the information system being
+  item 9; čl. 8 st. 2 is circular after 84/10; Prilog 1 row 8 names a 'ministarstvo okoliša i turizma'; row 14 makes
+  cantonal public communal enterprises holders.
 
 ## Zakon o obrtu i srodnim djelatnostima (MH-754)
 
