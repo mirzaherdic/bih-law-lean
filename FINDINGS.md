@@ -13270,7 +13270,7 @@ Found in MH-859 (documentation/leads/mh-859-hnk-secondary.md). Text: not from th
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **101** · reference to a deleted provision: **22** · repeated word: **30**
+Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **22** · repeated word: **31**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -13616,6 +13616,13 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00029 (certain, broken internal reference) čl. 15: “člana 16. stav (2) tačka a) ovog pravilnika” → čl. 16 st. 2. fbih/pravilnik-o-poreznim-prijavama čl. 16 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.FbihPravilnikOPoreznimPrijavama.lint_00029`
+
+### corpus/fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka
+
+broken internal reference: 1 · repeated word: 1
+
+- LINT-00155 (probable, broken internal reference) čl. 49: “člana 5. stav 1. tačke 1. ove Uredbe” → čl. 5 st. 1 tač. 1. fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka čl. 5 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihUredbaOProstornimStandardimaUrbanistickoTehnickimUvjetim.lint_00155`
+- LINT-00156 (probable, repeated word) čl. 56: “projektu projektu”. 'projektu projektu' in čl. 56, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihUredbaOProstornimStandardimaUrbanistickoTehnickimUvjetim.lint_00156`
 
 ### corpus/fbih/ustav-federacije-bosne-i-hercegovine
 
