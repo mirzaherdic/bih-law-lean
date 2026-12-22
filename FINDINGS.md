@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **506** · Rejected: **229**
+Certified: **352** (cross-checked: **352**) · Candidates: **508** · Rejected: **229**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -10582,6 +10582,37 @@ Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family 
 - **BiH (state)**, Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine, čl. 21 (Službeni glasnik BiH 43/09) [source](https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf)
   > svojim će zakonima o znanstvenoistraživačkoj djelatnosti urediti pitanja koja nisu propisana ovim Zakonom
 
+### BIH-1264 · Election to a scientific title in Tuzlanski kanton: a doctor of science with three reviewed papers may be elected naučni saradnik (Zakon o naučnoistraživačkom radu čl. 70; likewise čl. 71–72 for the higher titles) vs only a candidate with at least 16 points, 10 of them from listed kinds of work, may be elected (state instruction on minimum conditions for scientific titles čl. 6 and 9)
+
+Severity: medium · Kind: permission conflict · Scope: entity vs state
+
+Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a candidate for a scientific title in the canton and the scientific council that decides. The cantonal law asks a naučni saradnik for a doctorate and three papers in reviewed journals or collections, wherever published; the state instruction asks for a doctorate and a minimum of points from the coefficients of its čl. 7. Witness, natural sciences: a doctor of science with three single-author papers in 'naučni časopis' (R53, 1 point each) meets čl. 70. The points are 3 + 6 for the dissertation (R71) = 9 of 16, and 0 of the 10 required from table 1, which lists neither R53 nor R71. With three papers in leading national journals (R51) the total is 12, in the humanities 15: still below 16. The same holds higher up: one national monograph (R42, 5) and five papers at 1 point give 10 of 38 (čl. 71); two such monographs and eight papers 18 of 55 (čl. 72). Priority: two legal orders; framework čl. 12 st. 2 obliges the cantons to adopt rulebooks in accordance with the instructions, and čl. 21 leaves them what the framework does not regulate. Doubts: (1) the instruction addresses the ministries that draft rulebooks ('metodološki okvir i principi'), so it may bind a candidate only through a cantonal rulebook; (2) čl. 75 adds 'mjerila', and čl. 107 st. 1 tač. b a 'provedbeni propis': a cantonal rulebook may bring the points in beside the law's conditions, and then both are met by meeting the stricter one; whether one exists is not known; (3) čl. 70–72 say 'može biti izabrano' and may be read as necessary conditions only; (4) a later instruction of the same ministry (10/18 čl. 3 st. 5) says the conditions of election are regulated by laws and decisions of the entities, cantons and Brčko; (5) the instruction is a bylaw, the cantonal rule a law, and whether the State may bind the cantons in this field is left open. Text: corpus/state (47/12, Bosnian edition; the tables of čl. 7 and 9 are images, transcribed by hand and reread against the printed pages); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.
+
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 70 (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > da ima objavljena najmanje tri naučna rada iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom.
+- **BiH (state)**, Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja, čl. 6 tač. a (Službeni glasnik BiH 47/12) [source](https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=)
+  > ima minimum kvantitativih uslova predviđenih članom 9. ovog Uputstva za odgovarajuću naučnu grupaciju iz člana 5.
+- **BiH (state)**, Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja, čl. 9 st. 1 tač. a (Službeni glasnik BiH 47/12) [source](https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=)
+  > Naučni saradnik | — | X ukupno: od čega iz donje tabele 1 i 2 najmanje: | 16
+- **BiH (state)**, Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja, čl. 9 st. 1 tač. a (Službeni glasnik BiH 47/12) [source](https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=)
+  > Naučni saradnik | 1 | R10 + R20 + R31 + R32 + R33 + R41 + R42 ≥ | 10
+- **BiH (state)**, Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja, čl. 7 (Službeni glasnik BiH 47/12) [source](https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=)
+  > Rad u naučnom časopisu | R53 | 1 | 1 | 1
+- **BiH (state)**, Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja, čl. 7 (Službeni glasnik BiH 47/12) [source](https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=)
+  > Odbranjena doktorska disertacija | R71 | 6 | 6 | 6
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 71 (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > najmanje pet naučnih radova iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom objavljenih nakon sticanja zvanja naučni saradnik
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 72 (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > najmanje osam naučnih radova iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom objavljenih nakon sticanja zvanja viši naučni saradnik
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 75 (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > Naučno i istraživačko zvanje može se steći, u skladu sa ovim zakonom i mjerilima za sticanje naučnih i istraživačkih zvanja
+- **BiH (state)**, Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja, čl. 11 (Službeni glasnik BiH 47/12) [source](https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=)
+  > Na osnovu ovog Uputstva nadležna ministarstva u Bosni i Hercegovini donijet će ili uskladiti postojeće pravilnike za izbor u odgovarajuće naučno zvanje
+- **BiH (state)**, Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine, čl. 12 st. 2 (Službeni glasnik BiH 43/09) [source](https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf)
+  > u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom.
+- **BiH (state)**, Uputstvo o osnovnim elementima, sadržaju, obliku i načinu rada naučnoistraživačkog informacionog sistema u Bosni i Hercegovini, čl. 3 st. 5 (Službeni glasnik BiH 10/18) [source](https://www.sluzbenilist.ba/page/akt/PaDxdHATDBI=)
+  > Uvjeti izbora u naučna, akademska te istraživačka i saradnička zvanja u Bosni i Hercegovini su uređeni zakonima i odlukama na nivou entiteta, kantona i Brčko distrikta.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -14703,6 +14734,29 @@ Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape o
 - **BiH (state)**, Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini, čl. 24 (Službeni glasnik BiH 63/08) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf)
   > kantonima u Federaciji BiH i Brčko Distriktu BiH kao i drugi odgovarajući propisi kojima se uređuje organizacije srednjeg stručnog obrazovanja i osposobljavanja bit će usaglašeni sa odredbama ovog zakona
 
+### BIH-1265 · Entering a new research organisation in the register in Tuzlanski kanton: only one that already has the required researchers employed full time (Zakon o naučnoistraživačkom radu čl. 39, 41, 54, 59) vs statements of intent to enter employment also prove the required number of researchers (state instruction on minimum conditions for research activity čl. 5)
+
+Severity: low · Kind: permission conflict · Scope: entity vs state
+
+Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a research organisation applying for entry in the register and the cantonal Ministry that keeps it. The state instruction lists what is filed with the application; for the researchers it takes either their employment contracts or statements of intent to enter employment. The cantonal law enters only organisations that meet its conditions, and an institute meets them when it 'ima u radnom odnosu sa punim radnim vremenom' four researchers (five for a development institute, three for a centre). Witness: a newly founded institute in Tuzla in the natural sciences has its premises, equipment and programmes, and files signed statements of intent of four suitable researchers who will leave their present employers once the institute is entered. Under the instruction the required number is proved; under čl. 39 and 59 the Ministry must refuse the entry. Priority: two legal orders; čl. 6 of the instruction and framework čl. 12 st. 2 have the cantons bring their rules into accordance with it. Doubts: (1) the instruction concerns minimum conditions, and a canton asking for contracts may only be stricter; (2) čl. 5 is about evidence, not about the condition itself, whose number it leaves to other rules, and 'osiguran' may cover staff to come while the canton asks for staff present; (3) čl. 39 says when an institute may do research in the general interest, so an organisation could be founded, though not entered, before it employs anyone; (4) the implementing rule of čl. 59 st. 4 was not found; (5) whether the State may bind the cantons in this field is left open. Text: corpus/state (17/15, Bosnian edition, compared with the print); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.
+
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 39 st. 1 tač. c (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > ima u radnom odnosu sa punim radnim vremenom najmanje četiri naučna radnika kompetentna za oblast nauke kojom se institut bavi
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 59 st. 1 (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > u Registar se upisuju samo organizacije koje ispunjavaju uslove za obavljanje naučnoistraživačkog rada, u skladu sa ovim zakonom.
+- **BiH (state)**, Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom, čl. 5 st. 1 tač. a (Službeni glasnik BiH 17/15) [source](https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=)
+  > ugovore o radu naučnih radnika sa naučnom organizacijom ili iskaze namjere o zasnivanju radnog odnosa sa naučnom organizacijom
+- **BiH (state)**, Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom, čl. 2 st. 2 tač. d (Službeni glasnik BiH 17/15) [source](https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=)
+  > dokaze o osiguranom potrebnom broju naučnih radnika u skladu sa članom 5. ovog uputstva.
+- **BiH (state)**, Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom, čl. 6 (Službeni glasnik BiH 17/15) [source](https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=)
+  > donijet će ili uskladiti postojeće propise o uvjetima za obavljanje naučne djelatnosti, u skladu sa ovim uputstvom.
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 41 st. 1 tač. c (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > ima u radnom odnosu sa punim radnim vremenom najmanje pet naučnih radnika kompetentnih za istraživanje i razvoj iz oblasti nauka kojom se institut bavi
+- **Canton Tuzlanski**, Zakon o naučnoistraživačkom radu, čl. 54 st. 1 tač. b (Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf)
+  > ima u radnom odnosu sa punim radnim vremenom najmanje tri istraživača kompetentna za istraživanje i razvoj
+- **BiH (state)**, Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine, čl. 12 st. 2 (Službeni glasnik BiH 43/09) [source](https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf)
+  > u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom.
+
 ## Rejected candidates
 
 - BIH-0004 Mandatory interruption for a preliminary question vs the 60-day decision deadline that čl. 139a st. 3 does not stop: The conflict needs the first sentence of čl. 139a st. 3 read as not covering the decision deadline, and its words do not allow that (MH-253). 'Prekidom postupka prestaju teći svi rokovi određeni za procesne radnje' stops every time limit set for an act in the procedure; issuing and serving the decision is the authority's act in the procedure, and čl. 208 (headed 'Rok za izdavanje rješenja') sets a time limit for it, as chapter VI ('Za poduzimanje pojedinih radnji u postupku mogu biti određeni rokovi', čl. 90 st. 1) describes. So during an interruption under čl. 136 st. 1 and čl. 139a st. 1 tač. 4 the 60 days of čl. 208 st. 2 stop as well, and an authority that waits for the final resolution of the preliminary question (čl. 139 st. 1, čl. 139a st. 2 tač. 3) misses no 'propisani rok' (čl. 289 st. 1 tač. 9). The second sentence ('U vrijeme prekida ne teče rok za izdavanje rješenja iz člana 208. stav (1), odnosno iz člana 235. stav (1)') has no 'samo' and cannot narrow the universal 'svi rokovi' of the first; it repeats the rule for two deadlines. Its choice of čl. 208 st. 1, which by its own terms excludes cases where a preliminary question must be resolved, looks like a slip for st. 2 or for both paragraphs, but a redundant sentence is a drafting flaw, not a conflict. Reopen only if a court reads the first sentence as limited to parties' acts.
@@ -14939,7 +14993,7 @@ Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The shape o
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **33**
+Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **34**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -15475,6 +15529,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00032 (probable, broken internal reference) čl. 135: “stava 2, tačka 4. ovog člana” → čl. 135 st. 2 tač. 4. state/pravilnik-o-primjeni-zakona-o-porezu-na-dodatu-vrijednost čl. 135 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.StatePravilnikOPrimjeniZakonaOPorezuNaDodatuVrijednost.lint_00032`
+
+### corpus/state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini
+
+repeated word: 1
+
+- LINT-00160 (probable, repeated word) čl. 6: “u u”. 'u u' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuINacinuRadaNau.lint_00160`
 
 ### corpus/state/zakon-o-akcizama-u-bosni-i-hercegovini
 
