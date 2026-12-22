@@ -1,0 +1,341 @@
+[
+ {
+  "op": "replace_article",
+  "by": "7/09 čl. 1",
+  "article": "čl. 84",
+  "expect": "1. Do uspostavljanja i početka rada Agencije",
+  "paragraphs": [
+   "1. Do uspostavljanja i početka rada Agencije, poslove iz nadležnosti Agencije obavljat će Povjerenstvo za državnu službu Županije.",
+   "2. Povjerenstvo za državnu službu Županije je privremeno radno tijelo Vlade Županije, a sastoji se od predsjednika i četiri člana.",
+   "3. Predsjednika Povjerenstva za državnu službu Županije imenuje i razrješava Vlada Županije iz reda državnih službenika, a na prijedlog ministra pravosuđa i uprave Županije.",
+   "4. Članove Povjerenstva za državnu službu Županije imenuje i razrješava Vlada Županije iz reda državnih službenika, a na prijedlog općinskih načelnika iz općina Županije Zapadnohercegovačke, na način da općinski načelnici predlože po jednog člana povjerenstva.",
+   "5. Do uspostavljanja i početka rada Odbora za prizive, poslove iz nadležnosti Odbora obavljat će Povjerenstvo za prizive državne službe Županije.",
+   "6. Povjerenstvo iz stavka 5. ovog članka je privremeno radno tijelo Vlade Županije, koje se sastoji od predsjednika i dva člana.",
+   "7. Predsjednika i članove Povjerenstva za prizive imenuje i razrješava Vlada Županije iz reda rukovodećih državnih službenika, a na prijedlog predsjednika Vlade Županije.",
+   "8. Vlada Županije će podzakonskim aktom urediti način rada i ostala pitanja od značaja za rad Povjerenstva za državnu službu i Povjerenstva za prizive državne službe Županije."
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "8/12 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 4,
+  "expect": "4. Osobe uposlene kao savjetnici"
+ },
+ {
+  "op": "repeal",
+  "by": "8/12 čl. 2",
+  "article": "čl. 20",
+  "expect": [
+   "1. Savjetnik iz članka 5. stavak 4."
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "8/12 čl. 3",
+  "article": "čl. 25",
+  "expect": [
+   "Za savjetnika se može imenovati"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 1",
+  "after": "čl. 2",
+  "article": {
+   "article": "čl. 2a",
+   "heading": "(Načelo zabrane diskriminacije)",
+   "paragraphs": [
+    "Prilikom upošljavanja, ocjenjivanja, unapređenja, kao i u drugim statusnim i radno-pravnim pitanjima, najoštrije se zabranjuje diskriminacija državnih službenika na temelju njihove nacionalnosti, spola, socijalnog podrijetla, entitetskog državljanstva, prebivališta, religije, političkog i drugog uvjerenja, rase, rođenja, bračnog statusa, godina starosti, imovnog stanja, hendikepiranosti ili drugog obilježja."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 2",
+  "after": "čl. 5",
+  "article": {
+   "article": "čl. 5a",
+   "heading": "(Gramatička terminologija)",
+   "paragraphs": [
+    "Gramatička terminologija korištenja muškog ili ženskog spola podrazumijeva uključivanje oba spola."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 3",
+  "after": "čl. 16",
+  "article": {
+   "article": "čl. 16a",
+   "heading": "(Imenovanje i ograničenje mandata)",
+   "paragraphs": [
+    "(1) Rukovoditelja samostalne uprave i samostalne upravne organizacije, imenuje Vlada Županije na temelju javnog natječaja na mandat od četiri (4) godine.",
+    "(2) Odredbe stavka (1) ovog članka, odnose se na rukovoditelja samostalne uprave i samostalne upravne organizacije utvrđenih Zakonom o županijskim ministarstvima i drugim tijelima županijske uprave, izuzev ravnatelja Županijskog zavoda za pravnu pomoć.",
+    "(3) Za provođenje javnog natječaja iz stavka (1) ovog članka Vlada Županije imenuje posebno povjerenstvo koje će provesti natječaj u skladu s podzakonskim propisom kojeg će donijeti Vlada Županije u roku od 30 dana od dana stupanja na snagu ovog Zakona.",
+    "(4) Danom stupanja na snagu ovog Zakona rukovoditelj samostalne uprave i samostalne upravne organizacije koji je postavljen prije stupanja na snagu ovog Zakona, ostaje na zatečenoj funkciji do okončanja javnog natječaja.",
+    "(5) Ukoliko nakon okončanja natječajne procedure zatečeni rukovoditelj iz stavka (4) ne bude ponovno imenovan, prestaje mu funkcija i raspoređuje se sukladno pravilniku o unutarnjoj organizaciji na rukovodeće ili drugo adekvatno radno mjesto u istom ili drugom tijelu državne službe, ali nikako ispod radnog mjesta stručnog savjetnika.",
+    "(6) Nakon isteka mandatnog razdoblja na koje je imenovan rukovoditelj samostalne uprave i samostalne upravne organizacije, nema pravo na raspoređivanje na drugo radno mjesto u tijelu državne službe."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\nc) na stalni",
+  "new": "\na) na stalni"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\nd) na odsustvo",
+  "new": "\nb) na odsustvo"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\ne) da bude nagrađen",
+  "new": "\nc) da bude nagrađen"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\nf) na plaću i naknade",
+  "new": "\nd) na plaću i naknade"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\ng) na podršku",
+  "new": "\ne) na podršku"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\nh) na zaštitu",
+  "new": "\nf) na zaštitu"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\ni) da se nadređeni",
+  "new": "\ng) da se nadređeni"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\nj) da osnuje",
+  "new": "\nh) da osnuje"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 4 st. (1)",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "\nk) na štrajk",
+  "new": "\ni) na štrajk"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "8/13 čl. 4 st. (2)",
+  "article": "čl. 18",
+  "paragraph": 2,
+  "expect": "2. Državni službenik ima pravo na pošten"
+ },
+ {
+  "op": "replace_article",
+  "by": "8/13 čl. 5",
+  "article": "čl. 24",
+  "expect": "1. Tijelo državne službe može",
+  "paragraphs": [
+   "(1) Tijelo državne službe može sporazumno sa drugim tijelom državne službe u Županiji, uz suglasnost ili pismeni zahtjev državnog službenika, preuzeti državnog službenika na poziciju koja je odgovarajuća poziciji s koje se vrši preuzimanje.",
+   "(2) Iznimno od stavka (1) ovog članka, tijelo državne službe, može ako to traže potrebe službe i bez pristanka državnog službenika uz obvezno navođenje razloga zbog kojih se vrši preuzimanje državnog službenika, sporazumno s drugim tijelom državne službe preuzeti državnog službenika na poziciju koja je odgovarajuća poziciji s koje se vrši preuzimanje.",
+   "(3) Preuzimanje se vrši pismenim sporazumom tijela državne službe uz suglasnost Agencije. Primjerak sporazuma i rješenje o postavljenju dostavljaju se Agenciji radi evidentiranja u registru državnih službenika."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/13 čl. 5",
+  "article": "čl. 24",
+  "field": "heading",
+  "text": "(Sporazumno preuzimanje državnog službenika iz drugog tijela državne službe)"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 6",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "old": "članka 28. do 35. ovog Zakona.",
+  "new": "članka 28. do 35. ovog Zakona, izuzev imenovanja rukovoditelja samostalne uprave i samostalne upravne organizacije reguliranih člankom 16a. Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 7 st. (1)",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "old": "stupnja stručne spreme;",
+  "new": "stupnja stručne spreme, odnosno visoko obrazovanje prvog, drugog ili trećeg ciklusa Bolonjskog sustava studiranja, što se utvrđuje propisom kojim se uređuju poslovi temeljnih djelatnosti i pomoćno tehnički poslovi i uvjeti za njihovo obavljanje u tijelima državne službe u Županiji;"
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 8",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "18. stavak 2.",
+  "new": "2.a"
+ },
+ {
+  "op": "replace_article",
+  "by": "8/13 čl. 9",
+  "article": "čl. 33",
+  "expect": "1. Povjerenstvo za izbor provjerava",
+  "paragraphs": [
+   "(1) Agencija vrši pregled svih podnijetih prijava na javni natječaj utvrđuje listu kandidata koji ispunjavaju uvijete za prijem u radni odnos, listu kandidata koji ne ispunjavaju te uvijete i listu kandidata koji su dužni polagati ispit općeg znanja.",
+   "(2) Povjerenstvo za izbor vrši provjeru profesionalnih sposobnosti svakog kandidata pojedinačno na temelju znanja koje kandidat pokaže polaganjem stručnog ispita iz članka 32. stavak 2. točka b. ovog Zakona i sačinjava listu uspješnih kandidata.",
+   "(3) Listu uspješnih kandidata iz stavka 2. ovog članka Agencija dostavlja rukovoditelju tijela državne službe koji vrši popunu upražnjenog radnog mjesta.",
+   "(4) Agencija objavljuje listu uspješnih kandidata na Internet stranici Agencije i pismeno obavještava sve kandidate o rezultatima koje su postigli na javnom natječaju.",
+   "(5) Protiv Obavještenja iz stavka (4) ovog članka, kandidat ima pravo priziva Odboru za prizive u roku 5 (pet) dana od dana prijema Obavještenja. Priziv se podnosi putem Agencije."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/13 čl. 9",
+  "article": "čl. 33",
+  "field": "heading",
+  "text": "(Rad Povjerenstva za izbor)"
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 10",
+  "after": "čl. 41",
+  "article": {
+   "article": "čl. 41a",
+   "heading": "(Status namještenika koji uz rad stekne visoku stručnu spremu)",
+   "paragraphs": [
+    "Namještenik tijela državne službe koji je uz rad stekao VII stupanj stručne spreme ili visoko obrazovanje prvog, drugog ili trećeg ciklusa Bolonjskog sustava studiranja, a koji ima najmanje pet godina radnog iskustva u tijelima državne službe nakon položenog stručnog ispita za namještenika u tijelima državne službe, može se primiti putem javnog natječaja na upražnjeno radno mjesto stručnog suradnika u tijelu državne službe bez obveze obavljanja pripravničkog staža."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "8/13 čl. 11",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "old": "mišljenju Agencije, s izuzetkom članka 58. stavak 1. točka h) ovog Zakona.",
+  "new": "mišljenju Agencije."
+ },
+ {
+  "op": "replace_article",
+  "by": "8/13 čl. 12",
+  "article": "čl. 61",
+  "expect": "1. Državni službenik se može smatrati",
+  "paragraphs": [
+   "(1) Državni službenik odgovara stegovno za učinjene povrede službene dužnosti utvrđene ovim Zakonom, nastale kao rezultat njegove krivice.",
+   "(2) Povrede službene dužnosti mogu biti lake i teške.",
+   "(3) Lake povrede službene dužnosti su:\na) učestalo kašnjenje na posao ili raniji odlazak s posla bez odobrenja;\nb) napuštanje radnog mjesta tijekom radnog vremena bez odobrenja nadređenog službenika;\nc) neuredno čuvanje spisa, podataka ili druge povjerene dokumentacije;\nd) neopravdan izostanak s posla jedan dan;\ne) neobavještavanje rukovoditelja ili druge odgovorne osobe u tijelu državne službe o spriječenosti dolaska na posao u roku od 24 sata, bez opravdanih razloga;\nf) nepropisno rukovanje uređajima ili opremom koje službenik koristi u obavljanju dužnosti;\ng) neprimjereno i neljubazno ponašanje prema strankama u postupku prilikom ostvarivanja njihovih prava u postupcima pred tijelima državne službe;\nh) neovlaštena posluga sredstvima povjerenim za izvršavanje poslova.",
+   "(4) Teške povrede službene dužnosti su:\na) neizvršavanje, neblagovremeno, neuredno ili neodgovorno izvršavanje povjerenih poslova i zadataka u državnoj službi;\nb) izvršavanje radnji koje predstavljaju kazneno djelo protiv službene dužnosti ili drugo kazneno djelo, odnosno prekršaj, kojim se nanosi šteta ugledu državne službe što čini državnog službenika nepodobnim za rad u državnoj službi;\nc) odavanje službene ili druge tajne u vezi s obavljanjem državne službe;\nd) zloupotreba i prekoračenje službenih ovlaštenja ili bavljenje poslom u tijelu državne službe za koje nije ovlašten;\ne) bavljenje aktivnostima ili radom koji je u suprotnosti sa interesima državne službe;\nf) prouzrokovanje veće materijalne štete namjerno ili iz krajnje nepažnje;\ng) neopravdan izostanak s posla dva ili više dana.",
+   "(5) Odgovornost za izvršenje kaznenih djela i prekršaja ne isključuje stegovnu odgovornost državnog službenika, pod uvjetom da takvo djelo istovremeno predstavlja povredu službene dužnosti.",
+   "(6) Vlada Županije donosi podzakonske propise kojima će se pobliže odrediti povrede službene dužnosti i regulirati pravila stegovnog postupka."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/13 čl. 12",
+  "article": "čl. 61",
+  "field": "heading",
+  "text": "(Stegovna odgovornost)"
+ },
+ {
+  "op": "replace_article",
+  "by": "8/13 čl. 13",
+  "article": "čl. 62",
+  "expect": "1. Radi pokretanja stegovnog postupka",
+  "paragraphs": [
+   "(1) Stegovni postupak protiv državnog službenika iz članka 6. stavak (1) ovog Zakona, pokreće rukovoditelj tijela državne službe ili državni službenik kojeg on ovlasti.",
+   "(2) Stegovni postupak protiv državnog službenika za laku povredu službene dužnosti provodi rukovoditelj tijela ili osoba koju on ovlasti.",
+   "(3) Stegovni postupak protiv državnog službenika za tešku povredu službene dužnosti provodi Stegovno vijeće.",
+   "(4) Protiv odluke rukovoditelja tijela državne službe za laku povredu službene dužnosti i protiv odluke Stegovnog vijeća za tešku povredu službene dužnosti, državni službenik ima pravo podnijeti priziv Povjerenstvu za prizive državne službe Županije u roku od 15 dana od dana prijema odluke."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/13 čl. 13",
+  "article": "čl. 62",
+  "field": "heading",
+  "text": "(Stegovni postupak)"
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 14",
+  "after": "čl. 62",
+  "article": {
+   "article": "čl. 62a",
+   "heading": "(Stegovno vijeće)",
+   "paragraphs": [
+    "(1) Stegovno vijeće je posebno stegovno tijelo osnovano u skladu s Uredbom Vlade Županije. Predsjednika i članove Stegovnog vijeća imenuje Vlada Županije na period od dvije godine. Stegovno vijeće ima tri člana i tri zamjenika.",
+    "(2) Vlada Županije propisuje Uredbom o osnivanju Stegovnog vijeća posebne uvjete koje moraju ispunjavati članovi Stegovnog vijeća i način i postupak njihovog imenovanja i druga pitanja bitna za status i rad Stegovnog Vijeća."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 14",
+  "after": "čl. 62a",
+  "article": {
+   "article": "čl. 62b",
+   "heading": "(Postupak pred Stegovnim vijećem)",
+   "paragraphs": [
+    "(1) Stegovno vijeće provodi postupak utvrđivanja stegovne odgovornosti državnih službenika za teže povrede službene dužnosti u skladu sa pravilima stegovnog postupka utvrđenim podzakonskim propisom iz člana 61. stavak (6) Zakona.",
+    "(2) Stegovno vijeće tijekom postupka pribavlja mišljenje medijatora državne službe o podnesenoj stegovnoj prijavi.",
+    "(3) Stegovno vijeće primjerak odluke donesene u postupku protiv državnog službenika, dostavlja Agenciji."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "8/13 čl. 15",
+  "article": "čl. 63",
+  "expect": "U slučaju da državni službenik učini",
+  "paragraphs": [
+   "(1) Za počinjene povrede službene dužnosti iz članka 61. ovog Zakona, državnom službeniku se mogu izreći slijedeće stegovne mjere i stegovne kazne, i to:\na) za lake povrede službene dužnosti izriču se stegovne mjere:\n1. pismena opomena,\n2. novčana kazna na vrijeme od jednog do tri mjeseca u visini do 15 % plaće državnog službenika isplaćene u mjesecu u kojem je kazna izrečena.",
+   "(2) Za teške povrede službene dužnosti izriču se stegovne kazne:\na) suspenzija prava sudjelovanja na internom natječaju i javnom natječaju za državne službenike u periodu od najviše dvije godine,\nb) novčana kazna na vrijeme od jednog do šest mjeseci u visini do 30 % plaće državnog službenika isplaćene u mjesecu u kojem je kazna izrečena,\nc) premještaj na neposredno niže radno mjesto u okviru platnih razreda državnih službenika,\nd) prestanak radnog odnosa u državnoj službi."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "8/13 čl. 15",
+  "article": "čl. 63",
+  "field": "heading",
+  "text": "(Stegovne mjere i stegovne kazne)"
+ },
+ {
+  "op": "insert_article",
+  "by": "8/13 čl. 16",
+  "after": "čl. 65",
+  "article": {
+   "article": "čl. 65a",
+   "heading": "(Preventivna suspenzija na temelju stegovnog postupka)",
+   "paragraphs": [
+    "(1) Državni službenik može biti suspendiran ako je protiv njega pokrenut stegovni postupak zbog povrede službene dužnosti za koju je predviđena stegovna kazna prestanka radnog odnosa, ako bi njegovo zadržavanje na poslu moglo štetiti interesima službe.",
+    "(2) Rješenje o suspenziji donosi rukovoditelj tijela državne službe po službenoj dužnosti.",
+    "(3) Suspenzija traje do okončanja stegovnog postupka za koje vrijeme državni službenik prima puni iznos plaće."
+   ]
+  }
+ }
+]
