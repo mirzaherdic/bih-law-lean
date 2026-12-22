@@ -1,0 +1,153 @@
+{
+  "act_dir": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+  "act": "Zakon o prostornom uređenju",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "canton_name": "Hercegovačko-neretvanski",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+  "version": "the corpus text of 4/04 with 4/14 and 16/25 applied (not an official consolidated text; čl. 53 is 4/04 text)",
+  "id": "hnk-zpu-53",
+  "module": "HnkZpu53",
+  "title": "HNK Zakon o prostornom uređenju čl. 53 st. 1–2: which body issues the urban planning consent, by whether the building or intervention is of significance for the Županija, runs over two or more local self-government units, or may considerably affect the environment",
+  "situation": {
+    "name": "UrbanConsent",
+    "doc": "A request for an urban planning consent (urbanistička suglasnost) in Hercegovačko-neretvanska županija, by the three cases čl. 53 st. 2 lists for the Ministry."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "znacaj",
+      "kind": "bool",
+      "name": "građevina ili zahvat od značenja za Županiju (the Government's regulation of st. 3)",
+      "evidence": {
+        "article": "čl. 53 st. 2",
+        "quote": "zahvate u prostoru od značenja za Županiju"
+      }
+    },
+    {
+      "field": "vise",
+      "kind": "bool",
+      "name": "na prostorima dviju ili više jedinica lokalne samouprave",
+      "evidence": {
+        "article": "čl. 53 st. 2",
+        "quote": "na prostorima dviju ili više jedinica lokalne samouprave"
+      }
+    },
+    {
+      "field": "okolis",
+      "kind": "bool",
+      "name": "može u znatnoj mjeri utjecati na okoliš Županije (the Government's regulation of st. 3)",
+      "evidence": {
+        "article": "čl. 53 st. 2",
+        "quote": "koji mogu u znatnoj mjeri utjecati na okoliš Županije"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "IssuingBody",
+    "doc": "the body that issues the urban planning consent: the local self-government unit's administrative body on whose area the building is requested, or the Ministry",
+    "values": [
+      {
+        "ctor": "lokalno",
+        "label": "tijelo uprave jedinice lokalne samouprave"
+      },
+      {
+        "ctor": "ministarstvo",
+        "label": "Ministarstvo"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 53 st. 1 is the general rule for every urban planning consent, so a gap search over the features would list no case without a body",
+  "rules": [
+    {
+      "cite": "čl. 53 st. 1",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju#cl-53-1",
+      "given": [],
+      "when": [],
+      "out": "lokalno",
+      "evidence": "Urbanističku suglasnost izdaje tijelo uprave jedinice lokalne samouprave, nadležno za poslove prostornog uređenja, na čijem se području zahtijeva gradnja.",
+      "unless": [
+        {
+          "field": "znacaj",
+          "is": true,
+          "cite": "čl. 53 st. 2",
+          "words": "Iznimno od stavka 1. ovoga članka, Ministarstvo",
+          "reading": "st. 2 says expressly that it is an exception from st. 1 ('Iznimno od stavka 1.'), so st. 1 does not govern the cases st. 2 lists"
+        },
+        {
+          "field": "vise",
+          "is": true,
+          "cite": "čl. 53 st. 2",
+          "words": "Iznimno od stavka 1. ovoga članka, Ministarstvo",
+          "reading": "st. 2 says expressly that it is an exception from st. 1 ('Iznimno od stavka 1.'), so st. 1 does not govern the cases st. 2 lists"
+        },
+        {
+          "field": "okolis",
+          "is": true,
+          "cite": "čl. 53 st. 2",
+          "words": "Iznimno od stavka 1. ovoga članka, Ministarstvo",
+          "reading": "st. 2 says expressly that it is an exception from st. 1 ('Iznimno od stavka 1.'), so st. 1 does not govern the cases st. 2 lists"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 53 st. 2",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju#cl-53-2",
+      "given": [
+        [
+          "znacaj",
+          true,
+          "od značenja za Županiju"
+        ]
+      ],
+      "when": [],
+      "out": "ministarstvo",
+      "evidence": "Iznimno od stavka 1. ovoga članka, Ministarstvo, nakon pribavljenog mišljenju tijela uprave jedinice lokalne samouprave mjerodavnog za poslove prostornog uređenja, izdaje urbanističku suglasnost za:\n- izgradnju građevina, odnosno za zahvate u prostoru od značenja za Županiju",
+      "or": [
+        {
+          "given": [
+            [
+              "vise",
+              true,
+              "na prostorima dviju ili više jedinica lokalne samouprave"
+            ]
+          ],
+          "when": [],
+          "evidence": "- izgradnju građevina, odnosno za zahvate u prostoru koji će se odvijati na prostorima dviju ili više jedinica lokalne samouprave"
+        },
+        {
+          "given": [
+            [
+              "okolis",
+              true,
+              "mogu u znatnoj mjeri utjecati na okoliš Županije"
+            ]
+          ],
+          "when": [],
+          "evidence": "- izgradnju i obavljanje djelatnosti i zahvata koji mogu u znatnoj mjeri utjecati na okoliš Županije"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "'od značenja za Županiju' and the works that may considerably affect the environment are yes/no features fixed by the Government's regulation of čl. 53 st. 3, not in corpus/; the answers hold for any such list.",
+    "The three indents of st. 2 are alternatives with one outcome, the Ministry, and may overlap; they are written as one rule.",
+    "The outcomes exclude each other for one consent (Outcomes.exact): each paragraph names the one body that issues it ('izdaje'). In st. 2 the local body gives an opinion only."
+  ],
+  "outside": [
+    {
+      "article": "čl. 76",
+      "quote": "gradnjom za koju urbanističku suglasnost izdaje Ministarstvo ili služba za upravu jedinice lokalne samouprave uz prethodno pribavljenu suglasnost Ministarstva",
+      "status": "unsupported",
+      "why": "the inspector's competence, another outcome; it names a consent of the unit's service with the Ministry's prior consent, which čl. 53 does not provide for (leads file)"
+    },
+    {
+      "article": "čl. 51 st. 5",
+      "quote": "zahtjev za izdavanjem urbanističke suglasnosti ne mora se podnositi za građevinu koja se namjerava graditi u urbanim cjelinama gdje su donijeti detaljni planovi uređenja prostora",
+      "status": "unsupported",
+      "why": "whether a consent is needed at all, compared with the Zakon o gradnji (another act) by reading"
+    }
+  ],
+  "known": []
+}

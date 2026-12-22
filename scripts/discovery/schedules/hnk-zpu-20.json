@@ -1,0 +1,137 @@
+{
+  "act_dir": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+  "act": "Zakon o prostornom uređenju",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "canton_name": "Hercegovačko-neretvanski",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+  "version": "the corpus text of 4/04 with 4/14 and 16/25 applied (not an official consolidated text; čl. 9 and čl. 20 are 4/04 text)",
+  "id": "hnk-zpu-20",
+  "module": "HnkZpu20",
+  "title": "HNK Zakon o prostornom uređenju čl. 20 st. 2–4: which body adopts an urban plan, by the kind of area (the urban area with the canton's seat, or a settlement of čl. 9) and by whether the spatial plan of a special-features area of the Županija sets the obligation to adopt it",
+  "situation": {
+    "name": "UrbanPlan",
+    "doc": "An urban plan (urbanistički plan) that čl. 9 makes mandatory in Hercegovačko-neretvanska županija, by the area it is made for (the urban area of the unit where the canton's seat is, or a settlement of urban type, of special significance for the Županija or whose building a planning document of a wider area provides for) and by whether the obligation to adopt it is set by the spatial plan of a special-features area for the Županija (čl. 14 st. 3, čl. 20 st. 4)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "podrucje",
+      "kind": "enum",
+      "type": "PlanArea",
+      "name": "the area the urban plan is made for (čl. 9, counted as čl. 20 counts its indents)",
+      "evidence": {
+        "article": "čl. 9",
+        "quote": "za urbano područje jedinice lokalne samouprave u kojemu je smješteno sjedište Županije - urbanistički plan"
+      },
+      "values": [
+        {
+          "ctor": "sjediste",
+          "label": "alineja 5.",
+          "evidence": {
+            "article": "čl. 20 st. 2",
+            "quote": "Urbanistički plan iz članka 9., stavka 1., alineja 5. ovoga Zakona donosi Skupština."
+          }
+        },
+        {
+          "ctor": "naselje",
+          "label": "alineja 6.",
+          "evidence": {
+            "article": "čl. 20 st. 3",
+            "quote": "Urbanistički plan iz članka 9., stavka 1., alineja 6. donosi predstavničko tijelo jedinice lokalne samouprave"
+          }
+        }
+      ]
+    },
+    {
+      "field": "posebna",
+      "kind": "bool",
+      "name": "obveza donošenja utvrđena prostornim planom područja posebnih obilježja za Županiju",
+      "evidence": {
+        "article": "čl. 20 st. 4",
+        "quote": "čija je obveza donošenja utvrđena prostornim planom područja posebnih obilježja za Županiju"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "AdoptingBody",
+    "doc": "the body that adopts the urban plan: the Skupština of the Županija or the representative body of the local self-government unit",
+    "values": [
+      {
+        "ctor": "skupstina",
+        "label": "Skupština"
+      },
+      {
+        "ctor": "predstavnicko",
+        "label": "predstavničko tijelo jedinice lokalne samouprave"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 20 st. 2 and st. 3 name a body for each of the two indents of čl. 9 that require an urban plan, so every situation of the type has one",
+  "rules": [
+    {
+      "cite": "čl. 20 st. 2",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju#cl-20-2",
+      "given": [
+        [
+          "podrucje",
+          "sjediste",
+          "iz članka 9., stavka 1., alineja 5."
+        ]
+      ],
+      "when": [],
+      "out": "skupstina",
+      "evidence": "Urbanistički plan iz članka 9., stavka 1., alineja 5. ovoga Zakona donosi Skupština."
+    },
+    {
+      "cite": "čl. 20 st. 3",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju#cl-20-3",
+      "given": [
+        [
+          "podrucje",
+          "naselje",
+          "iz članka 9., stavka 1., alineja 6."
+        ]
+      ],
+      "when": [],
+      "out": "predstavnicko",
+      "evidence": "Urbanistički plan iz članka 9., stavka 1., alineja 6. donosi predstavničko tijelo jedinice lokalne samouprave nakon pribavljene suglasnosti Ministarstva o njegovoj usklađenosti s Prostornim planom Županije."
+    },
+    {
+      "cite": "čl. 20 st. 4",
+      "norm": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju#cl-20-4",
+      "given": [
+        [
+          "posebna",
+          true,
+          "čija je obveza donošenja utvrđena prostornim planom područja posebnih obilježja za Županiju"
+        ]
+      ],
+      "when": [],
+      "out": "skupstina",
+      "evidence": "Urbanistički plan i detaljni plan uređenja prostora iz članka 14., stavak 3. ovog Zakona čija je obveza donošenja utvrđena prostornim planom područja posebnih obilježja za Županiju donosi Skupština."
+    }
+  ],
+  "readings": [
+    "The references 'alineja 5.' and 'alineja 6.' of čl. 20 are counted as čl. 20 counts them: the printed indent 'prostorni planovi općina' of čl. 9 is the end of the indent before it (corpus/notes/canton-hercegovacko-neretvanski.md, meta.json), so alineja 5 is the urban area with the canton's seat and alineja 6 the settlements.",
+    "The urban area with the canton's seat and the settlements of alineja 6 are kept apart (one enum): the seat is a settlement of urban type too, but čl. 9 gives it an indent of its own, read as the special one against alineja 6.",
+    "Whether the spatial plan of a special-features area sets the obligation (čl. 20 st. 4) crosses the area: such a plan 'po potrebi, utvrđuje obvezu izrade urbanističkih i detaljnih planova uređenja prostora za uža područja' (čl. 14 st. 3), and a narrower area within it may be a settlement of alineja 6, whose third case is a settlement 'čija je izgradnja predviđena dokumentom prostornog uređenja šireg područja'.",
+    "The outcomes exclude each other for one plan (Outcomes.exact): each paragraph names the one body that adopts it ('donosi'). st. 4 does not say it is an exception from st. 3, and st. 3 names none; for the detailed plans čl. 21 st. 4 and čl. 22 st. 5 do write the exception ('osim u slučajevim utvrđenim člankom 14.'). Whether st. 4 is meant as the special rule is left to the reader."
+  ],
+  "outside": [
+    {
+      "article": "čl. 21 st. 4",
+      "quote": "Regulacijski plan donosi predstavničko tijelo jedinice lokalne samouprave, osim u slučajevim utvrđenim člankom 14., stavak 3. ovoga Zakona kada regulacijski plan donosi Skupština",
+      "status": "unsupported",
+      "why": "a regulation plan, another document than the urban plan of the situation type; its exception for the special-features area is written in its own sentence, so nothing collides (read by hand; čl. 22 st. 5 likewise for the urban project)"
+    },
+    {
+      "article": "čl. 20 st. 5",
+      "quote": "Sredstva za pripremu, izradu i praćenje provođenja urbanističkih planova osiguravaju se iz proračuna Županije za urbanističke planove iz stavka 2. i iz stavka 4. ovoga članka",
+      "status": "unsupported",
+      "why": "the budget that pays, which follows the paragraph that applies; another outcome than the adopting body"
+    }
+  ],
+  "known": []
+}
