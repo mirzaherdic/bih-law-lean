@@ -53094,5 +53094,600 @@
     "explanation": "Found in MH-835 (documentation/leads/mh-835-tk-research-framework.md). Text: the framework law in the Croatian edition of 43/09, no amending act found (MH-730); the Tuzlanski kanton law with its amendments to 18/25 applied (corpus/), čl. 82 as in 14/17. Addressees: a research organisation in the canton and a researcher it employs. The framework law says scientific work is subject to no restriction and no formal requirement except those arising from respect for standards and ethics in research, human rights, personal and general safety at work, and the environment. Čl. 82 lets the organisation restrict the employee's contract on scientific work for a third party, or require its consent, in three cases joined by 'ako … ako … ili ako': its statute or another general act provides so; the work would harm the organisation; the other party competes with it. None of the three is one of the framework's four grounds. Witness: a researcher employed by an institute contracts with a competing institute to carry out a study that raises no question of standards, ethics, human rights, safety or the environment; the home institute refuses consent because the other institute competes with it. Čl. 82 allows the refusal, framework čl. 4 rules out the restriction. Control: a refusal because the study breaks research ethics is allowed by both. The organisation can comply with both only by not using the permission. Priority: two legal orders, so neither lex specialis nor lex posterior orders them; no clause of the cantonal law yields to the framework law, and framework čl. 21 leaves the cantons only the matters the framework does not regulate. Framework čl. 12 (cantonal rulebooks on minimum conditions for engaging in research) covers conditions of access to research, not an employer's veto on a contract. Doubts: (1) čl. 4 names no addressee and may be a principle against restrictions by public authorities, not by an employer under an employment contract; (2) 'poštovanja standarda i etičnosti' is an open term, and a body might count loyalty to the employer or a conflict of interest under it; (3) čl. 82 speaks of the contract ('ugovorni odnos'), not of the work itself, though it says 'o naučnom ili stručnom radu', and for professional (not scientific) work čl. 4 says nothing; (4) whether the State may bind the cantons in this field is left open, as in the earlier canton findings (MH-149).",
     "found_in": "MH-835",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0925",
+    "title": "Building in an urban area with an adopted detailed plan in Hercegovačko-neretvanski kanton: the investor need not ask for an urban planning consent (Zakon o prostornom uređenju čl. 51 st. 5) vs every request for a building permit must enclose the urban planning consent (Zakon o gradnji čl. 33 st. 2 tač. a, st. 3 tač. a)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 51 st. 5",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Iznimno od odredbi stavka 1. ovoga članka, zahtjev za izdavanjem urbanističke suglasnosti ne mora se podnositi za građevinu koja se namjerava graditi u urbanim cjelinama gdje su donijeti detaljni planovi uređenja prostora iz članka 8. ovoga Zakona ali je investitor dužan od nadležnog tijela uprave odnosno službe pribaviti ovjeren izvadak iz plana i urbanističko-tehničke uvjete za gradnju na odnosnom zemljištu."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 33 st. 2 tač. a",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "urbanistička suglasnost izdana sukladno odredbama Zakona o prostornom uređenju HNŽ/K"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 33 st. 2",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Zahtjevu za izdavanje odobrenja za gradnju prilaže se:"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 33 st. 3 tač. a",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "urbanistička suglasnost izdana sukladno odredbama Zakona o prostornom uređenju HNŽ/K"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 37 st. 5",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Zahtjev za odobrenje za gradnju odbit će se rješenjem ako:"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 37 st. 5 tač. a",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "investitor u roku od 15 dana od zatražene dopune iz stavka 3. ovoga članka ne upotpuni zahtjev,"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 36",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Nadležno tijelo uprave dužno je u postupku izdavanja odobrenja za gradnju utvrditi da li je glavni projekt izrađen u skladu sa urbanističkom suglasnosti."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 48 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Gradnja se odobrava u skladu sa dokumentima prostornog uređenja, posebnim zakonima i propisima donesenim na temelju tih zakona i urbanističkom suglasnošću."
+      }
+    ],
+    "explanation": "Found in MH-789 (the consent references of the HNK Zakon o gradnji, ZG, read against the Zakon o prostornom uređenju, ZPU). Situation: an investor wants to put up a residential block on a parcel in Mostar covered by an adopted regulation plan. Under ZPU čl. 51 st. 5 the investor need not ask for an urban planning consent there; a certified extract from the plan and the urban-technical conditions take its place. The investor encloses those two documents with the request for a building permit. ZG čl. 33 st. (2) lists the urban planning consent among the enclosures of every request, st. (3) again for the investor's own house up to 200 m2, neither with an exception for areas with a detailed plan; the body must call for what is missing (čl. 37 st. (2)) and refuse the request if it is not completed (čl. 37 st. (5) tač. a)), and must check the main design against the consent (čl. 36, čl. 24 st. (2), čl. 37 st. (5) tač. c)). An investor who uses the permission of the ZPU is refused the permit. The consent can still be asked for (st. 5: 'ne mora se'), so this is a permission against a duty, not an impossible duty; the related BIH-0772 (SBK) is a consent that is not issued at all. Priority: equal rank; the ZG (2013) is the later act and its rule is the general one (every building), while čl. 51 st. 5 (2004) is the earlier and special one, so posterior and specialis point opposite ways; no clause of either act names the other as the exception. Doubts: (1) 'izdana sukladno odredbama Zakona o prostornom uređenju' may be read as bringing in čl. 51 st. 5, so that the consent is enclosed only where the ZPU requires one; the words speak of a consent that was issued, not of a consent where one is needed, but a body would probably reach that result; (2) the 'urbanističko-tehnički uvjeti' could be accepted in practice as the consent under another name, though st. 5 sets them against it; (3) ZPU čl. 48 st. 1 itself says building is approved in accordance with the urban planning consent, and is there the general rule to čl. 51 st. 5 within one act. Severity medium: it touches every building permit in an area with a detailed plan. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json). corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji (4/13 with 16/25 applied in MH-208; not an official consolidated text, meta.json).",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0926",
+    "title": "Urban plan of a settlement in Hercegovačko-neretvanski kanton whose making is ordered by the cantonal plan of a special-features area: adopted by the representative body of the local self-government unit (Zakon o prostornom uređenju čl. 20 st. 3) and by the cantonal Assembly (čl. 20 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 20 st. 3",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Urbanistički plan iz članka 9., stavka 1., alineja 6. donosi predstavničko tijelo jedinice lokalne samouprave nakon pribavljene suglasnosti Ministarstva o njegovoj usklađenosti s Prostornim planom Županije."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 20 st. 4",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Urbanistički plan i detaljni plan uređenja prostora iz članka 14., stavak 3. ovog Zakona čija je obveza donošenja utvrđena prostornim planom područja posebnih obilježja za Županiju donosi Skupština."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 9",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "za naselja gradskog tipa, za naselja od posebnog značenja za Županiju i za naselja čija je izgradnja predviđena dokumentom prostornog uređenja šireg područja - urbanistički plan"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 14 st. 3",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "po potrebi, utvrđuje obvezu izrade urbanističkih i detaljnih planova uređenja prostora za uža područja unutar obuhvata prostornog plana područja posebnih obilježja"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 21 st. 4",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Regulacijski plan donosi predstavničko tijelo jedinice lokalne samouprave, osim u slučajevim utvrđenim člankom 14., stavak 3. ovoga Zakona kada regulacijski plan donosi Skupština."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 20 st. 5",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Sredstva za pripremu, izradu i praćenje provođenja urbanističkih planova osiguravaju se iz proračuna Županije za urbanističke planove iz stavka 2. i iz stavka 4. ovoga članka, odnosno iz proračuna jedinica lokalne samouprave za urbanističke planove iz stavka 3. ovoga članka."
+      }
+    ],
+    "explanation": "Found in MH-789 by the finite-case schedule scripts/discovery/schedules/hnk-zpu-20.json (BihLaw.Discovery.HnkZpu20.genuine_c20_3_c20_4, the raw collision at a settlement of the sixth indent whose plan the special-features plan orders) and reread. Situation: the spatial plan of a special-features area (say, a protected natural area) adopted by the cantonal Assembly orders an urban plan for a settlement of urban type inside it. The settlement is one of the sixth indent of čl. 9 (both as a settlement of urban type and as one whose building a planning document of a wider area provides for), so under čl. 20 st. 3 the representative body of the municipality adopts its urban plan, from the municipal budget (st. 5). The obligation to adopt it is set by the special-features plan (čl. 14 st. 3), so under čl. 20 st. 4 the Assembly adopts it, from the cantonal budget. One plan has one adopting body. Same act and date; the conditions cross (a settlement of urban type need not lie in a special-features area; a narrower area within such a plan need not be a settlement of the sixth indent, and st. 4 also covers detailed plans), so neither posterior nor specialis decides. The act writes the exception where it means one: čl. 21 st. 4 for the regulation plan and čl. 22 st. 5 for the urban project ('osim u slučajevim utvrđenim člankom 14., stavak 3.'), but not čl. 20 st. 3. Doubts: (1) st. 4 is most likely meant as the special rule for every plan a special-features plan orders, as in čl. 21 st. 4, and a body would so apply it; the text of st. 3 does not say so; (2) čl. 20 counts the indents of čl. 9 so that the misprinted separate indent 'prostorni planovi općina' belongs to the one before it: the fifth is then the urban area with the canton's seat and the sixth the settlements (corpus/notes); counted as printed, the 'alineja 6.' would be the seat's area and the collision would arise for the seat instead. Shape of BIH-0547 and BIH-0817. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json).",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0927",
+    "title": "Construction-site settlement of a large building in Hercegovačko-neretvanski kanton: it may be kept by special decision if it fits the future use of the area (Zakon o prostornom uređenju čl. 58 st. 7) vs all temporary buildings of the preparatory works must be removed before the use permit is issued (Zakon o gradnji čl. 47 st. 8)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 58 st. 7",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Iznimno, privremene građevine (gradilišna naselja koja se podižu prilikom gradnje velikih i kompleksnih građevina) mogu se zadržati ako se uklapaju u buduće korištenje prostora, posebice izgrađena infrastruktura, o čemu će tijelo nadležno za uređenje prostora donijeti posebno rješenje."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 47 st. 8",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Prije izdavanja uporabne dozvole sve privremene građevine izgrađene u okviru pripremnih radova, oprema gradilišta, neutrošeni građevinski i drugi materijal, otpad i sl. moraju biti uklonjeni, a zemljište na području gradilišta, kao i na prilazu gradilištu dovedeno u uredno stanje, u skladu sa uvjetima utvrđenim u urbanističkoj suglasnosti i odobrenju za gradnju."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 75 st. 1 tač. e",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "ako se u skladu s člankom 47. stavak 8. ovog Zakona ne uklone privremene građevine izgrađene na gradilištu u okviru pripremnih radova"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 75 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Građevinski inspektor ima pravo i dužnost rješenjem narediti investitoru da o svom trošku izvrši uklanjanje građevine ili njenog dijela ili posljedica izvedenih zahvata u prostoru i uspostavi prijašnje stanje:"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 58 st. 2",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Privremenom građevinom u smislu ovoga Zakona se drži izgrađena ili postavljena građevina na privremeno određenoj lokaciji za potrebe gradilišta i/ili za primjenu odgovarajuće tehnologije građenja."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 58 st. 4",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Urbanistička suglasnost iz stavka 1. ovoga članka sadrži obvezu investitora da po isteku roka građevinu mora ukloniti i zemljište dovesti u prvobitno stanje ili u stanje utvrđeno urbanističkom suglasnošću, bez prava na naknadu."
+      }
+    ],
+    "explanation": "Found in MH-789 (the temporary-building rules of the two HNK acts read together). A new shape. Situation: during the building of a hydropower plant the investor puts up a site settlement with roads and water supply as part of the preparatory works. The planning body decides under ZPU čl. 58 st. 7 that it fits the future use of the area and may be kept. The plant is finished and the investor asks for the use permit. ZG čl. 47 st. (8) says that before the use permit is issued all temporary buildings built in the preparatory works must be removed, with no exception, and čl. 75 st. (1) tač. e) makes the building inspector order the removal of those not removed. The investor may keep the settlement under one act and must remove it under the other. Priority: equal rank; the ZG (2013) is later and general ('sve privremene građevine'), ZPU čl. 58 st. 7 (2004) earlier and special (site settlements of large and complex buildings, by special decision), so posterior and specialis point opposite ways and no clause decides. Doubts: (1) a settlement kept by special decision may be said to be no longer temporary, so that čl. 47 st. (8) does not reach it; st. 7 speaks of keeping 'privremene građevine' and st. (8) asks how they were built ('izgrađene u okviru pripremnih radova'); (2) the closing words of čl. 47 st. (8), 'u skladu sa uvjetima utvrđenim u urbanističkoj suglasnosti', may be taken to let the consent settle the matter, but they govern the state of the land, and the special decision is another act than the consent; (3) a body would probably honour the special decision. Severity medium: few sites, but large ones. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json). corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji (4/13 with 16/25 applied in MH-208; not an official consolidated text, meta.json).",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0928",
+    "title": "Urban-planning inspector's decision against an unknown investor posted on the notice board in Hercegovačko-neretvanski kanton: the appeal period runs from the day of posting (Zakon o prostornom uređenju čl. 84 st. 1–2) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 84 st. 2",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Obveza izvršenja ovih pismena, kao i rok za žalbu počinje teći od dana njihovog objavljivanja na oglasnoj ploči."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 84 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Ako je investitor koji obavlja gradnju protivno propisima nepoznat, ili ako je nepoznatog boravišta, inspektor će odgovarajuće rješenje i zaključak o dozvoli izvršenja oglasiti na oglasnoj ploči i izvješće o tome staviti na građevinu koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 81 st. 3",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Na rješenje iz stavka 2. ovoga članka ovlaštena osoba kod koje je obavljen inspekcijski nadzor ima pravo izjaviti žalbu u roku od osam dana od dana prijama rješenja."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 81 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "U postupku inspekcijskog nadzora primjenjuju se propisi o upravnom postupku, ako odredbama ovoga Zakona nije drugačije utvrđeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-789 (reading of the HNK Zakon o prostornom uređenju, ZPU, čl. 73–84 against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH) and BIH-0851 (KS). Situation: a municipal urban-planning inspector finds building contrary to the rules by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 84 st. 1); the investor comes forward and appeals on day 12. Under čl. 84 st. 2 the period (eight days, čl. 81 st. 3) runs from the day of posting and ended on day 8, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is deemed made 15 days after the posting, and under čl. 227 st. 2 the appeal period runs from delivery; on day 12 the decision is not yet delivered, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); ZPU čl. 81 st. 1 ('ako odredbama ovoga Zakona nije drugačije utvrđeno') cannot widen that. ZUP čl. 227 st. 1 lets a law set another length of the period, which covers the eight days, but čl. 227 st. 2 and čl. 92 have no such reservation. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 leaves the right of appeal against cantonal first-instance decisions partly to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85) rather than posting. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0929",
+    "title": "Professional exam for spatial planning work in Hercegovačko-neretvanski kanton: doctors and masters of science are exempt only if their thesis was in urban or spatial planning (Zakon o prostornom uređenju čl. 40 st. 1, 3), while the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 30 st. 3) exempts doctors and masters of science in the field of planning and building",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 40 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Stručni djelatnici različitih specijalnosti koji obavljaju stručne poslove prostornog uređenja moraju imati položen stručni ispit."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 30 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 40 st. 3",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Izuzetno od stava 1. ovog članka od polaganja stručnog ispita oslobađaju se doktori i magistri znanosti ukoliko je tema njihovog doktorskog ili magistarskog rada bila iz područja urbanističkog ili prostornog planiranja."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 40 st. 2",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Stručni ispit se polaže po pravilniku i programima koje donosi Federalno Ministarstvo prostornog uređenja i okoliša."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 30 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 116a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-789 (comparison of the HNK Zakon o prostornom uređenju, ZPU, with the FBiH framework law); the twin, for planning work, of BIH-0777 (the HNK Zakon o gradnji, on building work) and of BIH-0550, 0656, 0696, 0721, 0752 and 0769 in other cantons. Situation: a transport engineer with a doctorate in civil engineering whose thesis is on road construction, who has never sat the professional exam, is to do the transport part of a municipal spatial plan in the canton. FBiH čl. 30 st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja' from the exam. ZPU čl. 40 st. 1 requires the exam of all who do professional planning work, and st. 3 exempts a doctor or master only if the thesis was in urban or spatial planning. The engineer may do the work without the exam under the federal law and may not under the cantonal one. The second limb of FBiH st. 3 (an exam passed anywhere in BiH) raises no conflict: ZPU čl. 40 asks for a passed exam, taken under the federal ministry's own rulebook. Two legal orders; neither yields in the text (unsettled_of_order_ne); FBiH čl. 116a obliges the cantons to align their laws. Doubts: (1) the FBiH law regulates planning 'na nivou Federacije' (čl. 1 st. 1), so its exemption may be read as one from the federal duty only; against this, ZPU čl. 40 st. 2 sends the exam itself to the federal ministry; (2) st. 3 may be only an exemption from the federal duty of st. 1, not a permission a cantonal law must respect; (3) 'planiranja prostora i građenja' may be read as asking for both fields. Severity low: a narrow group. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json).",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0930",
+    "title": "Fees for the development and use of building land in Hercegovačko-neretvanski kanton: they form a building-land fund at the level of the canton and of the local units and are not public revenue (Zakon o prostornom uređenju čl. 66 st. 1) vs all of them are public revenue belonging to the local self-government units, shown in their budget (FBiH Zakon o pripadnosti javnih prihoda čl. 13 st. 1 tač. b, čl. 3 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 66 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Uređenje zemljišta za gradnju financira se sredstvima ostvarenim iz nadoknade troškova za uređenje zemljišta za gradnju, iz nadoknade za korištenje zemljišta za gradnju, nadoknade za pogodnosti i iz drugih sredstava koja čine fond za uređenje zemljišta za gradnju na različitim razinama (županijska razina i razina jedinica lokalne samouprave) i ne drži se javnim prihodom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 13 st. 1 tač. b",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+        "quote": "100% od naknada po osnovu korištenja i uređenja zemljišta;"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 13 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+        "quote": "Pored udjela u raspodjeli prihoda iz člana 6. ovog Zakona, jedinicama lokalne samouprave pripadaju i drugi javni prihodi kako slijedi:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 3 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+        "quote": "Raspodjela ovih sredstava utvrđuje se i iskazuje u budžetu: Federacije Bosne i Hercegovine (u daljnjem tekstu: Budžet Federacije), Upravitelja cesta, kantona i jedinica lokalne samouprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 2 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+        "quote": "Javnim prihodima, u smislu ovog Zakona, smatraju se indirektni porezi, direktni porezi, naknade, takse, kazne, vlastiti prihodi, doprinosi, donacije i drugi prihodi, utvrđeni zakonima i drugim propisima Bosne i Hercegovine, Federacije, kantona i jedinica lokalne samouprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+        "quote": "Ovim Zakonom uređuje se pripadnost javnih prihoda koji su ustanovljeni zakonima na teritoriji Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija)."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 66 st. 2",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Sredstva fonda iz stavka 1. ovoga članka koriste s namjenski za uređenje zemljišta za gradnju i izradu dokumenata prostornog uređenja."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 66 st. 6",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Način i uvjete plaćanja troškova uređenja zemljišta za gradnju i nadoknade za uporabu zemljišta za gradnju te organizaciju i djelatnost fonda uredit će Županija svojim propisom."
+      }
+    ],
+    "explanation": "Found in MH-789 (reading of the HNK Zakon o prostornom uređenju, ZPU, čl. 59–72 against the FBiH law on the allocation of public revenues). A new shape: no other canton's planning law in corpus/ has the clause. Situation: an investor in Čapljina pays the fee for the development of building land and the fee for its use. Under ZPU čl. 66 st. 1 the money goes into the building-land fund and is not treated as public revenue ('ne drži se javnim prihodom'). Under the FBiH law it is public revenue: čl. 2 st. 1 counts fees set by cantonal and local rules among public revenues, čl. 13 st. 1 tač. b) gives the local units '100% od naknada po osnovu korištenja i uređenja zemljišta' among the 'drugi javni prihodi', and čl. 3 st. 2 has the allocation set and shown in the budget. The municipality's finance service must treat the one payment as public revenue of the budget and must not. What the fund at the cantonal level holds of these fees also departs from the 100% of the local units. Priority: the federal law is higher and later (2006 against 2004), which names the norm to apply without settling the conflict (unsettled_of_order_ne). Doubts: (1) 'ne drži se javnim prihodom' has a singular verb and may refer to the fund's assets in some accounting sense of 2004 rather than to the fees; (2) 'na različitim razinama' may mean a separate fund at each level, the local one holding all the local fees, and then only the public-revenue half is left; (3) the 'nadoknada za pogodnosti' (rent) is not named in čl. 13 st. 1 tač. b) and falls under čl. 2 st. 1 only; (4) the federal building-land law, which sets these fees, was not compared here; (5) whether the canton issued the regulation of čl. 66 st. 6, and how the municipalities book the fees today, was not checked. Severity medium: it decides whether the fees pass through the budget. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine.",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0931",
+    "title": "Investor in Hercegovačko-neretvanski kanton who learns of building land from the call for its auction: a principled urban planning consent must be obtained before the land is put up for auction (Zakon o prostornom uređenju čl. 51 st. 3), which has already happened",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 51 st. 3",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Za gradnju na zemljištu koje se stječe licitacijom ili neposrednom pogodbom, investitor pribavlja načelnu urbanističku suglasnost prije dodjeljivanja ili stavljanja na licitaciju odnosnog zemljišta."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+        "article": "čl. 51 st. 4",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+        "quote": "Urbanističkom suglasnošću iz stavka 3. ovoga članka utvrđuju se osnovni uvjeti za gradnju na odnosnom zemljištu. Investitor, koji je postao vlasnik zemljišta putem licitacije ili neposrednom pogodbom, zatražit će dopunu rješenja o urbanističkoj suglasnosti iz stavka 3. ovoga članka, elementima i uvjetima koji nisu bili poznati prilikom utvrđivanja osnovnih uvjeta za gradnju."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a builder first learns from the published call that a municipality in the canton is auctioning a building parcel, wins the auction and wants to build on the parcel",
+      "why_impossible": "čl. 51 st. 3 requires the investor to obtain the principled urban planning consent before the land is put up for auction; the builder became an investor for this land only through the auction already under way, so the time in which the consent had to be obtained was over before the duty reached the builder"
+    },
+    "explanation": "Found in MH-789 (reading of the HNK Zakon o prostornom uređenju for duties a person in their scope cannot meet). Situation: a municipality puts a parcel up for auction; a builder learns of it from the call, bids and wins, and wants to build. Under čl. 51 st. 3 the investor obtains the principled urban planning consent before the land is put up for auction, and st. 4 has the investor who became owner through the auction ask for a supplement of that consent. The builder was not an investor for this land before the call and could not have asked for the consent in time; when the duty reaches the builder, its moment has passed. Other laws put the step on someone who can take it: ŽZH Zakon o prostornom uređenju čl. 49 (ex officio) and SBK Zakon o prostornom uređenju čl. 64 st. 4 (the owner). Doubts: (1) 'prije dodjeljivanja ili stavljanja na licitaciju' has two alternatives, and the consent might be obtained before the award, after the call; but for an auction the text names the putting up for auction and keeps the award for direct agreement; (2) the evident sense may be that the seller, or any prospective investor, obtains the consent and the winner takes it over; the text says 'investitor' and st. 4 addresses the same investor; (3) an investor who asks before the auction for land the canton or municipality plans to sell can comply, so the duty is impossible only in this class of cases. Severity low. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json).",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0932",
+    "title": "Request for a building permit in Hercegovačko-neretvanski kanton without a copy of the cadastral plan: the investor must supply it or the request is refused (Zakon o gradnji čl. 33 st. 2 tač. b, st. 3 tač. b, čl. 37 st. 2–3, 5 tač. a) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 37 st. 2",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Nadležno tijelo uprave iz stavka 1. ovoga članka dužno je u roku od 15 dana od dana podnošenja zahtjeva podnosioca pisano izvijestiti ako ne ispunjava propisane uvjete za izdavanje odobrenja za gradnju, odnosno obavijestiti ga o potrebi dopune zahtjeva s traženim dokumentima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 158 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 33 st. 2 tač. b",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "kopija katastarskog plana s jasno definiranom katastarskom česticom na kojoj će biti izgrađena građevina,"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 33 st. 3 tač. b",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "kopija katastarskog plana s jasno definiranom katastarskom česticom na kojoj će biti izgrađena građevina,"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 37 st. 5 tač. a",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "investitor u roku od 15 dana od zatražene dopune iz stavka 3. ovoga članka ne upotpuni zahtjev,"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 37 st. 6",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "U postupku izdavanja odobrenja za gradnju primjenjuju se propisi o upravnom postupku, ukoliko odredbama ovoga Zakona nije drugačije utvrđeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 14",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-789 (the document lists of the HNK Zakon o gradnji, ZG, reread with the twin table; the shape was first recorded after MH-209 searched this act); the twin of BIH-0852 (KS) and BIH-0901 (Kanton 10). Situation: an investor asks the city service in Mostar for a building permit for a house and does not enclose the copy of the cadastral plan. Under ZG čl. 37 st. (2) the service must tell the investor in writing within 15 days that the request must be completed with the required documents; if it is not completed within 15 days, the request is refused (čl. 37 st. (3), st. (5) tač. a)). Under ZUP čl. 158 st. (4) a party may not be required to obtain public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (also čl. 14). The cadastral plan is an official record kept by cadastral administrative bodies. The service cannot both call for the copy and refrain from requiring it. Priority: ZUP binds municipal services; cantonal rules must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2), so ZG čl. 37 st. (6) cannot widen that; the 61/22 text is also later. The higher norm names the norm to apply without settling the conflict (unsettled_of_order_ne). Doubts: (1) the cadastre law, which says which body keeps the plan, is not in corpus/; (2) a copy of the plan may be read as a drawing, not a certificate ('uvjerenje i druge javne isprave'), though the cadastral body issues it; (3) 's jasno definiranom katastarskom česticom na kojoj će biti izgrađena građevina' may ask for something the investor adds to the copy, which no record holds. The ZPU čl. 52 asks for no cadastral document, so the consent request is not affected. Severity low: the copy is easy to obtain; the clash only decides a refusal. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji (4/13 with 16/25 applied in MH-208; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-789",
+    "found_at": "2026-12-22"
   }
 ]
