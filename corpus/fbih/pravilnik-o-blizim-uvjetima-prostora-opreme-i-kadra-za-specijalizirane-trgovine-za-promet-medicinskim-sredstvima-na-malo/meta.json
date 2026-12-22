@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o bližim uvjetima prostora, opreme i kadra za specijalizirane trgovine za promet medicinskim sredstvima na malo",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 41/12",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf"
+  ],
+  "fetched_at": "2026-12-22T20:50:32Z",
+  "consolidated": false,
+  "articles": 23,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 24 st. 5 with čl. 70 st. 1 alineja 7 of the Zakon o apotekarskoj djelatnosti (40/10), Službene novine Federacije BiH 41/12 of 16. 5. 2012, in force on the eighth day after publication (čl. 23), 24. 5. 2012. From that day the Pravilnik o medicinskim pomagalima (58/06, 24/07) stopped applying in the part on retail trade in medical aids (čl. 22).",
+    "Text: gazette pages with a Unicode text layer from the Federal Ministry of Health (scripts/corpus/fbih_pharmacy_rulebooks.py), as published. The gazette prints the Croatian, Serbian (Cyrillic) and Bosnian texts one after another; the Bosnian one is taken. The script checks on every run that the three have the same articles, paragraphs, list items and numbers.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARN --match 'MEDICINSKIM SREDSTVIMA' --match SPECIJALIZIRAN; read 2026-12-22, MH-873; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005).",
+    "Kept as printed: 'medicinska sredstava nemaju', '- su distribuirana' and 'Agencij' (čl. 4), čl. 8 item 4 ('- higijensko održavanje i dezinfekciju …'), which continues the sentence of item 3 ('omogućuje efikasno čišćenje,') in all three language versions, 'implatabilnih' (čl. 10).",
+    "The act repealing the Pravilnik o medicinskim sredstvima (Službeni glasnik BiH 4/10) in part, 71/12, is later than this rulebook, which cites 4/10 (čl. 2 st. 2).",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); list items ('-', cited as 'alineja') follow after line breaks."
+  ],
+  "published": {
+    "issue": "41/12",
+    "date": "2012-05-16",
+    "source": "act list of Službene novine FBiH 41/12 on sluzbenilist.ba (gazette_toc.py, MH-873)"
+  }
+}

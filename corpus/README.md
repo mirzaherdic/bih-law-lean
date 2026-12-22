@@ -349,6 +349,7 @@ file is in exactly one place.
 | The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) uses… | `notes/fbih.md` |
 | The FBiH Zakon o obrtu i srodnim djelatnostima (MH-754, 75/21) uses… | `notes/fbih.md` |
 | The FBiH Zakon o apotekarskoj djelatnosti (MH-802, 40/10) uses… | `notes/fbih.md` |
+| The FBiH pharmacy rulebooks (MH-873, 44/12 and 41/12) use… | `notes/fbih.md` |
 | The FBiH Zakon o državnoj službi (cantons only through a cantonal law, čl. 74a) and Zakon o namještenicima (MH-792) | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama u organima vlasti (MH-864, 45/10 with 111/12, 20/17) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
