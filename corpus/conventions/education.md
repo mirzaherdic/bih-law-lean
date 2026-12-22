@@ -312,8 +312,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `starts_on` / `ends_on` ('MM-DD'), `in_force_days_after_publication`. The law has no amending act, so no "as amended
   by" conditions. Leads noticed while reading: `documentation/leads/mh-193-sbk-education.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
-  Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary and secondary school
-  laws have no reliable official text online and were not ingested, MH-778, MH-779) follow the MH-193 forms with the
+  Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
+  law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary school
+  law had no reliable text, MH-779) follow the MH-193 forms with the
   canton's bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `minister`, `government (Vlada
   Kantona)`, `canton (Kanton; its budget)`, `municipality (općina) or canton (kanton)` (founders, čl. 13),
   `registrar commission (komisija matičara)`, `expert commission (ekspertna komisija)`, `special expert commission
