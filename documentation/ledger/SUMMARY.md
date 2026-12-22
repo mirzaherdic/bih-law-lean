@@ -12,15 +12,15 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 137 | 85 | 0 | 0 | 0 | 144 | 253 |
-| finite_case | 4 | 28 | 178 | 126 | 1 | 5 | 47 | 8 | 336 |
-| threshold_grid | 4 | 28 | 197 | 79 | 31 | 31 | 24 | 3 | 308 |
-| dead_rule | 5 | 28 | 44 | 256 | 0 | 0 | 0 | 64 | 333 |
-| impossible_duty | 5 | 28 | 44 | 259 | 0 | 0 | 0 | 61 | 336 |
-| definition_defect | 3 | 0 | 66 | 23 | 0 | 0 | 1 | 304 | 92 |
-| gap | 5 | 28 | 44 | 262 | 0 | 0 | 0 | 58 | 339 |
-| temporal_scope | 4 | 28 | 44 | 273 | 0 | 0 | 0 | 48 | 349 |
-| joint_compliance | 4 | 28 | 190 | 114 | 0 | 22 | 39 | 0 | 336 |
+| semantic | 3 | 28 | 134 | 85 | 0 | 0 | 0 | 147 | 250 |
+| finite_case | 4 | 28 | 175 | 126 | 1 | 5 | 50 | 8 | 333 |
+| threshold_grid | 4 | 28 | 194 | 79 | 31 | 31 | 27 | 3 | 305 |
+| dead_rule | 5 | 28 | 41 | 256 | 0 | 0 | 0 | 67 | 330 |
+| impossible_duty | 5 | 28 | 41 | 259 | 0 | 0 | 0 | 64 | 333 |
+| definition_defect | 3 | 0 | 63 | 23 | 0 | 0 | 1 | 307 | 89 |
+| gap | 5 | 28 | 41 | 262 | 0 | 0 | 0 | 61 | 336 |
+| temporal_scope | 4 | 28 | 41 | 273 | 0 | 0 | 0 | 51 | 346 |
+| joint_compliance | 4 | 28 | 187 | 117 | 0 | 22 | 39 | 0 | 336 |
 | amendment_regression | 2 | 0 | 107 | 0 | 0 | 104 | 158 | 26 | 109 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,10 +33,10 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 334 | 265 | 4 | 26 | 62 | 209 | 609 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 113 | 151 | 1 | 19 | 47 | 124 | 289 |
+| health | 17 | 8 | 95 | 153 | 1 | 19 | 51 | 136 | 273 |
 | internal-affairs | 0 | 0 | 25 | 124 | 20 | 21 | 33 | 27 | 149 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 10 | 24 | 175 | 120 | 1 | 16 | 39 | 95 | 329 |
+| other | 10 | 24 | 166 | 121 | 1 | 16 | 41 | 101 | 321 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 107 | 149 | 0 | 17 | 13 | 44 | 256 |
@@ -54,7 +54,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 24 | 18 | 4 | 5 | 7 | 22 | 42 |
 | canton-srednjobosanski | 0 | 0 | 53 | 19 | 3 | 3 | 6 | 16 | 72 |
-| canton-tuzlanski | 0 | 0 | 52 | 29 | 5 | 5 | 17 | 52 | 81 |
+| canton-tuzlanski | 0 | 0 | 25 | 32 | 5 | 5 | 23 | 70 | 57 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 52 | 35 | 3 | 9 | 17 | 34 | 87 |
 | canton-zenicko-dobojski | 0 | 0 | 55 | 28 | 5 | 7 | 11 | 34 | 83 |
@@ -135,11 +135,14 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | `canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona` | partial | limited | limited | searched | searched | partial | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | pending | pending | searched | searched | searched | searched | searched | partial | pending |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -484,7 +487,8 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 - `documentation/screening/mh-804.json (MH-804)`
 - `documentation/screening/mh-823.json (MH-823)`
 - `documentation/screening/mh-835.json (MH-835)`
+- `documentation/screening/mh-836.json (MH-836)`
 - `documentation/screening/mh-839.json (MH-839)`
 - `documentation/screening/mh-843.json (MH-843)`
 
-Findings named by `searched` entries (new or related): 566.
+Findings named by `searched` entries (new or related): 574.
