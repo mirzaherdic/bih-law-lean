@@ -249,7 +249,7 @@ and `…-12-25.txt`. Searched on 2026-12-20.
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona / Zakon o unutarnjim poslovima Hercegovačko-neretvanske županije-kantona | 2/98 (item 19), 4/01 (item 131), 2/02 (HR decision, item 176), 3/02 (correction, item 198), 4/02 (HR decision, item 226), 1/03 (items 246, 247), 2/06 (item 26), 5/08 (item 88), 6/08 (correction), 5/22 (item 288, 24. 6. 2022), 12/25 (item 545, 6. 8. 2025) | **Ingested**: the Ministry's unofficial consolidated text to 6/08 (Bosnian, Word) with 5/22 and 12/25 applied (21 edits, Croatian edition, transcribed from scans); 345 norms |
-| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25 | Ingested later (MH-784, below); norms: MH-785 |
+| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25 | Ingested later (MH-784, below); 863 norms (MH-785) |
 | Zakon o oružju i municiji u HNK (5/17, 5/20), Zakon o javnom redu i miru (9/09), Zakon o javnom okupljanju (4/00, 13/08), Zakon o zaštiti od požara i vatrogastvu (3/23), Zakon o zapaljivim tečnostima i gasovima (3/05), Zakon o eksplozivnim materijama za privrednu upotrebu (3/05, 5/09), Zakon o sprječavanju nereda na sportskim takmičenjima (3/05, 5/09) | on the Ministry's 'Zakoni' table | Not ingested: weapons, public order, assembly, fire, explosives and sports events, outside 'internal affairs and police officials' (as for the other cantons) |
 
 **Where the texts are.** The Ministry of Internal Affairs (`https://mup.hnzk.ba`, on the Government's Next.js CMS; the old
