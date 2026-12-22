@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-850 · Searched the Bosansko-podrinjski kanton Goražde preschool (15/09, 7/14) and adult education (5/15, 12/19, 7/26) laws within themselves, against the canton's school laws, the state framework laws and FBiH law: 11 candidates, BIH-1030 to BIH-1040; dropped pairs in documentation/leads/mh-850-bpk-preschool-adult.md
 - 2026-12-22 · MH-840 · Tuzlanski kanton legalisation law (Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina) searched within itself, against the canton's spatial planning law, the FBiH ZUP and the FBiH spatial planning law's čl. 100; 4 candidates (BIH-0944 to BIH-0947), record mh-840
 - 2026-12-22 · MH-832 · Searched the Kanton 10 police pay law (8/22, 1/24) and civil servants law (1/14 … 10/22) within themselves, against the police officials and interior laws and FBiH law: 5 candidates, BIH-0960–0964 (one gap). Closes MH-234's deferrals on the two acts; schedule k10-zpnps-27 (nothing found); run.py reads 'dulje od'. The cantonal Zakon o radu exists (10/22, item 380; it ended 13/98, 7/05). Filed MH-898 (its ingest), MH-899 (state law on classified information), MH-900 (part 3), MH-901 (certify).
 - 2026-12-22 · MH-836 · Searched the Tuzlanski kanton UKC founder law, Smoluća centre law and Zakon o Zavodu zdravstvenog osiguranja within themselves and against the cantonal and FBiH health care and health insurance laws; 8 candidates (BIH-0970–0977), the status of the UKC law settled as far as the texts go; record mh-836
