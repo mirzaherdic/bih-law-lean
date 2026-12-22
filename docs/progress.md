@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-866 · Searched the Zapadnohercegovački kanton preschool (7/98), adult education (17/15), recognition (17/18) and education inspection (7/14) laws, each read whole; 15 candidates (BIH-1180–1194): eight against the state framework preschool law, four against the FBiH procedure and inspection laws, one against the state framework education law and two against the FBiH crafts law; every MH-795 lead dispositioned
 - 2026-12-22 · MH-859 · Hercegovačko-neretvanski kanton: secondary school law searched for candidates (unofficial consolidation); 3 candidates (BIH-1110–1112), leads in documentation/leads/mh-859-hnk-secondary.md, screening record mh-859.json
 - 2026-12-22 · MH-852 · Srednjobosanski kanton primary school law candidate search: 8 candidates BIH-1060 to BIH-1067 (start age 1 June against 1 April, moves between schools, status lost at 15, director in war, special-school enrolment, average 2,50, the day in čl. 4a), schedule sbk-os-46, record mh-852
 - 2026-12-22 · MH-855 · Searched the Srednjobosanski kanton Zakon o srednjoj školi (11/01, 17/04) within itself, against the state framework laws 18/03 and 63/08, the FBiH labour and procedure laws and the canton's other education laws: 6 candidates (BIH-1070 to BIH-1075), 1 rejected at once (BIH-1076, free schooling against participation in costs); record documentation/screening/mh-855.json
