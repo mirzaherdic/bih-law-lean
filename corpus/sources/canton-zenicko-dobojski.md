@@ -333,3 +333,17 @@ that year) and ten issues of 2007 (1–5, 7–10 and 14/07, scans; the 2007 regi
 registers of regulations (`https://zdk.ba/images/attachments/registar_propisa_1996__-_2015.pdf`,
 `…/registar_propisa_1996-2017.pdf`; a list by subject with gazette numbers) print '11/07, 2/98 i 11/09' and '11/97, 2/98 i
 11/09': misprints, as neither the registers nor the text of those issues has such a law.
+
+## ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935)
+
+Lead of MH-863. Recipe: `scripts/corpus/canton_civil_service_adoption.py`. Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine | Službene novine ZDK 3/12 (item 92, p. 261; 19. 3. 2012; Assembly, 28. 2. 2012, Broj: 01-02-4692/12) | **Ingested**, as published (Bosnian edition); 4 articles, 7 norms |
+| The earlier law of the same title | 9/10 (item 336, p. 731; 24. 9. 2010; Broj: 01-02-25030/10) | Read, not ingested: repealed by 3/12 čl. 3. It named 29/03 to 8/06 and left later amendments to the Assembly (čl. 1 st. (2)) |
+
+Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>`): 3/12 fileId 7271 (SHA-256
+`af6cb1a940beacf9810b3956ea3266a2954c4d64bf2211cb1a7522736d3cf2a3`; Croatian edition 7272), 9/10 fileId 7217
+(`884329b47a768603fcf55d96e0e1b6a767f0569ee0707a9782df6dbb2167b9b8`). Amendment check: the act's `meta.json` notes. The register of
+2012 does not give the law's title in one piece in its text layer; the issue itself was read.

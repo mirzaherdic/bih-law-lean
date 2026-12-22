@@ -219,3 +219,12 @@ Acts: `canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenik
   prints them: čl. 85 st. (1) (the Government sets the base; here it follows from an hourly wage agreed with the union, čl.
   8), čl. 86 tač. b) (0,5% a year; here 0,6% since 4/24), čl. 88 st. (1) (the minister grants the one-off supplement; here
   the commissioner since 4/22), čl. 92 (severance of 6, 9 and 12 monthly salaries; here 5 and 10, čl. 19).
+
+## Civil service: the law taking over the FBiH law (MH-935)
+
+Act: `canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` (3/12, in force 20. 3. 2012).
+
+- It makes the FBiH Zakon o državnoj službi (29/03 … 4/12) cantonal law: compare the canton's acts with
+  `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` through čl. 1, and name both acts in a finding.
+- It covers the municipalities' bodies too (čl. 2 st. (4)). It does not mention employees (namještenici).
+- Pay is under the canton's own regulations until a cantonal law (čl. 2 st. (3)). It is silent on later amendments of the federal law.
