@@ -192,3 +192,29 @@ Acts: `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod
   consents).
 - Dates: published on 18. 8. 1997 and in force on 26. 8. 1997 (čl. 27, the eighth day); 2/98 in force on its publication on
   20. 2. 1998 (its čl. 11); 11/98 in force on its publication on 7. 8. 1998 (its čl. 4).
+
+## Zakon o plaćama i naknadama policijskih službenika (MH-750)
+
+Acts: `canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona`
+
+- The law of 13/17 (Bosnian edition) with 4/22, 4/24 and 16/25 applied; norm conventions:
+  `corpus/conventions/internal-affairs.md` (MH-750 block). Published 30. 11. 2017, in force 8. 12. 2017 (čl. 38, the eighth
+  day), applies from 1. 1. 2018. 4/22 (published 4. 2. 2022, in force 5. 2. 2022) moved decisions from the minister to the
+  police commissioner (čl. 11 st. (1), 12 st. (2), 31 st. (2), 33) and costs from the Ministry to the Police Administration
+  (čl. 14, 15, 20); 4/24 (published 23. 2. 2024, in force 24. 2. 2024) raised the seniority increase of čl. 7 st. (3) from 0,5%
+  to 0,6% a year, applying from 1. 1. 2024, before its publication; 16/25 (published 13. 10. 2025, in force 21. 10. 2025) raised
+  night work from 30% to 35% and work on weekly rest days from 20% to 30% (čl. 17 st. (1)). Deadlines counted from entry into
+  force (čl. 30, 34) carry `deadline_from` "entry into force of the law (8. 12. 2017)".
+- As printed and worth a reader's eye: 4/22 made the police commissioner the person fined by čl. 33, but its item b) fines not
+  setting the supplement of čl. 10, which the minister sets on the commissioner's proposal (čl. 10 st. (3), not changed), and
+  its item e) fines not adopting a 'pravilnik o plaćama i naknadama (član 30.)', where čl. 30 has the Government adopt an
+  'uredba'. Čl. 6 st. (1) counts the seniority increase of čl. 7 st. (3) into the basic salary, while čl. 7 st. (2) and (3)
+  build the salary from the basic salary and then increase that salary by the same percentage; čl. 10 and čl. 17 st. (2)
+  take the seniority part out of their base. Čl. 31 st. (1) requires a decision for čl. 17 st. (1) item a) (overtime)
+  only. Čl. 16 says 'teške bolesti i invalidnosti' (and), its title too. Čl. 18 speaks of '70 km ili više', čl. 28 of
+  'više od 70 km'.
+- For the candidate stage: čl. 36 st. (1) tač. a) ends the pay provisions of the Zakon o policijskim službenicima
+  (`zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona`) 'ako su drugačije uređena ovim zakonom', and that law still
+  prints them: čl. 85 st. (1) (the Government sets the base; here it follows from an hourly wage agreed with the union, čl.
+  8), čl. 86 tač. b) (0,5% a year; here 0,6% since 4/24), čl. 88 st. (1) (the minister grants the one-off supplement; here
+  the commissioner since 4/22), čl. 92 (severance of 6, 9 and 12 monthly salaries; here 5 and 10, čl. 19).

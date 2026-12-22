@@ -10,7 +10,9 @@ The canton's laws on internal affairs and police officials, each in its current 
     and 8/23 applied by amend.py (the bylaws of 2026 cite it as "broj: 13/18, 6/19, 22/19, 21/20, 10/21 i 8/23");
   * Zakon o policijskim službenicima Zeničko-dobojskog kantona – Prečišćeni tekst, 4/14 (the consolidated text the
     Assembly's Legislative Commission established on 7. 7. 2014 of 8/06, 20/07, 9/09, 9/09 and 14/13), with the
-    amending laws 2/18, 1/25 and 16/25 applied by amend.py (cited in 2026 as "broj: 4/14, 2/18, 1/25 i 16/25").
+    amending laws 2/18, 1/25 and 16/25 applied by amend.py (cited in 2026 as "broj: 4/14, 2/18, 1/25 i 16/25");
+  * Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona, 13/17, with the amending laws 4/22,
+    4/24 and 16/25 applied by amend.py (cited in 2026 as "broj: 13/17, 4/22, 4/24 i 16/25"; MH-750).
 
 Edit lists: scripts/corpus/amendments/canton-zenicko-dobojski-<slug>.json.
 
@@ -45,13 +47,16 @@ JURISDICTION = zed.JURISDICTION
 zed.ISSUES.update({
     "14/13": (7335, "slzdk-14-2013-bs.pdf", "2013-12-30", "Godina XVIII - Broj 14 ZENICA, ponedjeljak, 30.12.2013."),
     "4/14": (7347, "slzdk-04-2014-bs.pdf", "2014-08-28", "Godina XIX - Broj 4 ZENICA, četvrtak, 28.08.2014."),
+    "13/17": (7443, "slzdk-13-2017-bs.pdf", "2017-11-30", "Godina XXII - Broj 13 ZENICA, četvrtak, 30.11.2017.god."),
     "2/18": (7451, "slzdk-02-2018-bs.pdf", "2018-02-28", "Godina XXIII - Broj 2 ZENICA, srijeda, 28.02.2018.god."),
     "13/18": (7475, "slzdk-13-2018-bs.pdf", "2018-09-27", "Godina XXIII - Broj 13 ZENICA, četvrtak, 27.09.2018.god."),
     "6/19": (7499, "slzdk-06-2019-bs.pdf", "2019-05-20", "Godina XXIV - Broj 6 ZENICA, ponedeljak, 20.05.2019.god."),
     "22/19": (7535, "slzdk-22-2019-bs.pdf", "2019-12-16", "Godina XXIV - Broj 22 ZENICA, ponedeljak, 16.12.2019.god."),
     "21/20": (7583, "slzdk-21-2020-bs.pdf", "2020-12-17", "GodinaXXV - Broj 21 ZENICA, četvrtak, 17.12.2020.god."),
     "10/21": (7607, "slzdk-10-2021-bs.pdf", "2021-07-05", "Godina XXVI - Broj 10 ZENICA, ponedeljak, 05.07.2021.god."),
+    "4/22": (7635, "slzdk-04-2022-bs.pdf", "2022-02-04", "Godina XXVII - Broj 4 ZENICA, petak, 04.02.2022.god."),
     "8/23": (7697, "slzdk-08-2023-bs.pdf", "2023-05-23", "Godina XXVIII - Broj 8 ZENICA, utorak, 23.05.2023.god."),
+    "4/24": (7731, "slzdk-04-2024-bs.pdf", "2024-02-23", "Godina XXIX - Broj 4 ZENICA, petak,23.02.2024.god."),
     "1/25": (7779, "slzdk-01-2025-bs.pdf", "2025-01-20", "Godina XXX - Broj 1 ZENICA, ponedjeljak, 20.01.2025.god."),
     "16/25": (7812, "slzdk-16-2025-bs.pdf", "2025-10-13", "Godina XXX - Broj 16 ZENICA, ponedjeljak, 13.10.2025.god."),
 })
@@ -107,6 +112,24 @@ ACTS = {
                   ("vanred-nom", "vanrednom"), ("viso-kog", "visokog")),
         "check": "police",
         "amendments": [("2/18", "26."), ("1/25", "1."), ("16/25", "880.")],
+    },
+    "zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona": {
+        "title": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+        "issue": "13/17", "item": "449.", "expected": 38, "translate": WRONG, "adopted": "29.11.2017",
+        "compounds": ("Zeničko-dobojskog", "kantona-Prečišćeni"),
+        "divided": ("osiguravaj-ućom",),
+        "rejoin": (("čl. 9", "PLATNI", "RAZRED ČINOVI KOEFICIJENTI"),),   # the table's header, printed on two lines
+        # the rows of the table of čl. 9, the two items of čl. 18 st. (1) (printed indented, with no label) and the
+        # items '(b)' to '(e)' of čl. 21, each printed on a line of its own, that the layout step joined
+        "breaks": tuple(("čl. 9", a, b) for a, b in (
+            ("policije 6,95", "II glavni"), ("5,90", "III samostalni"), ("4,90", "IV viši"), ("4,30", "V inspektor"),
+            ("4,00", "VI mlađi"), ("3,60", "VII stariji"), ("3,30", "VIII narednik"), ("3,10", "IX stariji"),
+            ("2,90", "X policajac"))) + (
+            ("čl. 18", "koja se sastoji od:", "naknade troškova"), ("čl. 18", "odvojeni život i", "naknade za"),
+            ("čl. 21", "policijskim službenikom,", "(b) dijete"), ("čl. 21", "starosnu dob),", "(c) roditelji"),
+            ("čl. 21", "policijskim službenikom,", "(d) braća"), ("čl. 21", "domaćinstvu, i", "(e) unučad")),
+        "check": "salaries",
+        "amendments": [("4/22", "90."), ("4/24", "163."), ("16/25", "881.")],
     },
 }
 
@@ -164,6 +187,14 @@ CHECKS = {
         "the decisions of 2017 (6/17, 13/17), so no amending law came between 4/14 and 2/18 (the register of 2014 "
         "has no text layer); bylaws cite the law as '4/14 i 2/18' until 2024, "
         "'4/14, 2/18 i 1/25' in 2025 and '4/14, 2/18, 1/25 i 16/25' in 2026 (18/26).")),
+    "salaries": (
+        "Amendment check (2026-12-22, MH-750): the Assembly's yearly chronological registers in Službene novine ZDK "
+        "('Hronološki registar', on zdk.ba) of 2017–2025 were searched for laws on the pay of police officers and for "
+        "authentic interpretations, and the text of every issue of 2017–2026 on the site (to 29/26, the last one posted) "
+        "for the law's title and its citations. The registers list the law (13/17, page 1853) and the amending laws 4/22 "
+        "(page 255), 4/24 (page 336) and 16/25 (page 2192), and no other act or interpretation; the acts cite the law as "
+        "'broj: 13/17' to early 2022, '13/17 i 4/22' in 2022–2023, '13/17, 4/22 i 4/24' in 2024–2025 and '13/17, 4/22, "
+        "4/24 i 16/25' from 24/25 (17/26). Not checked: issues after 29/26."),
 }
 
 NOTES = {
@@ -211,6 +242,26 @@ NOTES = {
         "(3), čl. 117 replaced. Its čl. 11 (the Government to align its bylaw within six months) is a provision of "
         "the amending law only, not applied. 16/25 changed čl. 101 st. (1) and replaced st. (2) (its items run k), "
         "m), with no l), as printed).",
+    ],
+    "zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona": [
+        "Dates: the law (Assembly, 50th session, 29. 11. 2017, Broj: 01-02-16347/17) entered into force on the eighth day "
+        "after its publication and applies from 01.01.2018 (čl. 38); 4/22 (Zakon o izmjenama, Broj: 01-02-1724/22) "
+        "entered into force on the day after its publication; 4/24 (Zakon o izmjeni, Broj: 01-02-3367/24) on the day "
+        "after its publication, applying from 01.01.2024 (retroactive); 16/25 (Zakon o izmjeni, Broj: 01-02-17525/25) "
+        "on the eighth day after its publication.",
+        "4/22 čl. 1 replaces 'Ministarstvo' by 'Uprava policije' 'u odgovarajućem padežu' in the provisions it lists; "
+        "applied word for word, so čl. 14 st. (2) and čl. 15 read 'Uprava policije u kojem se policijski službenik "
+        "nalazi u radnom odnosu' (the pronoun is not changed). 4/22 čl. 3 replaces 'ministar' by 'policijski komesar' "
+        "in čl. 12 st. (2), čl. 31 st. (2) and čl. 33; čl. 10 st. (3) and (4), which it does not list, keep the "
+        "minister.",
+        "Layout: the table of čl. 9 (pay grades I–X, ranks, coefficients) is one header line and one line per grade; the "
+        "two items of čl. 18 st. (1) are printed indented on lines of their own with no label (the text layer has only a "
+        "space there) and are kept so; the only paragraph of čl. 16 is numbered '(1)'. The items of čl. 17, 20 and 21 "
+        "are labelled '(a)', '(b)', …; those of čl. 17 st. (1) (a) are dashes.",
+        "Kept as printed: 'prodiljskog dopusta' (čl. 15), 'plaća će se odredit' (čl. 6 st. (5)), 'uobičajne' (čl. 20 st. "
+        "(1) (d)), 'kantona-Prečišćeni tekst' (čl. 2 h)), the opening quotation mark of čl. 2 f) as two apostrophes, "
+        "spaces inside the brackets of čl. 2 b) and of the title of čl. 15, and the full stop that ends čl. 4 b) before "
+        "item c).",
     ],
 }
 
@@ -296,7 +347,7 @@ def build(slug: str, offline: bool) -> int:
         f"scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit checked against the amending act's text in "
         "its issue (every inserted text found word for word)."
         if act["issue"] == "4/14" else
-        f"No consolidated text: the base is the law as the Assembly of Zeničko-dobojski kanton adopted it (17.09.2018) "
+        f"No consolidated text: the base is the law as the Assembly of Zeničko-dobojski kanton adopted it ({act.get('adopted', '17.09.2018')}) "
         f"and published it in {act['issue']} ({issue[3]}), item {act['item'].rstrip('.')}; the amending laws were "
         f"applied by scripts/corpus/amend.py from scripts/corpus/amendments/{JURISDICTION}-{slug}.json, each edit "
         "checked against the amending act's text in its issue (every inserted text found word for word).")
