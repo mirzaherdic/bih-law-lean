@@ -15,7 +15,7 @@ Roadmap phase 5, Hercegovačko-neretvanski kanton, education. Recipe: `scripts/c
 |---|---|---|
 | Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu | Službene novine HNK 4/12 of 13. 4. 2012 (item 91, pp. 1–24; Assembly, 19. 3. 2012, Broj: 02-01-XII-091/12) | **Ingested**, as published (the Bosnian edition), no amending act in the Assembly's lists 1998–2024; 628 norms |
 | Zakon o osnovnom odgoju i obrazovanju | 5/00, 4/04, 5/04, 1/14, 7/16 and a 2022 Zakon o izmjenama (7/22) | Not ingested in MH-202; **ingested in MH-778** ('HNK: primary school law' below) |
-| Zakon o srednjoškolskom odgoju i obrazovanju | 8/00, 4/04, 5/04, 8/06 (the Assembly's 2006 list prints the Zakon o dopunama in 7/06) | Not ingested: two unofficial consolidations that disagree in substance, no amending act found; filed as MH-779 |
+| Zakon o srednjoškolskom odgoju i obrazovanju | 8/00, 4/04, 5/04, 8/06 (the Assembly's 2006 list prints the Zakon o dopunama in 7/06) | Not ingested in MH-202: two unofficial consolidations that disagree in substance, no amending act found; ingested in MH-779 from the Ministry's consolidation (section below) |
 | Zakon o obrazovanju odraslih HNK (4/18), Zakon o predškolskom odgoju (5/00, a scan), Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava (5/05), Zakon o prosvjetnoj inspekciji (4/04, 9/22) | on the Ministry's register | Outside "primary, secondary and higher education"; filed as MH-780 |
 
 **Where the texts are.** The gazette (Službene novine Hercegovačko-neretvanskog kantona, Bosnian edition; Narodne novine
@@ -122,6 +122,43 @@ Government, the Zavod and the Pedagoški zavod on that day (MH-202 had searched 
 7/16 i 7/22' and an 'Uputstvo o izboru i imenovanju direktora osnovnih i srednjih škola' (2/05), not found. A press article of 7. 11. 2026
 (istina.media) paraphrases 7/22 in the minutes' sense; it was a lead only. Not opened: Scribd copies.
 
+### HNK: secondary school law (MH-779)
+
+Recipe: `scripts/corpus/hnk_secondary_school.py` (`--compare` lists where the texts differ). Searched on 2026-12-22.
+
+**The amending acts 4/04, 5/04 and 8/06 (7/06) were not found, nor a gazette page of 8/00.** Searched, besides what MH-202
+lists:
+
+- the Ministry's register 'Propisi' (all five pages, 43 files) and its old CMS in the Wayback Machine
+  (`cms.monkshnk.gov.ba/Upload/Dokumenti/`, 2016–2025: other laws and bylaws of the sector, not this one). Its file
+  of 4/04 (Zakon o prosvjetnoj inspekciji, item 385, which follows item 384 in the issue) is a typed copy, not gazette pages,
+  and the Ministry of Construction's scan of 4/04 starts at page 19 (item 386);
+- the Wayback Machine's lists of files for `zavod-skolstvo.ba`, `pzm.ba`, `vlada-hnz-k.ba`, `skupstina-hnk.ba` and
+  `medicinskamostar.com`, and for the names tried for the schools of Konjic and Jablanica and the Gimnazija Mostar (nothing
+  archived but one page). The archive's index answered some queries with a 504 page; those for the first three sites and the
+  medical school were repeated until they gave a list;
+- the WordPress media search of the Assembly, Government, Ministry, Zavod and Pedagoški zavod sites (no hit);
+- the High Representative's decisions (ohr.int): the directive of 4. 6. 2004 (5/04 item 416) cut party funding if the canton did
+  not align its school laws with the state framework law by 18. 6. 2004, but no decision enacting an amendment for this
+  canton was found (those found enact laws for the Central Bosnia and West Herzegovina cantons), and the Assembly lists 4/04
+  and 5/04 as its own laws;
+- web searches in Bosnian and Croatian. They found one more copy, on the site of the Srednja medicinska škola Mostar
+  (`https://medicinskamostar.com/download/dokumenti/zakon%20o%20srednjoskolskom%20obrazovanju%20hnk.pdf`, SHA-256
+  `fd73be7910cc9f4cad349fb6f120199065f45b8c646007fee14001ffb9a86be2`, archived in 2016): the text layer of the Ministry's file,
+  character for character, so not an independent witness. A Scribd upload quotes the Zavod's heading (not opened).
+
+**What was ingested.** The Ministry's 'Prečišćen tekst' (file 1 of the list in MH-202 above), with the Word counter of čl.
+34–67a taken out and the lists' labels, the title 'VI. UČENICI' and the section numbers written from the 8/00 text and the
+Zavod's copy. The 8/00 text as adopted (file 3) is the third witness: where one consolidation is garbled and the other agrees
+with 8/00, it is a slip of the copy (listed in the act's `meta.json` notes); where the two differ in substance, neither was
+preferred and the provision has no norm on that point (`norms_partial`). In čl. 101, 111, 112 and 126 the Zavod's copy agrees
+with 8/00 against the Ministry's; in čl. 118, 122 and 124 the Ministry's agrees with 8/00 and the Zavod's copy has other
+provisions, which read like the final provisions of an amending act; čl. 13 and 21 have paragraphs in one copy only.
+
+**Adult education.** Chapter III (čl. 29–33) was repealed by the Zakon o obrazovanju odraslih HNK (Službene novine HNK 4/18,
+`…/storage/propisi/01K99KS8022QBE32SA63F7HWTW.pdf`, gazette pages, SHA-256
+`90b21541a3e9e8b782b64c0dd3c73b685d589fa273e43a8e9e2f7e4f372ea06f`), čl. 60; the recipe checks the repealing words in that file.
+
 ### HNK: health care laws (MH-204)
 
 Roadmap phase 5, Hercegovačko-neretvanski kanton, health. **No act ingested: the canton has no law on health care or
@@ -188,7 +225,7 @@ and `…-12-25.txt`. Searched on 2026-12-20.
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona / Zakon o unutarnjim poslovima Hercegovačko-neretvanske županije-kantona | 2/98 (item 19), 4/01 (item 131), 2/02 (HR decision, item 176), 3/02 (correction, item 198), 4/02 (HR decision, item 226), 1/03 (items 246, 247), 2/06 (item 26), 5/08 (item 88), 6/08 (correction), 5/22 (item 288, 24. 6. 2022), 12/25 (item 545, 6. 8. 2025) | **Ingested**: the Ministry's unofficial consolidated text to 6/08 (Bosnian, Word) with 5/22 and 12/25 applied (21 edits, Croatian edition, transcribed from scans); 345 norms |
-| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25 | Ingested later (MH-784, below); norms: MH-785 |
+| Zakon o policijskim službenicima HNK | 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25 | Ingested later (MH-784, below); 863 norms (MH-785) |
 | Zakon o oružju i municiji u HNK (5/17, 5/20), Zakon o javnom redu i miru (9/09), Zakon o javnom okupljanju (4/00, 13/08), Zakon o zaštiti od požara i vatrogastvu (3/23), Zakon o zapaljivim tečnostima i gasovima (3/05), Zakon o eksplozivnim materijama za privrednu upotrebu (3/05, 5/09), Zakon o sprječavanju nereda na sportskim takmičenjima (3/05, 5/09) | on the Ministry's 'Zakoni' table | Not ingested: weapons, public order, assembly, fire, explosives and sports events, outside 'internal affairs and police officials' (as for the other cantons) |
 
 **Where the texts are.** The Ministry of Internal Affairs (`https://mup.hnzk.ba`, on the Government's Next.js CMS; the old
