@@ -69,6 +69,7 @@ import BihLaw.Discovery.K10Zpnps27
 import BihLaw.Discovery.K10Zps101
 import BihLaw.Discovery.K10Zup22
 import BihLaw.Discovery.K10Zup36
+import BihLaw.Discovery.KsPou69
 import BihLaw.Discovery.KsVo97
 import BihLaw.Discovery.KsZds50
 import BihLaw.Discovery.KsZps97
