@@ -21,6 +21,23 @@ Acts: `canton-10/zakon-o-osnovnom-skolstvu`, `canton-10/zakon-o-srednjem-skolstv
   visokom obrazovanju 10/09 (`canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju`), with different article numbers
   (our čl. N+3 is often ŽZH čl. N) and wording in many places.
 
+## Preschool, adult education, recognition, education inspection and research laws (MH-827)
+
+Acts: `canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-10/zakon-o-obrazovanju-odraslih`,
+`canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava`, `canton-10/zakon-o-prosvjetnoj-inspekciji`,
+`canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti`
+
+- The Kanton 10 preschool, adult education, recognition, education inspection and research laws (MH-827; 8/09, 1/17, 11/06
+  with 5/09, 9/14 with 10/26, 5/99) come from the gazette pages the Ministry posts (`scripts/corpus/hbz_education_other.py`).
+  The preschool, recognition and research laws number no or few paragraphs and are cited by position.
+- **1/17 čl. 41 repeals adult education articles of the two school laws**, which `canton-10/zakon-o-osnovnom-skolstvu` (čl.
+  75, 76) and `canton-10/zakon-o-srednjem-skolstvu` still carry as in force. For the secondary law it names čl. 46–49,
+  but 12/08 had renumbered the section on adult education to čl. 45–48; čl. 49 is now the school's statute. Read literally
+  the repeal leaves čl. 45 and takes the statute article. Do not rely on those articles before this is resolved.
+- 10/26 changed the inspection law from 26. 8. 2026: its norms carry a condition naming it. The former čl. 10 st. (11) ran on
+  without a full stop into sentences on starting proceedings; the replacement is read as covering the whole paragraph.
+- The research law dates from 1999; its 'Ministarstvo' is the Ministarstvo društvenih djelatnosti.
+
 ## Internal affairs laws (MH-233)
 
 Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10`
