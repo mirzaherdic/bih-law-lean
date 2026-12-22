@@ -7,7 +7,7 @@ of a domain's laws and bylaws) in `corpus/conventions/<domain>.md`; notes on sin
 `corpus/notes/<jurisdiction>.md` (MH-638; the README's last section lists every block and its file); sources per legal
 order in `corpus/SOURCES.md` (licence, sites, URL patterns, access limits, gaps; read it whole) and the records of
 the sources of single acts in `corpus/sources/<jurisdiction>.md`, with the blocks of a sweep over several legal orders in
-`corpus/sources/several.md` (MH-642; the last section of `SOURCES.md` lists every section and its files); the linter run after ingesting in `mechanical-errors.md`.
+`corpus/sources/several.md` (MH-642; `corpus/sources/README.md` lists every section and its files); the linter run after ingesting in `mechanical-errors.md`.
 
 ## Procedure: sources and ingest
 
@@ -17,7 +17,7 @@ Fetch from official sites only (gazettes, parliaments, governments). Write reusa
 site blocks automated access or needs an account, record that in `corpus/SOURCES.md` and use another official source;
 never use paid databases. Record where each act's text came from (URLs, file names, quirks of the source) under a heading
 naming the issue in `corpus/sources/<jurisdiction>.md` (a sweep's lead that covers several legal orders in
-`corpus/sources/several.md`), and add the heading and its files to the index at the end of `corpus/SOURCES.md`; what
+`corpus/sources/several.md`), and add a row with the heading and its files at the end of the index, `corpus/sources/README.md` (MH-768); what
 applies to a whole site or gazette goes to that legal order's section of `corpus/SOURCES.md`. Then run the linter on the acts (`python3 scripts/lint/run.py --issue <ISSUE-ID>
 <jurisdiction>/<act-slug> …`), read each new entry against `articles.jsonl`, and commit the new entries with their
 generated Lean files (`mechanical-errors.md`).

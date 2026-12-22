@@ -19,7 +19,7 @@ is the plan those sessions follow.
 1. **Bootstrap.** Toolchain builds on the runner and in CI; the demo proves.
 2. **Sources.** `corpus/SOURCES.md` lists, per legal order, where official texts can be
    read for free, how to fetch them, and their licence position; `corpus/sources/` records where single acts'
-   texts came from, one file per legal order. Fetch scripts in `scripts/corpus/`.
+   texts came from, one file per legal order (index: `corpus/sources/README.md`). Fetch scripts in `scripts/corpus/`.
 3. **Constitutions.** BiH Constitution (Annex 4 of the Dayton Agreement), FBiH Constitution,
    RS Constitution, Brčko Statute, ingested and split into articles.
 4. **Domain sweeps** (the main loop). For each domain, in this order:

@@ -1,10 +1,10 @@
 # Sources: Hercegovačko-neretvanski kanton
 
-Records of the sources of particular acts of Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija (`canton-hercegovacko-neretvanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
+Records of the sources of particular acts of Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija (`canton-hercegovacko-neretvanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
 ## HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208)
 
-One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (MH-206, MH-768); each issue's
+One section for the canton's sweeps, as `corpus/SOURCES.md`, which held the index until MH-768, had room for one index row only (MH-206, MH-768); each issue's
 record is a subsection.
 
 ### HNK: education laws (MH-202)
