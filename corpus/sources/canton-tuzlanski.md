@@ -370,7 +370,7 @@ Quirks:
 - 16/22's masthead prints 'IZDANJE NA BOSANSKOM ЈЕZIKU' with a Cyrillic 'Ј' and 'Е' (kept in `published`).
 - 8/26's čl. 2 also changes čl. 13 st. (1) ('30%' → '50%'), which MH-170's note did not mention.
 
-## Tuzlanski kanton: Zakon o legalizaciji građevina (MH-740)
+## Tuzlanski kanton: legalisation law (MH-740)
 
 Follow-up of MH-172. Recipe: `scripts/corpus/tk_legalization.py` (reads the issue with `tk_education.py`'s layout
 functions); no edit list (an official consolidated text with no later amending law). Searched on 2026-12-21.
