@@ -600,7 +600,9 @@ the differences from the Ministry's consolidation), read on 2026-12-22 from `htt
 | fbih | Uredba o izmjenama i dopunama | 84/10 (15. 12. 2010) | `wp-content/uploads/2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`: gazette pages, same fonts | **Applied** (MH-848) |
 | fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba-informacioni-sistem-PT.doc` | Compared, not used |
 
-@@TOC@@
+Amendment check (MH-848, 2026-12-22): the act lists of Službene novine FBiH 2007–2026 (`gazette_toc.py --gazette fbih --match INFORMACION --match
+"OBRASCIMA NA KOJIMA"`) list 33/07 and 84/10 and no later act amending or repealing the decree; issues 2012/072, 2018/090, 2019/059, 2019/061,
+2022/004 and 2022/005 list no act and stay unchecked. A decree on the environmental information system (47/22) is a different act.
 
 ## FBiH Zakon o obrtu i srodnim djelatnostima (MH-754)
 

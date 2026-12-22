@@ -176,11 +176,13 @@ NOTES: list[str] = [
     "one paragraph with items; the information system is item 9); čl. 5 'u sladu', 'prikupljanja "
     "obrade' (no comma); čl. 4 tač. 4 and Prilog 1 'obilježljima'; čl. 15 '*doc', 'DWD'; čl. 7 st. 1 'službe … dužni su'; "
     "Prilog 1 'sistemimi', 'zažtita', 'podpodručja', 'idr.', 'karakteristike razvoj turizma'.",
-    "Amendments: see corpus/sources/fbih.md, 'FBiH information system decree (MH-848)'. The Ministry's page of decrees lists "
-    "33/07 and 84/10 only.",
+    "Amendments: the act lists of Službene novine Federacije BiH 2007–2026 (gazette_toc.py --match INFORMACION --match "
+    "'OBRASCIMA NA KOJIMA', read 2026-12-22, MH-848) list 33/07 (21. 5. 2007) and 84/10 (15. 12. 2010) and no later act "
+    "amending or repealing it (issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and stay "
+    "unchecked). The Ministry's page of decrees lists the same two.",
 ]
-PUBLISHED = {"issue": "33/07", "date": "2007-05-21", "source": "the gazette page of Službene novine Federacije BiH 33/07 "
-             "('Godina XIV – Broj 33, Ponedjeljak, 21. maja. 2007. godine') in the Ministry's PDF (MH-848)"}
+PUBLISHED = {"issue": "33/07", "date": "2007-05-21", "source": "the act list of Službene novine Federacije BiH 33/07 "
+             "[21.5.2007.] on sluzbenilist.ba (gazette_toc.py, MH-848), as the gazette page prints it"}
 
 
 def build(offline: bool) -> None:

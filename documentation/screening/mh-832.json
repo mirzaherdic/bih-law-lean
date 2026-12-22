@@ -1,0 +1,334 @@
+{
+ "issue": "MH-832",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton 10 internal affairs, part 2: the police pay law (8/22, 1/24) and the HBŽ civil servants law (1/14 … 10/22) within themselves, against the Zakon o policijskim službenicima and the Zakon o unutarnjim poslovima (11/23) and FBiH law; the cantonal Zakon o radu (10/22) and the state laws on identity documents and classified information are not in corpus/ (MH-898, MH-899, MH-900)",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+   "fingerprint": "dc70b1c3e3bd256494a85a48c60933a1df08f1b28e78e4d91372888774739190",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+   "fingerprint": "d425e89b55852e8101a8635fcbf842ef06dde2300203f89feab5b275f17f3131",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+   "fingerprint": "51fe6db15dc478816344e595dcf503d0488b68d068ebac54e723e7a02c3b5c4f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+   "fingerprint": "834f1f6b6517d8da080c94582a20870a77aa5af5f05188c266a6a9234e56678e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–35 (all)",
+     "ZDS čl. 1–119 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "Both acts read whole, within themselves and against FBiH law. Pay law: BIH-0960, BIH-0961. ZDS: BIH-0963 (against FBiH Zakon o upravnom postupku čl. 227), BIH-0964. The pairs read and dropped, with reasons, are in the leads file.",
+    "findings": [
+     "BIH-0960",
+     "BIH-0961",
+     "BIH-0963",
+     "BIH-0964"
+    ],
+    "related": [
+     "BIH-0893",
+     "BIH-0909",
+     "BIH-0910"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPS čl. 79, 95–96, 98 st. 3, 117",
+     "ZPS čl. 60 st. 1 tač. b, 112 st. 2 and 4, 127 st. 1",
+     "ZUP čl. 3, 21, 25, 43, 64 st. 3, 66, 69 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "note": "The MH-234 deferrals of points 1 and 2, compared with the pay law and the ZDS. ZPS čl. 96 st. 1 ('do 30 %') and 79 st. 5 against the pay law are settled (1/24 is later, and ZPS čl. 95 refers to the pay law); the rest agree, refer to the other act or cover other persons.",
+    "replaces": [
+     "MH-234"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZPS čl. 97, 100 st. 2 against the cantonal Zakon o radu (10/22; not in corpus/)",
+     "ZPS čl. 80 st. 1 tač. c, 116 st. 3 and 5, 124 st. 1 tač. n against the state law on classified information (not in corpus/)",
+     "ZUP čl. 6 st. 3, 12 tač. m–v, 20 tač. a–k; ZPS čl. 34–39, 47 against the state laws on classified information, personal data, identity and travel documents, residence, the unique number and the FBiH laws on names and registers (not in corpus/)"
+    ],
+    "issue": "MH-900",
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "note": "The labour law exists (Narodne novine HBŽ 10/22, item 380); MH-898 ingests it. MH-899 (new), MH-870, MH-878 and MH-890 ingest the state and FBiH laws; MH-900 is blocked by all of them. Citizenship: no ingest filed, at most a competence question (cf. BIH-0400).",
+    "replaces": [
+     "MH-234"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Pay law against the FBiH pay law 45/10 and the budget users' pay law of the canton (not in corpus/)",
+     "Pay law čl. 2 tač. f–h, 12 st. 1, 17 and ZDS čl. 96 against the cantonal Zakon o radu (not in corpus/)"
+    ],
+    "issue": "MH-900",
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "MH-864, MH-885 and MH-898 ingest the acts."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 1–35 (all)",
+     "ZDS čl. 1–119 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "The categories map to one value each: rank to coefficient (pay law čl. 9), Special Police and explosives officers to the extra 10 % (čl. 10 st. 2, on top of st. 1), death in and outside service (čl. 20); ZDS posts by category (čl. 10) to leave (čl. 63), breaches minor and severe to their sanctions (čl. 69–70). No category gets two values. The equal supplement of BIH-0961 is a semantic pair."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 27 st. 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zpnps-27.json",
+     "BihLaw/Discovery/K10Zpnps27.lean",
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10"
+    ],
+    "note": "The per diem by the hours of travel: fresh Lean search, no overlap and no gap from 8 hours up. The search needed the Croatian 'dulje od' read as 'duže od' (run.py, with a test).",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-zpnps-27"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pay law čl. 6 st. 1, 3–4, 7 st. 2, 10, 11 st. 1, 14, 17, 19, 20, 24, 27 st. 2",
+     "ZDS čl. 54, 56, 60 st. 1–2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "Computed amounts: shares of a salary that is itself a product, increases per year with a ceiling, floors by the average salary in the Federation, per diems per 24 hours, severance growing by years. Read only."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 2, 8 st. 3, 11 st. 2, 31, 33, 34",
+     "ZDS čl. 26, 27, 35, 40–41, 43–44, 46–51, 57, 63, 66, 67, 69, 70, 72, 75, 77, 85, 89, 91–94, 96, 97, 102, 108, 109, 113, 114, 116, 117"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "One threshold per measure, or time limits, ages and amounts that are outcomes, not conditions sorting cases."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 1–35 (all)",
+     "ZDS čl. 1–119 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "Every joined condition and in-text reference read; each can hold. The wrong references (documentation/leads/mh-828-kanton-10-pay-civil-service.md) are slips for the lint.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 1–35 (all)",
+     "ZDS čl. 1–119 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "Every time limit read. Pay law čl. 31, 34 st. 2 run from the act's own entry into force and could be met. ZDS čl. 114, 116, 117: the periods run from 2014 and could be met; čl. 117 st. 1 as restored by 1/22 repeats the duty of 2014, so it is not of the BIH-0812/0860/0861 shape (a new duty written after its period ended).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the four acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "note": "definitions.py: 18 definitions, 33 aliases, one circle ('radno mjesto' mentions itself in 'za to radno mjesto', pay law čl. 2 tač. b: harmless), no pair of one term. By hand: pay law čl. 2 and 21 against ZPS čl. 2, 48 st. 3 (each for its own scope); no unsatisfiable or indeterminate definition.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10 corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji corpus/canton-10/zakon-o-policijskim-sluzbenicima-kantona-10 corpus/canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1, 3, 6, 8, 9, 19, 20, 34"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10"
+    ],
+    "note": "BIH-0962: no base after 90 days without agreement. Čl. 9 covers every rank; čl. 19 has no gap at 6 or 12 years.",
+    "findings": [
+     "BIH-0962"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1–119 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "Express domains (čl. 1, 10, 28, 49, 66, 70, 80, 92–94) read against the provisions; the appeal rules leave no decision without a body (čl. 28 st. 4 is the general rule)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 1–35 (all)",
+     "ZDS čl. 1–119 (all)",
+     "ZPS čl. 95–96, 133–136",
+     "ZUP čl. 87–89"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "note": "Pay law in force 22. 7. 2022, 1/24 from 31. 1. 2024; ZPS and ZUP 30. 12. 2023; ZDS 21. 1. 2014, amended 22. 6. 2016, 15. 1. 2022, 21. 9. 2022. Pay čl. 34 ended the pay provisions of the old ZPS (4/07), not of the new one. The later text decides ZPS čl. 96 st. 1 and 79 st. 5. The norms of each new candidate govern together today."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDS čl. 4, 36, 72, 108"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "Composition rules without a Collective/Shares module, so no tool searched them. Read: the selection committee, the disciplinary council and the Appeals Council can each be composed so that every rule is met."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 1–35 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-832-k10-police-pay-civil-service.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
