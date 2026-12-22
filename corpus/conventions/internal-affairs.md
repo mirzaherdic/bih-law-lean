@@ -152,6 +152,19 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   'inserted by 9/18 (in force 21. 8. 2018)', 'inserted by 7/24 (in force 15. 6. 2024)', 'replaced by 7/24 (…)' or 'as
   amended by 7/24 (…)'. Further value keys: `paid_leave_days_max`, `distance_km_min`, `ects_credits_min`, `points`.
 
+- Srednjobosanski kanton / Kanton Središnja Bosna interior law (MH-773, the Zakon o unutarnjim poslovima 3/97 with 8/02, 10/02,
+  17/02, 2/03, 4/05; Croatian edition) uses the MH-197 and MH-206 addressees with the act's terms: `ministry (Ministarstvo
+  unutarnjih poslova Kantona Središnja Bosna)`, `minister (ministar unutarnjih poslova)`, `police commissioner (policijski komesar)`,
+  `Police Administration (Uprava policije)`, `police administration (policijska uprava)` (the territorial unit) and `head of the
+  police administration (načelnik policijske uprave)`, `police (policija)`, `police officer (policajac)`, `authorized official
+  (ovlaštena službena osoba)`, `employee of the Ministry (djelatnik Ministarstva)`, `Independent Board (Neovisni odbor)`, `member of
+  the Independent Board (član Neovisnog odbora)`, `candidate for police commissioner`, `government (Vlada Kantona)`, `Assembly (Sabor
+  Kantona)`, `Federal Ministry (Federalno ministarstvo unutarnjih poslova)`, `Public Complaints Office (Ured za pritužbe javnosti)`.
+  Lists ('1.', '(I.)', dashes) have no `tač.` form: one norm per item on the paragraph, the item named in `action` ('(item 4) …',
+  '(indent 2) …'). Provisions the amending laws wrote carry 'as replaced by' / 'inserted by' / 'as amended by' 8/02 (in force 20. 6.
+  2002), 17/02 (6. 12. 2002) or 4/05 (13. 5. 2005); a condition names the article of the police officials law 12/06 that regulates the
+  same matter (its čl. 137). Passive provisions name the body that acts with "the text names no actor".
+
 - Hercegovačko-neretvanski kanton internal affairs law (MH-206, the Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog
   kantona: the Ministry's unofficial consolidated text to 6/08, Bosnian, with 5/22 and 12/25 applied in their Croatian wording)
   uses the MH-152 addressees with the act's terms: `ministry (Ministarstvo unutrašnjih poslova Hercegovačko-neretvanskog
