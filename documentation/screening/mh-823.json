@@ -1,0 +1,266 @@
+{
+ "issue": "MH-823",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo internal affairs, part 2: the KS Zakon o državnoj službi (31/16, 45/19, 6/25) within itself, against the staff provisions of the KS Zakon o unutrašnjim poslovima and Zakon o policijskim službenicima, and against the FBiH laws on employees, administrative procedure, administration, appointments and labour; the police pay law was never adopted, the pay and document laws are deferred (MH-892)",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo",
+   "fingerprint": "e2add2060dee279689e3e2e4fb276a1bca68780f29c58b26b952609680267808",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo",
+   "fingerprint": "b70b4ad0228acde6c5c5e05ded4360a6f831213301fdc64326cbf7de17e43558",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "4d07994a12c4f98c1bcb55dace05864bb2886d4e326c2aeeaeda1885a43e2e25",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 1–80 (all, with 13a, 14a, 23a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "Every article of the ZDS read in order, scope and transitional articles first, compared within itself and with the FBiH Zakon o upravnom postupku čl. 1, 2, 216, 219–224, 227, 228, Zakon o organizaciji organa uprave (administration, management, civil servants), the appointments law and Zakon o radu čl. 1, 19, 21, 22, 32, 33, 47–54, 94, 114. BIH-0933 (čl. 38 st. 5, eight days vs 15), BIH-0934 (čl. 43 st. 6, period from the making vs delivery), BIH-0935 (čl. 30 st. 3 vs 43 st. 2, a higher post without and only with an internal advertisement). The pairs dropped are in the leads file.",
+    "findings": [
+     "BIH-0933",
+     "BIH-0934",
+     "BIH-0935"
+    ],
+    "related": [
+     "BIH-0381",
+     "BIH-0396",
+     "BIH-0857"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP-KS čl. 1, 5–10, 13–18, 20–24, 29, 31, 71–77, 87–99",
+     "ZPS čl. 1, 2, 44, 48, 52, 54, 69–71, 74–77, 92, 95, 100, 106, 111, 118, 119, 133",
+     "FBiH Zakon o namještenicima čl. 1–81 (compared with the KS laws, not searched within itself)",
+     "ZUP-KS čl. 8 tač. s, 18 st. 1 tač. g against FBiH Zakon o državljanstvu 34/16 čl. 27, 32–34, 38, 45"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "The staff provisions of the interior and police laws compared with the ZDS and the FBiH Zakon o namještenicima: the commissioner's personnel decisions (both general rules yield), discipline, the commissioner as head of an administration (police excluded from the ZDS), the helicopter unit, trainees, retirement, suspension pay. Citizenship: the tasks BIH-0400 (rejected) found given to the cantonal ministries by the federal law. No candidate.",
+    "acts": [
+     "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZPS čl. 92, 95 st. 2, 100, 111, 133 st. 2 against čl. 84–96 of the police law 25/06, 4/08",
+     "ZUP-KS čl. 72; ZDS čl. 25 st. 1 tač. d, 45 st. 3, 54; FBiH Zakon o namještenicima čl. 40–47 against the pay laws",
+     "ZUP-KS čl. 8 tač. k–r, 18 st. 1 tač. a–f, h against the state and FBiH laws on documents, vehicles, residence, registers and names"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "The KS police pay law was never adopted (MH-822). The old pay chapter and the KS pay law are MH-881, the FBiH pay law MH-864, the document laws MH-870, MH-878 and MH-890; none is in corpus/. MH-892, blocked by them, compares them.",
+    "issue": "MH-892"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDS čl. 9, 10, 22, 23a, 39, 55–59, 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "Read for categories that two norms map to values: who appoints and dismisses heads (čl. 22), who starts discipline (čl. 57 st. 1, 59 st. 4: čl. 10 st. 1 tač. a against b to k, disjoint), lighter and severe breaches and their sanctions (čl. 55, 56), appeals that delay (čl. 28 st. 5 with its exceptions). Each category has one outcome; nothing for a finite-case search.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 50 st. 1, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md",
+     "scripts/discovery/schedules/ks-zds-50.json",
+     "BihLaw/Discovery/KsZds50.lean"
+    ],
+    "note": "Unpaid leave up to and over 30 days: fresh Lean search, no overlap, no gap.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only ks-zds-50"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDS čl. 55 st. 3 tač. a, st. 4 tač. h, i",
+     "ZDS čl. 50 st. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "Lateness counted in 'puta' (no counted unit in run.py); absences counted consecutively and within a month (two measures); the ceilings of leave in years by ground. Read by hand: complementary or single.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDS čl. 24 st. 5, 26, 27, 28, 33, 34, 38–41, 43–45, 47, 49, 53, 56, 58, 59, 61, 63, 70, 73, 74, 76, 77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "The other numbers are outcomes (periods, terms, fines, leave), each named by one provision, not conditions sorting cases by one measure. The two appeal periods are compared in BIH-0933 and BIH-0934 (reading).",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1–80 (all, with 13a, 14a, 23a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 77 st. 2 (discipline against heads, whose rules 45/19 deleted) is transitional and could apply in 2016; čl. 41 st. 7 tač. a cites čl. 65 for čl. 66 (mechanical). No rule whose own conditions can never hold.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1–80 (all, with 13a, 14a, 23a)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "Every time limit read with the act that wrote it. Čl. 74 st. 5 counts 30 days from 'propisa iz stava (3)'; st. 3 names the new bylaws too, and st. 5 requires conformity with them, so the duty can be met: not recorded. The other periods can be met.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "definitions.py: 14 definitions, 40 aliases, no circle, no pair of one term in one scope. By hand: ZDS čl. 2, 9, 30 st. 2, 39 st. 3. No unsatisfiable or indeterminate definition.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo corpus/canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1, 29, 48, 50, 55–59"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "The act's express domain (čl. 1: the employment status of civil servants and other persons in the bodies) read against the provisions; čl. 48 applies the Zakon o radu and other laws where the ZDS is silent. Nothing found.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 74–80",
+     "45/19 čl. 5, 6; 6/25 čl. 22–25 (as meta.json gives them)",
+     "ZUP-KS čl. 71 st. 4, 96"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "31/16 in force 12. 8. 2016, 45/19 on 22. 11. 2019, 6/25 on 21. 2. 2025. The norms of every candidate govern together today: BIH-0933 since 21. 2. 2025, BIH-0934 and BIH-0935 since 12. 8. 2016. ZUP-KS čl. 71 st. 4 and 96 named the ZDS half a year before it was adopted; čl. 96 has no time limit. No pair that cannot govern at the same time.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo",
+     "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDS čl. 3, 37 st. 2, 43 st. 4, 58 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-823-ks-civil-service.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written, so no tool searched them. Read: the competition commission (two civil servants of the body, one of them from the union, one expert) and the disciplinary commission (at least three, one from the union) can be composed so.",
+    "acts": [
+     "canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   }
+  ]
+ }
+}
