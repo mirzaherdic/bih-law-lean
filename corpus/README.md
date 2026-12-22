@@ -297,6 +297,7 @@ file is in exactly one place.
 | Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visok… | `conventions/education.md` |
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767: Zakon o predškolskom… | `conventions/education.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon… | `conventions/education.md` |
+| HNK secondary school law (MH-779: Zakon o srednjoškolskom odgoju i obrazovanju 8/00, 4/04, 5/04, 8/06, the Ministry's… | `conventions/education.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211: Zakon o… | `conventions/education.md` |
 | Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795:… | `conventions/education.md` |
 | The vocational secondary education law of Županija Zapadnohercegovačka (MH-794: Zakon o srednjem… | `conventions/education.md` |
@@ -368,6 +369,7 @@ file is in exactly one place.
 | The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778; the unofficial consolidation to 7/16 with 7/22 from the Assembly's minutes… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o prostornom uređenju (MH-786; Narodne novine HNŽ 4/04, transcribed from a scan, with 4/14 and 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
+| The HNK Zakon o srednjoškolskom odgoju i obrazovanju (MH-779; an unofficial consolidation, disputed provisions without norms… | `notes/canton-hercegovacko-neretvanski.md` |
 | The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15/21, `canton-… | `notes/canton-zapadnohercegovacki.md` |
 | The Kanton 10 school laws (MH-229; Zakon o osnovnom školstvu and Zakon o srednjem školstvu, 12/04 with 12/08… | `notes/canton-10.md` |
 | The Kanton 10 internal affairs laws (MH-233; Zakon o unutarnjim poslovima Kantona 10 and Zakon o… | `notes/canton-10.md` |
