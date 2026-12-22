@@ -52925,5 +52925,134 @@
     "explanation": "Found in MH-791 (Hercegovačko-neretvanski kanton internal affairs, part 2) by reading; the HNK counterpart of BIH-0811 (ŽZH), BIH-0602 (Posavski) and BIH-0686 (Tuzlanski), on the same model text. Text: the act has no official consolidation; corpus/ holds 9/07 with its six amending laws to 12/25 applied from the Ministry's gazette scans (Croatian edition, transcribed by hand; meta.json). Čl. 107 and 112 are the wording of 9/07, not amended. Čl. 112 st. 3 sorts the fines (and termination) for severe breaches by points in whole-number rows; st. 6 adds a fifth of the points 'pripisani za svaku povredu' of the past five years, minor ones included; st. 7 gives every minor breach one point valid for two years. A total with a fraction between two rows (9,2 to 9,8; 14,2 to 14,8; 19,2 to 19,8; 24,2 to 24,8) has no row. The grid did not take it: the total is a computed value, recorded as unsupported in the threshold_grid entry of the MH-791 record. Doubt: the commission may round the total, or the bylaw of čl. 105 st. 4 (not ingested) may say how; a reader may also take the rows as 'from 5 to below 10'. On the text as written no fine range applies. Severity low: an officer with past minor points near a row boundary.",
     "found_in": "MH-791",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0921",
+    "title": "Who may be a cantonal pharmaceutical inspector in the Županija Zapadnohercegovačka: a person with a university degree 'zdravstvenog usmjerenja' (ŽZH Zakon o ljekarničkoj djelatnosti čl. 57 st. 3) vs only a person with a university degree 'farmaceutske struke' who has passed the special exam for pharmaceutical inspectors (FBiH Zakon o apotekarskoj djelatnosti čl. 59 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ljekarničkoj djelatnosti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+        "article": "čl. 57 st. 3",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "Poslove županijskog farmaceutskog inspektora može obavljati osoba s visokom stručnom spremom zdravstvenog usmjerenja, položenim stručnim ispitom u struci, položenim ispitom za državne službenike i tri godine radnog staža u struci."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 59 st. 4",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "Poslove federalnog i kantonalnog farmaceutskog inspektora može obavljati lice s visokom stručnom spremom farmaceutske struke, položenim stručnim ispitom, tri godine radnog iskustva u struci, te položenim posebnim stručnim ispitom za farmaceutskog inspektora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 59 st. 1",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "Farmaceutsko-inspekcijski nadzor nad provođenjem ovog zakona i propisa donesenih na osnovu ovog zakona provodi kantonalna i federalna farmaceutska inspekcija."
+      }
+    ],
+    "explanation": "Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: candidates for the post, the body that appoints the cantonal pharmaceutical inspector, and the pharmacies he inspects. Situation: a doctor of medicine with the professional exam, the civil service exam and three years of work in the profession, but no pharmacy degree and no special exam for pharmaceutical inspectors, does the work of the cantonal pharmaceutical inspector in the Županija Zapadnohercegovačka. Why it collides: cantonal čl. 57 st. 3 says that work 'može obavljati' a person with a university degree 'zdravstvenog usmjerenja', which a medical degree is (the health workers of the FBiH Zakon o zdravstvenoj zaštiti čl. 137 st. 2 are educated at the medical, dental, pharmaceutical and other health faculties); federal čl. 59 st. 4 names the cantonal inspector expressly and reserves the work to a person with a degree 'farmaceutske struke' and the special exam. The person the cantonal law admits is one the federal law does not. Which law binds: the federal law governs pharmacy activity 'na teritoriji Federacije Bosne i Hercegovine' (čl. 1 st. 1), so also in the Županija; health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority may set policy and make laws (čl. III.3); the cantonal law governs the same activity 'na prostoru Županije Zapadnohercegovačke' (čl. 1 st. 1). It names the state law and the health care and insurance regulations, but nowhere the federal pharmacy law, and has no clause yielding to it. Two legal orders: lex posterior and lex specialis do not order their norms and no constitutional priority clause is encoded (as in the certified BIH-0459 and BIH-0461). The later Zakon o inspekcijama FBiH čl. 33 keeps the special conditions of special regulations ('kao i druge posebne uvjete ako je to propisano posebnim propisom'), so it does not displace čl. 59 st. 4. Readings (they decide the claim): (1) federal 'može obavljati lice s …' states the required qualifications, so whoever lacks them may not do the work; (2) cantonal 'može obavljati osoba s …' is a permission for the whole class it names. Qualification bars can also add up, and a body that appoints a pharmacist with the special exam honours both laws; MH-214 dropped conditions the cantonal health law merely leaves out. Here the cantonal law does not only leave a condition out: it replaces 'farmaceutske struke' by the wider 'zdravstvenog usmjerenja', words that would have no effect if only pharmacists were admitted. The missing special exam alone (an omission) is not the ground of the claim. Dates: the cantonal law is in force from 8. 4. 2021 (6/21, čl. 69), the federal one from 22. 7. 2010 (40/10, čl. 74); no amendment of either was found, so both govern together from 8. 4. 2021. Doubts: a certifier may read the cantonal list as minimum conditions to which the federal ones are added, and then nothing collides; the ŽZH laws on inspections and on the civil service were not in corpus and may add conditions. Severity medium: it decides who may supervise every pharmacy in the canton, but one post or a few.",
+    "found_in": "MH-803",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0922",
+    "title": "Pharmacy that meets no geographic and demographic criteria: may operate if it meets the five listed conditions (ŽZH Zakon o ljekarničkoj djelatnosti čl. 12 st. 1 tač. a–e) vs may operate only if 'zadovoljene geografske i demografske kriterije' as well (FBiH Zakon o apotekarskoj djelatnosti čl. 12 st. 1 tač. 6)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ljekarničkoj djelatnosti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+        "article": "čl. 12 st. 1",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "Ljekarna zdravstvena ustanova može obavljati ljekarničku djelatnost ako ispunjava uvjete propisane ovim Zakonom, i to:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 12 st. 1 tač. 6",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "Apoteka zdravstvena ustanova može obavljati apotekarsku djelatnost, ako ispunjava uslove propisane ovim zakonom, i to: … zadovoljene geografske i demografske kriterije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 65 st. 1",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "obavlja apotekarsku djelatnost odnosno promet medicinskih sredstava, a ne ispunjava uslove propisane ovim zakonom (čl. 12. i 24.)"
+      }
+    ],
+    "explanation": "Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: founders of pharmacies, the cantonal minister who verifies them, and existing pharmacies nearby. Situation: a pharmacy (health institution) in the Županija Zapadnohercegovačka has the staff, premises, equipment, stock, safety standards and waste system of the law, but is opened where the federal geographic and demographic criteria are not met. Why it collides: cantonal čl. 12 st. 1 copies federal čl. 12 st. 1 word for word and lists the conditions, tač. a) to e) equal to federal tač. 1) to 5), but leaves out federal tač. 6), 'zadovoljene geografske i demografske kriterije'. Under the cantonal text a pharmacy that meets a) to e) 'može obavljati ljekarničku djelatnost'; under the federal one it may not, and a legal person that operates without the conditions of čl. 12 commits an offence (federal čl. 65 st. 1 item 1, 10.000 to 15.000 KM). Which law binds: the federal law governs pharmacy activity 'na teritoriji Federacije Bosne i Hercegovine' (čl. 1 st. 1), so also in the Županija; health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority may set policy and make laws (čl. III.3); the cantonal law governs the same activity 'na prostoru Županije Zapadnohercegovačke' (čl. 1 st. 1). It names the state law and the health care and insurance regulations, but nowhere the federal pharmacy law, and has no clause yielding to it. Two legal orders: lex posterior and lex specialis do not order their norms and no constitutional priority clause is encoded (as in the certified BIH-0459 and BIH-0461). Readings (they decide the claim): cantonal 'može obavljati … ako ispunjava uvjete propisane ovim Zakonom, i to:' is read as a permission whose conditions are the complete list that follows; the federal sentence is read as forbidding the activity when one of its conditions fails, as its čl. 65 confirms. Doubts: (1) a condition left out can be read as mere silence, with the federal one added to the list (MH-214 dropped such omissions in the cantonal health law, where the text was a duty 'mora imati' and not a permission with a closed list); a founder who meets all six conditions honours both laws; (2) cantonal čl. 12 st. 4 lets the cantonal minister set 'kriterije za osnivanje' by rulebook, and that rulebook, not in corpus, may contain geographic and demographic criteria; (3) federal čl. 11 st. 2 lets cantonal regulations specify the founding of a primary-level pharmacy ('bliže odrediti'), which is read as adding detail, not as removing a federal condition; (4) the law does not say what the criteria are; the federal rulebook 44/12 does or should (MH-873), and if none were set tač. 6) could not be applied. Dates: the cantonal law is in force from 8. 4. 2021 (6/21, čl. 69), the federal one from 22. 7. 2010 (40/10, čl. 74); no amendment of either was found, so both govern together from 8. 4. 2021. Severity medium: it decides where pharmacies may be opened, but only when the criteria are not met.",
+    "found_in": "MH-803",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0923",
+    "title": "Rulebook on the detailed conditions of premises, equipment and staff for pharmacies in the Županija Zapadnohercegovačka: made by the cantonal minister of health (ŽZH Zakon o ljekarničkoj djelatnosti čl. 12 st. 4, čl. 66 st. 1 tač. a) vs by the federal minister of health (FBiH Zakon o apotekarskoj djelatnosti čl. 12 st. 4, čl. 70 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ljekarničkoj djelatnosti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+        "article": "čl. 12 st. 4",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "Bliže uvjete glede prostora, opreme i kadra, kao i kriterije za osnivanje i obavljanje ljekarničke djelatnosti u ljekarnama zdravstvenim ustanovama i ljekarnama u privatnoj praksi za područje Županije iz stavka (1) ovog članka, pravilnikom utvrđuje ministar zdravstva, rada i socijalne skrbi Županije"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o ljekarničkoj djelatnosti",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+        "article": "čl. 66 st. 1",
+        "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+        "quote": "ministar će donijeti provedbene propise na temelju ovog Zakona kojima se regulira sljedeće:"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 12 st. 4",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "Bliže uslove u pogledu prostora, opreme i kadra, kao i kriterije za osnivanje i obavljanje apotekarske djelatnosti u apotekama zdravstvenim ustanovama i apotekama u privatnoj praksi, iz stava 1. ovog člana pravilnikom utvrđuje federalni ministar."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o apotekarskoj djelatnosti",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 11 st. 2",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "Kantonalnim propisima može se bliže odrediti osnivanje apoteke kao zdravstvene ustanove na primarnom nivou zdravstvene zaštite, saglasno propisima o zdravstvenoj zaštiti."
+      }
+    ],
+    "explanation": "Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: the two ministers and every pharmacy in the Županija Zapadnohercegovačka, which must know whose rulebook sets its premises, equipment and staff. Situation: the detailed conditions of premises, equipment and staff for a pharmacy in the canton are set by rulebook. Why it collides: cantonal čl. 12 st. 4 has 'ministar zdravstva, rada i socijalne skrbi Županije' set them, for the area of the Županija, within three months (čl. 66 st. 1 tač. a); federal čl. 12 st. 4 has the federal minister set the same conditions, for the same two kinds of pharmacy, in the same words (and čl. 70 st. 1 orders him to do so within twelve months). Each text names one body for the one rulebook, so each is read as a duty on who makes it, and no conduct honours both (the shape of the certified BIH-0459 and BIH-0463). Which law binds: the federal law governs pharmacy activity 'na teritoriji Federacije Bosne i Hercegovine' (čl. 1 st. 1), so also in the Županija; health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority may set policy and make laws (čl. III.3); the cantonal law governs the same activity 'na prostoru Županije Zapadnohercegovačke' (čl. 1 st. 1). It names the state law and the health care and insurance regulations, but nowhere the federal pharmacy law, and has no clause yielding to it. Two legal orders: lex posterior and lex specialis do not order their norms and no constitutional priority clause is encoded (as in the certified BIH-0459 and BIH-0461). The nearest thing to such a clause is federal čl. 11 st. 2, which lets cantonal regulations specify the founding of a primary-level pharmacy; it is about 'osnivanje' and does not mention premises, equipment or staff, which čl. 12 st. 4 gives to the federal minister, so the claim is limited to those and leaves 'kriterije za osnivanje' out. Reading (it decides the claim): the power is exclusive, one set of detailed conditions made by one minister. Doubts: (1) read cumulatively, the federal minister makes a rulebook for the Federation and the cantonal minister one for the canton, a pharmacy can meet both, and nothing collides unless the rulebooks differ; MH-214 dropped a similar pair in the cantonal health law (čl. 113 against federal čl. 135) for that reason, but there the bodies made two different rulebooks and here one and the same; (2) čl. 11 st. 2 may be read more widely, as opening the whole subject to the canton; (3) the question borders on competence. Not in corpus: the federal rulebook 44/12 with 23/13, 27/14 and 36/19 (MH-873) and any cantonal rulebook made under čl. 12 st. 4. Dates: the cantonal law is in force from 8. 4. 2021 (6/21, čl. 69), the federal one from 22. 7. 2010 (40/10, čl. 74); no amendment of either was found, so both govern together from 8. 4. 2021. Severity low: a question of who makes the bylaw; a practical clash needs two rulebooks that differ.",
+    "found_in": "MH-803",
+    "found_at": "2026-12-22"
   }
 ]
