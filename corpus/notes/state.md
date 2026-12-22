@@ -45,6 +45,31 @@ Acts: `state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine`
 - čl. 7 st. 3: the authority that issues the card also decides on the appeal 'as second-instance body'; st. 4 adds an appeal to the
   Ministry of Civil Affairs. čl. 17 st. 1 (over 18: ten years) and st. 3 (over 60: permanent) overlap; st. 3 is the special rule.
 
+## Zakon o putnim ispravama BiH (MH-890)
+
+Acts: `state/zakon-o-putnim-ispravama-bosne-i-hercegovine`
+
+- **Text.** Consolidated here from 4/97 and its amending acts, as no consolidated text is published. 19/01 has two laws: no. 122 enacts
+  27/00 as the Assembly's law, no. 123 is a temporary rule. An amendment to a provision later replaced as a whole is not applied.
+- Unnumbered paragraphs cited by position; items '1.' in čl. 6, 7, 7a, 7b, 13, 21, 25a and 25b have no `tač.` form.
+- čl. 24a was in force only until 30. 6. 2008 (čl. 33a); each of its norms says so in `conditions`.
+- **Leads, not findings.** čl. 28 st. 4 (Council of Ministers sets the price) and st. 5 (Ministry of Civil Affairs defines the prices by a
+  special act), after 60/13 čl. 12 replaced the wrong paragraph; čl. 12 st. 2 and 4 (two ministries prescribe the same form); čl. 9 st. 1
+  cites elements that čl. 8 no longer lists.
+
+## Zakon o jedinstvenom matičnom broju (MH-890)
+
+Acts: `state/zakon-o-jedinstvenom-maticnom-broju`
+
+- **Text.** The Assembly's unofficial consolidation without the words it prints struck through, plus 84/15, which it lacks. Two
+  departures from 103/11 and one lost item (čl. 15 item 3) are put right; `meta.json` lists them.
+- Unnumbered paragraphs cited by position; items '1.' in čl. 5, 15 and 30 have no `tač.` form.
+- The transitional time limits (čl. 37, 40–50) ran from the entry into force of the 2001 law; the norms keep them.
+- **Leads, not findings.** čl. 3 st. 3: the authority that decided at first instance also decides the appeal 'as second-instance body', and
+  st. 4 adds an appeal to the Ministry of Civil Affairs (as in the identity card law, čl. 7). čl. 8 gives the number to the authority of the
+  place of birth 'in which the person is entered in the birth register', while the FBiH register law since 80/14 enters the birth by the
+  mother's residence (čl. 13).
+
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
 
 Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine`,
