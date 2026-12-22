@@ -586,7 +586,23 @@ the act lists of Službene novine FBiH 2004–2026 (`gazette_toc.py --gazette fb
 | fbih | Uredbe o izmjenama i dopunama (50/07 gives the decree its present title) | 50/07 (25. 7. 2007), 84/10 (15. 12. 2010) | The same PDF | **Applied** (MH-751) |
 | fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba_o_jedinstvenoj_metodologiji_za_izradu_planskih_dokumenata-PT.docx` | Compared, not used |
 | fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije | 33/07 (21. 5. 2007), 84/10 (15. 12. 2010) | Free on the same page: 33/07 as gazette pages (52 pages, most of them forms), `2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`, unofficial consolidation `precisceni/Uredba-informacioni-sistem-PT.doc` | Not ingested: long; filed as an issue |
-| fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja arhitektonsko-urbanističkih prepreka … (replaced 10/04) | 48/09, 99/14 (5. 12. 2014) | Free on the same page: `2020/08/…-SNFBiH-br-48-09-compressed.pdf` (download timed out on 2026-12-22, not opened), `2021/07/…-SNFBiH-99-14.pdf`, unofficial consolidation `precisceni/Uredba-o-prostornim-standardima-PT.docx` (68 articles) | Not ingested: long; filed as an issue |
+| fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja arhitektonsko-urbanističkih prepreka … (replaced 10/04) | 48/09, 99/14 (5. 12. 2014) | See "FBiH accessibility decree (MH-847)" below | **Ingested** (MH-847) |
+
+## FBiH accessibility decree (MH-847)
+
+The decree on architectural barriers the cantonal spatial planning and building laws cite. Recipe: `scripts/corpus/fbih_accessibility.py` (edits
+`scripts/corpus/amendments/fbih-uredba-o-prostornim-standardima.json`, annex
+`scripts/corpus/transcribed/fbih-uredba-o-prostornim-standardima-48-09-prilog.txt`; `--compare` prints the differences from the Ministry's
+consolidation). Searched on 2026-12-22: the Ministry's page of decrees (`https://fmpu.gov.ba/legislativa/uredbe/`) and the act lists of
+Službene novine FBiH 2009–2026 (`gazette_toc.py --gazette fbih --match PREPREK --match BARIJER --match "PROSTORNIM STANDARD"`): only 99/14.
+**The site's list of 48/09 names six acts and not this decree**, so a missing hit in an act list does not prove an act was not published.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima (Government) | 48/09 (27. 7. 2009) | `wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-…-SNFBiH-br-48-09-compressed.pdf` (the link spells č and ć with combining marks): gazette pages, 130 PDF pages, three language versions (Croatian 1–45, Serbian 46–88, Bosnian 89–130). The fonts have no usable ToUnicode: the text layer is glyph numbers, 29 below the ASCII code, in a Latin YU font; the annexes are page images | **Ingested** (MH-847), Bosnian version |
+| fbih | Uredba o izmjenama (fines of čl. 60–63) | 99/14 (5. 12. 2014) | `wp-content/uploads/2021/07/Uredba-o-prostornim-standardima-sprečavanje-…-SNFBiH-99-14.pdf`, plain Unicode | **Applied** (MH-847) |
+| fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba-o-prostornim-standardima-PT.docx`, after the Croatian version | Compared, not used |
+| fbih | The decree it replaced | 10/04 | Not looked for | Not in force since 4. 8. 2009 |
 
 ## FBiH Zakon o obrtu i srodnim djelatnostima (MH-754)
 

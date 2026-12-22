@@ -452,6 +452,36 @@ Acts: `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata`
   Zakon o prostornom uređenju, čl. 24 and others to the Uredba on barriers 10/04, čl. 73 st. 1 to čl. 69–74, čl. 7 st. 3 to st. 1);
   čl. 53 'regulacionog plana' (17th indent) beside 'detaljnog planskog dokumenta' (20th).
 
+## Uredba o prostornim standardima … za sprječavanje arhitektonsko-urbanističkih prepreka (MH-847)
+
+Acts: `fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka`
+
+- 48/09 (Bosnian version) with 99/14 applied (`meta.json` notes). Paragraphs are unnumbered and cited by position; list items are `tač. N`,
+  which the decree also calls 'al.'. The entry `Prilog` holds the annex's text and captions; its drawings and their dimensions are not in the
+  text, and no norm is made on it.
+- Norms (MH-847, full): one per list item, with measures in `values` (`width_cm_min`, `clear_width_cm_min` for the clear opening of a door,
+  `height_cm`, `height_cm_min` / `height_cm_max`, `tactile_width_cm_min`, `turning_diameter_cm_min`, `slope_percent_max`, `lux`; quotas
+  '10 % + 1' as `percent` or `percent_min` with `count_plus`). A figure without a bound ('od tačno 90 cm', 'na visini od 120 cm') has no
+  `_min`/`_max`. čl. 44 st. 1 has one norm per kind of building (`#cl-44-1`, `.2`, …; the numbers 1) to 17) start again in each group), with the
+  accessibility articles it needs in `refs`. In čl. 56 and 57 a norm covers one part of the design.
+- Addressees: `those who design and build a building under čl. 5 (…)` for the building conditions, `those who design and build public traffic
+  areas (…)` for čl. 37–43, `designer (projekti građevina iz čl. 5)`, `person that controls the design (kontrolor/revident projekta)`, `owner
+  of the building (vlasnik građevine)`. The fines of čl. 60–63 are prohibitions with `fine_min_km` / `fine_max_km`.
+- Leads for the candidate search (read, not screened; drawings are cited from the page images):
+  - Text against its own figure: slope of a ramp at most 6% (čl. 10 st. 2 tač. 1) and '5-8,3 %' in figures 15 and 27; parking place 375 x 500 and
+    625 x 500 cm with 125 cm between (čl. 38) and 370, 150 + 220 and 590 cm with 150 between in figures 33 and 34; corridor of a flat at least 150 cm
+    (čl. 22 st. 4 tač. 5) and ≥120 in figures 22 and 23; washbasin at least 60 cm wide (čl. 18 st. 1 tač. 9) and ≥50 in figure 16.
+  - Lists: čl. 44 st. 1 needs the public garage only from 300 vehicles, čl. 5 st. 2 tač. 9 names every public garage; bank branches with fewer than
+    three counters are sent to čl. 28 (telephones, cash machines), post halls of that size are not; group 16 'sve ostale građevine' names no article.
+  - References: čl. 12 st. 4 and 5 cite st. 2 for conditions printed in st. 3; čl. 22 st. 7 counts st. 2 and 3; čl. 26 st. 4 'čl. 1. i 3.' for
+    paragraphs; čl. 49 st. 1 'člana 5. stav 1. tačke 1.' for st. 2 (LINT-00155); čl. 58 st. 1 'čl. 55. do 58.', itself included; čl. 64 and 67
+    give 10/04 two different titles.
+  - Fines: 99/14 čl. 4 replaces '1.000,00 KM' in čl. 63 st. 2, where 48/09 prints 1.500,00 KM. The Croatian version of čl. 60 st. 1 cites
+    čl. 64, the Bosnian and Serbian čl. 65. The range for a natural person (1.000 to 3.000 KM, čl. 60 st. 3, čl. 63 st. 3), for a legal person (up to
+    10.000 KM) and for a responsible person (up to 5.000 KM) is to be read against the Zakon o prekršajima.
+  - Time limits: public and business buildings two years from 4. 8. 2009 (čl. 65 st. 1), outdoor public stairs one year (st. 2), beside čl. 51,
+    which asks the conditions of existing buildings only on reconstruction. The cantonal laws give their own limits (TK čl. 83 st. 3: five years).
+
 ## Zakon o obrtu i srodnim djelatnostima (MH-754)
 
 Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine`
