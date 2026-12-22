@@ -1,4 +1,6 @@
 name: CI
+# The checks themselves are listed in scripts/check_all.py (STEPS), which delivery sessions run too (MH-954): add a check
+# there, not here (scripts/telemetry/test_validation.py). Cheap stages first; a failed one stops the job.
 on:
   pull_request:
   push:
@@ -9,6 +11,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: Preflight (JSON, findings, site domains, source index, records, generated files current)
+        run: python3 scripts/check_all.py --preflight
+      - name: Tooling tests (screening, corpus)
+        run: python3 scripts/check_all.py --stage tests
       - name: Install elan
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
@@ -21,57 +27,7 @@ jobs:
             .lake
           key: lean-${{ hashFiles('lean-toolchain', 'lakefile.lean') }}-${{ github.sha }}
           restore-keys: lean-${{ hashFiles('lean-toolchain', 'lakefile.lean') }}-
-      - name: Build (every theorem checked)
-        run: lake build
-      - name: Proof integrity audit (no proof shortcuts; standard axioms only)
-        run: python3 scripts/audit/run.py
-      - name: Audit tests and negative controls
-        run: python3 -m unittest discover -s scripts/audit
-      - name: Corpus tooling tests
-        run: python3 -m unittest discover -s scripts/corpus
-      - name: Validity dates (banking decisions, MH-358)
-        run: python3 scripts/corpus/validity.py
-      - name: Generated Lean validity modules are current (MH-368)
-        run: python3 scripts/corpus/validity_lean.py --check
-      - name: Linter tests
-        run: python3 -m unittest discover -s scripts/lint
-      - name: Finding model tests (fictional defect kinds)
-        run: python3 -m unittest discover -s scripts/schema
-      - name: Benchmark sample tests
-        run: python3 -m unittest discover -s scripts/benchmark
-      - name: Discovery pilot (MH-355; evidence valid, generated modules current, tampered answers rejected)
-        run: |
-          python3 scripts/discovery/run.py --check
-          python3 -m unittest discover -s scripts/discovery
-      - name: Applicable-analysis records (MH-506; complete and evidence-linked, not a fresh search)
-        run: |
-          python3 scripts/screening/check.py --stale
-          python3 -m unittest discover -s scripts/screening
-      - name: Coverage ledger is current (MH-507; derived from records, seed and corpus, not a fresh search)
-        run: |
-          python3 scripts/ledger/ledger.py --check
-          python3 -m unittest discover -s scripts/ledger
-      - name: Maintenance delta fixture (MH-510; amendment, dates, overlaps, unknown dates; Lean module current)
-        run: python3 -m unittest discover -s scripts/maintenance
-      - name: Bulk batches are current (MH-508; consolidated from stored step outputs, not a fresh search)
-        run: |
-          python3 scripts/bulk/batch.py check --all
-          python3 -m unittest discover -s scripts/bulk
-      - name: Instructions split and routed; blind view; telemetry (MH-637)
-        run: python3 -m unittest discover -s scripts/telemetry
-      - name: Findings website (MH-656; every finding printed once, nothing added; every act has a domain)
-        run: python3 -m unittest discover -s scripts/site
-      - name: Lawyer-review packets (MH-658; selection criteria hold, quoted phrases verbatim)
-        run: |
-          python3 scripts/legal_review/packets.py --check
-          python3 -m unittest discover -s scripts/legal_review
-      - name: Lexifina comparison tests (MH-659)
-        run: python3 -m unittest discover -s scripts/lexifina
-      - name: Competitive-intelligence monitor tests (MH-661; fictional data, no network)
-        run: python3 -m unittest discover -s scripts/intel
-      - name: Queue priority policy (MH-727; breadth work at P2, certification at the default; no network)
-        run: python3 -m unittest discover -s scripts/backlog
-      - name: Check findings
-        run: python3 scripts/check_findings.py
-      - name: Report is current
-        run: python3 scripts/render_report.py --check
+      - name: Lean (build, proof integrity audit, negative controls, tampered answers)
+        run: python3 scripts/check_all.py --stage lean
+      - name: No check rewrote a tracked file
+        run: git diff --exit-code
