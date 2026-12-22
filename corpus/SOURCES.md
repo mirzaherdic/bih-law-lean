@@ -23,7 +23,7 @@ not yet in `corpus/`; ingest it before relying on this point in any finding. Rul
 
 | Source | URL | Format | Script | Consolidated | Runner access | Notes |
 |---|---|---|---|---|---|---|
-| Službeni glasnik BiH, publisher JP NIO Službeni list BiH | https://www.sluzbenilist.ba/Docs/index/bih | HTML per act; PDF per issue | Latin (bs/hr), Cyrillic (sr) editions | No | **Yes, HTML per act from about 2009/2010** | Issue list: `GET /Docs/Izdanja?godina=YYYY&nivoIzdavanja_FK=1` returns buttons linking `/page/i/<id>` (one issue); each issue page links its acts as `/page/akt/<id>`, full text with no login. Issues before ~2009 list titles only (no act links). `scripts/corpus/gazette_toc.py --gazette bih` searches the act lists of a range of years (MH-141, amendment checks in `MAINTENANCE.md`). Whole-issue PDF `/page/PdfDownload?BrojIzdanja=N&NivoIzdavanja_FK=1&GodinaIzdanja=YYYY` is free for some issues and returns "Nemate prava na pdf fajl" (login) for others. Site search requires login. Language: the HTML is the Bosnian edition; `/Shared/ChangeUserLanguage/BA-HR` or `BA-SR` switches. To check for amendments, scan the act titles of every issue page of the years in question (about 90 issues a year; MH-53 scanned 2016–2026 in a few minutes). |
+| Službeni glasnik BiH, publisher JP NIO Službeni list BiH | https://www.sluzbenilist.ba/Docs/index/bih | HTML per act; PDF per issue | Latin (bs/hr), Cyrillic (sr) editions | No | **Yes, HTML per act from about 2009/2010** | Issue list: `GET /Docs/Izdanja?godina=YYYY&nivoIzdavanja_FK=1` returns buttons linking `/page/i/<id>` (one issue); each issue page links its acts as `/page/akt/<id>`, full text with no login. Issues before ~2009 list titles only (no act links). `scripts/corpus/gazette_toc.py --gazette bih` searches the act lists of a range of years (MH-141, amendment checks in `MAINTENANCE.md`). Whole-issue PDF `/page/PdfDownload?BrojIzdanja=N&NivoIzdavanja_FK=1&GodinaIzdanja=YYYY` is free for some issues and returns "Nemate prava na pdf fajl" (login) for others. Site search requires login. Language: the HTML is the Bosnian edition; `/Shared/ChangeUserLanguage/BA-HR` or `BA-SR` switches. To check for amendments, scan the act titles of every issue page of the years in question (about 90 issues a year; MH-53 scanned 2016–2026 in a few minutes, a handful of pages needed a retry). |
 | Parliamentary Assembly of BiH | https://www.parlament.ba/law/Read?categoryId=3 | PDF (text layer) | Latin | **Yes**: "Neslužbeni prečišćeni tekst" (unofficial consolidated text), about 50 dated entries, several laws in more than one version (criminal code and procedure, VAT, public procurement, civil service, election law, …) | Yes | List paginated with `&page=N`; each `/law/LawDetails?lawId=N` links `/law/DownloadDocument?lawDocumentId=<guid>&langTag=bs` (also `hr`, `sr`). Adopted laws by status: `/law/Read?categoryId=2`, current-term bills `/olaw/GetCurrentLaws`. PDF extraction works (MH-54). After the base law's last article the consolidated texts quote the final articles of each amending law ("Član 2.", "Član 4.", …). When they are introduced by "***" and a gazette line ("“Službeni glasnik BiH“, broj 12/04"), as in Zakon o upravnom postupku (August 2016), the splitter cuts them (MH-53); otherwise it reports an irregular sequence: cut or check by hand (seen in Zakon o plaćama i naknadama u institucijama BiH, version juli 2025: 62 articles, then the amending laws' provisions). The note on the consolidation can be printed in the body size with a plain-digit mark ("tekst1"); pdf_text.py drops it as a footnote. Footnotes give the amending act per article. The Zakon o radu u institucijama BiH (juni 2025, lawId=1229) introduces the amending laws' final articles with a single '*' and a gazette line '“Službeni glasnik BiH“ broj 7/05' (no comma), cut since MH-67; it numbers paragraphs '1.' like its section titles ('1. Zaključivanje ugovora o radu'), so `scripts/corpus/labour.py` takes the section titles out before splitting, and draws one heading ('Član 71.') below two lines of its own text. |
 | Central Election Commission of BiH (CIK BiH) | https://www.izbori.ba (`Default.aspx?Lang=3&CategoryID=40`, "Zakoni o provođenju izbora") | PDF | Latin | Election Law: the same "tehnički prečišćeni tekst" (May 2024) as the Parliamentary Assembly, with a scanned CEC conclusion establishing it | Yes | Tag=351: the consolidated text (`Documents/documents/ZAKONI/Tehnicki_precisceni_tekst/Tehnicki_precisceni_tekst_IZ_BiH_05_2024-bos.pdf`); Tag=52: the Election Law 23/01 and copies of all its amending acts to 24/24 (`Documents/documents/ZAKONI/Sl_gl_BiH_<NN>_<YY>/…`; 31/16, 41/20, 38/22, 51/22 are scans without text, the 2004–2010 ones gazette pages in the old YU font, decoded by `yu_font.py`; item 17 of the list and 67/22 are missing, 67/22 is on sluzbenilist.ba); CategoryID=425: the Constitutional Court decisions on the election laws. Used in MH-243 to check the voter provisions against the gazette texts, and in MH-247 for 33/08, 37/08, 18/13 and 7/14 (32/07 only adopts 4/04). The consolidated texts of both the CEC and the Parliamentary Assembly deviate from the Bosnian gazette edition in many lines (words, not only punctuation): read the Election Law from them, but quote a provision only after checking it against the amending act that last changed it (MH-246). |
 | Constitutional Court of BiH | https://www.ustavnisud.ba/bs/ustav-bosne-i-hercegovine | PDF | Latin (bs/hr/sr/en) | Base text with Amendment I printed after the annexes (not applied in the text) | Yes | Constitution of BiH (Annex 4, Dayton), Bosnian translation by the OHR: `/uploads/documents/ustav-bih-bs_1611076095.pdf` (ingested MH-55; a table of contents comes first, the entities' declarations follow Annex II). Court decisions on the same site. |
@@ -34,7 +34,7 @@ not yet in `corpus/`; ingest it before relying on this point in any finding. Rul
 | European Court of Human Rights (Council of Europe) | https://www.echr.coe.int/documents/d/echr/Convention_BOS (also `_HRV`, `_SRP`) | PDF (text layer) | Latin | Convention as amended by Protocols 11, 14, 15, with Protocols 1, 4, 6, 7, 12, 13, 16 | Yes | Marked "Neslužbeni prijevod" (only the English and French texts are authentic). Its Protocol 13 is word for word the Bosnian text of Međunarodni ugovori 8/03; used for Protocol 6, whose gazette text (6/99) is not free (MH-244). The Council of Europe treaty office (`coe.int/en/web/conventions`, signatures and reservations) answers automated requests with a Cloudflare challenge. |
 | Ministry of Human Rights and Refugees of BiH | https://www.mhrr.gov.ba | PDF | Latin | No | **No**: connection times out (2026-12-14); its files are in the Wayback Machine (`/cdx/search/cdx?url=*.mhrr.gov.ba&filter=statuscode:200`) | Posts Bosnian texts of the UN human rights treaties and BiH's reports (`/ljudska_prava/Gradanska_i_politicka_prava/…`: the ICCPR Optional Protocols, used for the Second Optional Protocol, MH-244). The texts do not name the gazette they come from. |
 | United Nations Treaty Collection | https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=IV-12&chapter=4&clang=_en | HTML | English | — | Yes | The depositary's status of UN treaties (signature, ratification dates, reservations per state). Not BiH law; used to check whether BiH made a reservation (MH-244). |
-| Ministry of Justice of BiH, Council of Ministers | https://www.mpr.gov.ba, https://www.vijeceministara.gov.ba | PDF (text layer) | Latin | No | **No**: connection times out from the runner; **the Wayback Machine has the Ministry of Justice's law library** | For acts of 2003–2009, whose texts sluzbenilist.ba does not give free, the Ministry of Justice's library `mpr.gov.ba/biblioteka/zakoni/bs/<file>.pdf` is in the Wayback Machine (list: `web.archive.org/cdx/search/cdx?url=*.mpr.gov.ba&filter=statuscode:200&fl=original`; fetch `web.archive.org/web/2020id_/<url>`): retyped copies of laws and their amending laws, some in a Latin YU font (`yu_fonts.py`, `yu_font.decode`), the language edition not stated (its '… BJ 103_09.pdf' is the Serbian edition: 'Savjet ministara'). Used in MH-479 for the Zakon o ministarstvima i drugim organima uprave BiH (5/03 and the amending laws 42/03 … 103/09) to check the Parliamentary Assembly's consolidated text. The Council of Ministers' `/bosanski/zakon_o_ministarstvima_b.pdf` (archived 2005–2008) is an old version. |
+| Ministry of Justice of BiH, Council of Ministers | https://www.mpr.gov.ba, https://www.vijeceministara.gov.ba | PDF (text layer) | Latin | No | **No**: connection times out from the runner; **the Wayback Machine has the Ministry of Justice's law library** | Not needed while sluzbenilist.ba works. For acts of 2003–2009, whose texts sluzbenilist.ba does not give free, the Ministry of Justice's library `mpr.gov.ba/biblioteka/zakoni/bs/<file>.pdf` is in the Wayback Machine (list: `web.archive.org/cdx/search/cdx?url=*.mpr.gov.ba&filter=statuscode:200&fl=original`; fetch `web.archive.org/web/2020id_/<url>`): retyped copies of laws and their amending laws, some in a Latin YU font (`yu_fonts.py`, `yu_font.decode`), the language edition not stated (its '… BJ 103_09.pdf' is the Serbian edition: 'Savjet ministara'). Used in MH-479 for the Zakon o ministarstvima i drugim organima uprave BiH (5/03 and the amending laws 42/03 … 103/09) to check the Parliamentary Assembly's consolidated text. The Council of Ministers' `/bosanski/zakon_o_ministarstvima_b.pdf` (archived 2005–2008) is an old version. |
 | Office of the High Representative | https://www.ohr.int | HTML | Latin, English | No | Yes | High Representative's decisions imposing or amending laws; cite the gazette where the decision was published. The Legal Department's English texts (`/ohr-dept/legal/laws-of-bih/pdf/…`) include consolidated translations of the entity constitutions marked "for internal use" with the gazette list (used in MH-55 to find RS 27/08 and 48/11) and the HR's 2022 FBiH constitutional amendments (`2022/2022_HR_79-22.pdf`, Službene novine FBiH 79/22; its correction `2022_HR_80-22.pdf`). Use them to find what changed; quote only the Bosnian/Serbian/Croatian official text. **Bosnian, Croatian and Serbian texts** of each decision are on the site's language pages, linked from the English page as `<link rel="alternate" hreflang="bs">` (the FBiH decisions: `/cat/odluke-visokog-predstavnika/odluke-visokog-predstavnika-za-podrucje-federacije-mostara-i-hercegovinsko-neretvanskog-kantona/`, 9 pages; English list with dates: `/cat/hrs-decisions/decisions-relating-to-the-federation-mostar-and-h-n-canton/`). The FBiH constitutional decisions 44/07, 06/22 and 09/23 were ingested from them (MH-59, `fbih_constitution_amendments.py`). The server answers 406 to a bare `Mozilla/5.0` user agent; `fetch_act.USER_AGENT` works. |
 
 ## Federation of BiH
@@ -135,100 +135,6 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
   from the Ministry of Human Rights' text; quote them for a certified finding only after comparing with the gazette, or
   say in the finding which text was read.
 
-## Source records of particular acts (index)
+## Source records of particular acts
 
-Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in `several.md` ("below" above).
-
-| Section | Files (`corpus/sources/…md`) |
-|---|---|
-| Administrative procedure bylaws (MH-58) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Labour bylaws (MH-68, MH-257) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Tax laws (MH-73) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Tax bylaws (MH-74) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Company laws (MH-79) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Public procurement laws (MH-110) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Public procurement bylaws (MH-111) | `state` |
-| Concession bylaws (MH-307) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Concession bylaws (MH-308) | `fbih`, `rs`, `brcko` |
-| Concession fee rulebooks of the other ministries (MH-309) | `rs` |
-| Banking and AML laws (MH-117) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Banking and AML bylaws (MH-118) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Health insurance laws (MH-123) | `fbih`, `rs`, `brcko`, `several` |
-| Health insurance bylaws (MH-124) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Health insurance bylaws, part 2 (MH-395) | `fbih`, `rs`, `brcko`, `several` |
-| Health insurance bylaws, part 3 (MH-416) | `rs` |
-| Health insurance bylaws, repealed rulebook on medical rehabilitation (MH-447) | `rs` |
-| Property and inheritance laws (MH-135) | `fbih`, `rs`, `brcko`, `several` |
-| Property and inheritance bylaws (MH-136) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Property and inheritance bylaws, part 2 (MH-419) | `fbih`, `rs`, `brcko`, `several` |
-| Property and inheritance bylaws, part 3 (MH-430) | `rs` |
-| Pension and disability insurance laws (MH-129) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Pension and disability insurance bylaws (MH-130) | `fbih`, `rs`, `several` |
-| Education bylaws (MH-143) | `state`, `fbih`, `rs`, `brcko`, `several` |
-| Asylum law (MH-415) | `state` |
-| Preschool and adult education laws (MH-418) | `state`, `rs`, `brcko`, `several` |
-| Education bylaws, part 2 (MH-420) | `state`, `rs`, `brcko`, `several` |
-| Education bylaws, part 3 (MH-427) | `rs` |
-| Sports law (MH-433) | `rs` |
-| RS Criminal Code, chapters for BIH-0318 (MH-584) | `rs` |
-| Non-contentious procedure law (MH-440) | `rs` |
-| Treaty dates (MH-445) | `state` |
-| Unsko-sanski kanton: health care laws (MH-150) | `canton-unsko-sanski` |
-| FBiH rulebook on space, equipment and staff of health institutions (MH-495) | `fbih` |
-| Agricultural land law (MH-471) | `state`, `rs` |
-| Rulebook on election to academic titles (MH-484) | `rs` |
-| Unsko-sanski kanton: internal affairs laws (MH-152) | `canton-unsko-sanski` |
-| Spatial planning and legalisation laws (MH-490) | `rs` |
-| Unsko-sanski kanton: spatial planning and construction (MH-154) | `fbih`, `canton-unsko-sanski` |
-| FBiH spatial planning framework law (MH-501) | `fbih` |
-| FBiH framework laws for the cantonal internal affairs laws (MH-499) | `fbih` |
-| FBiH Zakon o organizaciji organa uprave (MH-513) | `fbih` |
-| FBiH Zakon o inspekcijama (MH-530) | `fbih` |
-| Posavski kanton: health care laws (MH-159) | `canton-posavski` |
-| FBiH law on citizenship of the Federation (MH-517) | `fbih` |
-| Texts for education candidates BIH-0317, BIH-0318, BIH-0320 (MH-580) | `rs` |
-| Županija Posavska: education laws (MH-157) | `canton-posavski` |
-| Županija Posavska: internal affairs laws (MH-161) | `canton-posavski` |
-| Županija Posavska: spatial planning and construction (MH-163) | `canton-posavski` |
-| Medical devices rulebooks of the Agency (MH-653) | `state` |
-| Lexifina leads: FBiH Constitution 18/03 and Zakon o porezu na dohodak čl. 27 (MH-664) | `fbih` |
-| Lexifina lead: data exclusivity in the Zakon o lijekovima i medicinskim sredstvima (MH-664) | `state` |
-| FBiH Zakon o doprinosima (MH-665) | `fbih` |
-| Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
-| Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
-| FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
-| FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih` |
-| FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih` |
-| FBiH Zakon o igrama na sreću (MH-703) | `fbih` |
-| FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih` |
-| FBiH veterinary charge rulebooks (MH-707) | `fbih` |
-| Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
-| Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |
-| Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
-| Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
-| Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
-| Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
-| Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
-| Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
-| Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
-| Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
-| ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
-| BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
-| SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773) | `canton-srednjobosanski` |
-| HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
-| ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
-| KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-881) | `canton-sarajevo` |
-| Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885) | `canton-10` |
-| State framework law on scientific research (MH-730) | `state`, `fbih` |
-| ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
-| FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service, employees and pay laws (MH-792, MH-864) | `fbih` |
-| FBiH planning decrees (MH-751, MH-848) | `fbih` |
-| ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
-| ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
-| FBiH pharmacy law (MH-802) | `fbih` |
-| Road traffic, identity cards, names (MH-870) | `state`, `fbih` |
-| Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
-| FBiH pharmacy rulebooks (MH-873) | `fbih` |
-| Aliens, border, residence laws (MH-878) | `state` |
-| Classified information (MH-899) | `state` |
+Where single acts' texts came from is recorded per ingest issue in `corpus/sources/<legal order>.md`, with the blocks shared by several legal orders in `corpus/sources/several.md` (MH-642; "below" in the sections above means these records). The index of every section and its files is `corpus/sources/README.md` (MH-768): new rows go there, not here.
