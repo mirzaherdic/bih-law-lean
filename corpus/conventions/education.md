@@ -447,6 +447,21 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   are norms on the paragraph ("(item lj) …"), the others `tač. a`. Each state of affairs of čl. 8 and each case of čl. 14 to
   16 is one norm of the inspector. Further value keys: `age_years_below`, `residence_years_min`, `leave_days_min`,
   `acquired_until` (a date). Leads noticed while reading: `documentation/leads/mh-795-zzh-education.md`.
+- The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem
+  strukovnom obrazovanju i obuci 2/25, as published; Croatian) uses the MH-211 cantonal bodies and school organs and adds: `school
+  (vocational; ustanova za srednje strukovno obrazovanje i obuku)`, `business entity (poslovni subjekt)`, `mentor (at the business
+  entity)`, `practical training coordinator (koordinator praktične nastave)`, `teacher (practical training; nastavnik praktične
+  nastave)`, `municipal/city advisory council (općinsko/gradsko savjetodavno vijeće)`, `cantonal advisory council (županijsko
+  savjetodavno vijeće)`, `commission for career guidance and counselling (…)`, `self-evaluation commission (…)`, `external
+  evaluation commission (…)`, `secondary vocational education and training (…)` for aims and principles, and `… (not named)`
+  where a passive provision names no body (čl. 39). Definitions are addressed to the term defined. Items aa) to dd) of čl. 3 st.
+  (1) are further norms on the paragraph, '(tač. aa) …' at the start of `action`. Where the act names 'Zakon kojim se uređuje
+  djelatnost srednjoškolskog odgoja i obrazovanja u Županiji' without its title, `refs` keep those words. Contents of the
+  elaborate (čl. 12 st. (3)) and of the annual work programme (čl. 14 st. (5)) are one norm and a `covered` record. Value keys:
+  `duration_years_below`, `deadline_days_before` / `deadline_months_before` (before the event in `deadline_from`),
+  `deadline_annual` (as MH-744), `teaching_weeks_max`, `hours_min` (a training course), `minutes_min` (daily rest),
+  `interruption_years_above`, `starts_on` / `ends_on` ('MM-DD'), `applies_from_school_year`. Leads:
+  `documentation/leads/mh-794-zzh-vocational.md`.
 - Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u
   Kantonu Sarajevo 27/24, as published, one law for primary and secondary schools; Zakon o visokom obrazovanju 36/22
   with the amending law 28/25 applied; Bosnian, Latin) use the MH-144, MH-148 and MH-175 addressees with the canton's
