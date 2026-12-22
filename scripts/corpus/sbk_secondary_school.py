@@ -83,7 +83,7 @@ NOTES = [
     "publication (31. 12. 2004) and confirms (čl. 21) the amending law the High Representative enacted by the Decision of "
     "7. 7. 2004, published in 11/04 and in force, as 17/04 says, since 4. 8. 2004; 17/04 has the same 21 articles in slightly "
     "different words, so the Decision is not applied separately.",
-    "Adult education: the Zakon o obrazovanju odraslih osoba (5/17, item 185, not in the corpus, MH-767) provides in čl. 48 "
+    "Adult education: the Zakon o obrazovanju odraslih osoba (5/17, item 185, corpus zakon-o-obrazovanju-odraslih-osoba, MH-767) provides in čl. 48 "
     "that on its entry into force (22. 4. 2017) the provisions of the primary and the secondary school law 'koje se odnose na "
     "obrazovanje odraslih osoba' cease to apply (read in MH-765). It names no article, and this law never says 'odrasli'; the "
     "text is left as it stands. The provision most likely meant is čl. 22 item 2 (persons in further training); whether "

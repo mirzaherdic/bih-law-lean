@@ -89,6 +89,27 @@ Acts: `canton-srednjobosanski/zakon-o-prostornom-uredjenju`, `canton-srednjobosa
     st. (2) tač. a)), 'sruke' (čl. 52 st. (6)), 'maja1974' (čl. 59 st. (4)), 'Zakona prostornom uređenju' (čl. 65
     st. (6)), 'Zakon o građenu' (čl. 83).
 
+## Preschool, adult education and recognition laws (MH-767)
+
+Acts: `canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba`,
+`canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava`
+
+- The SBK preschool, adult education and recognition laws (MH-767; 10/17 with 11/21, 5/17 with 10/21, 8/26; the Bosnian
+  edition) number paragraphs '(1)' and items 'a)'. Conventions: `corpus/conventions/education.md`.
+- Dates: 5/17 was published on 14. 4. 2017 (in force 22. 4. 2017), 10/17 on 8. 8. 2017 (16. 8. 2017), 10/21 on 12. 10. 2021
+  (20. 10. 2021), 11/21 on 23. 11. 2021 (1. 12. 2021), 8/26 on 27. 7. 2026 (4. 8. 2026); each law on the eighth day.
+- Adult education law, references 10/21 left behind when it renumbered: čl. 14 st. (8) 'iz stava (3)' (the non-formal
+  programmes, now st. (5)); čl. 9 st. (7) and čl. 39 st. (2) 'iz stavova (1) i (2) člana 8.' (the former formal and
+  non-formal providers). Čl. 45 st. (2) cites čl. 25 st. (3) for the andragogical training of st. (4). In čl. 47a 'ovoga
+  zakona' is read as 10/21 for the one-year period (the norm says so). Čl. 16 st. (4) names a rulebook of čl. 14 that čl. 14
+  does not mention. The definitions of čl. 3 items 28 and 29 hold rules on educational leave and penal institutions.
+- Preschool law: references one or two articles too low in čl. 58 st. (1), 73, 75 and 77 (LINT-00134 to LINT-00137 are the
+  ones whose target does not exist; the others point to an existing, wrong article); čl. 72 cites correctly. 11/21 deleted
+  the expert commission of čl. 25; the commission of čl. 27 remains.
+- Recognition law: čl. 19 st. (2) 'Potvrda iz stava (2)' means st. (1); čl. 8 st. (2) cites čl. 2 st. (6) for academic
+  recognition (st. (10)). The form printed after the law is headed 'Obrazac-POI', while čl. 6 st. (2) calls it 'O-ZOP'; it is
+  not in `articles.jsonl`. The repealed nostrification law (10/02) is not in the corpus.
+
 ## Zakon o osnovnoj školi (MH-765)
 
 Act: `canton-srednjobosanski/zakon-o-osnovnoj-skoli`
