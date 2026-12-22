@@ -11742,7 +11742,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **94** · reference to a deleted provision: **17** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **95** · reference to a deleted provision: **17** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11994,6 +11994,12 @@ repeated word: 2
 broken internal reference: 1
 
 - LINT-00116 (probable, broken internal reference) čl. 133: “(članak 75. stavak 6.)” → čl. 75 st. 6. canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke čl. 75 has 4 paragraph(s) (numbered 1 to 4). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPolicijskimSluzbenicimaZupani.lint_00116`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji
+
+broken internal reference: 1
+
+- LINT-00140 (certain, broken internal reference) čl. 35: “članka 14. stavak (1) točka t) ovoga zakona” → čl. 14 st. 1 tač. t. canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.lint_00140`
 
 ### corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima
 
