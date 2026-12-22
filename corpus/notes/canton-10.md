@@ -86,10 +86,4 @@ Acts: `canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10`,
   (kandidat)`, `mediator (medijator državne službe)`. Its paragraphs are printed '1.' and cited `st. 1`; the second '1.' of
   čl. 40 and the unnumbered paragraph of čl. 56 are cited on the article; the dash lists of čl. 80 are one norm per item. The
   norms of čl. 53, 54 and čl. 58 st. 2 and 3 carry the condition that their application ended on 1. 8. 2022.
-- Leads read at ingest, not judged: police pay law čl. 20 has two paragraphs (5) on the death of a family member (1/24 inserted
-  one and left the other); čl. 6 st. (6) takes the base from 'članka 6.' (it is set under čl. 8); čl. 14 (42 days on the
-  officer's own net salary) and the other allowances beside the Zakon o policijskim službenicima 11/23. Civil servants law:
-  čl. 41 st. 7 cites st. 5 (the proposal is in st. 6), čl. 43 st. 5 a reserve list in čl. 41 st. 5, čl. 86 st. 5 cites st. 3 (the
-  decision is in st. 4), čl. 105 st. 2 cites čl. 7 st. 2 tač. i) (LINT-00150), čl. 108 st. 6 cites st. (3) (the committee is in
-  st. 5); čl. 117 st. 1 has since 1/22 a deadline of six months 'od dana stupanja na snagu ovog Zakona', which for the law of
-  2014 had expired; čl. 27 st. 1 and čl. 94 st. 3 against the FBiH laws. MH-832 takes the candidate search.
+- Leads read at ingest, not judged: `documentation/leads/mh-828-kanton-10-pay-civil-service.md` (for MH-832).
