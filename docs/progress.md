@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-794 · Ingested and extracted the Zapadnohercegovački kanton Zakon o srednjem strukovnom obrazovanju i obuci (Narodne novine ŽZH 2/25, as published; recipe scripts/corpus/zzh_vocational.py); 58 articles, 331 norms, coverage nothing unread, no lint entry; leads in documentation/leads/mh-794-zzh-vocational.md; follow-up candidate search MH-862
 - 2026-12-22 · MH-758 · Ingested the Bosansko-podrinjski kanton Goražde Zakon o Kantonalnom zavodu zdravstvenog osiguranja (8/97 with 8/99 and 5/16 applied, 33 edits; 8/97 and 8/99 transcribed by hand from the Ministry's scan, 8/99 from a typescript); 26 articles, 94 norms, full coverage; no lint entry.
 - 2026-12-22 · MH-766 · Ingested and extracted the Srednjobosanski kanton Zakon o srednjoj školi (11/01 with 17/04, 27 edits), transcribed by hand from the Ministry's scans; 132 articles, 457 norms, coverage nothing unread, no lint entries; the amending law 15/12 (most probably čl. 64) is on no official site and not applied (MH-854); follow-up candidate search MH-855
 - 2026-12-22 · MH-759 · Ingested and extracted the Bosansko-podrinjski kanton Goražde Zakon o predškolskom odgoju i obrazovanju (15/09 with 7/14, 9 edits) and Zakon o obrazovanju odraslih (5/15 with 12/19 and 7/26, 24 edits); 738 norms (369, 369), coverage nothing unread; no lint entry; follow-up candidate search MH-850
