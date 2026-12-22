@@ -557,6 +557,11 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   'policijski službenik'.
 - **U-31/18 (22/19).** 'sekretari Ustavnog suda' (čl. 20, grade II) and 'savjetnik u Ustavnom sudu Federacije' (grade IV) are not in conformity
   with the Constitution but stand in the text; each has a norm of its own with that condition.
+- **What binds local units.** The Constitutional Court of FBiH read čl. 23 st. 1 as not binding municipalities and cities (U-34/19 for the
+  first indent, U-25/17 for the others): they set coefficients, pay grades, allowances and supplements themselves (čl. 60 st. 1, 62 st. 2),
+  and U-25/17 says the law reaches that matter in cantonal, city and municipal bodies only through the principles of čl. 3. Do not report
+  a cantonal, city or municipal supplement outside the ranges of čl. 23 as a conflict; the ceilings of čl. 59 st. 2 and 60 st. 2 stand in
+  the text, and how they fit U-25/17 has to be settled first.
 - **Versions.** Norms of čl. 3 tač. 3, 5, 6 and 8 st. 5 carry 'as replaced by 20/17', of čl. 59 and 60 'as replaced by 111/12'. The ceilings of 90%
   and the floor of 80% in čl. 60 as first enacted are gone since 111/12: do not cite them.
 - Citation: paragraphs by position; a pay table is st. 1 of its article (one norm per row, `pay_grade` and `coefficient`); dash items are
