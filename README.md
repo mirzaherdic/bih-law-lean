@@ -24,3 +24,13 @@ python3 scripts/check_findings.py   # checks findings.json against the Lean sour
 python3 scripts/audit/run.py        # no proof shortcut; theorems use only Lean's standard axioms
 python3 scripts/render_report.py    # regenerates FINDINGS.md
 ```
+
+## License
+
+The project's original contributions are licensed under the [MIT License](LICENSE).
+
+This license applies to original project contributions
+to the extent their copyright holders have authority to license them.
+Third-party materials, including reproduced legislation and official source
+documents, retain their applicable legal status and any separate license
+terms. No ownership of official legal texts is asserted. See [corpus/SOURCES.md](corpus/SOURCES.md).
