@@ -29,7 +29,7 @@ is the text of 7/22; 17/23 and 10/26 did not write it again.
 | čl. 94 | čl. 12 | no in substance (the notice board of the Ministry instead of the police body) |
 | čl. 95, annual and paid leave | nothing | no |
 | čl. 95, sick leave (full pay) | čl. 15 st. 1 (last month's net pay, 42 days) | yes |
-| čl. 96 (overtime 40% and 30%) | čl. 18 st. 1 tač. a, with st. 4 | the percentages are the same; st. 4 is new (BIH-0933) |
+| čl. 96 (overtime 40% and 30%) | čl. 18 st. 1 tač. a, with st. 4 | the percentages are the same; st. 4 is new (BIH-0950) |
 | čl. 97 | čl. 19 | no: the same rule |
 | čl. 98 st. 1–3 (6, 9, 12 salaries) | čl. 20 (9, 12) | yes, for the cases čl. 20 covers (below) |
 | čl. 99 | čl. 21 st. 1–2, 22 | no in substance; the family is that of čl. 22 instead of ZPS čl. 44 st. 3 |
@@ -49,7 +49,7 @@ Where the clause reaches a provision the express repeal decides. No pair was fou
 
 | Id | Provisions | Kind | Note |
 |---|---|---|---|
-| BIH-0933 | čl. 18 st. 1 tač. a (night clause) with st. 4 and čl. 2 tač. g, h | dead_rule | overtime 'od 22,00 do 07,00' is always night work, and st. 4 takes night work out of overtime. Rests on reading st. 4 as a definition |
+| BIH-0950 | čl. 18 st. 1 tač. a (night clause) with st. 4 and čl. 2 tač. g, h | dead_rule | overtime 'od 22,00 do 07,00' is always night work, and st. 4 takes night work out of overtime. Rests on reading st. 4 as a definition |
 
 Certify batch: MH-897. The Zeničko-dobojski pay law has the same words (čl. 2 g, 17 st. 1 a, st. 4) with **different** rates, 40%
 for night overtime and 35% for night work: a lead for MH-843, not recorded here.
@@ -87,7 +87,7 @@ for night overtime and 35% for night work: a lead for MH-843, not recorded here.
 
 ## Single-provision techniques (pay law)
 
-- dead_rule: every joined condition and reference read; BIH-0933 only.
+- dead_rule: every joined condition and reference read; BIH-0950 only.
 - impossible_duty: čl. 30 (60 days) and 34 (three months) run from the law's own entry into force and could be met; the base of
   čl. 7 st. 1 is due before the budget is adopted, and st. 2 covers the case where it is not.
 - temporal_scope: one act; čl. 11 st. 4 and the 50% of čl. 13 st. 1 apply from 9. 6. 2026 and replace nothing that still governs.

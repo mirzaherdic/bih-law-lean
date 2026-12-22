@@ -11955,7 +11955,7 @@ Found in MH-789 (the document lists of the HNK Zakon o gradnji, ZG, reread with 
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona.
 
-### BIH-0933 · Increase of 40% for a Tuzlanski police officer's overtime 'u periodu od 22,00 do 07,00 sati' (TK Zakon o plaćama i naknadama policijskih službenika čl. 18 st. 1 tač. a): all work between 22 and 07 is night work (čl. 2 tač. g) and 'u prekovremeni rad ne ulazi noćni rad' (čl. 18 st. 4), so no overtime falls in that period
+### BIH-0950 · Increase of 40% for a Tuzlanski police officer's overtime 'u periodu od 22,00 do 07,00 sati' (TK Zakon o plaćama i naknadama policijskih službenika čl. 18 st. 1 tač. a): all work between 22 and 07 is night work (čl. 2 tač. g) and 'u prekovremeni rad ne ulazi noćni rad' (čl. 18 st. 4), so no overtime falls in that period
 
 Severity: low · Kind: dead rule · Scope: intra act
 
