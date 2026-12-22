@@ -1,0 +1,252 @@
+[
+ {
+  "op": "replace_article",
+  "by": "17/04 čl. 1",
+  "article": "čl. 5",
+  "expect": "Nastava u srednjoj školi odvij",
+  "paragraphs": [
+   "Jezici konstitutivnih naroda Bosne i Hercegovine upotrebljavat će se u svim srednjim školama u skladu s članom 7. Okvirnoga zakona o osnovnom i srednjem obrazovanju u Bosni i Hercegovini ('Službeni glasnik Bosne i Hercegovine', broj 18/03 – u daljnjem tekstu: Okvirni zakon).",
+   "Nastavnici moraju uvažavati te objašnjavati razlike između triju službenih jezika Bosne i Hercegovine kad god je to od značaja za predmete koje predaju.",
+   "Ne smije biti diskriminacije učenika zbog njihovih vjerskih, rasnih, nacionalnih, spolnih, kulturoloških i drugih posebnosti, kao niti zbog korištenja bilo kojeg jezika ili pisma konstitutivnih naroda u Bosni i Hercegovini.",
+   "Ne smije biti diskriminacije nastavnika ili drugog zaposlenika pri imenovanju, uvjetima zaposlenja, napredovanju ili prilikom donošenja druge odluke u vezi s tom osobom, zbog toga što u školi koristi bilo koji od jezika konstitutivnih naroda, u usmenom ili pisanom izražavanju."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "17/04 čl. 2",
+  "article": "čl. 6",
+  "expect": "Ako u srednjoj školi koja ima ",
+  "paragraphs": [
+   "Državljaninu Bosne i Hercegovine koji se, u skladu sa Zakonom o zaštiti prava pripadnika nacionalnih manjina ('Službeni glasnik Bosne i Hercegovine', broj 12/03), izjasni pripadnikom nacionalne manjine, osigurat će se nastava iz maternjeg jezika, kao i druga prava u skladu sa Zakonom o zaštiti prava pripadnika nacionalnih manjina.",
+   "Ako lice na koje se primjenjuje prethodni stav želi pohađati nastavu iz maternjeg jezika na svom jeziku, prilikom upisa obavijestit će školu da je pripadnik nacionalne manjine i škola će to prihvatiti kao činjenicu bez daljnjih provjera i dokaza.",
+   "Nastava iz maternjeg jezika može se obavljati u razredu, u zasebnom razredu ili grupi, ili pojedinačno.",
+   "Nastavnik zadužen za nastavu iz prethodnoga stava mora imati dovoljno znanja odnosnoga jezika kako bi se osiguralo da može predavati jezik na odgovarajućem nivou.",
+   "Ministar obrazovanja, nauke, kulture i sporta Srednjobosanskog kantona (u daljnjem tekstu: ministar) odgovoran je za uspostavljanje nastavnoga plana i programa za nastavu maternjega jezika i za osiguravanje nastavnih sredstava za tu nastavu."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/04 čl. 3",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "expect": "Srednju školu može osnovati",
+  "text": "Srednju školu može osnovati domaće i strano pravno ili fizičko lice, u svim oblicima vlasništva, u skladu s ovim zakonom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 3",
+  "article": "čl. 9",
+  "after": 7,
+  "text": "Privatna škola može se osnovati u skladu s načelima i standardima utvrđenim ovim zakonom te ostalim uvjetima i kriterijima utvrđenim propisima u oblasti obrazovanja."
+ },
+ {
+  "op": "insert_article",
+  "by": "17/04 čl. 4",
+  "after": "čl. 9",
+  "article": {
+   "article": "čl. 9a",
+   "paragraphs": [
+    "Danom stupanja na snagu ovoga zakona, ujedinit će se rukovodstvo i uprava u svim školama koje koriste istu školsku zgradu, i u područnim školama u kojima rukovodstvo i uprava nisu jedinstveni s matičnom školom, ili gdje se nastava izvodi prema više nastavnih planova i programa.",
+    "Škole iz stava 1. ovoga člana imat će jednog direktora i pomoćnika direktora koji ne mogu biti pripadnici istog konstitutivnog naroda, odnosno iz reda ostalih, jedan upravni odbor škole i jedan sekretarijat. Rukovođenje i upravljanje školom uredit će se i organizirati na način koji osigurava ravnopravnost jezika, pisma, akata, školskih isprava i školskih programa."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 5",
+  "article": "čl. 16",
+  "after": 3,
+  "text": "Statusne promjene škole, osim prijavljivanja sudu, obavezno se prijavljuju Ministarstvu radi upisa u Registar srednjih škola."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/04 čl. 6",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "expect": "Osnivač srednje škole može",
+  "text": "Srednja škola može organizirati izvođenje dijela nastavnih planova van svoga glavnog sjedišta, u skladu sa zakonom i drugim propisima, uz saglasnost Ministarstva. Na teritoriji Kantona nastavne planove mogu provoditi škole čije je sjedište van Kantona, u skladu s ovim zakonom i drugim propisima te uz saglasnost Ministarstva."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/04 čl. 7",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "expect": "Nastavni plan i program",
+  "text": "Nastavne planove i programe, uključujući i zajedničku jezgru nastavnih planova i programa, donosi Ministarstvo za sve vrste srednjih škola."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 7",
+  "article": "čl. 26",
+  "after": 1,
+  "text": "Nastavne planove i programe za sve vrste srednjih škola, uključujući i zajedničku jezgru nastavnih planova i programa, Ministarstvo donosi u skladu sa zajedničkom jezgrom nastavnih planova i programa kako je utvrdi Agencija za nastavne planove i programe, u skladu s članovima 42., 43. i 48. Okvirnoga zakona."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 7",
+  "article": "čl. 26",
+  "after": 2,
+  "text": "Standarde uspjeha učenika i ocjenjivanja postignutih rezultata, koje ustanovljuje Agencija za standarde i ocjenjivanje u obrazovanju, u skladu s članovima 46. i 47. Okvirnoga zakona, usvaja i provodi Ministarstvo.",
+  "renumber": "Dosadašnji stav 2. postaje stav 4."
+ },
+ {
+  "op": "insert_article",
+  "by": "17/04 čl. 8",
+  "after": "čl. 34",
+  "article": {
+   "article": "čl. 34a",
+   "paragraphs": [
+    "Srednja škola svoju ulogu i obaveze ostvaruje u okruženju poticajnom za sticanje znanja, koje poštuje i podržava individualnost svakog učenika, kao i njegov kulturni i nacionalni identitet, jezik i vjeru, koje je sigurno i u kojem ne postoji bilo kakav oblik zastrašivanja, zlostavljanja, fizičkog kažnjavanja, vrijeđanja, ponižavanja ili degradiranja ili štete za zdravlje, uključujući i štetu izazvanu pušenjem ili upotrebom drugih opojnih ili nezakonitih materija."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "17/04 čl. 9",
+  "after": "čl. 38",
+  "article": {
+   "article": "čl. 38a",
+   "paragraphs": [
+    "Tokom nastavnih i drugih aktivnosti u školi ne smiju se upotrebljavati ili izlagati didaktički ni drugi materijali, a nastavnici i drugo školsko osoblje ne smiju davati izjave, koji bi se opravdano mogli smatrati uvredljivim za jezik, kulturu ili religiju učenika koji pripadaju bilo kojoj nacionalnoj, etničkoj ili vjerskoj grupi.",
+    "Za nadzor nad provođenjem odredbi stava 1. ovoga člana nadležno je Ministarstvo. Po primljenoj prijavi, postupak provodi posebna komisija koju osniva ministar.",
+    "Na prijedlog komisije iz prethodnoga stava, Ministarstvo donosi konačnu i obavezujuću odluku."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "17/04 čl. 10",
+  "article": "čl. 53",
+  "expect": "U specijalnoj srednjoj stručno",
+  "paragraphs": [
+   "Djeca i mladi s posebnim obrazovnim potrebama obrazovat će se u redovnim školama i prema programima prilagođenim njihovim individualnim potrebama. Individualni program, prilagođen njihovim mogućnostima i sposobnostima, izrađuje se za svakog učenika, uz obavezno određivanje defektološkog i logopedskog statusa.",
+   "Djeca i mladi s ozbiljnim smetnjama i poteškoćama u razvoju mogu se djelimično ili u cjelini obrazovati u specijalnim odgojno-obrazovnim ustanovama ako im nije moguće pružiti odgovarajuće obrazovanje u redovnim školama.",
+   "Djeca koja ne mogu pohađati redovnu školu mogu pohađati specijalno odjeljenje koje može biti u sastavu redovne škole.",
+   "Kategorije, postupak identifikacije, planiranje i način rada, profil, obuka i profesionalni razvoj stručnog kadra za rad s djecom i mladima s posebnim potrebama te druga pitanja, bliže se uređuju podzakonskim propisom."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 11",
+  "article": "čl. 55",
+  "after": 2,
+  "text": "Srednjoškolsko obrazovanje dostupno je svima u skladu s postignutim uspjehom u osnovnoj školi, osobnom interesu i sposobnostima.",
+  "renumber": "Dosadašnji stavovi 3. i 4. postaju stavovi 4. i 5."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 11",
+  "article": "čl. 55",
+  "after": 5,
+  "text": "Srednjoškolsko obrazovanje u javnim ustanovama je besplatno, što podrazumijeva osiguranje uvjeta za slobodan pristup i učestvovanje u obrazovanju, naročito u pogledu osiguranja pristupa besplatnim udžbenicima, priručnicima i drugom potrebnom didaktičkom materijalu."
+ },
+ {
+  "op": "insert_article",
+  "by": "17/04 čl. 12",
+  "after": "čl. 57",
+  "article": {
+   "article": "čl. 57a",
+   "paragraphs": [
+    "Učeniku koji prelazi iz jednog obrazovnog programa u drugi, u okviru iste struke, vrijeme obrazovanja u prethodnom obrazovnom programu na području Bosne i Hercegovine priznaje se za daljnji nastavak obrazovanja u Kantonu, u skladu s nastavnim planom i programom i drugim uvjetima utvrđenim važećim propisima.",
+    "Ako se prema uvjetima iz prethodnoga stava učenik upisuje u naredni razred (godinu), škola je dužna omogućiti mu polaganje eventualne razlike predmeta najkasnije do 15. aprila tekuće godine."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/04 čl. 13",
+  "article": "čl. 66",
+  "paragraph": 7,
+  "expect": "Ocjena komisije je konačna",
+  "text": "Ako nastavničko vijeće ne prihvati prigovor, učenik ili roditelj imaju pravo prigovora Ministarstvu, koje će donijeti odluku u roku od tri dana. Odluka je obavezujuća za školu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 14",
+  "article": "čl. 71",
+  "after": 3,
+  "text": "Svjedodžbe i diplome o završenom obrazovanju, stečene prema nastavnom planu i programu, koje su izdale verificirane obrazovne ustanove na području Bosne i Hercegovine, imaju isti status kao svjedodžbe i diplome izdane u Kantonu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 14",
+  "article": "čl. 71",
+  "after": 4,
+  "text": "Vrijeme obrazovanja u odgovarajućem obrazovnom programu u Bosni i Hercegovini koje nije okončano dodjelom svjedodžbe ili diplome, priznaje se bez uvjetovanja za daljnji nastavak i završetak obrazovanja prema tom istom programu u Kantonu."
+ },
+ {
+  "op": "replace_article",
+  "by": "17/04 čl. 15",
+  "article": "čl. 80",
+  "expect": "Srednja škola ima školski parl",
+  "paragraphs": [
+   "Radi povezivanja s društvenom zajednicom i saradnje roditelja i škole, u srednjoj školi osniva se vijeće roditelja i vijeće učenika.",
+   "Vijeće roditelja čine predstavnici roditelja, predstavnici škole (nastavnici, učenici i administrativno osoblje) i zainteresirani predstavnici lokalne zajednice, s tim da većinu u vijeću čine roditelji.",
+   "Način i postupak osnivanja i rada vijeća bliže se uređuju općim aktima škole i statutom vijeća.",
+   "Vijeće roditelja:\na. promovira interese škole u zajednici na čijem području se škola nalazi\nb. predstavlja stavove roditelja učenika upravnom odboru škole\nc. podstiče aktivno uključivanje roditelja u rad škole\nd. informira upravni odbor škole o svojim stavovima o svakom pitanju koje se odnosi na rad i upravljanje školom, kada ocijeni da je to potrebno ili na zahtjev upravnog odbora škole\ne. učestvuje u izradi i realizaciji odgovarajućih projekata kojima se potiče i unapređuje obrazovni rad u školi\nf. predlaže i bira predstavnike roditelja u upravni odbor škole",
+   "U svrhu poboljšanja saradnje između lokalne zajednice, škola i roditelja, u srednjim školama može se osnovati udruženje roditelja i nastavnika."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "17/04 čl. 16",
+  "after": "čl. 80",
+  "article": {
+   "article": "čl. 80a",
+   "paragraphs": [
+    "Uzimajući u obzir dob učenika koji pohađaju školu, škola im pomaže da osnuju vijeće učenika, čije su dužnosti:\na. promoviranje interesa škole u zajednici na čijem području se škola nalazi\nb. predstavljanje stavova učenika o radu škole\nc. informiranje upravnog odbora škole o svojim stavovima o svakom pitanju koje se odnosi na rad i upravljanje školom, kada ocijeni da je to potrebno ili na zahtjev upravnog odbora škole",
+    "Postupak osnivanja i način rada vijeća učenika utvrđuju se općim aktima škole."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "17/04 čl. 17",
+  "article": "čl. 83",
+  "paragraph": 1,
+  "old": "na osnovu konkursa.",
+  "new": "na osnovu konkursa koji raspisuje upravni odbor škole."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/04 čl. 17",
+  "article": "čl. 83",
+  "paragraph": 2,
+  "expect": "Bliže odredbe o uvjetima",
+  "text": "Radnici iz stava 1. ovoga člana mogu zasnovati radni odnos na određeno vrijeme i bez konkursa ako se radi o privremenim zamjenama nastavnika i stručnih saradnika, a najduže na period od 60 dana."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/04 čl. 17",
+  "article": "čl. 83",
+  "after": 2,
+  "text": "Vjeroučitelj u školi ne može zasnovati radni odnos ako mu nadležna vjerska zajednica ili crkva nije izdala ispravu o ovlaštenju za poučavanje vjeronauke."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/04 čl. 18",
+  "article": "čl. 96",
+  "paragraph": 3,
+  "expect": "Stručno-pedagoški nadzor",
+  "text": "Stručni pedagoški nadzor obavljat će zavodi za školstvo u skladu s propisima koje donosi Ministarstvo."
+ },
+ {
+  "op": "replace_article",
+  "by": "17/04 čl. 19",
+  "article": "čl. 99",
+  "expect": "Srednjom školom upravlja uprav",
+  "paragraphs": [
+   "Srednjom školom upravlja upravni odbor škole, koji se bira iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, prema postupku koji podzakonskim propisom uređuje ministar. Izbor se obavlja po načelu ravnopravne zastupljenosti predstavnika ovih struktura.",
+   "Sastav upravnog odbora škole mora odražavati nacionalnu strukturu učenika, roditelja, školskog osoblja i lokalne zajednice, u skladu s Okvirnim zakonom.",
+   "Obavljanje dužnosti člana upravnog odbora škole dobrovoljno je i bez naknade."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/04 čl. 20",
+  "article": "čl. 111",
+  "paragraph": 1,
+  "old": "(član 30 ovoga zakona)\n4. ako organizira",
+  "new": "(član 30 ovoga zakona)\n- ako na bilo koji način naruši okruženje u kojem djeluje (član 34a.)\n4. ako organizira"
+ }
+]
