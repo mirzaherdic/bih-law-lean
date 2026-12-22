@@ -107,35 +107,6 @@ Quirks:
   ('materijalno-' / 'tehničkih', 'ISSN-' / 'u'), kept. Sentences the issue prints on a line of their own inside a numbered
   paragraph (čl. 18, 117, 131, 132, 158) stay in that paragraph.
 
-## SBK: preschool, adult education and recognition laws (MH-767)
-
-Roadmap phase 5, follow-up of MH-193. Recipe: `scripts/corpus/sbk_education_acts.py`; edit lists
-`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-predskolskom-odgoju-i-obrazovanju.json` (5 edits) and
-`…-zakon-o-obrazovanju-odraslih-osoba.json` (16 edits). Read on 2026-12-22.
-
-| Act | Gazette | Status |
-|---|---|---|
-| Zakon o predškolskom odgoju i obrazovanju | 10/17 (8. 8. 2017, item 523; Broj: 01-02-427/17), Zakon o izmjenama i dopunama 11/21 (23. 11. 2021, item 588; Broj: 01-02-1034/21) | **Ingested**, the amending law applied; 81 articles; 363 norms. Repealed the law of 11/01 (čl. 79) |
-| Zakon o obrazovanju odraslih osoba | 5/17 (14. 4. 2017, item 185; Broj: 01-02-169/17), Zakon o izmjenama i dopunama 10/21 (12. 10. 2021, item 543; Broj: 01-02-819/21) | **Ingested**, the amending law applied; 50 articles; 276 norms |
-| Zakon o priznavanju inostranih obrazovnih isprava | 8/26 (27. 7. 2026, item 616; Broj: 01-02-743/26) | **Ingested**, as published; 43 articles; 177 norms |
-| Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava | 10/02 | Not ingested: repealed by 8/26 čl. 38 from 4. 8. 2026; the Ministry posts a scan with no text layer |
-
-Files: the whole issues on the Government's site, their paths and SHA-256 values in the recipe (`ISSUES`): 5/17 and 10/17
-under `/media/documents/sluzbene/2017/`, 10/21 and 11/21 under `/media/documents/sluzbene/2021/`, 8/26 as
-`/images/NOVINE/NOVINE%208-26.pdf`. Pages of the Bosnian text: 5/17 105–114, 10/17 139–149, 10/21 64, 11/21 296–297, 8/26
-123–130; the Croatian edition is in the same files (5/17 1–10, 10/17 283–293, 10/21 2, 8/26 235–243). The Ministry (`https://mozks-ksb.ba/dokumenti/predskolski-odgoj/`,
-`/obrazovanje-odraslih/`) posts the Croatian texts of 5/17 and 10/17 and of 11/21 (DOCX), and the Bosnian pages of 8/26; not used.
-
-How the current versions were found: the chronological registers (2016, 2020–2025) and the text of the 225 issue files
-read for MH-199 (2013 to 13/26) and 14/26 (18. 12. 2026, `/images/NOVINE/Binder1.pdf`, new on the page), searched for the titles and for amending laws: 10/21 and 11/21 are the only ones. Later
-acts cite '10/17 i 11/21' (2022–2026, the latest 14/26; sometimes '10/17' alone, 7/26) and '5/17 i 10/21' (2/25). The Assembly's law list for 2026 shows no further law on
-them. 3/21 prints the Constitutional Court of the Federation's opinion U-41/19 (19. 1. 2021) on čl. 8 of the adult education
-law: its constitutionality not in question, its wording open to criticism; 10/21 rewrote it.
-
-Quirks: the title block of 5/17 is drawn inside čl. 2 on the first Bosnian page (dropped); '(4)Rješenje' (10/17 čl. 70) has
-no space; the title of čl. 26 of 10/17 closes with two parentheses; 8/26 prints 'Član 2' without a full stop and '(Član 13.)'
-in parentheses. No word is divided at a line end; the line-end hyphens join compounds.
-
 ### SBK: primary school law (MH-765)
 
 Recipe: `scripts/corpus/sbk_primary_school.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-osnovnoj-skoli-11-01.txt`
@@ -170,6 +141,35 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt`; edit l
 - **Rendering:** `scripts/corpus/jpeg_gray.py` decodes the pages; columns cropped at full size read well. The scan fades one or two
   lines near the foot of many pages (`meta.json` notes list them). A second reader compared every 11/01 page with the
   transcription and found no difference.
+
+## SBK: preschool, adult education and recognition laws (MH-767)
+
+Roadmap phase 5, follow-up of MH-193. Recipe: `scripts/corpus/sbk_education_acts.py`; edit lists
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-predskolskom-odgoju-i-obrazovanju.json` (5 edits) and
+`…-zakon-o-obrazovanju-odraslih-osoba.json` (16 edits). Read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju | 10/17 (8. 8. 2017, item 523; Broj: 01-02-427/17), Zakon o izmjenama i dopunama 11/21 (23. 11. 2021, item 588; Broj: 01-02-1034/21) | **Ingested**, the amending law applied; 81 articles; 363 norms. Repealed the law of 11/01 (čl. 79) |
+| Zakon o obrazovanju odraslih osoba | 5/17 (14. 4. 2017, item 185; Broj: 01-02-169/17), Zakon o izmjenama i dopunama 10/21 (12. 10. 2021, item 543; Broj: 01-02-819/21) | **Ingested**, the amending law applied; 50 articles; 276 norms |
+| Zakon o priznavanju inostranih obrazovnih isprava | 8/26 (27. 7. 2026, item 616; Broj: 01-02-743/26) | **Ingested**, as published; 43 articles; 177 norms |
+| Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava | 10/02 | Not ingested: repealed by 8/26 čl. 38 from 4. 8. 2026; the Ministry posts a scan with no text layer |
+
+Files: the whole issues on the Government's site, their paths and SHA-256 values in the recipe (`ISSUES`): 5/17 and 10/17
+under `/media/documents/sluzbene/2017/`, 10/21 and 11/21 under `/media/documents/sluzbene/2021/`, 8/26 as
+`/images/NOVINE/NOVINE%208-26.pdf`. Pages of the Bosnian text: 5/17 105–114, 10/17 139–149, 10/21 64, 11/21 296–297, 8/26
+123–130; the Croatian edition is in the same files (5/17 1–10, 10/17 283–293, 10/21 2, 8/26 235–243). The Ministry (`https://mozks-ksb.ba/dokumenti/predskolski-odgoj/`,
+`/obrazovanje-odraslih/`) posts the Croatian texts of 5/17 and 10/17 and of 11/21 (DOCX), and the Bosnian pages of 8/26; not used.
+
+How the current versions were found: the chronological registers (2016, 2020–2025) and the text of the 225 issue files
+read for MH-199 (2013 to 13/26) and 14/26 (18. 12. 2026, `/images/NOVINE/Binder1.pdf`, new on the page), searched for the titles and for amending laws: 10/21 and 11/21 are the only ones. Later
+acts cite '10/17 i 11/21' (2022–2026, the latest 14/26; sometimes '10/17' alone, 7/26) and '5/17 i 10/21' (2/25). The Assembly's law list for 2026 shows no further law on
+them. 3/21 prints the Constitutional Court of the Federation's opinion U-41/19 (19. 1. 2021) on čl. 8 of the adult education
+law: its constitutionality not in question, its wording open to criticism; 10/21 rewrote it.
+
+Quirks: the title block of 5/17 is drawn inside čl. 2 on the first Bosnian page (dropped); '(4)Rješenje' (10/17 čl. 70) has
+no space; the title of čl. 26 of 10/17 closes with two parentheses; 8/26 prints 'Član 2' without a full stop and '(Član 13.)'
+in parentheses. No word is divided at a line end; the line-end hyphens join compounds.
 
 ## SBK: internal affairs laws (MH-197)
 
