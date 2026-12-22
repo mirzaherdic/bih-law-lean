@@ -102,5 +102,17 @@ Acts: `canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10`,
   (Vlada Hercegbosanske županije)`, `selection committee (povjerenstvo za natječaj)`, `trainee (vježbenik)`, `candidate
   (kandidat)`, `mediator (medijator državne službe)`. Its paragraphs are printed '1.' and cited `st. 1`; the second '1.' of
   čl. 40 and the unnumbered paragraph of čl. 56 are cited on the article; the dash lists of čl. 80 are one norm per item. The
-  norms of čl. 53, 54 and čl. 58 st. 2 and 3 carry the condition that their application ended on 1. 8. 2022.
+  norms of čl. 53, 54 and čl. 58 st. 2 and 3 carry the condition that their application ended on 1. 8. 2022
+  (`canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije` čl. 64, MH-885).
 - Leads read at ingest, not judged: `documentation/leads/mh-828-kanton-10-pay-civil-service.md` (for MH-832).
+
+## Budget users' pay law (MH-885)
+
+Acts: `canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije`
+
+- The Kanton 10 budget users' pay law (MH-885; 8/22 with the correction 9/22 and 1/24 applied) has no official consolidated text;
+  its slips and the references that do not fit are in `meta.json`. It governs officials (čl. 8–19), civil servants, employees and
+  workers (čl. 20–44), school staff (čl. 45–50) and, in part, the municipalities (čl. 51–57). Its norm conventions are in
+  `corpus/conventions/internal-affairs.md`. Čl. 23 grade VI is 1,85 since the correction in 9/22; copies of the law as published
+  say 2,60. Its čl. 64 st. (1) a) ended the application of čl. 53, 54 and čl. 58 st. 2 and 3 of the civil servants law (MH-828).
+- Leads read at ingest, not judged: `documentation/leads/mh-885-kanton-10-budget-pay.md` (for MH-900).
