@@ -266,6 +266,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `competition_ban_years_max`, `insurance_years_alone`, `insurance_years_max`, `members_civil_servants`, `members_experts`,
   `age_years_above`, `absence_days_consecutive`.
 
+- Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo 5/19 with 40/22, 6/25, and
+  čl. 84–96 of the old police law 25/06, 4/08; Bosnian) use the MH-822 addressees and the value keys of the police pay laws
+  (MH-737, MH-750). Further addressees: `elected official (izabrani dužnosnik); executive office-holder (nosilac izvršne funkcije);
+  appointed person (imenovano lice); cantonal attorney and deputy (pravobranilac i zamjenik pravobranioca)` as one group (čl. 7 to
+  16), `Assembly's Commission for Elections, Appointments and Administrative Affairs (Komisija)`, `Ministry of Finance
+  (Ministarstvo finansija Kantona)`. The coefficient tables (čl. 9, 18, 19) are one `definition` norm per row, `pay_grade` and
+  `coefficient`, after a norm for the lead-in. Every norm of the old police law carries the condition 'kept in force by … 38/18
+  čl. 133 st. (2) …'. Further value keys: `salary_bases_max` (multiples of the base of čl. 5), `reduction_percent`,
+  `reference_months` (the months averaged), `salary_percent`, `period_months_max`, `allowance_percent_min`.
+
 - Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the
   Zakon o policijskim službenicima Kantona 10, both Narodne novine Hercegbosanske županije 11/23 as published; Croatian) use
   the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutarnjih poslova Kantona 10)`, `minister (ministar
