@@ -101,6 +101,19 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `period_from` / `period_to`, `meetings_per_month_min`, `quorum_min`, `votes_min`, `experience_years_min`, `leave_days_base`,
   `war_service_months_min` / `_max`, `severance_months`, `absolute_deadline_years`.
 
+- Zeničko-dobojski kanton police salaries law (MH-750, the Zakon o plaćama i naknadama policijskih službenika
+  Zeničko-dobojskog kantona 13/17 with 4/22, 4/24, 16/25; Bosnian) uses the MH-179 addressees and the MH-737 (Tuzlanski
+  kanton) words and value keys for the same rules: `police commissioner (policijski komesar)` (who decides on pay since 4/22),
+  `minister (ministar unutrašnjih poslova Zeničko-dobojskog kantona)` (still in čl. 10 st. (3), (4)), `Police Administration
+  (Uprava policije)` (the payer), `prime minister of the Canton (premijer Kantona)` (čl. 22), `Police Union (sindikat)`,
+  `government (Vlada Kantona)`, `family supported by the deceased police officer`, `member of the immediate family (član uže
+  porodice)` (čl. 21), and the term itself for a definition. Items printed 'a)' or '(a)' are cited `tač. a`; the two dashes
+  of čl. 17 st. (1) (a) are in that item's norm; the two items of čl. 18 st. (1), printed with no label, are one norm each
+  on the paragraph; the table of čl. 9 is one norm per row (`pay_grade`, `coefficient`). Provisions the amending laws
+  wrote carry 'as amended by' with the gazette number, the day of entry into force (4/22: 5. 2. 2022; 4/24: 24. 2. 2024,
+  applying from 1. 1. 2024; 16/25: 21. 10. 2025) and the words replaced. Further value key: `distance_km_above` ('više od 70
+  km', čl. 28, beside `distance_km_min` for '70 km ili više', čl. 18).
+
 - Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188, the Zakon o unutrašnjim poslovima Bosansko-podrinjskog kantona
   Goražde 6/15 and the Zakon o policijskim službenicima 13/19 with 7/20, 11/21; Bosnian, with the words 11/21 wrote in Cyrillic)
   use the MH-152 addressees with the acts' terms: `ministry (Ministarstvo za unutrašnje poslove Kantona)`, `minister`, `Police
