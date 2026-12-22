@@ -4,7 +4,7 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education, health care, internal affairs, spatial planning and construction (MH-229, MH-231, MH-233, MH-235)
+## Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828)
 
 ### Kanton 10: education laws (MH-229)
 
@@ -109,7 +109,7 @@ Roadmap phase 5, Kanton 10, internal affairs. Recipe: `scripts/corpus/hbz_intern
 | Zakon o unutarnjim poslovima Kantona 10 | Narodne novine Hercegbosanske županije 11/23 of 22. 12. 2023 (item 505, pp. 1179–1199; preamble: Assembly session of 22. 11. 2023; signature 'Broj: 01-02-40.2/23 Tomislavgrad, 26. rujna 2023. godine', as printed; in force on the eighth day after publication, čl. 89) | **Ingested**, as published; 89 articles, 494 norms |
 | Zakon o policijskim službenicima Kantona 10 | 11/23 (item 506, pp. 1199–1237; 'Broj: 01-02-43.2/23 Tomislavgrad, 22. studenog 2023. godine'; in force on the eighth day after publication, čl. 136) | **Ingested**, as published; 136 articles, 913 norms |
 | Zakon o unutarnjim poslovima Kantona 10 (3/02, 6/03, 11/03, 1/05, 7/18) and Zakon o policijskim službenicima Kantona 10 (4/07, 8/08, 7/18) | — | Repealed by 11/23 (čl. 88 and čl. 134); not ingested |
-| Zakon o plaćama i naknadama policijskih službenika Kantona 10 (8/22, 1/24) and the civil service, labour, fire protection, explosives and public order laws on the Ministry's list | — | Outside "internal affairs and police officials" as the earlier canton sweeps read it (the police pay laws are follow-up issues there, e.g. MH-797, MH-822); not ingested |
+| Zakon o plaćama i naknadama policijskih službenika Kantona 10 (8/22, 1/24) and the civil service, labour, fire protection, explosives and public order laws on the Ministry's list | — | Outside "internal affairs and police officials" as the earlier canton sweeps read it (the police pay laws are follow-up issues there, e.g. MH-797, MH-822); not ingested in MH-233; the pay law and the civil servants law were ingested in MH-828 (below) |
 
 **Where the text is.** The whole issue 11/23 in the Government's gazette archive (`https://www.vladahbz.com/narodne-novine/`,
 filed under 2024/01: `https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf`, 164 pages, SHA-256
@@ -183,3 +183,23 @@ table of contents or text; later acts cite them as '12/14' (to 8/24) and '3/16' 
 programme in 5/18 lists a 'Prijedlog izmjene i dopune Zakona o građenju HBŽ' and a conclusion of the Assembly in 8/24
 asks the Ministry to start amending the Zakon o prostornom uređenju; neither led to a published act by 10/25. The issues
 of 2026 need a subscription and were not read; the Ministry's list (with 2026 entries) links the two laws alone.
+
+### Kanton 10: police pay law and civil servants law (MH-828)
+
+Recipe: `scripts/corpus/hbz_employment.py` (notes: `scripts/corpus/hbz_employment_notes.py`; edit lists:
+`scripts/corpus/amendments/canton-10-<slug>.json`). Source: the Government's archive https://www.vladahbz.com/narodne-novine/
+(free to 10/25; issues of 2026 for subscribers). Searched and read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama policijskih službenika Kantona 10 | Narodne novine Hercegbosanske županije 8/22 of 14. 7. 2022 (item 304, pp. 758–764; in force 22. 7. 2022), 1/24 of 23. 1. 2024 (item 2, pp. 7–10; in force 31. 1. 2024) | **Ingested**, 1/24 applied (29 edits); 35 articles, 130 norms |
+| Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji | 1/14 of 13. 1. 2014 (item 4, pp. 4–32; in force 21. 1. 2014), 5/16 (item 141, pp. 390–391), 1/22 (item 5, p. 189), 10/22 (item 378, p. 879) | **Ingested**, the three laws applied (20 edits); 119 articles, 567 norms |
+| Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije | 8/22 (item 305), 1/24 (item 1) | Not ingested; its čl. 64 st. (1) a) was read (it ends the application of čl. 53, 54 and čl. 58 st. 2 and 3 of the civil servants law from 1. 8. 2022) |
+
+- The Ministry's list cites '20/22' for the civil servants law: there is no such issue (2022 has 13); the act is 10/22.
+- Amendment check: the text layers of all 124 free issue files from 1/14 to 10/25 were downloaded and searched for the acts' titles
+  and for the numbers later acts cite. Only the four amending laws above were found; the last citations are in 8/25
+  ('8/22 i 1/24'; '1/14, 5/16, 1/22 i 10/22'). Decisions of the Constitutional Court of the Federation were not searched.
+- `corpus/SOURCES.md` calls the canton's issues scanned (sample 1/2025): the free issues 1/14–10/25 read here have a text layer.
+- The text layers print '(l)' for '(1)' often; words divided at line ends are joined by the recipe, which lists the hyphens it
+  read and compares every letter with the page.
