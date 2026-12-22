@@ -1,0 +1,61 @@
+# Validation: one list for sessions and CI (MH-954)
+
+`scripts/check_all.py` holds the only list of checks (`STEPS`; print it with `--list`). GitHub Actions
+(`.github/workflows/ci.yml`) and the deliver skill both run it. Add or change a check there.
+
+| Command | What it does | When |
+|---|---|---|
+| `python3 scripts/check_all.py --regenerate` | rewrites the generated files; verifies nothing; refused in CI | after the work, before committing |
+| `python3 scripts/check_all.py --preflight` | stages `json` and `fast`, no Lean | before every push (part of the push command), first in CI |
+| `python3 scripts/check_all.py` | all stages: the whole of CI | before an issue's first push, and after later changes the deliver skill lists |
+| `python3 scripts/check_all.py --stage tests` (or `lean`) | one stage | CI, or repeating one stage |
+
+| Stage | Holds |
+|---|---|
+| `json` | every JSON and JSON Lines file parses, ids unique (`scripts/check_json.py`) |
+| `fast` | findings (schema, ids, references, quotes), site domains, source index and instructions, screening records, ledger, report and other generated files, the short test suites |
+| `tests` | the longer test suites that need no Lean: screening (negative controls), corpus tooling |
+| `lean` | `lake build`, proof audit, the audit's negative controls, the discovery tests (tampered answers must not compile) |
+
+All failures of a stage are reported; a failed stage stops the later ones. Verification never writes a tracked file
+(CI ends with `git diff --exit-code`), so a stale file fails instead of being rewritten. In the `lean` stage `CI` is set,
+so the tests that skip without a build cannot skip. In Actions each check is a named group, each failure an error
+annotation with the command that reproduces it, and the job summary lists the durations.
+
+`scripts/telemetry/test_validation.py` fails when the workflow has a check of its own, when a stage is not run there,
+when a check CI had before MH-954 is lost, when a folder with tests has no step, or when a skill pushes without the
+preflight.
+
+## Measurements
+
+Before (CI run 51161817635, 2026-12-22): the missing site domain was reported 354 s after the job started. The largest
+steps were the screening check with its tests (183 s), discovery (50 s), corpus tests (37 s) and the ledger (30 s).
+
+The time was mostly repeated work, removed without changing any result:
+
+- `scripts/screening/check.py` counted an act's coverage once per record naming it (954 times for 353 acts); now once,
+  and up to four processes share the acts (also for the ledger);
+- `scripts/check_findings.py` indexed all 404 acts to compare the lint modules; now those the entries name, and those with
+  `repealed` in `meta.json`, whose record that loading checks;
+- `latin`, `read` and `quoted_spans` (`scripts/lint/refs.py`) looked at each character in Python; the new versions
+  gave the same output as the old on all 99,084 paragraphs of the corpus.
+
+On the runner host (9 cores, shared; load 8 to 35, so single figures vary):
+
+| Check | Before | After |
+|---|---|---|
+| `check_findings.py` | 141 s | 32 s |
+| `screening/check.py` | 433 s | 27 s |
+| `ledger.py --check` | 77 s | 28 s |
+| preflight, whole | (did not exist) | 77 to 81 s; the short checks report in the first seconds |
+
+The first two columns' runs were at different loads. The steps of `fast` (three) and `tests` (two) run at the same time;
+the Lean stage does not, since `lake build` uses all cores itself.
+
+Failing commits of the audit, replayed with the new preflight (four at a time on the same host):
+
+| Commit | Failure | Before (CI step) | Reported after |
+|---|---|---|---|
+| `82857b94`, `4f396882` | conflict left invalid JSON in `findings/findings.json` | proof integrity audit, after the build | 14 s, 20 s (file, line, column) |
+| `4818821e` | act without a site domain | findings website | 11 s |
+| `c556b0e2` | `corpus/SOURCES.md` over its cap (56,078 of 56,000) | telemetry | 20 s |

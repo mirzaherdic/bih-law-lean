@@ -11,7 +11,7 @@
 Verifying never writes a tracked file: a stale generated file fails its step, which names the command that rewrites
 it. The stages run in order. Every step of a stage runs and all its failures are reported; a failed stage stops the
 later, more expensive ones (they are listed as not run). In the `lean` stage a failed build stops the rest, which reads
-the built library. The steps of `fast` are independent and run a few at a time.
+the built library. The steps of `fast` and `tests` are independent and run a few at a time.
 
 A step prints one line when it passes; a failing one prints its whole output and the path of its log. In GitHub
 Actions each step's output is a named group, each failure an error annotation, and the job summary has the durations.
@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 STAGES = ("json", "fast", "tests", "lean")
 PREFLIGHT = ("json", "fast")
-PARALLEL = {"fast": 3}   # steps of a stage run at once (a few: delivery sessions share their host)
+PARALLEL = {"fast": 3, "tests": 2}   # steps of a stage run at once (a few: delivery sessions share their host)
 
 
 class Step(NamedTuple):
