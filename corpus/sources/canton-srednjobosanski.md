@@ -2,7 +2,9 @@
 
 Records of the sources of particular acts of Srednjobosanski kanton / Kanton Središnja Bosna (`canton-srednjobosanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## SBK: health care laws (MH-195)
+## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773)
+
+### SBK: health care laws (MH-195)
 
 Roadmap phase 5, Srednjobosanski kanton, health. **No act ingested: the canton's one health care law has no free
 official text.** The issue was handed back to the owner to obtain the gazette pages. Searched on 2026-12-20.
@@ -46,7 +48,7 @@ Government's Ured za zakonodavstvo, the Assembly's Stručna služba or the Minis
 e.g. by a request under the Zakon o slobodi pristupa informacijama FBiH, or a library holding the gazette). Then this
 issue ingests the law; the same issues hold the insurance law's base text.
 
-## SBK: education laws (MH-193)
+### SBK: education laws (MH-193)
 
 Roadmap phase 5, Srednjobosanski kanton, education. Recipe: `scripts/corpus/sbk_education.py`. Searched on 2026-12-20.
 
@@ -107,7 +109,7 @@ Quirks:
   ('materijalno-' / 'tehničkih', 'ISSN-' / 'u'), kept. Sentences the issue prints on a line of their own inside a numbered
   paragraph (čl. 18, 117, 131, 132, 158) stay in that paragraph.
 
-### SBK: primary school law (MH-765)
+#### SBK: primary school law (MH-765)
 
 Recipe: `scripts/corpus/sbk_primary_school.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-osnovnoj-skoli-11-01.txt`
 and `…-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt`; edit list
@@ -151,7 +153,7 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt`; edit l
   lines near the foot of many pages (`meta.json` notes list them). A second reader compared every 11/01 page with the
   transcription and found no difference.
 
-### SBK: secondary school law (MH-766)
+#### SBK: secondary school law (MH-766)
 
 Recipe: `scripts/corpus/sbk_secondary_school.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-srednjoj-skoli-11-01.txt`
 and `…-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli-17-04.txt`; edit list
@@ -200,7 +202,7 @@ and `…-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli-17-04.txt`; edit l
 - A draft Zakon o strukovnom obrazovanju i obuci (7. 11. 2025, public debate) is on the Ministry's site (`/2026/04/Nacrt-zakona-o-strukovnom-…docx`):
   watch it, it would change the vocational part of the canton's secondary education.
 
-## SBK: preschool, adult education and recognition laws (MH-767)
+### SBK: preschool, adult education and recognition laws (MH-767)
 
 Roadmap phase 5, follow-up of MH-193. Recipe: `scripts/corpus/sbk_education_acts.py`; edit lists
 `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-predskolskom-odgoju-i-obrazovanju.json` (5 edits) and
@@ -229,7 +231,7 @@ Quirks: the title block of 5/17 is drawn inside čl. 2 on the first Bosnian page
 no space; the title of čl. 26 of 10/17 closes with two parentheses; 8/26 prints 'Član 2' without a full stop and '(Član 13.)'
 in parentheses. No word is divided at a line end; the line-end hyphens join compounds.
 
-## SBK: internal affairs laws (MH-197)
+### SBK: internal affairs laws (MH-197)
 
 Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corpus/sbk_internal_affairs.py`; edit list
 `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna.json`. Searched on
@@ -273,7 +275,7 @@ the titles of čl. 104 and 134 on the line of their text; 'Članak16.'; čl. 130
 lj), nj), š) of čl. 107 st. (1) joined to the line before by the layout step; the old tables of čl. 101, 102 and 112 (replaced by
 7/24) printed as runs of text. Five edits of 7/24 quote words the Ministry's text prints otherwise (čl. 64 st. (4), 70 st. (2), 72
 st. (1), 101 st. (1), 112 st. (6)): either the Ministry's text or 7/24's quotation differs from 12/06; applied as the change named.
-## SBK: interior law (MH-773)
+### SBK: interior law (MH-773)
 
 Recipe: `scripts/corpus/sbk_interior_law.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-unutarnjim-poslovima-3-97.txt`,
 `…-zakon-o-izmjenama-i-dopunama-zakona-o-unutarnjim-poslovima-10-02.txt`, `…-2-03.txt`, `…-zakon-o-izmjenama-zakona-o-unutarnjim-poslovima-4-05.txt`;
@@ -298,7 +300,7 @@ edit list `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-unutarnjim-p
   has the Bosnian text of the Decision of 6. 12. 2002; it matches 17/02 article by article in other words, so it was read beside it and
   not compared by letters.
 
-## SBK: spatial planning and construction (MH-199)
+### SBK: spatial planning and construction (MH-199)
 
 Roadmap phase 5, Srednjobosanski kanton, spatial planning and construction. Recipe: `scripts/corpus/sbk_spatial.py`
 (reads the issues as `usk_education.py` does); edit lists
