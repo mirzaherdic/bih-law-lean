@@ -605,6 +605,35 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
 
+## FBiH civil service and employees laws (MH-792)
+
+`corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` and
+`corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine`, both built by
+`scripts/corpus/fbih_civil_service.py`. Probed on 2026-12-22. REG = `https://fbihvlada.gov.ba/bosanski/zakoni/`.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o državnoj službi u FBiH | 29/03 | REG`2003/zakoni/34bos.htm` |
+| izmjene i dopune (čl. 35a; High Representative 23/04, adopted by the Parliament) | 23/04 = 54/04 | REG`2004/zakoni/38bos.htm` |
+| izmjena | 39/04 | REG`2004/zakoni/28bos.htm` |
+| izmjene | 67/05 | REG`2005/zakoni/35bos.htm` |
+| izmjene i dopune | 8/06 | REG`2006/zakoni/8bos.htm` |
+| izmjene i dopune (removes the cantons, cities and municipalities; čl. 74a) | 4/12 | REG`2012/zakoni/3.html` |
+| izmjene i dopune | 99/15 | REG`2015/zakoni/27.html`; **not applied**: held unconstitutional as a whole (U-13/16, 9/17) |
+| Zakon o namještenicima | 49/05 | REG`2005/zakoni/32bos.htm`; agrees with the BPK Ministry of the Interior's PDF |
+| izmjene i dopuna | 103/21 | the Parliament's PDF of the law as adopted (`parlamentfbih.gov.ba`, `Usvojeni materijali_2021`), not a gazette page |
+
+- **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-16/06 (77/06), U-27/09 (34/10), U-13/16 (9/17),
+  U-31/18 (22/19). The 9/17 gazette pages were read from the Wayback Machine's copy of a Kanton Sarajevo PDF (the live address answers 404).
+- **Not found**: an official consolidated text. The Agency (adsfbih.gov.ba) lists its regulations through a form that
+  returned nothing to a script.
+- **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py`), no other amending act; six issues list no act
+  (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).
+- **Bylaws seen in the act lists, not ingested**: 69/05 and 29/06 (supplementary and auxiliary tasks), 75/05 and 46/15 (employees'
+  professional exam), 72/04 (disciplinary procedure).
+- **Gap**: the Zakon o plaćama i naknadama u organima vlasti FBiH (45/10 with amendments), whose čl. 69 ended the pay provisions
+  of both laws: REG`2010/zakoni/35bos.html`.
+
 ## FBiH pharmacy law (MH-802)
 
 Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-djelatnosti`, built by `scripts/corpus/fbih_pharmacy.py`. Probed on 2026-12-22.

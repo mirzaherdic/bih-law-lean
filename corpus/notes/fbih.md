@@ -473,6 +473,27 @@ Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovi
   some documents, to be fixed by a decree of its Ministry that is not in `corpus/`, so whether a craftsman's site still owes
   the court decision is open; the Srednjobosanski and Kanton 10 acts do not ask for the document.
 
+## Zakon o državnoj službi and Zakon o namještenicima (MH-792)
+
+Acts: `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine`,
+`fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine`
+
+- **Cantons.** Since 4/12 the Zakon o državnoj službi binds a cantonal, city or municipal body only where a law of the canton
+  applies it (čl. 74a; U-27/09). Do not report a cantonal law as contrary to it without that cantonal law. The Zakon o
+  namještenicima still names the cantons, cities and municipalities (čl. 1) and told the cantons to repeal their own laws (čl. 79).
+- **99/15 is not in the text** of the Zakon o državnoj službi: the Constitutional Court of FBiH held that law unconstitutional as a
+  whole (U-13/16, 9/17). That the wording before it applies again is this project's reading, supported by U-31/18, which cites the law to 4/12.
+- **Pay.** 45/10 čl. 69 ended the application of the pay and allowance provisions of both laws. In the Zakon o namještenicima the
+  norms of čl. 40–47, 74 tač. 10 and 77 carry a condition saying so. čl. 39 st. 4 (severance pay) does not: 45/10 names no articles.
+- čl. 73 (employees) and čl. 74 (civil servants) do not reach the Constitutional Court of the Federation (U-31/18, 22/19).
+- Addressees where they fit: `civil servant (državni službenik)`, `employee (namještenik)`, `head of civil service body (rukovodilac
+  organa državne službe)`, `civil service body (organ državne službe)`, `Agency (Agencija za državnu službu)`, `Appeals Board (Odbor
+  državne službe za žalbe)`, `disciplinary committee (Disciplinska komisija)` (employees: `first-instance …` and `second-instance
+  disciplinary committee`), `government (Vlada Federacije)`, `cantonal government (vlada kantona)`, `trainee (pripravnik)`, `job
+  applicant (kandidat)`. Penal items (employees čl. 74) are prohibitions with `fine_min_km` / `fine_max_km`; the lead-in is a definition.
+- Citation: 'st. P' is the printed number in the Zakon o državnoj službi (čl. 31 has no st. 2) and the P-th paragraph in the Zakon o
+  namještenicima. 'tač. 1)' and 'tač. a)' are items; dash items are quoted within their paragraph or item.
+
 ## Zakon o apotekarskoj djelatnosti (MH-802)
 
 Acts: `fbih/zakon-o-apotekarskoj-djelatnosti`

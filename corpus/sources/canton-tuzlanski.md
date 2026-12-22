@@ -406,7 +406,7 @@ Quirks:
   odredbe' to the end of čl. 29.
 - čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
 
-## Tuzlanski kanton: amendment check, Službene novine TK 9/26 to 14/26 (MH-741)
+## Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741)
 
 Follow-up of MH-172, whose issues after 8/26 were unreadable while the Assembly's site answered with its ALTCHA
 'Security Check Required' page. Searched on 2026-12-21. No act found that amends, corrects, consolidates or annuls a
