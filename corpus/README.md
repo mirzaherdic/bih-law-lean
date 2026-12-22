@@ -334,6 +334,7 @@ file is in exactly one place.
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869, 16/08, 6/21, 14/26)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25)… | `conventions/internal-affairs.md` |
+| Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25)… | `conventions/internal-affairs.md` |
 | Tuzlanski kanton civil service law (MH-932, the Zakon o državnoj službi u Tuzlanskom kantonu 11/24 – prečišćeni tekst)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti 5/19 with 40/22, 6/25; the kept čl. 84–96 of the police law 25/06)… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the… | `conventions/internal-affairs.md` |
@@ -384,6 +385,7 @@ file is in exactly one place.
 | The USK Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477; space,… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za osnovno obrazovanje (MH-444… | `notes/canton-unsko-sanski.md` |
 | The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452… | `notes/canton-unsko-sanski.md` |
+| The USK Zakon o državnoj službi u Unsko-sanskom kantonu (MH-933; 14/17, 15/20, 27/25; 16/17 not applied)… | `notes/canton-unsko-sanski.md` |
 | The ZDK health care laws (MH-177; the Zakon o uvjetima koje treba ispunjava… | `notes/canton-zenicko-dobojski.md` |
 | The ZDK preschool, adult education and research laws (MH-744; 12/26, 5/14 with 13/18, 11/17 with 16/22… | `notes/canton-zenicko-dobojski.md` |
 | The ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici (MH-745; the official consolidated text 1/18 with… | `notes/canton-zenicko-dobojski.md` |
