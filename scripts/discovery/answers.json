@@ -189386,5 +189386,63 @@
         }
       ]
     }
+  },
+  "ks-pou-69": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c69_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                20
+              ]
+            ]
+          }
+        ],
+        "c69_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c69_1 c69_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                20
+              ]
+            ]
+          }
+        ],
+        "c69_2 c69_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }
