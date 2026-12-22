@@ -258,3 +258,8 @@ the Cantons table) stay. `scripts/telemetry/test_corpus_sources.py` checks every
 (`corpus_sources_blocks.json`) word for word in its file and nowhere else (headings and table headers in each file of
 their section), nothing else in the new files but their opening, `SOURCES.md` under 55,000 characters, the index
 complete, and no remaining reference that cites a moved section in `SOURCES.md`.
+
+MH-768 moved the index, which grew by a row per ingest issue until `SOURCES.md` reached its cap, to
+`corpus/sources/README.md` (90 rows, unchanged). `SOURCES.md` went from 55,995 to 49,285 characters and its cap is back at
+55,000 (MH-229 had raised it to 56,000 for the index); the test checks the index in its new file as before, and that
+neither file holds anything else.
