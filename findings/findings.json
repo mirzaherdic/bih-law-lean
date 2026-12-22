@@ -61254,6 +61254,931 @@
     "found_at": "2026-12-22"
   },
   {
+    "id": "BIH-1200",
+    "title": "Director of a preschool institution in Kanton Sarajevo: a degree of a faculty of humanities or social sciences suffices (Zakon o predškolskom odgoju i obrazovanju čl. 48 st. 4) vs a degree in preschool education, pedagogy, special pedagogy or psychology, or exceptionally an outstanding preschool teacher (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 48 st. 4",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Za direktora predškolske ustanove može biti imenovano lice koje, osim općih uslova, ima najmanje VII stepen stručne spreme iz oblasti predškolskog odgoja i obrazovanja, fakultet humanističkog smjera ili fakultet društvenog smjera."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 37 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Direktor predškolske ustanove mora imati visoku stručnu spremu iz oblasti predškolskog odgoja, pedagogije, specijalne pedagogije ili psihologije. Izuzetno, za direktora predškolske ustanove može biti imenovan istaknuti, u praksi dokazani nastavnik predškolskog odgoja i obrazovanja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 48 st. 5",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Potrebno radno iskustvo podrazumijeva rad na poslovima odgoja i obrazovanja sa VII ili VI stepenom stručne spreme i položen stručni ispit za obavljanje odgojno-obrazovnog rada."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. The shape of the certified BIH-0262, BIH-0342, BIH-0345 and BIH-0560 and the wording of BIH-1030 (Bosansko-podrinjski kanton). Addressee: the governing board that appoints the director. Čl. 48 st. 4 lists three alternatives: level VII in preschool education, a faculty of a humanistic orientation, a faculty of a social orientation; the framework admits four fields and, exceptionally, an outstanding preschool teacher. Witness: the board of a kindergarten in Sarajevo appoints a sociology graduate who taught in a secondary school for five years, passed the professional examination, stands out by work in organising education and was never a preschool teacher. Doubts: (1) st. 5 (five years in education, the professional examination, outstanding work) narrows the group but fixes no field of study; (2) pedagogy and psychology are themselves humanistic or social sciences, but the cantonal words reach every faculty of those orientations. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1201",
+    "title": "Who appoints the director of a private preschool institution in Kanton Sarajevo: the governing board, after a public competition and with the founder's consent (Zakon o predškolskom odgoju i obrazovanju čl. 48 st. 1) vs the founder (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 48 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Direktora predškolske ustanove kao ustanove, imenuje i razrješava upravni odbor predškolske ustanove, na osnovu javnog konkursa uz saglasnost osnivača."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 37 st. 4",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Direktora privatne predškolske ustanove imenuje osnivač."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 19 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Predškolsku ustanovu kao ustanovu (u daljnjem tekstu: predškolska ustanova) može osnovati domaće i strano pravno i fizičko lice"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 48 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Direktora predškolske ustanove kao javne ustanove, imenuje i razrješava upravni odbor predškolske ustanove, na osnovu javnog konkursa, na prijedlog Ministarstva i uz saglasnost Vlade."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 53 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Odredbe ovog zakona odnose se i na privatne predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. The shape of the certified BIH-0563 (Županija Posavska). Addressees: the founder and the governing board of a private preschool institution. The act separates 'predškolska ustanova kao ustanova' (čl. 19 st. 1: founded by any domestic or foreign person) from 'kao javna ustanova' (čl. 19 st. 2) and gives each its own rule on the director (čl. 48 st. 1 and 2), so st. 1 is meant for private institutions and the reading problem of BIH-1082 does not arise. Witness: a company founds a private kindergarten in Ilidža and its director is to be appointed at the end of the first term: under the canton's law the board appoints and the founder only consents, under the framework the founder appoints. Doubts: (1) the founder's consent might be read as the founder's appointment in substance, but the act distinguishes 'imenuje' from 'saglasnost'; (2) the founder appoints the board (čl. 46 st. 2), so the practical effect can be small; (3) framework čl. 37 st. 1 leaves the procedure to the cantons, st. 4 names the body. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1202",
+    "title": "Governing board of a public preschool institution founded by Kanton Sarajevo: one member named by the Ministry, two from the parents and two from the employees (Zakon o predškolskom odgoju i obrazovanju čl. 46 st. 3) vs members chosen on the principle of parity of the founder, the parents' council and the professional staff (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 36 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 46 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Upravni odbor predškolske ustanove kao javne ustanove kojoj je osnivač Kanton broji pet članova, a sačinjavaju ga jedan predstavnik kojeg imenuje Ministarstvo, dva predstavnika roditelja djece i dva predstavnika iz reda zaposlenika predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 36 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Članovi upravnog odbora biraju se na osnovu javnog konkursa po principu paritetne zastupljenosti osnivača, vijeća roditelja i stručnog osoblja predškolske ustanove"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 36 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Organ upravljanja u javnoj predškolskoj ustanovi je upravni odbor."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. The shape of the certified BIH-0261 (Unsko-sanski kanton) and of BIH-1031 and BIH-1081. Addressee: the Government of the canton, which appoints the board of a public institution (čl. 46 st. 2). On the reading certified in BIH-0261 parity is the same number of members from each of the three groups; a board of five cannot have it, and the canton fixes one, two and two. The Ministry's member is read as the founder's, the canton being the founder. Witness: the Government appoints the board of the canton's public kindergarten. Doubts: (1) on the weaker reading of parity (each group represented, none more than one ahead) there is no collision, as BIH-0261 records; unlike BIH-1031 the cantonal text does not itself speak of parity; (2) 'zaposlenika' is wider than 'stručnog osoblja', so a cook could sit in the board for the staff, which is a second difference; (3) the framework leaves the procedure to the authorities' rules, not the parity. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1203",
+    "title": "Governing board of a public kindergarten founded by a municipality in Kanton Sarajevo: made up of representatives of the founder, the Ministry, the parents and the expert associates (Zakon o predškolskom odgoju i obrazovanju čl. 46 st. 1) vs chosen on parity of three groups only, the founder, the parents' council and the professional staff (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 36 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 46 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Broj članova upravnog odbora određuje se osnivačkim aktom u skladu sa Zakonom, a sačinjavaju ga predstavnici osnivača, Ministarstva, roditelja, odnosno staratelja (u daljnjem tekstu: roditelja) i stručnih saradnika predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 36 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Članovi upravnog odbora biraju se na osnovu javnog konkursa po principu paritetne zastupljenosti osnivača, vijeća roditelja i stručnog osoblja predškolske ustanove"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 19 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "može se osnovati u skladu sa Zakonom o ustanovama kada Općinsko vijeće općina sa teritorije Kantona, Gradsko vijeće Grada Sarajeva, odnosno Skupština Kantona, ocijeni da za njeno osnivanje postoji javni interes"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 36 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Organ upravljanja u javnoj predškolskoj ustanovi je upravni odbor."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. Companion of BIH-1202 for institutions the canton did not found. Čl. 46 st. 3 fixes the board only where the canton is the founder, so the general st. 1 governs a public kindergarten founded by a municipality or the City (čl. 19 st. 2) and requires a representative of the cantonal Ministry, who belongs to none of the three groups of the framework. Witness: the municipal council of Centar founds a public kindergarten and its board is composed: with a Ministry member it is not made up of the three groups in parity, without one it breaks čl. 46 st. 1. This does not depend on whether parity means equal numbers. Doubts: (1) the framework may be read as fixing only the relation among the three groups and not as excluding a fourth; (2) whether a municipality in the canton has founded such a kindergarten was not checked; (3) framework čl. 36 st. 1 speaks only of public institutions, so private ones are outside the finding. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1204",
+    "title": "Professional examination of educators in Kanton Sarajevo: to be passed at the end of an internship of six months to a year (Zakon o predškolskom odgoju i obrazovanju čl. 38 st. 2) vs only after one year and before the end of the second year of direct educational work (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 31 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 38 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Pripravnički rad u predškolskoj ustanovi traje najmanje šest mjeseci, a najviše jednu godinu, i po završetku pripravničkog staža pripravnik je obavezan položiti stručni ispit."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 31 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Odgajatelji, stručni saradnici i saradnici koji prvi put zasnivaju radni odnos u predškolskoj ustanovi, obavezni su nakon jedne godine, a prije isteka druge godine neposrednog odgojno-obrazovnog rada, položiti stručni ispit."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 38 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Odgajatelji i druga stručna lica koja prvi put zasnivaju radni odnos u predškolskoj ustanovi imaju status pripravnika."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 38 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Predškolska ustanova je dužna pripravniku izdati rješenje o pripravničkom stažu sa rokom polaganja stručnog ispita"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. The shape and, nearly word for word, the text of the certified BIH-0288 (Unsko-sanski kanton); see also BIH-0348 and BIH-1032. Addressees: the institution, which fixes the deadline in its decision (čl. 38 st. 3), and the intern. Witness: a kindergarten in Sarajevo employs a newly graduated educator on 1 September 2026 with an internship of six months and the eighth month as the deadline; the educator passes in the seventh month: lawful under the canton's law, too early under the framework. Doubts: (1) the finding rests on the reading certified in BIH-0288, that 'nakon jedne godine' opens the period in which the examination is passed; on the reading that it only says when the duty falls due there is no collision; (2) an internship of a year with a deadline in the second year honours both, so the clash is between what the canton allows and the framework forbids; (3) framework čl. 31 st. 2 leaves the regulation of the examination to the authorities, but st. 1 fixes the time. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1205",
+    "title": "Who elects the chair of an expert group (stručni aktiv) in a preschool institution of Kanton Sarajevo: the educators' council (Zakon o predškolskom odgoju i obrazovanju čl. 44 st. 2) vs the members of the group (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 34 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 44 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Stručnim aktivom rukovodi predsjednik aktiva izabran na stručnom vijeću odgajatelja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 34 st. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Stručnim aktivom rukovodi predsjednik aktiva kojeg biraju članovi aktiva."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 43 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Stručno vijeće odgajatelja čine svi zaposlenici koji učestvuju u neposrednom odgojno-obrazovnom radu u predškolskoj ustanovi"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 44 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Stručni aktiv čine zaposlenici koji učestvuju u neposrednom odgojno obrazovnom radu po uzrasnim grupama"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. Close to BIH-1034 (Bosansko-podrinjski kanton). Addressees: the educators' council and the members of the expert group. The council holds all staff in direct educational work (čl. 43 st. 1), a group only those of one age group (čl. 44 st. 1), so two different bodies elect. Witness: in a kindergarten with several age groups the council elects educator A to chair the group for the oldest children, while the group's own members, a minority in the council, want educator B. Doubts: (1) 'izabran na stručnom vijeću' can be read as naming the session at which the members of the group elect, which honours both; (2) where both bodies choose the same person the practical result is the same, though the framework still names the electors; (3) in an institution with one group the two bodies coincide. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1206",
+    "title": "Parents' contribution to the compulsory preschool year in a private kindergarten in Kanton Sarajevo: preschool programmes may be financed by parents' participation, with no exception for the compulsory programme (Zakon o predškolskom odgoju i obrazovanju čl. 55 tač. a) vs parents may support the programmes financially except compulsory preschool education (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 41 tač. a, čl. 16 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 55 tač. a",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Programi predškolskog odgoja i obrazovanja finansijski se mogu podržavati i na slijedeći način: … participacije roditelja djece"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 41",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Programi predškolskog odgoja i obrazovanja, izuzev obaveznog predškolskog odgoja, finansijski se mogu podržavati i na sljedeći način"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 41 tač. a",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "od roditelja djece predškolske dobi zavisno od socijalnog statusa"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 16 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "U godini pred polazak u osnovnu školu, predškolski odgoj i obrazovanje obavezno je za svu djecu predškolskog uzrasta."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 57 st. 1 tač. c",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "finansira realizaciju programa obaveznog predškolskog odgoja i obrazovanja u javnim ustanovama"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 53 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Odredbe ovog zakona odnose se i na privatne predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. The shape of BIH-1148 (Hercegovačko-neretvanski kanton). Addressees: the kindergarten and the parents of a child in the year before school. Čl. 55 repeats framework čl. 41 without its words 'izuzev obaveznog predškolskog odgoja'. In public institutions the Ministry finances the compulsory programme (čl. 57 st. 1 tač. c), so the case left is the private institution, for which no provision of the act secures the money and čl. 55 allows participation. Witness: a child of five and a half attends the compulsory programme in a private kindergarten in Sarajevo, which charges the parents for it. Doubts: (1) the prohibition is an a contrario reading of the framework's exception; (2) čl. 17 st. 3 has the Government set the conditions of financing the compulsory programme, and its criteria (not in the corpus) may cover private institutions; (3) framework čl. 42 has users pay for meals and for shorter and specialised programmes, which the finding does not reach; (4) parents who choose a private institution might be thought to accept its price, but framework čl. 53 st. 2 applies the law to private institutions too; (5) framework čl. 16 st. 2 leaves the conditions of financing to the authorities' law. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1207",
+    "title": "Who pays for the sanitary examinations of kindergarten staff in Kanton Sarajevo: the founder (Zakon o predškolskom odgoju i obrazovanju čl. 59 st. 3) vs secured by the health ministry or health institutions (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 45 tač. e)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 59 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Finansijska sredstva za sanitarne preglede zaposlenih u smislu tačke b) stava (1) ovog člana osigurat će osnivač."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 45",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Nadležno ministarstvo za zdravlje i/ili institucije, u skladu s odgovarajućim zakonima entiteta, kantona i Brčko Distrikta, osiguravaju:"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 45 tač. e",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "sanitarne preglede svih zaposlenih"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 53 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Odredbe ovog zakona odnose se i na privatne predškolske ustanove."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 51",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-875. The staff half of BIH-1035 (Bosansko-podrinjski kanton). Addressees: the founder and the cantonal health ministry. Framework čl. 45 stands in the part on financing (DIO SEDMI - FINANSIRANJE) and has the health ministry or institutions secure the sanitary examinations of all staff; the canton puts their cost on the founder. Witness: a company that founded a private kindergarten in Sarajevo is asked to pay for the yearly sanitary examinations of its staff. Doubts: (1) 'osiguravaju' can mean organising the examinations without bearing the cost, and čl. 59 st. 1 tač. c itself has them carried out within health protection; (2) the framework article applies 'u skladu s odgovarajućim zakonima … kantona', which can leave the division of costs to the canton. The reference 'tačke b)' is left over from before 33/21, which made the item c); st. 3 names the examinations itself, so its meaning is not affected. The children's examinations (čl. 59 st. 4) are paid by compulsory health insurance, an institution within framework čl. 45, and are not part of the finding. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1208",
+    "title": "Minister of education of Kanton Sarajevo to adopt the rulebook on the EMIS information system in kindergartens 'najkasnije u roku od dvanaest mjeseci nakon usvajanja ovog zakona' (Zakon o predškolskom odgoju i obrazovanju čl. 53h st. 4, inserted by 31/22): read in the act of 2008, the period ended in 2009, before the duty existed",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 53h st. 4",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjeni_i_dopunama_zakona_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo.pdf",
+        "quote": "pravilnikom o primjeni informacionog sistema EMIS u Kantonu, a kojeg donosi ministar najkasnije u roku od dvanaest mjeseci nakon usvajanja ovog zakona"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 72",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Kantona Sarajevo\"."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the minister of education of Kanton Sarajevo on 12 August 2022, the day 31/22 enters into force, with no rulebook on the application of the EMIS system in preschool institutions adopted",
+      "why_impossible": "read as a provision of the act, 'usvajanja ovog zakona' is the adoption of the act of 2008, no later than its publication on 24 July 2008, so the twelve months ended by 24 July 2009; the duty exists only from 31/22, so no rulebook adopted after the duty arose meets the time limit"
+    },
+    "explanation": "Found in MH-875. The shape of the certified BIH-0564 and its siblings (BIH-0409, BIH-0514, BIH-0522) and of BIH-1087: an amending law writes into the act a period counted from 'this law'. The act was published in Službene novine Kantona Sarajevo 26/08 on 24 July 2008, so it was adopted no later than that day and the twelve months ended by 24 July 2009. 31/22 (Broj 01-02-29307/22 of 27 July 2022, published on 4 August 2022) inserted čl. 53a to 53h; read whole in the transcription MH-808 made from the gazette pages, it has three articles, the last its own entry into force on the eighth day, and no transitional rule. The finding rests on the literal reading those findings were certified on (words an amending act writes into the act speak of the act). Doubts: (1) the evident intent is twelve months from the adoption of 31/22, to 27 July 2023; if the certify session holds that reading the finding is to be rejected; (2) the period here runs from the adoption ('usvajanja'), not the entry into force; the exact day of adoption in 2008 is not in meta.json, but it precedes the publication, which is enough. Low severity: an instruction to the minister with no sanction. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1209",
+    "title": "Minister of education of Kanton Sarajevo to adopt the methodology for combined and online work of kindergartens 'u roku od 60 dana od dana stupanja na snagu ovog zakona' (Zakon o predškolskom odgoju i obrazovanju čl. 67 st. 3, inserted by 33/21): read in the act of 2008, the period ended in 2008, before the duty existed",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 67 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_snks_br_33_21.pdf",
+        "quote": "Ministar će u roku od 60 dana od dana stupanja na snagu ovog zakona donijeti metodologiju rada predškolskih ustanova po kombinovanom i online modelu."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 26/08, 21/09, 33/21, 31/22",
+        "article": "čl. 72",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_predskolskom_odgoju_i_obrazovanju_u_kantonu_sarajevo_sn_ks_26_08.pdf",
+        "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u \"Službenim novinama Kantona Sarajevo\"."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the minister of education of Kanton Sarajevo on 27 August 2021, the day 33/21 enters into force, with no methodology for combined and online work of preschool institutions adopted",
+      "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is 1 August 2008 (čl. 72; 26/08 published on 24 July 2008), so the 60 days ended on 30 September 2008; the duty exists only from 33/21, so no methodology adopted after the duty arose meets the time limit"
+    },
+    "explanation": "Found in MH-875. Companion of BIH-1208, the shape of the certified BIH-0564, BIH-0409, BIH-0514 and BIH-0522. The act was published on 24 July 2008 and entered into force on 1 August 2008 (čl. 72), so the 60 days ended on 30 September 2008. 33/21 (Broj 01-02-30588/21 of 9 August 2021, published on 19 August 2021, in force on 27 August 2021 under its čl. 12) added st. 3 by its čl. 11; it was read to its end in the gazette file in this issue and has no transitional rule of its own. In čl. 67 the same words 'od dana stupanja na snagu ovog Zakona' in st. 1 and 2 count from 2008, which supports the literal reading. Doubt: the evident intent is 60 days from 33/21, to 26 October 2021; if the certify session holds that reading the finding is to be rejected. Low severity: a transitional instruction with no sanction. Text: corpus/canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo (26/08 with 21/09, 33/21 and 31/22 applied in MH-808; not an official consolidated text, meta.json).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1210",
+    "title": "Adult education organiser in Kanton Sarajevo that does not work according to the programme of čl. 31: fined 1.000–5.000 KM (Zakon o obrazovanju odraslih čl. 64 st. 1 tač. c) vs 2.000–10.000 KM (čl. 64 st. 2 tač. b)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 64 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Novčanom kaznom od 1.000 do 5.000 KM kaznit će se za prekršaj Organizator obrazovanja odraslih, ako:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 64 st. 1 tač. c",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "ne obavlja djelatnost u skladu sa programom obrazovanja odraslih iz čl. 31., 36., 39., 41."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 64 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Novčanom kaznom u iznosu od 2.000 do 10.000 KM kaznit će se za prekršaj Organizator obrazovanja odraslih koji:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 64 st. 2 tač. b",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "ne obavlja djelatnost u skladu sa Programom (član 31.)"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 31 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Program obrazovanja odraslih (u daljem tekstu: Program obrazovanja) je službeni dokument"
+      }
+    ],
+    "explanation": "Found in MH-875. The twin of the certified BIH-0274 (Unsko-sanski kanton); see also BIH-0096. Addressee: the misdemeanour court that fines the organiser. Both items describe the same conduct in the same words and cite čl. 31. Witness: an organiser delivers an approved retraining programme with far fewer hours than the programme prescribes. A fine of 7.000 KM is allowed by st. 2 and above the ceiling of st. 1; one of 1.500 KM is allowed by st. 1 and below the floor of st. 2. The ranges share 2.000–5.000 KM, so the clash is between what one paragraph allows and the other forbids. Priority: one article, both paragraphs of 40/15; no clause orders them. Doubts: (1) st. 2 tač. b cites čl. 31 alone and could be read as its special rule, leaving st. 1 tač. c the other articles it cites; its own citation of čl. 31 would then be dead, the reading BIH-0274 did not take; (2) st. 3 and 4 (the responsible person, the ban of one to three years) treat both paragraphs alike, so unlike BIH-0274 the clash is only in the fine. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1211",
+    "title": "Qualification of an adult in Kanton Sarajevo through recognition of prior learning: may be acquired in that procedure at a recognised organiser (Zakon o obrazovanju odraslih čl. 47 st. 2) vs qualifications are acquired through the system of formal education (čl. 45 st. 4, as 40/20 changed it)",
+    "kind": "permission_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 47 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Odraslo lice može steći kvalifikaciju ili njen dio, ključne ili stručne kompetencije, u skladu s utvrđenim standardom i u postupku za priznavanje prethodnog učenja kod javno priznatog Organizatora obrazovanja odraslih"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 45 st. 4",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_obrazovanju_odraslih_40_20.pdf",
+        "quote": "Kvalifikacija, u smislu ovog zakona, jeste formalno priznanje stečenih ključnih i stručnih kompetencija utvrđenih standardima, u skladu sa ovim zakonom i stiču se kroz sistem formalnog obrazovanja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 4",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Prethodno učenje - znanje, vještine i kompetencije stečene kroz prethodno obrazovanje ili iskustvo; može biti bilo koje forme učenja, ali se najčešće odnosi na neformalno i informalno učenje"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 56 st. 6",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "budu priznate izdavanjem javne isprave o stečenim kompetencijama, odnosno stečenim kvalifikacijama"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 41 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Svako ima pravo pristupa validaciji ishoda učenja, bez obzira na način njihovog sticanja"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 46 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_obrazovanju_odraslih_40_20.pdf",
+        "quote": "a stiču se formalnim i neformalnim obrazovanjem te informalnim učenjem"
+      }
+    ],
+    "explanation": "Found in MH-875. Addressees: the adult who seeks a qualification and the organiser that recognises prior learning. Until 2020 čl. 45 st. 5 said that competences and qualifications may be acquired by formal and non-formal education and informal learning; 40/20 čl. 16 deleted it and added to st. 4 the words 'i stiču se kroz sistem formalnog obrazovanja', leaving čl. 47 st. 2 and čl. 56 st. 6 as they were. Witness: a self-taught cook with ten years of work passes the recognition procedure at a registered organiser, which is to recognise a qualification: čl. 47 st. 2 allows it, čl. 45 st. 4 ties qualifications to the formal system. Priority: čl. 45 st. 4 is later (40/20) and general, čl. 47 st. 2 earlier (40/15) and narrower, the pair of maxims that conflicts.md leaves unsettled. Doubts: (1) the recognition procedure itself may be counted as part of the 'sistem formalnog obrazovanja', since it is run by a recognised organiser under set standards; čl. 4 defines formal education as learning directed by a teacher under approved curricula, which recognition is not; (2) the added words are plural ('stiču se') beside the singular 'kvalifikacija' and may speak of the competences, but the deletion of st. 5 shows the aim; (3) the same 40/20 (čl. 17) wrote into čl. 46 st. 1 that what the standards cover is acquired by non-formal education and informal learning too, which speaks against a strict reading of čl. 45 st. 4 or shows a second trace of the same contradiction. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1212",
+    "title": "Certificate for completing a publicly valid non-formal programme for adults in Kanton Sarajevo, with an examination: evidenced by a public document (Zakon o obrazovanju odraslih čl. 12 st. 3, čl. 55 st. 2, čl. 56 st. 2) vs a certificate that has no status of a public document (čl. 56 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 12 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Obrazovanje stečeno u smislu stava (2) ovog člana, nakon provjere od strane ovlaštene ustanove je javno važeće obrazovanje i dokazuje se javnom ispravom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 56 st. 4",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Polaznicima programa neformalnog obrazovanja, nakon završetka programa i provjere znanja, vještina i sposobnosti, organizator obrazovanja o tome izdaje uvjerenje/potvrdu/certifikat/drugu ispravu, koja nema status javne isprave."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 12 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Odrasli mogu stjecati znanja, vještine i kompetencije po donesenom, odnosno odobrenom programu obrazovanja ili dijelu tog programa, u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 10 st. 6",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_obrazovanju_odraslih_40_20.pdf",
+        "quote": "Neformalno obrazovanje, kao javno važeće, organiziraju i realiziraju institucije iz stava (4) ovog člana ukoliko ispunjavaju prostorne, materijalne, kadrovske i druge uvjete propisane ovim zakonom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 10 st. 3 tač. b",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_obrazovanju_odraslih_40_20.pdf",
+        "quote": "programe osposobljavanja"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 55 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Polazniku koji uspješno završi Program obrazovanja izdaju se javna isprava u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 56 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "dokvalifikacije i prekvalifikacije, osposobljavanja i usavršavanja, polaznicima se izdaju javne isprave"
+      }
+    ],
+    "explanation": "Found in MH-875. Addressees: the organiser that issues the document and the participant. The act lets non-formal education be publicly valid (čl. 10 st. 6 and 7, čl. 50 st. 4), and what is so acquired is proved by a public document (čl. 12 st. 3); čl. 56 st. 4 gives every participant of a non-formal programme who passed the check a document without that status. Čl. 56 st. 2 adds to the confusion: it counts training and further training ('osposobljavanje', 'usavršavanje') among the formal programmes that end with public documents, while čl. 10 st. 3 and čl. 37 list both as non-formal. Witness: a training centre that meets the conditions runs an approved, publicly valid welding course; a participant passes the examination and asks for the document. Priority: one act. The conditions cross: čl. 12 st. 2–3 covers approved programmes, formal ones too; čl. 56 st. 4 covers non-formal programmes, approved or not. Doubts: (1) čl. 56 st. 4 can be read as meant only for non-formal education without publicly valid status (čl. 10 st. 8), as the Tuzlanski kanton law says expressly (čl. 30 st. 7: 'koji nije javno važeći'); this act does not say so; (2) čl. 56 st. 2 speaks at its end of 'javno važeća uvjerenja', which could be a third kind of document; čl. 12 st. 3 does not allow for one; (3) čl. 12 st. 3 asks for a check by an authorised institution, čl. 56 st. 4 for one by anybody; in the witness the organiser is authorised. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1213",
+    "title": "External evaluation of adult education organisers in Kanton Sarajevo every five years: carried out by the Ministry (Zakon o obrazovanju odraslih čl. 26 st. 1) vs by the independent accreditation body (čl. 26 st. 12, st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 26 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Ministarstvo vrši eksternu ocjenu kvaliteta rada Organizatora obrazovanja odraslih svakih pet godina."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 26 st. 12",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Eksternim vrednovanjem kvaliteta se ocjenjuje kvalitet svih oblasti definiranih standardima kvaliteta, a provjeru ispunjenosti utvrđenih kriterija i standarda, kao i davanje preporuke za akreditaciju provodi nadležno akreditacijsko tijelo."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 26 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Proces akreditacije organizatora i programa obrazovanja odraslih vrši nezavisno akreditacijsko tijelo koje uspostavlja Ministarstvo."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 26 st. 15",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "Interno i eksterno vrednovanje kvaliteta se provodi jednom u pet godina."
+      }
+    ],
+    "explanation": "Found in MH-875. Addressees: the Ministry and the accreditation body. St. 1 gives the external assessment of an organiser's quality every five years to the Ministry; st. 12 and 15 describe the external evaluation, also once in five years, and give the check of the criteria and standards to the accreditation body, which st. 3 calls independent. Witness: the fifth year of a registered organiser ends and its external evaluation is due once (st. 15): the Ministry's own assessment meets st. 1 and not st. 12, the body's the reverse. Priority: one article, all paragraphs of 40/15, none special. Doubts: (1) the Ministry may be said to carry out the assessment through the body it sets up; 'nezavisno' speaks against treating the body as the Ministry; (2) 'ocjena kvaliteta rada' (st. 1) and 'vrednovanje kvaliteta' (st. 12) could be two procedures, both due every five years, and both could then be held; the article gives no sign of two and prices only one (st. 13, 14); (3) an organisational rule with little effect on others, except the cost the organiser bears (st. 14). Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1214",
+    "title": "Programme of a non-formal adult training course run by a secondary vocational school in Kanton Sarajevo: adopted by the organiser, the school (Zakon o obrazovanju odraslih čl. 31 st. 1) vs adopted by the competent minister (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 21 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 31 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "dok programe neformalnog obrazovanja donosi Organizator obrazovanja odraslih"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "article": "čl. 21 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "quote": "Škole mogu organizirati obuku odraslih u okviru svojih registriranih djelatnosti, uz saglasnost nadležnih obrazovnih vlasti. Nadležni ministar donosi nastavni plan i program za obrazovanje i obuku odraslih."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 13 st. 2 tač. a",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "obrazovne ustanove u sistemu redovnog - formalnog obrazovanja"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+        "article": "čl. 37 tač. b",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+        "quote": "programe osposobljavanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "article": "čl. 24",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "quote": "kantonima u Federaciji BiH i Brčko Distriktu BiH kao i drugi odgovarajući propisi kojima se uređuje organizacije srednjeg stručnog obrazovanja i osposobljavanja bit će usaglašeni sa odredbama ovog zakona"
+      }
+    ],
+    "explanation": "Found in MH-875. The twin of BIH-1039 (Bosansko-podrinjski kanton) and BIH-1152 (Hercegovačko-neretvanski kanton). Addressees: the secondary vocational school as organiser of adult education (čl. 13 st. 2 tač. a) and the minister. The framework law has the minister adopt the curriculum for the adult training schools organise, without separating formal from non-formal; the canton leaves non-formal programmes, training among them (čl. 37 tač. b), to the organiser. Witness: a secondary vocational school in Sarajevo runs a non-formal welding course for adults and its programme is adopted. Doubts: (1) the framework sentence can be read as covering only programmes that lead to a vocational qualification (framework čl. 4 st. 3 leaves the conditions of adult vocational education to cantonal law); (2) the clash is limited to schools; (3) 'program obrazovanja' and 'nastavni plan i program' may not be the same document; (4) for formal programmes 40/20 čl. 11 replaced the Ministry's adoption by its consent ('daje saglasnost') to a programme the organiser proposes, a second step away from the framework, but čl. 9 st. 1 still speaks of curricula the minister adopts, so the formal programmes are not relied on; (5) framework čl. 24 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini (63/08).",
+    "found_in": "MH-875",
+    "found_at": "2026-12-22"
+  },
+  {
     "id": "BIH-1240",
     "title": "Who appoints the director of a private preschool institution in Kanton 10: the governing board with the founder's prior consent (Zakon o predškolskom odgoju i obrazovanju čl. 52 st. 2) vs the founder (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 4)",
     "kind": "duty_conflict",
@@ -62032,6 +62957,212 @@
     ],
     "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-0924 (Tuzlanski kanton). Addressees: a natural person who does research on their own and the cantonal authority. Čl. 9 st. 2 opens research to natural persons 'ako ima znanstveno zvanje', and čl. 8 names only elected scientists and researchers; read so, a person without a title may not do it. The framework law frees scientific work from formal requirements save four grounds, and a title gained by election is a formal requirement. Witness: a retired teacher in Livno with a university degree and no title carries out and publishes, at their own cost, a study of the local dialect that raises no question of ethics, safety or the environment. The framework law allows it, čl. 9 st. 2 does not. Priority: two legal orders; framework čl. 21 leaves the cantons only what the framework does not regulate. Doubts: (1) framework čl. 12 st. 2 has the cantons adopt rulebooks on minimum conditions for engaging in research, so some conditions are meant to be lawful, though they are set by rulebook under state guidelines and the law is older (5/99); (2) 'poštovanja standarda' may cover the qualification of the researcher; (3) čl. 9 st. 2 may only give access to the statute and funding of the act: čl. 45 fines no natural person; (4) čl. 2 of the same act names the freedom of research as a principle, not recorded as a pair of its own; (5) whether the State may bind the cantons in this field is left open. Text: corpus/canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti (5/99, no amending or repealing act found), paragraphs by position; the framework law as in corpus/state/ (43/09, Croatian edition).",
     "found_in": "MH-883",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1264",
+    "title": "Election to a scientific title in Tuzlanski kanton: a doctor of science with three reviewed papers may be elected naučni saradnik (Zakon o naučnoistraživačkom radu čl. 70; likewise čl. 71–72 for the higher titles) vs only a candidate with at least 16 points, 10 of them from listed kinds of work, may be elected (state instruction on minimum conditions for scientific titles čl. 6 and 9)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 70",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "da ima objavljena najmanje tri naučna rada iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 6 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "ima minimum kvantitativih uslova predviđenih članom 9. ovog Uputstva za odgovarajuću naučnu grupaciju iz člana 5."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 9 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Naučni saradnik | — | X ukupno: od čega iz donje tabele 1 i 2 najmanje: | 16"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 9 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Naučni saradnik | 1 | R10 + R20 + R31 + R32 + R33 + R41 + R42 ≥ | 10"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Rad u naučnom časopisu | R53 | 1 | 1 | 1"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Odbranjena doktorska disertacija | R71 | 6 | 6 | 6"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 71",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "najmanje pet naučnih radova iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom objavljenih nakon sticanja zvanja naučni saradnik"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 72",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "najmanje osam naučnih radova iz oblasti za koju se bira u naučnim časopisima i zbornicima s recenzijom objavljenih nakon sticanja zvanja viši naučni saradnik"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 75",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "Naučno i istraživačko zvanje može se steći, u skladu sa ovim zakonom i mjerilima za sticanje naučnih i istraživačkih zvanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 11",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Na osnovu ovog Uputstva nadležna ministarstva u Bosni i Hercegovini donijet će ili uskladiti postojeće pravilnike za izbor u odgovarajuće naučno zvanje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o osnovnim elementima, sadržaju, obliku i načinu rada naučnoistraživačkog informacionog sistema u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 10/18",
+        "article": "čl. 3 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/PaDxdHATDBI=",
+        "quote": "Uvjeti izbora u naučna, akademska te istraživačka i saradnička zvanja u Bosni i Hercegovini su uređeni zakonima i odlukama na nivou entiteta, kantona i Brčko distrikta."
+      }
+    ],
+    "explanation": "Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a candidate for a scientific title in the canton and the scientific council that decides. The cantonal law asks a naučni saradnik for a doctorate and three papers in reviewed journals or collections, wherever published; the state instruction asks for a doctorate and a minimum of points from the coefficients of its čl. 7. Witness, natural sciences: a doctor of science with three single-author papers in 'naučni časopis' (R53, 1 point each) meets čl. 70. The points are 3 + 6 for the dissertation (R71) = 9 of 16, and 0 of the 10 required from table 1, which lists neither R53 nor R71. With three papers in leading national journals (R51) the total is 12, in the humanities 15: still below 16. The same holds higher up: one national monograph (R42, 5) and five papers at 1 point give 10 of 38 (čl. 71); two such monographs and eight papers 18 of 55 (čl. 72). Priority: two legal orders; framework čl. 12 st. 2 obliges the cantons to adopt rulebooks in accordance with the instructions, and čl. 21 leaves them what the framework does not regulate. Doubts: (1) the instruction addresses the ministries that draft rulebooks ('metodološki okvir i principi'), so it may bind a candidate only through a cantonal rulebook; (2) čl. 75 adds 'mjerila', and čl. 107 st. 1 tač. b a 'provedbeni propis': a cantonal rulebook may bring the points in beside the law's conditions, and then both are met by meeting the stricter one; whether one exists is not known; (3) čl. 70–72 say 'može biti izabrano' and may be read as necessary conditions only; (4) a later instruction of the same ministry (10/18 čl. 3 st. 5) says the conditions of election are regulated by laws and decisions of the entities, cantons and Brčko; (5) the instruction is a bylaw, the cantonal rule a law, and whether the State may bind the cantons in this field is left open. Text: corpus/state (47/12, Bosnian edition; the tables of čl. 7 and 9 are images, transcribed by hand and reread against the printed pages); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.",
+    "found_in": "MH-886",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1265",
+    "title": "Entering a new research organisation in the register in Tuzlanski kanton: only one that already has the required researchers employed full time (Zakon o naučnoistraživačkom radu čl. 39, 41, 54, 59) vs statements of intent to enter employment also prove the required number of researchers (state instruction on minimum conditions for research activity čl. 5)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 39 st. 1 tač. c",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje četiri naučna radnika kompetentna za oblast nauke kojom se institut bavi"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 59 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "u Registar se upisuju samo organizacije koje ispunjavaju uslove za obavljanje naučnoistraživačkog rada, u skladu sa ovim zakonom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 5 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "ugovore o radu naučnih radnika sa naučnom organizacijom ili iskaze namjere o zasnivanju radnog odnosa sa naučnom organizacijom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 2 st. 2 tač. d",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "dokaze o osiguranom potrebnom broju naučnih radnika u skladu sa članom 5. ovog uputstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 6",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "donijet će ili uskladiti postojeće propise o uvjetima za obavljanje naučne djelatnosti, u skladu sa ovim uputstvom."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 41 st. 1 tač. c",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje pet naučnih radnika kompetentnih za istraživanje i razvoj iz oblasti nauka kojom se institut bavi"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 54 st. 1 tač. b",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje tri istraživača kompetentna za istraživanje i razvoj"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+      }
+    ],
+    "explanation": "Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a research organisation applying for entry in the register and the cantonal Ministry that keeps it. The state instruction lists what is filed with the application; for the researchers it takes either their employment contracts or statements of intent to enter employment. The cantonal law enters only organisations that meet its conditions, and an institute meets them when it 'ima u radnom odnosu sa punim radnim vremenom' four researchers (five for a development institute, three for a centre). Witness: a newly founded institute in Tuzla in the natural sciences has its premises, equipment and programmes, and files signed statements of intent of four suitable researchers who will leave their present employers once the institute is entered. Under the instruction the required number is proved; under čl. 39 and 59 the Ministry must refuse the entry. Priority: two legal orders; čl. 6 of the instruction and framework čl. 12 st. 2 have the cantons bring their rules into accordance with it. Doubts: (1) the instruction concerns minimum conditions, and a canton asking for contracts may only be stricter; (2) čl. 5 is about evidence, not about the condition itself, whose number it leaves to other rules, and 'osiguran' may cover staff to come while the canton asks for staff present; (3) čl. 39 says when an institute may do research in the general interest, so an organisation could be founded, though not entered, before it employs anyone; (4) the implementing rule of čl. 59 st. 4 was not found; (5) whether the State may bind the cantons in this field is left open. Text: corpus/state (17/15, Bosnian edition, compared with the print); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.",
+    "found_in": "MH-886",
     "found_at": "2026-12-22"
   }
 ]
