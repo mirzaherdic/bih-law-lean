@@ -189022,5 +189022,63 @@
         }
       ]
     }
+  },
+  "k10-zpnps-27": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c27_3_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c27_3_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c27_3_k1 c27_3_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c27_3_k2 c27_3_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

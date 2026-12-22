@@ -6461,6 +6461,35 @@
       "known": []
     },
     {
+      "id": "k10-zpnps-27",
+      "title": "Kanton 10 Zakon o plaćama i naknadama policijskih službenika čl. 27 st. 3: the per diem of a police officer by the length of the official travel",
+      "module": "BihLaw.Discovery.K10Zpnps27",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 27 st. 2",
+          "status": "unsupported",
+          "why": "a computed number of per diems (one for each 24 hours); read by hand beside st. 3 (documentation/leads/mh-832-k10-police-pay-civil-service.md)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-zps-101",
       "title": "Kanton 10 Zakon o policijskim službenicima čl. 101 st. 2 (table): a police officer's annual leave in working days by years of service (godine radnog staža), from 2 years",
       "module": "BihLaw.Discovery.K10Zps101",
