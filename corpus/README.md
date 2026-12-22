@@ -322,6 +322,7 @@ file is in exactly one place.
 | The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15,… | `notes/fbih.md` |
 | The FBiH Zakon o prostornom planiranju i korištenju zemljišta na nivou… | `notes/fbih.md` |
 | The FBiH Zakon o računovodstvu i reviziji u FBiH (MH-615, 15/21) uses… | `notes/fbih.md` |
+| The FBiH Zakon o obrtu i srodnim djelatnostima (MH-754, 75/21) uses… | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
