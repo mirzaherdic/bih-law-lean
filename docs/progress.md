@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-871 · Compared the Zapadnohercegovački kanton Zakon o unutarnjim poslovima with the canton's civil service and budget pay laws, the state laws on identity cards and traffic and the FBiH law on personal names: 4 candidates (BIH-1260–1263; 1261 competence, candidate only); čl. 31 (supplement of up to 30%) ended by the pay law from 1. 6. 2026, note on BIH-0812
 - 2026-12-22 · MH-912 · Ingested the FBiH decrees on the building site, its documentation and participants (25a/22 with 42/22, 93/22, 33/24, 59/25; 83 articles, 356 norms) and on technical properties, use and maintenance of buildings (29/07 with 51/08, 99/14; 21 articles, 45 norms), full coverage; forms Obrazac 1–4 not read; leads in documentation/leads/mh-912-building-decrees.md
 - 2026-12-22 · MH-933 · Ingested the Unsko-sanski kanton Zakon o državnoj službi (14/17 with 15/20 and 27/25 applied; 99 articles, 501 norms, every paragraph and item linked); 16/17 not applied (unconstitutional, U-58/17); lint: no entry; candidate search filed
 - 2026-12-22 · MH-898 · Ingested and extracted the Kanton 10 Zakon o radu (10/22 as published, no amending act to 10/25; 179 articles, 607 norms, coverage complete, no lint errors); leads for the candidate search
