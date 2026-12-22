@@ -137,7 +137,7 @@ consolidated texts. Every gazette below needs PDF extraction; scanned issues nee
 
 ## Source records of particular acts (index)
 
-Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in `several.md` ("below" above). Each ingest issue adds a section there and a row here.
+Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in `several.md` ("below" above).
 
 | Section | Files (`corpus/sources/…md`) |
 |---|---|
