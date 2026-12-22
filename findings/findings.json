@@ -56014,5 +56014,831 @@
     "explanation": "Found in MH-850. The shape of BIH-0716, BIH-0747 and their siblings (police boards) and of a candidate MH-841 found for the Zeničko-dobojski kanton council. Addressee: the Government of the canton and the Ministry. Listed bodies and organisations put forward candidates (čl. 63 st. 2), the Ministry proposes and the Government appoints; the FBiH law asks for an advertised competition, a selection commission and the appointment of the first on its list. Witness: the Government appoints a president and five members from the names the trade union, the employers and the schools put forward, without an advertisement. Doubts: (1) FBiH čl. 9 st. 3 lets a special selection procedure in the law that founds the body prevail; whether čl. 63 st. 1–2 is one is the main question, as in BIH-0716; (2) whether an advisory council (čl. 61: 'стручно и савјетодавно тијело') is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) čl. 60 st. 2 lets the canton form the council as part of the existing social and economic council, where the members would come from that body. Text: corpus/canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih (5/15 with 12/19 and 7/26 applied in MH-759; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
     "found_in": "MH-850",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0980",
+    "title": "Educators in preschool institutions of Zeničko-dobojski kanton: a VI-level (viša) qualification in preschool education suffices (Zakon o predškolskom odgoju i obrazovanju čl. 42 st. 2) vs educators working with children must hold a higher (visoka) qualification in preschool education (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 54 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 42 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Odgajatelji koji rade u predškolskoj ustanovi trebaju imati najmanje VI stepen stručne spreme iz oblasti predškolskog odgoja i obrazovanja ili završeno visoko obrazovanje najmanje prvog ciklusa Bolonjskog sistema studiranja s najmanje 180 ECTS bodova."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 54 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Stupanjem na snagu ovog zakona, odgajatelji koji rade s djecom u odgojno-obrazovnom procesu moraju imati visoku stručnu spremu u oblasti predškolskog odgoja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 54 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Odgajatelji koji imaju više od 20 godina staža sa višom i srednjom školskom spremom mogu ostati u odgojno-obrazovnom procesu do odlaska u penziju."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 54 st. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Prijelazni period za zaposlene s neodgovarajućom stručnom spremom regulira se zakonom koji utvrde nadležne obrazovne vlasti."
+      }
+    ],
+    "explanation": "Found in MH-841; the shape of the certified BIH-0263 (Unsko-sanski kanton). Addressee: a preschool institution that employs an educator. ZDK čl. 42 st. 2 accepts 'najmanje VI stepen stručne spreme iz oblasti predškolskog odgoja i obrazovanja'; framework čl. 54 st. 1 requires 'visoku stručnu spremu u oblasti predškolskog odgoja'. Framework st. 2 lets only educators with more than 20 years 'sa višom i srednjom školskom spremom' stay, which shows that viša (VI) does not meet st. 1. Witness: in 2026 a kindergarten in Zenica employs, after a public competition, an educator who completed a two-year pedagogical academy (VI, preschool education) and has five years of service. Doubts: (1) the heading of čl. 54 speaks of a transitional period, but st. 1 is a standing requirement; (2) st. 3 leaves a transition for employees with unsuitable qualifications to the cantonal law, and čl. 42 st. 2 might be read as that, but it is a permanent rule on who may be employed; (3) the second alternative of čl. 42 st. 2 (any first cycle with 180 ECTS) can be read as naming no field; the finding does not rest on it. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0981",
+    "title": "Educator's post filled by an unqualified person for up to six months in Zeničko-dobojski kanton: persons qualified as expert associates, final-year students and class teachers may be taken on as educators (Zakon o predškolskom odgoju i obrazovanju čl. 53 st. 1–2) vs educators working with children must hold a higher qualification in preschool education (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 54 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 53 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Ako se na javni konkurs za odgajatelja ne javi osoba koja ispunjava uvjete iz člana 42. stav (2) ovog Zakona, kao nestručna osoba može se, najduže na period od šest mjeseci, na poslove odgajatelja primiti osoba koja ispunjava uvjete za stručne saradnike u predškolskoj ustanovi propisane ovim Zakonom i Standardima i normativima, apsolvente predškolskog odgoja i obrazovanja, profesore razredne nastave."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 54 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Stupanjem na snagu ovog zakona, odgajatelji koji rade s djecom u odgojno-obrazovnom procesu moraju imati visoku stručnu spremu u oblasti predškolskog odgoja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 53 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Osoba iz stava (1) ovog člana može izvoditi odgojno-obrazovni rad s djecom kao jedan od dvaju odgajatelja u vrtićkoj odgojnoj grupi uz odgajatelja koji ispunjava uvjete iz člana 42. stav (2) ovog Zakona."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 30",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "U realizaciji programa odgojno-obrazovnog rada mogu učestvovati i lica s visokom, višom i srednjom stručnom spremom vaspitno-obrazovnog i medicinskog smjera u svojstvu asistenta i volontera."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 54 st. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Prijelazni period za zaposlene s neodgovarajućom stručnom spremom regulira se zakonom koji utvrde nadležne obrazovne vlasti."
+      }
+    ],
+    "explanation": "Found in MH-841; the shape of the certified BIH-0347 (RS) and BIH-0561 (Županija Posavska). Addressee: the preschool institution whose competition drew no qualified educator. ZDK čl. 53 st. 1–2 lets it take on 'na poslove odgajatelja', as one of the group's two educators, a person it itself calls 'nestručna osoba'; framework čl. 54 st. 1 requires every educator who works with children to hold a higher qualification in preschool education. Witness: a kindergarten in Zavidovići finds no applicant and in September 2026 takes on a student who has attended all semesters of preschool education but has no diploma. Doubts: (1) the person works beside a qualified educator, close to the assistant of framework čl. 30, but the cantonal text gives the post of educator ('jedan od dvaju odgajatelja'), not that of assistant or volunteer; (2) framework čl. 54 st. 3 (transition for employees with unsuitable qualifications, by cantonal law): read, as in BIH-0347, as covering staff in post, not a new hire under a permanent rule. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0982",
+    "title": "Who carries out the compulsory programme before school in Zeničko-dobojski kanton: exceptionally 'druga stručna lica' with the Ministry's consent, no level of education named (Zakon o predškolskom odgoju i obrazovanju čl. 29 st. 6) vs educators and specialists with higher education, persons with lower education only as assistants (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 29 st. 2, čl. 30)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 29 st. 6",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Obavezni program realizuju odgajatelji, a u iznimnim slučajevima realizatori ovog programa mogu biti i druga stručna lica uz saglasnost Ministarstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 29 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Različite programe predškolskog odgoja i obrazovanja u javnom i privatnom sektoru realiziraju odgajatelji, specijalizirani stručnjaci različitih profila (pedagozi, specijalni pedagozi, logopedi, psiholozi, ljekari, socijalni radnici) s visokom stručnom spremom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 30",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "U realizaciji programa odgojno-obrazovnog rada mogu učestvovati i lica s visokom, višom i srednjom stručnom spremom vaspitno-obrazovnog i medicinskog smjera u svojstvu asistenta i volontera."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 23 tač. e",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "programi za djecu pred polazak u školu ako nisu obuhvaćena nekim oblikom predškolskog odgoja i obrazovanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 1 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Principi, ciljevi i standardi utvrđeni ovim zakonom i na osnovu ovog zakona ne mogu se smanjivati."
+      }
+    ],
+    "explanation": "Found in MH-841; the shape of the certified BIH-0346 (RS). Addressee: the preschool institution or primary school that runs the programme (ZDK čl. 29 st. 3–4), and the person engaged. The compulsory programme is the framework's programme for children before school (čl. 23 tač. e). ZDK čl. 29 st. 6 allows 'druga stručna lica' to carry it out with the Ministry's consent; framework čl. 29 st. 2 reserves the programmes to educators and listed specialists 's visokom stručnom spremom', and čl. 30 admits lower qualifications only 'u svojstvu asistenta i volontera'. Witness: with the Ministry's consent a primary school in a village engages a person with a secondary pedagogical school to run the programme alone. Doubts: (1) 'druga stručna lica' is open and can be read as the framework's specialists with higher education; then the two agree. The act names no level here although it does so for every other post (čl. 42), and čl. 3 tač. o and 43 st. 1 count persons with secondary education among those engaged in the educational process; (2) whether framework čl. 29 st. 2 is a standard or a description: read as a standard, as in BIH-0346, because čl. 30 would otherwise be idle and čl. 1 st. 2 forbids lowering the standards. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0983",
+    "title": "Carers (njegovatelji) with secondary medical education in Zeničko-dobojski kanton: carry out the comprehensive development programme and educational work (Zakon o predškolskom odgoju i obrazovanju čl. 28 st. 4, čl. 41 st. 1, čl. 42 st. 4) vs programmes are carried out by educators and specialists with higher education, medical staff with secondary school taking part in care or as assistants (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 29 st. 2–3, čl. 30)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 41 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Odgojno-obrazovni rad u predškolskoj ustanovi obavljaju odgajatelji, njegovatelji i stručni saradnici."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 29 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Različite programe predškolskog odgoja i obrazovanja u javnom i privatnom sektoru realiziraju odgajatelji, specijalizirani stručnjaci različitih profila (pedagozi, specijalni pedagozi, logopedi, psiholozi, ljekari, socijalni radnici) s visokom stručnom spremom."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 28 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Cjeloviti razvojni program realizuju njegovatelji i odgajatelji."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 42 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Posao njegovatelja mogu obavljati lica sa najmanje srednjom stručnom spremom medicinskog ili pedijatrijskog smjera/medicinskog usmjerenja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 29 st. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Njegu i brigu o zaštiti i unapređenju zdravlja djece u dobi od šest mjeseci do polaska u školu realiziraju medicinski radnici sa završenim fakultetom, visokom ili srednjom medicinskom školom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 30",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "U realizaciji programa odgojno-obrazovnog rada mogu učestvovati i lica s visokom, višom i srednjom stručnom spremom vaspitno-obrazovnog i medicinskog smjera u svojstvu asistenta i volontera."
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: the preschool institution and the carer. Under ZDK čl. 28 st. 4 and 41 st. 1 the carer, for whom čl. 42 st. 4 asks only a secondary medical school, carries out the comprehensive programme and does 'odgojno-obrazovni rad' alongside educators. The framework separates the two: programmes are carried out by educators and specialists with higher education (čl. 29 st. 2), care and health by medical staff, secondary school included (st. 3), and in the educational programme persons with secondary medical education take part only 'u svojstvu asistenta i volontera' (čl. 30). Witness: a nurse with a secondary medical school employed as a carer leads the educational activities of a group of two-year-olds on their own. Doubts: (1) the programme for children under three is one 'njege i odgojno-obrazovnog rada' (ZDK čl. 28 st. 3 tač. a), and čl. 3 tač. l describes the carer by care and protection, so čl. 28 st. 4 can be read as each carrying out their own part; čl. 41 st. 1, however, assigns educational work itself to carers; (2) framework čl. 29 st. 2 as a standard: as in BIH-0346. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0984",
+    "title": "Specialised preschool programmes in Zeničko-dobojski kanton carried out by associates (saradnici), who may have secondary education (Zakon o predškolskom odgoju i obrazovanju čl. 31 st. 4, čl. 43 st. 1) vs programmes are carried out by educators and specialists with higher education, persons with lower education only as assistants or volunteers (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 29 st. 2, čl. 30)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 31 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Specijalizirane razvojne programe realizuju radnici iz člana 3. tačaka k), l), n), o) predškolske ustanove koji imaju dodatnu edukaciju iz oblasti koje obuhvata specijalizirani razvojni program za koji se traži saglasnost Ministarstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 29 st. 2",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Različite programe predškolskog odgoja i obrazovanja u javnom i privatnom sektoru realiziraju odgajatelji, specijalizirani stručnjaci različitih profila (pedagozi, specijalni pedagozi, logopedi, psiholozi, ljekari, socijalni radnici) s visokom stručnom spremom."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 3 tač. o",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Saradnik je kvalificirano lice angažovano u odgojno-obrazovnom procesu pod stručnim nadzorom odgajatelja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 43 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "U realizaciji programa odgojno-obrazovnog rada uz odgajatelja može učestvovati i osoba s visokom, višom i srednjom stručnom spremom odgojno-obrazovnog i medicinskog smjera u svojstvu saradnika i volontera u odgojno-obrazovnom procesu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 23 tač. b",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "specijalizirani razvojni programi"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 30",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "U realizaciji programa odgojno-obrazovnog rada mogu učestvovati i lica s visokom, višom i srednjom stručnom spremom vaspitno-obrazovnog i medicinskog smjera u svojstvu asistenta i volontera."
+      }
+    ],
+    "explanation": "Found in MH-841; close to the certified BIH-0542. Addressee: the preschool institution that runs a specialised programme, and the associate. ZDK čl. 31 st. 4 lets the workers of čl. 3 tač. k, l, n and o, so also associates and carers, carry out specialised development programmes if they have additional training; čl. 43 st. 1 lets an associate have secondary education. The framework counts specialised programmes among the preschool programmes (čl. 23 tač. b), reserves them to educators and specialists with higher education (čl. 29 st. 2) and admits lower qualifications only as assistants and volunteers (čl. 30). Witness: an associate with secondary education and a dance course runs the dance programme of a kindergarten in Kakanj. Doubts: (1) an associate works 'pod stručnim nadzorom odgajatelja' (čl. 3 tač. o), which may be the framework's assistant under another name; but čl. 31 st. 4 gives the associate the carrying out of the programme, not help in it; (2) the additional training is not a level of education; (3) framework čl. 29 st. 2 as a standard: as in BIH-0346. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0985",
+    "title": "Parents' council in preschool institutions of Zeničko-dobojski kanton with one or two groups: the council is formed only where there are at least three groups, a general parents' meeting replacing it elsewhere (Zakon o predškolskom odgoju i obrazovanju čl. 66 st. 5–6) vs parents have the right to found a parents' council and the institution must help them (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 38 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 66 st. 5",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Vijeće roditelja se formira u predškolskim ustanovama koje imaju minimalno tri odgojne grupe."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 88/07",
+        "article": "čl. 38 st. 1",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Roditelji imaju pravo osnovati vijeće roditelja, a predškolska ustanova ima obavezu da im u tome pomogne. Članove ovog vijeća biraju roditelji."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 66 st. 6",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "U ustanovama s manjim brojem grupa uloga Vijeća roditelja mijenja se općim roditeljskim sastankom."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+        "article": "čl. 66 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+        "quote": "Roditelji imaju pravo osnovati vijeće roditelja, a predškolska ustanova ima obavezu pomoći im u tome."
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: parents and the preschool institution. Framework čl. 38 st. 1 gives the right to found a council to parents in every preschool institution and obliges the institution to help; ZDK čl. 66 st. 1 repeats it, but st. 5–6 have a council formed only where there are at least three groups and put a general parents' meeting in its place elsewhere. Witness: parents of a private kindergarten with two groups ask it to help them found a council; under čl. 66 st. 5–6 it refuses. Doubts: (1) st. 5 can be read as the institutions where a council must be formed, leaving the right of st. 1 untouched in smaller ones; but st. 6 says the meeting takes the council's place there; (2) framework čl. 38 st. 2 leaves the manner and procedure of founding to the institution's general act, not the right itself; (3) with one or two groups the general meeting gives parents at least as much voice, so little is lost. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0986",
+    "title": "Sixteen-year-old in Zeničko-dobojski kanton who finished primary school and is no longer a pupil: an adult who enrols acquires the status of participant (Zakon o obrazovanju odraslih čl. 23 st. 1 with čl. 2 tač. a) vs a participant may only be a person over 15 without primary school or a person over 18 (čl. 23 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 23 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Odrasli koji se upisuju u program obrazovanja za odrasle stjeću status polaznika obrazovanja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 23 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Polaznik obrazovanja odraslih u smislu ovog Zakona može biti lice starije od 15 godina koje nije završilo osnovno obrazovanje, odnosno lice koje je starije od 18 godina, a da pri tom nema status učenika ili studenta."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 2 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "odrasli su lica starija od 15 godina koja nisu završila osnovno obrazovanje, odnosno lica starija od 18 godina koja su završila osnovno obrazovanje u redovnom školovanju i druga lica koja se obrazuju, a da pri tom nemaju status učenika ili studenta"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 50 st. 1 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "postupi suprotno odredbama člana 23., člana 27., člana 28., člana 29., člana 33. i člana 34. ovoga Zakona"
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: the adult education institution and the person who enrols. Čl. 2 tač. a counts as adults, beside the two age groups, 'druga lica koja se obrazuju, a da pri tom nemaju status učenika ili studenta'; čl. 23 st. 1 gives every adult who enrols the status of participant; čl. 23 st. 2 admits only the two age groups, and čl. 50 st. 1 tač. a fines the institution that acts against čl. 23. Witness: a person of 16 with finished primary school, not enrolled in a secondary school, signs up for a welding course: an adult under čl. 2 tač. a (third group), who acquires the status under čl. 23 st. 1 and may not have it under st. 2. Doubts: (1) čl. 23 st. 2 can be read as the special rule that narrows the definition for the status, so that the third group covers only persons in other forms of learning; (2) 'druga lica' may be read as persons like the first two groups, but then it adds nobody. Text: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 with 13/18 applied in MH-744; not an official consolidated text, meta.json).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0987",
+    "title": "Secondary pupil in Zeničko-dobojski kanton who also attends adult education: may at the same time obtain a second education as a participant in adult education (Zakon o srednjoj školi čl. 88 st. 1) vs a participant in adult education may not have the status of pupil (Zakon o obrazovanju odraslih čl. 23 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+        "article": "čl. 88 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7435",
+        "quote": "Učenik srednje škole može se istovremeno upisati i polagati predmete drugog programa srednje škole u istovrsnoj ili drugoj srednjoj školi i kao polaznik obrazovanja odraslih steći drugo obrazovanje, izuzev u gimnaziji i srednjoj vjerskoj školi."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 23 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Polaznik obrazovanja odraslih u smislu ovog Zakona može biti lice starije od 15 godina koje nije završilo osnovno obrazovanje, odnosno lice koje je starije od 18 godina, a da pri tom nema status učenika ili studenta."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 53 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Početkom primjene ovog Zakona, odredbe istog imaju prednost u primjeni u odnosu na sve druge propise koji se odnose na oblast obrazovanja odraslih."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 50 st. 1 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "postupi suprotno odredbama člana 23., člana 27., člana 28., člana 29., člana 33. i člana 34. ovoga Zakona"
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: the pupil and the school that runs the adult programme. The secondary school law lets a pupil at the same time obtain another education 'kao polaznik obrazovanja odraslih'; the adult education law makes the absence of a pupil's status a condition of being such a participant and fines the institution that enrols against čl. 23 (čl. 50 st. 1 tač. a). Witness: a pupil of 18 in the fourth year of a technical school in Zenica enrols in adult education for a second occupation. Doubts: (1) settlement: the secondary school law is later (9/17 against 5/14) and čl. 88 is the narrower rule, which would let it prevail; adult education law čl. 53 st. 1 gives its own rules precedence over 'sve druge propise' in adult education, though perhaps only over earlier ones (its heading speaks of the end of earlier provisions); the two orders of precedence point in opposite directions, so certification must decide it; (2) the closing words 'a da pri tom nema status učenika' may qualify only the group over 18, which the witness is in. Text: corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli (9/17, no amendment). Text: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 with 13/18 applied in MH-744; not an official consolidated text, meta.json).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0988",
+    "title": "Sixteen-year-old without finished primary school who has lived in Zeničko-dobojski kanton for less than 12 months: the canton must fund primary education for adults only for those resident at least 12 months, and other costs may be met by the participants (Zakon o obrazovanju odraslih čl. 44 st. 1 tač. a, čl. 46) vs primary education is provided free of charge to every child, a child being anyone under 18 (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 5–6)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 46",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Troškovi obrazovanja odraslih koji nisu pokriveni iz javnih sredstava mogu biti finansirani iz sredstava polaznika programa obrazovanja, poslodavaca, zavoda/službi za zapošljavanje, kroz posebne projekte, kao i sredstava drugih zainteresiranih pravnih i fizičkih lica."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 16 st. 5",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Obavezno obrazovanje je besplatno. Besplatno osnovno obrazovanje osigurava se svoj djeci."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 16 st. 6",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Dijete u smislu ovog zakona je svaka osoba do navršene osamnaeste godine života."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 44 st. 1 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "troškove izvođenja programa osnovnog obrazovanja odraslih za osobe koje imaju neprekidno mjesto prebivališta na području Zeničko-dobojskog kantona najmanje 12 mjeseci prije raspisivanja javnog poziva"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 2 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "odrasli su lica starija od 15 godina koja nisu završila osnovno obrazovanje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 18/03",
+        "article": "čl. 20 st. 3",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+        "quote": "Obrazovanje odraslih detaljnije će biti regulirano zakonima entiteta, kantona i Brčko Distrikta Bosne i Hercegovine, u skladu s principima i standardima definiranim ovim zakonom."
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: the canton as educational authority and the institution that runs primary education for adults. A person over 15 without primary school is an 'adult' under čl. 2 tač. a. The canton must fund the programme only for persons resident in it at least 12 months before the public call (čl. 44 st. 1 tač. a), and costs not covered from public funds may be charged to participants (čl. 46). State čl. 16 st. 5–6 has free primary education provided to every child, and a child is anyone under 18. Witness: a person of 16 who left school in the seventh grade moves from Tuzla to Zenica in June 2026 and enrols in September in primary education for adults, for which the institution charges a fee. Doubts: (1) framework čl. 20 leaves adult education to the cantons, but 'u skladu s principima i standardima' of the framework; (2) čl. 44 st. 1 tač. a is a minimum the budget must hold and does not forbid the canton to fund others, and čl. 46 only allows ('mogu biti') charging: the clash is between that permission and the state duty; (3) the child might be admitted to a regular primary school free of charge, which would give the free education another way. Text: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 with 13/18 applied in MH-744; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini (18/03).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0989",
+    "title": "Governing board of a public research institute in Zeničko-dobojski kanton: its five members are representatives of the academic and non-academic staff (Zakon o naučnoistraživačkoj djelatnosti čl. 27 st. 1) vs three members from the founder's ranks and two researchers employed in the institute (čl. 27 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 27 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Upravni odbor naučnoistraživačkog instituta kao javne ustanove ima pet članova i čine ga predstavnici akademskog i neakademskog osoblja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 27 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Upravni odbor naučnoistraživačkog instituta kao javne ustanove imenuje Vlada Kantona a čine ga tri člana iz reda osnivača koji se biraju u skladu sa Zakonom o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine („Službene novine Federacije BiH“, broj 12/03, 34/03 i 65/13) i dva člana, koje predlaže naučno vijeće, iz reda istraživača zaposlenih u institutu."
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: the Government of the canton, which appoints the board. Both paragraphs say who makes up ('čine ga') the five-member board of a public institute: st. 1 representatives of the academic and non-academic staff, st. 2 three members from the founder's ranks and two researchers. Under st. 2 the seats are used up by three members of the founder and two researchers, so no seat is left for the non-academic staff, and the three founder's members represent no staff. Witness: the Government appoints the first board of a new public institute: two researchers proposed by the scientific council and three officials of the canton; st. 2 is met, st. 1 is not. Doubts: (1) a founder's member might happen to be an employee of the institute, one of them non-academic; but st. 2 has them 'iz reda osnivača' and chosen by the open competition, not as staff representatives; (2) st. 1 may be a general phrase that st. 2 works out; the texts still name different groups. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0990",
+    "title": "Who chooses the first governing board of a new public research institute in Zeničko-dobojski kanton: the founding commission (komisija matičara) announces the competition and elects the members (Zakon o naučnoistraživačkoj djelatnosti čl. 22 st. 3 tač. d) vs the Government appoints them (čl. 27 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 22 st. 3 tač. d",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "objavljuje konkurs i vrši izbor članova upravnog odbora naučnoistraživačkog instituta kao ustanove"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 27 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Upravni odbor naučnoistraživačkog instituta kao javne ustanove imenuje Vlada Kantona a čine ga tri člana iz reda osnivača koji se biraju u skladu sa Zakonom o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine („Službene novine Federacije BiH“, broj 12/03, 34/03 i 65/13) i dva člana, koje predlaže naučno vijeće, iz reda istraživača zaposlenih u institutu."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 22 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Nakon što Skupština Kantona ili Ministarstvo donese odluku kojom se daje saglasnost za osnivanje naučnoistraživačkog instituta kao ustanove, osnivač imenuje komisiju matičara"
+      }
+    ],
+    "explanation": "Found in MH-841. Addressee: the founding commission and the Government. After the Assembly (public institute) or the Ministry (private) consents, the founder appoints the commission, which among other tasks announces the competition for and elects the members of the board; the opening words of čl. 22 st. 3 name the Assembly, so public institutes are covered. Čl. 27 st. 2 has the Government appoint the board of a public institute, three members by the FBiH appointments law and two proposed by the scientific council. Witness: a commission for a new public institute elects five members by competition; the Government, bound by čl. 27 st. 2, appoints its own five. Doubts: (1) čl. 22 can be read as the special rule for the first board, čl. 27 for later ones; nothing in the act says so, and čl. 27 st. 2 names no exception; (2) 'vrši izbor' may be a selection followed by the Government's appointment; but the commission's competition is not that of the FBiH appointments law, and the two researchers are proposed by the scientific council. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0991",
+    "title": "Study for founding a research institute in Zeničko-dobojski kanton: it must contain proof that the conditions for the institute's work are met (Zakon o naučnoistraživačkoj djelatnosti čl. 21 st. 3), though the staff elected to scientific titles, one of these conditions, can be elected only by a commission appointed after the study is approved (čl. 22 st. 3 tač. b, čl. 23 st. 1 tač. d–e)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 21 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Elaborat sadrži dokaze o opravdanosti osnivanja naučnoistraživačkog instituta, kao i dokaze da su ispunjeni propisani uslovi za osnivanje i rad naučnoistraživačkog instituta."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 22 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Nakon što Skupština Kantona ili Ministarstvo donese odluku kojom se daje saglasnost za osnivanje naučnoistraživačkog instituta kao ustanove, osnivač imenuje komisiju matičara"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 22 st. 3 tač. b",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "objavljuje konkurs i vrši izbor u naučna i istraživačka zvanja u skladu sa zakonom"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 23 st. 1 tač. d",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "dokaz da ima najmanje deset zaposlenika iz reda naučnoistraživačkog osoblja od kojih najmanje 30% zaposlenika sa stepenom doktora nauka i izborom u zvanje iz odgovarajuće naučne oblasti i najmanje 30% zaposlenika sa stepenom magistra i izborom u zvanje iz odgovarajuće naučne oblasti"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 23 st. 1 tač. e",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "dokaz da su izvršeni izbori u naučna i istraživačka zvanja u skladu s ovim zakonom i statutom"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 20 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Osnivač naučnoistraživačkog instituta kao ustanove Ministarstvu podnosi zahtjev za osnivanje, uz koji obavezno prilaže elaborat o opravdanosti osnivanja."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a founder without an existing institute prepares the study to be submitted with the request for founding a new research institute",
+      "why_impossible": "the study must already prove that the conditions for work are met; these include elections to scientific titles under the institute's statute (čl. 23 st. 1 tač. d–e), but the statute is adopted and the elections are held by the founding commission, which čl. 22 st. 3 lets the founder appoint only after the Assembly or the Ministry has consented to the founding on the basis of that study"
+    },
+    "explanation": "Found in MH-841. Addressee: the founder of a research institute and the expert commission that prepares the study. The study goes in with the request for founding (čl. 20 st. 4) and must contain proof that the conditions for founding and for work are met (čl. 21 st. 3). The conditions for starting work include ten employed researchers, part of them elected to titles, and proof that the elections were carried out under the act and the statute (čl. 23 st. 1 tač. d–e). The body that adopts the statute and elects to titles is the founding commission, appointed only after the consent given on that request (čl. 22 st. 3), and the institute is founded after its report (st. 4). Doubts: (1) čl. 21 st. 3 can be read as proof of a plan and means (čl. 20 st. 5 lists 'kadrovsku i infrastrukturnu opremljenost' and a plan), the conditions being checked later under čl. 23; the text says 'ispunjeni', and čl. 21 st. 4 sends the study with the request for the decision on meeting the conditions for the start of work; (2) staff already elected to titles elsewhere might be engaged, but tač. e asks for elections under the institute's own statute, which does not exist yet. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0992",
+    "title": "Members of the Science Council of Zeničko-dobojski kanton: appointed by the Government on the Ministry's proposal (Zakon o naučnoistraživačkoj djelatnosti čl. 14 st. 1) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "article": "čl. 14 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "quote": "Članove Vijeća za nauku imenuje Vlada Kantona na prijedlog Ministarstva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      }
+    ],
+    "explanation": "Found in MH-841; the shape of BIH-0716 and its siblings (police boards). Addressee: the Government of the canton. Čl. 14 st. 1 has it appoint the members on the Ministry's proposal; the FBiH law, which applies to the cantons (čl. 1 st. 2), forbids a final appointment without an advertised competition and has the first on the ranking list appointed. Witness: the Ministry proposes seven members without a public call and the Government appoints them. Doubts: (1) čl. 9 st. 3 (as amended by 65/13) lets a special selection procedure in the law that founds the body prevail; the cantonal article prescribes who proposes, not a selection commission or procedure, so whether it is such a procedure is the main question for certification, as in BIH-0716; (2) whether an advisory council is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5: a body in which the authorities have a legal interest and to which they lawfully appoint, outside the civil service law); čl. 13 st. 1 makes the Council a permanent advisory expert body of the Ministry, not a legal person; (3) both can be followed if the Ministry's proposal is the result of a competition; the cantonal text neither requires nor forbids one, and the same act refers to the FBiH law by name for the institute's board (čl. 27 st. 2) but no longer here, 16/22 having removed the reference from čl. 14 st. 1. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0993",
+    "title": "Members of the Council for Adult Education of Zeničko-dobojski kanton: appointed by the Government on the minister's proposal, the minister fixing the final list of candidates (Zakon o obrazovanju odraslih čl. 38 st. 1, 3) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 38 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Vijeće čine predsjednik i dvanaest članova, koje imenuje Vlada Zeničko-dobojskog kantona, na prijedlog ministra, na period od četiri godine, vodeći računa o zastupljenosti ministarstava, ustanova za obrazovanje odraslih, poslodavaca i sindikata."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 38 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Prijedloge kandidata za članove i predsjednika Vijeća podnose rukovodioci tijela državne uprave, jedinice lokalne samouprave, ustanove za obrazovanje odraslih, poslovno-stručne organizacije, sindikati i udruženja poslodavaca koje imaju status socijalnog partnera."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o obrazovanju odraslih",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+        "article": "čl. 38 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+        "quote": "Konačnu listu kandidata za predsjednika i članove Vijeća utvrđuje ministar."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      }
+    ],
+    "explanation": "Found in MH-841; the shape of BIH-0716 and its siblings (police boards). Addressee: the Government of the canton and the minister. Candidates are proposed by the listed bodies and organisations (čl. 38 st. 2), the minister fixes the final list (st. 3) and the Government appoints; the FBiH law, which applies to the cantons (čl. 1 st. 2), requires an advertised competition open to all who are qualified, a selection commission and the appointment of the first on its ranking list. Here the closed circle of proposers and the minister's own list leave no room for a commission's ranking. Witness: the minister puts thirteen names from the proposals of trade unions, employers and schools on the list and the Government appoints them. Doubts: (1) čl. 9 st. 3 (as amended by 65/13) lets a special selection procedure in the law that founds the body prevail; the cantonal article prescribes who proposes, not a selection commission or procedure, so whether it is such a procedure is the main question for certification, as in BIH-0716; (2) whether an advisory council is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5: a body in which the authorities have a legal interest and to which they lawfully appoint, outside the civil service law); čl. 39 makes the Council an expert and advisory body of the Ministry; (3) čl. 38 st. 2–3 looks more like a special procedure than the bare proposal of the police boards, which strengthens doubt (1). Text: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 with 13/18 applied in MH-744; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-841",
+    "found_at": "2026-12-22"
   }
 ]
