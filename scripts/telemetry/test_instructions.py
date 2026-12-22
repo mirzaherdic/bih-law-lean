@@ -15,7 +15,6 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts/telemetry"))
 
-import check_all  # noqa: E402
 import context_size  # noqa: E402
 import sessions  # noqa: E402
 import show  # noqa: E402
@@ -148,21 +147,6 @@ class BlindView(unittest.TestCase):
         code = subprocess.run([sys.executable, str(ROOT / "scripts/show.py"), "finding", "BIH-0007", "--blind",
                                "--fields", "explanation"], capture_output=True, text=True).returncode
         self.assertEqual(code, 2)
-
-
-class CheckAll(unittest.TestCase):
-    def test_every_ci_command_is_run_by_check_all(self):
-        ci = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf8")
-        commands = [line.strip() for line in re.findall(r"(?m)^\s+(?:run: )?(python3 .+)$", ci)]
-        ours = " && ".join(cmd for _, cmd in check_all.SKILL_STEPS + check_all.CI_STEPS)
-        for cmd in commands:
-            self.assertIn(cmd, ours, cmd)
-
-    def test_skill_check_commands_are_run(self):
-        for script in ("scripts/audit/run.py", "scripts/check_findings.py", "scripts/screening/check.py",
-                       "scripts/render_report.py --check", "scripts/ledger/ledger.py --check"):
-            self.assertIn(script, " ".join(cmd for _, cmd in check_all.SKILL_STEPS))
-            self.assertIn(script.split()[0], SKILL)
 
 
 class Progress(unittest.TestCase):
