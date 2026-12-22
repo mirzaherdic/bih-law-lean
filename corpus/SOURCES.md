@@ -210,8 +210,8 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
 | Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
-| Tuzlanski kanton: Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (MH-740) | `canton-tuzlanski` |
-| Tuzlanski kanton: Službene novine TK 9/26 to 14/26, amendment check of the canton's acts (MH-741) | `canton-tuzlanski` |
+| Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
+| Tuzlanski kanton: amendment check, Službene novine TK 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
 | SBK: health care laws (MH-195) | `canton-srednjobosanski` |
@@ -230,4 +230,4 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | FBiH planning methodology decree (MH-751) | `fbih` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
-| FBiH Zakon o apotekarskoj djelatnosti (MH-802) | `fbih` |
+| FBiH pharmacy law (MH-802) | `fbih` |

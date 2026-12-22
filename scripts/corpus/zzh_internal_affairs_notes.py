@@ -17,14 +17,38 @@ _CHECK_ZPS = (
     "amending laws of 2021 (21/21, 29/21) and 2023 (27/23, adopted at the 10th session of 8. 8. 2023); its session "
     "agendas of 2024 – December 2026 name the bill of 2/25 (20th session, 23. 1. 2025) and, at the 25th and 26th "
     "sessions (April and June 2026), the Zakon o plaćama i naknadama policijskih službenika Županije "
-    "Zapadnohercegovačke, adopted at the 26th session (June 2026; the Assembly's press release). Its bill (skupstina-"
-    "zzh.ba/Documents/2026/7070/, a scan) cites this law as '8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, "
-    "27/23 i 2/25', applies from 12. prosinca 2026 (its čl. 35) and in its čl. 36 a) provides that from that day "
-    "'prestaju važiti … odredbe Zakona o policijskim službenicima … koje se odnose na plaće, dodatke i ostale naknade "
-    "ako su drugačije uređene ovim Zakonom'. That repeal names no article; it is not applied to the text (POGLAVLJE IX "
-    "'NAKNADE (PLAĆA, DODACI I OSTALE NAKNADE)', čl. 84–94, and the other provisions on pay stay as amended), and which "
-    "provisions it reaches is a reading of the 2026 law, not ingested (its gazette issue was not read). The gazette's "
-    "own archive needs a login and was not read.")
+    "Zapadnohercegovačke, adopted at the 26th session on 10. 6. 2026 and published in 14/26, which displaces provisions of "
+    "this law on pay (the next note). The gazette's own archive needs a login and was not read.")
+
+# MH-797: a reading of both laws, recorded here and not applied to the text.
+_PAY_LAW = (
+    "Which provisions the pay law displaces (MH-797; a reading of both laws, not applied to the text or the norms). The Zakon o "
+    "plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke (14/26, corpus/canton-zapadnohercegovacki/"
+    "zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke) was read in the Government's bill; the "
+    "Assembly adopted three amendments whose words were not found. Its čl. 36 a) ends, on the day its application begins, 'odredbe "
+    "Zakona o policijskim službenicima … koje se odnose na plaće, dodatke i ostale naknade ako su drugačije uređene ovim "
+    "Zakonom', naming no article. That day is 12. 12. 2026 in the bill's čl. 35, or earlier by a written agreement; IT IS NOT "
+    "CONFIRMED for the law as adopted (see that act's notes). Displaced, as regulated differently: čl. 85 st. 1 (the "
+    "Government sets the base; pay law čl. 8: the budget execution law or the decision on temporary financing, after negotiations, "
+    "with a 'bod'); čl. 85 st. 4 and čl. 95 as to the coefficients (a bylaw; pay law čl. 9: a table in the law); čl. 86 (base x "
+    "coefficient, 0,5% for each full year; pay law čl. 6 and 7: base x bod x coefficient, 0,5% for each started year, at least "
+    "70% of the average net salary in the Federation); čl. 87 st. 1, 3 and 4 (a supplement of up to 30%, and 10% more the minister 'će odrediti'; "
+    "pay law čl. 10: 35%, 45% for the Special Police and crime scene technicians, and 10% more the minister 'može' set); čl. 88 "
+    "st. 3 (the police body's notice board; pay law čl. 11 st. 3: the Ministry's); čl. 89 as to sick leave (pay law čl. 14: 42 days, then the "
+    "Federation's regulation and the difference); čl. 90 (40% and 30% for overtime; pay law čl. 17: a percentage set by decree or collective "
+    "agreement, night work not counted as overtime); čl. 92 (6, 9 or 12 monthly salaries by length of service; pay law čl. 19: 5, or 10 above 15 years of "
+    "pensionable service); čl. 93 st. 4 (natural death: some funeral costs and four last net salaries to the supported family; pay law čl. 20 st. "
+    "2: three average net salaries in the Federation to a member of the immediate family), with the pay law's own list of the immediate family (čl. 21) "
+    "in place of čl. 38 st. 3 for these allowances only; čl. 95 as to the criteria and amounts the pay law now sets itself or leaves "
+    "to another act.",
+    "The pay law's reach, continued (the same reading). To the extent both regulate the same work or allowance: čl. 99 st. 5 (money or free hours for "
+    "work in special conditions, by the minister's bylaw; pay law čl. 17, by decree or collective agreement: the option of free hours is not mentioned there); čl. 94 st. 1 "
+    "items a) to e) and g) to i) (a list without amounts; pay law čl. 16, 20 st. 5, 22 to 27 set the amounts or the regulation that does). "
+    "Same rule in both, so not displaced: čl. 84 st. 2, čl. 85 st. 2 and 3 (ten ranks, the highest and lowest coefficient), čl. 88 st. 1 and 2, čl. 91 (60 km), čl. 93 st. 1 to 3 "
+    "(the other funeral costs are set by 'nadležno tijelo', not the minister). Not regulated by the pay law, so they stay: čl. 84 st. 1, čl. 87 st. "
+    "2 (the supplement is tied to the post), čl. 89 as to annual and paid leave, čl. 94 st. 1 item f) (training costs), čl. 96 (payslip), and the rules on pay outside "
+    "chapter IX (pay during suspension, čl. 115; disciplinary fines, čl. 112). The boundary cases (čl. 87 st. 2, 94, 99 st. 5) are for a lawyer.",
+)
 
 ZUP_NOTES = [
     "No official consolidated text: the base is the law as published (Narodne novine Županije Zapadnohercegovačke "
@@ -102,7 +126,9 @@ ZPS_NOTES = [
     "Assembly's 10th session (skupstina-zzh.ba/Documents/2023/3871/, a scan, transcribed in "
     "scripts/corpus/transcribed/canton-zapadnohercegovacki-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-policijskim-"
     "sluzbenicima-27-23.txt); the Assembly's press release of 8. 8. 2023 reports the law adopted unanimously after a "
-    "short debate, and 2/25 cites it as 27/23. **The gazette text of 27/23 was not read**: its three provisions (čl. "
+    "short debate, and 2/25 cites it as 27/23. **The gazette text of 27/23 was not read** (searched again "
+    "on 2026-12-22, MH-797: the Ministries' sites, the canton's inspection authority, the Assembly, the Wayback Machine, web search; the "
+    "contents list of a commercial database gives the act and the date 8. 8. 2023, not its text): its three provisions (čl. "
     "122 st. 1 tač. c, čl. 124 st. 2 tač. d and e and st. 5, čl. 125 st. 3) are the bill's words.",
     "Language: Croatian (the gazette's only edition).",
     "Layout read (scripts/corpus/zzh_gazette.py): two columns; article headings 'Članak N.' and the article titles under "
@@ -144,6 +170,7 @@ ZPS_NOTES = [
     "on the eighth day after its publication; 13/08 and 17/08 on the day after; 12/15, 4/18, 21/21, 29/21, 27/23 and "
     "2/25 on the eighth day.",
     _CHECK_ZPS,
+    *_PAY_LAW,
 ]
 ZPS_EXTRA = {
     "gazette": "8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",

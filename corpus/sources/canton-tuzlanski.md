@@ -370,7 +370,7 @@ Quirks:
 - 16/22's masthead prints 'IZDANJE NA BOSANSKOM ЈЕZIKU' with a Cyrillic 'Ј' and 'Е' (kept in `published`).
 - 8/26's čl. 2 also changes čl. 13 st. (1) ('30%' → '50%'), which MH-170's note did not mention.
 
-## Tuzlanski kanton: Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (MH-740)
+## Tuzlanski kanton: legalisation law (MH-740)
 
 Follow-up of MH-172. Recipe: `scripts/corpus/tk_legalization.py` (reads the issue with `tk_education.py`'s layout
 functions); no edit list (an official consolidated text with no later amending law). Searched on 2026-12-21.
@@ -406,7 +406,7 @@ Quirks:
   odredbe' to the end of čl. 29.
 - čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
 
-## Tuzlanski kanton: Službene novine TK 9/26 to 14/26, amendment check of the canton's acts (MH-741)
+## Tuzlanski kanton: amendment check, Službene novine TK 9/26 to 14/26 (MH-741)
 
 Follow-up of MH-172, whose issues after 8/26 were unreadable while the Assembly's site answered with its ALTCHA
 'Security Check Required' page. Searched on 2026-12-21. No act found that amends, corrects, consolidates or annuls a

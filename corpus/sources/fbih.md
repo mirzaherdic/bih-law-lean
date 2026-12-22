@@ -605,7 +605,7 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
 
-## FBiH Zakon o apotekarskoj djelatnosti (MH-802)
+## FBiH pharmacy law (MH-802)
 
 Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-djelatnosti`, built by `scripts/corpus/fbih_pharmacy.py`. Probed on 2026-12-22.
 

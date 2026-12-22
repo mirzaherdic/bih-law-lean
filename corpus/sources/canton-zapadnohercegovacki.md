@@ -4,7 +4,7 @@ Records of the sources of particular acts of Županija Zapadnohercegovačka / Za
 
 ## ŽZH: education, health (MH-211, MH-213)
 
-One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (as for HNK, MH-206); each issue's record is a subsection. The internal affairs laws (MH-215) and the spatial planning and construction laws (MH-217) are subsections too; the heading keeps its name, as `corpus/SOURCES.md` has no room for a longer index row (its size limit, `scripts/telemetry/test_corpus_sources.py`).
+One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (as for HNK, MH-206); each issue's record is a subsection. The internal affairs laws (MH-215) and the spatial planning and construction laws (MH-217) and the other education laws (MH-795) are subsections too; the heading keeps its name, as `corpus/SOURCES.md` has no room for a longer index row (its size limit, `scripts/telemetry/test_corpus_sources.py`).
 
 ### ŽZH: education laws (MH-211)
 
@@ -18,7 +18,7 @@ on 2026-12-20.
 | Zakon o odgoju i obrazovanju u srednjoj školi | 20/17 (item 460, pp. 746–768), Zakon o izmjenama i dopunama 11/24 (item 368, Broj: 01-02-1-XV-680/24) | **Ingested**, 11/24 applied; 118 articles, 743 norms |
 | Zakon o visokom obrazovanju | 10/09 of 6. 7. 2009 (item 309, pp. 906–931; Assembly, 6. 7. 2009) | **Ingested**, as published (no amending act found); 166 articles, 796 norms |
 | Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj | 2/25 of 23. 1. 2025 | Ingested by MH-794 (its own section below) |
-| Zakon o predškolskom odgoju i naobrazbi, Zakon o obrazovanju odraslih, Zakon o priznavanju inozemnih obrazovnih kvalifikacija, Zakon o prosvjetnoj inspekciji, Zakon o udžbenicima (with its 2024 amendment) | on the Ministry's media library | Outside "primary, secondary and higher education"; filed as MH-795 |
+| Zakon o predškolskom odgoju i naobrazbi, Zakon o obrazovanju odraslih, Zakon o priznavanju inozemnih obrazovnih kvalifikacija, Zakon o prosvjetnoj inspekciji, Zakon o udžbenicima (with its 2024 amendment) | on the Ministry's media library | Outside "primary, secondary and higher education"; MH-795: the first four ingested (own section below), the textbook law's base 3/09 not found (MH-865) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
 (`skupstina-zzh.ba`); its archive (`/NarodneNovineApp/nn.aspx`) redirects to a login page (`/Login.aspx`, subscribers
@@ -59,6 +59,49 @@ hyphen joins a compound, listed per act in the notes.
 For the higher education law the Ministry posts the 10/09 file alone; the later education laws it posts do not cite
 it with amendments, and a web search found no amending act. The gazette's lists of acts were not available (login), so
 neither check covers the gazette's registers; the 2025–2026 issues were not read.
+
+### ŽZH: preschool, adult education, recognition and education inspection laws (MH-795)
+
+The laws MH-211 left out. Recipe: `scripts/corpus/zzh_education_other.py` (reader `scripts/corpus/zzh_reader.py`, glyph
+table `scripts/corpus/outline_glyphs/zzh-narodne-novine-other-education.json`, transcription
+`scripts/corpus/transcribed/canton-zapadnohercegovacki-zakon-o-predskolskom-odgoju-i-naobrazbi-7-98.txt`). Searched on
+2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i naobrazbi | Narodne novine Županije Zapadnohercegovačke 7/98 of 16. 6. 1998 (item 59, pp. 309–316; adopted 26. 5. 1998, Broj: 01-X-112/98; in force 24. 6. 1998) | **Ingested**, as published; 53 articles, 188 norms |
+| Zakon o prosvjetnoj inspekciji | 7/14 of 21. 3. 2014 (item 78, pp. 542–550; Broj: 01-02-1-XL-270/14; in force 29. 3. 2014; ends the law 6/99, čl. 41) | **Ingested**, as published; 42 articles, 205 norms |
+| Zakon o obrazovanju odraslih | 17/15 of 16. 7. 2015 (item 222, pp. 370–377; Broj: 01-02-1-IX-762/15; in force 24. 7. 2015) | **Ingested**, as published; 41 articles, 206 norms |
+| Zakon o priznavanju inozemnih obrazovnih kvalifikacija | 17/18 of 28. 9. 2018 (item 339, pp. 1013–1016; Broj: 01-02-XXXV-995/18; in force 6. 10. 2018; repeals the nostrification law 6/99, 6/07, 15/11, čl. 21) | **Ingested**, as published; 22 articles, 81 norms |
+| Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Zapadnohercegovačkoj | 3/09; Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 366, p. 454 ff., Broj: 01-02-1-XV-678/24) | **Not ingested**: the base law 3/09 was not found (below) |
+
+**Files read** (the Ministry's media library, `https://mozkszzh.gov.ba/wp-content/uploads/…`; SHA-256 checked in the recipe):
+
+- `2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf`
+  (`ee1162b83aeb3b98d3e69bb1b80e3cf85fbec28f1399e45554469689c2cef58a`): a scan, one JPEG per page, no text layer;
+  transcribed by hand;
+- `2023/10/Zakon-o-prosvjetnoj-inspekciji.pdf` (`d9d5c4b7053f85657486f9ab8a9465f7ac677080cd68c4c979ca410d090409a4`),
+  `2025/07/Zakon-o-obrazovanju-odraslih.pdf` (`dbcca1eb8851ce55b0a67fc20b9003ad0fd747daa92fb3bfc7cf4fcd0823dabf`; the same
+  bytes as `…-1.pdf`; 2025 is the year of the upload, not of the law) and
+  `2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf`
+  (`fdb0d34c59e854a3c87ef7806214c95b691f7b5af3ef27f59fca329aa16b97f6`): the traced copies MH-211 describes, read glyph by
+  glyph. In 17/15 a few whole lines are kept as text beside the traced ones, and its last page is set in one column
+  (`printed_lines(one_column=…)`);
+- `2025/09/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf` (SHA-256 `9c645e94…`): a second copy of the same
+  pages of 17/18; the glyphs of the two were aligned (about 15 000) and no letter differs. Not a new law.
+
+Checked: every word not in the corpus's vocabulary, the doubtful ones read on renderings of the page; the misprints kept are
+in the acts' `meta.json` notes. The reader's change left the five acts of MH-211 and MH-217 it also reads unchanged (rebuilt).
+
+**The textbook law.** The base law 3/09 is in none of these: the Ministry's media library and its page 'Zakoni i podzakonski
+akti', the inspection administration's 'Legislativa' (uip-zzh.com), a web search, and the Wayback Machine's listing for
+vladazzh.com (its query for mozkszzh.gov.ba returned an error). The amending law is at
+`2024/08/Zakon-o-izmjenama-i-dopunama-zakona-o-udzbenicima.pdf` (text layer, SHA-256
+`8f4f3e7d62ebba5fdc7aa6d83944325c5616f0ea8dd7ae1418ab658a39d5cd67`); without its base it is not ingested. Filed as MH-865.
+
+**Amendment check.** The Ministry's page and media library list no act amending the four laws. The Pravilnik o pedagoškim
+standardima predškolskog odgoja (item 209, Government session of 27. 6. 2007) cites the preschool law as 7/98 alone. The
+gazette's lists need a login and were not read, so later amendments are not excluded, above all for the 1998 law.
 
 ### ŽZH: health care laws (MH-213)
 
@@ -179,7 +222,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, internal affairs. Recipe: `scripts
 |---|---|---|
 | Zakon o unutarnjim poslovima | Narodne novine ŽZH 12/03 (item 190), 1/04 (Ispravka, item 12), 16/08, 14/16, 15/21 | **Ingested**: 12/03 as published (gazette pages with a text layer, the Ministry's 2015 copy from the Wayback Machine) with 1/04 and the three amending laws applied (114 edits; 16/08 deleted 56 articles and renumbered the rest); 45 articles, 193 norms |
 | Zakon o policijskim službenicima Županije Zapadnohercegovačke | 8/07 (item 205), 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25 | **Ingested**: 8/07 as published with the nine amending laws applied (40 edits); 27/23 from the Government's bill as adopted (the gazette text not found); 144 articles, 823 norms |
-| Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke | adopted at the Assembly's 26th session, June 2026 (gazette number not found) | **Not ingested** (a pay law; only its bill, a scan, was found). Applies from 12. 12. 2026 and repeals the police officials law's provisions on pay 'ako su drugačije uređene ovim Zakonom' (its čl. 36 a); recorded in the police law's `meta.json` notes |
+| Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke | 14/26 (item 520) | **Ingested from the Government's bill** (MH-797, below) |
 | Zakon o oružju i streljivu (5/17, 16/18, 9/19, 2/21), Zakon o javnom redu i miru (4/09), Zakon o javnim priredbama (17/24), Zakon o mirnom okupljanju (17/24), Zakon o sprječavanju nereda na sportskim natjecanjima, Zakon o sigurnosti prometa na cestama (with 17/15, 10/17) | on the Ministry's page | Not ingested: weapons, public order, events, assembly, sports events and road traffic, outside 'internal affairs and police officials' (as for the other cantons) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke, Croatian only) is published by the
@@ -309,3 +352,34 @@ recipe has its own assembly). The library also holds the draft of 2024 and the r
 **Amendment check.** No amending law in the Ministry's media library (searches 'strukov', 'zakon', 'izmjen', 'obuci') nor in the
 Assembly's session invitations and press releases from January 2025 to the invitation to the session of 23. 12. 2026
 (`Opsirnije.aspx?id=N`; ids 7001 and 8087 returned no text). The gazette's own lists need a login and were not read.
+
+### ŽZH: police salaries law (MH-797)
+
+Recipe: `scripts/corpus/zzh_police_salaries.py` (act `zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke`). Searched on 2026-12-22.
+
+**What the text is.** The Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke was adopted at the
+Assembly's 26th session on 10. 6. 2026 and published the same day in Narodne novine ŽZH 14/26 (item 520, from p. 846). The gazette
+text was found only for the law's first page (čl. 1, čl. 2 st. (1) to the middle of item i)). The corpus has the
+**Government's bill**; the Assembly adopted it with three amendments of the HDZ BiH club, whose words are not posted.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf` (Ministry of Finance; 11 pages, text layer) | `ccf55e5b5b60aa0f01e980c7a51246a264e467812bf1bbfa90d6969f3979b86e` | the text (bill of 20. 5. 2026) |
+| `https://www.skupstina-zzh.ba/Documents/2026/7070/Prijedlog%20Zakona%20o%20placama%20i%20naknadama%20policijskih%20sluzbenika%20ZZH.pdf` (22-page scan) | `3a7052d035c6d26b7b9bc986317732fdb231a02b36dd3942507578d5c341fc3f` | the same bill as sent to the Assembly, pp. 3–13, read beside the text: no difference |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf` (canton's Uprava za inspekcijske poslove, 'Legislativa'; 14/26 pp. 831–846) | `ea7c7f4e197df220736ee31aee8d504ec381866f83a7704366fd7c94c40baee1` | the gazette's date and item number, čl. 1–2 word for word; item 519, the companion law |
+| `https://www.skupstina-zzh.ba/Opsirnije.aspx?id=7077` (press release of the 26th session, 12. 6. 2026) | | the vote and the amendments |
+
+**Day of application: not confirmed.** The bill's čl. 35 says 12. 12. 2026, or earlier 'sukladno pisanom sporazumu ugovornih
+strana'. The companion law's bill (`…/2026/05/prijedlog-zakona-place-korisnici-proracuna-zzh-2026.pdf`, čl. 57) had the same exception
+for schools; the law as published (item 519) has no such article, 60 articles for the bill's 61, and applies from 1. 6. 2026.
+
+**27/23 (amendment of the police officials law): the gazette pages were not found again.** Its text stays the Government's bill
+(MH-215, above). A commercial database's free contents list (paragraf.ba; a lead, not a text source) names the act in 27/2023 of
+8. 8. 2023, the day of the Assembly's session.
+
+**Searched without result** for the rest of 14/26 and for 27/23: the Ministry of Internal Affairs ('Zakoni i propisi' and the media
+library), the Ministry of Finance (media library), the inspection administration's four legislation lists, the Assembly's pages (ids 7060 to
+7130 and 8050 to 8125: no minutes of the 26th session, no amendments), the Wayback Machine for the gazette application (redirects only), web
+search. The gazette's archive needs a login; none was tried. A budget execution bill of December 2026 (`Documents/2026/8089/`) says nothing on police pay.
+
+**Amendment check.** No amending law in the Assembly's posts after 10. 6. 2026 (the last is the call to the 3rd session, 16. 12. 2026).

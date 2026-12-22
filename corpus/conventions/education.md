@@ -356,8 +356,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `documentation/leads/mh-767-sbk-education.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
-  law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary school
-  law had no reliable text, MH-779) follow the MH-193 forms with the
+  law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary
+  one: the MH-779 block below) follow the MH-193 forms with the
   canton's bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `minister`, `government (Vlada
   Kantona)`, `canton (Kanton; its budget)`, `municipality (općina) or canton (kanton)` (founders, čl. 13),
   `registrar commission (komisija matičara)`, `expert commission (ekspertna komisija)`, `special expert commission
@@ -384,6 +384,20 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `count_ministry_representatives`, `count_eminent_scientists`, `count_university_teachers`, `age_years_max`,
   `child_age_years`, `hours_per_week`, `absence_months_above`, `in_force_days_after_publication`. The law has no amending
   act. Leads noticed while reading: `documentation/leads/mh-202-hnk-education.md`.
+- HNK secondary school law (MH-779: Zakon o srednjoškolskom odgoju i obrazovanju 8/00, 4/04, 5/04, 8/06, the Ministry's
+  unofficial consolidation, Bosnian; `corpus/notes/canton-hercegovacko-neretvanski.md`) uses the MH-202 bodies (`ministry
+  (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `government (Vlada Kantona)`, `Assembly (Skupština Kantona)`) and the
+  school organs in Bosnian: `school (secondary; srednja škola)`, `school (school board; školski odbor / upravni odbor)` (one
+  body, two names in the law), `school (director; direktor)`, `(acting director; vršilac dužnosti direktora)`, `(assistant
+  director; pomoćnik direktora)`, `(teachers' council; nastavničko vijeće)`, `(department council; odjeljensko vijeće)`,
+  `(grade council; razredno vijeće)`, `(rules; pravila škole)`, `(private; srednja škola u privatnom vlasništvu)`, `pupils' home
+  (đački dom)`, `pupil (regular; redovni učenik)`, `trainee (pripravnik)`. No paragraph is numbered: `st. P` is the P-th
+  entry, an article of one paragraph is `čl. N`. Items 'a)' (čl. 4a, 8a) are `tač. a`; items '1.' and indents have no `tač.`
+  form: one further norm each on the paragraph, '(item N)' in `action`. A point on which the two consolidations disagree
+  carries no norm; a norm on what they share says so in `conditions`. A word or figure the file dropped is read from the two
+  other texts only where they agree, and the condition says so (čl. 78 st. 3, 102 st. 1, 106 st. 3). Further value keys:
+  `lessons_per_year_max`, `lessons_per_day_max_exceptional`, `age_years_max_exceptional`, `count_min_per_year`,
+  `grade_average_min_excellent` / `_very_good` / `_good`, `acquired_by_date`. Leads: `documentation/leads/mh-779-hnk-secondary.md`.
 - Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211: Zakon o odgoju i
   obrazovanju u osnovnoj školi and Zakon o odgoju i obrazovanju u srednjoj školi, both 20/17 with their Zakon o izmjenama i
   dopunama 11/24 applied, and Zakon o visokom obrazovanju 10/09, as published; Croatian, ijekavian, Latin script) use the
@@ -428,6 +442,25 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `kinship_degree_max`, `percent_above`, `period_days_max`, `duration_years_min`, `grade_average_max`, `fraction`,
   `fraction_min`, `fraction_below` (strings, '2/3'), `waiting_period_years`, `period_school_years_max`. Leads noticed
   while reading: `documentation/leads/mh-211-zzh-education.md`.
+- Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795:
+  Zakon o predškolskom odgoju i naobrazbi 7/98, Zakon o obrazovanju odraslih 17/15, Zakon o priznavanju inozemnih
+  obrazovnih kvalifikacija 17/18 and Zakon o prosvjetnoj inspekciji 7/14, all as published) use the MH-211 addressees where
+  they fit. Preschool: `preschool institution (dječji vrtić)` with `(governing board; upravno vijeće)`, `(director;
+  ravnatelj)`, `(acting director; …)`, `(professional council; odgojiteljsko vijeće)`, `educator (odgojitelj) or professional
+  associate (stručni suradnik)`, `founder (osnivač) of a preschool institution`, `municipality (municipal service of social
+  activities competent for education; …)`, `minister of health (ministar zdravstva, rada i socijalne skrbi)`; the ministry
+  under its 1998 name; `st. P` by position, "1." and "-" items as further norms on the paragraph ("(item 3) …", "(indent 2)
+  …"); fines in DEM as `fine_min_dm` / `fine_max_dm`. Adult education: `adult education provider (organizator obrazovanja
+  odraslih)`, `adult education institution (ustanova za obrazovanje odraslih)`, `adult learner (polaznik)`, `andragogical
+  staff member (andragoški radnik)`, the two commissions of čl. 12 by their task. Recognition: `applicant (podnositelj
+  zahtjeva)`, `holder of a foreign educational document (…)`, `foreign educational qualification (…)` for rules on what is
+  recognised. Inspection: `educational inspector (prosvjetni inspektor)` for the chief and the cantonal inspector together,
+  each by its own name in čl. 3, `Educational Inspection (Prosvjetna inspekcija)` where the text names the inspection,
+  `supervised institution (nadzirana ustanova)` with `(head; rukovoditelj)`, `(chair of the school board or governing board;
+  …)`, `(employee; zaposlenik)`; in čl. 8 and 14, whose lists have the labels dž, lj and nj, the items č, ć, đ, dž, lj and nj
+  are norms on the paragraph ("(item lj) …"), the others `tač. a`. Each state of affairs of čl. 8 and each case of čl. 14 to
+  16 is one norm of the inspector. Further value keys: `age_years_below`, `residence_years_min`, `leave_days_min`,
+  `acquired_until` (a date). Leads noticed while reading: `documentation/leads/mh-795-zzh-education.md`.
 - The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem
   strukovnom obrazovanju i obuci 2/25, as published; Croatian) uses the MH-211 cantonal bodies and school organs and adds: `school
   (vocational; ustanova za srednje strukovno obrazovanje i obuku)`, `business entity (poslovni subjekt)`, `mentor (at the business
