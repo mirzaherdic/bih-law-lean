@@ -354,6 +354,7 @@ file is in exactly one place.
 | The ŽZH spatial planning and construction laws (MH-217; the Zakon o građenju and the Zakon o prostornom uređenju 7/24… | `notes/canton-zapadnohercegovacki.md` |
 | The BPK preschool and adult education laws (MH-759; 15/09 with 7/14, 5/15 with 12/19 and 7/26… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o prostornom uređenju i građenju (MH-190; the official consolidated text 7/13 with 16/13, 6/15, 7/17,… | `notes/canton-bosansko-podrinjski.md` |
+| The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16… | `notes/canton-bosansko-podrinjski.md` |
 | The SBK preschool, adult education and recognition laws (MH-767; 10/17 with 11/21, 5/17 with 10/21, 8/26… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04, from scans that lack two pages: čl. 6–12 and 92–99 missing… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04, from scans; the amending law 15/12 missing, čl. 64 outdated… | `notes/canton-srednjobosanski.md` |
