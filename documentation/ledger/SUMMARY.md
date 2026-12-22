@@ -12,15 +12,15 @@ Acts: 402 (374 with extracted norms). Techniques: 10. Pairs: 4020.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 4 | 28 | 116 | 89 | 0 | 0 | 0 | 165 | 237 |
-| finite_case | 5 | 28 | 156 | 126 | 1 | 7 | 69 | 10 | 315 |
-| threshold_grid | 5 | 28 | 175 | 78 | 29 | 42 | 42 | 3 | 286 |
-| dead_rule | 6 | 28 | 22 | 256 | 0 | 0 | 0 | 90 | 312 |
-| impossible_duty | 6 | 28 | 22 | 259 | 0 | 0 | 0 | 87 | 315 |
-| definition_defect | 4 | 0 | 45 | 21 | 0 | 0 | 1 | 331 | 70 |
-| gap | 6 | 28 | 22 | 264 | 0 | 0 | 0 | 82 | 320 |
-| temporal_scope | 5 | 28 | 22 | 277 | 0 | 0 | 0 | 70 | 332 |
-| joint_compliance | 5 | 28 | 168 | 127 | 0 | 23 | 51 | 0 | 328 |
+| semantic | 5 | 28 | 116 | 88 | 0 | 0 | 0 | 165 | 237 |
+| finite_case | 6 | 28 | 156 | 126 | 1 | 7 | 68 | 10 | 316 |
+| threshold_grid | 6 | 28 | 175 | 78 | 28 | 42 | 42 | 3 | 287 |
+| dead_rule | 7 | 28 | 22 | 255 | 0 | 0 | 0 | 90 | 312 |
+| impossible_duty | 7 | 28 | 22 | 258 | 0 | 0 | 0 | 87 | 315 |
+| definition_defect | 5 | 0 | 45 | 20 | 0 | 0 | 1 | 331 | 70 |
+| gap | 7 | 28 | 22 | 263 | 0 | 0 | 0 | 82 | 320 |
+| temporal_scope | 6 | 28 | 22 | 276 | 0 | 0 | 0 | 70 | 332 |
+| joint_compliance | 6 | 28 | 168 | 127 | 0 | 23 | 50 | 0 | 329 |
 | amendment_regression | 2 | 0 | 109 | 0 | 0 | 106 | 159 | 26 | 111 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,7 +34,7 @@ Acts: 402 (374 with extracted norms). Techniques: 10. Pairs: 4020.
 | education | 10 | 0 | 199 | 277 | 7 | 41 | 78 | 298 | 486 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 77 | 155 | 1 | 19 | 55 | 148 | 257 |
-| internal-affairs | 9 | 0 | 16 | 118 | 15 | 12 | 50 | 30 | 143 |
+| internal-affairs | 18 | 0 | 16 | 112 | 14 | 12 | 48 | 30 | 146 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 10 | 24 | 161 | 130 | 1 | 23 | 50 | 121 | 325 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -56,7 +56,7 @@ Acts: 402 (374 with extracted norms). Techniques: 10. Pairs: 4020.
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
 | canton-tuzlanski | 0 | 0 | 16 | 32 | 4 | 6 | 26 | 76 | 48 |
 | canton-unsko-sanski | 0 | 0 | 8 | 111 | 0 | 7 | 13 | 21 | 119 |
-| canton-zapadnohercegovacki | 9 | 0 | 71 | 29 | 3 | 11 | 17 | 40 | 109 |
+| canton-zapadnohercegovacki | 18 | 0 | 71 | 23 | 2 | 11 | 15 | 40 | 112 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 35 | 4 | 8 | 20 | 63 | 45 |
 | fbih | 18 | 96 | 135 | 293 | 1 | 31 | 44 | 132 | 542 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
@@ -181,7 +181,7 @@ Acts: 402 (374 with extracted norms). Techniques: 10. Pairs: 4020.
 | `canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` | partial | not_applicable | limited | partial | partial | partial | partial | partial | not_applicable | not_applicable |
+| `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj` | searched | unsupported | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |

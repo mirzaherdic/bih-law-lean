@@ -217,8 +217,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   (Ministarstvo unutarnjih poslova)` (the payer), `government (Vlada Županije)`, `Ministry of Finance (Ministarstvo
   financija)`, `representative union (reprezentativni sindikat)`, `cantonal administrative inspection (županijska upravna
   inspekcija)`. 'bod' is `point`. **Its text is the Government's bill**: every norm but those of čl. 1 and čl. 2 st. (1) a) to
-  h), read in the gazette, has a condition saying so; the norms on the day of application (čl. 35, 36) also say that the
-  date is not confirmed. Remove the conditions when the gazette pages are read. New value key: `service_years_min` (čl. 25).
+  h) and čl. 37, read in the gazette, has a condition saying so (čl. 36: its last line was read). The law applies from 1. 6. 2026
+  (čl. 37); the bill's čl. 35 is left out and its čl. 36–38 are čl. 35–37 (MH-867). Remove the conditions when pp. 847–851 of
+  14/26 are read. New value key: `service_years_min` (čl. 25).
 
 - Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,
   39/20, 18/26 and the Zakon o policijskim službenicima Kantona Sarajevo 38/18 with 26/19, 39/20, 18/26; Bosnian) use the

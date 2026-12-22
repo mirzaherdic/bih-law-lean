@@ -16,7 +16,8 @@ Reports cross-references that cannot be right, read from the text alone:
   exactly) and has no čl. 12.
 
 A reference to an article that an excerpt leaves out (meta.json 'excerpt', MH-584: RS Krivični zakonik) is counted as
-unresolved and not reported.
+unresolved and not reported. So is a citation that stands only in the draft an act's text had to be taken from
+(meta.json 'draft_refs', MH-867: the ŽZH police pay law).
 
 In the same pass, scripts/lint/text.py (MH-259) reports impossible_date, expired_at_publication and repeated_word,
 and lists future_break candidates for review (--show future; not recorded).
@@ -307,6 +308,12 @@ def left_out(act: "Act", ident: str) -> bool:
     m = re.fullmatch(r"čl\. (\d+)[a-zđž]*", ident)
     ranges = (act.meta.get("excerpt") or {}).get("left_out", [])
     return bool(m) and any(lo <= int(m.group(1)) <= hi for lo, hi in ranges)
+
+
+def draft_ref(act: "Act", citing: str, quote: str) -> bool:
+    """Whether the citation is one that meta.json 'draft_refs' records for this article: words of a bill, used where the
+    gazette page was not read, that cite an article the act as published does not have (MH-867)."""
+    return any(r["article"] == citing and r["quote"] == quote for r in act.meta.get("draft_refs", []))
 
 
 def repealing_clause(t, para: str) -> bool:
@@ -618,6 +625,8 @@ class Linter:
                 self.stats["resolved by rule: " + anchor] += 1
                 self.rule_log.append(f"{act.rel} {citing}: {anchor}: {para[ch.start:quote_end]!r}")
         quote = para[ch.start:quote_end]
+        if draft_ref(act, citing, quote):
+            return self.skip(act, citing, para, ch, "citation of the draft text")
         if anchor == "paren":
             quote = para[ch.start - 1:para.index(")", ch.end) + 1]
         hits = []
