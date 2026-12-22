@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-892 · Searched the Kanton Sarajevo pay law and the kept police pay provisions against the staff laws and FBiH 45/10, and the interior law's document tasks against the state and FBiH laws; 4 candidates (BIH-1280–1283), no competence candidate; police pay against the FBiH police pay law: MH-983
 - 2026-12-22 · MH-890 · Ingested and extracted the state laws on travel documents (48 articles, 177 norms; its amending acts consolidated by hand, two laws in 19/01) and the unique personal number (59, 167; the Assembly's unofficial consolidation with 84/15 added) and the FBiH law on registers (92, 337; 80/14 applied); leads in corpus/notes
 - 2026-12-22 · MH-875 · Searched the Kanton Sarajevo preschool (26/08 to 31/22) and adult education (40/15, 40/20) laws: 15 candidates (BIH-1200–1214), discovery schedule ks-pou-69 (no overlap, no gap)
 - 2026-12-22 · MH-866 · Searched the Zapadnohercegovački kanton preschool (7/98), adult education (17/15), recognition (17/18) and education inspection (7/14) laws, each read whole; 15 candidates (BIH-1180–1194): eight against the state framework preschool law, four against the FBiH procedure and inspection laws, one against the state framework education law and two against the FBiH crafts law; every MH-795 lead dispositioned
