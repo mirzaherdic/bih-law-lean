@@ -1,0 +1,153 @@
+{
+ "issue": "MH-844",
+ "kind": "sweep",
+ "title": "Bosansko-podrinjski kanton Goražde: find candidates in health insurance — the Zakon o Kantonalnom zavodu zdravstvenog osiguranja (8/97, 8/99, 5/16), within the act and against the FBiH health insurance and health care laws",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja",
+   "fingerprint": "c35b84bc53501d98d12f2d3a3a3fae6969d28be904bd3e820d006a418283f9d3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "The act read in full within itself and against the FBiH health insurance law (articles listed in the leads file), the mentions of the cantonal institutes in the health care law, the rulebook on exercising rights, the appointments and contributions laws. Found: the board's nine members against a composition of seven (BIH-1010) and that composition against the federal one (BIH-1011). Already recorded for every cantonal institute: the second instance for rights paid by the solidarity fund (BIH-0160). Dropped with reasons: the two consents of čl. 15 and 23, the use of the reserve, cover of losses, omitted consents. The doubt from the health insurance law čl. 128 is written in both candidates. Not compared, not in corpus: the Zakon o ustanovama, the canton's seal law, the institute's Statute.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1010",
+     "BIH-1011"
+    ],
+    "related": [
+     "BIH-0160"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "Triage gives no finite-case lead, and by reading, the Cyrillic parts included, the act sorts no cases by categories into different outcomes.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "Triage gives no eligible group: one lone percentage (čl. 19). By reading, each period and count stands in one provision, but for the size of the board (čl. 13, 14), two unconditional numbers with nothing for a grid to sort; compared by reading (BIH-1010).",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "Every joined condition read (čl. 12 st. 2, 14 st. 1, 17 st. 2, 23 st. 2–3): each can hold. The 'Pravila' of čl. 23 st. 3 are a remnant 8/99 left, but the act does not exclude a general act so named.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "Every time limit read (čl. 15 st. 1 indent 15, 24, 25). Čl. 25: 8/99 renamed the act due within the period of 1997 from 'Pravila' to 'Statut' and created no new duty, unlike BIH-0425 and BIH-0429.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "The run lists no definition and two short names; by reading, 'Zavod' is introduced twice (čl. 1, čl. 6 st. 1) for the same institute.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "The law founds one institute and names no wider domain it regulates in full. The two board seats nobody is named for are the conflict BIH-1010, not a gap.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o Kantonalnom zavodu zdravstvenog osiguranja BPK Goražde 8/97, 8/99, 5/16 čl. 1–26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "Transitional articles and the dates of 8/97, 8/99 and 5/16 read; čl. 13 and 14 have governed together since 18. 6. 1999. Whether the federal health insurance law čl. 128 ended the law of 1997 is examined in the leads file: read as not, so no pair is rejected on dates.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 13 st. 2",
+     "čl. 14 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-844-bpk-health-insurance-institute.md"
+    ],
+    "note": "A composition rule; no Collective/Shares module was written, so no tool searched it. By hand the parts add up to seven, not nine (BIH-1010)."
+   }
+  ]
+ }
+}

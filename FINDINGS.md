@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **347** · Rejected: **226**
+Certified: **352** (cross-checked: **352**) · Candidates: **349** · Rejected: **226**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -9043,6 +9043,21 @@ Found in MH-823. Addressee: the head of a civil service body (rukovodilac organa
 - **Canton Sarajevo**, Zakon o državnoj službi u Kantonu Sarajevo, čl. 30 st. 4 (Službene novine Kantona Sarajevo 31/16, 45/19, 6/25) [source](https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf)
   > Rješenje o premještaju iz stava (3) ovog člana donosi rukovodilac organa državne službe, a primjerak rješenja dostavlja se Agenciji
 
+### BIH-1010 · Governing board of the BPK Goražde health insurance institute: nine members (Zakon o Kantonalnom zavodu zdravstvenog osiguranja čl. 13 st. 2, changed from 7 to 9 by 8/99) vs a composition of 3 + 2 + 1 + 1 = seven members (čl. 14 st. 2, whose list 8/99 left as it was)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Found in MH-844 (documentation/leads/mh-844-bpk-health-insurance-institute.md). Situation: the cantonal government appoints a governing board of the institute (čl. 14 st. 1). Why it collides: čl. 13 st. 2 gives the board nine members, one of them the president; čl. 14 st. 2 says which members it consists of, and they are seven: three from the insurance beneficiaries, two from the employers, one from the Cantonal Hospital, one from the health centres. No board both has nine members and consists of those seven. How it arose: in 8/97 both provisions said seven ('Upravni odbor ima 7 članova'; 'sastoji se od 7 članova i to:'). 8/99 čl. 8 changed the number in čl. 13 to 9, and 8/99 čl. 9 only deleted the words '7 članova i to' from čl. 14 st. 2 and left the list, so the act names nobody for the two added seats. The effect is not only on the first appointment: čl. 14 st. 3 has the board decide by a majority of the total number of members, which is five of nine or four of seven. Priority: one act, both provisions touched by the same amending law, neither referring to the other; the number is not a special case of the list, or the reverse. Reading and main doubt: 'sastoji se od' is read as a complete list, as in 8/97, where the sentence gave the total the list adds up to. If it is read as a minimum, with two further members the government chooses freely, both provisions can be met; for that reading speaks that 8/99 deleted the total on purpose, against it that nothing says from whom the two would come. The president is one of the nine ('od kojih'), so counting the president apart does not close the difference (it would give eight). Text: no official consolidated text; 8/97 was transcribed from the gazette pages and 8/99 from a typescript the canton's Ministry posts, not from the gazette page, which was not found (MH-758); 5/16 did not touch čl. 13 and 14. The finding turns on words 8/99 wrote (the number 9, and the deletion), so on that typescript; the later Statute of the institute (6/16, not in corpus/) also has a board of nine, as recorded in corpus/sources/canton-bosansko-podrinjski.md (MH-758). For the federal rule on the same board see BIH-1011. Does the 1997 law still govern? Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. The institute's law is read as not ended by it: federal čl. 15 has every canton's institute founded, and the canton's Assembly amended this law as a law in force in 1999 and in 2016. The certifying session should settle this first.
+
+- **Canton Bosansko-podrinjski**, Zakon o Kantonalnom zavodu zdravstvenog osiguranja, čl. 13 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 8/97, 8/99, 5/16) [source](https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf)
+  > Upravni odbor ima 9 članova od kojih je jedan predsjednik.
+- **Canton Bosansko-podrinjski**, Zakon o Kantonalnom zavodu zdravstvenog osiguranja, čl. 14 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 8/97, 8/99, 5/16) [source](https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf)
+  > sastoji se od:
+- tri člana iz reda korisnika osiguranja,
+- dva člana iz reda poslodavca,
+- jednog člana iz Kantonalne bolnice Goražde, i
+- jednog člana predstavnika Domova zdravlja sa područja Kantona.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -12029,6 +12044,24 @@ Found in MH-789 (the document lists of the HNK Zakon o gradnji, ZG, reread with 
   > Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu.
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona.
+
+### BIH-1011 · Composition of the governing board of the BPK Goražde health insurance institute: one member from the Cantonal Hospital and one from the health centres, seven in all (Zakon o Kantonalnom zavodu zdravstvenog osiguranja čl. 14 st. 2) vs four members from the health workers, nine in all (FBiH Zakon o zdravstvenom osiguranju čl. 101 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-844 (documentation/leads/mh-844-bpk-health-insurance-institute.md). Situation: the cantonal government appoints a governing board of the institute. Why it collides: the federal law composes the board of every cantonal institute of nine members, three from the insured, two from the employers and four from the health workers. The cantonal list has the same three and two, but only two members from the health sector (one from the Cantonal Hospital, one from the health centres), so seven. No board has both two and four such members, or seven and nine in all. The cantonal law of 1997 is older than the federal one; 8/99 brought the number in cantonal čl. 13 st. 2 to the federal nine but not the list (BIH-1010). Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes (čl. 15, 95, 101); the cantonal law has no clause that yields on composition. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Main doubt, shared with BIH-1010: the claim rests on reading the cantonal list as complete. If it is a minimum and two more members may be appointed, both laws are met by a board of nine whose hospital and health centre members, and the two further ones, are health workers. This finding is therefore no stronger than BIH-1010, and is recorded apart because correcting the cantonal act in itself (say, back to seven) would not remove it. Not part of the claim: the federal law has the minister propose the members, the cantonal one is silent on it (the two can be followed together); 'korisnici osiguranja' and 'osiguranici' may differ (family members), but one person can be both. Does the 1997 law still govern? Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. The institute's law is read as not ended by it: federal čl. 15 has every canton's institute founded, and the canton's Assembly amended this law as a law in force in 1999 and in 2016. The certifying session should settle this first. Text: no official consolidated text; 8/97 was transcribed from the gazette pages and 8/99 from a typescript the canton's Ministry posts, not from the gazette page, which was not found (MH-758); 5/16 did not touch čl. 13 and 14. Federal law: 30/97 with its five amending acts applied, not consolidated; čl. 101 is cited as it stands in corpus/.
+
+- **Canton Bosansko-podrinjski**, Zakon o Kantonalnom zavodu zdravstvenog osiguranja, čl. 14 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 8/97, 8/99, 5/16) [source](https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf)
+  > sastoji se od:
+- tri člana iz reda korisnika osiguranja,
+- dva člana iz reda poslodavca,
+- jednog člana iz Kantonalne bolnice Goražde, i
+- jednog člana predstavnika Domova zdravlja sa područja Kantona.
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 101 st. 2 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > Upravni odbor se sastoji od devet članova koje imenuje Vlada kantona na prijedlog kantonalnog ministra, i to:
+- tri člana iz reda osiguranika zdravstvenog osiguranja,
+- dva člana iz reda poslodavaca,
+- četiri člana iz reda zdravstvenih radnika.
 
 ## Rejected candidates
 

@@ -12,15 +12,15 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 139 | 83 | 0 | 0 | 0 | 144 | 253 |
-| finite_case | 4 | 28 | 180 | 126 | 0 | 5 | 46 | 8 | 338 |
-| threshold_grid | 4 | 28 | 199 | 79 | 29 | 31 | 24 | 3 | 310 |
-| dead_rule | 5 | 28 | 46 | 255 | 0 | 0 | 0 | 63 | 334 |
-| impossible_duty | 5 | 28 | 46 | 258 | 0 | 0 | 0 | 60 | 337 |
-| definition_defect | 3 | 0 | 68 | 21 | 0 | 0 | 1 | 304 | 92 |
-| gap | 5 | 28 | 46 | 260 | 0 | 0 | 0 | 58 | 339 |
-| temporal_scope | 4 | 28 | 46 | 271 | 0 | 0 | 0 | 48 | 349 |
-| joint_compliance | 4 | 28 | 192 | 114 | 0 | 22 | 37 | 0 | 338 |
+| semantic | 3 | 28 | 138 | 83 | 0 | 0 | 0 | 145 | 252 |
+| finite_case | 4 | 28 | 179 | 126 | 0 | 5 | 47 | 8 | 337 |
+| threshold_grid | 4 | 28 | 198 | 79 | 29 | 31 | 25 | 3 | 309 |
+| dead_rule | 5 | 28 | 45 | 255 | 0 | 0 | 0 | 64 | 333 |
+| impossible_duty | 5 | 28 | 45 | 258 | 0 | 0 | 0 | 61 | 336 |
+| definition_defect | 3 | 0 | 67 | 21 | 0 | 0 | 1 | 305 | 91 |
+| gap | 5 | 28 | 45 | 260 | 0 | 0 | 0 | 59 | 338 |
+| temporal_scope | 4 | 28 | 45 | 271 | 0 | 0 | 0 | 49 | 348 |
+| joint_compliance | 4 | 28 | 191 | 115 | 0 | 22 | 37 | 0 | 338 |
 | amendment_regression | 2 | 0 | 107 | 0 | 0 | 104 | 158 | 26 | 109 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 334 | 265 | 4 | 26 | 62 | 209 | 609 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 113 | 151 | 1 | 19 | 47 | 124 | 289 |
+| health | 17 | 8 | 104 | 152 | 1 | 19 | 49 | 130 | 281 |
 | internal-affairs | 0 | 0 | 43 | 114 | 17 | 21 | 30 | 25 | 157 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
 | other | 10 | 24 | 175 | 120 | 1 | 16 | 39 | 95 | 329 |
@@ -49,7 +49,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-10 | 0 | 0 | 70 | 31 | 4 | 7 | 14 | 24 | 101 |
-| canton-bosansko-podrinjski | 0 | 0 | 40 | 35 | 3 | 2 | 5 | 5 | 75 |
+| canton-bosansko-podrinjski | 0 | 0 | 31 | 36 | 3 | 2 | 7 | 11 | 67 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 60 | 22 | 1 | 6 | 10 | 11 | 82 |
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 24 | 18 | 4 | 5 | 7 | 22 | 42 |
@@ -92,6 +92,7 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 | `canton-10/zakon-o-unutarnjim-poslovima-kantona-10` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | not_applicable |
 | `canton-10/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-10/zakon-o-zdravstvenoj-zastiti` | searched | unsupported | unsupported | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
 | `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
@@ -482,5 +483,6 @@ Acts: 397 (369 with extracted norms). Techniques: 10. Pairs: 3970.
 - `documentation/screening/mh-804.json (MH-804)`
 - `documentation/screening/mh-823.json (MH-823)`
 - `documentation/screening/mh-835.json (MH-835)`
+- `documentation/screening/mh-844.json (MH-844)`
 
-Findings named by `searched` entries (new or related): 561.
+Findings named by `searched` entries (new or related): 564.
