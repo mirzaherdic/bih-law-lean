@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o apotekarskoj djelatnosti",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 40/10",
+  "source_urls": [
+    "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Zakon%2520o%2520apotekarskoj%2520djelatnosti%2520Sln%2520FBiH%252040-10.pdf",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/29bos.html",
+    "https://fmoh.gov.ba/uploads/files/Zakon_o_apotekarskoj_djelatnosti_40-10.pdf"
+  ],
+  "fetched_at": "2026-12-22T14:23:31Z",
+  "consolidated": false,
+  "articles": 74,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 40/10 of 14. 7. 2010; in force on the eighth day after publication (čl. 74), 22. 7. 2010. From that day the Zakon o lijekovima (Službene novine FBiH 51/01, 29/05) stopped applying in the part on retail trade in medicines (čl. 73). It is the federal framework of the cantonal pharmacy laws (Zakon o ljekarničkoj djelatnosti, Narodne novine ŽZH 6/21).",
+    "Text: the Bosnian version of the gazette issue 40/10 (uip-zzh.com, whole issue with a text layer in the YU font; the law is printed in Croatian, Serbian in Cyrillic and Bosnian), read with scripts/corpus/fbih_pharmacy.py. The text layer loses word spaces, which are taken from the retyped Bosnian copy of the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba, node 7699). The two agree letter for letter apart from the list dashes, which the copy drops, and the hyphens at line ends the script lists.",
+    "Other copies compared word by word and not used: the Government of FBiH's register (2010/zakoni/29bos.html) replaces the item labels of the lists (čl. 4, 5, 12, 20, 32, 51–53, 61, 62) by dashes and has slips the gazette does not have ('OSNOVNE ODREDBA', 'područje kanton', 'zvršiti', 'obezbjediti'; the title 'XII.' is missing; čl. 68 prints a second '6.' for the gazette's '7.'); the Federal Ministry of Health's PDF is the gazette's Serbian version in Latin letters ('sprovođenje', 'opština', 'Savjet ministara').",
+    "Amendments: none found. The act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARNI, read 2026-12-22, MH-802) show the law and, under its name, only the federal rulebook on space, equipment and staff of pharmacies 44/12 with 23/13, 27/14 and 36/19 (not ingested). Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. Judgments of the Constitutional Court of FBiH do not show in these lists under a law's title and were not searched.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'); each entry of 'paragraphs' is one paragraph with its list items ('a)', '1)', '1.' or '–', the last cited as 'alineja') after line breaks. Unnumbered titles between articles are 'section'."
+  ],
+  "published": {
+    "issue": "40/10",
+    "date": "2010-07-14",
+    "source": "act list of Službene novine FBiH 40/10 on sluzbenilist.ba (gazette_toc.py, MH-802)"
+  }
+}

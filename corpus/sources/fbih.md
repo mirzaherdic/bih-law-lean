@@ -604,3 +604,51 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
   '14/11', where the 2021 law cites 42/11. Not ingested.
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
+
+## FBiH civil service and employees laws (MH-792)
+
+`corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` and
+`corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine`, both built by
+`scripts/corpus/fbih_civil_service.py`. Probed on 2026-12-22. REG = `https://fbihvlada.gov.ba/bosanski/zakoni/`.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o državnoj službi u FBiH | 29/03 | REG`2003/zakoni/34bos.htm` |
+| izmjene i dopune (čl. 35a; High Representative 23/04, adopted by the Parliament) | 23/04 = 54/04 | REG`2004/zakoni/38bos.htm` |
+| izmjena | 39/04 | REG`2004/zakoni/28bos.htm` |
+| izmjene | 67/05 | REG`2005/zakoni/35bos.htm` |
+| izmjene i dopune | 8/06 | REG`2006/zakoni/8bos.htm` |
+| izmjene i dopune (removes the cantons, cities and municipalities; čl. 74a) | 4/12 | REG`2012/zakoni/3.html` |
+| izmjene i dopune | 99/15 | REG`2015/zakoni/27.html`; **not applied**: held unconstitutional as a whole (U-13/16, 9/17) |
+| Zakon o namještenicima | 49/05 | REG`2005/zakoni/32bos.htm`; agrees with the BPK Ministry of the Interior's PDF |
+| izmjene i dopuna | 103/21 | the Parliament's PDF of the law as adopted (`parlamentfbih.gov.ba`, `Usvojeni materijali_2021`), not a gazette page |
+
+- **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-16/06 (77/06), U-27/09 (34/10), U-13/16 (9/17),
+  U-31/18 (22/19). The 9/17 gazette pages were read from the Wayback Machine's copy of a Kanton Sarajevo PDF (the live address answers 404).
+- **Not found**: an official consolidated text. The Agency (adsfbih.gov.ba) lists its regulations through a form that
+  returned nothing to a script.
+- **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py`), no other amending act; six issues list no act
+  (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).
+- **Bylaws seen in the act lists, not ingested**: 69/05 and 29/06 (supplementary and auxiliary tasks), 75/05 and 46/15 (employees'
+  professional exam), 72/04 (disciplinary procedure).
+- **Gap**: the Zakon o plaćama i naknadama u organima vlasti FBiH (45/10 with amendments), whose čl. 69 ended the pay provisions
+  of both laws: REG`2010/zakoni/35bos.html`.
+
+## FBiH pharmacy law (MH-802)
+
+Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-djelatnosti`, built by `scripts/corpus/fbih_pharmacy.py`. Probed on 2026-12-22.
+
+- **Text used**: the whole gazette issue 40/10, `https://uip-zzh.com/files/zakoni/2305/40-10.pdf` (Uprava za inspekcijske poslove of
+  Županija Zapadnohercegovačka; text layer in the YU font, the law in Croatian, Serbian in Cyrillic and Bosnian; the text layer loses
+  many word spaces), with the word spaces of the Ministry of Health of Kanton Sarajevo's retyped Bosnian copy (`https://mz.ks.gov.ba/node/7699`,
+  `sites/mz.ks.gov.ba/files/2023-08/Zakon%2520o%2520apotekarskoj%2520djelatnosti%2520Sln%2520FBiH%252040-10.pdf`; the `%25` is part of the
+  file name). The two agree letter for letter except for list dashes and hyphens at line ends.
+- **Compared, not used**: the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/29bos.html` (Croatian
+  `29hrv.html`), which prints every list with dashes, so 'tačka 4) stava 1.' has no target there, and has typing slips; the Federal Ministry of
+  Health, `https://fmoh.gov.ba/zakoni/6/zakon-o-apotekarskoj-djelatnosti`, whose `Zakon_o_apotekarskoj_djelatnosti_40-10.pdf` is the Serbian
+  version in Latin letters.
+- **Amendments**: none in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARNI`; issues 2012/072,
+  2018/090, 2019/059, 061, 2022/004, 005 not conclusive); neither Ministry's page names one.
+- **Bylaws**, not ingested: the Federal Minister's rulebook on space, equipment, staff and founding criteria of pharmacies 44/12 (23. 5. 2012)
+  with 23/13, 27/14 and 36/19, and the one on specialised shops for medical devices 41/12; 44/12 and 41/12 are on the Ministry's page of
+  the law (`uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf`, `Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf`).
