@@ -627,6 +627,18 @@ Acts: `fbih/zakon-o-licnom-imenu`
 - čl. 20 tač. 2 fines missing the 15-day limit of 'član 6. stav 4.', but st. 4 gives the guardianship authority the choice of the name
   and st. 6 sets the limit. The reference exists, so the linter does not report it.
 
+## Zakon o matičnim knjigama (MH-890)
+
+Acts: `fbih/zakon-o-maticnim-knjigama`
+
+- **Text.** 37/12 with 80/14 applied here. Births have been entered by the mother's residence since 2. 10. 2014 (čl. 13), deaths by the last
+  residence (čl. 27 st. 2); older books stay where they were (čl. 77a).
+- Unnumbered paragraphs cited by position. čl. 42 st. 5 is one paragraph of three sentences (80/14 čl. 14 counts it so).
+- **Leads, not findings.** čl. 27 st. 5 still has a death 'reported to the registrar of the place of death' and st. 3 the place where the body
+  was found, beside the new st. 2. čl. 50 and 50a regulate the same procedure twice, with different conditions for a deceased person
+  (čl. 50 st. 4; čl. 50a st. 3). čl. 42 st. 3 and 4 say the same. čl. 74 st. 1 item 1 fines any breach of čl. 2 st. 3 and item 10 a correction
+  without a decision, though čl. 47 st. 2 item 2 allows one without a decision. čl. 74 no longer fines čl. 6 st. 2 (80/14 dropped the item).
+
 ## Pharmacy rulebooks (MH-873)
 
 Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti`, `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo`

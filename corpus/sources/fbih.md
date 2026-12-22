@@ -753,10 +753,20 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   SREDSTVIMA' --match SPECIJALIZIRAN`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). Over all the years the
   tool takes more than ten minutes; run ranges of years in parallel with a shared `--cache`.
 
-## FBiH law on personal names (MH-870)
+## Road traffic, identity cards, names (MH-870)
 
 - **Text**: Zakon o ličnom imenu, Službene novine Federacije BiH 7/12 (25. 1. 2012), from the Government's old register,
   `https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/5.html` (Croatian `5hrv.html`, not used); a copy, not a gazette page.
   **Ingested** (25 articles, 79 norms).
 - **Amendments**: none in the act lists 2011–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061,
   2022/004, 005 not conclusive).
+
+## Travel documents, JMB, registers (MH-890)
+
+- **Text**: Zakon o matičnim knjigama, Službene novine Federacije BiH 37/12 (3. 5. 2012) and 80/14 (1. 10. 2014), from the Government's old
+  register, `https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html` and `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/41.htm`
+  (Croatian `18hrv.html`, `41h.htm`, not used); copies, not gazette pages. **Ingested** (92 articles, 337 norms), 80/14 applied.
+- **Amendments**: no other in the act lists 2011–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061,
+  2022/004, 005 not conclusive). No consolidated text found.
+- **Bylaws not ingested**, by the act lists: inspection rulebook and instruction on keeping registers (63/12), 68/12, 79/12, 86/12, 108/12 and
+  later amendments; yearly decisions on the price of registers and extracts.
