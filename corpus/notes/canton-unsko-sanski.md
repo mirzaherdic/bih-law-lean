@@ -61,3 +61,19 @@ Acts: `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanj
   st. 4) say so in a condition. Empty table cells (čl. 4 st. 1 tač. a, čl. 10 st. 2), hours that do not add up (čl. 13 st.
   8 against st. 2 and 9; čl. 19 st. 3 and čl. 20 st. 5 rows without hours) and the crossed phrases of čl. 19 st. 2–3 are
   conditions of the norms concerned. Leads: `documentation/leads/mh-452-usk-secondary-standards.md`.
+
+## Zakon o državnoj službi u Unsko-sanskom kantonu (MH-933)
+
+Acts: `canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu`
+
+- The USK Zakon o državnoj službi u Unsko-sanskom kantonu (MH-933; 14/17, 15/20, 27/25) covers civil servants and, in its third part
+  (čl. 67–84), employees (namještenici); čl. 84 extends the rules on civil servants to employees where the law has none of its own.
+  It also applies in cities and municipalities (čl. 93), not to police officers (čl. 10 tač. c). The amending law 16/17 (čl. 14a on
+  the dismissal of managing civil servants) is not in the text: found unconstitutional by U-58/17. Printed inconsistencies a
+  comparison should know, none of them settled here: čl. 60 st. 7 still cites 'stava (4) i (5)' after 15/20 renumbered the paragraphs
+  (meant: 5 and 6); čl. 41 st. 4 cites the reserve list 'iz člana 40. stav (2)' (it is in st. 4); čl. 46 st. 3 tač. a sends a surplus
+  civil servant to another authority 'na način predviđen u članu 31.', which is on transfer inside one authority; čl. 42 st. 1 cites
+  'člana 11. stav 1) podtačka 1), 2), i 3)' without tač. a; čl. 42 st. 4 forbids fixed-term contracts for basic-activity work that
+  st. 1 and 2 allow by admission; čl. 62 st. 1 tač. e speaks of the 'disciplinska mjera' of the end of employment, a 'disciplinska
+  kazna' in čl. 59. Time limits for appeals differ by matter: 8 days in general (čl. 28 st. 4), 15 for the end of employment, serious
+  breaches and damage (čl. 53, 60, 65), 5 and 3 in the competition (čl. 39, 37), 3 for suspension (čl. 62).
