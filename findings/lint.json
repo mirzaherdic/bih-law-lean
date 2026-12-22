@@ -2238,6 +2238,25 @@
  },
  {
   "id": "LINT-00140",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
+  "article": "čl. 35",
+  "quote": "članka 14. stavak (1) točka t) ovoga zakona",
+  "target": "čl. 14 st. 1 tač. t",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
+  "target_article": "čl. 14",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "t"
+  },
+  "evidence": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.lint_00140",
+  "found_in": "MH-795"
+ },
+ {
+  "id": "LINT-00141",
   "category": "ref_to_deleted",
   "act": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
   "article": "čl. 36",
@@ -2248,7 +2267,7 @@
   "target_paragraph": null,
   "evidence": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00140",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00141",
   "found_in": "MH-780"
  }
 ]

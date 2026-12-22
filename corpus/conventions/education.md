@@ -447,6 +447,25 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `kinship_degree_max`, `percent_above`, `period_days_max`, `duration_years_min`, `grade_average_max`, `fraction`,
   `fraction_min`, `fraction_below` (strings, '2/3'), `waiting_period_years`, `period_school_years_max`. Leads noticed
   while reading: `documentation/leads/mh-211-zzh-education.md`.
+- Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795:
+  Zakon o predškolskom odgoju i naobrazbi 7/98, Zakon o obrazovanju odraslih 17/15, Zakon o priznavanju inozemnih
+  obrazovnih kvalifikacija 17/18 and Zakon o prosvjetnoj inspekciji 7/14, all as published) use the MH-211 addressees where
+  they fit. Preschool: `preschool institution (dječji vrtić)` with `(governing board; upravno vijeće)`, `(director;
+  ravnatelj)`, `(acting director; …)`, `(professional council; odgojiteljsko vijeće)`, `educator (odgojitelj) or professional
+  associate (stručni suradnik)`, `founder (osnivač) of a preschool institution`, `municipality (municipal service of social
+  activities competent for education; …)`, `minister of health (ministar zdravstva, rada i socijalne skrbi)`; the ministry
+  under its 1998 name; `st. P` by position, "1." and "-" items as further norms on the paragraph ("(item 3) …", "(indent 2)
+  …"); fines in DEM as `fine_min_dm` / `fine_max_dm`. Adult education: `adult education provider (organizator obrazovanja
+  odraslih)`, `adult education institution (ustanova za obrazovanje odraslih)`, `adult learner (polaznik)`, `andragogical
+  staff member (andragoški radnik)`, the two commissions of čl. 12 by their task. Recognition: `applicant (podnositelj
+  zahtjeva)`, `holder of a foreign educational document (…)`, `foreign educational qualification (…)` for rules on what is
+  recognised. Inspection: `educational inspector (prosvjetni inspektor)` for the chief and the cantonal inspector together,
+  each by its own name in čl. 3, `Educational Inspection (Prosvjetna inspekcija)` where the text names the inspection,
+  `supervised institution (nadzirana ustanova)` with `(head; rukovoditelj)`, `(chair of the school board or governing board;
+  …)`, `(employee; zaposlenik)`; in čl. 8 and 14, whose lists have the labels dž, lj and nj, the items č, ć, đ, dž, lj and nj
+  are norms on the paragraph ("(item lj) …"), the others `tač. a`. Each state of affairs of čl. 8 and each case of čl. 14 to
+  16 is one norm of the inspector. Further value keys: `age_years_below`, `residence_years_min`, `leave_days_min`,
+  `acquired_until` (a date). Leads noticed while reading: `documentation/leads/mh-795-zzh-education.md`.
 - The vocational secondary education law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-794: Zakon o srednjem
   strukovnom obrazovanju i obuci 2/25, as published; Croatian) uses the MH-211 cantonal bodies and school organs and adds: `school
   (vocational; ustanova za srednje strukovno obrazovanje i obuku)`, `business entity (poslovni subjekt)`, `mentor (at the business
