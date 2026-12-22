@@ -70,7 +70,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, health. Recipe: `scripts/corpus/zz
 |---|---|---|
 | Zakon o zdravstvenoj zaštiti | Narodne novine Županije Zapadnohercegovačke 3/13 of 8. 2. 2013 (item 27, pp. 38–73; Assembly, 8. 2. 2013, Broj: 01-02-1-XXIV-136/13); Zakoni o izmjenama i dopuni / dopunama 21/17 (item 481, Broj: 01-02-1-XXVIII-1218/17), 23/20 (item 372, Broj: 01-02-1-XVIII-868/20), 19/22 (item 469, Broj: 01-02-1-XXX-696/22) | **Ingested**, the three amending laws applied by amend.py; 209 articles (čl. 61a inserted, čl. 202 deleted), 994 norms. It ended the application of the earlier law 7/99 (čl. 207; not ingested) |
 | Zakon o ljekarničkoj djelatnosti | 6/21 of 31. 3. 2021 (item 195, pp. 370–382; Assembly, 31. 3. 2021, Broj: 01-02-1-XXII-336/21) | **Ingested**, as published (no amending law); 69 articles, 328 norms |
-| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | adopted 20. 10. 2023 (11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws adopted 23. 1. 2025 (20th session); gazette numbers not read | Not ingested: laws on single health institutions whose gazette text was not found on a free official site (the Assembly posts only the proposals; the Ministry, the Zavod za javno zdravstvo and the insurance institute do not list them); filed as MH-796 |
+| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 (adopted the same day, 11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws 2/25 of 23. 1. 2025 (items 51 and 52) | **Not ingested**: the gazette text of 35/23 was not found on a free official site (MH-796, "laws on single health institutions" below) |
 | Zakon o zdravstvenom osiguranju (cantonal) | on the insurance institute's site (zzozzh.com, 'Zakoni': 'ZAKON-O-ZDRAVSTVENOM-OSIGURANJU-sa-izmjenama.pdf') | Not ingested: health insurance, not health care (as MH-168, MH-177 left the cantonal insurance laws) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
@@ -123,6 +123,49 @@ gazette's own lists need a login and were not read; decisions of the Constitutio
 in Službene novine FBiH were not searched. The same pages show the five health institution laws of 2023 and their 2025
 amendments (table above).
 
+### ŽZH: laws on single health institutions, search for the gazette text (MH-796)
+
+Searched on 2026-12-22; **nothing ingested**: the five base laws are in Narodne novine ŽZH 35/23, of which no free official
+site found posts the pages that hold them.
+
+| Act | Gazette | Text found |
+|---|---|---|
+| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH | 35/23 of 20. 10. 2023 | No (draft and proposal only) |
+| The laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 | No (drafts and proposals only) |
+| Zakon o izmjeni of the Zavod's law | 2/25 of 23. 1. 2025, item 51, p. 122 (Broj: 01-02-1-XX-93/25) | **Yes**, complete: čl. 1 replaces čl. 5 st. (3), '„(3) Sjedište Zavoda je ulica Fra Gabre Grubišića 18 b, Grude“'; čl. 2, in force on the eighth day after publication |
+| Zakon o izmjeni of the Dom zdravlja Grude's law | 2/25 of 23. 1. 2025, item 52, from p. 122 | Enacting clause and title only; the articles are on p. 123, not found |
+
+**Where the numbers come from.** The Zavod's amending law cites its base law as '35/23'. That all five base laws are in 35/23
+and both amending laws in 2/25 is read from the public list of the gazette's contents of a commercial publisher
+(paragraf.ba, 'Arhiva – Narodne novine Županije Zapadnohercegovačke'), used for the numbers only, never for text.
+
+**Gazette pages of the two issues that are posted** (read 2026-12-22):
+
+- 2/25, pp. 121–122: `https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-izmjeni-i-dopuni-Zakona-o-policijskim-sluzbenicima-2-25.pdf`
+  (169 208 bytes, SHA-256 `87404a14306997438eced033dd68a39bfcdb1ef48b10f766ad3b055b7783f852`), the Ministry of Internal
+  Affairs' file of the police law's amendment (MH-215), whose last page holds items 50 to 52;
+- 2/25, pp. 124 ff.: `https://mzrss-zzh.com/propisi/sektor-zdravstva/pravilnici-zzh/nn-23-01-25.pdf` (the pharmacy rulebook's
+  amendment); the Ministry of Justice's file of the Zakon o udrugama (`https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-025.pdf`)
+  has other pages of the issue (from p. 113) and does not mention these laws;
+- 35/23, from p. 1218: `https://www.civilnazastita-zzh.gov.ba/images/PDF/pravilnici/Pravilnik_o_unutarnjem_ustrojstvu.pdf`
+  (488 114 bytes, SHA-256 `622fb3a1b7886720dff476d8c81bb18ad41844c1abea35a72572bbf8916a6f66`): the rulebook of the Civil
+  Protection Administration (item 779) and the end of the decision before it, not the laws.
+
+**Searched without finding 35/23's laws:** the gazette's archive (`skupstina-zzh.ba/NarodneNovineApp/nn.aspx`, login); the
+Ministry of Health's 'Propisi' and site search; the Zavod za javno zdravstvo ('Opći akti': its statute, a scan with no text
+layer, not read; 'Drugi akti', 'Propisi', site search); Dom zdravlja Široki Brijeg (`dz-sirokibrijeg.ba`, 'Dokumenti', 'O nama',
+'Uprava'), Ljubuški (`dzljubuski.com`, 'Zakoni', 'Statut', 'Pravilnici', site search), Posušje (`dzposusje.com`) and Grude
+(`dzgrude.com`; its statute and 2025 amendment are scans, not read), the last two through the WordPress file lists; the
+insurance institute (`zzozzh.com`), the Ministry of Justice ('Zakoni', 'Ostali akti', 'Odluke'; its 'Kronološka kazala' end
+with 2020), the inspection administration (`uip-zzh.com`), the Government's 'Zakon' and 'Dokumenti' pages, the
+employment service, the sites of Ljubuški and Posušje (Široki Brijeg's refused the request, 403); the Wayback Machine's file lists
+of the Ministry's, the Zavod's, the Assembly's and the health centres' (Ljubuški, Posušje, Grude) sites; web search.
+
+**Not a substitute.** The Assembly posts the drafts (`Documents/2023/3857/Nacrt …`), the proposals (`Documents/2023/5880/Prijedlog
+…`) and the proposals of the amending laws (`Documents/2025/6999/…`). A proposal is not the adopted text; none was ingested.
+The Federal Audit Office's 2025 report on the Dom zdravlja Grude (`vrifbih.ba`) confirms that its law was adopted and that
+the 2025 amendment changed the address. To ingest the laws, the pages of 35/23 before p. 1218 and p. 123 of 2/25 are needed.
+
 ### ŽZH: internal affairs laws (MH-215)
 
 Roadmap phase 5, Zapadnohercegovački kanton, internal affairs. Recipe: `scripts/corpus/zzh_internal_affairs.py` (page reader
@@ -136,7 +179,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, internal affairs. Recipe: `scripts
 |---|---|---|
 | Zakon o unutarnjim poslovima | Narodne novine ŽZH 12/03 (item 190), 1/04 (Ispravka, item 12), 16/08, 14/16, 15/21 | **Ingested**: 12/03 as published (gazette pages with a text layer, the Ministry's 2015 copy from the Wayback Machine) with 1/04 and the three amending laws applied (114 edits; 16/08 deleted 56 articles and renumbered the rest); 45 articles, 193 norms |
 | Zakon o policijskim službenicima Županije Zapadnohercegovačke | 8/07 (item 205), 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25 | **Ingested**: 8/07 as published with the nine amending laws applied (40 edits); 27/23 from the Government's bill as adopted (the gazette text not found); 144 articles, 823 norms |
-| Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke | adopted at the Assembly's 26th session, June 2026 (gazette number not found) | **Not ingested** (a pay law; only its bill, a scan, was found). Applies from 12. 12. 2026 and repeals the police officials law's provisions on pay 'ako su drugačije uređene ovim Zakonom' (its čl. 36 a); recorded in the police law's `meta.json` notes |
+| Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke | 14/26 (item 520) | **Ingested from the Government's bill** (MH-797, below) |
 | Zakon o oružju i streljivu (5/17, 16/18, 9/19, 2/21), Zakon o javnom redu i miru (4/09), Zakon o javnim priredbama (17/24), Zakon o mirnom okupljanju (17/24), Zakon o sprječavanju nereda na sportskim natjecanjima, Zakon o sigurnosti prometa na cestama (with 17/15, 10/17) | on the Ministry's page | Not ingested: weapons, public order, events, assembly, sports events and road traffic, outside 'internal affairs and police officials' (as for the other cantons) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke, Croatian only) is published by the
@@ -266,3 +309,34 @@ recipe has its own assembly). The library also holds the draft of 2024 and the r
 **Amendment check.** No amending law in the Ministry's media library (searches 'strukov', 'zakon', 'izmjen', 'obuci') nor in the
 Assembly's session invitations and press releases from January 2025 to the invitation to the session of 23. 12. 2026
 (`Opsirnije.aspx?id=N`; ids 7001 and 8087 returned no text). The gazette's own lists need a login and were not read.
+
+### ŽZH: police salaries law (MH-797)
+
+Recipe: `scripts/corpus/zzh_police_salaries.py` (act `zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke`). Searched on 2026-12-22.
+
+**What the text is.** The Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke was adopted at the
+Assembly's 26th session on 10. 6. 2026 and published the same day in Narodne novine ŽZH 14/26 (item 520, from p. 846). The gazette
+text was found only for the law's first page (čl. 1, čl. 2 st. (1) to the middle of item i)). The corpus has the
+**Government's bill**; the Assembly adopted it with three amendments of the HDZ BiH club, whose words are not posted.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf` (Ministry of Finance; 11 pages, text layer) | `ccf55e5b5b60aa0f01e980c7a51246a264e467812bf1bbfa90d6969f3979b86e` | the text (bill of 20. 5. 2026) |
+| `https://www.skupstina-zzh.ba/Documents/2026/7070/Prijedlog%20Zakona%20o%20placama%20i%20naknadama%20policijskih%20sluzbenika%20ZZH.pdf` (22-page scan) | `3a7052d035c6d26b7b9bc986317732fdb231a02b36dd3942507578d5c341fc3f` | the same bill as sent to the Assembly, pp. 3–13, read beside the text: no difference |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf` (canton's Uprava za inspekcijske poslove, 'Legislativa'; 14/26 pp. 831–846) | `ea7c7f4e197df220736ee31aee8d504ec381866f83a7704366fd7c94c40baee1` | the gazette's date and item number, čl. 1–2 word for word; item 519, the companion law |
+| `https://www.skupstina-zzh.ba/Opsirnije.aspx?id=7077` (press release of the 26th session, 12. 6. 2026) | | the vote and the amendments |
+
+**Day of application: not confirmed.** The bill's čl. 35 says 12. 12. 2026, or earlier 'sukladno pisanom sporazumu ugovornih
+strana'. The companion law's bill (`…/2026/05/prijedlog-zakona-place-korisnici-proracuna-zzh-2026.pdf`, čl. 57) had the same exception
+for schools; the law as published (item 519) has no such article, 60 articles for the bill's 61, and applies from 1. 6. 2026.
+
+**27/23 (amendment of the police officials law): the gazette pages were not found again.** Its text stays the Government's bill
+(MH-215, above). A commercial database's free contents list (paragraf.ba; a lead, not a text source) names the act in 27/2023 of
+8. 8. 2023, the day of the Assembly's session.
+
+**Searched without result** for the rest of 14/26 and for 27/23: the Ministry of Internal Affairs ('Zakoni i propisi' and the media
+library), the Ministry of Finance (media library), the inspection administration's four legislation lists, the Assembly's pages (ids 7060 to
+7130 and 8050 to 8125: no minutes of the 26th session, no amendments), the Wayback Machine for the gazette application (redirects only), web
+search. The gazette's archive needs a login; none was tried. A budget execution bill of December 2026 (`Documents/2026/8089/`) says nothing on police pay.
+
+**Amendment check.** No amending law in the Assembly's posts after 10. 6. 2026 (the last is the call to the 3rd session, 16. 12. 2026).
