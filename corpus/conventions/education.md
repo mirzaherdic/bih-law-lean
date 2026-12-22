@@ -769,3 +769,11 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   get a `competence` norm with `count`. The principles (čl. 3 st. 2), aims (čl. 7), the Council's competences (čl. 11
   st. 1) and the co-financing plan's items (čl. 17 st. 2) are one norm per item; the results of research (čl. 5 st. 1)
   one norm. Keys `count_members`, `count_president`, `count_per_year`, `count_per_year_min`.
+
+- The Ministry of Civil Affairs' instructions on scientific research (MH-886: Službeni glasnik BiH 47/12 (two), 17/15, 10/18)
+  use `competent research ministry (…)` with the instruction's own words, `candidate for appointment (as research associate
+  (naučni saradnik))` and likewise for the other titles, `candidate for appointment (re-election; reizbor)`, `research
+  organisation (naučna organizacija; applicant for entry in the register)`, `author of a scientific publication`, and
+  `research work (R11)` for a row of a table of points: one norm per row, its quote the row as transcribed. Keys `points_min`,
+  `points_min_table_1`, `points_min_table_2`, `points_group_1` to `points_group_3` (the groups of sciences of čl. 5),
+  `share_percent`, `count_authors*`, `count_per_month_min`. An annex that is a classification gets no norms.

@@ -1,0 +1,26 @@
+{
+  "title": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o klasifikaciji naučnih oblasti, polja i grana",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 47/12",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/zLkRrro8820=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=47&NivoIzdavanja_FK=1&GodinaIzdanja=2012"
+  ],
+  "fetched_at": "2026-12-22T22:18:54Z",
+  "consolidated": false,
+  "articles": 5,
+  "published": {
+    "issue": "47/12",
+    "date": "2012-06-18",
+    "source": "the masthead or running header of the issue's PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=47&NivoIzdavanja_FK=1&GodinaIzdanja=2012)"
+  },
+  "notes": [
+    "Issued by the Minister of Civil Affairs of BiH on the proposal of the Council for Science of BiH under čl. 12 st. (1) of the Okvirni zakon o osnovama naučnoistraživačke djelatnosti i koordinaciji unutrašnje i međunarodne naučnoistraživačke saradnje Bosne i Hercegovine (43/09; corpus/state/okvirni-zakon-o-osnovama-znanstvenoistrazivacke-djelatnosti-…, Croatian edition); signed 8. 6. 2012 (Broj 10-33-16-1293/12). In force on the day after publication (čl. 5), 19. 6. 2012. (MH-886)",
+    "Source: the act page https://www.sluzbenilist.ba/page/akt/zLkRrro8820= (free HTML), which says 'Ovaj akt nije unešen na bosanskom jeziku' but carries the Bosnian edition. Compared, whitespace removed, with the Bosnian edition in the free whole-issue PDF (https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=47&NivoIzdavanja_FK=1&GodinaIzdanja=2012): the articles are identical. The page prints the signature after the annex; the print has it after čl. 5.",
+    "'Aneks 1': the OECD document 'Revidirana klasifikacija oblasti nauke i tehnologije' that čl. 2 st. 2 makes part of the instruction, printed after the articles in Croatian in the Bosnian edition too. The whole document is one entry, one paragraph per printed line (list lines joined to the line above); its own 'ANEX 1' (the classification: fields, disciplines, branches) and 'ANEX 2' (a comparison table) are inside it. The table of 'ANEX 2' is an image on the page, transcribed by hand (scripts/corpus/transcribed/state-research-classification-47-12.txt), the lines of a cell joined by '; '. The image cuts off a line below 4.4 in the last column, and 3.5 ends 'Ostale medicinske'; both are left as they can be read.",
+    "Only parts of 'Aneks 1' could be compared with the print (the text layer of two of its pages is out of order). Differences found there: the print has 'primjenjena matematika' where the page has 'primijenjena matematika'; the page lacks the list dash before 'Šest osnovnih polja' and before 'Izražena briga'; the page runs 'Kemijsko inženjerstvo' into the line below it (split here, as printed); the footnote mark '1 @@*' of the page is written '1', and the footnote follows the table as the last paragraph.",
+    "Kept as published: 'klasiflkacijskim' (čl. 1); in the annex '(informatika?)', '(prijevod?)', 'MST1', 'DST1', the numbers 5.3 and 5.7 printed twice in 'ANEX 2', and unnumbered disciplines in fields 1 to 3.",
+    "Amendments: the act lists of Službeni glasnik BiH 2008–2026 (gazette_toc.py --gazette bih, patterns 'NAU.NOISTRA', 'ISTRA.IVA.K', 'NAUCN'; 1,902 issues, MH-730, 2026-12-21) list the four instructions and no act amending or repealing any of them; issues whose page lists no act and whose PDF was not conclusive are not covered."
+  ]
+}

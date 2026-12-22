@@ -1,6 +1,6 @@
 # Sources: Tuzlanski kanton
 
-Records of the sources of particular acts of Tuzlanski kanton (`canton-tuzlanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
+Records of the sources of particular acts of Tuzlanski kanton (`canton-tuzlanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
 ## Tuzlanski kanton: education laws (MH-166)
 
@@ -473,3 +473,33 @@ for the two MH-170 laws, the hyphen note the MH-737 recipe change had left stale
 
 Not read: issues after 14/26 (not posted on 2026-12-21; 14/26 is dated 14. 10. 2026, so later issues of 2026 may exist and
 are to be checked when the site posts them).
+
+## Tuzlanski kanton: civil service law (MH-932)
+
+Lead of MH-863. Recipe: `scripts/corpus/tk_civil_service.py` (reads the issue with `tk_education.py`'s layout functions); no edit
+list (an official consolidated text with no later amending law). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o državnoj službi u Tuzlanskom kantonu (prečišćeni tekst; Legislative Commission, 26. 7. 2024, Broj: 02-02-375-2/24) | Službene novine TK 11/24 (item 637, p. 1429, Serbian edition, Cyrillic, 8. 8. 2024); it covers 7/17, 10/17, 10/18, 14/18, 8/21, 10/22, 14/22, 17/23 and 7/24 (its čl. 110) | **Ingested** as published (official consolidated text); 111 articles, 581 norms |
+| The law and its eight amending laws | 7/17 (item 250, p. 559), 10/17 (397, p. 891), 10/18 (472, p. 817), 14/18 (673, p. 1378, Bosnian), 8/21 (437, p. 992), 10/22 (438, p. 1137), 14/22 (675, p. 1533), 17/23 (980, p. 2618, Bosnian), 7/24 (444, p. 976); the others in Serbian, Cyrillic | Read for the notes: who wrote which provision, and the days of entry into force. The issue of MH-932 named only the amending laws to 8/21; 10/22, 14/22, 17/23 and 7/24 come from the registers |
+| Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona | 2/25 (item 166) | Not ingested here: filed as an issue of its own; it applies čl. 65–67 of this law to pay during suspension |
+| Zakon o preuzimanju Zakona o državnoj službi u FBiH | 12/10, 1/12 | Not ingested: ended by čl. 109 st. (1) |
+| The Government's decrees and rulebooks under the law (posts 9/17 and later, disciplinary procedure, exams), the collective agreement (7/17 … 16/23) | various | Not ingested (bylaws and agreements) |
+
+File: `https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf`, downloaded from the Assembly's site on
+2026-12-22 (SHA-256 `499fd7e52431483ea6af27d437fc43a08469619b6f577faa400c288b8e8658dc`). The site answered without its
+proof-of-work page; its page 'Službene novine TK' links every issue and yearly register. vladatk.gov.ba/zakoni-tk links only
+the law of 2017 (`/Vlada/Dokumenti/Zakoni/2017/Zakon_o_drzavnoj_sluzbi_TKa_2017.pdf`, not read).
+
+How the version was found: the chronological registers 2017–2025 searched for 'državnoj službi' and 'državnim služb' (Latin and
+Cyrillic): the ten entries above, none in 2025; the issues 1/26–14/26 searched for the title in both scripts: no act amends it;
+8/26 and 13/26 cite it as '11/24'. Not read: issues after 14/26 (15/26 to 19/26 return 404).
+
+Quirks:
+- The masthead of 11/24 is drawn in white on a coloured bar: read with `skip_white` off.
+- The layout step breaks four sentences before '(2) и (3)', 'к)' or '(4) и (6)' (čl. 30 st. (7), 31 st. (9), 33 st. (3), 53 st.
+  (7)), which would read as list items: rejoined (`REJOIN`). It joins the title with the first chapter's title, which the recipe
+  puts back as `part` of čl. 1–9.
+- The enacting clause of the next act (item 638) follows čl. 111 with no item number of its own in the lines read: the act is cut
+  at 'На основу члана 61. Колективног уговора'.
