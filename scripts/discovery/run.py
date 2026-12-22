@@ -84,6 +84,9 @@ fening thresholds are checked exactly as before. A canton's schedule names the c
 
 MH-548: the accusative 'stariju od' / 'mlađu od' are counted endpoints like 'stariji od' / 'mlađi od', and a citation
 may name a list item numbered '1)' (`čl. 73 st. 1 tač. 1`).
+
+MH-862: the genitive 'starijeg od' / 'mlađeg od' ('polaznika mlađeg od 18 godina') likewise; before, 'mlađeg od' was
+read as a bare 'od' (ge).
 """
 import argparse
 import itertools
@@ -494,8 +497,8 @@ def counted_endpoint(before: str) -> str | None:
         return endpoint(before)
     pats = [("ge", r"(^|\s)najmanje$"),
             ("le", r"(^|\s)najviše$"),
-            ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj[iae]|starij[iaeu]|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
-            ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ[iaeu]|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
+            ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj[iae]|starij(?:[iaeu]|eg)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
+            ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ(?:[iaeu]|eg)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$"),
