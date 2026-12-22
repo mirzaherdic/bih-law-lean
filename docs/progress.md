@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-890 · Ingested and extracted the state laws on travel documents (48 articles, 177 norms; its amending acts consolidated by hand, two laws in 19/01) and the unique personal number (59, 167; the Assembly's unofficial consolidation with 84/15 added) and the FBiH law on registers (92, 337; 80/14 applied); leads in corpus/notes
 - 2026-12-22 · MH-881 · Ingested the Kanton Sarajevo pay law for the authorities (5/19 with 40/22, 6/25; 50 articles, 177 norms) and the pay provisions of the old police law kept in force (25/06, 4/08 čl. 84–96; 13 articles, 49 norms; read from Word copies in the Wayback Machine), full coverage; no police pay law found to 50/26; leads for MH-892 in corpus/notes/canton-sarajevo.md
 - 2026-12-22 · MH-870 · Ingested and extracted the state laws on road traffic safety (271 articles, 1282 norms; the Assembly's July 2026 consolidation without its struck-through words) and identity cards (44, 163; four amendments applied) and the FBiH law on personal names (25, 79)
 - 2026-12-22 · MH-883 · Kanton 10 preschool, adult education, recognition, education inspection and research laws searched within each act, against each other, the canton's school laws, the state framework laws and FBiH law; 13 candidates (BIH-1240 to 1252); fines not compared (MH-939)
