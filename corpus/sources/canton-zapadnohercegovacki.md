@@ -70,7 +70,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, health. Recipe: `scripts/corpus/zz
 |---|---|---|
 | Zakon o zdravstvenoj zaštiti | Narodne novine Županije Zapadnohercegovačke 3/13 of 8. 2. 2013 (item 27, pp. 38–73; Assembly, 8. 2. 2013, Broj: 01-02-1-XXIV-136/13); Zakoni o izmjenama i dopuni / dopunama 21/17 (item 481, Broj: 01-02-1-XXVIII-1218/17), 23/20 (item 372, Broj: 01-02-1-XVIII-868/20), 19/22 (item 469, Broj: 01-02-1-XXX-696/22) | **Ingested**, the three amending laws applied by amend.py; 209 articles (čl. 61a inserted, čl. 202 deleted), 994 norms. It ended the application of the earlier law 7/99 (čl. 207; not ingested) |
 | Zakon o ljekarničkoj djelatnosti | 6/21 of 31. 3. 2021 (item 195, pp. 370–382; Assembly, 31. 3. 2021, Broj: 01-02-1-XXII-336/21) | **Ingested**, as published (no amending law); 69 articles, 328 norms |
-| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | adopted 20. 10. 2023 (11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws adopted 23. 1. 2025 (20th session); gazette numbers not read | Not ingested: laws on single health institutions whose gazette text was not found on a free official site (the Assembly posts only the proposals; the Ministry, the Zavod za javno zdravstvo and the insurance institute do not list them); filed as MH-796 |
+| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH; the four laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 (adopted the same day, 11th session); the Zakoni o izmjeni of the Zavod's and the Dom zdravlja Grude's laws 2/25 of 23. 1. 2025 (items 51 and 52) | **Not ingested**: the gazette text of 35/23 was not found on a free official site (MH-796, "laws on single health institutions" below) |
 | Zakon o zdravstvenom osiguranju (cantonal) | on the insurance institute's site (zzozzh.com, 'Zakoni': 'ZAKON-O-ZDRAVSTVENOM-OSIGURANJU-sa-izmjenama.pdf') | Not ingested: health insurance, not health care (as MH-168, MH-177 left the cantonal insurance laws) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
@@ -122,6 +122,49 @@ among the Ministry's planned laws, both 'Nije razmatrano' (not considered). No l
 gazette's own lists need a login and were not read; decisions of the Constitutional Court of the Federation published only
 in Službene novine FBiH were not searched. The same pages show the five health institution laws of 2023 and their 2025
 amendments (table above).
+
+### ŽZH: laws on single health institutions, search for the gazette text (MH-796)
+
+Searched on 2026-12-22; **nothing ingested**: the five base laws are in Narodne novine ŽZH 35/23, of which no free official
+site found posts the pages that hold them.
+
+| Act | Gazette | Text found |
+|---|---|---|
+| Zakon o preuzimanju prava i obveza i usklađivanju organizacije i poslovanja Zavoda za javno zdravstvo ŽZH | 35/23 of 20. 10. 2023 | No (draft and proposal only) |
+| The laws of the same title on the Dom zdravlja Široki Brijeg, Ljubuški, Posušje and Grude | 35/23 of 20. 10. 2023 | No (drafts and proposals only) |
+| Zakon o izmjeni of the Zavod's law | 2/25 of 23. 1. 2025, item 51, p. 122 (Broj: 01-02-1-XX-93/25) | **Yes**, complete: čl. 1 replaces čl. 5 st. (3), '„(3) Sjedište Zavoda je ulica Fra Gabre Grubišića 18 b, Grude“'; čl. 2, in force on the eighth day after publication |
+| Zakon o izmjeni of the Dom zdravlja Grude's law | 2/25 of 23. 1. 2025, item 52, from p. 122 | Enacting clause and title only; the articles are on p. 123, not found |
+
+**Where the numbers come from.** The Zavod's amending law cites its base law as '35/23'. That all five base laws are in 35/23
+and both amending laws in 2/25 is read from the public list of the gazette's contents of a commercial publisher
+(paragraf.ba, 'Arhiva – Narodne novine Županije Zapadnohercegovačke'), used for the numbers only, never for text.
+
+**Gazette pages of the two issues that are posted** (read 2026-12-22):
+
+- 2/25, pp. 121–122: `https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-izmjeni-i-dopuni-Zakona-o-policijskim-sluzbenicima-2-25.pdf`
+  (169 208 bytes, SHA-256 `87404a14306997438eced033dd68a39bfcdb1ef48b10f766ad3b055b7783f852`), the Ministry of Internal
+  Affairs' file of the police law's amendment (MH-215), whose last page holds items 50 to 52;
+- 2/25, pp. 124 ff.: `https://mzrss-zzh.com/propisi/sektor-zdravstva/pravilnici-zzh/nn-23-01-25.pdf` (the pharmacy rulebook's
+  amendment); the Ministry of Justice's file of the Zakon o udrugama (`https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-025.pdf`)
+  has other pages of the issue (from p. 113) and does not mention these laws;
+- 35/23, from p. 1218: `https://www.civilnazastita-zzh.gov.ba/images/PDF/pravilnici/Pravilnik_o_unutarnjem_ustrojstvu.pdf`
+  (488 114 bytes, SHA-256 `622fb3a1b7886720dff476d8c81bb18ad41844c1abea35a72572bbf8916a6f66`): the rulebook of the Civil
+  Protection Administration (item 779) and the end of the decision before it, not the laws.
+
+**Searched without finding 35/23's laws:** the gazette's archive (`skupstina-zzh.ba/NarodneNovineApp/nn.aspx`, login); the
+Ministry of Health's 'Propisi' and site search; the Zavod za javno zdravstvo ('Opći akti': its statute, a scan with no text
+layer, not read; 'Drugi akti', 'Propisi', site search); Dom zdravlja Široki Brijeg (`dz-sirokibrijeg.ba`, 'Dokumenti', 'O nama',
+'Uprava'), Ljubuški (`dzljubuski.com`, 'Zakoni', 'Statut', 'Pravilnici', site search), Posušje (`dzposusje.com`) and Grude
+(`dzgrude.com`; its statute and 2025 amendment are scans, not read), the last two through the WordPress file lists; the
+insurance institute (`zzozzh.com`), the Ministry of Justice ('Zakoni', 'Ostali akti', 'Odluke'; its 'Kronološka kazala' end
+with 2020), the inspection administration (`uip-zzh.com`), the Government's 'Zakon' and 'Dokumenti' pages, the
+employment service, the sites of Ljubuški and Posušje (Široki Brijeg's refused the request, 403); the Wayback Machine's file lists
+of the Ministry's, the Zavod's, the Assembly's and the health centres' (Ljubuški, Posušje, Grude) sites; web search.
+
+**Not a substitute.** The Assembly posts the drafts (`Documents/2023/3857/Nacrt …`), the proposals (`Documents/2023/5880/Prijedlog
+…`) and the proposals of the amending laws (`Documents/2025/6999/…`). A proposal is not the adopted text; none was ingested.
+The Federal Audit Office's 2025 report on the Dom zdravlja Grude (`vrifbih.ba`) confirms that its law was adopted and that
+the 2025 amendment changed the address. To ingest the laws, the pages of 35/23 before p. 1218 and p. 123 of 2/25 are needed.
 
 ### ŽZH: internal affairs laws (MH-215)
 
