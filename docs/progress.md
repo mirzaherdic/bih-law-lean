@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-851 · Looked again for the gazette pages 466 and 482 of Službene novine SBK 11/01 (Zakon o osnovnoj školi čl. 6–12, 92–99) on the Ministry's, Assembly's, Government's, union's and archived sites: not found; the act stays incomplete, handed back to the owner to request the pages (corpus/sources/canton-srednjobosanski.md)
 - 2026-12-22 · MH-842 · Searched the Zeničko-dobojski kanton University of Zenica law within itself and against the canton's higher education and research laws and the state framework law; 5 candidates (BIH-1001–1005)
 - 2026-12-22 · MH-843 · Searched the Zeničko-dobojski kanton police pay law (13/17, 4/22, 4/24, 16/25) within itself, against the police officials law, the interior law and FBiH labour and health insurance law; 4 candidates (BIH-1010–1013); note on BIH-0711 (its article ended in 2017); certify MH-908, FBiH pay laws MH-909
 - 2026-12-22 · MH-840 · Tuzlanski kanton legalisation law (Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina) searched within itself, against the canton's spatial planning law, the FBiH ZUP and the FBiH spatial planning law's čl. 100; 4 candidates (BIH-0944 to BIH-0947), record mh-840
