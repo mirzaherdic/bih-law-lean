@@ -11725,7 +11725,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **89** · reference to a deleted provision: **17** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **17** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11854,7 +11854,7 @@ broken internal reference: 1
 
 reference to a deleted provision: 1
 
-- LINT-00134 (certain, reference to a deleted provision) čl. 118: “članka 2., 10., 21., 37., 38., 49., 50., 51., 54., 58., 66., 67., 68., 70., 84., 86., 88, 94. i 108. ovoga Zakona” → čl. 94. canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 94 was repealed by 4/18 čl. 60 (Zakon o obrazovanju odraslih Hercegovačko-neretvanskog kantona, Službene novine HNK 4/18, in force on the eighth day after publication), which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16)'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOsnovnomOdgojuIObrazovanj.lint_00134`
+- LINT-00138 (certain, reference to a deleted provision) čl. 118: “članka 2., 10., 21., 37., 38., 49., 50., 51., 54., 58., 66., 67., 68., 70., 84., 86., 88, 94. i 108. ovoga Zakona” → čl. 94. canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 94 was repealed by 4/18 čl. 60 (Zakon o obrazovanju odraslih Hercegovačko-neretvanskog kantona, Službene novine HNK 4/18, in force on the eighth day after publication), which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16)'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOsnovnomOdgojuIObrazovanj.lint_00138`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
@@ -11905,6 +11905,15 @@ broken internal reference: 1
 broken internal reference: 1
 
 - LINT-00114 (probable, broken internal reference) čl. 132: “članak 68., stavak (6) ovoga zakona” → čl. 68 st. 6. canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna čl. 68 has 5 paragraph(s) (numbered 1 to 5). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPolicijskimSluzbenicimaKantonaSre.lint_00114`
+
+### corpus/canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju
+
+broken internal reference: 4
+
+- LINT-00134 (certain, broken internal reference) čl. 58: “stava (3) ovoga člana” → čl. 58 st. 3. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 58 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00134`
+- LINT-00135 (certain, broken internal reference) čl. 75: “stava (2) člana 56. ovoga zakona” → čl. 56 st. 2. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 56 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00135`
+- LINT-00136 (certain, broken internal reference) čl. 77: “stav (9) člana 54. ovoga zakona” → čl. 54 st. 9. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 54 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00136`
+- LINT-00137 (certain, broken internal reference) čl. 77: “stav (3) člana 62. ovoga zakona” → čl. 62 st. 3. canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju čl. 62 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00137`
 
 ### corpus/canton-tuzlanski/zakon-o-obrazovanju-odraslih
 

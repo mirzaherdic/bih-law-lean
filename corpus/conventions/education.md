@@ -264,9 +264,28 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   2023-07-08, applied from 2023/24; 4/24: 2024-05-08; 6/25: 2025-06-12, applied from 2025/2026); items only relabelled carry
   none. The secondary law's čl. 70–75 (division VIII, deleted by 5/16 without renumbering) have no norms (`repealed`).
   Leads noticed while reading: `documentation/leads/mh-184-bpk-education.md`.
+- Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759: Zakon o predškolskom odgoju
+  i obrazovanju 15/09 with 7/14, Bosnian with Croatian amendments, Latin; Zakon o obrazovanju odraslih 5/15 with 12/19,
+  Serbian Cyrillic, and 7/26, Bosnian Latin) use the MH-184 cantonal bodies with the MH-744 preschool and adult education
+  addressees. The preschool law's 'Ministarstvo za obrazovanje' is `ministry (Ministarstvo za obrazovanje, nauku, kulturu i
+  sport BPK)`, the social ministry `ministry (Ministarstvo za socijalnu politiku, zdravstvo, raseljena lica i izbjeglice
+  BPK)`; further addressees: `founder (osnivač) of a preschool institution`, `local self-government unit (municipal head;
+  općinski načelnik)`, `preschool institution (responsible person; odgovorno lice)`, `adult education provider (formal)` /
+  `(non-formal)`, `founder (osnivač) of an adult education provider`, `andragogical staff member (andragoški kadar)`,
+  `adult (odrasli)`, `employment service (Služba za zapošljavanje BPK)`, `inspection (resorna
+  kantonalna inspekcija)`. Preschool paragraphs are cited by position, or by the printed '1.' where the article numbers
+  them; čl. 55's two unnumbered paragraphs and čl. 74's one are cited on the article with a condition naming them. Dashes
+  and numbers get one norm per item on the paragraph ('(indent 3) …', '(item 2) …'); letters are `tač. a`. The adult
+  education law's lists are lettered in Cyrillic and have no `tač.` form: each item is a further norm ('(item б) …');
+  čl. 4's first, unnumbered paragraph is cited `čl. 4`, its new '(2)' `čl. 4 st. 2`. Contents of a founding decision, plan,
+  programme, competition, contract or request are one norm and a `covered` record. Amended provisions carry 7/14 (in force
+  8. 5. 2014), 12/19 (25. 9. 2019) or 7/26 (12. 6. 2026). Value keys besides the MH-744 ones: `hours_full_day`, `hours_half_day`,
+  `hours_short_stay_min` / `_max`, `groups_min`, `age_years_min_primary_completed`, `age_years_below`, `count_from_parents`,
+  `count_from_employees`. Leads: `documentation/leads/mh-759-bpk-preschool-adult.md`.
 - Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visokom obrazovanju 4/13, as published, the
   Bosnian edition, Latin script; the primary school law, 11/01 with 17/04, was
-  transcribed from scans in part, MH-765, `corpus/notes/canton-srednjobosanski.md`; the secondary one not yet, MH-766) follow the MH-148 and MH-175 higher education forms with the canton's
+  transcribed from scans in part, MH-765, `corpus/notes/canton-srednjobosanski.md`; the secondary one, 11/01 with
+  17/04 and without the missing 15/12, too, MH-766) follow the MH-148 and MH-175 higher education forms with the canton's
   bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)` (the law's 'Ministarstvo'; `ministry
   (nadležno ministarstvo)` where the text says 'nadležno ministarstvo'), `minister`, `government (Vlada Kantona)`,
   `Assembly (Skupština Kantona)`, `canton (Kanton; its budget)`, `council (Vijeće za visoko obrazovanje)`, `expert
@@ -311,6 +330,30 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `_final_exam`, `percent_per_point`, `percent_below` (čl. 132), `teaching_weeks_min_semester` / `_trimester`,
   `starts_on` / `ends_on` ('MM-DD'), `in_force_days_after_publication`. The law has no amending act, so no "as amended
   by" conditions. Leads noticed while reading: `documentation/leads/mh-193-sbk-education.md`.
+- Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767: Zakon o predškolskom
+  odgoju i obrazovanju 10/17 with 11/21, Zakon o obrazovanju odraslih osoba 5/17 with 10/21, Zakon o priznavanju
+  inostranih obrazovnih isprava 8/26; Bosnian, Latin) use the MH-193 cantonal bodies with the MH-418/MH-422 preschool and
+  adult education addressees and the MH-428 recognition ones; the recognition law's 'Ministarstvo' is `ministry
+  (Ministarstvo obrazovanja, nauke, mladih, kulture i sporta)`. Preschool: `preschool institution (predškolska ustanova)`
+  with `(public)`, `(private)`, `(governing board; upravni odbor)`, `(director; direktor)`, `(professional council; vijeće
+  odgajatelja)`, `(professional group; stručni aktiv)`, `(professional team; stručni tim)`, `(parents' council; vijeće
+  roditelja)`, `founder (osnivač) of a preschool institution`, `local self-government unit (municipality; općina)` and
+  `(municipal council; općinsko vijeće)`, `educator (odgajatelj) or professional associate (stručni saradnik)` where the
+  text names both, `playroom (igraonica)`, `playroom operator (privredno društvo or samostalni poduzetnik)`, `ministry of
+  health (…)`, `party (stranka)`. Adult education: `adult education provider (organizator obrazovanja odraslih)`, `(formal;
+  organizator formalnog obrazovanja)`, `adult education institution (ustanova za obrazovanje odraslih)`, `Adult Education
+  Council`, `programme deliverer (izvođač programa)`, `andragogical staff member`, `employee as adult learner`,
+  `employers' associations`, `citizens' associations`, `government sector (vladin sektor)`. Recognition: `recognition
+  authority (nadležni organ za priznavanje)`, `applicant`, `holder of a foreign educational document`, `higher education
+  institution` with `(rector or director)` and `(senate)`. The definitions of the adult education law's čl. 3, numbered
+  "1." to "30.", are further norms on the article ("(item 3) …"); item 'lj)' of the preschool law's čl. 15 too. Contents of
+  a founding act, statute, programme, plan, competition, contract or rulebook are one norm and a `covered` record.
+  Provisions 10/21 or 11/21 wrote carry "as replaced by" / "inserted by" with the entry into force; a reference printed
+  to a wrong provision keeps the printed article with a condition naming the provision meant. Value keys besides the
+  earlier ones: `age_years_above` / `age_years_above_alt` ('više od 15', or 'starija od 18'), `deadline_days_before`,
+  `period_months_grades_1_5` / `_6_7` / `_8_9`, `groups_min`, `count_members` (`_min`, `_max`), `count_from_parents`,
+  `census_year`, `school_year`, `budget_year`, `residence_years_min`, `count_min_newspapers`, `acquired_until`. Leads:
+  `documentation/leads/mh-767-sbk-education.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
   law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary school

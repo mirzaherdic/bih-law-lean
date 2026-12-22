@@ -1,0 +1,80 @@
+[
+ {
+  "op": "replace",
+  "by": "7/14 čl. 1",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": "najmanje dvije",
+  "new": "minimalno jedne"
+ },
+ {
+  "op": "replace",
+  "by": "7/14 čl. 2",
+  "article": "čl. 33",
+  "paragraph": 1,
+  "old": "f) programi za djecu državljana Bosne i Hercegovine u inostranstvu.",
+  "new": "f) programi za djecu državljana Bosne i Hercegovine u inostranstvu.\ng) kraći program"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/14 čl. 2",
+  "article": "čl. 33",
+  "paragraph": 2,
+  "expect": "2. Programe iz stava 1. tačke ",
+  "text": "2. Programe iz stavka 1. točke a), c), d), e) i f) donosi ministar, a programe iz točke b) i g) donosi predškolska ustanova uz suglasnost ministra."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/14 čl. 3",
+  "article": "čl. 47",
+  "paragraph": 1,
+  "expect": "Profil za obavljanje dužnosti ",
+  "text": "Odgajatelj u predškolskoj ustanovi je osoba koja provodi cjeloviti program i druge programe iz oblasti predškolskog odgoja i obrazovanja i kojoj je prvenstveni zadatak odgoj i obrazovanje djece. Provedbu programa u predškolskim ustanovama izvode osobe sa završenim VII stepenom stručne spreme, kao i osobe sa završenim I ili II, odnosno III ciklusom bolonjskog visokoobrazovnog procesa predškolskog smjera."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/14 čl. 3",
+  "article": "čl. 47",
+  "paragraph": 2,
+  "expect": "Različite programe predškolsko",
+  "text": "Stručni saradnici u predškolskim ustanovama (pedagozi, psiholozi, specijalni pedagozi, socijalni radnici, defektolozi, liječnici) su osobe sa završenim VII stupnjem stručne spreme, kao i osobe sa završenim I ili II, odnosno III ciklusom bolonjskog visokoobrazovnog procesa odgovarajućeg smjera."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/14 čl. 3",
+  "article": "čl. 47",
+  "paragraph": 3,
+  "expect": "Njegu i brigu o zaštiti i unap",
+  "text": "Njegu i brigu o zaštiti i unapređenju zdravlja djece u dobi od šest mjeseci do polaska u školu provode medicinski radnici sa završenim VI stupnjem stručne spreme, odnosno završenim I ciklusom bolonjskog visokoobrazovnog procesa odgovarajućeg smjera."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "7/14 čl. 4",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "expect": "Odgajatelji-učitelji, stručni ",
+  "text": "Odgajatelji, stručni saradnici i saradnici koji prvi put zasnivaju radni odnos u predškolskoj ustanovi, obvezni su nakon devet mjeseci, a prije isteka druge godine neposrednog odgojno-obrazovnog rada, položiti stručni ispit."
+ },
+ {
+  "op": "replace_article",
+  "by": "7/14 čl. 5",
+  "article": "čl. 57",
+  "expect": "Predškolskom ustanovom rukovod",
+  "paragraphs": [
+   "Predškolskom ustanovom rukovodi direktor, koji se imenuje na period od četiri godine i može biti ponovo imenovan na još jedan uzastopni mandat.",
+   "Za direktora predškolske ustanove može biti imenovana osoba koja osim općih uvjeta, ima najmanje VII stupanj stručne spreme, odnosno II ili III ciklus bolonjskog visokoobrazovnog procesa i ispunjava uvjete iz oblasti predškolskog odgoja i obrazovanja, fakultet humanističkog smijera ili fakultet društvenog smjera.",
+   "Osoba koja se imenuje za direktora predškolske ustanove mora imati najmanje 5 godina radnog iskustva nakon sticanja odgovarajuće stručne spreme, a naročito se ističe svojim radom u organizaciji odgojno-obrazovne djelatnosti, pedagoškoj teoriji i praksi i ima položen stručni ispit za obavljanje odgojno-obrazovnog rada.",
+   "Direktora privatne predškolske ustanove bira i imenuje utemeljitelj."
+  ],
+  "note": "Title 'Direktor' as before."
+ },
+ {
+  "op": "replace",
+  "by": "7/14 čl. 6",
+  "article": "čl. 78",
+  "paragraph": 3,
+  "old": "20 godina",
+  "new": "15 godina",
+  "note": "7/14 calls the paragraph 'točka 3.'."
+ }
+]
