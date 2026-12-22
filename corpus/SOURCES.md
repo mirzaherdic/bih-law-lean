@@ -202,17 +202,17 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | FBiH Zakon o igrama na sreću (MH-703) | `fbih` |
 | FBiH Naputak 44/10 on the forest charges (MH-705) | `fbih` |
 | FBiH veterinary charge rulebooks (MH-707) | `fbih` |
-| Tuzlanski kanton: education laws (MH-166) | `canton-tuzlanski` |
-| Tuzlanski kanton: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |
-| Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
-| Tuzlanski kanton: health care laws (MH-168) | `canton-tuzlanski` |
-| Tuzlanski kanton: internal affairs laws (MH-170) | `canton-tuzlanski` |
-| Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
-| Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
-| Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
-| Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
-| Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
-| Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
+| TK: education laws (MH-166) | `canton-tuzlanski` |
+| TK: preschool, adult education and research laws (MH-697) | `canton-tuzlanski` |
+| TK: Zakon o Univerzitetu u Tuzli (MH-701) | `canton-tuzlanski` |
+| TK: health care laws (MH-168) | `canton-tuzlanski` |
+| TK: internal affairs laws (MH-170) | `canton-tuzlanski` |
+| TK: spatial planning and construction (MH-172) | `canton-tuzlanski` |
+| TK: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
+| TK: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
+| TK: legalisation law (MH-740) | `canton-tuzlanski` |
+| TK: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
+| TK: civil service law (MH-932) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
 | SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773) | `canton-srednjobosanski` |
@@ -228,7 +228,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
 | FBiH pharmacy law (MH-802) | `fbih` |
-| State laws on road traffic safety and identity cards (MH-870) | `state` |
-| FBiH law on personal names (MH-870) | `fbih` |
+| Road traffic, identity cards, names (MH-870) | `state`, `fbih` |
+| Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
 | Aliens, border, residence laws (MH-878) | `state` |

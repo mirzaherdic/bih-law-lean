@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Tuzlanski kanton (`canton-tuzlanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## Tuzlanski kanton: education laws (MH-166)
+## TK: education laws (MH-166)
 
 Roadmap phase 5, Tuzlanski kanton, education. Recipe: `scripts/corpus/tk_education.py`; edit lists
 `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`. Searched on 2026-12-19.
@@ -42,7 +42,7 @@ nauka → … → propisi') posts each law as a PDF of the gazette pages of the 
 (several editions in one file, e.g. `wp-content/uploads/2025/03/Zakon-o-osnovnom-odgoju-i-obrazovanju-25.pdf`), not as a
 text of its own; it also lists the canton's education bylaws (pedagogical standards, rulebooks), not ingested.
 
-## Tuzlanski kanton: preschool, adult education and research laws (MH-697)
+## TK: preschool, adult education and research laws (MH-697)
 
 Follow-up of MH-166. Recipe: `scripts/corpus/tk_education.py` (ACTS entries of the three laws); edit lists
 `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`. Searched on 2026-12-20.
@@ -89,7 +89,7 @@ Quirks:
 - The issues 3/24 and 2/25 are Croatian editions: the research law there is 'Zakon o znanstvenoistraživačkom radu', and
   the text it inserts keeps 'znanstveno-' words inside the Bosnian law.
 
-## Tuzlanski kanton: Zakon o Univerzitetu u Tuzli (MH-701)
+## TK: Zakon o Univerzitetu u Tuzli (MH-701)
 
 Follow-up of MH-697. Recipe: `scripts/corpus/tk_education.py` (ACTS entry `zakon-o-univerzitetu-u-tuzli`, YU font decoding
 `YU_ISSUES`); edit list `scripts/corpus/amendments/canton-tuzlanski-zakon-o-univerzitetu-u-tuzli.json` (42 edits). Searched on
@@ -131,7 +131,7 @@ Quirks:
 - vladatk.gov.ba/zakoni-tk links 8/10 and 7/11 only; montk.gov.ba ('Visokoškolsko obrazovanje – propisi', read 2026-12-20) lists the law
   as '9/08, 8/10 i 7/11', without 13/24.
 
-## Tuzlanski kanton: health care laws (MH-168)
+## TK: health care laws (MH-168)
 
 Roadmap phase 5, Tuzlanski kanton, health. Recipe: `scripts/corpus/tk_health.py` (reads the issues with
 `tk_education.py`); edit list `scripts/corpus/amendments/canton-tuzlanski-zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona.json`
@@ -168,7 +168,7 @@ penal items whose reference the layout broke before an article number are rejoin
 repeated paragraph numbers of čl. 201 and 207, the lists that skip a letter (čl. 158, 161), Latin look-alike letters
 inside Cyrillic words ('лицa', 'oвисности') and the slips listed in `meta.json`.
 
-## Tuzlanski kanton: internal affairs laws (MH-170)
+## TK: internal affairs laws (MH-170)
 
 Roadmap phase 5, Tuzlanski kanton, internal affairs. Recipe: `scripts/corpus/tk_internal_affairs.py` (the layout functions of
 `tk_education.py`); edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`. Searched on 2026-12-20.
@@ -212,7 +212,7 @@ Quirks:
 - The Ministry's pages keep running headers in the text layer where an amending law crosses a page (11/18, 14/17, 17/23,
   10/26): removed from the amending texts before the inserted words are checked (`AMENDING_FIXES`).
 
-## Tuzlanski kanton: spatial planning and construction (MH-172)
+## TK: spatial planning and construction (MH-172)
 
 Roadmap phase 5, Tuzlanski kanton, spatial planning and construction. Recipe: `scripts/corpus/tk_spatial.py` (reads the
 issues with `tk_education.py`); edit list `scripts/corpus/amendments/canton-tuzlanski-zakon-o-prostornom-uredjenju-i-gradjenju.json`
@@ -260,7 +260,7 @@ is a compound's: 'urbanističko-' / 'tehnički'), and prints the division labels
 above the part titles (`PARTS`). 3/15 and 2/16 print 'Broj:' inside the signature line, so the amending text is cut after
 the Assembly president's signature.
 
-## Tuzlanski kanton: health institutions and the health insurance institute (MH-731)
+## TK: health institutions and the health insurance institute (MH-731)
 
 Follow-up of MH-168. Recipe: `scripts/corpus/tk_health.py` (`NEW_ACTS`; `--only SLUG`), reading the issues with
 `tk_education.py`; edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`; the transcription of 14/16 in
@@ -329,7 +329,7 @@ Quirks:
 - 9/12 sets its laws in TimesNewRomanPSMT with a ToUnicode map (Cyrillic as printed); its masthead and running heads are
   in Cyrillic YU fonts ('IZDAWE' for 'ИЗДАЊЕ').
 
-## Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737)
+## TK: Zakon o plaćama i naknadama policijskih službenika (MH-737)
 
 Follow-up of MH-170. Recipe: `scripts/corpus/tk_internal_affairs.py` (ACTS entry, `WAYBACK_TIMES`; `--only
 zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona`); edit list
@@ -370,7 +370,7 @@ Quirks:
 - 16/22's masthead prints 'IZDANJE NA BOSANSKOM ЈЕZIKU' with a Cyrillic 'Ј' and 'Е' (kept in `published`).
 - 8/26's čl. 2 also changes čl. 13 st. (1) ('30%' → '50%'), which MH-170's note did not mention.
 
-## Tuzlanski kanton: legalisation law (MH-740)
+## TK: legalisation law (MH-740)
 
 Follow-up of MH-172. Recipe: `scripts/corpus/tk_legalization.py` (reads the issue with `tk_education.py`'s layout
 functions); no edit list (an official consolidated text with no later amending law). Searched on 2026-12-21.
@@ -406,7 +406,7 @@ Quirks:
   odredbe' to the end of čl. 29.
 - čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
 
-## Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741)
+## TK: amendment check, 9/26 to 14/26 (MH-741)
 
 Follow-up of MH-172, whose issues after 8/26 were unreadable while the Assembly's site answered with its ALTCHA
 'Security Check Required' page. Searched on 2026-12-21. No act found that amends, corrects, consolidates or annuls a
@@ -474,7 +474,7 @@ for the two MH-170 laws, the hyphen note the MH-737 recipe change had left stale
 Not read: issues after 14/26 (not posted on 2026-12-21; 14/26 is dated 14. 10. 2026, so later issues of 2026 may exist and
 are to be checked when the site posts them).
 
-## Tuzlanski kanton: civil service law (MH-932)
+## TK: civil service law (MH-932)
 
 Lead of MH-863. Recipe: `scripts/corpus/tk_civil_service.py` (reads the issue with `tk_education.py`'s layout functions); no edit
 list (an official consolidated text with no later amending law). Searched on 2026-12-22.

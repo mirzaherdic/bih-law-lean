@@ -52,6 +52,8 @@ finding.
 
 ## 4. Deferred to MH-886: the instructions under FW čl. 12 st. 1 and čl. 13 st. 3
 
+Done in MH-886 (`mh-886-research-instructions.md`): BIH-1264, BIH-1265; the rest dropped. As written in MH-835:
+
 Not in `corpus/`, so nothing here is cited in a finding. MH-835 found their free act pages on sluzbenilist.ba and read them once
 to scope the work (`corpus/sources/state.md`, the section on this law). The tables of the 47/12 instruction on titles
 (čl. 7, 9) are not in the page's text. To compare, unchecked:
