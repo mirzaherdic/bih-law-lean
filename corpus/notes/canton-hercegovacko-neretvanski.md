@@ -242,3 +242,12 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju`, `canton-her
 - 5/00 calls every preschool institution 'dječji vrtić' (čl. 1 st. 3), private ones 'dječji vrtić u privatnom vlasništvu' (čl. 7 st. 4).
   Check for a new preschool law before using it: a draft was accepted on 13. 5. 2025.
 - Dates in force: 5/00 15. 8. 2000, 4/04 16. 6. 2004, 4/18 11. 5. 2018; 5/05 on the eighth day after a publication date not found.
+
+## Civil service: the decree applying the FBiH law (MH-935)
+
+Act: `canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu` (1/12, in force 15. 2. 2012, with 1/14, in force 31. 12. 2013).
+
+- A decree of the Government, not a law: čl. 74a of the FBiH Zakon o državnoj službi speaks of 'zakonima kantona' (question left to MH-936).
+- Three things of the federal law do not apply: čl. 37 (trainees), čl. 22c (advisers) and 4/12 čl. 9, which deleted čl. 38–46 (pay). Whether čl. 38–46
+  therefore still apply here is a reading; čl. 1 st. 2 keeps the 'postojeći propisi' on pay.
+- 1/14 adds its words with no comma before 'člana 22c.': kept so. Read from scans on a union's site (gazette pages); say so in a finding.

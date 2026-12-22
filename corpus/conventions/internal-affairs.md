@@ -287,6 +287,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `ban_years_max`, `members_union`, `priority_years`, `days_per_month_above`, `count_per_month_max` / `_above`,
   `unpaid_leave_days`, `deadline_working_days`, `first_part_days_min`.
 
+- Acts applying the FBiH civil service law (MH-935, the Zeničko-dobojski Zakon o preuzimanju 3/12 and the Hercegovačko-neretvanski Uredba o
+  primjeni 1/12, 1/14; Bosnian) use the MH-822 (KS) addressees below. That another act applies, or some of its articles do not, is a
+  `definition` norm with that act or article as addressee; each article the decree leaves out has a norm of its own.
+
 - Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) uses:
   `civil servant (državni službenik)` with the post the article singles out (`(chief inspector, glavni inspektor)`, …) or the
   group (`(suspended)`, `(declared surplus)`, `(dismissed from duty)`), `head of authority (rukovodilac organa državne
