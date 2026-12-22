@@ -213,11 +213,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Tuzlanski kanton: Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina (MH-740) | `canton-tuzlanski` |
 | Tuzlanski kanton: Službene novine TK 9/26 to 14/26, amendment check of the canton's acts (MH-741) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
-| BPK Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
-| BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
-| BPK Goražde: preschool and adult education laws (MH-759) | `canton-bosansko-podrinjski` |
-| BPK Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
-| BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
+| BPK Goražde: education, health care, internal affairs, spatial planning and construction (MH-184, MH-186, MH-188, MH-190, MH-759) | `canton-bosansko-podrinjski` |
 | SBK: health care laws (MH-195) | `canton-srednjobosanski` |
 | SBK: education laws (MH-193) | `canton-srednjobosanski` |
 | SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |

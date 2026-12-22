@@ -53,7 +53,7 @@ Roadmap phase 5, Srednjobosanski kanton, education. Recipe: `scripts/corpus/sbk_
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o visokom obrazovanju | Službene novine Srednjobosanskog kantona 4/13 (item 105; Assembly, XXI session, 29. 1. 2013, Broj: 01-02-27/13; promulgated by the Ukaz of 30. 1. 2013, item 104) | **Ingested**, as published (no amending act to 13/26), the Bosnian edition; 163 articles; 791 norms |
-| Zakon o osnovnoj školi (Croatian edition: Zakon o osnovnom školstvu) | 11/01, 17/04 | Not ingested: scans only (no text layer); filed as MH-765 |
+| Zakon o osnovnoj školi (Croatian edition: Zakon o osnovnom školstvu) | 11/01, 17/04 | Ingested in part in MH-765 from the scans (below, 'SBK: primary school law') |
 | Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu) | 11/01, 17/04 and a 2012 amendment cited as '15/12', '5/12' or '15/02' | Not ingested: scans only, the 2012 amendment not found; filed as MH-766 |
 | Zakon o predškolskom odgoju i obrazovanju, Zakon o obrazovanju odraslih osoba, Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava, Zakon o priznavanju inostranih obrazovnih isprava (8/26) | seen in the registers and on the Ministry's site, not read | Not ingested: outside "primary, secondary and higher education"; filed as MH-767 |
 
@@ -106,6 +106,41 @@ Quirks:
 - **Hyphens.** The issue divides no word at a line end; its two line-end hyphens join compounds
   ('materijalno-' / 'tehničkih', 'ISSN-' / 'u'), kept. Sentences the issue prints on a line of their own inside a numbered
   paragraph (čl. 18, 117, 131, 132, 158) stay in that paragraph.
+
+### SBK: primary school law (MH-765)
+
+Recipe: `scripts/corpus/sbk_primary_school.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-osnovnoj-skoli-11-01.txt`
+and `…-zakon-o-izmjenama-i-dopunama-zakona-o-osnovnoj-skoli-17-04.txt`; edit list
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-osnovnoj-skoli.json` (19 edits). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o osnovnoj školi (Croatian edition: Zakon o osnovnom školstvu) | 11/01 (24. 8. 2001, item 148, pp. 465–483; Assembly 23. 8. 2001, Broj: 01-38-455/01), Zakon o izmjenama i dopunama 17/04 (30. 12. 2004, item 344, pp. 1213–1218; Broj: 01-02-633/04) | **Ingested in part** (Bosnian edition, 17/04 applied): 89 articles, 362 norms. **čl. 6–12 and 92–99 are missing: the only copy found lacks the gazette's pages 466 and 482** |
+| Odluka Visokog predstavnika 290/04 (7. 7. 2004) enacting the Zakon o izmjenama i dopunama | 11/04 | Read on ohr.int, not ingested: 17/04 čl. 18 confirms it in the same 18 articles, in slightly other words; used to check the 17/04 transcription |
+
+- **The files are gazette pages**, one 1654 × 2338 JPEG a page, both editions side by side (11/01: Croatian left, Bosnian
+  right; 17/04: Bosnian left). `Zakon-o-osnovnom-skolstvu.pdf` (SHA-256 `49dbadd3…451e`) has the pages 465, 467–481 and
+  483: **466 and 482 were not scanned**. `Zakon-o-izmjenama-i-dopunama-zakona-o-osnovnom-skolstvu.pdf` (`46bc4143…ffc40`) is
+  complete.
+- **Looked for the two pages, without result:** the Ministry's `/hr/` path (same file); its media list
+  (`/wp-json/wp/v2/media?search=osnovn`, `skolstv`, `zakon`); the old site's file in the Wayback Machine (only redirects and
+  a 404 archived); the state Ministry of Civil Affairs' list of education laws (`mcp.gov.ba`, 'Nadležne institucije sektora za
+  obrazovanje', read in the Wayback Machine: its 'Zakon o osnovnom školstvu SBK.pdf' is the 17/04 file, its 'Zakon o srednjoj školi
+  SBK.pdf' the Ministry's secondary law file); the scan of the secondary school law (starts on p. 483); the canton's primary teachers'
+  union (`nssooiosbk.com.ba/dokumenti`: file gone, its archived first megabyte is byte for byte the Ministry's file); the
+  schools' pages (OŠ Busovača, OŠ Kiseljak: links to the Ministry's file); web searches. The full text is only in a commercial
+  database, which `corpus/SOURCES.md` excludes (not opened). The pages have to come from the Assembly, the
+  Government's gazette office or a library.
+- **The adult education provisions no longer apply.** Zakon o obrazovanju odraslih osoba (5/17, 14. 4. 2017, item 185, read in
+  the whole issue `/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf`, Croatian edition) čl. 48: from its entry into force
+  (22. 4. 2017) 'prestaju se primjenjivati odredbe Zakona o osnovnom školstvu … i Zakona o srednjem školstvu (…) koje se
+  odnose na obrazovanje odraslih osoba', naming no article. It matters for MH-766 and MH-767 too: MH-193 did not find it.
+- **Lead for MH-766:** a web search lists a 'Zakon o srednjem školstvu (s unesenim izmjenama)' of this canton on `asubih.ba`
+  (`/wp-content/uploads/2018/12/Zakon-o-srednjem-školstvu-Srednjobosanskog-kantona.pdf`), a students' union site, not
+  official: a reading aid for the scan and for the 2012 amendment. Not opened here.
+- **Rendering:** `scripts/corpus/jpeg_gray.py` decodes the pages; columns cropped at full size read well. The scan fades one or two
+  lines near the foot of many pages (`meta.json` notes list them). A second reader compared every 11/01 page with the
+  transcription and found no difference.
 
 ## SBK: internal affairs laws (MH-197)
 

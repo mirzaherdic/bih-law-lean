@@ -283,8 +283,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `hours_short_stay_min` / `_max`, `groups_min`, `age_years_min_primary_completed`, `age_years_below`, `count_from_parents`,
   `count_from_employees`. Leads: `documentation/leads/mh-759-bpk-preschool-adult.md`.
 - Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visokom obrazovanju 4/13, as published, the
-  Bosnian edition, Latin script; the primary and secondary school laws, 11/01 with 17/04 and a 2012 amendment, are only
-  scans and were not ingested, MH-765, MH-766) follow the MH-148 and MH-175 higher education forms with the canton's
+  Bosnian edition, Latin script; the primary school law, 11/01 with 17/04, was
+  transcribed from scans in part, MH-765, `corpus/notes/canton-srednjobosanski.md`; the secondary one not yet, MH-766) follow the MH-148 and MH-175 higher education forms with the canton's
   bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)` (the law's 'Ministarstvo'; `ministry
   (nadležno ministarstvo)` where the text says 'nadležno ministarstvo'), `minister`, `government (Vlada Kantona)`,
   `Assembly (Skupština Kantona)`, `canton (Kanton; its budget)`, `council (Vijeće za visoko obrazovanje)`, `expert
