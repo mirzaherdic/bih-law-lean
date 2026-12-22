@@ -22,7 +22,7 @@ scope, definitions and transitional articles that the candidate stage does. Acts
 
 ## Zakon o prosvjetnoj inspekciji (4/04, 9/22)
 
-- čl. 36 still requires 'uslove iz člana 6.', which 9/22 deleted (LINT-00134). After 9/22 no provision sets the conditions for an
+- čl. 36 still requires 'uslove iz člana 6.', which 9/22 deleted (LINT-00138). After 9/22 no provision sets the conditions for an
   education inspector or the chief inspector's appointment; čl. 24 leaves only the end of service to the FBiH civil service law.
 - čl. 20 st. 1 joins 'nedostatke … te ako mu se ne osiguraju uslovi nadzora': read as cumulative or alternative?
 - čl. 27–30 (appeal, no stay of execution, oral decision) and čl. 32–34 (fines) against the FBiH Zakon o inspekcijama, Zakon o upravnom

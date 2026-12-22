@@ -21,7 +21,7 @@ Acts: 366 (338 with extracted norms). Techniques: 10. Pairs: 3660.
 | gap | 5 | 28 | 22 | 256 | 0 | 0 | 0 | 55 | 311 |
 | temporal_scope | 4 | 28 | 22 | 266 | 0 | 0 | 0 | 46 | 320 |
 | joint_compliance | 4 | 28 | 168 | 113 | 0 | 20 | 33 | 0 | 313 |
-| amendment_regression | 2 | 0 | 88 | 0 | 0 | 103 | 147 | 26 | 90 |
+| amendment_regression | 2 | 0 | 90 | 0 | 0 | 103 | 145 | 26 | 92 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,12 +31,12 @@ Acts: 366 (338 with extracted norms). Techniques: 10. Pairs: 3660.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 191 | 266 | 4 | 25 | 55 | 209 | 467 |
+| education | 10 | 0 | 193 | 266 | 4 | 25 | 53 | 209 | 469 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 103 | 151 | 1 | 19 | 47 | 124 | 279 |
-| internal-affairs | 0 | 0 | 31 | 105 | 15 | 19 | 25 | 15 | 136 |
+| internal-affairs | 0 | 0 | 41 | 105 | 15 | 19 | 25 | 15 | 146 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 10 | 24 | 108 | 115 | 1 | 14 | 29 | 79 | 257 |
+| other | 10 | 24 | 98 | 115 | 1 | 14 | 29 | 79 | 247 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 107 | 149 | 0 | 17 | 13 | 44 | 256 |
@@ -50,10 +50,10 @@ Acts: 366 (338 with extracted norms). Techniques: 10. Pairs: 3660.
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-10 | 0 | 0 | 3 | 31 | 4 | 7 | 11 | 24 | 34 |
 | canton-bosansko-podrinjski | 0 | 0 | 10 | 35 | 3 | 2 | 5 | 5 | 45 |
-| canton-hercegovacko-neretvanski | 0 | 0 | 39 | 13 | 1 | 2 | 8 | 7 | 52 |
+| canton-hercegovacko-neretvanski | 0 | 0 | 2 | 13 | 1 | 2 | 5 | 7 | 15 |
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 3 | 16 | 3 | 5 | 6 | 17 | 19 |
-| canton-srednjobosanski | 0 | 0 | 13 | 17 | 3 | 2 | 4 | 11 | 30 |
+| canton-srednjobosanski | 0 | 0 | 52 | 17 | 3 | 2 | 5 | 11 | 69 |
 | canton-tuzlanski | 0 | 0 | 61 | 26 | 3 | 5 | 15 | 50 | 87 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 7 | 30 | 2 | 9 | 9 | 33 | 37 |

@@ -104,9 +104,9 @@ reader's eye:
 
 ## Preschool, education inspection, recognition and adult education laws (MH-780)
 
-Acts: `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju`, `…/zakon-o-prosvjetnoj-inspekciji`,
-`…/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava`,
-`…/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona`.
+Acts: `canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju`, `canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji`,
+`canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava`,
+`canton-hercegovacko-neretvanski/zakon-o-obrazovanju-odraslih-hercegovacko-neretvanskog-kantona`.
 
 - What the texts are: 4/18 is read from the gazette pages; 5/00 is a hand transcription of a scan of the gazette pages; 4/04 and 5/05 are the
   Ministry's typed copies, not gazette pages: before a finding rests on their exact words, say so. 9/22 is the gazette page.
