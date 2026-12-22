@@ -10,8 +10,8 @@ namespace BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSl
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00138 (broken_internal_ref, probable): čl. 131 cites čl. 128 st. 6. canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00138 : BrokenRef Facts.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.act
+/-- LINT-00139 (broken_internal_ref, probable): čl. 131 cites čl. 128 st. 6. canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00139 : BrokenRef Facts.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.act
     { act := "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona", article := "čl. 131",
       quote := "(članak 69. stavak 5., članak 128. stavak 6.)",
       target := .paragraph "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona" "čl. 128" 6 } :=

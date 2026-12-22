@@ -125,3 +125,24 @@ the candidate search. How each edit was read is in the act's `meta.json` notes. 
   exempts the commissioner and the deputy from tač. c).
 - čl. 132 lists bylaws of the minister under provisions later changed (čl. 50, 54, 74, 75 …); 12/25 adds bases in čl. 47 st. (1)
   and čl. 51 st. (6) that it does not list.
+
+## Zakon o osnovnom odgoju i obrazovanju (MH-778)
+
+Acts: `canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju`
+
+- The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778; the unofficial consolidation to 7/16 with 7/22 from the Assembly's minutes;
+  455 norms, Croatian text) uses the MH-144, MH-211 and MH-229 school addressees with the canton's bodies: `ministry (Ministarstvo
+  prosvjete, znanosti, kulture i športa)`, `government (Vlada Županije)`, `Assembly (Skupština Županije)`, `canton (Županija; its budget)`,
+  `municipality (općina)`, `local self-government unit (municipal council; općinsko vijeće)` / `(municipal administration body for
+  education)`, `local self-government unit / founder of the school (jedinica lokalne samouprave/osnivač škole)` (čl. 15, 53, as the text
+  names them together), `school (parents' council; Vijeće roditelja i škole)`, `school (pupils' council; Vijeće učenika)`, `commission in
+  place of the school board (povjerenstvo)`. No paragraph is numbered: `čl. N st. P` is the P-th entry (`paragraphs_by_position`), an
+  article of one entry `čl. N`. Items printed 'a.)' (čl. 4), '1.' and '-' have no `tač.` form: one norm per item on the paragraph
+  ("(item 3) …", "(indent 2) …"); only čl. 59 st. 2 has `tač. a` to `e`. The penal items of čl. 110 are one norm each.
+- **Read no finding off this text without the gazette page.** The base is an unofficial consolidation that has lost words (čl. 92 st. 1)
+  and may have lost paragraphs (čl. 52), and a second consolidation says other things in čl. 14, 22, 22a, 30 st. 2, 37, 37a, 37b, 52, 65
+  st. 5, 90, 92, 95 and 101 st. 2 (meta.json notes list each). A broken reference or a missing rule there can be the copy's fault:
+  čl. 37 st. 3 ('članku 16. stavak 4'), čl. 104a st. 3 ('člankom 25. točka d.') and čl. 30 st. 2 ('otkloni' for 'ne otkloni').
+- čl. 97 st. 4 (the director's term) is the text of 7/22 as read into the Assembly's minutes of 2. 8. 2022; its norms say so in a
+  condition. The limit of one reappointment, which the consolidation still prints, ended with 7/22. Its day of publication is unknown.
+- čl. 93 and 94 (adults) are repealed by 4/18 čl. 60; norms of čl. 2 and 32 st. 2 that mention adults say so in a condition.
