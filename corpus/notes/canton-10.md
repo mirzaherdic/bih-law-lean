@@ -116,3 +116,18 @@ Acts: `canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-
   `corpus/conventions/internal-affairs.md`. Čl. 23 grade VI is 1,85 since the correction in 9/22; copies of the law as published
   say 2,60. Its čl. 64 st. (1) a) ended the application of čl. 53, 54 and čl. 58 st. 2 and 3 of the civil servants law (MH-828).
 - Leads read at ingest, not judged: `documentation/leads/mh-885-kanton-10-budget-pay.md` (for MH-900).
+
+## Labour law (MH-898)
+
+Acts: `canton-10/zakon-o-radu`
+
+- The Kanton 10 labour law (MH-898; 10/22, as published) follows the FBiH Zakon o radu 26/16 closely, often with the same article numbers, but
+  not everywhere: compare the text, not the number. It uses the labour addressees (`corpus/conventions/labour.md`) with its Croatian
+  terms. Its lists are printed 'a.' and '1.', so they have no `tač.` form: items are further norms on the paragraph, or are listed in
+  one norm with a review record. The 70 items of čl. 168 st. (1) are one norm each ('(item N.)'), items 36 and 65 two.
+- Norms of čl. 122–136 and 150–155 carry the condition of čl. 171 (they end when a special regulation is adopted). Whether the FBiH laws 103/21
+  and 49/21, older than this law, are such regulations is not decided here.
+- Value keys besides the labour ones: `break_minutes_min`, `rest_hours_min`, `insured_years`, `insured_years_min`, `workers_min`,
+  `workers_more_than`, `leave_days_more_than`, `notice_months_max_worker`, `notice_months_max_employer`, `duration_years`, `duration_max_years`,
+  `duration_months_min`.
+- Leads read at ingest, not judged: `documentation/leads/mh-898-kanton-10-labour.md`.

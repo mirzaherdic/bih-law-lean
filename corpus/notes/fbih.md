@@ -634,3 +634,18 @@ Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriter
   pharmacy, čl. 45–48 to the verification of branches and depots; the norms on those articles name this as a condition.
 - References kept as printed with a condition: čl. 41 st. 3 and 4, čl. 42 st. 3, čl. 43 st. 3 (items of 'stav 1.', the list is in st. 2), čl. 46
   st. 1 ('članom 46.', the procedure is in čl. 45).
+## Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912)
+
+Acts: `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju`,
+`fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina`
+
+- 25a/22 with 42/22, 93/22, 33/24 and 59/25; 29/07 with 51/08 and 99/14 (`meta.json` notes: readings of the amendments, differences from the
+  Ministry's consolidations). The four forms of 25a/22 (Obrazac 1–4) are page images nobody has read here; norms that name them carry a condition.
+- Paragraphs of the site decree are cited by the printed "(1)", those of the technical decree by position. Items "1)" inside a lettered item
+  (čl. 49, 63, 65) have no citation of their own; the norm on the letter names them.
+- Norms (MH-912, full): 356 and 45. A list that says one thing is one norm (`covered` in `coverage.jsonl`), a list of duties, enclosures, grounds or
+  offences one norm per item. Values: `ects_min`, `experience_min_years`, `count_…_min`, `document_age_days_max`, `period_years`,
+  `deadline_days` with `deadline_from`, `fine_min_km` / `fine_max_km`. A rule changed since 25a/22 names the amending act in a condition.
+- Addressees: the participants of čl. 39 (investor, designer, auditor, supervisory body, contractor) are kept apart from the `legal person applying
+  for designer / contractor`. The technical decree names no actor for the building requirements: `those who design and build a building`.
+- Leads for the candidate search: `documentation/leads/mh-912-building-decrees.md`.
