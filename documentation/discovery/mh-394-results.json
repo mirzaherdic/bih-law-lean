@@ -19192,6 +19192,43 @@
         }
       ],
       "known": []
+    },
+    {
+      "id": "zzh-zssoo-29",
+      "title": "ZZH Zakon o srednjem strukovnom obrazovanju i obuci čl. 29: who concludes the contract on practical training for a pupil, by age",
+      "module": "BihLaw.Discovery.ZzhZssoo29",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 29 st. 6",
+          "status": "unsupported",
+          "why": "two cases by age joined by 'ili' in one sentence, which a citation cannot split; read by hand: the same persons as st. 5, so nothing collides"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                18
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
     }
   ]
 }

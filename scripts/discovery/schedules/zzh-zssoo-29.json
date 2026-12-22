@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj",
+  "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "canton_name": "Zapadnohercegovački",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+  "version": "as published, no amendment found (corpus meta.json)",
+  "id": "zzh-zssoo-29",
+  "module": "ZzhZssoo29",
+  "title": "ZZH Zakon o srednjem strukovnom obrazovanju i obuci čl. 29: who concludes the contract on practical training for a pupil, by age",
+  "situation": {
+    "name": "PracticeContract",
+    "doc": "The contract on one pupil's practical training at a business entity (čl. 29 st. 5), by the pupil's age in completed years."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "godine života polaznika",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 29 st. 5",
+        "quote": "Ugovorima koje zaključuje ustanova za srednje strukovno obrazovanje i obuku, poslovni subjekt i polaznik stariji od 18 godina života, odnosno ustanova, poslovni subjekt i roditelj/skrbnik polaznika mlađeg od 18 godina života, uređuju se prava i obveze ustanove za srednje strukovno obrazovanje i obuku, učenika i poslovnog subjekta iz provedbe praktične nastave, vježbi i ferijalne prakse."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Signatory",
+    "doc": "who concludes the contract beside the school and the business entity",
+    "values": [
+      {
+        "ctor": "pupil",
+        "label": "polaznik"
+      },
+      {
+        "ctor": "parent",
+        "label": "roditelj/skrbnik"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every pupil in practical training at a business entity",
+    "evidence": {
+      "article": "čl. 29 st. 5",
+      "quote": "Ugovorima koje zaključuje ustanova za srednje strukovno obrazovanje i obuku, poslovni subjekt i polaznik stariji od 18 godina života, odnosno ustanova, poslovni subjekt i roditelj/skrbnik polaznika mlađeg od 18 godina života, uređuju se prava i obveze ustanove za srednje strukovno obrazovanje i obuku, učenika i poslovnog subjekta iz provedbe praktične nastave, vježbi i ferijalne prakse."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 29 st. 5 clause 1",
+      "norm": "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj#cl-29-5",
+      "when": [
+        [
+          "gt",
+          "age",
+          18
+        ]
+      ],
+      "out": "pupil",
+      "evidence": "polaznik stariji od 18 godina života"
+    },
+    {
+      "cite": "čl. 29 st. 5 clause 2",
+      "norm": "canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj#cl-29-5",
+      "when": [
+        [
+          "lt",
+          "age",
+          18
+        ]
+      ],
+      "out": "parent",
+      "evidence": "roditelj/skrbnik polaznika mlađeg od 18 godina života"
+    }
+  ],
+  "readings": [
+    "'stariji od 18 godina' is above 18 (gt) and 'mlađi od 18 godina' below 18 (lt), as the words are; on completed years the grid therefore leaves 18 itself without a rule. Read in ordinary usage a person is 'stariji od 18 godina' from the day after the eighteenth birthday, so the point is at most the birthday itself, and an adult concludes his own contracts by the general law; the raw gap is a lead that was reread and dropped (documentation/leads/mh-862-zzh-vocational.md).",
+    "st. 5 joins two cases with ', odnosno ': each is cited as a clause of the paragraph."
+  ],
+  "outside": [
+    {
+      "article": "čl. 29 st. 6",
+      "quote": "polaznik stariji od 18 godina života ili roditelj/skrbnik polaznika mlađeg od 18 godina života može zaključiti ugovor o obavljanju praktične nastave s više poslovnih subjekata",
+      "status": "unsupported",
+      "why": "two cases by age joined by 'ili' in one sentence, which a citation cannot split; read by hand: the same persons as st. 5, so nothing collides"
+    }
+  ],
+  "known": []
+}
