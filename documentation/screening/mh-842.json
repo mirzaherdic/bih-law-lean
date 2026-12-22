@@ -1,0 +1,166 @@
+{
+ "issue": "MH-842",
+ "kind": "sweep",
+ "title": "Zeničko-dobojski kanton: find candidates in the Zakon o Javnoj ustanovi Univerzitet u Zenici (1/18 – prečišćeni tekst, 10/18, 13/21, 12/26) within itself, against the canton's higher education (12/22 … 19/26) and research (11/17, 16/22) laws and the state framework law on higher education (59/07, 59/09)",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici",
+   "fingerprint": "40184d27c7b4f3d1e3426fd9b65ebafc5321c3179b4c3f14a7444a975c270718",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "findings": [
+     "BIH-1001",
+     "BIH-1002",
+     "BIH-1003",
+     "BIH-1004"
+    ],
+    "related": [
+     "BIH-0701",
+     "BIH-0702"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "Every entry read, definitions, scope and transitional articles first; compared within the act, with the ZVO and research law provisions and the framework law articles that govern the same matters (ranges in section 1 of the leads file; the student and study provisions of the ZVO and framework čl. 36–55 have no counterpart in this act and were not reread). Every lead of documentation/leads/mh-745-zdk-university.md dispositioned: the councils' membership and chair recorded, the others dropped with reasons (sections 4 and 5). BIH-0701 and BIH-0702 record the same conflicts with the framework law from the ZVO's identical words; not added again."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 21b st. 2, 4 and čl. 21e st. 2, 4, against ZVO čl. 70 st. 1, 6 and čl. 72 st. 3, 7"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "The categories (which members of a council may chair it, which employees sit in it) differ between this act and the ZVO, and one schedule holds one act and version, so the tool did not search them. Read by hand: BIH-1001 to BIH-1003, under semantic. Within the act no two provisions map one category to different outcomes; triage gives no finite-case lead."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "Triage finds two groups, each one provision with nothing to compare: the floor of 15 % students in the senate (čl. 19a st. 3) and three years of experience (čl. 21i st. 4), neither eligible. The other numbers (four-year mandates, 15 and 30 days, six months) are outcomes, not conditions; no amounts in KM. The mandates were compared with the ZVO and the framework law by reading."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "Read for conditions that can never hold together. The rules on an 'umjetnička akademija' (čl. 21b–21d) have no addressee today, no academy being listed in čl. 6, but the law may add one: rules without a present case, not dead ones. None found."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "findings": [
+     "BIH-1005"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "The three periods counted 'od dana stupanja na snagu ovog zakona' in articles 6/09 wrote into the act (čl. 21b st. 5, 21e st. 5, 28) are recorded. Dated from the originals 6/05 and 6/09, read on zdk.ba. Čl. 30 is original to 6/05 but for two words and is not claimed. Čl. 17a st. 3 and 5 count from events and can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici corpus/canton-zenicko-dobojski/zakon-o-visokom-obrazovanju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "definitions.py finds no definition in this act and six in the ZVO, no circle and no same-scope pair. Read by hand: the act defines only short names (Univerzitet, Skupština Kantona, vijeće …), 'pridružena članica' and 'članica sa posebnim statusom' (čl. 11 st. 2, 4), told apart by the founder. No term is defined twice."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "The express domain is čl. 1 st. 1: founding the University and the mutual rights and duties of the founder and the University. Čl. 1 st. 2 gives every founder's right to the Assembly or the Government. What the act leaves open (procedure for dismissing deans, directors and prorectors, other bodies) it delegates to the Statute, and the ZVO applies beside it. No gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 1–31 with the lettered articles (all; čl. 18 deleted by 12/26)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "Read in one version. Dates: 6/05 in force 4 June 2005, 6/09 5 May 2009, 10/18 21 July 2018, 13/21 26 August 2021, 12/26 6 June 2026; ZVO 12/22 July 2022. Čl. 28 (the board adopts the Statute) is transitional and spent, and čl. 24 st. 1 and 19b st. 2 (the senate) are of 2026: no common situation, dropped. The pairs of BIH-1001 to BIH-1003 govern together since 2022. The transitional articles of 12/26 (čl. 10, 11) are not in the consolidated act and are described in meta.json."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 17 st. 3, 17a st. 1, 2, 7, 19a st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-842-zdk-university.md"
+    ],
+    "note": "Composition rules read; no Collective/Shares module was written, so the tool did not search them. The board's 4 + 2 + 1 makes its seven; 15 % students in the senate leaves the total free; balanced gender representation (čl. 17 st. 3) rests on the open term 'odgovarajuću'. By reading, nothing to report as a joint conflict."
+   }
+  ]
+ }
+}
