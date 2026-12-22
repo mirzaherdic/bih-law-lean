@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-856 · Closed as a duplicate of MH-775 (#645), which searched the Srednjobosanski kanton Zakon o unutarnjim poslovima against the same acts (BIH-0908); its record is current; the civil service comparison is filed as MH-863
 - 2026-12-22 · MH-850 · Searched the Bosansko-podrinjski kanton Goražde preschool (15/09, 7/14) and adult education (5/15, 12/19, 7/26) laws within themselves, against the canton's school laws, the state framework laws and FBiH law: 11 candidates, BIH-1030 to BIH-1040; dropped pairs in documentation/leads/mh-850-bpk-preschool-adult.md
 - 2026-12-22 · MH-848 · Ingested the FBiH Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema (33/07 with 84/10 applied, 23 edits, from the Federal Ministry of Spatial Planning's gazette pages): 22 articles and Prilog 1 (the holders of the thematic areas, transcribed from page images), 89 norms, full coverage, no linter entry; Prilog 2 (the blank forms) left out. Candidate search filed as MH-913.
 - 2026-12-22 · MH-851 · Looked again for the gazette pages 466 and 482 of Službene novine SBK 11/01 (Zakon o osnovnoj školi čl. 6–12, 92–99) on the Ministry's, Assembly's, Government's, union's and archived sites: not found; the act stays incomplete, handed back to the owner to request the pages (corpus/sources/canton-srednjobosanski.md)
