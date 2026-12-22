@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-22 · MH-871 · Compared the Zapadnohercegovački kanton Zakon o unutarnjim poslovima with the canton's civil service and budget pay laws, the state laws on identity cards and traffic and the FBiH law on personal names: 4 candidates (BIH-1260–1263; 1261 competence, candidate only); čl. 31 (supplement of up to 30%) ended by the pay law from 1. 6. 2026, note on BIH-0812
+- 2026-12-22 · MH-933 · Ingested the Unsko-sanski kanton Zakon o državnoj službi (14/17 with 15/20 and 27/25 applied; 99 articles, 501 norms, every paragraph and item linked); 16/17 not applied (unconstitutional, U-58/17); lint: no entry; candidate search filed
 - 2026-12-22 · MH-898 · Ingested and extracted the Kanton 10 Zakon o radu (10/22 as published, no amending act to 10/25; 179 articles, 607 norms, coverage complete, no lint errors); leads for the candidate search
 - 2026-12-22 · MH-932 · Ingest and extract the Tuzlanski kanton Zakon o državnoj službi (11/24 – prečišćeni tekst, of 7/17 … 7/24): 111 articles, 581 norms, no lint entries; four references left behind by the amendments noted for the candidate search
 - 2026-12-22 · MH-768 · Tooling: the index of the per-issue source records moved, rows unchanged (90), from the end of `corpus/SOURCES.md` to `corpus/sources/README.md`; new ingest sections add their row there. `SOURCES.md` 55,995 → 49,285 characters, its cap back at 55,000 (`scripts/telemetry/test_corpus_sources.py` checks the index in its new file and fails on a row left in `SOURCES.md`).
