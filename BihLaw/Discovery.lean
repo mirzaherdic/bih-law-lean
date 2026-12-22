@@ -56,6 +56,7 @@ import BihLaw.Discovery.FbihZpu17
 import BihLaw.Discovery.FbihZrr57
 import BihLaw.Discovery.Fpio140
 import BihLaw.Discovery.Fpio81
+import BihLaw.Discovery.HnkOs62
 import BihLaw.Discovery.HnkZg17
 import BihLaw.Discovery.HnkZps101
 import BihLaw.Discovery.HnkZpu20
@@ -93,6 +94,7 @@ import BihLaw.Discovery.RsZor192
 import BihLaw.Discovery.RsZor61
 import BihLaw.Discovery.RsZozo73
 import BihLaw.Discovery.RsZpio85
+import BihLaw.Discovery.SbkOs46
 import BihLaw.Discovery.SbkZg59
 import BihLaw.Discovery.SbkZps101
 import BihLaw.Discovery.SbkZvo131
