@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, internal affairs (MH-220, MH-222, MH-224)
+## KS: education, health, internal affairs (MH-220, MH-222, MH-224, MH-822)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md` has room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -208,3 +208,36 @@ Quirks:
   and listed in `meta.json`.
 - **Signatures run on.** In 26/19, 31/19 and 39/20 the interior law's signature ('Broj 01-02-24857/19' …) is printed on
   the line of the entry-into-force sentence; the recipe cuts there.
+
+### Kanton Sarajevo: police pay law (not adopted) and civil service law (MH-822)
+
+Searched on 2026-12-22. Recipe: `scripts/corpus/ks_civil_service.py`; edit list
+`scripts/corpus/amendments/canton-sarajevo-zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo.json`.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama policijskih službenika Kantona Sarajevo | none | **Not in any act list 1996–50/26: not adopted; nothing ingested.** |
+| Zakon o državnoj službi u Kantonu Sarajevo (Assembly, 27. 7. 2016, Broj 01-02-24457/16) | 31/16 of 4. 8. 2016; Zakon o izmjenama i dopunama 45/19 (14. 11. 2019), 6/25 (13. 2. 2025) | **Ingested**, both amending laws applied (34 edits); 83 articles, 440 norms |
+| Zakon o primjeni Zakona o državnoj službi u Federaciji BiH u Kantonu Sarajevo (8/11 of 31. 3. 2011) | act lists | Repealed by 31/16 čl. 79; not ingested |
+| Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo (5/19, 40/22, 6/25; earlier 33/11, 5/13, 9/15) | mf.ks.gov.ba, mup.ks.gov.ba, mpu.ks.gov.ba | Not ingested (filed as a follow-up). Its čl. 1 covers elected and appointed officials, civil servants and employees; the text of 5/19 does not mention the police |
+
+**The police pay law.** The Zakon o policijskim službenicima 38/18 čl. 92 and 95 st. (2) refer to it and čl. 133 st. (2) keeps
+čl. 84–96 of the law 25/06, 4/08 until it is adopted, except čl. 94 st. (1) tač. a) and i). The act lists of every issue of Službene novine Kantona Sarajevo
+1996–50/26 (`python3 scripts/corpus/gazette_toc.py --gazette ks --from 1996 --to 2026 --match 'PLA[CT]' --match 'DRZAVN' --match 'POLICIJSK' --match
+'NAMJESTENI'`) show no such law. The lists of the Ministries of Internal Affairs, Finance and Justice (all pages) do not have it
+either. A web search shows only a preliminary draft of the Ministry of Internal Affairs
+(`mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/prednacrt_zakona_o_platama_i_naknadama_pol_sluzb_ks.pdf`, now 404, not read).
+So, by čl. 133 st. (2), čl. 84–96 of 25/06 with 4/08 (without čl. 94 st. (1) tač. a) and i)) still govern the officers' pay; that text is not in `corpus/` and was not on the three lists.
+Issues whose act list is empty and whose PDF was not conclusive, so unchecked: 6/00, 25/01, 9 and 21/03, 12/05, 15/06, 9/07,
+18/08, 14, 15 and 17/09, 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46, 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18,
+8/19, 3/21. A pay law published in one of those after 13. 9. 2018 (43/18, 8/19, 3/21) is unlikely: the Ministry's list
+would post it and no later act list shows an amendment of one.
+
+**The civil service law.** `https://mpu.ks.gov.ba/propisi` posts the gazette pages of 31/16, 45/19 and 6/25 in one PDF
+(`/sites/mpu.ks.gov.ba/files/2025-02/Zakon o državnoj službi u Kantonu Sarajevo_0.pdf`, SHA-256 in the recipe). Other official
+copies agree word for word: 31/16 (`ms.ks.gov.ba/sites/ms.ks.gov.ba/files/2024-12/31-16.pdf`), 45/19 (same folder,
+`zakon_o_drzavnoj_sluzbi_45-19.pdf`), 6/25 (`mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/6_25-Zakon-o-drzavnoj-sluzbi.pdf`; the
+Assembly's text `skupstina.ks.gov.ba/sites/default/files/2025-02/zakon-o-drzavnoj-sluzbi.doc`). The Constitutional Court of BiH
+rejected as inadmissible a request to review čl. 9 st. (2), 20–23, 27 and 75 (U 20/22, 22. 9. 2022, ustavnisud.ba). The act lists
+name the judgments of the Constitutional Court of the FBiH only as 'PRESUDU', so one on this law cannot be excluded from the
+titles; a web search found none.
