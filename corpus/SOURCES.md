@@ -215,6 +215,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: health care laws (MH-186) | `canton-bosansko-podrinjski` |
 | BPK Goražde: education laws (MH-184) | `canton-bosansko-podrinjski` |
+| BPK Goražde: preschool and adult education laws (MH-759) | `canton-bosansko-podrinjski` |
 | BPK Goražde: internal affairs laws (MH-188) | `canton-bosansko-podrinjski` |
 | BPK Goražde: spatial planning and construction (MH-190) | `canton-bosansko-podrinjski` |
 | SBK: health care laws (MH-195) | `canton-srednjobosanski` |
