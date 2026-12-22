@@ -53054,5 +53054,45 @@
     "explanation": "Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: the two ministers and every pharmacy in the Županija Zapadnohercegovačka, which must know whose rulebook sets its premises, equipment and staff. Situation: the detailed conditions of premises, equipment and staff for a pharmacy in the canton are set by rulebook. Why it collides: cantonal čl. 12 st. 4 has 'ministar zdravstva, rada i socijalne skrbi Županije' set them, for the area of the Županija, within three months (čl. 66 st. 1 tač. a); federal čl. 12 st. 4 has the federal minister set the same conditions, for the same two kinds of pharmacy, in the same words (and čl. 70 st. 1 orders him to do so within twelve months). Each text names one body for the one rulebook, so each is read as a duty on who makes it, and no conduct honours both (the shape of the certified BIH-0459 and BIH-0463). Which law binds: the federal law governs pharmacy activity 'na teritoriji Federacije Bosne i Hercegovine' (čl. 1 st. 1), so also in the Županija; health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority may set policy and make laws (čl. III.3); the cantonal law governs the same activity 'na prostoru Županije Zapadnohercegovačke' (čl. 1 st. 1). It names the state law and the health care and insurance regulations, but nowhere the federal pharmacy law, and has no clause yielding to it. Two legal orders: lex posterior and lex specialis do not order their norms and no constitutional priority clause is encoded (as in the certified BIH-0459 and BIH-0461). The nearest thing to such a clause is federal čl. 11 st. 2, which lets cantonal regulations specify the founding of a primary-level pharmacy; it is about 'osnivanje' and does not mention premises, equipment or staff, which čl. 12 st. 4 gives to the federal minister, so the claim is limited to those and leaves 'kriterije za osnivanje' out. Reading (it decides the claim): the power is exclusive, one set of detailed conditions made by one minister. Doubts: (1) read cumulatively, the federal minister makes a rulebook for the Federation and the cantonal minister one for the canton, a pharmacy can meet both, and nothing collides unless the rulebooks differ; MH-214 dropped a similar pair in the cantonal health law (čl. 113 against federal čl. 135) for that reason, but there the bodies made two different rulebooks and here one and the same; (2) čl. 11 st. 2 may be read more widely, as opening the whole subject to the canton; (3) the question borders on competence. Not in corpus: the federal rulebook 44/12 with 23/13, 27/14 and 36/19 (MH-873) and any cantonal rulebook made under čl. 12 st. 4. Dates: the cantonal law is in force from 8. 4. 2021 (6/21, čl. 69), the federal one from 22. 7. 2010 (40/10, čl. 74); no amendment of either was found, so both govern together from 8. 4. 2021. Severity low: a question of who makes the bylaw; a practical clash needs two rulebooks that differ.",
     "found_in": "MH-803",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0924",
+    "title": "Restricting a researcher's scientific work for third parties: scientific work is subject to no restrictions except those arising from standards and ethics, human rights, safety and the environment (state framework law on scientific research čl. 4) vs a research organisation in Tuzlanski kanton may restrict its employees' contracts on scientific work for third parties, or make them subject to its consent, also because the other organisation competes with it (Zakon o naučnoistraživačkom radu čl. 82)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 4",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "Znanstveni rad ne podliježe nikakvim ograničenjima ili formalnim zahtjevima, osim onih koji proizlaze iz poštovanja standarda i etičnosti u znanstvenoistraživačkom radu, zaštite ljudskih prava, zaštiti osobne i opće sigurnosti na radu, te zaštiti okoliša."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkom radu",
+        "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+        "article": "čl. 82",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+        "quote": "Ugovorni odnos zaposlenih u naučnoistraživačkim organizacijama može se o naučnom ili stručnom radu kod trećih lica ograničiti ili usloviti saglasnošću matične naučnoistraživačke organizacije ako je to predviđeno statutom ili drugim općim aktom, ako se radi o naučnom ili stručnom radu koji bi negativno uticao na rad matične naučnoistraživačke organizacije ili ako je riječ o ugovoru s organizacijom koja svojom djelatnošću konkuriše matičnoj naučnoistraživačkoj organizaciji s kojom zaposleno lice ima ugovor o radu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 21",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "Entiteti, kantoni i Brčko Distrikt Bosne i Hercegovine svojim će zakonima o znanstvenoistraživačkoj djelatnosti urediti pitanja koja nisu propisana ovim Zakonom."
+      }
+    ],
+    "explanation": "Found in MH-835 (documentation/leads/mh-835-tk-research-framework.md). Text: the framework law in the Croatian edition of 43/09, no amending act found (MH-730); the Tuzlanski kanton law with its amendments to 18/25 applied (corpus/), čl. 82 as in 14/17. Addressees: a research organisation in the canton and a researcher it employs. The framework law says scientific work is subject to no restriction and no formal requirement except those arising from respect for standards and ethics in research, human rights, personal and general safety at work, and the environment. Čl. 82 lets the organisation restrict the employee's contract on scientific work for a third party, or require its consent, in three cases joined by 'ako … ako … ili ako': its statute or another general act provides so; the work would harm the organisation; the other party competes with it. None of the three is one of the framework's four grounds. Witness: a researcher employed by an institute contracts with a competing institute to carry out a study that raises no question of standards, ethics, human rights, safety or the environment; the home institute refuses consent because the other institute competes with it. Čl. 82 allows the refusal, framework čl. 4 rules out the restriction. Control: a refusal because the study breaks research ethics is allowed by both. The organisation can comply with both only by not using the permission. Priority: two legal orders, so neither lex specialis nor lex posterior orders them; no clause of the cantonal law yields to the framework law, and framework čl. 21 leaves the cantons only the matters the framework does not regulate. Framework čl. 12 (cantonal rulebooks on minimum conditions for engaging in research) covers conditions of access to research, not an employer's veto on a contract. Doubts: (1) čl. 4 names no addressee and may be a principle against restrictions by public authorities, not by an employer under an employment contract; (2) 'poštovanja standarda i etičnosti' is an open term, and a body might count loyalty to the employer or a conflict of interest under it; (3) čl. 82 speaks of the contract ('ugovorni odnos'), not of the work itself, though it says 'o naučnom ili stručnom radu', and for professional (not scientific) work čl. 4 says nothing; (4) whether the State may bind the cantons in this field is left open, as in the earlier canton findings (MH-149).",
+    "found_in": "MH-835",
+    "found_at": "2026-12-22"
   }
 ]
