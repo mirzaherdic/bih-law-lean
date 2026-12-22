@@ -1,5 +1,9 @@
 # Leads for the Zapadnohercegovački kanton police salaries law, noticed in MH-797
 
+> **Update (MH-867, 2026-12-22).** The law's last gazette page (14/26 p. 852) was found: it applies from 1. 6. 2026 (čl. 37), and the
+> bill's čl. 35 on the day of application is not in it. Below, čl. 35–38 are the bill's numbers; in `corpus/` its čl. 36, 37 and 38
+> are čl. 35, 36 and 37. Pp. 847–851 were not found.
+
 Noticed while extracting the norms of the Zakon o plaćama i naknadama policijskih službenika ŽZH (Narodne novine ŽZH 14/26,
 `corpus/canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke`). **Not checked as conflicts or defects**, and **the text is the
 Government's bill**: the gazette pages are needed before any of these is certified (`corpus/sources/canton-zapadnohercegovacki.md`).

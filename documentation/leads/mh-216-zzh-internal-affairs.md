@@ -137,7 +137,7 @@ Certify batches: MH-805 (BIH-0804, 0805, 0806), MH-806 (BIH-0807, 0808, 0809), M
   '8/07 i 16/07' and čl. 126a of the ZPS the ZUP as '12/03 i 16/08': references to the acts in force. Every candidate's norms
   govern together today: BIH-0803 (ZUP 12/03 text and FBiH 81/14); BIH-0804 (one table, rows of 8/07 and days of 21/21);
   BIH-0805, 0806, 0809, 0810, 0811 (8/07); BIH-0807, 0808 (4/18 and ZPIO 13/18 as amended). The Zakon o plaćama i naknadama
-  policijskih službenika ŽZH adopted in June 2026 and applying from 12. 12. 2026 repeals the ZPS's provisions on pay 'ako su
+  policijskih službenika ŽZH adopted in June 2026 and applying from 1. 6. 2026 (gazette, MH-867; the bill said 12. 12. 2026) repeals the ZPS's provisions on pay 'ako su
   drugačije uređene ovim Zakonom' (meta.json); it is not in corpus/ and was not read: BIH-0805 (severance, čl. 92) may be
   among the provisions it reaches: MH-797 ingests that law and MH-804 (blocked by it) compares it with the ZPS.
 - joint_compliance: composition rules ZUP čl. 25 st. 3 (seven members: two Ministry and five experts), ZPS čl. 48 st. 1 (three
