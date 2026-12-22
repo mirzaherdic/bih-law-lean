@@ -62,7 +62,7 @@ Points of the witnesses of BIH-1264 (values of TIT čl. 7, single author; R53 = 
 | TIT čl. 6 tač. b, c (no doctorate named) vs tač. a | The earlier title presupposes it |
 | TIT čl. 9 st. 1 tač. a, 'R51 i ili R52', 'daje publiciran' | Drafting slips, kept as published |
 | NIS čl. 5 tač. i ('tri obrasca', five listed) | A counting slip; no duty depends on the number |
-| NIS čl. 6 st. 2 'u u pretraživaču' | LINT-00159; the print has it too |
+| NIS čl. 6 st. 2 'u u pretraživaču' | LINT-00160; the print has it too |
 | NIS čl. 7 (one year) vs FW čl. 12 st. 2 | FW čl. 12 is about other bylaws |
 | NIS čl. 5 tač. b no. 3 (consent to publication) vs no. 1 | Collection and publication are different acts |
 | TIT čl. 11, ACT čl. 6, KLA čl. 4 (no deadline) vs FW čl. 12 st. 2 (three months) | Silence; the law's period applies |

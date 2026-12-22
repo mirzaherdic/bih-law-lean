@@ -9,8 +9,8 @@ namespace BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuIN
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00159 (repeated_word, probable): čl. 6: 'u u'. 'u u' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page. -/
-theorem lint_00159 : RepeatedWord
+/-- LINT-00160 (repeated_word, probable): čl. 6: 'u u'. 'u u' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page. -/
+theorem lint_00160 : RepeatedWord
     { act := "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini", article := "čl. 6",
       quote := "u u",
       paragraph := "(2) Portalu se pristupa unošenjem odgovarajuće adrese u u pretraživaču. Glavna stranica NIS portala sadrži spisak baza podataka koje se mogu pretraživati. Portal omogućava pretragu po više kriterija, u zavisnosti od izabrane baze.\nDetaljnija specifikacija portala i pretraga je data u tehničkom opisu NIS BiH.",

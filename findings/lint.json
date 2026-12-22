@@ -2540,6 +2540,21 @@
  {
   "id": "LINT-00159",
   "category": "repeated_word",
+  "act": "state/zakon-o-strancima",
+  "article": "čl. 119",
+  "quote": "o o",
+  "target": "'o' twice",
+  "word": "o",
+  "paragraph": 8,
+  "offset": 134,
+  "evidence": "'o o' in čl. 119 st. 8, the same word twice in a row. Checked: the act page of Službeni glasnik BiH 88/15 on sluzbenilist.ba prints 'i rješenje o o izuzetnom produženju nadzora' (MH-878).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOStrancima.lint_00159",
+  "found_in": "MH-878"
+ },
+ {
+  "id": "LINT-00160",
+  "category": "repeated_word",
   "act": "state/uputstvo-o-osnovnim-elementima-sadrzaju-obliku-i-nacinu-rada-naucnoistrazivackog-informacionog-sistema-u-bosni-i-hercegovini",
   "article": "čl. 6",
   "quote": "u u",
@@ -2549,7 +2564,7 @@
   "offset": 54,
   "evidence": "'u u' in čl. 6 st. 2, the same word twice in a row. Not checked against the gazette page.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuINacinuRadaNau.lint_00159",
+  "lean": "BihLaw.Lint.Generated.StateUputstvoOOsnovnimElementimaSadrzajuOblikuINacinuRadaNau.lint_00160",
   "found_in": "MH-886"
  }
 ]
