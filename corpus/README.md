@@ -337,6 +337,7 @@ file is in exactly one place.
 | The FBiH Zakon o obrtu i srodnim djelatnostima (MH-754, 75/21) uses… | `notes/fbih.md` |
 | The FBiH Zakon o apotekarskoj djelatnosti (MH-802, 40/10) uses… | `notes/fbih.md` |
 | The FBiH Zakon o državnoj službi (cantons only through a cantonal law, čl. 74a) and Zakon o namještenicima (MH-792) | `notes/fbih.md` |
+| The FBiH Zakon o plaćama i naknadama u organima vlasti (MH-864, 45/10 with 111/12, 20/17) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |

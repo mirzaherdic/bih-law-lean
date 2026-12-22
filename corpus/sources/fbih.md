@@ -663,8 +663,31 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
   (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).
 - **Bylaws seen in the act lists, not ingested**: 69/05 and 29/06 (supplementary and auxiliary tasks), 75/05 and 46/15 (employees'
   professional exam), 72/04 (disciplinary procedure).
-- **Gap**: the Zakon o plaćama i naknadama u organima vlasti FBiH (45/10 with amendments), whose čl. 69 ended the pay provisions
-  of both laws: REG`2010/zakoni/35bos.html`.
+- **Gap closed**: the Zakon o plaćama i naknadama u organima vlasti FBiH (45/10), whose čl. 69 ended the pay provisions of both
+  laws, was ingested in MH-864 (next section).
+
+## FBiH law on pay and allowances in the bodies of government (MH-864)
+
+`corpus/fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine`, built by
+`scripts/corpus/fbih_civil_service.py` (key `pay`). Probed on 2026-12-22. REG = `https://fbihvlada.gov.ba/bosanski/zakoni/`.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o plaćama i naknadama u organima vlasti FBiH | 45/10 (29. 7. 2010) | REG`2010/zakoni/35bos.html` (Croatian `35hrv.html`: the same numbers in every article) |
+| izmjene (čl. 59, 60) | 111/12 (26. 12. 2012) | REG`2012/zakoni/40bos.html` (Croatian `40hrv.html`) |
+| izmjene (čl. 3, 5, 6, 8) | 20/17 (17. 3. 2017) | REG`2017/zakoni/6.html` (Croatian `6h.html`) |
+
+- **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-30/11 (pid 234: čl. 1 not contrary to the Constitution)
+  and U-31/18 (pid 588, 22/19: two posts of čl. 20 not in conformity; with the ruling of 9 December 2020 that it was not executed;
+  read from the Wayback Machine's copy). The act lists title the Court's acts only 'PRESUDU', so they do not show which law a
+  judgment concerns; the Court's pages were searched for the law's title instead. **The site stops answering after many
+  requests at once** (pages 1–251 were read, then nothing): fetch it slowly, or from `web.archive.org/web/2024id_/…`.
+- **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py`), no other amending act; six issues list no act
+  (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). The Pravilnik o primjeni Zakona o porezu na dohodak cites the law as '45/10, 111/12, 20/17 i
+  22/19', which agrees. Working groups for a new law or amendments (7/12, 75/15, 82/16, 12/22, 17/22) led to no act in the lists.
+- **Not ingested**: the Zakon o plaćama i naknadama policijskih službenika FBiH (45/10, same issue), whose čl. 31–35 bind the cantons
+  (U-36/11, pid 240: not contrary to the Constitution); the Zakon o plaćama i drugim naknadama sudija i tužilaca u FBiH (72/05 and
+  amendments); the Zakon o sudskoj policiji (19/96, 37/04); the Zakon o pravima izabranih dužnosnika (59/06, 84/08, 9/10).
 
 ## FBiH pharmacy law (MH-802)
 

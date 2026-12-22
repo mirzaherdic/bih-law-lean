@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-864 · Ingested the FBiH Zakon o plaćama i naknadama u organima vlasti (45/10 with 111/12, 20/17 applied; U-31/18 and U-30/11 recorded) and extracted its norms: 70 articles, 246 norms. Its čl. 69 read against the Zakon o namještenicima: the severance pay of čl. 39 st. 4 now carries the 'no longer applied' condition, the unemployment benefit has a norm of its own
 - 2026-12-22 · MH-855 · Searched the Srednjobosanski kanton Zakon o srednjoj školi (11/01, 17/04) within itself, against the state framework laws 18/03 and 63/08, the FBiH labour and procedure laws and the canton's other education laws: 6 candidates (BIH-1070 to BIH-1075), 1 rejected at once (BIH-1076, free schooling against participation in costs); record documentation/screening/mh-855.json
 - 2026-12-22 · MH-847 · Ingested the FBiH Uredba o prostornim standardima … za sprječavanje arhitektonsko-urbanističkih prepreka (48/09 with 99/14 applied; the Ministry's gazette pages, glyph-coded font decoded; annex text transcribed, drawings not): 68 articles, 509 norms, full coverage; lint entries LINT-00155, LINT-00156; filed MH-911 (candidates) and MH-912 (building-site and technical-properties decrees).
 - 2026-12-22 · MH-853 · Searched the founding law of the Zeničko-dobojski kanton health insurance institute within itself and against the FBiH health insurance law; 4 candidates (BIH-1050–1053), 1 rejected (BIH-1054)

@@ -531,8 +531,13 @@ Acts: `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine`,
   namještenicima still names the cantons, cities and municipalities (čl. 1) and told the cantons to repeal their own laws (čl. 79).
 - **99/15 is not in the text** of the Zakon o državnoj službi: the Constitutional Court of FBiH held that law unconstitutional as a
   whole (U-13/16, 9/17). That the wording before it applies again is this project's reading, supported by U-31/18, which cites the law to 4/12.
-- **Pay.** 45/10 čl. 69 ended the application of the pay and allowance provisions of both laws. In the Zakon o namještenicima the
-  norms of čl. 40–47, 74 tač. 10 and 77 carry a condition saying so. čl. 39 st. 4 (severance pay) does not: 45/10 names no articles.
+- **Pay.** 45/10 čl. 69 ended the application of the 'odredbi … koje se odnose na plaće i naknade' of both laws, naming no articles. In the
+  Zakon o namještenicima the norms of čl. 40–47, 74 tač. 10 and 77 carry a condition saying so. MH-864 read them against 45/10: each is a
+  provision on pay or allowances, also where 45/10 has no counterpart (pay rises by rating čl. 42, education costs and jubilee
+  awards čl. 45 tač. 5 and 6). The severance pay of čl. 39 st. 4 carries it too: it only points to the severance of čl. 46 (printed
+  '47'), and 45/10 čl. 40 now sets the 'naknada u slučaju prekobrojnosti'; the unemployment benefit in the same paragraph
+  (`#cl-39-4.2`) is no pay provision and stays. Left without it, as readings to settle in a search: čl. 67 tač. 1 (full pay
+  during suspension) and čl. 54 tač. 2 (a fine measured in pay, and suspension of the rise of čl. 42).
 - čl. 73 (employees) and čl. 74 (civil servants) do not reach the Constitutional Court of the Federation (U-31/18, 22/19).
 - Addressees where they fit: `civil servant (državni službenik)`, `employee (namještenik)`, `head of civil service body (rukovodilac
   organa državne službe)`, `civil service body (organ državne službe)`, `Agency (Agencija za državnu službu)`, `Appeals Board (Odbor
@@ -541,6 +546,30 @@ Acts: `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine`,
   applicant (kandidat)`. Penal items (employees čl. 74) are prohibitions with `fine_min_km` / `fine_max_km`; the lead-in is a definition.
 - Citation: 'st. P' is the printed number in the Zakon o državnoj službi (čl. 31 has no st. 2) and the P-th paragraph in the Zakon o
   namještenicima. 'tač. 1)' and 'tač. a)' are items; dash items are quoted within their paragraph or item.
+
+## Zakon o plaćama i naknadama u organima vlasti (MH-864)
+
+Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine`
+
+- **Scope.** Federal level: elected officials, executive office-holders, advisers, civil servants, employees, the federal attorney, court
+  police and prison guards. Cantons, cities and municipalities are bound through čl. 57–63 (and čl. 5 st. 3 and 32 st. 2, which name
+  them), upheld in U-30/11. Police officers and judges have laws of their own, not in `corpus/`; čl. 46 st. 1 still names the
+  'policijski službenik'.
+- **U-31/18 (22/19).** 'sekretari Ustavnog suda' (čl. 20, grade II) and 'savjetnik u Ustavnom sudu Federacije' (grade IV) are not in conformity
+  with the Constitution but stand in the text; each has a norm of its own with that condition.
+- **Versions.** Norms of čl. 3 tač. 3, 5, 6 and 8 st. 5 carry 'as replaced by 20/17', of čl. 59 and 60 'as replaced by 111/12'. The ceilings of 90%
+  and the floor of 80% in čl. 60 as first enacted are gone since 111/12: do not cite them.
+- Citation: paragraphs by position; a pay table is st. 1 of its article (one norm per row, `pay_grade` and `coefficient`); dash items are
+  further norms on the paragraph. Penal items (čl. 65) are prohibitions with `fine_min_km` / `fine_max_km`.
+- Addressees are those of the two laws above and of the police salaries laws (`corpus/conventions/internal-affairs.md`), with `elected official (izabrani
+  dužnosnik)`, `holder of executive function (nosilac izvršne funkcije)`, `adviser (savjetnik)`, `court police officer (službenik sudske
+  policije)`, `prison guard (zatvorski policajac - stražar)`. Value keys as in MH-737, and `bases_max`, `salary_percent`,
+  `duration_months`, `allowance_percent_min`, `service_years_min`, `times_per_month_max`, `distance_km_above`, `count_months`.
+- **Leads read at extraction, not searched:** čl. 7 st. 4 and 5 give holders of executive functions two different days; čl. 28 lists the
+  allowances as čl. 30 to 44 and leaves out čl. 29; čl. 65 item 1 cites čl. 6 where čl. 18 sets pay by post; čl. 22 st. 2 makes supplements part of
+  the basic salary, on which čl. 23 st. 2 calculates them, and calls them part of the 'plaća'; čl. 54 st. 1 'do 15' and st. 2 'najmanje 15'
+  years of service both take exactly 15; čl. 40 leaves the service between 10 and 11 years open; čl. 16 severance is not said to
+  be net, čl. 39 is; čl. 12, 30 and 31 against the Uredba 29/25 and čl. 17, 34 against the Uredba 44/16.
 
 ## Zakon o apotekarskoj djelatnosti (MH-802)
 
