@@ -105,6 +105,20 @@ class RepeatTest(unittest.TestCase):
         self.assertIn('before := "Rok "', t)
         self.assertIn('after := " osam dana."', t)
 
+    def test_generated_theorem_of_a_long_paragraph_is_about_its_line(self):
+        para = "Izrazi:\n1) " + "a" * 9000 + ";\n2) rok je je osam dana;\n3) put."
+        r = text.repeats(para)[0][0]
+
+        class Act:
+            entries = [{"article": "čl. 9", "paragraphs": [para]}]
+        e = {"id": "LINT-00001", "category": "repeated_word", "act": "x", "article": "čl. 9", "quote": "je je",
+             "word": r.word, "paragraph": 1, "offset": r.start, "evidence": "", "certainty": "probable",
+             "lean": "M.lint_00001"}
+        t = text_theorem(e, {"x": Act})
+        self.assertIn('paragraph := "2) rok je je osam dana;"', t)
+        self.assertIn('before := "2) rok "', t)
+        self.assertIn('after := " osam dana;"', t)
+
 
 if __name__ == "__main__":
     unittest.main()

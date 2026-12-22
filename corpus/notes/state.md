@@ -23,6 +23,28 @@ Acts: `state/zakon-o-ministarstvima-i-drugim-organima-uprave-bosne-i-hercegovine
   `ministry (Ministarstvo za ljudska prava i izbjeglice BiH)` as in the Zakon o azilu. Its paragraphs are not numbered
   but cited by position ('u članu 12. stav 1.'), so `st. P` is the P-th paragraph.
 
+## Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870)
+
+Acts: `state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini`
+
+- **Text.** The Assembly's unofficial consolidation of July 2026 without the words it prints struck through. A copy that shows
+  čl. 199, 200, 202 or 221 as law has not left them out.
+- **Lists.** Added items '9a)', '78a)' have no `tač.` form: their norms sit on the paragraph and the action starts '(tač. 9a) …'.
+  The '1.' items of čl. 184 and 195 have none either.
+- **Fines.** One norm per item of the penal articles (čl. 232–239). In force since 35/26 (May 2026): reckless driving (čl. 42a, 234b, 235a).
+- **References the amendments left behind** (kept as printed, not reported by the linter where the target exists): čl. 227 to
+  čl. 45, 222, 223 and 225; čl. 186 st. 11 to st. (9); čl. 235 st. 3 to tač. 27); čl. 246 st. 1 to čl. 235 tač. 33); čl. 236 tač. 25
+  to čl. 172 st. 3 (st. 5 is meant); čl. 252 tač. 18 to the deleted čl. 202. `meta.json` explains each.
+
+## Zakon o ličnoj karti državljana BiH (MH-870)
+
+Acts: `state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine`
+
+- Unnumbered paragraphs cited by position; items '1.' in čl. 5, 6, 13, 36 and 37 have no `tač.` form.
+- čl. 19a applied only until 30. 6. 2008 (čl. 41a); each of its norms says so in `conditions`.
+- čl. 7 st. 3: the authority that issues the card also decides on the appeal 'as second-instance body'; st. 4 adds an appeal to the
+  Ministry of Civil Affairs. čl. 17 st. 1 (over 18: ten years) and st. 3 (over 60: permanent) overlap; st. 3 is the special rule.
+
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
 
 Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine`,

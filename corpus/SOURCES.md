@@ -227,4 +227,6 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
 | FBiH pharmacy law (MH-802) | `fbih` |
+| State laws on road traffic safety and identity cards (MH-870) | `state` |
+| FBiH law on personal names (MH-870) | `fbih` |
 | State laws on aliens, border control, the Border Police and residence (MH-878) | `state` |
