@@ -1,0 +1,205 @@
+{
+ "issue": "MH-803",
+ "kind": "sweep",
+ "title": "Zapadnohercegovački kanton: find candidates in health care — the Zakon o ljekarničkoj djelatnosti (6/21) against the FBiH Zakon o apotekarskoj djelatnosti (40/10), and the federal law within itself",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti",
+   "fingerprint": "b1d543ef494f46f72636d2d8bb77168e92b91f061022fadaf3995113bee8ba75",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-apotekarskoj-djelatnosti",
+   "fingerprint": "578f02003c697b69a10e9ef88240d916fe488728ceb5c63909e5fbf9209fa3b2",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti",
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o ljekarničkoj djelatnosti 6/21 čl. 1–69 (all) — against the FBiH Zakon o apotekarskoj djelatnosti",
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "Both laws read in full side by side, definitions, scope and transitional articles first. The cantonal law copies the federal one; every departure was compared, and the federal text was also read within itself and against the FBiH health care and inspection laws where they regulate the same thing (articles listed in the leads file). Found: the inspector's qualification (BIH-0921), the omitted geographic and demographic criteria (BIH-0922), the body that makes the rulebook on premises, equipment and staff (BIH-0923). Dropped with reasons in the leads file: equal fine ranges, 3 against 8 days for the written decision, the hospital pharmacy's size, omissions (silence), the technician's independent work against supervision. Not compared, not in corpus: the inspection law of the canton to which cantonal čl. 59 st. 3 sends the appeal, the rulebooks under both laws (federal: MH-873).",
+    "findings": [
+     "BIH-0921",
+     "BIH-0922",
+     "BIH-0923"
+    ],
+    "whole_act": true,
+    "replaces": [
+     "MH-214"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "Triage: no finite-case lead. The categories (organisational forms, units, staff, inspectors) map to lists of duties that all apply, not to one value or one of several lawful conducts. Read by hand.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "Triage: no group, nothing eligible. Every number (fine ranges, three years, eight days, 12 and 16 months, one-month stock) is a single rule on its measure with no second rule of the act sorting it. Read by hand.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "Every joined condition and every reference that is part of a condition read (list in the leads file). None can never hold; reference slips are mechanical.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "Time limits and presupposed documents read: čl. 16 st. 3, 18 st. 2, 56 st. 1 and 4, 62 st. 5, 70, 71, 72. All meetable; the AKAZ condition applies only once the standards exist (čl. 72 st. 1).",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "14 definitions, 10 aliases, two circles, no same-scope pair. Galenska laboratorija (no_meaning?): the 'negation' is 'isključivo'. Farmaceutski otpad (needs_interpretation): an outside catalogue, one meaning. By hand: depo, ogranak, bolnička apoteka and galenska laboratorija are described again in čl. 15–17 with one meaning each.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "Express domain čl. 1 st. 1. What the act does not rule is left to its bylaws or covered by the health care, institutions, inspection and state medicines laws it refers to (čl. 1 st. 2, 5 st. 1, 13, 19, 22, 42, 54 st. 2, 58 st. 3, 64): no gap.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "One version, in force from 22. 7. 2010; the 2001 law's retail part ended that day (čl. 73) and older bylaws apply until replaced (čl. 70 st. 4); the deadlines of čl. 70–72 are spent. The candidates' provisions govern together from 8. 4. 2021.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "provisions": [
+     "Zakon o apotekarskoj djelatnosti 40/10 čl. 1–74 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-803-zzh-pharmacy.md"
+    ],
+    "note": "The act has no quota, share or composition rule (triage: no lead).",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/fbih/zakon-o-apotekarskoj-djelatnosti"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}
