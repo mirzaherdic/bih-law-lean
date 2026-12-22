@@ -264,6 +264,24 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   2023-07-08, applied from 2023/24; 4/24: 2024-05-08; 6/25: 2025-06-12, applied from 2025/2026); items only relabelled carry
   none. The secondary law's čl. 70–75 (division VIII, deleted by 5/16 without renumbering) have no norms (`repealed`).
   Leads noticed while reading: `documentation/leads/mh-184-bpk-education.md`.
+- Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759: Zakon o predškolskom odgoju
+  i obrazovanju 15/09 with 7/14, Bosnian with Croatian amendments, Latin; Zakon o obrazovanju odraslih 5/15 with 12/19,
+  Serbian Cyrillic, and 7/26, Bosnian Latin) use the MH-184 cantonal bodies with the MH-744 preschool and adult education
+  addressees. The preschool law's 'Ministarstvo za obrazovanje' is `ministry (Ministarstvo za obrazovanje, nauku, kulturu i
+  sport BPK)`, the social ministry `ministry (Ministarstvo za socijalnu politiku, zdravstvo, raseljena lica i izbjeglice
+  BPK)`; further addressees: `founder (osnivač) of a preschool institution`, `local self-government unit (municipal head;
+  općinski načelnik)`, `preschool institution (responsible person; odgovorno lice)`, `adult education provider (formal)` /
+  `(non-formal)`, `founder (osnivač) of an adult education provider`, `andragogical staff member (andragoški kadar)`,
+  `adult (odrasli)`, `employment service (Služba za zapošljavanje BPK)`, `inspection (resorna
+  kantonalna inspekcija)`. Preschool paragraphs are cited by position, or by the printed '1.' where the article numbers
+  them; čl. 55's two unnumbered paragraphs and čl. 74's one are cited on the article with a condition naming them. Dashes
+  and numbers get one norm per item on the paragraph ('(indent 3) …', '(item 2) …'); letters are `tač. a`. The adult
+  education law's lists are lettered in Cyrillic and have no `tač.` form: each item is a further norm ('(item б) …');
+  čl. 4's first, unnumbered paragraph is cited `čl. 4`, its new '(2)' `čl. 4 st. 2`. Contents of a founding decision, plan,
+  programme, competition, contract or request are one norm and a `covered` record. Amended provisions carry 7/14 (in force
+  8. 5. 2014), 12/19 (25. 9. 2019) or 7/26 (12. 6. 2026). Value keys besides the MH-744 ones: `hours_full_day`, `hours_half_day`,
+  `hours_short_stay_min` / `_max`, `groups_min`, `age_years_min_primary_completed`, `age_years_below`, `count_from_parents`,
+  `count_from_employees`. Leads: `documentation/leads/mh-759-bpk-preschool-adult.md`.
 - Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visokom obrazovanju 4/13, as published, the
   Bosnian edition, Latin script; the primary school law, 11/01 with 17/04, was
   transcribed from scans in part, MH-765, `corpus/notes/canton-srednjobosanski.md`; the secondary one, 11/01 with
