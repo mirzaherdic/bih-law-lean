@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-932 · Ingest and extract the Tuzlanski kanton Zakon o državnoj službi (11/24 – prečišćeni tekst, of 7/17 … 7/24): 111 articles, 581 norms, no lint entries; four references left behind by the amendments noted for the candidate search
 - 2026-12-22 · MH-875 · Searched the Kanton Sarajevo preschool (26/08 to 31/22) and adult education (40/15, 40/20) laws: 15 candidates (BIH-1200–1214), discovery schedule ks-pou-69 (no overlap, no gap)
 - 2026-12-22 · MH-866 · Searched the Zapadnohercegovački kanton preschool (7/98), adult education (17/15), recognition (17/18) and education inspection (7/14) laws, each read whole; 15 candidates (BIH-1180–1194): eight against the state framework preschool law, four against the FBiH procedure and inspection laws, one against the state framework education law and two against the FBiH crafts law; every MH-795 lead dispositioned
 - 2026-12-22 · MH-954 · One validation list for delivery sessions and CI (scripts/check_all.py: stages json, fast, tests, lean; --preflight before every push, --regenerate apart from verification), a JSON check, drift tests; screening, ledger and findings checks several times faster with unchanged results; documentation/validation.md

@@ -226,3 +226,32 @@ Acts: `canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgra
   upravnom postupku without a gazette. čl. 27 refers questions the law does not regulate to the Zakon o prostornom
   uređenju i građenju (`canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju`), whose own provisions on illegal
   building and removal apply to buildings not legalised (čl. 5 st. (5)).
+
+## Zakon o državnoj službi u Tuzlanskom kantonu (MH-932)
+
+Acts: `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu`
+
+- The official consolidated text 11/24 (Serbian edition, Cyrillic) numbers its paragraphs '(1)' and its lists 'а)', 'б)', 'ц)', 'д)'
+  … in Cyrillic. čl. 60 st. (1) nests '1)' … under 'а)' and 'б)'. čl. 28 st. (6) and čl. 30 st. (5) close with an unnumbered line, a
+  norm of its own on the paragraph. Norm conventions: `corpus/conventions/internal-affairs.md` (MH-932 block).
+- Numbering: the consolidation renumbered the articles after 53 (14/18's čl. 53a is čl. 54; old čl. 54–100 are čl. 55–101; 8/21's
+  čl. 100a is čl. 102). A bylaw or law that cites an article after 53 from before 8. 8. 2024 means the number one lower.
+- Entry into force: 7/17 on 18. 5. 2017, 10/17 on 7. 7. 2017, 10/18 on 21. 6. 2018, 14/18 on 28. 9. 2018 (applied from 1. 1. 2019),
+  8/21 on 11. 5. 2021, 10/22 on 21. 5. 2022, 14/22 on 2. 8. 2022, 17/23 on 11. 11. 2023, 7/24 on 17. 5. 2024. čl. 96–101 are
+  transitional provisions of 7/17, čl. 103 and 104 of 8/21, čl. 105–108 of 7/24.
+- Scope: civil servants and employees (namještenici) of the Canton, city and municipalities (čl. 2); not the cantonal police (čl. 9
+  st. (4)); the heads of administrations and the advisers are not civil servants but the law governs their status (čl. 9 st. (2),
+  (3)). čl. 109 st. (2) says the FBiH Zakon o namještenicima (49/05) stops applying in the Canton.
+- For the candidate stage (leads read at extraction, none searched):
+  - References the amendments left behind (`meta.json` notes): čl. 31 st. (10) grants the objection against the decision 'из става
+    (8)', the Appeals Board's final one, where st. (9) is meant; čl. 95 st. (10) item б) fines the breach of čl. 31 st. (7) (now the
+    rule that an appeal does not suspend, 7/24) instead of st. (8); čl. 95 st. (10) item д) cites čl. 42 st. (8) (the acts the civil
+    servant receives) instead of st. (11); čl. 43 st. (5) cites čl. 42 st. (3) (the justified reasons) instead of st. (5), (6). The
+    linter does not report them, since the paragraphs exist.
+  - čl. 109 st. (2) against the FBiH Zakon o namještenicima čl. 1 and 79 (`fbih/`, MH-792), and the employees' eight-day appeals
+    (čl. 74 st. (5), 79) against its čl. 16 (MH-936).
+  - čl. 85 st. (1) applies the rules on dismissal and redundancy to employees 'accordingly'; čl. 90 st. (3), (4) moves their appeals
+    from the Appeals Board to an Appeals Council once appointed, while čl. 74 st. (5) and 79 name the Appeals Board.
+  - čl. 3 st. (2) keeps the 1991 census until Annex 7 is declared implemented; čl. 44 st. (8) ('незадовољава') and čl. 56 st. (1)
+    item х) ('негативне') name the same ground in different words; čl. 38 st. (1) item г) bars a candidate against whom any
+    criminal proceedings are conducted, a condition čl. 77 does not set for employees.
