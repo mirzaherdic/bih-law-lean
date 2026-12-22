@@ -17,3 +17,18 @@ sources in `corpus/sources/canton-sarajevo.md`.
   - čl. 74 st. (5) counts the 30 days for the rulebooks on internal organisation from the adoption of 'the regulations of st. (3)',
     which are the old bylaws; the bylaws to be adopted are in st. (4).
   - čl. 38 st. (3) prints 'pred pred' (linter entry LINT-00151, read in the text layer of two official copies of 31/16).
+
+- The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881; 5/19 with 40/22 and 6/25,
+  `canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo`; 25/06 with 4/08, čl. 84–96,
+  `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06`), read for the candidate search (MH-892); leads, not findings:
+  - čl. 10 st. 1 as replaced by 6/25 gives full pay for the first 42 days of any sick leave, as st. 3 already did for an
+    injury at work: st. 3 now differs only by its reference to the previous month and, read on its own, by having no 42-day limit.
+  - čl. 12 limits office-holders' paid leave to 30 days at the previous month's net pay; čl. 27, for civil servants, lost its
+    30-day limit in 6/25.
+  - čl. 16 a) names only the 'imenovano lice' for transport costs; the chapter's other rights name all office-holders.
+  - čl. 8 st. 5 names nobody who decides on the 10% reduction for unjustified absence; the secretary only keeps the record.
+  - čl. 45 a) fines the head for not determining the salary of the post under čl. 6, which regulates how it is calculated; the
+    decision is in čl. 42 st. 2. čl. 45 c) covers čl. 24–36, not the decree of čl. 37.
+  - Police čl. 92: st. 2 (9 salaries, '10-15' years) and st. 3 (12 salaries, 'najmanje 15') both cover exactly 15 years.
+  - Police čl. 90 (overtime 40% / 30%) and the pay law's čl. 20 (50%) differ; the pay law does not mention the police.
+  - Police čl. 91 and 93, 94 refer to čl. 64 and čl. 38 st. 3 of the old law, which 38/18 did not keep.
