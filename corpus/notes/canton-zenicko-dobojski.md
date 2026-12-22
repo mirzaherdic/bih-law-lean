@@ -187,10 +187,10 @@ Acts: `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod
   (čl. 26).
 - Readings: in čl. 6 alineja 6 the words 2/98 adds after 'plaće' go after the first of the two; 'Pravila' became 'Statut'
   in čl. 14, 15, 23 and 25 (2/98 čl. 8), with the plural verb of čl. 23 st. 1 left as printed.
-- Leads for a candidate search, not recorded as candidates: čl. 15 st. 1 alineja 11 (the governing board appoints and
-  dismisses the director, the Government consents) beside čl. 17 as replaced by 2/98 (the Government appoints and dismisses);
-  čl. 15 st. 1 alineja 2 (the Government consents to the Statute) beside čl. 23 st. 3 as amended by 11/98 (the Assembly
-  consents).
+- Leads decided in MH-853: čl. 15 st. 1 alineja 11 (the governing board appoints and dismisses the director, the Government
+  consents) beside čl. 17 as replaced by 2/98 (the Government appoints and dismisses) is the candidate BIH-1050 (against the
+  federal law: BIH-1051); čl. 15 st. 1 alineja 2 (the Government consents to the Statute) beside čl. 23 st. 3 as amended by 11/98
+  (the Assembly consents) is rejected (BIH-1054), as both consents can be obtained.
 - Dates: published on 18. 8. 1997 and in force on 26. 8. 1997 (čl. 27, the eighth day); 2/98 in force on its publication on
   20. 2. 1998 (its čl. 11); 11/98 in force on its publication on 7. 8. 1998 (its čl. 4).
 
