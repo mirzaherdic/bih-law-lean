@@ -1,0 +1,27 @@
+{
+  "title": "Zakon o državnoj službi u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+  "source_urls": [
+    "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf"
+  ],
+  "fetched_at": "2026-12-22T14:54:44Z",
+  "consolidated": false,
+  "articles": 83,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Kanton Sarajevo adopted it on 27. 7. 2016 and published it in Službene novine Kantona Sarajevo 31/16 of 4. 8. 2016 (Broj 01-02-24457/16), with the amending laws 45/19 (adopted 30. 10. 2019, Broj 01-02-39074/19) and 6/25 (adopted 11. 2. 2025, Broj 01-02-4980/25) applied by scripts/corpus/amend.py (MH-822), each inserted text checked against the amending law's text. 6/25 čl. 24 authorises the Assembly's Zakonodavno-pravna komisija to establish a consolidated text within six months; none is in the act lists to 50/26.",
+    "Source: one PDF of the Ministry of Justice and Administration of Kanton Sarajevo (list 'Propisi', https://mpu.ks.gov.ba/propisi, read 2026-12-22) with the gazette pages of the three laws. Compared word for word with other official copies: 31/16 and 45/19 posted by ms.ks.gov.ba (9 430 and 364 words, no difference), 6/25 posted by mrsri.ks.gov.ba (no difference) and the Assembly's text of 6/25 (skupstina.ks.gov.ba, no difference in words apart from list labels its Word file numbers automatically).",
+    "Entry into force: the eighth day after publication (31/16 čl. 80; 45/19 čl. 6; 6/25 čl. 25): 31/16 on 12. 8. 2016, 45/19 (14. 11. 2019) on 22. 11. 2019, 6/25 (13. 2. 2025) on 21. 2. 2025. 45/19 čl. 5 and 6/25 čl. 23 keep proceedings begun before them under the law they began under; 6/25 čl. 22 sets 60 days for the Government to harmonise its decree 39/16, 10/17 and 90 days more for the rulebooks on internal organisation.",
+    "Text as extracted (scripts/corpus/ks_civil_service.py): 31/16 and 45/19 use the old YU font (latin-yu), decoded as in ks_internal_affairs.py; 6/25 has proper Unicode. The enacting clause and the signature are left out. čl. 24 st. (2) prints 'mjesta na koje je raspoređen' without word gaps in the text layer; written with its spaces.",
+    "Kept as printed: 'unutarašnjoj' (čl. 10 st. (3)), 'organizacinih' (čl. 12), 'sužbenika' (čl. 55), 'atkom' and 'Gradonačlenik' (čl. 59), 'postupka' for 'postupak' (čl. 57 st. (1)), 'nastanke' (čl. 73 st. (6)); čl. 57 st. (1) opens with a small letter since 45/19 čl. 3 deleted the words before it; čl. 27 st. (5) reads 'će/može biti razriješeno' and 'iz člana 22. st.(1) i (2) ovog člana'. The second sentence of čl. 26 st. (3) is printed as an unnumbered paragraph and kept as a line of st. (3).",
+    "Amendment check (2026-12-22, MH-822): the act lists of every issue of Službene novine Kantona Sarajevo 1996–50/26 (scripts/corpus/gazette_toc.py --gazette ks; unchecked issues named in corpus/sources/canton-sarajevo.md): after 31/16 only 45/19 and 6/25. The Constitutional Court of BiH rejected as inadmissible a request to review čl. 9 st. (2), 20 to 23, 27 and 75 (U 20/22, 22. 9. 2022).",
+    "Layout: lines rejoined (6): 'avanja uvjeta i kriterija' / 'propisanih ovim zakonom i'; 'arajeva (u daljem tekstu:' / 'Gradsko vijeće), gradski '; 'manje VII stepena stručne' / 'spreme odnosno visoko obr'; 'rada, efikasnosti u radu,' / 'samostalnosti, stvaralačk'; 'ređuju se na odgovarajuća' / 'radna mjesta svoje stručn'; čl. 43: 'stav (1) tač. b) do' / 'i) ovog zakona'; hyphens at line ends dropped (or-gan, radno-pravni, sta-tus); article titles printed on the line of the text, moved to the heading: čl. 76.",
+    "Edits applied: 45/19 čl. 1: replace čl. 22; 45/19 čl. 2: replace_paragraph čl. 27; 45/19 čl. 2: replace_paragraph čl. 27; 45/19 čl. 2: insert_paragraph čl. 27; 45/19 čl. 3: replace čl. 57; 45/19 čl. 4: delete_paragraph čl. 59; 45/19 čl. 4: replace čl. 59; 6/25 čl. 1: insert_paragraph čl. 9; 6/25 čl. 1: replace čl. 9; 6/25 čl. 2: replace_paragraph čl. 10; 6/25 čl. 3: insert_article čl. 13a; 6/25 čl. 4: insert_article čl. 14a; 6/25 čl. 5: insert_article čl. 23a; 6/25 čl. 6: replace_article čl. 26; 6/25 čl. 7: replace čl. 30; 6/25 čl. 8: insert_paragraph čl. 31; 6/25 čl. 9: insert_paragraph čl. 34; 6/25 čl. 10: replace čl. 35; 6/25 čl. 11: insert_paragraph čl. 38; 6/25 čl. 11: insert_paragraph čl. 38; 6/25 čl. 11: insert_paragraph čl. 38; 6/25 čl. 12: replace čl. 39; 6/25 čl. 13: replace čl. 42; 6/25 čl. 14: replace čl. 43; 6/25 čl. 14: replace čl. 43; 6/25 čl. 15: replace čl. 48; 6/25 čl. 16: replace_article čl. 50; 6/25 čl. 17: replace čl. 52; 6/25 čl. 17: replace čl. 52; 6/25 čl. 18: replace_paragraph čl. 53; 6/25 čl. 19: replace čl. 57; 6/25 čl. 20: replace čl. 59; 6/25 čl. 21: insert_paragraph čl. 70; 6/25 čl. 21: insert_paragraph čl. 70."
+  ],
+  "published": {
+    "issue": "31/16",
+    "date": "2016-08-04",
+    "source": "the issue's masthead ('Godina XXI – Broj 31', 'Četvrtak, 4. augusta 2016. godine') and the act list on sluzbenilist.ba (4.8.2016.)"
+  }
+}

@@ -5668,7 +5668,14 @@
                 "point": []
               },
               "constraints_broken": [],
-              "duplicates": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0926",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
               "related": []
             }
           ]

@@ -248,6 +248,23 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `age_years_min` / `_max`, `rank_order`, `mark_order`, `fraction_min`, `fine_percent` / `fine_months`, `salary_percent`,
   `pension_service_years_min`, `insurance_years_alone`, `leave_days_min` / `_max`, `parts_max`, `paid_leave_days`.
 
+- Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) uses:
+  `civil servant (državni službenik)` with the post the article singles out (`(chief inspector, glavni inspektor)`, …) or the
+  group (`(suspended)`, `(declared surplus)`, `(dismissed from duty)`), `head of authority (rukovodilac organa državne
+  službe)`, `mayor of the City of Sarajevo (Gradonačelnik); municipal mayor (načelnik)`, `civil service authority (organ
+  državne službe)`, `government (Vlada Kantona)`, `Ministry of Justice and Administration of the canton (Ministarstvo pravde)`,
+  `Civil Service Agency of the FBiH (Agencija)`, `Civil Service Appeals Board (Odbor državne službe za žalbe, Odbor za žalbe)`,
+  `head of an administration or administrative organisation (lice iz člana 22.)`, `adviser to an office-holder (savjetnik
+  nosioca funkcije)` (6/25), `selection commission (Komisija za provođenje javnog konkursa)`, `disciplinary commission
+  (Disciplinska komisija)`, `civil service mediator (medijator državne službe)`, `candidate`, `trainee (pripravnik)`, `employee
+  (namještenik)`; several bodies are joined by ';'. Every list has `tač.` norms, the lead-in a norm of its own; the numbered
+  sub-items of čl. 56 st. (1) are in the norm of their letter. Breaches of duty (čl. 55) and misdemeanours (čl. 73) are
+  `prohibition` norms. Provisions the amending laws wrote carry 'inserted by' / 'replaced by' / 'as amended by' /
+  'renumbered from' with 45/19 (in force 22. 11. 2019) or 6/25 (in force 21. 2. 2025). Further value keys: `census_year`,
+  `consecutive_terms_max`, `unpaid_leave_days_max` / `_above`, `paid_leave_days_max`, `duration_years_max`, `salary_percent_max`,
+  `competition_ban_years_max`, `insurance_years_alone`, `insurance_years_max`, `members_civil_servants`, `members_experts`,
+  `age_years_above`, `absence_days_consecutive`.
+
 - Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the
   Zakon o policijskim službenicima Kantona 10, both Narodne novine Hercegbosanske županije 11/23 as published; Croatian) use
   the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutarnjih poslova Kantona 10)`, `minister (ministar
@@ -270,6 +287,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   page's slips as printed. Passive provisions name the body that acts with the condition "the text names no actor".
   Further value keys: `reports_per_year`, `reports_per_quarter_min`, `absence_days_min`, `allowance_percent`,
   `paid_leave_days_max`, `unpaid_leave_days_max`, `day` / `month` (Dan policije).
+
+- Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika
+  Kantona 10, 8/22 with 1/24; Croatian) uses the MH-750 (ZDK) and MH-797 (ŽZH) words and value keys for the same rules and the
+  MH-233 addressees: `minister (ministar unutarnjih poslova)` (who decides on pay), `ministry (Ministarstvo unutarnjih poslova
+  Kantona 10)` (the payer), `government (Vlada Hercegbosanske županije)`, `government and union (Vlada i Sindikat)`, `head of
+  internal affairs body (minister or police commissioner)` (čl. 33, the penal items: prohibitions with `fine_min_km` /
+  `fine_max_km`). The table of čl. 9 is one norm per row (`pay_grade`, `coefficient`). Paragraphs printed '(l)' or '(4 )' and the
+  second '(5)' of čl. 20 are cited on the article. Provisions 1/24 wrote carry 'as replaced / amended / inserted by 1/24 (in
+  force 31. 1. 2024)'. Further value keys: `service_years_below`, `severance_months_per_year`, `disability_percent_min`,
+  `half_per_diem_hours_min` / `_max`, `reduction_percent`.
 
 - Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima
   9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) uses the MH-152 addressees with the act's terms: `ministry
