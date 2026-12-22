@@ -356,8 +356,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `documentation/leads/mh-767-sbk-education.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
-  law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary school
-  law had no reliable text, MH-779) follow the MH-193 forms with the
+  law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary
+  one: the MH-779 block below) follow the MH-193 forms with the
   canton's bodies named: `ministry (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `minister`, `government (Vlada
   Kantona)`, `canton (Kanton; its budget)`, `municipality (općina) or canton (kanton)` (founders, čl. 13),
   `registrar commission (komisija matičara)`, `expert commission (ekspertna komisija)`, `special expert commission
@@ -403,6 +403,20 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   provision opens `action` with '(fined)'. A right that is also a duty ('ima pravo i dužnosti') is an `obligation` that says so.
   Further value keys: `count_per_year_min`, `issued_until`, `work_experience_years_min_social_activities`, `count_above`. Leads:
   `documentation/leads/mh-780-hnk-education.md`.
+- HNK secondary school law (MH-779: Zakon o srednjoškolskom odgoju i obrazovanju 8/00, 4/04, 5/04, 8/06, the Ministry's
+  unofficial consolidation, Bosnian; `corpus/notes/canton-hercegovacko-neretvanski.md`) uses the MH-202 bodies (`ministry
+  (Ministarstvo obrazovanja, nauke, kulture i sporta)`, `government (Vlada Kantona)`, `Assembly (Skupština Kantona)`) and the
+  school organs in Bosnian: `school (secondary; srednja škola)`, `school (school board; školski odbor / upravni odbor)` (one
+  body, two names in the law), `school (director; direktor)`, `(acting director; vršilac dužnosti direktora)`, `(assistant
+  director; pomoćnik direktora)`, `(teachers' council; nastavničko vijeće)`, `(department council; odjeljensko vijeće)`,
+  `(grade council; razredno vijeće)`, `(rules; pravila škole)`, `(private; srednja škola u privatnom vlasništvu)`, `pupils' home
+  (đački dom)`, `pupil (regular; redovni učenik)`, `trainee (pripravnik)`. No paragraph is numbered: `st. P` is the P-th
+  entry, an article of one paragraph is `čl. N`. Items 'a)' (čl. 4a, 8a) are `tač. a`; items '1.' and indents have no `tač.`
+  form: one further norm each on the paragraph, '(item N)' in `action`. A point on which the two consolidations disagree
+  carries no norm; a norm on what they share says so in `conditions`. A word or figure the file dropped is read from the two
+  other texts only where they agree, and the condition says so (čl. 78 st. 3, 102 st. 1, 106 st. 3). Further value keys:
+  `lessons_per_year_max`, `lessons_per_day_max_exceptional`, `age_years_max_exceptional`, `count_min_per_year`,
+  `grade_average_min_excellent` / `_very_good` / `_good`, `acquired_by_date`. Leads: `documentation/leads/mh-779-hnk-secondary.md`.
 - Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211: Zakon o odgoju i
   obrazovanju u osnovnoj školi and Zakon o odgoju i obrazovanju u srednjoj školi, both 20/17 with their Zakon o izmjenama i
   dopunama 11/24 applied, and Zakon o visokom obrazovanju 10/09, as published; Croatian, ijekavian, Latin script) use the

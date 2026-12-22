@@ -22,7 +22,7 @@ scope, definitions and transitional articles that the candidate stage does. Acts
 
 ## Zakon o prosvjetnoj inspekciji (4/04, 9/22)
 
-- čl. 36 still requires 'uslove iz člana 6.', which 9/22 deleted (LINT-00141). After 9/22 no provision sets the conditions for an
+- čl. 36 still requires 'uslove iz člana 6.', which 9/22 deleted (LINT-00143). After 9/22 no provision sets the conditions for an
   education inspector or the chief inspector's appointment; čl. 24 leaves only the end of service to the FBiH civil service law.
 - čl. 20 st. 1 joins 'nedostatke … te ako mu se ne osiguraju uslovi nadzora': read as cumulative or alternative?
 - čl. 27–30 (appeal, no stay of execution, oral decision) and čl. 32–34 (fines) against the FBiH Zakon o inspekcijama, Zakon o upravnom
@@ -40,7 +40,7 @@ scope, definitions and transitional articles that the candidate stage does. Acts
 - čl. 40 st. 2: the Ministry adopts the programme of the master craftsman's examination; compare with the FBiH Zakon o obrtu i srodnim
   djelatnostima (75/21, in `corpus/fbih/`).
 - čl. 12 st. 3 and čl. 38: verification by an 'ovlaštena ustanova' against validation by a body the Ministry authorises.
-- čl. 60 ends chapters of the school laws (the primary one is in `corpus/`, MH-778; the secondary MH-779).
+- čl. 60 ends chapters of the school laws (MH-778, MH-779, in `corpus/`).
 
 ## Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava (5/05)
 

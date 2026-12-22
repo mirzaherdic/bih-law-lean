@@ -2258,6 +2258,36 @@
  {
   "id": "LINT-00141",
   "category": "ref_to_deleted",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju",
+  "article": "čl. 109",
+  "quote": "člana 4, člana 8, člana 9, člana 10, člana 19, člana 20, člana 21, člana 23, člana 32, člana 42, člana 49, člana 50, člana 68, člana 75, člana 76, člana 83, člana 85, člana 91, člana 94, člana 96, člana 98. i člana 101. ovog zakona",
+  "target": "čl. 32",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju",
+  "target_article": "čl. 32",
+  "target_paragraph": null,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju čl. 32 was repealed by Zakon o obrazovanju odraslih HNK (Službene novine HNK 4/18) čl. 60, which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16) i odredbe Poglavlja III. Zakona o srednjoškolskom odgoju i obrazovanju („Službene novine HNK“, broj: 8/00, 4/04, 5/04 i 8/06).'; it is kept without text (meta.json 'repealed').",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOSrednjoskolskomOdgojuIObr.lint_00141",
+  "found_in": "MH-779"
+ },
+ {
+  "id": "LINT-00142",
+  "category": "ref_to_deleted",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju",
+  "article": "čl. 122",
+  "quote": "člana 25, člana 31, člana 42, člana 51, člana 74, člana 76, člana 82, člana 83, člana 85, člana 93, člana 95, člana 97, člana 99, člana 100. i člana 104. ovog zakona",
+  "target": "čl. 31",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju",
+  "target_article": "čl. 31",
+  "target_paragraph": null,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju čl. 31 was repealed by Zakon o obrazovanju odraslih HNK (Službene novine HNK 4/18) čl. 60, which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16) i odredbe Poglavlja III. Zakona o srednjoškolskom odgoju i obrazovanju („Službene novine HNK“, broj: 8/00, 4/04, 5/04 i 8/06).'; it is kept without text (meta.json 'repealed').",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOSrednjoskolskomOdgojuIObr.lint_00142",
+  "found_in": "MH-779"
+ },
+ {
+  "id": "LINT-00143",
+  "category": "ref_to_deleted",
   "act": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
   "article": "čl. 36",
   "quote": "člana 6. ovog Zakona",
@@ -2267,7 +2297,7 @@
   "target_paragraph": null,
   "evidence": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00141",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.lint_00143",
   "found_in": "MH-780"
  }
 ]
