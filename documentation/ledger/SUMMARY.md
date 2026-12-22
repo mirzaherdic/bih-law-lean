@@ -35,8 +35,8 @@ Acts: 424 (395 with extracted norms). Techniques: 10. Pairs: 4240.
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
 | internal-affairs | 18 | 0 | 26 | 112 | 14 | 12 | 48 | 30 | 156 |
-| labour | 2 | 24 | 64 | 73 | 0 | 8 | 8 | 21 | 163 |
-| other | 28 | 32 | 253 | 119 | 1 | 24 | 64 | 149 | 432 |
+| labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
+| other | 28 | 32 | 262 | 119 | 1 | 24 | 65 | 149 | 441 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -48,13 +48,13 @@ Acts: 424 (395 with extracted norms). Techniques: 10. Pairs: 4240.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-10 | 9 | 0 | 26 | 32 | 4 | 10 | 30 | 59 | 67 |
+| canton-10 | 9 | 0 | 17 | 32 | 4 | 10 | 29 | 59 | 58 |
 | canton-bosansko-podrinjski | 0 | 0 | 13 | 36 | 2 | 5 | 11 | 23 | 49 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 6 | 25 | 2 | 12 | 18 | 47 | 31 |
 | canton-posavski | 0 | 0 | 9 | 11 | 2 | 3 | 34 | 91 | 20 |
 | canton-sarajevo | 0 | 0 | 26 | 18 | 5 | 7 | 10 | 34 | 44 |
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
-| canton-tuzlanski | 0 | 0 | 16 | 31 | 4 | 7 | 25 | 77 | 47 |
+| canton-tuzlanski | 0 | 0 | 25 | 31 | 4 | 7 | 26 | 77 | 56 |
 | canton-unsko-sanski | 0 | 0 | 8 | 111 | 0 | 7 | 13 | 21 | 119 |
 | canton-zapadnohercegovacki | 18 | 0 | 45 | 25 | 2 | 14 | 22 | 64 | 88 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 33 | 4 | 8 | 21 | 64 | 43 |
