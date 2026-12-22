@@ -1,0 +1,142 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 1",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "(2) Za obavljanje poslova glavnog",
+  "text": "(2) Za obavljanje poslova glavnog županijskog prosvjetnog inspektora može biti postavljena osoba koja je stekla stručnu spremu sedmog (VII/1) stupnja odnosno visoku stručnu spremu ili je završila sveučilišni diplomski studij, sveučilišni integrirani studij ili drugi diplomski studij kojim se stječe najmanje 300 ECTS bodova - pravni fakultet, s najmanje pet (5) godina radnog iskustva u struci te položen ispit općeg znanja ili stručni upravni ispit.",
+  "note": "the amending law names the paragraph by its number and quotes the text without it"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 5,
+  "expect": "(5) Inspektor je dužan",
+  "text": "(5) Inspektor je dužan razmotriti dostavljene podneske građana, tijela uprave, tijela lokalne samouprave ili pravnih osoba koji se odnose na poslove iz djelokruga Prosvjetne inspekcije, obaviti inspekcijski nadzor i poduzeti druge odgovarajuće mjere propisane ovim zakonom i pisano izvijestiti podnositelje o poduzetim mjerama. Podnesci se dostavljaju u pisanom obliku.",
+  "note": "the amending law names the paragraph by its number and quotes the text without it"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 7,
+  "expect": "(7) Prosvjetna inspekcija dužna",
+  "renumber": "Dosadašnji stavci (8), (9), (10) i (11) postaju stavci (7), (8), (9) i (10)"
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 7,
+  "old": "(8) ",
+  "new": "(7) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 8,
+  "old": "(9) ",
+  "new": "(8) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 9,
+  "old": "(10) ",
+  "new": "(9) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 10,
+  "old": "(11) ",
+  "new": "(10) ",
+  "count": 1,
+  "unquoted": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "paragraph": 10,
+  "expect": "(10) Ukoliko inspekcijskim",
+  "text": "(10) Ukoliko inspekcijskim nadzorom inspektor utvrdi da nije bilo povrede zakona i da nije potrebno poduzimati daljnje radnje, donijet će zaključak o obustavi postupka, protiv kojega stranke u postupku imaju pravo žalbe Ministarstvu u roku od osam (8) dana od dana primitka zaključka.",
+  "note": "the amending law names the paragraph by its number and quotes the text without it"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "after": 10,
+  "text": "(11) Iznimno, inspektor može, po službenoj dužnosti, započeti i provesti inspekcijski nadzor bez prethodno izdanog naloga iz stavka (3) ovog članka, kada je to nužno radi sprječavanja nezakonitih radnji ili otklanjanja neposredne opasnosti za zakonitost rada nadziranih ustanova.",
+  "note": "the amending law names the paragraph by its number and quotes the text without it"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/26 čl. 2",
+  "article": "čl. 10",
+  "after": 11,
+  "text": "O poduzetim radnjama inspektor je dužan pisano izvijestiti Ministarstvo bez odgode, a najkasnije u roku od pet (5) dana od dana provođenja nadzora."
+ },
+ {
+  "op": "replace",
+  "by": "10/26 čl. 3",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "ako je već u radnom odnosu.",
+  "new": "ako je već u radnom odnosu.\nc) poništenje natječaja, ukoliko prilikom nadzora utvrdi kako su prilikom provođenja natječajne procedure u svrhu zasnivanja radnog odnosa ustanove iz članka 7. ovog zakona , postupale suprotno propisima, normativima te standardima iz oblasti obrazovanja.\nd) ukidanje, poništenje ili oglašavanje ništavnim upravnog akta donesenog u obavljanju javne ovlasti, odnosno stavljanje tog akta izvan snage ako su zato ispunjeni uvjeti iz Zakona o upravnom postupku.",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 4",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "expect": "(1) O obavljenom nadzoru",
+  "text": "(1) O obavljenom nadzoru i utvrđenom stanju inspektor sastavlja zapisnik. Zapisnik sadrži naziv tijela koje obavlja radnju, broj i datum, mjesto gdje se obavlja radnja, dan i sat kad se obavlja radnja, predmet u kojem se obavlja radnja, naziv i sjedište nadzirane ustanove, ime i prezime rukovoditelja nadzirane ustanove, ime i prezime osobe u nazočnosti koje se provodi nadzor, ime i prezime saslušane osobe i njezinu izjavu, ako je saslušana, ime i prezime inspektora koji provodi nadzor, podatke o zaključku kojim je pokrenut nadzor, podatke o tijeku nadzora i opis utvrđenoga stanja u svezi s predmetom nadzora i druge činjenice važne za ocjenu stanja. Prije zaključenja zapisnik se mora pročitati rukovoditelju, drugoj osobi nazočnoj u tijeku inspekcijskog nadzora ili drugoj saslušanoj osobi te upisati u zapisnik njihove možebitne primjedbe na zapisnik. Saslušana osoba potpisuje se ispod teksta izjave koju je dala u zapisniku. U zapisniku se navode sve isprave koje su u bilo koju svrhu upotrijebljene pri izvođenju radnje, a prema potrebi ove se isprave prilažu zapisniku",
+  "note": "the amending law names the paragraph by its number and quotes the text without it"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 5",
+  "article": "čl. 25",
+  "paragraph": 1,
+  "expect": "(1) Zapisnik i rješenje",
+  "text": "(1) Rješenje je inspektor dužan dostaviti stranci koja je pokrenula postupak, ustanovi koja je nadzirana u postupku, osobi kojoj je rješenjem naređena određena radnja ili naložena druga obveza, Ministarstvu te osnivaču ustanove."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 5",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "(2) Rješenje se dostavlja",
+  "text": "(2) Rješenje se dostavlja u roku od trideset (30) dana od dana zaključenja zapisnika, osim u slučajevima iz članka 28. stavka (4) i članka 29. ovog Zakona."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 6",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "expect": "(1) Protiv rješenja",
+  "text": "(1) Protiv rješenja se može se izjaviti žalba Ministarstvu znanosti, prosvjete, kulture i športa u roku od 8 (slovima: osam) dana od dana zaprimanja rješenja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/26 čl. 6",
+  "article": "čl. 28",
+  "paragraph": 2,
+  "expect": "(2) Žalbu iz stavka",
+  "text": "(2) Žalbu može izjaviti isključivo ravnatelj odnosno zaposlenik kojemu je rješenjem izričito naređena radnja, zabranjen rad ili naložena obveza, te učenik, student ili drugi polaznik ako je stranka u postupku. Osobe koje su sudjelovale u natječajnom postupku nemaju pravo žalbe, a poništenje natječaja ne smatra se mjerom kojom se odlučuje o njihovim pravima ili obvezama niti zabranom rada!"
+ }
+]
