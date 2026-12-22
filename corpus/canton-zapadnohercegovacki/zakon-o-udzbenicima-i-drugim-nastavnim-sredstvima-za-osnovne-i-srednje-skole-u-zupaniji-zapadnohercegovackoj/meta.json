@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Zapadnohercegovačkoj",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 11/24",
+  "source_urls": [
+    "https://www.skupstina-zzh.ba/Documents/2024/6948/Prijedlog%20Zakona%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20Udzbenicima%20i%20drugim%20nastavnim%20sredstvima%20za%20osnovn...pdf",
+    "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-011.pdf",
+    "https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-zakona-o-udzbenicima.pdf"
+  ],
+  "fetched_at": "2026-12-22T19:47:12Z",
+  "consolidated": false,
+  "articles": 33,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Županija Zapadnohercegovačka adopted it on 27. 2. 2009 (Broj: 01-XXII-118/09) and published it in 3/09 (pages 78–82, item 57; masthead 'STRANICA 78 - BROJ 3 … UTORAK, 3. OŽUJKA 2009.'); the Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 366, Broj: 01-02-1-XV-678/24) was applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj.json, each inserted text checked against the amending act's text layer (quotation marks and whitespace aside; edits marked 'unquoted' write a case form or a paragraph number the amending act states but does not quote).",
+    "Source of 3/09: the gazette pages annexed as a scan to the Government's bill of the amending law, posted by the Assembly with the call to its 15th session (skupstina-zzh.ba, Opsirnije.aspx?id=6948; PDF pages 9 to 13), transcribed by hand from renderings of each column (scripts/corpus/transcribed/canton-zapadnohercegovacki-zakon-o-udzbenicima-3-09.txt). Only the annexed pages of the gazette were used, not the bill. Page 78 is also the last page of 3/09 in the Ministry of Justice's file of the local self-government law (mpiuzzh.gov.ba), with an OCR text layer: the letters and digits of the two agree. Source of 11/24: the gazette pages posted by the Ministry of Education (mozkszzh.gov.ba), a text layer. The gazette's own archive needs a subscriber's login.",
+    "11/24 čl. 1 replaces 'program' by 'kurikul' 'kroz cijeli tekst Zakona' in the matching case: seven places (čl. 2, 7, 9 and 14 of 3/09), each case form an edit of its own; 11/24's own inserted text has no such word. 11/24 prints two articles numbered 5: the first replaces čl. 6, the second amends čl. 7 (named '11/24 čl. 5 (second)' in the edits). 11/24 čl. 2 st. 1 adds 'i ishoda učenja' after 'znanja' in čl. 2 st. (1), where the word stands twice: read as the second, 'standarda znanja i ishoda učenja utvrđenih …'. 11/24 čl. 5 (second) and čl. 6 quote 'prosvjeta' and 'školstvo' in the nominative: the genitive and accusative of the text are inflected. 11/24 čl. 8 st. 1 adds 'ishodima učenja' after 'rada' without a comma or conjunction (čl. 14 st. (1)): kept so. 11/24 čl. 11 st. 2 quotes the new čl. 29 st. (1) without its number, which is kept.",
+    "11/24 čl. 12 and 13 are its own final provisions, not applied to the text: the minister adopts the Pravilnik o udžbeničkom standardu of čl. 3 st. (1) within six months of 11/24's entry into force (čl. 12, which cites 'članka 3. stavka (1) ovoga članka'), and 11/24 enters into force on the eighth day after publication (čl. 13).",
+    "11/24 čl. 7 deletes 'za usklađivanje udžbeničke politike' in čl. 9 st. (5) only; čl. 8 and čl. 9 st. (4) keep the Council's full name. 11/24 čl. 11 replaces the heading and st. (1) of čl. 29, whose six months run from 'dana stupanja na snagu ovog Zakona', the words of 2009.",
+    "Printed as published: 'slijedeća' (čl. 2 st. (4)), 'stavka dva' (čl. 7 st. (4)), 'nastavnih sredstva' (čl. 9 st. (2), čl. 11 st. (1)), 'nastavih sredstava' (čl. 12 st. (4)), 'recezenta' (čl. 14 st. (2)), 'određenima školama' (čl. 17), 'dva primjeraka' (čl. 22 f)), 'ovog člana' (čl. 24 st. (3), čl. 27 st. (2)), 'ako se primjeni' (čl. 26 st. (1) b)); čl. 14 st. (8) ends without a full stop; čl. 14 st. (7) defines the related person 'u smislu odredbe stavka 2. ovoga članka', though st. (6) holds that definition. 'b )objaviti' (čl. 22) is normalised to 'b) objaviti'; compounds print their dash with or without spaces ('odgojno – obrazovnih', 'likovno- grafičkog'), kept. Čl. 4 to 7, 11, 12, 16, 19, 20, 23, 25, 28 and 32 have no heading.",
+    "Amendment check (2026-12-22): 11/24 cites the law as 3/09 alone, so no act amended it between 2009 and 2024 (a bill of 2019, Documents/2019/560/ of the Assembly's site, is not cited); the Ministry's media library lists no later act. Not verified against the gazette's registers after 2024 (login).",
+    "Text as read (scripts/corpus/zzh_textbooks.py): the running header, the enacting clause above the title and the signature after the last article left out; printed lines joined into paragraphs and list items. Hyphens at line ends kept as the hyphen of a compound: likovno-grafički, likovno-grafičkog.",
+    "Edits applied: 11/24 čl. 1: replace *; 11/24 čl. 1: replace *; 11/24 čl. 1: replace *; 11/24 čl. 1: absent; 11/24 čl. 2 st. 1: replace čl. 2; 11/24 čl. 2 st. 2: replace čl. 2; 11/24 čl. 3 st. 1: replace_paragraph čl. 3; 11/24 čl. 3 st. 2: replace čl. 3; 11/24 čl. 3 st. 2: replace čl. 3; 11/24 čl. 4: replace_article čl. 4; 11/24 čl. 5: replace_article čl. 6; 11/24 čl. 5 (second) st. 1: replace čl. 7; 11/24 čl. 5 (second) st. 2: replace čl. 7; 11/24 čl. 5 (second) st. 3: replace čl. 7; 11/24 čl. 6 st. 1: replace_paragraph čl. 8; 11/24 čl. 6 st. 2: insert_paragraph čl. 8; 11/24 čl. 7: replace čl. 9; 11/24 čl. 8 st. 1: replace čl. 14; 11/24 čl. 8 st. 2: replace_paragraph čl. 14; 11/24 čl. 9: replace čl. 15; 11/24 čl. 10: replace_paragraph čl. 25; 11/24 čl. 11 st. 1: replace čl. 29; 11/24 čl. 11 st. 2: replace_paragraph čl. 29."
+  ],
+  "published": {
+    "issue": "3/09",
+    "date": "2009-03-03",
+    "source": "the masthead of the issue's pages ('STRANICA 78 - BROJ 3 … UTORAK, 3. OŽUJKA 2009.')"
+  }
+}

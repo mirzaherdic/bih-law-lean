@@ -56,7 +56,7 @@ The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15
 
 ## Zakon o plaćama i naknadama policijskih službenika (MH-797)
 
-`canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` (Narodne novine ŽZH 14/26, 10. 6. 2026). **The text is the Government's bill**: the Assembly adopted it with three amendments whose words were not found, and only čl. 1 and the start of čl. 2 were read in the gazette. Do not certify a finding on it before the gazette pages are read. The bill's day of application, 12. 12. 2026 (čl. 35), is not confirmed: the companion law on budget users' pay (item 519) lost its bill's article with the same exception and applies from 1. 6. 2026. The gazette pages of 27/23 (police officials law) were searched again and not found.
+`canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` (Narodne novine ŽZH 14/26, 10. 6. 2026). **The text is the Government's bill** but for the first and last pages: the Assembly adopted it with three amendments whose words were not found; čl. 1, the start of čl. 2 (p. 846), the last line of čl. 36 and čl. 37 (p. 852, MH-867) were read in the gazette. Do not certify a finding on the rest before pp. 847–851 are read. The law applies from 1. 6. 2026 (čl. 37), before its entry into force on 18. 6. 2026; the bill's čl. 35 (application from 12. 12. 2026, earlier by agreement) is not in the law, which has 37 articles for the bill's 38, so the bill's čl. 36–38 are čl. 35–37 here (that nothing else moved is assumed). Čl. 35 e) still cites 'članka 35. stavka (2)', the article left out: bill's wording, not a mistake of the law. The gazette pages of 27/23 (police officials law) were searched again and not found; the minutes of the session record no amendment to that bill.
 
 ## Spatial planning and construction laws (MH-217)
 
@@ -168,3 +168,16 @@ Acts: `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi`, `can
   an item čl. 14 does not have (LINT-00140; the textbook case is item nj)). Adult education čl. 23 st. (2) 'iz članka (1) ovog
   članka' is read as st. (1); čl. 38 st. (1) lists 'članka 17.' for the minister's power of čl. 17 st. (6). Recognition čl. 3
   numbers its paragraphs (1), (2), (3), (6), (7), (8), cited by those numbers.
+
+## Textbook law (MH-865)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj`
+
+- The ŽZH textbook law (MH-865; 3/09 with 11/24 applied; conventions in `corpus/conventions/education.md`) is read as printed.
+  Places where the reading matters: čl. 14 st. (7) sends to 'stavka 2.' for kinship, which st. (6) defines; čl. 7 st. (4) to
+  'stavka dva'; čl. 9 st. (5) sets the limit 'do siječnja/veljače' for the review and the end of February for the notice, so
+  only the second has a value; čl. 9 st. (7), 16 st. (2), 17, 18, 21 st. (3), 23 st. (1) and 30 name no body: the addressee is
+  taken from another provision, and a condition says which. Čl. 25 st. (1) as replaced by 11/24 makes the teams'
+  recommendation binding without saying on whom; st. (3) still speaks of a decision. Čl. 27 st. (1) fines a textbook in use
+  contrary to čl. 15 st. (1), an act of the minister, and to čl. 25: two norms. Čl. 29 st. (1), rewritten in 2024, counts six
+  months from the entry into force 'ovog Zakona', kept so.

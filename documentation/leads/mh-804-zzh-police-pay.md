@@ -1,5 +1,9 @@
 # MH-804: Županija Zapadnohercegovačka, internal affairs, part 2 — the 2026 police pay law
 
+> **Update (MH-867, 2026-12-22).** The law's last gazette page (14/26 p. 852) was found: it applies from 1. 6. 2026 (čl. 37), and the
+> bill's čl. 35 on the day of application is not in it. Below, čl. 35–38 are the bill's numbers; in `corpus/` its čl. 36, 37 and 38
+> are čl. 35, 36 and 37. Pp. 847–851 were not found.
+
 Acts: the Zakon o plaćama i naknadama policijskih službenika ŽZH (14/26, **the Government's bill**; three adopted amendments
 unknown, day of application not confirmed, MH-867), here "pay law"; the Zakon o policijskim službenicima ŽZH (ZPS); the Zakon
 o unutarnjim poslovima ŽZH (ZUP). The pay law was read whole; of the ZPS čl. 1, 2, 38, 45, 63, 64, 66–71, 81–104, 113–115,

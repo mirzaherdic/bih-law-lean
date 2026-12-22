@@ -1,0 +1,212 @@
+[
+  {
+    "op": "replace",
+    "by": "11/24 čl. 1",
+    "article": "*",
+    "old": "nastavnim planom i programom",
+    "new": "nastavnim planom i kurikulom",
+    "count": 3,
+    "word": true,
+    "unquoted": true,
+    "note": "'kroz cijeli tekst Zakona, riječ „program“ u različitim padežima zamjenjuje se riječju „kurikul“ u odgovarajućem padežu': this case form"
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 1",
+    "article": "*",
+    "old": "nastavnom planu i programu",
+    "new": "nastavnom planu i kurikulu",
+    "count": 1,
+    "word": true,
+    "unquoted": true,
+    "note": "'kroz cijeli tekst Zakona, riječ „program“ u različitim padežima zamjenjuje se riječju „kurikul“ u odgovarajućem padežu': this case form"
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 1",
+    "article": "*",
+    "old": "nastavnih planova i programa",
+    "new": "nastavnih planova i kurikula",
+    "count": 1,
+    "word": true,
+    "unquoted": true,
+    "note": "'kroz cijeli tekst Zakona, riječ „program“ u različitim padežima zamjenjuje se riječju „kurikul“ u odgovarajućem padežu': this case form"
+  },
+  {
+    "op": "absent",
+    "by": "11/24 čl. 1",
+    "pattern": "(?i)\\bprogram",
+    "allow": []
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 2 st. 1",
+    "article": "čl. 2",
+    "paragraph": 1,
+    "old": "standarda znanja utvrđenih",
+    "new": "standarda znanja i ishoda učenja utvrđenih",
+    "count": 1,
+    "note": "'iza riječi „znanja“': the word stands twice in the paragraph; read as the second, before 'utvrđenih'"
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 2 st. 2",
+    "article": "čl. 2",
+    "paragraph": 2,
+    "old": "(u daljnjem tekstu: priručnik za nastavnike).",
+    "new": "(u daljnjem tekstu: priručnik za nastavnike), kao i elektronički dio udžbenika.",
+    "count": 1,
+    "unquoted": true,
+    "note": "the full stop becomes a comma and the words are added"
+  },
+  {
+    "op": "replace_paragraph",
+    "by": "11/24 čl. 3 st. 1",
+    "article": "čl. 3",
+    "paragraph": 1,
+    "expect": "(1) Udžbenik mora ispunjavati",
+    "text": "(1) Udžbenik mora ispunjavati znanstvene, pedagoške, psihološke, didaktičko – metodičke, etičke, jezične, likovno – grafičke i tehničke zahtjeve utvrđene ovim Zakonom, Naputkom za stručnu ocjenu rukopisa udžbenika i drugih nastavnih sredstava, kao i Pravilnikom o udžbeničkom standardu kojeg Ministar obrazovanja, znanosti, kulture i športa Županije Zapadnohercegovačke (u daljnjem tekstu: Ministar) donosi na temelju ovog Zakona."
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 3 st. 2",
+    "article": "čl. 3",
+    "paragraph": 2,
+    "old": " Zapadnohercegovačke,",
+    "new": ",",
+    "count": 1
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 3 st. 2",
+    "article": "čl. 3",
+    "paragraph": 2,
+    "old": " Zapadnohercegovačkoj.",
+    "new": ".",
+    "count": 1
+  },
+  {
+    "op": "replace_article",
+    "by": "11/24 čl. 4",
+    "article": "čl. 4",
+    "expect": "U osnovnim i srednjim školama",
+    "paragraphs": [
+      "U osnovnim i srednjim školama Županije mogu se koristiti samo oni udžbenici i druga nastavna sredstva koja imaju odobrenje Ministra za uporabu ili korištenje u školama u Županiji prema odredbama ovog Zakona."
+    ]
+  },
+  {
+    "op": "replace_article",
+    "by": "11/24 čl. 5",
+    "article": "čl. 6",
+    "expect": "S obzirom da će se udžbenik",
+    "paragraphs": [
+      "S obzirom kako se udžbenik koristi najmanje tri godine, obveza autora i nakladnika je da koncipira udžbenik tako da se ne predviđa mogućnost za crtanje i pisanje, osim radnog udžbenika za pojedini razred koji može biti korišten za jednu nastavnu godinu sukladno Pravilniku o udžbeničkom standardu."
+    ]
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 5 (second) st. 1",
+    "article": "čl. 7",
+    "paragraph": 3,
+    "old": "Ministarstvo prosvjete,",
+    "new": "Ministarstvo obrazovanja,",
+    "count": 1,
+    "unquoted": true,
+    "note": "'riječ „prosvjeta“ zamjenjuje se riječju „obrazovanje“': the genitive"
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 5 (second) st. 2",
+    "article": "čl. 7",
+    "paragraph": 4,
+    "old": " tehničkim i stručnim školama",
+    "new": " školama",
+    "count": 1
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 5 (second) st. 3",
+    "article": "čl. 7",
+    "paragraph": 6,
+    "old": "Zavoda za školstvo",
+    "new": "Zavoda za odgoj i obrazovanje",
+    "count": 1
+  },
+  {
+    "op": "replace_paragraph",
+    "by": "11/24 čl. 6 st. 1",
+    "article": "čl. 8",
+    "paragraph": 5,
+    "expect": "(5) Na prijedlog Vijeća, ministar propisuje:",
+    "text": "(5) Ministar propisuje Pravilnik o udžbeničkom standardu, a elemente i instrumentarij za ocjenu usklađenosti udžbenika i priručnika s udžbeničkim standardom, nastavnim sadržajima i ciljevima odgojnoobrazovnog rada donosi Vijeće."
+  },
+  {
+    "op": "insert_paragraph",
+    "by": "11/24 čl. 6 st. 2",
+    "article": "čl. 8",
+    "after": 6,
+    "text": "(7) Ako Vijeće iz stavka (1) ovoga članka nije osnovano, Ministarstvo može ovlastiti drugu instituciju za obavljanje poslova Vijeća ili formirati posebno povjerenstvo ili radnu skupinu za tu svrhu."
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 7",
+    "article": "čl. 9",
+    "paragraph": 5,
+    "old": "Vijeće za usklađivanje udžbeničke politike mora",
+    "new": "Vijeće mora",
+    "count": 1
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 8 st. 1",
+    "article": "čl. 14",
+    "paragraph": 1,
+    "old": "obrazovnog rada utvrđuje",
+    "new": "obrazovnog rada ishodima učenja utvrđuje",
+    "count": 1
+  },
+  {
+    "op": "replace_paragraph",
+    "by": "11/24 čl. 8 st. 2",
+    "article": "čl. 14",
+    "paragraph": 5,
+    "expect": "(5) Član stručnog tima ne može biti",
+    "text": "(5) Član stručnog tima ne može biti uposlenik Ministarstva ni Zavoda za odgoj i obrazovanje, niti član Vijeća ili drugog povjerenstva koje Ministar formira u slične svrhe, kao ni autor koji je na spisku odobrenih udžbenika, ni osoba koja je rodbinski povezana s autorom, odnosno rodbinski ili poslovno povezana s bilo kojim nakladnikom udžbenika."
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 9",
+    "article": "čl. 15",
+    "paragraph": 1,
+    "old": " Zapadnohercegovačkoj.",
+    "new": ".",
+    "count": 1
+  },
+  {
+    "op": "replace_paragraph",
+    "by": "11/24 čl. 10",
+    "article": "čl. 25",
+    "paragraph": 1,
+    "expect": "(1) Članovi stručnih aktiva",
+    "text": "(1) Članovi Županijskih stručnih aktiva učitelja i nastavnika po predmetnim područjima daju preporuku koji će se udžbenici koristiti i navedena preporuka je obvezujuća."
+  },
+  {
+    "op": "replace",
+    "by": "11/24 čl. 11 st. 1",
+    "article": "čl. 29",
+    "old": "(Rok za imenovanje Vijeća za usklađivanje udžbeničke politike i rok za predlaganje akata iz nadležnosti Vijeća)",
+    "new": "(Rok za imenovanje Vijeća i rok za predlaganje akata iz nadležnosti Vijeća)",
+    "count": 1,
+    "field": "heading"
+  },
+  {
+    "op": "replace_paragraph",
+    "by": "11/24 čl. 11 st. 2",
+    "article": "čl. 29",
+    "paragraph": 1,
+    "expect": "(1) Ministar ili ministri",
+    "text": "(1) Ministar ili ministri iz više županija, ako Vijeće osniva više županija zajedno, osnivaju Vijeće i imenuju njegove članove najkasnije u roku od šest mjeseci od dana stupanja na snagu ovog Zakona.",
+    "unquoted": true,
+    "note": "the amending act quotes the paragraph without its number"
+  }
+]
