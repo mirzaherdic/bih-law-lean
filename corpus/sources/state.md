@@ -316,7 +316,7 @@ each act lists every correction. The tables of the instruction on titles (čl. 7
 on the page; `scripts/corpus/transcribed/state-research-*-47-12.txt` hold the hand transcriptions, reread against the rendered
 print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name the four instructions and no act amending them;
 a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANSTVEN`) gives the same; 64 of the
-1,289 issues could not be checked (no act listed, PDF not conclusive).
+1,389 issues could not be checked (no act listed, PDF not conclusive).
 
 ## State laws on road traffic safety and identity cards (MH-870)
 
