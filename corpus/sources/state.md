@@ -333,3 +333,20 @@ Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`
   045, 076; 2025/019, 027, 055, 061, 080; 2026/001, 005.
 - **Bylaws not ingested**, by the act lists: travel documents 45/09 (four), 55/09 (nine), 73/13 with 59/14 and 2/17, 83/13, 86/14 (price),
   95/14, 79/21; personal number 39/02 (three) with 2/09, 86/13, 91/13.
+
+## Aliens, border, residence laws (MH-878)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o strancima | 88/15, 34/21, 63/23 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (novembar 2023.)', `https://www.parlament.ba/law/LawDetails?lawId=1210`; the three acts are act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (148 articles); norms: MH-966 |
+| state | Zakon o graničnoj kontroli | 7/25 | act page of sluzbenilist.ba, `/page/akt/Xj3WJohz4nh78h77Vs38U=` | **Ingested** (85 articles, 398 norms). It replaced 53/09, 54/10, 47/14, which are not ingested |
+| state | Zakon o Graničnoj policiji Bosne i Hercegovine | 50/04, 27/07, 59/09 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (april 2021.)', `https://www.parlament.ba/law/LawDetails?lawId=1181`; the three acts as PDFs of the Prosecutor's Office of BiH (`tuzilastvobih.gov.ba/files/docs/`) | **Ingested** (25 articles and 2 deleted, 116 norms) |
+| state | Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine | 32/01, 56/08, 58/15 | IDDEEA's PDFs of 32/01 and 56/08 (`iddeea.gov.ba`, 'Zakoni vezani za rad Agencije'), act page of 58/15. No consolidated text found | **Ingested** (46 articles, 141 norms), amendments applied by hand |
+
+- **Struck-through text.** The Assembly's PDF of the aliens law prints deleted words with a line drawn over them; a plain extraction
+  reads them as law. `python3 scripts/corpus/struck_text.py FILE.pdf` lists them for any parlament.ba consolidation. The PDF of the
+  Border Police law has none.
+- **parlament.ba** sends large files slowly and cuts them off: compare the size with `Content-Length` and repeat (the aliens law is
+  936,037 bytes). granpol.gov.ba (Border Police) did not answer from the runner on 2026-12-22.
+- **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law (e.g. 57/24), under the
+  border control law (21/26 temporary crossing points, 35/26 standards of crossing points) and on residence (39/02, 2/09, 10/26).

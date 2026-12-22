@@ -5,7 +5,7 @@ description: Open a pull request for this project's work, with a body that lets 
 
 # Create a PR
 
-1. Push the branch: `git push -u origin HEAD`.
+1. Push the branch, through the preflight: `python3 scripts/check_all.py --preflight && git push -u origin HEAD`.
 2. Open the PR against `main`:
 
 ```bash
