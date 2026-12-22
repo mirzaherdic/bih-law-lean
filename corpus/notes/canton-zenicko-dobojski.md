@@ -151,3 +151,21 @@ Acts: `canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `cant
   data, whose rule is čl. 49 st. (6); čl. 82 fines a parent for not enrolling the child in the compulsory programme
   citing čl. 29, which states no such duty in words. Research čl. 16 ends its list at m) with a semicolon; čl. 27 st.
   (2) still chooses the founder's board members under the FBiH appointments law, which 16/22 took out of čl. 14 st. (1).
+
+## University law (MH-745)
+
+Acts: `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici`
+
+- The ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici (MH-745; the official consolidated text 1/18 with 10/18, 13/21 and
+  12/26 applied) numbers no paragraph and cites them by position (`paragraphs_by_position`), so `st. P` is the P-th entry;
+  its bullet items ('•', cited 'alineja') have no `tač.` form and get one norm each on their paragraph, in order. The 45
+  activities (čl. 12 st. 1) and the 20 matters of the Statute (čl. 23 st. 2) are one norm and a `covered` record each.
+- Dates: 1/18 was published on 2. 2. 2018 (a consolidated text; the entry into force of 6/05 was not read, the issue
+  being a scan); 10/18 (čl. 6a) in force 21. 7. 2018; 13/21 (čl. 11, 11a) 26. 8. 2021; 12/26 (čl. 6 st. 1 first item, 17
+  st. 5, 17a, 19 st. 2, 19a, 19b, 20, 24; čl. 18 deleted) 6. 6. 2026. Norms on those provisions carry the condition. 12/26
+  čl. 10 (align the Statute and general acts within three months of its entry into force) is not in the consolidated text.
+- 'stupanja na snagu ovog zakona' in čl. 21b st. 5, 21e st. 5, 27, 28 and 30 does not say which law's entry into force is
+  meant (the consolidation took the provisions over unchanged): `deadline_from` says "entry into force of 'this law'".
+- Read and kept as printed: čl. 28 still has the governing board adopt the Statute, which čl. 24 gives the senate since
+  12/26; čl. 9 st. 5 cites 'stava 1.' for the seal whose text is printed as st. 2. Misprints are listed in `meta.json`.
+  Leads: `documentation/leads/mh-745-zdk-university.md`.

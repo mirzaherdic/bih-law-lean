@@ -231,3 +231,4 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH decree on the methodology of planning documents (MH-751) | `fbih` |
+| ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
