@@ -691,7 +691,7 @@ class CountedUnits(unittest.TestCase):
 
     def test_endpoint_words(self):
         cases = {"najmanje": "ge", "ne manje od": "ge", "najviše": "le", "ne više od": "le", "najviše do": "le",
-                 "više od": "gt", "duže od": "gt", "stariji od": "gt", "starije od": "gt", "preko": "gt",
+                 "više od": "gt", "duže od": "gt", "dulje od": "gt", "ne dulje od": "le", "stariji od": "gt", "starije od": "gt", "preko": "gt",
                  "manje od": "lt", "kraće od": "lt", "mlađi od": "lt", "mlađe od": "lt", "nije stariji od": "le",
                  "nije mlađi od": "ge", "do": "le", "od": "ge", "jednak ili veći od": "ge", "za": None}
         for words, op in cases.items():
