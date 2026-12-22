@@ -230,4 +230,5 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Kanton 10: spatial planning and construction laws (MH-235) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
+| ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
