@@ -1,0 +1,56 @@
+[
+ {
+  "op": "delete_paragraph",
+  "by": "11/21 čl. 1",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "(2) Radi obavljanja"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "11/21 čl. 1",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "(3) Ako stručna komisija",
+  "text": "(2) Ako Ministarstvo utvrdi nedostatke u aktu o osnivanju, obavezno je obavijestiti osnivača o obavezi otklanjanja nedostataka u roku od 15 dana od dana primitka obavijesti."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "11/21 čl. 1",
+  "article": "čl. 25",
+  "paragraph": 3,
+  "expect": "(4) Ako osnivač",
+  "text": "(3) Ako osnivač ne otkloni nedostatke u roku iz stava (2) ovoga člana, smatrat će se da je odustao od zahtjeva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "11/21 čl. 2",
+  "article": "čl. 32",
+  "after": 3,
+  "text": "(4) Radi igre i aktivnog druženja djece može se registrovati igraonica za djecu (u daljnjem tekstu: igraonica) u poslovnom ili stambenom prostoru. Igraonica nema status predškolske ustanove."
+ },
+ {
+  "op": "insert_article",
+  "by": "11/21 čl. 3",
+  "after": "čl. 32",
+  "article": {
+   "article": "čl. 32a",
+   "heading": "(Igraonica)",
+   "paragraphs": [
+    "(1) Igraonica je obavezna ispunjavati uvjete u pogledu opreme, prostora i zaposlenih lica, u skladu sa standardima i normativima za obavljanje djelatnosti predškolskog odgoja i obrazovanja.",
+    "(2) Igraonica može poslovati u okviru privrednog društva, udruženja ili kao samostalni poduzetnik.",
+    "(3) Registrovanje igraonice se obavlja na osnovu propisa kojima je uređeno registrovanje privrednih društava, odnosno samostalnih poduzetnika.",
+    "(4) Privredno društvo, odnosno samostalni poduzetnik može obavljati djelatnost igraonice u sjedištu ili u svojoj organizacijskoj jedinici ako je u nadležnom organu registrovao tu igraonicu u skladu s klasifikacijom djelatnosti.",
+    "(5) Privredno društvo, odnosno samostalni poduzetnik koji u sjedištu ili u organizacijskoj jedinici obavlja djelatnosti različite od djelatnosti igraonice, a na tim mjestima namjerava početi obavljati djelatnost igraonice, nije obavezan registrovati igraonicu kao posebnu organizacijsku jedinicu.",
+    "(6) U slučaju iz stava (5) ovoga člana, privredno društvo, odnosno samostalni poduzetnik obavezan je u rješenju o registraciji imati upisanu djelatnost igraonice u skladu s klasifikacijom djelatnosti.",
+    "(7) Ako privredno društvo, odnosno samostalni poduzetnik namjerava početi obavljati djelatnost igraonice izvan sjedišta ili postojeće organizacijske jedinice, obavezan je registrovati igraonicu kao posebnu organizacijsku jedinicu.",
+    "(8) U okviru igraonice mogu se ostvarivati programi definisani tačkama b), c) i d) stava (1) člana 35. Zakona, uz prethodnu saglasnost Ministarstva.",
+    "(9) Nakon što registruje igraonicu u skladu sa stavom (4) ovoga člana, privredno društvo, odnosno samostalni poduzetnik obavezan je dostaviti Ministarstvu rješenje o upisu u sudski registar (privredno društvo), odnosno rješenje o registraciji poduzetnika (samostalni poduzetnik).",
+    "(10) Ministarstvo je dužno, a posredstvom prosvjetne inspekcije, u roku od 30 dana od dostavljanja dokumentacije iz stava (9) ovoga člana obaviti kontrolu ispunjenosti uvjeta za rad igraonice u skladu sa standardima i normativima za obavljanje djelatnosti predškolskog odgoja i obrazovanja.",
+    "(11) Igraonicu koja ispunjava uvjete Ministarstvo će upisati u Registar igraonica, u koji se, osim općih podataka, unose i podaci o vrstama programa iz stava (8) ovoga člana ako se ti programi realizuju.",
+    "(12) Ako se u inspekcijskom pregledu ustanovi da nisu ispunjeni uvjeti za rad igraonice, prosvjetni inspektor donosi rješenje kojim se nalaže otklanjanje nepravilnosti u roku od 30 dana.",
+    "(13) Ako se nepravilnosti iz stava (12) ovoga člana ne otklone u roku od 30 dana, prosvjetni inspektor donosi rješenje o zabrani rada."
+   ]
+  }
+ }
+]
