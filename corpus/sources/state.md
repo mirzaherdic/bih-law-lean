@@ -314,7 +314,9 @@ Bosnian edition although they say it is not entered. The whole-issue PDFs of the
 `/page/PdfDownload?BrojIzdanja=<no>&NivoIzdavanja_FK=1&GodinaIzdanja=<year>`. The texts were compared with them; `meta.json` of
 each act lists every correction. The tables of the instruction on titles (čl. 7, 9) and 'ANEX 2' of the classification are images
 on the page; `scripts/corpus/transcribed/state-research-*-47-12.txt` hold the hand transcriptions, reread against the rendered
-print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name the four instructions and no act amending them@@TOC@@
+print pages 23–26. Amendments: the act lists MH-730 read (2008–2026) name the four instructions and no act amending them;
+a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANSTVEN`) gives the same, with a few issues it could
+not check (no act listed, PDF not conclusive: 16/13, 91/14, five of 2015, three of 2016 and some later).
 
 ## State laws on road traffic safety and identity cards (MH-870)
 
