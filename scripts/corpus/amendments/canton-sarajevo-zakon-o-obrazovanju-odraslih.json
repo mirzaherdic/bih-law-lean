@@ -1,0 +1,397 @@
+[
+ {
+  "op": "replace_article",
+  "by": "40/20 čl. 1",
+  "article": "čl. 8",
+  "expect": "Obrazovanje odraslih odvija se kao",
+  "paragraphs": [
+   "Obrazovanje odraslih se odvija kroz sljedeće oblike:\n(a) formalno i neformalno obrazovanje;\n(b) informalno i samousmjereno učenje."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 2",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "Kantna",
+  "new": "Kantona"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 2",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "expect": "(2) Programi",
+  "text": "(2) Programi formalnog obrazovanja obuhvataju:\na) programe za sticanje osnovnog obrazovanja;\nb) programe za sticanje srednjeg obrazovanja izuzev gimnazije;\nc) programe dokvalifikacije;\nd) programe prekvalifikacije."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 2",
+  "article": "čl. 9",
+  "paragraph": 4,
+  "expect": "(4) Formalni programi",
+  "text": "(4) Formalni programi obrazovanja odraslih za sticanje srednje stručne spreme (za III i IV stepen, izuzev gimnazije) se izvode u javnim ustanovama za odgoj i obrazovanje u sistemu redovnog/formalnog obrazovanja.",
+  "note": "the amending act closes the quotation before the full stop",
+  "added": "(4) Formalni programi obrazovanja odraslih za sticanje srednje stručne spreme (za III i IV stepen, izuzev gimnazije) se izvode u javnim ustanovama za odgoj i obrazovanje u sistemu redovnog/formalnog obrazovanja"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 2",
+  "article": "čl. 9",
+  "after": 4,
+  "text": "(5) Programi prekvalifikacije i dokvalifikacije kao dio formalnog obrazovanja, se izvode u ustanovama i drugim obrazovnim institucijama koje su upisane u registar organizatora obrazovanja odraslih u Ministarstvu i koje su upisane u registar pravnih lica kod nadležnog suda.",
+  "added": "(5) Programi prekvalifikacije i dokvalifikacije kao dio formalnog obrazovanja, se izvode u ustanovama i drugim obrazovnim institucijama koje su upisane u registar organizatora obrazovanja odraslih u Ministarstvu i koje su upisane u registar pravnih lica kod nadležnog suda",
+  "note": "the amending act closes the quotation before the full stop"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 2",
+  "article": "čl. 9",
+  "after": 5,
+  "text": "(6) Izuzetno od odredbi stava (4) ovog člana program formalnog obrazovanja odraslih za sticanje srednje stručne spreme (za III i IV stepen, izuzev gimnazije), privatni organizatori obrazovanja odraslih iz člana 13. ovog zakona koji su upisani u Registar organizatora obrazovanja odraslih u Ministarstvu, od dana stupanja na snagu ovog zakona mogu realizirati obrazovne programe za dvije generacije polaznika.",
+  "added": "(6) Izuzetno od odredbi stava (4) ovog člana program formalnog obrazovanja odraslih za sticanje srednje stručne spreme (za III i IV stepen, izuzev gimnazije), privatni organizatori obrazovanja odraslih iz člana 13. ovog zakona koji su upisani u Registar organizatora obrazovanja odraslih u Ministarstvu, od dana stupanja na snagu ovog zakona mogu realizirati obrazovne programe za dvije generacije polaznika",
+  "note": "the amending act closes the quotation before the full stop"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 3,
+  "expect": "(3) Ovi programi",
+  "text": "(3) Ovi programi, između ostalih, uključuju:\na) programe usavršavanja;\nb) programe osposobljavanja;\nc) programe sticanja ili unapređenja ključnih kompetencija;\nd) programe sticanja dodatnih kompetencija u struci;\ne) programe zaštite životne i radne sredine;\nf) programe edukacije o zdravlju i podizanju kvaliteta života;\ng) programe obrazovanja za treću životnu dob;\nh) programe obrazovanja s ciljem zadovoljenja specifičnih obrazovnih i kulturnih potreba posebnih društvenih grupa i\ni) programe sticanja drugih znanja, vještina i sposobnosti."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 6,
+  "expect": "(6) Neformalno",
+  "text": "(6) Neformalno obrazovanje, kao javno važeće, organiziraju i realiziraju institucije iz stava (4) ovog člana ukoliko ispunjavaju prostorne, materijalne, kadrovske i druge uvjete propisane ovim zakonom."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 7,
+  "expect": "(7) Neformalno",
+  "text": "(7) Vrijeme organizovanja javno važećeg neformalnog obrazovanja u toku godine utvrđuje se godišnjim programom rada pravnog subjekta za obrazovanje odraslih (u daljem tekstu: Organizator obrazovanja odraslih), koji provodi neformalno obrazovanje."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 8,
+  "expect": "(8) Vrijeme",
+  "text": "(8) Neformalno obrazovanje odraslih koje nema status javno važećeg obrazovanja mogu provoditi i ostali pravni subjekti u skladu s odredbama ovog zakona i ne podliježu obavezi institucionalne i programske akreditacije."
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 3,
+  "old": "za period od najmanje pet godina.",
+  "new": "za period od najmanje pet godina što podrazumijeva vremenski period trajanja najmanje jednog ciklusa obrazovanja, odnosno realiziranja obrazovnih programa za dvije generacije polaznika.",
+  "note": "words added after 'za period od najmanje pet godina', with no comma, as the amending act gives them",
+  "added": "što podrazumijeva vremenski period trajanja najmanje jednog ciklusa obrazovanja, odnosno realiziranja obrazovnih programa za dvije generacije polaznika"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 6,
+  "old": "(6) Smatra",
+  "new": "(8) Smatra"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 5,
+  "old": "(5) Rok",
+  "new": "(7) Rok"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 4",
+  "article": "čl. 18",
+  "paragraph": 4,
+  "old": "(4) Ministarstvo",
+  "new": "(6) Ministarstvo",
+  "renumber": {
+   "from": [
+    4,
+    5,
+    6
+   ],
+   "to": [
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 4",
+  "article": "čl. 18",
+  "after": 3,
+  "text": "(4) Garancije iz stava (3) ovog člana mogu se dati i kao hipoteka nad nekretninom u vlasništvu podnositelja zahtjeva u korist Kantona Sarajevo. Ukoliko je podnosilac zahtjeva javna ustanova, garancija iz stava (3) ovog člana se ne dostavlja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 4",
+  "article": "čl. 18",
+  "after": 4,
+  "text": "(5) Iznos garancije iz stava (3) ovog člana utvrđuje se tako što se pomnože cijena obrazovanja, broj polaznika i broj godina obrazovanja naznačenih u programima obrazovanja odraslih. Ukoliko se garancija daje kao hipoteka, vrijednost nekretnine mora biti minimalno dvostruko veća od iznosa propisane garancije."
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 5",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "obavezno sadrži opis poslova i zadataka,",
+  "new": "obavezno sadrži opis poslova i zadataka, što uključuje poslove iz člana 23. stav (3),",
+  "added": "što uključuje poslove iz člana 23. stav (3)"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 6",
+  "article": "čl. 21",
+  "paragraph": 5,
+  "old": "jedna trećina članova",
+  "new": "jedan član"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 7",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "obarazovanja",
+  "new": "obrazovanja"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 8",
+  "article": "čl. 23",
+  "paragraph": 3,
+  "old": "upis u Registar vrši komisija",
+  "new": "upis u Registar vrši komisija iz člana 20. ovog zakona",
+  "added": "iz člana 20. ovog zakona"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 9",
+  "article": "čl. 25",
+  "after": 2,
+  "text": "(3) U cilju ispunjavanja obaveza Bosne i Hercegovine u pogledu međunarodnog izvještavanja o stanju obrazovanja odraslih u zemlji, kao i u cilju dogovaranja i poduzimanja zajedničkih mjera i aktivnosti domaćih organa na unapređenju politika i praksi obrazovanja odraslih, odgovarajući podaci i informacije o stanju i u vezi sa obrazovanjem odraslih se dostavljaju i objedinjuju na nivou Ministarstva civilnih poslova Bosne i Hercegovine, u skladu sa dogovorenim sistemom koordinacije."
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 10",
+  "article": "čl. 26",
+  "paragraph": 6,
+  "old": "kroz proces re-akreditacije",
+  "new": "kroz proces re-akreditacije svakih pet godina"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 11",
+  "article": "čl. 31",
+  "paragraph": 1,
+  "old": "koji donosi Ministarstvo",
+  "new": "na koji Ministarstvo daje saglasnost"
+ },
+ {
+  "op": "replace_article",
+  "by": "40/20 čl. 12",
+  "article": "čl. 35",
+  "expect": "Programi formalnog",
+  "paragraphs": [
+   "Programi formalnog obrazovanja odraslih obuhvataju:\na) osnovno obrazovanje odraslih;\nb) programe za sticanje srednje stručne spreme izuzev gimnazije;\nc) programe za sticanje prvog zanimanja;\nd) programe prekvalifikacije;\ne) programe dokvalifikacije."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 13",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "d) praktični rad i\ne) druge",
+  "new": "d) praktični rad\ne) online nastavu i\nf) druge",
+  "note": "'briše se veznik “i”' in d) and new item e); the old e) becomes f)",
+  "added": "online nastavu i"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "b) programe dokvalifikacije;\n",
+  "new": "",
+  "note": "čl. 37 has one unnumbered paragraph, which the amending act calls stav (1)"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nc) programe osposobljavanja",
+  "new": "\nb) programe osposobljavanja",
+  "note": "the amending act's list of old and new letters leaves out g) ('Dosadašnje tač. c), d), e), f), h) …  postaju tač. b), c), d), e), f), h) …'): each letter named is changed as named and g) keeps its letter and place, so g) stands before f)"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nd) programe usavršavanja",
+  "new": "\nc) programe usavršavanja"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\ne) programe zaštite okoline",
+  "new": "\nd) programe zaštite okoline"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nf) programe stranih",
+  "new": "\ne) programe stranih"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nh) programe preduzetništva",
+  "new": "\nf) programe preduzetništva"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\ni) programe edukacije",
+  "new": "\nh) programe edukacije"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nj) programe obrazovanja za treću",
+  "new": "\ni) programe obrazovanja za treću"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nk) programe obrazovanja s ciljem",
+  "new": "\nj) programe obrazovanja s ciljem"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nl) programe rada u struci",
+  "new": "\nk) programe rada u struci"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nm) programe iz poznavanja",
+  "new": "\nl) programe iz poznavanja"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\nn) programe kreativnog",
+  "new": "\nm) programe kreativnog"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 14",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "\no) programe za sticanje drugih",
+  "new": "\nn) programe za sticanje drugih"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 15",
+  "article": "čl. 44",
+  "after": 6,
+  "text": "(7) Ministarstvo osigurava sistemska rješenja i institucionalni okvir za njihovo andragoško-metodičko-didaktičko osposobljavanje i usavršavanje, kao i za profesionalno napredovanje."
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 16",
+  "article": "čl. 45",
+  "paragraph": 4,
+  "old": "u skladu sa ovim zakonom",
+  "new": "u skladu sa ovim zakonom i stiču se kroz sistem formalnog obrazovanja",
+  "added": "i stiču se kroz sistem formalnog obrazovanja"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "40/20 čl. 16",
+  "article": "čl. 45",
+  "paragraph": 5,
+  "expect": "(5) Kompetencije i kvalifikacije"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 17",
+  "article": "čl. 46",
+  "paragraph": 1,
+  "old": "i uvjete za njihovo dostizanje",
+  "new": "i uvjete za njihovo dostizanje, a stiču se formalnim i neformalnim obrazovanjem te informalnim učenjem",
+  "added": "a stiču se formalnim i neformalnim obrazovanjem te informalnim učenjem"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "40/20 čl. 18",
+  "article": "čl. 50",
+  "paragraph": 4,
+  "expect": "(4) Neformalno",
+  "text": "(4) Javno važeće neformalno obrazovanje odraslih se provodi, prema iskazanoj potrebi, tokom cijele godine u skladu sa Programom obrazovanja odraslih i ovim zakonom."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "40/20 čl. 18",
+  "article": "čl. 50",
+  "after": 4,
+  "text": "(5) Period trajanja ovog oblika neformalnog obrazovanja utvrđuje se nastavnim planom i programom organizatora obrazovanja odraslih.",
+  "added": "(5) Period trajanja ovog oblika neformalnog obrazovanja utvrđuje se nastavnim planom i programom organizatora obrazovanja odraslih",
+  "note": "the amending act closes the quotation before the full stop"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 19",
+  "article": "čl. 58",
+  "paragraph": 2,
+  "old": "sredstava poslodavaca;",
+  "new": "sredstava poslodavaca; sredstava jedinica lokalne samouprave;",
+  "added": "sredstava jedinica lokalne samouprave;"
+ },
+ {
+  "op": "replace",
+  "by": "40/20 čl. 20",
+  "article": "čl. 62",
+  "paragraph": 2,
+  "old": "koji provode formalno obrazovanje",
+  "new": "koji provode formalno obrazovanje, iz člana 9. st. (4) i (6), ovog zakona",
+  "note": "the amending act adds the words after 'koji provode formalno obrazovanje,', a comma the law does not print",
+  "added": "iz člana 9. st. (4) i (6), ovog zakona"
+ }
+]

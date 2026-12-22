@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o obrazovanju odraslih",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+  "published": {
+    "issue": "40/15",
+    "date": "2015-10-15",
+    "source": "the running header of the issue's pages ('Četvrtak, 15. oktobra 2015.')"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_i_dopunama_zakona_o_obrazovanju_odraslih_40_20.pdf"
+  ],
+  "fetched_at": "2026-12-22T14:40:25Z",
+  "consolidated": false,
+  "articles": 69,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Kanton Sarajevo adopted it on 7. 10. 2015 and published it in Službene novine Kantona Sarajevo 40/15 of 15. 10. 2015 (Broj 01-02-26601/15); the Zakon o izmjenama i dopunama Zakona o obrazovanju odraslih 40/20 of 8. 10. 2020 (Broj 01-02-37643/20) was applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-sarajevo-zakon-o-obrazovanju-odraslih.json, each inserted text checked word for word against the amending law.",
+    "Readings of the amendments: 40/20 čl. 14 deletes item b) of čl. 37 and reletters the rest by a list that leaves out g) ('Dosadašnje tač. c), d), e), f), h) … postaju tač. b), c), d), e), f), h) …'); applied as written, so g) keeps its letter and stands before the new f). 40/20 čl. 2 renumbers nothing; the new st. (6) of čl. 9 lets private organisers finish 'dvije generacije polaznika' from the day 'ovog zakona' (40/20) enters into force. The items of the new čl. 8 are printed '(a)', '(b)'.",
+    "Kept as printed: čl. 4 defines its terms in unnumbered lines; 'tekatu' (čl. 4), 'obavljane' (čl. 48), 'prvi I)' (čl. 50 st. (2)), 'stiči' (čl. 45 st. (5), deleted by 40/20), 'iz st. (1) i (2) i ovoga člana' (čl. 64 st. (3)), brackets left open in čl. 68 tač. a), d) and f); 40/20 corrects 'Kantna' (čl. 9) and 'obarazovanja' (čl. 22).",
+    "Source: the gazette pages posted by the Ministry for Upbringing and Education of Kanton Sarajevo (Ministarstvo za odgoj i obrazovanje) in its list 'Propisi ministarstvo' (https://mo.ks.gov.ba/propisi-ministarstvo?page=12). Read 2026-12-22. SHA-256: 40/15 b9aabaefee24e3fcf806bc60a694969ab187608305ce49f81d594ac7a8960e34; 40/20 bd9790e91300427ebf11808b5a613ce1a22a02ad770db01e9c8c0cdefe1508de.",
+    "Text as extracted (scripts/corpus/ks_education_other.py): the files set their text in Type 3 fonts without Unicode maps, read by scripts/corpus/type3_text.py through a table of the glyph drawings (408 shapes, each labelled from its drawing); word spaces from the gaps between glyphs; running headers dropped; the enacting clause above the title and the signature are left out.",
+    "Lines rejoined where the layout step broke a paragraph (1): 'atih programa obrazovanja' / 'odraslih, obuku lica sa i'.",
+    "Hyphens at line ends kept as the hyphen of a compound (3): didaktičko-metodičkim, društveno-ekonomski, higijensko-tehničke; dropped as a word division (31): Ministar-stva, Qualifi-cations, dokumen-tiranje, dopunja-vanju, ispunja-vanju, kompetencija-ma, koriš-tenja, logič-kog, materi-jalne, metodič-ke, mo-gućnosti, obra-zovanja, obrazova-nje, odgovara-jući, odras-lih, osposoblja-vanja, podra-zumijeva, potvr-du, priv-rednih, pro-vođenje, proce-som, profesio-nalnom, progra-mima, stan-dard, stanov-ništa, stu-dent, sufinan-siranje, tehnič-ko, uključu-jući, utvrđiva-nja, vlasti-ma.",
+    "Article titles printed over two lines, moved to the heading: čl. 51.",
+    "Amendment check (2026-12-22, MH-808): the act lists of every issue of Službene novine Kantona Sarajevo 2008–50/26 (scripts/corpus/gazette_toc.py --gazette ks; unchecked, no act listed and no conclusive PDF: 18/08, 14, 15 and 17/09, 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46 and 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21) searched for 'ODRASLIH': the law in 40/15, its amending law 40/20, and no other act amending, correcting or interpreting it (the later hits are the Ministry's rulebooks on public documents 24/16, 4/20, 3/22 and 12/26).",
+    "Edits applied: 40/20 čl. 1: replace_article čl. 8; 40/20 čl. 2: replace čl. 9; 40/20 čl. 2: replace_paragraph čl. 9; 40/20 čl. 2: replace_paragraph čl. 9; 40/20 čl. 2: insert_paragraph čl. 9; 40/20 čl. 2: insert_paragraph čl. 9; 40/20 čl. 3: replace_paragraph čl. 10; 40/20 čl. 3: replace_paragraph čl. 10; 40/20 čl. 3: replace_paragraph čl. 10; 40/20 čl. 3: replace_paragraph čl. 10; 40/20 čl. 4: replace čl. 18; 40/20 čl. 4: replace čl. 18; 40/20 čl. 4: replace čl. 18; 40/20 čl. 4: replace čl. 18; 40/20 čl. 4: insert_paragraph čl. 18; 40/20 čl. 4: insert_paragraph čl. 18; 40/20 čl. 5: replace čl. 20; 40/20 čl. 6: replace čl. 21; 40/20 čl. 7: replace čl. 22; 40/20 čl. 8: replace čl. 23; 40/20 čl. 9: insert_paragraph čl. 25; 40/20 čl. 10: replace čl. 26; 40/20 čl. 11: replace čl. 31; 40/20 čl. 12: replace_article čl. 35; 40/20 čl. 13: replace čl. 36; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 14: replace čl. 37; 40/20 čl. 15: insert_paragraph čl. 44; 40/20 čl. 16: replace čl. 45; 40/20 čl. 16: delete_paragraph čl. 45; 40/20 čl. 17: replace čl. 46; 40/20 čl. 18: replace_paragraph čl. 50; 40/20 čl. 18: insert_paragraph čl. 50; 40/20 čl. 19: replace čl. 58; 40/20 čl. 20: replace čl. 62."
+  ]
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "op": "replace_article",
+  "by": "21/09 čl. 1",
+  "article": "čl. 68",
+  "expect": "(1) Obavezno",
+  "paragraphs": [
+   "(1) Obavezno predškolsko obrazovanje za djecu u godini prije polaska u osnovnu školu u skladu sa ovim Zakonom otpočet će školske 2010./2011. godine.",
+   "(2) U Budžetu za 2010. godinu će se planirati sredstva za stvaranje uvjeta za uvođenje obaveznog predškolskog odgoja i obrazovanja."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 1",
+  "article": "čl. 14",
+  "paragraph": 1,
+  "old": "1) razvoj fizičkih sposobnosti;",
+  "new": "1) formiranje i razvijanje osnovnih higijenskih navika i prevencija zdravstvene zaštite;",
+  "note": "'tačka a) alineja 1) mijenja se': applied to the item numbered 1), as the amending act names it, although the new words resemble item 2) ('formiranje osnovnih zdravstveno-higijenskih navika'), which stays"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 1",
+  "article": "čl. 14",
+  "paragraph": 1,
+  "old": "h) sticanje elementarnih znanja o životu i radu ljudi, obogaćivanje dječijeg iskustva,",
+  "new": "h) obogaćivanje dječijeg iskustva u sigurnom okruženju i sticanje elementarnih znanja o životu i radu ljudi,"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 2",
+  "article": "čl. 22",
+  "paragraph": 1,
+  "old": "obrazovanja i nauke",
+  "new": "za odgoj i obrazovanje"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "33/21 čl. 3",
+  "article": "čl. 26",
+  "after": 2,
+  "text": "(3) Svi programi iz stava (1) ovog člana koji se realiziraju za djecu uzrasta od četiri do šest godina mogu se realizirati i po kombinovanom ili online modelu, u izuzetnim okolnostima i na osnovu odluke ministra."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "33/21 čl. 4",
+  "article": "čl. 27",
+  "after": 3,
+  "text": "(4) U izuzetnim okolnostima cjeloviti razvojni programi iz stava (2) ovog člana se, u skladu sa mogućnostima za djecu u godini pred polazak u školu, mogu realizovati i u vrijeme pohađanja predškolske ustanove po kombinovanom i online modelu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "33/21 čl. 5",
+  "article": "čl. 35",
+  "after": 1,
+  "text": "(2) Zaposlenici iz stava (1) ovog člana obavezni su odgajatelju pružiti stručnu pomoć, na njegov zahtjev.",
+  "note": "čl. 35 had one unnumbered paragraph; the amending act adds 'novi stav (2)' and does not number the first"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 6",
+  "article": "čl. 37",
+  "paragraph": 3,
+  "old": "u predškolskoj ustanovi.",
+  "new": "u predškolskoj ustanovi, sve dok traju navedene okolnosti.",
+  "note": "the amending act prints the added words after a stray colon (':\", sve dok …')",
+  "added": "sve dok traju navedene okolnosti."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "33/21 čl. 7",
+  "article": "čl. 40",
+  "paragraph": 4,
+  "expect": "(4) Stručni nadzor nad radom",
+  "text": "(4) Stručni nadzor nad radom predškolske ustanove Ministarstvo vrši putem Instituta za preduniverzitetsko obrazovanje, a izvještaj o izvršenom nadzoru dostavlja Ministarstvu, u roku od 15 dana od dana izvršenog nadzora."
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 8",
+  "article": "čl. 41",
+  "paragraph": 3,
+  "old": ", Zavodu",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 8",
+  "article": "čl. 41",
+  "paragraph": 4,
+  "old": ", Zavodu",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\na) djecu bez",
+  "new": "\na) djecu kojoj je, u toku pedagoške godine, preminuo jedan ili oba roditelja;\nb) djecu bez",
+  "note": "new item a) before the old one, which becomes b)",
+  "added": "djecu kojoj je, u toku pedagoške godine, preminuo jedan ili oba roditelja;"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\nh) djecu redovnih",
+  "new": "\ni) djecu redovnih"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\ng) djecu korisnika",
+  "new": "\nh) djecu korisnika"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\nf) djecu samohranih",
+  "new": "\ng) djecu samohranih"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\ne) djecu nezaposlenih",
+  "new": "\nf) djecu nezaposlenih"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\nd) djecu civilnih",
+  "new": "\ne) djecu civilnih"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\nc) djecu invalida",
+  "new": "\nd) djecu invalida"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 9",
+  "article": "čl. 58",
+  "paragraph": 1,
+  "old": "\nb) djecu sa posebnim",
+  "new": "\nc) djecu sa posebnim"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 10",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "old": "\nb) redovno",
+  "new": "\nb) prednost pri utvrđivanju postojanja zarazne bolesti i zaštite od nje;\nc) redovno",
+  "note": "new item b) after a); the old b) becomes c)",
+  "added": "prednost pri utvrđivanju postojanja zarazne bolesti i zaštite od nje;"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 10",
+  "article": "čl. 59",
+  "paragraph": 1,
+  "old": "\nc) zdravstveni pregled",
+  "new": "\nd) zdravstveni pregled"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "33/21 čl. 11",
+  "article": "čl. 67",
+  "after": 2,
+  "text": "(3) Ministar će u roku od 60 dana od dana stupanja na snagu ovog zakona donijeti metodologiju rada predškolskih ustanova po kombinovanom i online modelu."
+ },
+ {
+  "op": "replace_article",
+  "by": "31/22 čl. 1",
+  "article": "čl. 53",
+  "expect": "Predškolska ustanova obavezna je",
+  "paragraphs": [
+   "(1) U predškolskoj ustanovi se, u elektronskom i/ili materijalnom obliku, vodi pedagoška dokumentacija i evidencija u skladu sa pravilnikom koji donosi ministar.",
+   "(2) Direktor, pomoćnik direktora, odgajatelji i stručni saradnici su obavezni uredno i blagovremeno voditi dokumentaciju i evidenciju i odgovorni su za ažurnost njihovog vođenja."
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "31/22 čl. 1",
+  "article": "čl. 53",
+  "field": "heading",
+  "text": "(Obaveza vođenja evidencije i dokumentacije)"
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53",
+  "article": {
+   "article": "čl. 53a",
+   "heading": "(Informacioni sistem upravljanja u obrazovanju)",
+   "paragraphs": [
+    "(1) S ciljem efikasnog funkcioniranja odgojnog sistema evidencija u elektronskom obliku iz člana 53. ovog zakona vodi se kroz sistem \"Electronic Management Information System (u daljem tekstu: EMIS), koji uspostavlja i kojim upravlja Ministarstvo.",
+    "(2) EMIS je sistem za prikupljanje, obradu i generisanje statističkih izvještaja, a sastoji se od dva nivoa baza podataka:\na) baza predškolske ustanove, za čiji rad je zaduženo EMIS odgovorno lice u predškolskoj ustanovi koje brine o njegovom funkcioniranju i\nb) ministarska baza za čiji rad je zaduženo EMIS odgovorno lice u Ministarstvu.",
+    "(3) Ministarsku bazu podataka čine objedinjene baze svih predškolskih ustanova koje se vode kao pojedinačne baze podataka.",
+    "(4) Obrada ličnih podataka u EMIS sistemu vrši se uz korištenje obaveznih mjera tehničke zaštite, koje uključuju pohranu u bazu podataka i pristup serveru, preko mreže kontrolirane sa firewall-om. Podaci o prenosu od udaljenih korisničkih računara do servera i obratno zaštićeni su od prisluškivanja i izmjene. Zaštita se provodi upotrebom kriptografije, upotrebom HTTPS protokola i alternativno upotrebom VPN mreža."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53a",
+  "article": {
+   "article": "čl. 53b",
+   "heading": "(Evidencija o djetetu)",
+   "paragraphs": [
+    "(1) Evidenciju o djetetu čine podaci o njegovom identitetu (lični podaci o identitetu roditelja, obrazovnom, socijalnom i zdravstvenom statusu) uspjehu djeteta, te podaci o preporučenoj i pruženoj dodatnoj obrazovnoj, zdravstvenoj i socijalnoj podršci.",
+    "(2) Lični podaci o djetetu iz stava (1) ovog člana su: ime i prezime učenika, jedinstveni matični broj, spol, datum rođenja, mjesto, općina i država rođenja, adresa, mjesto stanovanja, matični broj djeteta i državljanstvo.",
+    "(3) Lični podaci o roditelju učenika iz stava (1) ovog člana su: ime i prezime roditelja, adresa, mjesto, općina stanovanja, kontakt telefon i adresa elektronske pošte.",
+    "(4) Podaci o obrazovnom statusu učenika iz stava (1) ovog člana su podaci o vrsti ustanove i trajanju odgoja, organizaciji odgojnog rada, obaveznom programu u godini pred polazak u školu, cjelovitom razvojnom programu, interventnom, kompenzacionom i rehabilitacionom programu, programu jačanja roditeljskih kompetencija, specijaliziranim programima, slobodnim aktivnostima i programima u kojima dijete učestvuje i izostancima.",
+    "(5) Podaci o zdravstvenom statusu djeteta iz stava (1) ovog člana, na osnovu dostavljenog izvoda iz medicinske dokumentacije, obrađuju se radi osiguranja posebnih odgojno - obrazovnih potreba djeteta i opšte dobrobiti djeteta, a to su sljedeći podaci: o zdravstvenom statusu djeteta (zdrav/bolestan), vrsti oboljenja, dijagnozi, terapiji, mjerama podrške i sl.",
+    "(6) Podaci kojima se određuje socijalni status roditelja djeteta su: podaci o uvjetima stanovanja (stanovanje u stanu, kući, porodičnoj kući, podstanarstvu, domu, da li dijete ima svoju sobu i drugim oblicima stanovanja), udaljenosti domaćinstva od predškolske ustanove, stanju porodice (broj članova porodičnog domaćinstva, da li su roditelji živi, bračni status roditelja, njihov obrazovni nivo i zaposlenje), kao i podatak o primanju novčane socijalne pomoći i drugi podaci potrebni za utvrđivanje kriterija upisa djeteta u predškolsku ustanovu kao i kriterija za realizaciju programa sufinansiranja pohađanja predškolske ustanove."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53b",
+  "article": {
+   "article": "čl. 53c",
+   "heading": "(Evidencija o radnicima)",
+   "paragraphs": [
+    "(1) Evidenciju o radnicima čine sljedeći podaci:\na) ime i prezime,\nb) jedinstveni matični broj,\nc) spol,\nd) datum rođenja, mjesto, općina i država rođenja,\ne) adresa, mjesto, općina i država stanovanja,\nf) kontakt telefon,\ng) adresa elektronske pošte,\nh) nivo i vrsta obrazovanja,\ni) o stručnom usavršavanju i stečenom zvanju,\nj) o državljanstvu,\nk) o vrsti radnog odnosa,\nl) o načinu i dužini radnog angažovanja,\nm) o stručnom ispitu,\nn) o zaduženjima, radnom mjestu i fondu sati,\no) o plaćama,\np) učešću u radu organa i tijela škole, a u svrhu ostvarivanja odgojno-obrazovnog rada, u skladu sa ovim zakonom.",
+    "(2) Lični podaci iz stava (1) ovog člana obrađuju se za potrebe predškolske ustanove, Ministarstva i Instituta za razvoj preduniverzitetskog obrazovanja."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53c",
+  "article": {
+   "article": "čl. 53d",
+   "heading": "(Način prikupljanja podataka za evidenciju)",
+   "paragraphs": [
+    "(1) Lične podatke, koji se prikupljaju i obrađuju u EMIS-u, a potiču iz javnih isprava, dostavljaju predškolskoj ustanovi roditelji, odnosno radnici lično. Izuzetno, podatke iz javnih isprava škola ili Ministarstvo može pribaviti po službenoj dužnosti.",
+    "(2) Izuzetno, lični podaci koji se obrađuju u EMIS sistemu zavisno od prirode tih podataka mogu biti pribavljeni na propisanom obrascu EMIS, kao izjave i izjašnjenja roditelja.",
+    "(3) Na osnovu podataka unesenih u EMIS predškolska ustanova izdaje isprave."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53d",
+  "article": {
+   "article": "čl. 53e",
+   "heading": "(Obrada i kontrola podataka)",
+   "paragraphs": [
+    "(1) Obradu i kontrolu podataka iz EMIS sistema za svaku predškolsku ustanovu vrši ovlašteno lice te ustanove.",
+    "(2) Obradu i kontrolu svih podataka iz EMIS sistema za sve predškolske ustanove vrše lica koja ovlasti ministar.",
+    "(3) Vrste, naziv, sadržaj obrazaca i način vođenja dokumentacije i evidencije u materijalnom i/ili elektronskom obliku definišu se u skladu sa pravilnikom iz člana 53. stav (1) ovog zakona."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53e",
+  "article": {
+   "article": "čl. 53f",
+   "heading": "(Vođenje evidencije)",
+   "paragraphs": [
+    "(1) Evidencija se vodi na bosanskom ili hrvatskom ili srpskom jeziku, latiničnim ili ćiriličnim pismom, u zavisnosti od tehničkih mogućnosti informacionog sistema EMIS, a u skladu sa ovim zakonom.",
+    "(2) Podaci u EMIS-u ažuriraju se na dan nastanka promjene, a najkasnije u roku od 30 dana od dana nastanka promjene."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53f",
+  "article": {
+   "article": "čl. 53g",
+   "heading": "(Rokovi čuvanja podataka)",
+   "paragraphs": [
+    "(1) Elektronska evidencija sa ličnim podacima djeteta čuva se trajno.",
+    "(2) Podaci iz drugih evidencija čuvaju se pet godina."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "31/22 čl. 2",
+  "after": "čl. 53g",
+  "article": {
+   "article": "čl. 53h",
+   "heading": "(Svrha obrade i zaštite podataka)",
+   "paragraphs": [
+    "(1) Svrha obrade podataka je obezbjeđivanje indikatora u odgoju i obrazovanju, radi praćenja efikasnog i kvalitetnog funkcioniranja odgojno-obrazovnog sistema, planiranja odgojne politike praćenja, proučavanja i unapređivanja odgojnog i obrazovnog nivoa djeteta, profesionalnog statusa i usavršavanja odgajatelja, rada obrazovnih ustanova, efikasnog finansiranja sistema odgoja i obrazovanja, povećanja obuhvata djece predškolskim odgojem i obrazovanjem i stvaranja osnova za provođenje istraživanja u oblasti odgoja i obrazovanja.",
+    "(2) Sve osobe koje dolaze u kontakt s podacima u informacionom sistemu upravljanja u odgoju i obrazovanju, odnosno podacima koji su u bazu uskladišteni moraju biti upoznati da dolaze u kontakt s podacima koji predstavljaju službenu tajnu, te da se moraju pridržavati Zakona o zaštiti ličnih podataka (\"Službeni glasnik BiH\", br. 49/06, 76/11, 89/11 – Ispravka) i da svaka zloupotreba podataka iz baze podataka za sobom povlači odgovornost kao i sankcije u skladu sa zakonom.",
+    "(3) Za potrebe naučno-istraživačkog rada i prilikom izrade obrazovno-statističkih analiza, lični podaci koriste se i objavljuju na način kojim se obezbjeđuje zaštita identiteta učesnika odgojno-obrazovanog procesa.",
+    "(4) Podaci iz dokumentacije i evidencije moraju biti zaštićeni od zloupotrebe, uništenja, gubitka, neovlaštenih promjena ili pristupa, u skladu s odredbama zakona i pravilnikom o primjeni informacionog sistema EMIS u Kantonu, a kojeg donosi ministar najkasnije u roku od dvanaest mjeseci nakon usvajanja ovog zakona.",
+    "(5) Detaljnije upute o načinu prikupljanja podataka, osoblja koji su ovlašteni da koriste informacije sadržane u pojedinačnim datotekama, način snimanja i prijenosa ličnih podataka, način njihovog uništavanja nakon isteka roka čuvanja i druge postupke i mjere zaštite propisuje se pravilnikom iz stava (4) ovog člana.",
+    "(6) Ovlaštenje za pristup i nivoe pristupa podacima iz EMIS-a odobrava ministar."
+   ]
+  }
+ }
+]
