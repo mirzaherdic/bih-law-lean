@@ -8,6 +8,23 @@ MH-188). Each section names its acts' directories under `corpus/`.
 
 The BPK Zakon o unutrašnjim poslovima (MH-188; 6/15, `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde`) and Zakon o policijskim službenicima (13/19 with 7/20 and 11/21, `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde`), read for the candidate search: the words 11/21 wrote are in Cyrillic (the amending law is printed only in Cyrillic), so a search for a Latin word misses the provisions it changed (čl. 57 st. (1), 62, 63, 66 st. (2), 82, 86, 89 st. (5), 112 st. (8), 119 st. (1) tač. e), 120 st. (5), 122, 123, 136, 138, 139). 11/21 relettered čl. 119 st. (1) (items m) to gg) became n) to hh), a new item m) split off the former l)) but left the provisions that count by those letters as they were: čl. 119 st. (2) gives 25 points for 'l) do r)' and 30 for 's) do gg)', and čl. 125 st. (1) allows termination of employment for 'tačke od l) do gg)', so item hh) (the former gg)) is in neither and item s) (the former r)) changed group; items m) and z) both name the use of means of coercion contrary to the Law. Also 11/21: čl. 112 st. (8) now reads 'koji су troškovi za putovanje' (the 'nisu' replaced by 'су'), čl. 139 st. (2) 'u roku od 30 дана dana', čl. 87 st. (1) tač. c) and d) lost 'najmanje' before '180 ECTS' but not before '240 ECTS', and čl. 89 st. (5) still scores 'po kriterijma … iz člana 85. stav (2)' (the general test; the criteria are in čl. 86 st. (2)). As printed and worth a reader's eye: police law čl. 54 st. (5) cites 'opći uvjeti iz člana 54.' (its own article; st. (1) meant); čl. 75 st. (5) 'Raspolaganje iz stava (2)' (st. (3) places the officer at disposal), st. (6) 'u vremenu iz stava (4)' (the period is in st. (5)), st. (9) gives an appeal against the decision 'iz stava (7)', which has its own appeal clause, and st. (10) repeats st. (7); čl. 112 st. (7) and (8) cite 'stava (4)' and '(7)' for the schedule of st. (6) and the change of st. (7) (already off before 11/21 deleted st. (3)); čl. 146 lists the repealed law with 10/18 in its first, unnumbered paragraph and without it in st. (1). Interior law: čl. 6 st. (3) 'iz stava (1) ovog Zakona' (čl. 6 st. (1) meant); čl. 28 st. (3) limits to two consecutive terms the members 'iz stava (2)' (the paragraph on the term; st. (1) appoints them); čl. 38 st. (3) cites 'člana 36. Stav (3) tačka c)' (st. (4) tač. c) meant; LINT entry); čl. 44 st. (5) allows an objection to the decision 'iz stava (3)' (the assessment is decided under st. (4)); čl. 58 st. (2) cites 'članom 26. stav (1) tačke a), c), d), …' where čl. 26 numbers no paragraph; čl. 81 tač. e) names a decree on the Public Complaints Board under 'član 62. stav (2)', a one-paragraph article (LINT entry); čl. 22 st. (3) letters its items without 'd)'.
 
+## Preschool and adult education laws (MH-759)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih`
+
+- Versions and dates: the preschool law 15/09 (published 29. 12. 2009, in force the next day, 30. 12. 2009) with 7/14
+  (published 30. 4. 2014, in force 8. 5. 2014); the adult education law 5/15 (published 13. 5. 2015, in force 21. 5. 2015)
+  with 12/19 (published 17. 9. 2019, in force 25. 9. 2019) and 7/26 (published 4. 6. 2026, in force 12. 6. 2026). Deadlines
+  counted from a law's entry into force carry the day in `deadline_from`.
+- Scripts and terms: the three paragraphs 7/26 wrote in the adult education law (čl. 4 st. (2), 47 st. (2), 66 st. (1)) are in
+  Latin, the rest in Cyrillic. 12/19 replaced 'установа' by 'организатор образовања одраслих' in čl. 15–21, 25, 28, 37, 50, 53
+  and 54 only: čl. 13, 33, 44
+  st. (5), 49, 51, 58, 63, 65, 69, 70, 72 and 74, among others, still say 'установа'.
+- Read and kept as printed: adult education čl. 18 st. (5) allows an appeal against the decision 'из става (5)', its own
+  number (st. (4) meant: 12/19 left the sentence before it unnumbered), čl. 62 st. (1) cites 'члана 60. тачка а.' (the plan
+  is in čl. 61 item а)); preschool čl. 28 writes
+  'stava I', čl. 72 'oba Registra' (the law sets up one).
+
 ## Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190)
 
 Acts: `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju`
@@ -100,3 +117,26 @@ Acts: `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju`
   će se' (čl. 174). The law also says 'građevinska dozvola' and 'upotrebna dozvola' in places (čl. 2 st. (1) def. 16,
   čl. 6 st. (5), čl. 55 st. (5), čl. 110, 115, 117, 118a, 132, 140) for its 'odobrenje za građenje' and 'odobrenje za
   upotrebu'.
+
+## Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja`
+
+- The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16 applied) numbers no
+  paragraph and cites them by position: `st. P` is the P-th entry of `paragraphs`, an article of one paragraph is `čl. N`.
+  Its dash lists have no `tač.` form: one norm per indent on the paragraph, the indent named in `action` ("(indent 3)
+  …"; čl. 6 st. 2, 14 st. 2, 15 st. 1, 16 st. 2). The words 5/16 wrote are in Cyrillic (čl. 3, 6 st. 1 and the lead-in of
+  st. 2, 17, 22), so a search for a Latin word misses them.
+- Addressees: the TK institute's words of MH-731 with this institute's name: `cantonal health insurance institute (Zavod
+  zdravstvenog osiguranja Bosansko-podrinjskog kantona Goražde)` and its `(…; governing board, Upravni odbor)`, `(…;
+  director, direktor)`; `government (Vlada Kantona)`, `canton (Kanton)` (the founder), `cantonal ministry of health
+  (Ministarstvo za socijalnu politiku, zdravstvo, raseljena lica i izbjeglice)`.
+- Validity: in force 9. 9. 1997; what 8/99 wrote carries "… by 8/99 (in force 18. 6. 1999)", what 5/16 wrote "… by 5/16 (in
+  force 6. 5. 2016)", with `applies_from` where the whole norm is theirs or its content changed.
+- For the candidate stage: čl. 13 st. 2 gives the board 9 members (8/99, formerly 7), the indents of čl. 14 st. 2 still add
+  up to 7; čl. 15 st. 1 indent 3 has the board adopt the Statute with the Assembly's consent (8/99), čl. 23 st. 3 still has the
+  government consent to the 'Pravila Zavoda', which 8/99 replaced by the Statute elsewhere; čl. 15 st. 1 indent 8 makes the
+  board second instance for 'prigovori' on the rights of insurance beneficiaries. The Statute of 2016 (6/16, not in
+  `corpus/`) requires the minister's consent to the financial plan (čl. 19), which 8/99 deleted from čl. 15 st. 1 indent 6.
+- The base text rests on hand transcriptions, 8/99's from a typescript that is not the gazette page, and one word of čl. 6
+  st. 2 indent 7 is lost: a finding that turns on a word 8/99 wrote says so.

@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## BPK Goražde: education, health care, internal affairs, spatial planning and construction (MH-184, MH-186, MH-188, MH-190)
+## BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759)
 
 ### BPK Goražde: health care laws (MH-186)
 
@@ -20,7 +20,7 @@ the gazette with the Assembly's or the Government's consent. None of these is a 
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o Kantonalnom zavodu zdravstvenog osiguranja (Bosansko-podrinjskog kantona) Goražde | 8/97 (the 1997 register: 'ZAKON o Kantonalnom zavodu za osiguranje'), Zakon o izmjenama i dopunama 8/99 (the 1999 file's table of contents, items 248–249, p. 215), Zakon o izmjenama i dopunama 5/16 (item 274, p. 903; Assembly, 13th session, 25. 4. 2016; the issue prints it once, in Cyrillic; only its heading and promulgation were read) | Not ingested: health insurance, not health care (as MH-168 and MH-177 left the TK and ZDK insurance institutes' laws); filed as a follow-up. 8/97 and 8/99 are not in the archive; the Ministry posts the law with both amendments as a 12-page scan without a text layer (`https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf`, 'HP Scan') |
+| Zakon o Kantonalnom zavodu zdravstvenog osiguranja (Bosansko-podrinjskog kantona) Goražde | 8/97 (the 1997 register: 'ZAKON o Kantonalnom zavodu za osiguranje'), Zakon o izmjenama i dopunama 8/99 (the 1999 file's table of contents, items 248–249, p. 213), Zakon o izmjenama i dopunama 5/16 (item 274, p. 903; Assembly, 13th session, 25. 4. 2016; the issue prints it once, in Cyrillic; only its heading and promulgation were read) | Not ingested: health insurance, not health care (as MH-168 and MH-177 left the TK and ZDK insurance institutes' laws); filed as a follow-up and **ingested in MH-758** (section below). 8/97 and 8/99 are not in the archive; the Ministry posts the law with both amendments as a 12-page scan without a text layer (`https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf`, 'HP Scan') |
 
 How it was searched:
 
@@ -65,7 +65,7 @@ Roadmap phase 5, Bosansko-podrinjski kanton Goražde, education. Recipe: `script
 | Закон о средњем образовању и одгоју (Zakon o srednjem obrazovanju i odgoju) | 10/11 (item 431, Serbian only; Assembly, 1. 7. 2011, Број: 01-02-522/11), 5/16 (item 272, Serbian and Bosnian), 9/20 (item 564, Serbian), 4/24 (item 424, Serbian), 6/25 (item 496, Croatian) | **Ingested**, the four amending laws applied; 187 articles (čl. 41a, 108a, 117a, 129a inserted; čl. 70–75 deleted by 5/16); 927 norms |
 | Закон о високом образовању (Zakon o visokom obrazovanju) | 3/26 (item 167, Serbian only; Assembly, Број: 01-02-98/26) | **Ingested**, as published; 161 articles; 1 047 norms |
 | Zakon o visokom obrazovanju (2/10, Croatian; 12/14; 10/17, Serbian) | read in the issues | Not ingested: repealed by 3/26 čl. 159 |
-| Zakon o predškolskom odgoju i obrazovanju (15/09, 7/14), Zakon o obrazovanju odraslih (5/15), the Government's pedagogical standards for preschool, primary, secondary and higher education | the Ministry's list 'Zakoni i propisi'; cited in the issues | Not ingested: outside "primary, secondary and higher education" (the standards are bylaws); filed as a follow-up (MH-759) |
+| Zakon o predškolskom odgoju i obrazovanju (15/09, 7/14), Zakon o obrazovanju odraslih (5/15), the Government's pedagogical standards for preschool, primary, secondary and higher education | the Ministry's list 'Zakoni i propisi'; cited in the issues | Not ingested: outside "primary, secondary and higher education" (the standards are bylaws); the two laws were ingested in MH-759 (below) |
 
 Files: the whole issues on bpkg.gov.ba, linked from the list 'Službene novine BPK Goražde'
 (`https://bpkg.gov.ba/sluzbene-novine/7102/sluzbene-novine-bpk-gorazde/`, one link per issue, 2005–2026; the links read
@@ -119,6 +119,42 @@ Quirks:
   2016.') head every page. All are dropped and never joined to the line before.
 - **Printing slips kept** are listed in each act's `meta.json` notes (e.g. the primary law's Serbian edition numbers a
   paragraph '(5)' inside the word 'домаће' in čl. 11; the secondary law prints the label 'и)' inside 'полицијска' in čl. 57).
+
+### BPK Goražde: preschool and adult education laws (MH-759)
+
+Follow-up of MH-184. Recipe: `scripts/corpus/bpk_education.py`; edit lists
+`scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-predskolskom-odgoju-i-obrazovanju.json` (9 edits) and
+`…-zakon-o-obrazovanju-odraslih.json` (24 edits). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde | 15/09 (item 1329, Bosnian; Assembly, 24. 12. 2009, Broj: 01-02-1160/09), 7/14 (item 316, Croatian) | **Ingested**, the amending law applied; 79 articles; 369 norms |
+| Закон о образовању одраслих Босанско-подрињског кантона Горажде (Zakon o obrazovanju odraslih) | 5/15 (item 264, Serbian; Assembly, 12. 5. 2015), 12/19 (item 502, Serbian), 7/26 (item 628, Bosnian) | **Ingested**, the two amending laws applied; 79 articles; 369 norms |
+| Zakon o predškolskom odgoju i obrazovanju 8/99 | the 1999 file's table of contents | Not ingested: repealed by 15/09 čl. 79 |
+| The Government's Pedagoški standardi i normativi: preschool (9/10, 12/14, 4/18, 1/22, as 10/26 cites them), primary (10/23, 7/24, 7/25, 10/25, 13/25 and its correction, amended again in 9/26), secondary (10/23, 7/25, 10/25, 4/26, amended again in 14/26) | cited in the issues | Not ingested (bylaws). Those for higher education were not looked up |
+
+Files (whole issues from the list 'Službene novine BPK Goražde'; SHA-256 in `bpk_education.ISSUES`): 15/09
+`www.bpkg.gov.ba/dokumenti/sluzbene_novine/2009/novine-15-09.pdf`, 7/14 `…/media/images/2011/07/novine-07-14.pdf`, 5/15
+`…/2011/07/novine-5-151.pdf`, 12/19 `…/2011/07/novine-12-19.pdf`, 7/26 `bpkg.gov.ba/media/images/2026/06/novine-7-26.pdf`.
+The list answers 406 to a bare `Mozilla/5.0` user agent; `fetch_act.USER_AGENT` works. Its last issue on 2026-12-22 is
+15/26. The Ministry's and the Assembly's copies of the laws were not used.
+
+How the current versions were found: the text of every issue in the archive (2005 to 15/26, downloaded for MH-186, and the
+yearly files 1997–2004) was transliterated to Latin and searched for the titles of laws, amending laws, corrections,
+interpretations and judgments on preschool and adult education and for the laws' citations. The filed gazette list of the
+adult education law ('5/15') was short of 12/19 and 7/26. Later acts close the chains: preschool '15/09, 07/14' (10/26), adult
+education '05/15, 12/19, 07/26' (8/26). 2/21 prints a judgment on the Srednjobosanski kanton's adult education law (5/17), not
+on this canton's. 4/16 and 7/16 are mostly scans and could not be searched.
+
+Quirks:
+
+- 15/09 prints article titles without brackets, numbers paragraphs only in some articles ('1.') and divides words at line
+  ends almost anywhere ('obr-azovanje'): `split_plain` and `rejoin_plain` read it. The masthead of 15/09 stands inside
+  čl. 1 ('ut-' / 'vrđuju').
+- 5/15 sets a few words apart with no hyphen at a line end ('дјелат ности', 'подр учју', 'одговорн ости'), joined; its
+  čl. 73 ends with the line 'ЕУ / ИПА.', which the splitter took for a title, rejoined.
+- 12/19 prints its new texts mostly without a closing quotation mark, and its čl. 13 announces a replacement of čl. 37 but
+  words a substitution (applied as such).
 
 ### BPK Goražde: internal affairs laws (MH-188)
 
@@ -210,3 +246,36 @@ rest (read on the page). The running header can share a line with a column's fir
 čl. 188): cut off. The consolidated text ends with its čl. 194 and no signature: the act is cut at the next item number
 (522). The issues 7/17 and 8/22 print the Assembly's acts in Cyrillic only; 6/15 and 11/24 run over the issue's first page,
 whose masthead lines are dropped.
+
+### BPK Goražde: health insurance institute (MH-758)
+
+Follow-up of MH-186. Recipe: `scripts/corpus/bpk_health.py`; edit list
+`scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja.json` (33 edits);
+transcriptions of 8/97 and 8/99 in `scripts/corpus/transcribed/`. Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o Kantonalnom zavodu zdravstvenog osiguranja (8/97: 'za zdravstveno osiguranje') | 8/97 (1. 9. 1997, item 203, pp. 350–353; Assembly, 25. 8. 1997), Zakon o izmjenama i dopunama 8/99 (10. 6. 1999, item 249, p. 213; Assembly, 9. 6. 1999), Zakon o izmjenama i dopunama 5/16 (28. 4. 2016, item 274, p. 903; Assembly, 25. 4. 2016) | **Ingested**, the two amending laws applied; 26 articles, 94 norms |
+| Statut Zavoda zdravstvenog osiguranja Bosansko-podrinjskog kantona Goražde | 6/16 (item 369; Assembly's consent 6. 6. 2016) | Not ingested (a bylaw); read for the law's current form: it has the board of nine for two years (čl. 18) and names the seat and activity code as 5/16 wrote them (čl. 10) |
+
+Files:
+- the Ministry's scan, `https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf`
+  (12 JPEG pages, 200 dpi, no text layer; SHA-256 in the recipe): pp. 1–4 the gazette pages 350–353 of 8/97; pp. 5–8 a
+  typescript of 8/99 with the Assembly's number 01-02-145/99, marked '8/99' by hand, **not the gazette page**; p. 9 the
+  Assembly's conclusion, pp. 10–12 its signed Latin original of 5/16 and the promulgation;
+- 5/16 whole, from the Government's archive (`media/images/2011/07/sluzbene-novine-5-16.pdf`, as MH-184), text layer; its
+  Cyrillic text and the Latin original agree but for commas and single words ('sljedeće' / 'slijedeće').
+- The 1999 file of the archive (`sl-nov-bpk-1999.pdf`) has the first page and the table of contents of 8/99: its date and
+  the items and page of the amending law (p. 213; MH-186 had read 215 from the OCR text).
+
+Not found: the gazette page of 8/99 and any other copy of 8/97 or 8/99 (the Assembly's list of laws does not have the law;
+the Ministry's list has only this scan). If the page of 8/99 turns up, compare the transcription with it, čl. 1, 5 and 10
+first (their typing slips are listed in `meta.json`).
+
+How the current version was found: the text of the archive's issues (downloaded for MH-186; the archive's page lists no
+newer issue on 2026-12-22) searched for the law's title in Latin and Cyrillic: later acts cite '8/97 i 8/99' to 2015 and
+'8/97, 8/99 i 5/16' from 6/16 on, and no other act amends or repeals it.
+
+Quirks: the site answers a request with the bare agent 'Mozilla/5.0' with 406; the project's agent
+(`fetch_act.USER_AGENT`) is served. 8/97 types 'o' for the digit 0 and 'dj' for 'đ'. The scan's punched holes and pencil
+marks touch the text only in čl. 6 ('o[…] ugovorima').
