@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-22 · MH-892 · Searched the Kanton Sarajevo pay law and the kept police pay provisions against the staff laws and FBiH 45/10, and the interior law's document tasks against the state and FBiH laws; 4 candidates (BIH-1280–1283), no competence candidate; police pay against the FBiH police pay law: MH-983
+- 2026-12-22 · MH-912 · Ingested the FBiH decrees on the building site, its documentation and participants (25a/22 with 42/22, 93/22, 33/24, 59/25; 83 articles, 356 norms) and on technical properties, use and maintenance of buildings (29/07 with 51/08, 99/14; 21 articles, 45 norms), full coverage; forms Obrazac 1–4 not read; leads in documentation/leads/mh-912-building-decrees.md
 - 2026-12-22 · MH-933 · Ingested the Unsko-sanski kanton Zakon o državnoj službi (14/17 with 15/20 and 27/25 applied; 99 articles, 501 norms, every paragraph and item linked); 16/17 not applied (unconstitutional, U-58/17); lint: no entry; candidate search filed
 - 2026-12-22 · MH-898 · Ingested and extracted the Kanton 10 Zakon o radu (10/22 as published, no amending act to 10/25; 179 articles, 607 norms, coverage complete, no lint errors); leads for the candidate search
 - 2026-12-22 · MH-932 · Ingest and extract the Tuzlanski kanton Zakon o državnoj službi (11/24 – prečišćeni tekst, of 7/17 … 7/24): 111 articles, 581 norms, no lint entries; four references left behind by the amendments noted for the candidate search
