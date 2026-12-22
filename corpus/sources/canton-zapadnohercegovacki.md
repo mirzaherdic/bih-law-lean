@@ -17,7 +17,7 @@ on 2026-12-20.
 | Zakon o odgoju i obrazovanju u osnovnoj školi | Narodne novine Županije Zapadnohercegovačke 20/17 of 16. 11. 2017 (item 459, pp. 726–746; Assembly, 15. 11. 2017, Broj: 01-02-1-XXVII-1158/17), Zakon o izmjenama i dopunama 11/24 of 28. 5. 2024 (item 367, Broj: 01-02-1-XV-679/24) | **Ingested**, 11/24 applied by amend.py; 110 articles, 688 norms |
 | Zakon o odgoju i obrazovanju u srednjoj školi | 20/17 (item 460, pp. 746–768), Zakon o izmjenama i dopunama 11/24 (item 368, Broj: 01-02-1-XV-680/24) | **Ingested**, 11/24 applied; 118 articles, 743 norms |
 | Zakon o visokom obrazovanju | 10/09 of 6. 7. 2009 (item 309, pp. 906–931; Assembly, 6. 7. 2009) | **Ingested**, as published (no amending act found); 166 articles, 796 norms |
-| Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj | 2025 issue of 23. 1. 2025 (Broj: 01-02-1-XX-89/25; applies from the school year 2025/2026; repeals the Zakon o srednjem strukovnom obrazovanju i obuci 22/13) | Not ingested: a special law on vocational secondary education beside the general secondary school law; filed as MH-794 |
+| Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj | 2/25 of 23. 1. 2025 | Ingested by MH-794 (its own section below) |
 | Zakon o predškolskom odgoju i naobrazbi, Zakon o obrazovanju odraslih, Zakon o priznavanju inozemnih obrazovnih kvalifikacija, Zakon o prosvjetnoj inspekciji, Zakon o udžbenicima (with its 2024 amendment) | on the Ministry's media library | Outside "primary, secondary and higher education"; filed as MH-795 |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke) is published by the Assembly
@@ -249,3 +249,20 @@ construction or spatial planning on its agenda (the 25th session, 9. 4. 2026, ad
 expert opinions under the Zakon o prostornom uređenju and heard a draft Zakon o zaštiti prirode). The gazette's own lists
 need a login and were not read.
 
+### ŽZH: vocational education law (MH-794)
+
+Recipe: `scripts/corpus/zzh_vocational.py` (page reader `scripts/corpus/zzh_gazette.py`). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj | Narodne novine Županije Zapadnohercegovačke 2/25 of 23. 1. 2025 (item 47; Assembly, 20th session, 23. 1. 2025, Broj: 01-02-1-XX-89/25) | **Ingested**, as published; 58 articles, 331 norms. In force 31. 1. 2025, applied from the school year 2025/2026; čl. 57 ends the earlier law 22/13 (not ingested) |
+
+**File read** (SHA-256 checked in the recipe): `https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf`
+(257 239 bytes, 14 pages, `9645c1e032ba65ffdce89880b9e52befe2764fee5ab4d8a3e60943eed619ca4c`): pages 100–113 of 2/25 ('STRANICA 100 -
+BROJ 2 ČETVRTAK 23. SIJEČNJA 2025.'), a text layer: the end of the budget law, this law, the start of the Zakon o udrugama. The issue
+indents a paragraph's number, so a '(2)' at the column's edge is a wrapped citation (`zzh_gazette.build` reads the opposite; the
+recipe has its own assembly). The library also holds the draft of 2024 and the repealed law 22/13 (a traced scan), neither used.
+
+**Amendment check.** No amending law in the Ministry's media library (searches 'strukov', 'zakon', 'izmjen', 'obuci') nor in the
+Assembly's session invitations and press releases from January 2025 to the invitation to the session of 23. 12. 2026
+(`Opsirnije.aspx?id=N`; ids 7001 and 8087 returned no text). The gazette's own lists need a login and were not read.
