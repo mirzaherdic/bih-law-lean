@@ -101,3 +101,18 @@ reader's eye:
 - čl. 56 second paragraph lets the minister employ without a public advertisement; čl. 63 raises the salary funds by 30%,
   applied from a day the government sets (čl. 79a); čl. 63a counts 12 months of operational service as 16 months of
   insurance; čl. 79 sets deadlines of 15 days and two months from the law's entry into force (1998).
+
+## Secondary school law (MH-779)
+
+Act: `canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju`
+
+- **Not a gazette text.** The Ministry's unofficial consolidation; the amending acts 4/04, 5/04 and 8/06 were not found. A
+  finding that rests on this act says so, and none may rest on a point listed in `meta.json` `norms_partial`: čl. 13
+  (international matura), 21 (teaching in the mother tongue on request; discrimination of pupils), 76 (the two terms), 83
+  (matura certificate), 95 (practical instruction), 101 (medical examination once, or once in three years), 111 st. 1 and 112
+  (less than, or at least, ten years; the time limit), 118, 122, 124 st. 2–3 and 126.
+- 'Upravni odbor' (8/00) and 'Školski odbor' (2004 on) are one body (čl. 5), as are 'pravila' and 'statut'. Čl. 56–58, 58a, 60a,
+  61 (from st. 5) and 62a are among the provisions written after 8/00.
+- As printed: čl. 93 st. 4 'U slučajevima iz stava 1.' (the shortage of teachers is st. 3); čl. 114 'člana 97. stava 4.' (the
+  Ministry's regulation is st. 5 of the present čl. 97); čl. 109 fines acts contrary to čl. 32 and čl. 122 cites čl. 31, both
+  repealed by 4/18 čl. 60 (linter entries). The other slips are in the `meta.json` notes.

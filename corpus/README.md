@@ -295,6 +295,7 @@ file is in exactly one place.
 | Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Z… | `conventions/education.md` |
 | Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visok… | `conventions/education.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon… | `conventions/education.md` |
+| HNK secondary school law (MH-779: Zakon o srednjoškolskom odgoju i obrazovanju 8/00, 4/04, 5/04, 8/06, the Ministry's… | `conventions/education.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211: Zakon o… | `conventions/education.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi… | `conventions/education.md` |
 | Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o… | `conventions/education.md` |
@@ -352,6 +353,7 @@ file is in exactly one place.
 | The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04, from scans that lack two pages: čl. 6–12 and 92–99 missing… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199; 11/14 and 10/14, each with its amending law 1/25… | `notes/canton-srednjobosanski.md` |
 | The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
+| The HNK Zakon o srednjoškolskom odgoju i obrazovanju (MH-779; an unofficial consolidation, disputed provisions without norms… | `notes/canton-hercegovacko-neretvanski.md` |
 | The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15/21, `canton-… | `notes/canton-zapadnohercegovacki.md` |
 | The Kanton 10 school laws (MH-229; Zakon o osnovnom školstvu and Zakon o srednjem školstvu, 12/04 with 12/08… | `notes/canton-10.md` |
 | The Kanton 10 internal affairs laws (MH-233; Zakon o unutarnjim poslovima Kantona 10 and Zakon o… | `notes/canton-10.md` |

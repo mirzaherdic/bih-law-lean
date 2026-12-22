@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija (`canton-hercegovacko-neretvanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208)
+## HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208, MH-779)
 
 One section for the canton's sweeps, as `corpus/SOURCES.md` has room for one index row only (MH-206, MH-768); each issue's
 record is a subsection.
@@ -15,7 +15,7 @@ Roadmap phase 5, Hercegovačko-neretvanski kanton, education. Recipe: `scripts/c
 |---|---|---|
 | Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu | Službene novine HNK 4/12 of 13. 4. 2012 (item 91, pp. 1–24; Assembly, 19. 3. 2012, Broj: 02-01-XII-091/12) | **Ingested**, as published (the Bosnian edition), no amending act in the Assembly's lists 1998–2024; 628 norms |
 | Zakon o osnovnom odgoju i obrazovanju | 5/00, 4/04, 5/04, 1/14, 7/16 and a 2022 Zakon o izmjenama (7/22) | Not ingested: one unofficial consolidation (to 7/16), the 2022 amendment not found; filed as MH-778 |
-| Zakon o srednjoškolskom odgoju i obrazovanju | 8/00, 4/04, 5/04, 8/06 (the Assembly's 2006 list prints the Zakon o dopunama in 7/06) | Not ingested: two unofficial consolidations that disagree in substance, no amending act found; filed as MH-779 |
+| Zakon o srednjoškolskom odgoju i obrazovanju | 8/00, 4/04, 5/04, 8/06 (the Assembly's 2006 list prints the Zakon o dopunama in 7/06) | Not ingested in MH-202: two unofficial consolidations that disagree in substance, no amending act found; ingested in MH-779 from the Ministry's consolidation (section below) |
 | Zakon o obrazovanju odraslih HNK (4/18), Zakon o predškolskom odgoju (5/00, a scan), Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava (5/05), Zakon o prosvjetnoj inspekciji (4/04, 9/22) | on the Ministry's register | Outside "primary, secondary and higher education"; filed as MH-780 |
 
 **Where the texts are.** The gazette (Službene novine Hercegovačko-neretvanskog kantona, Bosnian edition; Narodne novine
@@ -95,6 +95,43 @@ and nothing amending it; the Ministry lists it as '4/12' alone beside its bylaws
 Not used: a lawyer's site that posts consolidated texts of the canton's laws (advokat-prnjavorac.com) and paragraf.ba,
 neither an official source; the first was read only for the list of gazette numbers it gives (it lists the primary law
 as '5/2000, 4/2004, 5/2004, 1/2014, 7/2016 i 7/2022'), which the Assembly's lists confirm.
+
+### HNK: secondary school law (MH-779)
+
+Recipe: `scripts/corpus/hnk_secondary_school.py` (`--compare` lists where the texts differ). Searched on 2026-12-22.
+
+**The amending acts 4/04, 5/04 and 8/06 (7/06) were not found, nor a gazette page of 8/00.** Searched, besides what MH-202
+lists:
+
+- the Ministry's register 'Propisi' (all five pages, 43 files) and its old CMS in the Wayback Machine
+  (`cms.monkshnk.gov.ba/Upload/Dokumenti/`, 2016–2025: other laws and bylaws of the sector, not this one). Its file
+  of 4/04 (Zakon o prosvjetnoj inspekciji, item 385, which follows item 384 in the issue) is a typed copy, not gazette pages,
+  and the Ministry of Construction's scan of 4/04 starts at page 19 (item 386);
+- the Wayback Machine's lists of files for `zavod-skolstvo.ba`, `pzm.ba`, `vlada-hnz-k.ba`, `skupstina-hnk.ba` and
+  `medicinskamostar.com`, and for the names tried for the schools of Konjic and Jablanica and the Gimnazija Mostar (nothing
+  archived but one page). The archive's index answered some queries with a 504 page; those for the first three sites and the
+  medical school were repeated until they gave a list;
+- the WordPress media search of the Assembly, Government, Ministry, Zavod and Pedagoški zavod sites (no hit);
+- the High Representative's decisions (ohr.int): the directive of 4. 6. 2004 (5/04 item 416) cut party funding if the canton did
+  not align its school laws with the state framework law by 18. 6. 2004, but no decision enacting an amendment for this
+  canton was found (those found enact laws for the Central Bosnia and West Herzegovina cantons), and the Assembly lists 4/04
+  and 5/04 as its own laws;
+- web searches in Bosnian and Croatian. They found one more copy, on the site of the Srednja medicinska škola Mostar
+  (`https://medicinskamostar.com/download/dokumenti/zakon%20o%20srednjoskolskom%20obrazovanju%20hnk.pdf`, SHA-256
+  `fd73be7910cc9f4cad349fb6f120199065f45b8c646007fee14001ffb9a86be2`, archived in 2016): the text layer of the Ministry's file,
+  character for character, so not an independent witness. A Scribd upload quotes the Zavod's heading (not opened).
+
+**What was ingested.** The Ministry's 'Prečišćen tekst' (file 1 of the list in MH-202 above), with the Word counter of čl.
+34–67a taken out and the lists' labels, the title 'VI. UČENICI' and the section numbers written from the 8/00 text and the
+Zavod's copy. The 8/00 text as adopted (file 3) is the third witness: where one consolidation is garbled and the other agrees
+with 8/00, it is a slip of the copy (listed in the act's `meta.json` notes); where the two differ in substance, neither was
+preferred and the provision has no norm on that point (`norms_partial`). In čl. 101, 111, 112 and 126 the Zavod's copy agrees
+with 8/00 against the Ministry's; in čl. 118, 122 and 124 the Ministry's agrees with 8/00 and the Zavod's copy has other
+provisions, which read like the final provisions of an amending act; čl. 13 and 21 have paragraphs in one copy only.
+
+**Adult education.** Chapter III (čl. 29–33) was repealed by the Zakon o obrazovanju odraslih HNK (Službene novine HNK 4/18,
+`…/storage/propisi/01K99KS8022QBE32SA63F7HWTW.pdf`, gazette pages, SHA-256
+`90b21541a3e9e8b782b64c0dd3c73b685d589fa273e43a8e9e2f7e4f372ea06f`), čl. 60; the recipe checks the repealing words in that file.
 
 ### HNK: health care laws (MH-204)
 
