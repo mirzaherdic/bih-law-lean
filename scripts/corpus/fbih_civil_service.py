@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the FBiH civil service law and the law on employees (namještenici) in civil service bodies (MH-792).
+"""Ingests the FBiH civil service law, the law on employees (namještenici) in civil service bodies (MH-792) and the law
+on pay and allowances in the bodies of government (MH-864).
 
   python3 scripts/corpus/fbih_civil_service.py [--offline] [--only KEY]
 
@@ -9,11 +10,14 @@
                  conformity with the Constitution (U-13/16, 9/17).
   employees      Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine (49/05), with 103/21
                  applied (the Parliament's PDF of the law as adopted; the register has no page of it).
+  pay            Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine (45/10), with 111/12 and
+                 20/17 applied. Its pay tables (čl. 9, 20, 21, 47, 48) are written one row per line, cells joined by " | ".
 
 Texts: the Government of FBiH's old register of laws (fbih_register.py), Bosnian pages. The build is procurement.py's
 (build_act); the edits are in scripts/corpus/amendments/fbih-<slug>.json. Python 3 standard library only.
 """
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -79,7 +83,8 @@ EMPLOYEE_NOTES = [
     "Pay: the Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine (45/10, čl. 69) ended the "
     "application of 'odredbi Zakona o namještenicima … koje se odnose na plaće i naknade namještenika', without naming the "
     "articles (chapter VI, čl. 40 to 47, is on pay and allowances). The text is kept as it stands; the norms of čl. 40 to "
-    "47, čl. 74 tač. 10 and čl. 77 carry the condition. 45/10 is not in corpus/.",
+    "47, čl. 74 tač. 10 and čl. 77, and since MH-864 čl. 39 st. 4 (severance pay), carry the condition. 45/10 is in corpus/ "
+    "(fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine).",
     "Text: the Government of FBiH's old register of laws, Bosnian page (fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/"
     "32bos.htm), compared word by word with the copy the Ministry of the Interior of Bosansko-podrinjski kanton posts "
     "(mup.bpkg.gov.ba/media/uploads_mup/2017/08/namjestenici.pdf): no difference but punctuation, one capital and slips of "
@@ -93,6 +98,39 @@ EMPLOYEE_NOTES = [
     "speaks of employees with 'srednje školske spreme' whose service runs from acquiring 'više školske spreme'; čl. 6 cites "
     "the Zakon o državnoj službi to 54/04; čl. 70 st. 1 tač. 4) and tač. 9) as 103/21 worded them (tač. 4 holds two "
     "sentences and ends with a comma); čl. 81 ends without a full stop.",
+]
+
+PAY_NOTES = [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 45/10 (29 July 2010), in force on the "
+    "day after publication (čl. 70). It governs the pay and allowances of elected officials, holders of executive functions "
+    "and their advisers, of civil servants and employees of the Federation's civil service bodies, of the federal attorney, "
+    "the court police and the prison guards, and (čl. 57 to 63) sets the frame for the cantons, cities and municipalities.",
+    "Text: the Government of FBiH's old register of laws, Bosnian pages (fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/"
+    "35bos.html, 2012/zakoni/40bos.html, 2017/zakoni/6.html), its copies of the laws as published, not gazette pages. "
+    "Consolidated by this project (scripts/corpus/fbih_civil_service.py); no official consolidated text was found. The "
+    "numbers of 45/10 agree with the register's Croatian page (35hrv.html), and where the Bosnian pages of 111/12 and 20/17 "
+    "break a line inside a paragraph, the paragraphs were read with the Croatian pages.",
+    "How the amendments were read: 111/12 (26 December 2012, in force on the eighth day) replaces čl. 59 and 60, whose titles stay; "
+    "20/17 (17 March 2017, in force on the day after publication) replaces čl. 3 tač. 3), čl. 5 and 6 with new titles (printed in "
+    "parentheses) and čl. 8 st. 5.",
+    "Constitutional Court of FBiH: U-31/18 (26 March 2019, 22/19 of 5 April 2019) found in čl. 20 the words 'sekretari "
+    "Ustavnog suda' (pay grade II) and 'savjetnik u Ustavnom sudu Federacije' (pay grade IV) not in conformity with the "
+    "Constitution; its ruling of 9 December 2020 says the judgment has not been executed, because the words must be deleted. "
+    "No later amending law was found, so the words stay in the text and the norms on them carry a condition. U-30/11 (28 "
+    "February 2012) found that the words 'te primjena ovog zakona u kantonima, gradovima i općinama u Federaciji' in čl. 1 "
+    "are not contrary to the Constitution. U-34/19 (26 February 2020, čl. 23 st. 1, first indent) and U-25/17 (24 January "
+    "2023, its other indents) found no breach of local self-government, because čl. 23 st. 1 does not bind municipalities and "
+    "cities: they set their own supplements (čl. 62 st. 2). The Court's pages searched are listed in corpus/sources/fbih.md.",
+    "Amendment check: the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py, 22 December 2026) "
+    "show no other amending act; six issues list no act and stay unchecked (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).",
+    "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th "
+    "paragraph. A pay table is the first paragraph of its article, as the act counts it (čl. 47 cites the paragraph under the "
+    "table as 'stava 2.'): one row per line, the cells joined by ' | '; the posts of one cell, printed on lines of their "
+    "own, are joined by spaces.",
+    "Kept as published: '3.80' and '3.30' (čl. 47), 'komisija' (čl. 41 st. 1); the section "
+    "title '3. Naknade plaće' over čl. 51, with no 1 and 2; čl. 28 refers to 'čl. 30. do 44.' though čl. 29 grants paid "
+    "leave; čl. 46 st. 1 speaks of the 'policijskog službenika', whom this law does not otherwise cover; čl. 65 cites čl. 6 "
+    "for setting pay by post; čl. 5 cites its paragraphs as 'st. (1) i (2)' and 'stava 1.' (20/17).",
 ]
 
 NO_TITLE = "(bez naslova)"
@@ -115,6 +153,72 @@ def fix_service(act: dict, articles: list[dict]) -> list[str]:
         if a.get("heading") == NO_TITLE:
             del a["heading"]
     return []
+
+
+PAY_SECTIONS = ("Plaća", "Naknade", "Osnovna plaća", "Dodaci na plaću", "Plaće za pripravnike i naknade za volontere",
+                "Obračun i isplata plaće", "Plaće")
+PAY_PART = re.compile(r"^[IV]+ ?[-–] ?[A-ZČĆŽŠĐ]")
+
+
+def read_pay(act: dict, offline: bool) -> tuple[list[str], list[str]]:
+    """The page's lines, each pay table one row per line ("I | Predsjednik Federacije | 10,00"). čl. 42, 65 and 66 have
+    no title: a placeholder keeps the splitter from reading their text as one."""
+    out: list[str] = []
+    row: list[str] = []
+    table = False
+    for line in procurement.reader(act)(labour_bylaws.source(act, offline)):
+        if line.strip() == "Platni razred":
+            table = True
+        if not table:
+            out.append(line)
+            continue
+        row.append(line.strip())
+        if row[-1] == "Koeficijent" or (len(row) > 2 and re.fullmatch(r"\d{1,2}([.,]\d{1,2})?", row[-1])):
+            out.append(" | ".join((row[0], " ".join(row[1:-1]), row[-1])))
+            row = []
+        elif len(row) == 1 and not re.fullmatch(r"[IVX]+|Platni razred", row[0]):   # the line after the last row
+            out.append(row.pop())
+            table = False
+    for number in ("42", "65", "66"):
+        out.insert(out.index(f"Član {number}.") + 1, NO_TITLE)
+    return out, []
+
+
+def fix_pay(act: dict, articles: list[dict]) -> list[str]:
+    """Moves division and section titles from the end of an article to the articles they stand over; keeps lists whole."""
+    part, section, seen = articles[0]["part"], None, []
+    for a in articles:
+        a.pop("part", None)
+        old = a.pop("section", None)
+        if old:   # "3. Naknade plaće", the one numbered section title
+            section = old
+        body, titles = a["paragraphs"], []
+        while body and (body[-1] in PAY_SECTIONS or PAY_PART.match(body[-1])):
+            titles.insert(0, body.pop())
+        if a["article"] in ("čl. 57", "čl. 64", "čl. 65", "čl. 66"):   # division titles the splitter took itself
+            part, section = act["parts"][a["article"]], None
+        new = {"article": a["article"], "part": part}
+        if section:
+            new["section"] = section
+        if a.get("heading") and a["heading"] != NO_TITLE:
+            new["heading"] = a["heading"]
+        table = [p for p in body if re.match(r"([IVX]+|Platni razred) \| ", p)]
+        if table:
+            body = ["\n".join(table)] + body[len(table):]
+        if a["article"] in ("čl. 2", "čl. 52"):   # a list whose items have no label the splitter knows
+            body = ["\n".join(body)]
+        new["paragraphs"] = [p.replace("potpredsjednici Federacije; članovi Vlade", "potpredsjednici Federacije;\nčlanovi Vlade")
+                             for p in body]
+        a.clear()
+        a.update(new)
+        for title in titles:
+            seen.append(title)
+            if PAY_PART.match(title):
+                part, section = title, None
+            else:
+                section = title
+    return ["Division and section titles read over the articles they precede: " + "; ".join(repr(t) for t in seen)
+            + "; the two items of čl. 2 tač. 2) keep their lines."]
 
 
 ACTS = {
@@ -170,6 +274,38 @@ ACTS = {
                  "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=588",
                  REGISTER + "2010/zakoni/35bos.html"],
         "notes": EMPLOYEE_NOTES,
+    },
+    "pay": {
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+        "title": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+        "url": REGISTER + "2010/zakoni/35bos.html",
+        "published": {"issue": "45/10", "date": "2010-07-29",
+                      "source": "act list of Službene novine FBiH 45/10 on sluzbenilist.ba (gazette_toc.py, MH-864)"},
+        "reader": "fbih_register",
+        "read": read_pay,
+        "fix": fix_pay,
+        "parts": {"čl. 57": "V - PRIMJENA ZAKONA U KANTONIMA, OPĆINAMA I GRADOVIMA U FEDERACIJI",
+                  "čl. 64": "VI - NADZOR NAD PRIMJENOM OVOG ZAKONA", "čl. 65": "VII- KAZNENE ODREDBE",
+                  "čl. 66": "VIII - PRIJELAZNE I ZAVRŠNE ODREDBE"},
+        "start": "I – OSNOVNE ODREDBE",
+        "end_line": "PREDSJEDAVAJUĆI",
+        "layout": {"line_paragraphs": True, "title_below": True},
+        "amendments": [
+            {"act": "111/12", "file": "111-12.html", "url": REGISTER + "2012/zakoni/40bos.html"},
+            {"act": "20/17", "file": "20-17.html", "url": REGISTER + "2017/zakoni/6.html"},
+        ],
+        "also": [
+            REGISTER + "2010/zakoni/35hrv.html",
+            REGISTER + "2012/zakoni/40hrv.html",
+            REGISTER + "2017/zakoni/6h.html",
+            "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=234",
+            "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=588",
+            "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=684",
+            "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=796",
+        ],
+        "notes": PAY_NOTES,
     },
 }
 

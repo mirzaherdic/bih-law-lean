@@ -181,3 +181,22 @@ Acts: `canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstv
   recommendation binding without saying on whom; st. (3) still speaks of a decision. Čl. 27 st. (1) fines a textbook in use
   contrary to čl. 15 st. (1), an act of the minister, and to čl. 25: two norms. Čl. 29 st. (1), rewritten in 2024, counts six
   months from the entry into force 'ovog Zakona', kept so.
+
+## Civil service laws and the budget users' pay law (MH-869)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj`, `canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj`, `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke`
+
+- **Pay provisions.** 14/26 čl. 57 st. (1) f) and h) end, from 1. 6. 2026, the provisions of both civil service laws 'koje se odnose na
+  plaće i naknade' in the *cantonal* bodies, without listing articles. The corpus reads this as čl. 43–53 and 41 st. 3 of the civil
+  servants law and čl. 40–47 (chapter VI) of the employees law; they stay for the municipal and city bodies, and their norms carry the
+  condition. Čl. 57 st. (1) a) ends čl. 31 of the Zakon o unutarnjim poslovima outright (condition on its norms).
+- **The pay law is applied from a day before its publication** (published 10. 6. 2026, in force 18. 6. 2026, applied from 1. 6. 2026).
+- **Civil servants law.** 8/13 left references behind, kept as printed (list in the act's `meta.json`): čl. 36 st. 8 cites čl. 73,
+  čl. 74 st. 1 still names the 'stegovno povjerenstvo', čl. 62 st. (4) sends the appeal to the Povjerenstvo za prizive of čl. 84
+  while čl. 21, 33 and 73 name the Odbor za prizive. Čl. 35 st. 5 cites čl. 34 st. 3 for the reserve list (st. 2), čl. 75 st. 5 and
+  6 cite st. 4 for the competition (st. 3): the norms say so and carry both references. Čl. 5 has no st. 4 (deleted by 8/12).
+  8/13 čl. 7 st. (2) (180 ECTS: only expert associate) and čl. 17 (time limits) are in the notes, not in the articles.
+- **Employees law.** The official consolidated text differs from 6/20 in two references (čl. 25 st. (1), čl. 29 st. (1)); čl. 39 st. (4)
+  cites čl. 47 for the severance pay of čl. 46; čl. 57 e) punishes a taking over without an internal competition that čl. 22 allows
+  since 14/13.
+- **Pay law.** Čl. 53 c) cites čl. 20 for the decision on pay, which for civil servants and employees is in čl. 44.
