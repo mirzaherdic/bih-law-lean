@@ -2205,5 +2205,20 @@
   "certainty": "certain",
   "lean": "BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOPredskolskomOdgojuIObrazovanju.lint_00137",
   "found_in": "MH-767"
+ },
+ {
+  "id": "LINT-00138",
+  "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "article": "čl. 131",
+  "quote": "(članak 69. stavak 5., članak 128. stavak 6.)",
+  "target": "čl. 128 st. 6",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "target_article": "čl. 128",
+  "target_paragraph": 6,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00138",
+  "found_in": "MH-784"
  }
 ]
