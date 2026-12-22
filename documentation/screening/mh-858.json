@@ -1,0 +1,205 @@
+{
+ "issue": "MH-858",
+ "kind": "sweep",
+ "title": "Hercegovačko-neretvanski kanton: find candidates in primary education: the Zakon o osnovnom odgoju i obrazovanju (5/00 … 7/22, unofficial consolidation) within itself, against the state framework law on primary and secondary education (18/03), the FBiH labour and administrative procedure laws and the canton's other education laws where they meet",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "10269ebbfae42d481aa3b7e7839c73422974c454e879a3a78ac57f05862ac407",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–125 with čl. 22a, 34a, 37a, 37b, 38a, 39a, 57a, 85a, 104a, 104b, 122a (every entry; čl. 93 and 94 are repealed and have no text)",
+     "against the state Okvirni zakon 18/03 čl. 1–61; FBiH Zakon o radu čl. 1, 8–12, 20–22, 24, 32, 47–50, 52, 71–74, 94–104, 114, 116; FBiH Zakon o upravnom postupku čl. 1, 2, 220–222, 227; FBiH infectious diseases law čl. 30–34; the canton's education inspection law (whole), recognition law čl. 1–21, adult education law čl. 4, 13, 23, 26, 27, 37–40, 60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Every entry read by one reader, scope, transitional and final articles first; every MH-778 lead dispositioned. The text is unofficial and a second consolidation differs in 13 articles (meta.json). Each candidate says how its provisions stand in the second copy: BIH-1103 (čl. 22a) and BIH-1104 (čl. 22 st. 5) depend on it. Against the framework law: BIH-1100 (start age), 1102 (disciplinary move), 1103 (move on request), 1105 (school board); within the act: BIH-1101 (end of compulsory education), 1104 (who sets enrolment areas). The canton's secondary, preschool and higher education laws were searched by words for primary school, not read whole (MH-859, MH-860). The FBiH misdemeanour law and the law on institutions are not in corpus.",
+    "findings": [
+     "BIH-1100",
+     "BIH-1101",
+     "BIH-1102",
+     "BIH-1103",
+     "BIH-1104",
+     "BIH-1105"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 62 st. 1, čl. 65 st. 1 (grade band × failed subjects)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/hnk-os-62.json",
+     "BihLaw/Discovery/HnkOs62.lean"
+    ],
+    "note": "The grade band (I–III, IV–IX) as an enum feature of hnk-os-62: no overlap in any band. Gaps not searched (no_domain_why).",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only hnk-os-62"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "triage leads čl. 37a and čl. 115; the other closed lists: kinds of school (čl. 32), measures (čl. 73, 74), founders (čl. 17–20), organs (čl. 96, 97, 101, 104–106), offences (čl. 110)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Read by hand, not a tool search: each list gives one outcome per case. Who sets the enrolment area is BIH-1104 (semantic).",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 62 st. 1 ('najviše jednog predmeta'), čl. 65 st. 1 ('najviše dva predmeta')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/hnk-os-62.json",
+     "BihLaw/Discovery/HnkOs62.lean"
+    ],
+    "note": "Fresh Lean search over the number of failed subjects: no overlap.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only hnk-os-62"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 59 st. 2 (average grades 4,50, 3,50, 2,50, 2,00)",
+     "čl. 62 st. 2, čl. 64, čl. 65 st. 2, 5",
+     "čl. 5 st. 2, čl. 51 st. 1, 3, čl. 56 st. 2 (ages)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Not searched by the tool: averages are computed values; čl. 62 st. 2 and čl. 65 st. 2 turn on the year before or on an exam result, čl. 64 has no stance word the evidence check reads, čl. 65 st. 5 a bare count; the ages concern an open-worded end ('u pravilu') or pair two legal orders. Read by hand: BIH-1100 and BIH-1101 (semantic); the rest dropped with reasons in the leads file."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other counts, periods, dates and amounts: čl. 18, 24, 36, 43, 45–48, 54, 57, 69, 75, 85a, 86, 87, 91, 95, 97, 98, 100, 101, 104, 104b, 109–114, 116–118, 121–123"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "One rule per measure, an express exception, steps of one procedure, or fine ranges for different offences; triage finds one group (čl. 46), not eligible.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–125 with čl. 22a, 34a, 37a, 37b, 38a, 39a, 57a, 85a, 104a, 104b, 122a (every entry; čl. 93 and 94 are repealed and have no text)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Read for conditions that can never hold together, with the lead list. Čl. 59 st. 1 with st. 2 tač. e ('pozitivno vrednovan' and a failing grade) was weighed: the condition is an open one, so nothing formal kills the rule. Čl. 104a st. 3 cites a provision that does not exist, perhaps a fault of the copy; not judged as dead. None found.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–125 with čl. 22a, 34a, 37a, 37b, 38a, 39a, 57a, 85a, 104a, 104b, 122a (every entry; čl. 93 and 94 are repealed and have no text)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Read for duties that cannot be met. Čl. 122a (six months, a year from 'ovog Zakona') is a final provision of an amending act carried into the consolidation, and its st. 2 tells 'postojećeg' from 'ovog Zakona', so the BIH-0556 pattern does not hold. The transfer certificate (čl. 54 st. 1, 2) can follow the new school's decision. The other periods (čl. 26, 36, 69, 86, 95, 98, 101, 104b, 114, 117, 118, 121–123) could or can be met.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–125 with čl. 22a, 34a, 37a, 37b, 38a, 39a, 57a, 85a, 104a, 104b, 122a (every entry; čl. 93 and 94 are repealed and have no text)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "definitions.py: one hit (čl. 74 st. 2, the reach of a measure, not a definition) and 11 aliases; no circle, no pair of one term. 'Županija' is given its short form twice (čl. 1, 12) with one meaning.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–125 with čl. 22a, 34a, 37a, 37b, 38a, 39a, 57a, 85a, 104a, 104b, 122a (every entry; čl. 93 and 94 are repealed and have no text)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Čl. 1 names the activity of primary education as the law's subject, with no statement that it regulates progression, hours or teachers in full. Considered and dropped: grades I–III with two or more and IV–IX with three or more failed subjects (assessment and exams are left to bylaws, čl. 58 st. 3, 66 st. 4, not in corpus), teachers in grade IX (čl. 83), the fine for the parent (čl. 113). The text is unofficial and a second consolidation differs in 13 articles (meta.json). No gap is claimed from a missing rule.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 114–125 and 122a; čl. 97 st. 4 (7/22); čl. 93, 94 (repealed by 4/18 čl. 60); čl. 30 with the inspection law 4/04 čl. 18, 38"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "One consolidated version; which amending act wrote a provision is mostly not known, so no pair was settled by lex posterior within the act. The transitional periods are spent and carry no finding. Provisions on adults gave way to 4/18 on 11 May 2018. The school law's čl. 30 is earlier than the inspection law, which ended earlier inspection rules. The provisions of each candidate stand in one version and govern together.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "school board čl. 104 st. 1, 3, čl. 104a st. 2–5 with framework čl. 51 st. 3, 4; parents' council čl. 105 st. 1; weekly hours čl. 46 st. 1, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-858-hnk-primary.md"
+    ],
+    "note": "Composition rules with no fixed seats; no Shares module was written, so no tool searched them. Read: the three groups of čl. 104 can be equally represented; the missing fourth group is BIH-1105 (a pair, semantic). Five days of four or five hours stay under 25 and 30 a week."
+   }
+  ]
+ }
+}
