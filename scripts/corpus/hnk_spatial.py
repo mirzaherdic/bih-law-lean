@@ -13,7 +13,7 @@ register 'Propisi' (mgpu-hnk.gov.ba):
     points) applied by amend.py (scripts/corpus/amendments/canton-hercegovacko-neretvanski-zakon-o-gradnji.json):
     ingested here;
   * Zakon o prostornom uređenju, 4/04 (item 386), amended 4/14 and 16/25: the Ministry posts 4/04 only as a scan of
-    the gazette pages (20 pages, no text layer) and no other copy was found; not ingested here, filed as MH-786 and MH-787.
+    the gazette pages (20 pages, no text layer); ingested from a transcription by hnk_spatial_planning.py (MH-786).
 
 Source: the gazette pages posted by the Ministry (Narodne novine Hercegovačko-neretvanske županije, the Croatian
 edition; Word-made PDFs, two columns, a text layer with ToUnicode). The reading is usk_education.py's (MH-148): the
