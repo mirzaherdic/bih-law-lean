@@ -136,7 +136,7 @@ Roadmap phase 5, Zapadnohercegovački kanton, internal affairs. Recipe: `scripts
 |---|---|---|
 | Zakon o unutarnjim poslovima | Narodne novine ŽZH 12/03 (item 190), 1/04 (Ispravka, item 12), 16/08, 14/16, 15/21 | **Ingested**: 12/03 as published (gazette pages with a text layer, the Ministry's 2015 copy from the Wayback Machine) with 1/04 and the three amending laws applied (114 edits; 16/08 deleted 56 articles and renumbered the rest); 45 articles, 193 norms |
 | Zakon o policijskim službenicima Županije Zapadnohercegovačke | 8/07 (item 205), 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25 | **Ingested**: 8/07 as published with the nine amending laws applied (40 edits); 27/23 from the Government's bill as adopted (the gazette text not found); 144 articles, 823 norms |
-| Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke | adopted at the Assembly's 26th session, June 2026 (gazette number not found) | **Not ingested** (a pay law; only its bill, a scan, was found). Applies from 12. 12. 2026 and repeals the police officials law's provisions on pay 'ako su drugačije uređene ovim Zakonom' (its čl. 36 a); recorded in the police law's `meta.json` notes |
+| Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke | 14/26 (item 520) | **Ingested from the Government's bill** (MH-797, below) |
 | Zakon o oružju i streljivu (5/17, 16/18, 9/19, 2/21), Zakon o javnom redu i miru (4/09), Zakon o javnim priredbama (17/24), Zakon o mirnom okupljanju (17/24), Zakon o sprječavanju nereda na sportskim natjecanjima, Zakon o sigurnosti prometa na cestama (with 17/15, 10/17) | on the Ministry's page | Not ingested: weapons, public order, events, assembly, sports events and road traffic, outside 'internal affairs and police officials' (as for the other cantons) |
 
 **Where the texts are.** The gazette (Narodne novine Županije Zapadnohercegovačke, Croatian only) is published by the
@@ -266,3 +266,34 @@ recipe has its own assembly). The library also holds the draft of 2024 and the r
 **Amendment check.** No amending law in the Ministry's media library (searches 'strukov', 'zakon', 'izmjen', 'obuci') nor in the
 Assembly's session invitations and press releases from January 2025 to the invitation to the session of 23. 12. 2026
 (`Opsirnije.aspx?id=N`; ids 7001 and 8087 returned no text). The gazette's own lists need a login and were not read.
+
+### ŽZH: police salaries law (MH-797)
+
+Recipe: `scripts/corpus/zzh_police_salaries.py` (act `zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke`). Searched on 2026-12-22.
+
+**What the text is.** The Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke was adopted at the
+Assembly's 26th session on 10. 6. 2026 and published the same day in Narodne novine ŽZH 14/26 (item 520, from p. 846). The gazette
+text was found only for the law's first page (čl. 1, čl. 2 st. (1) to the middle of item i)). The corpus has the
+**Government's bill**; the Assembly adopted it with three amendments of the HDZ BiH club, whose words are not posted.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf` (Ministry of Finance; 11 pages, text layer) | `ccf55e5b5b60aa0f01e980c7a51246a264e467812bf1bbfa90d6969f3979b86e` | the text (bill of 20. 5. 2026) |
+| `https://www.skupstina-zzh.ba/Documents/2026/7070/Prijedlog%20Zakona%20o%20placama%20i%20naknadama%20policijskih%20sluzbenika%20ZZH.pdf` (22-page scan) | `3a7052d035c6d26b7b9bc986317732fdb231a02b36dd3942507578d5c341fc3f` | the same bill as sent to the Assembly, pp. 3–13, read beside the text: no difference |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1411_nas-zakon-o-placama-14-26.pdf` (canton's Uprava za inspekcijske poslove, 'Legislativa'; 14/26 pp. 831–846) | `ea7c7f4e197df220736ee31aee8d504ec381866f83a7704366fd7c94c40baee1` | the gazette's date and item number, čl. 1–2 word for word; item 519, the companion law |
+| `https://www.skupstina-zzh.ba/Opsirnije.aspx?id=7077` (press release of the 26th session, 12. 6. 2026) | | the vote and the amendments |
+
+**Day of application: not confirmed.** The bill's čl. 35 says 12. 12. 2026, or earlier 'sukladno pisanom sporazumu ugovornih
+strana'. The companion law's bill (`…/2026/05/prijedlog-zakona-place-korisnici-proracuna-zzh-2026.pdf`, čl. 57) had the same exception
+for schools; the law as published (item 519) has no such article, 60 articles for the bill's 61, and applies from 1. 6. 2026.
+
+**27/23 (amendment of the police officials law): the gazette pages were not found again.** Its text stays the Government's bill
+(MH-215, above). A commercial database's free contents list (paragraf.ba; a lead, not a text source) names the act in 27/2023 of
+8. 8. 2023, the day of the Assembly's session.
+
+**Searched without result** for the rest of 14/26 and for 27/23: the Ministry of Internal Affairs ('Zakoni i propisi' and the media
+library), the Ministry of Finance (media library), the inspection administration's four legislation lists, the Assembly's pages (ids 7060 to
+7130 and 8050 to 8125: no minutes of the 26th session, no amendments), the Wayback Machine for the gazette application (redirects only), web
+search. The gazette's archive needs a login; none was tried. A budget execution bill of December 2026 (`Documents/2026/8089/`) says nothing on police pay.
+
+**Amendment check.** No amending law in the Assembly's posts after 10. 6. 2026 (the last is the call to the 3rd session, 16. 12. 2026).
