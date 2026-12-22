@@ -12,15 +12,15 @@ Acts: 387 (359 with extracted norms). Techniques: 10. Pairs: 3870.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 134 | 80 | 0 | 0 | 0 | 142 | 245 |
-| finite_case | 4 | 28 | 174 | 125 | 0 | 5 | 43 | 8 | 331 |
-| threshold_grid | 4 | 28 | 193 | 79 | 28 | 29 | 23 | 3 | 304 |
-| dead_rule | 5 | 28 | 40 | 254 | 0 | 0 | 0 | 60 | 327 |
-| impossible_duty | 5 | 28 | 40 | 257 | 0 | 0 | 0 | 57 | 330 |
-| definition_defect | 3 | 0 | 63 | 21 | 0 | 0 | 1 | 299 | 87 |
-| gap | 5 | 28 | 40 | 257 | 0 | 0 | 0 | 57 | 330 |
-| temporal_scope | 4 | 28 | 40 | 268 | 0 | 0 | 0 | 47 | 340 |
-| joint_compliance | 4 | 28 | 186 | 114 | 0 | 20 | 35 | 0 | 332 |
+| semantic | 3 | 28 | 131 | 80 | 0 | 0 | 0 | 145 | 242 |
+| finite_case | 4 | 28 | 171 | 125 | 0 | 5 | 46 | 8 | 328 |
+| threshold_grid | 4 | 28 | 190 | 79 | 28 | 29 | 26 | 3 | 301 |
+| dead_rule | 5 | 28 | 37 | 254 | 0 | 0 | 0 | 63 | 324 |
+| impossible_duty | 5 | 28 | 37 | 257 | 0 | 0 | 0 | 60 | 327 |
+| definition_defect | 3 | 0 | 60 | 21 | 0 | 0 | 1 | 302 | 84 |
+| gap | 5 | 28 | 37 | 257 | 0 | 0 | 0 | 60 | 327 |
+| temporal_scope | 4 | 28 | 37 | 268 | 0 | 0 | 0 | 50 | 337 |
+| joint_compliance | 4 | 28 | 183 | 117 | 0 | 20 | 35 | 0 | 332 |
 | amendment_regression | 2 | 0 | 100 | 0 | 0 | 104 | 155 | 26 | 102 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,10 +33,10 @@ Acts: 387 (359 with extracted norms). Techniques: 10. Pairs: 3870.
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
 | education | 10 | 0 | 296 | 266 | 4 | 26 | 59 | 209 | 572 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 113 | 151 | 1 | 19 | 47 | 124 | 289 |
+| health | 17 | 8 | 95 | 153 | 1 | 19 | 51 | 136 | 273 |
 | internal-affairs | 0 | 0 | 42 | 113 | 16 | 20 | 29 | 20 | 155 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 10 | 24 | 146 | 114 | 1 | 14 | 35 | 86 | 294 |
+| other | 10 | 24 | 137 | 115 | 1 | 14 | 37 | 92 | 286 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 107 | 149 | 0 | 17 | 13 | 44 | 256 |
@@ -54,7 +54,7 @@ Acts: 387 (359 with extracted norms). Techniques: 10. Pairs: 3870.
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 3 | 16 | 3 | 5 | 6 | 17 | 19 |
 | canton-srednjobosanski | 0 | 0 | 53 | 19 | 3 | 3 | 6 | 16 | 72 |
-| canton-tuzlanski | 0 | 0 | 61 | 26 | 3 | 5 | 15 | 50 | 87 |
+| canton-tuzlanski | 0 | 0 | 34 | 29 | 3 | 5 | 21 | 68 | 63 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 52 | 35 | 3 | 9 | 17 | 34 | 87 |
 | canton-zenicko-dobojski | 0 | 0 | 64 | 22 | 4 | 7 | 9 | 34 | 86 |
@@ -131,11 +131,14 @@ Acts: 387 (359 with extracted norms). Techniques: 10. Pairs: 3870.
 | `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-univerzitetu-u-tuzli` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | pending | pending | searched | searched | searched | searched | searched | partial | pending |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -473,5 +476,6 @@ Acts: 387 (359 with extracted norms). Techniques: 10. Pairs: 3870.
 - `documentation/screening/mh-775.json (MH-775)`
 - `documentation/screening/mh-803.json (MH-803)`
 - `documentation/screening/mh-804.json (MH-804)`
+- `documentation/screening/mh-836.json (MH-836)`
 
-Findings named by `searched` entries (new or related): 541.
+Findings named by `searched` entries (new or related): 549.
