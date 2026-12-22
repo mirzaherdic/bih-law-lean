@@ -712,9 +712,26 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   version in Latin letters.
 - **Amendments**: none in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARNI`; issues 2012/072,
   2018/090, 2019/059, 061, 2022/004, 005 not conclusive); neither Ministry's page names one.
-- **Bylaws**, not ingested: the Federal Minister's rulebook on space, equipment, staff and founding criteria of pharmacies 44/12 (23. 5. 2012)
-  with 23/13, 27/14 and 36/19, and the one on specialised shops for medical devices 41/12; 44/12 and 41/12 are on the Ministry's page of
-  the law (`uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf`, `Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf`).
+- **Bylaws**: the Federal Minister's rulebooks 44/12 (with 23/13, 27/14, 36/19) and 41/12, see "FBiH pharmacy rulebooks (MH-873)".
+
+## FBiH pharmacy rulebooks (MH-873)
+
+`corpus/fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti` (44/12, 23/13, 27/14, 36/19) and
+`corpus/fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo` (41/12), built by
+`scripts/corpus/fbih_pharmacy_rulebooks.py`. Probed on 2026-12-22.
+
+- **44/12 and 41/12**: the Federal Ministry of Health's page of the law (`https://fmoh.gov.ba/zakoni/6/zakon-o-apotekarskoj-djelatnosti`),
+  `uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf` and `Pravilnik_spec_trgovine_med_sredstvima_na_malo_41_12.pdf`:
+  gazette pages with a Unicode text layer, Croatian, Serbian (Cyrillic) and Bosnian. The Bosnian text is used; the script compares it with the
+  other two on every run (articles, paragraphs, items, numbers).
+- **23/13, 27/14, 36/19**: the Ministry of Health of Kanton Sarajevo, `https://mz.ks.gov.ba/node/7661`, files under
+  `sites/mz.ks.gov.ba/files/2023-08/`: `Izmjena%2520apotekarske%252023-2013.pdf`, `internacionalna_apoteka.pdf` (27/14),
+  `microsoft_word_-_fbih_broj036_apoteke.pdf` (36/19). The `%25` is part of the file name. The PDF of 36/19 has a Type 3 vector font with no
+  Unicode map: a text extractor returns nothing usable; the script injects a map of its 170 glyphs, read from a rendering.
+- **Compared, not used**: `upfbihpravnapomoc.ba` (the employers' association, not official) has 27/14 and 36/19 with a text layer; both agree.
+- **Amendments**: none other in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARN --match 'MEDICINSKIM
+  SREDSTVIMA' --match SPECIJALIZIRAN`; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). Over all the years the
+  tool takes more than ten minutes; run ranges of years in parallel with a shared `--cache`.
 
 ## FBiH law on personal names (MH-870)
 
