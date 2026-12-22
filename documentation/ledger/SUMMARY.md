@@ -12,15 +12,15 @@ Acts: 416 (387 with extracted norms). Techniques: 10. Pairs: 4160.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 29 | 124 | 86 | 0 | 0 | 0 | 170 | 246 |
-| finite_case | 8 | 29 | 164 | 126 | 1 | 7 | 71 | 10 | 327 |
-| threshold_grid | 8 | 29 | 183 | 78 | 28 | 41 | 46 | 3 | 298 |
-| dead_rule | 9 | 29 | 30 | 254 | 0 | 0 | 0 | 94 | 322 |
-| impossible_duty | 9 | 29 | 30 | 257 | 0 | 0 | 0 | 91 | 325 |
-| definition_defect | 7 | 0 | 54 | 19 | 0 | 0 | 1 | 335 | 80 |
-| gap | 9 | 29 | 30 | 261 | 0 | 0 | 0 | 87 | 329 |
-| temporal_scope | 8 | 29 | 30 | 274 | 0 | 0 | 0 | 75 | 341 |
-| joint_compliance | 8 | 29 | 176 | 126 | 0 | 26 | 51 | 0 | 339 |
+| semantic | 7 | 29 | 120 | 86 | 0 | 0 | 0 | 174 | 242 |
+| finite_case | 8 | 29 | 160 | 126 | 1 | 7 | 75 | 10 | 323 |
+| threshold_grid | 8 | 29 | 179 | 78 | 28 | 44 | 47 | 3 | 294 |
+| dead_rule | 9 | 29 | 26 | 254 | 0 | 0 | 0 | 98 | 318 |
+| impossible_duty | 9 | 29 | 26 | 257 | 0 | 0 | 0 | 95 | 321 |
+| definition_defect | 7 | 0 | 50 | 19 | 0 | 0 | 1 | 339 | 76 |
+| gap | 9 | 29 | 26 | 261 | 0 | 0 | 0 | 91 | 325 |
+| temporal_scope | 8 | 29 | 26 | 274 | 0 | 0 | 0 | 79 | 337 |
+| joint_compliance | 8 | 29 | 172 | 128 | 0 | 26 | 53 | 0 | 337 |
 | amendment_regression | 2 | 0 | 118 | 0 | 0 | 108 | 162 | 26 | 120 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,12 +31,12 @@ Acts: 416 (387 with extracted norms). Techniques: 10. Pairs: 4160.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 191 | 277 | 7 | 44 | 81 | 310 | 478 |
+| education | 10 | 0 | 164 | 279 | 7 | 46 | 86 | 328 | 453 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
 | internal-affairs | 18 | 0 | 26 | 112 | 14 | 12 | 48 | 30 | 156 |
 | labour | 2 | 24 | 55 | 73 | 0 | 8 | 7 | 21 | 154 |
-| other | 28 | 32 | 232 | 120 | 1 | 24 | 57 | 136 | 412 |
+| other | 28 | 32 | 223 | 120 | 1 | 25 | 59 | 142 | 403 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -56,7 +56,7 @@ Acts: 416 (387 with extracted norms). Techniques: 10. Pairs: 4160.
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
 | canton-tuzlanski | 0 | 0 | 16 | 32 | 4 | 6 | 26 | 76 | 48 |
 | canton-unsko-sanski | 0 | 0 | 8 | 111 | 0 | 7 | 13 | 21 | 119 |
-| canton-zapadnohercegovacki | 18 | 0 | 81 | 23 | 2 | 11 | 15 | 40 | 122 |
+| canton-zapadnohercegovacki | 18 | 0 | 45 | 25 | 2 | 14 | 22 | 64 | 88 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 35 | 4 | 8 | 20 | 63 | 45 |
 | fbih | 27 | 96 | 173 | 287 | 1 | 30 | 44 | 132 | 583 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
@@ -184,11 +184,15 @@ Acts: 416 (387 with extracted norms). Techniques: 10. Pairs: 4160.
 | `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-gradjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
+| `canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-srednjem-strukovnom-obrazovanju-i-obuci-u-zupaniji-zapadnohercegovackoj` | searched | unsupported | limited | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
@@ -533,6 +537,7 @@ Acts: 416 (387 with extracted norms). Techniques: 10. Pairs: 4160.
 - `documentation/screening/mh-860.json (MH-860)`
 - `documentation/screening/mh-862.json (MH-862)`
 - `documentation/screening/mh-863.json (MH-863)`
+- `documentation/screening/mh-866.json (MH-866)`
 - `documentation/screening/mh-883.json (MH-883)`
 
-Findings named by `searched` entries (new or related): 691.
+Findings named by `searched` entries (new or related): 706.

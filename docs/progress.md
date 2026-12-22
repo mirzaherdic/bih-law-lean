@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-866 · Searched the Zapadnohercegovački kanton preschool (7/98), adult education (17/15), recognition (17/18) and education inspection (7/14) laws, each read whole; 15 candidates (BIH-1180–1194): eight against the state framework preschool law, four against the FBiH procedure and inspection laws, one against the state framework education law and two against the FBiH crafts law; every MH-795 lead dispositioned
 - 2026-12-22 · MH-954 · One validation list for delivery sessions and CI (scripts/check_all.py: stages json, fast, tests, lean; --preflight before every push, --regenerate apart from verification), a JSON check, drift tests; screening, ledger and findings checks several times faster with unchanged results; documentation/validation.md
 - 2026-12-22 · MH-881 · Ingested the Kanton Sarajevo pay law for the authorities (5/19 with 40/22, 6/25; 50 articles, 177 norms) and the pay provisions of the old police law kept in force (25/06, 4/08 čl. 84–96; 13 articles, 49 norms; read from Word copies in the Wayback Machine), full coverage; no police pay law found to 50/26; leads for MH-892 in corpus/notes/canton-sarajevo.md
 - 2026-12-22 · MH-878 · Ingested the state laws on aliens (88/15, 34/21, 63/23), border control (7/25), the Border Police (50/04, 27/07, 59/09) and residence (32/01, 56/08, 58/15); 655 norms from the last three, the aliens law's norms filed as MH-966
