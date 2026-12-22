@@ -14841,6 +14841,38 @@
       "known": []
     },
     {
+      "id": "zdk-zpnps-19",
+      "title": "ZDK Zakon o plaćama i naknadama policijskih službenika čl. 19: severance of a police officer dismissed as surplus, by pensionable service and by pensionable service as a police officer",
+      "module": "BihLaw.Discovery.ZdkZpnps19",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                16,
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zdk-zps-101",
       "title": "ZDK Zakon o policijskim službenicima čl. 101 st. 2 tač. a–h (16/25): the increase of a police officer's annual leave by years of service (radni staž)",
       "module": "BihLaw.Discovery.ZdkZps101",
