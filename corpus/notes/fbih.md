@@ -604,3 +604,21 @@ Acts: `fbih/zakon-o-licnom-imenu`
 - Unnumbered paragraphs cited by position. čl. 14 st. 3 has its own list, so its items are `čl. 14 st. 3 tač. 1` and `2`.
 - čl. 20 tač. 2 fines missing the 15-day limit of 'član 6. stav 4.', but st. 4 gives the guardianship authority the choice of the name
   and st. 6 sets the limit. The reference exists, so the linter does not report it.
+
+## Pharmacy rulebooks (MH-873)
+
+Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti`, `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo`
+
+- The FBiH pharmacy rulebooks (MH-873, 44/12 and 41/12) use the addressees of the Zakon o apotekarskoj djelatnosti (MH-802, above). Added:
+  `health care institution (branch of a pharmacy; ogranak apoteke)`, `(depot of a pharmacy; depo apoteke)`, `(international pharmacy;
+  internacionalna apoteka)`, `(pharmacy; galenic laboratory, galenski laboratorij)`; `pharmacy (apoteka; every organisational form, čl. 2
+  st. 2)` where 44/12 says only 'apoteka'; `founder (osnivač of the pharmacy)`; for 41/12 `person responsible for retail trade in medical
+  devices (…)`.
+- Paragraphs are cited by position; dash items ('alineja') are further norms on the paragraph, named "(item k) …". The items a) to j) of
+  čl. 41a are under its item 3.
+- Measures are in `value`: `area_m2_min`, `distance_m_min`, `population*`, `*_count_min`, `temperature_c_min`/`max`, `lux_min`/`max`, `applies_from`.
+- The inserted čl. 39a, 39b, 41a, 42a, 42b (27/14, from 17. 4. 2014), 47a, 47b (23/13, from 30. 3. 2013) and 47c (36/19, from 6. 6. 2019) carry the
+  amending act as a condition. 27/14 čl. 3 and 5 stay in `amending_acts.jsonl`: čl. 38 and 45–48 apply accordingly to the international
+  pharmacy, čl. 45–48 to the verification of branches and depots; the norms on those articles name this as a condition.
+- References kept as printed with a condition: čl. 41 st. 3 and 4, čl. 42 st. 3, čl. 43 st. 3 (items of 'stav 1.', the list is in st. 2), čl. 46
+  st. 1 ('članom 46.', the procedure is in čl. 45).
