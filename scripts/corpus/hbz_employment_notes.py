@@ -1,4 +1,4 @@
-"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828), read on the issues' pages."""
+"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828, MH-885), read on the issues' pages."""
 
 CHECK = (
     "Amendment check (MH-828, 2026-12-22): the text layers of every free issue from {first} to 10/25 were searched for an "
@@ -27,6 +27,33 @@ NOTES = {
         "policijskim službenicima 4/07, 8/08, 7/18, which 11/23 has since repealed as a whole.",
         CHECK.format(first="9/22", cited="'8/22' until 1/24, then '8/22 i 1/24', the last in 8/25"),
     ],
+    "zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije": [
+        "Original text: Narodne novine Hercegbosanske županije 8/22 of 14. 7. 2022 (item 305, pp. 764-776; Assembly session "
+        "of 20. 6. 2022, 'Broj: 01-02-21.3/22'); in force on the eighth day after publication (čl. 65: 22. 7. 2022), applying "
+        "from 1. 8. 2022 (čl. 65). Corrected by the Ispravak in 9/22 of 8. 9. 2022 (item 376, p. 875; unsigned, no day of "
+        "application): in čl. 23 st. (1) grade VI 'broj „2,60” zamjenjuje se brojem „1,85”'. Amended by the Zakon o izmjenama i dopunama 1/24 of 23. 1. 2024 (item 1, pp. 5-7; session of "
+        "22. 12. 2023, 'Broj: 01-02-60.2/23'; in force on the eighth day after publication, its čl. 12: 31. 1. 2024). No "
+        "official consolidated text: 1/24 is applied here (scripts/corpus/amend.py).",
+        "How 1/24 was read: its čl. 2 says 'mijenja se stavak 5.' of čl. 5 and then 'dosadašnji stavak 5. postaje stavak 6.': "
+        "read as an insertion, the former st. 5 (payments are final) kept as st. 6. Its čl. 6 and 7 delete the definitions of "
+        "the immediate family in čl. 28 st. 2 and čl. 36 st. 2 (now čl. 2 st. 1 m)) and renumber the later paragraphs. Its "
+        "čl. 10 and 11 add an 'alineja 6.' to čl. 59 st. 1 and an 'alineja 4.' to čl. 60 st. 1. The paragraphs it wrote keep "
+        "its numbers as printed: '(1).', '(2).', '(5).' and, in čl. 36, '(1.)'.",
+        "Tables: the pay grades of čl. 10, 21, 22, 23, 46 and 47 are one line per row, 'grade | post | coefficient'; several "
+        "posts of one row follow each other as printed, without a separator of their own.",
+        "Printed as in the gazette (not corrected): 'stavka i.' for 1. (čl. 8), '(1) izabrani' (čl. 9), '[ zvršnih' (čl. 10), "
+        "'1.' for the grade I., '{tijela državne službe)', 'Jedinice', 'držani' (čl. 21), '25% posto' and no st. (4) (čl. 27), "
+        "'statičkom' (čl. 29), 'stražom' (čl. 38), 'ad hoc-' (čl. 39), 'joslove', '(nastave,' (čl. 46), a second 'III.' inside "
+        "row III (čl. 47), 'platni razred I sve' (čl. 49), '1)' for (1) (čl. 50), 'HercegSbosanske' (čl. 62), 'Zakona o državni "
+        "službenicima', 'zastupniku dužnost' and 't)' for f), printed in the line of item e) (čl. 64), 'osmog dana (8)' (čl. "
+        "65), 'tijeiima' (čl. 1), 'rade u dane' (1/24, čl. 59 and 60).",
+        "References that do not fit: čl. 33 st. (4) cites the per diem 'iz članka 36.' where the per diem is set in čl. 33 "
+        "itself; čl. 60 st. (1) cites 'članak 25' for the salary of the post; čl. 45 st. (2) and čl. 49 st. (1) take the "
+        "setting of school staff salaries from čl. 19, which is written for the officials of čl. 10.",
+        CHECK.replace("MH-828", "MH-885").format(first="9/22", cited="'8/22' and '8/22 i 9/22' until 1/24, then "
+                     "'8/22, Isp 9/22 i 1/24', the last in 10/25; some print '8/22 i 1/24' and leave the correction out")
+        + " Pages printed as scans inside those issues (statutes, financial plans) have no text layer and were not read.",
+    ],
     "zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji": [
         "Original text: Narodne novine Hercegbosanske županije 1/14 of 13. 1. 2014 (item 4, pp. 4-32; Assembly session of 30. "
         "12. 2013, 'Broj: 01-02-82.2/13'); in force on the eighth day after publication (čl. 119: 21. 1. 2014). Amended by "
@@ -36,9 +63,9 @@ NOTES = {
         "(scripts/corpus/amend.py).",
         "Application ended for čl. 53, čl. 54 and čl. 58 st. 2 and 3: the Zakon o plaćama i naknadama korisnika Proračuna "
         "Hercegbosanske županije (8/22, item 305), čl. 64 st. (1) a): 'Početkom primjene ovog Zakona prestaje primjena … "
-        "odredbe članka 53., članka 54., članka 58. stavak 2. i 3.', applying from 1. 8. 2022 (its čl. 65). That law is not in "
-        "corpus/. It ends the application and does not delete the text, so the provisions stay here and their norms carry the "
-        "condition.",
+        "odredbe članka 53., članka 54., članka 58. stavak 2. i 3.', applying from 1. 8. 2022 (its čl. 65). That law is "
+        "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije (MH-885); it ends the application "
+        "and does not delete the text, so the provisions stay here and their norms carry the condition.",
         "How the amending laws were read: 5/16 čl. 1 moves the right to strike from čl. 25 st. 1 i) to a new j) and makes j) "
         "k). 5/16 čl. 6 gives the unlabelled first item of čl. 58 st. 1 the label a) and reletters the rest. 5/16 čl. 8 set the "
         "deadline of čl. 117 st. 1 to '31. prosinca 2016. godine'; 1/22 čl. 4 cites those words as '01. prosinca 2016. godine' "

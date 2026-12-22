@@ -44,6 +44,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import multiprocessing
+import os
 import re
 import sys
 from pathlib import Path
@@ -103,11 +105,44 @@ def coverage_counts(act_dir: Path, root: Path) -> dict:
     return {f"{lvl}_{c}": m[lvl][c] for lvl in ("paragraphs", "items") for c in ("unread", "ambiguous")}
 
 
+def _coverage_job(job: tuple[Path, Path]) -> dict:
+    return coverage_counts(*job)
+
+
+def coverage_of(dirs, root: Path) -> dict[Path, dict]:
+    """`coverage_counts` of each act directory once, read by up to four processes when there are many (MH-954: records
+    name the same act about three times, and the counts of all acts take over a minute in one process)."""
+    dirs = sorted(set(dirs))
+    workers = min(4, os.cpu_count() or 1)
+    if len(dirs) < 8 or workers < 2 or "fork" not in multiprocessing.get_all_start_methods():
+        return {d: coverage_counts(d, root) for d in dirs}
+    with multiprocessing.get_context("fork").Pool(workers) as pool:
+        return dict(zip(dirs, pool.map(_coverage_job, [(d, root) for d in dirs], chunksize=4)))
+
+
 def load_findings(root: Path) -> dict[str, dict]:
     return {f["id"]: f for f in json.loads((root / "findings/findings.json").read_text(encoding="utf8"))}
 
 
-def check_act(a, root: Path, where: str, stale: list[str]) -> list[str]:
+def current_acts(recs: list, root: Path) -> set[Path]:
+    """The act directories whose fingerprint a record states as it is now: `check_act` compares their coverage."""
+    prints: dict[Path, str] = {}
+    out = set()
+    for rec in recs:
+        acts = rec.get("acts") if isinstance(rec, dict) else None
+        for a in acts if isinstance(acts, list) else []:
+            if not isinstance(a, dict) or not isinstance(a.get("dir"), str):
+                continue
+            d = root / "corpus" / a["dir"]
+            if (d / "norms.jsonl").exists():
+                if d not in prints:
+                    prints[d] = fingerprint(d)
+                if a.get("fingerprint") == prints[d]:
+                    out.add(d)
+    return out
+
+
+def check_act(a, root: Path, where: str, stale: list[str], counts: dict[Path, dict]) -> list[str]:
     if not isinstance(a, dict) or not isinstance(a.get("dir"), str):
         return [f"{where}: an act needs `dir` (corpus/<jurisdiction>/<act>, relative to corpus/)"]
     errs = [f"{where}: unknown field `{k}`" for k in a if k not in ACT_FIELDS]
@@ -122,7 +157,7 @@ def check_act(a, root: Path, where: str, stale: list[str]) -> list[str]:
     if a["fingerprint"] != fingerprint(d):
         stale.append(f"{where}: corpus/{a['dir']} changed since the record was written (stale)")
         return errs
-    now = coverage_counts(d, root)
+    now = counts[d] if d in counts else coverage_counts(d, root)
     if now != cov:
         errs.append(f"{where}: coverage {cov} does not match coverage.py now {now}")
     return errs
@@ -200,7 +235,7 @@ def check_entry(e, tech: str, rec_issue: str, root: Path, findings: dict, where:
     return errs
 
 
-def check_record(rec, path: Path, root: Path, findings: dict, stale: list[str]) -> list[str]:
+def check_record(rec, path: Path, root: Path, findings: dict, stale: list[str], counts: dict[Path, dict]) -> list[str]:
     where = path.relative_to(root).as_posix()
     if not isinstance(rec, dict):
         return [f"{where}: a record is a JSON object"]
@@ -221,7 +256,7 @@ def check_record(rec, path: Path, root: Path, findings: dict, stale: list[str]) 
         errs.append(f"{where}: `acts` lists the acts searched")
         acts = []
     for i, a in enumerate(acts):
-        errs += check_act(a, root, f"{where} acts[{i}]", stale)
+        errs += check_act(a, root, f"{where} acts[{i}]", stale, counts)
     techs = rec.get("techniques")
     if not isinstance(techs, dict):
         return errs + [f"{where}: `techniques` maps each technique to its entries"]
@@ -255,13 +290,15 @@ def check_all(root: Path = ROOT, stale: list[str] | None = None) -> list[str]:
     findings = load_findings(root)
     errs: list[str] = []
     listed: dict[str, set[str]] = {}
+    recs: list[tuple[Path, object]] = []
     for path in sorted((root / RECORDS).glob("*.json")):
         try:
-            rec = json.loads(path.read_text(encoding="utf8"))
+            recs.append((path, json.loads(path.read_text(encoding="utf8"))))
         except json.JSONDecodeError as exc:
             errs.append(f"{path.relative_to(root).as_posix()}: invalid JSON ({exc})")
-            continue
-        errs += check_record(rec, path, root, findings, stale)
+    counts = coverage_of(current_acts([rec for _, rec in recs], root), root)
+    for path, rec in recs:
+        errs += check_record(rec, path, root, findings, stale, counts)
         if isinstance(rec, dict) and isinstance(rec.get("techniques"), dict):
             for entries in rec["techniques"].values():
                 for e in entries if isinstance(entries, list) else []:

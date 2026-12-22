@@ -21,26 +21,31 @@ CYR = dict(zip(
     "абвгдђежзијклљмнњопрстћуфхцчџшАБВГДЂЕЖЗИЈКЛЉМНЊОПРСТЋУФХЦЧЏШ",
     "abvgdđežzijklľmnňoprstćufhcčǆšABVGDĐEŽZIJKLĽMNŇOPRSTĆUFHCČǅŠ",
 ))
+CYR_TABLE = str.maketrans(CYR)
+CYRILLIC = re.compile("[\u0400-\u04ff]")
 
 
 def latin(text: str) -> str:
     """Transliterates Cyrillic letter by letter (lj, nj, dž become one placeholder letter each)."""
-    return "".join(CYR.get(ch, ch) for ch in text)
+    return text.translate(CYR_TABLE)
 
 
 # Cyrillic letters that look like Latin ones. Latin texts slip them in ("člana 1.8а, 1.8b ili 1.8с", Izborni zakon
 # BiH čl. 1.10, with Cyrillic а and с): by sound с would read "s", by shape it is "c".
 HOMOGLYPHS = dict(zip("аеорсухіјкмтАВЕКМНОРСТХІЈ", "aeopcyxijkmtABEKMHOPCTXIJ"))
+HOMOGLYPH_TABLE = str.maketrans(HOMOGLYPHS)
 
 
 def read(text: str) -> str:
     """The text the parser reads (MH-263): in a text written mostly in Latin letters, a Cyrillic letter that looks
     like a Latin one is read as that Latin letter (by shape); the rest is transliterated by `latin`. One character
     for one, so offsets stay valid."""
-    cyr = sum("\u0400" <= ch <= "\u04ff" for ch in text)
+    cyr = len(CYRILLIC.findall(text))
+    if not cyr:
+        return text   # nothing to transliterate
     lat = sum(ch.isalpha() and not "\u0400" <= ch <= "\u04ff" for ch in text)
     if lat > cyr:
-        text = "".join(HOMOGLYPHS.get(ch, ch) for ch in text)
+        text = text.translate(HOMOGLYPH_TABLE)
     return latin(text)
 
 
@@ -110,19 +115,21 @@ class Chain:
     ambiguous: bool = False
 
 
+CLOSING = dict(reversed(QUOTES))   # an opening mark listed twice closes as its first entry says
+OPENING = re.compile("|".join(re.escape(o) for o, _ in QUOTES))
+
+
 def quoted_spans(text: str) -> list[tuple[int, int]]:
     """Spans inside quotation marks: amending instructions and definitions quote other texts."""
     spans = []
-    i = 0
-    while i < len(text):
-        for o, c in QUOTES:
-            if text.startswith(o, i):
-                j = text.find(c, i + 1)
-                if j != -1 and j - i < 2000:
-                    spans.append((i, j + 1))
-                    i = j
-                break
-        i += 1
+    m = OPENING.search(text)
+    while m:
+        i = m.start()
+        j = text.find(CLOSING[m.group()], i + 1)
+        if j != -1 and j - i < 2000:
+            spans.append((i, j + 1))
+            i = j
+        m = OPENING.search(text, i + 1)
     return spans
 
 
