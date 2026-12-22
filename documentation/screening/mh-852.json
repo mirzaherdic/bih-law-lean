@@ -1,0 +1,236 @@
+{
+ "issue": "MH-852",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: find candidates in primary education: the Zakon o osnovnoj školi (11/01, 17/04) within itself, against the state Okvirni zakon o osnovnom i srednjem obrazovanju (18/03), the FBiH labour and administration laws and the canton's other education laws where they meet",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-osnovnoj-skoli",
+   "fingerprint": "a325667bf93f0476ffecdfcf19a10bb8124dabb15ba8b7ea6794bd151b46eb36",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 1–5, 10a, 13–91, 100 (every article in corpus; čl. 6–12 and 92–99 are missing from the source)",
+     "against the state Okvirni zakon 18/03 čl. 1–61; FBiH Zakon o radu čl. 1, 8–12, 20–22, 24, 32, 36, 41, 47–52, 71, 72, 94–96, 114; Uredba on hiring in the public sector (whole); FBiH Zakon o upravnom postupku čl. 1, 2, 221, 222, 227, 236; the canton's secondary, preschool, adult education and recognition laws where they name primary school"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "Every article in corpus read, scope and final articles first, by one reader (no separate readers). Seven recorded: against the framework law BIH-1060 (start age), BIH-1061 (move on request), BIH-1062 (disciplinary move), BIH-1063 (status lost at 15), BIH-1064 (director in war); within the act BIH-1065 (special-school enrolment) and BIH-1066 (average 2,50). 26 leads dropped with reasons in the leads file. The FBiH laws on the organisation of administration, inspections and infectious diseases were searched by words, not read whole. The FBiH misdemeanour law the issue names is not in corpus: the fines of čl. 90 and 91 were not compared with it.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1060",
+     "BIH-1061",
+     "BIH-1062",
+     "BIH-1063",
+     "BIH-1064",
+     "BIH-1065",
+     "BIH-1066"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 46 st. 3, 4 (grade band × failing grades)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/sbk-os-46.json",
+     "BihLaw/Discovery/SbkOs46.lean"
+    ],
+    "note": "The grade band (I–III, IV–VIII, IX) as an enum feature of sbk-os-46: no overlap in any band. Gaps not searched (no_domain_why).",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only sbk-os-46"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "the other closed lists: kinds of school (čl. 2), measures (čl. 55), organs (čl. 71, 82), who appoints and dismisses (čl. 72, 75, 76, 78), enrolment periods by kind of school (čl. 33)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "Read by hand, not a tool search: each list gives one outcome per case. The enrolment period of the special school against its fine is BIH-1065 (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 46 st. 3, 4 ('jednu ili dvije' / 'tri i više nedovoljnih ocjena')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/sbk-os-46.json",
+     "BihLaw/Discovery/SbkOs46.lean"
+    ],
+    "note": "Fresh Lean search over the number of failing grades: no overlap, both rules reachable.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only sbk-os-46"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 45 st. 3 (average grades 4,50, 3,50, 2,50, 2,00)",
+     "čl. 46 st. 1 ('jednu nedovoljnu ocjenu')",
+     "čl. 46 st. 5 (ages 15 and 17), čl. 3 (start age, two legal orders)",
+     "čl. 87 st. 3 (4 km)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "Not searched by the tool: averages are computed values, a bare count has no endpoint word the evidence check reads, the ages govern another outcome or pair two legal orders, kilometres are no counted unit. Read by hand: čl. 45 st. 3 gave BIH-1066, čl. 3 BIH-1060, čl. 46 st. 5 BIH-1063 (semantic); čl. 46 st. 1 meets neither st. 3 (other grades) nor st. 4 (other count)."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "the other counts, periods, dates and amounts: čl. 14, 19–22, 24–26, 28, 33, 35, 36, 39, 47, 57, 59, 61, 62, 64, 67, 72, 74, 76, 78, 90, 91"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "One rule per measure, an express exception (čl. 61 st. 3 to st. 2, čl. 24 st. 2 to čl. 21 st. 2), steps of one procedure, or fine ranges for different offences."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 1–5, 10a, 13–91, 100 (every article in corpus; čl. 6–12 and 92–99 are missing from the source)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "Read for conditions that can never hold together, with the lead list. The provisions on adults no longer apply (5/17 čl. 48), which ends them and does not make their conditions contradictory. References to čl. 9 and to other missing articles were not judged. None found.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 1–5, 10a, 13–91, 100 (every article in corpus; čl. 6–12 and 92–99 are missing from the source)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "BIH-1067: čl. 4a st. 1, inserted by 17/04, ties the duty to the day 'ovoga zakona' entered into force (the BIH-0556 pattern). No other provision 17/04 wrote counts from that day. The deadlines from events (čl. 14, 25, 26, 33, 36, 39, 47, 78) can be met; the special school that receives the categorisation after May is in BIH-1065.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1067"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "definitions.py: D001 'školskim udžbenikom kao nastavnim sredstvom' (čl. 31 st. 3) and five aliases",
+     "by hand: čl. 1, 2, 31 st. 2, 41 st. 1, 86"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "No circle and no pair of definitions of one term. Čl. 31 st. 2 describes the textbook and st. 3 widens the term to other material that replaces it: one meaning satisfies both.",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 1–5, 10a, 13–91, 100 (every article in corpus; čl. 6–12 and 92–99 are missing from the source)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "The law has no article saying what it regulates; čl. 1 defines the school. Considered and dropped: grades I–III with two failing grades, grade IX with one or two (čl. 46), hours in grade IX (čl. 22 st. 3): the law leaves progression to the Ministry's bylaw (čl. 43 st. 4) and hours to the curriculum, neither in corpus. No gap is claimed from the missing čl. 6–12 and 92–99, and none could be excluded there.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "čl. 100 and the edits of 17/04 (čl. 3–5, 10a, 15, 15a, 16, 18, 31a, 47, 57, 68, 72, 77, 89)",
+     "adult education law 5/17 čl. 48 (čl. 1, 17, 33, 36, 41, 42, 90 in part)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "One version in corpus: 11/01 (in force 1 September 2001) with 17/04 (31 December 2004). Pairs of a 2001 and a 2004 provision were read (čl. 3 / 46, čl. 10a / 39, 55, čl. 18 / 17, 36, čl. 72 st. 1 / 3, 5); all govern together. The provisions on adults ended on 22 April 2017 and carry no finding. The transitional articles 92–99 are missing. The day in čl. 4a is BIH-1067 (impossible_duty)."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli"
+    ],
+    "provisions": [
+     "governing board čl. 72 st. 1, 2, 4 with framework čl. 51 st. 3, 4; parents' council čl. 89 st. 2; director and assistant čl. 4a st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-852-sbk-primary.md"
+    ],
+    "note": "Composition rules with no numbers of seats; no Shares module was written, so no tool searched them. Read: a board of one member from each of the four groups, its chair not from the staff, meets the equality rule, and the national-structure rule rests on an open measure. Nothing to report as a joint conflict."
+   }
+  ]
+ }
+}
