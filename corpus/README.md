@@ -322,6 +322,7 @@ file is in exactly one place.
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215, the Zakon o unutarnjim poslovima 12/03… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka police salaries law (MH-797, the Zakon o plaćama i naknadama… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
+| Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25)… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija police salaries law (MH-828, the Zakon o plaćama i naknadama policijskih službenika… | `conventions/internal-affairs.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
@@ -380,3 +381,4 @@ file is in exactly one place.
 | The Kanton 10 internal affairs laws (MH-233; Zakon o unutarnjim poslovima Kantona 10 and Zakon o… | `notes/canton-10.md` |
 | The Kanton 10 spatial planning and construction laws (MH-235; Zakon o prostornom uređenju 12/14 and Zakon o… | `notes/canton-10.md` |
 | The Kanton 10 police pay law and civil servants law (MH-828; 8/22 with 1/24, and 1/14 with 5/16, 1/22… | `notes/canton-10.md` |
+| The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 … 6/25, `canton-sarajevo/zakon-o-drzavnoj-sluzbi…`… | `notes/canton-sarajevo.md` |

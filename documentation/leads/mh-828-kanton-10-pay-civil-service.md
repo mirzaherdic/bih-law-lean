@@ -15,7 +15,7 @@ Police pay law:
 
 Civil servants law:
 
-- **References that miss.** čl. 105 st. 2 cites čl. 7 st. 2 tač. i) (LINT-00151); čl. 41 st. 7 cites st. 5 (the proposal is in st.
+- **References that miss.** čl. 105 st. 2 cites čl. 7 st. 2 tač. i) (LINT-00152); čl. 41 st. 7 cites st. 5 (the proposal is in st.
   6); čl. 43 st. 5 a reserve list in čl. 41 st. 5; čl. 86 st. 5 cites st. 3 (the decision is in st. 4); čl. 108 st. 6 cites st. (3) (the
   committee is in st. 5); čl. 40 and 42 cite čl. 40 as if its paragraphs were numbered 1 to 4.
 - **Deadline.** čl. 117 st. 1 since 1/22: six months 'od dana stupanja na snagu ovog Zakona', long expired if the law of 2014 is meant.

@@ -10,8 +10,8 @@ namespace BihLaw.Lint.Generated.Canton10ZakonODrzavnimSluzbenicimaINamjestenicim
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00151 (broken_internal_ref, certain): čl. 105 cites čl. 7 st. 2 tač. i. canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji čl. 7 st. 2 lists 5 lettered points (a, b, c, d, e) and no point i. -/
-theorem lint_00151 : BrokenRef Facts.Canton10ZakonODrzavnimSluzbenicimaINamjestenicimaUTijelimaDr.act
+/-- LINT-00152 (broken_internal_ref, certain): čl. 105 cites čl. 7 st. 2 tač. i. canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji čl. 7 st. 2 lists 5 lettered points (a, b, c, d, e) and no point i. -/
+theorem lint_00152 : BrokenRef Facts.Canton10ZakonODrzavnimSluzbenicimaINamjestenicimaUTijelimaDr.act
     { act := "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji", article := "čl. 105",
       quote := "članka 7. stavak (2) točka i) ovog Zakona",
       target := .point "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji" "čl. 7" 2 .letter "i" } :=
