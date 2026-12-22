@@ -155,3 +155,16 @@ Acts: `canton-zapadnohercegovacki/zakon-o-gradjenju`, `canton-zapadnohercegovack
   of a 'posebni propis' on legalisation; čl. 88 (23/25) st. (1) puts legalisation under one special regulation and st.
   (3) and (4) under regulations of the Assembly and of the councils; its window 'u roku od tri godine od dana stupanja na
   snagu ovog Zakona' (the Zakon o građenju čl. 97 and the Zakon o prostornom uređenju čl. 88 as replaced by 23/25) reads forward from 30. 3. 2024.
+
+## Preschool, adult education, recognition and education inspection laws (MH-795)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi`, `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih`, `canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija`, `canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji`
+
+- The ŽZH preschool, adult education, recognition and education inspection laws (MH-795; 7/98, 17/15, 17/18 and 7/14, each as
+  published; conventions in `corpus/conventions/education.md`) are read as printed. Places where the reading matters:
+  preschool čl. 11 third indent holds two conditions (premises; funds), two norms; čl. 48 st. 1 item 3 fines the programme
+  of work 'u predviđenom roku (članak 11.)', but čl. 11 sets no time limit (čl. 20 st. 2 does): the reference is kept as
+  printed. Inspection čl. 4 st. (2) prints 'Prosvjeta inspekcija'; čl. 35 st. (1) b) cites 'članka 14. stavak (1) točka t)',
+  an item čl. 14 does not have (LINT-00140; the textbook case is item nj)). Adult education čl. 23 st. (2) 'iz članka (1) ovog
+  članka' is read as st. (1); čl. 38 st. (1) lists 'članka 17.' for the minister's power of čl. 17 st. (6). Recognition čl. 3
+  numbers its paragraphs (1), (2), (3), (6), (7), (8), cited by those numbers.

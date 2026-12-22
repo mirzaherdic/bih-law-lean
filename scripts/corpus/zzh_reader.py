@@ -19,6 +19,8 @@ This module reads such a page in the gazette's layout (Croatian, Latin script, t
      compressed or letter-spaced ('e v i d e n c i j e  o  t o m e'), so a gap is a word space when it is wider than
      a threshold that follows the line's median gap (threshold()), moved for glyphs whose box lies inside or beyond
      their advance ('j', '1', punctuation: OFFSET_AFTER, OFFSET_BEFORE);
+     A line (or part of one) that the copy keeps as text (17/15: the last line of a paragraph with extra word spacing;
+     MH-795) is read from its characters, whose own spaces are the word spaces;
   3. printed lines become logical lines (paragraphs, list items, titles) by what they start with and where: a line
      that opens with a paragraph number '(N)', a list label 'a)' / '-' (a number '1.' only after a colon or another
      numbered item: elsewhere it is a cited article wrapped to a new line, 'članku' / '38. ovog Zakona'), 'Članak N.', or a title (a line set
@@ -84,15 +86,19 @@ def load(table_path: Path, raw: bytes) -> dict:
 def line_text(line: list[dict], table: dict) -> tuple[str, bool]:
     """The printed line's text and whether it is set in bold (most of its letters are bold shapes)."""
     for d in line:
+        if d["kind"] == "t":
+            d["bold"] = False
+            continue
         row = table.get(d["key"])
         d["ch"] = ot.turned(row, d.get("start", (0.0, 0.0))) if row else UNKNOWN
         d["bold"] = bool(row and row.get("bold"))
     gaps = [b["x0"] - a["x1"] for a, b in zip(line, line[1:])]
-    base = threshold(statistics.median(gaps) if len(gaps) >= 6 else None)
+    drawn = [g for g, a, b in zip(gaps, line, line[1:]) if a["kind"] == b["kind"] == "o"]
+    base = threshold(statistics.median(drawn) if len(drawn) >= 6 else None)
     out = []
     for i, d in enumerate(line):
         out.append(d["ch"])
-        if i < len(gaps):
+        if i < len(gaps) and not d["kind"] == line[i + 1]["kind"] == "t":
             nxt = line[i + 1]["ch"]
             off = OFFSET_BEFORE[nxt] if nxt == "j" else max(OFFSET_AFTER.get(d["ch"], 0.0), OFFSET_BEFORE.get(nxt, 0.0))
             if d["ch"].isdigit() and nxt.isdigit():
@@ -101,11 +107,15 @@ def line_text(line: list[dict], table: dict) -> tuple[str, bool]:
                 out.append(" ")
     letters = [d for d in line if d["ch"].isalpha()]
     bold = bool(letters) and sum(d["bold"] for d in letters) > len(letters) / 2
-    return "".join(out), bold
+    if letters and all(d["kind"] == "t" for d in letters):   # the only titles kept as text are set in capitals
+        bold = all(d["ch"].isupper() for d in letters)
+    return re.sub(" {2,}", " ", "".join(out)).strip(), bold
 
 
-def printed_lines(raw: bytes, table: dict, pages: "range | None" = None) -> list[dict]:
-    """Every printed line below the running header: text, bold, page, column, x0 and the column's left edge."""
+def printed_lines(raw: bytes, table: dict, pages: "range | None" = None,
+                  one_column: tuple = ()) -> list[dict]:
+    """Every printed line below the running header: text, bold, page, column, x0 and the column's left edge. The pages
+    numbered in `one_column` are set over the whole width."""
     reader = pypdf.PdfReader(io.BytesIO(raw))
     out = []
     for number, page in enumerate(reader.pages, start=1):
@@ -113,7 +123,7 @@ def printed_lines(raw: bytes, table: dict, pages: "range | None" = None) -> list
             continue
         items = [d for d in ot.page_glyphs(page) if d["y1"] < HEADER_Y and d["y1"] - d["y0"] < 30
                  and d["x1"] - d["x0"] < 30]
-        for c, column in enumerate(ot.page_columns(items)):
+        for c, column in enumerate([items] if number in one_column else ot.page_columns(items)):
             lines = ot.group_lines(column)
             if not lines:
                 continue

@@ -2238,6 +2238,25 @@
  },
  {
   "id": "LINT-00140",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
+  "article": "čl. 35",
+  "quote": "članka 14. stavak (1) točka t) ovoga zakona",
+  "target": "čl. 14 st. 1 tač. t",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
+  "target_article": "čl. 14",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "t"
+  },
+  "evidence": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t.",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.lint_00140",
+  "found_in": "MH-795"
+ },
+ {
+  "id": "LINT-00141",
   "category": "ref_to_deleted",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 22a",
@@ -2248,11 +2267,11 @@
   "target_paragraph": null,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00141",
+  "id": "LINT-00142",
   "category": "ref_to_deleted",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 36",
@@ -2263,11 +2282,11 @@
   "target_paragraph": null,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00142",
+  "id": "LINT-00143",
   "category": "broken_internal_ref",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 52",
@@ -2278,11 +2297,11 @@
   "target_paragraph": 3,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00143",
+  "id": "LINT-00144",
   "category": "broken_internal_ref",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 65",
@@ -2293,11 +2312,11 @@
   "target_paragraph": 3,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00144",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00144",
+  "id": "LINT-00145",
   "category": "repeated_word",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 74",
@@ -2308,7 +2327,7 @@
   "offset": 336,
   "evidence": "'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00144",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00145",
   "found_in": "MH-792"
  }
 ]
