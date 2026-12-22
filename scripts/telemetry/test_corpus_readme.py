@@ -21,7 +21,9 @@ SHARED_LEADS = {"Dates that stay unknown (MH-358):"}   # the lead line of a list
 # The pointers MH-638 added to general rules that name an act as their example; the test compares the rules without them.
 POINTERS = ["; its notes: `corpus/notes/rs.md`", "; its norm conventions: `corpus/conventions/education.md`",
             # MH-642 added the per-act source records to the layout block
-            "\n  sources/<jurisdiction>.md       where single acts' texts came from, one section per ingest issue (MH-642)"]
+            "\n  sources/<jurisdiction>.md       where single acts' texts came from, one section per ingest issue (MH-642)",
+            # MH-768 moved their index to a file of its own
+            "\n  sources/README.md               index of those sections: one row per section, added by the ingest issue (MH-768)"]
 
 
 def blocks(text: str) -> list[str]:
