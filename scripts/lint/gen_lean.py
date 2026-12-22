@@ -103,6 +103,11 @@ def date_term(y: int, m: int, d: int) -> str:
     return f"⟨{y}, {m}, {d}⟩"
 
 
+# A longer paragraph overflows Lean's stack in `decide` (MH-870: 14 000 characters of definitions in one paragraph); the
+# theorem of a repeated word is then about the line (list item) of the paragraph that prints it.
+PARAGRAPH_MAX = 8_000
+
+
 def text_theorem(e: dict, acts: dict) -> str:
     short = e["lean"].split(".")[-1]
     doc = f"{e['id']} ({e['category']}, {e['certainty']}): {e['article']}: {e['quote']!r}. {e['evidence']}"
@@ -123,6 +128,10 @@ def text_theorem(e: dict, acts: dict) -> str:
         art = next(x for x in acts[e["act"]].entries if x["article"] == e["article"])
         para = art["paragraphs"][e["paragraph"] - 1]
         w, off = e["word"], e["offset"]
+        if len(para) > PARAGRAPH_MAX:
+            start, end = para.rfind("\n", 0, off) + 1, para.find("\n", off)
+            para, off = para[start:end if end >= 0 else len(para)], off - start
+            doc += " The paragraph is too long for the kernel check: `paragraph` is its line with the words."
         before, after = para[:off], para[off + 2 * len(w) + 1:]
         return (f"/-- {doc} -/\ntheorem {short} : RepeatedWord\n    {head}\n      paragraph := {lean_str(para)},\n"
                 f"      before := {lean_str(before)},\n      word := {lean_str(w)},\n      after := {lean_str(after)} }} :=\n"

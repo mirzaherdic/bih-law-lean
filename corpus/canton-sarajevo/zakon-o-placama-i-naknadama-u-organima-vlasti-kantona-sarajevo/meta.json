@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 5/19, 40/22, 6/25",
+  "source_urls": [
+    "https://mf.ks.gov.ba/sites/mf.ks.gov.ba/files/2023-11/5-19.pdf",
+    "https://mf.ks.gov.ba/sites/mf.ks.gov.ba/files/2023-11/40-22_0.pdf",
+    "https://mup.ks.gov.ba/sites/default/files/2025-02/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20pla%C4%87ama%20i%20naknadama%20u%20organima%20vlasti.pdf"
+  ],
+  "fetched_at": "2026-12-22T21:18:37Z",
+  "consolidated": false,
+  "articles": 50,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Kanton Sarajevo adopted it on 23. 1. 2019 and published it in Službene novine Kantona Sarajevo 5/19 of 31. 1. 2019 (Broj 01-02-1655/19), with the amending laws 40/22 (adopted 4. 10. 2022, Broj 01-02-40905/22) and 6/25 (adopted 11. 2. 2025, Broj 01-02-4987/25) applied by scripts/corpus/amend.py (MH-881), each inserted text checked against the amending law's text.",
+    "Sources: gazette pages posted by the canton's Ministry of Finance (5/19, 40/22) and Ministry of Internal Affairs (6/25). 5/19: old YU font (latin-yu), decoded. 40/22: scan with no text layer, transcribed from the gazette page (p. 6 of the issue) and read against the Ministry of Internal Affairs' print of the same act from sluzbenilist.ba; that print has 'organzacija' in čl. 2 st. (2), the page 'organizacija'. 6/25: text layer; its page 12 read against the Ministry of Finance's scan. 40/22 changed only the table of čl. 9 st. (1), which 6/25 replaced again.",
+    "Entry into force: 5/19 on 1. 2. 2019 ('narednog dana od dana objavljivanja', čl. 50); 40/22 (6. 10. 2022) on 14. 10. 2022 and 6/25 (13. 2. 2025) on 21. 2. 2025, the eighth day after publication. Their own transitional provisions are not written into the text: 40/22 čl. 2 and 6/25 čl. 9 give the heads of the authorities 30 days to align the pay rulebooks; 40/22 čl. 2 st. (2) gives the Government 15 days more for the individual acts on the coefficients of the heads of independent administrative organisations.",
+    "Tables (čl. 9, 18, 19): one line per row, 'grade position coefficient'; where a grade has several positions, their dashes stay in the row.",
+    "Kept as printed: 'ovoj zakon' (čl. 3), 'srazmjemo' (čl. 6 st. (6)), 'ito' (čl. 34 st. (1)), items a) and b) in place of paragraphs (čl. 16), 'c) Zbog' with a capital letter (čl. 22 st. (1)); čl. 2 has one unnumbered paragraph, which 6/25 čl. 1 cites as 'stav (1)'.",
+    "Amendment check (2026-12-22): the act lists of every issue of Službene novine Kantona Sarajevo 1996–50/26, read in MH-822 (scripts/corpus/gazette_toc.py --gazette ks, patterns 'PLA[CT]' and 'POLICIJSK'; unchecked issues named in corpus/sources/canton-sarajevo.md), list after 5/19 only 40/22 and 6/25.",
+    "Lines rejoined where a table cell, a column or a page ends: ' i oglasa za popunjavanje' / 'radnih mjesta obavezno se'; ' Kantona -premijerKantona' / '9,80'; 'ona -premijerKantona 9,80' / 'II zamjenik predsjedavaju'; ' tijela Skupštine Kantona' / '8,00'; 'la Skupštine Kantona 8,00' / 'VII poslanik u Skupštini '; 'alne upravne organizacije' / '6,50'; 'upravne organizacije 6,50' / 'XI rukovodilac kantonalne'; ' kantonalnoj ministarstva' / '5,20'; 'ostalne kantonalne uprave' / '6,20'; 'ne kantonalne uprave 6,20' / 'II - pomoćnik kantonalnog'; 'inice za internu reviziju' / '5,70'; ' za internu reviziju 5,70' / 'III - pomoćnik rukovodioc'; '- interni revizor' / '5,20'; '- interni revizor 5,20' / 'IV - rukovodilac osnovne '; 'zreda II i III ovog člana' / '4,60'; ' II i III ovog člana 4,60' / 'V rukovodilac unutrašnje '; ' i nekvalifikovani radnik' / '(NK radnik)'; 'kovani radnik (NK radnik)' / '1,85'; 'isane u Poglavlju II ovog' / 'zakona, ostvaruju se na n'.",
+    "Edits applied: 40/22 čl. 1: replace_paragraph čl. 9; 6/25 čl. 1: replace čl. 2; 6/25 čl. 2: replace_paragraph čl. 9; 6/25 čl. 3: replace_paragraph čl. 10; 6/25 čl. 4: replace_paragraph čl. 18; 6/25 čl. 5 st. (2): replace čl. 22; 6/25 čl. 5 st. (2): replace čl. 22; 6/25 čl. 5 st. (1): replace čl. 22; 6/25 čl. 6: replace_paragraph čl. 26; 6/25 čl. 7: replace_article čl. 27; 6/25 čl. 8: replace čl. 36."
+  ],
+  "published": {
+    "issue": "5/19",
+    "date": "2019-01-31",
+    "source": "the issue's masthead ('Godina XXIV – Broj 5', 'Četvrtak, 31. januara 2019. godine') and the act list on sluzbenilist.ba (31.1.2019)"
+  }
+}
