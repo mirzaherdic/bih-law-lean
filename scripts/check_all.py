@@ -1,101 +1,257 @@
 #!/usr/bin/env python3
-"""Runs the deliver skill's "Check" step with short output (MH-637).
+"""The repository's validation: one list of steps (`STEPS`), run by delivery sessions and by GitHub Actions (MH-954).
 
-Each step prints one line when it passes; a failing step prints its whole output (and the path of its log),
-so nothing a fix needs is hidden. The steps and their order are the skill's; nothing is skipped.
+  python3 scripts/check_all.py --regenerate   rewrite the generated files (never verifies; refused in CI)
+  python3 scripts/check_all.py --preflight    the fast stages, no Lean build: before every push, and first in CI
+  python3 scripts/check_all.py                every stage: the whole of CI
+  python3 scripts/check_all.py --stage tests  one stage (json, fast, tests, lean); CI runs `tests` and `lean` so
+  python3 scripts/check_all.py --no-build     every stage, when `lake build` has just passed
+  python3 scripts/check_all.py --list         print the steps
 
-  python3 scripts/check_all.py            the skill's checks (lake build first)
-  python3 scripts/check_all.py --ci       also every other step of .github/workflows/ci.yml
-  python3 scripts/check_all.py --no-build when `lake build` has just passed
+Verifying never writes a tracked file: a stale generated file fails its step, which names the command that rewrites
+it. The stages run in order. Every step of a stage runs and all its failures are reported; a failed stage stops the
+later, more expensive ones (they are listed as not run). In the `lean` stage a failed build stops the rest, which reads
+the built library. The steps of `fast` are independent and run a few at a time.
 
-`lake build` runs through "$BIH_BURST_ROOT/bin/lake" when that is set (the host's shared build slots), else
-`lake` from PATH (~/.elan/bin added). Logs go to $TMPDIR/check_all/. Exit status: 0 when every step passed.
+A step prints one line when it passes; a failing one prints its whole output and the path of its log. In GitHub
+Actions each step's output is a named group, each failure an error annotation, and the job summary has the durations.
+`.github/workflows/ci.yml` names no check of its own (scripts/telemetry/test_validation.py): add a check here.
+
+`lake build` runs through "$BIH_BURST_ROOT/bin/lake" when that is set (the host's shared build slots), else `lake`
+from PATH (~/.elan/bin added). Logs go to $TMPDIR/check_all/. Exit status: 0 when every step passed.
 """
 import argparse
 import os
 import shlex
 import subprocess
 import sys
+import tempfile
+import threading
 import time
 from pathlib import Path
+from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
 
-SKILL_STEPS = [
-    ("audit", "python3 scripts/audit/run.py"),
-    ("findings", "python3 scripts/check_findings.py"),
-    ("screening", "python3 scripts/screening/check.py"),
-    ("report", "python3 scripts/render_report.py && python3 scripts/render_report.py --check"),
-    ("ledger", "python3 scripts/ledger/ledger.py && python3 scripts/ledger/ledger.py --check"),
+STAGES = ("json", "fast", "tests", "lean")
+PREFLIGHT = ("json", "fast")
+PARALLEL = {"fast": 3}   # steps of a stage run at once (a few: delivery sessions share their host)
+
+
+class Step(NamedTuple):
+    name: str
+    stage: str
+    cmd: str
+    what: str
+
+
+def tests(folder: str) -> str:
+    return f"python3 -m unittest discover -s scripts/{folder}"
+
+
+# Within a stage, cheapest first.
+STEPS = [
+    Step("json", "json", "python3 scripts/check_json.py", "every JSON file parses; finding ids are unique"),
+
+    Step("site", "fast", tests("site"), "findings website: every finding printed once; every act has a domain (MH-656)"),
+    Step("instructions", "fast", tests("telemetry"),
+         "source index and records, method split and routing, blind view, telemetry, validation manifest (MH-637)"),
+    Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
+    Step("proof shortcuts", "fast", "python3 scripts/audit/run.py --source-only",
+         "source scan for proof shortcuts (the built library is audited in the lean stage)"),
+    Step("schema tests", "fast", tests("schema"), "finding model (fictional defect kinds), quotes"),
+    Step("lint tests", "fast", tests("lint"), "cross-reference and text linter"),
+    Step("validity", "fast", "python3 scripts/corpus/validity.py", "validity dates (banking decisions, MH-358)"),
+    Step("validity lean", "fast", "python3 scripts/corpus/validity_lean.py --check",
+         "generated Lean validity modules are current (MH-368)"),
+    Step("bulk", "fast", "python3 scripts/bulk/batch.py check --all",
+         "bulk batches are current (MH-508; stored outputs, not a fresh search)"),
+    Step("bulk tests", "fast", tests("bulk"), "bulk runs"),
+    Step("legal review", "fast", "python3 scripts/legal_review/packets.py --check",
+         "lawyer-review packets: criteria hold, phrases verbatim (MH-658)"),
+    Step("legal review tests", "fast", tests("legal_review"), "lawyer-review packets"),
+    Step("ledger tests", "fast", tests("ledger"), "coverage ledger"),
+    Step("maintenance tests", "fast", tests("maintenance"), "maintenance delta fixture; its Lean module is current (MH-510)"),
+    Step("benchmark tests", "fast", tests("benchmark"), "benchmark sample"),
+    Step("lexifina tests", "fast", tests("lexifina"), "Lexifina comparison (MH-659)"),
+    Step("intel tests", "fast", tests("intel"), "competitive-intelligence monitor (MH-661; no network)"),
+    Step("queue policy tests", "fast", tests("backlog"), "queue priority policy (MH-727; no network)"),
+    Step("discovery", "fast", "python3 scripts/discovery/run.py --check",
+         "discovery schedules: evidence valid, generated modules current (MH-355)"),
+    Step("findings", "fast", "python3 scripts/check_findings.py",
+         "findings and lint entries: fields, ids, references, quotes, generated lint modules"),
+    Step("screening", "fast", "python3 scripts/screening/check.py --stale",
+         "applicable-analysis records complete and evidence-linked (MH-506; not a fresh search)"),
+    Step("ledger", "fast", "python3 scripts/ledger/ledger.py --check",
+         "coverage ledger is current (MH-507; derived, not a fresh search)"),
+
+    Step("screening tests", "tests", tests("screening"), "applicable-analysis records, with negative controls"),
+    Step("corpus tests", "tests", tests("corpus"), "corpus tooling"),
+
+    Step("lake build", "lean", "lake build", "every theorem checked"),
+    Step("audit", "lean", "python3 scripts/audit/run.py", "proof integrity: no proof shortcuts; standard axioms only"),
+    Step("audit tests", "lean", tests("audit"), "audit, with negative controls that must not compile"),
+    Step("discovery tests", "lean", tests("discovery"), "discovery; tampered answers must not compile"),
 ]
 
-# The rest of CI (.github/workflows/ci.yml), in its order.
-CI_STEPS = [
-    ("audit tests", "python3 -m unittest discover -s scripts/audit"),
-    ("corpus tests", "python3 -m unittest discover -s scripts/corpus"),
-    ("validity", "python3 scripts/corpus/validity.py"),
-    ("validity lean", "python3 scripts/corpus/validity_lean.py --check"),
-    ("lint tests", "python3 -m unittest discover -s scripts/lint"),
-    ("schema tests", "python3 -m unittest discover -s scripts/schema"),
-    ("benchmark tests", "python3 -m unittest discover -s scripts/benchmark"),
-    ("discovery", "python3 scripts/discovery/run.py --check && python3 -m unittest discover -s scripts/discovery"),
-    ("screening stale", "python3 scripts/screening/check.py --stale && python3 -m unittest discover -s scripts/screening"),
-    ("ledger tests", "python3 -m unittest discover -s scripts/ledger"),
-    ("maintenance tests", "python3 -m unittest discover -s scripts/maintenance"),
-    ("lexifina tests", "python3 -m unittest discover -s scripts/lexifina"),
-    ("intel tests", "python3 -m unittest discover -s scripts/intel"),
-    ("queue policy tests", "python3 -m unittest discover -s scripts/backlog"),
-    ("bulk", "python3 scripts/bulk/batch.py check --all && python3 -m unittest discover -s scripts/bulk"),
-    ("telemetry tests", "python3 -m unittest discover -s scripts/telemetry"),
-    ("site tests", "python3 -m unittest discover -s scripts/site"),
-    ("legal review", "python3 scripts/legal_review/packets.py --check && "
-                     "python3 -m unittest discover -s scripts/legal_review"),
+# Rewrites every file a step compares with its generator; no search and no Lean (a new or changed discovery schedule
+# needs `scripts/discovery/run.py --search` first, a bulk batch its `batch.py run`). The ledger reads the others' inputs.
+REGENERATE = [
+    ("lint lean", "python3 scripts/lint/gen_lean.py"),
+    ("validity lean", "python3 scripts/corpus/validity_lean.py"),
+    ("discovery", "python3 scripts/discovery/run.py"),
+    ("report", "python3 scripts/render_report.py"),
+    ("ledger", "python3 scripts/ledger/ledger.py"),
 ]
 
 
-def lake_command() -> str:
+def in_actions() -> bool:
+    return os.environ.get("GITHUB_ACTIONS") == "true"
+
+
+def shell_command(cmd: str) -> str:
     burst = os.environ.get("BIH_BURST_ROOT")
-    if burst and Path(burst, "bin/lake").exists():
+    if cmd == "lake build" and burst and Path(burst, "bin/lake").exists():
         return shlex.quote(str(Path(burst, "bin/lake"))) + " build"
-    return "lake build"
+    return cmd
 
 
-def run(name: str, cmd: str, logs: Path) -> bool:
+class Result(NamedTuple):
+    name: str
+    code: int
+    secs: float
+
+
+def execute(name: str, cmd: str, lean: bool, logs: Path) -> tuple[Result, str]:
     env = dict(os.environ)
     env["PATH"] = str(Path.home() / ".elan/bin") + os.pathsep + env.get("PATH", "")
+    if lean:
+        env["CI"] = "true"   # the tests that need a build skip without one unless CI is set: here they must run
     start = time.monotonic()
-    proc = subprocess.run(cmd, shell=True, cwd=ROOT, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                          text=True, errors="replace")
+    proc = subprocess.run(shell_command(cmd), shell=True, cwd=ROOT, env=env, stdout=subprocess.PIPE,
+                          stderr=subprocess.STDOUT, text=True, errors="replace")
     secs = time.monotonic() - start
-    log = logs / (name.replace(" ", "-") + ".log")
-    log.write_text(proc.stdout, encoding="utf8")
-    if proc.returncode == 0:
-        last = next((line.strip() for line in reversed(proc.stdout.splitlines()) if line.strip()), "")
-        print(f"ok    {name:18} {secs:6.1f}s  {last[:100]}", flush=True)
-        return True
-    print(f"FAIL  {name:18} {secs:6.1f}s  exit {proc.returncode}: {cmd}\n----- output ({log}) -----", flush=True)
-    sys.stdout.write(proc.stdout if proc.stdout.endswith("\n") or not proc.stdout else proc.stdout + "\n")
-    print("----- end -----", flush=True)
-    return False
+    (logs / (name.replace(" ", "-") + ".log")).write_text(proc.stdout, encoding="utf8")
+    return Result(name, proc.returncode, secs), proc.stdout
+
+
+def report(res: Result, cmd: str, out: str, logs: Path) -> None:
+    text = out if out.endswith("\n") or not out else out + "\n"
+    if res.code == 0:
+        last = next((line.strip() for line in reversed(out.splitlines()) if line.strip()), "")
+        print(f"ok    {res.name:18} {res.secs:6.1f}s  {last[:100]}")
+        if in_actions():
+            print(f"::group::{res.name}: {cmd}\n{text}::endgroup::")
+    else:
+        print(f"FAIL  {res.name:18} {res.secs:6.1f}s  exit {res.code}: {cmd}\n"
+              f"----- output ({logs / (res.name.replace(' ', '-') + '.log')}) -----\n{text}----- end -----")
+        if in_actions():
+            print(f"::error title=Check failed: {res.name}::exit {res.code}; reproduce with: {cmd}")
+    sys.stdout.flush()
+
+
+def run_stage(stage: str, steps: list[Step], logs: Path) -> list[Result]:
+    """Runs every step of the stage (after a failed build: none of the rest) and reports each as it ends."""
+    results: list[Result] = []
+    if stage in PARALLEL:   # plain threads: scripts/queue.py hides the module that concurrent.futures needs
+        waiting, lock = list(steps), threading.Lock()
+
+        def work() -> None:
+            while True:
+                with lock:
+                    if not waiting:
+                        return
+                    s = waiting.pop(0)
+                res, out = execute(s.name, s.cmd, False, logs)
+                with lock:
+                    report(res, s.cmd, out, logs)
+                    results.append(res)
+
+        threads = [threading.Thread(target=work) for _ in range(PARALLEL[stage])]
+        for t in threads:
+            t.start()
+        for t in threads:
+            t.join()
+        if len(results) != len(steps):
+            raise RuntimeError(f"stage {stage}: a step did not finish")
+        return results
+    for s in steps:
+        res, out = execute(s.name, s.cmd, stage == "lean", logs)
+        report(res, s.cmd, out, logs)
+        results.append(res)
+        if res.code and s.cmd == "lake build":
+            break
+    return results
+
+
+def write_summary(title: str, results: list[Result], skipped: list[str]) -> None:
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    rows = [f"### {title}", "", "| Check | Result | Seconds |", "|---|---|---|"]
+    rows += [f"| {r.name} | {'ok' if r.code == 0 else '**failed**'} | {r.secs:.1f} |" for r in results]
+    rows += [f"| {name} | not run | |" for name in skipped]
+    with open(path, "a", encoding="utf8") as f:
+        f.write("\n".join(rows) + "\n\n")
+
+
+def verify(stages: tuple[str, ...], logs: Path, build: bool = True, title: str = "Validation") -> int:
+    start = time.monotonic()
+    chosen = [s for s in STEPS if s.stage in stages and (build or s.cmd != "lake build")]
+    results: list[Result] = []
+    for stage in stages:
+        results += run_stage(stage, [s for s in chosen if s.stage == stage], logs)
+        if any(r.code for r in results):
+            break
+    ran = {r.name for r in results}
+    failed = [s.name for s in chosen if s.name in {r.name for r in results if r.code}]
+    skipped = [s.name for s in chosen if s.name not in ran]
+    if skipped:
+        print(f"not run, because an earlier check failed: {', '.join(skipped)}")
+    write_summary(title, results, skipped)
+    secs = time.monotonic() - start
+    print(f"{len(failed)} failed: {', '.join(failed)} ({secs:.0f}s)" if failed
+          else f"all checks passed ({title}: {len(ran)} steps, {secs:.0f}s)")
+    return 1 if failed else 0
+
+
+def regenerate(logs: Path) -> int:
+    if in_actions():
+        print("--regenerate is refused in CI: it would hide a stale file by rewriting it")
+        return 2
+    for name, cmd in REGENERATE:
+        res, out = execute("regenerate " + name, cmd, False, logs)
+        report(res, cmd, out, logs)
+        if res.code:
+            return 1   # a later generator may read this one's output
+    print("generated files written; review and commit the changes, then verify")
+    return 0
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--ci", action="store_true", help="also the other CI steps")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--regenerate", action="store_true", help="rewrite the generated files, verify nothing")
+    mode.add_argument("--preflight", action="store_true", help="only the fast stages (no Lean build)")
+    mode.add_argument("--stage", choices=STAGES, help="only this stage")
+    mode.add_argument("--list", action="store_true", help="print the steps")
+    mode.add_argument("--ci", action="store_true", help="every stage (the default; kept for older instructions)")
     ap.add_argument("--no-build", action="store_true", help="skip lake build (it has just passed)")
     args = ap.parse_args(argv)
-    logs = Path(os.environ.get("TMPDIR") or "/tmp") / "check_all"
-    logs.mkdir(parents=True, exist_ok=True)
-    failed = []
-    if not args.no_build:
-        if not run("lake build", lake_command(), logs):
-            print("lake build failed: the audit and the other checks need a built library; fix the build first.")
-            return 1
-    for name, cmd in SKILL_STEPS + (CI_STEPS if args.ci else []):
-        if not run(name, cmd, logs):
-            failed.append(name)
-    print("all checks passed" if not failed else f"{len(failed)} failed: {', '.join(failed)}")
-    return 1 if failed else 0
+    if args.list:
+        for s in STEPS:
+            print(f"{s.stage:6} {s.name:18} {s.cmd}\n{'':26}{s.what}")
+        return 0
+    base = Path(os.environ.get("TMPDIR") or tempfile.gettempdir()) / "check_all"
+    base.mkdir(parents=True, exist_ok=True)
+    logs = Path(tempfile.mkdtemp(prefix=time.strftime("%m%d-%H%M%S-"), dir=base))   # sessions share TMPDIR
+    if args.regenerate:
+        return regenerate(logs)
+    if args.preflight:
+        return verify(PREFLIGHT, logs, title="Preflight")
+    if args.stage:
+        return verify((args.stage,), logs, not args.no_build, f"Stage {args.stage}")
+    return verify(STAGES, logs, not args.no_build, "Full validation")
 
 
 if __name__ == "__main__":
