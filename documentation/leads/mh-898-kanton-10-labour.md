@@ -27,7 +27,8 @@ Noticed while extracting the norms of the Zakon o radu (Narodne novine HBŽ 10/2
 - **Lapsing provisions.** čl. 171 ends čl. 122–136 and 150–155 when a special regulation is adopted; the FBiH laws 103/21 and 49/21 were already in
   force when the canton adopted the law.
 - **Representativeness.** čl. 124 and 126 set 20 % and 15 %; čl. 127 makes the largest union representative if none reaches them.
-- **Admission to public employment.** čl. 20 st. (5) asks the cantonal Government for a regulation within 90 days (20. 12. 2022); whether it was adopted was not looked up.
+- **Admission to public employment.** čl. 20 st. (5) asks the cantonal Government for a regulation within 90 days (20. 12. 2022);
+  the Ministry lists the decree as 4/23, a 2023 issue (not in `corpus/`).
 - **The council's name.** 'Gospodarsko-socijalno vijeće' (čl. 78) and 'Ekonomsko-socijalno vijeće' (čl. 143, 158, 177).
 - **Against the FBiH Zakon o radu** (26/16 with its amendments): the canton copied most of the text but not the later federal amendments; the
   division of powers in labour law and the differences article by article were not examined.

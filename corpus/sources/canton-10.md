@@ -270,5 +270,7 @@ above. Read on 2026-12-22.
   earlier the same day. Issues that are mostly scans (12/22, 2/23, 2/24, 1/25, 9/25) still have their contents pages in the text layer;
   those of every issue were read for laws and corrections, and none concerns this law. The scanned pages themselves (budgets, plans,
   statutes) were not read. Acts cite the law as '10/22', the last in 9/25.
-- The issues of 2026 need a subscription. After 10/22 was downloaded the site refused further connections, so its posts and the Ministry of
-  Labour's list of laws were not looked at for a later amendment.
+- The issues of 2026 need a subscription and were not read. The Ministry of Labour's list of regulations (page as MH-231; entries to August
+  2026, read on 2026-12-22) names the law as '10/22' alone and posts it as `/sadrzaj/slike/objave/2023/01/Zakon-o-radu.pdf` (not used).
+  It also lists the decree on admission to employment in the public sector that čl. 20 st. (5) asks for, 4/23
+  (`/sadrzaj/slike/objave/2023/05/Uredba-o-prijemu-u-radni-odnos-u-javnom-sektoru-HBZ.pdf`; not ingested). The site refuses most repeated connections.

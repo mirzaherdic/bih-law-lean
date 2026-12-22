@@ -7082,6 +7082,40 @@
       "known": []
     },
     {
+      "id": "ks-pou-69",
+      "title": "KS Zakon o predškolskom odgoju i obrazovanju čl. 69 st. 1–2: how long an educator with secondary or post-secondary education found in the post may stay, by years of service",
+      "module": "BihLaw.Discovery.KsPou69",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 69 st. 2",
+          "status": "unsupported",
+          "why": "the purpose of the four years, an outcome value counted from entry into force, not a condition on service"
+        },
+        {
+          "article": "čl. 69 st. 3",
+          "status": "unsupported",
+          "why": "a duty of the founder: another question, no count"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-vo-97",
       "title": "KS Zakon o visokom obrazovanju čl. 97 st. 8: the period for publishing the results of a final written exam, by the number of students who sit it",
       "module": "BihLaw.Discovery.KsVo97",

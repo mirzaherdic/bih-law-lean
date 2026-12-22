@@ -106,7 +106,8 @@ NOTES = {
         "downloaded earlier the same day) were searched for the law's title with a word of amending, correcting or repealing, and "
         "the contents pages of every issue, all in the text layer, also of those whose other pages are mostly scans (12/22, 2/23, "
         "2/24, 1/25, 9/25), were searched for laws and corrections: none concerns this law, and acts cite it as '10/22' to 9/25. The issues of 2026 need a "
-        "subscription and were not read; the site could not be reached again on that day to look for later acts. Decisions "
+        "subscription and were not read; the list of regulations of the Ministry of Labour, with entries to August 2026, names the "
+        "law as '10/22' alone (2026-12-22). Decisions "
         "of the Constitutional Court of the Federation were not searched.",
     ],
 }
