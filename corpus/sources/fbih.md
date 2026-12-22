@@ -637,7 +637,9 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
 
-## FBiH civil service and employees laws (MH-792)
+## FBiH civil service, employees and pay laws (MH-792, MH-864)
+
+### FBiH civil service and employees laws (MH-792)
 
 `corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` and
 `corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine`, both built by
@@ -666,7 +668,7 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Gap closed**: the Zakon o plaćama i naknadama u organima vlasti FBiH (45/10), whose čl. 69 ended the pay provisions of both
   laws, was ingested in MH-864 (next section).
 
-## FBiH law on pay and allowances in the bodies of government (MH-864)
+### FBiH law on pay and allowances in the bodies of government (MH-864)
 
 `corpus/fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine`, built by
 `scripts/corpus/fbih_civil_service.py` (key `pay`). Probed on 2026-12-22. REG = `https://fbihvlada.gov.ba/bosanski/zakoni/`.
