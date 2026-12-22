@@ -307,7 +307,7 @@ Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`
 
 | Jurisdiction | Act | Gazette | Source | Status |
 |---|---|---|---|---|
-| state | Zakon o strancima | 88/15, 34/21, 63/23 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (novembar 2023.)', `https://www.parlament.ba/law/LawDetails?lawId=1210`; the three acts are act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (148 articles); norms are a follow-up issue |
+| state | Zakon o strancima | 88/15, 34/21, 63/23 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (novembar 2023.)', `https://www.parlament.ba/law/LawDetails?lawId=1210`; the three acts are act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (148 articles); norms: MH-966 |
 | state | Zakon o graničnoj kontroli | 7/25 | act page of sluzbenilist.ba, `/page/akt/Xj3WJohz4nh78h77Vs38U=` | **Ingested** (85 articles, 398 norms). It replaced 53/09, 54/10, 47/14, which are not ingested |
 | state | Zakon o Graničnoj policiji Bosne i Hercegovine | 50/04, 27/07, 59/09 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (april 2021.)', `https://www.parlament.ba/law/LawDetails?lawId=1181`; the three acts as PDFs of the Prosecutor's Office of BiH (`tuzilastvobih.gov.ba/files/docs/`) | **Ingested** (25 articles and 2 deleted, 116 norms) |
 | state | Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine | 32/01, 56/08, 58/15 | IDDEEA's PDFs of 32/01 and 56/08 (`iddeea.gov.ba`, 'Zakoni vezani za rad Agencije'), act page of 58/15. No consolidated text found | **Ingested** (46 articles, 141 norms), amendments applied by hand |

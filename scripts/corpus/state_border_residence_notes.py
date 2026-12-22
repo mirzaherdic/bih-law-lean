@@ -73,5 +73,5 @@ STRANCI = [
     "Two slips of the PDF corrected from 63/23: 'takvih poslovaili' (čl. 78 tač. d; the act replaces the full stop by 'ili') and "
     "'Zahtjev Zahtjev za odobrenje' (čl. 84 st. 7; the act has the word once). 'o o izuzetnom' (čl. 119 st. 8) is so in 88/15.",
     lists("list no later amending act."),
-    "No norms yet: about 216,000 characters; their extraction is a follow-up issue of MH-878.",
+    "No norms yet: about 216,000 characters; their extraction is MH-966.",
 ]
