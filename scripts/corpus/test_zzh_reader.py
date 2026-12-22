@@ -47,6 +47,34 @@ class Spaces(unittest.TestCase):
         self.assertAlmostEqual(zr.threshold(0.84), 0.84 + zr.MEDIAN_MARGIN)
 
 
+class TextLines(unittest.TestCase):
+    """Lines a copy keeps as text beside the traced ones (17/15, MH-795)."""
+    def text(self, s):
+        return [{"kind": "t", "ch": c, "x0": 5.0 * i, "x1": 5.0 * i + 3, "y0": 0.0, "y1": 4.5} for i, c in enumerate(s)]
+
+    def test_own_spaces_only(self):
+        self.assertEqual(zr.line_text(self.text("na  daljinu "), {}), ("na daljinu", False))
+
+    def test_capitals_are_a_title(self):
+        self.assertEqual(zr.line_text(self.text("I. OPĆE ODREDBE"), {}), ("I. OPĆE ODREDBE", True))
+
+
+class RunOn(unittest.TestCase):
+    def test_joins_once(self):
+        import zzh_education_other as other
+        self.assertEqual(other.run_on(["a) ako ne", "- članak 12.", "b) x"], [("ako ne", "- članak 12.")]),
+                         ["a) ako ne - članak 12.", "b) x"])
+        with self.assertRaises(SystemExit):
+            other.run_on(["a"], [("a", "- b")])
+
+    def test_scanned_articles(self):
+        import zzh_education_other as other
+        got = other.scanned_articles(["I. OPĆE ODREDBE", "1. Osnivanje dječjeg vrtića", "Članak 6.", "Vrtić mogu osnovati:",
+                                      "1. općine,", "2. osobe.", "Drugi stavak."])
+        self.assertEqual(got, [{"article": "čl. 6", "part": "I. OPĆE ODREDBE", "section": "1. Osnivanje dječjeg vrtića",
+                                "paragraphs": ["Vrtić mogu osnovati:\n1. općine,\n2. osobe.", "Drugi stavak."]}])
+
+
 class LogicalLines(unittest.TestCase):
     def test_paragraphs_items_and_titles(self):
         lines = [line("Članak 77.", 80, True), line("(Zasnivanje radnog odnosa)", 40, True),
