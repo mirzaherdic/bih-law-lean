@@ -352,3 +352,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   into force (9/12: 8. 11. 2012; 7/19: 5. 11. 2019; 5/22: 2. 7. 2022; 12/22: 30. 12. 2022; 5/23: 18. 5. 2023; 12/25: 14. 8. 2025).
   Passive provisions name the body that acts with the condition "the text names no actor". Further value keys: `deadline_days_min`
   (čl. 51 st. (1), 'najmanje 30 dana poslije': a minimum wait), `terms_max` (čl. 61a st. (3)).
+- Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna
+  Hercegbosanske županije 8/22 with 9/22, 1/24; Croatian) uses the MH-869 (ŽZH) words and value keys for the same rules and the
+  MH-828 bodies: `civil servant, employee or worker (državni službenik, namještenik i zaposlenik)`, `elected officials, holders of
+  executive functions, advisers, attorney and deputy attorney (korisnici proračuna iz članka 10.)`, `member of the Assembly
+  (Zastupnik)`, `employee of a primary or secondary school (uposlenik u osnovnim i srednjim školama)`, `Administrative-Legal
+  Committee of the Assembly`, `local self-government unit (jedinica lokalne samouprave)` and its `representative body`. The tables
+  (čl. 10, 21, 22, 23, 46, 47) are one norm per row (`pay_grade`, `coefficient`); the dash lists (čl. 40, 59, 60) one norm per
+  indent, the indent named in `action`; penal items are prohibitions with `fine_min_km` / `fine_max_km`. čl. 36's first
+  paragraph, printed '(1.)', is cited on the article; item f) of čl. 64, printed 't)' in the line of e), is a further norm on e).
+  Provisions 1/24 wrote carry 'as replaced / inserted by 1/24 (in force 31. 1. 2024)' or 'renumbered from … by 1/24'. Further
+  value keys: `amount_km_max`, `distance_km_above`, `period_years_max`, `times_per_month_max`, `leave_days_max`,
+  `leave_working_days_max`, `travel_hours_above`, `hours_per_daily_allowance`, `severance_months_min`, `service_years`,
+  `allowance_percent_min`.
