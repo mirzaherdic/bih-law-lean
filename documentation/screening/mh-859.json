@@ -1,0 +1,182 @@
+{
+ "issue": "MH-859",
+ "kind": "sweep",
+ "title": "Hercegovačko-neretvanski kanton: find candidates in secondary education: the Zakon o srednjoškolskom odgoju i obrazovanju within itself, against the state framework laws 18/03 and 63/08, FBiH law and the canton's other education laws where they meet",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju",
+   "fingerprint": "5aee7902d109c0e8ec9e61719f9d956ff6dbfcac6dfb324a9be4709947119c35",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "Every article read; compared within the act, with 18/03 and 63/08 (both whole), with the FBiH labour, administrative procedure and appointments law provisions listed in the leads file, and with the canton's inspection, recognition and adult education laws as far as listed there; the primary and preschool laws were only searched for the words for secondary school. Every MH-779 lead dispositioned. The Zakon o ustanovama and the misdemeanour law are not in corpus and were not compared.",
+    "findings": [
+     "BIH-1110",
+     "BIH-1111"
+    ],
+    "related": [
+     "BIH-0559",
+     "BIH-0787"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "Triage gives no finite lead. Read by hand, the lists of the act (kinds of school čl. 12, founders čl. 34, 37, measures čl. 86, exams čl. 82, organs čl. 63, loss of status čl. 88) give one outcome per case or only list contents.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 78 st. 3",
+     "čl. 11 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "An average with two decimals (čl. 78) is not a whole count, and a share of a curriculum (čl. 11) is no measure of run.py: not searched by the tool. By reading, čl. 78 st. 3 is damaged in the file (the last threshold is missing) and nothing rests on it.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 23, 38, 55, 56, 57, 58, 61, 62a, 68, 75, 77, 87, 93, 95, 97, 98, 109, 110, 117"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "Triage: two groups (čl. 11, 117), neither eligible. The other numbers (hours, ages, board size, months, fines) are single conditions or outcomes with no second provision on the same measure; those of čl. 76, 101, 111 and 112 are in norms_partial.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "Read for conditions that can never hold together, every internal reference checked against the paragraph it names. Čl. 114 names an act of čl. 97 st. 4, which has none. Čl. 93 st. 4 ('stava 1.') has cases as written; čl. 42 st. 1 item 1 is met by prospective pupils.",
+    "findings": [
+     "BIH-1112"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "The periods from entry into force (čl. 113, 119, 121, 122, 124) and the event periods (čl. 38, 56, 62a, 75, 87, 95, 97, 98) read: each could be met. Čl. 42 asks before the start of work only for what the founder can prepare.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "One definition (čl. 20 st. 2, school handbook) and four short names; no circle and no term defined twice. 'Ministarstvo' is introduced twice for one body (čl. 8a, 10).",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "Čl. 1 names secondary education in general as the domain. The situations looked at (a second acting mandate, a foreign private founder's act, the commission of čl. 62a after three months) are left to a body's decision or have an outcome in čl. 38, 55, 56. No absence is claimed as a defect, since the amending acts are missing.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o srednjoškolskom odgoju i obrazovanju čl. 1–126 with the lettered articles (all in force; the points of norms_partial read, but nothing rests on them)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "One consolidated version; čl. 111–113, 115, 118–124 are transitional and spent, with no pair resting on them. Chapter III ended with 4/18 čl. 60 and is not used. BIH-1110 and BIH-1111 pair provisions that govern together (63/08 and 18/03 are in force without an end date in corpus).",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 61 st. 1, 2, 5, 6",
+     "čl. 62a st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-859-hnk-secondary.md"
+    ],
+    "note": "Composition rules read; no Collective/Shares module written, so the tool did not search them. Čl. 61 asks for members of three groups and a composition reflecting the national structure, with no fixed shares; by reading nothing excludes a common solution."
+   }
+  ]
+ }
+}
