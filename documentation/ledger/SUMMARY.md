@@ -12,15 +12,15 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 3 | 28 | 122 | 88 | 0 | 0 | 0 | 158 | 241 |
-| finite_case | 4 | 28 | 163 | 127 | 1 | 6 | 62 | 8 | 322 |
-| threshold_grid | 4 | 28 | 182 | 79 | 32 | 38 | 33 | 3 | 293 |
-| dead_rule | 5 | 28 | 29 | 256 | 0 | 0 | 0 | 81 | 318 |
-| impossible_duty | 5 | 28 | 29 | 259 | 0 | 0 | 0 | 78 | 321 |
-| definition_defect | 3 | 0 | 51 | 21 | 0 | 0 | 1 | 323 | 75 |
-| gap | 5 | 28 | 29 | 264 | 0 | 0 | 0 | 73 | 326 |
-| temporal_scope | 4 | 28 | 29 | 275 | 0 | 0 | 0 | 63 | 336 |
-| joint_compliance | 4 | 28 | 175 | 124 | 0 | 26 | 42 | 0 | 331 |
+| semantic | 3 | 28 | 121 | 88 | 0 | 0 | 0 | 159 | 240 |
+| finite_case | 4 | 28 | 162 | 127 | 1 | 6 | 63 | 8 | 321 |
+| threshold_grid | 4 | 28 | 181 | 79 | 32 | 39 | 33 | 3 | 292 |
+| dead_rule | 5 | 28 | 28 | 256 | 0 | 0 | 0 | 82 | 317 |
+| impossible_duty | 5 | 28 | 28 | 259 | 0 | 0 | 0 | 79 | 320 |
+| definition_defect | 3 | 0 | 50 | 21 | 0 | 0 | 1 | 324 | 74 |
+| gap | 5 | 28 | 28 | 264 | 0 | 0 | 0 | 74 | 325 |
+| temporal_scope | 4 | 28 | 28 | 275 | 0 | 0 | 0 | 64 | 335 |
+| joint_compliance | 4 | 28 | 174 | 125 | 0 | 26 | 42 | 0 | 331 |
 | amendment_regression | 2 | 0 | 108 | 0 | 0 | 105 | 158 | 26 | 110 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 25 | 32 | 0 | 6 | 4 | 9 | 81 |
-| education | 10 | 0 | 262 | 271 | 4 | 34 | 73 | 256 | 543 |
+| education | 10 | 0 | 253 | 272 | 4 | 35 | 74 | 262 | 535 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 77 | 155 | 1 | 19 | 55 | 148 | 257 |
 | internal-affairs | 0 | 0 | 16 | 125 | 21 | 21 | 35 | 32 | 141 |
@@ -53,7 +53,7 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 | canton-hercegovacko-neretvanski | 0 | 0 | 60 | 22 | 1 | 6 | 10 | 11 | 82 |
 | canton-posavski | 0 | 0 | 9 | 10 | 3 | 4 | 32 | 92 | 19 |
 | canton-sarajevo | 0 | 0 | 24 | 18 | 4 | 5 | 7 | 22 | 42 |
-| canton-srednjobosanski | 0 | 0 | 26 | 19 | 3 | 6 | 12 | 34 | 45 |
+| canton-srednjobosanski | 0 | 0 | 17 | 20 | 3 | 7 | 13 | 40 | 37 |
 | canton-tuzlanski | 0 | 0 | 16 | 32 | 5 | 7 | 24 | 76 | 48 |
 | canton-unsko-sanski | 0 | 0 | 8 | 113 | 0 | 8 | 10 | 21 | 121 |
 | canton-zapadnohercegovacki | 0 | 0 | 52 | 35 | 3 | 9 | 17 | 34 | 87 |
@@ -135,6 +135,7 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 | `canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-srednjobosanski/zakon-o-prostornom-uredjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
+| `canton-srednjobosanski/zakon-o-srednjoj-skoli` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-srednjobosanski/zakon-o-unutarnjim-poslovima` | searched | not_applicable | unsupported | searched | searched | searched | searched | partial | partial | pending |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | searched | searched | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-tuzlanski/zakon-o-naucnoistrazivackom-radu` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
@@ -511,6 +512,7 @@ Acts: 399 (371 with extracted norms). Techniques: 10. Pairs: 3990.
 - `documentation/screening/mh-844.json (MH-844)`
 - `documentation/screening/mh-850.json (MH-850)`
 - `documentation/screening/mh-853.json (MH-853)`
+- `documentation/screening/mh-855.json (MH-855)`
 - `documentation/screening/mh-857.json (MH-857)`
 
-Findings named by `searched` entries (new or related): 629.
+Findings named by `searched` entries (new or related): 636.
