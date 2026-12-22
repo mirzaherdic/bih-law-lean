@@ -11742,7 +11742,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **95** · reference to a deleted provision: **17** · repeated word: **28**
+Total: broken reference to another act: **1** · broken internal reference: **96** · reference to a deleted provision: **17** · repeated word: **28**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11883,8 +11883,8 @@ broken internal reference: 1
 
 broken internal reference: 1 · repeated word: 1
 
-- LINT-00140 (probable, broken internal reference) čl. 55: “stavka 1., alineje od 2. do 9. ovoga članka” → čl. 55 st. 1 al. 9. canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju čl. 55 st. 1 lists 8 indents (1, 2, 3, 4, 5, 6, 7, 8) and no indent 9. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00140`
-- LINT-00141 (certain, repeated word) čl. 39: “prostornog prostornog”. 'prostornog prostornog' in čl. 39, the same word twice in a row. Checked: the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, mgpu-hnk.gov.ba, read in MH-786). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00141`
+- LINT-00141 (probable, broken internal reference) čl. 55: “stavka 1., alineje od 2. do 9. ovoga članka” → čl. 55 st. 1 al. 9. canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju čl. 55 st. 1 lists 8 indents (1, 2, 3, 4, 5, 6, 7, 8) and no indent 9. The article's paragraphs are not all numbered; st. 1 is read as its 1. paragraph as printed. Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00141`
+- LINT-00142 (certain, repeated word) čl. 39: “prostornog prostornog”. 'prostornog prostornog' in čl. 39, the same word twice in a row. Checked: the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, mgpu-hnk.gov.ba, read in MH-786). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProstornomUredjenju.lint_00142`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
@@ -12001,6 +12001,12 @@ repeated word: 2
 broken internal reference: 1
 
 - LINT-00116 (probable, broken internal reference) čl. 133: “(članak 75. stavak 6.)” → čl. 75 st. 6. canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke čl. 75 has 4 paragraph(s) (numbered 1 to 4). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPolicijskimSluzbenicimaZupani.lint_00116`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji
+
+broken internal reference: 1
+
+- LINT-00140 (certain, broken internal reference) čl. 35: “članka 14. stavak (1) točka t) ovoga zakona” → čl. 14 st. 1 tač. t. canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.lint_00140`
 
 ### corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima
 

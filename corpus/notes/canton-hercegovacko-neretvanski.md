@@ -115,7 +115,7 @@ Acts: `canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju`
 - Čl. 9: the indent 'prostorni planovi općina' is the end of the one before it, and čl. 20 st. 2 and 3 count so: 'alineja 5.' is
   the urban area with the canton's seat (the Assembly adopts its urban plan), 'alineja 6.' the settlements of urban type (the
   unit's representative body adopts it). Counted as printed, alineja 5 and 6 would be the ones before: do not read a conflict or
-  a gap out of that misprint. Čl. 55 st. 2 'alineje od 2. do 9.' counts the closing line without a dash as the ninth (LINT-00140).
+  a gap out of that misprint. Čl. 55 st. 2 'alineje od 2. do 9.' counts the closing line without a dash as the ninth (LINT-00141).
 - 4/14 deleted čl. 45 st. 3 (the procedure for a municipality's planning documents, which followed that for its statute); what
   replaced it is not said.
 - `Ministarstvo` is the cantonal ministry of construction, spatial planning and the environment (čl. 7 st. 2), `Zavod` the canton's
