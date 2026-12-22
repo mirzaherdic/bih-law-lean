@@ -569,3 +569,21 @@ is in `corpus/state/`; its record is in `corpus/sources/state.md` under the same
 - **Who regulates research.** The state framework law (čl. 21: the entities, cantons and Brčko District regulate by their
   own laws what it leaves open) and the cantonal laws: USK 4/21 and TK 14/17 are in `corpus/`; ZDK 11/17 and KS 26/16 were
   seen in the registers.
+
+## FBiH decree on the methodology of planning documents (MH-751)
+
+The decree the cantonal spatial planning laws leave the content and making of plans to (ZDK 17/23 čl. 27, 35–37, 41, 45, 47; TK, BPK,
+SBK, Posavina and Kanton 10 laws too). Recipe: `scripts/corpus/fbih_planning_methodology.py` (edits
+`scripts/corpus/amendments/fbih-uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata.json`; `--compare` prints the differences
+from the Ministry's consolidation). Searched on 2026-12-22: the Federal Ministry of Spatial Planning's page of decrees
+(`https://fmpu.gov.ba/legislativa/uredbe/`; the server answers 406 to a bare `Mozilla/5.0` User-Agent and serves the corpus User-Agent) and
+the act lists of Službene novine FBiH 2004–2026 (`gazette_toc.py --gazette fbih --match METODOLOGIJ --match "PROSTORNIM STANDARD" --match
+"INFORMACIONOG SISTEMA" --match PREPREKA --match BARIJER --match "PLANSKIH DOKUMEN"`).
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Uredba o jedinstvenoj metodologiji za izradu dokumenata prostornog uređenja (Government) | 63/04 (12. 11. 2004) | `wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-uređenja-SNFBiH-br-63-04-50-07-84-10.pdf`: gazette pages of the three acts, 32 pages, three language versions, Latin YU font (`yu_fonts.py`: CC-TimesRoman latin-yu) | **Ingested** (MH-751) as the base text |
+| fbih | Uredbe o izmjenama i dopunama (50/07 gives the decree its present title) | 50/07 (25. 7. 2007), 84/10 (15. 12. 2010) | The same PDF | **Applied** (MH-751) |
+| fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba_o_jedinstvenoj_metodologiji_za_izradu_planskih_dokumenata-PT.docx` | Compared, not used |
+| fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije | 33/07 (21. 5. 2007), 84/10 (15. 12. 2010) | Free on the same page: 33/07 as gazette pages (52 pages, most of them forms), `2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`, unofficial consolidation `precisceni/Uredba-informacioni-sistem-PT.doc` | Not ingested: long; filed as an issue |
+| fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja arhitektonsko-urbanističkih prepreka … (replaced 10/04) | 48/09, 99/14 (5. 12. 2014) | Free on the same page: `2020/08/…-SNFBiH-br-48-09-compressed.pdf` (download timed out on 2026-12-22, not opened), `2021/07/…-SNFBiH-99-14.pdf`, unofficial consolidation `precisceni/Uredba-o-prostornim-standardima-PT.docx` (68 articles) | Not ingested: long; filed as an issue |
