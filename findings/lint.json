@@ -2539,6 +2539,21 @@
  },
  {
   "id": "LINT-00159",
+  "category": "repeated_word",
+  "act": "state/zakon-o-strancima",
+  "article": "čl. 119",
+  "quote": "o o",
+  "target": "'o' twice",
+  "word": "o",
+  "paragraph": 8,
+  "offset": 134,
+  "evidence": "'o o' in čl. 119 st. 8, the same word twice in a row. Checked: the act page of Službeni glasnik BiH 88/15 on sluzbenilist.ba prints 'i rješenje o o izuzetnom produženju nadzora' (MH-878).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.StateZakonOStrancima.lint_00159",
+  "found_in": "MH-878"
+ },
+ {
+  "id": "LINT-00160",
   "category": "broken_internal_ref",
   "act": "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo",
   "article": "čl. 45",
@@ -2549,11 +2564,11 @@
   "target_paragraph": 4,
   "evidence": "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo čl. 43 has 1 paragraph(s) (a single paragraph, unnumbered).",
   "certainty": "certain",
-  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.lint_00159",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.lint_00160",
   "found_in": "MH-874"
  },
  {
-  "id": "LINT-00160",
+  "id": "LINT-00161",
   "category": "repeated_word",
   "act": "canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo",
   "article": "čl. 12",
@@ -2564,7 +2579,7 @@
   "offset": 106,
   "evidence": "'od od' in čl. 12 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by one; MH-874).",
   "certainty": "certain",
-  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOUdzbenicimaUKantonuSarajevo.lint_00160",
+  "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOUdzbenicimaUKantonuSarajevo.lint_00161",
   "found_in": "MH-874"
  }
 ]
