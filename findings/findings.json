@@ -44980,7 +44980,7 @@
     "title": "Pupils of vocational and art schools who achieved excellent success throughout secondary education are exempt from the final exam (Zapadnohercegovački kanton Zakon o odgoju i obrazovanju u srednjoj školi čl. 73 st. 3–4) vs secondary vocational education and training ends by taking the final exam/matura (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 11 st. 2)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -45038,9 +45038,14 @@
         "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH"
       }
     ],
-    "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-secondary.md). Text: the ŽZH act as published in 20/17 (in force 24 November 2017) with the Zakon o izmjenama i dopunama 11/24 applied in MH-211 (corpus meta.json); the cited provisions were not changed by 11/24 unless said. Addressees: a ŽZH vocational school (technical, industrial, crafts, čl. 18 st. 1) or art school and its pupil. The act makes every pupil take the matura or the final exam at the end of secondary education (čl. 73 st. 1), the final exam for vocational and art pupils (st. 3), and exempts the pupil with excellent success throughout secondary education (st. 4). 63/08 čl. 11 st. 2 has vocational education end by taking the final exam/matura in every VET institution of čl. 2 tač. b (technical and vocational schools, art schools, others). Witness: a pupil of a four-year technical school in Široki Brijeg with general success 'odličan' in each of the four grades completes in June 2027 without the final exam: ŽZH permits it, 63/08 requires the exam. Controls: a pupil with one year 'vrlo dobar' takes the exam under both; a gymnasium pupil is outside 63/08. Same shape as the certified BIH-0559 (ŽP) and the candidate BIH-0700 (ZDK); the ŽZH exemption rests on success alone. Priority: two legal orders, no specialis or posterior between them, no clause defers; 63/08 binds the cantons by its own terms (čl. 24) and the ŽZH act names it as a basis of its schools' work (čl. 4 tač. d); 63/08 čl. 11 st. 3 read, as in BIH-0559, as rules on how the exam is taken, not a power to dispense with it. Doubts: 'završavaju se polaganjem' read as a requirement (as BIH-0559); the ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (2025, applying from 2025/2026) is not in corpus (MH-794 ingests it) and, as the later special cantonal law, may regulate the final exam of vocational schools: reread the pair after MH-794; the minister's rulebook (čl. 73 st. 6) is not in corpus and cannot remove the statutory exemption.",
+    "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-secondary.md). Text: the ŽZH act as published in 20/17 (in force 24 November 2017) with the Zakon o izmjenama i dopunama 11/24 applied in MH-211 (corpus meta.json); the cited provisions were not changed by 11/24 unless said. Addressees: a ŽZH vocational school (technical, industrial, crafts, čl. 18 st. 1) or art school and its pupil. The act makes every pupil take the matura or the final exam at the end of secondary education (čl. 73 st. 1), the final exam for vocational and art pupils (st. 3), and exempts the pupil with excellent success throughout secondary education (st. 4). 63/08 čl. 11 st. 2 has vocational education end by taking the final exam/matura in every VET institution of čl. 2 tač. b (technical and vocational schools, art schools, others). Witness: a pupil of a four-year technical school in Široki Brijeg with general success 'odličan' in each of the four grades completes in June 2027 without the final exam: ŽZH permits it, 63/08 requires the exam. Controls: a pupil with one year 'vrlo dobar' takes the exam under both; a gymnasium pupil is outside 63/08. Same shape as the certified BIH-0559 (ŽP) and the candidate BIH-0700 (ZDK); the ŽZH exemption rests on success alone. Priority: two legal orders, no specialis or posterior between them, no clause defers; 63/08 binds the cantons by its own terms (čl. 24) and the ŽZH act names it as a basis of its schools' work (čl. 4 tač. d); 63/08 čl. 11 st. 3 read, as in BIH-0559, as rules on how the exam is taken, not a power to dispense with it. Doubts: 'završavaju se polaganjem' read as a requirement (as BIH-0559); the ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (2025, applying from 2025/2026) is not in corpus (MH-794 ingests it) and, as the later special cantonal law, may regulate the final exam of vocational schools: reread the pair after MH-794; the minister's rulebook (čl. 73 st. 6) is not in corpus and cannot remove the statutory exemption. Reread in MH-862 with the ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (2/25) in corpus: it settles the pair for vocational, technical and art schools from 1 September 2025; see the rejection.",
     "found_in": "MH-212",
-    "found_at": "2026-12-21"
+    "found_at": "2026-12-21",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0786",
+      "theorem": "BihLaw.Findings.Bih0786.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-862): BihLaw.Findings.Bih0786.not_genuine. The ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (Narodne novine ŽZH 2/25), applied from the school year 2025/2026 (čl. 58), covers the same schools as 63/08 (technical, vocational and art schools, čl. 3 st. 1 tač. b) and repeats 63/08 čl. 11 st. 2: 'Srednje strukovno obrazovanje i obuka završava se polaganjem završnog ispita' (čl. 32 st. 1). Its čl. 54 st. 2 gives it precedence over the secondary school law in those schools: 'U slučaju sukoba odredbi ovoga Zakona i odredbi Zakona koji uređuje djelatnost srednjoškolskog odgoja i obrazovanja u Županiji … primijenit će se odredbe ovoga Zakona.' If the common words require the exam, čl. 32 displaces the exemption of čl. 73 st. 4 in vocational schools (cantonal_pair_settled) and cantonal law agrees with 63/08; if they do not, 63/08 does not exclude the exemption. Neither reading leaves a conflict. The exemption stays for gymnasium pupils, whom 63/08 does not govern. The rejection rests on the 2025 law (collides_without_2025_law) and says nothing about pupils who finished before 1 September 2025, when the vocational law 22/13 (not in corpus) applied."
   },
   {
     "id": "BIH-0787",
@@ -60264,6 +60269,136 @@
     ],
     "explanation": "Found in MH-857. Addressee: the primary school. Čl. 29 st. 1 forbids enrolment without the final decision, on pain of a fine (čl. 37 st. 1 tač. a). The certificate of čl. 26, a basis for continuing education meanwhile (st. 2), is issued only if the procedure is not finished in 60 days or by the beginning of the school year; it is read as a special rule that prevails over čl. 29 where it applies, so the witness lies outside it: a child of ten arrives in Jajce from a school in Germany in October 2026, the parents apply for recognition at once, and until the decision, up to 60 days (čl. 28), no certificate is due. In that time čl. 29 keeps the child out of school, while the framework law makes schooling compulsory without interruption (its čl. 4 and 18 add equal and free access). The same act's čl. 23 st. 6 forbids making access to compulsory education harder, an intra-act pair with čl. 29 in the same situation; it is kept here and not recorded apart. Priority: two legal orders, no clause of either yields. Doubts: (1) framework čl. 16 states the child's obligation and the length of schooling; its duty on the individual school follows from the general clause of čl. 1 that schools apply the law's norms and from the cantonal Zakon o osnovnoj školi čl. 36 st. 1, which obliges the school to enrol children of compulsory age; (2) 'upisivati' could be read as the entry in the register (čl. 29 st. 2), leaving attendance before it open; (3) the Ministry can avoid the clash by deciding on the day of the application, but the school cannot; (4) 'bez prekida' may concern the design of compulsory schooling and not a gap of some weeks. The secondary-school counterpart (Zakon o srednjoj školi čl. 56 st. 2 against čl. 29 st. 1) is BIH-1071 of MH-855. Text: corpus/canton-srednjobosanski/zakon-o-priznavanju-inostranih-obrazovnih-isprava (8/26, original text, in force 4 August 2026). State text: corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini (18/03).",
     "found_in": "MH-857",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1130",
+    "title": "Pupil moving to another occupation at the same qualification level in Zapadnohercegovački kanton: the conditions are set by the school's expert bodies ('horizontalna prohodnost', Zakon o srednjem strukovnom obrazovanju i obuci čl. 33 st. 3) vs set by the minister for a move to a school of another occupation or level (čl. 41 st. 3; the same in the state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 7 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+        "article": "čl. 33 st. 3",
+        "quote": "Uvjete i načine nastavka obrazovanja za istu razinu kvalifikacije (horizontalna prohodnost) utvrđuju stručna tijela škole."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+        "article": "čl. 41 st. 3",
+        "quote": "Uvjete za prijelaz iz škole u školu različitog zanimanja ili stupnja obrazovanja utvrđuje ministar."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "article": "čl. 7 st. 4",
+        "quote": "Uslove za prelazak iz škole u školu različitog zanimanja ili nivoa obrazovanja utvrđuje odlukom nadležni ministar."
+      }
+    ],
+    "explanation": "Found in MH-862. Text: the ŽZH law as published in 2/25, applied from the school year 2025/2026 (čl. 58), no amendment found (corpus meta.json). Addressees: the expert bodies of a vocational school (teachers' council, class council, stručni aktivi; secondary school law čl. 104) and the minister. Čl. 33 st. 3 has the school's bodies set the conditions for continuing education at the same qualification level; čl. 41 st. 3 has the minister set the conditions for a move to a school of a different occupation or level. Witness: a pupil who finished the first year of a three-year programme for car mechanics in one vocational school moves in September 2026 to a three-year programme for electricians in another. The level is the same and the occupation different, so both paragraphs govern the move and each gives the setting of its conditions to another body. Controls: a move to a higher level is for the minister under both čl. 33 st. 2 and čl. 41 st. 3; continuing at the same level in the same school falls only under čl. 33 st. 3. Priority: one act, one date, no clause between the two. Neither is the narrower: čl. 33 st. 3 also covers a change of programme inside one school and a person who already has a qualification, čl. 41 st. 3 also a move to another level. The state framework law čl. 7 st. 4 gives the matter to the minister, by decision, so čl. 33 st. 3 also departs from it in the common case. Doubts: (1) čl. 41 st. 3 can be read as the special rule on moves between schools, leaving čl. 33 st. 3 to continuation inside a school; its words ('nastavka obrazovanja za istu razinu kvalifikacije') do not say so; (2) the school's bodies could set further conditions within the minister's, but čl. 33 st. 3 gives them 'uvjete i načine' without that limit; čl. 41 st. 4 separately leaves the content, manner and dates of the difference exams to the teachers' council, which is compatible with čl. 41 st. 3.",
+    "found_in": "MH-862",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1131",
+    "title": "Advisory council of a vocational school: chosen from representatives of the local labour market (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 18 st. 1) vs in Zapadnohercegovački kanton composed of representatives of the school, the town or municipality and the local labour market as permanent members (Zakon o srednjem strukovnom obrazovanju i obuci čl. 16 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "article": "čl. 18 st. 1",
+        "quote": "Savjetodavno vijeće izabrano je od predstavnika lokalnog tržišta rada koje je u vezi sa obrazovanjem određenih profila zanimanja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+        "article": "čl. 16 st. 2",
+        "quote": "Općinsko/gradsko savjetodavno vijeće sastavljeno je od predstavnika ustanove za srednje strukovno obrazovanje i obuku, grada/općine i predstavnika lokalnog tržišta rada kao stalnih članova"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+        "article": "čl. 16 st. 1",
+        "quote": "svaka ustanova za srednje strukovno obrazovanje i obuku osniva općinsko/gradsko savjetodavno vijeće"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 63/08",
+        "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+        "article": "čl. 24",
+        "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH"
+      }
+    ],
+    "explanation": "Found in MH-862. Text: the ŽZH law as published in 2/25, applied from the school year 2025/2026 (čl. 58), no amendment found (corpus meta.json). Addressee: every vocational school, which must form the council under both laws (63/08 čl. 18 st. 1, ŽZH čl. 16 st. 1). It is one body: its tasks (planning the content of programmes, advice on training, links between the school and the local labour market) and the rule that the statute sets its composition and the appointment procedure are the same in 63/08 čl. 18 st. 2 and ŽZH čl. 16 st. 3. 63/08 has it chosen from representatives of the local labour market linked with the school's occupations; ŽZH makes representatives of the school itself and of the town or municipality permanent members too. Witness: a technical school in Široki Brijeg forms its council in 2026. With a school and a town representative it is not chosen from labour-market representatives; without them it lacks permanent members the cantonal law requires. Priority: two legal orders, no clause of either act yields; 63/08 binds the cantons by its own words (čl. 24); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubts: (1) 63/08 čl. 18 st. 1 can be read as a minimum (the labour market must be represented), and its st. 2 leaves the composition to the statute; on that reading a mixed council honours both; (2) the canton names the council after the municipality, but each school founds its own. Severity low: the council only advises.",
+    "found_in": "MH-862",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1132",
+    "title": "'Mentor' defined twice in the Zapadnohercegovački kanton Zakon o srednjem strukovnom obrazovanju i obuci: a person employed at the business entity or a self-employed person (čl. 3 st. 1 tač. m) vs only a person employed at the business entity (čl. 27 st. 1), so a craftsman who trains pupils himself is a mentor under one and not under the other",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+        "article": "čl. 3 st. 1 tač. m",
+        "quote": "Mentor je osoba zaposlena kod poslovnog subjekta ili osoba koja samostalno obavlja djelatnost, odgovorna za organizaciju, vođenje i praćenje provođenja praktične nastave kod poslovnog subjekta u skladu s planom realizacije."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+        "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+        "article": "čl. 27 st. 1",
+        "quote": "Mentor je osoba koja je zaposlena kod poslovnog subjekta i koja je zadužena za provedbu praktične nastave s učenicima u skladu s nastavnim planom i strukovnim kurikulom."
+      }
+    ],
+    "defect": {
+      "term": "Mentor",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "Witness: a self-employed craftsman without employees, a business entity under čl. 3 st. 1 tač. l, who leads the practical training of a pupil himself. Čl. 3 st. 1 tač. m makes him a mentor ('ili osoba koja samostalno obavlja djelatnost'); čl. 27 st. 1 requires a person employed at the business entity, which he is not. No meaning of the term satisfies both on him. It matters: the appointment of a mentor 'u skladu s Člankom 27.' is a condition of practical training at a business entity (čl. 30 st. 1 tač. b) and of entry in the register (čl. 30 st. 3).",
+      "reading": "Both provisions are read as full definitions of one term for the whole act: čl. 3 st. 1 gives the meaning of the terms used in the law, and čl. 27 st. 1, headed '(Mentor kod poslovnog subjekta)', has the same form ('Mentor je osoba koja'). A self-employed person is read as not employed at the business entity, since čl. 3 st. 1 tač. m names the two as alternatives. If čl. 27 st. 1 only describes the usual mentor and his task, čl. 3 alone fixes the meaning and nothing fails; the certify stage weighs that reading (BIH-0419 and BIH-0420 were rejected on such a reading)."
+    },
+    "explanation": "Found in MH-862. Text: the ŽZH law as published in 2/25, applied from the school year 2025/2026 (čl. 58), no amendment found (corpus meta.json). Addressees: self-employed persons and craftsmen who take pupils for practical training, the schools that contract with them and the Ministry that keeps the register. The general definition admits the self-employed person as mentor; the article on mentors, to which the conditions of čl. 30 refer, speaks only of an employee. Čl. 27 st. 4 (the school's practical-training teacher follows the pupil where the entity cannot provide a mentor) does not say which definition holds. Nothing in the act says which provision prevails.",
+    "found_in": "MH-862",
     "found_at": "2026-12-22"
   }
 ]

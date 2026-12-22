@@ -390,6 +390,12 @@ class Mh548(unittest.TestCase):
         self.assertEqual(run.counted_endpoint("za djecu nije stariju od "), "le")
         self.assertIsNone(run.counted_endpoint("za djecu starosti "))
 
+    def test_genitive_age_endpoints(self):  # MH-862
+        self.assertEqual(run.counted_endpoint("roditelj/skrbnik polaznika mlađeg od "), "lt")
+        self.assertEqual(run.counted_endpoint("ugovor polaznika starijeg od "), "gt")
+        self.assertEqual(run.counted_endpoint("polaznika ne starijeg od "), "le")
+        self.assertEqual(run.counted_endpoint("polaznika od "), "ge")
+
     def test_numbered_items(self):
         s = schedule("rs-zozo-73")
         self.assertEqual(run.validate(s), [])
