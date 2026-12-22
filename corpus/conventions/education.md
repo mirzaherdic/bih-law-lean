@@ -550,6 +550,22 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   dashes, and the unlabelled definitions of the adult education law's čl. 4, are one norm per item on the paragraph; the
   contents of one document (a programme, a notice, a contract, a founding decision) are one norm with a `covered` record.
   Leads: `documentation/leads/mh-808-ks-education.md`.
+- Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874: Zakon o udžbenicima 31/19 with 34/20,
+  33/21; Zakon o naučnoistraživačkoj djelatnosti 26/16; Zakon o studentskom organizovanju 11/10; Bosnian, Latin) use the
+  MH-808 addressees, the ministry as each law names it (`ministry (Ministarstvo obrazovanja i nauke Kantona Sarajevo)` in the
+  2010 law). Textbooks: `publisher (izdavač)`, `textbook (udžbenik)`, `textbook standard (Udžbenički standard)`, `review team
+  (stručni tim recenzenata)`, `reviewer (član stručnog tima recenzenata)`, `objections commission (Stručna komisija za
+  razmatranje prigovora)`, `price commission (Komisija za najvišu cijenu)`, `Cantonal List (Kantonalni spisak)`, `author of a
+  textbook (autor udžbenika)`. Research: the MH-428 forms (`council (Savjet za nauku)`, `research institute as an
+  institution`, `research staff member (<title>)`, `candidate for <title>`). Students: `student organisation (studentska
+  organizacija)`, `Students' Union (<organ>)` and `students' parliament (<organ>)` with `assembly; skupština`, `executive
+  board; izvršni odbor`, `president; predsjednik`, `secretary; sekretar`; `students' council of an organisational unit
+  (studentsko vijeće SPVU-e)`, `students' ombudsperson (studentski pravobranilac)`, `election commission (izborna komisija)`.
+  Value keys: `paper_g_m2_min` / `_max`, `type_points_min` / `_max`, `whiteness_percent_below`, `opacity_percent_min`,
+  `format_min` / `_max`, `in_law_degree_max`, `collateral_degree_max`; `percent_min_doctors` / `_masters`, `count_min_papers` /
+  `_books`, `election_periods_min`, `consecutive_terms_max`; `ects_credits_min`, `reelections_max`, `share_members_min`,
+  `amount_km_max`, `hours_min`, `first_day` / `last_day`. The contents of a statute or of the act on elections are one norm with
+  `covered` records. Leads: `documentation/leads/mh-874-ks-education.md`.
 - Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o
   srednjem školstvu, Narodne novine HBŽ 12/04 with their Zakon o izmjenama i dopunama 12/08 applied, and Zakon o visokom
   obrazovanju 9/09, as published; Croatian, ijekavian, Latin script; `canton-10/…`) use the MH-144, MH-148, MH-157 and

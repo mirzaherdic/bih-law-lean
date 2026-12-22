@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-874 · Kanton Sarajevo: ingested the textbook law (31/19 with 34/20, 33/21), the scientific research law (26/16) and the student organisation law (11/10, transcribed from a scan); 128 articles, 829 norms; g4.py decodes group 3 one-dimensional scans; 2 linter entries
 - 2026-12-22 · MH-862 · Find candidates: Zapadnohercegovački kanton vocational education law (2/25), within itself and against the canton's secondary school law, 63/08, 18/03 and the FBiH labour law: 3 candidates (BIH-1130–1132); BIH-0786 rejected with a Lean proof (čl. 32 and 54 st. 2 of the new law settle it for vocational schools); the discovery tool reads the genitive 'mlađeg od'; record mh-862.json
 - 2026-12-22 · MH-857 · Searched the Srednjobosanski kanton preschool (10/17, 11/21), adult education (5/17, 10/21) and recognition (8/26) laws; 11 candidates (BIH-1080–1090), every MH-767 lead decided, certify batches filed
 - 2026-12-22 · MH-860 · Hercegovačko-neretvanski kanton preschool (5/00), education inspection (4/04, 9/22), recognition (5/05) and adult education (4/18) laws searched for candidates: 13 (BIH-1140 to BIH-1152); no new preschool law found on 2026-12-22. Leads file documentation/leads/mh-860-hnk-education.md, record mh-860.json

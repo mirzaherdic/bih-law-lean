@@ -211,7 +211,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Tuzlanski kanton: health institutions and the health insurance institute (MH-731) | `canton-tuzlanski` |
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
 | Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
-| Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
+| TK: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
 | SBK: health care laws (MH-195) | `canton-srednjobosanski` |
@@ -222,7 +222,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | SBK: spatial planning and construction (MH-199) | `canton-srednjobosanski` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
-| KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822) | `canton-sarajevo` |
+| KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874) | `canton-sarajevo` |
 | Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
