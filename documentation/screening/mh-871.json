@@ -1,0 +1,501 @@
+{
+ "issue": "MH-871",
+ "kind": "sweep",
+ "title": "Find candidates: Zapadnohercegovački kanton internal affairs, part 3: the Zakon o unutarnjim poslovima against the ŽZH civil service and budget users' pay laws, the state laws on identity cards and road traffic safety and the FBiH law on personal names",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "514ee5ae90678ddb21fe314de935113e35a60f51c62bbc0a6d2e3818142bf404",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "735cd69aa925dd744ff6bcf12b7be6efb67a90d037203a4d3ae375f00058c45f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "650c5dcb12f6fba7d255af93acd48d5762ba67189d55e0c5f226fe572e567893",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+   "fingerprint": "3e9a1d8aa085d89e81d7339f2eaf1c2d946b01fed82cf0af87a949af6df572ff",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+   "fingerprint": "01aa7924108966e8afbea45cafe5b3004cdccb7308ba7baae24af2e4039cc70c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+   "fingerprint": "8c8368c3183b7040926f9540cdaaaa0855db5936a12d1fd906a64c16cac08b14",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-licnom-imenu",
+   "fingerprint": "4798b8b2ee0fb6499da0eecb6e881f0dfe75552ba470f864190208c255112bef",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Interior law čl. 12a, 18–20, 23, 30–33, 35, 39",
+     "ZDS čl. 1–88, ZN čl. 1–68, pay law čl. 1–60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "Each staff and pay provision of the interior law set beside its counterparts. Two candidates; čl. 31 is ended by name by the pay law; the other pairs are in the leads file. BIH-0812 got a note.",
+    "findings": [
+     "BIH-1262",
+     "BIH-1263"
+    ],
+    "related": [
+     "BIH-0391"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "replaces": [
+     "MH-804"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Interior law čl. 2, 3, 10, 15",
+     "Identity card law čl. 1–42, names law čl. 1–25, traffic law čl. 1, 2, 9 tač. 37, 175, 177–179, 186, 216, 219, 239a, 255, 256"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "Who does what: driving exams (BIH-1260) and supervision of driving schools and inspection stations (BIH-1261) go to other bodies under the traffic law. Identity cards, names, registration and licences agree.",
+    "findings": [
+     "BIH-1260",
+     "BIH-1261"
+    ],
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "replaces": [
+     "MH-804"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Only the pairs with the interior law were compared here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Only the pairs with the interior law were compared here."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Interior law čl. 12a, 18–20, 23, 30–33, 35, 39",
+     "ZDS čl. 1–88, ZN čl. 1–68, pay law čl. 1–60",
+     "Interior law čl. 2, 3, 10, 15",
+     "Identity card law čl. 1–42, names law čl. 1–25, traffic law čl. 1, 2, 9 tač. 37, 175, 177–179, 186, 216, 219, 239a, 255, 256"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "The compared provisions sort cases by one category at most (police officer, civil servant, employee; the kind of task), each a single pair read by hand: BIH-1260 to BIH-1263."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Interior law čl. 12a, 18–20, 23, 30–33, 35, 39",
+     "ZDS čl. 1–88, ZN čl. 1–68, pay law čl. 1–60",
+     "Interior law čl. 2, 3, 10, 15",
+     "Identity card law čl. 1–42, names law čl. 1–25, traffic law čl. 1, 2, 9 tač. 37, 175, 177–179, 186, 216, 219, 239a, 255, 256"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "No compared provision sorts cases by an amount, date or count. The one share, the supplement of up to 30% (čl. 31), has no counterpart for the same posts and ended on 1. 6. 2026."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Interior law čl. 12a, 18–20, 23, 30–33, 35, 39",
+     "ZDS čl. 1–88, ZN čl. 1–68, pay law čl. 1–60",
+     "Interior law čl. 2, 3, 10, 15",
+     "Identity card law čl. 1–42, names law čl. 1–25, traffic law čl. 1, 2, 9 tač. 37, 175, 177–179, 186, 216, 219, 239a, 255, 256"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "Read whether a provision of the interior law can no longer apply because of these laws. Čl. 31 is repealed, not dead; the duty of čl. 39 to adopt a decision under it is spent (BIH-0812)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Interior law čl. 12a, 18–20, 23, 30–33, 35, 39",
+     "ZDS čl. 1–88, ZN čl. 1–68, pay law čl. 1–60",
+     "Interior law čl. 2, 3, 10, 15",
+     "Identity card law čl. 1–42, names law čl. 1–25, traffic law čl. 1, 2, 9 tač. 37, 175, 177–179, 186, 216, 219, 239a, 255, 256"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "Nothing new. The duty of čl. 39 to adopt a decision under čl. 31 is the recorded BIH-0812; since čl. 31 ended it has no legal basis (note added to the finding). The trainee procedure of čl. 33 can be followed under ZDS čl. 41 and ZN čl. 37.",
+    "related": [
+     "BIH-0812"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Interior law čl. 2, 30 st. 2–4 against the definitions of the other six laws",
+     "Traffic law čl. 9 tač. 37"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima corpus/canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini corpus/state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine corpus/fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "95 definitions, five circles, all inside the traffic law's čl. 9 (deferred below), no pair of one term in one legal order. The interior law defines civil servants and employees by reference to ZDS and ZN: one meaning. Čl. 9 tač. 37 ('organ nadležan za') repeats its own words but points to the bodies the laws name; weighed in BIH-1260 and BIH-1261."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "The circles of the traffic law and the definitions inside each act were not reviewed here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "The circles of the traffic law and the definitions inside each act were not reviewed here."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Interior law čl. 12a, 18–20, 23, 30–33, 35, 39",
+     "Pay law čl. 25, 26, 57–60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "After the end of čl. 31 the posts it covered have no supplement: the legislator's choice, not a gap. Pending procedures are covered by pay law čl. 58. Trainees and all three staff groups have a governing law.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Interior law čl. 31, 39",
+     "Pay law čl. 57–60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "Čl. 31 ends on the day the pay law applies, 1. 6. 2026, though the pay law entered into force on 18. 6.; čl. 58 is the special rule for procedures begun before. No day on which both supplement rules govern. The four candidates rest on provisions all in force today.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Interior law čl. 30 st. 6",
+     "ZDS čl. 2 st. 1",
+     "ZN čl. 4 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-871-zzh-internal-affairs.md"
+    ],
+    "note": "The composition rules concern shares of a staff, but they are read as a pair (BIH-1263); no third duty makes them clash only together.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS, ZN and the pay law within and between themselves"
+    ],
+    "issue": "MH-947",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke"
+    ],
+    "note": "Not screened here."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Traffic, identity card and names laws within themselves"
+    ],
+    "issue": "MH-951",
+    "acts": [
+     "state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini",
+     "state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine",
+     "fbih/zakon-o-licnom-imenu"
+    ],
+    "note": "Not screened here."
+   }
+  ]
+ }
+}
