@@ -1,0 +1,357 @@
+{
+ "issue": "MH-863",
+ "kind": "sweep",
+ "title": "Find candidates: the staff provisions of the cantonal interior laws (HNK, SBK, USK, TK, ZDK, BPK, Posavina, with the pointers of Kanton 10 and ŽZH) against the FBiH Zakon o namještenicima; the comparison with the civil service laws is deferred (MH-936)",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "e2d23abb2b7c15cd53802f283751d3b47b47471f3f6bcf0022decdd972b97cc3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "66fdacd117a63920a29e37165958c87d862268d07cb8a0a579f9d5fe948b3a82",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+   "fingerprint": "e728086c5ab539ee37a40acc022d00b68fd47fa04217c01906c9dcd580c2d0b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+   "fingerprint": "f3992ab4d1d045d9a6cfc399fc54889961fef57e4f9177ecc2b54b7a6d17f189",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "978a6cc0448ea3ac5344d76ebda1e719a1afb143f1c404aeeb0928585df3b64a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske",
+   "fingerprint": "627960d0a78400e1933aa9cb33522518a8f502fe2656f189f9481cd3fa80e640",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+   "fingerprint": "834f1f6b6517d8da080c94582a20870a77aa5af5f05188c266a6a9234e56678e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "65f1181d54083af5dd4ded42064f20b7446753e2d74f5509f97171457cb80354",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "4d07994a12c4f98c1bcb55dace05864bb2886d4e326c2aeeaeda1885a43e2e25",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "Read article by article, scope and transitional articles first. Four candidates for HNK, five for SBK; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-1160",
+     "BIH-1161",
+     "BIH-1162",
+     "BIH-1163",
+     "BIH-1164",
+     "BIH-1165",
+     "BIH-1166",
+     "BIH-1167",
+     "BIH-1168"
+    ],
+    "related": [
+     "BIH-0908"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "Every provision naming employees, civil servants, staff or employment read against the Zakon o namještenicima: pointers to the staff laws, or a deciding body that čl. 15 st. 1 allows. The census rules of USK čl. 5 and BPK čl. 4 are already BIH-0390 and BIH-0748.",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "HNK čl. 55–70, SBK čl. 55–71 as to civil servants",
+     "USK čl. 24 st. 6, 73, 74; TK čl. 62, 63; ZDK čl. 60; ŽZH čl. 31; HNK, SBK čl. 63 (cantonal civil service laws and pay)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "The FBiH Zakon o državnoj službi binds a canton only through a cantonal act (čl. 74a); those acts (MH-932 to MH-935, MH-869) and the pay law (MH-864) are not in corpus/.",
+    "issue": "MH-936"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "The one category that sorts cases into outcomes, light and severe breaches with their measures (Zakon o namještenicima čl. 53, 54; HNK čl. 68; SBK čl. 69), is a single pair read by hand (BIH-1161, BIH-1165)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "FBiH Zakon o namještenicima čl. 46 st. 1, 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "Severance by years of service: the outcome is computed (pays added per further year), so no schedule was written. Read by hand: nothing for exactly six years; see gap.",
+    "acts": [
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–45, 47–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "The other numbers are periods, terms, fines and ceilings named as outcomes of one provision, not conditions sorting cases by one measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "Joined conditions read. Zakon o namještenicima čl. 32 st. 2 (secondary education, service from higher education) can hold for an employee who later acquired higher education."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "Duties and periods read; the transitional periods (Zakon o namještenicima čl. 75–79) run from the law's own entry into force and could be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "definitions.py on the nine interior laws and the Zakon o namještenicima (two runs): 10 definitions, no circle, no pair of one term in one scope.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona corpus/canton-srednjobosanski/zakon-o-unutarnjim-poslovima corpus/canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona corpus/canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona corpus/canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona corpus/canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde corpus/canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-unutarnjim-poslovima-kantona-10 corpus/canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "Zakon o namještenicima čl. 46 st. 1 has no amount for exactly six years; not recorded, since Zakon o radu čl. 111 applies in the alternative (čl. 2) and 45/10 čl. 69 ended the pay provisions (as the corpus notes read it; 45/10 not in corpus/). MH-936 looks again. No other uncovered situation of an express domain."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "All acts are in force together; the Zakon o namještenicima (2005) is later than the SBK text (to 4/05) and than the 1998 HNK law, and no clause in it ends their provisions. Čl. 79 is addressed to the cantons and repeals nothing itself."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK čl. 55–70",
+     "SBK čl. 55–71",
+     "USK čl. 5, 19, 24, 26, 73–75, 78",
+     "TK čl. 4, 14, 19, 21, 62–65, 68",
+     "ZDK čl. 15, 20, 22, 60, 62",
+     "BPK čl. 4, 15, 21, 22, 63–66, 84",
+     "Posavina čl. 3, 20, 24, 63–65, 68, 69",
+     "Kanton 10 čl. 21, 25, 64–66, 69, 70",
+     "ŽZH čl. 18, 23, 30–33, 35",
+     "FBiH Zakon o namještenicima čl. 1–81"
+    ],
+    "evidence": [
+     "documentation/leads/mh-863-interior-staff.md"
+    ],
+    "note": "No shares or quotas on parts of one whole beyond the single rule of proportional representation in each act."
+   }
+  ]
+ }
+}
