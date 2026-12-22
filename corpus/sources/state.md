@@ -302,3 +302,16 @@ them to scope their ingestion (MH-886): 47/12 `/page/akt/zLkRrro8820=` (classifi
 | state | the same law, retyped Bosnian text | 43/09 | Ministry of Education of the Bosansko-podrinjski kanton Goražde, `http://www.mo.bpkg.gov.ba/media/uploads_mo/2013/02/Okvirni-zakon-o-osnovama-naučno-istraživačke-djelatnosti-i-koordinaciji.pdf` (page `mo.bpkg.gov.ba/nauka/1482/nauka-page`) | Read, not used: same 24 articles and signature, but its wording differs from the gazette editions (čl. 3 st. 1), and it hyphenates 'naučno-istraživačke' |
 
 Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`unsa.ba/index.php/o-univerzitetu/propisi`) links one page per act with its file under `/sites/default/files/dodatak/<YYYY-MM>/`; some files are gazette pages, as this one is (Službeni glasnik BiH 43/09, pages 31–34, old YU fonts with a text layer). The HEA site (hea.gov.ba, its law list `/Content/Read/zakoni`) now redirects to `/bs/s/zakoni`, an empty JavaScript shell. The Ministry of Civil Affairs (mcp.gov.ba) does not answer from the runner.
+
+## State laws on road traffic safety and identity cards (MH-870)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini | 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23 (two laws), 88/23, 35/26 | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (juli 2026.)', `https://www.parlament.ba/law/LawDetails?lawId=1235`; the single acts are PDFs of IDDEEA (`iddeea.gov.ba`, 'Zakoni vezani za rad Agencije') and act pages of sluzbenilist.ba (URLs in `meta.json`) | **Ingested** (271 articles, 1282 norms) |
+| state | Zakon o ličnoj karti državljana Bosne i Hercegovine | 32/01, 16/02, 32/07, 53/07, 56/08, 18/12 | IDDEEA's PDFs of the base law and of 16/02, 32/07, 56/08, 18/12; 53/07 from the High Representative's site (ohr.int), because IDDEEA's link for it opens a decision on travel documents. No consolidated text found | **Ingested** (44 articles, 163 norms), amendments applied by hand |
+
+- **Struck-through text.** The Assembly's PDF prints deleted words with a line drawn over them. A plain text extraction (`pdftotext`)
+  reads them as law. `python3 scripts/corpus/state_road_traffic.py --offline --struck` lists the 133 stretches. Expect the same in
+  other 'neslužbeni prečišćeni tekst' files of parlament.ba, and check any act taken from one.
+- **Bylaws**, not ingested: identity cards 39/02, 2/09, 102/12, 8/13, 13/13, 14/13, 41/14, 46/21, 10/26; the rulebooks under the road
+  traffic law were not looked for.
