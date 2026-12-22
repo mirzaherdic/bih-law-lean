@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-855 · Searched the Srednjobosanski kanton Zakon o srednjoj školi (11/01, 17/04) within itself, against the state framework laws 18/03 and 63/08, the FBiH labour and procedure laws and the canton's other education laws: 6 candidates (BIH-1070 to BIH-1075), 1 rejected at once (BIH-1076, free schooling against participation in costs); record documentation/screening/mh-855.json
 - 2026-12-22 · MH-848 · Ingested the FBiH Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema (33/07 with 84/10 applied, 23 edits, from the Federal Ministry of Spatial Planning's gazette pages): 22 articles and Prilog 1 (the holders of the thematic areas, transcribed from page images), 89 norms, full coverage, no linter entry; Prilog 2 (the blank forms) left out. Candidate search filed as MH-913.
 - 2026-12-22 · MH-851 · Looked again for the gazette pages 466 and 482 of Službene novine SBK 11/01 (Zakon o osnovnoj školi čl. 6–12, 92–99) on the Ministry's, Assembly's, Government's, union's and archived sites: not found; the act stays incomplete, handed back to the owner to request the pages (corpus/sources/canton-srednjobosanski.md)
 - 2026-12-22 · MH-842 · Searched the Zeničko-dobojski kanton University of Zenica law within itself and against the canton's higher education and research laws and the state framework law; 5 candidates (BIH-1001–1005)
