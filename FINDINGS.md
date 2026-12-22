@@ -11841,7 +11841,7 @@ Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: t
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **98** · reference to a deleted provision: **22** · repeated word: **29**
+Total: broken reference to another act: **1** · broken internal reference: **98** · reference to a deleted provision: **22** · repeated word: **30**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -12028,6 +12028,12 @@ broken internal reference: 4 · repeated word: 4
 repeated word: 1
 
 - LINT-00082 (probable, repeated word) čl. 159: “u u”. 'u u' in čl. 159, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonOVisokomObrazovanju.lint_00082`
+
+### corpus/canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo
+
+repeated word: 1
+
+- LINT-00151 (probable, repeated word) čl. 38: “pred pred”. 'pred pred' in čl. 38 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonODrzavnojSluzbiUKantonuSarajevo.lint_00151`
 
 ### corpus/canton-sarajevo/zakon-o-visokom-obrazovanju
 
