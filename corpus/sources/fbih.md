@@ -570,7 +570,7 @@ is in `corpus/state/`; its record is in `corpus/sources/state.md` under the same
   own laws what it leaves open) and the cantonal laws: USK 4/21 and TK 14/17 are in `corpus/`; ZDK 11/17 and KS 26/16 were
   seen in the registers.
 
-## FBiH planning methodology decree (MH-751)
+## FBiH planning decrees (MH-751, MH-848)
 
 The decree the cantonal spatial planning laws leave the content and making of plans to (ZDK 17/23 čl. 27, 35–37, 41, 45, 47; TK, BPK,
 SBK, Posavina and Kanton 10 laws too). Recipe: `scripts/corpus/fbih_planning_methodology.py` (edits
@@ -585,8 +585,24 @@ the act lists of Službene novine FBiH 2004–2026 (`gazette_toc.py --gazette fb
 | fbih | Uredba o jedinstvenoj metodologiji za izradu dokumenata prostornog uređenja (Government) | 63/04 (12. 11. 2004) | `wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-uređenja-SNFBiH-br-63-04-50-07-84-10.pdf`: gazette pages of the three acts, 32 pages, three language versions, Latin YU font (`yu_fonts.py`: CC-TimesRoman latin-yu) | **Ingested** (MH-751) as the base text |
 | fbih | Uredbe o izmjenama i dopunama (50/07 gives the decree its present title) | 50/07 (25. 7. 2007), 84/10 (15. 12. 2010) | The same PDF | **Applied** (MH-751) |
 | fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba_o_jedinstvenoj_metodologiji_za_izradu_planskih_dokumenata-PT.docx` | Compared, not used |
-| fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije | 33/07 (21. 5. 2007), 84/10 (15. 12. 2010) | Free on the same page: 33/07 as gazette pages (52 pages, most of them forms), `2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`, unofficial consolidation `precisceni/Uredba-informacioni-sistem-PT.doc` | Not ingested: long; filed as an issue |
+| fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije | 33/07 (21. 5. 2007), 84/10 (15. 12. 2010) | Free on the same page: 33/07 as gazette pages (52 pages, most of them forms), `2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`, unofficial consolidation `precisceni/Uredba-informacioni-sistem-PT.doc` | **Ingested** in MH-848 (its own section) |
 | fbih | Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja arhitektonsko-urbanističkih prepreka … (replaced 10/04) | 48/09, 99/14 (5. 12. 2014) | Free on the same page: `2020/08/…-SNFBiH-br-48-09-compressed.pdf` (download timed out on 2026-12-22, not opened), `2021/07/…-SNFBiH-99-14.pdf`, unofficial consolidation `precisceni/Uredba-o-prostornim-standardima-PT.docx` (68 articles) | Not ingested: long; filed as an issue |
+
+### FBiH information system decree (MH-848)
+
+The decree ZDK 17/23 čl. 52 st. (3), BPK čl. 50 st. (3) and SBK čl. 95 st. (3) tell the cantonal and municipal bodies to follow. Recipe:
+`scripts/corpus/fbih_information_system.py` (edits `scripts/corpus/amendments/fbih-uredba-o-sadrzaju-i-nosiocima-….json`; `--compare` prints
+the differences from the Ministry's consolidation), read on 2026-12-22 from `https://fmpu.gov.ba/legislativa/uredbe/`.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije (Government) | 33/07 (21. 5. 2007) | `wp-content/uploads/2020/07/Uredba-o-sadržaju-i-nosiocima-…-SNFBiH-br-33-07.pdf` (the 'ž' of the file name is z + U+030C): gazette pp. 3193–3244, 52 pages. The text is on six pages: Serbian in the Cyrillic YU font (Times-C) first, then Bosnian and Croatian in the Latin one (CC-TimesRoman). The annexes are page images without a text layer | **Ingested** (MH-848), the Bosnian text; Prilog 1 (pp. 3199–3201) transcribed by hand; Prilog 2 (pp. 3202–3244, the forms) left out |
+| fbih | Uredba o izmjenama i dopunama | 84/10 (15. 12. 2010) | `wp-content/uploads/2023/11/Uredba-jedinstveni-informacioni-sistem-84-10.pdf`: gazette pages, same fonts | **Applied** (MH-848) |
+| fbih | Unofficial consolidated text (the Ministry) | — | `wp-content/uploads/precisceni/Uredba-informacioni-sistem-PT.doc` | Compared, not used |
+
+Amendment check (MH-848, 2026-12-22): the act lists of Službene novine FBiH 2007–2026 (`gazette_toc.py --gazette fbih --match INFORMACION --match
+"OBRASCIMA NA KOJIMA"`) list 33/07 and 84/10 and no later act amending or repealing the decree; issues 2012/072, 2018/090, 2019/059, 2019/061,
+2022/004 and 2022/005 list no act and stay unchecked. A decree on the environmental information system (47/22) is a different act.
 
 ## FBiH Zakon o obrtu i srodnim djelatnostima (MH-754)
 
