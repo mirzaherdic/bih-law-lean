@@ -677,13 +677,17 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 | izmjene (čl. 59, 60) | 111/12 (26. 12. 2012) | REG`2012/zakoni/40bos.html` (Croatian `40hrv.html`) |
 | izmjene (čl. 3, 5, 6, 8) | 20/17 (17. 3. 2017) | REG`2017/zakoni/6.html` (Croatian `6h.html`) |
 
-- **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-30/11 (pid 234: čl. 1 not contrary to the Constitution)
-  and U-31/18 (pid 588, 22/19: two posts of čl. 20 not in conformity; with the ruling of 9 December 2020 that it was not executed;
-  read from the Wayback Machine's copy). The act lists title the Court's acts only 'PRESUDU', so they do not show which law a
-  judgment concerns; the Court's pages were searched for the law's title instead: pid 1–251 on the site, and part of the later pages
-  the Wayback Machine holds (it answered slowly), so a judgment on a later page could be missed. U-17/17 (pid 562) and U-25/19 (pid
-  651) only quote the law, judging the fire protection law 64/09 čl. 112, 114 and the registers law čl. 72a. **The site stops answering after many
-  requests at once** (pages 1–251 were read, then nothing): fetch it slowly, or from `web.archive.org/web/2024id_/…`.
+- **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-30/11 (pid 234: čl. 1 not contrary to the
+  Constitution), U-31/18 (pid 588, 22/19: two posts of čl. 20 not in conformity; with the ruling of 9 December 2020 that it was
+  not executed), U-34/19 (pid 684, 26 February 2020) and U-25/17 (pid 796, 24 January 2023: čl. 23 st. 1 does not bind
+  municipalities and cities, no breach of local self-government). U-17/17 (pid 562) and U-25/19 (pid 651) only quote the law,
+  judging the fire protection law čl. 112 and 114 and the registers law čl. 72a.
+- **How the Court's pages were searched**: the act lists title its acts only 'PRESUDU', without the law concerned, so the pages
+  were searched for the law's title: pid 1–251 on the site, and 271 of the 313 pages from pid 252 to 1100 that the Wayback Machine
+  holds (`web.archive.org/web/2024id_/…`). Not read: the archived pages 843, 853, 854, 860, 861, 862, 865, 866, 867, 868, 872,
+  873, 923, 925, 957, 959, 961, 963, 966, 967, 970, 971, 975, 980, 982, 983, 986, 988, 990, 991, 992, 993, 994, 997, 998, 1000,
+  1001, 1002, 1005, 1006, 1008, 1010, which the archive did not return, and every later page it does not hold. **The site stopped
+  answering after many requests at once** (pages 1–251 were read, then nothing for the rest of the session): fetch it slowly.
 - **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py`), no other amending act; six issues list no act
   (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). The Pravilnik o primjeni Zakona o porezu na dohodak cites the law as '45/10, 111/12, 20/17 i
   22/19', which agrees. Working groups for a new law or amendments (7/12, 75/15, 82/16, 12/22, 17/22) led to no act in the lists.
