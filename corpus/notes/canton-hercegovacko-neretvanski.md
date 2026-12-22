@@ -126,6 +126,27 @@ the candidate search. How each edit was read is in the act's `meta.json` notes. 
 - čl. 132 lists bylaws of the minister under provisions later changed (čl. 50, 54, 74, 75 …); 12/25 adds bases in čl. 47 st. (1)
   and čl. 51 st. (6) that it does not list.
 
+Read when the norms were extracted (MH-785; 863 norms, conventions in `corpus/conventions/internal-affairs.md`). Leads for MH-791, not findings:
+
+- čl. 51 st. (1) holds the testing 'najmanje 30 dana poslije isteka roka' (a minimum wait); the ŽZH law's čl. 51 has 'najkasnije' (a time limit).
+- čl. 101 st. (1), (2): 18 working days of annual leave up to three years of service; the FBiH Zakon o radu čl. 47 st. (1) sets at least 20.
+  čl. 100 st. (2): overtime up to four hours a day and 20 a week; the FBiH Zakon o radu čl. 38 st. (1) up to eight a week. čl. 97 applies
+  the FBiH labour law only where this law does not provide otherwise.
+- Disciplinary procedure: the internal control unit and then the prosecutor both file an 'inicijativa' (čl. 111 st. (1)), while st. (2)
+  to (4) count from the prosecutor's 'zahtjev'. Deadlines to compare: čl. 108 st. (4) (30 days) and čl. 116 st. (1) (60 days, with the
+  decision); čl. 108 st. (5) (three months, two more), čl. 111 (7, 7 and 90 days) and čl. 116 st. (2) (nine months); the limitation
+  periods of čl. 117 (minor: three and six months; serious: six months and one year).
+- Appeals: the Police Board decides in 30 days on disciplinary liability (čl. 113 st. (2)), otherwise in 20 (čl. 124 st. (5), 'osim ako
+  ovim Zakonom nije drugačije propisano').
+- čl. 75 st. (2) item 4 asks every candidate for promotion for the internal examinations of čl. 74 st. (2), which only three ranks take
+  (čl. 77 st. (6) speaks of officers who need not take them).
+- čl. 82 st. (1) item 2 allows employment to end after one repeated rating; čl. 122 st. (1) tač. d) ends it after two negative ratings in a row.
+- čl. 122 st. (1) tač. l) (12/25) ends employment when an officer 'nije prošao sigurnosnu provjeru'; the law orders a security check only
+  of candidates (čl. 53a).
+- čl. 85 st. (2), (3) and čl. 73 count 11 ranks and coefficients since 12/22. čl. 43 names the 'Pravilnik o unutarnjoj organizaciji', čl. 69
+  st. (6) the 'pravilnik o unutarnjem ustrojstvu'.
+- čl. 131 to 133: deadlines of three months from 22. 11. 2007; čl. 129 (until 31. 12. 2008) and čl. 126 are spent transitional provisions.
+
 ## Zakon o osnovnom odgoju i obrazovanju (MH-778)
 
 Acts: `canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju`

@@ -261,3 +261,25 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   page's slips as printed. Passive provisions name the body that acts with the condition "the text names no actor".
   Further value keys: `reports_per_year`, `reports_per_quarter_min`, `absence_days_min`, `allowance_percent`,
   `paid_leave_days_max`, `unpaid_leave_days_max`, `day` / `month` (Dan policije).
+
+- Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima
+  9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) uses the MH-152 addressees with the act's terms: `ministry
+  (Ministarstvo unutarnjih poslova Hercegovačko-neretvanske županije)`, `minister (ministar unutarnjih poslova)`, `police body
+  (policijski organ: Uprava policije)`, `police commissioner (policijski komesar)` (never renamed director), `deputy police
+  commissioner (zamjenik policijskog komesara)` (since 12/22; a rule on both names both, separated by ';'), `competent body that
+  appoints the police commissioner and the deputy (mjerodavni organ …)`, `government (Vlada Županije)`, `Police Board (policijski
+  odbor)`, `selection commission (povjerenstvo za izbor)`, `promotion commission (povjerenstvo za promicanje)`, `commission for the
+  extraordinary award of ranks (Povjerenstvo za izvanrednu dodjelu činova)`, `disciplinary commission (disciplinsko povjerenstvo)`,
+  `disciplinary prosecutor (disciplinski tužitelj)`, `internal control unit (ustrojbena jedinica mjerodavna za unutarnju kontrolu)`
+  (čl. 32 names the unit 'mjerodavna za kontrolu zakonitosti': named so in `action`), `HR unit (ustrojbena jedinica zadužena za
+  kadrovska pitanja)`, `police station (nadležna policijska stanica)` (čl. 47), `Police Union (Sindikat policije)`, `police officer
+  (policijski službenik)` with the MH-152 groups, `cadet (kadet)`, `candidate (kandidat)`. Lists printed '1.' (čl. 10, 11, 16, 17, 21,
+  22, 29, 34, 42, 69, 73, 75, 76, 81, 82, 86, 105–108, 127) and indents (čl. 45, 48, 102, 107 st. (2), 131–133, 135) have no `tač.` form:
+  one norm per item on the paragraph, the item named in `action` ('(item 4) …', '(indent 2) …'); items 'a)' have `tač.` norms. The
+  unnumbered paragraphs of čl. 47 and 61 and the second paragraph '(2)' of čl. 102 are cited on the article with a quote; the second
+  item 'a)' of čl. 98 st. (2) is a norm on the paragraph. The tables (čl. 101 st. (2), leave days by years of service; čl. 112 st.
+  (3), fines by points) are one norm per row with the MH-152 and TK value keys. Provisions the amending laws wrote carry 'inserted by'
+  / 'replaced by' / 'as amended by' / 'renumbered from … by' / 'relettered from … by' with the gazette number and the day of entry
+  into force (9/12: 8. 11. 2012; 7/19: 5. 11. 2019; 5/22: 2. 7. 2022; 12/22: 30. 12. 2022; 5/23: 18. 5. 2023; 12/25: 14. 8. 2025).
+  Passive provisions name the body that acts with the condition "the text names no actor". Further value keys: `deadline_days_min`
+  (čl. 51 st. (1), 'najmanje 30 dana poslije': a minimum wait), `terms_max` (čl. 61a st. (3)).
