@@ -1,0 +1,28 @@
+{
+  "title": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 75/21",
+  "source_urls": [
+    "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon-obrt-bos.pdf",
+    "https://fmrpo.gov.ba/wp-content/uploads/2025/04/1-Zakon-o-obrtu-i-srodnim-djelatnostima-u-Federaciji-Bosne-i-Hercegovine-1.pdf",
+    "https://fbihvlada.gov.ba/bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2021-godini"
+  ],
+  "fetched_at": "2026-12-22T10:50:50Z",
+  "consolidated": false,
+  "articles": 88,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 75/21 of 22. 9. 2021; in force on the eighth day after publication; čl. 11 st. (1) and (5) and čl. 12 st. (3) (the procedure through the Obrtni registar) apply from six months after entry into force (čl. 88). It repealed the Zakon o obrtu i srodnim djelatnostima 35/09, 42/11 (čl. 87, not ingested), whose bylaws apply until new ones are made, where not contrary to it (čl. 86). It governs crafts, related activities and home crafts of natural persons, the Obrtni registar, training, the chambers and associations of craftsmen, and supervision (čl. 1).",
+    "Text: the Tax Administration of FBiH's PDF of the law (pufbih.ba, '75/21'), an official body's copy of the law as published, not a gazette page; split by scripts/corpus/fbih_crafts.py. The Government's 2021 register links the text at http://80.65.161.138/bosanski/zakoni/2021/Zakoni/ZAKON%2020.%20o%20obrtu-bos..htm, which does not answer from the runner, and the same path on fbihvlada.gov.ba answers 404 (2026-12-22).",
+    "Checked word by word (fbih_crafts.py --compare, MH-754) against the Parliament of FBiH's PDF of the adopted text (Usvojeni materijali_2021/Zakon-obrt-bos.pdf): no difference in the articles but a full stop at the end of čl. 40 st. (1), missing there. The copy of the Federal Ministry of Development, Entrepreneurship and Crafts (fmrpo.gov.ba) differs in 'OPŠTE ODREDBE' (Poglavlje I), 'FBIH' (čl. 40 st. (2)), 'rodne djelatnosti' (a title before čl. 54), 'stavi (7)' (čl. 79 st. (1) tač. j), 'Vlada FBiH' (čl. 84), 'BIH' (čl. 85 st. (1)) and in punctuation.",
+    "Kept as published: čl. 78 and 79 cite 'član 26. stav (1)' and 'član 2. stav (1)', articles of one unnumbered paragraph; two sections before čl. 55 and čl. 62 are both lettered 'Odjeljak D.'; the comma that ends čl. 12 st. (5); the unbalanced parentheses of čl. 81 tač. b).",
+    "Amendments: the Tax Administration lists 75/21 with no amending act (pufbih.ba regulations API, read 2026-12-22). The act lists of Službene novine FBiH 2021–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match OBRT, read 2026-12-22, MH-754) list the law (75/21, 22. 9. 2021: 'Ukaz o proglašenju …') and no amending act; issues whose page lists no act and whose PDF was not conclusive are not covered: 2022/004, 005. Of the bylaws under it they list the Pravilnik o popisu obrta (42/22), the Pravilnik o izgledu i sadržaju zahtjeva za osnivanje obrta/srodne djelatnosti and the Pravilnik o minimalnim tehničkim i drugim uslovima (both 53/22), the Chamber's Pravilnik on the membership fee (52/23) and the Pravilnik o izbornoj proceduri u obrtničkim komorama (104/24); none was ingested.",
+    "Lines the PDF breaks inside a sentence, joined (whitespace only): čl. 2 'ta (u daljem tekstu:' / 'Ministarstvo), a koj'; čl. 2 'kao i vršenje ličnih' / 'usluga;'; čl. 7 ' opšte uslove i nema' / 'zasnovan radni odnos'; čl. 12 'ja Obrtnog registra,' / 'izgled i sadržaj rje'; čl. 17 'ećim licima izazvanu' / 'davanjem neistinite '; čl. 23 'n da rade u njegovom' / 'prisustvu.'; čl. 29 'd sedam dana od dana' / 'podnošenja urednog z'; čl. 42 'stupiti lica koja su' / 'završila odgovarajuć'; čl. 47 'e obrtnika ovlašteno' / 'da nosi oznaku u vez'; čl. 62 'pravni subjektivitet' / 'stiče registracijom '; čl. 82 'ku od godinu dana od' / 'dana stupanja na sna'."
+  ],
+  "published": {
+    "issue": "75/21",
+    "date": "2021-09-22",
+    "source": "Government of FBiH, 'Hronološki registar zakona objavljenih u Službenim novinama Federacije BiH u 2021. godini': '75/21 /22.9.2021./' (MH-754)"
+  }
+}

@@ -51681,5 +51681,437 @@
     "explanation": "Found in MH-236 by schedule k10-zg-20 (finite_case; raw collision of čl. 20 st. (4) and st. (9) at the assignment where the investor meets st. (9) and is also designer and contractor, verdict genuine, crossing conditions; the collision of st. (2) with st. (9) is settled, st. (9) being the narrower rule), then reread. The shape of BIH-0778 (HNK), here between the investor's two own rules rather than an experience threshold. Situation: a graduate civil engineer with six years of experience and the exam, registered as a natural person for building works (čl. 22 st. (1), (3)), builds a family house for himself in Kupres; he designs it (st. (9)) and carries out the works himself as the contractor. čl. 20 st. (9) lets the natural person who invests in an individual residential building for own needs 'sama projektirati i obavljati nadzor građenja' with those qualifications; st. (4) lets an investor be 'ujedno projektant i izvođač, ali nadzor mora povjeriti drugoj pravnoj ili fizičkoj osobi'. Supervising himself is allowed by st. (9) and forbidden by st. (4). Neither paragraph names the other as its exception; each is special on another axis (st. (9) by the investor, the building and the qualifications, st. (4) by the investor being designer and contractor), so neither condition contains the other, and both are 3/16 text. The fine of čl. 88 st. (2) names only the builder for an unknown buyer, so the clash is not sanctioned for the own-house builder; it is a clash of the rules on who supervises. Doubt: a reader may take st. (9) as written for the investor who leaves the works to a contractor and supervises that contractor, so that st. (4) still governs the investor who also builds (the purpose of separating builder and supervisor); the text does not say so. Severity low: few investors are both registered builders and qualified engineers. Text: corpus/canton-10/zakon-o-gradjenju (Narodne novine Hercegbosanske županije 3/16, in force 17. 5. 2016, as published; MH-235). Search evidence: scripts/discovery/schedules/k10-zg-20.json, BihLaw/Discovery/K10Zg20.lean (BihLaw.Discovery.K10Zg20.genuine_c20_4_c20_9).",
     "found_in": "MH-236",
     "found_at": "2026-12-21"
+  },
+  {
+    "id": "BIH-0903",
+    "title": "Contractor who is a natural person (craftsman) building a house of up to 400 m2 (ZDK Zakon o prostornom uređenju i građenju čl. 99 st. 3) must keep a decision on entry in the court register on site (čl. 132 tač. a), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 132 tač. a",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "rješenje o upisu u sudski registar"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 99 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Građenjem građevina mogu se baviti fizička lica registrovana za obavljanje te djelatnosti, i to za stambene i stambeno-poslovne objekte bruto razvijene površine do 400 m2 i za građevine i zahvate u prostoru iz člana 114. ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 99 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Građenjem građevina i vršenjem drugih zahvata u prostoru može se baviti pravno i fizičko lice registrovano za obavljanje te djelatnosti (u daljnjem tekstu: izvođač)."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 180 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Za prekršaje iz stava (1) ovog člana kaznit će se izvođač fizičko lice novčanom kaznom u iznosu od 500 do 1.500 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 3 tač. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa - poslovni subjekt, odnosno pravno lice čiji je upis obavezan po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekti iz stava (1) ovog člana su: svi oblici privrednih društava i njihovog povezivanja, javna preduzeća, institucije koje imaju javne ovlasti, ustanove, javne korporacije, poslovna udruženja, zadruge, zadružni savezi i drugi subjekti određeni posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 2 tač. c",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Obrtni registar je informacioni sistem za upravljanje procesom registracije i obradu podataka o obrtima, kojim upravlja Federalno ministarstvo razvoja, poduzetništva i obrta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a craftsman registered in the Obrtni registar for building works builds a dwelling house of 300 m2 in Zenica for a client (čl. 99 st. 3: up to 400 m2)",
+      "why_impossible": "the document asked for is the court's decision on entry in the court register. The FBiH Zakon o registraciji poslovnih subjekata enters there legal persons and subjects whose entry a special law of the Federation orders (čl. 3 tač. 9, čl. 5 st. 2, čl. 6), and the special law on craftsmen, the Zakon o obrtu i srodnim djelatnostima, orders entry in another register, the Obrtni registar run by the federal Ministry, by a decision of the municipal or city organ (čl. 2 tač. c and h, čl. 12 st. 1 and 3); no court decision on entry can exist for the craftsman, so none can be kept on site"
+    },
+    "explanation": "Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) to decide the lead MH-182 deferred. Situation: a craftsman registered in the Obrtni registar for building works builds a dwelling house of 300 m2 in Zenica for a client (čl. 99 st. 3: up to 400 m2). The act makes the registered natural person a contractor ('izvođač'), and čl. 132 tač. a obliges the contractor to have the 'rješenje o upisu u sudski registar' on site; čl. 132 has no exception. Read in full: the crafts law registers craftsmen only in the Obrtni registar, by a decision of the municipal or city organ (čl. 2 tač. c, h; čl. 11, 12); it uses the court register only for the chambers, which are legal persons (čl. 55 st. 2, čl. 62 st. 3). The FBiH Zakon o registraciji poslovnih subjekata defines the subject of entry as a legal person whose entry is compulsory and adds subjects whose entry a special federal law orders (čl. 3 tač. 9; čl. 5; čl. 6: legal persons and institutions); no federal law read orders the entry of craftsmen. So the craftsman cannot obtain the document. Founding a company would give one, but then the company, not the natural person, would be the contractor. Sanction: čl. 180 st. (1) tač. d) with st. (2) fines a natural-person contractor without the documentation of čl. 132 with 500 to 1.500 KM. Recorded once, as an impossible duty (defects.md). Doubts: (1) 'rješenje o upisu u sudski registar' may be read loosely as the decision on the contractor's registration for the activity, so that the craftsman's decision of čl. 12 of the crafts law suffices; the words name the court register, and the Unsko-sanski kanton act (another legal order, not a norm here) adds 'odnosno rješenje o obavljanju djelatnosti' where it means both; (2) a court could read the item as owed only by contractors who are entered in the court register at all (teleological reduction), the text having no such words; (3) the state framework law on registration of business subjects (42/04), which the FBiH law cites, is not in corpus/ and was not read. Severity medium: it reaches every craftsman who builds and is fined, but inspectors may accept the crafts decision. Texts: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju and the two federal laws in corpus/fbih/; the crafts law is an official body's copy checked against the Parliament's adopted text, not a gazette page.",
+    "found_in": "MH-754",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0904",
+    "title": "Contractor who is a natural person (craftsman) building a house of up to 400 m2 (Kanton Sarajevo Zakon o prostornom uređenju čl. 109 st. 3) must keep a decision on entry in the court register on site (čl. 115 st. 1 tač. a), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+        "article": "čl. 115 st. 1 tač. a",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+        "quote": "rješenje o upisu u sudski registar"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+        "article": "čl. 109 st. 3",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+        "quote": "Građenjem građevina mogu se baviti fizička lica registrovana za obavljanje te djelatnosti, i to za stambene i stambeno-poslovne objekte bruto razvijene površine do 400 m2 i za zahvate u prostoru u skladu sa odredbama u članu 69. ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+        "article": "čl. 109 st. 1",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+        "quote": "Građenjem građevina i vršenjem drugih zahvata u prostoru može se baviti pravno i fizičko lice registrovano za obavljanje te djelatnosti (u daljem tekstu: izvođač)."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+        "article": "čl. 170 st. 2",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+        "quote": "Za prekršaje iz stava (1) ovog člana kaznit će se izvođač fizičko lice novčanom kaznom u iznosu od 3.000 do 10.000 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 3 tač. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa - poslovni subjekt, odnosno pravno lice čiji je upis obavezan po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekti iz stava (1) ovog člana su: svi oblici privrednih društava i njihovog povezivanja, javna preduzeća, institucije koje imaju javne ovlasti, ustanove, javne korporacije, poslovna udruženja, zadruge, zadružni savezi i drugi subjekti određeni posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 2 tač. c",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Obrtni registar je informacioni sistem za upravljanje procesom registracije i obradu podataka o obrtima, kojim upravlja Federalno ministarstvo razvoja, poduzetništva i obrta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a craftsman registered in the Obrtni registar for building works builds a dwelling house of 300 m2 in Ilidža for a client (čl. 109 st. 3: up to 400 m2)",
+      "why_impossible": "the document asked for is the court's decision on entry in the court register. The FBiH Zakon o registraciji poslovnih subjekata enters there legal persons and subjects whose entry a special law of the Federation orders (čl. 3 tač. 9, čl. 5 st. 2, čl. 6), and the special law on craftsmen, the Zakon o obrtu i srodnim djelatnostima, orders entry in another register, the Obrtni registar run by the federal Ministry, by a decision of the municipal or city organ (čl. 2 tač. c and h, čl. 12 st. 1 and 3); no court decision on entry can exist for the craftsman, so none can be kept on site"
+    },
+    "explanation": "Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) to decide the lead MH-227 deferred. Situation: a craftsman registered in the Obrtni registar for building works builds a dwelling house of 300 m2 in Ilidža for a client (čl. 109 st. 3: up to 400 m2). The act makes the registered natural person a contractor ('izvođač'), and čl. 115 st. 1 tač. a obliges the contractor to have the 'rješenje o upisu u sudski registar' on site; čl. 115 st. (2) excepts only the self-builder of čl. 109 st. (4), which shows that every other contractor, the natural persons of čl. 109 st. (3) included, owes the documents of st. (1). Read in full: the crafts law registers craftsmen only in the Obrtni registar, by a decision of the municipal or city organ (čl. 2 tač. c, h; čl. 11, 12); it uses the court register only for the chambers, which are legal persons (čl. 55 st. 2, čl. 62 st. 3). The FBiH Zakon o registraciji poslovnih subjekata defines the subject of entry as a legal person whose entry is compulsory and adds subjects whose entry a special federal law orders (čl. 3 tač. 9; čl. 5; čl. 6: legal persons and institutions); no federal law read orders the entry of craftsmen. So the craftsman cannot obtain the document. Founding a company would give one, but then the company, not the natural person, would be the contractor. Sanction: čl. 170 st. (1) tač. d) with st. (2) fines a natural-person contractor without the documentation of čl. 115 with 3.000 to 10.000 KM. Recorded once, as an impossible duty (defects.md). Doubts: (1) 'rješenje o upisu u sudski registar' may be read loosely as the decision on the contractor's registration for the activity, so that the craftsman's decision of čl. 12 of the crafts law suffices; the words name the court register, and the Unsko-sanski kanton act (another legal order, not a norm here) adds 'odnosno rješenje o obavljanju djelatnosti' where it means both; (2) a court could read the item as owed only by contractors who are entered in the court register at all (teleological reduction), the text having no such words; (3) the state framework law on registration of business subjects (42/04), which the FBiH law cites, is not in corpus/ and was not read. Severity medium: it reaches every craftsman who builds and is fined, but inspectors may accept the crafts decision. Texts: corpus/canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo and the two federal laws in corpus/fbih/; the crafts law is an official body's copy checked against the Parliament's adopted text, not a gazette page.",
+    "found_in": "MH-754",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0905",
+    "title": "Contractor who is a craftsman ('fizička osoba (obrtnik)') building a house of up to 300 m2 (ŽZH Zakon o građenju čl. 24 st. 3) must keep a decision on entry in the court register on site (čl. 62 st. 1 tač. a), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 62 st. 1 tač. a",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+        "quote": "rješenje o upisu u sudski registar sa popisom djelatnosti za koje je izvođač registriran"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 24 st. 3",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+        "quote": "Građenjem građevina, izvođenjem pojedinih radova na građevini ili izvođenjem drugih zahvata u prostoru mogu se baviti fizičke osobe (obrtnik) registrirane za obavljanje te djelatnosti, i to za građenje stambenih i stambeno-poslovnih objekata bruto razvijene površine do 300 m2"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 24 st. 1",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+        "quote": "može se baviti pravna ili fizička osoba (obrtnik) registrirana za obavljanje te djelatnosti (u daljnjem tekstu: izvođač)"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 92 st. 4",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+        "quote": "Za prekršaj iz članka 92. stavak (1) ovog Zakona kaznit će se fizička osoba kao izvođač novčanom kaznom u iznosu od 100,00 KM do 1.500,00 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 3 tač. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa - poslovni subjekt, odnosno pravno lice čiji je upis obavezan po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekti iz stava (1) ovog člana su: svi oblici privrednih društava i njihovog povezivanja, javna preduzeća, institucije koje imaju javne ovlasti, ustanove, javne korporacije, poslovna udruženja, zadruge, zadružni savezi i drugi subjekti određeni posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 2 tač. c",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Obrtni registar je informacioni sistem za upravljanje procesom registracije i obradu podataka o obrtima, kojim upravlja Federalno ministarstvo razvoja, poduzetništva i obrta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a craftsman registered in the Obrtni registar for building works builds a dwelling house of 250 m2 in Široki Brijeg for a client (čl. 24 st. 3: up to 300 m2)",
+      "why_impossible": "the document asked for is the court's decision on entry in the court register. The FBiH Zakon o registraciji poslovnih subjekata enters there legal persons and subjects whose entry a special law of the Federation orders (čl. 3 tač. 9, čl. 5 st. 2, čl. 6), and the special law on craftsmen, the Zakon o obrtu i srodnim djelatnostima, orders entry in another register, the Obrtni registar run by the federal Ministry, by a decision of the municipal or city organ (čl. 2 tač. c and h, čl. 12 st. 1 and 3); no court decision on entry can exist for the craftsman, so none can be kept on site"
+    },
+    "explanation": "Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) to decide the lead MH-218 deferred. Situation: a craftsman registered in the Obrtni registar for building works builds a dwelling house of 250 m2 in Široki Brijeg for a client (čl. 24 st. 3: up to 300 m2). The act makes the registered natural person a contractor ('izvođač'), and čl. 62 st. 1 tač. a obliges the contractor to have the 'rješenje o upisu u sudski registar' on site; čl. 62 st. (2) excepts only the self-builder of čl. 24 st. (4), and st. (4) adapts the documentation only for the objects of čl. 44; the act itself calls the natural-person contractor 'obrtnik'. Read in full: the crafts law registers craftsmen only in the Obrtni registar, by a decision of the municipal or city organ (čl. 2 tač. c, h; čl. 11, 12); it uses the court register only for the chambers, which are legal persons (čl. 55 st. 2, čl. 62 st. 3). The FBiH Zakon o registraciji poslovnih subjekata defines the subject of entry as a legal person whose entry is compulsory and adds subjects whose entry a special federal law orders (čl. 3 tač. 9; čl. 5; čl. 6: legal persons and institutions); no federal law read orders the entry of craftsmen. So the craftsman cannot obtain the document. Founding a company would give one, but then the company, not the natural person, would be the contractor. Sanction: čl. 92 st. (1) tač. n) with st. (4) fines a natural-person contractor without the documentation of čl. 62 st. (1) with 100 to 1.500 KM. Recorded once, as an impossible duty (defects.md). Doubts: (1) 'rješenje o upisu u sudski registar' may be read loosely as the decision on the contractor's registration for the activity, so that the craftsman's decision of čl. 12 of the crafts law suffices; the words name the court register, and the Unsko-sanski kanton act (another legal order, not a norm here) adds 'odnosno rješenje o obavljanju djelatnosti' where it means both; (2) a court could read the item as owed only by contractors who are entered in the court register at all (teleological reduction), the text having no such words; (3) the state framework law on registration of business subjects (42/04), which the FBiH law cites, is not in corpus/ and was not read. Severity medium: it reaches every craftsman who builds and is fined, but inspectors may accept the crafts decision. Texts: corpus/canton-zapadnohercegovacki/zakon-o-gradjenju and the two federal laws in corpus/fbih/; the crafts law is an official body's copy checked against the Parliament's adopted text, not a gazette page.",
+    "found_in": "MH-754",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0906",
+    "title": "Contractor who is a natural person (craftsman) building an individual dwelling of up to 300 m2 (TK Zakon o prostornom uređenju i građenju čl. 94 st. 3) must keep a decision on entry in the court register on site (čl. 127, first indent), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 127",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Izvođač na gradilištu mora imati sljedeću dokumentaciju: … - rješenje o upisu u sudski registar,"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 94 st. 3",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Građenjem građevina mogu se baviti fizičke osobe registrirane za obavljanje te djelatnosti i to za individualne stambene i stambeno - poslovne objekte korisne površine do 300m2 ili pomoćne objekte korisne površine do 150m2."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 94 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Građenjem građevine i vršenjem drugih zahvata u prostoru može se baviti pravna i fizička osoba registrirana za obavljanje te djelatnosti (u daljnjem tekstu: izvođač)."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 172 st. 2",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Za prekršaje iz stavka (1) ovog članka kaznit će se izvođač fizička osoba novčanom kaznom u iznosu od 300 do 1.000 KM."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 3 tač. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa - poslovni subjekt, odnosno pravno lice čiji je upis obavezan po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekti iz stava (1) ovog člana su: svi oblici privrednih društava i njihovog povezivanja, javna preduzeća, institucije koje imaju javne ovlasti, ustanove, javne korporacije, poslovna udruženja, zadruge, zadružni savezi i drugi subjekti određeni posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 2 tač. c",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Obrtni registar je informacioni sistem za upravljanje procesom registracije i obradu podataka o obrtima, kojim upravlja Federalno ministarstvo razvoja, poduzetništva i obrta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a craftsman registered in the Obrtni registar for building works builds an individual dwelling of 200 m2 useful area in Gradačac for a client (čl. 94 st. 3: up to 300 m2)",
+      "why_impossible": "the document asked for is the court's decision on entry in the court register. The FBiH Zakon o registraciji poslovnih subjekata enters there legal persons and subjects whose entry a special law of the Federation orders (čl. 3 tač. 9, čl. 5 st. 2, čl. 6), and the special law on craftsmen, the Zakon o obrtu i srodnim djelatnostima, orders entry in another register, the Obrtni registar run by the federal Ministry, by a decision of the municipal or city organ (čl. 2 tač. c and h, čl. 12 st. 1 and 3); no court decision on entry can exist for the craftsman, so none can be kept on site"
+    },
+    "explanation": "Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) to decide the ZDK lead of MH-182; this is the same shape, seen when the corpus was searched for 'sudski registar'. Situation: a craftsman registered in the Obrtni registar for building works builds an individual dwelling of 200 m2 useful area in Gradačac for a client (čl. 94 st. 3: up to 300 m2). The act makes the registered natural person a contractor ('izvođač'), and čl. 127 obliges the contractor to have the 'rješenje o upisu u sudski registar' on site; čl. 127 has no exception. Read in full: the crafts law registers craftsmen only in the Obrtni registar, by a decision of the municipal or city organ (čl. 2 tač. c, h; čl. 11, 12); it uses the court register only for the chambers, which are legal persons (čl. 55 st. 2, čl. 62 st. 3). The FBiH Zakon o registraciji poslovnih subjekata defines the subject of entry as a legal person whose entry is compulsory and adds subjects whose entry a special federal law orders (čl. 3 tač. 9; čl. 5; čl. 6: legal persons and institutions); no federal law read orders the entry of craftsmen. So the craftsman cannot obtain the document. Founding a company would give one, but then the company, not the natural person, would be the contractor. Sanction: čl. 172 st. (1), fourth indent, with st. (2) fines a natural-person contractor without the documentation of čl. 127 with 300 to 1.000 KM. Recorded once, as an impossible duty (defects.md). Doubts: (1) 'rješenje o upisu u sudski registar' may be read loosely as the decision on the contractor's registration for the activity, so that the craftsman's decision of čl. 12 of the crafts law suffices; the words name the court register, and the Unsko-sanski kanton act (another legal order, not a norm here) adds 'odnosno rješenje o obavljanju djelatnosti' where it means both; (2) a court could read the item as owed only by contractors who are entered in the court register at all (teleological reduction), the text having no such words; (3) the state framework law on registration of business subjects (42/04), which the FBiH law cites, is not in corpus/ and was not read. Severity medium: it reaches every craftsman who builds and is fined, but inspectors may accept the crafts decision. Texts: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju and the two federal laws in corpus/fbih/; the crafts law is an official body's copy checked against the Parliament's adopted text, not a gazette page.",
+    "found_in": "MH-754",
+    "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-0907",
+    "title": "Contractor who is a natural person (craftsman; HNK Zakon o gradnji čl. 19 st. 1) must keep a decision on entry in the court register on site (čl. 48 tač. a), but craftsmen are entered only in the Obrtni registar (FBiH Zakon o obrtu i srodnim djelatnostima čl. 2, 12) and the court register takes legal persons (FBiH Zakon o registraciji poslovnih subjekata čl. 3)",
+    "kind": "impossible_duty",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 48 tač. a",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "rješenje o upisu u sudski registar"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o gradnji",
+        "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+        "article": "čl. 19 st. 1",
+        "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+        "quote": "Gradnjom odnosno izvođenjem radova na građevini, prema ovome Zakonu, može se baviti pravna ili fizička osoba registrirana za obavljanje te djelatnosti (u daljnjem tekstu: izvođač)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 3 tač. 9",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekt upisa - poslovni subjekt, odnosno pravno lice čiji je upis obavezan po ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/16bos.pdf",
+        "quote": "Subjekti iz stava (1) ovog člana su: svi oblici privrednih društava i njihovog povezivanja, javna preduzeća, institucije koje imaju javne ovlasti, ustanove, javne korporacije, poslovna udruženja, zadruge, zadružni savezi i drugi subjekti određeni posebnim zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 2 tač. c",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Obrtni registar je informacioni sistem za upravljanje procesom registracije i obradu podataka o obrtima, kojim upravlja Federalno ministarstvo razvoja, poduzetništva i obrta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 12 st. 3",
+        "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+        "quote": "Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a craftsman registered in the Obrtni registar for building works builds a dwelling house in Čapljina for a client (čl. 19 st. 1: a registered natural person may be the contractor)",
+      "why_impossible": "the document asked for is the court's decision on entry in the court register. The FBiH Zakon o registraciji poslovnih subjekata enters there legal persons and subjects whose entry a special law of the Federation orders (čl. 3 tač. 9, čl. 5 st. 2, čl. 6), and the special law on craftsmen, the Zakon o obrtu i srodnim djelatnostima, orders entry in another register, the Obrtni registar run by the federal Ministry, by a decision of the municipal or city organ (čl. 2 tač. c and h, čl. 12 st. 1 and 3); no court decision on entry can exist for the craftsman, so none can be kept on site"
+    },
+    "explanation": "Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (75/21) to decide the ZDK lead of MH-182; this is the same shape, seen when the corpus was searched for 'sudski registar'. Situation: a craftsman registered in the Obrtni registar for building works builds a dwelling house in Čapljina for a client (čl. 19 st. 1: a registered natural person may be the contractor). The act makes the registered natural person a contractor ('izvođač'), and čl. 48 tač. a obliges the contractor to have the 'rješenje o upisu u sudski registar' on site; čl. 48 has no exception. Read in full: the crafts law registers craftsmen only in the Obrtni registar, by a decision of the municipal or city organ (čl. 2 tač. c, h; čl. 11, 12); it uses the court register only for the chambers, which are legal persons (čl. 55 st. 2, čl. 62 st. 3). The FBiH Zakon o registraciji poslovnih subjekata defines the subject of entry as a legal person whose entry is compulsory and adds subjects whose entry a special federal law orders (čl. 3 tač. 9; čl. 5; čl. 6: legal persons and institutions); no federal law read orders the entry of craftsmen. So the craftsman cannot obtain the document. Founding a company would give one, but then the company, not the natural person, would be the contractor. Sanction: the fine for missing documentation (čl. 86 st. (1) tač. l) names the contractor as a legal person, its responsible person and the site manager; st. (4) does not extend it to natural persons, so here the duty is not fined for the craftsman. Recorded once, as an impossible duty (defects.md). Doubts: (1) 'rješenje o upisu u sudski registar' may be read loosely as the decision on the contractor's registration for the activity, so that the craftsman's decision of čl. 12 of the crafts law suffices; the words name the court register, and the Unsko-sanski kanton act (another legal order, not a norm here) adds 'odnosno rješenje o obavljanju djelatnosti' where it means both; (2) a court could read the item as owed only by contractors who are entered in the court register at all (teleological reduction), the text having no such words; (3) the state framework law on registration of business subjects (42/04), which the FBiH law cites, is not in corpus/ and was not read. Severity low: no fine for the natural person, and inspectors may accept the crafts decision. Texts: corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji and the two federal laws in corpus/fbih/; the crafts law is an official body's copy checked against the Parliament's adopted text, not a gazette page.",
+    "found_in": "MH-754",
+    "found_at": "2026-12-22"
   }
 ]
