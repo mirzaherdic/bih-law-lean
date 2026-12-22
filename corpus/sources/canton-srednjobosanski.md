@@ -178,7 +178,7 @@ Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corp
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o policijskim službenicima Kantona Središnja Bosna / Srednjobosanskog kantona (Sabor/Skupština, Broj: 01-02-434/06, 16. 10. 2006) | Službene novine 12/06, 1/08 (Broj: 01-02-48/08, 22. 1. 2008), 12/09 (Broj 01-02-479/09, 1. 12. 2009), 9/18 (Zakon o dopunama, XXXI session 3. 7. 2018, item 417), 7/24 (Zakon o izmjenama i dopunama, XII session 4. 6. 2024, item 775) | **Ingested** (Croatian edition): the Ministry's text of 12/06 with 1/08 and 12/09, with 9/18 and 7/24 applied (78 edits); 875 norms |
-| Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Not ingested**: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
+| Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Ingested in MH-773** (below, 'SBK: interior law'); in MH-197 not: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
 | Zakon o plaćama i naknadama policijskih službenika, Zakon o nabavci, držanju i nošenju oružja i municije (and its amending law), Zakon o mirnom okupljanju 10/24, Zakon o javnim priredbama, Zakon o prekršajima protiv javnog reda i mira, Zakon o sprječavanju nasilja … na sportskim priredbama | various (the Ministry's 'Zakoni' page) | Not ingested: pay, weapons, assembly, public events and public order, outside 'internal affairs and police officials' (as for the other cantons) |
 | The Government's and the minister's bylaws (rulebooks on testing, training, health checks, records, internal transfer; decrees on allowances; on the Ministry's page) | various | Not ingested (bylaws) |
 
@@ -213,6 +213,31 @@ the titles of čl. 104 and 134 on the line of their text; 'Članak16.'; čl. 130
 lj), nj), š) of čl. 107 st. (1) joined to the line before by the layout step; the old tables of čl. 101, 102 and 112 (replaced by
 7/24) printed as runs of text. Five edits of 7/24 quote words the Ministry's text prints otherwise (čl. 64 st. (4), 70 st. (2), 72
 st. (1), 101 st. (1), 112 st. (6)): either the Ministry's text or 7/24's quotation differs from 12/06; applied as the change named.
+## SBK: interior law (MH-773)
+
+Recipe: `scripts/corpus/sbk_interior_law.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-unutarnjim-poslovima-3-97.txt`,
+`…-zakon-o-izmjenama-i-dopunama-zakona-o-unutarnjim-poslovima-10-02.txt`, `…-2-03.txt`, `…-zakon-o-izmjenama-zakona-o-unutarnjim-poslovima-4-05.txt`;
+edit list `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-unutarnjim-poslovima.json` (88 edits); readings
+`scripts/corpus/sbk_readings/zakon-o-unutarnjim-poslovima.json`. Read on 2026-12-22.
+
+| Issue | Scan pages | What it holds |
+|---|---|---|
+| 3/97 (14. 3. 1997, item 38, pp. 117–134) | 1–18 | The law, 81 articles, and the Etički kodeks za profesionalne policajce |
+| 8/02 (12. 6. 2002, item 139, pp. 366–370) | 19–23 | Law enacted by the High Representative (Decision 192/02, 23. 5. 2002), 22 articles; the left margin of p. 368 is cut off |
+| 10/02 (16. 8. 2002, item 198, pp. 484–488) | 24–28 | The Assembly's adoption of the same 22 articles (Broj: 01-02-234/02) |
+| 17/02 (23. 12. 2002, item 336, pp. 826–830) | 29–33 | Law enacted by the High Representative (Decision 85/02, 6. 12. 2002), 32 articles |
+| 2/03 (10. 3. 2003, item 42, pp. 57–61) | 34–38 | The Assembly's adoption of the 32 articles, čl. 32 confirming 17/02 (Broj: 01-02-47/03) |
+| 4/05 (5. 5. 2005, item 120, p. 365) | 39 | Zakon o izmjenama, 8 articles (Broj: 01-02-119/05) |
+
+- **The file**: `https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf` (SHA-256
+  `6ac11878…e686`), one JPEG of about 1025 × 1407 pixels a page, legible whole. Croatian column left to 10/02, right from 17/02.
+- **The OCR layer serves as a check**: with diacritics dropped and look-alike letters folded, it agrees with the transcription except in
+  178 places, all misreadings of the layer (listed). It cannot see a wrong diacritic.
+- **'4/04' is a wrong citation**: the last amending law is on p. 365 of Broj 4 of 5. 5. 2005.
+- **OHR**: `https://www.ohr.int/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-u-unutrasnjim-poslovima-srednjebosanskog-kantona/`
+  has the Bosnian text of the Decision of 6. 12. 2002; it matches 17/02 article by article in other words, so it was read beside it and
+  not compared by letters.
+
 ## SBK: spatial planning and construction (MH-199)
 
 Roadmap phase 5, Srednjobosanski kanton, spatial planning and construction. Recipe: `scripts/corpus/sbk_spatial.py`

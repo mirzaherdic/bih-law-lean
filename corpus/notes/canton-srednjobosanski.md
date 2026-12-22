@@ -6,7 +6,7 @@ MH-197). Each section names its acts' directories under `corpus/`.
 
 ## Police officials law (MH-197)
 
-The SBK Zakon o policijskim službenicima Kantona Središnja Bosna (MH-197; Croatian edition, 12/06, 1/08, 12/09 with 9/18 and 7/24, `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna`) is built from the Ministry of Internal Affairs' text (mupsbk-ksb.gov.ba, not gazette pages), which works in 1/08 and 12/09; the issues 12/06, 1/08 and 12/09 are on no free official site, so the base wording is unchecked against the gazette. 9/18 (čl. 104a, 104b, POGLAVLJE Xa) and 7/24 (37 amending articles; in force 15. 6. 2024) are applied from the Croatian edition of their issues by `scripts/corpus/sbk_internal_affairs.py`. Five edits of 7/24 quote words the Ministry's text prints differently (čl. 64 st. (4), 70 st. (2), 72 st. (1), 101 st. (1), 112 st. (6)); each is applied as the change it names (`meta.json` notes). Since 7/24 rewrote čl. 68 with five paragraphs, čl. 132 tač. d) cites a st. (6) that no longer exists (LINT-00114). Since 7/24 deleted čl. 46 tač. g) (the ICTY condition) and wrote it into čl. 135 st. (4), the exemption there from 'točke b) članka 46.' (the age limit) reads as printed, the ICTY condition now a condition of the exemption. The unofficial chapter and section titles ('Odjeljak 1 - …') are kept in `part`. The interior law (Zakon o unutarnjim poslovima, 3/97 … 4/05) is not ingested: the Ministry posts it as scanned gazette pages only (follow-up issue).
+The SBK Zakon o policijskim službenicima Kantona Središnja Bosna (MH-197; Croatian edition, 12/06, 1/08, 12/09 with 9/18 and 7/24, `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna`) is built from the Ministry of Internal Affairs' text (mupsbk-ksb.gov.ba, not gazette pages), which works in 1/08 and 12/09; the issues 12/06, 1/08 and 12/09 are on no free official site, so the base wording is unchecked against the gazette. 9/18 (čl. 104a, 104b, POGLAVLJE Xa) and 7/24 (37 amending articles; in force 15. 6. 2024) are applied from the Croatian edition of their issues by `scripts/corpus/sbk_internal_affairs.py`. Five edits of 7/24 quote words the Ministry's text prints differently (čl. 64 st. (4), 70 st. (2), 72 st. (1), 101 st. (1), 112 st. (6)); each is applied as the change it names (`meta.json` notes). Since 7/24 rewrote čl. 68 with five paragraphs, čl. 132 tač. d) cites a st. (6) that no longer exists (LINT-00114). Since 7/24 deleted čl. 46 tač. g) (the ICTY condition) and wrote it into čl. 135 st. (4), the exemption there from 'točke b) članka 46.' (the age limit) reads as printed, the ICTY condition now a condition of the exemption. The unofficial chapter and section titles ('Odjeljak 1 - …') are kept in `part`. The interior law (Zakon o unutarnjim poslovima, 3/97 … 4/05) was transcribed from the Ministry's scan in MH-773 (its own section below).
 
 ## Zakon o prostornom uređenju and Zakon o građenju (MH-199)
 
@@ -129,3 +129,22 @@ Act: `canton-srednjobosanski/zakon-o-srednjoj-skoli`
   renumbered (čl. 26 st. 4, čl. 55 st. 4 and 5) carry none. Čl. 18 st. 2–4 were written for the st. 1 that 17/04 replaced; the norms say so.
 - Adult education: 5/17 čl. 48 ended the provisions 'koje se odnose na obrazovanje odraslih osoba' on 2017-04-22 without naming them; only
   čl. 22 item 2 carries that condition, as a reading. The rules on part-time pupils (vanredni učenici) carry none.
+
+## Zakon o unutarnjim poslovima (MH-773)
+
+Act: `canton-srednjobosanski/zakon-o-unutarnjim-poslovima`
+
+- The SBK Zakon o unutarnjim poslovima (MH-773; Croatian edition, 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05) is transcribed by hand
+  from the Ministry's scan. The five amending issues are three laws: 8/02 and 17/02 are laws the High Representative enacted, 10/02 and
+  2/03 the Assembly's adoption of the same articles; each pair is applied once, in the Assembly's wording.
+- **Weigh čl. 137 of the police officials law 12/06 before any conflict between the two laws**: it ended the validity of all
+  provisions on matters it regulates, naming none. The norms of provisions with a direct counterpart there carry a condition naming it.
+- 4/05 renamed 'Županija' to 'Kanton' in the Croatian text only; the adjective 'županijski' stays in čl. 12, 17, 24, 63 and 75. Norms do not
+  mark the renaming.
+- The law numbers no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, an article of one entry `čl. N`. In čl. 26 the oath's
+  text is part of st. 8, as 17/02 counts it. Repealed: čl. 18, 19, 37, 38.
+- čl. 17 st. 4 (3/97: daily operational decisions with heads and unit commanders) and st. 5 (8/02: all operational decisions with
+  the police commissioner) both stand; 8/02 did not delete the first.
+- čl. 32 st. 2 says 24 hours since 17/02 (72 before); čl. 35 lost its sentence on extension by the investigating judge.
+- Provisions tied to the UN Mission and the IPTF (čl. 19c st. 2 and 4, 19d st. 2, 19e st. 1, 19h st. 2, 19k) mostly apply only during its
+  mandate, as they say themselves; the corpus holds no text on when it ended.
