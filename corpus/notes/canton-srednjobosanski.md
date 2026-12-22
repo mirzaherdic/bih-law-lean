@@ -88,3 +88,23 @@ Acts: `canton-srednjobosanski/zakon-o-prostornom-uredjenju`, `canton-srednjobosa
     'projektili' (čl. 19 st. (5)), 'a staklenik' (čl. 31 st. (1) tač. f)), 'urbanistička saglasnost s ili' (čl. 35
     st. (2) tač. a)), 'sruke' (čl. 52 st. (6)), 'maja1974' (čl. 59 st. (4)), 'Zakona prostornom uređenju' (čl. 65
     st. (6)), 'Zakon o građenu' (čl. 83).
+
+## Zakon o srednjoj školi (MH-766)
+
+Act: `canton-srednjobosanski/zakon-o-srednjoj-skoli`
+
+- The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04 applied, the Bosnian edition transcribed from the Ministry's scans, all
+  articles) **lacks the amending law 15/12**, found on no official site. It most probably rewrote čl. 64 (assessment) and nothing else
+  (`meta.json` notes say from what this is inferred). Čl. 64 stands in its wording of 2001 and its norms carry a condition saying so:
+  no candidate rests on čl. 64, nor on čl. 112 st. 1 item 5 as far as it cites it.
+- The law numbers no paragraph: `čl. N st. P` is the P-th entry of `paragraphs`, an article of one entry `čl. N`. List items (dashes,
+  '1.', 'a.') have no `tač.` form: one norm per item, the item named in `action` ("(item 3) …"), except the contents of the rules (čl. 39),
+  the measures (čl. 76) and supervision (čl. 97), one norm and a `covered` record. In čl. 111 the item 17/04 added stands fourth, with
+  a dash, so "(item 5)" to "(item 7)" are printed '4.' to '6.'.
+- Addressees and keys follow the primary school law (MH-765): `school (secondary; srednja škola)` or the kind the text names, `school
+  (governing board; upravni odbor)` ('školski odbor' in the Croatian edition). Further value keys: `lesson_minutes_practical`,
+  `fraction_above`, `half_years_max`, `period_working_days_min`, `period_weeks`.
+- Provisions 17/04 wrote carry "as replaced by" / "inserted by" / "as amended by 17/04 (in force 2004-12-31)"; paragraphs only
+  renumbered (čl. 26 st. 4, čl. 55 st. 4 and 5) carry none. Čl. 18 st. 2–4 were written for the st. 1 that 17/04 replaced; the norms say so.
+- Adult education: 5/17 čl. 48 ended the provisions 'koje se odnose na obrazovanje odraslih osoba' on 2017-04-22 without naming them; only
+  čl. 22 item 2 carries that condition, as a reading. The rules on part-time pupils (vanredni učenici) carry none.

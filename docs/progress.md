@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-766 · Ingested and extracted the Srednjobosanski kanton Zakon o srednjoj školi (11/01 with 17/04, 27 edits), transcribed by hand from the Ministry's scans; 132 articles, 457 norms, coverage nothing unread, no lint entries; the amending law 15/12 (most probably čl. 64) is on no official site and not applied (MH-854); follow-up candidate search MH-855
 - 2026-12-22 · MH-745 · Zeničko-dobojski kanton: ingested the Zakon o Javnoj ustanovi Univerzitet u Zenici (official consolidated text 1/18 with 10/18, 13/21 and 12/26 applied, 12 edits; 45 articles) and extracted 227 norms, every paragraph linked; leads in documentation/leads/mh-745-zdk-university.md
 - 2026-12-21 · MH-744 · Ingested and extracted the Zeničko-dobojski kanton Zakon o predškolskom odgoju i obrazovanju (new law 12/26, which repealed 7/10 and 8/12), Zakon o obrazovanju odraslih (5/14 with 13/18, 37 edits) and Zakon o naučnoistraživačkoj djelatnosti (11/17 with 16/22, 2 edits); 913 norms (404, 261, 248), coverage nothing unread; LINT-00133; follow-up candidate search MH-841
 - 2026-12-21 · MH-741 · Službene novine TK 1/26–14/26 read from the Assembly's site (open again on 2026-12-21; 15/26+ not posted): no amending law, correction, consolidated text or judgment on the 16 TK acts beyond those applied (10/26's police amendment matches the issue); amendment-check notes of all 16 acts now to 14/26; tk_spatial.fetch falls back to the Assembly's files (hash-checked) as Wayback cuts 2/16

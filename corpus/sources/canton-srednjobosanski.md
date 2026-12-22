@@ -54,7 +54,7 @@ Roadmap phase 5, Srednjobosanski kanton, education. Recipe: `scripts/corpus/sbk_
 |---|---|---|
 | Zakon o visokom obrazovanju | Službene novine Srednjobosanskog kantona 4/13 (item 105; Assembly, XXI session, 29. 1. 2013, Broj: 01-02-27/13; promulgated by the Ukaz of 30. 1. 2013, item 104) | **Ingested**, as published (no amending act to 13/26), the Bosnian edition; 163 articles; 791 norms |
 | Zakon o osnovnoj školi (Croatian edition: Zakon o osnovnom školstvu) | 11/01, 17/04 | Not ingested: scans only (no text layer); filed as MH-765 |
-| Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu) | 11/01, 17/04 and a 2012 amendment cited as '15/12', '5/12' or '15/02' | Not ingested: scans only, the 2012 amendment not found; filed as MH-766 |
+| Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu) | 11/01, 17/04 and a 2012 amendment cited as '15/12', '5/12' or '15/02' | Ingested in MH-766 from the scans without the 2012 amendment (below, 'SBK: secondary school law') |
 | Zakon o predškolskom odgoju i obrazovanju, Zakon o obrazovanju odraslih osoba, Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava, Zakon o priznavanju inostranih obrazovnih isprava (8/26) | seen in the registers and on the Ministry's site, not read | Not ingested: outside "primary, secondary and higher education"; filed as MH-767 |
 
 Files: the whole issue 4/13 on the Government's site, linked from 'Dokumenti' (`https://www.sbk-ksb.gov.ba/index.php/dokumenti`):
@@ -106,6 +106,33 @@ Quirks:
 - **Hyphens.** The issue divides no word at a line end; its two line-end hyphens join compounds
   ('materijalno-' / 'tehničkih', 'ISSN-' / 'u'), kept. Sentences the issue prints on a line of their own inside a numbered
   paragraph (čl. 18, 117, 131, 132, 158) stay in that paragraph.
+
+### SBK: secondary school law (MH-766)
+
+Recipe: `scripts/corpus/sbk_secondary_school.py`; transcriptions `scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-srednjoj-skoli-11-01.txt`
+and `…-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli-17-04.txt`; edit list
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-srednjoj-skoli.json` (27 edits). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o srednjoj školi (Croatian edition: Zakon o srednjem školstvu) | 11/01 (24. 8. 2001, item 150, pp. 483–504; Assembly 23. 8. 2001, Broj: 01-38-456/01), Zakon o izmjenama i dopunama 17/04 (30. 12. 2004, item 346, pp. 1219–1224; Broj: 01-02-635/04) | **Ingested** (Bosnian edition, 17/04 applied): 132 articles, 457 norms |
+| Zakon o izmjeni Zakona o srednjoj školi | 15/12 | **Not found on any official site, not applied**; most probably rewrote čl. 64 |
+| Odluka Visokog predstavnika (7. 7. 2004) enacting the Zakon o izmjenama i dopunama | 11/04 | Read on ohr.int (`/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-o-srednjoj-skoli/`; the page ending `-2` is Zapadnohercegovački kanton's), not ingested: 17/04 čl. 21 confirms it; used to check the 17/04 transcription |
+
+- **Files:** `Zakon-o-srednjoj-skoli.pdf` (SHA-256 `9afd87da…b37b2`, 22 pages, all of pp. 483–504) and
+  `Zakon-o-izmjenama-i-dopunama-zakona-o-srednjem-skolstvu.pdf` (`07609d5d…6951`, 6 pages), one 1654 × 2338 JPEG a page, both editions side
+  by side (11/01: Bosnian right; 17/04: Bosnian left). Whole pages read well; the faint lines at the foot were read enlarged.
+- **The 2012 amendment.** Its number is '15/12' in the Ministry's rulebooks under čl. 64, 99 and 120 (its 'Srednje obrazovanje' page) and in
+  most acts; '5/12' and '15/02' are slips. The rulebook on assessment is adopted 'Na temelju stavka 2. članka 64.', a power čl. 64 st. 2 of
+  11/01 does not hold, so the amendment touched čl. 64. A law office's page (`advokat-prnjavorac.com`, unofficial, a lead only)
+  names it 'Zakon o izmjeni Zakona o srednjoj školi' with two articles and differs from 11/01 with 17/04 only in čl. 64. Looked for
+  without result: the Ministry's media list (`/wp-json/wp/v2/media?search=srednj`, `skolst`, `zakon`, `izmjen`), its old site and the
+  Government's site in the Wayback Machine (CDX lists; no 2012 issue), web searches. The Assembly, the Government's gazette office or a
+  library has to give the issue.
+- **Unofficial texts seen, not used as text:** the law office's (Bosnian), compared word by word with the 11/01 transcription as a
+  check of the reading; `asubih.ba` (Croatian, 'sa unesenim izmjenama': 11/01 with 17/04 only).
+- A draft Zakon o strukovnom obrazovanju i obuci (7. 11. 2025, public debate) is on the Ministry's site (`/2026/04/Nacrt-zakona-o-strukovnom-…docx`):
+  watch it, it would change the vocational part of the canton's secondary education.
 
 ## SBK: internal affairs laws (MH-197)
 
