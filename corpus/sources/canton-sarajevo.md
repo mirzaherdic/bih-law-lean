@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, internal affairs (MH-220, MH-222, MH-224, MH-808, MH-822)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md` has room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
