@@ -14,7 +14,7 @@ Roadmap phase 5, Hercegovačko-neretvanski kanton, education. Recipe: `scripts/c
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu | Službene novine HNK 4/12 of 13. 4. 2012 (item 91, pp. 1–24; Assembly, 19. 3. 2012, Broj: 02-01-XII-091/12) | **Ingested**, as published (the Bosnian edition), no amending act in the Assembly's lists 1998–2024; 628 norms |
-| Zakon o osnovnom odgoju i obrazovanju | 5/00, 4/04, 5/04, 1/14, 7/16 and a 2022 Zakon o izmjenama (7/22) | Not ingested: one unofficial consolidation (to 7/16), the 2022 amendment not found; filed as MH-778 |
+| Zakon o osnovnom odgoju i obrazovanju | 5/00, 4/04, 5/04, 1/14, 7/16 and a 2022 Zakon o izmjenama (7/22) | Not ingested in MH-202; **ingested in MH-778** ('HNK: primary school law' below) |
 | Zakon o srednjoškolskom odgoju i obrazovanju | 8/00, 4/04, 5/04, 8/06 (the Assembly's 2006 list prints the Zakon o dopunama in 7/06) | Not ingested: two unofficial consolidations that disagree in substance, no amending act found; filed as MH-779 |
 | Zakon o obrazovanju odraslih HNK (4/18), Zakon o predškolskom odgoju (5/00, a scan), Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava (5/05), Zakon o prosvjetnoj inspekciji (4/04, 9/22) | on the Ministry's register | Outside "primary, secondary and higher education"; ingested by MH-780 (below) |
 
@@ -95,6 +95,32 @@ and nothing amending it; the Ministry lists it as '4/12' alone beside its bylaws
 Not used: a lawyer's site that posts consolidated texts of the canton's laws (advokat-prnjavorac.com) and paragraf.ba,
 neither an official source; the first was read only for the list of gazette numbers it gives (it lists the primary law
 as '5/2000, 4/2004, 5/2004, 1/2014, 7/2016 i 7/2022'), which the Assembly's lists confirm.
+
+### HNK: primary school law (MH-778)
+
+Recipe: `scripts/corpus/hnk_primary_school.py` (its notes: `hnk_primary_school_notes.py`); edit list
+`scripts/corpus/amendments/canton-hercegovacko-neretvanski-zakon-o-osnovnom-odgoju-i-obrazovanju.json` (2 edits). Searched on 2026-12-22.
+
+| What | Where | Used as |
+|---|---|---|
+| 'PROČIŠĆENI NESLUŽBENI TEKST' to 7/16, Zavod za školstvo Mostar | the Wayback Machine copy named under MH-202 above | the base |
+| Minutes of the Assembly's XIX regular session, 2. 8. 2022 ('Izvod iz zapisnika', Broj: 02-02-218/22) | `https://skupstina-hnz-k.ba/wp-content/uploads/bsk-pdf-manager/2024/03/19.-Redovna-sjednica-hrvatska-verzija.pdf` (SHA-256 `f9361923…061b145c`); Bosnian version `…/19.-Redovna-sjednica-bosanska-verzija.pdf` (`1147cf1b…483077e3`) | **the text of 7/22**: under AD 6 the Government's amendment, which 'je postao sastavni dio Zakona', is written down in full (new čl. 97 st. 4; entry into force on the eighth day after publication) and the law adopted with it |
+| Zakon o obrazovanju odraslih HNK, 4/18, čl. 60 | the Ministry's register, `…/storage/propisi/01K99KS8022QBE32SA63F7HWTW.pdf` | the repeal of chapter VI |
+| A Bosnian consolidation without gazette numbers (Word-made, 5. 3. 2021, 25 pages) | `https://oscitluk.com/wp-content/uploads/Zakon-o-osnovnom-odgoju-i-obrazovanju.pdf` and `https://os-stolac.ba/download/42/zakoni/251894/zakon-o-osnovnom-odgoju-i-obrazovanju.pdf` (the same file, SHA-256 `da64eaa4…7f19acac`) | comparison only; it differs in substance in thirteen articles (the act's meta.json notes) |
+
+**The Assembly's minutes** are a source for other amending laws of the canton: 'Izvod iz zapisnika' files of the sessions since the end of 2014,
+under `/wp-content/uploads/bsk-pdf-manager/` of `skupstina-hnz-k.ba` (Croatian) and `skupstina-hnk.ba` (Bosnian), all with a text
+layer. They write down the amendments moved from the floor, rarely a whole bill: those of the XIX session of 28. 7. 2016, which adopted
+7/16, report only the debate and the vote (17 for, 3 against, 5 abstaining), with a conclusion on financing pupils' transport.
+
+**No gazette page of any of the six issues was found.** Searched: the Ministry's register (five pages, no entry for the law), the
+Assembly's sites (search, media library, the archived file lists of both domains), the Zavod's new site (`zavod-skolstvo.hnzk.ba`: its
+page 'Dokumenti' lists no law), the Government's site, the Pedagoški zavod (`pzm.ba`, lists of regulations only), the sites of
+eighteen primary schools the Zavod links and of three Bosnian-language ones, and web searches. The old Government site
+(`arhiv.vlada-hnz-k.ba`) answers HTTP 500; the Wayback Machine's index was offline for the domains of the Ministry, the
+Government, the Zavod and the Pedagoški zavod on that day (MH-202 had searched them). Schools' notices of 2024 and 2026 cite the law as '5/00, 4/04, 5/04, 1/14,
+7/16 i 7/22' and an 'Uputstvo o izboru i imenovanju direktora osnovnih i srednjih škola' (2/05), not found. A press article of 7. 11. 2026
+(istina.media) paraphrases 7/22 in the minutes' sense; it was a lead only. Not opened: Scribd copies.
 
 ### HNK: adult education, preschool, recognition and education inspection laws (MH-780)
 
