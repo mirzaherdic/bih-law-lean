@@ -1,0 +1,31 @@
+{
+  "title": "Pravilnik o bližim uvjetima u pogledu prostora, opreme i kadra, kriterijima za osnivanje i obavljanje apotekarske djelatnosti u svim organizacionim oblicima, kao i načinu i postupku njihove verifikacije",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 44/12, 23/13, 27/14, 36/19",
+  "source_urls": [
+    "https://fmoh.gov.ba/uploads/files/Pravilnik_o_uvjetima_za_apotekarsku_djelatnost_44_12.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/Izmjena%2520apotekarske%252023-2013.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/internacionalna_apoteka.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/microsoft_word_-_fbih_broj036_apoteke.pdf"
+  ],
+  "fetched_at": "2026-12-22T20:50:31Z",
+  "consolidated": false,
+  "articles": 62,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 12 st. 4, čl. 16 st. 7 and čl. 17 st. 6 with čl. 70 st. 1 alineje 3, 4 and 5 of the Zakon o apotekarskoj djelatnosti (40/10), Službene novine Federacije BiH 44/12 of 23. 5. 2012, in force on the eighth day after publication (čl. 54), 31. 5. 2012. Amended by 23/13 (22. 3. 2013, in force 30. 3. 2013), 27/14 (9. 4. 2014, in force 17. 4. 2014) and 36/19 (29. 5. 2019, in force 6. 6. 2019).",
+    "Text: gazette pages with a Unicode text layer (scripts/corpus/fbih_pharmacy_rulebooks.py): 44/12 from the Federal Ministry of Health, whose Bosnian text agrees letter for letter with the copy of the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba, node 7661); 23/13, 27/14 and 36/19 from the latter, whose copy of 36/19 has a vector font with no Unicode map: its 170 glyphs were read from a rendering (GLYPHS_36_19), and the text so read is letter for letter that of the copy on the employers' association's legal aid site (upfbihpravnapomoc.ba, not an official source, used only for this comparison). The gazette prints the Croatian, Serbian (Cyrillic) and Bosnian texts one after another; the Bosnian one is taken. The script checks on every run that the three have the same articles, paragraphs, list items and numbers, but for the Serbian '4-8 0C' for '4-8 °C' and a line break in čl. 28 and 29.",
+    "Amendments applied by amend.py (scripts/corpus/amendments/fbih-<slug>.json): 23/13 čl. 1 inserts čl. 47a and 47b; 27/14 čl. 1 inserts the new chapter VIII with čl. 39a and 39b and renumbers the old chapters VIII and IX as IX and X, its čl. 2 inserts čl. 41a, its čl. 4 čl. 42a and 42b; 36/19 čl. 1 inserts čl. 47c. No provision of 44/12 was changed or deleted. The gazette prints no official consolidated text.",
+    "Provisions of the amending rulebooks that are not part of the text (amending_acts.jsonl): 23/13 čl. 2 (requests filed before 30. 3. 2013 are decided under the earlier regulations); 27/14 čl. 3 (čl. 38, 45, 46, 47 and 48 apply accordingly to the work and verification of the international pharmacy) and čl. 5 (čl. 45, 46, 47 and 48 apply accordingly to the verification of a branch and a depot of a pharmacy).",
+    "Later amendments: none found in the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match APOTEKAR --match LJEKARN --match 'MEDICINSKIM SREDSTVIMA' --match SPECIJALIZIRAN; read 2026-12-22, MH-873; issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005).",
+    "Corrected: Cyrillic letters that look like Latin ones in čl. 27 st. 2 and 4 ('apotekе', 'сe', 'apotekа'); in čl. 47a st. 1 the hyphen of 'statusne-vlasničke', printed at a line end. Kept as printed: 'načinu i postupku' (čl. 1), 'organaka' for 'ogranaka' (čl. 47b st. 1), 'opće akt' (čl. 50), the unfinished exception on the second scale (čl. 29 st. 1 item 4), 'st. 1. 2. ovog člana' (čl. 47 st. 4), the missing opening quotation mark in čl. 53 item 1.",
+    "References that seem to name another provision than the one meant, as printed: čl. 41 st. 3 and 4, čl. 42 st. 3 and čl. 43 st. 3 cite the items of 'stav 1.', whose list is in st. 2; čl. 46 st. 1 cites 'postupku utvrđenom članom 46.', the procedure is in čl. 45. The Croatian and Serbian texts print the same numbers.",
+    "Paragraphs are not numbered and are cited by position ('stava 1. ovog člana'), except in čl. 47c (36/19), which numbers them '(1)' to '(3)'; list items follow after line breaks ('-', cited as 'alineja'; in čl. 41a also 'a)' to 'j)' under item 3). Unnumbered titles between articles are 'section'. The chapter on verification has a sub-title 'A)' and no 'B)'."
+  ],
+  "published": {
+    "issue": "44/12",
+    "date": "2012-05-23",
+    "source": "act list of Službene novine FBiH 44/12 on sluzbenilist.ba (gazette_toc.py, MH-873)"
+  }
+}
