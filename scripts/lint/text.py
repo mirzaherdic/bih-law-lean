@@ -73,6 +73,10 @@ GAZETTE_CHECKED = {
         "the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item "
         "5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry "
         "of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215)",
+    ("canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju", "čl. 39", "prostornog prostornog"):
+        "the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u "
+        "području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, "
+        "mgpu-hnk.gov.ba, read in MH-786)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):

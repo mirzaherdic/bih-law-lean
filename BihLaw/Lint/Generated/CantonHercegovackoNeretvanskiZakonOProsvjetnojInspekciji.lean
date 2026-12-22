@@ -10,8 +10,8 @@ namespace BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOProsvjetnojIn
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00143 (ref_to_deleted, probable): čl. 36 cites čl. 6. canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
-theorem lint_00143 : RefToDeleted Facts.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.act
+/-- LINT-00145 (ref_to_deleted, probable): čl. 36 cites čl. 6. canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji čl. 6 is printed with its heading and no text; the source's footnote on it reads 'U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se.' (repealed by 9/22 čl. 1; meta.json 'repealed', read in https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf). Text consolidated by scripts/corpus/amend.py; the provision was edited there. -/
+theorem lint_00145 : RefToDeleted Facts.CantonHercegovackoNeretvanskiZakonOProsvjetnojInspekciji.act
     { act := "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji", article := "čl. 36",
       quote := "člana 6. ovog Zakona",
       target := .article "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji" "čl. 6" } :=
