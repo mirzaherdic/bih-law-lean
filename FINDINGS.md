@@ -11742,7 +11742,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **17** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **95** · reference to a deleted provision: **19** · repeated word: **28**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -12063,6 +12063,16 @@ broken internal reference: 6
 - LINT-00089 (probable, broken internal reference) čl. 14c: “člana 1. stav 1. tač. b) i c) ovog zakona” → čl. 1 st. 1 tač. b. fbih/zakon-o-doprinosima čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point b. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00089`
 - LINT-00090 (probable, broken internal reference) čl. 14c: “člana 1. stav 1. tač. b) i c) ovog zakona” → čl. 1 st. 1 tač. c. fbih/zakon-o-doprinosima čl. 1 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point c. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00090`
 - LINT-00091 (probable, broken internal reference) čl. 20: “člana 6. tačka 10., člana 8. stav 2. i člana 7. st. 2., 3. i 4. ovog Zakona” → čl. 7 st. 4. fbih/zakon-o-doprinosima čl. 7 has 3 paragraph(s) (not all numbered; the largest count any reading of the printed text gives). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODoprinosima.lint_00091`
+
+### corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine
+
+broken internal reference: 2 · reference to a deleted provision: 2 · repeated word: 1
+
+- LINT-00139 (probable, reference to a deleted provision) čl. 22a: “stava 2. član 46. ovog Zakona” → čl. 46. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00139`
+- LINT-00140 (probable, reference to a deleted provision) čl. 36: “članom 45. ovog zakona” → čl. 45. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140`
+- LINT-00141 (probable, broken internal reference) čl. 52: “st. 1., 2., i 3. ovog člana” → čl. 52 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141`
+- LINT-00142 (probable, broken internal reference) čl. 65: “članu 23. stav 3. i članu 25. ovog zakona” → čl. 23 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142`
+- LINT-00143 (probable, repeated word) čl. 74: “sankcija sankcija”. 'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143`
 
 ### corpus/fbih/zakon-o-sumama
 
