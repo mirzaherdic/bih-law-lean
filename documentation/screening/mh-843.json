@@ -1,0 +1,256 @@
+{
+ "issue": "MH-843",
+ "kind": "sweep",
+ "title": "Find candidates: Zeničko-dobojski kanton internal affairs, the police pay law (13/17, 4/22, 4/24, 16/25) within itself, against the Zakon o policijskim službenicima, the Zakon o unutrašnjim poslovima and the FBiH labour and health insurance laws",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+   "fingerprint": "11321fe6a52e80482f696cf183f3c12451081be6d9c6d5588d8752f58988efc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+   "fingerprint": "96468a565e10ed4fcc0089dc739a24ccdc818942aae3bda14efdd1e469c998b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+   "fingerprint": "f3992ab4d1d045d9a6cfc399fc54889961fef57e4f9177ecc2b54b7a6d17f189",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–38 (all)",
+     "ZPS čl. 84–96, 97–100, 115, 127",
+     "ZUP čl. 20–22, 33, 39, 60",
+     "FBiH Zakon o radu čl. 1, 36, 38, 40, 62, 68, 75–81, 111",
+     "FBiH Zakon o zdravstvenom osiguranju čl. 42–47, 56–58"
+    ],
+    "findings": [
+     "BIH-1013"
+    ],
+    "related": [
+     "BIH-0711"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona"
+    ],
+    "note": "Pay law within itself, then each ZPS pay provision beside its counterpart: čl. 36 st. 1 tač. a ends what the pay law regulates differently, and where a later amendment parted the two laws the later text prevails, so no ZPS pair collides. BIH-0711: its article is reached; note added. ZUP: BIH-1013. FBiH laws: no collision. Čl. 33 tač. b and the seniority increase (čl. 6 st. 1, 7 st. 2–3) read and dropped, reasons in the leads file."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Pay law against the FBiH Zakon o plaćama i naknadama policijskih službenika and the FBiH Zakon o plaćama i naknadama u organima vlasti (both cited as 45/10)"
+    ],
+    "issue": "MH-909",
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "Neither is in corpus/; MH-896 and MH-864 ingest them and the follow-up compares."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "The categories map to one value each: rank to coefficient (čl. 9), Special Police to 40% (čl. 10 st. 2, a narrower case), kinds of work to increases (čl. 17), death on and off duty (čl. 20). The overlap of night work and overtime is read under dead_rule."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 19 st. 1–2"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only zdk-zpnps-19"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/zdk-zpnps-19.json",
+     "BihLaw/Discovery/ZdkZpnps19.lean",
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "Severance by pensionable service and service as a police officer: fresh Lean search, no overlap at any value; raw gap above 15 years of service with at most 15 as a police officer, reread and dropped: FBiH Zakon o radu čl. 111 applies through ZPS čl. 97."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pay law čl. 6 st. 1, 3–4, 7 st. 3, 10, 11 st. 1, 14, 16, 17 st. 1–2, 20, 25, 26",
+     "Pay law čl. 21 tač. b, d"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "Computed amounts: shares of a basic salary that is itself a product, an increase per year with a ceiling, floors by the average salary in the Federation, compensation by last month's pay. The ages of čl. 21 (18, or 26 while studying) depend on schooling and support and stand in one definition. Read only."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 2 tač. f–g, 8 st. 3, 11 st. 2, 18 st. 1, 28, 30, 33, 34"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "One threshold per measure, or time limits and amounts that are outcomes, not conditions. The 70 km of čl. 18 and čl. 28 measure different distances for different rights."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–38 (all)"
+    ],
+    "findings": [
+     "BIH-1010"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "Every joined condition and reference read. Čl. 17 st. 1 tač. a (overtime between 22 and 07) with st. 4 and čl. 2 tač. g: BIH-1010, resting on st. 4 read as a definition."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1–38 (all)"
+    ],
+    "findings": [
+     "BIH-1012"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "Čl. 33 tač. e: BIH-1012. Čl. 33 tač. b can be complied with through the salary decision (čl. 12 st. 2–3). The periods of čl. 30 and 34 run from the law's own entry into force and could be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 2, 5 st. 2, 6 st. 1, 7 st. 2–3, 21",
+     "ZPS čl. 33a, 33d, 63, 105–107",
+     "ZUP čl. 5, 24, 30, 47 st. 3, 54 st. 4"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona corpus/canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona corpus/canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona"
+    ],
+    "note": "definitions.py: 21 definitions, one circle ('policijski službenik' in its own definition, which refers to the status under the ZPS: harmless), one pair of one term in two acts, each with its own scope (ZPS čl. 105 st. 3, ZUP čl. 47 st. 3: a control). By hand: basic salary, salary and seniority increase refer to each other (čl. 6 st. 1, 7 st. 2–3) but fix one amount."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 1, 6, 8, 9, 13, 19, 20",
+     "ZPS čl. 85, 92, 97",
+     "FBiH Zakon o radu čl. 75–78, 111"
+    ],
+    "findings": [
+     "BIH-1011"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "Domain of čl. 1 (pay and allowances of the Ministry's police officers). No base after 90 days without agreement: BIH-1011. Čl. 9 covers all ten ranks; čl. 19's open case has an outcome in the labour law; čl. 20 covers death on and off duty."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 35–38, with the dates of 4/22, 4/24, 16/25",
+     "ZPS čl. 84–96",
+     "ZUP čl. 90"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona"
+    ],
+    "note": "Čl. 36 st. 1 tač. a hands over from the ZPS on 8. 12. 2017; the amendments of 2022, 2024 and 2025 are later than every ZPS pay provision. BIH-1013 lies between texts that both govern since 5. 2. 2022. The days between entry into force and application (8. 12. 2017 to 1. 1. 2018) are past and not recorded."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 1–38 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
