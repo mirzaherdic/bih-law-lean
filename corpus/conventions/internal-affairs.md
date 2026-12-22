@@ -249,6 +249,28 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `age_years_min` / `_max`, `rank_order`, `mark_order`, `fraction_min`, `fine_percent` / `fine_months`, `salary_percent`,
   `pension_service_years_min`, `insurance_years_alone`, `leave_days_min` / `_max`, `parts_max`, `paid_leave_days`.
 
+- Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869, the Zakon o
+  državnim službenicima 16/08 with 7/09, 8/12, 8/13, the Zakon o namještenicima 6/21 consolidated, the Zakon o plaćama i naknadama
+  korisnika Proračuna 14/26; Croatian) use the MH-822 (KS) categories with the acts' terms: `civil servant (državni službenik)`,
+  `employee (namještenik)`, `head of civil service body (rukovoditelj tijela državne službe)`, `civil service body (tijelo državne
+  službe)`, `government (Vlada Županije)`, `Ministry of Justice and Administration (Ministarstvo pravosuđa i uprave Županije)`,
+  `Ministry of Finance (Ministarstvo financija Županije)`, `Civil Service Agency (Agencija za državnu službu)` (the canton's own),
+  `Appeals Board (Odbor državne službe za prizive)`, `Provisional Civil Service Commission (…)` and `Provisional Appeals Commission
+  (…)` (čl. 84), `selection commission (povjerenstvo za izbor)`, `disciplinary council (Stegovno vijeće)`, `civil service mediator
+  (medijator državne službe)`, `candidate (kandidat)`, `trainee (vježbenik)`; in the pay law `elected official (izabrani
+  dužnosnik)`, `holder of an executive function (nositelj izvršne funkcije)`, `adviser (savjetnik)`, `civil servant or employee
+  (državni službenik i namještenik)` and the school staff. Several bodies are joined by ';'. Definitions take the defined thing as
+  addressee. Passive provisions carry 'the text names no actor (passive)'. Every list item has a `tač.` norm; čl. 6 st. 1 and
+  čl. 63 st. 1 of the civil servants law keep their numbered sub-items in the norm of the letter. Breaches of duty (čl. 61) are
+  `prohibition` norms. The tables (civil servants law čl. 78; pay law čl. 10, 23, 24, 47, 48) are one norm per row (`pay_grade`,
+  `coefficient`). Provisions the amending laws wrote carry 'inserted by' / 'replaced by' / 'as amended by' with the issue and the
+  day of entry into force; the pay provisions 14/26 displaced say for whom. Further value keys: `applies_from`, `salary_bases_max`,
+  `overtime_hours_per_week_max`, `disability_percent_min`, `reduction_percent`, `amount_km`, `absence_days_above`, `average_salaries`,
+  `average_net_salaries`, `percent_of_average_net_salary` / `percent_min_of_average_net_salary`, `exam_months`, `days_per_week_min`,
+  `service_months_min_higher_school`, `period_months_higher_school`, `deadline_working_days`, `probation_months`,
+  `extension_months_max`, `first_part_days_min`, `ban_years`, `priority_years`, `fine_months_min` / `_max`, `prison_years_min`,
+  `newspapers_min`, `deputies_total`.
+
 - Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) uses:
   `civil servant (državni službenik)` with the post the article singles out (`(chief inspector, glavni inspektor)`, …) or the
   group (`(suspended)`, `(declared surplus)`, `(dismissed from duty)`), `head of authority (rukovodilac organa državne
