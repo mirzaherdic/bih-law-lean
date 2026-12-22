@@ -332,3 +332,20 @@ Sites (2026-12-21): the University of Sarajevo's 'O Univerzitetu → Propisi' (`
   936,037 bytes). granpol.gov.ba (Border Police) did not answer from the runner on 2026-12-22.
 - **Not ingested**: the Zakon o Službi za poslove sa strancima 54/05, 36/08; bylaws under the aliens law (e.g. 57/24), under the
   border control law (21/26 temporary crossing points, 35/26 standards of crossing points) and on residence (39/02, 2/09, 10/26).
+
+## Classified information (MH-899)
+
+| Jurisdiction | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Zakon o zaštiti tajnih podataka | 54/05 (9. 8. 2005), 12/09 (10. 2. 2009) | the Parliamentary Assembly's 'Neslužbeni prečišćeni tekst (novembar 2016.)', `https://www.parlament.ba/law/LawDetails?lawId=1127`; the two acts as PDFs of the Prosecutor's Office of BiH (`tuzilastvobih.gov.ba/files/docs/zakon_o_zastiti_tajnih_podataka_-_54_05_-_bos.pdf`, `…_-_izmjena_12_09_-_bos.pdf`) | **Ingested** (102 articles, 460 norms) |
+
+- **Checked.** The consolidated text was compared word by word with 54/05 and read against each article of 12/09. `struck_text.py` finds
+  no struck-through words in it. Kanton Sarajevo's Ministry of Justice posts the law too (`ms.ks.gov.ba`, 2024-12): its '54-05' is the
+  Serbian edition, its '12-09' an unofficial consolidation with other wording ('osobe' for 'lica'), not the amending law.
+- **Amendments.** The act lists of Službeni glasnik BiH 2003–2026 (`gazette_toc.py --match TAJN --match POVJERLJIV`) show none after 12/09.
+  The House of Representatives' work plan for 2026 (`parlament.ba/data/dokumenti/pdf/Orijentacioni radni plan PD za 2026 - B.pdf`) still
+  lists the Council of Ministers' bill amending the law, no. 01,02-02-1-48/13 of 28. 10. 2013; not read. Check it at maintenance rounds.
+- **Not ingested**, seen in the act lists only: the Council of Ministers' decisions on the Central Registry and on the State Security
+  Authority (38/06) and on the information security bodies (31/10); its rulebooks 97/06 (internal supervision; officials with access
+  without vetting; clearances for foreign data, amended 18/11; markings and protection measures); the Ministry of Security's rulebook on
+  the form of clearances and questionnaires 61/14, amended 96/15; the Zakon o Obavještajno-sigurnosnoj agenciji BiH 12/04, 20/04.

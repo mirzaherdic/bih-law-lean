@@ -365,3 +365,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   value keys: `amount_km_max`, `distance_km_above`, `period_years_max`, `times_per_month_max`, `leave_days_max`,
   `leave_working_days_max`, `travel_hours_above`, `hours_per_daily_allowance`, `severance_months_min`, `service_years`,
   `allowance_percent_min`.
+
+- Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) uses these addressees: `authorised person (ovlaštena osoba
+  za određivanje tajnosti)` (who sets a secrecy level), `State Security Authority (Državni sigurnosni organ)`, `Intelligence-Security
+  Agency (…, OSABiH)`, `State Investigation and Protection Agency (…, SIPA)`, `Minister of Security`, `Minister of Defence`, `Ministry of
+  Security`, `Council of Ministers`, `head of authority (rukovodilac organa)`, `vetted person (osoba koja je predmet sigurnosne
+  provjere)`, `persons competent to issue clearances (osobe nadležne za izdavanje dozvola)`, `appeals commission (Komisija koju imenuje
+  Vijeće ministara BiH)`, `parliamentary commission (…)`, `Central Registry (Centralni registar)`, `lawful user of classified data
+  (zakonski korisnik)`. The levels stay in Bosnian (INTERNO, POVJERLJIVO, TAJNO, VRLO TAJNO); 'sigurnosna provjera' is 'security
+  vetting', 'dozvola' and 'sigurnosna dozvola' 'clearance', 'sigurnosne smetnje' 'security obstacles'. Lists of persons, offences and
+  questionnaire data give one norm per lettered item; the numbered sub-items are listed in its `action`. Value keys: `deadline_days`,
+  `extension_days_max`, `interval_years`, `interval_years_max`, `report_interval_months`, `report_interval_years`, `validity_years`,
+  `period_years`, `period_months_max`, `imprisonment_months_min`, `fine_min_km`, `fine_max_km`.
