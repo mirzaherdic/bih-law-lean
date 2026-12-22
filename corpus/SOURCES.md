@@ -214,12 +214,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
-| SBK: health care laws (MH-195) | `canton-srednjobosanski` |
-| SBK: education laws (MH-193) | `canton-srednjobosanski` |
-| SBK: preschool, adult education and recognition laws (MH-767) | `canton-srednjobosanski` |
-| SBK: internal affairs laws (MH-197) | `canton-srednjobosanski` |
-| SBK: interior law (MH-773) | `canton-srednjobosanski` |
-| SBK: spatial planning and construction (MH-199) | `canton-srednjobosanski` |
+| SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773) | `canton-srednjobosanski` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822) | `canton-sarajevo` |
@@ -227,7 +222,7 @@ Per-issue records (MH-642): `corpus/sources/<legal order>.md`, shared blocks in 
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service and employees laws (MH-792) | `fbih` |
+| FBiH civil service, employees and pay laws (MH-792, MH-864) | `fbih` |
 | FBiH planning decrees (MH-751, MH-848) | `fbih` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
