@@ -190,6 +190,8 @@ Read when the norms were extracted (MH-785; 863 norms, conventions in `corpus/co
 - čl. 85 st. (2), (3) and čl. 73 count 11 ranks and coefficients since 12/22. čl. 43 names the 'Pravilnik o unutarnjoj organizaciji', čl. 69
   st. (6) the 'pravilnik o unutarnjem ustrojstvu'.
 - čl. 131 to 133: deadlines of three months from 22. 11. 2007; čl. 129 (until 31. 12. 2008) and čl. 126 are spent transitional provisions.
+- Searched in MH-791 (`documentation/leads/mh-791-hnk-internal-affairs.md`, BIH-0912 to BIH-0920). For pairs with the interior law start
+  from čl. 136 st. (1), which ended the older provisions on matters this law regulates.
 
 ## Zakon o osnovnom odgoju i obrazovanju (MH-778)
 
