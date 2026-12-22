@@ -20,7 +20,7 @@ endpoint, TABLE below) links, for this law,
     for word against the transcription (quotation marks aside).
 
 The police officials law (Zakon o policijskim službenicima HNK, 9/07 … 12/25), which the Ministry posts as gazette
-pages with an OCR text layer and six scanned amending laws, is not ingested here (MH-784, MH-785).
+pages with an OCR text layer and scanned amending laws, is ingested by hnk_police_officials.py (MH-784).
 
 --offline uses the files already in the act's raw/ folder.
 """

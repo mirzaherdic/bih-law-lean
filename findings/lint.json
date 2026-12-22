@@ -2224,6 +2224,21 @@
  {
   "id": "LINT-00139",
   "category": "broken_internal_ref",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "article": "čl. 131",
+  "quote": "(članak 69. stavak 5., članak 128. stavak 6.)",
+  "target": "čl. 128 st. 6",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+  "target_article": "čl. 128",
+  "target_paragraph": 6,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona čl. 128 has 2 paragraph(s) (numbered 1 to 2). The reference names no act (a parenthesis in a penal provision); read as this act. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOPolicijskimSluzbenicimaHe.lint_00139",
+  "found_in": "MH-784"
+ },
+ {
+  "id": "LINT-00140",
+  "category": "broken_internal_ref",
   "act": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji",
   "article": "čl. 35",
   "quote": "članka 14. stavak (1) točka t) ovoga zakona",
@@ -2237,7 +2252,7 @@
   },
   "evidence": "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t.",
   "certainty": "certain",
-  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.lint_00139",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.lint_00140",
   "found_in": "MH-795"
  }
 ]

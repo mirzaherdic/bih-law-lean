@@ -161,6 +161,6 @@ Acts: `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi`, `can
   preschool čl. 11 third indent holds two conditions (premises; funds), two norms; čl. 48 st. 1 item 3 fines the programme
   of work 'u predviđenom roku (članak 11.)', but čl. 11 sets no time limit (čl. 20 st. 2 does): the reference is kept as
   printed. Inspection čl. 4 st. (2) prints 'Prosvjeta inspekcija'; čl. 35 st. (1) b) cites 'članka 14. stavak (1) točka t)',
-  an item čl. 14 does not have (LINT-00139; the textbook case is item nj)). Adult education čl. 23 st. (2) 'iz članka (1) ovog
+  an item čl. 14 does not have (LINT-00140; the textbook case is item nj)). Adult education čl. 23 st. (2) 'iz članka (1) ovog
   članka' is read as st. (1); čl. 38 st. (1) lists 'članka 17.' for the minister's power of čl. 17 st. (6). Recognition čl. 3
   numbers its paragraphs (1), (2), (3), (6), (7), (8), cited by those numbers.

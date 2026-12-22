@@ -31,7 +31,7 @@ transitional articles that the candidate stage does (`docs/method.md`).
 - Anonymous submissions: čl. 10 st. (5) (inform the submitter) and st. (7).
 - Compare with the primary and secondary school laws (20/17) and the preschool law on inspection powers; penalties against the
   FBiH Zakon o prekršajima (ranges, the misdemeanour order).
-- Čl. 35 st. (1) b) cites čl. 14 st. (1) 'točka t)', which does not exist (LINT-00139).
+- Čl. 35 st. (1) b) cites čl. 14 st. (1) 'točka t)', which does not exist (LINT-00140).
 
 ## Adult education law (2015)
 

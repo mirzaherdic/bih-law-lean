@@ -10,8 +10,8 @@ namespace BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOProsvjetnojInspek
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00139 (broken_internal_ref, certain): čl. 35 cites čl. 14 st. 1 tač. t. canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t. -/
-theorem lint_00139 : BrokenRef Facts.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.act
+/-- LINT-00140 (broken_internal_ref, certain): čl. 35 cites čl. 14 st. 1 tač. t. canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji čl. 14 st. 1 lists 18 lettered points (a, b, c, č, ć, d, đ, e, f, g, h, i, j, k, l, m, n, o) and no point t. -/
+theorem lint_00140 : BrokenRef Facts.CantonZapadnohercegovackiZakonOProsvjetnojInspekciji.act
     { act := "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji", article := "čl. 35",
       quote := "članka 14. stavak (1) točka t) ovoga zakona",
       target := .point "canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji" "čl. 14" 1 .letter "t" } :=
