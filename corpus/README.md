@@ -154,6 +154,11 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   and the notes name the amending acts whose edits all fall outside them. `scripts/lint` does not report a reference to an
   article left out (`run.left_out`), but still one to a number the act does not have. Built by `rs_education.build`
   with `"chapters"`.
+- Draft text (MH-867): where a provision could be read only in the bill, and the bill cites an article that the act as published
+  does not have (ŽZH Zakon o plaćama i naknadama policijskih službenika 14/26), `meta.json` carries `draft_refs`:
+  `[{"article": the citing article, "quote": the citation, "note": why}]`. `scripts/lint` counts that one citation as
+  unresolved instead of reporting it as the law's mistake (`run.draft_ref`). Never for a text read in the gazette; remove it when
+  the page is read.
 
 The conventions for kinds of act (the addressees and value keys of a domain's laws and bylaws: labour, taxes, public
 procurement, banking and AML, health, pensions, education, property, asylum, internal affairs) are in
