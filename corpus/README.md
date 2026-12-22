@@ -298,6 +298,7 @@ file is in exactly one place.
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767: Zakon o predškolskom… | `conventions/education.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon… | `conventions/education.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211: Zakon o… | `conventions/education.md` |
+| Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795:… | `conventions/education.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi… | `conventions/education.md` |
 | Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o… | `conventions/education.md` |
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre… | `conventions/education.md` |
@@ -352,6 +353,7 @@ file is in exactly one place.
 | The ZDK health insurance institute's founding law (MH-746; 11/97 with 2/98, 11/98… | `notes/canton-zenicko-dobojski.md` |
 | The ŽZH health care laws (MH-213; the Zakon o zdravstvenoj zaštiti, Narodne… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH spatial planning and construction laws (MH-217; the Zakon o građenju and the Zakon o prostornom uređenju 7/24… | `notes/canton-zapadnohercegovacki.md` |
+| The ŽZH preschool, adult education, recognition and education inspection laws (MH-795; 7/98, 17/15, 17/18 and 7/14… | `notes/canton-zapadnohercegovacki.md` |
 | The BPK preschool and adult education laws (MH-759; 15/09 with 7/14, 5/15 with 12/19 and 7/26… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o prostornom uređenju i građenju (MH-190; the official consolidated text 7/13 with 16/13, 6/15, 7/17,… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16… | `notes/canton-bosansko-podrinjski.md` |
@@ -360,6 +362,7 @@ file is in exactly one place.
 | The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04, from scans; the amending law 15/12 missing, čl. 64 outdated… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o unutarnjim poslovima (MH-773; Croatian edition, 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199; 11/14 and 10/14, each with its amending law 1/25… | `notes/canton-srednjobosanski.md` |
+| The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778; the unofficial consolidation to 7/16 with 7/22 from the Assembly's minutes… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
 | The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15/21, `canton-… | `notes/canton-zapadnohercegovacki.md` |
 | The Kanton 10 school laws (MH-229; Zakon o osnovnom školstvu and Zakon o srednjem školstvu, 12/04 with 12/08… | `notes/canton-10.md` |
