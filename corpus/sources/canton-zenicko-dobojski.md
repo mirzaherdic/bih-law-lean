@@ -264,3 +264,36 @@ Quirks:
 - **Wrong code points (1/18, 10/18)**, as in the canton's other issues before 2019; corrected.
 - **Line-end hyphen (10/18).** 'naučno-' / 'istraživačke' is read as one word, the law's form elsewhere; the text layer
   cannot show which was meant.
+
+## ZDK: health insurance institute's founding law (MH-746)
+
+Roadmap phase 5, Zeničko-dobojski kanton, health insurance (follow-up of MH-177). Recipe:
+`scripts/corpus/zdk_health_insurance.py`; edit list
+`scripts/corpus/amendments/canton-zenicko-dobojski-zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje.json`
+(21 edits). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o osnivanju javne ustanove Kantonalni zavod za zdravstveno osiguranje | Službene novine ZDK 11/97 (item 74, pp. 908–910; Assembly, 30. 7. 1997, Broj: 01-317/97), 2/98 (item 12, pp. 32–33; 18. 2. 1998, Broj 01-20/98), 11/98 (item 237, p. 379; 30. 6. 1998, Broj: 01-170/98) | **Ingested**, both amending laws applied; 27 articles, 81 norms |
+
+Files (`https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=<id>`): 11/97 fileId 6866
+('slzdk-11-1997-bs-hr'), 2/98 fileId 6874 ('slzdk-02-1998-bs-hr'), 11/98 fileId 6883 ('slzdk-11-1998-bs-hr'); one file
+holds both languages in those years. No other official copy was found: the institute's site (zzozedo.ba) only cites the
+law, and its media library holds no document.
+
+Reading the scans: each page is one /JBIG2Decode image (about 1216 x 1616 pixels, 147 dpi) coded as an immediate lossless
+generic region (template 0, arithmetic coding), so nothing in it was substituted by symbol matching.
+`scripts/corpus/jbig2.py` decodes it with the standard library (checked with the test sequence of ITU-T T.88 Annex H.2).
+The Bosnian texts were transcribed from the renderings (`scripts/corpus/transcribed/`) and compared with the Croatian
+texts of the same issues; the recipe refuses a file whose SHA-256 is not that of the file transcribed. The file of the
+1998 register (fileId 6893) is cut short on the site (451 080 bytes of 467 514) and pypdf cannot open it, but its image
+streams are whole and decode.
+
+Amendment check: the lists of the Assembly's laws in the registers of 1998–2005 (scans, rendered) hold 2/98 and 11/98 and
+nothing later on this law; the text of the registers of 2007–2012 and 2015–2025 and of the issues of 2007–2026 that have
+a text layer (to 29/26) holds no law amending or repealing it. Not read: the issues of 2006 (scans, no register for
+that year) and ten issues of 2007 (1–5, 7–10 and 14/07, scans; the 2007 register was read). Later acts cite the law as '11/97, 2/98 i 11/98'
+(2008, 2016, 2019, 2022, 2024 and six times in 2026), so nothing of those years amended it. The Ministry of Justice's
+registers of regulations (`https://zdk.ba/images/attachments/registar_propisa_1996__-_2015.pdf`,
+`…/registar_propisa_1996-2017.pdf`; a list by subject with gazette numbers) print '11/07, 2/98 i 11/09' and '11/97, 2/98 i
+11/09': misprints, as neither the registers nor the text of those issues has such a law.

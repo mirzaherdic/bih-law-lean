@@ -169,3 +169,26 @@ Acts: `canton-zenicko-dobojski/zakon-o-javnoj-ustanovi-univerzitet-u-zenici`
 - Read and kept as printed: čl. 28 still has the governing board adopt the Statute, which čl. 24 gives the senate since
   12/26; čl. 9 st. 5 cites 'stava 1.' for the seal whose text is printed as st. 2. Misprints are listed in `meta.json`.
   Leads: `documentation/leads/mh-745-zdk-university.md`.
+
+## Health insurance institute's founding law (MH-746)
+
+Acts: `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje`
+
+- The ZDK health insurance institute's founding law (MH-746; 11/97 with 2/98, 11/98 applied; Bosnian text, 'član', 'stav',
+  'alineja'; paragraphs not numbered and cited by position, `paragraphs_by_position`) uses the MH-125 addressees of
+  `corpus/conventions/health.md` as the TK institute's law does (MH-731): `cantonal health insurance institute (Zavod
+  zdravstvenog osiguranja Zeničko-dobojskog kantona)`, `cantonal health insurance institute (governing board; Upravni
+  odbor)`, `(director; direktor)`, `government (Vlada Zeničko-dobojskog kantona)`, `Assembly (Skupština
+  Zeničko-dobojskog kantona)`, `canton (Zeničko-dobojski kanton)`, `this Law`. Its dash lists (čl. 6, 14 st. 2, 15 st. 1,
+  16 st. 2) have one norm per item on the paragraph ("(indent k) …"). Provisions the amending laws wrote carry "as replaced
+  / inserted / added / amended by 2/98 (in force 20. 2. 1998)" or "by 11/98 (in force 7. 8. 1998)". Value keys besides those
+  of the conventions: `balance_date`, `buildings_amount_km`, `equipment_amount_km`, `money_amount_km` (čl. 9), `budget_year`
+  (čl. 26).
+- Readings: in čl. 6 alineja 6 the words 2/98 adds after 'plaće' go after the first of the two; 'Pravila' became 'Statut'
+  in čl. 14, 15, 23 and 25 (2/98 čl. 8), with the plural verb of čl. 23 st. 1 left as printed.
+- Leads for a candidate search, not recorded as candidates: čl. 15 st. 1 alineja 11 (the governing board appoints and
+  dismisses the director, the Government consents) beside čl. 17 as replaced by 2/98 (the Government appoints and dismisses);
+  čl. 15 st. 1 alineja 2 (the Government consents to the Statute) beside čl. 23 st. 3 as amended by 11/98 (the Assembly
+  consents).
+- Dates: published on 18. 8. 1997 and in force on 26. 8. 1997 (čl. 27, the eighth day); 2/98 in force on its publication on
+  20. 2. 1998 (its čl. 11); 11/98 in force on its publication on 7. 8. 1998 (its čl. 4).
