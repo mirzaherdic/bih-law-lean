@@ -2209,6 +2209,21 @@
  {
   "id": "LINT-00138",
   "category": "ref_to_deleted",
+  "act": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "article": "čl. 118",
+  "quote": "članka 2., 10., 21., 37., 38., 49., 50., 51., 54., 58., 66., 67., 68., 70., 84., 86., 88, 94. i 108. ovoga Zakona",
+  "target": "čl. 94",
+  "target_act": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "target_article": "čl. 94",
+  "target_paragraph": null,
+  "evidence": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 94 was repealed by 4/18 čl. 60 (Zakon o obrazovanju odraslih Hercegovačko-neretvanskog kantona, Službene novine HNK 4/18, in force on the eighth day after publication), which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16)'; it is kept without text (meta.json 'repealed').",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOsnovnomOdgojuIObrazovanj.lint_00138",
+  "found_in": "MH-778"
+ },
+ {
+  "id": "LINT-00139",
+  "category": "ref_to_deleted",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 22a",
   "quote": "stava 2. član 46. ovog Zakona",
@@ -2218,11 +2233,11 @@
   "target_paragraph": null,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 46 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00138",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00139",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00139",
+  "id": "LINT-00140",
   "category": "ref_to_deleted",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 36",
@@ -2233,11 +2248,11 @@
   "target_paragraph": null,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 45 reads only '(brisano)'. Deleted by 4/12 čl. 9 (Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00139",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00140",
+  "id": "LINT-00141",
   "category": "broken_internal_ref",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 52",
@@ -2248,11 +2263,11 @@
   "target_paragraph": 3,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00140",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00141",
+  "id": "LINT-00142",
   "category": "broken_internal_ref",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 65",
@@ -2263,11 +2278,11 @@
   "target_paragraph": 3,
   "evidence": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00141",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142",
   "found_in": "MH-792"
  },
  {
-  "id": "LINT-00142",
+  "id": "LINT-00143",
   "category": "repeated_word",
   "act": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
   "article": "čl. 74",
@@ -2278,7 +2293,7 @@
   "offset": 336,
   "evidence": "'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page.",
   "certainty": "probable",
-  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00142",
+  "lean": "BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00143",
   "found_in": "MH-792"
  }
 ]

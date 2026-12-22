@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Bosansko-podrinjski kanton Goražde (`canton-bosansko-podrinjski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it.
 
-## BPK Goražde: education, health care, internal affairs, spatial planning and construction (MH-184, MH-186, MH-188, MH-190, MH-759)
+## BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759)
 
 ### BPK Goražde: health care laws (MH-186)
 
@@ -20,7 +20,7 @@ the gazette with the Assembly's or the Government's consent. None of these is a 
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o Kantonalnom zavodu zdravstvenog osiguranja (Bosansko-podrinjskog kantona) Goražde | 8/97 (the 1997 register: 'ZAKON o Kantonalnom zavodu za osiguranje'), Zakon o izmjenama i dopunama 8/99 (the 1999 file's table of contents, items 248–249, p. 215), Zakon o izmjenama i dopunama 5/16 (item 274, p. 903; Assembly, 13th session, 25. 4. 2016; the issue prints it once, in Cyrillic; only its heading and promulgation were read) | Not ingested: health insurance, not health care (as MH-168 and MH-177 left the TK and ZDK insurance institutes' laws); filed as a follow-up. 8/97 and 8/99 are not in the archive; the Ministry posts the law with both amendments as a 12-page scan without a text layer (`https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf`, 'HP Scan') |
+| Zakon o Kantonalnom zavodu zdravstvenog osiguranja (Bosansko-podrinjskog kantona) Goražde | 8/97 (the 1997 register: 'ZAKON o Kantonalnom zavodu za osiguranje'), Zakon o izmjenama i dopunama 8/99 (the 1999 file's table of contents, items 248–249, p. 213), Zakon o izmjenama i dopunama 5/16 (item 274, p. 903; Assembly, 13th session, 25. 4. 2016; the issue prints it once, in Cyrillic; only its heading and promulgation were read) | Not ingested: health insurance, not health care (as MH-168 and MH-177 left the TK and ZDK insurance institutes' laws); filed as a follow-up and **ingested in MH-758** (section below). 8/97 and 8/99 are not in the archive; the Ministry posts the law with both amendments as a 12-page scan without a text layer (`https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf`, 'HP Scan') |
 
 How it was searched:
 
@@ -246,3 +246,36 @@ rest (read on the page). The running header can share a line with a column's fir
 čl. 188): cut off. The consolidated text ends with its čl. 194 and no signature: the act is cut at the next item number
 (522). The issues 7/17 and 8/22 print the Assembly's acts in Cyrillic only; 6/15 and 11/24 run over the issue's first page,
 whose masthead lines are dropped.
+
+### BPK Goražde: health insurance institute (MH-758)
+
+Follow-up of MH-186. Recipe: `scripts/corpus/bpk_health.py`; edit list
+`scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja.json` (33 edits);
+transcriptions of 8/97 and 8/99 in `scripts/corpus/transcribed/`. Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o Kantonalnom zavodu zdravstvenog osiguranja (8/97: 'za zdravstveno osiguranje') | 8/97 (1. 9. 1997, item 203, pp. 350–353; Assembly, 25. 8. 1997), Zakon o izmjenama i dopunama 8/99 (10. 6. 1999, item 249, p. 213; Assembly, 9. 6. 1999), Zakon o izmjenama i dopunama 5/16 (28. 4. 2016, item 274, p. 903; Assembly, 25. 4. 2016) | **Ingested**, the two amending laws applied; 26 articles, 94 norms |
+| Statut Zavoda zdravstvenog osiguranja Bosansko-podrinjskog kantona Goražde | 6/16 (item 369; Assembly's consent 6. 6. 2016) | Not ingested (a bylaw); read for the law's current form: it has the board of nine for two years (čl. 18) and names the seat and activity code as 5/16 wrote them (čl. 10) |
+
+Files:
+- the Ministry's scan, `https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf`
+  (12 JPEG pages, 200 dpi, no text layer; SHA-256 in the recipe): pp. 1–4 the gazette pages 350–353 of 8/97; pp. 5–8 a
+  typescript of 8/99 with the Assembly's number 01-02-145/99, marked '8/99' by hand, **not the gazette page**; p. 9 the
+  Assembly's conclusion, pp. 10–12 its signed Latin original of 5/16 and the promulgation;
+- 5/16 whole, from the Government's archive (`media/images/2011/07/sluzbene-novine-5-16.pdf`, as MH-184), text layer; its
+  Cyrillic text and the Latin original agree but for commas and single words ('sljedeće' / 'slijedeće').
+- The 1999 file of the archive (`sl-nov-bpk-1999.pdf`) has the first page and the table of contents of 8/99: its date and
+  the items and page of the amending law (p. 213; MH-186 had read 215 from the OCR text).
+
+Not found: the gazette page of 8/99 and any other copy of 8/97 or 8/99 (the Assembly's list of laws does not have the law;
+the Ministry's list has only this scan). If the page of 8/99 turns up, compare the transcription with it, čl. 1, 5 and 10
+first (their typing slips are listed in `meta.json`).
+
+How the current version was found: the text of the archive's issues (downloaded for MH-186; the archive's page lists no
+newer issue on 2026-12-22) searched for the law's title in Latin and Cyrillic: later acts cite '8/97 i 8/99' to 2015 and
+'8/97, 8/99 i 5/16' from 6/16 on, and no other act amends or repeals it.
+
+Quirks: the site answers a request with the bare agent 'Mozilla/5.0' with 406; the project's agent
+(`fetch_act.USER_AGENT`) is served. 8/97 types 'o' for the digit 0 and 'dj' for 'đ'. The scan's punched holes and pencil
+marks touch the text only in čl. 6 ('o[…] ugovorima').

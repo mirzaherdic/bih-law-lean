@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **319** · Rejected: **226**
+Certified: **352** (cross-checked: **352**) · Candidates: **320** · Rejected: **226**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -8680,6 +8680,23 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 - **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 12 st. 3 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
   > Konačno rješenje iz stava (1) ovog člana nadležni organ izdaje kroz Obrtni registar.
 
+### BIH-0908 · Old-age pension of an employee of the SBK Ministry of Internal Affairs whose employment is ended without his consent at 20 years of pension service: 'sa pravom na starosnu mirovinu' before the general conditions are met (SBK Zakon o unutarnjim poslovima čl. 64) vs an old-age pension only at 65, lowered only by the increase of service, or with 40 years of insurance service (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 4 st. 2, 40, 41)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-775 (documentation/leads/mh-775-sbk-interior-law.md); no counterpart in the other cantons' interior laws in corpus/. Addressee: the Federal Institute for Pension and Invalidity Insurance (nosilac osiguranja), which decides on the old-age pension, and through it the Ministry and the employee. SBK čl. 64 (3/97, not amended): where the interests of the service require it, an employee of the Ministry with at least 20 years of pension service, at least 10 of them effectively spent on tasks with increased insurance service, may lose his employment without his consent 'sa pravom na starosnu mirovinu i prije ispunjenja općih uvjeta za sticanje starosne mirovine': he leaves with a right to an old-age pension although the general conditions are not met. The federal law regulates compulsory pension insurance (čl. 1); its rights are exercised 'pod uslovima propisanim ovim zakonom' (čl. 4 st. 2), and an old-age pension needs 65 years of age with 15 years of insurance or 20 of pension service, or 40 years of insurance service (čl. 40); increased service lowers the age only by the total increase and never below 45 (čl. 41, 42 st. 2). Witness: a civil servant of the Ministry aged 50 with 20 years of pension service, formerly a police officer for ten years counted at 16 months for 12 (an increase of three years and four months); the Ministry ends his employment under čl. 64. His age limit is 61 years and eight months, so the federal law gives him no pension, while čl. 64 says he leaves with the right to one; the Institute grants it or refuses it. The transitional rules of čl. 142–144 (men with 35 to 39 and women with 30 to 39 years of insurance service, or 40 years of pension service) do not reach him. Police officers are left out of the witness: the Zakon o policijskim službenicima (12/06) regulates the end of their employment and their retirement (čl. 39 tač. a, 122 st. 1 tač. d) and ended the older provisions on matters it regulates (čl. 137 st. 1); it governs only police officers (čl. 2), so čl. 64 stands for the Ministry's other employees. Priority: two legal orders, so specialis and posterior do not order the norms; the federal law lets cantonal laws set the posts with increased service and the degree of increase (čl. 34), not the conditions for a pension. Doubts: (1) čl. 64 may be read as only referring to a right that the pension rules of 1997 gave authorised officials, so that without such a rule the Ministry could no longer use it; its words ('i prije ispunjenja općih uvjeta') attach the right to the end of employment and name no other law; (2) federal čl. 129 st. 1 tač. a funds 'prava ostvarenih na osnovu posebnih propisa o povoljnijem penzionisanju' from the federal budget: whether a cantonal law is such a regulation is not said, and no such regulation is in corpus/; (3) the reading of čl. 137 st. 1 on which čl. 64 stands for employees who are not police officers. Severity medium: a loss of employment without a pension, for a narrow group. Text: the interior law is transcribed from the Ministry's scan of the gazette (Croatian edition); the pension law is read as in corpus/ (13/18 with its amendments).
+
+- **Canton Srednjobosanski**, Zakon o unutarnjim poslovima Kantona Središnja Bosna, čl. 64 (Službene novine Kantona Središnja Bosna 3/97, 8/02, 10/02, 17/02, 2/03, 4/05) [source](https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf)
+  > djelatniku Ministarstva koji ima najmanje 20 godina mirovinskog staža, od čega najmanje 10 godina efektivno provedenih na poslovima i zadacima na kojima se staž osiguranja računa u uvećanom trajanju može, i bez njegova pristanka, prestati radni odnos sa pravom na starosnu mirovinu i prije ispunjenja općih uvjeta za sticanje starosne mirovine.
+- **Federation of BiH**, Zakon o penzijskom i invalidskom osiguranju, čl. 40 (Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm)
+  > Pravo na starosnu penziju ima osiguranik kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života.
+- **Federation of BiH**, Zakon o penzijskom i invalidskom osiguranju, čl. 41 (Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm)
+  > Osiguraniku koji ima navršen staž osiguranja sa uvećanim trajanjem starosna granica za ostvarivanje prava na starosnu penziju iz člana 40. ovog zakona snižava se za ukupno uvećanje staža.
+- **Federation of BiH**, Zakon o penzijskom i invalidskom osiguranju, čl. 4 st. 2 (Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm)
+  > Prava iz penzijskog i invalidskog osiguranja ostvaruju se i koriste pod uslovima propisanim ovim zakonom.
+- **Canton Srednjobosanski**, Zakon o policijskim službenicima Kantona Središnja Bosna, čl. 137 st. 1 (Službene novine Kantona Središnja Bosna 12/06, 1/08, 12/09, 9/18, 7/24) [source](https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-policijskim-sluzbenicima-Srednjobosanskog-kantona.pdf)
+  > Danom stupanja na snagu ovoga zakona prestaju vrijediti odredbe zakona i drugih propisa kojima se uređuju pitanja propisana ovim zakonom.
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -11725,7 +11742,7 @@ Found in MH-754, which ingested the FBiH Zakon o obrtu i srodnim djelatnostima (
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **16** · repeated word: **27**
+Total: broken reference to another act: **1** · broken internal reference: **93** · reference to a deleted provision: **17** · repeated word: **27**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -11849,6 +11866,12 @@ broken internal reference: 2
 broken internal reference: 1
 
 - LINT-00110 (certain, broken internal reference) čl. 58: “ставом (5) овог члана” → čl. 58 st. 5. canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju čl. 58 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonBosanskoPodrinjskiZakonOVisokomObrazovanju.lint_00110`
+
+### corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju
+
+reference to a deleted provision: 1
+
+- LINT-00138 (certain, reference to a deleted provision) čl. 118: “članka 2., 10., 21., 37., 38., 49., 50., 51., 54., 58., 66., 67., 68., 70., 84., 86., 88, 94. i 108. ovoga Zakona” → čl. 94. canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju čl. 94 was repealed by 4/18 čl. 60 (Zakon o obrazovanju odraslih Hercegovačko-neretvanskog kantona, Službene novine HNK 4/18, in force on the eighth day after publication), which reads 'Danom stupanja na snagu ovoga Zakona prestaju važiti odredbe Poglavlja VI. Zakona o osnovnom odgoju i obrazovanju („Službene novine HNK“, broj: 5/00, 4/04, 5/04, 1/14 i 7/16)'; it is kept without text (meta.json 'repealed'). Lean: `BihLaw.Lint.Generated.CantonHercegovackoNeretvanskiZakonOOsnovnomOdgojuIObrazovanj.lint_00138`
 
 ### corpus/canton-posavski/pravilnik-o-uvjetima-rada-zdravstvenih-djelatnika-u-javnim-zdravstvenim-ustanovama-izvan-punog-radnog-vremena
 
