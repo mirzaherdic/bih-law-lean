@@ -1,0 +1,817 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 1",
+  "article": "čl. 11",
+  "paragraph": 3,
+  "expect": "Policijskom upravom upravlja",
+  "text": "Policijskom upravom upravlja načelnik policijske uprave kojega imenuje i smjenjuje policijski komesar."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 2",
+  "article": "čl. 13",
+  "paragraph": 3,
+  "expect": "Načelnik Policijske uprave, kada",
+  "text": "Kada načelnik policijske uprave procijeni da se prilikom pružanja pomoći u smislu stavka 1. ovoga članka može očekivati da će doći do organiziranog i masovnog fizičkog otpora ili uporabe oružja, obvezan je pribaviti pismenu suglasnost policijskog komesara prije donošenja odluke iz prethodnoga stavka."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/02 i 10/02 čl. 3",
+  "article": "čl. 15",
+  "after": 1,
+  "text": "Policijski komesar predlaže dio Pravilnika o unutarnjem ustrojstvu i sistematizaciji koji se odnosi na ovlaštene službene osobe."
+ },
+ {
+  "op": "replace",
+  "by": "8/02 i 10/02 čl. 4",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "10. odlučuje o pravima i dužnostima djelatnika Ministarstva",
+  "new": "10. odlučuje o pravima i dužnostima djelatnika Ministarstva, osim onih djelatnika koji su odgovorni policijskom komesaru, sukladno ovome zakonu.",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "8/02 i 10/02 čl. 4",
+  "article": "čl. 17",
+  "after": 4,
+  "text": "Ministar obavlja nadzor nad provođenjem opće politike i upravlja cjelokupnom djelatnošću Ministarstva, a sve operativne odluke u svezi s policijskim aktivnostima u nadležnosti su policijskoga komesara, sukladno ovom zakonu."
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 5",
+  "after": "čl. 19",
+  "article": {
+   "article": "čl. 19a",
+   "paragraphs": [
+    "U Ministarstvu osniva se Ured policijskog komesara kojim upravlja policijski komesar kao rukovodeći službenik. Ured policijskoga komesara činit će načelnik uniformirane policije, načelnik kriminalističke policije i osoblje potrebno za potporu."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 6",
+  "after": "čl. 19a",
+  "article": {
+   "article": "čl. 19b",
+   "paragraphs": [
+    "Pod glavnim nadzorom ministra unutarnjih poslova policijski komesar će voditi sve policijske aktivnosti u Županiji Središnja Bosna, sukladno zakonu.",
+    "Policijski komesar upravlja i nadgleda sve policijske aktivnosti u Županiji Središnja Bosna koje su u izravnoj vezi sa sigurnošću građana te sprječavanjem i otkrivanjem kriminaliteta.",
+    "Nadležnosti policijskog komesara su sljedeće:\n- svakodnevno planiranje, upravljanje i nadgledanje svih policijskih aktivnosti\n- neposredno vođenje policijskih aktivnosti i, s tim u vezi, organiziranje, usklađivanje i usmjeravanje rada policije\n- izdavanje rješenja o zapošljavanju i rješenja o prestanku radnog ugovora sukladno ovom zakonu, a nakon konzultacije s ministrom\n- raspoređivanje i razrješenje službenika i rukovoditelja na odgovarajuća radna mjesta i s odgovarajućih radnih mjesta u policijskoj upravi i donošenje rješenja o raspoređivanju i razrješavanju. Prije donošenja rješenja o raspoređivanju ili razrješenju rukovoditelja u policijskoj upravi, policijski komesar obavlja konzultaciju s ministrom i ozbiljno uzima u obzir njegovo mišljenje.\n- pripremanje prijedloga proračuna za potrebe policije i odgovornost za sve financijske i materijalne resurse dodijeljene policiji\n- pripremanje planova rada, informacija, analiza i drugog materijala iz djelokruga rada policije\n- pripremanje redovitih izvješća za ministra unutarnjih poslova, o poduzetim aktivnostima policije.",
+    "Mandat policijskoga komesara traje 4 godine, uz mogućnost produženja za još jedan mandat. Načelnik uniformirane policije zamijenit će policijskoga komesara ako on/ona ne bude u mogućnosti obavljati svoju dužnost, dok se ne izabere i imenuje novi policijski komesar sukladno zakonu."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 7",
+  "after": "čl. 19b",
+  "article": {
+   "article": "čl. 19c",
+   "paragraphs": [
+    "Kandidat za policijskoga komesara ne može biti član političke stranke.",
+    "Osoba koja jest ili koja je bila na bilo kojoj poziciji u političkoj stranci, na bilo kojoj razini, ili koju je politička stranka postavila na bilo koju poziciju, i osoba koja jest ili koja je bila član izvršnog ili zakonodavnog tijela na bilo kojoj razini, ne može biti imenovana na mjesto policijskoga komesara, a ni osoba protiv koje su Međunarodne policijske snage (u daljnjem tekstu: IPTF) izdale izvješće o nesuradnji.",
+    "Osoba kojoj je izrečena pravomoćna presuda za kaznena djela s umišljajem ili za zlouporabu položaja, kako je to utvrđeno Kaznenim zakonom i Zakonom o kaznenom postupku, i protiv koje su ikada izrečene stegovne kazne za teže povrede službene dužnosti, ne može biti imenovana na to mjesto.",
+    "Kandidat za policijskog komesara mora imati najmanje deset godina radnoga iskustva u policiji i najmanje četiri godine radnoga iskustva na rukovodećim radnim mjestima (isključujući razdoblje od 1. ožujka 1992. do 14. prosinca 1995. godine) i dokazanu sposobnost u upravljanju složenim poslovima. U smislu ovoga zakona, \"rukovodeća pozicija u policiji\" označava poziciju šefa policijske uprave ili drugu visoku poziciju.",
+    "Policijskim komesarom ne može se imenovati osoba koja na početku svoga mandata zadovoljava uvjete za umirovljenje sukladno zakonu.",
+    "Kandidat daje pismenu izjavu o svome imovinskom stanju koja će biti otvorena za javnost.",
+    "Uz gore narečene uvjete, kandidati za policijskoga komesara moraju zadovoljavati i druge opće uvjete, sukladno zakonu."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 8",
+  "after": "čl. 19c",
+  "article": {
+   "article": "čl. 19d",
+   "paragraphs": [
+    "Policijskoga komesara izabrat će u transparentnom i neovisnom izbornom postupku Neovisni odbor za izbor i reviziju (u daljnjem tekstu: Neovisni odbor).",
+    "Sabor Županije Središnja Bosna imenovat će Neovisni odbor na prijedlog Povjerenstva za izbor i imenovanja, uz konzultaciju s Misijom Ujedinjenih naroda u Bosni i Hercegovini / IPTF-om za vrijeme trajanja njegovog mandata."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 9",
+  "after": "čl. 19d",
+  "article": {
+   "article": "čl. 19e",
+   "paragraphs": [
+    "Neovisni odbor sastoji se od sedam članova: dva predstavnika Ministarstva unutarnjih poslova i pet članova iz reda građana (ugledni stručnjaci iz oblasti pravnih i kriminalističkih znanosti te oblasti ljudskih prava, a koji nisu predstavnici političkih stranaka). Za vrijeme trajanja mandata Misije Ujedinjenih naroda u Bosni i Hercegovini, Neovisnom odboru će savjetodavnu pomoć pružati jedan predstavnik IPTF-a.",
+    "Osobe iz stavaka 2. i 3. članka 19C. ovoga zakona ne mogu biti članovi Neovisnoga odbora."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 10",
+  "after": "čl. 19e",
+  "article": {
+   "article": "čl. 19f",
+   "paragraphs": [
+    "Neovisni odbor birat će se na razdoblje od 4 godine. Članovi Neovisnog odbora imat će pravo na nadoknadu za svoj rad, koju određuje nadležno povjerenstvo Sabora Županije Središnja Bosna."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 11",
+  "after": "čl. 19f",
+  "article": {
+   "article": "čl. 19g",
+   "paragraphs": [
+    "Članovi Neovisnog odbora između sebe biraju predsjednika i potpredsjednika sukladno poslovniku Neovisnoga odbora.",
+    "Član Neovisnog odbora može podnijeti ostavku koja stupa na snagu danom podnošenja. O podnesenoj ostavci bit će obaviješten Sabor Županije Središnja Bosna koji će izabrati novoga člana Neovisnoga odbora sukladno zakonu.",
+    "Na prijedlog tajnika Sabora Županije Središnja Bosna, Neovisni odbor može izabrati tajnika Neovisnog odbora iz reda djelatnika službe za saborske poslove.",
+    "Administrativne i organizacijsko-tehničke poslove Neovisnom odboru obavljat će operativna služba Sabora Županije Središnja Bosna."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 12",
+  "after": "čl. 19g",
+  "article": {
+   "article": "čl. 19h",
+   "paragraphs": [
+    "Neovisni odbor upravlja postupkom izbora, imenovanja i smjene policijskoga komesara.",
+    "Neovisni odbor:\n- raspisuje javni natječaj\n- razmatra prispjele prijave\n- obavlja selekciju i odabir kandidata koji odgovaraju\n- predlaže ministru kandidata za policijskoga komesara\n- razmatra sve žalbe koje se odnose na rad policijskoga komesara, uključujući i žalbe građana\n- razmatra prijedloge Sabora Županije Središnja Bosna, Vlade Županije Središnja Bosna ili ministra o smjeni policijskoga komesara\n- predlaže smjenu policijskoga komesara ako su zadovoljeni sljedeći kriteriji:\n- dokazano kazneno djelo ili teški stegovni prekršaj\n- primjene članka 61. ovoga zakona\n- izdavanje od IPTF-a izvješća o nepridržavanju dogovorenih pravila\n- ocjenjuje cjelokupan rad policijskoga komesara u slučaju imenovanja za ponovni mandat."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 13",
+  "after": "čl. 19h",
+  "article": {
+   "article": "čl. 19i",
+   "paragraphs": [
+    "U roku od sedam dana ministar će Vladi Županije Središnja Bosna predložiti kandidata za policijskoga komesara kojega preporuči Neovisni odbor, na imenovanje. Ako se to ne realizira u danom roku, Neovisni odbor će dostaviti prijedlog kandidata izravno Vladi Županije Središnja Bosna.",
+    "Ako se Vlada Županije Središnja Bosna na složi s prijedlogom kandidata, mora dostaviti pismeno obrazloženje ministru, u kojem će navesti razloge odbijanja i zahtijevati od Neovisnog odbora da ponovno razmotri svoj prijedlog.",
+    "Neovisni odbor može pobiti obrazloženje Vlade Županije Središnja Bosna iz prethodnoga stavka i ponovno potvrditi svoj prijedlog ili predložiti drugog kandidata.",
+    "Odluka Neovisnog odbora iz prethodnoga stavka obvezujuća je i konačna."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 14",
+  "after": "čl. 19i",
+  "article": {
+   "article": "čl. 19j",
+   "paragraphs": [
+    "Ako se zadovolje kriteriji za smjenjivanje, Neovisni odbor će predložiti smjenu policijskoga komesara Vladi Županije Središnja Bosna preko ministra. Ako se to ne realizira u roku od sedam dana, Neovisni odbor će dostaviti svoj prijedlog izravno Vladi Županije Središnja Bosna.",
+    "Ako se Vlada Županije Središnja Bosna ne složi s predloženom smjenom, ona mora dostaviti pismeno obrazloženje ministru, u kojem će navesti razloge odbijanja i zahtijevati od Neovisnog odbora da ponovno razmotri svoj prijedlog.",
+    "Neovisni odbor može pobiti obrazloženje Vlade Županije Središnja Bosna iz prethodnoga stavka i ponovno potvrditi svoj prijedlog.",
+    "Odluka Neovisnoga odbora iz prethodnoga stavka obvezujuća je i konačna."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "8/02 i 10/02 čl. 15",
+  "after": "čl. 19j",
+  "article": {
+   "article": "čl. 19k",
+   "paragraphs": [
+    "Za vrijeme trajanja mandata Misije Ujedinjenih naroda u Bosni i Hercegovini, imenovanje bilo koje osobe na položaj policijskoga komesara podlijegat će certifikaciji od Misije Ujedinjenih naroda u Bosni i Hercegovini / IPTF-a."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 16",
+  "article": "čl. 24",
+  "paragraph": 3,
+  "expect": "Ministar ili djelatnik koga",
+  "text": "Policijski komesar ili službena osoba koju on ovlasti, može odrediti da policajci obavljaju određene dužnosti i zadatke u civilnoj odjeći."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 16",
+  "article": "čl. 24",
+  "paragraph": 4,
+  "expect": "Kad interesi javnog poretka",
+  "text": "Ako interes javnog reda i održavanja javnoga mira i reda tako zahtijevaju, policijski komesar, ili službena osoba koju on ovlasti, može narediti drugim ovlaštenim službenim osobama da obavljaju određene policijske dužnosti u uniformi."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 17",
+  "article": "čl. 25",
+  "paragraph": 2,
+  "expect": "Ovlaštene službene osobe su dužne",
+  "text": "Ovlaštene službene osobe obvezne su izvršavati naređenja policijskoga komesara odnosno njihovog neposrednog rukovoditelja, koja su izdana za obavljanje službenih dužnosti i zadataka, izuzimajući ona naređenja čije bi izvršenje bilo suprotno ustavima i zakonima Bosne i Hercegovine, Federacije Bosne i Hercegovine i Županije Središnja Bosna."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 18",
+  "article": "čl. 26",
+  "paragraph": 7,
+  "expect": "Ovlaštene službene osobe daju",
+  "text": "Ovlaštene službene osobe daju svečanu prisegu pred ministrom ili zamjenikom ministra i policijskim komesarom."
+ },
+ {
+  "op": "replace_article",
+  "by": "8/02 i 10/02 čl. 19",
+  "article": "čl. 30",
+  "expect": "U vršenju poslova i zadataka radi",
+  "paragraphs": [
+   "Policijski komesar i druga službena osoba koju on odredi ili, u žurnim slučajevima, i druge ovlaštene službene osobe mogu izdati potrebna naređenja građanima, poduzećima i drugim pravnim osobama da, dok obavljaju dužnosti i zadatke, štite živote i osobnu sigurnost građana, da štite imovinu od uništavanja, oštećenja ili krađe, da održavaju javni red i mir, da pružaju sigurnost prometa na cestama, kao i u slučajevima opće opasnosti izazvane elementarnim nepogodama i epidemijama."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 20",
+  "article": "čl. 42",
+  "paragraph": 3,
+  "expect": "Zakonitost i pravilnost",
+  "text": "Zakonitost i opravdanost uporabe vatrenog oružja ili drugih sredstava prisile od ovlaštene službene osobe ocjenjuje policijski komesar u roku od sedam dana, računajući od dana kada je primljena informacija o uporabi sredstava prisile ili vatrenog oružja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/02 i 10/02 čl. 20",
+  "article": "čl. 42",
+  "paragraph": 4,
+  "expect": "Ako ministar utvrdi",
+  "text": "Ako policijski komesar ustanovi da je ovlaštena službena osoba uporabila vatreno oružje ili druga sredstva prisile nezakonito i neopravdano, obvezan je poduzeti odgovarajuće mjere da bi ustanovio odgovornost dotične ovlaštene službene osobe."
+ },
+ {
+  "op": "replace_article",
+  "by": "8/02 i 10/02 čl. 21",
+  "article": "čl. 50",
+  "expect": "Ministar može neposredno",
+  "paragraphs": [
+   "Policijski komesar može izravno s ministrom unutarnjih poslova druge županije utvrđivati uvjete pod kojima ovlaštene službene osobe ministarstva unutarnjih poslova jedne županije mogu obavljati određene poslove i zadatke na području druge županije."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "određenih ličnosti Županije",
+  "new": "određenih ličnosti i objekata Županije",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "5. Poslovi i zadaci koje se odnose na: održavanje javnih skupova, osobne karte, osobno ime, prijavljivanje prebivališta, jedinstveni matični broj građana, matične knjige, registraciju motornih vozila, vozačke ispite i izdavanje vozačkih isprava, nabavke, držanje i nošenje oružja i municije, kretanje i boravak stranaca.",
+  "new": "5. Poslovi i zadaci u vezi sa: održavanjem javnih skupova, nabavom, posjedovanjem i nošenjem oružja i streljiva\n6. Poslovi i zadaci u vezi sa: osobnim iskaznicama, osobnim imenima, prijavljivanjem prebivališta i boravka, jedinstvenim matičnim brojem građana, matičnim knjigama, izdavanjem putnih isprava, registracijom motornih vozila, vozačkim ispitima i izdavanjem vozačkih dozvola, nadgledanjem provođenja pravila o zaštiti od požara i eksplozija te kretanjem i boravkom stranaca.",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 2",
+  "article": "čl. 3",
+  "expect": "Unutarnje poslove iz članka 2",
+  "paragraphs": [
+   "Poslove iz mjerodavnosti Županije obavljaju ustrojstvene jedinice u Ministarstvu, što uključuje Kabinet ministra, Upravu policije i Upravu za administraciju i potporu.",
+   "Uprava policije je odgovorna za izvršavanje poslova i zadataka određenih člankom 2. stavkom 1. točkama od 1. do 5.",
+   "Uprava za administraciju i potporu odgovorna je za poslove i zadatke navedene u točki 6., i sve druge zadatke iz mjerodavnosti Ministarstva, osim za poslove koji su po zakonu dodijeljeni Kabinetu ministra i Upravi policije."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 3",
+  "article": "čl. 5",
+  "expect": "Poslove koji se odnose",
+  "paragraphs": [
+   "Vlada Županije Središnja Bosna (u daljnjem tekstu: županijska Vlada) odlučuje koje će osobe i objekti imati posebno osiguranje, a policijski komesar određuje na kakav će način biti osiguravane takve osobe i objekti."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 4",
+  "article": "čl. 9",
+  "expect": "Radi ostvarivanja javnosti",
+  "paragraphs": [
+   "Ministarstvo će obavijestiti javnost o pitanjima iz djelokruga mjerodavnosti Ministarstva koja su od važnosti za fizičke i pravne osobe, kao i o mjerama za utvrđivanje takvih pitanja, u skladu s Pravilnikom o osnovnim standardnim procedurama policije pri javnim istupima i odnosima s medijima."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 5",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " (organizacijske jedinice u sjedištu, policijske uprave)",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 6",
+  "article": "čl. 11",
+  "expect": "Policijska uprava se osniva",
+  "paragraphs": [
+   "Policijska uprava će se osnovati unutar Županije i bit će odgovorna za službu jednoj ili više općina.",
+   "Policijska uprava će imati jednu ili više policijskih stanica.",
+   "Policijskom upravom rukovodi načelnik policijske uprave kojega postavlja i razrješuje policijski komesar."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 7",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "18. vrši, u skladu sa domaćim i međunarodnim pravom i standardnim operativnim postupcima primjenjivim u graničnom pojasu, kontrolu kretanja i boravka stranaca",
+  "new": "18. prema domaćim i međunarodnim zakonima, standardima i operativnim procedurama, nadgleda kretanje i boravak stranih državljana",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/02 i 2/03 čl. 8",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "expect": "Ukupan broj djelatnika",
+  "text": "Konstitutivni narodi i pripadnici ostalih bit će proporcionalno zastupljeni u Ministarstvu prema popisu pučanstva 1991. godine, sve do potpune provedbe Aneksa 7. Općeg okvirnog sporazuma za mir, kao i nakon toga, u skladu s Ustavom Federacije Bosne i Hercegovine."
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 9",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "župana i ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 9",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "11. uspostavlja sustav unutarnje kontrole i inspekcije kojim će se nadzirati usklađenost postupaka svih pojedinaca i postrojbi sa Ustavom i primjenjivim zakonima i propisima, i izvješća ovih unutarnjih kontrola odnosno inspekcija čini dostupnim javnosti",
+  "new": "11. surađuje s Uredom za pritužbe javnosti u Ministarstvu unutarnjih poslova i dostavlja mu, uz nadzor Nadzornog povjerenstva koje osnivaju županijska Vlada i županijski Sabor, sve dokumente u vezi s navodima o neprimjerenom ponašanju službenika Ministarstava. Također daje na raspolaganje osoblje za saslušanje i pružanje pomoći kada za tim postoji potreba",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 9",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "12. izvršava druge poslove i zadatke koje mu povjeri župan i Vlada Županije kao i druge poslove utvrđene zakonima Županije i Federacije.",
+  "new": "12. obavlja druge poslove i zadatke iz svoje mjerodavnosti, u skladu sa zakonima Županije i Federacije.",
+  "count": 1
+ },
+ {
+  "op": "repeal",
+  "by": "17/02 i 2/03 čl. 10",
+  "article": "čl. 18",
+  "expect": [
+   "Zamjenik ministra"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "17/02 i 2/03 čl. 11",
+  "article": "čl. 19",
+  "expect": [
+   "Ministar o pitanjima"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 12",
+  "article": "čl. 19b",
+  "expect": "Pod glavnim nadzorom",
+  "paragraphs": [
+   "Pod sveobuhvatnim nadzorom ministra unutarnjih poslova, policijski komesar rukovodi svim policijskim operacijama u skladu sa Zakonom.",
+   "Policijski komesar rukovodi i nadzire sve policijske aktivnosti vezane za javnu sigurnost građana te sprječavanje i otkrivanje kaznenih djela.",
+   "Policijski komesar obavlja sljedeće zadatke:\n(I.) na dnevnoj osnovi planira i nadzire sve policijske aktivnosti i rukovodi njima\n(II.) neposredno vodi policijske aktivnosti i u vezi s tim organizira, planira, nadzire, usmjerava i usklađuje rad policije\n(III.) donosi odluke o zapošljavanju i raskidanju ugovora o zapošljavanju u skladu sa Zakonom i nakon konzultacija s ministrom\n(IV.) raspoređuje i premješta zaposlenike na odgovarajuća radna mjesta i s odgovarajućih radnih mjesta u Upravi policije i donosi odluke o raspoređivanju i premještanju. Prije donošenja odluke o raspoređivanju ili premještanju rukovoditelja u Upravi policije, policijski komesar će konzultirati ministra i s pozornošću razmotriti njegovo mišljenje\n(V.) priprema prijedlog proračuna za potrebe policije i odgovoran je za sva financijska i materijalna sredstva dodijeljena policiji\n(VI.) priprema programe, informacije, analize i ostale materijale iz djelokruga policijskog rada\n(VII.) redovito informira ministra o poduzetim policijskim aktivnostima\n(VIII.) nadgleda rad Jedinice za profesionalne standarde, koja se sastoji od unutarnjeg disciplinskog nadzora, unutarnjih inspekcija i revizija te razmatranja i razvitka načela.",
+   "Mandat policijskog komesara traje četiri godine uz mogućnost produženja za još jedan dodatni mandat. Načelnik uniformirane policije zamjenjuje policijskoga komesara kada nije u mogućnosti obavljati svoju dužnost i dok se ne odabere i postavi na dužnost novi policijski komesar u skladu sa Zakonom."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/02 i 2/03 čl. 13",
+  "article": "čl. 19c",
+  "paragraph": 4,
+  "expect": "Kandidat za policijskog komesara mora imati",
+  "text": "Kandidat za poziciju policijskoga komesara mora imati najmanje deset godina radnog iskustva u policiji na rukovodećim pozicijama (isključujući razdoblje od 1. ožujka 1992. do 14. prosinca 1995.) i dokazanu sposobnost u rukovođenju složenim poslovima. U smislu ovoga zakona, \"rukovodeća pozicija u policiji\" označava čin višeg inspektora ili viši čin. Uz to on će imati najmanje čin glavnog inspektora policije i zahtijeva se da je osoba u tom činu provela najmanje tri godine. O kandidatima za mjesto policijskoga komesara kojima UN IPTF nije odobrio privremenu ovlast ili autorizaciju, neće se razmatrati."
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 14",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "kontrolu i prelazak državne granice ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 15",
+  "article": "čl. 24",
+  "paragraph": 1,
+  "old": "kontrole i prelaska državne granice, ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 16",
+  "article": "čl. 26",
+  "paragraph": 7,
+  "old": "zamjenikom ministra",
+  "new": "osobom koju on imenuje",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 16",
+  "article": "čl. 26",
+  "paragraph": 9,
+  "old": "njegovim zamjenikom",
+  "new": "imenovanom osobom i policijskim komesarom",
+  "count": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/02 i 2/03 čl. 16",
+  "article": "čl. 26",
+  "after": 9,
+  "text": "Ovlaštene službene osobe u Ministarstvu imaju činove. Način na koji će se dodjeljivati i oduzimati činovi utvrđuje županijska Vlada."
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 17",
+  "article": "čl. 32",
+  "paragraph": 2,
+  "old": "72 sata",
+  "new": "24 sata",
+  "count": 1
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 18",
+  "article": "čl. 33",
+  "expect": "Ukoliko je osoba pritvorena",
+  "paragraphs": [
+   "Ako se osobe lišavaju slobode u skladu sa člancima 31. i 32., osiguravaju im se prava koja imaju u skladu sa Zakonom o kaznenom postupku Federacije Bosne i Hercegovine, Ustavom Federacije Bosne i Hercegovine i Ustavom Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 19",
+  "article": "čl. 35",
+  "paragraph": 1,
+  "old": " Odlukom istražnog suca može se odrediti da se navedeni rok produži.",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "repeal",
+  "by": "17/02 i 2/03 čl. 20",
+  "article": "čl. 37",
+  "expect": [
+   "Djelujući u skladu"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "17/02 i 2/03 čl. 21",
+  "article": "čl. 38",
+  "expect": [
+   "Sukladno sa međunarodnim"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 22",
+  "article": "čl. 57",
+  "paragraph": 2,
+  "old": "propisuje ministar.",
+  "new": "propisuje ministar pravilnikom koji se donosi u ovu svrhu.",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/02 i 2/03 čl. 23",
+  "article": "čl. 62",
+  "paragraph": 1,
+  "expect": "Kad to zahtijeva potreba",
+  "text": "U slučaju potrebe za obavljanjem neodgodivih poslova i zadataka, prekid korištenja godišnjeg odmora službenika Ministarstva može narediti policijski komesar za službenike u njegovoj mjerodavnosti, a za druge službenike, ministar ili osoba koju on ovlasti."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "17/02 i 2/03 čl. 24",
+  "article": "čl. 67",
+  "after": 2,
+  "text": "Policijski komesar daje ministru preporuke za osoblje pod svojim lancem zapovijedanja."
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 25",
+  "article": "čl. 68",
+  "expect": "Postupak za utvrđivanje",
+  "paragraphs": [
+   "Postupak za određivanje stegovne i materijalne odgovornosti službenika Ministarstva odredit će se Pravilnikom o stegovnoj i materijalnoj odgovornosti, koji donosi ministar."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "17/02 i 2/03 čl. 26",
+  "after": "čl. 68",
+  "article": {
+   "article": "čl. 68a",
+   "paragraphs": [
+    "Ured za pritužbe javnosti osniva se unutar Ministarstva unutarnjih poslova da bi pratio i nadgledao unutarnji mehanizam stegovne odgovornosti u vezi s navodima o neprimjerenom i neprofesionalnom ponašanju službenika Ministarstva. Dužnosti i odgovornosti Ureda za pritužbe javnosti uređuje županijska Vlada."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "17/02 i 2/03 čl. 27",
+  "article": "čl. 70",
+  "paragraph": 2,
+  "expect": "Rješenje o mjeri",
+  "text": "Odluku o privremenoj suspenziji u skladu sa stavkom 1. ovoga članka donosi policijski komesar za službenike u njegovoj mjerodavnosti, a za druge zaposlenike, ministar ili osoba koju on ovlasti."
+ },
+ {
+  "op": "replace_article",
+  "by": "17/02 i 2/03 čl. 28",
+  "article": "čl. 75",
+  "expect": "Ministarstvo može organizirati",
+  "paragraphs": [
+   "Županijsko Ministarstvo organizira specijalističke tečajeve i tečajeve obnove znanja za unapređenje policijskog rada.",
+   "Osobe koje žele stupiti u policiju, bit će odabrane u skladu sa zahtjevima propisanim u Pravilniku o radnim odnosima za ovlaštene službene osobe."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 29",
+  "article": "čl. 76",
+  "paragraph": 1,
+  "old": "iz članka 74 ovog zakona",
+  "new": "za temeljnu obuku na policijskim akademijama",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 30",
+  "article": "čl. 78",
+  "paragraph": 1,
+  "old": "srednju policijsku školu ili tečaj",
+  "new": "tečaj policijske akademije",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 31",
+  "article": "čl. 79",
+  "paragraph": 1,
+  "old": "u suglasnosti sa svojim zamjenikom",
+  "new": "u konzultaciji s policijskim komesarom",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "17/02 i 2/03 čl. 31",
+  "article": "čl. 79",
+  "paragraph": 1,
+  "old": "\n- činovima i zvanjima ovlaštenih službenih osoba u Ministarstvu",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 2",
+  "article": "*",
+  "old": "županijska Vlada",
+  "new": "Vlada Kantona",
+  "word": true,
+  "count": 5
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "županijski Sabor",
+  "new": "Sabor Kantona",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 3",
+  "article": "čl. 8",
+  "old": "odluke Vlade",
+  "new": "odluke Ustavnoga suda",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 4",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " i sistematizaciji",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 4",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": " i sistematizaciji",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 4",
+  "article": "čl. 15",
+  "paragraph": 2,
+  "old": " i sistematizaciji",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 4",
+  "article": "čl. 26",
+  "paragraph": 3,
+  "old": " i sistematizaciji",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 4",
+  "article": "čl. 80",
+  "paragraph": 1,
+  "old": " i sistematizaciji",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 5",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "Sabor, župana i",
+  "new": "Sabor i",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 6",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "prethodno pribavljenu ",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/05 čl. 6",
+  "article": "čl. 15",
+  "paragraph": 3,
+  "expect": "Pravilnikom iz stavke 1",
+  "text": "Pravilnikom iz stavka 1. ovoga članka posebno se uređuju sljedeća pitanja:\n1. unutarnje ustrojstvo, vrste ustrojstvenih jedinica i njihov djelokrug\n2. sistematizacija radnih mjesta\n3. upravljanje Ministarstvom i ustrojstvenim jedinicama, ovlasti u upravljanju i odgovornost za obavljanje poslova\n4. stručni kolegij, ako se osniva\n5. suradnja u obavljanju poslova iz mjerodavnosti Ministarstva\n6. programiranje i planiranje rada\n7. radni odnosi i stegovna odgovornost\n8. službenici s posebnim ovlastima\n9. javnost rada Ministarstva."
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n4. pomaže županu Županije u izvršavanju i provedbi politike Županije",
+  "new": "",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n5. ",
+  "new": "\n4. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n6. ",
+  "new": "\n5. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n7. ",
+  "new": "\n6. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n8. ",
+  "new": "\n7. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n9. ",
+  "new": "\n8. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n10. ",
+  "new": "\n9. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n11. ",
+  "new": "\n10. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 3,
+  "old": "\n12. ",
+  "new": "\n11. ",
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 1",
+  "article": "*",
+  "old": "druge županije",
+  "new": "drugog kantona",
+  "word": true,
+  "count": 3
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 1",
+  "article": "*",
+  "old": "jedne županije",
+  "new": "jednog kantona",
+  "word": true,
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 1",
+  "article": "*",
+  "old": "drugih županija",
+  "new": "drugih kantona",
+  "word": true,
+  "count": 4
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 1",
+  "article": "*",
+  "old": "među županijama",
+  "new": "među kantonima",
+  "word": true,
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 1",
+  "article": "*",
+  "old": "(u daljnjem tekstu: Županija)",
+  "new": "(u daljnjem tekstu: Kanton)",
+  "word": true,
+  "count": 1
+ },
+ {
+  "op": "replace",
+  "by": "4/05 čl. 1",
+  "article": "*",
+  "old": "Županije",
+  "new": "Kantona",
+  "word": true,
+  "count": 47
+ },
+ {
+  "op": "absent",
+  "by": "4/05 čl. 1",
+  "pattern": "(?i)\\bžupanij(a|e|i|u|om|ama)\\b"
+ }
+]
