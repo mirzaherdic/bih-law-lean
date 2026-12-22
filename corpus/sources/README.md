@@ -76,13 +76,14 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: Zakon o plaćama i naknadama policijskih službenika (MH-737) | `canton-tuzlanski` |
 | Tuzlanski kanton: legalisation law (MH-740) | `canton-tuzlanski` |
 | Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741) | `canton-tuzlanski` |
+| Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
 | SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773) | `canton-srednjobosanski` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-881) | `canton-sarajevo` |
-| Kanton 10: education, health, internal affairs, spatial planning, civil service (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885) | `canton-10` |
+| Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
