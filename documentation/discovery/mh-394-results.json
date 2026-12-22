@@ -7031,6 +7031,35 @@
       "known": []
     },
     {
+      "id": "ks-zds-50",
+      "title": "Kanton Sarajevo Zakon o državnoj službi čl. 50: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
+      "module": "BihLaw.Discovery.KsZds50",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 50 st. 5",
+          "status": "unsupported",
+          "why": "the ceilings of four and two years by ground: another measure (years), one ceiling for each ground"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-zps-97",
       "title": "Kanton Sarajevo Zakon o policijskim službenicima čl. 97 st. 2 tač. b–i: a police officer's paid annual leave by length of service (radni staž)",
       "module": "BihLaw.Discovery.KsZps97",
