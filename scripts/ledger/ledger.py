@@ -123,6 +123,8 @@ def corpus_acts(root: Path) -> dict[str, dict]:
     """Identity, version and inputs of every act directory with a meta.json."""
     acts = {}
     corpus = root / "corpus"
+    counts = screening.coverage_of(
+        [p.parent for p in corpus.glob("*/*/norms.jsonl") if p.read_text(encoding="utf8").strip()], root)
     for meta_path in sorted(corpus.glob("*/*/meta.json")):
         d = meta_path.parent
         rel = d.relative_to(corpus).as_posix()
@@ -130,7 +132,7 @@ def corpus_acts(root: Path) -> dict[str, dict]:
         has_norms = (d / "norms.jsonl").exists()
         norms = sum(1 for line in (d / "norms.jsonl").read_text(encoding="utf8").splitlines() if line.strip()) \
             if has_norms else None
-        cov = screening.coverage_counts(d, root) if has_norms and norms else None
+        cov = counts[d] if has_norms and norms else None
         edits_file = root / "scripts/corpus/amendments" / f"{rel.replace('/', '-')}.json"
         edits = None
         if edits_file.exists():

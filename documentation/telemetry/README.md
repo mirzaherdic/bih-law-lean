@@ -30,8 +30,8 @@ place ("Rule map" below; `scripts/telemetry/test_instructions.py` keeps it so).
   of an act; since MH-639 also `articles` (whole entries by name or range, paged under the inline limit, each page
   ending with the command for the next), `toc` (an act's entries with sizes and headings) and `search` (matching
   paragraphs across acts).
-- `python3 scripts/check_all.py [--ci]`: the skill's checks, one line per passing step, the whole output of a
-  failing one.
+- `python3 scripts/check_all.py`: the validation delivery sessions and CI share (MH-954, `documentation/validation.md`),
+  one line per passing step, the whole output of a failing one.
 
 **Raw tokens are not quota.** The figures are API token counts from the CLI's result lines (and its list-price
 `total_cost_usd`). The subscription's quota is a utilisation fraction the runner reads from rate-limit events; no
@@ -133,7 +133,7 @@ point at the modules.
 | Skill step 2: cross-check | `docs/method/cross-check.md` "Procedure: cross-check"; the blind rule also in `docs/method.md` "Rules for every session" |
 | Skill step 2: maintenance | `docs/method/maintenance.md` "Procedure: maintenance" |
 | Skill step 2: bootstrap / tooling | Skill step 2 table |
-| Skill step 3: the six check commands | `python3 scripts/check_all.py` runs the same commands in the same order (the skill lists them); lint-after-ingest and reread-findings unchanged |
+| Skill step 3: the six check commands | `python3 scripts/check_all.py` runs the same commands (since MH-954 with all of CI, and the regeneration apart, `--regenerate`); lint-after-ingest and reread-findings unchanged |
 | Skill steps 1, Resume, 4 to 7 | unchanged |
 | `docs/roadmap.md`, `documentation/agent-guidance/README.md`, CLAUDE.md, AGENTS.md | unchanged in content; pointers updated |
 
@@ -260,6 +260,6 @@ their section), nothing else in the new files but their opening, `SOURCES.md` un
 complete, and no remaining reference that cites a moved section in `SOURCES.md`.
 
 MH-768 moved the index, which grew by a row per ingest issue until `SOURCES.md` reached its cap, to
-`corpus/sources/README.md` (89 rows, unchanged). `SOURCES.md` went from 55,982 to 49,285 characters and its cap is back at
+`corpus/sources/README.md` (89 rows, unchanged). `SOURCES.md` went from 55,990 to 49,285 characters and its cap is back at
 55,000 (MH-229 had raised it to 56,000 for the index); the test checks the index in its new file as before, and that
 neither file holds anything else.

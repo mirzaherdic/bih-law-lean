@@ -52,17 +52,29 @@ as new issues (step 4) and say so in the report.
 
 ## 3. Check
 
-Run in the worktree, and fix until all pass:
+Run in the worktree. First rewrite the generated files (Lean modules generated from data, `FINDINGS.md`, the ledger),
+and commit what changed with your work:
+
+```bash
+python3 scripts/check_all.py --regenerate
+```
+
+Then verify, and fix until all pass:
 
 ```bash
 python3 scripts/check_all.py
 ```
 
-It runs `lake build` (through `$BIH_BURST_ROOT/bin/lake` when set), `scripts/audit/run.py`,
-`scripts/check_findings.py`, `scripts/screening/check.py`, `scripts/render_report.py` then `--check`, and
-`scripts/ledger/ledger.py` then `--check`; one line per passing step, the whole output of a failing one
-(`--ci` adds the rest of CI). The ledger rebuild (`documentation/ledger/`) picks up your applicable-analysis record
-and any act you changed; commit its files with your work.
+This is the whole of CI (`.github/workflows/ci.yml` runs the same list, `python3 scripts/check_all.py --list`), cheapest
+stages first: JSON, then the other fast checks, the tooling tests, and `lake build` (through `$BIH_BURST_ROOT/bin/lake`
+when set) with the proof audit. It only reads: a stale generated file fails. One line per passing step, the whole output
+of a failing one; a failed stage stops the later ones.
+
+- **Full validation** (the command above) is required in every issue before its first push, and again after any later
+  change under `BihLaw/`, `vendor/`, `scripts/`, `findings/` or `corpus/`, or to the Lean toolchain or lakefile, also one
+  that came in by merging `main` with conflicts.
+- **Preflight** (`--preflight`, the fast stages without Lean) runs before **every** push, as part of the push command
+  (step 5). While working, use it for quick feedback.
 
 `scripts/screening/check.py` checks the records are complete and their evidence exists; it does not search
 again, so a green check never stands in for running the tools.
@@ -85,8 +97,10 @@ is how the project keeps running without its owner.
 ## 5. Merge
 
 1. Commit with a message that names the issue (`MH-123: …`), push the branch, and open the
-   PR with the create-pr skill (`.claude/skills/create-pr/SKILL.md`).
-2. Wait for the CI checks: `gh pr checks <n> --watch`. Fix failures and push again.
+   PR with the create-pr skill (`.claude/skills/create-pr/SKILL.md`). Every push, also a later fix, is
+   `python3 scripts/check_all.py --preflight && git push -u origin HEAD`: a failed preflight stops it.
+2. Wait for the CI checks: `gh pr checks <n> --watch`. Fix failures and push again (the same command). A failed step
+   names the command that reproduces it.
 3. Merge it yourself: `gh pr merge <n> --squash --delete-branch`. Then
    `git worktree remove .worktrees/<issue-id-lower>`.
 
