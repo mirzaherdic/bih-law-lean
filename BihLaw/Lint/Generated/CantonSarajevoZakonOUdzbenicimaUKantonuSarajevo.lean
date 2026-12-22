@@ -9,8 +9,8 @@ namespace BihLaw.Lint.Generated.CantonSarajevoZakonOUdzbenicimaUKantonuSarajevo
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00161 (repeated_word, certain): čl. 12: 'od od'. 'od od' in čl. 12 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by one; MH-874). -/
-theorem lint_00161 : RepeatedWord
+/-- LINT-00162 (repeated_word, certain): čl. 12: 'od od'. 'od od' in čl. 12 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by one; MH-874). -/
+theorem lint_00162 : RepeatedWord
     { act := "canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo", article := "čl. 12",
       quote := "od od",
       paragraph := "(6) Vrijeme za pripremu udžbenika u slučaju donošenja novog nastavnog plana i programa ne može biti kraće od od šest mjeseci.",

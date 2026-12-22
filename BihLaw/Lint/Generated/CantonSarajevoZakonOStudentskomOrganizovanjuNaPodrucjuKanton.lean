@@ -10,8 +10,8 @@ namespace BihLaw.Lint.Generated.CantonSarajevoZakonOStudentskomOrganizovanjuNaPo
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00160 (broken_internal_ref, certain): čl. 45 cites čl. 43 st. 4. canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo čl. 43 has 1 paragraph(s) (a single paragraph, unnumbered). -/
-theorem lint_00160 : BrokenRef Facts.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.act
+/-- LINT-00161 (broken_internal_ref, certain): čl. 45 cites čl. 43 st. 4. canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo čl. 43 has 1 paragraph(s) (a single paragraph, unnumbered). -/
+theorem lint_00161 : BrokenRef Facts.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.act
     { act := "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo", article := "čl. 45",
       quote := "člana 43. st. (1) i (4) ovog Zakona",
       target := .paragraph "canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo" "čl. 43" 4 } :=

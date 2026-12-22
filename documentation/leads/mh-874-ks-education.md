@@ -39,7 +39,7 @@ stage does (`docs/method.md`).
 - References: čl. 16 st. (8) and 26 st. (8) cite st. (4) for a procedure set in st. (5)–(7); čl. 19 st. (6) cites st. (4) for
   the ways a term ends, which are in st. (5); čl. 23 st. (4) and 33 st. (4) apply čl. 22 st. (3) and 32 st. (3) to the
   secretary, a rule on the statute, while the secretary's rights are in their st. (1)–(2); čl. 45 st. (1) cites 'člana 43. st. (1)
-  i (4)', though čl. 43 has no numbered paragraphs (linter entry LINT-00160; čl. 44 may be meant).
+  i (4)', though čl. 43 has no numbered paragraphs (linter entry LINT-00161; čl. 44 may be meant).
 - Čl. 29 st. (4), on the parliament's assembly, says the Union's statute regulates its organisation.
 - Voting: čl. 9 st. (4) and 39 st. (2) tie the right to be elected to the fee and the ECTS conditions; čl. 39 st. (1) gives all
   students the right to elect and be elected.
