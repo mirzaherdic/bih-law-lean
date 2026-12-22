@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; its last section lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, internal affairs (MH-220, MH-222, MH-224, MH-822)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md` has room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -17,7 +17,7 @@ Roadmap phase 5, Kanton Sarajevo, education. Recipe: `scripts/corpus/ks_educatio
 | Zakon o visokom obrazovanju | 36/22 of 8. 9. 2022 (Assembly, 30. 8. 2022, Broj 01-02-33095/22), Zakon o izmjenama i dopuni 28/25 of 17. 7. 2025 (Broj 01-02-39639/25) | **Ingested**, 28/25 applied (4 edits: čl. 31 replaced, čl. 172a inserted, čl. 175 st. (5) and (11) replaced); 181 articles, 1 276 norms |
 | Zakon o osnovnom odgoju i obrazovanju (23/17, 33/17, 30/19, 34/20, 33/21), Zakon o srednjem obrazovanju (23/17, 30/19, 33/21) | act lists | Repealed by 27/24 čl. 140 from the start of its application (school year 2024/2025); not ingested |
 | Zakon o visokom obrazovanju (33/17, 35/20, 40/20, 39/21; authentic interpretation 26/19) | act lists | Repealed by 36/22 čl. 179; not ingested |
-| Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo (26/08, 21/09, 33/21, 31/22), Zakon o obrazovanju odraslih (40/15, 40/20), Zakon o udžbenicima u Kantonu Sarajevo (31/19, 34/20, 33/21), Zakon o naučnoistraživačkoj djelatnosti (26/16, on mon.ks.gov.ba), Zakon o studentskom organizovanju (2010) | gazette pages on mo.ks.gov.ba / mon.ks.gov.ba | Not ingested: outside "primary, secondary and higher education"; filed as MH-808 |
+| Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo (26/08, 21/09, 33/21, 31/22), Zakon o obrazovanju odraslih (40/15, 40/20), Zakon o udžbenicima u Kantonu Sarajevo (31/19, 34/20, 33/21), Zakon o naučnoistraživačkoj djelatnosti (26/16, on mon.ks.gov.ba), Zakon o studentskom organizovanju (2010) | gazette pages on mo.ks.gov.ba / mon.ks.gov.ba | Outside "primary, secondary and higher education", filed as MH-808: the preschool and adult education laws are ingested (below); the other three are filed as MH-874 |
 
 **Where the texts are.** The Assembly's register (`skupstina.ks.gov.ba/propisi`) lists only its own acts. The sector's
 laws are posted by the two ministries as gazette pages with a text layer:
@@ -65,6 +65,27 @@ Quirks:
   the reader's item pattern was widened to four letters so that each stays a line of its own, as printed.
 - 27/24 has one law for primary and secondary schools; its čl. 141 separates entry into force (the eighth day after
   publication) from application (the start of the school year 2024/2025).
+
+### Kanton Sarajevo: preschool and adult education laws (MH-808)
+
+Recipe: `scripts/corpus/ks_education_other.py`; edit lists `scripts/corpus/amendments/canton-sarajevo-zakon-o-{predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo,obrazovanju-odraslih}.json`. Read on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o predškolskom odgoju i obrazovanju u Kantonu Sarajevo | 26/08 (24. 7. 2008), 21/09, 33/21, 31/22 | **Ingested**, amendments applied (32 edits; čl. 53a–53h inserted); 80 articles, 374 norms |
+| Zakon o obrazovanju odraslih | 40/15 (15. 10. 2015), 40/20 | **Ingested**, 40/20 applied (46 edits); 69 articles, 440 norms |
+| Zakon o udžbenicima u Kantonu Sarajevo (31/19, 34/20, 33/21), Zakon o naučnoistraživačkoj djelatnosti (26/16), Zakon o studentskom organizovanju na području Kantona Sarajevo (11/10) | gazette pages on mo.ks.gov.ba / mon.ks.gov.ba | Not ingested; filed as MH-874 |
+
+- **Where.** The Ministry for Upbringing and Education's list `https://mo.ks.gov.ba/propisi-ministarstvo?page=12`; the file
+  URLs and SHA-256 are in each `meta.json`.
+- **Type 3 fonts.** The files are PDFCreator output whose fonts have no Unicode map (`pdf_text.py` gives '/' for every
+  letter). `scripts/corpus/type3_text.py` identifies each glyph by its drawing through the table
+  `scripts/corpus/outline_glyphs/ks-sluzbene-novine-type3.json`, which covers nine files, the three textbook ones included.
+- **Letters apart (21/09).** The page prints spaces inside words ('s a ovim'); repaired by the recipe's `GAPPED` list.
+- **31/22** draws every run with č, ć, đ, š or ž as outlines: transcribed (`scripts/corpus/transcribed/`), and the 417 words
+  its text layer gives are found in the transcription in order. The other words rest on the reading of the renderings.
+- **Amendment check.** Act lists of Službene novine KS 2008–50/26 (`gazette_toc.py --gazette ks`): no other act. Issues that
+  could not be checked are named in each `meta.json`, among them 26–53/14 and 36–43/15.
 
 ### Kanton Sarajevo: health care laws (MH-222)
 
