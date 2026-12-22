@@ -1,0 +1,43 @@
+{
+  "title": "Zakon o prosvjetnoj inspekciji",
+  "jurisdiction": "canton-hercegovacko-neretvanski",
+  "rank": "law",
+  "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/04, 9/22",
+  "published": {
+    "issue": "4/04",
+    "date": "2004-06-08",
+    "source": "the running header of the issue's pages ('utorak, 8. lipnja 2004. … Broj 4 - Strana 19'), read on pp. 19–38 of the same issue posted by the Ministry of Construction (MH-208)"
+  },
+  "source_urls": [
+    "https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf",
+    "https://www.monkshnk.gov.ba/storage/propisi/01K94SBVH7J1WTV81Z6CEQJSCX.pdf",
+    "https://www.monkshnk.gov.ba/storage/propisi/01K94SAFNMCER7M3M861HDGH2Q.pdf"
+  ],
+  "fetched_at": "2026-12-22T12:26:35Z",
+  "consolidated": false,
+  "articles": 39,
+  "notes": [
+    "No consolidated text: the law of 4/04 (8. 6. 2004, item 385, from p. 14; Assembly, 24. 5. 2004, Broj: 02-01-X-089/04; in force on the eighth day after publication, čl. 39: 16. 6. 2004) with the Zakon o izmjenama Zakona o prosvjetnoj inspekciji 9/22 (6. 10. 2022, item 525, p. 7; Assembly, 5. 10. 2022, Broj: 02-01-175/22; in force 14. 10. 2022) applied by scripts/corpus/amend.py. 9/22 only deletes čl. 6 (conditions for inspectors), čl. 7 (their four-year term) and čl. 8 (recruitment, appointment of the chief inspector). Its other articles still speak of them: čl. 36 of the 'uslove iz člana 6'.",
+    "Source: the register 'Propisi' of the canton's Ministry of Education, Science, Culture and Sport (https://www.monkshnk.gov.ba/hr/propisi); 4/04 as the Ministry's typed copy (9 pages, Bosnian, a text layer; not the gazette pages, which were not found), 9/22 as the gazette page in both editions: https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf (SHA-256 bde918b3f6823976e249def5c7ff902af72345c13206b71dee38d4a0e49d54c8); https://www.monkshnk.gov.ba/storage/propisi/01K94SBVH7J1WTV81Z6CEQJSCX.pdf (SHA-256 72fab2d871f5ff05dbe3083fe8bad61d4fc2e54b1be148f0145fb79b222038ca); https://www.monkshnk.gov.ba/storage/propisi/01K94SAFNMCER7M3M861HDGH2Q.pdf (SHA-256 0c6c8af5a5c790eaf4f867b558220a4b2abafd97c024a6973ceccdbadc8305a9). Read 2026-12-22 by scripts/corpus/hnk_education_other.py.",
+    "Wording of the deleted articles before 9/22: čl. 6 'Za inspektora može biti postavljena osoba koja ima najmanje pet (5) godina radnog staža na poslovima odgoja i obrazovanja, visoku stručnu spremu, položen stručni ispit i položen stručni upravni ispit.'; čl. 7 'Mandat inspektora traje četiri (4) godine i može se obnoviti. …'; čl. 8 'Prijem inspektora obavlja se konkursom što ga raspisuje Ministarstvo …'; 'Glavnog prosvjetnog inspektora imenuje i postavlja Vlada Kantona na prijedlog ministra …'.",
+    "The law numbers no paragraph and cites them by position ('U slučaju iz stava 4. ovog člana', 'iz prethodnog stava'): each entry of 'paragraphs' is one printed paragraph with its list items (dashes).",
+    "Kept as printed: two parts are numbered VI ('VI - VRSTE I POSTUPAK NADZORA', 'VI - KAZNENE ODREDBE'); čl. 10 'upotreba jezika', 'organizacija i raspored rada' (nominative in a list of accusatives); 'zapovijediti' and 'zapovjediti' (čl. 18); 'vanrednuh' (čl. 29), 'daljnjeg postupa' (čl. 31); čl. 39 leaves the gazette's name without a closing quotation mark.",
+    "Edits applied: 9/22 čl. 1: repeal čl. 6; 9/22 čl. 2: repeal čl. 7; 9/22 čl. 3: repeal čl. 8.",
+    "Amendment check (2026-12-22, MH-780): the Assembly's yearly lists of the acts it adopted ('Popis usvojenih akata u Skupštini HNK u YYYY. godini', 1998–2024, skupstina-hnz-k.ba; the 2000 list lacks issue 5/00, the 2013 list issue 4/13) were searched for 'predško', 'odrasl', 'nostrif', 'ekvival' and 'inspekcij', its news of 2025–2026 (67 posts) for the same subjects, and the Ministry's register 'Propisi' (43 entries) was read whole: the law is item 385 of 2004 and 9/22 item 525 of 2022 ('Zakon o izmjeni …'); no other act amends it. A draft of a new law on education inspection was before the Assembly in 2017 (item 197, a Zaključak na Nacrt); no such law is on a list. Not checked: the gazette's issues of 2025 and 2026 (no list and no free archive) and decisions of the Constitutional Court of the Federation."
+  ],
+  "paragraphs_by_position": true,
+  "repealed": {
+    "čl. 6": {
+      "by": "9/22 čl. 1",
+      "footnote": "U Zakonu o prosvjetnoj inspekciji (“Službene novine HNK”, broj: 4/04) član 6. briše se."
+    },
+    "čl. 7": {
+      "by": "9/22 čl. 2",
+      "footnote": "Član 7. briše se."
+    },
+    "čl. 8": {
+      "by": "9/22 čl. 3",
+      "footnote": "Član 8. briše se."
+    }
+  }
+}
