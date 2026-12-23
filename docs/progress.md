@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-831 · Kanton 10 health care, batch 3: proved BIH-0881 (dead rule), 0884, 0885, 0886; rejected BIH-0887 with a theorem (FBiH Zakon o prekršajima čl. 12 st. 3, čl. 24: a fine for each misdemeanour, then a single one)
 - 2026-12-23 · MH-829 · Kanton 10 health care, certify batch 1: BIH-0875, 0876, 0882, 0883 proved as genuine conflicts (cross-check filed); 0883 on both readings of the federal transitional čl. 247 st. 4.
 - 2026-12-23 · MH-826 · Kanton Sarajevo internal affairs (MH-225 batch 3): BIH-0860 (police board due by 21 December 2018 under conditions written in 2019) proved as an impossible duty; BIH-0859 rejected (čl. 108 st. 7 is lex specialis to the sanction table) and BIH-0861 rejected (39/20 čl. 12 gives nine months), each with a theorem
 - 2026-12-23 · MH-824 · Kanton Sarajevo internal affairs, certify batch 1: BIH-0853 (annual-leave items share five years; doubt on the police collective agreement's most-favourable-right clause) and BIH-0854 (firearm against a fleeing vessel; open terms on necessity and proportionality) proved, still candidates until cross-checked; BIH-0857 (8 vs 15 days to appeal) stays a candidate with the BIH-0381 group, whose precedence question is open
