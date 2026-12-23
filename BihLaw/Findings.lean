@@ -1123,7 +1123,10 @@ import BihLaw.Findings.Bih1075
 import BihLaw.Findings.Bih1080
 import BihLaw.Findings.Bih1081
 import BihLaw.Findings.Bih1082
+import BihLaw.Findings.Bih1083
+import BihLaw.Findings.Bih1084
 import BihLaw.Findings.Bih1085
+import BihLaw.Findings.Bih1090
 import BihLaw.Findings.Bih1290
 import BihLaw.Findings.Bih1632
 
