@@ -364,6 +364,7 @@ file is in exactly one place.
 | The FBiH pharmacy rulebooks (MH-873, 44/12 and 41/12) use… | `notes/fbih.md` |
 | The FBiH Zakon o državnoj službi (cantons only through a cantonal law, čl. 74a) and Zakon o namještenicima (MH-792) | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama u organima vlasti (MH-864, 45/10 with 111/12, 20/17) | `notes/fbih.md` |
+| The FBiH Zakon o plaćama i naknadama policijskih službenika (MH-896, 45/10; binds the cantons through čl. 31–35) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |

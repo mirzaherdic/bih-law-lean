@@ -553,7 +553,7 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
 
 - **Scope.** Federal level: elected officials, executive office-holders, advisers, civil servants, employees, the federal attorney, court
   police and prison guards. Cantons, cities and municipalities are bound through čl. 57–63 (and čl. 5 st. 3 and 32 st. 2, which name
-  them), upheld in U-30/11. Police officers and judges have laws of their own, not in `corpus/`; čl. 46 st. 1 still names the
+  them), upheld in U-30/11. Police officers (MH-896, below) and judges (not in `corpus/`) have laws of their own; čl. 46 st. 1 still names the
   'policijski službenik'.
 - **U-31/18 (22/19).** 'sekretari Ustavnog suda' (čl. 20, grade II) and 'savjetnik u Ustavnom sudu Federacije' (grade IV) are not in conformity
   with the Constitution but stand in the text; each has a norm of its own with that condition.
@@ -575,6 +575,28 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   the basic salary, on which čl. 23 st. 2 calculates them, and calls them part of the 'plaća'; čl. 54 st. 1 'do 15' and st. 2 'najmanje 15'
   years of service both take exactly 15; čl. 40 leaves the service between 10 and 11 years open; čl. 16 severance is not said to
   be net, čl. 39 is; čl. 12, 30 and 31 against the Uredba 29/25 and čl. 17, 34 against the Uredba 44/16.
+
+## Zakon o plaćama i naknadama policijskih službenika (MH-896)
+
+Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine`
+
+- **Scope.** The police officers of the Federation's interior bodies (čl. 2 tač. 1). The cantons are bound through čl. 31–35 only: their own
+  rule must contain the principles of čl. 4 and be aligned with čl. 3 st. 2, 6, 7 and 9 (čl. 31 st. 1; **not čl. 8**, the base), tie the
+  coefficients to the rank held (čl. 31 st. 2), keep the basic salary at or below 90% of the federal salary for the same post (čl. 33 st. 1)
+  and, without the union's agreement, the coefficients at or above 80% of the federal ones (čl. 33 st. 2). Supplements and allowances of the
+  law extend to cantonal officers, but the cantonal government sets their amount (čl. 34): do not report a different amount in a canton
+  as a conflict. U-36/11 upheld čl. 31–35 as a frame of principles.
+- **The base (čl. 8)** is an amount: the lowest agreed net hourly wage times the month's working hours. 'Obračun plaće iz člana 8.' in the
+  Tuzlanski law (čl. 6) means this base.
+- Citation: paragraphs by position; čl. 2, 38 (items 1, 2) and 40 have `tač.`; dash items, the unlabelled items of čl. 38 and the rows of čl. 9
+  are further norms on the article. Addressees and value keys: the police salaries laws (`corpus/conventions/internal-affairs.md`, MH-737,
+  MH-750), with `percent_max_of_federal_salary`, `percent_min_of_federal_coefficient`, `percent_of_average_salary`, `reference_months`.
+- **Leads read at extraction, not searched** (the follow-up issue is named in `documentation/screening/mh-896.json`): čl. 6 st. 1 puts the years
+  of service into the basic salary and čl. 7 st. 3 raises the salary that contains it by them again; čl. 4 'ista plaća za isti čin' against
+  both; čl. 10 st. 1 a right of every officer against st. 3; čl. 8 st. 3 gives no base after 90 days (as BIH-0962, BIH-1011); čl. 31 st. 1 with
+  čl. 6 st. 3 (floor) against čl. 33 st. 1 (cap), see BIH-1270; čl. 31 (cantonal rule) against čl. 34 (cantonal government); čl. 19 st. 3 cites
+  st. 1 where the family is paid under st. 2; čl. 18 st. 1 against st. 2 for more than 15 years of service not all as a police officer; čl. 35 counts
+  90 days from adoption, not from entry into force.
 
 ## Zakon o apotekarskoj djelatnosti (MH-802)
 
