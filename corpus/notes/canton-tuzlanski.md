@@ -282,3 +282,31 @@ Acts: `canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog
   - The base may not exceed the federal one (čl. 5 st. (2)) only where the government sets it without an agreement.
 - Bylaw under čl. 43: the Government's Uredba o utvrđivanju najvišeg iznosa neto plaće (6/25, 1/26, 6/26), not ingested; adopted on
   9. 4. 2025, after the 30 days of čl. 43 had ended.
+
+## Zakon o visokom obrazovanju: final articles of 16/22 and the earlier čl. 62 and 28 (MH-735)
+
+Act: `canton-tuzlanski/zakon-o-visokom-obrazovanju`
+
+Read in MH-735 in the gazette issues the act's `meta.json` names; none of it is in `articles.jsonl` (16/22 čl. 22–27 are
+the amending law's own provisions; the 21/21 wording was replaced by 16/22). Files: 2022/SluzenenovineTKbr162022.pdf (SHA-256
+`15669ce57896106b124e776c2a77d021bbeee8dc0a2c084627d33495f1fdd345`, as recorded for MH-737) and
+2021/SluzbenenovineTKBR21-2021.pdf (`1c90ad0e0b7ddd41a46dfeab711733b28993dd0a6df5409ce4ec1373954fafeb`; the Assembly's file and
+the Wayback Machine's capture 20240808043527 are identical).
+
+- **16/22 čl. 22** ('Usklađivanje općih akata i druge obaveze visokoškolskih ustanova'): '(2) U roku iz stava (1) ovog člana,
+  senat javne visokoškolske ustanove je obavezan upravnom odboru visokoškolske ustanove dostaviti na mišljenje prijedlog
+  statuta kojim se bliže određuje broj članova, sastav i način rada senata. (3) Nakon stupanja na snagu ovog zakona,
+  konstituisanje novog saziva senata visokoškolske ustanove moguće je vršiti isključivo u skladu sa ovim zakonom i statutom
+  visokoškolske ustanove usklađenim sa ovim zakonom.' St. (1): general acts to be harmonised within six months.
+- **16/22 čl. 25** ('Mandat zatečenih članova senata'): '(1) Članovi senata visokoškolske ustanove iz reda akademskog osoblja
+  i studenata zatečeni u mandatu u momentu stupanja na snagu ovog zakona ostaju u mandatu, ako visokoškolska ustanova
+  drugačije ne odredi svojim statutom. (2) Članu senata javnog univerziteta predstavniku tržišta rada danom stupanja na
+  snagu ovog zakona prestaje mandat, …'.
+- **16/22 čl. 27**: in force the day after publication (the issue is of 8. 9. 2022). čl. 23, 24 and 26 (lists of study
+  programmes, pending procedures, bylaws) do not touch čl. 26, 28 or 62.
+- **čl. 62 before 16/22** (21/21): '(1) Senat visokoškolske ustanove je najviši akademski organ. (2) Senat javne
+  viskoškolske ustanove čine predstavnici akademskog osoblja, studenata i tržišta rada. (3) Senat javnog univerziteta broji 33
+  člana, s tim da iz akademskog osoblja ne može biti više od 27 članova.' So the composition was limited before 16/22 too.
+  Whether 7/16 already said so was not read (its PDF gave no text with `pdf_text.py`).
+- **čl. 28 before 16/22** (21/21): '(1) Ako se na osnovu inspekcijskog nadzora utvrdi …'; '(2) Ako se uočeni nedostaci mogu
+  otkloniti, Ministarstvo će ostaviti rok ne duži od šest mjeseci …'. čl. 26 is the same in 21/21 as now.
