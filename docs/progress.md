@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-897 · BIH-0950 (Tuzlanski kanton police pay law, overtime at night, čl. 18 st. 1 a vs st. 4) stays a candidate: the text does not settle whether st. 4 is a definition or a rule against double counting; both readings and the evidence recorded, no Lean module, no cross-check; BIH-1010 (MH-908) rests on the same choice
 - 2026-12-23 · MH-894 · Certify HNK spatial planning (MH-789 batch 2): BIH-0928, 0929, 0930, 0932 proved once; the first professional-exam twin formalized; ingest of the FBiH building-land law filed (MH-1195)
 - 2026-12-23 · MH-893 · Hercegovačko-neretvanski kanton spatial planning, batch 1: BIH-0925, 0926, 0927 proved (GenuineConflict; cross-check filed); BIH-0931 rejected (the duty can be met, ¬ ImpossibleDuty)
 - 2026-12-23 · MH-1184 · 99/21 (FBiH rulebook on specialisations of health workers) looked for a third time, still not available: uip-zzh.com answers 503, then 429; no capture in the Internet Archive, not on the Ministry's page. No corpus text, norm or finding changed; next search MH-1186

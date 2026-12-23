@@ -51,7 +51,8 @@ Where the clause reaches a provision the express repeal decides. No pair was fou
 |---|---|---|---|
 | BIH-0950 | čl. 18 st. 1 tač. a (night clause) with st. 4 and čl. 2 tač. g, h | dead_rule | overtime 'od 22,00 do 07,00' is always night work, and st. 4 takes night work out of overtime. Rests on reading st. 4 as a definition |
 
-Certify batch: MH-897. The Zeničko-dobojski pay law has the same words (čl. 2 g, 17 st. 1 a, st. 4) with **different** rates, 40%
+Certify batch: MH-897, which left it a candidate: the text does not settle whether st. 4 is a definition or a rule against
+counting the same hours twice (both readings in the finding's `explanation`). The Zeničko-dobojski pay law has the same words (čl. 2 g, 17 st. 1 a, st. 4) with **different** rates, 40%
 for night overtime and 35% for night work: a lead for MH-843, not recorded here.
 
 ## Read and dropped
