@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-889 · Certify the UKC Tuzla founder-law candidates of MH-836: BIH-0975 proved (expert council, sexes); BIH-0973, BIH-0974 rejected with theorems (FBiH čl. 234 st. 3-4: no common day, or no limit stated); BIH-0976 stays a candidate (FBiH čl. 233 st. 1, 234 st. 3)
 - 2026-12-23 · MH-887 · BIH-0924 (Tuzlanski kanton research law čl. 82 against the state research framework law čl. 4) proved once, on the reading that čl. 4 reaches an employer's restrictions and that the refusal does not arise from 'standarda i etičnosti' (open term); no other canton's research law in the corpus carries the clause. Cross-check filed.
 - 2026-12-23 · MH-884 · Rejected BIH-0921, 0922 and 0923 (Zapadnohercegovački kanton pharmacies) with a no-collision theorem each: the inspector's qualifications and the pharmacy's conditions add up (ŽZH inspections law čl. 33 st. 3; federal rulebook 44/12 čl. 3–6), and the two ministers make two rulebooks; the readings not taken are proved to collide
 - 2026-12-23 · MH-1176 · 99/21 (FBiH rulebook on specialisations of health workers) looked for again, still not available: uip-zzh.com answers 503, no capture in the Internet Archive; its title is 'o dopunama' (additions). No corpus text, norm or finding changed; next search MH-1184

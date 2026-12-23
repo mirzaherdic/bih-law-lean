@@ -3,7 +3,7 @@
   "title": "Re-appointment of the director of the UKC Tuzla after the mandate: 'može biti ponovo imenovan', with no limit (TK founder law of the UKC čl. 17 st. 2) vs 'ali najviše za još jedan mandatni period' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 12)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the second consecutive four-year mandate of the director of the UKC Tuzla expires; after a public competition, on the minister's proposal and with the government's consent, the board appoints the same person for a third. Why it collides: the 1997 law allows re-appointment and sets no limit; the federal law allows it for at most one more mandate and so forbids the third. The same shape as the certified BIH-0462 (Posavina) and the candidate BIH-0798. Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Which law binds: federal čl. 66 names the directors of institutions founded by a canton (st. 4). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Inside the canton, TK 12/25 čl. 62 st. 10 has the federal limit too, but čl. 221 st. 3 keeps the earlier conditions for the UKC's management. Doubts: (1) a sentence that allows re-appointment without mentioning a number may be read as not deciding the number, so that the two add up; unlike in BIH-0462 no limit was ever deleted from it, which makes this reading stronger here; (2) the transitional rule of federal čl. 234 st. 3 (founder's rights exercised by the bodies competent under earlier regulations until the takeover) concerns bodies, not the number of mandates, but the wide reading would postpone čl. 66 for the UKC. Controls: no collision for a first re-appointment. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
   "found_in": "MH-836",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0974",
+    "theorem": "BihLaw.Findings.Bih0974.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-889): BihLaw.Findings.Bih0974.not_genuine. (1) The day: until the founder's rights are taken over, federal čl. 234 st. 4 has organs of 'rukovođenje' (the director, UKC law čl. 17 st. 1) appointed under the federal law only 'Od dana preuzimanja', so čl. 66 st. 12 does not yet govern; after a takeover made under TK Zakon o zdravstvenoj zaštiti 12/25 the earlier conditions end (čl. 221 st. 3) and its čl. 62 st. 10 has the federal limit. In these states the reading of čl. 17 st. 2 does not matter (not_genuine_wide_outside_2013). (2) The words: for 2013-2023, when the rights had been taken over with the Federation, 'na period od četiri godine i može biti ponovo imenovan' says that a director may be re-appointed, not how often; read as not deciding the number it adds up with the federal limit. In BIH-0462 the contrary reading was forced by an amendment that struck the limit out of the sentence; čl. 17 st. 2 never had one. On the wide reading the pair would have collided in 2013-2023 only (genuine_on_wide_reading), a period that has ended."
 }

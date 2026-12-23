@@ -39,6 +39,13 @@ Read as governing the points on which no later cantonal rule replaces it, with t
 | BIH-0976 | permission_conflict, low | UKC čl. 10 st. 3; F čl. 134 st. 1, 136 st. 2 | TK čl. 120, 122 may have replaced it |
 | BIH-0977 | impossible_duty, low | UKC čl. 25a, 26 | literal reading of 'ovog Zakona', as BIH-0429 |
 
+## Certification of the UKC candidates (MH-889)
+
+- BIH-0973, BIH-0974 rejected with theorems: until the takeover F čl. 234 st. 4 keeps F čl. 64 and 66 from the UKC's organs; after it
+  the UKC is a joint institution (F čl. 53 st. 3, 64 st. 3), and TK čl. 221 st. 3 ends the conditions of 1997.
+- BIH-0975 proved once; its reading is in the finding, not here (blind cross-check).
+- BIH-0976 stays a candidate: F čl. 233 st. 1 ('u skladu sa odlukom osnivača') and čl. 234 st. 3 leave open whether F čl. 134 reaches the UKC.
+
 ## Leads dropped
 
 | Lead | Reason |
