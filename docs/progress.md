@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-774 · Certify, Srednjobosanski kanton higher education (MH-194 batch 1): proved BIH-0756, BIH-0757 (each on a stated reading of the framework law) and BIH-0758; cross-check issue filed
 - 2026-12-23 · MH-771 · Certify, Bosansko-podrinjski kanton Goražde spatial planning (MH-191 batch 1): BIH-0750, 0751 and 0755 proved as GenuineConflict, each with a control for the other reading; none rejected
 - 2026-12-23 · MH-772 · Certify Bosansko-podrinjski kanton spatial planning (batch 2): BIH-0753 (a municipality may decline its spatial plan vs mandatory under FBiH law) and BIH-0754 (audit of designs the Ministry permits) proved; BIH-0752 stays a candidate with its twins (reach and effect of FBiH čl. 30 st. 3)
 - 2026-12-23 · MH-763 · Certify Bosansko-podrinjski kanton Goražde higher education (batch 4): BIH-0738, 0739, 0740 proved against the state framework law, each on a stated reading; BIH-0741 rejected (settled by lex specialis: periodic check vs any other finding)
