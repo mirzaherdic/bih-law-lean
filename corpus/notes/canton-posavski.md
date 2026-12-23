@@ -52,3 +52,19 @@ Acts: `canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavsk
   `area_max_m2`, `usable_area_max_m2`, `height_max_m`, `knee_wall_max_m`, `power_max_kw`, `volume_max_m3`,
   `experience_min_years`, `period_years_min` / `_max`, `period_days_min` / `_max`, `term_years`, `deadline_date` (a
   string: '31 January of the current year'), cut-off dates as strings (`built_before` "1974-05-23", čl. 151).
+
+## Zakon o državnim službenicima i namještenicima (MH-934)
+
+Acts: `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj`
+
+- One law for civil servants and employees (čl. 59–72); čl. 72 extends the rules on civil servants to employees where the law has none of its
+  own. The canton has its own Civil Service Commission (čl. 74) and Appeals Commission (čl. 76), not the federal Agency and Board. The pay provisions of
+  the repealed laws (7/10, 5/11) stayed in force until a special law (čl. 85 st. (1)): the pay law 9/23 (amended by 2/25), not in the corpus yet,
+  ended them (its čl. 49).
+- 2/14 exchanged čl. 26 (now the public competition) and čl. 27 (now the internal one) without adapting čl. 82 e).
+- **Leads, none settled here.** After 2/14 čl. 25a fills a post by public competition when čl. 23–25 fail, and čl. 27 st. (1) calls the internal
+  competition when also 25a st. (1) fails, though čl. 25a st. (2) allows it only if the Government refuses its consent, and čl. 27 st. (2)
+  asks the same consent for it; čl. 34 st. (3) b) gives 8 days to appeal and no suspensive effect, čl. 49 st. (2) 15 days with suspensive
+  effect for the end of employment, which čl. 48 f) includes; čl. 38 st. (6) sets no time limit; čl. 57 has no rule on pay during a disciplinary suspension (čl. 56: 85 %);
+  čl. 52 st. (1) knows 'rukovoditelj' only of independent administrations; čl. 54 st. (1) cites čl. 53 st. (2) for the rules of st. (3); čl. 51
+  cites itself for the breaches of čl. 50; čl. 45 st. (1), (3): at least 25, at most 30 working days.

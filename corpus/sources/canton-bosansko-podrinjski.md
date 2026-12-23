@@ -279,3 +279,27 @@ newer issue on 2026-12-22) searched for the law's title in Latin and Cyrillic: l
 Quirks: the site answers a request with the bare agent 'Mozilla/5.0' with 406; the project's agent
 (`fetch_act.USER_AGENT`) is served. 8/97 types 'o' for the digit 0 and 'dj' for 'đ'. The scan's punched holes and pencil
 marks touch the text only in čl. 6 ('o[…] ugovorima').
+
+## BPK Goražde: civil service law (MH-934)
+
+Found by the web search of MH-863, which named 3/18 only. Recipe: `scripts/corpus/bpk_civil_service.py` (with the issue-reading functions of
+`bpk_education.py`); edit list `scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde.json`
+(31 edits). Whole issues from the Government's archive (`bpkg.gov.ba`), text layer; SHA-256 in the recipes.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Закон о државној служби у Босанско-подрињском кантону Горажде (Assembly, 31. 1. 2018, Broj 01-02-64/18) | 3/18 (6. 2. 2018, item 114; promulgation item 113) | `media/images/2011/07/novine-3-18.pdf`, pp. 1–31; Serbian edition only | **Ingested** (MH-934) |
+| Zakon o izmjenama i dopuni (Assembly, 28. 5. 2020, Broj 01-02-323/20) | 6/20 (3. 6. 2020, item 407) | `media/images/2020/06/novine-6-20.pdf`, pp. 34–35 of the file; Serbian | **Applied** |
+| Zakon o izmjenama i dopunama (Assembly, 17. 5. 2024, Broj 01-02-294/24; applied from 1. 1. 2025) | 5/24 (21. 5. 2024, item 534) | `media/images/2024/05/novine-05-24.pdf`, pp. 1–3; Bosnian, Latin | **Applied** |
+| Presuda Ustavnog suda FBiH U-14/20 (1. 7. 2021) | 7/21 (12. 7. 2021) | `media/images/2011/07/novine-7-21.pdf`, pp. 1 ff. | **Read**: the disputed provisions are constitutional |
+| The Assembly's Latin copy of the text adopted on 31. 1. 2018 | — | `media/images/2011/05/ZAKON-O-DRŽAVNOJ-SLUŽBI-31.-REDOVNA-SJEDNICA.pdf` | Witness for divided words; compared word by word |
+| Zakon o preuzimanju Zakona o državnoj službi u FBiH (12/11, 13/12) | 12/11, 13/12 | — | Not ingested: repealed by 3/18 čl. 79 |
+
+Amendment check (2026-12-22): the text of every issue of Službene novine BPK Goražde in the Government's archive from
+1/17 to 15/26 (133 issues, all with a text layer) was searched, transliterated to Latin, for every amending law,
+correction, authentic interpretation, consolidated text or judgment on the law and for the gazette numbers later acts
+cite it with. Found: 6/20 and 5/24, applied here, and the judgment U-14/20 (7/21). Later acts cite it as '3/18' to
+9/20, '3/18 i 6/20' from 10/20 on and '3/18, 6/20 i 5/24' from 6/24 to 13/26; one citation '15/24' (12/26) is a
+misprint (the archive's 2024 volume ends with 12/24). The work programmes for 2019, 2021 and 2025 (9/19, 2/21, 1/25)
+plan amending laws; none was published after 5/24. Not checked: issues after 15/26. Quirk: 6/20 mixes Latin look-alike
+letters into its Cyrillic; a plain search for 'ДРЖАВНОЈ' misses its text (the table of contents has it).

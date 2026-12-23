@@ -1,0 +1,180 @@
+[
+ {
+  "op": "replace",
+  "by": "11/13 čl. 1",
+  "article": "čl. 27",
+  "paragraph": 4,
+  "old": "članka 29. ovog",
+  "new": "članka 28. ovog"
+ },
+ {
+  "op": "replace",
+  "by": "11/13 čl. 2",
+  "article": "čl. 63",
+  "paragraph": 2,
+  "old": "b) posebne uvjete",
+  "new": "b) opće uvjete iz članka 64. ovog Zakona i posebne uvjete"
+ },
+ {
+  "op": "insert_article",
+  "by": "2/14 čl. 1",
+  "after": "čl. 25",
+  "article": {
+   "article": "čl. 25a",
+   "paragraphs": [
+    "Ukoliko se upražnjeno radno mjesto ne popuni na način predviđen člankom 23., 24. i 25. ovog Zakona, popunjava se putem javnog natječaja.",
+    "Iznimno od stavka (1) ovog članka, ukoliko Vlada uskrati suglasnost za popunu upražnjenog radnog mjesta putem javnog natječaja, rukovoditelj tijela državne službe odnosno tijelo ovlašteno za postavljenje državnog službenika iz članka 7.(1)a)1) ovog Zakona, dužni su upražnjeno radno mjesto popuniti putem internog natječaja."
+   ]
+  }
+ },
+ {
+  "op": "delete_article",
+  "by": "2/14 čl. 3",
+  "article": "čl. 27",
+  "expect": "(1) Ukoliko se upražnjeno radno mjesto u tijelu",
+  "note": "the public competition moves before the internal one: taken out here, put back as čl. 26 below with the same text"
+ },
+ {
+  "op": "renumber_article",
+  "by": "2/14 čl. 2",
+  "article": "čl. 26",
+  "to": "čl. 27"
+ },
+ {
+  "op": "replace",
+  "by": "2/14 čl. 2",
+  "article": "čl. 27",
+  "paragraph": 1,
+  "old": "člankom 23., 24. i 25. ovog",
+  "new": "člankom 23., 24. i 25. i 25.a(1) ovog"
+ },
+ {
+  "op": "insert_article",
+  "by": "2/14 čl. 3",
+  "after": "čl. 25a",
+  "inflected": true,
+  "article": {
+   "article": "čl. 26",
+   "heading": "Javni natječaj",
+   "paragraphs": [
+    "(1) Ukoliko se upražnjeno radno mjesto u tijelu državne službe ne popuni internim natječajem, radno mjesto se popunjava putem javnog natječaja na zahtjev rukovoditelja tijela državne službe odnosno tijela ovlaštenog za postavljenje državnog službenika iz članka 7.(1)a)1) ovog Zakona.",
+    "(2) Uz zahtjev iz prethodnog stavka, rukovoditelj županijskog tijela državne službe, odnosno tijelo ovlašteno za postavljenje državnog službenika iz članka 7.(1)a)1) ovog Zakona kao i rukovoditelj korisnika proračuna Županije iz članka 81. ovog Zakona, dužni su dostaviti prethodnu suglasnost Vlade za popunu upražnjenog radnog mjesta u tijelu državne službe.",
+    "(3) Tekst javnog natječaja utvrđuje Povjerenstvo za državnu službu i objavljuje na službenoj internet stranici Vlade i oglasnoj ploči tijela državne službe na koje se javni natječaj odnosi te na oglasnoj ploči Službe za upošljavanje Županije Posavske.",
+    "(4) Tekst javnog natječaja sadrži:\na) naziv i opis posla upražnjenog radnog mjesta i broj izvršitelja,\nb) opće uvjete iz članka 28. ovog Zakona,\nc) posebne uvjete utvrđene pravilnikom o unutarnjoj organizaciji tijela državne službe,\nd) popis potrebnih dokumenata, rok i mjesto podnošenja prijave na javni natječaj.",
+    "(5) Prijave na Javni natječaj podnose se u roku od 15 dana od dana objave na službenoj internet stranici Vlade.",
+    "(6) Rukovoditelj tijela državne službe može uputiti zahtjev Povjerenstvu za državnu službu da poništi objavljeni javni natječaj. Zahtjev za poništenje natječaja može se podnijeti najkasnije do isteka roka za podnošenje prijava na javni natječaj."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "2/14 čl. 3",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "Ukoliko se upražnjeno radno mjesto u tijelu državne službe ne popuni internim natječajem, radno",
+  "new": "radno"
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 1",
+  "article": "čl. 21",
+  "paragraph": 2,
+  "old": "socijalne politike Županije Posavske i",
+  "new": "socijalne politike Županije Posavske, Ministarstva pravosuđa i uprave Županije Posavske (u daljnjem tekstu: Ministarstvo) i",
+  "added": "Ministarstva pravosuđa i uprave Županije Posavske (u daljnjem tekstu: Ministarstvo)"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/17 čl. 2",
+  "article": "čl. 31",
+  "paragraph": 3,
+  "expect": "(3) Vlada podzakonskim",
+  "text": "(3) Ministarstvo posebnim Pravilnikom utvrđuje uvjete, način i program polaganja ispita iz stavka (2) ovog članka."
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 3",
+  "article": "čl. 45",
+  "paragraph": 3,
+  "old": "od 36 radnih",
+  "new": "od 30 radnih"
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 4",
+  "article": "čl. 50",
+  "paragraph": 4,
+  "old": "Ministarstva pravosuđa i uprave Županije Posavske donosi",
+  "new": "Ministarstva donosi"
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 5",
+  "article": "čl. 53",
+  "paragraph": 1,
+  "old": "imenuje Vlada na period",
+  "new": "imenuje Vlada na prijedlog Ministarstva na period",
+  "added": "na prijedlog Ministarstva"
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 6",
+  "article": "čl. 56",
+  "paragraph": 3,
+  "old": "od 60% od",
+  "new": "od 85% od",
+  "inflected": true
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/17 čl. 7",
+  "article": "čl. 74",
+  "paragraph": 4,
+  "expect": "(4) Predsjednika i članove",
+  "text": "(4) Povjerenstvo za državnu službu na prijedlog Ministarstva imenuje i razriješava Vlada, iz reda državnih službenika, na mandat od četiri godine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/17 čl. 7",
+  "article": "čl. 74",
+  "after": 4,
+  "text": "(5) Za predsjednika Povjerenstva za državnu službu može biti imenovan rukovodeći državni službenik pravne struke sa najmanje pet godina radnog staža u tijelima državne službe.",
+  "renumber": "Dosadašnji stavci (5) i (6) postaju stavci (7) i (8)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/17 čl. 7",
+  "article": "čl. 74",
+  "after": 5,
+  "text": "(6) Za člana Povjerenstva za državnu službu može biti imenovan samo državni službenik pravne struke koji ima najmanje tri godine radnog staža u struci u tijelima državne službe nakon završene visoke stručne spreme, odnosno najmanje drugog ciklusa visokog obrazovanja po Bolonjskom sustavu studiranja, koji se vrednuje sa najmanje 240 ECTS bodova."
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 7",
+  "article": "čl. 74",
+  "paragraph": 7,
+  "old": "(5) Povjerenstvo",
+  "new": "(7) Povjerenstvo",
+  "inflected": true
+ },
+ {
+  "op": "replace",
+  "by": "6/17 čl. 7",
+  "article": "čl. 74",
+  "paragraph": 8,
+  "old": "(6) Član",
+  "new": "(8) Član",
+  "inflected": true
+ },
+ {
+  "op": "insert_article",
+  "by": "6/17 čl. 8",
+  "after": "čl. 80",
+  "article": {
+   "article": "čl. 80a",
+   "paragraphs": [
+    "Poslove inspekcijskog nadzora nad izvršavanjem ovog Zakona obavljat će županijski upravni inspektor."
+   ]
+  }
+ }
+]
