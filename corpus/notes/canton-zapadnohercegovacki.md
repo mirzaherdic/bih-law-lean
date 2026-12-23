@@ -200,3 +200,18 @@ Acts: `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzav
   cites čl. 47 for the severance pay of čl. 46; čl. 57 e) punishes a taking over without an internal competition that čl. 22 allows
   since 14/13.
 - **Pay law.** Čl. 53 c) cites čl. 20 for the decision on pay, which for civil servants and employees is in čl. 44.
+
+## Zakon o organizaciji tijela uprave (MH-948)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-zapadnohercegovackoj`
+
+- **Citing.** The law of 2006 numbers no paragraph: `st. P` is the P-th. In the articles where 6/20 wrote a numbered paragraph among
+  unnumbered ones (čl. 45, 46, 55, 67, 103, 106) only the numbered one has a `st.` form; norms on the others sit on the article.
+- **Ended provisions.** Čl. 125 st. (4) and (5) (the administrative inspector's supplement of up to 30%) ended from 1. 6. 2026 (14/26 čl. 57 st. (1) b));
+  the text stays and both norms carry the condition. No other provision of the law is on the calculation of pay: čl. 68 and 97 refer
+  to other regulations.
+- **6/20 changed the bodies' founder.** City and municipal bodies are now set by the mayor's decision (čl. 45 st. (3), 46 st. (4)) and their rulebooks
+  need no council consent (čl. 48), while čl. 5 st. 1 still has the councils' decisions set their competence.
+- **References that miss as printed** (the norms on čl. 135 tač. 7 and čl. 136 st. 1 tač. 10 say so and carry both): čl. 42 st. 2, čl. 72 st. 1, čl. 77 st. 3, čl. 135 st. 1 tač. 7, čl. 136 st. 1 tač. 10
+  (list in `meta.json`). Čl. 60 st. 2 cites items 2 to 5 of čl. 59 st. 1, which prints four dashes and a '5.'.
+- **Not in the articles.** 6/20 čl. 27 and 28 (six months for the cities' and municipalities' regulations and for the minister's rulebook on office work) are in the notes.

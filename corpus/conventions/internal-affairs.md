@@ -271,6 +271,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `extension_months_max`, `first_part_days_min`, `ban_years`, `priority_years`, `fine_months_min` / `_max`, `prison_years_min`,
   `newspapers_min`, `deputies_total`.
 
+- Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06 with 6/20; Croatian) uses the
+  addressees of the FBiH model law (MH-513, `notes/fbih.md`) with the act's terms: `administrative body (tijelo uprave)`,
+  `administrative organisation (upravna organizacija)`, `cantonal / city / municipal administrative body (…)`, `cantonal government (Vlada
+  Županije)`, `city mayor (gradonačelnik); municipal mayor (općinski načelnik)`, `city council …; municipal council …`, `legal person with
+  public powers (pravna osoba s javnim ovlastima)`, `managing civil servant (rukovodeći državni službenik)`, `cantonal inspection
+  (županijska inspekcija)`, `cantonal administrative inspection (Županijska upravna inspekcija)`, `inspector (inspektor)`, `authority
+  establishing the body (tijelo koje osniva)` where the text only says 'osnivaju se'. Every list has a norm for its lead-in and one
+  per item; the dash lists (čl. 31, 59, 120) one per indent. Misdemeanours (čl. 135, 136) are `prohibition` norms. Provisions 6/20
+  wrote carry 'as inserted / replaced / amended by 6/20 čl. N (in force 19. 3. 2020)', not where it only changed 'rukovodni' to 'rukovodeći'.
+
 - Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25;
   Bosnian; one law for civil servants and employees) uses the MH-822 (KS) addressees, with `civil servant (<post>)` for the post an
   article singles out, `employee (namještenik)`, `Ministry of Justice and Administration of the canton (Ministarstvo pravosuđa)`,
