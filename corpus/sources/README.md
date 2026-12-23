@@ -96,6 +96,7 @@ Every section of the source records in this directory and the files that hold it
 | Aliens, border, residence laws (MH-878) | `state` |
 | Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
 | Classified information (MH-899) | `state` |
+| Tuzlanski kanton: legalisation law: the amending laws (MH-902) | `canton-tuzlanski` |
 | Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
 | Unsko-sanski kanton: civil service law (MH-933) | `canton-unsko-sanski` |
 | BPK Goražde: civil service law (MH-934) | `canton-bosansko-podrinjski` |

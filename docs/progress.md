@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-902 · Certify: Tuzlanski kanton spatial planning, the legalisation law: BIH-0944, 0945, 0946, 0947 proved (GenuineConflict); the eleven laws the consolidated text covers read in the gazette for BIH-0945 (which one wrote each cut-off: the act's meta.json)
 - 2026-12-23 · MH-1195 · FBiH Zakon o građevinskom zemljištu (67/05) ingested with the Constitutional Court's judgment U-64/17 (94/18) applied: 97 articles, 251 norms, 2 lint entries; its fees compared with HNK planning law čl. 65–66 (leads file; no finding changed); candidate search filed as MH-1197
 - 2026-12-23 · MH-895 · Cadastral extract or plan copy demanded from the applicant in the planning and building laws of seven cantons (BPK, ZP, SBK, TK, USK, ZDK, ŽZH) against FBiH ZUP čl. 158 st. 4: the clash is in all seven, one candidate each (BIH-1625 to 1631); screening record mh-895, certify batch filed
 - 2026-12-23 · MH-1177 · Annexes of the FBiH rulebook on specialisations (75/20 with 53/26, 84/26): 142 branches with their duration as Prilog 1 to 3, 144 norms; teaching programmes left out

@@ -406,6 +406,27 @@ Quirks:
   odredbe' to the end of čl. 29.
 - čl. 2 prints its four definitions as unnumbered lines after the lead-in, kept as one paragraph.
 
+## Tuzlanski kanton: legalisation law: the amending laws (MH-902)
+
+Follow-up of MH-740, for BIH-0945. The eleven laws the consolidated text 3/26 covers were read on 2026-12-23 in the issues on
+the Assembly's site (its page `https://skupstinatk.gov.ba/sluzbene-novine-tk` links every issue; file names follow no
+pattern), through their text layer (`scripts/corpus/pdf_text.py`; 3/06, 1/07 and 5/08 use old font encodings, e.g.
+'gra|evina'). They were not ingested: the consolidated text is official. What they changed: the act's `meta.json`, last note.
+
+| Issue | File under `https://skupstinatk.gov.ba/Dokumenti/sl_novine/` | SHA-256 |
+|---|---|---|
+| 3/06 | `2006/kanton3-06.pdf` | `367ff2e6793507adf60b66f237bd0066dc623e959ece10d22303a33e26a8bf31` |
+| 1/07 | `2007/kanton1-07.pdf` | `c9f0a0e1e2286a0152e2e69c6750b01e685352873ab601fd9c4897104df60772` |
+| 5/08 | `2008/kanton5-08.pdf` | `4fab579a056b9eccd08258b9c017098ba52277bfa10f10e368f15a56c8f5456e` |
+| 10/11 | `2011/Sluzbene_TK_broj_10.pdf` | `1e3550b0071ad89f9cac6d7e9aaa76c359179bf36ec37d14cc49a520212d74a9` |
+| 7/17 | `2017/Sluzbene%20novine%20TK%20br.%207%20-%202017.pdf` | `f64f01df6ae8dd2d429aa60d1984d869cda3f9449d06e35a2eb6a30e3cfcf546` |
+| 11/18 | `2018/Sluzbene%20novine%20TK%20br.%2011%20-%202018.pdf` | `0bbdfc0886c9a3ca12ff4971c5aa0a1e5a2c3a424b982d212472e1a93fa3f81b` |
+| 8/20 | `2020/SluzbenenovinTKbr8ma%202020.pdf` | `03523409eaa218f5eb56d62ca77f837c2f54fea3b90538ba80ee4c22f3b4e6d5` |
+| 10/21 | `2021/Sluzbene%20novine%20TK%20BR%2010-2021.pdf` | `138557a87a278f9ecba47898cb7a0c849976bd05f082398e1f58a4bb39d3f3f9` |
+| 16/22 | `2022/SluzenenovineTKbr162022.pdf` | `15669ce57896106b124e776c2a77d021bbeee8dc0a2c084627d33495f1fdd345` |
+| 17/23 | `2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf` | `3829b2da58699bf88e1b6c7e9a157cb4c5a159658735024d17960c8ddae54f5b` |
+| 5/25 | `2025/Sluzbene_novine_TK_BR_5-2025.pdf` | `0c516e108a0d70fb8684e347002ef1ef4eb1d09160bb656866536518017aebaf` |
+
 ## Tuzlanski kanton: amendment check, 9/26 to 14/26 (MH-741)
 
 Follow-up of MH-172, whose issues after 8/26 were unreadable while the Assembly's site answered with its ALTCHA

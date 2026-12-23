@@ -216,6 +216,8 @@ Acts: `canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgra
   st. (2)); `applies_from_date` ("2026-02-26", čl. 29).
 - No validity conditions: the amending laws the text consolidates were not read, so no norm says which law wrote its
   provision. čl. 25 and 26 count from the entry into force of the amending law 5/08 (`deadline_from`), not read.
+  MH-902 read the eleven laws afterwards and records in `meta.json` (last note) which one wrote the cut-off dates and
+  images of čl. 3 st. (1), 5 st. (1) and (5), 6 st. (3) and 24 st. (2); no norm was changed.
 - For the candidate stage: čl. 5 st. (1) sets the deadline for requests at 31. 12. 2026 (with fines for a legal person
   that misses it, čl. 22, and a dismissal as untimely, čl. 5 st. (4)); čl. 3 st. (1) and 24 st. (2) use the 2022
   orthophoto images as the cut-off, while čl. 6 st. (3) still allows, 'until the orthophoto images are finally published',
