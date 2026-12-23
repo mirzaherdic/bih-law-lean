@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1498",
+  "title": "Coefficient of an assistant police director in Tuzlanski kanton, whose Police Administration is an administration within the Ministry: 5,70 (TK Zakon o plaćama i naknadama u organima vlasti čl. 22 st. 1, grade IV) vs the same coefficient as the federal law for the same post, 4,85 for the assistant head of an administration within a ministry (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 3, 20)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 2/25",
+      "article": "čl. 22 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+      "quote": "IV. - pomoćnik rukovoditelja kantonalnog organa uprave (ministra), - pomoćnik ravnatelja policije, - pomoćnik sekretara Skupštine Kantona i pomoćnik sekretara Vlade Kantona, - glavni interni revizor 5,70"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 60 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html",
+      "quote": "Prilikom utvrđivanja koeficijenata kantoni, općine i gradovi će propisati iste koeficijente za ista radna mjesta u okviru istih platnih razreda za državne službenike i namještenike u skladu sa odredbama čl. 20. i 21. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "V | pomoćnik rukovodioca federalnog organa uprave i federalne upravne organizacije u sastavu federalnog ministarstva,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "šefovi kabineta zamjenika premijera Vlade Federacije. | 4,85"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+      "article": "čl. 5 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+      "quote": "Uprava policije se osniva kao kantonalna uprava u sastavu Ministarstva."
+    }
+  ],
+  "explanation": "Found in MH-1022. The shape of BIH-1282 (Kanton Sarajevo). Addressee: Tuzlanski kanton setting coefficients in its pay law. Federal čl. 60 st. 3 (as replaced by 111/12) orders the cantons to prescribe the same coefficients for the same posts of civil servants and employees, in line with čl. 20 and 21. Čl. 20 gives the assistant head of a body of administration within a ministry 4,85 (grade V). The cantonal law follows this for administrations within ministries in general (grade VII, 4,85) but puts the assistant police director in grade IV, 5,70, while the Police Administration is by the TK interior law a cantonal administration within the Ministry. Inside the cantonal law the police row is the special one, so that pair is settled; the clash is with the federal duty. Witness: a civil servant who is assistant police director; one coefficient applies. Priority: two laws of different legal orders on one matter. The federal law says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH upheld that part of čl. 1 (U-30/11, as the corpus notes report it). The cantonal law is later and names čl. 63 of the federal law as its basis, but does not mention this rule. Doubts: (1) the police post may be a different one, with other duties and risk; no federal row names it. (2) If the assistants are police officers, the police pay law governs their pay and the row has no holder. (3) U-25/17 is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of cantonal and local bodies only through the principles of čl. 3; if that limits this provision for a canton, the federal norm is no strict duty and the candidate falls. MH-982 settles this for BIH-1280 to 1282; the certifying session follows its result. Severity low: one body, but 0,85 of a point.",
+  "found_in": "MH-1022",
+  "found_at": "2026-12-23"
+}

@@ -105,6 +105,7 @@ import BihLaw.Discovery.SbkZpnps19
 import BihLaw.Discovery.SbkZps101
 import BihLaw.Discovery.SbkZvo131
 import BihLaw.Discovery.TkPou57a
+import BihLaw.Discovery.TkZpnov36
 import BihLaw.Discovery.TkZpnps11
 import BihLaw.Discovery.TkZpnps20
 import BihLaw.Discovery.TkZpnps25

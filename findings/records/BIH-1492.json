@@ -1,0 +1,27 @@
+{
+  "id": "BIH-1492",
+  "title": "Government of Tuzlanski kanton setting the salary base without an agreement when the base in force is above the federal one: not lower than the base agreed before and not higher than the base of the federal civil service (TK Zakon o plaćama i naknadama u organima vlasti čl. 5 st. 2)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 2/25",
+      "article": "čl. 5 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+      "quote": "Ukoliko se ne postigne dogovor o visini osnovice i boda za obračun plaće, Vlada Kantona će utvrditi osnovicu i bod, pri čemu visina osnovice ne može biti niža od prethodno dogovorene, odnosno važeće, niti veća od osnovice utvrđene za federalne organe državne službe."
+    }
+  ],
+  "explanation": "Found in MH-1022. Addressee: the Government of the Canton. Without an agreement with the union it must set the base, with a floor (the base agreed before, that is, in force) and a ceiling (the federal base). Where the base in force is above the federal base, no number meets both. The act admits that situation: čl. 5 st. 1 lets the Government and the union agree on a base with no ceiling, and the ceiling of st. 2 is written only for the case without agreement. It can also arise after a lawful agreement, when the federal base for the new year is lower than the one of the year before. Witness: agreed base 400 KM for this year, federal base 380 KM for the next, no agreement: at least 400 and at most 380. Doubts: (1) the federal pay law čl. 59 st. 2 forbids a cantonal base above the federal one in every case, also an agreed one; if the cantonal law is read with it, only a fall of the federal base leads here, and without an agreement the federal Government may not lower its own base either (federal čl. 5 st. 3). (2) 'prethodno dogovorene' may be read as a base lawfully agreed. The figures are invented; no year was found in corpus/ in which the case arose. The federal law has the same two bounds, but in two articles (čl. 5 st. 3 and 59 st. 2). Severity low: narrow.",
+  "found_in": "MH-1022",
+  "found_at": "2026-12-23",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "No agreement on the base for the next year is reached, and the base agreed before and in force in the Canton is higher than the base set for the federal civil service authorities.",
+    "why_impossible": "The Government must set a base that is not lower than the base in force and not higher than the federal base; when the first is higher than the second, no amount satisfies both."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1499",
+  "title": "Coefficient of a head of section in the Treasury, the Police Administration and the Ministry of the Interior of Tuzlanski kanton: 4,70 (TK Zakon o plaćama i naknadama u organima vlasti čl. 22 st. 1, grade VIII) vs the same coefficient as the federal law for the same post, 4,50 for the head of an internal organisational unit (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 3, 20)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 2/25",
+      "article": "čl. 22 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+      "quote": "VIII. - šef odsjeka za izvršenje proračuna i izvješćivanja u Trezoru, - šef centraliziranog obračuna plaća u Trezoru, - šef odsjeka u Upravi policije, - šef odsjeka u Ministarstvu unutarnjih poslova 4,70"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 60 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html",
+      "quote": "Prilikom utvrđivanja koeficijenata kantoni, općine i gradovi će propisati iste koeficijente za ista radna mjesta u okviru istih platnih razreda za državne službenike i namještenike u skladu sa odredbama čl. 20. i 21. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "VII | šef unutrašnje organizacijske jedinice. | 4,50"
+    }
+  ],
+  "explanation": "Found in MH-1022. Addressee: Tuzlanski kanton setting coefficients in its pay law. Federal čl. 60 st. 3 (as replaced by 111/12) orders the cantons to prescribe the same coefficients for the same posts of civil servants and employees, in line with čl. 20 and 21. Čl. 20 gives the head of an internal organisational unit 4,50. The cantonal law has the same row (grade IX, 4,50) for all other bodies, but lifts four named kinds of section head to 4,70. Witness: a civil servant who heads a section (odsjek) in the Ministry of the Interior; one coefficient applies. The only other federal row that could fit, the head of a basic organisational unit not led by a leading civil servant (grade VI), has 4,60, so 4,70 agrees with neither. Inside the cantonal law the named rows are special and settle that pair. Priority: two laws of different legal orders on one matter. The federal law says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH upheld that part of čl. 1 (U-30/11, as the corpus notes report it). The cantonal law is later and names čl. 63 of the federal law as its basis, but does not mention this rule. Doubts: (1) a section in the Treasury or the interior ministry may be a different post, with heavier duties. (2) U-25/17 is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of cantonal and local bodies only through the principles of čl. 3; if that limits this provision for a canton, the federal norm is no strict duty and the candidate falls. MH-982 settles this for BIH-1280 to 1282; the certifying session follows its result. Severity low: a fifth of a point.",
+  "found_in": "MH-1022",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1501",
+  "title": "Supplement for a civil servant or employee of the interior ministry of Tuzlanski kanton with special powers and responsibilities: up to 30 % of the basic salary (TK Zakon o unutarnjim poslovima čl. 63 st. 1) vs 10 to 20 % for work under special conditions set by a special law (TK Zakon o plaćama i naknadama u organima vlasti čl. 25 st. 1 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 4/10, 5/11, 14/11, 2/12, 8/13, 10/14, 9/15, 13/16, 14/17, 11/18, 14/18",
+      "article": "čl. 63 st. 1",
+      "url": "https://muptk.ba/media/dokumenti-Zakoni/zakon-o-unutrasnjim-poslovima-tk/4%2010%20Zakon%20o%20unutrasnjim%20poslovima%20TK.pdf",
+      "quote": "Državnim službenicima i namještenicima, koji sukladno Pravilniku o unutarnjoj organizaciji Ministarstva imaju posebna ovlaštenja i odgovornosti, može se utvrditi dodatak na plaću, u visini do 30% od osnovne plaće."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 2/25",
+      "article": "čl. 25 st. 1 tač. b",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+      "quote": "za ostale poslove koji se vrše pod posebnim uvjetima određenim posebnim zakonom, uredbom Vlade Kantona i Kolektivnom ugovoru za državne službenike i namještenike u organima uprave i sudske vlasti u Tuzlanskom kantonu (u daljnjem tekstu: Kolektivni ugovor) uvećanje plaće može se odrediti u visini od 10% do 20% od osnovne plaće."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 2/25",
+      "article": "čl. 42 tač. b",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+      "quote": "ako odredi dodatak na plaću po osnovu posebnih uvjeta rada suprotno odredbama članka 25. ovog zakona;"
+    }
+  ],
+  "explanation": "Found in MH-1022. Addressee: the minister of the interior or the police director, who sets the supplement for each post with the Government's consent (interior law čl. 63 st. 2, 3). The interior law of 2010 allows up to 30 %. The pay law of 2025 governs the pay of the civil servants and employees of all cantonal bodies (čl. 1); it fixes 30 % for inspectors and allows 10 to 20 % for the other work done under special conditions that a special law sets, and čl. 42 tač. b fines the head who sets a supplement contrary to čl. 25. Witness: a post in the ministry that is not an inspector's, a supplement of 25 %: allowed by the one, outside the range of the other. Priority: both are laws of the same canton. The pay law is later but general, the interior law earlier but special, and neither names the other; čl. 45 of the pay law repeals only the two earlier pay laws. Unlike the Kanton Sarajevo pay law (čl. 22 st. 1 tač. d: 'u skladu s tim zakonom'; pair dropped in MH-892), this one lets the special law name the work and keeps the range for itself. Doubts: (1) 'posebna ovlaštenja i odgovornosti' may be another ground than 'posebni uvjeti rada', and then the pay law, which lists the increases of čl. 24 and 25 only, does not speak of it. (2) Čl. 25 st. 3 says the amount is set 'sukladno kriterijima utvrđenim posebnim zakonom'; read as leaving the amount to the special law, it settles the pair. Severity medium: it can touch the civilian staff of the ministry and the Police Administration every month.",
+  "found_in": "MH-1022",
+  "found_at": "2026-12-23"
+}

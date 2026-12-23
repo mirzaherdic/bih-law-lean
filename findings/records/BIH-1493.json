@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1493",
+  "title": "Seniority increase of the basic salary in Tuzlanski kanton for years recognised as special service (preparation and defence of BiH 1991–1995): 0,5 % for each started year of insurance service only (TK Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 2) vs 0,5 % for each started year of pensionable service, special service included (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 61, 6 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 2/25",
+      "article": "čl. 6 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf",
+      "quote": "Osnovna plaća iz stavka (1) ovog članka uvećava se za 0,5% za svaku započetu godinu staža osiguranja, a najviše do 20%."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 61",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Kantoni, općine i gradovi u Federaciji će u svojim propisima o plaćama i naknadama primijeniti elemente za utvrđivanje plaće propisane u članu 6. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/6.html",
+      "quote": "tako utvrđeni iznos uvećava se za 0,5% za svaku započetu godinu penzijskog staža izabranih dužnosnika, nosioca izvršnih funkcija i savjetnika, državnih službenika i namještenika, službenika sudske policije i zatvorskih policajaca - stražara, a najviše do 20%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 22",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Penzijski staž na osnovu kojeg se ostvaruju prava iz penzijskog i invalidskog osiguranja obuhvata staž osiguranja i poseban staž"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 37",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Poseban staž iz člana 36. ovog zakona, ne čini staž osiguranja, bez obzira na to da li je unesen u matičnu evidenciju nosioca osiguranja."
+    }
+  ],
+  "explanation": "Found in MH-1022. Addressee: Tuzlanski kanton setting the seniority increase in its pay law. The federal law orders the cantons to apply the elements of its čl. 6, whose st. 1 (as replaced by 20/17) counts the started years of 'penzijski staž'. The cantonal law has the same percentage and ceiling but counts the years of 'staž osiguranja'. The FBiH pension law makes these two different things: penzijski staž is staž osiguranja plus poseban staž (čl. 22), and the special service of those who took part in the preparation and defence of BiH, counted double (čl. 36 st. 1), 'ne čini staž osiguranja' (čl. 37). Witness: a civil servant with 25 years of insurance service and 7 years of special service, recognised with the person's consent: 12,5 % under the cantonal law, 16 % under the federal rule; one salary is paid. Priority: two laws of different legal orders on one matter. The federal law says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH upheld that part of čl. 1 (U-30/11, as the corpus notes report it). The cantonal law is later and names čl. 63 of the federal law as its basis, but does not mention this rule. Doubts: (1) 'elementi' may mean only the kinds of components, leaving the years counted to the canton. (2) The pay laws may use the two terms loosely; the pension law defines penzijski staž for rights from pension insurance. (3) U-25/17 is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of cantonal and local bodies only through the principles of čl. 3; if that limits this provision for a canton, the federal norm is no strict duty and the candidate falls. MH-982 settles this for BIH-1280 to 1282; the certifying session follows its result. MH-892 noted the same difference for Kanton Sarajevo (BIH-1280) and did not rely on it, because the percentages differ there anyway. Severity medium: it can touch many older staff, each by a few points.",
+  "found_in": "MH-1022",
+  "found_at": "2026-12-23"
+}

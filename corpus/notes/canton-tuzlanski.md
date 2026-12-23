@@ -269,7 +269,7 @@ Acts: `canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog
 - Readings: čl. 8 st. (6), (7) and (9) set the compensations at 0,7 or one 'utvrđeni obračun' of čl. 5 st. (1), a term the law does not
   define (čl. 5 sets the base and the point): recorded as `salary_bases`. čl. 25 st. (1) tač. a) prints 'od 30% od osnovne plaće',
   read as 30%. čl. 36 counts net salaries 'isplaćene prije oporezivanja' (paid before taxation), as printed.
-- For the candidate stage (leads read at extraction, none searched):
+- For the candidate stage (leads read at extraction; searched in MH-1022, `documentation/leads/mh-1022-tk-pay.md`):
   - Against the FBiH Zakon o plaćama i naknadama u organima vlasti (`fbih/`, 45/10, 111/12, 20/17), whose čl. 63 the enacting clause
     names: seniority 0,5% a year (čl. 6 st. (2)), the 70% floor (čl. 6 st. (3)), severance (čl. 16, 35), funeral costs (čl. 34).
   - čl. 8 st. (2) lets the Administrative Commission set the lump sum with no upper limit; čl. 8 st. (8) lets it set the amount of the

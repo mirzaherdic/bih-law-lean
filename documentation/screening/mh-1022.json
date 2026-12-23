@@ -1,0 +1,181 @@
+{
+ "issue": "MH-1022",
+ "kind": "sweep",
+ "title": "Find candidates: Tuzlanski kanton pay law of the authorities (2/25) within itself, against the FBiH pay law 45/10, the TK civil service and interior laws and the FBiH labour, health insurance and pension laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog-kantona",
+   "fingerprint": "27aab23b061a893c0adaeb32d35e5fc8e20803b06f856ccdf76904ec694d584f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "TK pay law čl. 1–46 (all)",
+     "FBiH 45/10 čl. 1–70",
+     "ZDS čl. 2, 9, 10, 13–17, 25, 47, 51–54, 60, 65–67, 80, 84, 85, 109",
+     "TK Zakon o unutarnjim poslovima čl. 5, 63",
+     "FBiH Zakon o radu čl. 1, 32–34, 53, 75–83, 111",
+     "FBiH Zakon o zdravstvenom osiguranju čl. 19, 42–62",
+     "FBiH Zakon o penzijskom i invalidskom osiguranju čl. 22, 36–38"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "Read whole and compared with the acts named. Sick pay during suspension against the health insurance law, the years counted for seniority, seven rows of coefficients against 45/10 čl. 60 st. 3, the supplement of the interior law. The eight candidates resting on 45/10 čl. 60 and 61 depend on MH-982 (U-25/17). Dropped pairs are in the leads file.",
+    "findings": [
+     "BIH-1491",
+     "BIH-1493",
+     "BIH-1494",
+     "BIH-1495",
+     "BIH-1496",
+     "BIH-1497",
+     "BIH-1498",
+     "BIH-1499",
+     "BIH-1500",
+     "BIH-1501"
+    ],
+    "related": [
+     "BIH-1280",
+     "BIH-1281",
+     "BIH-1282",
+     "BIH-1380"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK pay law čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "Each post maps to one coefficient and each kind of work to one increase; the overlap of special and general rows (čl. 22 grades IV, VII, VIII, IX) was read by hand.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK pay law čl. 36"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md",
+     "scripts/discovery/schedules/tk-zpnov-36.json",
+     "BihLaw/Discovery/TkZpnov36.lean"
+    ],
+    "note": "Compensation on redundancy by completed years of service: fresh Lean search, no overlap and no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only tk-zpnov-36"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "TK pay law čl. 5, 6, 8, 11, 12, 14, 16, 18, 24–27, 29, 30, 32–35, 38, 39"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "Computed amounts (shares of the basic or the average salary, a base measured against another base) and single conditions (42 days, two kilometres) that no second rule sorts. Read by hand; čl. 5 st. 2 and čl. 27 st. 3 gave candidates."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK pay law čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "Every joined condition and reference read; none that can never hold.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "TK pay law čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "Čl. 5 st. 2: a floor (the base in force) and a ceiling (the federal base) that cannot both be met when the first is above the second. The periods of čl. 43 and 44 could be met.",
+    "findings": [
+     "BIH-1492"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK pay law čl. 2, 17 st. 2, 21 st. 2, 33 st. 3, 34 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "definitions.py on the pay law and the ZDS: 20 definitions, one harmless self-mention in the ZDS (organi državne službe), no pair of one term. By hand: 'utvrđeni obračun' (čl. 8) is used and not defined, which is no definition defect.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog-kantona corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK pay law čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "Domain of čl. 1 read against čl. 5, 10, 22, 23 and 36. Čl. 36 between ten and eleven years in months: Zakon o radu čl. 111 applies through ZDS čl. 51.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK pay law čl. 43–46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "In force 30. 1. 2025, applied from 1. 1. 2025; the earlier pay laws ended on 30. 1. 2025 and are not in corpus/, so their overlap in January 2025 was not compared. The norms of every candidate govern together today.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK pay law čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1022-tk-pay.md"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}
