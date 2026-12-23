@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1432",
+  "title": "Seniority increase of a Kanton 10 police officer's basic salary: 0,5% for each started year of insurance service (K10 Zakon o plaćama i naknadama policijskih službenika čl. 6 st. 1, as amended by 1/24) vs 0,5% for each full year of service, with which the cantonal rule must be aligned (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1, 7 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+      "quote": "tako utvrđeni iznos uvećava se za 0,5 % za svaku započetu godinu staža osiguranja, s tim da ukupno povećanje ne može biti veće od 20 %"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 31 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 7 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %."
+    }
+  ],
+  "explanation": "Found in MH-900, comparing the two laws; related to BIH-1310 (Zeničko-dobojski kanton), where the rate differs and not the counting of years. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets by its law, and pays, the seniority increase of its police officers. Federal čl. 31 st. 1 orders the cantonal rule to be aligned with čl. 7, whose st. 3 raises the salary by 0,5% for each full year ('punu godinu'), at most 20%. K10 čl. 6 st. 1 raises it by 0,5% for each started year ('započetu godinu'), at most 20%. Witness: an officer with 10 years and 3 months of service, all of it insured and worked, and no supplements: 11 started years give 5,5%, 10 full years give 5%; one salary is paid. The two agree only where the years are exactly full and from 40 full years up, where both reach the ceiling. Priority: the cantonal law is later but does not mention the federal rule, and the federal law states itself that it binds the cantons' rules, so neither date nor speciality settles the pair. Doubts: (1) 'usklađen' may ask only for the same elements (0,5% by years, a ceiling of 20%) and leave the counting to the canton; U-36/11's words 'frame of principles' support that, and then both are honoured; (2) the federal increase may be read as a minimum, though the text states a fixed one; (3) the two also count different service ('staž osiguranja', 'radni staž') and raise different sums (the basic salary; the salary of st. 2 with its supplements); the witness is chosen so that neither matters; (4) the FBiH law on pay in the authorities čl. 6 st. 1 counts started years, but its scope articles do not name the police.",
+  "found_in": "MH-900",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,498 @@
+{
+ "issue": "MH-900",
+ "kind": "sweep",
+ "title": "Kanton 10 internal affairs, part 3: the police officials, interior, police pay and civil servants laws against the cantonal Zakon o radu (10/22), the state law on classified information, the state and FBiH laws on documents, residence, traffic, aliens, names and registers, and the FBiH police pay law; the budget users' pay law (8/22, 9/22, 1/24) within itself",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+   "fingerprint": "51fe6db15dc478816344e595dcf503d0488b68d068ebac54e723e7a02c3b5c4f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+   "fingerprint": "834f1f6b6517d8da080c94582a20870a77aa5af5f05188c266a6a9234e56678e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+   "fingerprint": "dc70b1c3e3bd256494a85a48c60933a1df08f1b28e78e4d91372888774739190",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+   "fingerprint": "d40e04c5d97284b167ac511d39b75cee169908c8ef183866ff655da73fe3a2af",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+   "fingerprint": "f9832ea68819de84fe12a049c4cc40b5a7934ca9505e26a60fdc5dcf474b04ce",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-radu",
+   "fingerprint": "9b49464921c0ce6360b165380d05eb337002c646fb9b9cb769334cead1088493",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-zastiti-tajnih-podataka",
+   "fingerprint": "fde2ba187c5cfe08b23b86079f2fb98f344558054e302a27cbf6bac7c5b6d8c8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Police pay law čl. 1–35 against FBiH police pay law čl. 1–4, 6–28, 31–35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The federal law binds the canton through čl. 31–35. Three pairs collide; supplements and allowances are amounts the canton sets (čl. 34). The authorities law does not name the police (read too).",
+    "findings": [
+     "BIH-1432",
+     "BIH-1433",
+     "BIH-1434"
+    ],
+    "related": [
+     "BIH-1270",
+     "BIH-1271",
+     "BIH-1310",
+     "BIH-1311"
+    ],
+    "replaces": [
+     "MH-832"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Budget law čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "note": "Read whole, within itself and against the ZDS where they meet (čl. 28, 38, 40, 64). Dropped leads, with reasons, are in the leads file. Its relation to the FBiH authorities law is a separate entry.",
+    "findings": [
+     "BIH-1435"
+    ],
+    "related": [
+     "BIH-1305",
+     "BIH-0960"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPS čl. 71, 97–103, 124 against ZoR čl. 1, 21, 36–54, 94",
+     "Police pay law čl. 2 tač. f–h, 12, 17, 19 against ZoR čl. 36, 38, 40, 76, 79, 111",
+     "ZDS čl. 96 against ZoR čl. 47"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+     "canton-10/zakon-o-radu"
+    ],
+    "note": "ZPS čl. 97, ZoR čl. 1 and ZDS čl. 2 settle the differences expressly; the rest agree. No rule on the base for BIH-0962.",
+    "replaces": [
+     "MH-832"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPS čl. 47, 59, 65, 80, 116, 117, 124, 126",
+     "ZUP čl. 6 st. 3",
+     "ZDS čl. 49 st. 1",
+     "State law čl. 10–14, 19–25, 30–32, 45, 57–61, 64–70, 82"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "The cantonal rules follow the state law, refer to it, or are expressly set aside by it (čl. 32 st. 3, 61 st. 2). The question on pay after a security check is BIH-1438 (gap).",
+    "replaces": [
+     "MH-832"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 12 tač. m–v, 20 tač. a–k"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "note": "Compared with the provisions on the competent body of the state laws on the unique number, identity cards, travel documents, residence, traffic, aliens and the border, and of the FBiH laws on names and registers, found by search. All agree. Citizenship is the question of BIH-0400 (rejected). No competence candidate.",
+    "replaces": [
+     "MH-832"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZPS čl. 34–39, 47 and ZUP čl. 6 st. 3 against the state law on personal data (not in corpus/)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10"
+    ],
+    "note": "The data protection stage: ingest MH-105, candidates MH-108.",
+    "issue": "MH-108",
+    "replaces": [
+     "MH-832"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Budget law čl. 5, 6, 10, 12, 21–40, 51–57 against the FBiH authorities law"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "note": "MH-941 compares that law with the cantonal acts; the leads noticed here are listed for it.",
+    "issue": "MH-941"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "State law on classified information čl. 1–88 (within itself and against other acts)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Only its relation to the Kanton 10 laws was searched here, under every technique.",
+    "issue": "MH-981"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (within itself and against other acts)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Only its relation to the Kanton 10 police pay law was searched here, under every technique.",
+    "issue": "MH-975"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Budget law čl. 1–65 (all)",
+     "Police pay law čl. 9 against FBiH čl. 9"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Post or rank to one coefficient each (tables of čl. 10, 21–23, 46, 47; the ten ranks agree with the federal ones). No category gets two values."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Budget law čl. 33 st. 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zpkp-33.json",
+     "BihLaw/Discovery/K10Zpkp33.lean",
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "note": "The per diem by the hours of travel: fresh Lean search, no overlap and no gap from 8 hours up.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-zpkp-33"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Budget law čl. 6, 25, 27, 33 st. 2, 38, 41, 42",
+     "Police pay law čl. 6 st. 1, 3–4 against FBiH čl. 6 st. 3–4, 7 st. 3, 33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Computed amounts: percentages by years with a ceiling, shares of the average or the federal salary, severance growing by years. Read by hand; the collisions are under semantic."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Budget law čl. 12, 14, 31, 34, 35, 39, 40 st. 1, 57, 59–61, 63"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "note": "One threshold per measure, or amounts and periods that are outcomes."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Budget law čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "note": "Every condition read; čl. 40 st. 2 names a grade that ZDS čl. 46 st. 7 does not have.",
+    "findings": [
+     "BIH-1436"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPS čl. 47, 80, 97–103, 116, 117, 124",
+     "Police pay law čl. 1–35 against FBiH čl. 6–34"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "state/zakon-o-zastiti-tajnih-podataka",
+     "canton-10/zakon-o-radu"
+    ],
+    "note": "No compared rule is emptied by the other law. ZPS čl. 124 st. 1 n keeps its own case beside h."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Budget law čl. 1–65 (all)",
+     "Police pay law čl. 1–35 against FBiH police pay law čl. 1–4, 6–28, 31–35",
+     "ZPS čl. 80, 116, 124 against the state law čl. 32, 57, 61"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "state/zakon-o-zastiti-tajnih-podataka"
+    ],
+    "note": "Every period and duty read; each could be met. Floor and cap of the police salary together are recorded once, as BIH-1433."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the definitions of the six acts named in the command"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "state/zakon-o-zastiti-tajnih-podataka",
+     "canton-10/zakon-o-radu"
+    ],
+    "note": "definitions.py: 46 definitions, 39 aliases; the circles are terms mentioned inside their own article, harmless. Equal terms are defined each for its own act.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije corpus/canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10 corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine corpus/canton-10/zakon-o-policijskim-sluzbenicima-kantona-10 corpus/state/zakon-o-zastiti-tajnih-podataka corpus/canton-10/zakon-o-radu"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "Budget law čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
+    ],
+    "note": "Express domains: the groups of čl. 26 against čl. 27–40; the tables of posts; severance by years.",
+    "findings": [
+     "BIH-1437"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "ZPS čl. 116, 117"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10"
+    ],
+    "note": "The three grounds of suspension against the rule on pay afterwards.",
+    "findings": [
+     "BIH-1438"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPS čl. 101 with 97"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-radu"
+    ],
+    "note": "No row under six months of service, but ZoR čl. 48 st. 2 applies through čl. 97."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Budget law čl. 1–65 (all)",
+     "Police pay law čl. 1–35 against FBiH police pay law čl. 1–4, 6–28, 31–35",
+     "ZPS čl. 136",
+     "ZDS čl. 53, 54, 58, 119"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-policijskim-sluzbenicima-kantona-10",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
+    ],
+    "note": "All the laws are in force together today. The budget law applies from 1. 8. 2022 and ended ZDS čl. 53, 54, 58 st. 2–3, on which no candidate rests; čl. 28 st. 1 (1/24) is later than ZDS čl. 63."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Budget law čl. 1–65 (all)",
+     "Police pay law čl. 1–35 against FBiH police pay law čl. 1–4, 6–28, 31–35"
+    ],
+    "evidence": [
+     "documentation/leads/mh-900-k10-internal-affairs-part-3.md"
+    ],
+    "acts": [
+     "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+     "canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

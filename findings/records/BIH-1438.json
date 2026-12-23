@@ -1,0 +1,64 @@
+{
+  "id": "BIH-1438",
+  "title": "Pay withheld from a Kanton 10 police officer suspended only because of an additional security check that ends without a security obstacle: full pay is restored only when the officer is found not responsible for a serious breach of duty or a criminal offence (K10 Zakon o policijskim službenicima čl. 117 st. 2), and no provision covers the security check (čl. 116 st. 3 and 5)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23",
+      "article": "čl. 116 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "može odmah biti privremeno suspendiran sa zadataka i dužnosti koje obavlja ili suspendiran iz policijskog tijela … ako je protiv policijskog službenika pokrenut postupak dodatne sigurnosne provjere sukladno Zakonu o zaštiti tajnih podataka"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23",
+      "article": "čl. 116 st. 5",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "može trajati do okončanja kaznenog ili stegovnog postupka ili do okončanja dodatne sigurnosne provjere sukladno Zakonu o zaštiti tajnih podataka"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23",
+      "article": "čl. 117 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "Tijekom suspenzije iz policijskog tijela policijski službenik ima pravo na 85% od svoje plaće uvećane za minuli rad isplaćene u prethodnom mjesecu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23",
+      "article": "čl. 117 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "Policijski službenik ima pravo na punu naknadu svoje plaće i druga prava po osnovi rada ako se utvrdi da nije odgovoran za težu povredu službene dužnosti"
+    }
+  ],
+  "defect": {
+    "domain": "the pay of a police officer suspended from the police body: čl. 117 rules it for every suspension of čl. 116, whose st. 3 has the additional security check as a ground of its own",
+    "domain_norm": 1,
+    "situation": "An officer with a permit for classified data is suspended from the police body because an additional security check was started on a suspicion of a security obstacle; there is no criminal or disciplinary procedure. The officer gets 85% of the salary. The check ends, no obstacle is found, the suspension is lifted. The officer asks for the withheld 15%.",
+    "searched": [
+      "ZPS čl. 116 st. 5 and 11 (end of the suspension and assignment to a post: nothing on pay)",
+      "čl. 117 st. 1 (85%), st. 2 (full pay when not responsible for a serious breach or an offence)",
+      "čl. 95–97 (pay law, labour law)",
+      "čl. 80, 124 (an obstacle is found: redundancy)",
+      "Police pay law čl. 13–29 (allowances: none for a suspension)",
+      "State law on classified information čl. 31 st. 5, 45 st. 4 (all rights 'utvrđena Zakonom' after a court procedure), 57 (the additional check: nothing on pay)",
+      "not in corpus/ and not read: the Collective Agreement and the bylaws of the ZPS"
+    ],
+    "not_discretion": "Čl. 117 gives the officer rights ('ima pravo') with fixed amounts and a fixed condition. No provision lets the police commissioner or the minister choose whether the withheld part is paid after a security check."
+  },
+  "explanation": "Kind `gap`: a candidate only. Found in MH-900, reading čl. 116 beside the state law on classified information. Express domain: čl. 116 gives three grounds for suspension: a criminal procedure or detention, a disciplinary procedure or suspicion of a serious breach, and, as the last clause of st. 3, a pending additional security check. Čl. 117 st. 1 cuts the pay to 85% in every suspension from the police body. St. 2 gives the rest back only 'ako se utvrdi' that the officer is not responsible for a serious breach nor for a criminal offence. Situation without a rule: the additional check was started only on suspicion of a security obstacle (state law čl. 57 st. 1, third ground), with no criminal or disciplinary procedure; it ends with no obstacle found, and the suspension is lifted (čl. 116 st. 11). Nobody decides on responsibility, so the condition of st. 2 is never established, and no provision says whether the withheld 15% is paid. The state law gives a person cleared of an obstacle 'sva prava utvrđena Zakonom', but only after a court procedure (čl. 45 st. 4) and without naming pay. Doubts: (1) st. 2 may be read widely, since an officer against whom nothing was found is all the more not responsible; (2) the silence may mean that the 15% is lost, which is an outcome and not a gap; (3) suspension in this case is optional ('može'), and the first form, from tasks only, does not reduce pay.",
+  "found_in": "MH-900",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,102 @@
+{
+  "act_dir": "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije",
+  "act": "Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 8/22, 9/22, 1/24",
+  "version": "the corpus text of 8/22 with 9/22 and 1/24 applied (no later amending act found to 10/25); čl. 33 is as 8/22 published it",
+  "id": "k10-zpkp-33",
+  "module": "K10Zpkp33",
+  "title": "Kanton 10 Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije čl. 33 st. 3: the per diem of a civil servant, employee or worker by the length of the official travel",
+  "situation": {
+    "name": "OfficialTravel",
+    "doc": "An official travel of a Kanton 10 civil servant, employee or worker, by its length in hours, within one day of 24 hours."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "trajanje službenog putovanja (sati)",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 33 st. 3",
+        "quote": "Za službeno putovanje koje traje dulje od 12 sati, obračunava se jedna dnevnica"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "PerDiem",
+    "doc": "the per diem calculated for the travel",
+    "values": [
+      {
+        "ctor": "jedna",
+        "label": "jedna dnevnica"
+      },
+      {
+        "ctor": "pola",
+        "label": "pola dnevnice"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "hours",
+        8
+      ]
+    ],
+    "doc": "official travel of 8 hours or more: st. 3 names travel longer than 12 hours and from 8 to 12 hours; for shorter travel the act gives no per diem, which is an outcome (no right), not a gap",
+    "evidence": {
+      "article": "čl. 33 st. 3",
+      "quote": "za službeno putovanje koje traje od 8 do 12 sati, obračunava se pola dnevnice"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 33 st. 3 clause 1",
+      "norm": "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije#cl-33-3",
+      "when": [
+        [
+          "gt",
+          "hours",
+          12
+        ]
+      ],
+      "out": "jedna",
+      "evidence": "Za službeno putovanje koje traje dulje od 12 sati, obračunava se jedna dnevnica"
+    },
+    {
+      "cite": "čl. 33 st. 3 clause 2",
+      "norm": "canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije#cl-33-3.2",
+      "when": [
+        [
+          "ge",
+          "hours",
+          8
+        ],
+        [
+          "le",
+          "hours",
+          12
+        ]
+      ],
+      "out": "pola",
+      "evidence": "za službeno putovanje koje traje od 8 do 12 sati, obračunava se pola dnevnice"
+    }
+  ],
+  "readings": [
+    "The length of the travel in whole hours. 'dulje od 12 sati' is above 12 (gt); 'od 8 do 12 sati' takes both ends in (ge 8, le 12).",
+    "St. 3 is read for one travel or one remainder within a day of 24 hours; travel over several days is counted by st. 2 (one per diem for every 24 hours). The two outcomes are different amounts (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 33 st. 2",
+      "quote": "Jedna dnevnica obračunava se za svaka 24 sata provedena na službenom putovanju ako isto putovanje traje duže od 12 sati.",
+      "status": "unsupported",
+      "why": "a computed number of per diems (one for each 24 hours); read by hand beside st. 3 (documentation/leads/mh-900-k10-internal-affairs-part-3.md)"
+    }
+  ],
+  "known": []
+}

@@ -190388,5 +190388,63 @@
         }
       ]
     }
+  },
+  "k10-zpkp-33": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        }
+      ],
+      "reach": {
+        "c33_3_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c33_3_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c33_3_k1 c33_3_k2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                13
+              ]
+            ]
+          }
+        ],
+        "c33_3_k2 c33_3_k1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
   }
 }

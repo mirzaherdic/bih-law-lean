@@ -1,0 +1,36 @@
+{
+  "id": "BIH-1436",
+  "title": "Yearly reward of 30% for a Kanton 10 civil servant whose work was graded 'naročito uspješan' (K10 Zakon o plaćama i naknadama korisnika Proračuna čl. 40 st. 2): no such grade exists, the highest one is 'izuzetno uspješno' (K10 Zakon o državnim službenicima i namještenicima čl. 46 st. 7)",
+  "kind": "dead_rule",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 9/22, 1/24",
+      "article": "čl. 40 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+      "quote": "Godišnju nagradu u iznosu od 30% od prosječne neto plaće isplaćene u Federaciji BiH u zadnja tri mjeseca prema posljednjim objavljenim statističkim podacima dobiva državni službenik odnosno namještenik čiji je rad u protekloj godini ocijenjen ocjenom “naročito uspješan”."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "article": "čl. 46 st. 7",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "quote": "označavaju se sljedećim ocjenama: nezadovoljavajuće, zadovoljavajuće, uspješno i izuzetno uspješno"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ocijenjen ocjenom “naročito uspješan”",
+    "why_unsatisfiable": "ZDS čl. 46 st. 7 lists the grades of the work of a civil servant (through čl. 98 also of an employee): nezadovoljavajuće, zadovoljavajuće, uspješno, izuzetno uspješno. 'naročito uspješan' is not among them, so nobody's work can be graded with it."
+  },
+  "explanation": "Found in MH-900. The pay law gives the higher yearly reward to a civil servant or employee whose work in the past year got the grade 'naročito uspješan'. The civil servants law, which governs the grading, has four grades: nezadovoljavajuće, zadovoljavajuće, uspješno, izuzetno uspješno; its čl. 98 extends the rules on grading to employees, and its čl. 47 st. 3 also calls the highest grade 'Izuzetno uspješan'. So no decision on grading can fulfil the condition as written, and the reward of 30% is never due. Witness: a civil servant graded 'izuzetno uspješno' for the past year gets, by the words, neither the 30% (another grade is named) nor the 20% (that is for 'uspješan'), while a colleague with the lower grade 'uspješan' gets 20%. Both laws are in force together since the pay law applies (1 August 2022); 1/24 rewrote čl. 40 st. 1 and left st. 2. Doubts: (1) the two names are near synonyms and both stand for the highest grade, so a court or the head of a body would very likely read them as one; then the rule is alive and this is a slip in the words; (2) čl. 46 st. 7 leaves details to a rulebook of the Ministry, which is not in corpus/; it could use the other name, but it may not add a grade to the law's list.",
+  "found_in": "MH-900",
+  "found_at": "2026-12-23"
+}

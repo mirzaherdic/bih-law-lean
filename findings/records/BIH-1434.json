@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1434",
+  "title": "Coefficient of a Kanton 10 police officer temporarily assigned to a post of a higher rank: the coefficient of that higher rank (K10 Zakon o plaćama i naknadama policijskih službenika čl. 6 st. 6) vs coefficients tied to the rank the officer holds (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+      "article": "čl. 6 st. 6",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+      "quote": "Izuzetno, ukoliko je policijski službenik rješenjem privremeno raspoređen na radno mjesto za koje je propisan viši čin od onog koji policijski službenik ima, osnovna plaća tog policijskog službenika, za taj period se određuje tako što se osnovica za obračun plaće iz članka 6. ovog zakona pomnoži sa koeficijentom propisanim za čin i radno mjesto na koje je policijski službenik privremeno raspoređen"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 31 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Koeficijenti i platni razredi iz stava 1. ovog člana vezuju se za čin koji ima policijski službenik."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 7 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Plaća policijskog službenika veže se uz njegov čin."
+    }
+  ],
+  "explanation": "Found in MH-900, comparing the two laws; the Kanton 10 twin of BIH-1271 (Tuzlanski kanton), with the same words. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Its čl. 31 st. 2 says that the coefficients and pay grades of cantonal police officers 'vezuju se za čin koji ima policijski službenik', the rank the officer holds, and čl. 31 st. 1 orders the canton to align its rule with čl. 7, whose st. 1 ties the salary to the officer's own rank. K10 čl. 6 st. 6, inserted by 1/24, sets the basic salary of an officer temporarily assigned to a post of a higher rank with the coefficient of that rank. Witness: an inspektor (coefficient 4,00 in both laws) temporarily assigned, by a decision under čl. 79 of the K10 Zakon o policijskim službenicima, to a post for which the rank of viši inspektor (4,30) is prescribed: K10 čl. 6 st. 6 orders base x 4,30, FBiH čl. 31 st. 2 a coefficient tied to the rank held, 4,00. The federal law has no rule for a temporary assignment to a higher rank. Within the K10 law st. 6 is an express exception ('Izuzetno') to čl. 7 st. 1, but a cantonal exception does not say how it stands to the federal rule. Doubts: (1) U-36/11 calls čl. 31 to 35 a frame of principles, so a narrow temporary exception may be read as inside it; (2) 'vezuju se za čin' may order only that the table of coefficients is built by rank, which K10 čl. 9 does, though the words 'koji ima policijski službenik' speak against that; (3) the extra pay could be given as a supplement, whose amount čl. 34 leaves to the cantonal government, but čl. 6 st. 6 gives it as basic salary; (4) st. 6 takes the base 'iz članka 6.', while the base is in čl. 8: read as a slip.",
+  "found_in": "MH-900",
+  "found_at": "2026-12-23"
+}

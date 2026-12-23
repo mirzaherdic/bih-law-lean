@@ -1,0 +1,55 @@
+{
+  "id": "BIH-1437",
+  "title": "Yearly reward for work results of a worker (zaposlenik) in the Kanton 10 state service bodies: the worker has a right to it (K10 Zakon o plaćama i naknadama korisnika Proračuna čl. 26 st. 1 tač. n), but the rule on who gets it, for what and how much covers only civil servants and employees (čl. 40 st. 2)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 9/22, 1/24",
+      "article": "čl. 26 st. 1 tač. n",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+      "quote": "Državni službenik, namještenik i zaposlenik ima pravo na sljedeće naknade: … n) Jubilarna nagrada i nagrada za rezultate rada"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 9/22, 1/24",
+      "article": "čl. 40 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+      "quote": "Za rad i postignute rezultate u radu državni službenik odnosno namještenik ima pravo na godišnje nagrade."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama korisnika Proračuna Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 9/22, 1/24",
+      "article": "čl. 40 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+      "quote": "državni službenik, namještenik i zaposlenik ima pravo na jubilarnu nagradu"
+    }
+  ],
+  "defect": {
+    "domain": "the rights to allowances of civil servants, employees and workers in the cantonal state service bodies (čl. 26 st. 1), among them for all three groups the reward for work results (tač. n)",
+    "domain_norm": 1,
+    "situation": "A worker of grade VI (čl. 23) in a cantonal body had good results in the past year and asks for the reward for work results that čl. 26 st. 1 n) gives. The head of the body must decide, and no provision says on what condition the reward is due to a worker or in what amount.",
+    "searched": [
+      "Budget law čl. 40 st. 1 (the jubilee reward, for all three groups), st. 2 (the reward for results, for civil servants and employees only)",
+      "čl. 26 st. 2 (other specific allowances by the civil servants law and the collective agreement: not this one)",
+      "čl. 24, 25, 27–39 (supplements and the other allowances)",
+      "čl. 41–44, 48 (trainees, volunteers, calculation, rulebook, school staff)",
+      "ZDS čl. 46, 98 (grading of civil servants and employees)",
+      "Zakon o radu čl. 75 (a part of the salary for performance, by collective agreement or rulebook: another right)",
+      "not in corpus/ and not read: the collective agreement"
+    ],
+    "not_discretion": "Čl. 26 states a right ('ima pravo'), and čl. 40 sets the conditions and amounts by fixed percentages for the two groups it names. No provision leaves the worker's reward to the decision of the head of the body or of the Government."
+  },
+  "explanation": "Kind `gap`: a candidate only. Found in MH-900. Express domain: čl. 26 st. 1 names three groups, civil servants, employees and workers, and gives all three the reward for work results. Čl. 40, which sets the conditions and amounts, names all three for the jubilee reward (st. 1) but only civil servants and employees for the reward for results (st. 2: 30% and 20% by the grade). Situation without a rule: a worker in a cantonal body, for instance a cleaner (čl. 23 grade VI), whose results in the past year were good: the right exists by čl. 26, and no provision says when it arises or how much is paid. Doubts: (1) čl. 26 st. 1 n) may be read as naming the kinds of allowances, each for the groups its own article lists, and then workers were left out on purpose; (2) the collective agreement (čl. 26 st. 2), not in corpus/, may give workers such a reward; (3) the grading rules of the civil servants law cover civil servants and employees, which may explain why st. 2 stops there.",
+  "found_in": "MH-900",
+  "found_at": "2026-12-23"
+}
