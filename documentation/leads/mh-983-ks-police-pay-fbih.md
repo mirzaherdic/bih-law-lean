@@ -61,3 +61,23 @@ read 23 December 2026; most issues of May to December 2014 and a few others list
 titles were read. The comparison of its numbers with federal čl. 9 and 33 is MH-1028.
 
 Certify batch: MH-1027.
+
+## MH-1028: the decree was not found; a collective agreement had the numbers
+
+The text of 10/09 was not found (`corpus/sources/canton-sarajevo.md`, 'the decree on police pay (MH-1028)'), so its numbers were **not** compared with federal
+čl. 9, 31, 33 and 34, and it decides neither BIH-1283 nor BIH-1411. No candidate was added.
+
+The comparison would no longer rest on the decree alone. Since 2022 at the latest a collective agreement between the Government and the police union
+regulates the same matters: 6/22 with 20/22, 4/24, and now 13/26 (applied 1. 1. 2026 to 31. 12. 2027). Of 13/26 only čl. 76–82 were found. The agreement it replaced,
+4/24, was read (not in `corpus/`), and says:
+
+| 4/24 | Bears on |
+|---|---|
+| čl. 26 st. 3–4: basic salary at least 70% of the average net salary, paid where the product is less | BIH-1411: if 13/26 repeats it, the officer gets the floor by the agreement and the clash is only between the two laws' texts |
+| čl. 27 st. 3: 0,6% for each **started** year of insurance, at most 20% | BIH-1410: the canton pays more than the federal 0,5%, now also by agreement; and 25/06 čl. 86 b counts full years of service |
+| čl. 36: five salaries up to 15 years of insurance, ten above | BIH-1283: as federal čl. 18, exactly 15 falls in one band; 25/06 čl. 92 gives nine or twelve there |
+| čl. 29: coefficients 2,70 to 6,95, the federal ones | federal čl. 33 st. 1: with equal coefficients, the 90% cap depends on the base; st. 2 (80%) is met |
+| čl. 30 (40–50%), 31 (up to five times a year) | 25/06 čl. 87 (up to 30% and 10%), 88 (twice a year) |
+| čl. 3 st. 3–4: the most favourable right applies; the Government's general acts may not give less | the rank of agreement, law and decree among themselves, to be read first |
+
+These are leads from an agreement that has ended. MH-1053 looks for 13/26, ingests it and makes the comparison.
