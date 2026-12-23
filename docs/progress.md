@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-23 · MH-1097 · Found the gazette page of FBiH 29/25 on the Federal Ministry of Labour's site (its wording confirms the text used by MH-1092); 91/26 (list of occupational diseases) not found again, 45/19 with 92/20 not ingested as probably replaced; how to open fmrsp.gov.ba recorded
+- 2026-12-23 · MH-729 · Posavski kanton spatial planning, batch 2: BIH-0655 (who chooses the maker of a plan the investor finances) proved, the reach of FBiH čl. 26 settled by čl. 22 st. 5, 24 st. 4 and the methodology decree; BIH-0656 (professional exam) left a candidate with BIH-0550, narrowed to doctors and masters; cross-check filed
 - 2026-12-23 · MH-728 · Certify Posavski kanton spatial planning (batch 1): BIH-0651, 0652, 0653, 0657 proved as genuine conflicts (await cross-check); BIH-0654 rejected on the act's reading of čl. 175 st. 5
 - 2026-12-23 · MH-1087 · Ingested seven FBiH rulebooks under the Zakon o zaštiti na radu (23/21, 34/21, 83/21 with 78/23, 42/25): 139 articles, 388 norms; LINT-00179 and LINT-00180; annexes of 42/25 and the examination programmes left out
 - 2026-12-23 · MH-1078 · Ingested and extracted the FBiH Zakon o zaštiti na radu (79/20): 93 articles, 425 norms; no amending law in the act lists 2020–2026; no linter entries.
