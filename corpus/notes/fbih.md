@@ -909,6 +909,24 @@ Act: `fbih/zakon-o-strajku`
   - The Zakon o zdravstvenoj zaštiti čl. 190 bans strikes in emergency care, transfusion and public health institutes; čl. 5 st. 2 counts health
     care among the activities that agree on a minimum, and čl. 5 st. 3 forbids that agreement to restrict the right.
 
+## Uredba sa zakonskom snagom o ustanovama (MH-1185)
+
+Act: `fbih/uredba-sa-zakonskom-snagom-o-ustanovama`
+
+- **Name.** Cited as 'Zakon o ustanovama ("Službeni list RBiH", br. 6/92, 8/93 i 13/94)'. 13/94, the law confirming the decrees, was not read.
+- **Before citing it for a canton**, check that the canton has no Zakon o ustanovama of its own: Posavina (5/98) and Zapadnohercegovački
+  kanton (7/98) have one, not in `corpus/`; Kanton 10 and Hercegovačko-neretvanski kanton are not checked.
+- **Text.** An unofficial consolidation; `meta.json` lists where the second copy differs. Čl. 56 is unresolved (the copies say the
+  opposite): rest no finding on it. Čl. 25 st. 2 stands in one copy only.
+- **Conventions.** `institution` with its organs: `institution (governing board; upravni odbor)`, `(director)`, `(supervisory board; nadzorni
+  odbor)`, `(acting director)`; `public institution`, with its board, where the text says 'javna ustanova'; `founder`; `executive body
+  (Government of RBiH, of the municipality or of the city community)`; `supervisory authority (administration body supervising the
+  legality of the institution's work)`; `legislator (law)` for 'zakonom se može'. Indents and items '1.' are further norms on the paragraph,
+  '(item N)' first in `action`. Čl. 64 cites čl. 1 of 8/93, now čl. 47 st. 2 and 3.
+- **What it settles for the leads** (`documentation/leads/mh-1185-institutions.md`): the board adopts the basic act (čl. 27 st. 1 item 1); an acting
+  director has at most six months (čl. 31 st. 3); board and supervisory board members have four years (čl. 25 st. 5, 34 st. 5). It
+  sets no length for the director's own term, though čl. 26 and 33 speak of the time 'za koje je imenovan'.
+
 ## Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066)
 
 Acts: `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu`

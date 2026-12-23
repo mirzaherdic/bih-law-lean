@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1185 · Ingested the RBiH decree on institutions, cited as the Zakon o ustanovama (Službeni list RBiH 6/92, 8/93; 13/94 not found): 66 articles, 186 norms, full coverage. Posavina and ŽZH have a law of their own of that name; leads sorted in documentation/leads/mh-1185-institutions.md, follow-ups filed.
 - 2026-12-23 · MH-901 · Kanton 10 internal affairs, part 2: proved BIH-0961 (special police supplement: fixed 30 % vs set by the minister by the post's criteria, an effect of 1/24) and BIH-0964 (end of employment at 65 on the 'pravomoćno' decision vs without waiting for the appeal); rejected BIH-0960 (basic salary by rank and seniority increase are compatible); BIH-0963 stays a candidate with the group of BIH-0381
 - 2026-12-23 · MH-897 · BIH-0950 (Tuzlanski kanton police pay law, overtime at night, čl. 18 st. 1 a vs st. 4) stays a candidate: the text does not settle whether st. 4 is a definition or a rule against double counting; both readings and the evidence recorded, no Lean module, no cross-check; BIH-1010 (MH-908) rests on the same choice
 - 2026-12-23 · MH-894 · Certify HNK spatial planning (MH-789 batch 2): BIH-0928, 0929, 0930, 0932 proved once; the first professional-exam twin formalized; ingest of the FBiH building-land law filed (MH-1195)

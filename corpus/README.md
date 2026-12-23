@@ -407,6 +407,7 @@ file is in exactly one place.
 | The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The FBiH laws on representativeness and on labour disputes (MH-1000) | `notes/fbih.md` |
 | FBiH strike law (MH-1077) | `notes/fbih.md` |
+| RBiH decree on institutions (MH-1185) | `notes/fbih.md` |
 | The FBiH Zakon o zaštiti na radu (MH-1078) | `notes/fbih.md` |
 | The FBiH rulebooks on safety at work (MH-1087) | `notes/fbih.md` |
 | FBiH specialisations rulebook (MH-1159) | `notes/fbih.md` |

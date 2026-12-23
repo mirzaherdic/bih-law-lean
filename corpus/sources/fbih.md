@@ -989,6 +989,24 @@ Built by `scripts/corpus/fbih_associations_disputes.py`. Probed on 2026-12-23.
   not conclusive.
 - **Brčko District** has a strike law of its own (3/06, seen only as a search result on a commercial site); not in `corpus/`, not read.
 
+## Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185)
+
+`corpus/fbih/uredba-sa-zakonskom-snagom-o-ustanovama`, built by `scripts/corpus/fbih_institutions.py`. Probed on 2026-12-23.
+
+| Issue | Act | Copy | SHA-256 |
+|---|---|---|---|
+| 6/92 with 8/93 applied | Uredba sa zakonskom snagom o ustanovama (3. 6. 1992) | **Text used**: Federal Administration for Inspection Affairs, `https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_sa_zakonskom_snagom_o_ustanovama_sl_list_rbih_broj_6_92_8_93-2.pdf` (machine-read print; the same file at zavidovici.ba) | `993f06e4e6c57a58e4f654908db8faeafc40289eff6fefc4b2a9f477d13ff439` |
+| 6/92, then 8/93 whole | the same, and the decree amending it (8. 4. 1993) | **Compared**: Kanton Sarajevo Ministry of Justice, `https://mp.ks.gov.ba/sites/mp.ks.gov.ba/files/2024-09/uredba_sa_zakonskom_snagom_o_ustanovama_1.pdf` (retyped; `…_2.pdf` there has the same text) | `2adb9e484791c14be79516852be68148c9c2fd8d000d2d560f045f87e3fae11d` |
+| 13/94 | Zakon o potvrđivanju uredbi sa zakonskom snagom | **not found**; named by the Historical Archive of Sarajevo's list, `http://www.arhivsa.ba/wordpress/?page_id=313` | |
+
+- **More copies of the retyped text**, no independent witness: the employment service of Kanton Sarajevo (szks.ba), zppks.ba, the Historical
+  Archive of Sarajevo (a Word file).
+- **Gazette pages**: not found. A page or scan of 6/92 would settle čl. 56 and the other places `meta.json` lists where the copies differ.
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026: no act amending or repealing it. Seen there, not in `corpus/`: laws
+  on social welfare institutions (31/08, 27/12, 64/22).
+- **Cantonal laws of the same name.** The Posavina preschool law cites a Zakon o ustanovama in Narodne novine Županije Posavske 5/98 (its čl. 19
+  st. 2) and the Zapadnohercegovački one in Narodne novine ŽZH 7/98 (its čl. 8 st. 2). Neither is in `corpus/`. Check which law a canton means first.
+
 ## FBiH law on the Federal Attorney's Office (MH-1066)
 
 Recipe: `scripts/corpus/attorney_appointments.py --act fbih-attorney`. Searched on 2026-12-23. The law is on the site of the Federal
