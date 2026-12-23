@@ -9,11 +9,9 @@ corpus/
   sources/README.md               index of those sections: one row per section, added by the ingest issue (MH-768)
   INDEX.md                        one row per ingested act: code, title, gazette, version date, status
   MAINTENANCE.md                  amendment checks of the ingested acts, one section per maintenance round
-  legal-domains.json              the legal domains (MH-955); external-acts.json: acts a finding cites that are not here yet
   <jurisdiction>/<act-slug>/
     meta.json                     title, jurisdiction, rank, gazette refs, source URL(s), fetched_at, consolidated: bool
     articles.jsonl                one {"article": "čl. 12", "part": "DIO …", "section": "1. …", "heading": "(…)", "paragraphs": ["(1) …", "(2) …"]} per line
-    domains.json                  the act's legal domains, the main one first (below, MH-955)
     norms.jsonl                   extracted norms (docs/method.md stage 2)
     amending_acts.jsonl           final articles of the amending acts, verbatim, for the validity dates (MH-358)
     raw/                          downloaded originals (git-ignored)
@@ -22,11 +20,12 @@ corpus/
 `<jurisdiction>` is `state`, `fbih`, `rs`, `brcko` or `canton-<name>`; `<act-slug>` is the
 lower-case ASCII title, e.g. `zakon-o-upravnom-postupku`.
 
-Every act has `domains.json`: `domains` (names of `legal-domains.json`, the main one first, then every other the act also
+Every act directory also has `domains.json` (MH-955): `domains` (names of `corpus/legal-domains.json`, the main one first, then every other the act also
 belongs to), `reviewed_in` and, where the choice is not plain, `note`. Assign them when you ingest the act, from its text:
 `fetch_act.py --domain … --issue …`, or `python3 scripts/corpus/legal_domains.py set` (`suggest` shows what the title and
 the first articles say; `list` the names). The findings website files a finding under the main domain of each act it cites.
 If no name fits, add one with its `covers` to `legal-domains.json`. The preflight fails on an act without domains.
+An act a finding cites that is not in the corpus yet is listed in `corpus/external-acts.json`, with its domains and reason.
 
 Text stays in its original language and script (Latin or Cyrillic) exactly as published.
 Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font (about 1997-2010) draw letters on
