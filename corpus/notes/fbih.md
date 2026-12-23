@@ -983,3 +983,25 @@ Acts: `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-pove
   st. 5: a doctor or psychologist engaged by contract must meet st. 1, which asks for permanent full-time employment. 24/21 čl. 12 st. 5: 'na kraju
   svake kalendarske godine, najkasnije do 15. januara'. Injury reports: čl. 4 st. 1 g) puts the inspector's opinion in every report, čl. 6 st. 5
   asks for it only in severe, collective and fatal cases.
+
+## Rulebook on specialisations of health workers and health associates (MH-1159)
+
+Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika`
+
+- **Who decides.** The Federal Ministry sets the annual plan on the cantonal ministries' proposal (čl. 11 st. 1 and 4); the federal minister approves
+  each specialisation by a rješenje (čl. 14 st. 4). The cantonal ministry only proposes (čl. 11 st. 2 and 3).
+- **Addressees.** The health addressees of MH-125, and `Federal Minister of Health (federalni ministar zdravstva)`, `Federal Ministry of Health
+  (Ministarstvo)`, `chief mentor (glavni mentor)`, `co-mentor (komentor)`, `trainee specialist or subspecialist (specijalizant, subspecijalizant)`,
+  `applicant for the approval of the specialisation (podnositelj zahtjeva)`, `authorised institution (ovlaštena ustanova)`, `examination commission`.
+  A passive provision that names no body gets the body that acts under the rulebook, with a condition saying so.
+- **Citing.** Paragraphs are numbered '(1)', items 'a)'. The four dashes of čl. 17 st. 4 are conditions of one norm. Čl. 44 has items a), b) and no
+  paragraph number (`čl. 44 tač. a`). Čl. 38 st. 1 begins with b).
+- **99/21 is applied in part.** Čl. 45b and 45c are its Serbian text (Cyrillic), the only part read; čl. 45a and the change its čl. 1 makes are missing
+  (`corpus/sources/fbih.md`). A finding on a provision of this rulebook says so until they are read.
+- **Language versions differ.** Čl. 5 st. 7 cites čl. 110 st. (3) of the law, the Croatian text st. (2) (st. 3 is the one on teaching institutes). Čl. 17
+  st. 4 cites čl. 3, the Croatian čl. 3 and 4; its st. 6 and 8 cite 'alineja četiri', the Croatian 'alineja tri' (the form is in the fourth). Čl. 21 st. 6
+  cites čl. 38 st. (2), the Croatian čl. 37.
+- **Transitional.** The 48 months of čl. 43 st. 2, 44 and 45 ran out on 27. 10. 2024.
+- **Leads, not findings.** Čl. 25 st. 2 lets the minister approve a part of the training abroad, while st. 1 and 3 a) and čl. 32 st. 2 d) speak of the whole.
+  Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
+  Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).

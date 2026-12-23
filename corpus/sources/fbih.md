@@ -1128,6 +1128,32 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
   `/oblast-socijalne-zastite`, one page per law with its bylaws; the data embedded in a page gives each file's `fileId`, served at
   `https://api.fmrsp.gov.ba/files/<fileId>`.
 
+## FBiH rulebook on specialisations of health workers (MH-1159)
+
+`corpus/fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-radnika-i-zdravstvenih-saradnika`, built by
+`scripts/corpus/fbih_specialisations.py`. The special regulation of the Zakon o zdravstvenoj zaštiti čl. 153 st. 2 and 155 st. 2. Probed on 2026-12-23.
+
+| Issue | Published | Text used | SHA-256 |
+|---|---|---|---|
+| 75/20 | 19. 10. 2020 (in force 27. 10. 2020) | `https://fmoh.gov.ba/uploads/files/Pravilnik o spec. i subspec. zdravstvenih radnika i saradnika 75_20.pdf`, gazette pages with a text layer (Bosnian, Croatian, Serbian) | `2ed8816041dadfa6c985778d33a88739fd8da52b5502696a14d486d49bfed545` |
+| 99/21 | 8. 12. 2021 (in force 16. 12. 2021) | **in part**: `https://fmoh.gov.ba/uploads/files/Pravilnik o pripravnickom stazu i strucnom ispitu zdravstvenih radnika 99_21.pdf`, gazette p. 45, where the end of the Serbian text (čl. 45b, 45c, čl. 3) stands above the next act | `805ef2e088ae85924b130f0cbca5116255ee5e0beb8d803d70215f161c1b6da7` |
+| 53/26 | 15. 7. 2026 (in force 23. 7. 2026) | `https://fmoh.gov.ba/uploads/files/53-26.pdf`, gazette pages: only Prilog 2 (six subspecialisations of clinical radiology) | `68e440fd5b26155961f77fe53582f85580ff5e14445a96b107cfa9ee7d947b0a` |
+| 84/26 | 23. 10. 2026 (in force 31. 10. 2026) | `https://fmoh.gov.ba/uploads/files/84-26.pdf`, gazette pages: only Prilog 2 (thoracic and breast radiology) | `49f7f6ec8f8235ad224b075041eb97c549550e67a2029b9f81a2ac2c3b4cfc75` |
+
+- **99/21 čl. 1 and čl. 45a not read.** The whole act is at `https://uip-zzh.com/Datoteke/Legislativa/5_20251105_0941_pravilik-o-specijalizacijama-99-21.pdf`
+  (Uprava za inspekcijske poslove of Zapadnohercegovački kanton; `…/5_20251105_0940_pravilnik-o-specijslizacijama-75-20.pdf` is its copy of 75/20), but on
+  2026-12-23 from 16:46 to 17:44 UTC the site answered 503, 'Održavanje u tijeku', and the Internet Archive was offline. Not found on the
+  Ministry's site, mz.ks.gov.ba, propisi.ks.gov.ba, ljkzedo.ba, ssdmis-zdk.ba, stomatoloskakomora.ba, dpfbih.ba or by web searches. Look again there first.
+- **Where listed**: the Ministry's page `https://fmoh.gov.ba/stranica/13/specijalizacija`; its list of regulations of 20. 7. 2023 cites 75/20 and 99/21.
+- **First page of 75/20**: drawn in overlapping tiles that cut letters at their edges; the recipe reads it letter by letter.
+- **Not ingested**: Prilozi 1–9 (plans and programmes, the training booklets and forms), on the same page.
+- **Amendment check**: act lists of Službene novine FBiH 2009–2026 (`gazette_toc.py --gazette fbih`, matches SPECIJALIZ, SPECIJALIST): no other
+  amendment. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Earlier regulations since the law of 2010, not ingested**: 6/11 with 11/11, 17/11 (plan and programme), 22/11, 26/11, 82/11, 41/12, 79/12, 55/13, 52/14, 54/14 (Prilog 1), 84/14;
+  then 62/15 with 26/19, which 75/20 čl. 48 ended. The 62/15 text is on `ssdmis-zdk.ba` and `zdk.ba`, the 6/11 text on `ljkzedo.ba` (search results, not read).
+- **Seen on the same pages, not ingested**: 68/10, 81/10, 6/24 (specialisation at the applicant's own request), 69/12 (foreign nationals), 70/12, 106/21
+  (recognition of training abroad), 102/13, 55/14, 99/19 (criteria for admitting trainees).
+
 ## Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238)
 
 | Legal order | Act | Gazette | Source | Status |

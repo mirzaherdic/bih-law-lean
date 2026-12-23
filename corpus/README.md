@@ -409,6 +409,7 @@ file is in exactly one place.
 | FBiH strike law (MH-1077) | `notes/fbih.md` |
 | The FBiH Zakon o zaštiti na radu (MH-1078) | `notes/fbih.md` |
 | The FBiH rulebooks on safety at work (MH-1087) | `notes/fbih.md` |
+| FBiH specialisations rulebook (MH-1159) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
 | The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M… | `notes/rs.md` |
 | The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 č… | `notes/rs.md` |
