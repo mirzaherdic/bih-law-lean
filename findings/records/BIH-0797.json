@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0797",
+  "title": "Teaching plans and programmes: adopted by the senate (Okvirni zakon o visokom obrazovanju čl. 16 st. 2) vs Zapadnohercegovački kanton has the units' scientific-teaching or art-teaching councils adopt the teaching plans and programmes of all cycles, the senate and the Ministry only consenting (Zakon o visokom obrazovanju čl. 138 st. 1, čl. 58 st. 1 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 16 st. 2",
+      "quote": "Senat visokoškolske ustanove odlučuje o svim akademskim pitanjima, a posebno: … donosi nastavne planove i nastavne programe dodiplomskog, postdiplomskog i doktorskog studija;"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 138 st. 1",
+      "quote": "Nastavne planove i nastavne programe svih ciklusa donose znanstveno-nastavna (fakultetska) vijeća, odnosno umjetničko-nastavna vijeća ustrojbenih jedinica na koje suglasnost daje senat i nadležno ministarstvo."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 58 st. 1 tač. e",
+      "quote": "Senat visokoškolske ustanove odlučuje o svim akademskim pitanjima, a posebno: … daje suglasnost na nastavne planove i nastavne programe dodiplomskog, diplomskog i doktorskog studija;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-higher.md). Text: the ŽZH Zakon o visokom obrazovanju as published in 10/09 (6 July 2009), no amending act found (meta.json); the framework law as in corpus/state/ (59/07, 59/09). Addressees: the scientific-teaching (or art-teaching) council of a faculty or academy and the senate of the university, for the one act adopting a teaching plan and programme. Framework čl. 16 st. 2 lists among the senate's powers that it 'donosi nastavne planove i nastavne programe'; ŽZH čl. 138 st. 1 has the units' councils adopt them for all cycles, with the consent of the senate and the Ministry, and čl. 58 st. 1 tač. e, which otherwise follows framework čl. 16 st. 2 item by item, turns the senate's adoption into consent. Witness: in 2026 a faculty council adopts the teaching plan and programme of a new second-cycle programme and sends it to the senate for consent: under ŽZH the council's act is the plan; under the framework the senate must adopt it. An adoption by the council is not one by the senate, and an adoption by the senate leaves čl. 138 st. 1's adopter unmet. Same shape as the certified BIH-0332 (RS: doctoral commissions appointed by the faculty council, the senate consenting). Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings. Doubts: framework čl. 16 st. 3 has the senate decide on the units' proposals, and a consent without which the plan cannot apply may be read as the senate's decision in substance (BIH-0332 was certified on the formal adopter); ŽZH čl. 66 st. 2 tač. a has the council propose its unit's plan as part of the institution's 'integralni nastavni plan i program', whose adopter ŽZH does not name, so the collision may shrink to the units' own plans. The Ministry's consent against framework čl. 22 is not claimed.",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0107",
+  "title": "Large exposure limit: exposure to one person or group may not exceed 25 % of Tier 1 capital, with an exception only for the trading book (ZoB čl. 90 st. 1, 3) vs 0 %-weighted government, central bank and similar exposures exempt from the 25 % limit, subject to a 300 % aggregate cap for the governments (Odluka o velikim izloženostima čl. 14, čl. 9 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 90 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 90 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Banka može u izuzetnom slučaju prekoračiti ograničenja iz stava (1) ovog člana za izloženosti u knjizi trgovanja ako su ispunjeni sljedeći uslovi:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o velikim izloženostima",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "čl. 14",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+      "quote": "Izloženosti koje su izuzete od primjene člana 9. stava (1) ove odluke su:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o velikim izloženostima",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "čl. 14 tač. b",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+      "quote": "stavke imovine koje predstavljaju potraživanja od Vlade FBiH, Vlade Republike Srpske, Vlade Distrikta Brčko, kojima se u skladu sa članom 55. Odluke o izračunavanju kapitala banke, dodjeljuje ponder rizika 0%;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o velikim izloženostima",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "čl. 9 st. 4",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+      "quote": "Zbir izloženosti prema Vijeću ministara BiH, Vladi FBiH, Vladi RS-a i Vladi Brčko Distrikta ne smije prelaziti 300% osnovnog kapitala banke."
+    }
+  ],
+  "explanation": "A bank holds bonds of the FBiH Government in KM worth 60 % of its Tier 1 capital; they carry a 0 % risk weight (Odluka o izračunavanju kapitala čl. 55). The Agency's decision exempts them from its 25 % limit (čl. 14 tač. b, restating ZoB čl. 90 st. 1 in its čl. 9 st. 1) and caps the governments together at 300 % (čl. 9 st. 4), so the holding is allowed; the law forbids any exposure to one person above 25 % of Tier 1 after credit risk mitigation (čl. 90 st. 1), with its only exception the trading book (st. 3). The law lets the Agency set 'bliže uslove i način izračuna velike izloženosti' (st. 7), which covers how an exposure is calculated, not exempting a calculated exposure from the limit; the 300 % cap shows the exemption is meant to work. The residual clause of the decision (čl. 1 st. 3) could send exempt exposures back to the law, but would leave čl. 14 and čl. 9 st. 4 without effect. The exemptions of tač. g–i (cash collateral, own certificates of deposit, unused credit lines) amount to credit risk mitigation and may be reconcilable; the conflict rests on tač. a–f. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/25, applied from 1. 1. 2026. Formalized in MH-326 (BihLaw.Findings.Bih0107.conflict, GenuineConflict by unsettled_of_rank_ne) on čl. 14 tač. b with the 300 % cap of čl. 9 st. 4: witness FBiH Government bonds in KM, 0 %-weighted (capital decision čl. 54 st. 4, čl. 55 st. 2), 60 % of Tier 1, banking book, the bank's only government exposure. The trading-book exception (ZoB čl. 90 st. 3) is an Exception taken as holding for every trading-book exposure (its conditions left out, which only narrows the law). ZoB čl. 90 st. 1–3 read as amended by 22/25 čl. 12 (osnovni in place of priznati kapital). Cross-checked in MH-327 (BihLaw.Findings.Bih0107CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision (a banking-book claim on the FBiH Government in KM, 0 %-weighted, 40 % of Tier 1 there, 60 % here, the bank's only government exposure). Same readings: čl. 90 st. 7 delegates calculation, not exemption; čl. 1 st. 3 of the decision is a gap rule; a direct claim avoids the credit risk mitigation question. Differences: the cross-check's trading-book exception holds only when all conditions of čl. 90 st. 3 tač. a–d are met, this module's for every trading-book exposure (both only narrow the law; the witness is in the banking book); the 300 % cap is in the permission's conduct there, in its scope here; exposures in % of Tier 1 there, in KM with Tier 1 here. Same legal conditions. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0107",
+    "theorem": "BihLaw.Findings.Bih0107.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0107CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0107CrossCheck.conflict",
+      "issue": "MH-327"
+    }
+  }
+}

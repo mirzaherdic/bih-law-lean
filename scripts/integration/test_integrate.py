@@ -15,12 +15,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
+import findings_store  # noqa: E402
 import integrate  # noqa: E402
 
 TREE = ROOT / "scripts/screening/fixtures/tree"
 ACT = "corpus/fixture/zakon-o-primjeru"
 RECORD = "documentation/screening/mh-9001.json"
 LEDGER = "documentation/ledger/ledger.jsonl"
+FIRST = "BIH-9101"
+RECORD_1 = f"findings/records/{FIRST}.json"
 ENV = {**{k: v for k, v in os.environ.items() if not k.startswith(("GIT_", "GITHUB_"))},
        "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.invalid", "GIT_COMMITTER_NAME": "t",
        "GIT_COMMITTER_EMAIL": "t@example.invalid", "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_SYSTEM": os.devnull,
@@ -48,8 +51,10 @@ def make_repository(root: Path) -> None:
         for e in entries:
             e.pop("evidence", None)
     write_json(root / RECORD, record)
-    findings = root / "findings/findings.json"
-    write_json(findings, json.loads(findings.read_text(encoding="utf8")))    # one field per line, as the real file
+    aggregate = root / findings_store.AGGREGATE
+    aggregate.write_text(findings_store.render({f["id"]: f for f in json.loads(aggregate.read_text(encoding="utf8"))}),
+                         encoding="utf8")
+    findings_store.migrate(root)
     write_json(root / "findings/lint.json", [])
     (root / "corpus/sources").mkdir()
     (root / "corpus/sources/fbih.md").write_text("# Federation\n\nRecords.\n\n## First law (MH-1)\n\nText.\n")
@@ -60,7 +65,14 @@ def write_json(path: Path, value) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
 
 
-class Integration(unittest.TestCase):
+def change_finding(root: Path, fid: str, **fields) -> None:
+    """Writes a record with these fields changed; one that is not there starts as a copy of the first."""
+    path = root / f"findings/records/{fid}.json"
+    source = path if path.exists() else min(path.parent.glob("*.json"))
+    path.write_text(findings_store.dump({**json.loads(source.read_text(encoding="utf8")), "id": fid, **fields}), encoding="utf8")
+
+
+class Repository(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.base_dir = tempfile.TemporaryDirectory()
@@ -80,7 +92,7 @@ class Integration(unittest.TestCase):
     @staticmethod
     def run_in(root, *cmd, code=0):
         r = subprocess.run(cmd, cwd=root, env=ENV, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-        if r.returncode != code:
+        if code is not None and r.returncode != code:
             raise AssertionError(f"{' '.join(map(str, cmd))}: exit {r.returncode}, expected {code}\n{r.stdout}")
         return r.stdout
 
@@ -104,12 +116,11 @@ class Integration(unittest.TestCase):
         return {p: (self.root / p).read_text(encoding="utf8") for p in self.git("ls-files").splitlines()
                 if integrate.is_output(p)}
 
-    def edit_findings(self, change):
-        path = self.root / "findings/findings.json"
-        findings = json.loads(path.read_text(encoding="utf8"))
-        change(findings)
-        write_json(path, findings)
+    def change(self, fid=FIRST, **fields):
+        change_finding(self.root, fid, **fields)
 
+
+class Integration(Repository):
     def branch_corpus(self):
         """A second act with its source record, and a changed first act."""
         self.git("checkout", "-q", "-b", "a", "main")
@@ -128,7 +139,7 @@ class Integration(unittest.TestCase):
         self.git("checkout", "-q", "-b", "b", "main")
         record = json.loads((self.root / RECORD).read_text(encoding="utf8"))
         write_json(self.root / "documentation/screening/mh-9002.json", {**record, "issue": "MH-9002", "date": "2026-12-21"})
-        self.edit_findings(lambda fs: fs[0].update(title="A new title"))
+        self.change(title="A new title")
         (self.root / "BihLaw/Findings/Bih9103.lean").write_text("-- fictional\n")
         with (self.root / "corpus/sources/rs.md").open("a") as f:
             f.write("\n## Third law (MH-2)\n\nText.\n")
@@ -171,47 +182,46 @@ class Integration(unittest.TestCase):
 
     def test_canonical_conflict_is_left_for_the_session(self):
         self.git("checkout", "-q", "-b", "a")
-        self.edit_findings(lambda fs: fs[0].update(title="Title of a"))
+        self.change(title="Title of a")
         self.integrate()
         self.commit("a")
         self.git("checkout", "-q", "-b", "b", "main")
-        self.edit_findings(lambda fs: fs[0].update(title="Title of b"))
+        self.change(title="Title of b")
         self.integrate()
         self.commit("b")
         out = self.integrate("--merge", "a", code=1)
-        self.assertIn("  findings/findings.json\n", out)
-        text = (self.root / "findings/findings.json").read_text(encoding="utf8")
+        self.assertIn(f"  {RECORD_1}\n", out)
+        text = (self.root / RECORD_1).read_text(encoding="utf8")
         self.assertTrue("Title of a" in text and "Title of b" in text and "<<<<<<<" in text)
         self.assertIn("unmerged", self.integrate(code=1))
-        self.git("add", "findings/findings.json")                # added without settling it
+        self.git("add", RECORD_1)                # added without settling it
         self.assertIn("conflict marker", self.integrate(code=1))
-        self.git("checkout", "HEAD", "--", "findings/findings.json")
+        self.git("checkout", "HEAD", "--", RECORD_1)
         self.integrate()
         self.commit("settled")
         self.assertIn("Title of b", self.derived()["FINDINGS.md"])
         self.integrate("--check")
 
     def test_id_taken_on_both_sides_is_refused_not_repaired(self):
-        def add(at):
-            return lambda fs: fs.insert(at, {**fs[0], "id": "BIH-9200"})
         self.git("checkout", "-q", "-b", "a")
-        self.edit_findings(add(0))
+        self.change("BIH-9200", title="One finding")
+        self.integrate()
         self.commit("a")
         self.git("checkout", "-q", "-b", "b", "main")
-        self.edit_findings(add(3))
+        self.change("BIH-9200", title="Another finding")
+        self.integrate()
         self.commit("b")
-        out = self.integrate("--merge", "a", code=1)
-        self.assertIn("duplicate id BIH-9200", out)
-        self.assertIn("not committed", out)
+        self.assertIn("  findings/records/BIH-9200.json\n", self.integrate("--merge", "a", code=1))
         self.git("rev-parse", "-q", "--verify", "MERGE_HEAD")
 
     def test_every_stale_output_fails_the_check(self):
         cases = {"BihLaw/Findings.lean": "indexes", "corpus/sources/README.md": "indexes", "FINDINGS.md": "report",
+                 "findings/findings.json": "findings",
                  LEDGER: "ledger", "BihLaw/Discovery.lean": "discovery", "BihLaw/Validity/Generated.lean": "validity lean",
                  "BihLaw/Lint/Generated.lean": "lint lean"}
         for p in cases:
             with (self.root / p).open("a") as f:
-                f.write("-- edited\n")
+                f.write("\n" if p == findings_store.AGGREGATE else "-- edited\n")   # broken, it would not be overwritten
         orphan = self.root / "BihLaw/Discovery/Gone.lean"
         orphan.write_text("**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/gone.json`")
         before = self.git("status", "--porcelain")
@@ -226,15 +236,15 @@ class Integration(unittest.TestCase):
         self.assertTrue((self.root / "BihLaw/Discovery/Core.lean").exists())
 
     def test_changed_input_fails_the_check_until_rebuilt(self):
-        self.edit_findings(lambda fs: fs[0].update(title="Another title"))
+        self.change(title="Another title")
         self.assertIn("FAIL  report", self.integrate("--check", code=1))
-        self.assertIn("from findings/findings.json", self.integrate())
+        self.assertIn(f"from {RECORD_1}", self.integrate())
         self.integrate("--check")
 
     def test_invalid_input_writes_nothing(self):
-        (self.root / "findings/findings.json").write_text('[{"id": "BIH-1"}\n{"id": "BIH-2"}]')
+        (self.root / RECORD_1).write_text('{"id": "BIH-1"\n"title": 2}')
         before = self.derived()
-        self.assertIn("findings/findings.json:2:1", self.integrate(code=1))
+        self.assertIn(f"{RECORD_1}:2:1", self.integrate(code=1))
         self.assertEqual(self.derived(), before)
 
     def test_generator_that_writes_elsewhere_fails(self):
@@ -266,7 +276,7 @@ class Manifest(unittest.TestCase):
             self.assertLessEqual(sum(integrate.is_output(p, g) for g in integrate.GENERATORS), 1, p)
 
     def test_canonical_files_are_not_outputs(self):
-        for p in ("findings/findings.json", "findings/lint.json", "corpus/INDEX.md", "corpus/sources/fbih.md",
+        for p in ("findings/records/BIH-0001.json", "findings/lint.json", "corpus/INDEX.md", "corpus/sources/fbih.md",
                   "docs/progress.md", "documentation/ledger/seed.json", "documentation/ledger/README.md",
                   "scripts/discovery/answers.json", "BihLaw/Findings/Bih0001.lean", "BihLaw/Lint/Core.lean",
                   "BihLaw/Maintenance/Fixture.lean", *integrate.HANDWRITTEN_DISCOVERY):

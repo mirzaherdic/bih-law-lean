@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0409",
+  "title": "Local self-government units to align their decisions on spatial arrangement and building land 'у року од три мјесеца од дана ступања на снагу овог закона' (RS Zakon o uređenju prostora i građenju čl. 191a, inserted by 106/15): read in the act, the period ended on 24 August 2013, before the duty existed (31 December 2015)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о уређењу простора и грађењу",
+      "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_uredjenju_prostora_i_gradjenju_ci.zip",
+      "article": "čl. 191a",
+      "quote": "Јединице локалне самоуправе дужне су да у року од три мјесеца од дана ступања на снагу овог закона ускладе своје одлуке о уређењу простора и грађевинском земљишту са одредбама овог закона."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о уређењу простора и грађењу",
+      "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+      "article": "čl. 199",
+      "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a local self-government unit whose decision on spatial arrangement and building land (čl. 69 st. 1) is not in line with the act as amended by 106/15 when čl. 191a enters into force on 31 December 2015",
+    "why_impossible": "read as a provision of the act it was inserted into, 'ступања на снагу овог закона' is the act's entry into force under čl. 199, the eighth day after its publication in 40/13 on 16 May 2013, i.e. 24 May 2013; the three months ended on 24 August 2013, more than two years before 106/15 inserted the duty (published 23 December 2015, in force 31 December 2015), so no conduct after the duty arises meets its time limit, and alignment with the provisions 106/15 introduced could not have been made before they existed"
+  },
+  "explanation": "Proved in MH-529 and cross-checked in MH-537, both on the reading stated here. 106/15 čl. 19 inserted čl. 191a into the transitional provisions of the act (chapter IX), worded as the act's own text: local self-government units must align their decisions on spatial arrangement and building land with 'одредбама овог закона' within three months 'од дана ступања на снагу овог закона'. Inside the act, 'овај закон' is the Zakon o uređenju prostora i građenju, whose entry into force čl. 199 fixes (eighth day after publication; 40/13 appeared on 16 May 2013 by the gazette's act list, meta.json), so the period ran from 24 May to 24 August 2013. The duty itself exists only from 31 December 2015 (106/15, adopted 10 December 2015, published 23 December 2015, in force on the eighth day; meta.json). Lean (BihLaw.Findings.Bih0409): the dates are Temporal Dates and the entries into force are proved to be addDays 8 of the publication days; the article governs a local self-government unit on any day from 31 December 2015; complying means that a decision departing from no provision 106/15 wrote needs nothing, and otherwise that the aligning decision is adopted on a calendar day no later than the last day of the three months and not before the National Assembly adopted the provisions it is aligned with (10 December 2015: a decision cannot be brought into line with provisions that are not yet a law's; any later bound only makes compliance harder). `defect` proves the duty impossible for a unit on 31 December 2015 whose decision departs from a provision as 106/15 wrote it (106/15 čl. 3 changed what the decision of čl. 69 st. 1 may prescribe in čl. 75 st. 2, čl. 4 deleted čl. 84 and 85 of chapter III). Control `amendingLaw_meetable`: counted from 106/15's entry into force (to 31 March 2016), the duty can be met. The alternative reading is evidently what the legislature meant; it needs 'овог закона' to name the amending law although the words stand in the amended act (106/15 has no final provision of its own on the period; its last article only fixes its entry into force). Months are counted to the day of the same number in the third month; any reckoning of three months from 24 May 2013 ends in 2013. The same shape recurs where 84/19 inserted items and a paragraph into čl. 194 (BIH-0410). Text: the Zakon o uređenju prostora i građenju as rebuilt in corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju (40/13 with U-82/13, 106/15, the correction 3/16, U-3/16 and 84/19 applied by scripts/corpus/rs_spatial_planning.py; no official consolidated text exists, meta.json). The finding rests on the first reading and says so. Cross-check (MH-537): a second module written without reading this one (BihLaw.Findings.Bih0409CrossCheck.defect : ImpossibleDuty) proves the same impossible duty on the same reading ('овог закона' in an article 106/15 inserted into the act is the act, so the period runs from čl. 199's 24 May 2013), and the same control (counted from 106/15's entry into force, to 31 March 2016, the duty is meetable: amending_law_reading_meetable). Same dates (entries into force proved as addDays 8 of the publication days in meta.json; period end 24 August 2013), same witness class (a unit whose decision is not in line with the act as 106/15 amended it on 31 December 2015; each witness falls under the other's applies). Differences, none of which changes the result: (1) the floor of compliance is the National Assembly's adoption of 106/15 (10 December 2015) here and 106/15's entry into force (31 December 2015, for a unit not in line on that day) there; this module's earlier floor is the better one, as the impossibility then holds without relying on the day of entry into force. (2) The unit that complies with nothing to do is one whose decision departs from no provision 106/15 wrote here, one whose decision is already in line with the act as amended there; both only widen compliance. (3) The cross-check's scope also requires the unit to have a decision ('своје одлуке'), and has no day field (the governing day is in the compliance floor); this module's scope requires a day from 31 December 2015. (4) The cross-check proves the result for any count of the three months that ends before 31 December 2015 (impossible_of_periodEnd), so it does not rest on counting to the day of the same number. Both modules state that the legislature evidently meant the other reading; the defect is the text as written. Certified on that reading.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0409",
+    "theorem": "BihLaw.Findings.Bih0409.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0409CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0409CrossCheck.defect",
+      "issue": "MH-537"
+    }
+  },
+  "found_in": "MH-520",
+  "found_at": "2026-12-17"
+}

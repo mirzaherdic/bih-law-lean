@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0816",
+  "title": "Photovoltaic plant not larger than the roof of a building that has a use permit: needs no location, building or use permit (ŽZH Zakon o građenju čl. 44 st. 9, 23/25, with čl. 63 st. 3), but the inspector must ban by decision the use of a building for which no use permit was obtained (čl. 85 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1332_izmjene-i-dopune-zakona-o-gradjenju.pdf",
+      "article": "čl. 44 st. 9",
+      "quote": "Za postavljanje fotonaponskih elektrana čija površina ne prelazi površinu krova građevine koja ima uporabnu dozvolu, nisu potrebne lokacijska dozvola, građevna dozvola kao ni uporabna dozvola."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+      "article": "čl. 85 tač. a",
+      "quote": "Inspektor ima pravo i dužnost rješenjem narediti zabranu uporabe građevine ili njenog dijela u slučaju: … a) kada nije pribavljena uporabna dozvola za građevinu ili njen dio,"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+      "article": "čl. 63 st. 3",
+      "quote": "Stavak (1) ovog članka ne odnosi se na građevine i radove za koje je to određeno člankom 44. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+      "article": "čl. 63 st. 1",
+      "quote": "Izgrađena građevina smije se početi koristiti, odnosno staviti u pogon nakon što nadležno tijelo donese dozvolu za njezinu uporabu (u daljnjem tekstu: uporabna dozvola)."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1332_izmjene-i-dopune-zakona-o-gradjenju.pdf",
+      "article": "čl. 44 st. 10",
+      "quote": "U građenju građevina i izvođenju radova iz stavka (9) ovog članka investitor i izvođač dužni su pridržavati se svih propisa, pravila struke, te osobito odredbi ovog Zakona koje se odnose na ispunjenost svih temeljnih zahtjeva za građenje fotonaponskih elektrana."
+    }
+  ],
+  "explanation": "Found in MH-218 (reading of the ŽZH Zakon o građenju čl. 63–99); the shape of BIH-0548 (USK), BIH-0723 (ZDK) and BIH-0751 (BPK). Situation: an owner puts a photovoltaic plant on the whole roof of a house that has a use permit and runs it. čl. 44 st. (9) (inserted by 23/25, in force 29. 10. 2025) says no location, building or use permit is needed for it, and čl. 63 st. (3) takes the works for which čl. 44 so provides out of the rule that a building may be used or put into operation only after the use permit (st. (1)); the plant is an energy building (čl. 2 tač. b) 1): 'energetske građevine … sa pripadajućim instalacijama'), and st. (10) calls its setting up 'građenju građevina'. čl. 85 tač. a) gives the inspector the right and the duty ('pravo i dužnost') to order by decision a ban on the use of a building or its part 'kada nije pribavljena uporabna dozvola', with no exception. The law allows the plant to run without a use permit, and obliges the inspector to ban its use because none was obtained. No priority rule settles it in the text: čl. 85 names no exception (unlike FBiH-style lists that except old buildings), and the exception of čl. 63 st. (3) is written for st. (1) of that article only; čl. 44 st. (9) is later (23/25) and more special, but 23/25 left čl. 85 unchanged. Doubt: čl. 85 tač. a) may be read as 'not obtained where one is required', which reconciles the two; the same reading was open in BIH-0548 and BIH-0751, which the text of those laws excluded by an express list of exceptions; here the article has none, which weakens the a contrario argument. The works of čl. 44 st. (1) tač. a)–f), for which čl. 71 st. (1) issues no use permit, raise a related question (whether they may be used at all, čl. 63 st. (1), (3)); they are left out here. Severity low: the duty clashes only when an inspector meets such a plant, and the reconciling reading is near at hand. Texts: corpus/canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju and corpus/canton-zapadnohercegovacki/zakon-o-gradjenju (both Narodne novine ŽZH 7/24, in force 30. 3. 2024, with their Zakon o izmjenama i dopunama 23/25, in force 29. 10. 2025, applied in MH-217; neither has an official consolidated text, meta.json).",
+  "found_in": "MH-218",
+  "found_at": "2026-12-21"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0550",
+  "title": "Professional exam of the engineers who design, revise, build or supervise for the participants in building in Unsko-sanski kanton: required of all (USK Zakon o prostornom uređenju i građenju čl. 96), while the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 30 st. 3) exempts doctors and masters of science in planning and building and persons who passed a professional exam elsewhere in BiH",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 96",
+      "quote": "Stručne osobe raznih specijalnosti koje kod pravnih osoba učesnika u građenju iz člana 90. ovog Zakona obavljaju stručne poslove projektovanja, revizije projektne dokumentacije, građenja, nadzora nad građenjem, moraju imati položen stručni ispit u skladu sa Pravilnikom o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 30 st. 3",
+      "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 30 st. 1",
+      "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 30 st. 2",
+      "quote": "Provedbenim propisom federalnog ministra prostornog uređenja (u daljnjem tekstu: federalni ministar) utvrdit će se uvjeti, način polaganja i program stručnog ispita."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 1 st. 1",
+      "quote": "Ovim Zakonom uređuje se: planiranje korištenja zemljišta na nivou Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) kroz izradu i donošenje planskih dokumenata i njihovo provođenje, vrsta i sadržaj planskih dokumenata, korištenje zemljišta na nivou Federacije"
+    }
+  ],
+  "explanation": "Candidate, not formalized. Found in MH-155 (comparison of the USK act with the FBiH framework law, MH-501). Situation: an engineer with a doctorate in civil engineering (or one who passed the professional exam in Republika Srpska) is employed by a design firm in Bihać and is to be the responsible designer of a building the municipality permits. FBiH čl. 30 st. 1 requires the professional exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine': they may do that work without the (federal) exam. USK čl. 96 requires every such person at a participant in building to have passed the exam 'u skladu sa Pravilnikom …' (the federal rulebook 9/06, 6/08, adopted under FBiH čl. 30 st. 2) and names no exemption. The engineer may work under the federal law and may not under the cantonal one. Two legal orders; neither yields to the other in the text, so a formalization would use unsettled_of_order_ne (the FBiH law may prevail as the framework law in a shared competence, USK čl. 6 tač. a 'podijeljene zakonodavne nadležnosti', which decides which norm to apply but does not settle the conflict). Doubts, both of which may remove the overlap: (1) the scope of the FBiH law is planning and land use 'na nivou Federacije' (čl. 1 st. 1), and its chapter on building covers only buildings within the Federation's competence (čl. 34 st. 2); čl. 30 is in the chapter on planning documents and speaks generally ('stručne poslove planiranja prostora i građenja'), so whether it reaches professionals who work on cantonal and municipal buildings is a reading; (2) USK čl. 96 refers to the federal rulebook, which may repeat the exemptions of čl. 30 st. 3 and so import them; the rulebook is not in corpus/ and was not read. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501; meta.json). MH-633 read the FBiH scope articles: čl. 1 st. 1 and st. 2 limit planning 'u smislu ovog Zakona' to the Federation's level and čl. 34 st. 2 limits land use to building 'iz nadležnosti Federacije', but čl. 34 st. 3 defines 'građenje' by the kind of works only, and čl. 116a obliges the cantonal assemblies to harmonise their spatial planning laws with the act, so whether čl. 30 st. 3 reaches professionals on cantonal and municipal buildings is not settled by the text; the federal rulebook 9/06, 6/08 to which USK čl. 96 refers (doubt (2)) is still not in corpus/ (ingest filed as MH-636). Left as a candidate. MH-636 ingested the federal rulebook in both versions. The version USK čl. 96 cites ('9/06 i 6/08'; corpus/fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja-9-06, with 6/08, 4/10, 42/11, 65/11 and 14/17 applied) has no exemption from the professional examination at all. It sets who may take the examination (čl. 2), the procedure and the programme, and it lets two kinds of candidate take only the special part: one who later acquired a higher degree, and (42/11) one who passed the examination in another field (čl. 28). It does not repeat the exemptions of FBiH čl. 30 st. 3. The rulebook of the same title 41/18 (čl. 30; corpus/fbih/pravilnik-o-polaganju-strucnih-ispita-iz-oblasti-arhitekture-gradjevinarstva-elektrotehnike-masinstva-i-saobracaja, with 77/19, 1/22 and 76/22) repealed it on 31. 5. 2018, so USK čl. 96 (8/25) cites a repealed act. The rulebook in force exempts on request only 'doktori nauka i magistri nauka u oblasti planiranja prostora i građenja čiji sadržaj magistarskog odnosno doktorskog rada pripada oblasti planiranja i građenja' (čl. 27 st. 1, čl. 28). It does not exempt a person who passed a professional examination elsewhere in BiH. A candidate who passed the stručni upravni ispit, the ispit općeg znanja or a professional examination before other bodies in BiH sits the general part, but only on the laws on spatial planning and building (čl. 29 st. 3 as replaced by 76/22). Under 41/18 as first published, such a candidate applying for another field sat the whole examination. Either way, USK čl. 96 imports none of the exemptions of FBiH čl. 30 st. 3. Under the cited 9/06 there is none. Read as a reference to the rulebook in force, it brings in only the narrower exemption for doctors and masters of science whose thesis is in the field, and nothing for an examination passed elsewhere in BiH. Doubt (2) is resolved against importing the exemptions; doubt (1), the reach of FBiH čl. 30, stays. The rulebook 41/18 itself narrows FBiH čl. 30 st. 3 (thesis condition; 'magistri nauka' for 'magistri'; no exemption for an examination passed in BiH): that law-against-bylaw pair is filed for a candidate search (MH-644). Status unchanged (MH-636). Left by MH-651 (not proved): doubt (1) stays. FBiH čl. 30 stands in chapter III 'Izrada planskih dokumenata' of an act whose subject is planning and land use 'na nivou Federacije' (čl. 1 st. 1) and whose building is that 'iz nadležnosti Federacije' (čl. 34 st. 2), while čl. 30 st. 1 speaks of 'stručne poslove planiranja prostora i građenja' generally, the exam is the only one in the Federation, and čl. 116a binds the cantons to harmonise; the text settles neither reach. A second reading also stays open: st. 3 'od polaganja stručnog ispita oslobađaju se' may be only an exemption from the federal duty of st. 1, not a permission to work that a cantonal law must respect. Looked at by MH-667: no provision, definition or transitional article not already weighed in the notes above was found; left for a lawyer's reading (documentation/legal-review/).",
+  "found_in": "MH-155",
+  "found_at": "2026-12-18"
+}

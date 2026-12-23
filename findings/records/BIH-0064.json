@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0064",
+  "title": "Representativeness decision: the minister decides on the Board's proposal within 15 days of the request (čl. 230 st. 1–2) vs the Board's proposal due 'u odgovarajućem roku, a najkasnije u roku od 30 dana' before the minister may decide without it (čl. 228 st. 7)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 230 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Rješenje iz stava 1. ovog člana donosi se u roku od 15 dana od dana podnošenja zahtjeva, odnosno od dana otklanjanja nedostataka u smislu člana 228. stav 3. ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 228 st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Ako Odbor ne dostavi odgovarajući prijedlog u odgovarajućem roku, a najkasnije u roku od 30 dana od dana podnošenja zahtjeva, ministar može da odluči o zahtjevu i bez prijedloga Odbora."
+    }
+  ],
+  "explanation": "A Board proposal delivered on day 20, within the 30-day outer limit, comes after the 15 days the minister has for the decision on the proposal. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
+  "rejected_reason": "Both can be honoured: the Board's time limit is 'u odgovarajućem roku', with 30 days only as its outer limit, so the appropriate period can be one that lets the minister decide within 15 days; once it has passed without a proposal the minister may decide without it (čl. 228 st. 7) and still meet čl. 230 st. 2. The collision exists only if the appropriate period is read as the full 30 days, which the text does not require.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

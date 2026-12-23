@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0141",
+  "title": "Enhanced measures for clients from high-risk countries: all the measures of the law (AML law čl. 35 st. 1) vs the obliged entity need not apply all the enhanced measures 'listed below' and need only consider senior management approval (Pravilnik čl. 27 st. 3–4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 35 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "obveznik primjenjuje sljedeće mjere pojačane identifikacije i praćenja:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 27 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "primijeniti sve mjere pojačane identifikacije i praćenja navedene u nastavku"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 27 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "obveznik je dužan razmotriti:"
+    }
+  ],
+  "explanation": "A client resident in a country on the FATF list; the Pravilnik says not every measure 'navedene u nastavku' is needed. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26.",
+  "rejected_reason": "Reconcilable, both can be honoured: st. 3 relieves the obliged entity only of the Pravilnik's own catalogue 'navedene u nastavku' (st. 4), not of the measures of the law's čl. 35 st. 1, which still apply; and a duty to 'razmotriti' senior management approval permits nothing the law forbids — considering and obtaining approval satisfies both.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

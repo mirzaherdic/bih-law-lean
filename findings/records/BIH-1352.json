@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1352",
+  "title": "Time to apply to the public advertisement for fixed-term employment of an employee (namještenik) in Unsko-sanski kanton: eight days (USK Zakon o državnoj službi čl. 42 st. 5, 79) vs not less than 15 days (FBiH Zakon o namještenicima čl. 23 st. 4, 30 st. 7)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 42 st. 5",
+      "quote": "Prijava se podnosi u roku od osam dana od dana posljednje objave javnog konkursa."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 79",
+      "quote": "Odredba člana 42. ovog Zakona o prijemu državnog službenika u radni odnos na određeno vrijeme shodno se primjenjuje i na namještenike."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 23 st. 4",
+      "quote": "Rok za javni oglas ne može biti kraći od 15 dana računajući od dana objavljivanja oglasa prema stavu 2. ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 30 st. 7",
+      "quote": "Postupak prijema namještenika u radni odnos na određeno vrijeme provodi se prema odredbama čl. od 23. do 26. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the head of the body and the commission. Witness: the advertisement is published on day 0 and a candidate applies on day 12: late under the cantonal law, in time under the federal minimum, which čl. 30 st. 7 extends to fixed-term posts. The cantonal period is fixed ('u roku od osam dana'), not a minimum, so the head cannot satisfy both by a longer one. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. ",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

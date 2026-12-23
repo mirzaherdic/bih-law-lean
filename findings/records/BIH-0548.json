@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0548",
+  "title": "Building with the certificate that it is not unlawfully built: no use permit is to be issued for it (USK Zakon o prostornom uređenju i građenju čl. 140 st. 2), but the inspector must order the use prohibited of every building without a use permit except the buildings of čl. 140 st. 1 (čl. 161 st. 1 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 140 st. 2",
+      "quote": "Za građevine za koje je izdato uvjerenje nadležne službe da se ne smatraju bespravno izgrađenim, uz posjedovanje dokaza o pravu građenja za predmetnu parcelu, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 161 st. 1",
+      "quote": "Inspektor ima pravo i dužnost rješenjem narediti zabranu upotrebe građevine ili njenog dijela u slučaju: … da nije pribavljeno odobrenje za upotrebu za građevinu ili njen dio, osim za građevine iz člana 140. stav (1) ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 140 st. 1",
+      "quote": "Za građevine izgrađene poslije 23.05.1974. godine, a do 31.12.1991. godine, uz uslov da posjeduju odobrenje za građenje, nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 127",
+      "quote": "Građevine izgrađene do 23.05.1974. godine bez odobrenja za građenje ne smatraju se bespravno izgrađenim građevinama."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 129 st. 1",
+      "quote": "Izgrađena građevina može se početi koristiti, odnosno staviti u pogon, te izdati rješenje za obavljanje djelatnosti po posebnom propisu, tek nakon što organ uprave nadležan za poslove građenja izda odobrenje za njenu upotrebu"
+    }
+  ],
+  "explanation": "Proved in MH-630 (BihLaw.Findings.Bih0548.conflict : GenuineConflict) and cross-checked in MH-632 (BihLaw.Findings.Bih0548CrossCheck.conflict : GenuineConflict), see 'Cross-check (MH-632)' below. Lean: the situation is a building by the facts čl. 127, 140 and 161 test (built 1974-1991, building permit, certificate that it is not unlawfully built, proof of the right to build, use permit obtained, deviation from the certificate); the conduct is what happens to its use (continued, or prohibited by the inspector's decision). Čl. 140 st. 2, read with čl. 129 st. 1: scope certificate and proof of the right to build, exception čl. 140 st. 4 (a building that deviates from its certificate, sent to a procedure under the act), a permission to use the building without a use permit. Čl. 161 st. 1 tač. a: scope no use permit and not a building of čl. 140 st. 1 (the point's own 'osim'), a duty of the inspector ('ima pravo i dužnost') to order the use prohibited. Witness: a family house built in 1965 without a building permit, not unlawfully built (čl. 127), with the certificate and the land-register extract, lived in, never given a use permit, built as certified. Priority: one act, rank and legal order, no clause on priority; the conditions cross (a certificate building with a use permit is under st. 2 only; a building with no permit and no certificate under tač. a only), so lex specialis does not decide on the provisions' own conditions (unsettled_within_act_of_incomparable). The module also states the systematic reading (tač. a reaching only buildings that need a use permit, written as an exception for the st. 2 buildings) and proves that on it the two never collide (systematic_no_collision), so the finding is seen to rest on reading tač. a as written. Earlier note (MH-155): Candidate, not formalized. Found in MH-155 by the finite-case schedule scripts/discovery/schedules/usk-zpug-161.json (BihLaw.Discovery.UskZpug161: raw collision of čl. 140 st. 2 and čl. 161 st. 1 at the assignment 'certificate, not a building of čl. 140 st. 1', priority verdict genuine) and reread. Situation: a family house in Bihać built in 1965 without a building permit, which čl. 127 says is not unlawfully built; the municipal service has issued the certificate that it is not considered unlawfully built and the owner holds the land-register extract as proof of the right to build; the house is lived in and no use permit was ever issued. Čl. 140 st. 2: for such a building 'nije potrebno vršiti tehnički pregled, niti donositi odobrenje za upotrebu', the exception to the general rule of čl. 129 st. 1 that a building may be used only after the use permit: its use without a use permit is allowed. Čl. 161 st. 1 tač. a: the inspector 'ima pravo i dužnost' (a duty) to order by decision the prohibition of the use of a building 'da nije pribavljeno odobrenje za upotrebu …, osim za građevine iz člana 140. stav (1) ovog Zakona'. The house is not a building of st. 1 (not built 1974-1991 with a permit), so the inspector must prohibit the use the act allows. The exception clause names st. 1 and leaves st. 2 out, though both paragraphs give the same exemption in the same words. Same act; the conditions cross (a certificate building may have obtained a use permit; a building without a use permit need not have a certificate), so specialis does not order them. Readings and doubt: (1) the two norms have different addressees (the owner's permitted use, the inspector's duty to prohibit it); a formalization must choose the conduct both judge (the building's use: lawful to continue, or to be prohibited), as the schedule's outcome does; (2) a court may read čl. 161 st. 1 tač. a systematically as reaching only buildings that need a use permit, so that čl. 140 st. 2 counts too; the express 'osim za građevine iz člana 140. stav (1)' speaks against it (a listed exception, not a general proviso). Čl. 140 st. 2 may have been added by one of the amending laws after čl. 161 was written (not read: amending laws 3/16 to 1/25 not in corpus/). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json). Cross-check (MH-632): certified. The second formalization (BihLaw.Findings.Bih0548CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict with the same norms and conditions: čl. 140 st. 2 (certificate and proof of the right to build; čl. 140 st. 4, a building that deviates, as an Exception) as a permission that the building's use stand without a use permit, read with čl. 129 st. 1; čl. 161 st. 1 tač. a (no use permit, and not a building of čl. 140 st. 1, the point's own 'osim', kept in the scope) as the inspector's duty to prohibit the use; the same conduct (whether the use is ordered prohibited); the same witness class (a building of before 23. 5. 1974 without a building permit, certified under čl. 127, with proof of the right to build, no deviation, no use permit); the same priority argument (one act, the conditions cross: unsettled_within_act_of_incomparable). Differences, none of which removes the collision: (1) the second module writes the period of čl. 140 st. 1 as the day of building compared with 23. 5. 1974 (exclusive) and 31. 12. 1991 (inclusive), the first as one yes/no flag; the same condition. (2) The first adds the control for the systematic reading (systematic_no_collision); the second adds that a deviating building is outside the collision (no_collision_if_deviates). On the first module's open point whether čl. 140 st. 2 is later than čl. 161: the validity record of the act (meta.json, MH-598) shows čl. 140 st. 2 to 4 written by the amending law 8/13 (in force 28. 5. 2013), while čl. 161 st. 1 tač. a is the 2011 text; so the exception list of tač. a predates st. 2 and was not extended when st. 2 was added, which supports reading the gap as a drafting omission but does not change the result, since provisions of one consolidated act are not ordered by posterior (docs/method.md).",
+  "found_in": "MH-155",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0548",
+    "theorem": "BihLaw.Findings.Bih0548.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0548CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0548CrossCheck.conflict",
+      "issue": "MH-632"
+    }
+  }
+}

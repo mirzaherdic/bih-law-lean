@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1147",
+  "title": "Child with developmental difficulties in Hercegovačko-neretvanski kanton: preschool education may be given in a regular kindergarten or in a special one, with no condition (Zakon o predškolskom odgoju čl. 20 st. 1) vs in a special institution only where it cannot be organised in a preschool institution (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 12 st. 1, čl. 20)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "U dječjim vrtićima predškolski odgoj djece s teškoćama u psiho-fizičkom razvoju može se izvoditi po posebnim programima i metodama rada u sklopu redovitoga dječjeg vrtića ili u dječjim vrtićima za djecu s posebnim potrebama predškolske dobi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 20",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "U slučajevima kada se za djecu predškolskog uzrasta s posebnim potrebama ne može organizirati odgojnoobrazovni rad u predškolskoj ustanovi, taj rad može se djelimično ili u potpunosti obavljati u posebnim predškolskim odgojno-obrazovnim ustanovama."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 12 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Djeca s posebnim potrebama uključuju se u predškolske ustanove prema programima koji su prilagođeni njihovim individualnim potrebama."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 20 st. 2",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "Vrstu i stupanj teškoće u razvoju djeteta te potrebu osiguranja predškolskog odgoja djece s teškoćama u psiho-fizičkom razvoju utvrđuje stručno povjerenstvo"
+    }
+  ],
+  "explanation": "Found in MH-860. Addressees: the kindergartens and the authorities that place the child. Čl. 20 st. 1 puts the regular and the special kindergarten side by side as free alternatives. The framework law includes children with special needs in preschool institutions and allows a special institution only where the work cannot be organised there. Witness: a child with a mild hearing impairment, for whom the regular kindergarten in Konjic can organise the work, is placed in a special kindergarten: čl. 20 st. 1 allows it, framework čl. 20 (read a contrario, with čl. 12) does not. Doubts: (1) the framework limit is an a contrario reading of 'U slučajevima kada se … ne može organizirati'; (2) čl. 20 st. 1 may only list the two places and leave the choice to the commission of st. 2, which has to apply the framework law; st. 2 gives it the kind and degree of the difficulty and the need for education, not the place. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju (5/00, never amended as far as the lists read show; a hand transcription of the gazette scan). A new preschool law was still a proposal before the Government in May 2026 (documentation/leads/mh-860-hnk-education.md, section 1). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+  "found_in": "MH-860",
+  "found_at": "2026-12-22"
+}

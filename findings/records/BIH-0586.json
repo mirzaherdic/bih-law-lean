@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0586",
+  "title": "'Medicinska sredstva u smislu ovog Zakona' defined twice in the state Zakon o lijekovima i medicinskim sredstvima: čl. 2 tač. iii without any purpose, čl. 96 st. 1 only for the purposes it lists (diagnosis, prevention, treatment, injury, anatomy, conception), so a product applied to humans for another purpose is a device under one and not under the other",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 2 tač. iii",
+      "quote": "Medicinska sredstva u smislu ovog Zakona su instrumenti, aparati, materijal i drugi proizvodi koji se primjenjuju na ljudima i koji svoju osnovnu namjenu, određenu od proizvođača, ne postižu na osnovu farmakološke, imunološke ili metaboličke aktivnosti, već se koriste sami ili u kombinaciji, uključujući i softver potreban za pravilnu upotrebu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 96 st. 1",
+      "quote": "U smislu ovog Zakona, medicinska sredstva su: instrumenti, aparati, materijal i drugi proizvodi koji se primjenjuju na ljudima i koji svoju osnovnu namjenu, određenu od proizvođača, ne postižu na osnovu farmakološke, imunološke ili metaboličke aktivnosti, već se koriste sami ili u kombinaciji, uključujući i softver potreban za pravilnu upotrebu, a u svrhu:"
+    }
+  ],
+  "defect": {
+    "term": "Medicinska sredstva",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both definitions give the meaning of the term for the whole act ('u smislu ovog Zakona'). Čl. 2 tač. iii counts every instrument, apparatus, material or other product applied to humans that does not achieve its principal purpose pharmacologically, immunologically or metabolically; čl. 96 st. 1 counts the same products only 'a u svrhu' of the purposes listed in its points a)–d). A product applied to humans for a purpose outside a)–d) (contact lenses without corrective power worn for appearance, an instrument for tattooing) is a medical device by čl. 2 tač. iii and not by čl. 96 st. 1; no meaning of the term agrees with both definitions on it.",
+    "reading": "Each definition is read as a full definition of the term ('su'), as both say; the purpose clause of čl. 96 st. 1 is read as a condition ('a u svrhu:'), not as an example. Read conjunctively, čl. 2 tač. iii as a short form of čl. 96 st. 1 (the reading most favourable to the act, which the placing of čl. 2 among the definitions and of čl. 96 at the head of the device chapter may support), the term has one meaning and there is no defect; the act does not say which it takes."
+  },
+  "explanation": "Proved in MH-649 and cross-checked in MH-654, both on the reading stated here (BihLaw.Findings.Bih0586.defect, DefinitionUnsatisfiable on the reading 'full'). The set: čl. 2 tač. iii, and čl. 96 st. 1 written as one definition with čl. 98 ('U medicinska sredstva ubrajaju se i proizvodi:' a) products the manufacturer intended for use with a device, b) custom-made for an individual patient, c) intended for clinical investigation), which adds cases to čl. 96 st. 1. Čl. 97 (in vitro diagnostic devices 'su medicinska sredstva koja …') is read as defining a narrower term with 'medicinska sredstva' as its genus and is left out; read as adding cases it would not change the proof (the witness is no in vitro product). 'određenu od proizvođača' is read as a fact of the product; 'proizvođač' (čl. 2 tač. rr, jjj) is defined through medical devices, and the witness's maker makes other devices, so the circle plays no part. Witness: coloured contact lenses without corrective power, worn for appearance, made in series by a maker of corrective lenses: applied to humans, non-pharmacological, for none of the purposes a)–d) of čl. 96 st. 1, none of the products of čl. 98; a device by čl. 2 tač. iii and not by čl. 96–98. Controls: on the reading 'shortForm' (čl. 2 tač. iii a short form of čl. 96–98 without force of its own) the meaning of čl. 96 with čl. 98 satisfies the set (shortForm_satisfiable) and is the only one (shortForm_determined). The finding rests on the reading; čl. 1 st. 1 ('za upotrebu u humanoj medicini') may support the short-form reading, but neither definition refers to the other. Cross-check (MH-654): a second module written without reading this one (BihLaw.Findings.Bih0586CrossCheck) proves the same failure (DefinitionUnsatisfiable) on the same reading (čl. 2 tač. iii a full definition, 'su'; the purpose clause of čl. 96 st. 1, 'a u svrhu:', a condition; the short-form reading proved satisfiable and determined in both). Same definitions in the set: both found čl. 98 ('U medicinska sredstva ubrajaju se i proizvodi:'), which the claim does not list, and added it as cases on top of čl. 96 st. 1; both leave out čl. 97 as defining a narrower term by its genus; both read 'određenu od proizvođača' as a fact of the product and 'već se koriste sami ili u kombinaciji …' as no condition. Same witness (coloured contact lenses without corrective power, worn for appearance, none of the products of čl. 98), a failure in both sets. Differences, none of which changes the result: (1) this module folds čl. 98 into čl. 96 st. 1 as one definition and leaves čl. 2 tač. iii unqualified; the cross-check writes čl. 98 as a definition of its own to which both čl. 2 tač. iii and čl. 96 st. 1 give way for the products it names. So in this module the set also fails on a čl. 98 product outside čl. 2 tač. iii's words (an accessory not itself applied to humans), in the cross-check not; neither module rests on that, and the witness is no čl. 98 product. (2) This module lists the four purposes a)–d) separately, the cross-check as one fact; the witness has none of them in both. Found in MH-644 (reading of the law's definitions, čl. 2, and the device chapter, čl. 96–99; definitions.py listed čl. 2 tač. iii but not čl. 96 st. 1, which was compared by hand). Two definitions of one term in one scope: čl. 2 tač. iii and čl. 96 st. 1 use the same words, but čl. 96 st. 1 adds 'a u svrhu:' and four purposes (diagnosis, prevention, monitoring, treatment or alleviation of disease; diagnosis, monitoring, treatment or alleviation of injury or disability; investigation, replacement or modification of anatomy or a physiological process; control of conception). For a product applied to humans for another purpose (a cosmetic or aesthetic one) the definitions disagree: such a product must be entered in the Agency's register before it is traded (čl. 108 st. 2) under čl. 2 tač. iii and need not be under čl. 96 st. 1. The rulebook 4/10 (čl. 3 st. 1, 'u smislu ovog Pravilnika') follows čl. 96 st. 1; it is another act's own scope and not compared. The failure rests on the reading in `defect.reading`; read as one definition with its short form, the term is determinate. Severity low.",
+  "status": "certified",
+  "found_in": "MH-644",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0586",
+    "theorem": "BihLaw.Findings.Bih0586.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0586CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0586CrossCheck.defect",
+      "issue": "MH-654"
+    }
+  }
+}

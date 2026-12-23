@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0017",
+  "title": "No appeal against first-instance decisions of parliaments and governments (čl. 222 st. 5) vs appeal must be allowed where court review is excluded (čl. 222 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 5",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Protiv rješenja domova Parlamenta Federacije i zakonodavnog tijela kantona odnosno gradskog i općinskog vijeća, kao i rješenja Vlade Federacije i vlade kantona donesenog u prvom stupnju ne može se izjaviti žalba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 7",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba mora biti dozvoljena protiv svih prvostepenih rješenja u kojima je zakonom isključen upravni spor."
+    }
+  ],
+  "explanation": "A first-instance decision of the Government of the Federation in a matter where some law excludes an administrative dispute: st. 5 excludes an appeal, st. 7 says an appeal must be allowed.",
+  "rejected_reason": "Different addressees: st. 7, like st. 3 and 4, directs the federal and cantonal legislatures that regulate appeal rights in the sectoral laws of st. 1 and 2, while st. 5 is a rule applied in procedures. A clash would arise only between st. 5 and a law excluding court review of such decisions (law_vs_law); none is in the corpus.",
+  "found_in": "MH-61",
+  "found_at": "2026-12-14"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0786",
+  "title": "Pupils of vocational and art schools who achieved excellent success throughout secondary education are exempt from the final exam (Zapadnohercegovački kanton Zakon o odgoju i obrazovanju u srednjoj školi čl. 73 st. 3–4) vs secondary vocational education and training ends by taking the final exam/matura (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 11 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 73 st. 4",
+      "quote": "Učenik koji je tijekom cijelog srednjoškolskog obrazovanja postigao odličan uspjeh oslobađa se polaganja mature odnosno završnog ispita."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 73 st. 3",
+      "quote": "Završni ispit polaže učenik strukovne ili umjetničke škole."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 11 st. 2",
+      "quote": "Srednje stručno obrazovanje i obuka završavaju se polaganjem završnog ispita/mature."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 2 tač. b",
+      "quote": "Institucija srednjeg stručnog obrazovanja i obuke je srednja škola organizirana kao srednja tehnička i stručna škola, umjetnička škola, škole posebne namjene i druge vrste škola"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 18 st. 1",
+      "quote": "Strukovne škole su tehničke, industrijske, obrtničke i druge"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 24",
+      "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH"
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-secondary.md). Text: the ŽZH act as published in 20/17 (in force 24 November 2017) with the Zakon o izmjenama i dopunama 11/24 applied in MH-211 (corpus meta.json); the cited provisions were not changed by 11/24 unless said. Addressees: a ŽZH vocational school (technical, industrial, crafts, čl. 18 st. 1) or art school and its pupil. The act makes every pupil take the matura or the final exam at the end of secondary education (čl. 73 st. 1), the final exam for vocational and art pupils (st. 3), and exempts the pupil with excellent success throughout secondary education (st. 4). 63/08 čl. 11 st. 2 has vocational education end by taking the final exam/matura in every VET institution of čl. 2 tač. b (technical and vocational schools, art schools, others). Witness: a pupil of a four-year technical school in Široki Brijeg with general success 'odličan' in each of the four grades completes in June 2027 without the final exam: ŽZH permits it, 63/08 requires the exam. Controls: a pupil with one year 'vrlo dobar' takes the exam under both; a gymnasium pupil is outside 63/08. Same shape as the certified BIH-0559 (ŽP) and the candidate BIH-0700 (ZDK); the ŽZH exemption rests on success alone. Priority: two legal orders, no specialis or posterior between them, no clause defers; 63/08 binds the cantons by its own terms (čl. 24) and the ŽZH act names it as a basis of its schools' work (čl. 4 tač. d); 63/08 čl. 11 st. 3 read, as in BIH-0559, as rules on how the exam is taken, not a power to dispense with it. Doubts: 'završavaju se polaganjem' read as a requirement (as BIH-0559); the ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (2025, applying from 2025/2026) is not in corpus (MH-794 ingests it) and, as the later special cantonal law, may regulate the final exam of vocational schools: reread the pair after MH-794; the minister's rulebook (čl. 73 st. 6) is not in corpus and cannot remove the statutory exemption. Reread in MH-862 with the ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (2/25) in corpus: it settles the pair for vocational, technical and art schools from 1 September 2025; see the rejection.",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0786",
+    "theorem": "BihLaw.Findings.Bih0786.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-862): BihLaw.Findings.Bih0786.not_genuine. The ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (Narodne novine ŽZH 2/25), applied from the school year 2025/2026 (čl. 58), covers the same schools as 63/08 (technical, vocational and art schools, čl. 3 st. 1 tač. b) and repeats 63/08 čl. 11 st. 2: 'Srednje strukovno obrazovanje i obuka završava se polaganjem završnog ispita' (čl. 32 st. 1). Its čl. 54 st. 2 gives it precedence over the secondary school law in those schools: 'U slučaju sukoba odredbi ovoga Zakona i odredbi Zakona koji uređuje djelatnost srednjoškolskog odgoja i obrazovanja u Županiji … primijenit će se odredbe ovoga Zakona.' If the common words require the exam, čl. 32 displaces the exemption of čl. 73 st. 4 in vocational schools (cantonal_pair_settled) and cantonal law agrees with 63/08; if they do not, 63/08 does not exclude the exemption. Neither reading leaves a conflict. The exemption stays for gymnasium pupils, whom 63/08 does not govern. The rejection rests on the 2025 law (collides_without_2025_law) and says nothing about pupils who finished before 1 September 2025, when the vocational law 22/13 (not in corpus) applied."
+}

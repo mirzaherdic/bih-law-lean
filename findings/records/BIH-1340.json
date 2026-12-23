@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1340",
+  "title": "Which law governs the employees (namještenici) of the bodies of Tuzlanski kanton: the federal employees law stops applying on the canton's territory (TK Zakon o državnoj službi čl. 109 st. 2) vs it regulates the status of employees in cantonal, city and municipal bodies (FBiH Zakon o namještenicima čl. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 109 st. 2",
+      "quote": "на подручју Кантона се престаје примјењивати Закон о намјештеницима у органима државне службе у Федерацији Босне и Херцеговине"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 79",
+      "quote": "Kantoni su dužni u roku od tri mjeseca od dana stupanja na snagu ovog Zakona staviti van snage svoje zakone kojima su uređeni radni odnosi namještenika u kantonalnim, općinskim i gradskim organima državne službe."
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: every civil service body of the canton, its cities and municipalities. The cantonal law orders that the federal employees law no longer be applied there; that law names those same bodies as its field and contains no exit for a canton. Witness: a head of a cantonal body must decide on the employment rights of an employee: one rule tells the head to leave the federal law aside, the other to apply it. This is the root of the other MH-936 pairs for this canton; a session that settles it largely settles them. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. The kind follows the duty on the bodies; it could also be recorded as a clash of competence. The cantonal provision cites 49/05 only: 103/21 is an amendment of the same law, not a new one.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

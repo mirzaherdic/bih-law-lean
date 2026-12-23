@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0044",
+  "title": "Lawsuit against an internal transfer decision: time-barred one year from delivery (Pravilnik čl. 7 st. 4) vs filed within 30 days of receipt of the final decision and no later than one year from its adoption (čl. 13 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/12",
+      "article": "čl. 7 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/r9xMTgkQEu8=",
+      "quote": "Zastarjelost podnošenja tužbe pred Sudom Bosne i Hercegovine nastupa u roku jedne godine od dana dostave odluke."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/12",
+      "article": "čl. 13 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/r9xMTgkQEu8=",
+      "quote": "Tužba se podnosi u roku 30 dana od dana prijema konačne odluke o premještaju, a ne može se podnijeti nakon isteka roka u trajanju jedne godine od dana donošenja odluke koja se osporava."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/12",
+      "article": "čl. 7 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/r9xMTgkQEu8=",
+      "quote": "Protiv odluke može se izjaviti žalba rukovodiocu organa u roku 15 dana od dana prijema odluke."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/12",
+      "article": "čl. 13 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/r9xMTgkQEu8=",
+      "quote": "Konačne odluke o premještajima i raspoređivanjima, stavljanju na raspolaganje i prestanku radnog odnosa koje se donose primjenom odredbi ovog pravilnika mogu se osporiti podnošenjem tužbe Sudu Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o internom premještaju i raspoređivanju zaposlenika u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 19/12",
+      "article": "čl. 7 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/r9xMTgkQEu8=",
+      "quote": "Podnošenje žalbe iz stava (2) ovog člana ne sprečava zaposlenika da traži zaštitu povrijeđenog prava pred Sudom Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Both articles of the Council of Ministers' rulebook on internal transfers govern the same lawsuit: an employee of a BiH institution challenging a transfer decision (odluka o internom premještaju i raspoređivanju, čl. 7 st. 1) before the Court of BiH. Čl. 7 st. 4 makes the right to sue lapse one year from delivery of the decision; čl. 13 st. 2 requires the suit within 30 days of receipt of the final decision and bars it one year after the decision was adopted. Witness: a transfer decision adopted on 1 March and delivered on 10 March is not appealed (čl. 7 st. 2: 15 days), so it is final; the employee sues on 1 June. Under čl. 7 st. 4 the suit is not time-barred (less than a year from delivery); under čl. 13 st. 2 it is out of time (more than 30 days from receipt). A second case: a decision delivered ten days after adoption and challenged 360 days after delivery is within čl. 7 st. 4's year and past čl. 13 st. 2's year counted from adoption. The court must either hear or dismiss the suit. Both provisions are in one act (no posterior); neither scope is narrower (čl. 13 covers final decisions, and every transfer decision becomes final once the appeal period passes or the appeal is decided; čl. 7 st. 3 lets the employee sue without appealing), and neither refers to the other. Čl. 7 st. 4 repeats the law's one-year period (Zakon o radu u institucijama BiH čl. 83 st. 5); čl. 13 st. 2 departs from it (BIH-0045). Lead from MH-70. Text of the Pravilnik: Službeni glasnik BiH 19/12 (act page on sluzbenilist.ba); its only amendment, 49/13, replaces čl. 4 st. 2 (the meaning of a higher or lower level of post) and leaves the articles cited here unchanged (found in maintenance round 2, MH-116; MH-68 had reported no amendment). Rejected in MH-72 (rejected_reason): the reading above, that neither scope is narrower, overlooks suits filed while an appeal is still pending, which čl. 7 st. 3 allows and only čl. 7 st. 4 governs; čl. 13 st. 2 is the special rule for final decisions.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0044",
+    "theorem": "BihLaw.Findings.Bih0044.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-72): BihLaw.Findings.Bih0044.settled (Settled čl. 13 st. 2 over čl. 7 st. 4 by lex specialis); collide shows the collision (a final decision delivered on day 9, final on day 24, suit on day 92). The cases are nested: čl. 7 st. 4 covers every suit against a transfer decision, including one filed while an appeal to the head of the body is pending (čl. 7 st. 3), and čl. 13 st. 2 only suits against final decisions ('konačne odluke o premještaju'). It is strictly narrower, in the same act, with no clause on priority, so a suit against a final transfer decision is due within its 30 days (and a year from adoption), and čl. 7 st. 4's year remains for suits filed before the decision is final. The law's own one-year limitation (Zakon o radu u institucijama BiH čl. 83 st. 5) against čl. 13 st. 2 is the separate law-vs-bylaw finding BIH-0045."
+}

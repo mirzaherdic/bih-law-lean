@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0884",
+  "title": "General hospital without a paediatrics unit: 'opća bolnica ne mora imati jedinicu za pedijatriju' if a children's hospital exists in the place or nearby (HBŽ Zakon o zdravstvenoj zaštiti čl. 64 st. 3) vs a general hospital performs at least surgery, internal medicine, paediatrics and gynaecology and obstetrics and must have organised hospital departments for them (FBiH Zakon o zdravstvenoj zaštiti čl. 98 st. 1; Pravilnik o bližim uvjetima prostora, opreme i kadra čl. 149)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 64 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Ako u mjestu ili neposrednoj blizini opće bolnice postoji dječja bolnica, opća bolnica ne mora imati jedinicu za pedijatriju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 98 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Opšta bolnica je zdravstvena ustanova koja obavlja najmanje djelatnosti hirurgije, interne medicine, pedijatrije, te ginekologije i porođajnog i ima posteljne, dijagnostičke i druge mogućnosti prilagođene svojoj namjeni."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 149",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "Opća bolnica mora imati organizirane bolničke odjele za djelatnosti iz stava (1) ovog člana"
+    }
+  ],
+  "explanation": "Found in MH-232 (documentation/leads/mh-232-hbz-health.md). Situation: a general hospital in Kanton 10 near which a children's hospital operates is set up, or keeps working, without a paediatrics unit. HBŽ čl. 64 st. 3 (second sentence) allows it; FBiH čl. 98 st. 1 defines the general hospital as one that performs at least paediatrics among four fields, and the federal Pravilnik 5/20, 1/26 čl. 149 st. 2 requires organised hospital departments for each of them (the minister's rješenje on conditions, FBiH čl. 57, rests on those conditions). Running a general hospital without paediatrics is allowed by the cantonal norm and not by the federal ones. The federal Zakon o zdravstvenoj zaštiti governs health care in the whole Federation (čl. 1); health is a shared competence in which the Federation sets policy and enacts laws (FBiH Constitution čl. III.2 tač. b, III.3), and the provisions cited name cantonal or municipal bodies and institutions. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm to apply without making the collision disappear (subordinate illegality), as in BIH-0458 and BIH-0460. Whether a contrary cantonal provision is void or awaits harmonisation is a constitutional question; the collision of the texts stands either way. The cantonal st. 2 itself requires paediatrics bed capacity; st. 3 is its express exception, so within the act it is lex specialis. Dates: 11/05 text; FBiH čl. 98 applies since 10. 8. 2010, the Pravilnik since 5/20. Doubts: (1) whether a children's hospital exists in or near any general hospital of the canton is a fact not read; the collision is of the norms, and its practical weight is small (severity low). (2) Read narrowly, 'jedinica' might be a unit separate from a department; the federal Pravilnik requires a department, which the cantonal exception plainly dispenses with. A related lead not recorded: čl. 64 st. 6 (a cantonal hospital need not have capacities for a field a special hospital in the canton covers) against FBiH čl. 100 st. 1 (a cantonal hospital meets the conditions of a general hospital); it collides only if the special hospital covers one of the four general-hospital fields, which is a further supposition.",
+  "found_in": "MH-232",
+  "found_at": "2026-12-21"
+}

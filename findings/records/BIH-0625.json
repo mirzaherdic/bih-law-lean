@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0625",
+  "title": "Offence of a forest user that 'vrši sječu šume suprotno odredbama člana 6. stav 7.' (FBiH Uredba o šumama čl. 53 tač. 6): since 26/10 renumbered čl. 6, st. 7 is the appeal against a decision and no felling can be contrary to it",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 53",
+      "quote": "Novčanom kaznom od 12.000 do 15.000 KM kaznit će se korisnik šuma ili drugo pravno lice ako: … vrši sječu šume suprotno odredbama člana 6. stav 7.;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 7",
+      "quote": "(7) Protiv rješenja iz stava 4. ovog člana može se izjaviti žalba Federalnom ministarstvu u roku od osam dana od dana prijema istog."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 8",
+      "quote": "(8) Stabla u šumi mogu se sjeći tek poslije izvršene doznake, izrade projekta za izvođenje i obavještavanja kantonalne uprave i jedinice lokalne samouprave na čijem se području vrši sječa."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "vrši sječu šume suprotno odredbama člana 6. stav 7.",
+    "why_unsatisfiable": "Čl. 6 st. 7 (as renumbered by 26/10 čl. 2) gives a right of appeal against a decision to the Federal Ministry within eight days; it says nothing on felling, so no felling is 'suprotno odredbama člana 6. stav 7.' and neither the forest user nor another legal person (nor its responsible person, čl. 53 st. 2) can commit the offence of item 6. The rule on felling it cited in 83/09 (felling only after marking, the execution project and notice to the cantonal administration and the municipality) is now st. 8."
+  },
+  "explanation": "Found in MH-706. Čl. 53 st. 1 item 6 fines a forest user or other legal person 12.000 to 15.000 KM for felling contrary to čl. 6 st. 7. In 83/09 čl. 6 st. 7 was 'Stabla u šumi mogu se sjeći tek poslije izvršene doznake, izrade projekta za izvođenje i obavještavanja kantonalne uprave i jedinice lokalne samouprave'; 26/10 čl. 2 inserted a new st. 3 in čl. 6 and renumbered st. 3-7 as 4-8 without changing the penalty provisions, so st. 7 is now the appeal against a decision (BIH-0624) and the felling rule is st. 8. Read as written, item 6 has no case; read as the drafters meant ('stav 8.'), it fines felling before marking, project and notice. The amendment regression lint reports it as a stale shifted_ref. The Uredba fines other unlawful felling elsewhere (čl. 54 tač. 1, 55 tač. 9), so severity low. Text: corpus/fbih/uredba-o-sumama (83/09 with 26/10, 38/10, 60/11 applied by hand); the Uredba applied until six months after U-28/10 (34/11 of 6. 6. 2011). Formalized in MH-713 (BihLaw.Findings.Bih0625): a felling is contrary to a paragraph of čl. 6 when that paragraph has a rule the felling breaches; st. 4 (unsettled ownership or boundaries) and st. 8 (marking, project, notice) do, st. 7 (a right of appeal) addresses no one's felling, so the conditions of item 6 hold in no situation (DeadRule); read with 'stav 8.' the rule lives (repaired_live). A felling while an appeal is pending is not read as contrary to st. 7: st. 7 gives no suspensive effect (that is the administrative-procedure law's matter) and names no decision that exists (BIH-0624). Cross-checked in MH-718 (BihLaw.Findings.Bih0625CrossCheck.defect : DeadRule), written from the claim and čl. 6 and 53 without the first module. Both encode the same joined conditions (a forest user or another legal person; a felling contrary to čl. 6 st. 7) and the same reading: a felling is contrary to a paragraph that lays down a rule the felling breaks, and st. 7, a right of appeal, lays down none; both show the rule lives read as 'stav 8.' (repaired_live, st8_reading_live). The reading of a felling while an appeal is open, which the first module rejects in prose (st. 7 gives no suspensive effect and names no decision that exists), the cross-check proves dead as well (defect_appeal: it needs a decision 'iz stava 4.', and none is issued, BIH-0624). Differences, none affecting the result: the first module's situation records the facts st. 4 and st. 8 ask about and its conduct is whether the person is fined; the cross-check's records the paragraphs of čl. 6 the felling is contrary to (st. 1-6 and 8 taken, conservatively, as rules a felling can break) and models item 6 as the prohibition of felling the penalty presupposes. The responsible person's fine (čl. 53, last sentence, 'za prekršaj iz stava 1.') has no case where item 6 has none. Not read by either session: the correction 33/10 (an untitled 'ISPRAVKU' in the act list of 7. 6. 2010, text not free; corpus/sources/fbih.md, MH-699); 38/10 and 60/11 cite the Uredba without it, so it amended no provision, but whether it corrected the printed 26/10 is not known.",
+  "found_in": "MH-706",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0625",
+    "theorem": "BihLaw.Findings.Bih0625.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0625CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0625CrossCheck.defect",
+      "issue": "MH-718"
+    }
+  }
+}

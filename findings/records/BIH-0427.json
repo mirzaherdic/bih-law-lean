@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0427",
+  "title": "Grantor to invite electricity concessionaires to sign annexes 'u roku od 90 dana od dana stupanja na snagu ovog zakona' (RS Zakon o koncesijama čl. 30b st. 2, inserted by 16/18): read in the act, the 90 days ended on 21 October 2013, more than four years before the duty existed (3 March 2018)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o koncesijama",
+      "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+      "article": "čl. 30b st. 2",
+      "url": "https://web.archive.org/web/20251107101946id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D0%A1%D0%93%20%D0%A0%D0%A1%2016_18.pdf",
+      "quote": "Koncesionare, proizvođače električne energije u hidroelektranama i termoelektranama koji do stupanja na snagu ovog zakona imaju zaključene ugovore o koncesiji za izgradnju i korišćenje elektroenergetskih objekata, koncendent će, u roku od 90 dana od dana stupanja na snagu ovog zakona, pozvati da pristupe sklapanju aneksa ugovora o koncesijama radi usklađivanja njegovih odredaba sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o koncesijama",
+      "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+      "article": "čl. 70",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_koncesijama_0.zip",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o koncesijama",
+      "gazette": "Službeni glasnik Republike Srpske 59/13, 16/18, 70/20, 111/21",
+      "article": "čl. 30n",
+      "url": "https://web.archive.org/web/20251107101946id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%BA%D0%BE%D0%BD%D1%86%D0%B5%D1%81%D0%B8%D1%98%D0%B0%D0%BC%D0%B0%20%D0%A1%D0%93%20%D0%A0%D0%A1%2016_18.pdf",
+      "quote": "Nadležna ministarstva za predmetne koncesije navedene u Glavi V odjeljak 1. pododjeljci od 1.1 do 1.6 ovog zakona obavezna su da u roku od 60 dana od dana stupanja na snagu ovog zakona donesu pravilnike o kriterijumima za određivanje visine koncesione naknade i visine garancija, kao i o načinu raspodjele koncesione naknade za korišćenje, ukoliko se koncesiona djelatnost obavlja na teritoriji više jedinica lokalne samouprave."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the grantor (koncendent) on 3 March 2018, when 16/18 (which inserted čl. 30b) enters into force, with a concessionaire producing electricity in a hydro or thermal power plant under a concession contract concluded before 23 July 2013 not yet invited",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 70, the eighth day after its publication in 59/13 on 15 July 2013, i.e. 23 July 2013; the 90 days ended on 21 October 2013, while 16/18 (published 23 February 2018, in force on the eighth day, 3 March 2018) inserted both the duty and the concession fees of st. 1 the annexes are to align the contracts with"
+  },
+  "explanation": "Proved in MH-551 and cross-checked in MH-564, both on the reading stated here. 16/18 čl. 4 inserted the articles 30a to 30n (concession fees and guarantees by sector) into the Zakon o koncesijama. čl. 30b st. 1 fixes the fee for electricity facilities; st. 2 obliges the grantor to invite the producers in hydro and thermal power plants with contracts concluded 'do stupanja na snagu ovog zakona' to sign annexes aligning them with the law, within 90 days 'od dana stupanja na snagu ovog zakona'. Inside the act both phrases name 23 July 2013 (čl. 70). The amending acts' own final articles are not part of the law's text (meta.json). čl. 30n (the ministries to adopt rulebooks on fees and guarantees within 60 days) has the same shape. Text: corpus/rs/zakon-o-koncesijama (59/13 with 16/18, 70/20, 111/21 applied; no official consolidated text). The doubt, as in BIH-0409 and BIH-0410: the other reading counts the period from the entry into force of the amending act, evidently what the legislature meant, but it needs 'ovog zakona' to name the amending act although the words stand in the amended act, and the amending act has no final provision of its own on the period. The finding rests on the literal reading and says so. Found by the MH-532 lead list (scripts/bulk/reading_leads.py: a time limit counted from 'stupanja na snagu ovog zakona' in text an amending act wrote, checked against the edit list scripts/corpus/amendments/). Lean (BihLaw.Findings.Bih0427): 59/13 in force addDays 8 of 15 July 2013 = 23 July 2013 (čl. 70), so the 90 days end on 21 October 2013 and the 60 days of čl. 30n on 21 September 2013; 16/18 adopted on 8 February 2018 (Broj: 02/1-021-95/18) and in force addDays 8 of 23 February 2018 = 3 March 2018 (its čl. 8). 16/18 was read whole in the Assembly's adopted text: eight articles (čl. 1 to 7 amend or insert provisions of the law, čl. 8 entry into force), no provision of its own on the period (čl. 30a st. 3, on the public enterprises' contracts 'do 31. marta 2018. godine', has a fixed date). St. 2 governs the grantor (koncendent, čl. 5 tač. a) of a concession to a producer of electricity in a hydro or thermal power plant whose contract was concluded before 23 July 2013 (so 'do stupanja na snagu ovog zakona' on either reading), on any day from 3 March 2018; complying means inviting the concessionaire on a calendar day no later than the last day of the 90 days and not before the National Assembly adopted the provisions the annexes align the contract with (the fees of čl. 30b st. 1, 8 February 2018). `defect` proves the duty impossible for such a grantor on 3 March 2018. `defect_30n` proves čl. 30n (the competent ministries' rulebooks on the fees, 60 days) alike. Controls `amendingLaw_meetable` and `rulebooks_amendingLaw_meetable`: counted from 16/18's entry into force (to 1 June and 2 May 2018) both can be met. On the literal reading čl. 30n repeats for the fees of 16/18 the duty čl. 68 st. 3 of 59/13 set for the original rulebooks (six months from 23 July 2013). Cross-check (MH-564): a second module written without reading this one (BihLaw.Findings.Bih0427CrossCheck) proves the same impossible duty on the same reading: čl. 30b is an article of the act, so 'stupanja na snagu ovog zakona' is 23 July 2013 (čl. 70, addDays 8 of 15 July 2013) and the 90 days end on 21 October 2013 (addDays 90), while the duty governs from 3 March 2018 (addDays 8 of 23 February 2018). Same conditions (the grantor, čl. 5 t. a); a concessionaire producing electricity in a hydro or thermal power plant; a concession contract for building and using electricity facilities concluded before 23 July 2013, so 'do stupanja na snagu ovog zakona' on either reading; no exception), same witness class (such a grantor on 3 March 2018; each witness falls under the other's applies), same compliance condition (an invitation to the annex within the period, not before the fees of st. 1 exist) up to its floor. Differences, none of which changes the result: (1) the floor of compliance is the adoption of the amending act by the legislature (8 February 2018) there and its entry into force (3 March 2018) here, for an addressee who has not yet invited the concessionaire on that day; the first module's earlier floor is the better one, as it needs no assumption about the day of entry into force, and the result is the same. (2) The cross-check writes hydro or thermal production and the contract's object (construction and use) as separate conditions and adds 'not yet invited on 3 March 2018'; the first joins grantor and producer in one condition and has no 'already invited' case, so its scope is a little wider; the cross-check's class lies inside it. (3) The cross-check's proof holds for any count of the 90 days that ends before 3 March 2018 (impossible_of_periodEnd). (4) The cross-check does not model čl. 30n (the ministries' rulebooks, 60 days), which stands or falls with čl. 30b st. 2. Both modules state that the legislature evidently meant the other reading (counted from the amending act, the duty is meetable: amendingLaw_meetable there, amending_law_reading_meetable here); the defect is the text as written. Certified on that reading, as BIH-0409, BIH-0410 and BIH-0421.",
+  "found_in": "MH-532",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0427",
+    "theorem": "BihLaw.Findings.Bih0427.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0427CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0427CrossCheck.defect",
+      "issue": "MH-564"
+    }
+  }
+}

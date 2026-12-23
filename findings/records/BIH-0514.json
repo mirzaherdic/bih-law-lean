@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0514",
+  "title": "Competent bodies to adopt every bylaw of the act 'u roku od šest mjeseci od dana stupanja na snagu ovog zakona' (Brčko Zakon o predškolskom vaspitanju i obrazovanju čl. 53 st. 1, replaced by 39/08): read in the act, the period ended by 8 July 2008 at the latest, before 39/08 was adopted (19 September 2008)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+      "article": "čl. 53 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Nadležni organi i lica dužni su u roku od šest mjeseci od dana stupanja na snagu ovog zakona donijeti sve podzakonske akte predviđene ovim zakonom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+      "article": "čl. 56",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+      "quote": "Ovaj zakon stupa na snagu 8. (osmog) dana od dana objavljivanja u «Službenom glasniku Brčko distrikta Bosne i Hercegovine»."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a bylaw a provision of 39/08 provides (for instance the bylaw of the šef Odjeljenja under čl. 47 st. 3, which 39/08 čl. 20 inserted, or the rulebook of čl. 28 st. 3, which 39/08 čl. 12 gave to the šef Odjeljenja) that is not yet adopted on the day 39/08 enters into force",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 56, the eighth day after its publication in Službeni glasnik Brčko distrikta BiH 13/07; the act was adopted on 28 February 2007 and issue 13/07 appeared in 2007, so the act was in force by 8 January 2008 at the latest and the six months ended by 8 July 2008 at the latest; the duty in this wording exists only from 39/08, which the Assembly adopted on 19 September 2008 and which entered into force on the eighth day after its publication (its čl. 25), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "39/08 čl. 23 replaced čl. 53 whole ('Član 53 mijenja se i glasi:'; edit '39/08 čl. 23' in scripts/corpus/amendments/brcko-zakon-o-predskolskom-vaspitanju-i-obrazovanju-u-brcko-distriktu-bosne-i-hercegovine.json). 39/08 was read in MH-543 on the Assembly's print (skupstinabd.ba, file '03B39-08'): adopted at the 19th extraordinary session on 19 September 2008 (Broj: 01-02-176/08); its čl. 1–24 are all amending instructions and its čl. 25 only fixes its entry into force ('Ovaj zakon stupa na snagu osmog (8.) dana od dana objavljivanja …'), so it states no period of its own. The 13/07 wording of čl. 53, read on the 13/07 print, was 'Gradonačelnik će u roku od 3 mjeseca, na prijedlog Odjeljenja, donijeti akte predviđene članovima 10, 26 i 48 ovog zakona.' (19/07 čl. 4 changed the addressee): 39/08 made the duty new in scope (every bylaw of the act, every competent body, six months), so the lead is not of the weak kind whose period words are original text. Dates: the publication days of 13/07 and 39/08 are not on record (meta.json, bdcentral.net not reachable from the runner), so the end of the period is bounded by the issue's year (13/07 is an issue of 2007: in force by 8 January 2008 at the latest, six months by 8 July 2008) and 39/08 by its adoption day; the gap is more than two months on these bounds and in fact more than a year. The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. The same 39/08 article 24 rewrote čl. 54, whose st. 4 ends the employment of educators without the professional examination 'ukoliko ne položi stručni ispit u roku od godinu dana od dana stupanja na snagu ovoga zakona'; on the literal reading that year was also over before 39/08, but st. 4 is a consequence by operation of law, not a duty, and is not recorded (MH-543 record). Whether any bylaw was missing when 39/08 entered into force is not verified (no bylaw of this act is in corpus/); the scope is not empty whenever one was. Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Lean (BihLaw.Findings.Bih0514, MH-557): the 39/08 print was read again (adopted 19 September 2008 at the 19th extraordinary session, Broj: 01-02-176/08; čl. 25: in force on the eighth day after publication; now in meta.json notes). The publication days of 13/07 and 39/08 are parameters, not invented: `defect` holds for every valid day of 2007 as 13/07's publication day (the 12 × 31 day labels of 2007 checked by `decide`: the six months end by 8 July 2008 at the latest, deadline_act_le) and for any 39/08 publication day. The article governs a competent body or person from 39/08's entry into force; complying means adopting a bylaw that a provision of 39/08 provides on a calendar day no later than the last day of the six months and not before the Assembly adopted 39/08 (a bylaw under the older text counts as complying). The witness is the šef Odjeljenja on the day 39/08 enters into force, charged with the bylaw of čl. 47 st. 3, which 39/08 čl. 20 inserted. Control `amendingLaw_meetable`: counted from 39/08's entry into force the duty can be met, for any publication day on or after the adoption. The rest of the explanation is unchanged. MH-557 corrected the defect's situation, which gave the rulebook of čl. 24 st. 6 as an example: that paragraph was added by 21/10 čl. 1, after 39/08, so it is no case on the day 39/08 enters into force; the examples are now čl. 47 st. 3 and čl. 28 st. 3 as 39/08 wrote them. Cross-check (MH-568): a second formalization written without this module (BihLaw.Findings.Bih0514CrossCheck) proves the same impossible duty on the same reading: čl. 53 st. 1 is a paragraph of the act (39/08 čl. 23 rewrites čl. 53 of the act; 'predviđene ovim zakonom' in the same sentence is the act's bylaws), so 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 56. Both take the publication days as unknown and rest on the same facts: 13/07 is an issue of 2007, so the six months ended by 8 July 2008 at the latest (both check every day of 2007 by kernel computation), and 39/08 was adopted on 19 September 2008. Same conditions (a competent body or person; no exception; st. 2 read in both as what applies meanwhile), same witness class (the šef Odjeljenja on the day 39/08 enters into force with the bylaw of čl. 47 st. 3 not adopted; each witness falls under the other's applies), same compliance condition up to its floor. Differences, none of which changes the result: (1) the floor of compliance is 39/08's adoption here and its entry into force there, where the cross-check takes 39/08's publication day on or after its adoption as a hypothesis; this module's floor is weaker and needs no hypothesis on 39/08's publication day. (2) A bylaw of the older text counts as complying here; the cross-check has the bylaw 'provided by the act' in the scope and 'already adopted on the day the duty arises' as a way of complying. (3) The six months are plusMonths here; the cross-check counts them to the same day number with the month's last day where it has none (addSixMonths); both land on 8 July 2008 at the latest, and the cross-check proves the defect for any period end before 39/08's entry into force (impossible_of_periodEnd). Both show the amending-law reading meetable and say the Assembly very likely meant it; the defect is the text as written. Certified on that reading, as BIH-0409 and BIH-0429.",
+  "found_in": "MH-543",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0514",
+    "theorem": "BihLaw.Findings.Bih0514.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0514CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0514CrossCheck.defect",
+      "issue": "MH-568"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1102",
+  "title": "Moving a pupil of compulsory school age to another school: attending the particular school is compulsory, an exemption only as the framework law provides, by the competent ministry on the parents' request in exceptional cases (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 12 st. 1–3) vs Hercegovačko-neretvanski kanton imposes 'premještaj u drugu školu' as a pedagogical measure, and the nearest other school must take the pupil (Zakon o osnovnom odgoju i obrazovanju čl. 73 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Svi učenici u dobi obaveznog pohađanja nastave upisuju se u školu u upisnom području u kojem su nastanjeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Pohađanje određene škole je obavezno, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Na zahtjev roditelja djeteta, nadležno ministarstvo može, u iznimnim slučajevima, dijete izuzeti od obaveze pohađanja određene škole iz ovog člana, ako je to potrebno da bi se zaštitila prava djeteta i ako se nađe da je to najbolje u interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 73 st. 2",
+      "quote": "izriču se pedagoške mjere: opomena, ukor, strogi ukor i premještaj u drugu školu."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 73 st. 3",
+      "quote": "Aktom o izrečenoj pedagoškoj mjeri premještaja u drugu školu obvezno se određuje najbliža druga osnovna škola koja je dužna primiti učenika radi nastavka osnovnog školovanja."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 75 st. 2",
+      "quote": "roditelj, odnosno skrbnik učenika može uložiti prigovor Ministarstvu u roku od tri (3) dana od dana primitka pismene odluke drugostupanjskog organa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-858 (documentation/leads/mh-858-hnk-primary.md). Text: UNOFFICIAL. The corpus holds the Zavod za školstvo Mostar's consolidation to 7/16 (7/22 applied from the Assembly's minutes); no gazette page was read, so the cited provisions must be compared with the gazette before certification. čl. 73–75 are not among the provisions where the second consolidation differs. Same shape as BIH-0728 (BPK), BIH-0782 (ŽZH), BIH-0823 (KS) and BIH-0862 (Kanton 10). Addressees: the public primary school, which imposes the measure under its general act (čl. 74 st. 3), and the nearest other school, which must take the pupil. Witness: a seventh-grader of public school A in Mostar, living in A's enrolment area, repeatedly damages school property; A imposes the transfer to public school B, the nearest other school, in another enrolment area; the parents do not object. HNK allows the move and orders B to take the pupil; the framework makes attendance at A compulsory, with two departures only, a private school or the competent ministry's exemption, which needs the parents' request, an exceptional case and the protection of the child's rights. No parent asked, no ministry decided, and the measure is a sanction. Controls: a warning or reprimand; a move the Ministry allows on the parents' request. Within the HNK act no conflict is claimed: čl. 22a st. 5 excepts a pupil exempted 'kao što je predviđeno ovim Zakonom', which can include čl. 73. Priority: two legal orders, so neither lex specialis nor lex posterior orders them; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the HNK act names it (čl. 5 st. 5, čl. 8 st. 2, čl. 57a); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubts (as in the four earlier findings): framework čl. 12 may be read as a rule on enrolment that leaves school discipline to cantonal law (čl. 50, 55), against which its st. 2 speaks of attendance; whether a disciplinary transfer is an 'izuzeće' at all; the Ministry takes part only if the parents object (čl. 75 st. 2), and then on an objection against the move, not a request for it; the grounds and procedure are in each school's general act, not in corpus.",
+  "found_in": "MH-858",
+  "found_at": "2026-12-22"
+}

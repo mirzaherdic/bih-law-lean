@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0568",
+  "title": "Zakon o Poreznoj upravi (FBiH) čl. 22 st. 4 obliges a taxpayer that discovers an error which under-reported its tax to file an amended return within 15 days of the discovery, with no outer limit, while Zakon o porezu na dobit čl. 50 st. 1 and 2 allow a self-filed amended profit tax return only within 180 days of the first return and afterwards only a notice to the Tax Administration; ZPU čl. 2 st. 1 gives the Zakon o Poreznoj upravi priority on filing returns, but the profit tax law is the later law.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 22 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Porezni obveznik koji otkrije da je napravljena greška ili propust na poreznoj prijavi koju je ranije podnio ili ju je podnio neko u njegovo ime, a koja je dovela do manje prijavljene porezne obaveze, podnosi izmijenjenu poreznu prijavu u kojoj je izvršena ispravka greške ili propusta u roku od petnaest (15) dana od otkrivanja greške ili propusta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 50 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Porezni obveznik može sam podnijeti izmijenjenu poreznu prijavu iz člana 49. ovog zakona u roku 180 dana od dana podnošenja prve porezne prijave"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 50 st. 2",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Ako je porezni obveznik nakon isteka roka iz stava (1) ovog člana uočio potrebu izmjene porezne prijave, o tome obavještava nadležnu organizacionu jedinicu Porezne uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "drugačije uređene drugim zakonima u Federaciji, tada će odredbe ovog zakona imati prioritet nad drugim odredbama u navedenim oblastima"
+    }
+  ],
+  "explanation": "Found and proved once in MH-599, which decided the open reading of BIH-0468. Situation: a company files its profit tax return and, 200 days later, discovers an error that made it report less tax than it owed. Zakon o Poreznoj upravi FBiH (ZPU) čl. 22 st. 4 (33/02 text; the ZPU applies to every federal tax, čl. 1 st. 2) obliges a taxpayer that discovers an error or omission on a return it filed, which led to an under-reported liability, to file an amended return correcting it 'u roku od petnaest (15) dana od otkrivanja greške ili propusta', with no outer limit of its own. Zakon o porezu na dobit (ZPD) čl. 50 st. 1 lets the taxpayer file an amended return itself ('sam') 'u roku 180 dana od dana podnošenja prve porezne prijave' to correct an error or supplement data, and st. 2 says that after that time it notifies the office. Read together (Reading.exclusive, the reading BIH-0468 rests on), filing the amended return breaks the ZPD and not filing it breaks the ZPU: no conduct honours both (collide_of_late: every under-reporting error on the profit tax return discovered after the 180 days, and after any move of the last day to a working day). Priority (BihLaw/Defeasible.lean). Express: ZPU čl. 2 st. 1 gives its provisions on 'podnošenje poreznih prijava' priority over other laws of the Federation that regulate them differently ('tada će odredbe ovog zakona imati prioritet'), and st. 2 excepts three named laws and one decision, not the ZPD: overrides points to the ZPU (express_zpu). Posterior: the ZPD entered into force on 5 March 2016 (15/16, published 26 February 2016, čl. 62), the ZPU on 27 July 2002 (33/02, published 19 July 2002, čl. 99; dates from the gazette act lists): posterior points to the ZPD (posterior_zpd). The 44/22 amending act (read on the Tax Administration's copy, pufbih.ba) only inserted 'prava i obaveze zaposlenika Porezne uprave,' into čl. 2 st. 1; it did not re-enact the clause on returns, and provisions of one act keep the act's date. Specialis: the conditions cross (the ZPU covers every tax, the ZPD also corrections that over-report), so it points to neither; were the ZPD taken as special for being the profit tax's own law, it would point where posterior does. Express and posterior point opposite ways, so neither norm is settled (unsettled) and the conflict is genuine (conflict). Whether an earlier framework law's express priority clause binds a later special law that does not mention it is the question the text leaves open: for the ZPU, the clause names filing returns, the legislature kept its list of exceptions current (57/09, 27/12, 71/14, 91/15) and amended the clause in 2022 without excepting the ZPD, and the ZPD's own čl. 51 sends 'druge postupke vezane uz porez na dobit' to 'posebni propisi'; for the ZPD, it is the later law, it regulates the amended profit tax return itself, and the ZPU sends the time of filing returns to the tax laws (čl. 14 alineja 3 'u vrijeme propisano poreznim zakonima', čl. 20 st. 8 'u roku utvrđenom poreznim zakonima'), as the Minister's Pravilnik o poreznim prijavama (36/24) čl. 10 st. 8 does for its own 15 days ('ne primjenjuju se ukoliko je drugačije propisano poreznim zakonima'), although ZPU čl. 22 st. 4 sets its own 15 days for the amended return and refers to no other law. Readings: ZPD čl. 50 st. 1 and 2 read together (after the 180 days a notice, no self-filed amendment); on the reading that st. 2 only adds a notice the taxpayer can notify and file, and the laws collide nowhere (no_collision_on_noticeAlso). 'greška ili propust' (ZPU) is a case of 'ispravljanja greške ili dopune podataka' (ZPD). Controls in the module: no_collision_within_180 (an error found within the 180 days can be corrected under both), no_collision_overReported (ZPU st. 4 is only for under-reported liabilities), no_collision_on_noticeAlso. Related, not recorded separately: ZPU čl. 22 st. 1 ('Porezni obveznik može izmijeniti prethodno podnesenu poreznu prijavu.', no time limit) against ZPD čl. 50 for any correction after the 180 days is a permission against a prohibition of the same two laws, decided by the same priority question; BIH-0468 (the profit tax rulebook's 30 September against ZPD čl. 50) is a conflict only if the ZPD's limit governs, which is this finding's open question. Cross-check (MH-605): certified. A second module written without reading this one (BihLaw.Findings.Bih0568CrossCheck) proves the same genuine conflict (conflict) on the same readings: ZPD čl. 50 st. 1 read a contrario with st. 2 (after the 180 days a notice, no self-filed amended return), 'greška ili propust' (ZPU) as a case of 'ispravljanja greške ili dopune podataka' (ZPD), the same dates (27 July 2002 and 5 March 2016, read on the Government's register of laws), express priority for the ZPU from čl. 2 st. 1 as overrides of every other FBiH law but the four acts of st. 2 (zpu_express), posterior for the ZPD (zpd_posterior), and neither scope narrower (here proved: zpu_not_narrower, zpd_not_narrower). Its witness (an under-reporting error discovered 400 days after the profit tax return) is a case of collide_of_late here, and this module's witness (200 days) falls under its norms. Differences, none of which removes the conflict: (1) it puts st. 2's condition ('nakon isteka roka iz stava (1) … uočio') into the ZPD norm's scope and makes the notice part of compliance (notify, and no self-filed amended return after the 180 days), where this module lets the ZPD rule govern every correction of the profit tax return and forbids only filing after the 180 days, without the notice; for an under-reporting error found after the 180 days both forbid exactly the filing the ZPU requires (clash_of_late there). (2) It writes the situation's tacit conditions as fields (a taxpayer, a return filed earlier, the taxpayer's own čl. 49 return, the error discovered), here fixed by the situation type. (3) It lets the ZPU's 15 days also move to a working day (ext15) and requires the amended return to be filed on or after the discovery; this module counts the days from the discovery. (4) It does not encode ZPD čl. 51 as a yields clause either: čl. 50 regulates the amended return itself, so the reference to 'posebni propisi' is read as covering what the ZPD leaves out. Both modules rest on the exclusive reading of ZPD čl. 50; on the other (no_collision_on_noticeAlso) there is no conflict. Comparing, the cross-check found one citation slip in this explanation and BIH-0468's: the ZPU sentence 'Porezni obveznik podnosi poreznu prijavu u roku utvrđenom poreznim zakonima.' is čl. 20 st. 8 by position, not st. 9 (corrected).",
+  "found_in": "MH-599",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0568",
+    "theorem": "BihLaw.Findings.Bih0568.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0568CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0568CrossCheck.conflict",
+      "issue": "MH-605"
+    }
+  }
+}

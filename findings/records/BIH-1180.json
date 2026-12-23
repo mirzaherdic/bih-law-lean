@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1180",
+  "title": "Director of a municipal kindergarten in Zapadnohercegovački kanton: appointed by the founder on the governing board's proposal (Zakon o predškolskom odgoju i naobrazbi čl. 34 st. 3) vs appointed by the governing board (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 34 st. 3",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Ravnatelja imenuje i razrješava osnivač dječjeg vrtića na prijedlog upravnog vijeća dječjeg vrtića."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 37 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktora predškolske ustanove imenuje upravni odbor po postupku koji se određuje zakonima ili propisima Republike Srpske, kantona u Federaciji Bosne i Hercegovine i Brčko Distrikta i općim aktima predškolske ustanove."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 37 st. 4",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktora privatne predškolske ustanove imenuje osnivač."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same shape as BIH-0341 and BIH-0344. Addressees: the municipality as founder and the kindergarten's governing board. The cantonal law gives the appointment to the founder and only the proposal to the board; the framework law gives the appointment to the board. Witness: the board of a kindergarten founded by the municipality of Grude proposes a candidate and the municipality issues the appointment: valid under čl. 34 st. 3, made by the wrong body under framework čl. 37 st. 1. Private kindergartens are outside the finding: framework čl. 37 st. 4 lets their founder appoint. Doubts: (1) the framework law leaves the 'postupak' to cantonal law, and one may call the founder's act a step of it; but the sentence names the body itself; (2) the board's proposal gives it a real part in the choice, though not the decision. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

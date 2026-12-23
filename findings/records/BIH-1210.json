@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1210",
+  "title": "Adult education organiser in Kanton Sarajevo that does not work according to the programme of čl. 31: fined 1.000–5.000 KM (Zakon o obrazovanju odraslih čl. 64 st. 1 tač. c) vs 2.000–10.000 KM (čl. 64 st. 2 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 64 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "Novčanom kaznom od 1.000 do 5.000 KM kaznit će se za prekršaj Organizator obrazovanja odraslih, ako:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 64 st. 1 tač. c",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "ne obavlja djelatnost u skladu sa programom obrazovanja odraslih iz čl. 31., 36., 39., 41."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 64 st. 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "Novčanom kaznom u iznosu od 2.000 do 10.000 KM kaznit će se za prekršaj Organizator obrazovanja odraslih koji:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 64 st. 2 tač. b",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "ne obavlja djelatnost u skladu sa Programom (član 31.)"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 31 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "Program obrazovanja odraslih (u daljem tekstu: Program obrazovanja) je službeni dokument"
+    }
+  ],
+  "explanation": "Found in MH-875. The twin of the certified BIH-0274 (Unsko-sanski kanton); see also BIH-0096. Addressee: the misdemeanour court that fines the organiser. Both items describe the same conduct in the same words and cite čl. 31. Witness: an organiser delivers an approved retraining programme with far fewer hours than the programme prescribes. A fine of 7.000 KM is allowed by st. 2 and above the ceiling of st. 1; one of 1.500 KM is allowed by st. 1 and below the floor of st. 2. The ranges share 2.000–5.000 KM, so the clash is between what one paragraph allows and the other forbids. Priority: one article, both paragraphs of 40/15; no clause orders them. Doubts: (1) st. 2 tač. b cites čl. 31 alone and could be read as its special rule, leaving st. 1 tač. c the other articles it cites; its own citation of čl. 31 would then be dead, the reading BIH-0274 did not take; (2) st. 3 and 4 (the responsible person, the ban of one to three years) treat both paragraphs alike, so unlike BIH-0274 the clash is only in the fine. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json).",
+  "found_in": "MH-875",
+  "found_at": "2026-12-22"
+}

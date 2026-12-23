@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0150",
+  "title": "Any doctor of medicine in a family medicine team must refer to diagnostics and may refer to MR and CT (Pravilnik o postupku ostvarivanja prava čl. 4 st. 1, čl. 11 tač. 1, čl. 18 st. 1 tač. 1) vs access to diagnostics only on the proposal of a specialist of family medicine (ZZO čl. 31 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку остваривања права на здравствену заштиту у Републици Српској",
+      "gazette": "Službeni glasnik Republike Srpske 53/25, 105/26",
+      "article": "čl. 4 st. 1",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_postupku_ostvarivanja_prava_na_zdravstvenu_zatitu_u_Republici_Srpskoj_53_25.pdf",
+      "quote": "Осигурано лице остварује право на здравствену заштиту на примарном нивоу здравствене заштите регистрацијом код доктора медицине у тиму породичне медицине у дому здравља, специјалистичкој амбуланти породичне медицине или специјалистичком центру са којим Фонд има закључен уговор."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку остваривања права на здравствену заштиту у Републици Српској",
+      "gazette": "Službeni glasnik Republike Srpske 53/25, 105/26",
+      "article": "čl. 11 tač. 1",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_postupku_ostvarivanja_prava_na_zdravstvenu_zatitu_u_Republici_Srpskoj_53_25.pdf",
+      "quote": "Фонд преко додијељене шифре докторима медицине / докторима стоматологије даје овлашћења у складу са чланом 10. овог правилника, и то: … 1) доктору медицине у тиму породичне медицине за: … 4. упућивање на услуге радиолошке дијагностике – МР и КТ"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку остваривања права на здравствену заштиту у Републици Српској",
+      "gazette": "Službeni glasnik Republike Srpske 53/25, 105/26",
+      "article": "čl. 10 st. 4",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_postupku_ostvarivanja_prava_na_zdravstvenu_zatitu_u_Republici_Srpskoj_53_25.pdf",
+      "quote": "Додјелом шифре из става 2. овог члана Фонд може доктору медицине, односно доктору стоматологије према правилима из члана 11. овог правилника додијелити овлашћење да осигураном лицу на терет средстава обавезног здравственог осигурања пропише лијек, предложи и/или пропише медицинско средство, предложи и/или упути на услуге радиолошке дијагностике"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку остваривања права на здравствену заштиту у Републици Српској",
+      "gazette": "Službeni glasnik Republike Srpske 53/25, 105/26",
+      "article": "čl. 18 st. 1 tač. 1",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_postupku_ostvarivanja_prava_na_zdravstvenu_zatitu_u_Republici_Srpskoj_53_25.pdf",
+      "quote": "Изабрани доктор медицине код кога је осигурано лице регистровано из члана 4. овог правилника дужан је да прими осигурано лице, изврши преглед, изврши потребне медицинске интервенције, пружи потребне савјете или да упути осигурано лице, у складу са смјерницама за клиничку праксу у примарној здравственој заштити, односно да изда упутницу за: … 1) дијагностичке процедуре (лабораторијска, радиолошка и друга испитивања)"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 31 st. 1",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+      "quote": "Osigurano lice pristup dijagnostičkim procedurama ostvaruje u zdravstvenoj ustanovi na primarnom, sekundarnom i tercijarnom nivou zdravstvene zaštite, na prijedlog doktora medicine specijaliste porodične medicine, doktora medicine specijaliste pedijatrije, doktora medicine specijaliste ginekologije i akušerstva ili doktora stomatologije kod kojeg je registrovan"
+    }
+  ],
+  "explanation": "Rejected in MH-128 (see rejected_reason). The candidate's analysis: who: an insured person, the chosen doctor and the Fund. Witness: an insured person is registered with a family medicine team led by a doctor of medicine with no specialisation. The RS Zakon o zdravstvenoj zaštiti čl. 58 st. 6 allows this as an exception ('tim porodične medicine može voditi i doktor medicine'), and the standards bylaw 48/24 čl. 10 st. 2 staffs the team with a 'доктор медицине – високо образовање'. That doctor sends the person for laboratory tests or a CT. The bylaw registers insured persons with any 'доктор медицине у тиму породичне медицине' (čl. 4 st. 1; contrast st. 2, which requires a specialist of paediatrics). It obliges that chosen doctor to issue the referral for diagnostic procedures (čl. 18 st. 1 tač. 1) and authorises it to refer to MR and CT at the expense of compulsory insurance (čl. 11 tač. 1 al. 4, through the code of čl. 10 st. 4). ZZO čl. 31 st. 1 gives access to diagnostic procedures only on the proposal of a specialist of family medicine, paediatrics or gynaecology and obstetrics, or of a dentist, with whom the person is registered. A doctor without specialisation is none of these. ZZO čl. 71 tač. 7 excludes from compulsory insurance care used contrary to the conditions the law sets. So the bylaw requires and allows a referral that, under the law, opens no access at the expense of insurance. No express clause or special rule reconciles them. 67/26 left čl. 31 st. 1 as it was (its čl. 11 deleted only čl. 31 st. 3–5). The bylaw's amendment 105/26 came after 67/26 and left čl. 4, 11 and 18 st. 1 unchanged. Doubts: (1) whether 'doktora medicine specijaliste porodične medicine' is meant loosely as the doctor of the family medicine team. ZZO čl. 29 st. 1 gives primary access 'preko tima porodične medicine' with no qualification, the health care law allows non-specialist team leaders, and ZZO čl. 12 applies that law in the alternative. But čl. 31 st. 1 lists specialists throughout and names the profession. (2) The same wording recurs in ZZO čl. 34 st. 1 (dental care on the proposal of a 'doktora medicine specijaliste porodične medicine'), and the MH-126 lead on the Pravilnik o privremenoj spriječenosti za rad čl. 2 st. 1 raises the same question for sick leave (another reader). (3) For a child under seven registered with a family medicine doctor (bylaw čl. 4 st. 3), the same question arises. Text: ZZO: not an official consolidated text, 93/22 with 132/22 and 67/26 applied (corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju); bylaw 53/25 with 105/26 applied.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0150",
+    "theorem": "BihLaw.Findings.Bih0150.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-128): BihLaw.Findings.Bih0150.compatible. Read literally, 'doktora medicine specijaliste porodične medicine' in ZZO čl. 31 st. 1 excludes a non-specialist leading a family medicine team (allowed by the RS Zakon o zdravstvenoj zaštiti čl. 58 st. 6), and the rulebook's MR/CT authority 'на терет средстава обавезног здравственог осигурања' for any 'доктор медицине у тиму породичне медицине' (čl. 10 st. 4, čl. 11 tač. 1 al. 4, with čl. 4 st. 1) would allow what the law does not give (literal_collides). But the ZZO uses those words as the name of the doctor of the family medicine team with whom the person is registered: čl. 74 st. 1 gives the establishment of incapacity of up to 30 days to the 'doktor medicine u timu porodične medicine kod kojeg je lice registrovano', and čl. 74 st. 7 tač. 1 calls the same doctor 'ovlašćenog doktora medicine specijaliste porodične medicine koji je utvrđivao privremenu spriječenost za rad u trajanju do 30 dana'; čl. 76 st. 2–4 give that doctor's report, continuation and early end of the incapacity to the 'doktor medicine specijalista porodične medicine kod kojeg je lice registrovano'; access to primary care is 'preko tima porodične medicine … kod koga je registrovano u skladu sa propisom kojim je uređena oblast zdravstvene zaštite' (čl. 29 st. 1). Read strictly, persons registered with a lawfully led non-specialist team would have no objection under čl. 74 st. 7 tač. 1 and no diagnostics at the expense of insurance, against čl. 2 st. 2 (equality of insured persons). Čl. 31 st. 1 names each team by its regular leader (Zakon o zdravstvenoj zaštiti čl. 58 st. 2–4) and names who proposes, the registered doctor; read so, every referral the rulebook allows is such a proposal, and the two are honoured together in every situation (compatible). The same reading applies to ZZO čl. 34 st. 1 (dental care) and to the sick-leave rulebook's čl. 2 st. 1, which names the non-specialist expressly."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0402",
+  "title": "Conflict of interest of a member of the USK Independent Board: a personal interest in police affairs (USK Zakon o unutrašnjim poslovima čl. 31) vs a private interest in the regulated body (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 2 st. 1 tač. 1.2, čl. 6 st. 2): no collision",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 31",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Član Nezavisnog odbora ne smije imati sukob interesa s radom policijskog organa i Ministarstva. … Sukob interesa postoji kada lice predloženo za imenovanje ima lični interes u policijskim poslovima, koji mogu utjecati na zakonitost, transparentnost, objektivnost i nepristrasnost u vršenju funkcije u Nezavisnom odboru."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 2 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "''Sukob interesa'' predstavlja situaciju u kojoj lice predloženo za imenovanje, u skladu s odredbama ovog zakona ima privatni interes u reguliranom organu u koje se predlaže da bude imenovano, a što može imati uticaja na zakonitost, javnost, objektivnost i nepristrasnost u vršenju njegove funkcije u reguliranom organu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 6 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Odgovorni javni službenik je dužan da osigura da postupak imenovanja bude adekvatan kako bi se prije konačnog imenovanja kandidata moglo ustanoviti postojanje bilo kakvog sukoba interesa koji bi bio prepreka navedenomu imenovanju."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 32 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Odredbe Zakona o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine se primjenjuju na izbor članova Nezavisnog odbora, ukoliko nije drugačije određeno ovim zakonom."
+    }
+  ],
+  "explanation": "Compared under MH-500 (the issue's starting point: conflicts of interest in USK ZUP čl. 28–37 against the federal appointments law). The two laws define a conflict of interest differently: the USK law by a personal interest in police affairs (čl. 31 st. 2), the federal law by a private interest in the regulated body (čl. 2 st. 1 tač. 1.2). The USK Assembly dismisses a member who has one (USK ZUP čl. 34 st. 1 tač. e); the federal law requires a procedure apt to detect one before the appointment (čl. 6 st. 2), a declaration at the interview (čl. 11 st. 2), and lets the official pass over a candidate whose appointment would lead to one (čl. 12 st. 3). Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); the appointments law 34/03 with 65/13 applied by hand (MH-499).",
+  "rejected_reason": "No collision: both are bars to appointment, and bars add up. A candidate with neither interest may be appointed under both laws; one with either interest is barred by one law, and no provision of either permits appointing a person in a conflict of interest, so leaving him out honours both. If USK čl. 31 is 'drugačije određeno' in the sense of čl. 32 st. 5 and displaces the federal definition, the federal bar falls away for the Board and nothing collides either.",
+  "found_in": "MH-500",
+  "found_at": "2026-12-17"
+}

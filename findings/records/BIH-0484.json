@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0484",
+  "title": "Pravilnik o primjeni Zakona o porezu na dohodak (FBiH) čl. 68 st. 1 excludes a resident employed all year with an own Porezna kartica from being a dependant whatever their income, where Zakon o porezu na dohodak čl. 24 st. 3 makes everyone whose income does not exceed 3.600 KM a dependant",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 24 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "Izdržavanim članovima uže porodice i izdržavanom djecom iz stava (2) ovog člana smatraju se fizička lica čiji dohodak i drugi prihodi koji se, u smislu ovog Zakona, ne smatraju dohotkom, u godini za koju se utvrđuje porez na dohodak ne prelaze iznos osnovnog ličnog odbitka iz stava (1) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "0,5 osnovnog ličnog odbitka iz stava (1) ovog člana za izdržavanog bračnog druga"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 68 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "Fizičko lice – rezident Federacije iz člana 2. st. (3) i (4) Zakona, koje je od početka do kraja poreznog perioda imalo status zaposlenika i kao takvo ima svoju Poreznu karticu (Obrazac PK–1002), ne može se u istom poreznom periodu smatrati i tretirati izdržavanim licem u smislu člana 24. stav (3) Zakona."
+    }
+  ],
+  "explanation": "Proved in MH-597 on the readings stated here. Found in MH-541. Situation: in 2025 a wife works part-time all year for 250 KM a month after contributions (3.000 KM a year), holds her own Porezna kartica and has no other receipts; her husband, a resident employee, claims the deduction for a dependent spouse. Why it collides: law čl. 24 st. 2 tač. 1 lets resident taxpayers deduct '0,5 osnovnog ličnog odbitka iz stava (1) ovog člana za izdržavanog bračnog druga', and st. 3 deems dependants 'fizička lica čiji dohodak i drugi prihodi koji se, u smislu ovog Zakona, ne smatraju dohotkom, u godini za koju se utvrđuje porez na dohodak ne prelaze iznos osnovnog ličnog odbitka' (3.600,00 KM, st. 1). Her 3.000 KM is within it, so the husband may deduct. Rulebook čl. 68 st. 1: a resident who 'od početka do kraja poreznog perioda imalo status zaposlenika i kao takvo ima svoju Poreznu karticu', 'ne može se u istom poreznom periodu smatrati i tretirati izdržavanim licem u smislu člana 24. stav (3) Zakona'. The rulebook forbids what the law allows (permission against duty); bylaw against law, no clause yields (unsettled_of_rank_ne). For a resident spouse employed all year with a card, they collide iff the spouse's income is within 3.600 KM (collide_iff). Every condition of law čl. 24 was read: st. 4-9 add none for a spouse; the law ties nothing to the card or to employment. Delegation: law čl. 48 tač. 1 (the rulebook prescribes 'detaljnije' the way of determining the tax base, the form and issue of the card, the annual calculation and return) and čl. 28 st. 1 (the card with the factor of the personal deduction) do not let the rulebook add a condition to who is a dependant, which st. 3 itself defines. Čl. 68 st. 2 does not remove the witness: it lets an employee earning under 300,00 KM a month without a card be a dependant; the witness has a card, and the choice not to obtain one does not narrow the law's condition (control no_collision_without_card). Readings: st. 3 defines a dependant by income alone; the deduction is a right ('mogu odbiti'); čl. 68 st. 1 forbids anyone treating the person as a dependant. Zakon o Poreznoj upravi čl. 2 st. 1 (procedural priority) says nothing on dependants, and law čl. 51 orders this law against other laws, not against its rulebook. Dates: law čl. 24 as replaced by 7/13 čl. 8 (in force since 2013); rulebook čl. 68 the 48/21 text (no amending rulebook touches it), in force since June 2021; both govern in 2025. Doubts: the rule plainly aims to stop the same person's basic deduction being used twice (her own card gives her 300 KM a month), but the law contains no such exclusion. Controls: no_collision_without_card, no_collision_above_threshold. Cross-check (MH-603): a second module written without reading this one (BihLaw.Findings.Bih0484CrossCheck) proves the same conflict, on the same witness (a resident spouse working part time all year for 250 KM a month, 3.000 KM in the year, with her own Porezna kartica and no other receipts; her husband a resident taxpayer). Same conditions: law čl. 24 st. 2 tač. 1 with st. 3 (resident taxpayer, the person the spouse, income and other receipts in the year not above 3.600,00 KM, inclusive); rulebook čl. 68 st. 1 (resident, employee from start to end of the period, own card). Same readings: st. 3 defines a dependant by income alone, the deduction is a right ('mogu odbiti'), čl. 68 st. 1 forbids treating the person as a dependant; the spouse chosen because st. 5 adds a household condition only for children and other members; čl. 68 st. 2 confirms that the card decides and does not remove the witness. Bylaw against law, unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) the cross-check's permission allows the deduction (claims = true) where this module's allows any conduct; (2) it did not read law čl. 48 (the delegation), relying on rulebook čl. 1 st. 1 ('detaljnije se propisuje primjena'); neither text has a clause by which one yields. Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0484",
+    "theorem": "BihLaw.Findings.Bih0484.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0484CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0484CrossCheck.conflict",
+      "issue": "MH-603"
+    }
+  }
+}

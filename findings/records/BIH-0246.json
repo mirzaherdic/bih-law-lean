@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0246",
+  "title": "Good-faith registrant against a servitude set up by a decision: protected if he registered while the servitude was not yet entered (RS Zakon o stvarnim pravima čl. 196) vs only if he registered before its entry was requested (čl. 218 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 196",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Право службености које је на терет неке непокретности основано одлуком суда или другог органа, али није уписано у јавну евиденцију, не може се супротставити праву онога који је поступајући с повјерењем у јавне евиденције, у доброј вјери уписао своје право на непокретности док још није било уписано право службености које је основано одлуком суда или другог органа."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 218 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Право службености стечено у складу са ставом (3) овог члана не може се супротставити праву савјесног лица које је, поступајући са повјерењем у јавне евиденције, уписало своје право прије него што је био затражен упис права службености стеченог на основу судске одлуке или одлуке другог надлежног органа."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 53 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Спроведена укњижба дјелује од тренутка када је суду поднесен захтјев за укњижбу."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 1 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Одредбе овог закона које се односе на право својине сходно се примјењују на сва друга стварна права"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "article": "čl. 58 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "quote": "Pravno dejstvo upisa prema trećim licima počinje od trenutka podnošenja zahtjeva za upis organu Uprave."
+    }
+  ],
+  "explanation": "Lead of mh-137-property.md, section 'RS Zakon o stvarnim pravima' (čl. 196 vs čl. 218 st. 4). Both protect a person who, relying on the public register, registered his right in good faith against a servitude established by a decision of a court or other body and not yet registered. čl. 196 protects him if he registered 'док још није било уписано право службености'; čl. 218 st. 4 if he registered 'прије него што је био затражен упис права службености'. Apparent witness: the servitude holder requests entry on day 1; the third person requests entry of his mortgage on day 2; the servitude is entered on day 5. Text: both as in 124/08 with 95/11's register term. Not an official consolidated text.",
+  "rejected_reason": "No collision (not proved; rejected by prose). An entry acts from the filing of its request: ZSP čl. 53 st. 4, applied to servitudes by čl. 1 st. 3, and ZPK čl. 58 st. 1–2 for every entry. In the witness the servitude counts as entered from day 1 and the mortgage from day 2, so the third person registered after the servitude under čl. 196 as well as after its request under čl. 218 st. 4; neither protects him. Had he filed first, both protect him. 'Not yet entered' and 'before entry was requested' name the same moment. Were the moments read literally, čl. 218 st. 4 (praedial servitudes acquired by a final decision) is the narrower rule within čl. 196 (any servitude set up by a decision) and specialis settles it.",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0279",
+  "title": "Election to associate professor before the end of the election period, after 50 % of it as docent (USK Zakon o visokom obrazovanju 26/24 čl. 96 st. 2) vs at least one full election period as docent (state Okvirni zakon o visokom obrazovanju čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 96 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Sticanje prava na izbor u viša zvanja (vanrednog i redovnog profesora) može se steći i prije predviđenog izbornog perioda, ukoliko kandidat ispunjava sve uslove za izbor u odgovarajuće zvanje predviđene članom 91. stav (1) ovog Zakona, s tim da kandidat mora provesti u zvanju iz kojeg se bira najmanje 50% izbornog perioda."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 28",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Minimalni uslovi za izbor akademskog osoblja u naučnonastavna zvanja na visokoškolskoj ustanovi su: … - vanredni profesor: proveden najmanje jedan izborni period u zvanju docenta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "docent na period od pet godina s mogućnošću ponovnog izbora;"
+    }
+  ],
+  "explanation": "Proved once in MH-635 (BihLaw.Findings.Bih0279.conflict, GenuineConflict), on the reading of 'minimalni uslovi' of the certified BIH-0327. Found in MH-474. Title narrowed in MH-635 to the associate-professor case the module proves; the full-professor case (the same st. 2 against framework čl. 28's period as associate professor, six years) differs only in the period and is not formalized. Addressee: the senate electing academic staff (USK 26/24 čl. 79 st. 2 tač. h), and the candidate. USK čl. 96 st. 1 tač. f: docent elected for five years; st. 2: the right to election to associate or full professor 'može se steći i prije predviđenog izbornog perioda, ukoliko kandidat ispunjava sve uslove za izbor u odgovarajuće zvanje predviđene članom 91. stav (1) ovog Zakona, s tim da kandidat mora provesti u zvanju iz kojeg se bira najmanje 50% izbornog perioda' (a permission). State čl. 28 (minimum conditions): 'vanredni profesor: proveden najmanje jedan izborni period u zvanju docenta, …'; čl. 33: 'docent na period od pet godina'. Both acts fix the docent's period at five years, so a full period is 60 months and half of it 30. Reading of st. 2 (the doubt MH-474 left): read word for word, 'sve uslove … predviđene članom 91. stav (1)' include the full period of čl. 91 st. 1 tač. e; then st. 2 reaches no candidate 'prije predviđenog izbornog perioda', the only case it names, and its 50 % proviso could never bind (literal_allows_nothing_early proves that reading reaches no early candidate). The paragraph's own words settle it: an election before the period ends, on the other conditions of čl. 91 st. 1, after at least half the period; that reading is encoded. Within 26/24, st. 2 is then the special rule against čl. 91 st. 1. 'Minimalni uslovi' makes each framework condition necessary (BIH-0327). USK čl. 139 st. 2 is an exception of the cantonal permission. Witness: a docent of a faculty of the University of Bihać, elected in March 2023, who has served 36 months and has seven reviewed papers, a textbook, a domestic project and a mentored master's thesis since, is a candidate in a competition announced in March 2026: the cantonal law allows her election, the framework forbids it before a full period. Controls: no_collision_after_full_period, no_collision_below_half, no_collision_begunEarlier. Binding force and priority: framework čl. 63 st. 1 (cantonal laws 'uskladit će se s odredbama ovog zakona'; st. 2 leaves to the cantons only what it does not regulate); the cantonal act sets its standards 'u skladu sa relevantnim odredbama i principima Okvirnog zakona' (čl. 1 st. 2). Two legal orders, no clause of either act ordering them: unsettled_of_order_ne. Whether the State could bind the cantons in higher education is a constitutional question the module does not decide (the reading MH-633 took for BIH-0276 and BIH-0277, as the certified RS, Brčko and Posavina findings do). Text: 26/24, original; state law 59/07 with 59/09 (as consolidated in corpus). Cross-check (MH-640): certified. The second formalization (BihLaw.Findings.Bih0279CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict: USK čl. 96 st. 2 as a permission to elect a docent who has served at least 50 % of the five-year period (30 months) and meets every other condition of čl. 91 st. 1 tač. e; state čl. 28 with čl. 33 as a prohibition of electing a candidate before one full five-year period as docent; the same reading of 'sve uslove … predviđene članom 91. stav (1)' (every condition but the full period, since st. 2 speaks of election 'prije predviđenog izbornog perioda'; the literal reading would leave st. 2 without content), reached independently; čl. 139 st. 2 as the exception of the cantonal permission; the same witness (36 months as docent, every other condition met, election begun under 26/24); the same controls (full period, under half the period, earlier procedure); the same priority argument (unsettled_of_order_ne). Differences, none of which removes the collision: (1) the second puts state čl. 65 (theological faculties excluded) and 'at a university' in the state norm's scope; the first leaves them out; the witness's faculty is not theological. (2) The second's witness also has a patent, so it meets 'originalni stručni uspjeh' on any reading; the first's has a project, which čl. 28 names. (3) The second proves the collision for every month from 30 to 59 (collide_of_months); the first proves the literal reading reaches no early candidate (literal_allows_nothing_early). Both formalizations take the same readings.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0279",
+    "theorem": "BihLaw.Findings.Bih0279.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0279CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0279CrossCheck.conflict",
+      "issue": "MH-640"
+    }
+  }
+}

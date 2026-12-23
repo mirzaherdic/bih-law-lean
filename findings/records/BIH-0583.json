@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0583",
+  "title": "Expert Council to give its opinion on the Agency's draft staffing rulebook 'najkasnije u roku od 30 dana od dana održavanja konstituirajuće sjednice' (state Zakon o lijekovima i medicinskim sredstvima čl. 137), while the director has 30 days from his own appointment to draw the draft up: a director lawfully appointed or lawfully drafting after the council's 30 days leaves it no draft to give an opinion on",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 137",
+      "quote": "Direktor Agencije je dužan, u roku od 30 dana od imenovanja, utvrditi Prijedlog pravilnika o unutrašnjoj organizaciji i sistematizaciji radnih mjesta Agencije i bez odgađanja ga podnijeti na mišljenje Stručnom vijeću. Stručno vijeće dat će mišljenje najkasnije u roku od 30 dana od dana održavanja konstituirajuće sjednice."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 136 st. 1",
+      "quote": "Vijeće ministara BiH će, u roku od 60 dana od dana stupanja na snagu ovog Zakona, imenovati direktora, zamjenika direktora Agencije i članove Stručnog vijeća Agencije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 136 st. 2",
+      "quote": "Stručno vijeće održat će konstituirajuću sjednicu najkasnije 30 dana od dana imenovanja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 17 st. 4",
+      "quote": "Direktora i zamjenika imenuje Vijeće ministara BiH, na prijedlog Stručnog vijeća"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the members of the Expert Council are appointed on day 10 after the law's entry into force and hold the constituent session on day 11 (čl. 136 st. 2); the Council of Ministers appoints the director on day 45, within the 60 days of čl. 136 st. 1 (on the council's proposal, čl. 17 st. 4); the director draws up the draft staffing rulebook on day 70, within his 30 days, and submits it the same day",
+    "why_impossible": "the council must give its opinion on the director's draft by day 41 (30 days from the constituent session); on every day up to day 41 the director had not been appointed and no draft existed, so no opinion on the draft can be given within the period; the director's own period (30 days from appointment) and the appointment period (60 days from entry into force) are not tied to the council's session, so the situation is lawful throughout"
+  },
+  "explanation": "Found in MH-644 (reading of the law's transitional provisions, čl. 136–142). Čl. 137 gives the director 30 days from his appointment to draw up the draft rulebook on the internal organisation and job classification of the Agency and to submit it 'bez odgađanja' to the Expert Council, which 'dat će mišljenje najkasnije u roku od 30 dana od dana održavanja konstituirajuće sjednice'. The council's period runs from its own constituent session (held within 30 days of its members' appointment, čl. 136 st. 2), not from receipt of the draft. The director is appointed within 60 days of entry into force (čl. 136 st. 1), by the Council of Ministers on the Expert Council's proposal (čl. 17 st. 4), so normally after the council has met. Whenever the director is appointed, or lawfully finishes the draft, more than 30 days after the council's constituent session, the council's duty to give an opinion on that draft within its period cannot be met: an impossible duty of the kind of BIH-0143 and BIH-0440 (a time limit that has passed before the duty's object exists). Readings: the council's period might be read as running from receipt of the draft ('najkasnije' read as a target); the text ties it to the constituent session. The provision is spent (the law entered into force in 2008, čl. 142, and the Agency was constituted), so severity is low; the defect is of the text as enacted. Formalized in MH-648 (BihLaw.Findings.Bih0583.defect, ImpossibleDuty): days from the law's entry into force; members appointed on day 10, constituent session on day 11, director appointed on day 45 on the council's proposal, draft submitted on day 70; an opinion on the draft can come no earlier than day 70 and must come by day 41. witness_lawful shows the witness meets čl. 136 st. 1 and 2, čl. 17 st. 4 (the director appointed after the council has met) and the director's 30 days; meetable_same_day shows the duty can be met when the director is appointed on the day of the session, so the defect needs a director appointed more than 30 days after the session, which čl. 136 st. 1 (60 days for every appointment) allows. Counting the last day in or out does not matter. Cross-checked in MH-652 (BihLaw.Findings.Bih0583CrossCheck.defect, ImpossibleDuty), written blind from the claim (the finding's defect) and the articles: the two modules agree on the duty's conditions (constituent session held after the members' appointment, the draft submitted after the director's appointment), on the compliance condition (an opinion no earlier than the draft's submission and no later than 30 days after the constituent session; the cross-check adds that an opinion is given, a Bool the first leaves implicit in its conduct, the day), on the provisions that make it impossible (čl. 137, čl. 136 st. 1 and 2, čl. 17 st. 4) and on the witness (members day 10, session day 11, director day 45, draft day 70, lawful by the same Lawful predicate in both). Witness situation class: every situation of the duty's scope in which the draft arrives more than 30 days after the constituent session (impossibleAt_of_late); the first module's witness is the same situation, so each falls under the other's applies. Controls differ: the first shows the duty meetable when the director is appointed on the day of the session; the cross-check shows a period counted from submission would always be meetable (from_submission_meetable). Certified.",
+  "status": "certified",
+  "found_in": "MH-644",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0583",
+    "theorem": "BihLaw.Findings.Bih0583.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0583CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0583CrossCheck.defect",
+      "issue": "MH-652"
+    }
+  }
+}

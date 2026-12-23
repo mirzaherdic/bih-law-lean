@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0212",
+  "title": "Professional disease: diseases arising during insurance and caused by longer direct influence of work (Zakon o PIO RS čl. 53 st. 1) vs also diseases known to possibly result from workplace hazards at a harmful level of exposure (Pravilnik o Listi profesionalnih bolesti 84/18 čl. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о Листи професионалних болести",
+      "gazette": "Službeni glasnik Republike Srpske 84/18",
+      "article": "čl. 2",
+      "url": "https://web.archive.org/web/20220308195827id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik%20o%20listi%20profesionalnih%20bolesti.pdf",
+      "quote": "Професионалне болести у складу са Законом о пензијском и инвалидском осигурању одређене су болести настале у току осигурања, проузроковане дужим непосредним утицајем процеса рада и услова рада на радним мјестима, односно пословима које је осигураник обављао, као и болести за које је познато да могу бити посљедица дјеловања штетности које су у вези са процесом рада или радном средином, а интензитет штетности и дужина трајања изложености тој штетности је на нивоу за који је познато да узрокује оштећење здравља."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 53 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Profesionalne bolesti u smislu ovog zakona su određene bolesti nastale u toku osiguranja, prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada na radnim mjestima, odnosno poslovima koje je osiguranik obavljao."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 53 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Pravilnik o listi profesionalnih bolesti, radna mjesta i poslove na kojima se te bolesti pojavljuju i uslove pod kojima se smatraju profesionalnim utvrđuje ministar, uz prethodno mišljenje ministra nadležnog za zdravstvenu zaštitu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о Листи професионалних болести",
+      "gazette": "Službeni glasnik Republike Srpske 84/18",
+      "article": "čl. 4 st. 1",
+      "url": "https://web.archive.org/web/20220308195827id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik%20o%20listi%20profesionalnih%20bolesti.pdf",
+      "quote": "Професионалне болести из члана 2. овога правилника доказују се у референтној установи медицине рада помоћу прихваћених програма обраде (алгоритама), а дијагностички поступак обухвата: … 1) радну анамнезу и доказивање повезаности болести са изложеношћу штетним утицајима на раду,"
+    }
+  ],
+  "explanation": "Lead 3 of the MH-132 bylaw leads (mh-131-pension.md). The bylaw repeats the law's definition and adds, with 'као и', diseases 'за које је познато да могу бити посљедица дјеловања штетности које су у вези са процесом рада или радном средином', where the exposure is at a level known to damage health. The cause of invalidity matters: invalidity from a professional disease gives a pension regardless of insurance periods, computed for 40 years (Zakon čl. 60 st. 3, čl. 63). The added limb looks wider than the law, but no situation was found where the two give different outcomes (see rejected_reason). Text: bylaw 84/18 as published; its amendment 103/25 is not in corpus and, by the Ministry's draft, changes only the list (Прилог 1) and čl. 6 st. 2. Law čl. 53 is base text 134/11.",
+  "rejected_reason": "Not proved; rejected by prose. (1) Čl. 53 st. 2 expressly leaves to the minister 'uslove pod kojima se smatraju profesionalnim'. A rule that a listed disease counts as professional when the exposure was at a level known to cause it is such a condition. (2) The bylaw does not drop causation: čl. 4 st. 1 tač. 1 requires, for every professional disease 'из члана 2.', proof of the link between the disease and the exposure at work ('доказивање повезаности болести са изложеношћу штетним утицајима на раду'). A disease proved linked to exposure at work at a harmful level is one 'prouzrokovane dužim neposrednim uticajem procesa rada i uslova rada' in the law's sense. (3) The only remaining difference is that the added limb lacks the words 'настале у току осигурања'. A disease caused by exposure at work during insurance arose, in the law's sense, during insurance; the law speaks of the disease arising, not of its diagnosis. A disease with no exposure at work during insurance meets neither limb, because čl. 4 requires the work link. No witness situation is left. A later session that finds a disease meeting the added limb but not the law's words should reopen this.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

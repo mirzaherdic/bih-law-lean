@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0079",
+  "title": "Brčko concessions: the tender binds the tenderer until the deadline for tenders (čl. 21 st. 4) vs the tenderer may withdraw it within that deadline and may only clarify or complete it afterwards (čl. 21 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+      "article": "čl. 21 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "Ponuda je obavezujuća za ponuđača koji je dostavio ponudu, do isteka roka iz stava 2 ovog člana."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+      "article": "čl. 21 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "Rok za dostavljanje ponude ne može biti kraći od 30 dana od dana objave obavještenja o namjeri davanja koncesije na zvaničnoj internet stranici Vlade."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o koncesijama u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 39/25",
+      "article": "čl. 21 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20koncesijama/01B39-25%20%20Zakon%20o%20koncesijama%20u%20Brc--ko%20distriktu%20Bosne%20i%20Hercegovine.pdf",
+      "quote": "U roku za dostavu ponude ponuđač može izmijeniti svoju ponudu, dopuniti je ili odustati od ponude, a nakon isteka roka za dostavljanje ponuda, ponuda se može samo pojašnjavati ili dopuniti na zahtjev Komisije."
+    }
+  ],
+  "explanation": "A company submits a tender for a Brčko concession ten days before the deadline for tenders and withdraws it five days later. čl. 21 st. 6 allows the withdrawal ('u roku za dostavu ponude … odustati od ponude'); čl. 21 st. 4 makes the tender binding on the tenderer until the expiry of 'the period of stavak 2', which is the deadline for tenders, so it forbids withdrawal exactly in the period st. 6 allows it. After the deadline the reverse holds: st. 4 no longer binds, while st. 6 lets the tender only be clarified or completed. Neither paragraph is narrower and no clause orders them. The law elsewhere assumes a separate validity period of the tender (čl. 16 st. 2 tač. e 'rok važenja ponude', čl. 17 st. 5, čl. 21 st. 7), so st. 4 probably meant that period; as written, the two paragraphs collide. Text: the law as adopted, Službeni glasnik Brčko distrikta BiH 39/25 (Assembly's register). Formalized in MH-313 (BihLaw.Findings.Bih0079): st. 4 as a duty not to withdraw ('obavezujuća za ponuđača'), st. 6 as a permission to withdraw, both over the same days (submission to the deadline for tenders), so `unsettled_within_act`; `collide_whenever` shows they collide on every such day. Nothing else in the law speaks of withdrawal or binding tenders. Cross-checked in MH-314 (BihLaw.Findings.Bih0079CrossCheck, written before reading this module): the same permission (st. 6, withdrawing a submitted tender within the deadline for tenders) and duty (st. 4, the tender binding until the expiry of the 'rok iz stava 2'), over equal conditions, `unsettled_within_act`. Both read 'rok iz stava 2' as the deadline for tenders; the cross-check adds that with a 30-day deadline (the minimum) the other reading (the bare 30 days of st. 2) gives the same period. Differences, none removing the conflict: the cross-check's period ends before the deadline day (`day < deadline`), the first module's includes it and also encodes st. 2's minimum; witnesses day 20 (cross-check) and day 25 (first) of 30. Certified.",
+  "explanation_bs": "Poslovni subjekat dostavlja ponudu za koncesiju u Brčko distriktu deset dana prije isteka roka za dostavljanje ponuda i pet dana kasnije odustaje od nje. Čl. 21 st. 6 dozvoljava odustanak ('U roku za dostavu ponude … odustati od ponude'); čl. 21 st. 4 čini ponudu obavezujućom za ponuđača do isteka 'roka iz stava 2 ovog člana', a to je rok za dostavljanje ponuda, pa zabranjuje odustanak upravo u periodu u kojem ga st. 6 dozvoljava. Nakon isteka roka važi obrnuto: st. 4 više ne obavezuje, dok st. 6 dopušta samo da se ponuda pojašnjava ili dopuni. Nijedan stav nije uži i nijedna klauzula ne uređuje njihov odnos. Zakon na drugim mjestima pretpostavlja poseban rok važenja ponude (čl. 16 st. 2 tač. e 'rok važenja ponude', čl. 17 st. 5, čl. 21 st. 7), pa je st. 4 vjerovatno mislio na taj rok; kako su napisana, dva stava se sukobljavaju. Tekst: zakon kako je usvojen, Službeni glasnik Brčko distrikta BiH 39/25 (registar Skupštine). Formalizovano u prvom dokazu (MH-313): st. 4 kao obaveza da se od ponude ne odustane ('obavezujuća za ponuđača'), st. 6 kao dozvola odustanka, obje za iste dane (od dostavljanja do isteka roka za dostavljanje ponuda), pa su obje odredbe u istom aktu i imaju iste uslove, a nijedno pravilo o prednosti ne rješava sukob; poseban dokaz pokazuje da se sukobljavaju svakog takvog dana. Ništa drugo u zakonu ne govori o odustanku od ponude ili o obaveznosti ponude. Nezavisna provjera (MH-314, napisana prije čitanja ovog modula): ista dozvola (st. 6, odustanak od dostavljene ponude u roku za dostavu ponude) i ista obaveza (st. 4, ponuda obavezujuća do isteka 'roka iz stava 2'), pod jednakim uslovima, pa su obje odredbe u istom aktu sa istim uslovima i nijedno pravilo o prednosti ne rješava sukob. Obje formalizacije čitaju 'roka iz stava 2' kao rok za dostavljanje ponuda; nezavisna provjera dodaje da kod roka od 30 dana (najkraćeg dopuštenog) drugo čitanje (samih 30 dana iz st. 2) daje isti period. Razlike, od kojih nijedna ne otklanja sukob: period u nezavisnoj provjeri završava se prije dana isteka roka, a u prvom modulu uključuje taj dan, i prvi modul kodira i najkraći rok iz st. 2; primjeri situacije su 20. dan (nezavisna provjera) i 25. dan (prvi modul) od 30 dana. Certificirano.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0079",
+    "theorem": "BihLaw.Findings.Bih0079.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0079CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0079CrossCheck.conflict",
+      "issue": "MH-314"
+    }
+  }
+}

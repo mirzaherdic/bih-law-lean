@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0090",
+  "title": "Extraordinary general meeting of a bank: every step needs two thirds of the represented shares (ZoB čl. 44 st. 7) vs a simple majority for all matters other than čl. 45 st. 1 tač. a, f, h and i (ZoB čl. 45 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 44 st. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Bilo koji korak poduzet na vanrednoj skupštini mora biti odobren od dvije trećine zastuplјenih dionica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 45 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Skupština banke odlučuje 2/3 većinom zastuplјenih dionica o nadležnostima iz stava (1) tač. a), f), h) i i) ovog člana, a natpolovičnom većinom zastuplјenih dionica u ostalim slučajevima."
+    }
+  ],
+  "explanation": "An extraordinary general meeting of an FBiH bank, convened at the Agency's request (čl. 44 st. 2 tač. c), elects a supervisory board member (čl. 45 st. 1 tač. k); 60 % of the represented shares vote for. Under čl. 45 st. 2 the resolution is adopted (simple majority 'u ostalim slučajevima'); under čl. 44 st. 7 it is not ('bilo koji korak … dvije trećine'). The voting committee (čl. 43 st. 10) cannot declare a result that honours both. Neither article has an exception clause, posterior does not order provisions of one act, and specialis does not clearly decide: čl. 44 st. 7 is narrower by kind of meeting (extraordinary only) but wider by matter (every step), čl. 45 st. 2 the reverse, so the scopes cross. Doubt: a reader may take čl. 44 as the special regime of extraordinary meetings as a whole; if so, the collision is settled for them and čl. 45 st. 2 governs only annual meetings. Neither 22/25 nor 59/26 touched these articles. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0090",
+    "theorem": "BihLaw.Findings.Bih0090.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-122): BihLaw.Findings.Bih0090.settled (and not_genuine). The collision is real (collide: at an extraordinary meeting electing a supervisory board member with 60 % of the represented shares, čl. 45 st. 2 requires the resolution to be declared adopted, čl. 44 st. 7 forbids it), but settled by lex specialis within one act: čl. 45 st. 2 is one rule fixing the majority for every resolution of the general meeting, graded by matter (two thirds for st. 1 tač. a, f, h, i, a simple majority 'u ostalim slučajevima'), and čl. 44 st. 7 ('Bilo koji korak poduzet na vanrednoj skupštini mora biti odobren od dvije trećine zastupljenih dionica'), in the article that sets the whole regime of extraordinary meetings (who may ask for one, notice, who votes, and in st. 7 its own quorum as well as its own majority), governs the same resolutions when the meeting is extraordinary: strictly narrower, no clause on priority in either. At an extraordinary meeting every resolution needs two thirds. The candidate's reading split čl. 45 st. 2 and took its residual clause as a norm whose scope is the other matters, so that the scopes cross and the collision is genuine (split_reading_genuine, recorded in the module); that makes the list of matters, which only grades the majority, a condition of the general rule and lets its residual clause compete with the rule written for extraordinary meetings, and is not taken."
+}

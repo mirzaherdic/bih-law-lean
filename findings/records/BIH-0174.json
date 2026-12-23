@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0174",
+  "title": "Self-employed compensation base: Form Ref-04 data on the average gross wage that is the contribution base (Uputstvo o povratu naknade tačka 10) vs the lowest prescribed contribution base (ZZO čl. 86 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 86 st. 3",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Naknada iz stava 1. ovog člana se obezbjeđuje u procentu određenom u skladu sa članom 83. stav 4. ovog zakona od najmanje propisane osnovice na koju se u skladu sa propisom kojim se uređuje oblast doprinosa obračunava i plaća doprinos za obavezno zdravstveno osiguranje"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Упутство о садржају медицинске и финансијске документације за поврат исплаћене накнаде плате и новчане накнаде",
+      "gazette": "Službeni glasnik Republike Srpske 15/26, 82/26",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/03/%D0%A3%D0%BF%D1%83%D1%82%D1%81%D1%82%D0%B2%D0%BE-%D0%BE-%D1%81%D0%B0%D0%B4%D1%80%D0%B6%D0%B0%D1%98%D1%83-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B5-%D0%B8-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%98%D1%81%D0%BA%D0%B5-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%98%D0%B5-%D0%B7%D0%B0-%D0%BF%D0%BE%D0%B2%D1%80%D0%B0%D1%82-%D0%B8%D1%81%D0%BF%D0%BB%D0%B0%D1%9B%D0%B5%D0%BD%D0%B5-%D0%BD%D0%B0%D0%BA%D0%BD%D0%B0%D0%B4%D0%B5-%D0%BF%D0%BB%D0%B0%D1%82%D0%B5-%D0%B8-%D0%BD%D0%BE%D0%B2%D1%87%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0%D0%BA%D0%BD%D0%B0%D0%B4%D0%B5.pdf",
+      "article": "čl. 10",
+      "quote": "Образац Реф - 04 осигураник који обавља привредну, предузетничку или професионалну дјелатност као основно занимање попуњава за сваки мјесец трајања привремене спријечености за рад и уноси податке о просјечној бруто плати која је основ за обрачун и уплату доприноса и податке о проценту накнаде која се тражи."
+    }
+  ],
+  "explanation": "Lead from MH-126: the Uputstvo bases the self-employed person's compensation on the average gross wage, ZZO čl. 86 st. 3 on the lowest contribution base. The Uputstvo is stored with its points as 'čl. N'; 'čl. 10' is тачка 10. Read in full, point 10 sets no base: it lists the data the self-employed claimant enters on Form Ref-04 (the average gross wage on which contributions are calculated and paid, and the percentage claimed). The amount is fixed by the Fund's decision under ZZO čl. 86 st. 3 and čl. 87 st. 1–2. Versions: the Uputstvo (15/26, in force 2. 3. 2026) cites ZZO '93/22 и 132/22' and was written before 67/26, when čl. 86 st. 3 read 'u procentu određenom u skladu sa članom 83. stav 1. ovog zakona od propisane osnovice' (the prescribed contribution base, matching point 10). 67/26 čl. 39 changed it to 'čl. 83 stav 4 … od najmanje propisane osnovice'; the Uputstvo amendment 82/26 then replaced Prilog 5 (Form Ref-04 itself; the new form is not ingested) but left point 10's words. Text: ZZO as in corpus/ (not an official consolidated text, 93/22 with 132/22 and 67/26 applied); Uputstvo 15/26 with 82/26 (no ingested word changed).",
+  "rejected_reason": "No collision: point 10 prescribes only what data the claimant enters on Form Ref-04; it does not oblige the Fund to compute the compensation on that figure, and the Fund can take the data and pay on the lowest prescribed base under ZZO čl. 86 st. 3, so one conduct honours both. At most point 10's wording is stale after 67/26 (a drafting point, the form it describes was replaced by 82/26). The lowest contribution base itself is set by the Zakon o doprinosima, which is not in corpus/.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

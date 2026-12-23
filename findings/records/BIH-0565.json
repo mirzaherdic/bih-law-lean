@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0565",
+  "title": "Split of a subject's 100 points between coursework and the final exam: the study programme sets it, with pre-exam obligations at no less than 30 and no more than 70 points (Županija Posavska Zakon o visokom obrazovanju čl. 132 st. 7) vs every subject carries 70 points earned during teaching and 30 on the final exam (čl. 132 st. 8)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Posavske 1/10, 4/11",
+      "article": "čl. 132 st. 7",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2010/Godina 15 NN ŽP 1-10.pdf, 2010-2019/2011/NN ŽP 4-11.pdf)",
+      "quote": "Studijskim programom utvrđuje se odnos bodova stečenih u pred ispitnim obvezama i na ispitu, s tim da predi ispitne obveze ne mogu iznosit manje od 30 ni više od 70 bodova."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Posavske 1/10, 4/11",
+      "article": "čl. 132 st. 8",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2010/Godina 15 NN ŽP 1-10.pdf, 2010-2019/2011/NN ŽP 4-11.pdf)",
+      "quote": "Svaki predmet ukupno nosi 100 obrazovnih bodova, koje student kroz aktivnost tijekom nastave ostvaruje 70, a na završnom ispitu 30 obrazovnih bodova"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Posavske 1/10, 4/11",
+      "article": "čl. 132 st. 10",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2010/Godina 15 NN ŽP 1-10.pdf, 2010-2019/2011/NN ŽP 4-11.pdf)",
+      "quote": "na obvezni završni ispit izlazi student koji je tijekom nastave ostvario od 40.0 do 70.0%"
+    }
+  ],
+  "explanation": "Proved in MH-601 (BihLaw.Findings.Bih0565, `conflict : GenuineConflict chooseSplit fixedSplit`) and cross-checked in MH-607, both on the reading of st. 8 as a duty. St. 8 is read as a duty, not a description: it is worded in the present indicative the act uses for its rules (st. 7 'utvrđuje se', st. 10 'iznosi'), for 'Svaki predmet' with no qualifier ('u pravilu', 'ako studijskim programom nije drukčije određeno'), and st. 10 is built on it (the compulsory final exam open to a student with 40.0 to 70.0% during teaching, 70 being st. 8's share of teaching). St. 7 is read as a choice the programme makes within 30 to 70 points, endpoints included; its bounds would have no use if the split were fixed. Lean: situation a subject of a study programme; conduct the points the programme gives the pre-exam obligations (the rest of 100 to the exam). St. 7 with st. 2 allows any split with both parts from 30 to 70; st. 8 requires 70 during teaching. `collide`: 50/50 is allowed and breaks st. 8. `unsettled` (unsettled_within_act): one act and article, the same conditions, no clause on priority. `jointly_met`: 70/30 honours both, so it is a permission conflict (st. 8 empties st. 7's choice), not a duty conflict. Control `description_no_collision`: if st. 8 only describes the model split, nothing collides; that reading, the doubt below, would leave the finding without object. `st10_unreachable`: with fewer than 40 pre-exam points no student reaches the 40.0% st. 10 asks for the final exam. Addressee: the body that adopts a study programme of a higher education institution in Županija Posavska (the faculty or art-teaching council with the senate's prior consent, čl. 125 st. 1; the programme fixes 'način provjere znanja za svaki predmet', čl. 125 st. 1 tač. h), and the institution that grades students under it. What each provision says: čl. 132 st. 7: 'Studijskim programom utvrđuje se odnos bodova stečenih u pred ispitnim obvezama i na ispitu, s tim da predi ispitne obveze ne mogu iznosit manje od 30 ni više od 70 bodova' (the programme chooses the split; pre-exam points anywhere from 30 to 70, both endpoints inclusive: 'ne … manje od 30 ni više od 70'; st. 2 bounds the 'ispitne obveze' by the same words, so with 100 points in all, st. 8, the exam then carries 30 to 70 too). čl. 132 st. 8: 'Svaki predmet ukupno nosi 100 obrazovnih bodova, koje student kroz aktivnost tijekom nastave ostvaruje 70, a na završnom ispitu 30 obrazovnih bodova' (one fixed split for every subject). Witness: a study programme adopted in 2026 gives a subject 50 points for coursework (colloquia, seminar papers) and 50 for the final exam. St. 7 allows it (50 lies within 30–70; the exam's 50 within st. 2's 30–70); st. 8 requires 70 during teaching and 30 at the final exam, which 50/50 breaks. Read as permission (st. 7: the programme 'utvrđuje' the split within the bounds) against duty (st. 8: every subject carries 70/30), the split 50/50 is allowed and forbidden. Priority: one act, one article, so posterior does not apply; no express clause; neither scope is narrower (both cover every subject of every study programme), so specialis does not decide. Read together with st. 10 ('na obvezni završni ispit izlazi student koji je tijekom nastave ostvario od 40.0 do 70.0%', one point being 1.0%, st. 9), the lower part of st. 7's range is self-defeating: with pre-exam obligations of 30 to 39 points no student can reach the 40.0 needed to sit the compulsory final exam, so nobody could pass the subject (40% to pass, st. 10, first clause); st. 10's frame (up to 70 during teaching) matches st. 8, not st. 7. Doubts: (1) st. 8 can be read as describing the maximum a student can earn in each part ('ostvaruje 70 … 30'), a model the programme may depart from under st. 7; on that reading st. 8 states no duty and nothing collides; its words ('Svaki predmet ukupno nosi') and st. 10's 40.0–70.0 support the fixed reading. (2) 'pred ispitne obveze' (st. 7) and 'aktivnost tijekom nastave' (st. 8, st. 10) are read as the same points; st. 6 ('prati se kontinuirano tijekom nastave i izražava u bodovima i postocima') supports this. (3) The grading bands from percentages to grades are not in the law (st. 3 gives grade 2 for both E and D; st. 4, 11), which leaves no further collision. Text: 1/10, čl. 132 not amended by 4/11; the act is the original with 4/11 applied by hand (MH-157), not an official consolidation. Cross-check (MH-607): a second module written without reading this one (BihLaw.Findings.Bih0565CrossCheck, `conflict : GenuineConflict programmeSets fixedSplit`) proves the same permission conflict on the same reading: st. 7 (with st. 2, on the 100-point scale of st. 9) allows any split with both parts from 30 to 70, st. 8 is read as a rule ('Svaki predmet', no qualifier) requiring 70 during teaching and 30 at the final exam, the witness is the same (a subject of a study programme of an institution under the act, čl. 1 and čl. 2 st. 1, split 50/50), and both prove the collision unsettled by unsettled_within_act (one act, equal scopes, no priority clause). Differences, none of which changes the result: (1) the cross-check's conduct carries the exam points as their own field with the total of 100 required by the permission, and st. 8's duty asks 70 and 30; the first module gives the exam the rest of 100 and asks 70. (2) The cross-check splits the scope into three conditions (institution under the act, set by a study programme, for a subject), the first into one; the same conditions in both norms in each module. (3) Both read st. 10 as fitting st. 8 and not deciding; both note that under st. 7's lower range (below 40 pre-exam points) no student could reach the final exam; both show 70/30 honours both, so it is a permission conflict. The cross-check took st. 8 as a duty without modelling the descriptive reading; the first module's doubt (1) stays the open point of interpretation, and both sessions independently found the duty reading the better one. Certified on that reading.",
+  "found_in": "MH-158",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0565",
+    "theorem": "BihLaw.Findings.Bih0565.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0565CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0565CrossCheck.conflict",
+      "issue": "MH-607"
+    }
+  }
+}

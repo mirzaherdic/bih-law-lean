@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0139",
+  "title": "Supervisory board seats in several banks: none unless the person holds more than 50 % of each (Odluka o dozvolama RS čl. 26 st. 13) vs at most two banks in BiH (čl. 26 st. 14)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској",
+      "gazette": "Službeni glasnik Republike Srpske 96/25, 18/26",
+      "article": "čl. 26 st. 13",
+      "url": "https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf",
+      "quote": "не може бити предсједник или члан надзорног одбора у више банака истовремено, осим уколико то физичко или правно лице посједује више од 50% акција у свакој од тих банака."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о условима и поступку издавања дозвола, одобрења и сагласности банкама које обављају дјелатност у Републици Српској",
+      "gazette": "Službeni glasnik Republike Srpske 96/25, 18/26",
+      "article": "čl. 26 st. 14",
+      "url": "https://abrs.ba/wp-content/uploads/2025/11/UO215OdlSaglLicenciranje04112025.pdf",
+      "quote": "Једно лице може бити члан надзорног одбора у највише двије банке у Босни и Херцеговини."
+    }
+  ],
+  "explanation": "MH-120 lead. Both paragraphs copy ZB RS čl. 59 st. 3–4. Text: Odluka 96/25 with 18/26 as in corpus/.",
+  "rejected_reason": "Cumulative restrictions, no collision: a person without majority holdings may sit on one bank's board, a majority owner on at most two; holding no more seats than both allow honours both. Read as a permission, st. 14 would be the wider rule and st. 13, strictly narrower in the same act, would prevail (lex specialis).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

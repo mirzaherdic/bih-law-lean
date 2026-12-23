@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0238",
+  "title": "Improvement of common parts: decided by the majority at its own cost or from the reserve (FBiH Zakon o stvarnim pravima čl. 99 st. 2) vs costs borne by all unit owners (čl. 101 st. 1) and the manager's extraordinary tasks only with the consent of all (čl. 104 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 99 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Izuzetno, od odredbe stava 1. ovog člana, pristanak svih suvlasnika nije potreban ako suvlasnici koji zajedno imaju većinu suvlasničkih dijelova odluče da se izvrši poboljšanje, i da će oni sami snositi troškove ili se ti troškovi mogu pokriti iz rezerve"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 101 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Troškove za održavanje i za poboljšanje nekretnine snose svi etažni vlasnici nekretnine srazmjerno svojim suvlasničkim dijelovima, ako nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 104 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Upravnik je obavezan čuvati interese svih etažnih vlasnika i u obavljanju poslova redovne uprave slijediti uputstva većine, a vanredne poslove preduzimati samo na osnovu saglasnosti svih etažnih vlasnika ili odluke suda koja je zamjenjuje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 102 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Zajedničkom rezervom upravljaju etažni vlasnici, odnosno upravnik nekretnine, kao imovinom odvojenom od imovine bilo kojeg etažnog vlasnika, uloženom na način da donosi plodove."
+    }
+  ],
+  "explanation": "Lead 'Unit owners' of mh-137-property.md. čl. 99 st. 1 requires the consent of all co-owners for an improvement of the common parts and devices of a building; st. 2, 'Izuzetno, od odredbe stava 1.', lets the owners of a majority of shares decide an improvement without the others if they bear the costs themselves or the costs can be met from the reserve without endangering regular maintenance, and the improvement does not harm the outvoted. čl. 101 st. 1 has all unit owners bear the costs of maintenance and improvement in proportion to their shares, 'ako nije drugačije određeno'. čl. 104 st. 4 lets the manager undertake extraordinary tasks only with the consent of all unit owners or a court decision replacing it. Text: čl. 99, 101, 102 and 104 as in 66/13. Not an official consolidated text.",
+  "rejected_reason": "No collision (not proved; rejected by prose). Against čl. 101 st. 1: the cost rule yields expressly ('ako nije drugačije određeno'), and čl. 99 st. 2 is such a different determination, since the majority that decides bears the costs or uses the reserve; čl. 101 st. 3 tač. 2 (unanimity for another cost key) concerns a general cost key, not this decision. Against čl. 104 st. 4: čl. 99 st. 2 makes the majority's decision valid without the others' consent; čl. 104 st. 4 limits what the manager may undertake as representative of all. The majority can carry out the improvement itself and pay for it, so both provisions are honoured; for payment from the reserve, čl. 102 st. 3 lets the unit owners themselves manage the reserve ('upravljaju etažni vlasnici, odnosno upravnik'), and čl. 102 st. 4 allows payments for improvements. Read together, čl. 99 st. 2 is also the narrower rule for this one kind of extraordinary task, so a manager acting on a valid majority decision under it does not breach the unanimity rule it carves out. čl. 100 tač. 1 ('člana 95.', presumably čl. 98 or 99 meant) is a wrong reference, mechanical.",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

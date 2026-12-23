@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1214",
+  "title": "Programme of a non-formal adult training course run by a secondary vocational school in Kanton Sarajevo: adopted by the organiser, the school (Zakon o obrazovanju odraslih čl. 31 st. 1) vs adopted by the competent minister (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 21 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 31 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "dok programe neformalnog obrazovanja donosi Organizator obrazovanja odraslih"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 21 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Škole mogu organizirati obuku odraslih u okviru svojih registriranih djelatnosti, uz saglasnost nadležnih obrazovnih vlasti. Nadležni ministar donosi nastavni plan i program za obrazovanje i obuku odraslih."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 13 st. 2 tač. a",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "obrazovne ustanove u sistemu redovnog - formalnog obrazovanja"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Kantona Sarajevo 40/15, 40/20",
+      "article": "čl. 37 tač. b",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_obrazovanju_odraslih_40_15.pdf",
+      "quote": "programe osposobljavanja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 24",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "kantonima u Federaciji BiH i Brčko Distriktu BiH kao i drugi odgovarajući propisi kojima se uređuje organizacije srednjeg stručnog obrazovanja i osposobljavanja bit će usaglašeni sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-875. The twin of BIH-1039 (Bosansko-podrinjski kanton) and BIH-1152 (Hercegovačko-neretvanski kanton). Addressees: the secondary vocational school as organiser of adult education (čl. 13 st. 2 tač. a) and the minister. The framework law has the minister adopt the curriculum for the adult training schools organise, without separating formal from non-formal; the canton leaves non-formal programmes, training among them (čl. 37 tač. b), to the organiser. Witness: a secondary vocational school in Sarajevo runs a non-formal welding course for adults and its programme is adopted. Doubts: (1) the framework sentence can be read as covering only programmes that lead to a vocational qualification (framework čl. 4 st. 3 leaves the conditions of adult vocational education to cantonal law); (2) the clash is limited to schools; (3) 'program obrazovanja' and 'nastavni plan i program' may not be the same document; (4) for formal programmes 40/20 čl. 11 replaced the Ministry's adoption by its consent ('daje saglasnost') to a programme the organiser proposes, a second step away from the framework, but čl. 9 st. 1 still speaks of curricula the minister adopts, so the formal programmes are not relied on; (5) framework čl. 24 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 with 40/20 applied in MH-808; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-srednjem-strucnom-obrazovanju-i-obuci-u-bosni-i-hercegovini (63/08).",
+  "found_in": "MH-875",
+  "found_at": "2026-12-22"
+}

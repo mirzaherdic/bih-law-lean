@@ -49,9 +49,9 @@ ledger rebuild, such as the one the batch's own record causes, does not move the
 skips a schedule whose stored input key (`scripts/discovery/answer-inputs.json`) is unchanged.
 
 **Idempotence and deduplication.** Outputs are sorted and carry no clock time. Leads are keyed (act, source,
-provisions, kind) and listed once. A discovery collision is matched against `findings/findings.json`
+provisions, kind) and listed once. A discovery collision is matched against `findings/records/`
 (`duplicate_of`) and a definition question against the `definition_defect` findings of its act (`related`). The
-batch writes nothing to `findings.json` or to `documentation/screening/`. A rerun on unchanged input does no work
+batch writes nothing to `findings/records/` or to `documentation/screening/`. A rerun on unchanged input does no work
 and rewrites nothing. `scripts/bulk/test_bulk.py` checks this on a fictional act, and the MH-508 batch showed it
 (below). `check` warns when an act has changed since the scope was resolved: the batch then describes an earlier
 text, like a stale ledger entry, and the next `run` triages that act again.
@@ -81,7 +81,7 @@ issue, through `.claude/skills/deliver-issue/SKILL.md`. The session:
 1. creates or reuses `documentation/bulk/<id>/batch.json` and runs `batch.py run`;
 2. reads `REPORT.md`, writes schedules for eligible groups where the text allows (and records the rest
    `unsupported` with the reason), and runs `batch.py run` again: only the new schedules go to Lean;
-3. rereads every lead in `candidates.json` and writes `REVIEW.md`; a new candidate enters `findings.json` only
+3. rereads every lead in `candidates.json` and writes `REVIEW.md`; a new candidate is added (`docs/method/findings.md`) only
    after the articles are reread (`docs/method/findings.md`, "Recording a finding"), then goes through the usual certify
    batch and blind cross-check; a machine draft is never certified alone;
 4. writes the applicable-analysis record (`batch.py record` gives the draft; every `todo` is the session's), rebuilds

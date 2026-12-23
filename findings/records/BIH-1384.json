@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1384",
+  "title": "End of employment by age of an employee (namještenik) in Kanton 10: at 65, whatever the length of service (Kanton 10 Zakon o državnim službenicima i namještenicima čl. 66 st. 1 tač. b, čl. 98) vs at 65 with at least 15 years of insurance or 20 of pensionable service (FBiH Zakon o namještenicima čl. 70 st. 1 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 66 st. 1 tač. b",
+      "quote": "kada navrši 65 godina života bez obzira na godine mirovinskog staža"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "article": "čl. 98",
+      "quote": "prestanak radnog odnosa, stegovnu odgovornost, kazneni postupak, odgovornost za materijalnu štetu, medijacija i druge odgovarajuće odredbe shodno se primjenjuju i na namještenike u tijelima državne službe, ako ovim zakonom nije drukčije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 70 st. 1 tač. 4",
+      "quote": "kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the head of the body, who must decide on the end of employment. Witness: an employee turns 65 with ten years of insurance and pensionable service. Employment ends under the cantonal law; it is not among the cases of the federal list, which is closed ('u sljedećim slučajevima'), so it goes on. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Further doubt: the entitlement rules of the pension insurance law were not compared; the pair concerns only when employment ends.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

@@ -18,6 +18,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_findings  # noqa: E402
 import cross_check_issue  # noqa: E402
@@ -331,7 +333,7 @@ class Conflicts(unittest.TestCase):
     """The conflict model is unchanged: two norms, certified only with a theorem and its cross-check."""
 
     def setUp(self):
-        self.findings = json.loads((ROOT / "findings" / "findings.json").read_text(encoding="utf8"))
+        self.findings = findings_store.load(ROOT)
         self.imports = set(re.findall(r"^import\s+(\S+)", (ROOT / "BihLaw/Findings.lean").read_text(encoding="utf8"),
                                       re.M))
 

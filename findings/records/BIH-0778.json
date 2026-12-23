@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0778",
+  "title": "Engineer with the professional exam but under three years of experience who builds a residential building of up to 300 m2 for own needs: may design it and supervise its building himself (HNK Zakon o gradnji čl. 20 st. 4) vs must entrust supervision to a registered person, the exception requiring at least three years of experience, and is fined if he does not (čl. 17 st. 2–4, čl. 82 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 20 st. 4",
+      "quote": "Fizička osoba koja je investitor stambene ili stambeno- poslovne zgrade čija je građevna (bruto) površina do 300 m2 i katnosti do P+2, za svoje potrebe može sama projektirati i obavljati stručni nadzor gradnje ako je diplomirani inženjer odgovarajuće struke ili inženjer odgovarajuće struke I ima položen stručni ispit."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 17 st. 2",
+      "quote": "Projektiranje, kontrolu i nostrifikaciju projekata, gradnju i stručni nadzor nad gradnjom investitor mora povjeriti pravnim ili fizičkim osobama registriranim za obavljanje tih djelatnosti."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 17 st. 4",
+      "quote": "Izuzetno, fizička osoba koja je investitor individualnog stambenog ili stambeno-poslovnog objekta čija je građevna (bruto) površina do 300 m2 i katnosti do P+2, ili poljoprivredne građevine čija je građevna (bruto) površina do 600 m2, može sama projektirati i obavljati stručni nadzor gradnje u okviru svoje struke, ako je diplomirani inženjer ili inženjer odgovarajuće struke, ima najmanje 3 (tri) godine iskustva u struci i položen stručni ispit, i ako gradi za svoje potrebe."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 82 st. 3",
+      "quote": "Novčanom kaznom u iznosu od 50,00 KM do 500,00 KM kaznit će se za prekršaj investitor kao fizička osoba ako nadzor ne povjeri drugoj osobi registriranoj za obavljanje nadzora u skladu sa odredbama ovoga Zakona (članak 17. stavak 3. i članak. 19 stavak 7.), osim za slučajeve iz članka 17. stavak 4. ovoga Zakona."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 17 st. 3",
+      "quote": "Investitor je dužan osigurati stalni nadzor nad gradnjom (u daljnjem tekstu: nadzorno tijelo)."
+    }
+  ],
+  "explanation": "Found in MH-209 by the discovery schedule hnk-zg-17 (fresh Lean search; BihLaw/Discovery/HnkZg17.lean: the raw collision of čl. 17 st. 2 and čl. 20 st. 4 at every number of years, collide_c17_2_c20_4, with the same conditions within the schedule's situation type, so no priority verdict by conditions; and of čl. 17 st. 2 and čl. 17 st. 4 from three years on, settled by lex specialis, settled_c17_2_c17_4) and reread. Situation: a civil engineer who passed the professional exam two years ago, with two years of experience, builds a family house of 180 m2 gross area, ground floor and one storey, in Čapljina for himself and supervises the works himself. čl. 20 st. (4): a natural person who is the investor of a residential or residential-business building of up to 300 m2 and up to P+2 'za svoje potrebe može sama projektirati i obavljati stručni nadzor gradnje' if he is a (graduate) engineer of the appropriate profession and 'ima položen stručni ispit'; no experience is required. čl. 17 st. (2): the investor 'mora povjeriti' the design and the professional supervision to persons registered for those activities; st. (3) obliges him to ensure permanent supervision; st. (4), 'Izuzetno', lets the same investor design and supervise himself only if, among other conditions, he 'ima najmanje 3 (tri) godine iskustva u struci'. čl. 82 st. (3) fines the natural-person investor who does not entrust the supervision to a registered person, 'osim za slučajeve iz članka 17. stavak 4.', and names no exception for čl. 20 st. (4). For the engineer above, čl. 20 st. (4) allows him to supervise his house himself, while čl. 17 st. (2) with its exception st. (4) obliges him to entrust it and čl. 82 st. (3) makes his own supervision an offence. Priority: one act, one date (4/13; 16/25 changed only čl. 30). The two exceptions cross: čl. 17 st. (4) also takes agricultural buildings up to 600 m2 and asks three years of experience, čl. 20 st. (4) takes any residential building (not only an 'individualni' one) and asks none; neither names the other. Doubts: (1) čl. 20 st. (4) is narrower than the general duty of čl. 17 st. (2) (one kind of investor and building), and a certify session may read it as the special rule against st. (2), so that only the experience condition of čl. 17 st. (4) and the penal exception of čl. 82 st. (3) speak against it; whether the express 'Izuzetno' of čl. 17 st. (4) with its conditions, repeated in the penal provision, fixes the limit of the exception (expressio unius) or whether čl. 20 st. (4) adds a second, wider exception is the reading the finding rests on; (2) the same holds for designing the house himself (čl. 17 st. (2) against čl. 20 st. (4)), but no penal provision names the self-designer (čl. 81 st. (1) tač. a) and st. (3) fine an investor who entrusts the work to an unregistered person), so the finding is stated for the supervision. Severity low: a narrow group of investors, and the fine is small. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji (4/13, the Croatian edition, with the Zakon o dopuni 16/25 applied in MH-208; no official consolidated text exists, meta.json).",
+  "found_in": "MH-209",
+  "found_at": "2026-12-20"
+}

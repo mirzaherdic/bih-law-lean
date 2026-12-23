@@ -1,0 +1,68 @@
+{
+  "id": "BIH-0243",
+  "title": "Wills register: notaries seated in Brčko District exempt from entering wills (RS Odluka 35/26 čl. 4) vs every notary enters the wills made or deposited with him (RS Pravilnik 6/26 čl. 4 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о висини накнаде за вођење Уписника тестамената",
+      "gazette": "Službeni glasnik Republike Srpske 35/26",
+      "url": "https://notarrs.com/wp-content/uploads/2026/05/ODLUKA-UT-2026-22052026125730.pdf",
+      "article": "čl. 4",
+      "quote": "изузев за нотаре са службеним сједиштем у Брчко Дистрикту БиХ који су ослобођени обавезе уписа у Уписник тестамената који води Нотарска комора и достављања захтјева"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о вођењу Уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима",
+      "gazette": "Službeni glasnik Republike Srpske 6/26",
+      "url": "https://notarrs.com/wp-content/uploads/2026/01/PRAVILNIK-TESTAMENTI-29012026092928.pdf",
+      "article": "čl. 4 st. 1",
+      "quote": "Податке о тестаментима који су сачињени, похрањени, проглашени или опозвани код нотара и тестаментима који су предати нотару на чување у Уписник тестамената уносе нотари, непосредно након сачињавања, похрањивања, опозива или проглашења тестамента, односно након пријема тестамента на чување."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о вођењу Уписника о сачињеним, похрањеним, опозваним и проглашеним тестаментима",
+      "gazette": "Službeni glasnik Republike Srpske 6/26",
+      "url": "https://notarrs.com/wp-content/uploads/2026/01/PRAVILNIK-TESTAMENTI-29012026092928.pdf",
+      "article": "čl. 15 st. 2",
+      "quote": "Накнада, као и обвезници плаћања накнаде из става 1. овог члана, утврђују се одлуком Коморе, која се доноси у складу са одредбама Статута Нотарске коморе Републике Српске."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o vanparničnom postupku",
+      "gazette": "Službeni glasnik Republike Srpske 36/09, 91/16, 16/23, 27/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_vanparnicnom_postupku_0.zip",
+      "article": "čl. 207 st. 4",
+      "quote": "U upisnik testamenata podatke o testamentima iz stava 3. ovog člana dostavljaju: … notari,"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 36/17",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf",
+      "article": "čl. 128 st. 2",
+      "quote": "Registar iz stava 1 ovog člana vodi Pravosudna komisija Brčko distrikta Bosne i Hercegovine po pravilima koja će posebnim pravilnikom propisati."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o nasljeđivanju Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 36/17",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20nasljedjivanju%20Brc--ko%20distrikta%20BiH/001%2036-17%20Zakon%20o%20nasljedjivanju%20Brc%2Bko%20distrikta%20BiH%20%20B.pdf",
+      "article": "čl. 128 st. 3",
+      "quote": "U Registar podatke iz stava 1 ovog člana dužni su dostaviti: … notari,"
+    }
+  ],
+  "explanation": "Lead 'RS Одлука 35/26 against Правилник 6/26' of mh-138-property-bylaws.md. The Minister's Pravilnik 6/26 (made under ZVP čl. 207 st. 3, which, with st. 4, has notaries deliver data to the register the RS Notary Chamber keeps) says in čl. 4 st. 1 that notaries enter the wills made, deposited, proclaimed or revoked before them, with no exception. The Notary Chamber's fee decision 35/26, made under Pravilnik čl. 15 st. 2 (which leaves it only the fees and who pays them), says in čl. 4 that non-payment is a breach of a notary's duty 'изузев за нотаре са службеним сједиштем у Брчко Дистрикту БиХ који су ослобођени обавезе уписа у Уписник тестамената'. Read alone, a lower act exempts a group of notaries from a duty its parent rulebook imposes on all notaries. Text: Pravilnik 6/26 and Odluka 35/26 as published (hand transcriptions of the gazette scans, see meta.json); ZVP čl. 207 as in 36/09 with 91/16; Brčko Zakon o nasljeđivanju čl. 128 as in 36/17.",
+  "rejected_reason": "No situation is governed by both (not proved; rejected by prose). The Pravilnik is an act of the Republika Srpska legal order and binds the notaries of that order; a notary seated in Brčko District works under Brčko District law, which keeps its own register of wills: the Brčko Zakon o nasljeđivanju čl. 128 st. 2 has the Judicial Commission of Brčko District keep it and st. 3 has notaries deliver the data to it. A Brčko notary may be a member of the RS Notary Chamber, but membership does not bring his wills under the RS register rules; the Odluka's exemption only states that consequence. The legal orders are separate, so a difference between them is not a conflict (docs/method.md). If a certify session were to find that RS Pravilnik čl. 4 st. 1 does reach a Brčko-seated member of the RS Chamber, the pair would revive as a genuine bylaw-against-parent conflict (the exemption is outside the mandate of Pravilnik čl. 15 st. 2, which covers fees and payers only; superior does not settle it).",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

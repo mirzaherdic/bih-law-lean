@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0432",
+  "title": "Appeal of an insured person against 'rješenje iz stava 3.' on treatment abroad (RS Zakon o obaveznom zdravstvenom osiguranju čl. 64 st. 6): since 67/26 inserted st. 3 and 4, st. 3 (care in the Republic on a referral) names no decision",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 64 st. 6",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Osigurano lice ima pravo žalbe na rješenje iz stava 3. ovog člana u roku od 15 dana od dana dostavljanja rješenja, o kojoj odlučuje direktor Fonda."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 64 st. 3",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Izuzetno od stava 2. ovog člana, u slučaju kada zdravstvena ustanova tercijarnog nivoa iz člana 63. stav 1. ovog zakona predloži upućivanje na liječenje ili dijagnostički postupak izvan Republike, a komisija iz stava 2. ovog člana utvrdi da se zdravstvena usluga može pružiti u zdravstvenoj ustanovi u Republici sa kojom Fond ima zaključen ugovor, osigurano lice na osnovu uputnice ostvaruje pristup zdravstvenoj zaštiti u Republici."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 64 st. 5",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Na osnovu prijedloga Komisije iz stava 2. ovog člana, rješenje donosi rukovodilac filijale."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "rješenje iz stava 3. ovog člana",
+    "why_unsatisfiable": "čl. 64 st. 3 (inserted by 67/26) says that where the commission finds the service available in an institution in the Republic with which the Fund has a contract, the insured person obtains care on a referral (uputnica); it names no rješenje, so no decision is one 'iz stava 3.' and the appeal right of st. 6, read as written, has no object; the decision on treatment abroad is the one the head of the branch office takes under st. 5"
+  },
+  "explanation": "Proved in MH-542 and cross-checked in MH-550, both on the strict reading stated here. 67/26 čl. 28 replaced čl. 64 st. 2, inserted st. 3 and 4 and renumbered st. 3 to 6 as 5 to 8 (meta.json, 'How 67/26 was read') without changing the references inside them: st. 6 (formerly 4) still gives the appeal against 'rješenje iz stava 3.', the old number of the branch head's decision, now st. 5; st. 8 (formerly 6) still pays the members of the commissions 'iz st. 1. i 5.' (st. 1 keeps it alive, so it is not recorded). The new st. 4 does name a decision ('na osnovu rješenja Fonda') but st. 6 cites st. 3, which names none. Read as the drafters meant ('iz stava 5.'), st. 6 lives. Severity low for the reason given in BIH-0431 (the general appeal under the Zakon o opštem upravnom postupku). Found by the MH-532 lead list. Text: corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju. Lean (BihLaw.Findings.Bih0432): the decisions the article speaks of (the director's appointment of the commission, st. 1; the Fund's decision giving access in an institution without a contract, st. 4; the branch head's decision on the proposal, st. 5; the director's decision on the appeal, st. 6 and 7) and which paragraph provides for each, verbatim; st. 2, 3 and 8 provide for none. The rule's conditions are that the appellant is an insured person and the decision is one st. 3 provides for; `defect` proves they never hold. Control `repaired_live`: with 'stava 5.' the rule has cases. The doubt: on a looser reading, 'rješenje iz stava 3.' as the branch head's decision of st. 5 taken in a case st. 3 describes (the commission found the service available in a contracted institution in the Republic, so treatment abroad is not approved), st. 6 lives (`loose_live`), and that is the appeal that matters most in practice. The strict reading is taken because st. 3 contrasts access 'na osnovu uputnice' with st. 4's access 'na osnovu rješenja Fonda', so st. 3 itself provides for no decision, and because the act uses 'rješenje iz stava N.' for the decision the paragraph provides for (čl. 44 st. 6 before 67/26). The finding rests on the strict reading and says so; if the cross-check holds the loose one, it goes back to candidate or is rejected with `loose_live`. Cross-check (MH-550): a second module written without reading this one (BihLaw.Findings.Bih0432CrossCheck) proves the same dead rule on the same strict reading: 'rješenje iz stava 3.' is the rješenje st. 3 provides for, and st. 3 provides only for access 'na osnovu uputnice', unlike st. 4 ('na osnovu rješenja Fonda'); both prove the repaired reference ('iz stava 5.') live. The cross-check took the strict reading independently, for the same reasons (the act's use of 'rješenje iz stava N.', čl. 3 st. 9; the contrast of st. 3 with st. 4), and holds that the branch head's rješenje taken under st. 5 in a case st. 3 describes is 'iz stava 5.', not 'iz stava 3.'; so the loose reading (loose_live) is not the act's on either module. Differences, none of which changes the result: (1) this module lists the rješenja the article names and says st. 3 names none; the cross-check lists every act the article provides for with its form, including the referral (uputnica) of st. 3 and the commission's assessment of st. 2 as acts that are not rješenja, and an 'other' act outside čl. 64. (2) This module's scope also requires an insured appellant; the cross-check's does not. Certified on the strict reading.",
+  "found_in": "MH-532",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0432",
+    "theorem": "BihLaw.Findings.Bih0432.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0432CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0432CrossCheck.defect",
+      "issue": "MH-550"
+    }
+  }
+}

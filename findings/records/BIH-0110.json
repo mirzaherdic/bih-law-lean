@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0110",
+  "title": "Staging of exposures to the governments: low-risk exposures to the Council of Ministers and the entity and Brčko governments go to credit risk stage 1 (Odluka o upravljanju kreditnim rizikom FBiH čl. 19 st. 1 tač. a, st. 2 tač. b) vs any exposure more than 90 days past due in a material amount goes to stage 3 (čl. 21 st. 1 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+      "gazette": "Službene novine Federacije BiH 100/25",
+      "article": "čl. 19 st. 1 tač. a",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+      "quote": "izloženosti sa niskim kreditnim rizikom iz stava (2) ovog člana,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+      "gazette": "Službene novine Federacije BiH 100/25",
+      "article": "čl. 19 st. 2 tač. b",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+      "quote": "izloženosti prema Vijeću ministara Bosne i Hercegovine, Vladi Federacije Bosne i Hercegovine, Vladi Republike Srpske i Vladi Brčko Distrikta Bosne i Hercegovine,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+      "gazette": "Službene novine Federacije BiH 100/25",
+      "article": "čl. 21 st. 1 tač. a",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+      "quote": "dužnik kasni sa otplatom dospjelih obaveza prema banci duže od 90 dana u materijalno značajnom iznosu,"
+    }
+  ],
+  "explanation": "A loan to the FBiH Government is 100 days past due in a material amount. Čl. 19 st. 1 tač. a, with st. 2 tač. b, puts exposures to the governments, as low-risk exposures, in stage 1 without condition; čl. 21 st. 1 tač. a puts every exposure more than 90 days past due in stage 3 (default). Each exposure has exactly one stage (čl. 18 st. 1). The scopes cross (debtor vs days past due), so specialis does not settle it; one act. A systematic reading points to stage 3: čl. 19 st. 3 lets the bank skip the significant-increase indicators only while there is no delay over 60 days, and stage 3 is default (čl. 18 st. 1 tač. c, čl. 21; the capital decision ties prudential default to it). That reading is why the severity is low. Text: Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka 100/25 (applied from 30. 6. 2026) as in corpus/.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0110",
+    "theorem": "BihLaw.Findings.Bih0110.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-330): BihLaw.Findings.Bih0110.compatible. Read alone, čl. 19 st. 1 tač. a (with st. 2 tač. b) and čl. 21 st. 1 tač. a collide for a government loan more than 90 days past due in a material amount (literal_collides, literal_genuine record the candidate's reading). But the decision sets minimum requirements: 'Ovom odlukom propisuju se minimalni zahtjevi, a banka može primijeniti strožije zahtjeve' (čl. 1 st. 2). Stage 3 is the stricter classification (čl. 18 st. 1: stage 1 'nizak nivo kreditnog rizika', stage 3 exposures in default; čl. 18 st. 6 lets the Agency order a 'viši nivo kreditnog rizika' whatever the criteria), so stage 1 is the floor for a low-risk government exposure, not a bar on a higher stage, and classifying the defaulted exposure in stage 3 honours both articles in every situation. The decision itself expects such exposures to leave stage 1: čl. 19 st. 3 frees the bank from the indicators of significant increase only 'Ukoliko ne postoji kašnjenje u materijalno značajnom iznosu dužem od 60 dana', and čl. 20 st. 2 makes a delay over 30 days a stage-2 criterion 'osim u slučajevima iz člana 19. stav (3)'."
+}

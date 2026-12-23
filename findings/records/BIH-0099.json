@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0099",
+  "title": "Founding capital of a bank: shares must be paid in full in cash before registration (ZoB čl. 24 st. 3) vs contributions in kind, transferred after registration, of up to 30 % of the cash capital (Odluka o dozvoli za rad banke čl. 11 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 24 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Dionice banke moraju biti u cijelosti uplaćene u novcu prije registracije banke, kao i prilikom svakog slјedećeg povećanja ukupne vrijednosti dionica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 11 st. 3",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+      "quote": "Osnivači prilažu i notarski ovjerenu izjavu o ulogu u stvarima i pravima, koji će služiti neposredno i isključivo bankarskim poslovima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 11 st. 3",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+      "quote": "u roku od 15 dana od dana registracije banke kod nadležnog suda pokrenuti proceduru prijenosa vlasništva nad nekretninama na banku"
+    }
+  ],
+  "explanation": "Founders subscribe 15 000 000 KM in cash and contribute a building valued at 4 000 000 KM. The Agency's decision (čl. 11 st. 3–4) lets them register the bank and start the transfer of the building within 15 days after registration (paying its value in cash only if the transfer fails, st. 4); the law requires all shares of the bank to be paid in full in cash before registration (čl. 24 st. 3). The law's only exceptions are for capital increases (čl. 25 st. 1 tač. c: in-kind contribution with the Agency's consent; čl. 25 st. 4: the Agency regulates acquisition of shares by non-cash contribution, in that context). Doubt: the law's čl. 8 tač. e and i list, among the minimum contents of the founding contract, the description and valuation of contributions in kind and the deadline to transfer them, which suggests that in-kind founding contributions exist; but it is a list of contents that can be filled without any, and does not lift čl. 24 st. 3. The decision rests on ZoB čl. 10, 13 and 248 (licensing procedure), which do not authorise in-kind founding capital; across ranks specialis does not apply. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 90/17, not amended. Formalized in MH-122 (BihLaw.Findings.Bih0099.conflict, GenuineConflict by unsettled_of_rank_ne): the decision's permission is read from čl. 11 st. 3–4 (conditions of the contribution in kind; transfer, or payment of its value in cash, after registration), not stated in words; witness 15 000 000 KM cash and a 4 000 000 KM building. ZoB čl. 25 st. 4 ('Sticanje dionica banke u nenovčanom ulogu propisat će Agencija') read in its article on capital increases; neither it nor čl. 8 tač. e, i is a clause by which čl. 24 st. 3 yields. Cross-checked in MH-325 (BihLaw.Findings.Bih0099CrossCheck, written before reading this module): the same permission and duty (Odluka čl. 11 st. 3 allows a contribution in things and rights of at most 30 % of the cash capital, transferred after registration; ZoB čl. 24 st. 3 requires all shares paid in full in cash before registration), the same kind of witness (15 000 000 KM in cash and a building, there worth 3 000 000 KM) and the same priority (`unsettled_of_rank_ne`; the law prevails, `law_prevails`). Same readings: the contribution in kind is for founding shares (the Odluka calls it 'osnivački ulog', st. 5, and replaces it with cash, st. 4); ZoB čl. 25 st. 1 and st. 4 concern capital increases only; ZoB čl. 8 tač. e, i and čl. 9 st. 2 tač. c list contents of the founding documents and do not lift čl. 24 st. 3, though they show the law itself mentions founding contributions in kind. Differences, none removing the conflict: the cross-check puts the conditions on the assets (serving banking, valued, unencumbered) and the 30 % cap in the permitted conduct rather than in the scope, does not require the cash to be paid already, and adds ZoB čl. 252 (licence procedures begun before 27/17 finish under the old law) as an exception to both norms (not met in the witness).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0099",
+    "theorem": "BihLaw.Findings.Bih0099.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0099CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0099CrossCheck.conflict",
+      "issue": "MH-325"
+    }
+  }
+}

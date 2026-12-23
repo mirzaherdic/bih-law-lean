@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0043",
+  "title": "Unpaid coercive fine: proposal to the Tax Administration for compulsory collection (čl. 269 st. 5, 50/10) vs judicial enforcement of monetary obligations (čl. 260 st. 2) and fines enforced by the bodies competent for fines (čl. 266 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 269 st. 5",
+      "url": "https://web.archive.org/web/20260106203807id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/IzmenaZakonOp%C5%A1tiUpravniPostupak5010.pdf",
+      "quote": "Уколико извршеник не плати новчану казну из става 3. овог члана, овлашћени орган подноси приједлог Пореској управи ради принудне наплате."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 260 st. 2",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Извршење ради испуњења новчаних обавеза спроводи се судским путем."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 266 st. 1",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Новчане казне изречене по овом закону извршавају органи надлежни за извршавање новчаних казни."
+    }
+  ],
+  "explanation": "A coercive fine under čl. 269 is imposed by conclusion and is a monetary obligation; the provisions on enforcing decisions apply to conclusions (čl. 256 st. 5), and monetary obligations are enforced by the courts (čl. 260 st. 2), fines under the act by 'organi nadležni za izvršavanje novčanih kazni' (čl. 266 st. 1), while čl. 269 st. 5 (50/10 čl. 30) sends an unpaid coercive fine to the Tax Administration for compulsory collection. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). MH-407: the corpus now records this act in Cyrillic, as the gazette prints it (the 13/02 pages are the Cyrillic edition), under the title 'Закон о општем управном поступку'; the norms' quotes were converted letter for letter and are checked against it by scripts/check_findings.py, while the words quoted in this explanation are the Latin transliteration the corpus held when it was written.",
+  "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0043.settled_260 (Settled čl. 269 st. 5 over čl. 260 st. 2 by specialis) and settled_266 (over čl. 266 st. 1); collide_260 shows the collision with the courts' competence, collide_266 the one with čl. 266 st. 1 on the assumption that the bodies competent for fines are not the Tax Administration. The cases are nested: a coercive fine of čl. 269 st. 3 is a fine imposed under this act (čl. 266 st. 1), which is a monetary obligation (čl. 260 st. 2), so čl. 269 st. 5 is strictly narrower than both, in the same act; that it came with 50/10 plays no part (one consolidated act). It may also name the very body čl. 266 st. 1 refers to (the RS law on enforcing fines is not in the corpus).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0043",
+    "theorem": "BihLaw.Findings.Bih0043.settled_260"
+  },
+  "found_in": "MH-66",
+  "found_at": "2026-12-14"
+}

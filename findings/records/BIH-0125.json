@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0125",
+  "title": "Reliance on a third party in a high-risk country: allowed for the obliged entity's own subsidiary only if it applies equivalent measures and is supervised by local authorities (AML law čl. 23 st. 2) vs allowed for its own branches and subsidiaries there if they follow group policies, 'izuzetno od' st. 3 (čl. 23 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 23 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Obveznicima iz stava (1) ovog člana Zakona nije dopušteno da se oslanjaju na treća lica sa sjedištem u visokorizičnim zemljama iz člana 86. stav (1) tačka a), izuzev ako je treće lice podružnica, društvo kćeri u većinskom vlasništvu obveznika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 23 st. 2 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "je usklađenost poslovanja sa zahtjevima sprečavanja pranja novca i finansiranja terorističkih aktivnosti nadzirana redovno i kontinuirano od nadležnih organa u zemlji sjedišta"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 23 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Izuzetno od odredbi stava (3), obveznik može povjeriti obavljanje poslova trećeg lica vlastitim filijalama i podružnicama koje se nalaze u zemljama iz člana 86. stav (1) tačka a) ovog zakona pod uslovom da se u potpunosti pridržavaju politika i postupaka grupe."
+    }
+  ],
+  "explanation": "A bank's subsidiary in a country on the high-risk list follows the group's policies, but no local authority supervises its AML compliance. St. 2 forbids relying on it (the exception for own subsidiaries needs local supervision, tač. b); st. 5 allows entrusting it with the third party's tasks on the sole condition of following group policies. St. 5's 'izuzetno' names st. 3 (outsourcing providers are not third parties), not st. 2, so the express clause does not settle the collision; the scopes cross (st. 5 also covers branches st. 2 does not name), so specialis does not decide. If the reference is read as st. 2, the collision is settled by the express clause (MH-119 noted the reference as misprinted). Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. Rejected in MH-338: see rejected_reason.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0125",
+    "theorem": "BihLaw.Findings.Bih0125.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-338): BihLaw.Findings.Bih0125.compatible. Čl. 23 st. 1 defines third parties 'u smislu ovog zakona' as persons that apply equivalent identification, monitoring and record-keeping requirements (tač. a) and whose AML compliance the competent authorities of their seat supervise regularly and continuously (tač. b). St. 5 lets the obliged entity entrust 'obavljanje poslova trećeg lica', a third party's tasks, to its own branches and subsidiaries in high-risk countries; whoever performs them is a third party in the law's sense, and the obliged entity must check beforehand that it meets the law's conditions (čl. 24 st. 2; Pravilnik 8/26 čl. 19 st. 2 repeats both conditions). St. 5's 'Izuzetno od odredbi stava (3)' lifts only st. 3 (outsourcing providers), not st. 1. Read so, st. 5 reaches an own branch or majority-owned subsidiary that follows the group's policies, applies equivalent measures and is supervised in its country: exactly st. 2's exception, so the two never govern the same case ('vlastitim … podružnicama' read as st. 2's 'društvo kćeri u većinskom vlasništvu obveznika'). The finding's reading, st. 5's sole condition being the group's policies, would collide with st. 2 for a subsidiary nobody supervises locally (literal_collides) and the collision would be genuine (literal_genuine), but it ignores the definition in st. 1."
+}

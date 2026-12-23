@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0775",
+  "title": "Dismissal of the governing board members the senate appoints: by the university senate (Okvirni zakon o visokom obrazovanju čl. 15 st. 1–2) vs the founder may dismiss any member of the board before the end of the term, on the grounds listed or on the senate's request (HNK Zakon o visokom obrazovanju čl. 45 st. 2, čl. 44 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 15 st. 2",
+      "quote": "Senat univerziteta imenuje i razrješava članove upravnog odbora na mandat od četiri godine, u javnoj i transparentnoj proceduri javnog konkursa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 15 st. 1",
+      "quote": "Upravni odbor ima između sedam i jedanaest članova od kojih najmanje jednu trećinu imenuje osnivač, a ostale imenuje senat te visokoškolske ustanove u skladu sa statutom."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/12",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94P1CS5A2KEBAWQG0D9Z0SC.pdf",
+      "article": "čl. 45 st. 2",
+      "quote": "Osnivač/i može razriješiti člana upravnog odbora i prije isteka vremena na koje je imenovan: … b) ako se utvrdi da ima lične ili druge interese koji su u suprotnosti s interesima visokoškolske ustanove; … e) na zahtjev senata;"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/12",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94P1CS5A2KEBAWQG0D9Z0SC.pdf",
+      "article": "čl. 44 st. 2",
+      "quote": "Najmanje jednu trećinu članova upravnog odbora visokoškolske ustanove imenuje/u osnivač/i, a ostale članove imenuje senat što se pobliže uređuje statutom visokoškolske ustanove."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/12",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94P1CS5A2KEBAWQG0D9Z0SC.pdf",
+      "article": "čl. 45 st. 1",
+      "quote": "Konačno imenovanje članova upravnog odbora, u skladu sa stavom 2. prethodnog člana, vrši osnivač/i svojom odlukom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-203 (documentation/leads/mh-203-hnk-higher.md). Text: the HNK act as published in 4/12, never amended (meta.json amendment check), in force on the eighth day after its publication on 13 April 2012 (čl. 141), so from 21 April 2012; the framework law as in corpus/state/ (59/07, 59/09). Addressees: the founder of a university in the canton and its senate. The framework splits the board: at least one third appointed by the founder, 'a ostale imenuje senat' (čl. 15 st. 1), and 'Senat univerziteta imenuje i razrješava članove upravnog odbora' (st. 2), read, as the rejected BIH-0365 settled within the framework, as governing the members the senate appoints under st. 1 (their term, the competition and their dismissal). The HNK act takes the split (čl. 44 st. 2) and has the founder make the final appointment of all members (čl. 45 st. 1, read as BIH-0269 read 'konačno imenovanje': the confirming act after the senate's appointment, not an appointment in its place), but then lets the founder dismiss 'člana upravnog odbora', any member, before the end of the term on seven grounds, one of which is the senate's request (čl. 45 st. 2 tač. a–g); the act itself gives the senate no power to dismiss (čl. 42 and čl. 45 st. 3 leave the 'način izbora i razrješenja' and the dismissal procedure to the statute and the founding act, 'u skladu s ovim Zakonom', which cannot take the founder's power away). Witness: a member of the board of a public university in the canton whom the senate appointed under čl. 44 st. 2; the founder finds that he has interests contrary to the institution's and dismisses him under čl. 45 st. 2 tač. b, the senate having neither requested nor decided it. The HNK act allows the founder's dismissal; under the framework the dismissal of the members the senate appoints is the senate's, so the founder's act is not one the framework allows. Control: the founder dismissing one of the members it appointed meets both. Shape of the certified who-appoints conflicts across orders (BIH-0344, BIH-0553, BIH-0563), here for dismissal. Binding force: different legal orders, no specialis or posterior between them, no clause of either act deferring to the other; the framework binds by čl. 63 st. 1, with the competence question MH-149 left open. Doubts: (1) framework st. 2 says 'Senat univerziteta': a college (visoka škola) is outside the witness. (2) The framework names the senate without 'only'; the finding reads it as allocating the power, as the certified who-appoints findings read such clauses. (3) Under tač. e the senate's request starts the dismissal, and one could read that ground as the senate's decision carried out by the founder; tač. a–d and g need no request, so the witness stands on tač. b. (4) The founder rights over the two public universities are still those of the existing founders until the Canton takes them over (čl. 140); that changes who the founder is, not the clash.",
+  "found_in": "MH-203",
+  "found_at": "2026-12-20"
+}

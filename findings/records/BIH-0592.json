@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0592",
+  "title": "Sale of medical devices by wholesalers to end users such as health institutions: allowed by the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (71/12, čl. 11 st. 1 tač. a), forbidden by the later Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava (75/18, čl. 27 st. 1) unless the buyer holds an authorisation for wholesale or retail trade in devices",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 11 st. 1 tač. a",
+      "quote": "Veletrgovci i proizvođači medicinskih sredstava mogu medicinska sredstva prodavati: a) krajnjim korisnicima (zdravstvenim ustanovama, zavodima i sl.);"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 75/18",
+      "url": "https://www.sluzbenilist.ba/page/akt/VgKdE3QOlbk=",
+      "article": "čl. 27 st. 1",
+      "quote": "Veleprometnici smiju prodavati medicinska sredstva samo pravnim i fizičkim licima koja posjeduju odobrenje za promet medicinskim sredstvima na veliko ili malo."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 75/18",
+      "url": "https://www.sluzbenilist.ba/page/akt/VgKdE3QOlbk=",
+      "article": "čl. 27 st. 15",
+      "quote": "U slučaju hitnosti, veleprometnik mora omogućiti hitnu dostavu medicinskih sredstava u skladu sa ugovorom sklopljenim sa zdravstvenom ustanovom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o dobroj distributivnoj praksi (GDP) medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 75/18",
+      "url": "https://www.sluzbenilist.ba/page/akt/VgKdE3QOlbk=",
+      "article": "čl. 31 st. 5 tač. c",
+      "quote": "Medicinska sredstva mogu biti vraćena u prodaju samo ako: … c) su vraćena od kupca unutar 10 dana nakon prvobitne otpreme, a koji ne posjeduje odobrenje za promet na veliko medicinskim sredstvima (specijalizovana prodavnica, apoteka, zdravstvena ustanova);"
+    }
+  ],
+  "explanation": "Found in MH-670 (two state bylaws of one level; scope law_vs_law, which the schema uses for two acts of one legal order and rank). Situation: a wholesaler entered in the Agency's register sells surgical gloves and infusion sets to a public general hospital, a health institution that provides health care and holds no authorisation for wholesale or retail trade in medical devices. 71/12 čl. 11 st. 1: 'Veletrgovci i proizvođači medicinskih sredstava mogu medicinska sredstva prodavati: a) krajnjim korisnicima (zdravstvenim ustanovama, zavodima i sl.)'. 75/18 čl. 27 st. 1: 'Veleprometnici smiju prodavati medicinska sredstva samo pravnim i fizičkim licima koja posjeduju odobrenje za promet medicinskim sredstvima na veliko ili malo'. The first allows the sale and the second forbids it. Priority: the two rulebooks have different authors and bases (71/12 the Minister of Civil Affairs under law čl. 106 st. 5 and čl. 112 st. 3; 75/18 the Agency's Expert Council under law čl. 16 st. 1 tač. e and f), and the law ranks neither above the other; 75/18 repeals nothing expressly (meta.json; čl. 38 only sets its entry into force) and 71/12 is unrepealed (its meta.json validity). If lex posterior were applied across the two authors, 75/18 would be the later rule, but the general one (every sale by a wholesaler) against 71/12's rule naming health institutions: lex posterior generalis against lex prior specialis, which does not settle. The law itself does not say to whom a wholesaler of devices may sell; 75/18 čl. 27 st. 1 follows nearly word for word the law's rule for medicines (čl. 63 st. 3: 'Pravna lica koja obavljaju promet lijekova na veliko smiju prodavati lijekove samo pravnim i fizičkim licima koja imaju dozvolu za promet lijekova na veliko ili malo'), which the law does not apply to devices. Doubts: (1) 75/18 itself treats health institutions as customers: čl. 27 st. 15 (urgent delivery 'u skladu sa ugovorom sklopljenim sa zdravstvenom ustanovom'), čl. 31 st. 5 tač. c (returns from a customer without a wholesale authorisation, 'specijalizovana prodavnica, apoteka, zdravstvena ustanova') and čl. 2 tač. i (supply to 'zdravstvenim ustanovama'); its author may have taken health institutions as authorised buyers or st. 1 may be a drafting slip, but no reading of the words counts a licence to provide health care as an 'odobrenje za promet medicinskim sredstvima na veliko ili malo'; (2) some health institutions (pharmacies, a hospital pharmacy) may hold an authorisation for retail trade under entity law, not checked here; the witness is a hospital that holds none. Severity medium: on its words 75/18 bars the ordinary supply of hospitals by wholesalers that 71/12 allows. Formalized in MH-678 (BihLaw.Findings.Bih0592.conflict, GenuineConflict): witness, a registered wholesaler sells gloves and infusion sets, in an ordinary order, to a general hospital holding no trade authorisation. Priority, the question the issue set: lex posterior is applied across the two authors (both are state bylaws under the same law, and the law ranks neither the minister's delegations, čl. 106 st. 5 and čl. 112 st. 3, nor the Expert Council's general power, čl. 16 st. 1 tač. e and f, over the other), so 75/18 is the later (posterior_75, enacted 3. 11. 2018 against 19. 9. 2012); it does not settle, because on the sale by a wholesaler 71/12 tač. a, which names the buyers, is the special rule and 75/18 čl. 27 st. 1, which governs every sale, the general one (specialis_71; a sale to a pharmacy is under 75/18 only): lex posterior generalis against lex prior specialis, unsettled_specialis_posterior. A reading that denied lex posterior across authors would have to deny lex specialis too (both presume one norm-giver whose rules are read together), and then no rule orders the two; only applying specialis but not posterior would settle the collision (for 71/12), and nothing supports that split. Modelling: the seller (a legal person in the Agency's register of wholesalers, 71/12 'veletrgovac', 75/18 'veleprometnik', the one register of law čl. 112 st. 1) is fixed in the situation type for both norms; 71/12 čl. 11 st. 1 gives one permission to each of its addressees, and the manufacturers' permission, which 75/18 čl. 27 st. 1 does not reach, is left out. Doubt for the cross-check: with manufacturers in the situation type, 71/12's whole provision would not be narrower than 75/18 čl. 27 st. 1 and posterior alone would settle the collision for 75/18; the split by addressee is the reading this proof rests on. 75/18 čl. 27 st. 15 (urgent delivery under a contract with a health institution) is written as an exception to st. 1 to stay on the safe side; the witness is no urgent delivery. Controls: no collision for a buyer holding a trade authorisation or for an urgent delivery. Cross-check MH-681 (blind; BihLaw.Findings.Bih0592CrossCheck.conflict, GenuineConflict, written and committed before the first module and this explanation were opened): proves the conflict on the same provisions (71/12 čl. 11 st. 1 tač. a against 75/18 čl. 27 st. 1) and by the same priority argument (lex specialis for 71/12, lex posterior for 75/18: unsettled_specialis_posterior). The first session's doubt for the cross-check, the split of čl. 11 st. 1 by addressee, was reached independently: the sentence gives one permission to wholesalers and one to manufacturers, 75/18 is addressed to 'veleprometnici' only and the manufacturers' permission does not collide, so only the wholesalers' permission is modelled; with it, 71/12 tač. a is strictly narrower than 75/18 čl. 27 st. 1 (a sale to a pharmacy is under 75/18 only), and the buyer's trade authorisation is the content of 75/18's rule (what makes a sale lawful), not a condition of its scope. Agreed also: the wholesalers of both rulebooks are those of the one register; lex posterior is applied across the two issuers (the stronger case for settling), with the same remark that denying it would leave the conflict genuine anyway; čl. 27 st. 15 is an exception to st. 1 (safe side); the doubt that 75/18 itself treats health institutions as buyers (čl. 2 tač. i, čl. 27 st. 15, čl. 31 st. 5 tač. c) does not change st. 1's words; the witness class, a registered wholesaler selling, not urgently, to a health institution holding no trade authorisation. Differences: (1) the cross-check keeps the seller and buyer as fields (so the scopes show the wholesaler and end-user conditions), the first fixes the registered wholesaler in the situation type; same conditions. (2) The cross-check governs each norm from its act's entry into force by an exception (19. 9. 2012; 3. 11. 2018), as Norm.dated does, so the window does not enter the comparison of scopes; the first leaves the situations undated with enacted set. (3) The cross-check notes 71/12 čl. 7 st. 1 tač. b (the wholesaler works 'u skladu s Pravilnikom o dobroj distributivnoj-veledrogerijskoj praksi'): a duty to follow good practice, not a clause that čl. 11 yields to a later rulebook, and not the title of 75/18, so no yields is set; the first does not mention it. Each module's witness falls under the other's norms. No condition either module leaves out removes the conflict. Certified.",
+  "status": "certified",
+  "found_in": "MH-670",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0592",
+    "theorem": "BihLaw.Findings.Bih0592.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0592CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0592CrossCheck.conflict",
+      "issue": "MH-681"
+    }
+  }
+}

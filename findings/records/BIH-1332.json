@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1332",
+  "title": "Textbooks for international programmes and religious education in Kanton Sarajevo: exempt from the rule that only textbooks approved by the Ministry are used, the religious ones being approved by the religious community (Zakon o udžbenicima čl. 5 st. 3) vs a school may use only textbooks whose use the Ministry approved, without an exception (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 30 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+      "article": "čl. 5 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+      "quote": "Izuzetak iz stava (2) ovog člana čine udžbenici potrebni za realiziranje nastave u okviru međunarodnih programa"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 30 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "U školi se mogu koristiti samo školski udžbenici i druga nastavna sredstva čiju je upotrebu odobrilo Ministarstvo"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+      "article": "čl. 5 st. 2",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+      "quote": "U osnovnim i srednjim školama koriste se samo oni udžbenici, radni udžbenici i druga nastavna sredstva koje odobri Ministarstvo, odnosno oni naslovi koji se nalaze na Kantonalnom spisku."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 133 st. 3 tač. b",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "se u školi upotrebljavaju udžbenici koja nije odobrio nadležni organ (član 30. ovog zakona)"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 32 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "U školi koja ispunjava uslove predviđene pozitivno pravnim propisima mogu se realizirati nastavni planovi i programi drugih država, asocijacija država ili međunarodni programi, isključivo uz saglasnost Ministarstva."
+    }
+  ],
+  "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressee: a school. Witness: a grammar school that runs an international diploma programme with the Ministry's consent (school law čl. 32) teaches from the programme's foreign textbooks, which nobody submitted to the Ministry. The textbook law exempts them from the approval and the List; the school law forbids any textbook the Ministry has not approved and fines the school. Priority: the school law is later (2024 against 2019) and general, the exemption earlier and special, so the two reconciling rules point apart; no clause orders them. Doubts: (1) 'u skladu sa zakonom' in čl. 30 st. 1 may take over the exemption of the textbook law, and čl. 30 st. 2 shows that the school law knows that law; (2) the consent and agreement of čl. 32 st. 1 and 5 may count as an approval of the programme's textbooks; (3) for religious textbooks the Ministry 'verificira' and lists them, which may be the approval meant, and čl. 11 st. 3 leaves the textbooks of schools founded by a religious community to a contract, so the case rests on international programmes; (4) čl. 133 st. 3 b says 'nadležni organ', which could be the religious body. Čl. 21 st. 3 of the textbook law forbids titles off the List in general words too; there čl. 5 st. 3 of the same act is the special rule. Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
+  "found_in": "MH-949",
+  "found_at": "2026-12-23"
+}

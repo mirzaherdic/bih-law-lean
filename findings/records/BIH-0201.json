@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0201",
+  "title": "Increased duration after the review time limit: counting stops when the time limit expires without a review (Zakon o PIO RS čl. 36 st. 5, with st. 4) vs may be counted by agreement from that expiry until a new decision (Pravilnik o postupku čl. 12a st. 1 and 2, inserted by 45/14)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+      "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+      "article": "čl. 12a st. 1",
+      "url": "https://web.archive.org/web/20180821002540id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz-Izmjena1.pdf",
+      "quote": "Уколико је на радним мјестима стаж осигурања рачунат са увећаним трајањем по прописима који су важили до 31. децембра 2011. године, а захтјев за ревизију није поднесен, те уколико је рјешењем из члана 6. овог правилника утврђено да се на истим радним мјестима стаж осигурања рачуна са увећаним трајањем, послодавац и Фонд могу закључити споразум о рачунању стажа осигурања са увећаним трајањем на тим радним мјестима."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+      "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+      "article": "čl. 12a st. 2",
+      "url": "https://web.archive.org/web/20180821002540id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz-Izmjena1.pdf",
+      "quote": "Стаж осигурања са увећаним трајањем у смислу става 1. овог члана може се рачунати од истека рока за ревизију до ступања на снагу рјешења из члана 6. овог правилника."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 36 st. 5",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Ukoliko ovlašćeni podnosilac zahtjeva iz člana 34. stav 2. ovog zakona ne pokrene postupak revizije u roku iz stava 4. ovog člana, računanje staža osiguranja sa uvećanim trajanjem prestaje istekom tog roka."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 36 st. 4",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Radna mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem, kao i stepen uvećanja staža osiguranja podliježu reviziji najkasnije u roku od pet godina od dana utvrđivanja."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-134 (BihLaw.Findings.Bih0201.conflict, genuine by rank: unsettled_of_rank_ne); cross-checked in MH-453 (see the end). The law's duty is čl. 36 st. 5 with st. 4. It covers a job on which increased duration was counted on an establishment, where no review was started within the time limit, for a period after the limit expired and before any new establishment entered into force: that period is not counted with increased duration. The bylaw's permission is čl. 12a st. 1–2. It covers the same case where the counting was under the regulations before 2012, a new čl. 6 decision covers the same job and the employer and the Fund agree: the period may be counted. The bylaw's 'рок за ревизију' is read as the time limit of Zakon čl. 36 st. 4, which the bylaw's čl. 12 names. Readings (a) and (b) of when that limit starts change the dates, not the collision. Under reading (c), a limit of the pre-2012 regulations (not in corpus), čl. 36 st. 5 would not govern, and the bylaw would collide with čl. 30 and 34 instead; that pair is not modelled. Wherever čl. 12a governs, čl. 36 st. 5 governs too, and the two collide (every_case_collides). Lex superior names the law (law_prevails) but does not settle. Candidate analysis (MH-133): Addressees: the Fund, which keeps the records of insured persons whose insurance periods count with increased duration and determines their periods (Zakon čl. 35, 121, 122), and the employer. The law: jobs with increased duration and the degree of increase are subject to review 'najkasnije u roku od pet godina od dana utvrđivanja' (čl. 36 st. 4). If the authorised applicant of čl. 34 st. 2 does not start the review within that time limit, counting with increased duration 'prestaje istekom tog roka' (st. 5). The bylaw's čl. 12 repeats this: a review request may be filed until the time limit of Zakon čl. 36 st. 4 expires. The bylaw: čl. 12a (inserted by 45/14, in force 11 June 2014) covers jobs on which increased duration was counted under regulations in force until 31 December 2011, where no review request was filed and a later čl. 6 decision establishes the same jobs again. The employer and the Fund may then agree to count increased duration (st. 1), 'од истека рока за ревизију до ступања на снагу рјешења из члана 6.' (st. 2), at the degree of the new decision (st. 5). The employer pays the contributions (st. 3). Witness: insurance periods on a job counted 18 for 12 months under a decision of 1 July 2009, made under the regulations before 2012. Read čl. 36 st. 4 as applying to such a job from its establishment: the review time limit expired on 1 July 2014, and nobody requested a review. A čl. 6 decision for the same job, at 16 for 12, came into force on 1 March 2016. A worker held the job full-time throughout. The employer and the Fund sign a čl. 12a agreement. Under čl. 12a st. 2 and 5, the months from 1 July 2014 to 1 March 2016 count 16 for 12. Under čl. 36 st. 5, counting stopped on 1 July 2014, and the new decision counts only from its entry into force. The Fund cannot honour both: it either records those months with increased duration, as the bylaw allows, or it does not, as the law requires. The temporal question. The 2011 law has no transitional provision on jobs established under earlier regulations. Čl. 172–185 were read: čl. 173 keeps periods acquired under earlier regulations; čl. 174 finishes pending procedures under the old rules; čl. 181 orders the new bylaws, and čl. 182 keeps the old bylaws until then 'ako nisu u suprotnosti sa ovim zakonom'. None names a review time limit for such jobs. Three readings are open. (a) Čl. 36 st. 4 runs from the old establishment, as in the witness. (b) It runs from the law's entry into force (1 January 2012), so the time limit expired on 1 January 2017; čl. 12a, which has no end date, then covers the months after that, and the clash is the same. (c) The time limit was one set by the regulations before 2012 (the 2000 law and its bylaws; not in corpus, not read). Under (a) and (b), čl. 12a st. 2 permits counting for exactly the period in which čl. 36 st. 5 says counting has stopped. Under (c), the stop happened under the old rules. For months after 31 December 2011, the 2011 law counts increased duration only on a job established by the minister's decision (čl. 30 st. 1, čl. 34 st. 1), and a lapsed old decision is not one. The clash would then be with čl. 30 and 34 rather than directly with čl. 36 st. 5. Authorisation: čl. 34 st. 8 empowers the minister to regulate the procedure of establishment and review, the kinds of risk, the documentation and the conditions for authorised organisations. Counting insurance periods for a past period by an agreement between employer and Fund, at the degree of a later decision, is none of these. So čl. 12a has no visible basis in čl. 34 st. 8. The base bylaw's preamble cites čl. 34 st. 8; the preamble of 45/14 is not in corpus. Priority rules: the law has no exception to čl. 36 st. 5, and a bylaw cannot make one (rank). Doubts a certify session must weigh: which review time limit applied to jobs established before 2012 (readings a–c), and whether a decision's effect on past periods could be read into čl. 34 st. 1. Neither changes the clash under (a) or (b). Text: law čl. 36 is base text 134/11, unchanged; čl. 34 st. 8 had only its cross-reference changed by 82/13 čl. 2. Bylaw čl. 12a as inserted by 45/14 čl. 1. Not an official consolidated text. Cross-check (MH-453): a second formalization (BihLaw.Findings.Bih0201CrossCheck), written from the claim and corpus/ and committed before the first module was opened, proves the same genuine permission conflict by rank with the same reading and witness class: a job counted with increased duration under the pre-2012 rules, no review started within the time limit of čl. 36 st. 4 (both read the bylaw's 'рок за ревизију' as that limit, as its čl. 12 does), a new čl. 6 decision for the same job, and a period after the expiry and before that decision's entry into force. Both encode the law's stop for periods before a new establishment takes effect, and both prove that every case of čl. 12a collides with the law (every_case_collides; collide_of_bylaw). Differences: the first module puts the employer's and the Fund's agreement (čl. 12a st. 1) in the bylaw's scope; the cross-check leaves it out of the permission (it allows counting 'by agreement' without a separate condition), a condition of the bylaw it omits; the witness has the agreement, so it removes nothing. The cross-check counts days (expiry, new decision, day of work) where the first module uses yes/no facts; its law norm names the pre-2012 establishment where the first module's covers any establishment (the law is not limited to old jobs; for this case the same). The cross-check records in the situation that the contribution is paid under the agreement (čl. 12a st. 3), so čl. 30 st. 1 is not the obstacle; the stop of čl. 36 st. 5 is. The first module's reading (c) (a time limit of the pre-2012 rules) is not taken by either. Certified.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0201",
+    "theorem": "BihLaw.Findings.Bih0201.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0201CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0201CrossCheck.conflict",
+      "issue": "MH-453"
+    }
+  }
+}

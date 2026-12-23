@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0720",
+  "title": "Fence or retaining wall toward the neighbours higher than 1,0 m and up to 1,6 m at a permitted family house: built only on an urban planning consent valid as the building permit (ZDK Zakon o prostornom uređenju i građenju čl. 114 st. 1 tač. c with st. 2) vs needs neither a building permit nor an urban planning consent (čl. 114 st. 8 tač. b and c)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "article": "čl. 114 st. 1 tač. c",
+      "quote": "Odobrenje za građenje nije potrebno za: … pomoćne građevine koje se grade na parceli za koju je izdato odobrenje za građenje ili urbanistička saglasnost koja vrijedi kao odobrenje za građenje, a namijenjene su redovnoj upotrebi porodične kuće i objekata iz tačke a), što podrazumijeva: … ograda i potpornih zidova prema susjedima visine iznad 1,0 m do 3,0 m od nivoa tla"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "article": "čl. 114 st. 2",
+      "quote": "Za radove iz stava (1) ovog člana izdaje se urbanistička saglasnost koja u ovim slučajevima važi kao odobrenje za građenje."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "article": "čl. 114 st. 8 tač. c",
+      "quote": "Odobrenje za građenje, kao ni urbanistička saglasnost, odnosno lokacijska informacija nisu potrebni za sljedeće zahvate: … ograda prema susjedima visine do 1,6 m od nivoa tla na parcelama koje se nalaze u privatnom vlasništvu"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "article": "čl. 114 st. 8 tač. b",
+      "quote": "uređenje okućnice porodičnog stambenog objekta za koji je izdato odobrenje za građenje, što podrazumijeva građenje: ograda prema susjedima i potpornih zidova visine do 1,6 m od nivoa tla"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "article": "čl. 144 st. 1",
+      "quote": "Građenje građevine bez odobrenja za građenje nije dozvoljeno."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+      "article": "čl. 113 st. 2",
+      "quote": "Investitor i izvođač može pristupiti građenju građevine na osnovu odobrenja za građenje, osim u slučajevima iz člana 114. ovog zakona, kada se građenje građevine može vršiti na osnovu izdate urbanističke saglasnosti koja važi kao odobrenje za građenje."
+    }
+  ],
+  "explanation": "Found in MH-182 by schedule zdk-zpug-114 (BihLaw/Discovery/ZdkZpug114.lean: GenuineConflictAt for both pairs, crossing conditions) and reread. Situation: the owner of a family house in Zenica built on a building permit, on a privately owned parcel, wants to put up a 1,3 m fence toward the neighbour. ZDK čl. 114 st. 1 tač. c lists among the works that need no building permit the auxiliary works of a family house on a parcel with a building permit, among them 'ograda i potpornih zidova prema susjedima visine iznad 1,0 m do 3,0 m od nivoa tla'; st. 2 says that for the works of st. 1 an urban planning consent is issued which is valid as the building permit. Read with čl. 113 st. 2 (building on the consent in the cases of čl. 114), čl. 144 st. 1 (no building without a building permit) and čl. 172 st. 1 tač. d (the investor fined who 'pristupi građenju bez … urbanističke saglasnosti, (član 114. stav (2))'), the fence may be built only on that consent. čl. 114 st. 8 says that neither a building permit nor an urban planning consent nor a location information is needed for fences toward the neighbours up to 1,6 m on privately owned parcels (tač. c) and for fences and retaining walls up to 1,6 m in the yard of a family residential building with a building permit (tač. b). For a fence or wall above 1,0 m and up to 1,6 m both apply: st. 8 allows building it without any act, st. 1 tač. c with st. 2 allows it only on the consent. Priority: one act, one date (17/23, untouched by 12/26); neither paragraph names the other as its exception (st. 8 has no 'izuzetno'), and neither is narrower: st. 1 tač. c covers heights 1,0 to 3,0 m and walls on any permitted family-house parcel, st. 8 tač. c heights up to 1,6 m on any private parcel, st. 8 tač. b heights up to 1,6 m in the yard of a permitted family residential building. Doubt: the bands look as if one was meant to start where the other ends (1,6 m); a reader may take st. 8 as the rule for the low fences and read st. 1 tač. c as from 1,6 m, which the text does not say. Severity medium: fences of that height are common and building without the consent is an offence (čl. 172 st. 1 tač. d, 3.000 to 15.000 KM for a legal person). Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with the Zakon o dopuni 12/26 applied in MH-181; 12/26 changed only čl. 9 st. (2); no official consolidated text exists, meta.json).",
+  "found_in": "MH-182",
+  "found_at": "2026-12-20"
+}

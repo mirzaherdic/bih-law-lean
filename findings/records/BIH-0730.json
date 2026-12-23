@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0730",
+  "title": "Mandatory suspension of a school worker against whom criminal proceedings are brought 'за дјела из члана 120. став (1) овог Закона' (Bosansko-podrinjski kanton Goražde Закон о средњем образовању и одгоју čl. 117a st. 1, inserted by 4/24): čl. 120 states teachers' rights and duties and names no criminal offence, so the rule applies to nothing",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 117a st. 1",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-4.pdf",
+      "quote": "Радник школе привремено се суспендује са послова и радних задатака које врши ако је против њега покренут кривични поступак за дјела из члана 120. став (1) овог Закона, до окончања кривичног поступка."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 120",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+      "quote": "Наставници и стручни сарадници имају право и дужност да организују и обављају непосредан образовно-одгојни рад, прате, подстичу и помажу развој ученика, стручно се усавршавају и извршавају друге задатке утврђене овим Законом и правилима школе."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 117 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+      "quote": "Неподобно је за рад са дјецом лице које је правоснажном пресудом осуђено на казну затвора за кривично дјело против уставног поретка, против живота и тијела"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 117a st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/Broj-4.pdf",
+      "quote": "Радник школе може се привремено суспендовати ако постоје основи сумње да је учинио кривично дјело из члана 120. став (1) овог Закона или је против њега покренут дисциплински поступак за тежу повреду радне дужности"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 144 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+      "quote": "Ако се покрене поступак против директора за кривична дјела из члана 117. став (1), овог Закона"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ако је против њега покренут кривични поступак за дјела из члана 120. став (1) овог Закона",
+    "why_unsatisfiable": "The rule applies only where criminal proceedings are brought for the offences 'из члана 120. став (1)'. čl. 120 (one paragraph, printed in 10/11 and never amended) gives teachers and stručni saradnici the right and duty to teach, follow pupils, train and carry out other tasks; it names no criminal offence, so no criminal proceedings are ever brought 'for the offences of čl. 120 st. (1)' and the mandatory suspension governs no case. The offences the act lists are in čl. 117 st. 1 (unfitness to work with children), which čl. 144 st. 1 cites for the director's suspension."
+  },
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-secondary.md, C2; MH-184 lead on čl. 117a). Addressees: the director of a secondary school, who decides on suspension (čl. 117a st. 3), and every school worker. The amending law 4/24 (in force 8 May 2024) inserted čl. 117a: a worker 'привремено се суспендује' (mandatory) while criminal proceedings 'за дјела из члана 120. став (1) овог Закона' run against him (st. 1), and may be suspended on grounds of suspicion of such an offence or during disciplinary proceedings for a serious breach (st. 2). In this act čl. 120 is the article on teachers' rights and duties and names no offence (it was čl. 120 in 10/11 too; 4/24 renumbered nothing). Witness of the defect: a teacher indicted in 2025 for a sexual offence against a pupil (an offence 'против сполне слободе и морала' of čl. 117 st. 1): the proceedings are not 'for the offences of čl. 120', so st. 1 does not oblige the director to suspend him, and no other case can meet it. The slip has a visible source: čl. 117a reproduces, in the Serbian edition's words, čl. 121 st. 1–6 of the Zeničko-dobojski kanton Zakon o srednjoj školi (9/17) sentence for sentence, whose čl. 120 st. 1 is the unfitness article; the BPK act keeps that number, while its own unfitness article is čl. 117 st. 1 (the act cites it correctly in čl. 136 item а) and čl. 144 st. 1). Severity medium: the mandatory protective suspension of workers prosecuted for offences against children, life or sexual freedom is empty, and the first branch of st. 2 ('основи сумње … из члана 120. став (1)') is empty in the same way (st. 2 as a whole lives through its disciplinary branch, so only st. 1 is recorded). Controls: čl. 144 st. 1 (director, 'из члана 117. став (1)') applies to its cases; with 'члана 117.' in čl. 117a st. 1 the witness would be suspended. Doubts: (1) a court may read the reference as meaning čl. 117 st. 1, which corrects the text; the finding records the rule as written, as BIH-0407, BIH-0441 and BIH-0625 did. (2) čl. 120 has no numbered paragraph; '(1)' read as its only paragraph or as nothing, the result is the same. (3) Labour-law suspension under other acts (Zakon o radu, the Ministry's disciplinary rulebook, not in corpus) is not a case of this rule. Text: čl. 117a as printed in 4/24 (Serbian edition), čl. 117, 120 and 144 as printed in 10/11; ZDK čl. 120–121 read in corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli.",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20"
+}

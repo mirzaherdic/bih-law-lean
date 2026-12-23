@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0622",
+  "title": "Appeal 'na rješenje iz stava 3.' does not stay execution (old FBiH Zakon o šumama čl. 67 st. 4): st. 3 makes that decision on the appeal final with no appeal allowed, so the rule has no case",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "article": "čl. 67 st. 4",
+      "quote": "Žalba na rješenje iz stava 3. ovog člana ne odlaže izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "article": "čl. 67 st. 3",
+      "quote": "Rješenje o žalbi iz stava 2. ovog člana je konačno i protiv njega nije dopuštena žalba, ali se može pokrenuti upravni spor kod Vrhovnog suda Federacije Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "article": "čl. 67 st. 2",
+      "quote": "Protiv rješenja federalnog šumarskog inspektora i federalnog graničnog šumarskog inspektora može se izjaviti žalba federalnom ministru u roku od osam dana od dana prijema rješenja."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Žalba na rješenje iz stava 3. ovog člana",
+    "why_unsatisfiable": "The decision of st. 3 is the federal minister's decision on an appeal against a federal inspector's decision (st. 2), and st. 3 says it is final and no appeal against it is allowed ('protiv njega nije dopuštena žalba'), only an administrative dispute. So there is no appeal against the decision of st. 3, and the rule that such an appeal does not stay execution can never apply. The parallel pair st. 5 and 6 (appeal against the cantonal inspector's decision; 'Žalba na rješenje iz stava 5. … ne odlaže izvršenje') shows st. 4 was meant for the appeal of st. 2."
+  },
+  "explanation": "Proved in MH-712 (BihLaw.Findings.Bih0622.defect, DeadRule). Model: an appeal against a decision čl. 67 speaks of (the federal inspector's, st. 1 with st. 2; the cantonal inspector's, st. 1 with st. 5; the federal minister's decision on the appeal, st. 3), and only appeals the law admits are situations (st. 2 and 5 admit them, st. 3 'protiv njega nije dopuštena žalba'). The condition of st. 4 is an appeal against the decision st. 3 speaks of, the decision on the appeal; no admitted appeal is one, so the rule holds in no situation. Reading taken: 'žalba' in st. 4 is an appeal the law admits, as in st. 2, 5 and 6 (an inadmissible appeal is rejected and the decision it attacks is already final, so its effect on execution never arises), and the administrative dispute st. 3 allows is a lawsuit, not an appeal. Control: repaired_live (read 'iz stava 2.', as st. 6 points to the appeal of st. 5, the rule has a case: an appeal against a federal inspector's decision). St. 7's power to stay execution limits the consequence and leaves the condition as it is. Temporal scope: čl. 67 is of the first text (not changed by 29/03 or 37/04) and governed from 30. 5. 2002 until six months after U-26/08 (36/09); the rule was dead for that whole window. Found in MH-706 (extraction of čl. 44-81 of the law). Čl. 67 gives an appeal to the federal minister against a federal inspector's decision (st. 2), makes the decision on that appeal final with no further appeal (st. 3), and then says that 'Žalba na rješenje iz stava 3.' does not stay execution (st. 4); for the cantonal inspector, st. 5 gives the appeal and st. 6 says that 'Žalba na rješenje iz stava 5.' does not stay execution. Read as written, st. 4 governs an appeal the law does not allow. Read as the drafters meant ('iz stava 2.'), it lives: the appeal against a federal inspector's decision does not stay execution. Severity low: st. 7 still lets the inspector and the appeal body stay execution in serious cases, and the general administrative procedure law decides the effect of an appeal where the law is silent. A cross-reference that resolves to an existing paragraph is not a mechanical error for scripts/lint; it is recorded as a dead rule (as BIH-0145). Text: corpus/fbih/zakon-o-sumama (20/02; čl. 67 unchanged by 29/03 and 37/04). Cross-checked in MH-717 (BihLaw.Findings.Bih0622CrossCheck.defect, DeadRule), written blind from the claim and corpus/fbih/zakon-o-sumama čl. 67, then compared with the first module. Both encode the same condition of st. 4: an appeal the law admits ('žalba', as st. 2 and 5 grant it) against the decision st. 3 speaks of, the federal minister's decision on the appeal of st. 2, against which st. 3 allows none ('protiv njega nije dopuštena žalba'); both read the administrative dispute st. 3 allows as no appeal, and st. 7's power to stay execution as bearing on the consequence, not the condition. Differences, none bearing on the result: (1) the first module puts admissibility in the situation type (only admitted appeals are situations, Appeal.admitted), the cross-check in the rule's scope (the decision of st. 3 and Decision.appealAllowed); the conditions are the same. (2) The cross-check's situations also hold the Federal Ministry's decision on the appeal of st. 5 and any decision outside čl. 67 (neither is 'iz stava 3.'). (3) The first module writes the consequence as a duty not to stay execution, the cross-check as a permission to execute pending the appeal; DeadRule concerns the condition only. (4) The cross-check states the other reading of 'žalba' (any paper so called, filed whether admitted or not) and proves the rule live on it (literal_live): on that reading it is not dead but without effect, since the decision of st. 3 is final; neither module takes that reading, and the claim does not either. Both prove the repaired rule ('iz stava 2.', as st. 6 cites st. 5) live (repaired_live).",
+  "found_in": "MH-706",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0622",
+    "theorem": "BihLaw.Findings.Bih0622.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0622CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0622CrossCheck.defect",
+      "issue": "MH-717"
+    }
+  }
+}

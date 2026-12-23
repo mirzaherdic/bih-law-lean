@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0879",
+  "title": "Autopsy when epidemiological, sanitary or other medical reasons require it: 'Obdukcija se provodi' (HBŽ Zakon o zdravstvenoj zaštiti čl. 121 st. 2 alineja 2) vs the director may decide at the family's request that no autopsy is done for a death in a health institution, with that ground missing from the list of autopsies that must be done (čl. 122 st. 1 and 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 121 st. 2 alineja 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Obdukcija se provodi: … kada je to potrebno radi zaštite zdravlja građana, odnosno kada to zahtijevaju epidemiološki, sanitarni i drugi stručni medicinski razlozi;"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 122 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Kada je građanin umro u zdravstvenoj ustanovi ravnatelj, na zahtjev osobe iz uže obitelji, odnosno staratelja umrlog građanina, može odlučiti da se obdukcija ne provodi."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 122 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Obdukcija se mora provesti: … ako se radi o neprirodnoj ili nagloj smrti; … ako smrt nastupi tijekom dijagnostičkog ili terapeutskog zahvata, i … ako to izričito zahtijeva doktor medicine koji je liječio umrloga."
+    }
+  ],
+  "explanation": "Found in MH-232 (documentation/leads/mh-232-hbz-health.md). Same shape as the certified BIH-0167 (FBiH čl. 208 st. 2 tač. 2 against čl. 209). Situation: a patient treated for several days in the Županijska bolnica Livno dies there of a suspected infectious disease whose confirmation the cantonal public health institute needs for epidemiological reasons; death was neither unnatural nor sudden, not during an intervention, and the treating doctor makes no express request. Čl. 121 st. 2 alineja 2 makes the autopsy one that 'se provodi' when epidemiological reasons require it (st. 3 even assigns its cost); čl. 122 st. 1 lets the director, at the request of a close family member or guardian, decide that no autopsy is done for a death in a health institution, and st. 2 lists the cases where it must still be done without naming epidemiological reasons. Not doing the autopsy is allowed by one and forbidden by the other. Priority: one act; čl. 122 is special as to place (deaths in an institution) and the epidemiological alineja is special as to reason; neither includes the other, so lex specialis does not settle it. The waiver plainly cuts down alineja 4 ('kada građani umru u zdravstvenoj ustanovi'), which MH-541 found settled for the Posavski twin (čl. 115 st. 2 tač. 4 against čl. 116 st. 1); the epidemiological ground is not that case. Readings: 'provodi se' read as a duty, as the act's other uses (čl. 121 st. 3 assigns costs, čl. 127 st. 1 alineja 13 fines a failure to do the autopsy of čl. 122 st. 2 only). Doubt: one may read čl. 122 st. 2 as the complete list of mandatory autopsies for deaths in institutions, so that the epidemiological duty there yields to the waiver; the act does not say so, and doing so would leave epidemiological protection to the family's wish. Dates: 11/05 text.",
+  "found_in": "MH-232",
+  "found_at": "2026-12-21"
+}

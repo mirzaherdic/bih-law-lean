@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0461",
+  "title": "Appeal against a decision of the cantonal health inspector of Županija Posavska: lodged with the cantonal Ministry (ZP Zakon o zdravstvenoj zaštiti čl. 108c st. 1, inserted by 7/26) vs lodged with the director of the Federal Inspection Administration (FBiH Zakon o zdravstvenoj zaštiti čl. 202 st. 1; for decisions under federal law also Zakon o inspekcijama FBiH čl. 137 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 108c st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Protiv rješenja županijskog zdravstvenog inspektora dopuštena je žalba koja se podnosi Ministarstvu u roku od osam dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 202 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Protiv rješenja kantonalnog zdravstvenog inspektora dopuštena je žalba koja se podnosi direktoru Federalne uprave za inspekcijske poslove u roku od osam dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "article": "čl. 137 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+    }
+  ],
+  "explanation": "Proved in MH-588 on the readings stated here. Found in MH-541 (recorded as a permission conflict; formalized as a duty conflict, see Readings). Situation: in the autumn of 2026 the county health inspector of Županija Posavska finds a doctor in a private practice in Orašje working without a licence of the chamber and, under federal health law čl. 199 st. 1 tač. 1 and st. 3, forbids him to work. The doctor appeals within eight days. Which law binds the inspector (the issue asked): the federal health law governs health inspection in the whole Federation and gives it to federal and cantonal health inspectors (čl. 194 st. 2–3: the cantonal inspector supervises institutions of the canton, municipalities and private persons and private practice); the Zakon o inspekcijama FBiH sets the single inspection procedure and the relations with the cantonal inspection bodies (čl. 1) and gives the Federal Administration the appeals against cantonal inspectors' decisions taken under federal regulations (čl. 18 tač. 19, čl. 137 st. 2, čl. 139). The cantonal law itself has its inspectors act 'sukladno odredbama ovog i Federalnog zakona o zdravstvenoj zaštiti' (čl. 105 st. 1) and apply 'važeće propise o inspekcijama i upravnom postupku' (čl. 104 st. 5). A decision taken under federal law is under both. Why it collides: cantonal čl. 108c (inserted by 7/26, in force 13.6.2026) sends the appeal to the cantonal Ministry, whose decision is final (st. 2); Zakon o inspekcijama čl. 137 st. 2 ('rješava direktor Federalne uprave', no proviso, unlike st. 1 and 3) and federal health law čl. 202 st. 1 send it to the director of the Federal Administration. One appeal cannot be decided by both as the one second-instance body. Two legal orders, neither yields: unsettled_of_order_ne (theorem conflict against čl. 137 st. 2; conflict_health_law against čl. 202 st. 1). Readings: each text fixes the second-instance body, so both are read as duties on who decides the appeal, and the kind is duty_conflict. Cantonal čl. 104 st. 5 and čl. 105 st. 1 name the regulations the inspectors apply, not the appellate body, and are not read as clauses čl. 108c yields to. Zakon o inspekcijama čl. 178 st. 3 ended federal laws 'u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora'; whether that reaches health law čl. 202 st. 1 is left open, so the main theorem rests on čl. 137 st. 2. Controls (module): within federal law čl. 137 st. 2 and čl. 202 st. 1 agree (federal_texts_agree); a decision taken only under cantonal regulations is outside čl. 137 st. 2 (no_collision_cantonal_regulation); no appeal, no collision. Doubts: for decisions taken purely under cantonal regulations only the older health law čl. 202 st. 1 (all decisions of the cantonal health inspector) would collide, depending on čl. 178 st. 3; that case is not claimed. Whether a cantonal law contrary to federal law in a shared competence is void or to be harmonised is left open. Cross-checked in MH-590 (BihLaw.Findings.Bih0461CrossCheck.conflict_inspections against Zakon o inspekcijama čl. 137 st. 2, and BihLaw.Findings.Bih0461CrossCheck.conflict against federal health law čl. 202 st. 1; GenuineConflict, unsettled_of_order_ne; controls no_collision_inspections_cantonal_only, collide_federal_cantonal_only), written from the claim and the articles before the first module was opened. (A broad search of findings.json in that session printed one sentence of a related MH-541 candidate's explanation before the module was written; the reading had already been settled from the articles, and the PR says so.) Certified: both modules read cantonal čl. 108c st. 1 and the two federal provisions as duties naming the one body that takes the appeal (the cantonal Ministry against the director of the Federal Administration), the kind being duty_conflict; both witnesses are an appealed decision of the Posavina health inspector taken under the federal health law (a ban on work of a doctor without a licence, čl. 199 st. 1 tač. 1); both rest the main result on čl. 137 st. 2, leave open whether Zakon o inspekcijama čl. 178 st. 3 ended čl. 202 st. 1, and prove the čl. 202 st. 1 collision as well; both read cantonal čl. 104 st. 5 and čl. 105 st. 1 as naming the law the inspectors apply, not a clause čl. 108c yields to. Differences, none of which matters: the cross-check writes the eight-day time limit into the two health-law norms (a fact of the witness) where the first module writes that an appeal was lodged; it proves that a decision under cantonal regulations still collides with čl. 202 st. 1 (collide_federal_cantonal_only), which the first module states as the open case and does not claim.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0461",
+    "theorem": "BihLaw.Findings.Bih0461.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0461CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0461CrossCheck.conflict_inspections",
+      "issue": "MH-590"
+    }
+  }
+}

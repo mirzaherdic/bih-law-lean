@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1270",
+  "title": "Basic salary of a low-ranked Tuzlanski police officer when the federal basic salary for the same post is below 7/9 of the average net salary: never below 70% of the average net salary (TK Zakon o plaćama i naknadama policijskih službenika čl. 8 st. 3–4) vs never above 90% of the federal salary for such a post (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 33 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 16/22, 8/26",
+      "article": "čl. 8 st. 3",
+      "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+      "quote": "Osnovna plaća policijskog službenika ne može biti manja od 70% od prosječne neto plaće isplaćene u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 33 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "osnovna plaća za ista ili slična radna mjesta u kantonu ne može prijeći 90% od plaće za takva radna mjesta na federalnom nivou"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 16/22, 8/26",
+      "article": "čl. 8 st. 4",
+      "url": "https://web.archive.org/web/20240809102026/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+      "quote": "U slučaju da množenjem utvrđene osnovice i pripadajućeg koeficijenta osnovna plaća iznosi manje od 70% od prosječne plaće iz stava (3) ovog člana, policijskom službeniku će se isplatiti plaća u iznosu iz stava (3) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Osnovna plaća ne može biti manja od 70 % od prosječne netoplaće isplaćene u Federaciji Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 31 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+    }
+  ],
+  "explanation": "Found in MH-896, comparing the two laws. The federal law binds the canton through čl. 1 and 31 to 35 (upheld by the Constitutional Court of FBiH in U-36/11, 17 April 2012, as a frame of principles). Addressee: the canton, which sets and pays the basic salary of its police officers. Its čl. 33 st. 1 caps the basic salary at 90% of the federal salary for the same or a similar post; TK čl. 8 st. 3–4 forbids a basic salary below 70% of the average net salary in the Federation (A) and orders that amount paid. The two cannot both be met when the federal salary F is below 7/9 of A (about 77,8%), since then 90% of F is less than 70% of A. Witness: A = 1.000 KM, federal base 250 KM, an officer in the lowest rank (policajac, coefficient 2,70 in both laws) with no years of service. The product is 675 KM, so the federal floor (čl. 6 st. 3–4) gives F = 700 KM and the cap for the canton is 630 KM; the Tuzlanski base of 90% (čl. 6) gives 607,50 KM, and TK čl. 8 st. 4 orders 700 KM. The clash starts in the federal law itself: čl. 31 st. 1 orders the canton to align its rule with čl. 6, whose floor TK čl. 8 st. 3–4 repeats, and čl. 33 st. 1 makes no exception for the floor. Doubts: (1) čl. 33 st. 1 sets the canton's 'osnovna plaća' against the federal 'plaća', which under čl. 7 st. 2 also holds the supplement of čl. 10 (up to 30%, set by the police director) and pay for overtime; read so, the cap rises and in the witness the clash remains only while the federal supplements are below about 11% of F; (2) the cap may be read as limiting only the coefficients the canton prescribes, with the floor applied afterwards; the text says 'osnovna plaća'; (3) the floor may be read as the special rule for the lowest salaries, but neither law says that it prevails; (4) whether the federal salary of any rank is in fact so low in a given year depends on the agreed base and the published average, which were not looked up.",
+  "found_in": "MH-896",
+  "found_at": "2026-12-22"
+}

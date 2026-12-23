@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0481",
+  "title": "Pravilnik o primjeni Zakona o porezu na dohodak (FBiH) čl. 64 st. 2, 'izuzetno od' Zakon o porezu na dohodak čl. 34 st. 3, takes from the organiser of a prize game the duty to withhold and remit the tax on a prize in kind and puts the payment on the winner, where the law places withholding and remittance on the organiser",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 34 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "Obračun i obustavu poreza na dobitke od nagradnih igara i igara na sreću vrši organizator nagradnih igara odnosno priređivač igara na sreću pri svakoj isplati dobitka fizičkom licu koje je ostvarilo dobitak, a obustavljeni porez su dužni uplatiti do 15. odnosno posljednjeg dana u mjesecu u kojem je porez obustavljen."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "koji je dobitniku isplaćen u novcu, proizvodu/ ima, uslugama i/ili u pravima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 64 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "Izuzetno od odredbe člana 34. stav (3) Zakona, kod ostvarenja nagrade ili dobitka od igara na sreću u stvarima, pravima ili uslugama, organizator nagradne igre odnosno igre na sreću dužan je utvrditi poreznu osnovicu i iznos poreza na ostvareni dobitak, a porezni obveznik koji je ostvario dobitak je dužan izvršiti uplatu obračunatog poreza prije preuzimanja nagrade"
+    }
+  ],
+  "explanation": "Proved in MH-577 on the reading stated here; cross-checked in MH-582 (below). Situation: in 2026 a retailer in the Federation runs a prize game and awards a car with a market value of 30.000,00 KM to a natural person (not a quiz prize, not a promotional prize of its own products). Why it collides: the prize is income from a prize game, prizes 'u … proizvodu/ ima, uslugama i/ili u pravima' included (law čl. 23 st. 1, base the market value, st. 3), taxed at 10% by withholding (čl. 34 st. 1); law čl. 34 st. 3 makes the organiser compute and withhold the tax at the payment of the prize and remit it by the 15th or the last day of the month. Rulebook čl. 64 st. 2, 'Izuzetno od odredbe člana 34. stav (3) Zakona', leaves the organiser only the computation for prizes in things, rights or services and makes the winner pay the tax before taking the prize and hand the organiser the payment slip. The rulebook allows what the law forbids (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne), and a bylaw's 'izuzetno od' is no priority rule over its law; law čl. 48 tač. 1 delegates to the rulebook the determination of the base and the annual return, not the person who withholds and remits. Readings: 'Izuzetno od' is read as releasing the organiser from withholding and remitting (one tax paid once; an organiser who remitted it as well would pay it twice); the rulebook's 'nagrade ili dobitka od igara na sreću' is read with its addressee 'organizator nagradne igre odnosno igre na sreću' as covering prize games. Doubts: one may read čl. 34 st. 3 as unworkable for prizes in kind (nothing in money to withhold), so that the rulebook fills a gap; but the law expressly counts prizes in kind, and the organiser can comply by collecting the tax before handing over the prize and remitting it itself. Date: law čl. 34 is the 65/13 text and čl. 23 the 10/08 text; rulebook čl. 64 st. 2 is the 48/21 text (the amending rulebooks change only st. 7 and 8), in force since 2021: both govern together since then. Controls in the module: no collision for a prize in money (no_collision_in_money), a prize of at most 100,00 KM (no_collision_small), or a prize the law takes out of income (no_collision_excluded). Cross-checked in MH-582 (BihLaw.Findings.Bih0481CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls law_compliable, no_collision_money, no_collision_small), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict on a car won by a natural person in a company's prize game (20.000 KM in the second, 30.000 KM in the first). Both read čl. 23 st. 1 ('isplaćen u … proizvodu/ ima, uslugama i/ili u pravima') as bringing prizes in kind under čl. 34 st. 3's withholding and remittance by the organiser, encode the law as the organiser's duty to pay the tax in and rulebook čl. 64 st. 2 as a permission for the organiser not to (the winner paying), read the rulebook's 'nagrade ili dobitka od igara na sreću' as covering prize games, and note that the organiser can comply with the law for a prize in kind by collecting the tax before handing over the prize. Differences, none of which removes the collision: (1) the second encodes 'Izuzetno od odredbe člana 34. stav (3) Zakona' as an overrides clause of the rulebook's norm and proves it has no effect (an overrides clause works within one rank only); the first states the same in prose. (2) The second splits the income conditions (natural-person winner, quiz prizes of čl. 5 st. 1 tač. 10, own-product promotional prizes of čl. 6 st. 1 tač. 14 up to 1.000 KM, the 100 KM threshold) and puts them in the rulebook's scope as well; the first lumps the exclusions in one flag and gives the rulebook a broader scope (every prize in kind). The collision needs a taxable prize in kind in both. (3) The second's conduct records who pays (organiser or winner), the first's whether the organiser withholds and remits; the same clash.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0481",
+    "theorem": "BihLaw.Findings.Bih0481.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0481CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0481CrossCheck.conflict",
+      "issue": "MH-582"
+    }
+  }
+}

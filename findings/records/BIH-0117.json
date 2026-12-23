@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0117",
+  "title": "Loans to shareholders of a bank in Republika Srpska: forbidden only in the bank's first year of operation (ZB RS čl. 110 st. 8; other related-party deals allowed after the supervisory board's written approval, st. 4) vs also forbidden for one year after a related party became a shareholder (Odluka o poslovanju banaka sa licima u posebnom odnosu čl. 3 st. 1 tač. 8)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 110 st. 8",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Zabranjeno je da banka odobrava kredite akcionarima prije isteka roka od godinu od dana kada je počela da posluje."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 110 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Banka može zaklјučiti pravni posao i preduzimati radnje u vezi sa pravnim poslom iz stava 3. ovog člana nakon dobijanja pismenog odobrenja nadzornog odbora banke."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о пословању банака са лицима у посебном односу са банком",
+      "gazette": "Službeni glasnik Republike Srpske 109/24, 115/24",
+      "article": "čl. 3 st. 1 tač. 8",
+      "url": "https://abrs.ba/wp-content/uploads/2024/12/OdlPoslBanLicaPosOdnosSaBankom.pdf",
+      "quote": "прије истека рока од годину дана од када је лице у посебном односу постало акционар банке"
+    }
+  ],
+  "explanation": "A bank has operated for eight years; six months ago a company acquired a qualifying holding and so became a person in a special relationship and a shareholder. The supervisory board approves a loan to it in writing. Under the law the one-year ban has long expired (čl. 110 st. 8) and the deal may be concluded after written approval (st. 4); under the Agency's decision the bank's policy must forbid loans to shareholders for a year from the day a related party became a shareholder (čl. 3 st. 1 tač. 8), and the bank must deal with related parties 'u skladu sa Zakonom, ovom odlukom i politikama banke' (čl. 2 st. 1). The law's delegation (čl. 110 st. 9: 'način obavlјanja poslova banke' with related parties) is narrower than the FBiH law's 'bliže uslove i ograničenja' (the FBiH counterpart is rejected for that reason). Conditional: if st. 4 is read only as a condition, not a permission, the decision adds an authorised restriction and the candidate should be rejected. Bylaw against law. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 109/24 with 115/24.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0117",
+    "theorem": "BihLaw.Findings.Bih0117.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-330): BihLaw.Findings.Bih0117.compatible. The candidate rested on reading čl. 110 st. 4 ('Banka može zaključiti pravni posao … iz stava 3. ovog člana nakon dobijanja pismenog odobrenja nadzornog odbora banke') as a permission; on that reading it collides with the decision's ban (permission_reading_collides), but equally with st. 8 of the same article, since a board-approved loan to a shareholder in the bank's first year would be both allowed and forbidden (permission_reading_breaks_law), and it would free board-approved deals from every other limit (čl. 107 among them). St. 4 states a condition, not a right: a deal above the Agency's amount (st. 3) only after written approval, and a deal concluded 'suprotno uslovima propisanim u st. 2, 3, 4. i 5.' is void (st. 6). St. 8 forbids loans to shareholders in the first year; that the law forbids nothing more grants no right to lend. Not granting the loan honours st. 4, st. 8 and the decision's čl. 3 st. 1 tač. 8 together in every situation. Whether a one-year ban on new shareholders is a 'način obavljanja poslova' the Agency may prescribe under st. 9 (the FBiH law delegates 'bliže uslove i ograničenja', BIH-0132) is a question of the decision's legality under its delegation, not a collision of norms this framework records."
+}

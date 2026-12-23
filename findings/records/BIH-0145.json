@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0145",
+  "title": "Appeal to the URŽ against the 'rješenje … iz stava (3)' of ZJN čl. 100 (st. 5): st. 3 decides only by a zaključak with no appeal to the URŽ, so st. 5 applies to nothing",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "article": "čl. 100 st. 5",
+      "quote": "Protiv rješenja ugovornog organa iz stava (3) ovog člana može se izjaviti žalba URŽ-u, putem ugovornog organa, u roku od deset dana od dana prijema rješenja. Ugovorni organ prosljeđuje žalbu URŽ-u sa svojim izjašnjenjem i dokumentacijom u roku od pet dana od datuma zaprimanja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "article": "čl. 100 st. 3",
+      "quote": "ugovorni organ odbacit će žalbu kao neurednu bez pozivanja žalioca na dopunu ili ispravak. Na ovaj zaključak ugovornog organa žalilac nema pravo žalbe URŽ-u i on je konačan."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "article": "čl. 100 st. 4",
+      "quote": "ugovorni organ, razmatrajući žalbu, može utvrditi da je ona djelimično ili u cijelosti osnovana i svojim rješenjem ispraviti radnju"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "rješenja ugovornog organa iz stava (3) ovog člana",
+    "why_unsatisfiable": "čl. 100 st. 3 issues no rješenje: it rejects an appeal without proof of the paid fee as irregular by a zaključak ('Na ovaj zaključak …'), so no decision is both a rješenje and one under st. 3; the rješenje of the authority that upholds an appeal is in st. 4"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih0145",
+    "theorem": "BihLaw.Findings.Bih0145.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0145CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0145CrossCheck.defect",
+      "issue": "MH-373"
+    }
+  },
+  "explanation": "Čl. 100 st. 5 gives an appeal to the URŽ, lodged through the contracting authority, against the authority's 'rješenje … iz stava (3) ovog člana', and obliges the authority to forward that appeal within five days. In the text in force, st. 3 is the rule (inserted by the amending law 50/24, as corpus/state/zakon-o-javnim-nabavkama/meta.json records from the amending act) that an appeal without proof of the paid fee is rejected as irregular; that decision is a zaključak, final, with no appeal to the URŽ. No decision under st. 3 is a rješenje, so the condition of st. 5 holds in no case: as written, st. 5 governs nothing, neither the permission nor the forwarding duty. The rješenje st. 5 evidently means is that of st. 4 (the authority finds the appeal founded and corrects the act by its rješenje), which st. 5 cited as 'stava (3)' before 50/24 inserted the new st. 3 and moved it to st. 4; 50/24 did not change the reference. Read literally, a participant affected by a st. 4 rješenje has no appeal under st. 5 and the authority no forwarding duty; read loosely ('rješenje' as any decision under st. 3), st. 5 would allow an appeal to the URŽ that st. 3 expressly excludes. The module proves the literal reading dead and the repaired reference ('iz stava (4)') live. Lint does not catch it: st. 3 exists. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Cross-check (MH-373): a second module written without reading this one (BihLaw.Findings.Bih0145CrossCheck) proves the same dead rule. Both read st. 5's condition as one decision that is both a rješenje and issued under st. 3, both admit only a zaključak under st. 2 and st. 3 (st. 3: 'Na ovaj zaključak …'), and both prove the repaired reference ('iz stava (4)') live. Differences, none of which changes the result: the first module encodes the forwarding duty of st. 5's second sentence, the cross-check the appellant's permission of its first sentence (same condition; DeadRule looks only at the condition); the first module admits any form under st. 4, the cross-check a rješenje or an odluka (st. 4 names both), and adds an 'other' paragraph for acts outside st. 2 to 4. The cross-check also states the reading that an act mislabelled 'rješenje' that rejects an appeal for want of proof of the fee is still the st. 3 zaključak (the form follows the content the law prescribes), so it does not revive st. 5.",
+  "found_in": "MH-366",
+  "found_at": "2026-12-16"
+}

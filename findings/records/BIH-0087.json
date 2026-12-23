@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0087",
+  "title": "URŽ: may keep a contract in force only to the extent performed (ZJN čl. 111 st. 4) vs will not annul it where overriding general interest requires it to stay in force (ZJN čl. 111 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 111 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "U opravdanim slučajevima navedenim u stavu (5) ovog člana, URŽ može ostaviti na snazi ugovor ili okvirni sporazum koji je predmet poništenja, u obimu u kojem je ugovor ili okvirni sporazum već izvršen."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 111 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "URŽ neće poništiti ugovor ili okvirni sporazum ako, nakon što je razmotrio sve relevantne okolnosti, utvrdi da prevladavajući razlozi u vezi s općim interesom zahtijevaju da ugovor treba ostati na snazi."
+    }
+  ],
+  "explanation": "Lead of MH-112: in a case of st. 5 (overriding general interest) where the contract is partly performed, st. 4 lets the URŽ keep only the performed part (annulling the rest and fining the authority), st. 5 forbids annulment. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+  "rejected_reason": "Settled by lex specialis: st. 4 applies only to the cases of st. 5 in which the contract is already partly performed, a strictly narrower set, so for those it prevails and st. 5 governs the rest; st. 4 would otherwise have no effect. Whether the general interest is overriding is an open term decided by the URŽ in both.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15"
+}

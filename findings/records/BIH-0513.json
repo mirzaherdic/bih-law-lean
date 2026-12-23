@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0513",
+  "title": "Payment that stops the sale: the debtor may pay 'sve do jednog sata prije početka prodaje' (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 38 st. 3) vs pre-sale actions may be stopped at any moment up to the opening of the sale by paying the debt (Zakon o postupku prinudne naplate indirektnih poreza čl. 16 st. 5); the bylaw's own auction notice repeats the law (čl. 70 st. 2 tač. f)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 38 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Dužnik može izmiriti dug ili dio duga u svakoj fazi postupka sve do jednog sata prije početka prodaje zaplijenjene imovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 89/05, 62/11",
+      "article": "čl. 16 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+      "quote": "Upravne radnje koje prethode prodaji imovine mogu se obustaviti u svakom momentu do otvaranja licitacije, tendera ili direktne prodaje, plaćanjem duga po osnovu indirektnog poreza, naknadnog tereta prinude, zateznih kamata i troškova postupka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 70 st. 2 tač. f",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "upozorenje da se aukcija poništava ako su dug, naknadni teret prinude, troškovi pljenidbe i zatezne kamate plaćeni prije otvaranja aukcije;"
+    }
+  ],
+  "explanation": "Proved in MH-610 on the readings stated here. Found in MH-541. Situation: the Indirect Taxation Authority seized a debtor's building materials and announced a direct sale for 10:00 on 12 March 2026 (rulebook čl. 74 st. 6 and 9: the committee opens the envelopes at the set hour). At 09:30 the debtor pays the whole debt, the naknadni teret prinude, the interest and the costs, and asks for the sale to be called off. Why it collides: Zakon o postupku prinudne naplate indirektnih poreza čl. 16 st. 5: the pre-sale actions 'mogu se obustaviti u svakom momentu do otvaranja licitacije, tendera ili direktne prodaje' by that payment (with čl. 17 st. 1 tač. a, the procedure ends by payment, and čl. 9 st. 1 tač. b), so the sale must not go on. Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 38 st. 3: 'Dužnik može izmiriti dug ili dio duga u svakoj fazi postupka sve do jednog sata prije početka prodaje', so a contrario the 09:30 payment is outside the time the rulebook gives effect to and the sale may go ahead. The rulebook allows what the law forbids (permission against duty, kind unchanged); they collide exactly for a full payment within the last hour before the opening (collide_iff). Bylaw (under law čl. 23 st. 3) against its law, neither yields: unsettled_of_rank_ne. Readings: (1) čl. 38 st. 3 as a cut-off (Reading.cutoff), the a contrario reading: 'dug ili dio duga' and 'u svakoj fazi postupka' are the words of a time limit on payment. Read only as a rule for booking payments (Reading.bookingOnly), with the stop of the sale left to the law and to čl. 70 st. 2 tač. f, nothing collides (no_collision_on_bookingOnly); that harmonising reading has no word in čl. 38 to rest on but avoids the clash with the rulebook's own čl. 70 st. 2 tač. f, which repeats the law for auctions. Whether the a contrario argument holds is itself a reading. (2) Law st. 5 gives the debtor the stop on full payment before the opening. (3) Law st. 5 names 'licitacije, tendera ili direktne prodaje', not 'aukcije', though st. 1 names auctions; the witness is a direct sale, which st. 5 names; for an auction the law's stop rests on čl. 9 and 17, not modelled (no_collision_at_auction is a control of the model, not a legal result). Controls: payment an hour or more ahead (no_collision_if_paid_an_hour_ahead), partial payment (no_collision_if_partial). Dates: the law as last amended by 62/11, the rulebook 35/20 unamended; both govern in 2026. Low severity. Cross-check (MH-612): certified. A second module written without reading this one (BihLaw.Findings.Bih0513CrossCheck) proves the same genuine conflict (conflict; unsettled_of_rank_ne; control no_collision_early). Its witness (the whole debt paid 30 minutes before a direct sale opens) is this module's witness, both read rulebook čl. 38 st. 3 a contrario as a cut-off ('sve do jednog sata prije početka prodaje': no settling payment in the last hour; this module's Reading.cutoff), both take a direct sale because law čl. 16 st. 5 names 'licitacije, tendera ili direktne prodaje' and not 'aukcije', and both treat the start of the direct sale as the hour the committee opens the envelopes (čl. 74 st. 6 and 9). Both see the rulebook's own čl. 70 st. 2 tač. f as repeating the law for auctions, a sign of the rulebook's inconsistency rather than of another meaning of čl. 38 st. 3. Differences, none of which removes the conflict: (1) Addressee: this module puts the norms on the authority (the law a duty not to proceed with the sale, the rulebook a permission to proceed); the cross-check puts them on the debtor (the law a permission to pay and stop, the rulebook a prohibition in the last hour). The same clash seen from the other side; both are permission conflicts. (2) The full payment is a fact of the situation here and part of the conduct in the cross-check. (3) This module states the harmonising reading (Reading.bookingOnly, no collision); the cross-check agrees it has no word in čl. 38 to rest on. The a contrario argument remains a reading, stated in both.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0513",
+    "theorem": "BihLaw.Findings.Bih0513.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0513CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0513CrossCheck.conflict",
+      "issue": "MH-612"
+    }
+  }
+}

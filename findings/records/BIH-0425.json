@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0425",
+  "title": "Management board of a health institution to align its acts 'u roku od 60 dana od dana stupanja na snagu ovog Zakona' (Županija Posavska Zakon o zdravstvenoj zaštiti čl. 133a, inserted by 1/13): read in the act, the 60 days ended in February 2004, nine years before the duty existed (1/13, February 2013)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 133a",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Upravno vijeće zdravstvene ustanove dužno je u roku od 60 dana od dana stupanja na snagu ovog Zakona uskladiti sve akte zdravstvenih ustanova u skladu sa ovim Zakonom."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 136",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Ovaj Zakon stupa na snagu osmoga dana nakon objave u \"Narodnim novinama Županije Posavske\"."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 133b",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "U roku od 90 dana od dana stupanja na snagu ovog zakona provest će se svi oglasi za imenovanje Upravnih vijeća koja su imenovana prije stupanja na snagu ovog Zakona, a čiji su sastavi u suprotnosti sa odredbama ovoga Zakona."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the management board of a health institution of the Županija whose acts are not in line with the law as amended by 1/13 when 1/13 (the issue of 7 February 2013, which inserted čl. 133a) enters into force",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog Zakona' is the law's entry into force under čl. 136, the eighth day after its publication in Narodne novine Županije Posavske 6/03 (the issue of 3 December 2003), i.e. 11 December 2003; the 60 days ended in February 2004, nine years before 1/13 (the issue of 7 February 2013) inserted the duty and the provisions the acts must be aligned with"
+  },
+  "explanation": "Proved in MH-551 and cross-checked in MH-564, both on the reading stated here. 1/13 čl. 9 inserted čl. 133a (the management board aligns all acts of the health institutions with the law within 60 days 'od dana stupanja na snagu ovog Zakona') and čl. 133b (within 90 days the vacancies for management boards appointed before the entry into force 'ovog Zakona' whose composition is contrary to it are advertised) as articles of the law. Inside the act 'ovaj Zakon' is the law of 2003 (čl. 136). Recorded on čl. 133a; čl. 133b has the same period (and on the literal reading covers only boards appointed before December 2003). Text: corpus/canton-posavski/zakon-o-zdravstvenoj-zastiti (6/03 with 1/13, 13/19 and 7/26 applied by scripts/corpus/zp_health.py; no official consolidated text). The doubt, as in BIH-0409 and BIH-0410: the other reading counts the period from the entry into force of the amending act, evidently what the legislature meant, but it needs 'ovog zakona' to name the amending act although the words stand in the amended act, and the amending act has no final provision of its own on the period. The finding rests on the literal reading and says so. Found by the MH-532 lead list (scripts/bulk/reading_leads.py: a time limit counted from 'stupanja na snagu ovog zakona' in text an amending act wrote, checked against the edit list scripts/corpus/amendments/). Lean (BihLaw.Findings.Bih0425): 6/03 in force addDays 8 of 3 December 2003 = 11 December 2003 (čl. 136), so the 60 days end on 9 February 2004 (addDays 60); 1/13 adopted on 31 January 2013 (Broj 01-02-88/12) and in force addDays 8 of 7 February 2013 = 15 February 2013 (its čl. 10). 1/13 was read whole in the gazette issue 1/13 (the Proton Drive archive of Narodne novine): ten articles (čl. 1 to 8 amend or insert čl. 40, 40a, 41, 42, 43a, 72a, 76, 77a, čl. 9 inserts čl. 133a and 133b, čl. 10 entry into force), no provision of its own on the period. čl. 133a governs the management board of a health institution on any day from 15 February 2013; complying means that acts departing from no provision 1/13 wrote need nothing, and otherwise that the aligning act is adopted on a calendar day no later than the last day of the 60 days and not before the Assembly of the Županija adopted the provisions acted on (31 January 2013). `defect` proves the duty impossible for a board on 15 February 2013 whose institution's statute does not yet give the board the powers čl. 40a lists. Control `amendingLaw_meetable`: counted from 1/13's entry into force (to 16 April 2013) the duty can be met. On the literal reading čl. 133a adds to the original čl. 133 st. 2 (the board to adopt the statute within 60 days of the law of 2003) nothing that could be met. čl. 133b (vacancies for boards appointed before the entry into force 'ovog Zakona', 90 days) is not formalized: on the literal reading its scope is boards appointed before 11 December 2003 and still sitting, which depends on the mandates another law sets (čl. 40, 'Način izbora, opoziva i mandat članova vrši se sukladno zakonu'), and its addressee is not named ('provest će se'). Cross-check (MH-564): a second module written without reading this one (BihLaw.Findings.Bih0425CrossCheck) proves the same impossible duty on the same reading: čl. 133a is an article of the law, so 'stupanja na snagu ovog Zakona' is 11 December 2003 (čl. 136, addDays 8 of 3 December 2003) and the 60 days end on 9 February 2004 (addDays 60), while the duty governs from 15 February 2013 (addDays 8 of 7 February 2013). Same conditions (the management board of a health institution whose acts are not in line with the law as 1/13 amended it; no exception), same witness class (such a board on 15 February 2013; each witness falls under the other's applies), same compliance condition up to its floor. Differences, none of which changes the result: (1) the floor of compliance is the adoption of the amending act by the legislature (31 January 2013) there and its entry into force (15 February 2013) here, for an addressee who has not yet aligned the acts on that day; the first module's earlier floor is the better one, as it needs no assumption about the day of entry into force, and the result is the same. (2) This module writes the addressee as a health institution that has a board (čl. 40 st. 1, 'Zdravstvenom ustanovom upravlja Upravno vijeće') with acts not in line in the scope; the first writes 'board' and puts 'acts departing from no provision 1/13 wrote need nothing' in the compliance condition: the same cases. (3) The first module names the provisions 1/13 wrote (čl. 40 st. 2, 40a, 41 st. 1, 42, 43a, 72a, 76) and its witness (a statute without the board's powers of čl. 40a); the cross-check leaves the provision general. (4) The cross-check's proof holds for any count of the 60 days that ends before 15 February 2013 (impossible_of_periodEnd). Neither module formalizes čl. 133b. Both modules state that the legislature evidently meant the other reading (counted from the amending act, the duty is meetable: amendingLaw_meetable there, amending_law_reading_meetable here); the defect is the text as written. Certified on that reading, as BIH-0409, BIH-0410 and BIH-0421.",
+  "found_in": "MH-532",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0425",
+    "theorem": "BihLaw.Findings.Bih0425.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0425CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0425CrossCheck.defect",
+      "issue": "MH-564"
+    }
+  }
+}

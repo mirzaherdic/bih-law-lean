@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0584",
+  "title": "Postponed professional exam in the repealed FBiH Pravilnik o polaganju stručnih ispita (9/06 as amended by 42/11, čl. 23 st. 5): the candidate who does not appear 'u roku određenom u stavu 3.' is deemed to have failed, but after 42/11 inserted a new st. 2 st. 3 is 'Komisija odlučuje o odlaganju ispita.', which fixes no period, so the rule has no case",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+      "gazette": "Službene novine Federacije BiH 9/06, 6/08, 4/10, 42/11, 65/11, 14/17",
+      "url": "https://web.archive.org/web/20170519095546id_/http://fmpu.gov.ba:80/download/pravilnici/Pravilnik_o_polaganju_strucnih_ispita_izmjene_42-11.pdf",
+      "article": "čl. 23 st. 5",
+      "quote": "Ako kandidat ne pristupi polaganju odloženog ispita u roku određenom u stavu 3. ovog člana, smatra se da ispit nije položio."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+      "gazette": "Službene novine Federacije BiH 9/06, 6/08, 4/10, 42/11, 65/11, 14/17",
+      "url": "https://web.archive.org/web/20170519095546id_/http://fmpu.gov.ba:80/download/pravilnici/Pravilnik_o_polaganju_strucnih_ispita_izmjene_42-11.pdf",
+      "article": "čl. 23 st. 3",
+      "quote": "Komisija odlučuje o odlaganju ispita."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+      "gazette": "Službene novine Federacije BiH 9/06, 6/08, 4/10, 42/11, 65/11, 14/17",
+      "url": "https://web.archive.org/web/20170519095546id_/http://fmpu.gov.ba:80/download/pravilnici/Pravilnik_o_polaganju_strucnih_ispita_izmjene_42-11.pdf",
+      "article": "čl. 23 st. 4",
+      "quote": "Polaganje odloženog ispita se nastavlja najkasnije u narednom ispitnom roku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o polaganju stručnih ispita iz oblasti arhitekture, građevinarstva, elektrotehnike, mašinstva i saobraćaja",
+      "gazette": "Službene novine Federacije BiH 9/06, 6/08, 4/10, 42/11, 65/11, 14/17",
+      "url": "https://web.archive.org/web/20170519095546id_/http://fmpu.gov.ba:80/download/pravilnici/Pravilnik_o_polaganju_strucnih_ispita_izmjene_42-11.pdf",
+      "article": "čl. 23 st. 2",
+      "quote": "Kandidat prije zakazanog termina za polaganje stručnog ispita podnosi zahtjev za odlaganje ispita uz navođenje razloga i prilaganje dokaza o razlozima."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "u roku određenom u stavu 3. ovog člana",
+    "why_unsatisfiable": "the rule applies when the candidate does not appear for the postponed exam within the period fixed in st. 3; since 42/11 inserted the request for postponement as st. 2 without renumbering, st. 3 is 'Komisija odlučuje o odlaganju ispita.', which fixes no period (the period, 'najkasnije u narednom ispitnom roku', is now st. 4); a period st. 3 does not fix can never pass, so the condition never holds and the deemed failure never follows"
+  },
+  "explanation": "Proved in MH-649 and cross-checked in MH-654, both on the reading stated here (BihLaw.Findings.Bih0584.defect, DeadRule, on the textual reading). Reading taken: 'u roku određenom u stavu 3. ovog člana' is the period paragraph 3 fixes in its own words ('određenom u stavu 3.' names what the paragraph says, not what is decided under it); after 42/11 st. 3 is 'Komisija odlučuje o odlaganju ispita.', which fixes none, so the condition of st. 5 holds in no situation. Model: a candidate whose started exam was postponed and the periods within which the candidate did not appear (st. 4's 'najkasnije u narednom ispitnom roku', and, on the second reading only, a date the commission sets when it decides on the postponement); conduct: whether the exam is taken as not passed. Controls: repaired_live (read with 'stavu 4.', the paragraph that fixes the period since 42/11, the rule has a case: a candidate who did not appear by the next exam term) and decisionReading_live (if the words also name a date set by the commission's decision under st. 3, the rule lives; st. 3 says only that the commission decides, and nothing about a date, so that reading is not taken). Temporal scope: defect_dated proves the rule dead under any dating (dating adds an exception and leaves the conditions as they are), so the defect held on every day the text as amended by 42/11 governed, until the rulebook 41/18 (in force 31. 5. 2018, its čl. 31) repealed it (its čl. 30); 41/18 čl. 22 st. 3–4 put the period back in st. 3 and refer to it correctly. The 42/11 date of entry into force was not read in corpus/ (only its operative articles, applied by amend.py), and the module does not need it. Cross-check (MH-654): a second module written without reading this one (BihLaw.Findings.Bih0584CrossCheck) proves the same dead rule on the same reading: 'u roku određenom u stavu 3.' is the period paragraph 3 fixes, and after 42/11 st. 3 ('Komisija odlučuje o odlaganju ispita.') fixes none (only st. 4 does, 'najkasnije u narednom ispitnom roku'). Same conditions, joined: the exam is a postponed one, and the candidate did not appear within the period st. 3 fixes; same effect (deemed not passed); both prove the repaired pointer (st. 4) live on a candidate whose exam was postponed and who did not appear by the next exam term. Differences, none of which changes the result: (1) this module also formalizes the reading that the words name a date set by the Commission's decision under st. 3 and proves the rule live on it (decisionReading_live); the cross-check rejects that reading in prose only (st. 3 gives a decision on whether to postpone, not a power to set a date, and the period is fixed by st. 4 itself), which is the reason this module gives for not taking it. (2) This module adds defect_dated (dead under any dating); the cross-check states the window (42/11 until 41/18 repealed the rulebook, in force 31. 5. 2018) in prose. (3) The cross-check marks the situation by whether the candidate appeared within each period, this module by whether the candidate did not: the same condition. Both note that the successor rulebook 41/18 čl. 22 refers correctly. Note: this explanation gives 42/11's entry into force once as 'the day after 13. 7. 2011' and once as not read in corpus/; neither module needs it. Found in MH-644 from the lead in its issue body (MH-636, corpus/fbih/…-9-06/meta.json). The rulebook 9/06 had in čl. 23 four paragraphs: postponement for illness or other justified reasons; the commission decides; the postponed exam continues 'najkasnije u narednom ispitnom roku' (st. 3); a candidate who does not appear 'u roku određenom u stavu 3.' is deemed to have failed (st. 4). The amendment 42/11 (13. 7. 2011) added a paragraph on the request for postponement after st. 1 and did not renumber the reference, so the consolidated text reads: st. 3 'Komisija odlučuje o odlaganju ispita.', st. 4 the period, st. 5 the deemed failure 'u roku određenom u stavu 3.'. On the literal reading st. 5 refers to a period st. 3 does not fix and never applies (as BIH-0441 for a reference left by renumbering). The corrected reading (st. 4) is obvious, and a reader may also take 'rok' as the date the commission sets when it decides under st. 3; a certify session should weigh both. Temporal scope: the defect existed from 42/11 (in force the day after 13. 7. 2011) until the rulebook was repealed on 31. 5. 2018 by the rulebook 41/18 (its čl. 30), whose čl. 22 st. 3–4 put the period back in st. 3 and refer to it correctly; USK Zakon o prostornom uređenju i građenju čl. 96 still cites the repealed rulebook (BIH-0550). Severity low.",
+  "status": "certified",
+  "found_in": "MH-644",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0584",
+    "theorem": "BihLaw.Findings.Bih0584.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0584CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0584CrossCheck.defect",
+      "issue": "MH-654"
+    }
+  }
+}

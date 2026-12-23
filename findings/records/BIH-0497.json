@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0497",
+  "title": "Passenger transport base: Zakon o PDV čl. 20 st. 1 and 8 make the base the consideration (or the market value if the consideration is lower), while Pravilnik o primjeni Zakona o PDV čl. 22 st. 8 sets a minimum base of 0,10 KM per passenger-kilometre in BiH, whatever the consideration or market value.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Poreska osnovica (u daljem tekstu: osnovica) prometa dobara i usluga jeste oporezivi iznos naknade (u novcu, stvarima ili uslugama) koju obveznik primi ili treba da primi za isporučena dobra ili pružene usluge"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 22 st. 8",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Porezna osnovica iz stava (7) ovog člana ne može biti niža od prosječne naknade koju čini prosječan iznos vrijednosti po putniku i po jednom kilometru od 0,10 konvertibilnih maraka"
+    }
+  ],
+  "explanation": "Proved in MH-604 on the readings stated here. Found in MH-541. Situation: in 2026 a VAT-registered bus company seated in Tuzla runs a scheduled line of 100 km wholly in BiH; on one trip it carries 40 passengers, most on monthly student and pensioner passes, and the fares for the trip, at the prices every passenger pays, come to 280,00 KM without VAT (0,07 KM per passenger-kilometre). Why it collides: under Zakon o PDV čl. 20 st. 1 the base is the consideration, 280,00 KM (st. 8 does not raise it: the fares are the market value); rulebook čl. 22 st. 7 and 8 set a base for passenger transport by bus of at least 0,10 KM × 40 × 100 = 400,00 KM. Two duties fixing one base. Bylaw against its law, neither yields: unsettled_of_rank_ne. For a trip at market value the two collide exactly when the consideration is below 0,10 KM per passenger-kilometre in BiH (collide_iff; control no_collision_at_or_above_floor). Who the floor reaches (Reading): st. 7 and 8 name no carrier and stand in the general article on the base; for a line wholly in BiH the kilometre share of st. 7 is the whole value, so as written they reach a domestic carrier (Reading.asWritten, the witness). Čl. 78a st. 7 applies them to foreign carriers without a tax proxy but does not say they reach only those. On the reading that they reach only foreign carriers (Reading.foreignOnly), a domestic carrier is outside (no_collision_domestic_on_foreignOnly), but a foreign carrier's base under law čl. 20 st. 5 is still its consideration, and a Zagreb–Sarajevo line with 120 km in BiH, 40 passengers and 336,00 KM of fares for the BiH part collides with the 480,00 KM floor (conflict_on_foreignOnly). So the conflict holds on both readings; only its reach differs. Other readings: the floor is not a market value (st. 8 calls it an average consideration fixed at 0,10 KM whatever the market; rulebook čl. 22 st. 4 defines market value by fair competition); st. 7's kilometre share is taken as given (law čl. 15 st. 2 tač. 2 taxes only the BiH part); no delegation in the law (čl. 70 st. 2, čl. 20 st. 16, private use only) provides for a minimum base. Dates: st. 7 and 8 and čl. 78a were inserted by 47/22 (čl. 2 and 8) and not changed by 87/22, 62/23, 25/25 or 45/26. Low severity: only fares below 0,10 KM per passenger-kilometre (passes, discounts, city lines). Cross-checked in MH-609 (BihLaw.Findings.Bih0497CrossCheck.conflict, GenuineConflict, unsettled_of_rank_ne), written from the claim and the articles before the first module was opened. Both read law čl. 20 st. 1 with st. 8 as fixing the base at the consideration (raised to the market value only where the consideration is lower), with no minimum; both read rulebook čl. 22 st. 8 with st. 7 as a floor of 0,10 KM (10 fening) × passengers × kilometres in BiH for passenger transport by a licensed vehicle; same witness class (a bus trip wholly in BiH whose consideration, at market value, is below the floor). Differences, none of which removes the collision: (a) the first restricts the law norm to a consideration not below market value and fixes the base at the consideration, the second fixes it at the larger of consideration and market value (the same on the witness); (b) the first models rulebook čl. 78a (foreign carriers, whose final calculation the customs office makes on the base of čl. 22 st. 7 and 8) as a possible reading that st. 7–8 reach only foreign carriers and proves the conflict on that reading too, with a foreign carrier's witness; the second did not consider čl. 78a and uses a domestic carrier (read after the comparison: čl. 78a st. 7 applies st. 7–8 to foreign carriers but does not confine them to them, so the reading as written, which both proved, stands); (c) the second has a flag excluding the other bases of law čl. 20 st. 3 to 7.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0497",
+    "theorem": "BihLaw.Findings.Bih0497.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0497CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0497CrossCheck.conflict",
+      "issue": "MH-609"
+    }
+  }
+}

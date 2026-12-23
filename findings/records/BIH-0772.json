@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0772",
+  "title": "Well, water cistern or other work of SBK Zakon o građenju čl. 31 st. 1 built without a building permit in an area with a detailed planning document: the investor must obtain an urban planning consent for it (Zakon o građenju čl. 31 st. 2), but no urban planning consent is issued there, only a location information (SBK Zakon o prostornom uređenju čl. 67 st. 4)",
+  "kind": "impossible_duty",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 31 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "Za građevine iz stava (1) ovoga člana investitor je obavezan pribaviti urbanističku saglasnost i u postupku izdavanja urbanističke saglasnosti riješiti imovinsko pravne odnose u skladu sa članom 36. ovoga zakona."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "article": "čl. 67 st. 4",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+      "quote": "Izuzetno od odredbe stava (1) ovoga člana, za građevinu koja se namjerava graditi u prostoru za koji su doneseni detaljni planski dokumenti (zoning-plan, regulacijski plan ili urbanistički projekt) ne izdaje se urbanistička saglasnost, nego Ministarstvo ili općinska služba izdaju lokacijsku informaciju."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 31 st. 1 tač. g",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "Izuzetno od odredbi člana 30. ovoga zakona, odobrenje za građenje nije potrebno: … za bunar za vodu ili cisternu za vodu, zapremine do 10 m3;"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 70 st. 1 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "ako se gradi ili je izgrađena bez odobrenja za građenje, odnosno urbanističke saglasnosti građevina iz člana 31. ovoga zakona;"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 35 st. 2 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "urbanistička saglasnost s ili lokacijska informacija s klauzulom pravosnažnosti;"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "article": "čl. 84 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+      "quote": "Lokacijska informacija važi godinu dana od dana njene pravosnažnosti, u kojem roku se mora podnijeti zahtjev za izdavanje odobrenja za građenje."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "an owner builds a water cistern of 8 m3 (Zakon o građenju čl. 31 st. 1 tač. g: no building permit needed) on a parcel in an area of Travnik for which a regulation plan has been adopted",
+    "why_impossible": "Zakon o građenju čl. 31 st. (2) obliges the investor of every work of st. (1) to obtain an urban planning consent (and the inspector must order the removal of such a work built without it, čl. 70 st. (1) tač. a)); Zakon o prostornom uređenju čl. 67 st. (4) forbids issuing an urban planning consent for a building in an area with a detailed planning document and gives a location information instead, so the consent the duty asks for cannot be obtained there; the Zakon o građenju itself keeps the two acts apart (čl. 35 st. (2) tač. a): 'urbanistička saglasnost … ili lokacijska informacija'), and a location information is tied to a request for a building permit within a year (Zakon o prostornom uređenju čl. 84 st. (1)), which the work does not need"
+  },
+  "explanation": "Found in MH-200 (reading the Zakon o građenju's works without a building permit against the Zakon o prostornom uređenju's competences for the urban planning consent). Situation: an owner builds a water cistern of 8 m3 on a parcel in an area of Travnik covered by a regulation plan. The cistern needs no building permit (Zakon o građenju čl. 31 st. (1) tač. g), but čl. 31 st. (2) obliges the investor of every work of st. (1) to obtain an urban planning consent, and čl. 70 st. (1) tač. a) makes the inspector order the removal of a work of čl. 31 built without it. The Zakon o prostornom uređenju čl. 67 st. (4), 'Izuzetno od odredbe stava (1)', says that for a building to be built in an area with a detailed planning document (zoning plan, regulation plan, urban project) no urban planning consent is issued, the Ministry or the municipal service issuing a location information instead. The duty cannot be met in that area: the act it asks for is not issued there. Recorded once, as an impossible duty of čl. 31 st. (2) (defects.md: an impossible duty clashes with every other duty of the same situation). Doubts: (1) 'urbanistička saglasnost' in Zakon o građenju čl. 31 st. (2) may be read loosely as the urban-planning act the area's regime calls for, so a location information in a detailed-plan area; both laws were adopted at one session (16. 7. 2014) as one system. Against this, the Zakon o građenju names both acts where it means both (čl. 35 st. (2) tač. a), čl. 34) and čl. 31 st. (2) and čl. 70 st. (1) tač. a) name only the consent, and the location information is tied to a later building-permit request (ZPU čl. 84 st. (1)); (2) whether a cistern, well or septic tank is a 'građevina' of ZPU čl. 67 st. (4) (the ZPU's definition in čl. 60 st. (2) tač. a), e) covers 'građevine svih vrsta' and constructions permanently connected to the ground; works that are not buildings, such as a fence, fall outside st. (4) and keep the consent); (3) the order of the laws (10/14 and 11/14, adopted the same day, the later general ZPU against the earlier special ZG) does not matter for an impossible duty, but a court could read st. (4) as yielding to čl. 31 st. (2). For roof solar panels of more than 23 kW (čl. 31 st. 1 tač. n) the 1/25 texts (čl. 31 st. (3)–(4), čl. 50 st. (2), čl. 54 st. (3)) are later and more special than ZPU čl. 67 st. (4), so they are left out of this situation. Severity low: small works, and the authorities may in practice accept a location information. Texts: corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju (11/14 with the Zakon o izmjeni i dopuni 1/25 applied in MH-199: čl. 60 st. (4) inserted, čl. 116 replaced) and corpus/canton-srednjobosanski/zakon-o-gradjenju (10/14 with the Zakon o dopunama 1/25 applied in MH-199); neither has an official consolidated text (meta.json).",
+  "found_in": "MH-200",
+  "found_at": "2026-12-20"
+}

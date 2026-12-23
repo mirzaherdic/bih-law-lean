@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0204",
+  "title": "Funeral costs: on the death of an insured person or of a pensioner (FBiH ZPIO čl. 39 tač. c) vs only on the death of a pensioner paid in the Federation or Brčko (čl. 147 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 39 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Prava iz penzijskog i invalidskog osiguranja u skladu sa ovim zakonom su: … za slučaj smrti osiguranika, odnosno korisnika starosne ili invalidske penzije – porodična penzija i pravo na naknadu pogrebnih troškova u skladu sa ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 147 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju",
+      "quote": "U slučaju smrti korisnika penzije kome je penzija isplaćivana u Federaciji ili Brčko Distriktu Bosne i Hercegovine, fizičkoj osobi koja izmiri troškove sahrane pripada naknada pogrebnih troškova"
+    }
+  ],
+  "explanation": "Lead čl. 1–39 no. 1 of mh-131-pension.md. čl. 39 tač. c lists, 'za slučaj smrti osiguranika, odnosno korisnika starosne ili invalidske penzije', the family pension and the right to funeral costs. čl. 147 st. 1 grants funeral costs, to whoever paid for the funeral, only on the death of a pensioner whose pension was paid in the Federation or the Brčko Distrikt. Situation: an employee dies while insured, before any pension, and his brother pays for the funeral. čl. 39 tač. c names the death of an insured person; čl. 147 gives nothing in that case. The pair does not collide (see rejected_reason). Text: čl. 39 as in 13/18; čl. 147 st. 1 as replaced by 6/26 čl. 12 (url of 6/26). Not an official consolidated text.",
+  "rejected_reason": "Settled by the act's own deferral (not proved; rejected by prose, since a catalogue article with no conditions of its own cannot be encoded as a norm that grants anything). čl. 39 is a catalogue of kinds of rights by risk. It opens 'Prava iz penzijskog i invalidskog osiguranja u skladu sa ovim zakonom su' and says of funeral costs again 'u skladu sa ovim zakonom'. čl. 4 st. 2 adds that rights are acquired and used 'pod uslovima propisanim ovim zakonom'. The words 'smrti osiguranika, odnosno korisnika' describe the risk for the two rights of tač. c together: the family pension does arise on the death of an insured person (čl. 68). They do not grant funeral costs on every such death. The conditions of the right are in čl. 147 alone, and čl. 39 grants nothing beyond them. No situation is left with one provision granting and the other refusing. That an insured person's death gives no funeral costs is a policy choice, not a collision. It is also not a gap: the act's rule on the right gives an outcome.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

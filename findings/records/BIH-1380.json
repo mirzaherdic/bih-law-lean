@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1380",
+  "title": "Pay of an employee (namještenik) in Tuzlanski kanton suspended because of criminal proceedings: half the basic pay (TK Zakon o državnoj službi čl. 67 st. 1, čl. 85 st. 1) vs the full amount (FBiH Zakon o namještenicima čl. 67 st. 1 tač. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 67 st. 1",
+      "quote": "У случају суспензије у смислу чланова 65. и 66. овог закона државном службенику припада накнада плате у висини ½ основне плате исплаћене у мјесецу који је претходио суспензији."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 85 st. 1",
+      "quote": "Одредбе овог закона о државним службеницима, које се односе на права и дужности, неспопјивост са дужностима, оцјену рада, прекобројност, стручно усавршавање, престанак радног односа, дисциплинску одговорност, дисциплински поступак и суспензију"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 67 st. 1 tač. 1",
+      "quote": "namještenik koji je suspendovan prima puni iznos svoje plaće,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the body that pays. Witness: an employee held in detention is suspended (both laws order it); at the end of the month the body owes half the basic pay under one law and the full amount under the other. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Further doubt: 45/10 čl. 69 ended the application of the employees law's provisions on pay and allowances without naming articles. Čl. 67 stands in the chapter on suspension, is a rule on the rights of a suspended person and is read here as still applying (corpus/notes/fbih.md leaves this open); if it ended too, the pair falls.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

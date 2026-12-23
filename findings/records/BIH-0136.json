@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0136",
+  "title": "Interview of a candidate for a bank's management board: the Agency 'will' ask for it (Odluka o saglasnostima čl. 8 st. 7) vs the Agency 'may' ask for it (ZoB čl. 65 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 8 st. 7",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+      "quote": "U postupku odlučivanja o prethodnoj saglasnosti, Agencija će zatražiti od kandidata za člana uprave prezentaciju o vođenju poslova banke koja se odnosi na poslove iz njihove nadležnosti (intervju)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 65 st. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "U postupku odlučivanja o prethodnoj saglasnosti Agencija može zatražiti od kandidata za članove uprave banke prezentaciju o vođenju poslova banke koja se odnosi na poslove iz njihove nadležnosti."
+    }
+  ],
+  "explanation": "MH-324 lead. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "rejected_reason": "Both can be honoured: the discretion is the Agency's own, which it may bind by its general act (ZoB čl. 64 st. 6 tač. b authorises it to regulate the consent procedure); asking for the interview satisfies both, and no addressee loses a permission.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

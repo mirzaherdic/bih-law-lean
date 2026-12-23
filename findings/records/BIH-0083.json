@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0083",
+  "title": "Small-value procurement without appeal: conclude within ten days of notice of the selection (ZJN čl. 98 st. 4) vs no signing within 15 days of that notice (ZJN čl. 98 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 98 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "U slučaju da na odluku o dodjeli ugovora u postupku nabavke male vrijednosti nema žalbe, ugovorni organ dužan je zaključiti ugovor u roku od deset dana od dana obavještavanja učesnika postupka o izboru najpovoljnijeg ponuđača."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 98 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Ugovorni organ ne može potpisati ugovor o javnoj nabavci u roku 15 dana od dana kada su ponuđači obaviješteni o izboru najpovoljnijeg ponuđača."
+    }
+  ],
+  "explanation": "A competitive request (a small-value procedure, čl. 87 st. 1) in which no appeal is lodged against the award decision within the five days of čl. 101 st. 5 tač. c: st. 4 requires the contract to be concluded within ten days of the notice of the selection, st. 1 forbids signing within 15 days of it. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+  "rejected_reason": "Settled by lex specialis: čl. 98 st. 4 governs only small-value procedures with no appeal against the award decision, a strictly narrower set than st. 1 (every contract), so its ten days prevail there; st. 4 would otherwise have no effect.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0285",
+  "title": "Secretary of a primary school with a IV-level qualification and more than 25 but less than 30 years' experience: must acquire the prescribed qualification within five years (USK Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 3–4) vs may keep the post (Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 4 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 19/23, 20/24, 5/26",
+      "article": "čl. 167 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/650a05e042994_19.pdf",
+      "quote": "Lica zatečena na poslovima sekretara škole sa završenim IV stepenom propisane stručne spreme, koja na dan stupanja na snagu ovog Zakona nemaju 30 godina radnog iskustva na ovim poslovima dužna su u roku od 5 godina steći propisanu stručnu spremu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+      "article": "čl. 41 st. 4 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+      "quote": "Sekretar zatečen na poslovima i zadacima sekretara škole sa IV stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju."
+    }
+  ],
+  "explanation": "Proved in MH-641 (BihLaw.Findings.Bih0285.conflict, GenuineConflict). Found in MH-474. Addressees: the school secretary and the school as employer (and the Ministry, which finances the post). Law 19/23 čl. 167 st. 3: secretaries in post with a IV-level qualification who on the day the law entered into force have at least 30 years' experience 'na ovim poslovima' may stay; st. 4: those without 30 years 'dužna su u roku od 5 godina steći propisanu stručnu spremu'. Standards 20/24 čl. 41 st. 4 tač. a: a secretary needs a VI or VII degree (law or economics), but a secretary in post 'sa IV stepenom stručne spreme sa preko 25 godina radnog iskustva ima pravo zadržati poziciju'; tač. b: one with less than 25 years must acquire the qualification within four years. Witness: a secretary with a IV-level qualification had 27 years' experience as secretary when the law entered into force (2023) and 28 when the standards were adopted (2024); under the law the secretary must acquire the VI/VII degree by 2028 or no longer meets the conditions of the post; under the standards the secretary has the right to keep the post without it. The standards count any experience ('radnog iskustva'), the law experience 'na ovim poslovima', which only widens the case. Below 25 years both can be met (the standards' four years from 2024 end before the law's five from 2023). The law is the higher norm; the standards were adopted by the Government under the law (čl. 38 st. 1–2, MH-444). Priority: law against bylaw: `superior` names the law as the norm to apply but does not settle the collision (docs/method.md), and specialis and posterior do not reach across ranks (`unsettled_of_rank_ne`). Doubt: none in the wording. The standards have the same rule for the bookkeeper (tač. d), which the law does not regulate, and the preschool standards (čl. XII st. 4) a similar one, against which the preschool law 5/26 was not compared for secretaries (MH-474 leads file). Text: law 19/23 with 20/24 and 5/26 applied (čl. 167 not amended); standards 20/24, original. Reading taken in MH-641: read with tač. b (a secretary with less than 25 years 'obavezan je … steći kvalifikaciju'), the right of tač. a is to keep the post with the IV-level qualification, without acquiring the prescribed one and with no time limit; the law's st. 4 obliges the same secretary to acquire it within five years. Witness: a IV-level secretary with 27 years in the work on 26. 9. 2023 (the law's entry into force, čl. 170) and 28 years of work experience in July 2024 (the standards in force on adoption, čl. 83), keeping the post without acquiring the qualification by 2028. Controls: no_collision_thirty_years (law st. 3), no_collision_twenty_five (standards tač. b). Cross-check (MH-645): certified. The second formalization (BihLaw.Findings.Bih0285CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict with the same conditions: law čl. 167 st. 4 as the duty of a secretary found in the post on 26. 9. 2023 with the IV level and less than 30 years' experience 'na ovim poslovima' to acquire the prescribed qualification within five years; standards čl. 41 st. 4 tač. a as the permission of a secretary found in the post when the standards entered into force (19. 6. 2024) with the IV level and over 25 years of work experience to keep the post, with no duty to acquire the qualification (read against tač. b, reached independently); the law's experience on the secretary's work, the standards' any work experience; the law's čl. 148 st. 1 (the profile prescribed by the standards) read as a delegation, not a clause by which čl. 167 yields; the same priority argument (unsettled_of_rank_ne). Differences, none of which removes the collision: (1) the second counts experience in whole months (over 300, under 360), the first in whole years (over 25, under 30), so the first leaves out a secretary with, say, 25 years and 6 months at the standards' date, whom the second includes; the witnesses (27 years as secretary in 2023) fall under both. (2) The second puts 'a primary school' in the scopes; the first assumes it in the situation type. (3) The second's conduct allows keeping the post whether or not the qualification is acquired, as the first's does.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0285",
+    "theorem": "BihLaw.Findings.Bih0285.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0285CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0285CrossCheck.conflict",
+      "issue": "MH-645"
+    }
+  }
+}

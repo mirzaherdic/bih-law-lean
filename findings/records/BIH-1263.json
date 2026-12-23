@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1263",
+  "title": "National composition of the staff of the ŽZH Ministry of Internal Affairs: proportional by the 1991 census until Annex 7 is fully implemented (ŽZH Zakon o unutarnjim poslovima čl. 30 st. 6) vs civil servants and employees of cantonal bodies broadly reflecting the last census (ŽZH Zakon o državnim službenicima čl. 2 st. 1, Zakon o namještenicima čl. 4 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 30 st. 6",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjena-Zakona-o-unutarnjim-poslovima-16-08.pdf",
+      "quote": "U Ministarstvu bit će proporcionalno zastupljeni konstitutivni narodi i pripadnici ostalih prema popisu stanovništva iz 1991.godine sve do potpune provedbe Aneksa 7."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "Struktura državnih službenika u tijelima državne službe Županije, gradova i općina okvirno odražava nacionalnu strukturu stanovništva, prema posljednjem popisu stanovništva."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o namještenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21 – pročišćeni tekst (16/08, 14/13, 6/20)",
+      "article": "čl. 4 st. 1",
+      "url": "https://uip-zzh.com/files/zakoni/23/6-21b.pdf",
+      "quote": "Struktura namještenika u tijelima državne službe u Županiji okvirno odražava nacionalnu strukturu stanovništva Županije, prema posljednjem popisu stanovništva."
+    }
+  ],
+  "explanation": "Found in MH-871 (Zapadnohercegovački kanton internal affairs, part 3; documentation/leads/mh-871-zzh-internal-affairs.md). Text: the interior law is 12/03 with 1/04, 16/08, 14/16 and 15/21 applied in this project (no official consolidated text). Čl. 30 st. 6 was inserted by 16/08 and has been in force since 11 November 2008. The civil servants law (16/08 with later amendments applied here) and the employees law (official consolidated text 6/21) have been in force since 18 November 2008. The three texts come from the same gazette issue. Addressee: the Ministry of Internal Affairs, whose staff are police officers, civil servants and employees (interior law čl. 30 st. 1). The interior law measures the representation of the constituent peoples and Others by the 1991 census until Annex 7 is implemented. The two staff laws measure the composition of civil servants and employees in cantonal bodies, this Ministry among them, by the last census (2013). Witness: Annex 7 is not fully implemented, and one people's share differs between the two censuses by more than 'okvirno' tolerates; posts filled to one share miss the other. Same shape as BIH-0391 (USK). Priority: same order and rank. The interior law is narrower as to the body; the staff laws are later by a week, so nothing settles the pair. The FBiH Constitution (čl. V.1, IX.7, IX.11a, as read in BIH-0390) keeps the 1991 census for cantonal ministries and so sides with the interior law; whether the two staff laws conflict with the Constitution itself is a separate question left to MH-947. Doubts for the certify session: (1) 'okvirno' (broadly) is an open term: where the shares are close, one staffing satisfies both, and the canton's census figures are not in corpus/; (2) the staff laws may measure all bodies of the canton, cities and municipalities together, so that others could make up for this Ministry; (3) police officers count under the interior law but not under the staff laws, so a large police share could offset the difference (see BIH-0391). Severity low for these reasons.",
+  "found_in": "MH-871",
+  "found_at": "2026-12-22"
+}

@@ -10,6 +10,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(HERE))
 import legal_domains  # noqa: E402
 from legal_domains import MissingDomain, Registry, fold, rule_matches, write_domains  # noqa: E402
@@ -25,7 +27,7 @@ class RealCorpus(unittest.TestCase):
         cls.reg = Registry()
 
     def test_every_act_and_cited_act_is_valid(self):
-        findings = json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))
+        findings = findings_store.load(ROOT)
         self.assertEqual(self.reg.problems(findings), [])
 
     def test_titles_that_failed_ci(self):

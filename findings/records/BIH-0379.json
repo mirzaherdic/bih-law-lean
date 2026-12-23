@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0379",
+  "title": "Foreign and stateless pupils: they pay the costs of education unless a treaty provides otherwise (Brčko Zakon o obrazovanju u osnovnim i srednjim školama čl. 61) vs primary education is free and provided to all children, and secondary education in District schools is free (čl. 8 st. 3, čl. 10 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+      "article": "čl. 61",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Strani državljanin i lice bez državljanstva plaćaju troškove obrazovanja, ukoliko međunarodnim ugovorima, sporazumima ili drugim aktima nije drugačije utvrđeno."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+      "article": "čl. 8 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Osnovno obrazovanje je besplatno i obezbjeđuje se svoj djeci."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+      "article": "čl. 10 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Srednje obrazovanje u školama čiji je osnivač Distrikt je besplatno u smislu plaćanja bilo kakvih naknada ili taksi za pohađanje škole."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+      "article": "čl. 16",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Strani državljani i lica bez državljanstva imaju pravo da stiču osnovno i srednje obrazovanje u Distriktu u skladu s odredbama ovog zakona, međunarodnim konvencijama, međudržavnim ugovorima i sporazumima koje je zaključila BiH"
+    }
+  ],
+  "explanation": "Drafted and rejected by the MH-146 reader (sweep of the act; not a lead). Addressees: District schools and foreign or stateless pupils and their parents. čl. 8 st. 3 makes primary education free for all children and čl. 10 st. 2 makes secondary education in District schools free of any fee; čl. 61 makes foreign nationals and stateless persons pay the costs of education unless an international treaty or other act provides otherwise. A stateless child of compulsory age in a District primary school falls under both. Not settled by this rejection: the comparison with the state framework law (Okvirni zakon o osnovnom i srednjem obrazovanju u BiH čl. 16: 'Besplatno osnovno obrazovanje osigurava se svoj djeci'), which binds the District, is an entity_vs_state question for reader A of MH-146. Text: the official consolidated text of the Brčko law (Službeni glasnik Brčko distrikta BiH 21/24, prečišćeni tekst) with the amending law 27/26 applied by hand as recorded in meta.json (it inserts čl. 55 st. 3, čl. 56 st. 3 and čl. 148b and renumbers the following paragraphs); the 35/26 correction concerns the Croatian edition only. Not an official consolidation of 27/26.",
+  "rejected_reason": "Settled within the act by lex specialis (not proved; rejected by prose). čl. 61 governs a strictly narrower class (foreign nationals and stateless persons) within the persons to whom čl. 8 st. 3 and čl. 10 st. 2 apply, and states the consequence for them; čl. 16 gives them the right to education 'u skladu s odredbama ovog zakona', which includes čl. 61. Its own proviso ('ukoliko međunarodnim ugovorima … nije drugačije utvrđeno') yields to treaties, which are outside this act. Inside the act the pair is not a genuine conflict; whether čl. 61 is compatible with the framework law is reader A's question.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

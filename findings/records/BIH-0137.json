@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0137",
+  "title": "Remuneration in a bank in Republika Srpska: the general meeting consents to the remuneration policy and decides the variable pay of management board members (Odluka o sistemu upravljanja RS čl. 10 st. 2) vs the supervisory board adopts the pay policy and fixes the management board's remuneration (ZB RS čl. 66 tač. 16, 20)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о систему управљања у банци",
+      "gazette": "Službeni glasnik Republike Srpske 62/21, 26/22, 35/23, 106/25",
+      "article": "čl. 10 st. 2",
+      "url": "https://abrs.ba/wp-content/uploads/2023/10/OdlSistUpravljUBanci.pdf",
+      "quote": "скупштина банке даје сагласност на Политику накнада и на одлуку о максималном износу варијабилног дијела накнада"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 66 tač. 16",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "imenuje i razrješava predsjednika i članove uprave banke, te utvrđuje naknade za njihov rad,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 55 st. 1 tač. 11",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "odlučuje o izdacima po osnovu nagrađivanja članova uprave i nadzornog odbora,"
+    }
+  ],
+  "explanation": "MH-120 lead. Text: Zakon o bankama Republike Srpske and the Agency's Odluka o sistemu upravljanja u banci (62/21, 26/22, 35/23, 106/25) as in corpus/.",
+  "rejected_reason": "No conflict: the law itself gives the general meeting the decision on expenditure for rewarding management and supervisory board members (ZB RS čl. 55 st. 1 tač. 11); the supervisory board still adopts the policy and fixes pay, and the meeting's consent can be obtained alongside. Within the decision, st. 2 departs from st. 1 tač. 14–15 by an express 'Изузетно од'.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0974",
+  "title": "Re-appointment of the director of the UKC Tuzla after the mandate: 'može biti ponovo imenovan', with no limit (TK founder law of the UKC čl. 17 st. 2) vs 'ali najviše za još jedan mandatni period' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 12)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+      "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+      "article": "čl. 17 st. 2",
+      "url": "https://web.archive.org/web/20240808012219/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_9-1997.pdf",
+      "quote": "Direktora Kliničkog centra, nakon objavljenog javnog konkursa, imenuje Upravni odbor, na prijedlog ministra uz saglasnost Vlade, na period od četiri godine i može biti ponovo imenovan."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 66 st. 12",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Po isteku mandata isto lice može, na osnovu javnog oglasa, ponovo biti imenovano za direktora u istoj zdravstvenoj ustanovi, ali najviše za još jedan mandatni period."
+    }
+  ],
+  "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the second consecutive four-year mandate of the director of the UKC Tuzla expires; after a public competition, on the minister's proposal and with the government's consent, the board appoints the same person for a third. Why it collides: the 1997 law allows re-appointment and sets no limit; the federal law allows it for at most one more mandate and so forbids the third. The same shape as the certified BIH-0462 (Posavina) and the candidate BIH-0798. Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Which law binds: federal čl. 66 names the directors of institutions founded by a canton (st. 4). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Inside the canton, TK 12/25 čl. 62 st. 10 has the federal limit too, but čl. 221 st. 3 keeps the earlier conditions for the UKC's management. Doubts: (1) a sentence that allows re-appointment without mentioning a number may be read as not deciding the number, so that the two add up; unlike in BIH-0462 no limit was ever deleted from it, which makes this reading stronger here; (2) the transitional rule of federal čl. 234 st. 3 (founder's rights exercised by the bodies competent under earlier regulations until the takeover) concerns bodies, not the number of mandates, but the wide reading would postpone čl. 66 for the UKC. Controls: no collision for a first re-appointment. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+  "found_in": "MH-836",
+  "found_at": "2026-12-22"
+}

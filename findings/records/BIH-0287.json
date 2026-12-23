@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0287",
+  "title": "Nursery (jaslice) for children from six months (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 19, with čl. 1 st. 2: its standards may not be lowered) vs from eleven months (USK Zakon o predškolskom odgoju i obrazovanju čl. 20 st. 1 tač. a, čl. 1 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 19",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Sa stanovišta organizacionih formi, predškolski odgoj i obrazovanje ostvaruje se u okviru jaslica, za djecu od šest mjeseci do navršene treće godine života, i u vrtiću, od navršene treće godine života sve do polaska u osnovnu školu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 20 st. 1 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Sa stanovišta organizacionih formi ranog i predškolskog odgoja i obrazovanja u predškolskoj ustanovi ostvaruje se: a) u jaslicama u skladu sa cjelovitim razvojnim kurikulumom za predškolski odgoj i obrazovanje Unsko-sanskog kantona za djecu od jedanaest mjeseci do navršene treće godine života,"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: preschool institutions in the canton admitting children, and the Ministry. State 88/07 čl. 19: preschool education 'ostvaruje se u okviru jaslica, za djecu od šest mjeseci do navršene treće godine života'; čl. 1 st. 2: 'Principi, ciljevi i standardi utvrđeni ovim zakonom … ne mogu se smanjivati'; čl. 53 st. 2: the law applies to private institutions too. USK 5/26 čl. 1 st. 1: the law regulates preschool education 'djece od 11 mjeseci do polaska u osnovnu školu'; čl. 20 st. 1 tač. a: nurseries 'za djecu od jedanaest mjeseci do navršene treće godine života'; st. 2: an institution is organised and registered for one or more of the programmes of st. 1. Witness: in 2026 parents ask a public kindergarten in Bihać with a nursery to admit their seven-month-old child; under state čl. 19 nursery education is for children from six months, and the canton may not lower that standard (čl. 1 st. 2); under USK čl. 1 st. 1 and čl. 20 st. 1 tač. a preschool education and the nursery begin at eleven months, so the institution has no programme under which to admit the child. The canton's own preschool standards (27/18 with amendments, kept in application by USK čl. 96 st. 2) still define the nursery 'od 6 mjeseci do navršene treće godine života' (čl. III st. 1 tač. a), so the narrowing is the 2026 law's. Priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them. Whether the state framework law prevails is the open question MH-149 recorded with BIH-0261 to BIH-0263: the framework law binds the cantons by its own terms (čl. 3: the competent education authorities of the cantons 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'; čl. 51: the cantons were to align their laws within six months; čl. 1 st. 2: its principles, aims and standards 'ne mogu se smanjivati'); `superior` across legal orders is not built in and needs an `outranks` clause read in a constitution (docs/method.md). If the framework law is held binding, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is a divergence of two orders and no finding. Doubts: state čl. 19 is worded as a description of organisational forms ('ostvaruje se'), not as a right to admission or a duty to offer places from six months; the USK law may be read as not regulating care under eleven months rather than forbidding it (outside its scope, not prohibited). A certify session must decide whether čl. 19 with čl. 1 st. 2 is a standard the canton lowered. Within the canton, the law (11 months) and the old standards (6 months) also differ; that law-vs-bylaw pair rests on the same doubt and is not recorded separately. Text: USK 5/26, original; state 88/07, original. Left by MH-641 (not proved): neither text holds a duty or prohibition on admission. Framework čl. 19 and USK čl. 20 st. 1 tač. a are both worded as descriptions of organisational forms ('ostvaruje se'), and USK čl. 1 st. 1 limits the act's subject ('regulira se predškolski odgoj i obrazovanje djece od 11 mjeseci'), which forbids nothing for younger children; framework čl. 1 st. 2 ('ne mogu se smanjivati') and čl. 3 bind the cantons to its 'principe i norme', but whether the age of six months is a standard the canton lowered is the reading the text does not settle. Looked at by MH-667: no provision, definition or transitional article not already weighed in the notes above was found; left for a lawyer's reading (documentation/legal-review/).",
+  "status": "candidate",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "BIH-0062",
+  "title": "Relocation to another place of work: allowed when all the conditions of čl. 172 st. 2 are met vs allowed 'van slučajeva iz stava 1.' only with the worker's consent (čl. 172 third paragraph, printed '(2)'), where st. 1 names no relocation case",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 172 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Radnik može da bude premješten u drugo mjesto rada ako su ispunjeni svi sljedeći uslovi:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 172 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Radnik može da bude premješten u drugo mjesto rada van slučajeva iz stava 1. ovog člana samo uz svoj pristanak."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 172 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Radnik može da bude raspoređen na drugo radno mjesto kod poslodavca koje odgovara njegovoj stručnoj spremi i iskustvu stečenim radom."
+    }
+  ],
+  "quote_exceptions": [
+    {
+      "norm": 2,
+      "reason": "čl. 172 prints '(2)' twice (the second is the third paragraph, as the corpus text shows); check_norms finds no paragraph '(3)', so the quote is checked against the whole article."
+    }
+  ],
+  "explanation": "The third paragraph of čl. 172 is printed '(2)' again (also in the gazette, meta.json notes) and refers to 'stava 1.', which covers reassignment at the employer and no relocation; read literally every relocation needs consent, including one meeting all conditions of st. 2. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
+  "rejected_reason": "Settled by lex specialis: st. 2 (relocation where the employer's work is done outside its seat, under 50 km with organised transport and paid fares, to a post matching the worker's qualifications) is strictly narrower than the third paragraph read literally (every relocation), so it prevails; the result is the one the intended reference to st. 2 gives. The wrong reference is a drafting slip with no conflict.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

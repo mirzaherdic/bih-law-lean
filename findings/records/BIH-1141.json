@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1141",
+  "title": "Private kindergarten founded by a foreign person in Hercegovačko-neretvanski kanton: only domestic legal and natural persons may found one (Zakon o predškolskom odgoju čl. 7 st. 4, čl. 8 st. 4) vs domestic and foreign natural and legal persons may (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 18 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 7 st. 4",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "Dječji vrtić mogu osnovati i druge domaće pravne i fizičke osobe"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 18 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Privatnu predškolsku ustanovu mogu osnovati domaća i strana fizička i pravna lica"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 8 st. 4",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "Akt o osnivanju dječjeg vrtića u privatnom vlasništvu donosi domaća pravna, odnosno fizička osoba koja ga osniva."
+    }
+  ],
+  "explanation": "Found in MH-860. Addressee: a foreign person who wants to found a kindergarten, and the authorities that give the consent and the approval. Čl. 7 lists who may found a kindergarten (a municipality, municipalities together, the Government, 'druge domaće pravne i fizičke osobe'); read a contrario it excludes foreign persons, and čl. 8 st. 4 has the founding act adopted by a 'domaća' person. The framework law expressly allows foreign persons. Witness: an Austrian association asks for the consent to found a kindergarten in Čapljina. Doubts: (1) the prohibition is an a contrario reading of a list of permissions, though the word 'domaće' has no other effect; the canton's primary school law (čl. 19 st. 1) says 'domaće i inozemne', which supports it; (2) the framework permission is given 'u skladu s … ostalim uvjetima i kriterijima utvrđenim u propisima u oblasti odgoja i obrazovanja', and the canton could call domestic status such a condition, though that would empty the word 'strana'; (3) a foreign person can found a domestic company that founds the kindergarten. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju (5/00, never amended as far as the lists read show; a hand transcription of the gazette scan). A new preschool law was still a proposal before the Government in May 2026 (documentation/leads/mh-860-hnk-education.md, section 1). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+  "found_in": "MH-860",
+  "found_at": "2026-12-22"
+}

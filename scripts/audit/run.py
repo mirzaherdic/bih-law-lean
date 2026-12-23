@@ -8,7 +8,7 @@
    axiom, unsafe, metaprograms, #exit, ...), ignoring comments and strings.
 2. `Check.lean.tmpl` is run against `import BihLaw`: every declaration of the project's modules may use only
    the standard axioms `ALLOWED_AXIOMS`, declares no axiom, is unsafe or opaque only where allowed, and every
-   theorem named in findings/findings.json (`lean.theorem`, `lean.cross_check.theorem`) and findings/lint.json
+   theorem named in findings/records/ (`lean.theorem`, `lean.cross_check.theorem`) and findings/lint.json
    (`lean`) exists in the built environment as a theorem.
 
 Exit 1 with one line per problem. The same functions check the negative-control fixtures (test_audit.py).
@@ -24,6 +24,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import scan  # noqa: E402
 
 ROOT = scan.ROOT
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 TEMPLATE = Path(__file__).resolve().parent / "Check.lean.tmpl"
 # Lean's three standard axioms: propositional extensionality, quotient soundness, choice. Every other axiom
 # (sorryAx, Lean.ofReduceBool, Lean.ofReduceNat, anything declared with `axiom`) is an unchecked assumption.
@@ -38,7 +40,7 @@ WORKDIR = ROOT / ".lake" / "audit"
 def required_theorems(root: Path = ROOT) -> list[str]:
     """Theorem names the findings and the lint entries rely on."""
     names = []
-    for f in json.loads((root / "findings/findings.json").read_text(encoding="utf8")):
+    for f in findings_store.load(root):
         lean = f.get("lean") or {}
         for ref in (lean, lean.get("cross_check") or {}):
             if ref.get("theorem"):

@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0177",
+  "title": "Appeal deadline 15 days (FBiH Zakon o zdravstvenoj zaštiti čl. 177 st. 2) vs 8 days (čl. 202 st. 1 and 2): different decisions",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 177 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Žalba iz stava 1. ovog člana podnosi se putem nadležnog kantonalnog ministarstva, u roku od 15 dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 202 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Protiv rješenja kantonalnog zdravstvenog inspektora dopuštena je žalba koja se podnosi direktoru Federalne uprave za inspekcijske poslove u roku od osam dana od dana prijema rješenja."
+    }
+  ],
+  "explanation": "Lead from MH-125 (appeal 15 days in čl. 177 vs 8 days in čl. 202). čl. 177 st. 1 covers the cantonal minister's rulings under čl. 165, 168, 173, 175 and 176 (approval, suspension and termination of private practice); čl. 202 covers rulings of cantonal and federal health inspectors (čl. 198, 199, 201), including bans on a private practice's work (čl. 198 st. 3, 199 st. 4). The issuing body and the ruling differ in every case, so no ruling falls under both deadlines. Text: not an official consolidated text, 46/10 with 75/13 applied.",
+  "rejected_reason": "No overlap: čl. 177 applies to rulings of the cantonal minister under čl. 165, 168, 173, 175 and 176; čl. 202 to rulings of health inspectors. A ruling has one author, so no appeal is subject to both 15 and 8 days. Rejected by prose: the scopes are disjoint by the issuing body, which the act itself fixes (čl. 165 st. 1, 175 st. 2, 176, 194 st. 2).",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

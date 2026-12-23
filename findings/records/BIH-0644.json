@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0644",
+  "title": "Charge for the obligatory examination when animals are loaded into a vehicle, load of exactly 10 tonnes: 20 KM 'od 10 do 25 t' (Pravilnik o visini i načinu raspodjele naknada za svjedodžbu, FBiH 55/12, čl. 6 st. 1 tač. a point 1) vs 16 KM 'od 5 do 10 t' (point 2); tač. a and b also share 5 and 2,5 t",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja",
+      "gazette": "Službene novine Federacije BiH 55/12",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512.pdf",
+      "article": "čl. 6 st. 1 tač. a",
+      "quote": "Utovar životinja u namjensko prevozno sredstvo podliježe obaveznom veterinarskom pregledu i kontroli za koji se plaća naknada u visini: a) za kopitare, papkare, perad, kuniće, divljač i ptice i to: 1.. od 10 do 25 t 20 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja",
+      "gazette": "Službene novine Federacije BiH 55/12",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512.pdf",
+      "article": "čl. 6 st. 1 tač. a",
+      "quote": "2. od 5 do 10 t 16 KM"
+    }
+  ],
+  "explanation": "Found in MH-714 by reading (band ends at 2,5 t, not taken by the threshold grid: threshold_grid unsupported in documentation/screening/mh-714.json). Addressees: the owner of the animals, who must pay the invoice within 15 days (čl. 13), and the veterinary inspector or the veterinary organisation that computes the charge (čl. 5, 8 st. 3, čl. 10). čl. 6 st. 1 makes loading animals into a vehicle subject to an obligatory examination, charged by weight: tač. a 1. 'od 10 do 25 t' 20 KM, 2. 'od 5 do 10 t' 16 KM, 3. 'od 2,5 do 5 t' 11 KM, 4. 'do 2,5 t' 8 KM; tač. b 35, 25, 17 and 8 KM on the same bands. Witness: a load of cattle of exactly 10 tonnes. Read inclusively, point 1 fixes 20 KM and point 2 16 KM for the one examination. The same holds at 5 and 2,5 t in both lists. The charge is the veterinary organisation's revenue (čl. 8 st. 1). Priority: two points of one list in one article of one act, with one date; neither band contains the other; no clause of the rulebook decides between them, and none is the special rule of the other. Doubt: 'do N' may be read as stopping below N where the next band begins 'od N' (a continuous ladder, the likely intent); the text does not say so, and the method reads 'do' and 'od' inclusively (BIH-0270, BIH-0601). Severity low: one rate against another at the exact end points of the bands. Text: the corpus text of 55/12 (no amending act), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5512a.pdf, act no. 1213). Formalized in MH-720 (BihLaw.Findings.Bih0644.conflict, GenuineConflict through genuine_of_one_act: one article, bands that cross at 20 and 7 t, no clause). Situation: one loading of animals into a dedicated vehicle ('namjensko prevozno sredstvo'), for transport in internal trade (čl. 1, the rulebook's subject: 'prilikom utovara radi prijevoza u unutrašnjem prometu'; a condition of both points alike), its animals by the lists of čl. 6 st. 1 (tač. a or b), and the weight loaded in kg (no definition in the rulebook; the weight of the animals loaded). Conduct: the charge in fening, 20 against 16 KM (VAT included, čl. 9, alike); no surcharge or reduction for čl. 6. The points run downwards; the control drops 10 t from point 2. Controls: the overlap is the single weight 10 000 kg (overlap_only_at_10t). Endpoints: the finding rests on reading 'do N' as including N where the next band begins 'od N' (and 'od N' as including N), the ordinary meaning of the words, which the list does not displace with 'manje od', 'iznad' or 'preko' at that end; read 'do N' as stopping below N (a continuous ladder, likely the intent), nothing collides, which the module proves (no_conflict_on_exclusive_reading). Cross-checked in MH-725 (BihLaw.Findings.Bih0644CrossCheck.conflict : GenuineConflict), written from the claim and the whole of 55/12 (čl. 1, 6, 8-10) without the first module. Same conditions (animals loaded into a designated vehicle, for transport in internal trade as čl. 1 sets the act's scope, animals of tač. a, the load's weight in kg, point 1 from 10 000 to 25 000, point 2 from 5 000 to 10 000), same conduct (the charge in fening, 20 against 16 KM, VAT included for both, čl. 9), the same witness (animals of tač. a of 10 t loaded for domestic transport) and the same priority argument (one article, bands crossing at 20 and 7 t, genuine_of_one_act). Both read 'od N' and 'do N' as including N; 55/12 has no pair of its own that settles it. The cross-check grounds the reading in ordinary legal usage and in the same minister's rulebook on veterinary examination charges (51/11, issued under the same clauses: its pairs 'do 2000 komada' / 'od 2001' in čl. 5 st. 1 tač. 5 and 'do 1.000 kg' / 'od 1.001 kg' in čl. 10 tač. 1 leave no hole only if 'do N' takes N); the first module rests on the ordinary meaning alone. Differences, none removing the conflict: the first writes the animals as one of two lists (`Group`), the cross-check a Bool for tač. a; the cross-check also proves the overlaps at 5 t (conflict_5t) and 2,5 t (conflict_2500kg); the first proves that 10 000 kg is the only shared weight of points 1 and 2 (overlap_only_at_10t). Both prove that on the exclusive reading of 'do' the points never meet (no_conflict_on_exclusive_reading; no_collide_if_exclusive), so the finding stands on the inclusive reading, which both state; certified on it.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0644",
+    "theorem": "BihLaw.Findings.Bih0644.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0644CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0644CrossCheck.conflict",
+      "issue": "MH-725"
+    }
+  }
+}

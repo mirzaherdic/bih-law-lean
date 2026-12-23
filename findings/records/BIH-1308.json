@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1308",
+  "title": "Severance pay of a Zapadnohercegovački kanton civil servant dismissed in the revision with exactly five years of insurance service: coefficient 1,33 'do 5 godina' vs 2,00 'od 5 do 10 godina' (ŽZH Zakon o državnim službenicima čl. 78 st. 2 tač. a, b); the same at exactly ten years (2,00 vs 2,66)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 78 st. 2 tač. a",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "do 5 godina 1,33"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 78 st. 2 tač. b",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "od 5 do 10 godina 2,00"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 78 st. 2 tač. c",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "od 10 do 20 godina 2,66"
+    }
+  ],
+  "explanation": "Found in MH-947. The boundary shape of BIH-0804 and BIH-0711. Addressee: the head of the body, who decides on the severance pay in the decision ending the employment (čl. 79 st. 1). Search: schedule zzh-zds-78, collisions at 5 and at 10 years, no gap. Witness: a servant with exactly five completed years of insurance service, whose employment ends in the revision of čl. 75: row a) gives 1,33 times the salary, row b) 2,00. Priority: rows of one table, the ranges cross at the end point, no clause. Doubts: 'do 5' may be read as below five where the next row begins with the same number, which removes both collisions. Practical weight is small: čl. 77 has the revision end within a year of the law's entry into force (18. 11. 2008), so čl. 78 can matter only for revisions finished late or cases still pending; a certifying session should decide on that first.",
+  "found_in": "MH-947",
+  "found_at": "2026-12-22"
+}

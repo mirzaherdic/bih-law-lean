@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0511",
+  "title": "Third-party claim against a seizure: no appeal against the UIO's decision, only a civil action before the Court of BiH (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 40 st. 2, čl. 6 st. 2) vs appeal within 15 days against every first-instance UIO decision unless a law provides otherwise (Zakon o postupku indirektnog oporezivanja čl. 136), which applies to enforcement acts subject only to the exceptions of the Zakon o postupku prinudne naplate (čl. 22 st. 1–2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 40 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Protiv rješenja iz stava (1) ovog člana nije dozvoljena žalba, ali se može pokrenuti parnični postupak pred Sudom Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 136",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Protiv svakog prvostepenog rješenja koje donese UIO ili radnji koje utiču na pravni status lica"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 89/05, 62/11",
+      "article": "čl. 22 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+      "quote": "Zakon o postupku indirektnog oporezivanja primjenjuje se kod sankcija i upravnih radnji, s ograničenjima i izuzecima koji su propisani ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 89/05, 62/11",
+      "article": "čl. 22 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+      "quote": "Protiv naloga za prinudnu naplatu, pisane izjave o zapljeni i odluke o prodaji ne može se uložiti žalba."
+    }
+  ],
+  "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: in 2026 the UIO, collecting a company's unpaid excise by enforcement, seizes a machine at its premises. A leasing company claims to own it (ZPNIP čl. 8 st. 1, rulebook čl. 39). The head of the Grupa za prinudnu naplatu rejects the claim by rješenje (rulebook čl. 40 st. 1), and the leasing company wants to appeal within 15 days. Why it collides: ZPIO čl. 136 allows an appeal 'protiv svakog prvostepenog rješenja koje donese UIO', except the razrez made instead of a missing return, 'osim ako ovim ili bilo kojim drugim zakonom koji se odnosi na indirektne poreze nije drugačije propisano'. ZPNIP čl. 22 st. 1 applies the ZPIO to administrative acts in enforcement 's ograničenjima i izuzecima koji su propisani ovim zakonom', and st. 2 removes the appeal only against the enforcement order, the statement of seizure and the decision on sale (st. 6 even allows it against decisions rejecting objections). No law removes the appeal against the decision on a third-party claim. Rulebook čl. 40 st. 2 ('nije dozvoljena žalba, ali se može pokrenuti parnični postupak pred Sudom Bosne i Hercegovine') and čl. 6 st. 2 forbid it. The rulebook forbids what the law allows; it is of lower rank, and specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: ZPIO čl. 136 is a permission; ZPNIP čl. 22 st. 2 is an Exception to it (a law on indirect taxes providing otherwise). ZPIO čl. 136 reaches enforcement through ZPNIP čl. 22 st. 1, the ZPNIP's specific rule on the review of administrative acts. The third party is the person the rješenje decides on, so čl. 136, which names no restriction to the debtor, lets it appeal. The civil action the rulebook names instead is not modelled. Controls (module): collision exactly for a first-instance rješenje in enforcement on a third-party claim that is neither a razrez instead of a return nor an act of ZPNIP čl. 22 st. 2 (collide_iff); no collision for other enforcement decisions or for the listed acts. Doubts: ZPNIP čl. 2 st. 3 applies the ZPIO's 'principi i rješenja' to enforcement 'kada se smatra potrebnim i saglasno ovom zakonu'; read as letting the UIO choose which ZPIO remedies apply, the law's permission would not reach the witness and there would be no conflict. It is not read so here because čl. 22 st. 1–2, 6 regulate remedies in enforcement specifically and list the exclusions. A third-party ownership claim is civil in substance, which explains the civil action but is not a statutory exclusion. Dates: ZPIO čl. 136 (89/05), ZPNIP čl. 22 (89/05, 62/11; no later amendment) and the rulebook 35/20 (in force 27.6.2020, unamended) govern together from 27.6.2020. Cross-checked in MH-587 (BihLaw.Findings.Bih0511CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; control seizure_statement_excepted), written from the claim and the articles before this finding's first module and explanation were opened. Certified: both modules prove the conflict with the same conditions. Both encode ZPIO čl. 136 as a permission to appeal against a first-instance UIO rješenje that is not a razrez in place of a return, reaching enforcement through ZPNIP čl. 22 st. 1, with the three acts of ZPNIP čl. 22 st. 2 as an `Exception`; both encode rulebook čl. 40 st. 2 (with čl. 6 st. 2) as a prohibition of the appeal against the decision on a third-party claim. Differences: (1) the second module writes the 'osim ako ovim ili bilo kojim drugim zakonom koji se odnosi na indirektne poreze nije drugačije propisano' clause as `yields` to state laws, the first leaves `yields` unset and puts the ZPNIP's exclusions in the exception; on either encoding the rulebook, a bylaw, is no such law, so the result is the same. (2) The second adds the 15-day time limit to the permitted conduct (an appeal on day 10); the first models only whether an appeal is lodged. (3) The first adds a flag that the decision is made in enforcement; the second's act kind (the čl. 40 st. 1 decision) implies it. The second session read ZPNIP čl. 2 st. 3 ('Principi i rješenja … primjenjuju se na postupke prinudne naplate kada se smatra potrebnim i saglasno ovom zakonu') only after its module was built; it agrees with the first that čl. 22 st. 1, the specific rule on the review of administrative acts in enforcement ('primjenjuje se … s ograničenjima i izuzecima koji su propisani ovim zakonom'), governs remedies, so čl. 2 st. 3 does not let the UIO remove an appeal by bylaw. That doubt, stated above, stays with the certification.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0511",
+    "theorem": "BihLaw.Findings.Bih0511.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0511CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0511CrossCheck.conflict",
+      "issue": "MH-587"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0015",
+  "title": "Posting when the address is unknown: delivery deemed after 8 days (čl. 78 st. 2–3) vs after 15 days for a party who moved without notice (čl. 87 st. 2–3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 78 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Dostavljanje se smatra izvršenim po isteku osam dana od dana objavljivanja pismena na oglasnoj ploči i službenoj internetskoj stranici institucije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 87 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Ako oni to ne učine, a dostavljač ne može saznati kuda su se odselili, organ će odrediti da se sva daljnja dostavljanja pismena u postupku za tu stranku vrše stavljanjem pismena na oglasnu tablu organa koji vodi postupak."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 87 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Dostavljanje se smatra izvršenim poslije isteka 15 dana od dana stavljanja pismena na oglasnu tablu organa koji vodi postupak."
+    }
+  ],
+  "explanation": "A party moves during the procedure without telling the authority and the deliverer cannot find the new address. čl. 78 st. 2 (posting on the notice board and website) covers anyone who no longer lives at the address, with delivery deemed after 8 days; čl. 87 st. 2–3 (notice board only) covers this party, with delivery deemed after 15 days.",
+  "rejected_reason": "Proved in Lean (MH-268): BihLaw.Findings.Bih0015.settled (Settled čl. 87 st. 2–3 over čl. 78 st. 2–3 by specialis; the move without a findable address is read as the unknown residence of čl. 78 st. 2, first case). Resolved by settled principle: čl. 87 covers only a party or legal representative who changed residence during the procedure without notifying the authority, a strict subset of čl. 78 st. 2, so it is the special rule and governs that case.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0015",
+    "theorem": "BihLaw.Findings.Bih0015.settled"
+  },
+  "found_in": "MH-61",
+  "found_at": "2026-12-14"
+}

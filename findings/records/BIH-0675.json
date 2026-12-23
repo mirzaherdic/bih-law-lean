@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0675",
+  "title": "Offence of a health institution that 'ускраћује лицима права из члана 19. овог закона' (TK Zakon o zdravstvenoj zaštiti čl. 211 st. 1 tač. 1): čl. 19 states the principle of the specialised approach and grants no rights; the patients' rights are in čl. 23 st. 2",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 211 st. 1 tač. 1",
+      "quote": "ускраћује лицима права из члана 19. овог закона"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 19",
+      "quote": "Начело специјализованог приступа обезбјеђује се организовањем и развијањем посебних специјализованих клиничких, јавно-здравствених достигнућа и знања, те њиховом примјеном у пракси."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 23 st. 2",
+      "quote": "Сваком пацијенту из става (1) овог члана гарантују се права на:"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ускраћује лицима права из члана 19. овог закона",
+    "why_unsatisfiable": "čl. 19 is one sentence stating how the principle of the specialised approach is secured (organising and developing specialised clinical and public-health achievements and knowledge and applying them in practice); it gives no person any right, so no health institution can deny a person 'rights from čl. 19', and neither the institution's offence (st. 1 tač. 1) nor the responsible person's fine for it (st. 2) has a case; the rights of patients the offence was meant to protect are listed in čl. 23 st. 2, which no penal item for institutions cites"
+  },
+  "explanation": "Found in MH-169 (reading of the whole act, documentation/leads/mh-169-tk-health.md). Čl. 211 st. 1 fines a health institution 10.000 to 15.000 KM (st. 2: its responsible person 500 to 3.000 KM) if it 'ускраћује лицима права из члана 19. овог закона'. Čl. 19 (title 'Начело специјализованог приступа') grants no right. The penal list is copied from the FBiH Zakon o zdravstvenoj zaštiti čl. 225 st. 1 tač. 1 ('uskraćuje licima prava iz člana 27. ovog zakona'), where čl. 27 is the article on patients' rights; the TK act renumbered the articles (federal čl. 27 is TK čl. 23, an offset of four in this part of the act) but the penal item names '19', and the private-practice item čl. 215 st. 1 tač. 1 cites 'члана 23.' correctly. Read literally, the offence applies to nothing. Doubt to record: the intended reference (čl. 23) is plain from the federal model and from čl. 215; a certifying session must decide whether an offence is read with the article it names (as BIH-0578, BIH-0625 and BIH-0145 were) or corrected by interpretation, which in a penal provision the principle of legality makes hard. Severity medium: a health institution that denies patients the rights of čl. 23 st. 2 (information, consent, access to records, complaint) commits no cantonal offence under tač. 1; tač. 2 reaches only the failure to give care or emergency help. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

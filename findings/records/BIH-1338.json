@@ -1,0 +1,85 @@
+{
+  "id": "BIH-1338",
+  "title": "Members of the Science Council of Kanton Sarajevo: appointed by the minister (Zakon o naučnoistraživačkoj djelatnosti čl. 12 st. 1, 6) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službene novine Kantona Sarajevo 26/16",
+      "article": "čl. 12 st. 1",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+      "quote": "Članove Savjeta za nauku imenuje ministar u roku od tri mjeseca od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službene novine Kantona Sarajevo 26/16",
+      "article": "čl. 12 st. 6",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+      "quote": "Predsjednika Savjeta za nauku imenuje i razrješava ministar"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 8 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 12 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 3 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 9 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+    }
+  ],
+  "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The twin of BIH-0992 (Zeničko-dobojski kanton). Addressee: the minister. Čl. 12 lets the minister appoint the nine members and the president, says who they are to be (eight scientists, one businessperson) and that they are paid monthly (st. 9), and names no competition, commission or ranking list; the FBiH law, which applies to the cantons (čl. 1), forbids a final appointment without an advertised competition. Witness: the minister appoints nine persons by a decision without a public call. Doubts: (1) čl. 9 st. 3 of the FBiH law lets a special procedure in the law that founds the body prevail; čl. 12 names no procedure at all, only the appointing authority and the composition, so the exception is weaker here than in BIH-0992, where another body proposes; (2) whether an advisory body of the Ministry (čl. 11 st. 1) is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) both can be followed if the minister holds a competition of their own accord, which čl. 12 neither requires nor forbids. Text: corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16); corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-949",
+  "found_at": "2026-12-23"
+}

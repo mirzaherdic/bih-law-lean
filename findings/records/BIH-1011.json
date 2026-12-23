@@ -1,0 +1,66 @@
+{
+  "id": "BIH-1011",
+  "title": "Salary base of a ZDK police officer when the Government and the union have not agreed for more than 90 days: the earlier base stays in force 'a najduže 90 dana', and no provision gives a base afterwards (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 8 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "Ovim zakonom uređuju se plaće, platni razredi i koeficijenti za platne razrede, naknade kao i druga pitanja koja se odnose na primanja policijskih službenika Ministarstva unutrašnjih poslova Zeničko-dobojskog kantona"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 6 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "Osnovnu plaću policijskog službenika određuje osnovica iz člana 8. ovog zakona pomnožena sa koeficijentom platnog razreda iz člana 9. ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 8 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "Visina osnovice za obračun plaće utvrđuje se na osnovu najniže neto satnice dogovorene između Vlade Kantona i sindikata na način da se najniža neto satnica množi sa fondom radnih sati u mjesecu."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 8 st. 3",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "Ukoliko Vlada Kantona i sindikat ne dogovore osnovicu iz stava (1) ovog člana, ranije dogovorena osnovica ostaje na snazi do dogovora Vlade Kantona i sindikata, a najduže 90 dana."
+    }
+  ],
+  "defect": {
+    "domain": "the pay of the police officers of the Ministry (čl. 1); within it the base for the calculation of the basic salary, which čl. 6 st. 1 needs for every officer and čl. 8 sets",
+    "domain_norm": 1,
+    "situation": "The Government and the union do not agree the hourly wage for a new year. The earlier base stays in force under čl. 8 st. 3. On day 91 there is still no agreement. The police commissioner must decide an officer's salary (čl. 12 st. 2), and čl. 6 st. 1 asks for a base that no provision gives any more.",
+    "searched": [
+      "Pay law čl. 3, 4 tač. c (funds)",
+      "Pay law čl. 6 st. 3–4 (floor of 70% of the average net salary: a bound, not a base)",
+      "Pay law čl. 8 st. 1–2 (how and when the base is set, only from an agreed wage)",
+      "Pay law čl. 29, 34 (Collective Agreement), 35 (transitional supplement)",
+      "Zakon o policijskim službenicima čl. 84–86, 95, 97 (čl. 85 st. 1, the Government sets the base: ended by čl. 36 st. 1 tač. a of the pay law)",
+      "FBiH Zakon o radu čl. 75–78 (pay by collective agreement, rulebook or contract; the minimum wage)",
+      "FBiH Zakon o plaćama i naknadama policijskih službenika (45/10) čl. 8, 31–35 (čl. 31 st. 1 lists what the cantonal rule must follow and leaves out čl. 8; čl. 8 st. 3 itself ends the earlier base after 90 days and names no other)",
+      "FBiH Zakon o plaćama i naknadama u organima vlasti (45/10, 111/12, 20/17) čl. 1, 2, 4, 5, 57–63 (čl. 5 st. 3 and 59 let a cantonal government set the base without agreement, but čl. 1, 2 and 4 do not name police officers)",
+      "not in corpus/ and not read: the Collective Agreement"
+    ],
+    "not_discretion": "St. 1 derives the base only from a wage agreed with the union, and st. 3 regulates the lack of agreement itself, with an end date. No provision of the pay law lets the Government set the base alone after that date, so the open amount is not left to anyone's choice; the labour law gives a minimum wage, not the base of čl. 6."
+  },
+  "explanation": "Found in MH-843 (documentation/leads/mh-843-zdk-police-pay.md). A `gap` is a candidate only. The ZDK counterpart of the Kanton 10 gap recorded in MH-832. Every basic salary is a product whose first factor is the base of čl. 8 (čl. 6 st. 1). Čl. 8 st. 1 builds it from an hourly wage the Government and the union agree; st. 3 covers the case of no agreement: the earlier base stays in force until the agreement, 'a najduže 90 dana'. When the 90 days end without agreement, the earlier base has ended and no rule names another. Doubts: the Zakon o policijskim službenicima čl. 85 st. 1 still prints that the Government sets the base; čl. 36 st. 1 tač. a of the pay law ends it because the base is regulated differently, but a reader may let it fill the case čl. 8 leaves open. The floor of 70% of the average net salary (čl. 6 st. 3–4) secures a minimum, not the base. The legislator may have meant the 90 days as pressure to agree, and their start is not stated. The Collective Agreement is not in corpus/ and may hold a rule. The two FBiH pay laws of 45/10 were compared in MH-909 (documentation/leads/mh-909-zdk-police-pay-fbih.md). The police pay law gives no base: its frame for the cantons (čl. 31 st. 1) leaves out its čl. 8, whose st. 3 ends the earlier base after 90 days in the same words. The law on pay in the authorities has a rule for the case: without agreement 'vlade kantona' set the base, not lower than the one agreed before (čl. 5 st. 3, as replaced by 20/17; čl. 59 st. 1). It is read here as not covering the police, because its čl. 1, 2 and 4 list the groups it governs without police officers and a separate law for them was published in the same gazette issue. This is the main doubt: čl. 5 st. 3 and 59 do not themselves limit the base to those groups, and čl. 46 st. 1 mentions the 'policijski službenik'; if they reach the police, the Government sets the base after day 90 and there is no gap.",
+  "found_in": "MH-843",
+  "found_at": "2026-12-22"
+}

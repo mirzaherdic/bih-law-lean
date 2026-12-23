@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0668",
+  "title": "The term 'univerzitet' limited to institutions with at least five study programmes in at least three listed scientific areas (Okvirni zakon o visokom obrazovanju čl. 10 st. 2) vs Tuzlanski kanton lets a university in the field of arts be founded if it offers all three cycles (Zakon o visokom obrazovanju čl. 2 st. 1 tač. dd)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 10 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "odnosi se na visokoškolsku ustanovu koja realizira najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti – prirodne nauke, tehničke nauke, biomedicina i zdravstvo, biotehničke nauke, društvene nauke i humanističke nauke."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 2 st. 1 tač. dd",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "koja realizuje najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti prirodne nauke, tehničke nauke, biomedicina i zdravstvo, biotehničke nauke, društvene nauke i humanističke nauke, osim univerziteta u oblasti umjetnosti koji se može osnovati ako nudi akademske stepene sva tri ciklusa"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-higher.md, C7). Addressees: the founder and the Ministry issuing the licence, which fixes the kind of institution. Witness: a founder sets up a 'univerzitet' offering the first, second and third cycles in music and fine arts only. TK tač. dd allows it to be founded as a university; framework čl. 10 st. 2 limits the term 'univerzitet' ('ograničen je … odnosi se na') to an institution with at least five programmes in at least three of six listed areas, and the arts are none of them, so an arts-only university can never meet it. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other. The framework law binds by its own terms (čl. 63: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: the permission sits in a definition article (read as a norm because of 'koji se može osnovati'); the framework's 'ograničen je … odnosi se na' is read as a restriction on what may be founded and licensed as a university. No arts university is known in the canton (severity low). Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

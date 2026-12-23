@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0911",
+  "title": "'Puno radno vrijeme policijskog službenika' in the ŽZH Zakon o plaćama i naknadama policijskih službenika: 40 hours a week unless a law, collective agreement or labour rulebook sets a shorter time (čl. 2 st. 1 tač. g) vs 40 hours a week (čl. 6 st. 6)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "article": "čl. 2 st. 1 tač. g",
+      "url": "https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf",
+      "quote": "puno radno vrijeme policijskog službenika je 40 sati tjedno, ako zakonom, kolektivnim ugovorom ili pravilnikom o radu nije određeno u kraćem trajanju"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "article": "čl. 6 st. 6",
+      "url": "https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf",
+      "quote": "Puno radno vrijeme policijskog službenika je 40 sati tjedno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+      "article": "čl. 6 st. 2",
+      "url": "https://mfzzh.gov.ba/wp-content/uploads/2026/10/prijedlog-zakona-place-policijski-sluzbenici-2026.pdf",
+      "quote": "Osnovna plaća obračunava se i iskazuje mjesečno za puno radno vrijeme, prema radnom mjestu i odgovarajućem platnom razredu."
+    }
+  ],
+  "defect": {
+    "term": "puno radno vrijeme policijskog službenika",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Where a law, collective agreement or labour rulebook sets a shorter full working time, čl. 2 st. 1 tač. g makes that shorter time the full working time of the police officer, and čl. 6 st. 6 makes it 40 hours: no meaning of the term satisfies both for that officer.",
+    "reading": "Čl. 6 st. 6 is read as a definition for the whole act, as its words say, without the reservation of čl. 2 st. 1 tač. g; the reservation is read as giving the term the shorter time where one is set. Read as a repetition of the usual case, subject to čl. 2, čl. 6 st. 6 causes no failure."
+  },
+  "explanation": "Found in MH-804. The act fixes the full working time of a police officer twice for the whole act. Čl. 2 st. 1 g) says 40 hours a week 'ako … nije određeno u kraćem trajanju'; čl. 6 st. 6 says 40 hours without that reservation. Where a collective agreement or the labour rulebook sets a shorter full time (say 37,5 hours), the first gives 37,5 hours and the second 40. It matters because the basic salary is that of full working time (čl. 6 st. 2), a part-time officer's is set in proportion to it (čl. 6 st. 5), and overtime begins where it ends (čl. 2 st. 1 i). Where no shorter time is set, the two agree. Doubts: čl. 6 st. 6 may only repeat the usual case and leave čl. 2 g) its reservation, which removes the failure; whether a collective agreement or rulebook now sets a shorter time for the Canton's police was not read; the Zakon o policijskim službenicima čl. 98 st. 1 also says 40 hours ('Prosječno radno vrijeme'). Severity low. Text: the Government's bill of May 2026, not the gazette. The Assembly adopted the law on 10. 6. 2026 (14/26) with three amendments whose words were not found, so these provisions may differ in the law in force. MH-867 (2026-12-22) found the law's last page (14/26 p. 852): it applies from 1. 6. 2026 (čl. 37), not from 12. 12. 2026 as in the bill's čl. 35. Pp. 847–851, where these provisions stand, were not found; this candidate must not be certified before they are read.",
+  "found_in": "MH-804",
+  "found_at": "2026-12-22"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0822",
+  "title": "Leaving the catchment-area school: attendance at the area school is compulsory, an exemption only by the competent ministry, on the parents' request, in exceptional cases where needed to protect the child's rights (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 12 st. 1–3) vs Kanton Sarajevo lets a public school enrol a pupil resident in another catchment area 'samo uz prethodnu saglasnost Ministarstva', with no condition on the reason (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo čl. 62 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Sve javne osnovne škole imaju upisno područje. Svi učenici u dobi obaveznog pohađanja nastave upisuju se u školu u upisnom području u kojem su nastanjeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Pohađanje određene škole je obavezno, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Na zahtjev roditelja djeteta, nadležno ministarstvo može, u iznimnim slučajevima, dijete izuzeti od obaveze pohađanja određene škole iz ovog člana, ako je to potrebno da bi se zaštitila prava djeteta i ako se nađe da je to najbolje u interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 62 st. 7",
+      "quote": "U školu kao javnu ustanovu može se upisati i učenik koji ima prebivalište na području druge općine/školskog područja na teritoriji Kantona, odnosno na teritoriji BiH, samo uz prethodnu saglasnost Ministarstva, pri čemu prednost upisa imaju učenici koji pripadaju školskom području škole."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the cantonal Ministry giving consent and the public primary school enrolling. The body matches the framework's ('nadležno ministarstvo'); the collision is the condition: KS names none, the framework allows the exemption from the area school only 'u iznimnim slučajevima' where 'je to potrebno da bi se zaštitila prava djeteta' and it is in the child's best interest. Witness: parents resident in the catchment area of public primary school A (Novi Grad) ask that their first-grader be enrolled in school B (Centar), near their workplace; nothing threatens the child's rights; the Ministry consents and B, having places after its own area's children, enrols the child. KS čl. 62 st. 7 permits it; under the framework attendance at A is compulsory (čl. 12 st. 2) and the case is neither exceptional nor needed to protect the child's rights. Controls: consent given in an exceptional case to protect the child's rights is lawful under both; a private school (KS čl. 62 st. 6; framework čl. 12 st. 2) gives no collision. Doubts: (1) the Ministry may apply the framework's test when it consents; the KS permission is still wider; (2) as in BIH-0298 (RS, certified): framework čl. 50 leaves the organisation of schools to cantonal law, but čl. 12 states the rule and names its only exemption; (3) KS does not say 'na zahtjev roditelja'; not relied on. Mirrors BIH-0659 (TK) and BIH-0783 (ŽZH). Why the framework binds here: 18/03 čl. 1 st. 16 obliges the competent education authorities to apply its principles and norms, and čl. 59 st. 3 requires all cantonal laws on education to be harmonised with it; the KS act never names the framework law. Priority rules considered: specialis and posterior do not reach across legal orders (state law against cantonal law); neither text has a clause yielding to the other. Whether the State could bind cantonal education law is a constitutional question not decided here, as in the precedents.",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

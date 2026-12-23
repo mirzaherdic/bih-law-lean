@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0019",
+  "title": "Recusal of the record-keeper: decided as for officials under čl. 32 (čl. 34 st. 1) vs by the official conducting the procedure (čl. 34 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 34 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Odredbe člana 32 ovog zakona o izuzeću službenih lica shodno se primjenjuju i na izuzeće zapisničara."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 34 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Zaključak o izuzeću zapisničara donosi službeno lice koje je ovlašćeno da vodi postupak."
+    }
+  ],
+  "explanation": "St. 1 applies the recusal rules for officials (čl. 32, under which the head of the body decides) to the record-keeper; st. 2 has the official conducting the procedure decide. A lead noted during MH-56.",
+  "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0019.settled (Settled čl. 34 st. 2 over čl. 32 st. 1-3 read with čl. 34 st. 1, by specialis; collide shows the collision for a record-keeper, more_specific the strict inclusion). čl. 34 st. 1 ('Odredbe člana 32 ovog zakona o izuzeću službenih lica shodno se primjenjuju i na izuzeće zapisničara') widens čl. 32 to the record-keeper, so the general rule on who decides a recusal covers officials and record-keepers, and čl. 34 st. 2 is the rule for record-keepers only. Read as a norm on the record-keeper alone, st. 1 has the same scope as st. 2 and lex specialis cannot apply; then 'shodno' (applied as appropriate, carrying over only what the referring provisions do not settle) reconciles them: settled_B encodes it as st. 1 yielding to st. 2. Either way the official conducting the procedure decides. Earlier reason (MH-61): St. 1 applies čl. 32 only 'shodno' (as appropriate), and st. 2 is the specific rule on who decides, in the same article; both read together give the decision to the official conducting the procedure. Not a conflict.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0019",
+    "theorem": "BihLaw.Findings.Bih0019.settled"
+  },
+  "found_in": "MH-61",
+  "found_at": "2026-12-14"
+}

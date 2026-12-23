@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0817",
+  "title": "Location permit for a building whose building permit the Ministry issues (e.g. a regional road or a 35–220 kV power line) planned in the area of several municipalities: issued by the city/municipal service to which the request was submitted, in agreement with the others (ŽZH Zakon o prostornom uređenju čl. 50 st. 2) and by the Ministry (čl. 50 st. 3 tač. a, an exception from st. 1 only)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1330_izmjene-i-dopune-zakona-o-prostornom-uredjenju-23-25.pdf",
+      "article": "čl. 50 st. 2",
+      "quote": "Lokacijsku dozvolu za zahvate u prostoru koji se planiraju izvesti na području više općina izdaje nadležna gradska odnosno općinska služba, kojoj je podnesen zahtjev za izdavanje lokacijske dozvole, u suglasnosti s nadležnim službama ostalih jedinica lokalne samouprave na području kojih se planira zahvat u prostoru."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1330_izmjene-i-dopune-zakona-o-prostornom-uredjenju-23-25.pdf",
+      "article": "čl. 50 st. 3 tač. a",
+      "quote": "Iznimno od stavka (1) ovog članka Ministarstvo, po pribavljenom mišljenju nadležne gradske odnosno općinske službe, izdaje lokacijsku dozvolu: a) za objekte za koje građevnu dozvolu izdaje Ministarstvo,"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1330_izmjene-i-dopune-zakona-o-prostornom-uredjenju-23-25.pdf",
+      "article": "čl. 50 st. 1",
+      "quote": "Lokacijsku dozvolu izdaje gradska odnosno općinska služba uprave nadležna za poslove prostornog uređenja na čijem se području planira zahvat u prostoru (u daljnjem tekstu: nadležna gradska odnosno općinska služba), ako ovim ili posebnim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/3_20251117_1332_izmjene-i-dopune-zakona-o-gradjenju.pdf",
+      "article": "čl. 47 st. 1 tač. a",
+      "quote": "regionalnu cestu (gornji i donji stroj) s pripadajućim objektima"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+      "article": "čl. 46 st. 2",
+      "quote": "Građevnu dozvolu za građevinu koja će se graditi na području više jedinica lokalne samouprave izdaje nadležna gradska odnosno općinska služba, koja je izdala lokacijsku dozvolu za građevinu, u suglasnosti s nadležnim službama ostalih jedinica lokalne samouprave na području kojih će se graditi građevina."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+      "article": "čl. 46 st. 3",
+      "quote": "Iznimno od stavka (1) ovog članka Ministarstvo, po pribavljenom mišljenju nadležne gradske odnosno općinske službe, izdaje građevnu dozvolu za građenje građevina iz članka 47. ovog Zakona."
+    }
+  ],
+  "explanation": "Found in MH-218 by schedule zzh-zpu-50 (finite_case; raw collision of čl. 50 st. 2 and st. 3 tač. a at a Ministry building planned in several municipalities, verdict genuine; the noexc variant shows the pairs with st. 1 settled by st. 1's own reservation and by 'Iznimno od stavka (1)'), then reread. The shape of BIH-0547 (USK: the same request to the Ministry and the municipal authority, the exception written from one item only). Situation: an investor asks for a location permit for a regional road (Zakon o građenju čl. 47 st. (1) tač. a) 1)) or a 110 kV power line (tač. b) 2)) that runs through Široki Brijeg and Ljubuški, filing the request with the Široki Brijeg service. čl. 50 st. (2) (23/25) says the location permit for interventions planned in the area of several municipalities is issued by the city/municipal service to which the request was submitted, in agreement with the services of the other units; st. (3) tač. a) says the Ministry, after the opinion of the competent service, issues the location permit for the buildings whose building permit it issues. Each paragraph names the one body that issues the permit ('izdaje'); the service receiving the request is bound to issue it under st. (2) and to leave it to the Ministry, giving only an opinion, under st. (3). No priority rule settles the pair: st. (3) is an exception from st. (1) only ('Iznimno od stavka (1) ovog članka'), not from st. (2); st. (2) names no exception for the Ministry's buildings; the conditions cross (a Ministry building may lie in one municipality, an intervention over several municipalities need not be a Ministry building); both paragraphs stand in čl. 50 as 23/25 replaced it. The same structure runs into the building permit: if the municipal service issued the location permit under st. (2), the Zakon o građenju čl. 46 st. (2) gives it the building permit too, and čl. 46 st. (3) gives it to the Ministry (again 'Iznimno od stavka (1)'). Doubt: st. (2) may be read as part of the municipal competence st. (1) defines ('nadležna gradska odnosno općinska služba' is defined in st. (1)), so that the exception of st. (3) reaches it; the text does not say so, as in BIH-0547. Severity medium: regional roads, power lines and pipelines commonly cross municipal boundaries. Texts: corpus/canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju and corpus/canton-zapadnohercegovacki/zakon-o-gradjenju (both Narodne novine ŽZH 7/24, in force 30. 3. 2024, with their Zakon o izmjenama i dopunama 23/25, in force 29. 10. 2025, applied in MH-217; neither has an official consolidated text, meta.json).",
+  "found_in": "MH-218",
+  "found_at": "2026-12-21"
+}

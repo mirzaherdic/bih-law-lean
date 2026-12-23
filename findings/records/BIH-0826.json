@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0826",
+  "title": "Plans not covering the common core: 'Samo međunarodne privatne škole mogu imati nastavne planove i programe koji u potpunosti ne pokrivaju zajedničko jezgro', which every public and private school must apply (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 31 st. 2, čl. 42) vs Kanton Sarajevo lets a school that meets the legal conditions, a public school included, realise 'nastavni planovi i programi drugih država, asocijacija država ili međunarodni programi' with the Ministry's consent, with no condition on the common core, and makes the diplomas equivalent (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo čl. 32 st. 1, 2, čl. 129 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 31 st. 2",
+      "quote": "Samo međunarodne privatne škole mogu imati nastavne planove i programe koji u potpunosti ne pokrivaju zajedničko jezgro nastavnih planova i programa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 42",
+      "quote": "U svim javnim i privatnim školama u Bosni i Hercegovini uspostavit će se i primjenjivati zajedničko jezgro nastavnih planova i programa."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 32 st. 1",
+      "quote": "U školi koja ispunjava uslove predviđene pozitivno pravnim propisima mogu se realizirati nastavni planovi i programi drugih država, asocijacija država ili međunarodni programi, isključivo uz saglasnost Ministarstva."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 32 st. 2",
+      "quote": "Diploma/svjedodžba/druga isprava stečena po nastavnom planu i programu iz stava (1) ovog člana ekvivalentna je diplomi/svjedodžbi/drugoj ispravi stečenoj po nastavnom planu i programu odgovarajuće škole u Kantonu."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 129 st. 3",
+      "quote": "U troškovima školovanja učenika po programima drugih država i međunarodnim programima u javnim ustanovama koje realiziraju međunarodne programe participiraju njihovi roditelji"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the Ministry consenting and the school realising the programme (KS čl. 32 st. 1, 5). KS čl. 29 st. 1 ties the common core only to the cantonal plans of čl. 28, not to the programmes of čl. 32; čl. 129 st. 3 presupposes public institutions that run such programmes. Witness: a public gymnasium in Sarajevo realises, with the Ministry's consent and an agreement under čl. 32 st. 5, another state's secondary programme for one class; the programme does not cover the BiH common core in full. KS permits it and makes the diploma equivalent to the cantonal one; under the framework only an international private school may have a plan that does not fully cover the common core (čl. 31 st. 2), and every public school must apply it (čl. 42). Controls: a private international school with the same programme: both allow it; a public school whose programme covers the common core: no collision. KS čl. 31 (a school or class organised by another state) is not relied on. Doubts: (1) 'uslove predviđene pozitivno pravnim propisima' in čl. 32 st. 1 might import the framework's rule; the words qualify the school ('U školi koja ispunjava uslove'), not the programme; (2) whether a given programme fails to cover the common core is a fact; the KS permission reaches such programmes because it sets no condition; (3) the common-core agreement (framework čl. 43) is not in corpus. No earlier finding has this shape. Why the framework binds here: 18/03 čl. 1 st. 16 obliges the competent education authorities to apply its principles and norms, and čl. 59 st. 3 requires all cantonal laws on education to be harmonised with it; the KS act never names the framework law. Priority rules considered: specialis and posterior do not reach across legal orders (state law against cantonal law); neither text has a clause yielding to the other. Whether the State could bind cantonal education law is a constitutional question not decided here, as in the precedents.",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

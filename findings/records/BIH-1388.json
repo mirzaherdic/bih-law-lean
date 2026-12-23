@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1388",
+  "title": "End of employment of an employee (namještenik) in Zapadnohercegovački kanton who must serve a prison sentence: only if it is longer than six months (ŽZH Zakon o namještenicima čl. 53 tač. i) vs if the absence is longer than three months (FBiH Zakon o namještenicima čl. 70 st. 1 tač. 9)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o namještenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21 – pročišćeni tekst (16/08, 14/13, 6/20)",
+      "url": "https://uip-zzh.com/files/zakoni/23/6-21b.pdf",
+      "article": "čl. 53 tač. i",
+      "quote": "ako je osuđen za kazneno djelo i zbog izdržavanja kazne zatvora mora biti odsutan s rada duže od šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 70 st. 1 tač. 9",
+      "quote": "ako je osuđen za krivično djelo i zbog izdržavanja kazne zatvora mora biti odsutan sa rada duže od tri mjeseca - na dan stupanja na izvršenje kazne zatvora;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the head of the body. Witness: an employee begins to serve a sentence of four months. Under the federal law employment ends on that day; under the cantonal law the ground is not met and employment goes on. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. The offence may also lead to a disciplinary dismissal; that is another ground and does not remove the difference.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

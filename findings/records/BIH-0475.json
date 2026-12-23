@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0475",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 54 st. 4 caps the credit for withholding tax paid in a treaty-less state at 5% (dividends) or 10% (other income), while Zakon o porezu na dobit čl. 32 st. 4 reduces FBiH profit tax by the withholding tax paid outside BiH, and the law's cap (čl. 32 st. 3) applies only to the branch credits of st. 1 and 2.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 32 st. 4",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Ukoliko tokom poreznog perioda rezident Federacije ostvaruje prihod izvan teritorije Bosne i Hercegovine, porez na dobit koji taj rezident treba platiti u Federaciji umanjuje se za iznos poreza po odbitku koji je platio izvan teritorije Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 54 st. 4",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Ukoliko je plaćen porez u državi s kojom Bosna i Hercegovina nema potpisan Ugovor o izbjegavanju dvostrukog oporezivanja, porezni kredit priznaje se u visini poreza po odbitku od 5% za dividendu odnosno 10% za sve ostale prihode."
+    }
+  ],
+  "explanation": "Proved in MH-567 and cross-checked in MH-576, both on the reading stated here. Situation: an FBiH company performs a one-off consulting job for a client in a state with which BiH has no double-tax treaty and earns a fee of 100.000,00 KM; that state withholds 20% (20.000,00 KM); the fee is in the FBiH tax base and the company's FBiH profit tax for the year before credits is 50.000,00 KM. Why it collides: law čl. 32 st. 4 reduces the FBiH tax 'za iznos poreza po odbitku koji je platio izvan teritorije Bosne i Hercegovine', 20.000,00 KM; the ceiling of st. 3 is written for 'st. (1) i (2)' only, and st. 5 refers st. 3 and 4 to the treaties of čl. 35, which do not reach a treaty-less state. Rulebook čl. 54 st. 4 recognises a credit 'u visini poreza po odbitku od 5% za dividendu odnosno 10% za sve ostale prihode', 10.000,00 KM. The rulebook forbids part of the reduction the law allows (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: law čl. 32 st. 4 is read as written, with no ceiling. Doubt: if st. 4 carried an unwritten ceiling at the FBiH tax on that income (an ordinary credit), there would be no collision for income other than dividends, because the FBiH rate is 10% of the tax base (law čl. 31), at most 10% of the gross; the finding holds only on the literal reading. Rulebook čl. 54 st. 2 tač. b (tax paid under a treaty) is read as displaced by st. 4 for treaty-less states; read the other way the rulebook allows no credit there and the collision is larger. Whether st. 4 grants 10% also where less was paid is left open (the witness paid more). Date: no amending rulebook touches čl. 54 (88/16 text, read in MH-567 against the amending acts' instructions), and law čl. 32 is the 15/16 text: both govern since 2016. Controls in the module: no collision in a treaty state (no_collision_with_treaty) or where the tax withheld abroad is within the rulebook's rate (no_collision_within_rate). Cross-check (MH-576): a second module written without reading this one (BihLaw.Findings.Bih0475CrossCheck) proves the same permission conflict on the same reading: law čl. 32 st. 4 read as written, without the ceiling st. 3 writes for st. 1 and 2 only, and rulebook čl. 54 st. 4 read as a ceiling of 5 % (dividend) or 10 % (other income) of the gross income, read within its st. 1 (occasional activity abroad) and st. 2 tač. a (income in the base). Both rest on unsettled_of_rank_ne; both witnesses are a fee for occasional work in a treaty-less state with 20 % withheld there and enough FBiH tax to absorb it. Differences, none of which removes the collision: (1) the first puts 'withheld ≤ FBiH tax' in the law's scope and allows any credit up to the tax withheld; the second allows a credit equal to the tax withheld, within the FBiH tax. (2) The first rounds the rulebook's 10 % down to whole fening; the second compares exactly (credit·100 ≤ income·10). (3) The first puts the absence of a treaty in the law's scope (st. 5 with čl. 35); the second leaves the law's scope without it, which only widens the law. (4) The second proves the doubt the first states: with st. 3 read into st. 4 (the credit within 10 % of the profit from the income, čl. 31), the two agree on income other than dividends (capped_reading_agrees). The finding therefore holds on the literal reading of st. 3, which both modules take and which the text supports ('st. (1) i (2)').",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0475",
+    "theorem": "BihLaw.Findings.Bih0475.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0475CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0475CrossCheck.conflict",
+      "issue": "MH-576"
+    }
+  }
+}

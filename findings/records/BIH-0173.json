@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0173",
+  "title": "Statutory maximum co-payment applied only to the percentages of čl. 7 (Pravilnik o participaciji čl. 8) vs to every service in the price list (ZZO čl. 49 st. 2–3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о висини и начину плаћања партиципације",
+      "gazette": "Službeni glasnik Republike Srpske 112/25, 85/26",
+      "article": "čl. 8",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BE-%D0%B2%D0%B8%D1%81%D0%B8%D0%BD%D0%B8-%D0%B8-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BF%D0%BB%D0%B0%D1%9B%D0%B0%D1%9A%D0%B0-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D1%86%D0%B8%D1%98%D0%B5.pdf",
+      "quote": "У случају када је примјеном процента партиципације који је прописан чланом 7. овог правилника апсолутни износ партиципације за здравствену услугу из Цјеновника већи од Законом прописаног максималног износа, примјењује се Законом прописан максимални износ партиципације."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о висини и начину плаћања партиципације",
+      "gazette": "Službeni glasnik Republike Srpske 112/25, 85/26",
+      "article": "čl. 4",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0-%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BE-%D0%B2%D0%B8%D1%81%D0%B8%D0%BD%D0%B8-%D0%B8-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BF%D0%BB%D0%B0%D1%9B%D0%B0%D1%9A%D0%B0-%D0%BF%D0%B0%D1%80%D1%82%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D1%86%D0%B8%D1%98%D0%B5.pdf",
+      "quote": "Максимални износ партиципације по једној здравственој услузи у Републици из Цјеновника утврђује се у висини половине нето износа најниже плате у Републици у претходној календарској години, у складу са Законом."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 49 st. 3",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+      "quote": "U slučaju da je preračunati apsolutni iznos participacije kod pojedinih zdravstvenih usluga iz Cjenovnika zdravstvenih usluga veći od maksimalnog iznosa participacije iz stava 2. ovog člana, participacija se koriguje na maksimalni iznos."
+    }
+  ],
+  "explanation": "Lead from MH-126, weighed and rejected. Bylaw čl. 8 (as replaced by 85/26) restates the statutory cap for the percentages of čl. 7 only. ZZO čl. 49 st. 2–3 caps the co-payment for every service in the price list. Text: law not an official consolidated text, 93/22 with 132/22 and 67/26 applied; bylaw 112/25 with 85/26 applied (čl. 4 and 8 as replaced by 85/26).",
+  "rejected_reason": "No situation in which the two cannot both be honoured. Bylaw čl. 4 (85/26) sets the cap 'по једној здравственој услузи у Републици из Цјеновника' at half the net lowest wage, 'у складу са Законом', for all services, word for word as ZZO čl. 49 st. 2. Čl. 8 only spells out how the cap applies to the percentage rates, and nothing in the bylaw takes the cap away from the amounts of čl. 5, 6 or 9. Those absolute amounts top out at 100 KM per service (čl. 5 st. 2 tač. 3), below the cap in any case. The law's cap (čl. 49 st. 3) applies directly and the bylaw does not contradict it. The cap does not apply outside RS or to medical devices and medicines (ZZO čl. 49 st. 4), matching the bylaw's 'у Републици'.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

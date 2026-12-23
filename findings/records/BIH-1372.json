@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1372",
+  "title": "Sanction for an employee (namještenik) in Županija Posavska who leaves work without approval: also a cut in pay of up to 10 % (Posavina Zakon o državnim službenicima i namještenicima čl. 50 st. 2, 51, čl. 72) vs only a warning or a public warning (FBiH Zakon o namještenicima čl. 53 st. 2 tač. 2, 54)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 50 st. 2",
+      "quote": "napuštanje posla tijekom radnog vremena bez odobrenja ili iz neopravdanih razloga;"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 51",
+      "quote": "novčana kazna do 10% od mjesečne plaće državnog službenika za period do tri mjeseca"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 72",
+      "quote": "prestanak radnog odnosa, stegovnu odgovornost, kazneni postupak i odgovornost za materijalnu štetu, primjenjuju se i na namještenike u tijelima državne službe, ako ovim Zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 53 st. 2 tač. 2",
+      "quote": "napuštanje posla u toku radnog vremena bez odobrenja, ili iz neopravdanih razloga;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 54 st. 1 tač. 1",
+      "quote": "za lahke povrede službene dužnosti izriču se disciplinske mjere: - opomena, - javna opomena;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the body that imposes the measure. Both laws class leaving work without approval as a light breach. Witness: an administrative employee leaves for two hours without approval and is fined 10 % of a month's pay. The cantonal law allows the fine for a light breach; the federal law gives a closed list of two measures for it and keeps the fine for severe breaches. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Further doubt: a body can comply with both by never fining a light breach; the pair is a permission against a closed list.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1163",
+  "title": "Enforcing a decision on the rights and duties of an employee (namještenik) of the HNK Ministry of Internal Affairs while the employee's remedy is pending: the objection does not delay it (HNK Zakon o unutrašnjim poslovima čl. 70) vs the appeal delays it unless the federal law itself says otherwise (FBiH Zakon o namještenicima čl. 16 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+      "article": "čl. 70",
+      "quote": "Prigovor koji se podnosi na rješenje kojim se odlučuje o pravima i dužnostima službenika i namještenika ne odlaže izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 16 st. 2",
+      "quote": "Žalba odlaže izvršenje rješenja ako ovim Zakonom nije drugačije predviđeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 16 st. 1",
+      "quote": "Protiv rješenja iz stava 2. član 15. ovog Zakona namještenik ima pravo da u roku od 15 dana od dana prijema rješenja izjavi žalbu Odboru državne službe za žalbe"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 71 st. 4",
+      "quote": "Izjavljena žalba odlaže izvršenje rješenja, osim u slučajevima iz člana 70. stav (1) tačke 4), 9) i 10)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-863. Addressee: the Ministry, which enforces its decision. Witness: the minister transfers an administrative employee to another post by a decision; the employee challenges it on the tenth day; the cantonal law lets the Ministry carry the transfer out at once, the federal law forbids it until the Appeals Board decides. The federal exceptions are only those 'ovim Zakonom': suspension (čl. 68 st. 3) and employment ended at retirement, imprisonment or by a disciplinary sanction (čl. 71 st. 4); a cantonal law is not one of them. Applicability: the employees law names the bodies of the cantons itself (čl. 1) and told the cantons to repeal their own laws on employees (čl. 79). The judgment U-27/09, after which the Zakon o državnoj službi binds a canton only through a cantonal law (its čl. 74a), concerned only čl. 1 of that law; 103/21 amended the employees law afterwards and left the cantons in čl. 1. Doubt: the judgment's reasoning on the cantons' competence for their own administration might reach the employees law too; no court has said so in anything read here, and if it did, the pair would fall. Priority: two legal orders, so specialis and posterior do not order the norms. Police officers are left out: they fall under the canton's police officials law. Main doubt: the cantonal law speaks of a 'prigovor', the federal law of a 'žalba' to the Appeals Board. The pair rests on reading čl. 70 as the rule on the legal remedy against such a decision, whatever its name (the 1998 text names no other remedy, body or period, and čl. 79 st. 4 sends unregulated matters to the federal and cantonal laws). If the objection is a second, separate remedy, both rules can stand and there is no conflict (MH-775 noted this for the police). A certify session should settle this first. Text: the cantonal provision is read from the Ministry's unofficial consolidation to 6/08; the issues 2/98 to 6/08 were not read.",
+  "found_in": "MH-863",
+  "found_at": "2026-12-22"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0328",
+  "title": "ECTS of the first two cycles together: the second cycle carries 60 or 120 ECTS so that with the first cycle it carries 300 (Okvirni zakon o visokom obrazovanju čl. 5 st. 1) vs at least 60 or 120 ECTS so that with the first cycle it carries at least 300 (RS Zakon o visokom obrazovanju čl. 16 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "drugi ciklus vodi do akademskog zvanja magistra ili ekvivalenta, stečenog nakon završenog dodiplomskog studija, traje jednu ili dvije godine, a vrednuje se sa 60 odnosno 120 ECTS bodova, i to tako da u zbiru s prvim ciklusom nosi 300 ECTS bodova"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 16 st. 5",
+      "quote": "Studije drugog ciklusa izvode se nakon studija prvog ciklusa, traju jednu ili dvije godine i vrednuju se sa najmanje 60 ECTS bodova, odnosno najmanje 120 ECTS bodova i to tako da u zbiru sa prvim ciklusom studija iznose najmanje 300 ECTS bodova."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 16 st. 2",
+      "quote": "Studije prvog ciklusa traju tri ili četiri godine i vrednuju se sa najmanje 180 ECTS bodova, odnosno najmanje 240 ECTS bodova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-536 (BihLaw.Findings.Bih0328.conflict; genuine: state law against entity law, unsettled_of_order_ne). Situation: a second-cycle programme an RS institution adopts after a first cycle of a given number of ECTS; conduct: the programme's length and ECTS. Framework čl. 5 st. 1 is a duty: one year and 60 ECTS or two years and 120 ECTS ('odnosno' pairs years and credits in order), with the sum of the two cycles equal to 300 ('i to tako da … nosi 300': a fixed value, not a floor). Framework st. 3 is an Exception written for every second cycle after a medical first cycle (wider than the text, which only narrows the framework norm). RS čl. 16 st. 5 is read as a permission of every design at or above its floors ('najmanje'; the act names no ceiling); st. 6 (integrated studies) is its Exception. Witness: a four-year first cycle of 240 ECTS followed by a two-year second cycle of 120 ECTS (360 in all): RS allows it, the framework does not (after 240 only one year and 60 ECTS gives 300). Controls: fourPlusOne_meets_both (the 4+1 design honours both, so the collision is a permission conflict, not a duty conflict); no_collision_medical. Readings the proof rests on: the sum rule governs over the in-order pairing of the framework's lists (doubt 2 below; the slip is not claimed), and the framework's '300' is a value, not the model case (doubt 1). The State-competence doubt stands: no provision in corpus ranks the framework law above entity law; the module takes the framework as binding on its own terms (čl. 63 st. 1) and decides nothing about competence. Cross-checked in MH-546 (BihLaw.Findings.Bih0328CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 5 st. 1 (second indent) as a duty in which 'odnosno' pairs one year with 60 and two years with 120 ECTS and the sum with the first cycle is exactly 300 (no 'najmanje', unlike the first indent), RS čl. 16 st. 5 as a permission of every value meeting its floors (as duties a floor never clashes with the exact figure), framework st. 3 as an Exception taken broadly (any study of the medical group), RS st. 6 (integrated studies) as an Exception, and a programme after a 240-ECTS four-year first cycle as the witness; neither sets yields (čl. 63 st. 2 leaves to RS law only what the framework does not regulate). Differences, none of which removes the collision: (a) the witnesses differ: the first takes a two-year second cycle of 120 ECTS (360 in all, against the sum), the second a one-year second cycle of 70 ECTS (310 in all, against both the 60 and the sum); each is allowed by the RS law and forbidden by the framework under both modules' conditions. (b) The length in years is part of the conduct in the first (the programme's design) and of the situation in the second. (c) The second adds flags for a programme in BiH, an RS programme and a second cycle; the first leaves them in the situation type. Doubts (1) (the framework's '300' read as a model rather than a value) and (2) (the in-order pairing slip) are read alike by both: '300' is a value and the sum rule governs. The State's competence doubt is unchanged and decided by neither module. Notes from MH-146 follow. MH-144 framework lead 23. Addressee: a higher education institution in Republika Srpska adopting a second-cycle study programme (senate, čl. 54 st. 1 tač. 5), and the bodies licensing and accrediting it. What each provision requires: framework čl. 5 st. 1 has the second cycle last one or two years and carry 60 or 120 ECTS 'so that together with the first cycle it carries 300 ECTS'. RS čl. 16 st. 5 turns each figure into a minimum: at least 60 or 120 ECTS, and at least 300 together with the first cycle. Witness: a faculty with a four-year first cycle of 240 ECTS adopts a two-year master's programme of 120 ECTS for its own graduates, a total of 360 ECTS. RS čl. 16 st. 5 permits it (at least 120, at least 300 in total). The framework forbids it: the sum must be 300, so after 240 ECTS the second cycle carries 60. Why the framework binds here: čl. 63 st. 1 obliges RS laws on higher education to be harmonised with it; the cited framework article addresses the institutions themselves, not only the legislator. Whether the state was competent to bind entity higher-education law at all is a constitutional question not decided here; čl. 63 st. 2 leaves to RS law only matters the framework does not regulate. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) the framework may be read as fixing the usual model (Bologna 3+2, 4+1) rather than a ceiling; its words 'nosi 300' fix a value, and the RS legislator changed them to 'najmanje'. (2) The pairing in framework čl. 5 st. 1 ('60 odnosno 120' after '180 odnosno 240') read in order gives 240 and 360, not 300; only crossed pairs give 300. That is a drafting slip of the framework (also copied in Brčko čl. 67) and is not claimed; 'i to tako da' makes the sum the governing rule. (3) How many RS programmes in fact exceed 300 ECTS is not known; severity medium on the assumption that 4+2 programmes exist. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. RS law as in corpus: 67/20 with 107/24 applied by hand (MH-240), checked against both gazette pages, not an official consolidated text. 107/24 did not change čl. 16.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0328",
+    "theorem": "BihLaw.Findings.Bih0328.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0328CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0328CrossCheck.conflict",
+      "issue": "MH-546"
+    }
+  }
+}

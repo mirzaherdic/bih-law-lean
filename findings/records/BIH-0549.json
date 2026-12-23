@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0549",
+  "title": "Main design of a residential building of more than 200 and up to 300 m² (or a commercial building up to 600 m²): exempt from revision (USK Zakon o prostornom uređenju i građenju čl. 93 st. 2), but every building-permit request must enclose the written report on the revision of the main design (čl. 109 st. 2 tač. e), without the 'kada je ona potrebna' of čl. 142 st. 3 tač. g",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 93 st. 2",
+      "quote": "Reviziji projekta podliježu svi glavni, odnosno izvedbeni projekti stambenih i stambeno-poslovnih objekata, javnih objekata, poslovnih i privrednih objekata, kao i projekti za koje odobrenje za građenje izdaje Ministarstvo, osim stambenih i stambeno poslovnih objekata razvijene bruto površine do 300 m2 i jednostavnih poljoprivrednih objekata razvijene bruto površine do 400 m2, te privrednih objekata razvijene bruto površine do 600 m2."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 109 st. 2 tač. e",
+      "quote": "Uz zahtjev u papirnoj i/ili elektronskoj formi za izdavanje odobrenja za građenje prilaže se: … pisani izvještaj o obavljenoj reviziji glavnog projekta"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 106 st. 1",
+      "quote": "Građenju i rekonstrukciji građevina i izvođenju drugih zahvata u prostoru može se pristupiti samo na osnovu pravosnažnog odobrenja za građenje (u daljem tekstu: odobrenje za građenje), osim u slučajevima iz člana 107. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69df34104e815_08.pdf",
+      "article": "čl. 107 st. 1 tač. a",
+      "quote": "Odobrenje za građenje nije potrebno za: … građenje ili rekonstrukciju individualnog stambenog objekta čija građevinska bruto razvijena površina nije veća od 200 m2"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 142 st. 3 tač. g",
+      "quote": "Uz zahtjev u papirnoj i/ili elektronskoj formi za rekonstrukciju postojeće građevine prilaže se: … pisani izvještaj o obavljenoj reviziji glavnog projekta, kada je ona potrebna"
+    }
+  ],
+  "explanation": "Rejected in MH-627 (see rejected_reason; the raw collision is BihLaw.Findings.Bih0549.collide). Earlier note (MH-155): Found in MH-155 (lead of the MH-154 extraction: čl. 93 st. 2 against čl. 109 st. 2 tač. e). Situation: a natural person wants to build a family house of 250 m² gross developed area; above the 200 m² of čl. 107 st. 1 tač. a (8/26 text), so it needs a building permit (čl. 106 st. 1). Čl. 93 st. 2: the main designs of residential buildings are subject to revision 'osim stambenih … objekata razvijene bruto površine do 300 m2': this design need not be revised, and the house may be built on an unrevised design. Čl. 109 st. 2 tač. e: the request for the building permit must enclose 'pisani izvještaj o obavljenoj reviziji glavnog projekta', in every case; the act knows how to limit such a requirement ('kada je ona potrebna', čl. 142 st. 3 tač. g, and 'u slučajevima kada je potrebna' in čl. 109 st. 2 tač. f itself) and does not here. Without the report the request is incomplete and is refused (čl. 110 st. 4-5), and without the permit the house may not be built (čl. 106 st. 1): what čl. 93 st. 2 allows (building on an unrevised design), čl. 106 st. 1 with čl. 109 st. 2 tač. e forbids. For buildings that need a permit the exemption has effect only if tač. e is read 'where a revision is required': residential buildings of 200-300 m² and commercial buildings up to 600 m² (agricultural buildings up to 400 m² need no permit at all, čl. 107 st. 1 tač. b). The investor can meet both only by having the revision done that the law exempts the design from, which empties the exemption. Priority: same act; the conditions cross (čl. 93 st. 2 also covers designs for works without a permit, čl. 107 st. 3; čl. 109 covers all permits), so the framework's specialis does not decide it. Doubt: by settled principle čl. 93 st. 2 is the special rule on which designs are revised and čl. 109 st. 2 the general list of enclosures, and a court would likely read tač. e with čl. 93 st. 2; the finding stays a candidate for that reason. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+  "found_in": "MH-155",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0549",
+    "theorem": "BihLaw.Findings.Bih0549.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-627): BihLaw.Findings.Bih0549.not_genuine, by BihLaw.Findings.Bih0549.settled (lex specialis within one act). Tač. e speaks only of requests for a building permit and the collision can arise only there, so the situation type is those requests, a restriction that applies to both norms alike (docs/method.md). Among them the exemption of čl. 93 st. 2 (residential up to 300 m², simple agricultural up to 400 m², commercial up to 600 m²) is strictly narrower than tač. e (every request); one act, rank and legal order, no clause on priority, so specialis settles the pair for the exemption: tač. e asks for the report where čl. 93 st. 2 subjects the design to revision. The text supports it: the report is one 'o obavljenoj reviziji', which presupposes a revision the law requires, and the act limits its neighbours expressly ('u slučajevima kada je potrebna', tač. f; 'kada je ona potrebna', čl. 142 st. 3 tač. g, the same report for reconstruction). Read as a mere absence of a duty to revise, the exemption is no norm of conduct and collides with nothing, so the rejection holds on that reading too. On a wider situation type (any main design, also those enclosed with a request for an urban-planning consent under čl. 107 st. 3) the two scopes cross; there tač. e does not apply at all, so the wider type adds no situation in which they collide."
+}

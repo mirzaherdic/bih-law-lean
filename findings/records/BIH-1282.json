@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1282",
+  "title": "Coefficient of an assistant head of the Kanton Sarajevo administrative organisation for free legal aid: 5,70 (KS Zakon o plaćama i naknadama u organima vlasti čl. 18 st. 1, grade III) vs the same coefficient as the federal law for the same post, 5,20 for an assistant head of an administrative organisation (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 3, 20)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 5/19, 40/22, 6/25",
+      "article": "čl. 18 st. 1",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2025-02/Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20pla%C4%87ama%20i%20naknadama%20u%20organima%20vlasti.pdf",
+      "quote": "Utvrđuju se sljedeći platni razredi i koeficijenti za plaće za državne službenike: … III -pomoćnik kantonalnog ministra -pomoćnik rukovodioca samostalne kantonalne uprave -pomoćnik rukovodioca kantonalne upravne organizacije za pružanje besplatne pravne pomoći -sekretar samostalne kantonalne upravne organizacije -rukovodilac jedinice za internu reviziju 5,70"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 60 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html",
+      "quote": "Prilikom utvrđivanja koeficijenata kantoni, općine i gradovi će propisati iste koeficijente za ista radna mjesta u okviru istih platnih razreda za državne službenike i namještenike u skladu sa odredbama čl. 20. i 21. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "pomoćnik rukovodilaca federalne upravne organizacije, glavni federalni inspektor,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "stručni savjetnici u Federalnom tužilaštvu, interni revizori. | 5,20"
+    }
+  ],
+  "explanation": "Found in MH-892; the same federal duty as BIH-1281, here for a civil servant. Addressee: Kanton Sarajevo setting coefficients in its pay law. Federal čl. 20 puts the assistant head of a federal administrative organisation in grade IV, 5,20, and čl. 60 st. 3 (111/12) orders the cantons to prescribe the same coefficients for the same posts of civil servants. KS čl. 18 st. 1 (as replaced by 6/25) follows this for assistants of the heads of its administrative organisations (grade IV, 5,20) but puts those of the organisation for free legal aid in grade III, 5,70. Witness: such an assistant; one coefficient applies. Inside the KS law grade III is the special row, so that pair is settled; the clash is with the federal duty. Priority: two laws of different legal orders on one matter. The federal law of 2010 (čl. 5 and 6 of 2017, čl. 59 and 60 of 2012) says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH found that part of čl. 1 not contrary to the Constitution (U-30/11, as the corpus notes report it). The cantonal law is later but does not mention the federal rule. Doubts: (1) the canton may treat this as a different post, with other duties than an ordinary assistant's; federal čl. 20 grade III (5,70) holds the 'pomoćnik rukovodioca federalnog organa uprave', and if an administrative organisation counts as an 'organ uprave', the federal law itself lists the post twice. (2) U-25/17, on čl. 23 st. 1 and municipalities and cities, is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of local bodies only through the principles of čl. 3; if that also limits this provision for a canton, the federal norm is no strict duty and the candidate falls. The certifying session settles this first. Severity low: one body, half a point of coefficient.",
+  "found_in": "MH-892",
+  "found_at": "2026-12-22"
+}

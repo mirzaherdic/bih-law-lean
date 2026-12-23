@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0446",
+  "title": "Government and local assemblies to adopt the regulations on building rights without charge 'у року од шест мјесеци од дана ступања на снагу овог закона' (RS Zakon o stvarnim pravima čl. 348a st. 4, inserted by 60/15): read in the act, the period ended on 4 July 2009, six years before the duty existed (7 August 2015)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-stvarnim-pravima-0",
+      "article": "čl. 348a st. 4",
+      "quote": "(4) Прописе из става 3. овог члана, Влада и скупштина јединице локалне самоуправе донијеће у року од шест мјесеци од дана ступања на снагу овог закона."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "article": "čl. 357",
+      "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-stvarnim-pravima-0",
+      "article": "čl. 348a st. 3",
+      "quote": "(3) Детаљније услове и начин оснивања права грађења на непокретностима из ст. 1. и 2. овог члана, уредбом прописује Влада за непокретности у својини Републике, односно правилником скупштине јединице локалне самоуправе за непокретности у својини јединице локалне самоуправе."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Government of Republika Srpska on 7 August 2015, when čl. 348a enters into force, without the regulation (uredba) on the conditions and manner of establishing a building right without charge on real property of the Republic (st. 3)",
+    "why_impossible": "read as a provision of the act, 'ступања на снагу овог закона' is the act's entry into force under čl. 357, the eighth day after its publication in Službeni glasnik Republike Srpske 124/08 on 27 December 2008, i.e. 4 January 2009; the six months ended on 4 July 2009, and the duty exists only from the entry into force of 60/15 (published 30 July 2015, in force on the eighth day, 7 August 2015), so no conduct after the duty arises meets the time limit"
+  },
+  "explanation": "Proved in MH-545 and cross-checked in MH-555, both on the reading stated here. 60/15 čl. 3 inserted čl. 348a into the final provisions (ПЕТИ ДИО, II) of the 124/08 act (edit '60/15 čl. 3' in scripts/corpus/amendments/rs-zakon-o-stvarnim-pravima.json; its text found on the Cyrillic gazette page of 60/15, meta.json); 21/26 čl. 1 later replaced only st. 2. st. 4 obliges the Government and the local assemblies to adopt the regulations of st. 3 within six months 'од дана ступања на снагу овог закона'. Inside the act 'овај закон' is the Zakon o stvarnim pravima, in force from 4 January 2009 (124/08 of 27 December 2008, čl. 357: eighth day; the clause deferring its application to 1 January 2010 was removed by the Constitutional Court's decision U-105/20, 119/21, and concerned application, not entry into force); the six months ran to 4 July 2009. The duty exists only from 7 August 2015 (60/15 of 30 July 2015, eighth day, meta.json). The same shape recurs in čl. 348 st. 11 (60/15) and čl. 355 st. 3 (95/11) of this act (leads left to the continuation of MH-533). The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json. Lean (BihLaw.Findings.Bih0446): the dates are Temporal Dates; 124/08 (27 December 2008, act list of 124/2008, read again in MH-545) is in force from 4 January 2009 (čl. 357, proved as addDays 8), and the six months, counted to the day of the same number in the sixth month (plusMonths of BIH-0409), ran to 4 July 2009. 60/15 was adopted by the National Assembly on 16 July 2015 (Broj: 02/1-021-898/15, meta.json), published on 30 July 2015 (act list of 60/2015) and in force on the eighth day, 7 August 2015. The article governs the Government and the local assemblies on any day from 7 August 2015; complying means that an addressee that already has its regulation of st. 3 needs nothing, and otherwise that it is adopted on a calendar day no later than the last day of the six months and not before st. 1–3, which it implements, were adopted (16 July 2015). `defect` proves the duty impossible for the Government on 7 August 2015 without the uredba of st. 3. The start of application once written into čl. 357 (1 July 2009, moved by 58/09 to 1 January 2010, both gone after U-105/20) is not the entry into force; counted even from 1 January 2010 the six months would end in 2010. Control `amendingLaw_meetable`: counted from 60/15's entry into force (to 7 February 2016), the duty can be met. Cross-check (MH-555): a second module written without reading this one (BihLaw.Findings.Bih0446CrossCheck) proves the same impossible duty on the same reading: čl. 348a is an article of the act (60/15 čl. 3 inserts it among the act's final provisions), so 'ступања на снагу овог закона' is 4 January 2009 (čl. 357, addDays 8 of 27 December 2008) and the six months end on 4 July 2009, while the duty governs only from 7 August 2015. Same conditions (the Government or a local assembly, its regulation of st. 3 not adopted; st. 1 and 2 read in both as permissions, not exceptions; no exception), same witness class (the Government on 7 August 2015 without the уредба of st. 3; each witness falls under the other's applies), same compliance condition up to its floor. Both read the former start of application (1 July 2009, then 1 January 2010) as not changing the result; the cross-check proves it (application_date_reading: six months from 1 January 2010 are still impossible), and proves the defect for any period end before 7 August 2015 (impossible_of_periodEnd). Differences, none of which changes the result: (1) the floor of compliance is the National Assembly's adoption of 60/15 (16 July 2015) here and its entry into force (7 August 2015) there, where the scope requires the regulation not to be adopted on that day; this module's floor is weaker. (2) This module joins the two addressees in one Bool; the cross-check types them (Government, local assembly) and also proves a local assembly without its pravilnik a case (defect_local). (3) 'Already adopted' is a way of complying here and a condition left out of the scope there. (4) plusMonths here, the date fixed by hand there. Both show the amending-law reading meetable and state that the legislature evidently meant it; the defect is the text as written. Certified on that reading, as BIH-0409 and BIH-0440.",
+  "found_in": "MH-533",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0446",
+    "theorem": "BihLaw.Findings.Bih0446.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0446CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0446CrossCheck.defect",
+      "issue": "MH-555"
+    }
+  }
+}

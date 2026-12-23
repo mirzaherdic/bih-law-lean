@@ -1,0 +1,71 @@
+{
+  "id": "BIH-0572",
+  "title": "Zakon o računovodstvu i reviziji u FBiH čl. 5 st. 6 puts in the medium class every legal person that exceeds one large-class limit, without taking it out of the micro and small classes of st. 3 and 4: a company with average business assets above 20.000.000 KM, revenue up to 700.000 KM and up to nine employees is micro, small and medium, so its financial statements are subject to mandatory audit (čl. 57 st. 2) while it may decide whether they are audited (čl. 57 st. 7).",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 57 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+      "quote": "Obaveznoj reviziji podliježu finansijski izvještaji i konsolidovani finansijski izvještaji pravnih lica razvrstanih u velika i srednja pravna lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 57 st. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+      "quote": "Pravna lica koja se razvrstavaju, u skladu sa članom 5. ovog zakona u mikro i mala, mogu odlučiti da se revizija njihovih finansijskih izvještaja vrši u skladu sa odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 5 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+      "quote": "U srednja pravna lica razvrstavaju se i ona koja prelaze graničnu vrijednost jednog od kriterija iz stava (7) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 5 st. 7 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+      "quote": "U velika pravna lica razvrstavaju se ona pravna lica koja na dan sastavljanja finansijskih izvještaja prelaze granične vrijednosti najmanje dva od sljedećih kriterija: a) prosječna vrijednost poslovne imovine na kraju poslovne godine je 20.000.000,00 KM;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 5 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+      "quote": "U mikro pravna lica razvrstavaju se ona pravna lica koja na dan sačinjavanja finansijskih izvještaja ne prelaze granične vrijednosti najmanje dva od sljedećih kriterija:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o računovodstvu i reviziji u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "article": "čl. 5 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/8-8.htm",
+      "quote": "U mala pravna lica razvrstavaju se ona pravna lica koja na dan sačinjavanja finansijskih izvještaja ne prelaze granične vrijednosti najmanje dva od sljedećih kriterija:"
+    }
+  ],
+  "explanation": "Proved in MH-620 (BihLaw.Findings.Bih0572, `conflict`) and formalized again in MH-623 (BihLaw.Findings.Bih0572CrossCheck, `conflict`), written without the first module; back to candidate. Both modules prove the collision on the literal, additive reading of čl. 5 st. 6, with the same conditions: micro and small as 'at most one limit exceeded' (st. 3, 4), st. 6 not taking anyone out of st. 3–4, st. 8 taking financial organisations out of the other classes, čl. 57 st. 7 a permission under which no audit is lawful, and conditions that cross (`unsettled_within_act_of_incomparable`). Differences that remove nothing: the cross-check reads st. 6 as exactly one large limit exceeded (the first: at least one; the witness exceeds one); it keeps the employee average exact as a sum over months (st. 10; the first: a whole number); it puts st. 8 into the class definitions (the first: an `Exception` of st. 7 and part of st. 2's scope); its witness has five employees, the first's four. Why not certified: both sessions name the other reading, that the classes of čl. 5 are one class per legal person with st. 6 prevailing over st. 3–4, and on it nothing collides (`no_collision_on_special_reading`). After comparing, the cross-check finds that the act points to that reading. (1) Čl. 5 st. 1 sorts legal persons 'na mikro, mala, srednja i velika'; st. 9 has the person classify itself and st. 11 has it notify FIA of 'razvrstavanju pravnog lica u mikro, malo, srednje ili veliko', one class. (2) On a one-class reading, st. 6 has effect only if it prevails over st. 3–4: every person it reaches is large by st. 7, medium by st. 5, or small by st. 4 (`st6_adds_only_small`). If st. 3–4 prevailed, st. 6 would add nothing. A provision is not read as having no effect, so st. 6 prevails and the witness is medium only, subject to mandatory audit. (3) The micro and small classes overlap too (every micro person is small). The act cannot mean two classes literally there, and čl. 133 st. 2 reads the narrower class first. Against this, the first session's points stand: st. 6 says 'i ona' and states no priority, while st. 8 says 'neovisno od'. Since whether čl. 5 st. 6 overrides st. 3–4 is unclear and the collision rests entirely on that question (docs/method.md: keep the candidate if the override itself is unclear; a wrong certified finding costs more than a missed one), the finding stays candidate. Proposed: reject it if a reader confirms the one-class reading; certify it only if the additive reading is held to be the act's. Proved in MH-620 (BihLaw/Findings/Bih0572.lean, `conflict`) on reading (1)'s literal side, stated here; the rest of this explanation is MH-618's. Lean model: the three measures of čl. 5 st. 1 (assets and revenue in fening, the average number of employees as a whole number, the same restriction for both norms), the classes of st. 3–7 as counts of exceeded limits ('ne prelaze … najmanje dva' = at most one exceeded; st. 5 'prelaze dva' = at least two), st. 8 an `Exception` of čl. 57 st. 7 and part of st. 2's scope, čl. 57 st. 7 a permission under which an audit and none are both lawful. `witness_classes` checks by computation that the witness (25.000.000 KM, 600.000 KM, four employees) is micro, small and medium (st. 6) and neither large nor medium by st. 5. Scopes cross (a large company only under st. 2, a small shop only under st. 7: `incomparable`), so `unsettled_within_act_of_incomparable`. Two theorems bear on the main doubt, for the cross-check: `st6_adds_only_small` proves that st. 6 reaches beyond st. 5 and st. 7 only legal persons st. 4 makes small (a person over exactly one large limit and over two small limits is already medium by st. 5), which is the strongest argument that st. 6 was meant to take them out of the small class; `no_collision_on_special_reading` proves that on that reading (st. 6 an exception of st. 3–4) no legal person is under both čl. 57 st. 2 and st. 7, so the finding stands or falls with reading (1). The proof keeps the literal reading because the act states no priority for st. 6 (it says 'i ona', and where it wants priority it says 'neovisno od', st. 8), and specialis compares the scopes as written, which cross. Found in MH-618 by reading čl. 5 and confirmed by the finite-case search of schedule fbih-zrr-57 (scripts/discovery/schedules/fbih-zrr-57.json, BihLaw/Discovery/FbihZrr57.lean: čl. 57 st. 2 and st. 7 collide wherever a legal person is in the micro or small class and in the medium class; the assignment the tool reports first, small and large, is one čl. 5 excludes, the assignments small-and-medium and micro-and-medium are the ones read here). Situation: a limited liability company that is not a public-interest entity (čl. 2 tač. d) nor a financial organisation of čl. 5 st. 8, for business year 2026, with average business assets of 25.000.000 KM (computed as čl. 5 st. 10 says), total annual revenue of 600.000 KM and four employees on average (a company holding real estate, for example). Classification: it does not exceed the micro limits for revenue (700.000 KM, st. 3 tač. b) and employees (nine, st. 3 tač. c), two of the three, so it is micro (st. 3; in application since one year after the act entered into force, čl. 133 st. 1); for the same reason it does not exceed two small limits (st. 4); it exceeds the large-class limit for assets ('prelaze granične vrijednosti … 20.000.000,00 KM', st. 7 tač. a, which st. 7 must exceed and st. 5 tač. a reads as 'do 20.000.000,00 KM'), one of the criteria of st. 7, so st. 6 puts it in the medium class as well; it exceeds only one large limit, so it is not large. Why it collides: as medium, its financial statements are subject to mandatory audit (čl. 57 st. 2); as micro or small, čl. 57 st. 7 lets it decide whether they are audited ('mogu odlučiti da se revizija … vrši'), a permission to have no audit. Duty against permission in one act, same enactment; the conditions cross (st. 6 is neither narrower than st. 3 or 4 nor wider), so neither lex specialis nor posterior decides (unsettled_within_act_of_incomparable). No clause decides it: st. 6 adds to the medium class ('i ona'), it does not say these persons are not small or micro; where the act wants priority over the other classes it says so (st. 8: 'neovisno od kriterija iz st. (3), (4), (5), (6) i (7)'); st. 5 keeps medium and small apart by its own test ('prelaze dva kriterija iz stava (4)'), which st. 6 lacks. The same overlap reaches the other consequences of the classes (čl. 37 st. 2 and 4, čl. 42 st. 4, čl. 26 st. 2) and the classification duty itself (čl. 5 st. 9 and 11: the person classifies itself and notifies FIA of one class; čl. 51 st. 2 tač. a and čl. 127 st. 1 tač. a supervise and fine a wrong classification). Readings to weigh: (1) st. 6 may have been meant as a special rule that takes such persons out of the small class (a person with large assets is not small); the act does not say so, and on that reading the pair is settled and the finding should be rejected. (2) The micro and small classes overlap too (a micro person never exceeds the small limits), but both give the same audit outcome and čl. 133 st. 2 shows the act reads the narrower micro class first; that overlap is not claimed. (3) 'granične vrijednosti' of st. 7 are the bare figures of its items, exceeded when above them; at exactly 20.000.000 KM the person is not over the limit (st. 5 tač. a 'do').",
+  "found_in": "MH-618",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0572",
+    "theorem": "BihLaw.Findings.Bih0572.conflict"
+  }
+}

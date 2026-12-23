@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0987",
+  "title": "Secondary pupil in Zeničko-dobojski kanton who also attends adult education: may at the same time obtain a second education as a participant in adult education (Zakon o srednjoj školi čl. 88 st. 1) vs a participant in adult education may not have the status of pupil (Zakon o obrazovanju odraslih čl. 23 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 9/17",
+      "article": "čl. 88 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7435",
+      "quote": "Učenik srednje škole može se istovremeno upisati i polagati predmete drugog programa srednje škole u istovrsnoj ili drugoj srednjoj školi i kao polaznik obrazovanja odraslih steći drugo obrazovanje, izuzev u gimnaziji i srednjoj vjerskoj školi."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+      "article": "čl. 23 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+      "quote": "Polaznik obrazovanja odraslih u smislu ovog Zakona može biti lice starije od 15 godina koje nije završilo osnovno obrazovanje, odnosno lice koje je starije od 18 godina, a da pri tom nema status učenika ili studenta."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+      "article": "čl. 53 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+      "quote": "Početkom primjene ovog Zakona, odredbe istog imaju prednost u primjeni u odnosu na sve druge propise koji se odnose na oblast obrazovanja odraslih."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 5/14, 13/18",
+      "article": "čl. 50 st. 1 tač. a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7349",
+      "quote": "postupi suprotno odredbama člana 23., člana 27., člana 28., člana 29., člana 33. i člana 34. ovoga Zakona"
+    }
+  ],
+  "explanation": "Found in MH-841. Addressee: the pupil and the school that runs the adult programme. The secondary school law lets a pupil at the same time obtain another education 'kao polaznik obrazovanja odraslih'; the adult education law makes the absence of a pupil's status a condition of being such a participant and fines the institution that enrols against čl. 23 (čl. 50 st. 1 tač. a). Witness: a pupil of 18 in the fourth year of a technical school in Zenica enrols in adult education for a second occupation. Doubts: (1) settlement: the secondary school law is later (9/17 against 5/14) and čl. 88 is the narrower rule, which would let it prevail; adult education law čl. 53 st. 1 gives its own rules precedence over 'sve druge propise' in adult education, though perhaps only over earlier ones (its heading speaks of the end of earlier provisions); the two orders of precedence point in opposite directions, so certification must decide it; (2) the closing words 'a da pri tom nema status učenika' may qualify only the group over 18, which the witness is in. Text: corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli (9/17, no amendment). Text: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 with 13/18 applied in MH-744; not an official consolidated text, meta.json).",
+  "found_in": "MH-841",
+  "found_at": "2026-12-22"
+}

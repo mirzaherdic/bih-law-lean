@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0100",
+  "title": "Limit of five companies for a supervisory board member: since 22/25 memberships within one group count as one (ZoB čl. 49 st. 4) vs every company counts (Odluka o saglasnostima čl. 6 st. 12, 2017, not aligned)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 49 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "s tim da se članstvo unutar grupe tretira kao članstvo u jednom pravnom licu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 6 st. 12",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+      "quote": "to lice ne može biti član nadzornog odbora ili uprave u više od pet privrednih društava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 6 st. 17",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+      "quote": "Agencija će odbiti zahtjev za izdavanje prethodne saglasnosti za kandidate za članove nadzornog odbora banke ako ocijeni:"
+    }
+  ],
+  "explanation": "A candidate for a bank's supervisory board sits on the boards of four companies of one group and of two other companies. Under the law, as amended by 22/25 čl. 5 (in force April 2025), the group counts as one company, so the candidate holds three seats and meets the five-company limit of čl. 49 st. 4; under the Agency's decision of 2017, which repeats the old limit without the group rule, the candidate holds six seats and the Agency must refuse consent (čl. 6 st. 17 tač. a: the candidate does not meet the conditions 'iz Zakona i ove odluke'). The decision was not amended after 22/25 (act lists 2017–2026, MH-324). Its bases (ZoB čl. 48 st. 15: conditions of st. 4 on expertise, procedure, reputation and experience) do not authorise a different count of seats, which the law now fixes itself. Doubt: the law states an eligibility bar, not an entitlement to consent; the conflict is that the decision keeps a bar the law expressly narrowed. Bylaw against law: unsettled (posterior and specialis do not reach across ranks). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-326 (BihLaw.Findings.Bih0100.conflict, GenuineConflict by unsettled_of_rank_ne) as two duties on how the Agency applies the five-company limit (kind changed from permission_conflict to duty_conflict): the law's limit with its counting rule ('tretira se kao članstvo u jednom pravnom licu') requires holding the candidate over the limit exactly when his seats, a group counted once, exceed five; the decision's st. 12 requires it when his seats in companies exceed five. Witness: four companies of one group and two others (three legal persons, six companies). The situation type has one group and other companies not grouped with each other, for both norms alike; other grounds of refusal are not the conduct. This avoids the bar-versus-entitlement doubt: both are rules for the same limit, which the law ties to the same assessment of available time. Cross-checked in MH-327 (BihLaw.Findings.Bih0100CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision, a candidate with six companies of which two are in one group (five as the law counts, six as the decision counts). Differences: the cross-check states the law's side as a duty only not to refuse consent on the number of memberships when the group-counted number is at most five (this module's biconditional also obliges holding the candidate over the limit above five, which the collision does not use); it counts the group abstractly (a number with groups counted once) rather than one group plus ungrouped companies; it puts the FBiH bank and the consent request in the situation rather than the type. Same legal conditions; both read 'pri tome vodeći računa o procjeni raspoloživog vremena' as the separate assessment of time (čl. 48 st. 6 tač. d), a different ground of refusal, not a condition of the count. Residual doubt both share: reading the silent 2017 decision in conformity with the 2025 law (counting a group as one under st. 12 too) would remove the collision; the decision's words count every company, and the law shows that counting a group as one needs an express fiction ('tretira kao'). Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0100",
+    "theorem": "BihLaw.Findings.Bih0100.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0100CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0100CrossCheck.conflict",
+      "issue": "MH-327"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1193",
+  "title": "Price of the master craftsman's exam in Zapadnohercegovački kanton: set by the institution that organises it, with the cantonal Ministry's consent (Zakon o obrazovanju odraslih čl. 23 st. 7) vs set by the federal minister on the proposal of the Chamber of Crafts (FBiH Zakon o obrtu i srodnim djelatnostima čl. 44 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/15",
+      "article": "čl. 23 st. 7",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/07/Zakon-o-obrazovanju-odraslih.pdf",
+      "quote": "Visinu troškova polaganja majstorskog ispita utvrđuje ustanova koja organizira polaganje, uz suglasnost Ministarstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 44 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "Ministar rješenjem na prijedlog Komore utvrđuje cijenu polaganja majstorskog ispita."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 4 st. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "Federalni ministar razvoja, poduzetništva i obrta (u daljem tekstu: Ministar)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 43 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "Majstorski ispit polaže se pred komisijom koju osniva srednja stručna škola verifikovana za te poslove, odnosno ustanova za obrazovanje odraslih"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/15",
+      "article": "čl. 40 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/07/Zakon-o-obrazovanju-odraslih.pdf",
+      "quote": "U slučaju sukoba odredbi ovoga zakona i drugog zakona, primijenit će se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Addressees: the institution that organises the master's exam and the candidate who pays. Both laws govern the same exam: the federal law has it taken before a commission of a school or an institution for adult education (čl. 43 st. 1). The cantonal law has the institution set the price; the federal law has the federal minister ('Ministar', čl. 4 st. 4) set it. Witness: the federal minister sets the price at 500 KM and an institution in Široki Brijeg, with the cantonal Ministry's consent, sets 700 KM for the same exam. Doubts: (1) 'visina troškova' may be the organiser's cost and 'cijena' the candidate's price, but st. 6 has the candidate or the employer bear those very costs; (2) if the institution sets exactly the federal price, no one is harmed, though the power to set it is still given to two bodies; (3) čl. 40 st. 2 gives the cantonal law priority over 'drugi zakon', which a cantonal law cannot decide against a federal one; the federal law is later (75/21 after 17/15); (4) education is a cantonal matter and the exam belongs partly to it: the constitutional question is open. Whether the minister has issued the decision was not checked. The payer (st. 6 against čl. 44 st. 1) is not recorded: an employer may pay for the candidate under both. Text: corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih (17/15, gazette pages; no amending act found); corpus/fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

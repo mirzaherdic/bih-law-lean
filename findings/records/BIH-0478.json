@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0478",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 95 st. 1 withdraws the investment incentive for any dividend paid in the incentive year or the two following years, while Zakon o porezu na dobit čl. 36 st. 6 tač. a withdraws it only for a dividend paid from the profit exempted by the incentive.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 36 st. 6 tač. a",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "izvrši isplatu dividende tokom i do treće godine od posljednje godine korištenja poreznog poticaja iz ovog člana iz dobiti koja je oslobođena plaćanja poreza na dobit;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 95 st. 1",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "ili izvrši isplatu dividende neovisno o obliku isplate, a do prije dvije (2) prethodne godine je koristio porezni poticaj iz člana 36. st. (2) i (4) Zakona, gubi pravo na porezni poticaj"
+    }
+  ],
+  "explanation": "Proved in MH-567 and cross-checked in MH-576, both on the reading stated here. Situation: an FBiH manufacturer invests 4 million KM in 2019 and 20 million KM by 2023 from its own funds and uses the 50% reduction of law čl. 36 st. 4 for 2019-2023 (census reached); it uses no incentive for 2024, pays tax on its 2024 profit in full, carries no loss forward, and in 2025 distributes a dividend out of the 2024 profit only. Why it collides: law čl. 36 st. 6 tač. a takes the reduction away for a dividend paid 'tokom i do treće godine od posljednje godine korištenja poreznog poticaja … iz dobiti koja je oslobođena plaćanja poreza na dobit', which this dividend is not, so the taxpayer keeps it; rulebook čl. 95 st. 1 takes it away for any dividend paid in a year of use or 'do prije dvije (2) prethodne godine', whatever profit it comes from, and obliges the taxpayer to pay the tax for 2019-2023 with default interest; st. 2 (added by 75/25, in force 30.9.2025) spares only dividends out of profit of periods before the incentive. The rulebook forbids what the law allows (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: the law's three grounds of loss (st. 6 tač. a-c) are exceptions to the reduction of st. 2 and 4; the rulebook's window is read inclusive of the second year after the last year of use, as its sentence on 2016 shows (no dividend until 31.12.2018). The witness is under st. 4 with the census reached, so no reading of tač. b for a taxpayer under st. 2 is needed. Doubts: whether a dividend comes out of a given year's profit depends on the distribution decision; the windows of the two texts differ ('do treće godine' against two years) and are not part of the claim. Date: rulebook čl. 95 st. 1 is the 88/16 text (75/25 čl. 7 only adds st. 2), and law čl. 36 is the 15/16 text: both govern since 2016. Controls in the module: no collision for a dividend out of the exempted profit (no_collision_if_from_exempt_profit), out of profit before the incentive (no_collision_if_prior_profit), or after the rulebook's window (no_collision_after_window). Cross-check (MH-576): a second module written without reading this one (BihLaw.Findings.Bih0478CrossCheck) proves the same permission conflict on the same reading. Both read law čl. 36 st. 6 and 7 a contrario as a permission to keep the reduction where none of the three grounds of loss holds (tač. a only for a dividend out of the exempted profit), and rulebook čl. 95 st. 1 as a duty to pay the tax back for any dividend paid in a year of use or within two years after the last, with st. 2 (profit of periods before the incentive) as an exception; both read 'do prije dvije (2) prethodne godine' inclusive of the second year, as the rulebook's sentence on 2016 counts it; both rest on unsettled_of_rank_ne. Differences, none of which removes the collision: (1) the first writes the grounds of st. 6 as Exceptions of the law's norm, the second as negated conditions of its scope (the same cases). (2) The first counts years from the first and the last year of use; the second counts the year of payment from the last year of use only. (3) The second's witness uses the incentive of st. 2 for 2022 and pays in 2024 a dividend out of the fully taxed 2023 profit (before rulebook st. 2 existed, which in any case does not reach it); the first's uses st. 4 for 2019-2023 and pays in 2025 out of the 2024 profit. Both are dividends out of profit neither exempted nor earlier than the incentive, paid two years after the last use.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0478",
+    "theorem": "BihLaw.Findings.Bih0478.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0478CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0478CrossCheck.conflict",
+      "issue": "MH-576"
+    }
+  }
+}

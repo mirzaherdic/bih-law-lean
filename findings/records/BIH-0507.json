@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0507",
+  "title": "Excise exemption for aircraft fuel in international traffic: only fuel for jet-engine aircraft (Pravilnik o primjeni Zakona o akcizama čl. 44 st. 1) vs all 'gorivo za avione … u međunarodnom saobraćaju' (Zakon o akcizama čl. 30 st. 1 tač. f), so aviation petrol (bylaw čl. 3 st. 1 tač. c) for an international flight is exempt under the law and outside the bylaw's exemption",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+      "article": "čl. 44 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+      "quote": "Oslobađanje od plaćanja akcize iz člana 30. stav (1) tačka f) Zakona, odnosi se na gorivo za avione na mlazne motore"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 30 st. 1 tač. f",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "gorivo za avione i brodove u međunarodnom saobraćaju;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+      "article": "čl. 3 st. 1 tač. c",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+      "quote": "c) motorni benzin za avione koji se svrstava u okviru tarifne oznake 2710 12 31 00 CT BiH,"
+    }
+  ],
+  "explanation": "Proved in MH-604 on the readings stated here. Found in MH-541. Situation: in 2026 an importer registered with the Indirect Taxation Authority imports 2.000 litres of aviation petrol (Avgas 100LL, tariff 2710 12 31 00) for the owner of a piston-engine aircraft, who uses it directly on flights from Mostar to Split and back; the importer holds the invoice and the owner's statement that the fuel will be used in international traffic (rulebook čl. 44 st. 2). Why it collides: Zakon o akcizama čl. 30 st. 1 tač. f exempts 'gorivo za avione i brodove u međunarodnom saobraćaju' without regard to engine type; aviation petrol is fuel for aircraft (the rulebook's own čl. 3 st. 1 tač. c calls it 'motorni benzin za avione', and taxes it as motor petrol under law čl. 5 tač. a). Rulebook čl. 44 st. 1 says the exemption 'odnosi se na gorivo za avione na mlazne motore' sold or imported directly for the user in international traffic, so the import is taxed. The rulebook makes the importer pay what the law exempts (permission against duty). Bylaw against its law, neither yields: unsettled_of_rank_ne; lex superior names the law. Readings: (1) 'odnosi se na' limits the exemption (Reading.limits): the next-door čl. 43 st. 1 says 'odnosi se i na' where it widens tač. e, čl. 44 st. 1 has no 'i' and names users, channel and purpose exhaustively; read as describing the usual case (Reading.describes) nothing collides (no_collision_on_describes); (2) the law's delegations, čl. 30 st. 2 ('postupak po kojem se ostvaruju prava na oslobađanja') and čl. 43 (a rulebook on the law's application), cover procedure such as st. 2's documents, not a narrower list of exempt fuels; (3) the rulebook's channel and documents are put into its prohibition, so the witness meets them. Dates: čl. 44 is the 50/09 text (no amending rulebook names it); čl. 3 st. 1 tač. c was written by 48/12 (3/21 changed only tač. a and b); the law's čl. 30 is the 2022 consolidation, not amended since. Controls: jet fuel (no_collision_jet_fuel) and fuel for flights not in international traffic (no_collision_domestic) collide nowhere. The ship part of tač. f is not limited by the rulebook. Low severity: avgas for international flights is a small market. Cross-checked in MH-609 (BihLaw.Findings.Bih0507CrossCheck.conflict, GenuineConflict, unsettled_of_rank_ne), written from the claim and the articles before the first module was opened. Both read law čl. 30 st. 1 tač. f as a permission not to pay excise on all fuel for aircraft in international traffic, whatever the engine (aviation petrol being motor petrol of law čl. 5 tač. a by rulebook čl. 3 st. 1 tač. c); both read rulebook čl. 44 st. 1 ('odnosi se na gorivo za avione na mlazne motore …') as limiting the exemption to jet fuel, so other aircraft fuel stays under the law's duty to pay; both note that law čl. 30 st. 2 delegates only the procedure; and both use the same witness class (aviation petrol imported for the owner of a piston-engined aircraft who uses it directly on international flights, the rulebook's channel and documents met). Differences, none of which removes the collision: (a) the first puts the rulebook's channel, documents and international traffic into the rulebook norm's conditions, the second only the engine type (the witness meets all of them, so the first is the narrower and safer encoding); (b) the first models the reading of 'odnosi se na' as describing the usual case and proves no collision on it, the second adopts the limiting reading without modelling the alternative (the first's argument from čl. 43 st. 1, 'odnosi se i na', supports the limiting reading both took); (c) the second has a taxpayer flag (law čl. 12 st. 1), the first takes the importer as given.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0507",
+    "theorem": "BihLaw.Findings.Bih0507.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0507CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0507CrossCheck.conflict",
+      "issue": "MH-609"
+    }
+  }
+}

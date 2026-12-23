@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0770",
+  "title": "Connection of a building built without a building permit to the public water supply or electricity network in Srednjobosanski kanton: may be given (SBK Zakon o građenju čl. 45 st. 2) vs the responsible person of a legal person who approves the connection of an unlawfully built object to the public water, sewer or electricity network is punished by one to three years in prison (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 100 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 45 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "Za zgrade i druge građevine izgrađene bez odobrenja za građenje iz stava (1) ovoga člana može se dati priključak za javni vodovod i električnu mrežu, u skladu sa zakonskim propisima iz navedenih oblasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 100 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Odgovorno lice u pravnom licu koje odobri priključenje bespravno sagrađenog objekta (objekta izgrađenog bez odobrenja nadležnog organa) na javnu mrežu vodovoda, kanalizacije ili elektromrežu kaznit će se kaznom zatvora u trajanju od jedne do tri godine."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 45 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "Investitor kojem je rješenjem odobreno građenje može pristupiti gradnji iz člana 30. ovoga zakona samo nakon dobivanja odgovarajuće klauzule o pravosnažnosti rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Ovim Zakonom uređuje se: planiranje korištenja zemljišta na nivou Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) kroz izradu i donošenje planskih dokumenata i njihovo provođenje, vrsta i sadržaj planskih dokumenata, korištenje zemljišta na nivou Federacije, nadzor nad provođenjem planskih dokumenata od značaja za Federaciju, nadzor nad provođenjem ovog Zakona, kao i kazne za pravna i fizička lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 116a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-200 (comparison of the SBK Zakon o građenju with the FBiH framework law). Situation: the public water utility of a municipality in Srednjobosanski kanton (a legal person) connects to its water mains a house built without a building permit, its director approving the connection. The SBK Zakon o građenju čl. 45 st. (2), in the article headed 'Bespravna gradnja', says that buildings built without a building permit 'može se dati priključak za javni vodovod i električnu mrežu', in accordance with the laws of those fields; FBiH čl. 100 st. 2 makes it a criminal offence, punished by one to three years in prison, for the responsible person of a legal person to approve the connection of an unlawfully built object, defined in the provision as one 'izgrađenog bez odobrenja nadležnog organa' (any competent body, not only the Federal Ministry), to the public water, sewer or electricity network. The cantonal law permits what the federal law forbids under a criminal sanction. Priority: two legal orders; the cantonal proviso 'u skladu sa zakonskim propisima iz navedenih oblasti' points to the water and electricity laws, not to the federal spatial planning law, so it does not import the ban; no clause of either law yields; the federal framework law may prevail (FBiH čl. 116a obliges the cantons to align their laws), which names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts: (1) the subject of the FBiH law is 'korištenje zemljišta na nivou Federacije' (čl. 1), and its penal provisions may be read as reaching only buildings within federal competence (čl. 40); but čl. 1 names 'kazne za pravna i fizička lica' without that limit and čl. 100 st. 2 defines the unlawful object by any competent body; (2) the MH-199 notes record that a negation may have been meant in čl. 45 st. (2) ('ne može se dati'); as printed it is a permission, and the corpus records the text as printed; (3) the water and electricity laws the proviso names are not in corpus/ and were not read: if they forbid such connections, the cantonal permission is empty in practice but still stands against the federal prohibition in its words. No other finding uses FBiH čl. 100 st. 2. Severity medium: a permission against a criminal prohibition, for every unlawfully built building in the canton. Texts: corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju (11/14 with the Zakon o izmjeni i dopuni 1/25 applied in MH-199: čl. 60 st. (4) inserted, čl. 116 replaced) and corpus/canton-srednjobosanski/zakon-o-gradjenju (10/14 with the Zakon o dopunama 1/25 applied in MH-199); neither has an official consolidated text (meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-200",
+  "found_at": "2026-12-20"
+}

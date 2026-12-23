@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0739",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "The term 'univerzitet' limited to institutions with at least five study programmes in at least three listed scientific areas (Okvirni zakon o visokom obrazovanju čl. 10 st. 2) vs Bosansko-podrinjski kanton Goražde lets a university in the field of arts be founded if it offers all three cycles (Закон о високом образовању čl. 12 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 10 st. 2",
+      "quote": "odnosi se na visokoškolsku ustanovu koja realizira najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti – prirodne nauke, tehničke nauke, biomedicina i zdravstvo, biotehničke nauke, društvene nauke i humanističke nauke."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "која реализује најмање пет различитих студијских програма из најмање три научне области природне науке, техничке науке, биомедицина и здравство, биотехничке науке, друштвене науке и хуманистичке науке, осим универзитета у области умјетности, који се може основати ако нуди академске степене сва три циклуса."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C7); the shape of BIH-0668 (Tuzlanski kanton, the same words) and BIH-0706 (ZDK). Addressees: the founder (BPK čl. 17, 21; the Assembly for a public institution) and the Ministry issuing the licence, which fixes 'врста установе' (čl. 23 st. 7). Witness: a founder sets up a 'универзитет' offering the first, second and third cycles in music and fine arts only. BPK čl. 12 st. 2 allows it to be founded as a university; framework čl. 10 st. 2 limits the term 'univerzitet' ('ograničen je … odnosi se na') to an institution with at least five programmes in at least three of six listed areas, and the arts are none of them, so an arts-only university can never meet it. Within the BPK act the clause is an express exception ('осим') in the same sentence. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: the permission sits in a definition article (read as a norm because of 'који се може основати'); the framework's 'ograničen je … odnosi se na' is read as a restriction on what may be founded and licensed as a university. No arts university is known in the canton (severity low). Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

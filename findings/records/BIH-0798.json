@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0798",
+  "title": "Re-appointment of the director of a health institution: the same person may be re-appointed after the mandate expires, with no limit since 23/20 deleted ', ali najviše za još jedno mandatno razdoblje' (ŽZH Zakon o zdravstvenoj zaštiti čl. 61 st. 8) vs 'ali najviše za još jedan mandatni period' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 12)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+      "article": "čl. 61 st. 8",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf (with https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%2023-20.pdf)",
+      "quote": "Po isteku mandata ista osoba može, na temelju javnoga oglasa, ponovno biti imenovana za ravnatelja u istoj zdravstvenoj ustanovi."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+      "article": "čl. 61 st. 7",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+      "quote": "Mandat ravnatelja traje četiri godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 66 st. 12",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Po isteku mandata isto lice može, na osnovu javnog oglasa, ponovo biti imenovano za direktora u istoj zdravstvenoj ustanovi, ali najviše za još jedan mandatni period."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 66 st. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Direktora zdravstvene ustanove čiji je osnivač kanton, imenuje upravni odbor zdravstvene ustanove, uz prethodnu saglasnost kantonalnog ministra."
+    }
+  ],
+  "explanation": "Found in MH-214; same shape as the certified BIH-0462 (Županija Posavska). Situation: in 2027 the second consecutive four-year mandate (cantonal čl. 61 st. 7, federal čl. 66 st. 11) of the director of a health institution founded by the Županija Zapadnohercegovačka ends; the director is a doctor with more than five years' experience in the profession. After a public announcement the governing board, with the Minister's prior consent (cantonal čl. 61 st. 3), appoints the same person a third time. Why it collides: cantonal čl. 61 st. 8, as 23/20 čl. 3 left it from 26. 9. 2020 (the words ', ali najviše za još jedno mandatno razdoblje' deleted), allows 'po isteku mandata' the re-appointment of the same person in the same institution with no limit; federal čl. 66 st. 12 allows it 'ali najviše za još jedan mandatni period' and so forbids the third. Federal čl. 66 names directors of institutions founded by a canton (st. 4). Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: cantonal st. 8 is the sentence that carried the limit until 23/20 struck it, so it now expressly takes in the re-appointment of a director whose second mandate has expired; reading it as only saying that the cantonal text does not forbid (so that the federal bar still applies and the two add up, BIH-0402) would make the 2020 amendment change nothing where it was meant to. That reading decides the claim. The federal 'najviše za još jedan mandatni period' is read a contrario as a prohibition of a further appointment of a person who has served two consecutive mandates in the same institution (the narrowest reading). 'Ministar' is the cantonal minister of health (the act has no definition clause; it contrasts 'Ministar' with 'federalni ministar', e.g. čl. 52 st. 2-3). Controls: no collision for a first re-appointment; before 26. 9. 2020 (3/13 text with the limit) the two never collided. Dates: 3/13 in force 16. 2. 2013 (čl. 208), 23/20 in force 26. 9. 2020; federal čl. 66 is the 46/10 text. Doubts: none on the texts; whether a cantonal law contrary to the federal law in a shared competence is void is a constitutional question not encoded. Severity low.",
+  "found_in": "MH-214",
+  "found_at": "2026-12-21"
+}

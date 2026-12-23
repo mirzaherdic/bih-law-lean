@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0789",
+  "title": "Leaving religious education during the school year: pupils attend religious classes only if they accord with their or their parents' convictions (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 9 st. 2) vs in Zapadnohercegovački kanton a chosen religious education is a compulsory subject until the end of secondary education, a change or withdrawal only on a request at the start of the school year (Zakon o odgoju i obrazovanju u srednjoj školi čl. 13 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 9 st. 2",
+      "quote": "Imajući na umu različitost ubjeđenja/vjerovanja u BiH, učenici će pohađati časove vjeronauke samo ako su u skladu s njihovim ubjeđenjem ili ubjeđenjima njihovih roditelja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 13 st. 2",
+      "quote": "Za učenika koji izabere određeni vjeronauk nastava tog vjeronauka postaje obvezan predmet do kraja srednjoškolskog obrazovanja, osim ako učenik, odnosno roditelj/ skrbnik na početku školske godine ne zatraži prekid pohađanja nastave vjeronauka ili promjenu vrste vjeronauka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-secondary.md). Text: the ŽZH act as published in 20/17 (in force 24 November 2017) with the Zakon o izmjenama i dopunama 11/24 applied in MH-211 (corpus meta.json); the cited provisions were not changed by 11/24 unless said. The secondary twin of BIH-0784 and of the certified BIH-0555 (ŽP). Addressees: the secondary school, the pupil and the parents (attending the compulsory part chosen is a pupil's duty, čl. 55 st. 3 tač. a). Witness: a pupil chose Catholic religious education at enrolment (čl. 13 st. 1); in November of the third grade the pupil and the parents tell the school that attending no longer accords with their convictions and ask that the pupil stop. ŽZH: the subject stays compulsory until the start of the next school year; framework čl. 9 st. 2 (with st. 4), read as in BIH-0555: the pupil may stop now. Controls: a request at the start of the year, or classes that still accord with the convictions. Priority: two legal orders, so neither lex specialis nor lex posterior orders them, and neither act defers to the other; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the ŽZH act names it as a basis of the schools' work (čl. 4); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubts as BIH-0555 (the conviction an open term determined by the pupil and the parents; ŽZH read as fixing only when a declared change takes effect).",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

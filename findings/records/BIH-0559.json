@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0559",
+  "title": "Pupils of vocational and art schools with excellent success throughout and a final paper graded excellent are exempt from the final exam (Županija Posavska Zakon o srednjem školstvu čl. 66 st. 4, st. 3) vs secondary vocational education and training ends by taking the final exam/matura (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 11 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 7/24",
+      "article": "čl. 66 st. 4",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2021/Narodne novine ŽP br. 18_ .pdf, 2022/Narodne novine ŽP br. 11_ .pdf, 2024/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Učenik koji je tijekom cijelog srednjoškolskog obrazovanja postigao odličan uspjeh i završni mu je rad ocijenjen ocjenom odličan (5), oslobađa se polaganja mature, odnosno završnog ispita."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 11 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Srednje stručno obrazovanje i obuka završavaju se polaganjem završnog ispita/mature."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 7/24",
+      "article": "čl. 66 st. 3",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2021/Narodne novine ŽP br. 18_ .pdf, 2022/Narodne novine ŽP br. 11_ .pdf, 2024/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Završni ispit polaže učenik strukovne škole i umjetničke škole."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 2 tač. b",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Institucija srednjeg stručnog obrazovanja i obuke je srednja škola organizirana kao srednja tehnička i stručna škola, umjetnička škola, škole posebne namjene i druge vrste škola"
+    }
+  ],
+  "explanation": "Proved once in MH-602 (BihLaw.Findings.Bih0559.conflict, GenuineConflict), on the reading that the 'završni rad' is not the final exam. Addressees: a secondary vocational (strukovna) or art school of Županija Posavska and its pupil. ŽP Zakon o srednjem školstvu čl. 66: at the end of secondary education the pupil takes the matura or the final exam (st. 1); the final exam is taken by pupils of vocational and art schools (st. 3); st. 4: a pupil who 'tijekom cijelog srednjoškolskog obrazovanja postigao odličan uspjeh i završni mu je rad ocijenjen ocjenom odličan (5), oslobađa se polaganja mature, odnosno završnog ispita' (encoded as a permission to complete exempted). State 63/08 čl. 11 st. 2: 'Srednje stručno obrazovanje i obuka završavaju se polaganjem završnog ispita/mature' (encoded as a duty for pupils of the schools of čl. 2 tač. b, which include technical, vocational and art schools). Witness: a pupil of a four-year secondary technical school in Orašje with excellent overall success in every grade and a final paper graded 5 completes in 2026 exempted from the final exam; the framework has vocational education end by taking it. The reading that decides it (Reading): the act names the 'završni rad' only in čl. 66 st. 4, and the minister's rules on the exam (st. 5) are not in corpus. Read as separate from the exam (Reading.separate, taken): st. 4 frees the pupil from 'polaganja … završnog ispita', not from the rest of it, and frees gymnasium pupils from the matura on the same paper, so the paper is not the vocational exam. Read as part of the exam (Reading.partOfExam, as in school models where the vocational exam is the making and defence of a final paper), the exempted pupil has taken the exam in part and nothing collides anywhere (no_collision_partOfExam). Framework čl. 11 st. 3 ('Pravila i procedure ocjenjivanja i ispitivanja' left to the competent authorities) is not encoded as an exception: an exemption removes the exam st. 2 requires rather than setting a rule or procedure for taking it. Control: a paper graded below 5 gives no collision (no_collision_paperBelow5). Priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them, and no clause of either act yields to the other (unsettled_of_order_ne). The framework law binds the cantons by its own terms (63/08 čl. 24: the cantons' laws on secondary vocational education 'bit će usaglašeni sa odredbama ovog zakona, najkasnije u roku od 6 mjeseci'; čl. 23 st. 2; the cantonal act copies 63/08 in čl. 10a and 27a); no provision in corpus ranks it above cantonal law, and whether the State could bind the cantons in education at all (education is not a state competence under čl. III st. 1 of the BiH Constitution) is a constitutional question the module does not decide, as for the certified BIH-0341 to BIH-0347 and BIH-0541. If the framework law binds, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is a divergence of two orders. Versions read: ŽP 12/19 – prečišćeni tekst with 18/21, 11/22 and 7/24 (čl. 66 not amended by them); state 63/08 as in corpus (APOSO copy, no amending law known). Cross-check (MH-608): certified. A second module written without reading this one (BihLaw.Findings.Bih0559CrossCheck) proves the same genuine conflict (conflict; unsettled_of_order_ne; controls no_collision_gimnazija, no_collision_paper). Its witness (a pupil of a cantonal secondary technical school with excellent success in every year and a final paper graded 5) is this module's witness, and the two norms carry the same conditions: the cantonal permission needs a vocational or art school (st. 3; čl. 15 st. 3 counts art schools among the strukovne škole), excellent success throughout and a paper graded 5, joined by 'i'; the state duty covers every pupil of a school of čl. 2 tač. b. Both read čl. 11 st. 3 ('Pravila i procedure ocjenjivanja i ispitivanja') as rules on how the exam is taken, not a power to dispense with it, and both leave gymnasium pupils out (not a school of čl. 2 tač. b). Differences, none of which removes the conflict: (1) this module states the reading of 'završni rad' as a choice (Reading.separate against Reading.partOfExam, with no_collision_partOfExam); the cross-check encodes the separate reading without naming the alternative, on the words of st. 4 itself: the pupil 'oslobađa se polaganja … završnog ispita', so on the cantonal text the exempted pupil does not take the exam at all, whatever the paper is. The part-of-exam reading contradicts that wording, so it is not treated as a reading the text leaves open. (2) Conduct: this module chooses between completing by exam and completing exempted (Completion), the cross-check has one flag (completes without the exam); the same clash.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0559",
+    "theorem": "BihLaw.Findings.Bih0559.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0559CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0559CrossCheck.conflict",
+      "issue": "MH-608"
+    }
+  },
+  "found_in": "MH-158",
+  "found_at": "2026-12-18"
+}

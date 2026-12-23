@@ -121,7 +121,7 @@ def category(name, inp):
             (INSTRUCTION_RE.pattern, "instruction files"), (r"corpus/README\.md", "corpus/README.md"),
             (r"SOURCES\.md", "corpus/SOURCES.md"), (r"corpus/sources/", "corpus/sources/"), (r"FINDINGS\.md", "FINDINGS.md"),
             (r"docs/progress\.md", "docs/progress.md"), (r"\bscripts/[\w/]+\.py", None),
-            (r"findings\.json", "ad-hoc: findings.json"), (r"articles\.jsonl", "ad-hoc: articles.jsonl"),
+            (r"findings\.json|findings/records\b", "ad-hoc: findings.json"), (r"articles\.jsonl", "ad-hoc: articles.jsonl"),
             (r"norms\.jsonl", "ad-hoc: norms.jsonl"), (r"lint\.json", "ad-hoc: lint.json"),
             (r"ledger/\w+\.jsonl", "ad-hoc: ledger"), (r"candidates\.json", "ad-hoc: candidates.json"),
             (r"\blake\b", "lake"), (r"\.lean\b", "Lean files"), (r"\bgit\b", "git"), (r"\bgh\b", "gh"),
@@ -374,7 +374,7 @@ def blind_order(num, events):
             text = text[:commit.start()]   # what runs after the commit in the same command is not before it
         if first.search(text):
             found["first_module"] += 1
-        elif ((re.search(r"FINDINGS\.md|findings\.json", text)
+        elif ((re.search(r"FINDINGS\.md|findings\.json|findings/records\b", text)
                or (re.search(r"show\.py\s+finding", text) and "--blind" not in text))
               and (f"BIH-{num}" in text or not re.search(r"BIH-\d{4}", text))):   # this finding, or all of them
             found["may_show"] += 1

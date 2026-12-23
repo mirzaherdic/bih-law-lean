@@ -1,0 +1,69 @@
+{
+  "id": "BIH-0144",
+  "title": "Break of at least 15 minutes for a working day of more than four hours (Brčko Zakon o radu čl. 58 st. 2) cannot be placed outside the first and last two hours (st. 4) in a day under 4 h 15 min",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 58 st. 2",
+      "quote": "Radnik koji radi duže od četiri sata, a kraće od šest sati dnevno ima pravo na odmor u toku rada u trajanju od najmanje petnaest (15) minuta."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 58 st. 4",
+      "quote": "Odmor u toku radnog dana ne može se koristiti u prva dva ili posljednja dva sata radnog vremena radnika."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 58 st. 5",
+      "quote": "Vrijeme odmora iz stavova od 1 do 3 ovog člana uračunava se u radno vrijeme."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 173 st. 1 tač. tt",
+      "quote": "radniku ne osigura odmor u toku radnog vremena u skladu s članom 58 ovog zakona"
+    }
+  ],
+  "quote_exceptions": [
+    {
+      "norm": 4,
+      "reason": "In čl. 173 st. 1 the points from 'aa)' on run on in the line of point 'z)' in the corpus text, so check_norms cannot read point 'tt)' and the quote is checked against the whole article."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a (part-time) worker whose working time on a day is 4 hours 10 minutes (250 minutes), break included",
+    "why_impossible": "the break counts as working time (st. 5), so it must lie within the 250 minutes, and it may not be used in the first 120 or the last 120 minutes (st. 4); that leaves 10 minutes (minute 120 to 130), shorter than the 15 minutes st. 2 requires; the same holds for every working day of more than 240 and less than 255 minutes"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih0144",
+    "theorem": "BihLaw.Findings.Bih0144.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0144CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0144CrossCheck.defect",
+      "issue": "MH-373"
+    }
+  },
+  "explanation": "A worker whose daily working time is just over four hours, e.g. a part-time worker on 4 h 10 min a day (part-time work of at least a quarter of full weekly time is allowed, čl. 34 st. 1, čl. 48 st. 1). Čl. 58 st. 2 gives such a worker a break of at least 15 minutes; the employer must ensure it (čl. 173 st. 1 tač. tt fines an employer that 'ne osigura odmor u toku radnog vremena u skladu s članom 58'). St. 4 forbids using the break in the first two or the last two hours of the worker's working time, and st. 5 counts the break as working time, so the break lies inside the day's working time. In a day of 250 minutes the break must start at minute 120 or later and end at minute 130 or earlier: no break of 15 minutes fits. Only working days of more than 240 and less than 255 minutes are affected (from 255 minutes a break at minute 120 fits; the module proves this control too). Readings: st. 4 is read as forbidding any part of the break in those hours (a break straddling minute 120 is used partly 'u prva dva … sata'); without st. 5 (a break added on top of working time) the break would fit, so the defect rests on st. 5. St. 6 and st. 7 (organisation of the break; manner and time by general act and contract) do not set aside st. 2 and st. 4. Text: the Zakon o radu Brčko distrikta BiH, official consolidated text 12/25, as in corpus/. Cross-check (MH-373): a second module written without reading this one (BihLaw.Findings.Bih0144CrossCheck) proves the same impossible duty, with the same scope (more than 240 and less than 360 minutes of daily working time, break included per st. 5), the same compliance condition (at least 15 minutes, starting at minute 120 or later and ending at least 120 minutes before the end of the working time) and the same witness (250 minutes). Differences, none of which changes the result: the cross-check adds a field that the person is a 'radnik' (čl. 2 tač. b), which the first module's situation type assumes; it states separately that the break ends within the working time (implied by the st. 4 condition). Both modules read st. 4 as forbidding both windows and any part of the break in them, and both rest the defect on st. 5. Both prove the control from 255 minutes; the cross-check also proves the defect for every day of more than 240 and less than 255 minutes. The first module's citation of čl. 34 st. 1 (part-time work not shorter than a quarter of full weekly time) was checked against corpus/.",
+  "found_in": "MH-366",
+  "found_at": "2026-12-16"
+}

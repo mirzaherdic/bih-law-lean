@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0091",
+  "title": "Confidential supervisory information: may be disclosed to no other person except in a form that does not identify the bank (Zakon o Agenciji FBiH čl. 39 st. 1–2) vs the Agency must give the shareholders a report on the bank's operation based on its supervision (ZoB čl. 165 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/17",
+      "article": "čl. 39 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+      "quote": "Povjerljive informacije ne smiju se otkrivati bilo kojem drugom licu ili državnom tijelu osim u zajedničkom ili sažetom obliku, na osnovu kojeg nije moguće utvrditi pojedine banke"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/17",
+      "article": "čl. 39 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+      "quote": "Ovlaštena lica moraju čuvati sve informacije koje su dobili tokom supervizije ili obavljanja svojih dužnosti za Agenciju kao povjerljive."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 165 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Agencija će za potrebe skupštine, na osnovu obavljenog nadzora, sačiniti izvještaj o poslovanju banke i učiniti ga dostupnim dioničarima."
+    }
+  ],
+  "explanation": "A bank does not carry out an early-intervention measure (ZoB čl. 164 st. 1 tač. c), so the Agency convenes the general meeting itself (čl. 165 st. 1). ZoB čl. 165 st. 2 obliges it to draw up a report on that bank's operation 'na osnovu obavljenog nadzora' and make it available to the shareholders; the Zakon o Agenciji forbids disclosing information obtained in supervision to any other person except in a form from which the individual bank cannot be identified (čl. 39 st. 2). A report on one named bank cannot be anonymous, and none of the exceptions applies (čl. 39 st. 3: criminal proceedings, bankruptcy or liquidation; čl. 40 uses; čl. 41 st. 1 recipients: supervisors, courts, auditors, deposit insurance and others, not shareholders). Priority: both laws of one order and rank; ZoB 27/17 (published 12. 4. 2017) is the earlier and more special act, the Zakon o Agenciji 75/17 (October 2017) the later and general one: lex posterior generalis against lex prior specialis, unsettled. Neither has a clause yielding to the other. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-122 (BihLaw.Findings.Bih0091.conflict, GenuineConflict by unsettled_specialis_posterior): the situation is the information a report on one bank to its shareholders would carry, so disclosure identifies the bank for both norms alike; ZoA čl. 39 st. 3 tač. a and b as exceptions of the ban; ZoB čl. 165 st. 2 strictly narrower (Agency-convened meeting, report based on supervision) and in force 20. 4. 2017, ZoA in force 12. 10. 2017. Cross-checked in MH-325 (BihLaw.Findings.Bih0091CrossCheck, written before reading this module): the same two duties (ZoA čl. 39 st. 1–2 forbids a report that identifies the bank; ZoB čl. 165 st. 1–2 requires the report on the bank to its shareholders) over the same conditions (information learned in supervision; the bank failed to carry out the čl. 164 st. 1 tač. c order and the Agency convened the meeting), the same witness and the same priority proof (`unsettled_specialis_posterior`: ZoB in force 20. 4. 2017 and narrower, ZoA in force 12. 10. 2017). Differences, none removing the conflict: the cross-check writes čl. 41 st. 1 (listed recipients, not shareholders) and ZoA čl. 52 (procedures begun under the old law) as further exceptions of the ban, which this module mentions in prose only (neither holds in the witness); it splits 'order not carried out' and 'Agency convenes' into two conditions; and it gives the Agency three forms of conduct (nothing, an aggregate statement, a report on the bank) where this module fixes the identifying form in the situation type, so it shows directly that an aggregate statement honours čl. 39 but not čl. 165 st. 2. Same reading of 'na osnovu obavljenog nadzora' (the report carries confidential information).",
+  "explanation_bs": "Banka ne izvrši mjeru rane intervencije koju je naložila Agencija (ZoB čl. 164 st. 1 tač. c), pa skupštinu banke saziva sama Agencija (čl. 165 st. 1). ZoB čl. 165 st. 2 obavezuje Agenciju da o poslovanju te banke 'na osnovu obavljenog nadzora' sačini izvještaj i učini ga dostupnim dioničarima; Zakon o Agenciji zabranjuje otkrivanje informacija dobijenih tokom supervizije bilo kojem drugom licu, osim u obliku na osnovu kojeg nije moguće utvrditi pojedine banke (čl. 39 st. 2). Izvještaj o jednoj, imenovanoj banci ne može biti anoniman, a nijedan od izuzetaka se ne primjenjuje (čl. 39 st. 3: krivični postupak, stečaj ili likvidacija; svrhe iz čl. 40; primaoci iz čl. 41 st. 1: supervizorska tijela, sudovi, revizori, osiguranje depozita i drugi, ali ne i dioničari). Prednost: oba zakona pripadaju istom pravnom poretku i istog su ranga; ZoB 27/17 (objavljen 12. 4. 2017) je raniji i posebniji akt, a Zakon o Agenciji 75/17 (oktobar 2017) kasniji i opći: kasniji opći zakon (lex posterior generalis) stoji naspram ranijeg posebnog zakona (lex prior specialis), pa sukob ostaje neriješen. Nijedan od njih nema klauzulu kojom ustupa prednost drugom. Tekst: Zakon o bankama kako je rekonstruisan u korpusu projekta (27/17 s izmjenama 22/25 i 59/26, koje je projekat primijenio skriptom scripts/corpus/banking.py; službeni prečišćeni tekst ne postoji). Formalizacija (prvi dokaz; sukob je stvaran jer lex specialis i lex posterior upućuju u suprotnim smjerovima, pa nijedno ne odlučuje): situacija su informacije koje bi sadržavao izvještaj o jednoj banci namijenjen njenim dioničarima, tako da otkrivanje identifikuje banku jednako za obje norme; ZoA čl. 39 st. 3 tač. a i b formalizovani su kao izuzeci od zabrane; ZoB čl. 165 st. 2 je strogo uži (skupština koju saziva Agencija, izvještaj na osnovu nadzora) i na snazi je od 20. 4. 2017, a ZoA od 12. 10. 2017. Nezavisna provjera (druga formalizacija, napisana prije čitanja prvog modula): iste dvije obaveze (ZoA čl. 39 st. 1–2 zabranjuje izvještaj koji identifikuje banku; ZoB čl. 165 st. 1–2 zahtijeva izvještaj o banci namijenjen njenim dioničarima), pod istim uslovima (informacije saznate tokom supervizije; banka nije izvršila nalog iz čl. 164 st. 1 tač. c i Agencija je sazvala skupštinu), isti primjer situacije (svjedok dokaza) i isti dokaz o prednosti (ZoB je na snazi od 20. 4. 2017 i uži je, ZoA je na snazi od 12. 10. 2017, pa ni lex specialis ni lex posterior ne odlučuju). Razlike, od kojih nijedna ne otklanja sukob: nezavisna provjera formalizuje čl. 41 st. 1 (navedeni primaoci, među kojima nisu dioničari) i ZoA čl. 52 (postupci započeti po ranijem zakonu) kao dodatne izuzetke od zabrane, koje prvi modul pominje samo u tekstu obrazloženja (nijedan nije ispunjen u primjeru situacije); „nalog nije izvršen“ i „Agencija saziva skupštinu“ razdvaja u dva uslova; i daje Agenciji tri moguća postupanja (ništa, prikaz u zajedničkom ili sažetom obliku, izvještaj o banci), dok prvi modul identifikujući oblik fiksira u tipu situacije, pa nezavisna provjera neposredno pokazuje da prikaz u zajedničkom ili sažetom obliku poštuje čl. 39, ali ne i čl. 165 st. 2. Isto tumačenje izraza 'na osnovu obavljenog nadzora' (izvještaj sadrži povjerljive informacije).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0091",
+    "theorem": "BihLaw.Findings.Bih0091.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0091CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0091CrossCheck.conflict",
+      "issue": "MH-325"
+    }
+  }
+}

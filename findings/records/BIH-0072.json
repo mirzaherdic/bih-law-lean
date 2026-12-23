@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0072",
+  "title": "Abnormally low price: the authority 'will' ask for a written explanation when it judges the price abnormally low (ZJN čl. 66 st. 1) vs 'may' ask, outside the thresholds of the Uputstvo (Uputstvo za pripremu modela tenderske dokumentacije čl. 17 st. 8)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 66 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Ako ugovorni organ ocijeni da je ponuđena cijena neprirodno niska, pismeno će od ponuđača zahtijevati da obrazloži ponuđenu cijenu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo za pripremu modela tenderske dokumentacije i ponuda",
+      "gazette": "Službeni glasnik BiH 90/14, 20/15",
+      "article": "čl. 17 st. 8",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=90&NivoIzdavanja_FK=1&GodinaIzdanja=2014",
+      "quote": "Ugovorni organ može od ponuđača zatražiti objašnjenje cijene ponude, ako smatra da je ona neprirodno niska i iz drugih razloga navedenih u članu 66. Zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo za pripremu modela tenderske dokumentacije i ponuda",
+      "gazette": "Službeni glasnik BiH 90/14, 20/15",
+      "article": "čl. 17 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=90&NivoIzdavanja_FK=1&GodinaIzdanja=2014",
+      "quote": "Ugovorni organ obavezno od ponuđača traži objašnjenje cijene ponude koju smatra neprirodno niskom ako su ispunjeni slijedeći uslovi:"
+    }
+  ],
+  "explanation": "The lowest tender is 15 % below the second-ranked one (so neither threshold of Uputstvo čl. 17 st. 7, 50 % below the average or 20 % below the second, is met), but the contracting authority judges the price abnormally low (e.g. below the cost of materials). ZJN čl. 66 st. 1 then requires a written request for an explanation, and lets the authority reject only after an unfounded explanation; the Agency's Uputstvo (90/14) makes the request optional ('može') in every case outside st. 7, so it permits accepting or rejecting the tender without asking. The Uputstvo's bases (ZJN čl. 53 st. 3, 55, 57, 58, 66, 67, 88) give the Agency no power to soften čl. 66, and specialis does not reach across ranks. Open term: whether the price is abnormally low is the authority's assessment ('ocijeni' / 'smatra'); the collision arises only where it so judges. Doubt: 'može' may be read as merely restating that the authority can ask, leaving the law's duty in place; the certifying session should decide whether the Uputstvo grants a permission not to ask. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-115 (BihLaw.Findings.Bih0072, `conflict`): proved genuine by rank, resting on the open term (one `OpenTerm` for the law's 'ocijeni' and the Uputstvo's 'smatra', the same judgement of the same body), determined in the witness. St. 8 is read as the residual rule of st. 7 ('iz drugih razloga': thresholds unmet) and its 'može', against st. 7's 'obavezno … traži' in the same article, as leaving the request to the authority (a permission not to ask). On the other reading ('može' only states the power to ask) nothing collides (`no_collision_if_power`); the cross-check should test that reading, which decides the finding. Cross-checked in MH-312 (BihLaw.Findings.Bih0072CrossCheck, `conflict`, GenuineConflict resting on the same open term), written from the claim and the articles before the first module was opened. Both read ZJN čl. 66 st. 1 as a duty to ask in writing once the authority judges the price abnormally low; both use one `OpenTerm` for 'ocijeni' / 'smatra da je … neprirodno niska', decided by the contracting authority; both read st. 8 as the residual rule outside the thresholds of st. 7 and its 'može', set against st. 7's 'obavezno … traži' in the same article, as a discretion (ask or not), so that it allows deciding on the tender without asking. The cross-check reached that reading on its own, which answers the doubt the first session left to it: read as a bare power to ask, st. 8 would add nothing to st. 7 and to the law, and it would not have needed the contrast with 'obavezno'. Differences, none removing the conflict: the cross-check models the thresholds of st. 7 as numbers (two tenders of 85 000 and 100 000 KM: 'više od 20%' as 5 · price < 4 · second, 'više od 50%' as 2 · price < average with at least three tenders) and proves them unmet, the first module as two flags set false; the cross-check's permission allows asking or not, the first only not asking. Certified, on the discretion reading of 'može' (the alternative reading, on which nothing collides, is `Bih0072.no_collision_if_power`).",
+  "open_terms": [
+    {
+      "term": "ocijeni da je ponuđena cijena neprirodno niska",
+      "article": "ZJN čl. 66 st. 1; Uputstvo čl. 17 st. 8 ('smatra da je ona neprirodno niska')",
+      "decided_by": "the contracting authority, reviewed by the URŽ on appeal",
+      "why": "the law gives no criteria outside the Uputstvo's thresholds"
+    }
+  ],
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0072",
+    "theorem": "BihLaw.Findings.Bih0072.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0072CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0072CrossCheck.conflict",
+      "issue": "MH-312"
+    }
+  }
+}

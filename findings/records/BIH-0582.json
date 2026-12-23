@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0582",
+  "title": "Rule 4 of the state Pravilnik o medicinskim sredstvima (čl. 12) classifies 'Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom', but čl. 4 st. 2 tač. a describes non-invasive devices as those 'koja nisu u kontaktu s korisnikom ili su u kontaktu samo s neoštećenom kožom', so on that reading no device meets the rule's conditions",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "article": "čl. 12",
+      "quote": "Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom razvrstavaju se u:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "article": "čl. 4 st. 2 tač. a",
+      "quote": "neinvazivna medicinska sredstva (koja nisu u kontaktu s korisnikom ili su u kontaktu samo s neoštećenom kožom);"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "article": "čl. 2 st. 1 tač. a",
+      "quote": "invazivna medicinska sredstva su ona sredstva koja prodiru u tijelo kroz kožu, prirodne ili vještačke otvore;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "article": "čl. 9",
+      "quote": "Neinvazivna medicinska sredstva, ako se na njih odnosi bilo koje od dolje navedenih pravila, razvrstavaju se u:"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom",
+    "why_unsatisfiable": "Rule 4 applies to a device that is non-invasive and comes into contact with damaged skin; čl. 4 st. 2 tač. a, the only provision of the rulebook that says what a non-invasive device is (čl. 2 defines only the invasive one), gives it as a device that is not in contact with the user or is in contact 'samo s neoštećenom kožom'; a device in contact with damaged skin is in contact with the user and not only with intact skin, so it is not non-invasive in that sense, and the two conditions of Rule 4 never hold together"
+  },
+  "explanation": "Found in MH-644 (reading of the rulebook's classification rules, čl. 4–26, against law čl. 99). Čl. 4 st. 2 sorts devices 'prema svojoj prirodi' into non-invasive, invasive and active, and puts in brackets what each is: non-invasive devices are those 'koja nisu u kontaktu s korisnikom ili su u kontaktu samo s neoštećenom kožom'; čl. 2 st. 1 tač. a defines invasive devices as those that penetrate the body through the skin or a natural or artificial opening. Rule 4 (čl. 12, heading 'Medicinska sredstva koja su u kontaktu s oštećenom kožom') classifies 'Sva neinvazivna medicinska sredstva koja dolaze u kontakt s oštećenom kožom' in classes I, IIa, IIb or III (wound dressings and the like). Read with čl. 4 st. 2 tač. a as a definition, no device is both non-invasive and in contact with damaged skin: Rule 4 is dead, and a wound dressing (which does not penetrate the body, so is not invasive under čl. 2 tač. a) has no class under čl. 9–26 except through the general clause of čl. 8 st. 4. The rulebook copies the heading of Rule 1 (čl. 9: 'Medicinska sredstva koja nisu u kontaktu s korisnikom ili su u kontaktu samo s neoštećenom kožom') into čl. 4 st. 2 tač. a; in Directive 93/42/EEC, Annex IX, which the rulebook follows, 'non-invasive' means not invasive and Rule 4 is alive. Readings a certify session must weigh: (1) the bracket in čl. 4 st. 2 may be a description of the usual case rather than a definition (čl. 4 is a sorting provision, not the definitions article); read so, 'neinvazivna' means 'not invasive', the rule lives and there is no defect; (2) the literal reading taken here makes the bracket the act's only statement of the term's meaning. The law's čl. 99 st. 2 names the three kinds without describing them. Severity low. Rejected in MH-648 on reading (1), proved: BihLaw.Findings.Bih0582.live.",
+  "status": "rejected",
+  "found_in": "MH-644",
+  "found_at": "2026-12-19",
+  "rejected_reason": "Proved in Lean (MH-648): BihLaw.Findings.Bih0582.live (¬ DeadRule): 'neinvazivna' in čl. 12 means not invasive in the sense of the definitions article, čl. 2 st. 1 tač. a, which defines only invasive devices; the brackets of čl. 4 st. 2 are descriptions, not definitions (the bracket of tač. c copies čl. 2 tač. h on non-active diagnostic devices instead of the definition of active devices in tač. f, and the bracket of tač. a is the heading of Rule 1, one of four rules of Glava II 'RAZVRSTAVANJE NEINVAZIVNIH MEDICINSKIH SREDSTAVA', which also holds Rules 2-4 on devices touching blood or damaged skin); a wound dressing on a wound is a case of Rule 4. The rule is dead only with the bracket read as a definition (dead_on_bracket).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0582",
+    "theorem": "BihLaw.Findings.Bih0582.live"
+  }
+}

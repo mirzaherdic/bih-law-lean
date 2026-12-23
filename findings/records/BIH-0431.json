@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0431",
+  "title": "Appeal of an insured person against 'rješenje iz stava 8.' on medical devices (RS Zakon o obaveznom zdravstvenom osiguranju čl. 44 st. 6): since 67/26 renumbered the paragraphs, st. 8 (commission members' pay) names no decision",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 44 st. 6",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Osigurano lice ima pravo žalbe na rješenje iz stava 8. ovog člana u roku od 15 dana od dana dostavljanja rješenja, o kojoj rješenjem odlučuje direktor Fonda."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 44 st. 8",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Članovi Komisije iz st. 7. i 10. ovog člana koji su zaposleni u Fondu nemaju pravo na naknadu, a ukoliko nisu zaposleni u Fondu imaju pravo na naknadu, koja ne može biti veća od 800 KM mjesečno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 44 st. 5",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Na osnovu prijedloga Komisije iz stava 7. ovog člana rješenje donosi rukovodilac filijale."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "rješenje iz stava 8. ovog člana",
+    "why_unsatisfiable": "čl. 44 st. 8 says only that members of the commissions employed by the Fund are not paid and others are paid up to 800 KM a month; it names no rješenje, so no decision is one 'iz stava 8.' and the appeal right of st. 6, read as written, has no object; the decision on a medical device is the one the head of the branch office takes under st. 5"
+  },
+  "explanation": "Proved in MH-542 and cross-checked in MH-550, both on the strict reading stated here. 67/26 čl. 18 deleted čl. 44 st. 4 to 6 (the programmes, moved to the new čl. 29a) and renumbered st. 7 to 13 as 4 to 10 without changing the references inside them (meta.json, 'How 67/26 was read'): st. 5 (formerly 8) still has the branch head decide 'na osnovu prijedloga Komisije iz stava 7.', st. 6 (formerly 9) gives the appeal against 'rješenje iz stava 8.', st. 8 (formerly 11) pays the members 'Komisije iz st. 7. i 10.' and st. 10 (formerly 13) publishes the 'Pravilnik iz stava 12.' (that one cites a paragraph that no longer exists and is a mechanical error for scripts/lint, MH-341). Before 67/26 the references fitted: the decision was in st. 8. Now st. 8 is the pay rule, so the appeal right of st. 6 governs no decision, and st. 5 sends the first-instance decision to the proposal of the appeal commission (st. 7). Read as the drafters meant ('iz stava 5.'), st. 6 lives. Severity low: the general appeal of the Zakon o opštem upravnom postupku against a first-instance decision is not removed by this text. The same renumbering slip is in čl. 64 (BIH-0432). Found by the MH-532 lead list (scripts/bulk/reading_leads.py, references into an article whose paragraphs an amending act moved). Text: corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju (93/22 with 132/22 and 67/26 applied by hand, MH-341; no official consolidated text). Lean (BihLaw.Findings.Bih0431): the decisions the article speaks of (the director's appointment of the commission, st. 4; the branch head's decision on the device, st. 5; the director's decision on the appeal, st. 6 and 7) and which paragraph provides for each, verbatim; st. 8 provides for none. The rule's conditions are that the appellant is an insured person and the decision is one st. 8 provides for ('rješenje iz stava N.' read as a decision the paragraph provides for, as the act uses the formula: before 67/26, st. 9 pointed so to the decision of st. 8); `defect` proves they never hold. Control `repaired_live`: with 'stava 5.' an insured person appealing against the branch head's decision is a case. A looser reading has nothing to hold on to here: st. 8 grants commission members a right to pay with a ceiling and names no decision on it, and an appeal of an insured person against the pay of a commission member would not be what st. 6 (a decision delivered to the insured person on a device) is about. Cross-check (MH-550): a second module written without reading this one (BihLaw.Findings.Bih0431CrossCheck) proves the same dead rule on the same reading: 'rješenje iz stava 8.' is the act st. 8 provides for (as čl. 3 st. 9 uses the formula for the rješenje of čl. 3 st. 8), and st. 8 (the commission members' pay) provides for none; both prove the repaired reference ('iz stava 5.') live. Differences, none of which changes the result: (1) this module lists the rješenja the article names (st. 4, 5, 6 and 7); the cross-check lists every act the article provides for with its form (the st. 4 appointment, the st. 5 decision, the st. 6 decision on the appeal, the st. 7 appointment of the appeal commission, whose form st. 7 does not name, the st. 9 pravilnik) and an 'other' act outside čl. 44 that is 'iz stava' of no paragraph. (2) This module's scope also requires an insured appellant; the cross-check's does not (the paragraph condition alone kills the rule). Both reject the looser reading that a decision on a member's pay would be 'iz stava 8.': st. 8 names no act and no body, and such a decision is not one on a right of the insured person st. 6 lets appeal. Certified.",
+  "found_in": "MH-532",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0431",
+    "theorem": "BihLaw.Findings.Bih0431.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0431CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0431CrossCheck.defect",
+      "issue": "MH-550"
+    }
+  }
+}

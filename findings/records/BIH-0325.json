@@ -1,0 +1,85 @@
+{
+  "id": "BIH-0325",
+  "title": "Re-election of a docent, associate professor and college lecturer: 'with the possibility of re-election', unlimited (Okvirni zakon o visokom obrazovanju čl. 33 st. 1 and 3) vs at most one re-election, two for the college lecturer, after which employment ends (RS Zakon o visokom obrazovanju čl. 88 tač. 1, 2, 4; čl. 98 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 1",
+      "quote": "docent na period od pet godina s mogućnošću ponovnog izbora; … vanredni profesor na period od šest godina s mogućnošću ponovnog izbora;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 3",
+      "quote": "Period na koji se bira akademsko osoblje na visokoj školi je: … predavač visoke škole na period od pet godina s mogućnošću ponovnog izbora;"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 88 tač. 1",
+      "quote": "docent – na period od pet godina, sa mogućnošću jednog ponovnog izbora,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 88 tač. 2",
+      "quote": "vanredni profesor – na period od šest godina, sa mogućnošću jednog ponovnog izbora,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 88 tač. 4",
+      "quote": "predavač visoke škole – na period od pet godina, sa mogućnošću najviše dva ponovna izbora,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 98 st. 1",
+      "quote": "U slučaju da nastavnik ili saradnik ne bude izabran u isto ili više zvanje, prestaje mu radni odnos."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-562 on a stated reading of the framework (BihLaw.Findings.Bih0325.conflict for the docent, conflict_lecturer for the college lecturer, both on Reading.possibility; genuine: state law against entity law, unsettled_of_order_ne; on the other reading no_collision_notExcluded proves there is no collision in any situation). Situation: a docent, associate professor or college lecturer in Republika Srpska whose term ends and who stands for the same title: the title, how many times he has been elected to it, and whether he meets its conditions. Conduct: whether the senate re-elects him. RS reading: 'sa mogućnošću jednog ponovnog izbora' (čl. 88 tač. 1, 2) and 'najviše dva ponovna izbora' (tač. 4) exclude a further re-election, and čl. 98 st. 1 ends the employment of one not elected. Framework reading taken on doubt (1), the main one: 's mogućnošću ponovnog izbora' in čl. 33 st. 1 and 3 grants the possibility of re-election with no number: the same paragraph limits re-election expressly where it means to ('bez mogućnosti reizbora', 'isključivo ako postigne stepen trećeg ciklusa'), čl. 33 regulates re-election title by title, and čl. 63 st. 2 leaves to RS law only what the framework does not regulate. The other reading, that the words only say re-election is not excluded and leave the number to RS law (čl. 63 st. 2), is as open: on it any law allowing one re-election honours the framework, and a cross-check that takes it rejects the finding with no_collision_notExcluded. Doubt (2) (a stricter entity rule does not breach a framework minimum) is the same question: the conflict exists only if the possibility is a guarantee. Witness: a docent at the University of Banja Luka, elected in October 2020 and re-elected in October 2025 (both under 67/20, so RS čl. 138 st. 1 on titles elected under the earlier law plays no part), not promoted, applies again for docent at the end of his second term and meets the conditions; on the possibility reading the framework allows his re-election, RS čl. 88 tač. 1 forbids it. Control: no_collision_first_reelection. The State-competence doubt stands: no provision in corpus ranks the framework law above entity law. Sweep notes (MH-146, MH-488): MH-144 RS lead 21. Addressee: the senate of a university or college in Republika Srpska deciding a re-election. What each provision requires: framework čl. 33 elects a docent (five years), an associate professor (six years) and a college lecturer (five years) 'with the possibility of re-election', with no limit; the same article limits re-election expressly where it means to (assistant and lector: none; senior assistant: only after a doctorate). RS čl. 88 allows a docent and an associate professor one re-election, a college lecturer at most two. A member not elected to the same or a higher title loses his employment (čl. 98 st. 1). Witness: a docent at the University of Banja Luka, elected in 2015 and re-elected in 2020, is not promoted and in 2025 applies again for docent and meets the conditions. The framework allows the senate to re-elect him; RS čl. 88 tač. 1 forbids a second re-election, and čl. 98 st. 1 ends his employment. Why the framework binds here: čl. 63 st. 1 obliges RS laws on higher education to be harmonised with it; the cited framework article addresses the institutions themselves, not only the legislator. Whether the state was competent to bind entity higher-education law at all is a constitutional question not decided here; čl. 63 st. 2 leaves to RS law only matters the framework does not regulate. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) the main one: whether 'mogućnost ponovnog izbora' grants a possibility the entity may not narrow, or only says that re-election is not excluded, leaving the number to RS law (čl. 63 st. 2). The contrast with the express limits in the same article favours the first reading; the lead (MH-144) flagged the doubt. (2) A stricter entity rule does not violate a framework minimum; here the framework sets no minimum, it grants a possibility. (3) Same pattern in Brčko čl. 120 (separate candidate) and for the rector (RS čl. 57 st. 1 against framework čl. 18 st. 5, separate low candidate). Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. RS law as in corpus: 67/20 with 107/24 applied by hand (MH-240), checked against both gazette pages, not an official consolidated text. 107/24 changed čl. 98 st. 3 only; it did not change čl. 88. Cross-checked in MH-572 (BihLaw.Findings.Bih0325CrossCheck.conflict for a docent re-elected once, conflict_associate for an associate professor, conflict_lecturer for a college lecturer re-elected twice; GenuineConflict, unsettled_of_order_ne; control no_collision_first_reelection), written from the claim and the articles before the first module was opened. Both read framework čl. 33 st. 1 and 3 's mogućnošću ponovnog izbora' as a permission with no number (the second module on the same grounds, found independently: the paragraph's own express limits for the assistant, lector and senior assistant, and each new election being again 's mogućnošću ponovnog izbora'), and RS čl. 88 st. 1 tač. 1, 2, 4 with čl. 98 st. 1 as a prohibition of a re-election beyond one (two for the college lecturer). Both prove the conflict for a docent re-elected once and for a college lecturer re-elected twice. Differences, none of which removes the collision: (1) the first module conditions the framework permission on the member meeting the title's conditions ('eligible'); the second does not, so its permission is broader, and the first is the more precise (a re-election is possible only for one who meets the conditions); the witnesses of both meet them or are not asked to. (2) The first counts elections (2 = one re-election), the second earlier re-elections (1); equivalent. (3) The second adds the theological exceptions (framework čl. 65 st. 1, RS čl. 150 st. 1) and the university/visoka škola and RS conditions to the scopes; the first leaves them to the situation type; the witnesses are outside the exceptions. (4) The first also proves that on the other reading (re-election only not excluded, the number left to RS law under čl. 63 st. 2) there is no collision anywhere (no_collision_notExcluded); the second encodes only the possibility reading and gives its reasons in the module's doc comment. The certification rests on that reading, taken independently by both sessions; it is the finding's interpretation, not settled by Lean. RS čl. 138 st. 1 plays no part (both witnesses elected under 67/20). The State-competence doubt is unchanged and decided by neither module: both take the framework law as binding on its own terms and prove only that no reconciling rule decides the collision. Certified means proved twice from formal versions of the texts, not that the State could bind the entity in higher education.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0325",
+    "theorem": "BihLaw.Findings.Bih0325.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0325CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0325CrossCheck.conflict",
+      "issue": "MH-572"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0070",
+  "title": "Appeal against the tender documents: ten days from publication (ZJN čl. 101 st. 1 tač. a–b, 50/24) vs from the appellant's first download (Portal Uputstvo čl. 9 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 101 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "quote": "u roku od deset dana od dana objave obavještenja u odnosu na podatke iz obavještenja o nabavci, odnosno u roku od deset dana od dana objave tenderske dokumentacije na sadržaj tenderske dokumentacije;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 101 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "u roku od deset dana od dana objave izmjene i/ili dopune tenderske dokumentacije u odnosu na sadržaj izmjene i/ili dopune tenderske dokumentacije;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o uslovima i načinu objavljivanja obavještenja i dostavljanja izvještaja o postupcima javnih nabavki na Portalu javnih nabavki",
+      "gazette": "Službeni glasnik BiH 80/22",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/bprha6Fdkgw=",
+      "quote": "Ako korisnik Portala preuzme tendersku dokumentaciju, izmjene i/ili dopune tenderske dokumentacije, za isti postupak javne nabavke više puta, rok za žalbu iz člana 101. stav (1) tačka a) i b) Zakona računa se od prvog preuzimanja tenderske dokumentacije, odnosno izmjena i/ili dopuna tenderske dokumentacije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 101 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Žalilac koji je propustio izjaviti žalbu prema odredbama st. (1) do (5) ovog člana gubi pravo tražiti ispitivanje zakonitosti po istom osnovu, u kasnijoj fazi postupka."
+    }
+  ],
+  "explanation": "An economic operator appeals against the content of the tender documents (or of an amendment to them) in an open procedure. The law counts the ten days from the day the documents (tač. a, as worded by 50/24, which replaced 'preuzimanja' with 'objave') or the amendment (tač. b, worded so since 59/22) were published on the portal; the Agency's Uputstvo of 80/22 counts the same deadline 'from the first download' by that user. Witness: documents published on 1 March, downloaded by the operator on 5 and 8 March, appeal on 13 March. Under the law the appeal is late (ten days ran out on 11 March) and the contracting authority must reject it as untimely (čl. 100 st. 1–2), and the operator loses the ground (čl. 101 st. 7); under the Uputstvo it is timely (the deadline runs to 15 March). For tač. a the collision arose with 50/24 (in 2022 the law still counted from 'preuzimanja', which the Uputstvo only made precise); for tač. b it existed from the day the Uputstvo was adopted. The Uputstvo's bases (ZJN čl. 36 st. 2, 74 st. 3, 75 st. 1, 90 st. 6: form and manner of notices and reports) do not reach appeal deadlines, and specialis does not reach across ranks. Neither 59/22 nor 50/24 has a transitional rule on bylaws (50/24 čl. 7 only keeps pending appeals under the old text). Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-115 (BihLaw.Findings.Bih0070, `conflict`): proved genuine by rank (`unsettled_of_rank_ne`; `law_prevails` by lex superior). Situation: one appeal against the content of the tender documents or of an amendment, in a procedure under čl. 101 st. 1 (the competitive request, st. 5, the negotiated procedure without notice, st. 4, and the direct agreement, st. 6, are outside both norms, as the Uputstvo cites only st. 1 tač. a–b); conduct: the day from which the authority counts the ten days. The Uputstvo's condition that the user downloaded more than once ('više puta') is encoded; with a single download the Uputstvo says nothing, so the finding covers repeated downloads only. `appeal_on_day_13` shows the effect (late under the law, timely under the Uputstvo) and `conflict_amendment` the tač. b case. Cross-checked in MH-312 (BihLaw.Findings.Bih0070CrossCheck, `conflict`, GenuineConflict; `collide_whenever_later`, `law_prevails`), written from the claim and the articles before the first module was opened. Both read čl. 101 st. 1 tač. a (second limb) and tač. b as counting ten days from publication and Uputstvo čl. 9 st. 2 as counting the same deadline from the first of several downloads; both restrict the two norms alike to the procedures under st. 1 (open, restricted, negotiated with notice, competitive dialogue; not st. 4–6), both encode 'više puta' (at least two downloads), both cover the documents and their amendments, both find no priority clause (the Uputstvo's bases do not reach appeal deadlines). Differences, none removing the conflict: (1) conduct: the cross-check takes the last day of the deadline, the first module the day it is counted from (the same ten days in both); (2) the cross-check also encodes 'korisnik Portala' (Uputstvo čl. 2 tač. b) in the Uputstvo's scope, which any operator downloading from the Portal is; (3) the first module puts 'download not before publication' into both scopes, the cross-check proves the collision for every first download later than publication (`collide_whenever_later`), which comes to the same. Certified.",
+  "explanation_bs": "Privredni subjekat izjavljuje žalbu na sadržaj tenderske dokumentacije (ili njene izmjene) u otvorenom postupku. Zakon rok od deset dana računa od dana kad je na portalu objavljena dokumentacija (tač. a, u tekstu izmjene 50/24, kojom je riječ 'preuzimanja' zamijenjena riječju 'objave') ili izmjena (tač. b, u tom tekstu od 59/22); Uputstvo Agencije iz 80/22 isti rok računa 'od prvog preuzimanja' od strane tog korisnika. Primjer situacije (svjedok dokaza): dokumentacija je objavljena 1. marta, privredni subjekat ju je preuzeo 5. i 8. marta, a žalbu je izjavio 13. marta. Po zakonu žalba je neblagovremena (deset dana isteklo je 11. marta) i ugovorni organ je mora odbaciti kao neblagovremenu (čl. 100 st. 1–2), a privredni subjekat gubi pravo po tom osnovu (čl. 101 st. 7); po Uputstvu je blagovremena (rok traje do 15. marta). Za tač. a sukob je nastao izmjenom 50/24 (2022. godine zakon je još računao rok od 'preuzimanja', što je Uputstvo samo preciziralo); za tač. b postoji od dana donošenja Uputstva. Pravni osnovi Uputstva (čl. 36 st. 2, 74 st. 3, 75 st. 1, 90 st. 6 ZJN: forma i način obavještenja i izvještaja) ne obuhvataju rokove za žalbu, a lex specialis ne djeluje između propisa različitog ranga. Ni 59/22 ni 50/24 nemaju prelaznu odredbu o podzakonskim aktima (čl. 7 izmjene 50/24 samo zadržava raniji tekst za žalbe u toku). Tekst: Zakon o javnim nabavkama kako je rekonstruisan u korpusu (39/14 sa izmjenama 59/22 i 50/24 koje je primijenio projekat skriptom scripts/corpus/procurement.py; službeni prečišćeni tekst ne postoji). Formalizovano u prvom dokazu (MH-115): dokazano kao pravi sukob zbog različitog ranga (zakon i podzakonski akt, pa lex specialis i lex posterior ne odlučuju, a nijedna klauzula ne daje prednost; po pravilu lex superior primjenjuje se zakon). Situacija: jedna žalba na sadržaj tenderske dokumentacije ili izmjene, u postupku iz čl. 101 st. 1 (konkurentski zahtjev, st. 5, pregovarački postupak bez objave obavještenja, st. 4, i direktni sporazum, st. 6, izvan su obje norme, jer Uputstvo upućuje samo na st. 1 tač. a–b); ponašanje: dan od kojeg ugovorni organ računa deset dana. Kodiran je uslov Uputstva da je korisnik preuzeo dokumentaciju 'više puta'; kod jednog preuzimanja Uputstvo ništa ne kaže, pa nalaz obuhvata samo ponovljena preuzimanja. Poseban dokaz pokazuje posljedicu na žalbi izjavljenoj 13. dana (neblagovremena po zakonu, blagovremena po Uputstvu), a drugi slučaj tač. b. Nezavisna provjera (MH-312), napisana na osnovu tvrdnje i članova prije nego što je prvi modul otvoren, dokazuje pravi sukob, sukob za svako prvo preuzimanje kasnije od objave i prednost zakona. Obje formalizacije čitaju čl. 101 st. 1 tač. a (drugi dio) i tač. b kao računanje deset dana od objave, a čl. 9 st. 2 Uputstva kao računanje istog roka od prvog od više preuzimanja; obje jednako ograničavaju dvije norme na postupke iz st. 1 (otvoreni, ograničeni, pregovarački s objavom, takmičarski dijalog; ne st. 4–6), obje kodiraju 'više puta' (najmanje dva preuzimanja), obje obuhvataju dokumentaciju i njene izmjene, i obje ne nalaze klauzulu o prednosti (osnovi Uputstva ne obuhvataju rokove za žalbu). Razlike, od kojih nijedna ne otklanja sukob: (1) ponašanje: nezavisna provjera uzima posljednji dan roka, a prvi modul dan od kojeg se rok računa (isti deset dana u oba); (2) nezavisna provjera u polje primjene Uputstva kodira i 'korisnik Portala' (čl. 2 tač. b Uputstva), a to je svaki privredni subjekat koji preuzima dokumentaciju sa Portala; (3) prvi modul u polje primjene obje norme unosi uslov da preuzimanje nije prije objave, a nezavisna provjera dokazuje sukob za svako prvo preuzimanje kasnije od objave, što izlazi na isto. Certificirano.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0070",
+    "theorem": "BihLaw.Findings.Bih0070.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0070CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0070CrossCheck.conflict",
+      "issue": "MH-312"
+    }
+  }
+}

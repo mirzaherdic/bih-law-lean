@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0305",
+  "title": "Return to regular schooling: a pupil may change status once in a school year (RS Pravilnik o upisu i načinu polaganja ispita vanrednih učenika 98/19, čl. 2 st. 4) vs a regular pupil who moved to part-time education during the year cannot continue regular education (Zakon o srednjem obrazovanju i vaspitanju čl. 97 st. 12)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о упису и начину полагања испита ванредних ученика",
+      "gazette": "Službeni glasnik Republike Srpske 98/19",
+      "article": "čl. 2 st. 4",
+      "url": "https://web.archive.org/web/20260113122709id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/PAO/Documents/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D1%83%D0%BF%D0%B8%D1%81%D1%83%20%D0%B8%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83%20%D0%BF%D0%BE%D0%BB%D0%B0%D0%B3%D0%B0%D1%9A%D0%B0%20%D0%B8%D1%81%D0%BF%D0%B8%D1%82%D0%B0%20%D0%B2%D0%B0%D0%BD%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D1%85%20%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B0.pdf",
+      "quote": "Ученик може у току једне школске године једном промијенити статус ученика."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о упису и начину полагања испита ванредних ученика",
+      "gazette": "Službeni glasnik Republike Srpske 98/19",
+      "article": "čl. 2 st. 3 tač. 1",
+      "url": "https://web.archive.org/web/20260113122709id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/PAO/Documents/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D1%83%D0%BF%D0%B8%D1%81%D1%83%20%D0%B8%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83%20%D0%BF%D0%BE%D0%BB%D0%B0%D0%B3%D0%B0%D1%9A%D0%B0%20%D0%B8%D1%81%D0%BF%D0%B8%D1%82%D0%B0%20%D0%B2%D0%B0%D0%BD%D1%80%D0%B5%D0%B4%D0%BD%D0%B8%D1%85%20%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA%D0%B0.pdf",
+      "quote": "Изузетно, осим лица из става 2. овог члана, право на ванредно образовање могу стећи и сљедећа лица: … 1) редован ученик који у току школске године одлучи да пређе на ванредно образовање,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 97 st. 12",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Učenik iz stava 3. tačka 1) ovog člana ne može nastaviti redovno obrazovanje."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 97 st. 3 tač. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Izuzetno, osim lica iz stava 2. ovog člana, pravo na vanredno obrazovanje mogu steći i sljedeća lica: … 1) redovan učenik koji u toku školske godine odluči da pređe na vanredno obrazovanje,"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-486 (BihLaw.Findings.Bih0305.conflict, genuine: bylaw against law, unsettled_of_rank_ne). Situation: a part-time pupil (the restriction is in the type, for both norms alike), whether he became part-time as a regular pupil who decided during the school year to move (law čl. 97 st. 3 tač. 1), and the changes of status he has made in the current school year. Conduct: the status he continues in. Law čl. 97 st. 12 is a prohibition with no time limit or exception (compliant: stay part-time). Rulebook čl. 2 st. 4 is read as a permission of one change of status in each school year, in either direction (doubt (1) below: read only as a limit it still allows the one change it counts). Witness: the candidate's, a pupil who moved to part-time in November 2024 and asks in September 2025 to continue the third grade as a regular pupil, his first change in 2025/26: allowed by the rulebook, forbidden by the law. Within one school year the two agree; enrolment conditions are not in question (law čl. 62 st. 1 concerns the first grade). Lex superior names the law; it does not settle. Cross-checked in MH-492 (BihLaw.Findings.Bih0305CrossCheck.conflict, GenuineConflict, unsettled_of_rank_ne; law_prevails), written from the claim and the articles before the first module was opened. Both read law čl. 97 st. 12 as a prohibition without time limit or exception on the pupil of st. 3 tač. 1, and rulebook čl. 2 st. 4 as a permission of one change of status in each school year, in either direction; both place the witness in the school year after the move (a pupil who moved to part-time during year N, no change yet in year N + 1, returns to regular education): allowed by the rulebook, forbidden by the law. Differences, none of which removes the collision: (1) the first module restricts the situation type to part-time pupils, the second writes that restriction into the rulebook's scope only (the conduct it models is the return to regular education); specialis does not reach across ranks, so the asymmetry orders nothing. (2) The first module's permission allows either status, the second's the return only; both allow the conduct of the witness. (3) Both note that read only as a limit ('at most once') st. 4 would grant nothing; the first adds that it still allows the one change it counts, the second leaves that reading aside; the permissive reading of 'може … промијенити' is the one both take, and the claim's. Candidate's analysis (MH-146): Addressees: the school deciding on enrolment and status, and the pupil. What each provision requires: the law lets a regular pupil move to part-time education during the school year (čl. 97 st. 3 tač. 1) and says that such a pupil 'ne može nastaviti redovno obrazovanje' (st. 12). The rulebook copies st. 1–3 (its čl. 2 st. 1–3), leaves out st. 12, and adds 'Ученик може у току једне школске године једном промијенити статус ученика' (čl. 2 st. 4): one change of status per school year, in either direction. Witness: a second-grade regular pupil moves to part-time education in November 2024 (one change in 2024/25). In September 2025 he asks to continue as a regular pupil in the third grade. The rulebook allows one change of status in the school year 2025/26; the law forbids him to continue regular education. Priority rules considered: bylaw against its law; superior does not settle. No express clause in the rulebook. Doubts a certify session must weigh: (1) st. 4 may be read only as a limit ('at most once a year') that grants nothing, so that whether a return is allowed is left to the law; the words 'може … промијенити' are a permission, and nothing else in the rulebook would give st. 4 work to do if it only repeated the limit. (2) Within one school year the two agree: the move to part-time is the one change. The collision arises from the second school year on. (3) A return may need other conditions (age, čl. 62 st. 1; enrolment, čl. 66); they are not in question in the witness if the pupil is 16. Text: the rulebook 98/19 (unamended). Law text: Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by the corpus (not an official consolidated text); čl. 97 st. 3 and 12 are the 2018 text, so the collision has existed since the rulebook took effect.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0305",
+    "theorem": "BihLaw.Findings.Bih0305.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0305CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0305CrossCheck.conflict",
+      "issue": "MH-492"
+    }
+  }
+}

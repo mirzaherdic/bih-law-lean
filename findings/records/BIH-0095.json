@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0095",
+  "title": "Auditor of a bank: the general meeting may appoint it until 30 September (ZoB čl. 118 st. 1) vs the Agency appoints it within 30 days of the annual general meeting if the bank has not complied with st. 1 (ZoB čl. 118 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 118 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Skupština banke, uz prethodnu saglasnost Agencije, imenuje društvo za reviziju najkasnije do 30. septembra tekuće godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 118 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Ukoliko banka ne postupi u skladu sa st. (1) i (2) ovog člana, Agencija će imenovati društvo za reviziju u roku od 30 dana od dana održavanja godišnje sjednice skupštine dioničara."
+    }
+  ],
+  "explanation": "A bank's annual general meeting is held on 15 June (the audit report is due by 31 May, čl. 124 st. 1, so annual meetings fall in the first half of the year) and appoints no auditor. Read as triggered by the annual meeting's omission, st. 3 obliges the Agency to appoint an auditor by 15 July, while st. 1 still allows the bank's meeting to appoint one until 30 September (two auditors, or the bank's right cut short). Read as triggered only by a breach of st. 1 (after 30 September), the Agency's 30 days from the annual meeting have run out before its duty arises. Either way the two paragraphs cannot both be followed in the common case of an annual meeting before September; no exception clause, one act. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-336: see rejected_reason (st. 3 is triggered by a breach of st. 1 or st. 2, which st. 1's permission never overlaps).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0095",
+    "theorem": "BihLaw.Findings.Bih0095.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-336): BihLaw.Findings.Bih0095.compatible. St. 3 applies when the bank 'ne postupi u skladu sa st. (1) i (2)': a breach. St. 1 gives the meeting until 30 September and does not mention the annual meeting, so before then the bank has not failed to comply with it; st. 3 arises after 30 September with no auditor appointed (st. 1's time has run out) or when an appointment was not delivered to the Agency within eight days (st. 2; the appointment has been made). St. 1's permission and st. 3's duty never govern the same situation. The finding's reading (st. 3 triggered by an annual meeting that appointed no auditor) needs words st. 3 does not have; amReading_collides records what it would give. What remains is a drafting slip, not a conflict: st. 3 counts the Agency's 30 days from the annual meeting, usually held in the first half of the year (the audit report is due by 31 May, čl. 124 st. 1), so by the time a breach of st. 1 exists the Agency's time has normally run out."
+}

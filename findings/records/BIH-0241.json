@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0241",
+  "title": "Files of the register of miscellaneous requests (RZ): destroyed after five years (FBiH Pravilnik o postupanju u zemljišnoknjižnim stvarima čl. 30 st. 2) vs land registers, auxiliary registers included, kept permanently (FBiH ZZK čl. 27 st. 1, čl. 15)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupanju u zemljišnoknjižnim stvarima",
+      "gazette": "Službene novine Federacije BiH 5/03, 10/07, 80/11, 6/22, 101/23",
+      "article": "čl. 30 st. 2",
+      "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/153995",
+      "quote": "Zbirni spisi i uz njih pripadajući dnevnici se uništavaju po isteku pet godina, ukoliko iz posebnih razloga predsjednik suda nije naredio duže vrijeme čuvanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupanju u zemljišnoknjižnim stvarima",
+      "gazette": "Službene novine Federacije BiH 5/03, 10/07, 80/11, 6/22, 101/23",
+      "article": "čl. 30 st. 1",
+      "url": "https://portalfo2.pravosudje.ba/vstvfo-api/vijest/download/153995",
+      "quote": "Zahtjevi za izdavanje prijepisa zemljišnoknjižnih uložaka i ostala prepiska koja ne pripada uz zahtjev za upis u zemljišnu knjigu, mogu biti registrirani u jednom posebnom dnevniku i uloženi u zbirne spise."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+      "article": "čl. 27 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
+      "quote": "Zemljišne knjige se trajno čuvaju u arhivu suda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+      "article": "čl. 15",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
+      "quote": "Zemljišna knjiga se sastoji od glavne zemljišne knjige, zbirke isprava i pomoćnih registara."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+      "article": "čl. 22",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
+      "quote": "Pored zemljišne knjige, vode se također slijedeći pomoćni registri: 1) registar vlasnika, 2) registar parcela, 3) dnevnik."
+    }
+  ],
+  "explanation": "Lead of mh-138-property-bylaws.md (FBiH rulebook čl. 30 st. 2, marked doubtful there). The rulebook, in its part 'Sedmi dio: Pomoćni registri', lets requests for copies of folios and other correspondence not belonging to a request for entry be registered in a special diary and kept in collected files, and destroys those files and diaries after five years unless the president of the court orders longer keeping. The law keeps land registers permanently (čl. 27 st. 1), and a land register consists of the main book, the collection of deeds and the auxiliary registers (čl. 15). On first reading, the rulebook destroys part of an auxiliary register. Text: law as in 19/03, not amended in these articles; rulebook čl. 30 as in 5/03, Croatian version, not amended.",
+  "rejected_reason": "The situations cannot overlap once the law's definitions are read (not proved; rejected by prose). The law names its auxiliary registers exhaustively: the register of owners, the register of parcels and the diary of requests for entry (čl. 22; čl. 25 st. 1: 'U dnevnik se registruju zahtjevi za upis'). The RZ diary and its collected files hold requests for copies and correspondence that by definition do not belong to a request for entry (rulebook čl. 30 st. 1), so they are neither the diary, nor the collection of deeds (deeds on which entries were made, rulebook čl. 23 st. 2), nor any other part of the land register under čl. 15. The permanent-keeping duty of čl. 27 st. 1 does not reach them, and destroying them after five years breaks no duty of the law. The rulebook's part title 'Pomoćni registri' is a heading of the rulebook, not the law's term.",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

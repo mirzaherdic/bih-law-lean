@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0466",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 27 st. 4 recognises as a tax-deductible expense withholding tax the payer computed and paid at its own expense where no double-tax treaty exists, while Zakon o porezu na dobit čl. 9 st. 1 tač. e makes withholding tax computed and paid at the payer's own expense a non-deductible expense without exception.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 9 st. 1 tač. e",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "porez po odbitku koji je obračunat i plaćen na vlastiti teret isplatioca"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 27 st. 4",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Porez po odbitku koji je porezni obveznik obračunao i platio na svoj teret, a s državom primatelja prihoda ne postoji Ugovor o izbjegavanju dvostrukog oporezivanja, tako obračunat i plaćen porez po odbitku predstavlja porezno priznat rashod."
+    }
+  ],
+  "explanation": "Proved in MH-553 and cross-checked in MH-566, both on the reading stated here. Situation: an FBiH company pays a consulting fee (law čl. 38 st. 1 tač. d) to a company resident in a state with which BiH has no double-tax treaty; by contract the fee is paid net, and the FBiH company computes the 10% withholding tax (čl. 38 st. 7) and pays it at its own expense. Why it collides: law čl. 9 st. 1 tač. e lists 'porez po odbitku koji je obračunat i plaćen na vlastiti teret isplatioca' among the non-deductible expenses (to be added back in the tax balance), with no condition about treaties; rulebook čl. 27 st. 4 says the same tax, where there is no treaty, 'predstavlja porezno priznat rashod'. The rulebook allows the deduction the law forbids (permission against duty). Čl. 8 of the law ('ukoliko nije drugačije propisano ovim zakonom') gives way only to the law itself; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: the law's 'na vlastiti teret isplatioca' is read as any withholding tax computed and paid at the payer's expense; the narrower reading, only tax the payer failed to withhold (rulebook čl. 27 st. 3, which the rulebook itself keeps non-deductible), is not followed, since the law's words are not so limited and st. 4 describes tax 'obračunao i platio na svoj teret'. Date: none of the eleven amending rulebooks changed čl. 27 (meta.json lists the edits), so st. 4 is the 88/16 text, and the law's čl. 9 is the 15/16 text (15/20 did not change it): both have governed together since 2016. Controls in the module: no collision where a treaty exists (no_collision_with_treaty) or where the tax was withheld from the recipient (no_collision_if_withheld). Cross-check (MH-566): a second module written without reading this one (BihLaw.Findings.Bih0466CrossCheck) proves the same permission conflict on the same reading. Both encode the law's tač. e with the same conditions (withholding tax computed and paid by the taxpayer as payer at its own expense, no treaty condition, no exception) and the rulebook's st. 4 with the same conditions plus the absence of a treaty with the recipient's state; both read st. 4 as a permission to deduct and tač. e as a duty to add back, and both rest on unsettled_of_rank_ne. Differences, none of which removes the collision: the second module names the taxpayer and 'computed and paid' as separate fields where the first has 'withholding tax due under čl. 38'; it adds a Prevails theorem (law_prevails: lex superior names the law); it reads 'na vlastiti teret isplatioca' and 'na svoj teret' as one condition without discussing the narrower reading (only tax the payer failed to withhold), which the first rejects for the reason given above; its witness (a fee to a recipient from a treaty-less state, the tax borne by the payer) is the same case as the first's.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0466",
+    "theorem": "BihLaw.Findings.Bih0466.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0466CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0466CrossCheck.conflict",
+      "issue": "MH-566"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0005",
+  "title": "Ban on asking parties for certificates on facts in official records (čl. 158 st. 4, added by 61/22) vs asking for 'posebni dokazi' of changed facts (čl. 164 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 164 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Kad je u pitanju sticanje ili gubljenje prava, a postoji vjerovatnoća da su se te činjenice i okolnosti naknadno izmijenile, ili ih na osnovu posebnih propisa treba posebno dokazati, službena osoba će tražiti da stranka podnese posebne dokaze o tim činjenicama i okolnostima, ili će ih organ sam pribaviti."
+    }
+  ],
+  "explanation": "In a procedure on acquiring a right, a party relies on an older extract from a register (čl. 164 st. 2 names 'izvod iz matične knjige'), and the facts have probably changed since. čl. 164 st. 2 lets the official require the party to bring 'posebne dokaze' of those facts, which for a fact kept in a register is a fresh extract, a public document; čl. 158 st. 4, added by the 2022 amendment (61/22), forbids demanding from parties certificates and other public documents on facts that authorities keep in official records. One norm permits what the other forbids. The authority can satisfy both by obtaining the data itself (the second option of čl. 164 st. 2), so this is no duty conflict. Doubts: čl. 158 st. 4 is later and narrower, and a court will likely read it as limiting čl. 164 st. 2 to evidence other than certificates from official records (lex posterior / lex specialis), which would make this a drafting gap of the amendment rather than a conflict; 61/22 changed čl. 14 and 158 but left čl. 164 and 165 (asking a party to produce a document) as they were.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0005",
+    "theorem": "BihLaw.Findings.Bih0005.not_genuine"
+  },
+  "found_in": "MH-61",
+  "found_at": "2026-12-14",
+  "rejected_reason": "Proved in Lean (MH-268): BihLaw.Findings.Bih0005.not_genuine. čl. 164 st. 2 is a duty with two alternatives ('službena osoba će tražiti da stranka podnese posebne dokaze … ili će ih organ sam pribaviti'), and obtaining the data ex officio, which čl. 158 st. 4 sentence 2 requires, honours both in every situation, so the norms never collide and no priority rule is needed. Lex posterior could not decide it anyway (provisions of one consolidated act are not ordered by it), and lex specialis cannot be proved: čl. 158 st. 4 covers every fact kept in official records, changed or not, so it is not narrower than čl. 164 st. 2. The reasoning of MH-64, of which the part on the second alternative is what the theorem proves: Resolved by lex specialis and lex posterior (MH-64). čl. 158 st. 4, written by the 2022 amendment (61/22, which also changed čl. 14), is the later and narrower rule: it covers only certificates and other public documents on facts the authorities keep in official records, and its second sentence says how such facts are established: 'Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.' čl. 14, as changed by the same act, repeats it: 'Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.' čl. 164 st. 2 is the older, general rule on changed facts and gives the official two ways ('službena osoba će tražiti da stranka podnese posebne dokaze … ili će ih organ sam pribaviti'); for facts in official records the later special rule settles which one to use, the second, which čl. 164 st. 2 itself offers. Read together, čl. 164 st. 2 lets the official ask the party for evidence other than certificates from official records, and nothing in either article is left without content. The amendment did not adjust čl. 164 or 165, which is a drafting gap, not a conflict."
+}

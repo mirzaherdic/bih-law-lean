@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0302",
+  "title": "Conduct grade after a reprimand of the director or of the teachers' council: 'задовољава' (RS Pravilnik o ocjenjivanju učenika u nastavi i polaganju ispita u srednjoj školi 24/19, čl. 26 st. 1 tač. 3) vs 'лоше' for the same reprimand (čl. 26 st. 1 tač. 4); 21 unexcused lessons also fall in both bands",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о оцјењивању ученика у настави и полагању испита у средњој школи",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 26 st. 1 tač. 3",
+      "url": "https://web.archive.org/web/20260113123713id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20ocjenjivanju%20-%20srednje%202019.pdf",
+      "quote": "Оцјена из владања се смањује у случају када је ученику изречена васпитнодисциплинска мјера за повреду обавезе ученика и неоправданог изостајања са наставе и других облика васпитно-образовног рада, и то: … за укор директора или наставничког вијећа школе или неоправдано изостајање са наставе од 16 до 21 часа и за теже повреде обавеза, владање се оцјењује описном оцјеном задовољава"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о оцјењивању ученика у настави и полагању испита у средњој школи",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 26 st. 1 tač. 4",
+      "url": "https://web.archive.org/web/20260113123713id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20ocjenjivanju%20-%20srednje%202019.pdf",
+      "quote": "Оцјена из владања се смањује у случају када је ученику изречена васпитнодисциплинска мјера за повреду обавезе ученика и неоправданог изостајања са наставе и других облика васпитно-образовног рада, и то: … за укор директора или наставничког вијећа школе или неоправдано изостајање са наставе од 21 до 26 часова и за теже повреде обавеза, владање се оцјењује описном оцјеном лоше"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 75 st. 10",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Zaključnu ocjenu vladanja na prijedlog odjeljenskog starješine utvrđuje odjeljensko vijeće, a verifikuje nastavničko vijeće"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-147 (BihLaw.Findings.Bih0302.conflict on the narrowest parse, conflict_every_parse on all three; genuine within one act: the conditions cross through the absence bands, unsettled_within_act_of_incomparable). Situation: a pupil when the conduct grade is set (a measure imposed; a reprimand of the director or of the teachers' council; unexcused lessons; a graver breach). Conduct: the conduct grade, one of five. 'за укор … или неоправдано изостајање … и за теже повреде обавеза' is parsed three ways: (reprimand or absences) and a graver breach; reprimand, or (absences and a graver breach); any one of the three. On each, tač. 3 and tač. 4 have the same reprimand trigger. Witness: a pupil who started a fight (law čl. 83 st. 2 tač. 6) and got a reprimand of the director (law čl. 82 st. 2 tač. 3), three unexcused lessons: tač. 3 fixes 'задовољава', tač. 4 'лоше'. Bands read as inclusive (they share 21, a second collision not needed). čl. 24 st. 3 lets the class council decide the elements of the grade, not which of two fixed outcomes to give. Candidate's analysis (MH-146): Addressees: the class council, which sets the final conduct grade on the class teacher's proposal and has it verified by the teachers' council (law čl. 75 st. 10; rulebook čl. 25). What each provision requires: čl. 26 st. 1 says the conduct grade 'се смањује' when a disciplinary measure was imposed, 'и то' (as follows): tač. 3 gives 'задовољава' 'за укор директора или наставничког вијећа школе или неоправдано изостајање са наставе од 16 до 21 часа и за теже повреде обавеза'; tač. 4 gives 'лоше' for the same two reprimands 'или неоправдано изостајање са наставе од 21 до 26 часова и за теже повреде обавеза'. The reprimand trigger is word for word the same in both points, and the absence bands share the value 21. Witness: a pupil gets a reprimand of the director (law čl. 82 st. 2 tač. 3) for a fight, a graver breach (law čl. 83 st. 2 tač. 6), and has 3 unexcused lessons. Every condition of tač. 3 holds (reprimand of the director; a graver breach), and every condition of tač. 4 holds (the same). Tač. 3 requires the grade 'задовољава', tač. 4 requires 'лоше'; one grade is given (law čl. 75 st. 9), so no grade honours both. A second witness: exactly 21 unexcused lessons with a reprimand of the teachers' council. Priority rules considered: both points are of one paragraph (no posterior); for the reprimand case their conditions are identical, so neither is narrower (no specialis); no express clause. The law does not tie measures to conduct grades, so it does not decide. Doubts a certify session must weigh: (1) the 'или … и за теже повреде обавеза' structure can be parsed as (reprimand or absences) and graver breaches, or as reprimand, or (absences and graver breaches); on every parse the reprimand case stays identical in both points. (2) Čl. 24 st. 3 ('О свим елементима и показатељима утврђивања владања ученика одлучује одјељењско вијеће') may be read as leaving the choice between the two points to the council; against this, čl. 26 st. 1 says 'владање се оцјењује описном оцјеном …', a fixed outcome. (3) A reading by escalation (tač. 4 for a second reprimand) has no words in the text. Text: the rulebook 24/19, the Ministry's own copy, unamended per meta.json. Law text: Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by the corpus (not an official consolidated text); čl. 75 st. 10 is unamended. Cross-check (MH-485): certified. The second formalization (BihLaw.Findings.Bih0302CrossCheck, written before the first module was opened) proves the conflict on the parse 'each item a ground' (conflict: a director's reprimand and 21 unexcused lessons) and on the conjunctive parse '(reprimand or absences) and a graver breach' (conflict_conjunctive: the same pupil with a graver breach), the first module's narrowest parse; that witness meets all three parses of the first module. Same conditions: the lead-in's imposed measure, the reprimand of the director or the teachers' council, the absence bands read inclusive (sharing 21), the graver breach. Differences, none of which removes the collision: (1) the second models čl. 26 st. 3 (grade improved after positive change) as an exception to both points, the first does not; the witnesses have no such change. (2) The first's witness has three unexcused lessons, the second's 21 (the shared value of the bands). (3) The second's 'each item a ground' witness flags no graver breach; since unexcused absence is itself a graver breach under the law (čl. 83 st. 2 tač. 11), the realistic witness is the conjunctive one, which covers every parse. (4) The second noted čl. 26 st. 2 (the teachers' council expels for a graver breach): it does not remove the collision, as the law makes expulsion possible, not mandatory, for a graver breach (čl. 83 st. 1 'može se izreći samo') and tač. 3 and 4 themselves pair a reprimand with graver breaches.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0302",
+    "theorem": "BihLaw.Findings.Bih0302.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0302CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0302CrossCheck.conflict_conjunctive",
+      "issue": "MH-485"
+    }
+  }
+}

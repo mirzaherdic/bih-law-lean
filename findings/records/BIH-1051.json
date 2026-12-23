@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1051",
+  "title": "Who appoints and dismisses the director of the ZDK health insurance institute: the governing board, with the Government's consent (ZDK Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje čl. 15 st. 1 alineja 11) vs the cantonal government (FBiH Zakon o zdravstvenom osiguranju čl. 105 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o osnivanju javne ustanove Kantonalni zavod za zdravstveno osiguranje",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 11/97, 2/98, 11/98",
+      "article": "čl. 15 st. 1 alineja 11",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6866",
+      "quote": "imenuje i razriješava direktora Zavoda na prijedlog ministra zdravlja uz saglasnost Vlade"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 105 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Direktora kantonalnog zavoda osiguranja imenuje i razrješava vlada kantona na prijedlog kantonalnog ministra."
+    }
+  ],
+  "explanation": "Found in MH-853 (documentation/leads/mh-853-zdk-health-insurance-institute.md). Situation: the institute's director is to be appointed (or dismissed), and the cantonal minister of health has made a proposal. Why it collides: the cantonal provision has the governing board appoint and dismiss, the Government only consenting; the federal law has the cantonal government appoint and dismiss. An appointment is read as one act of one organ, as in the certified BIH-0292, so naming two organs leaves no conduct that honours both. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes and their organs; the cantonal law has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Relation to BIH-1050: the canton brought čl. 17 of the same law into line with the federal rule by 2/98, seven weeks after the federal law entered into force, but not čl. 15. This finding is recorded apart because the federal rule is a second, independent reason why alineja 11 cannot stand; if BIH-1050 is settled in favour of čl. 17, alineja 11 no longer governs and this finding falls with it. Doubt: 'imenuje' in čl. 15 read as a preparatory decision of the board would remove the collision; the words do not say so. Does the 1997 law still govern? Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. The institute's founding law is read as not ended by it: federal čl. 15 has every canton's institute founded, the canton's Assembly amended this law as a law in force on 20 February and 7 August 1998, and gazette acts up to 2026 cite it (corpus notes, MH-746). The certifying session should settle this first. Text: 11/97 with 2/98 and 11/98 applied, transcribed by hand from scans (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+  "found_in": "MH-853",
+  "found_at": "2026-12-22"
+}

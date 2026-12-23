@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0075",
+  "title": "Appeal fee at exactly 9 000 000 KM: 11 250 KM (ZJN čl. 108 st. 1 tač. f, 'do 9.000.000,00 KM') vs 15 000 KM (tač. g, 'jednaka ili veća od 9.000.000,00 KM')",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 108 st. 1 tač. f",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "quote": "f) 11.250,00 KM za procijenjenu vrijednost nabavke od 800.001,00 KM do 9.000.000,00 KM;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 108 st. 1 tač. g",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "quote": "g) 15.000,00 KM kada je vrijednost nabavke jednaka ili veća od 9.000.000,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 100 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/AdO1PKmvmUk=",
+      "quote": "Ako u roku za izjavljivanje žalbe nije dostavljen dokaz iz člana 105. stav (1) tačka i) ovog zakona o plaćenoj naknadi za pokretanje žalbenog postupka, u iznosu propisanom članom 108. ovog zakona, na osnovu kojeg se može nesumnjivo utvrditi da je transakcija izvršena, ugovorni organ odbacit će žalbu kao neurednu bez pozivanja žalioca na dopunu ili ispravak."
+    }
+  ],
+  "explanation": "An appellant challenges a procurement whose estimated value is exactly 9 000 000,00 KM (the works threshold of čl. 14 st. 3). Fee class f ('od 800.001,00 KM do 9.000.000,00 KM') sets 11 250 KM and class g ('jednaka ili veća od 9.000.000,00 KM') 15 000 KM; both classes include the value. The amount matters: proof of a fee not 'u iznosu propisanom članom 108' makes the appeal irregular, and čl. 100 st. 3 obliges the contracting authority to reject it without inviting a correction, with no appeal to the URŽ. Paid 11 250 KM, the appeal is regular under tač. f and must be rejected under tač. g. Neither class is narrower than the other and no clause orders them (st. 2, 3 and 5 concern the basis of the value, lots and unknown values). The overlap was in 59/22 (7 500 / 10 000 KM) and 50/24 kept it. A drafting slip ('do' where 'do 8.999.999,99' or 'veća od' was meant); low severity. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-313 (BihLaw.Findings.Bih0075): classes f and g as two duties fixing the fee the authority requires as 'propisan' (st. 4, čl. 100 st. 3), st. 5 (value unknown or unpublished) as an exception of both; the witness is a value of exactly 9 000 000,00 KM; neither class is narrower (800 001,00 KM only in f, 10 000 000,00 KM only in g), so `unsettled_within_act_of_incomparable`; `overlap_only_at_threshold` shows the overlap is that one value. Cross-checked in MH-314 (BihLaw.Findings.Bih0075CrossCheck, written before reading this module): the same two duties over the same conditions (the value from 800 001 to 9 000 000 KM inclusive for f, at least 9 000 000 KM for g, st. 5 as an exception of both), proved by `unsettled_within_act_of_incomparable`. Both read 'do 9.000.000,00 KM' as inclusive; the cross-check adds why: every band of the scale ends 'do X,00' and the next begins 'od X+1,00', so a 'do' bound outside its band would leave 50 000,00, 80 000,00 KM, … with no fee. Differences, none removing the conflict: (1) the cross-check's conduct is the fee the appellant pays, the first module's the fee the authority requires as 'propisan' (st. 4, čl. 100 st. 3); both treat the amount as fixed ('u iznosu od', 'odgovarajući iznos'), not a minimum; (2) the cross-check counts whole KM and adds that an appeal was lodged, the first counts hundredths of a KM so the bounds are exact; (3) witnesses alike (9 000 000 KM). Certified.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0075",
+    "theorem": "BihLaw.Findings.Bih0075.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0075CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0075CrossCheck.conflict",
+      "issue": "MH-314"
+    }
+  }
+}

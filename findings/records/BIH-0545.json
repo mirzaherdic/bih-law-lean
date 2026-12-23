@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0545",
+  "title": "Municipality or Canton a party to the urban-planning-consent procedure 'ako ispunjava neki od uslova iz prethodnog stava' (USK Zakon o prostornom uređenju i građenju čl. 71a st. 3): the preceding paragraph, st. 2, reads only 'Briše se.', so it states no condition and the rule applies to nothing",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71a st. 3",
+      "quote": "Strankom u postupku smatra se i Općina, odnosno Kanton ako ispunjava neki od uslova iz prethodnog stava."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71a st. 2",
+      "quote": "Briše se."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71a st. 1",
+      "quote": "Prije izdavanja urbanističke saglasnosti, nadležni organ uprave dužan je strankama u postupku pružiti mogućnost uvida u idejni projekat radi izjašnjenja."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ako ispunjava neki od uslova iz prethodnog stava",
+    "why_unsatisfiable": "the paragraph before st. 3 is st. 2, whose whole text in the consolidated text 8/25 is 'Briše se.' (an amending law between 12/13 and 1/25 deleted it and the consolidation kept the number); it states no condition, so nothing can meet 'neki od uslova iz prethodnog stava' and the Municipality or the Canton is never made a party by this rule; st. 1, the paragraph before that, states no condition of party status either"
+  },
+  "explanation": "Proved in MH-625 (BihLaw.Findings.Bih0545.defect : DeadRule) and cross-checked in MH-626 (BihLaw.Findings.Bih0545CrossCheck.defect : DeadRule), written from the claim and čl. 71a without the first module. Both encode the same conditions: the body is 'Općina, odnosno Kanton' (either of the two) and it meets at least one condition of party status that the paragraph named by 'prethodni stav' states ('neki od uslova': some, not all); both take st. 2, the paragraph numbered just before st. 3, as that paragraph and find it states none ('Briše se.'), both prove the rule dead also if 'prethodni stav' is read as st. 1, the last paragraph with text (first module dead_on_lastInForce, cross-check dead_on_st1_reading), and both show the rule would live had the paragraph stated a condition (live_if_listed, repaired_live). Differences, none of them affecting the result: the first module numbers a paragraph's conditions and the cross-check names them by their wording (`meets : String → Bool`); the first writes the rule's effect as a permission (status rule), the cross-check as the authority's duty to treat the body as a party; DeadRule looks at the conditions only. Certified. Lean: the paragraphs of čl. 71a and the conditions of party status each lists (none: st. 1 states the authority's duty towards 'strankama u postupku' without saying who they are, st. 2 reads 'Briše se.', st. 3 is the rule itself, st. 4–9 the public call, invitations, time limits and statements); the rule's conditions are that the body is 'Općina, odnosno Kanton' and that it meets one of the conditions the preceding paragraph lists. Reading: 'neki od uslova iz prethodnog stava' is one of the conditions the paragraph numbered just before st. 3, st. 2, lists. The module also proves the rule dead if 'prethodni stav' is read as the last paragraph still in force, st. 1 (dead_on_lastInForce), and shows the death comes only from the empty paragraph: had the paragraph listed one condition the Municipality meets, the rule would live (live_if_listed). History: the project's record of the amending laws (documentation/leads/mh-598-usk-spatial-history.md, MH-598) has čl. 71a inserted by 8/13 with nine paragraphs and st. 2 deleted by 3/16; the deleted text is not in corpus/ and was not used. Earlier note (MH-155): Found in MH-155 (lead of the MH-154 extraction). Čl. 71a governs the parties to the procedure for an urban planning consent (urbanistička saglasnost, čl. 70-74). St. 3 makes the Municipality or the Canton a party 'if it meets one of the conditions of the preceding paragraph'. The preceding paragraph, st. 2, reads in full 'Briše se.': an amending law deleted it before the 2025 consolidation, which keeps the deleted paragraph's number (meta.json notes; čl. 112, the parties to the building-permit procedure, was deleted the same way). Read as written, the condition of st. 3 holds in no case: a dead rule of the BIH-0441 shape (the same sentence in the FBiH Zakon o prostornom planiranju čl. 56 st. 4, whose reference names a paragraph with no condition). St. 5 and st. 6 of the same article still refer to 'stranke iz stava (2)' (st. 6 is BIH-0546). The scripts/lint checker does not catch it: it reports references to deleted whole articles only. Doubt: the amending law that deleted st. 2 was not read (the amending laws 3/16 to 1/25 are not in corpus/), so what st. 2 listed is unknown; it presumably listed the parties (owners and holders of real rights on the plot and on neighbouring plots, as FBiH čl. 56 st. 3 does), and its deletion may have been meant to leave party status to the Zakon o upravnom postupku, which would make st. 3 superfluous rather than wrong. Either way the rule, as the text stands, never applies; a reader who takes 'prethodni stav' to mean st. 1 finds no condition there either. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+  "found_in": "MH-155",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0545",
+    "theorem": "BihLaw.Findings.Bih0545.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0545CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0545CrossCheck.defect",
+      "issue": "MH-626"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0483",
+  "title": "Pravilnik o primjeni Zakona o porezu na dohodak (FBiH) čl. 21 st. 8 and 9 and čl. 69 st. 2 and 3 give opposite outcomes for a child living with one parent whose alimony is exactly 300,00 KM a month: no deduction for that parent (čl. 21) or a dependant whose deduction is split (čl. 69, as Zakon o porezu na dohodak čl. 24 st. 3 and 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 21 st. 8",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "dijete rastavljenih roditelja se ne može smatrati izdržavanim članom uže porodice roditelja ili staratelja sa kojim živi u zajedničkom domaćinstvu, ukoliko drugi roditelj plaća alimentaciju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 21 st. 9",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "Ukoliko je mjesečni iznos alimentacije, računajući i eventualne druge vlastite prihode koji se ne smatraju dohotkom, manji od 300,00 KM tada se, shodno odredbama člana 24. stav (4) Zakona, lični odbitak ravnomjerno raspoređuje na oba roditelja koja izdržavaju dijete, ukoliko se ne dogovore drugačije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 69 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "Dijete koje živi u zajedničkom domaćinstvu sa jednim od roditelja smatra se izdržavanim članom domaćinstva tog roditelja u slučaju da prihod od alimentacije tog djeteta ne prelazi iznos od 3.600,00 KM godišnje odnosno 300,00 KM mjesečno, a dijete nema drugih prihoda koji se ne smatraju dohotkom u skladu sa članom 5. Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 69 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "U slučaju iz stava (2) ovog člana, lični odbitak se ravnomjerno raspoređuje ukoliko se roditelji ne dogovore drugačije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 24 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "Izdržavanim članovima uže porodice i izdržavanom djecom iz stava (2) ovog člana smatraju se fizička lica čiji dohodak i drugi prihodi koji se, u smislu ovog Zakona, ne smatraju dohotkom, u godini za koju se utvrđuje porez na dohodak ne prelaze iznos osnovnog ličnog odbitka iz stava (1) ovog člana."
+    }
+  ],
+  "explanation": "Proved in MH-597 on the readings stated here. Found in MH-541. Situation: a divorced father pays court-ordered alimony of 300,00 KM a month (3.600 KM a year) for a child with no other receipts who lives with the mother; the Porezna uprava enters the mother's dependants on her Porezna kartica (Obrazac PK-1002), which čl. 66 st. 1 carries into her annual deduction ('za iznos ličnog odbitka utvrđenog na osnovu Porezne kartice'). Why it collides: čl. 21 st. 8 says a child of divorced parents 'se ne može smatrati izdržavanim članom uže porodice roditelja ili staratelja sa kojim živi', if the other parent pays alimony; st. 9 takes out the case where the monthly alimony with the child's other receipts is 'manji od 300,00 KM' (deduction split between both parents). 300,00 KM is not 'manji od' 300,00 KM, so st. 8 governs: not the mother's dependant. Čl. 69 st. 2: the child living with one parent 'smatra se izdržavanim članom domaćinstva tog roditelja' if its alimony 'ne prelazi iznos od 3.600,00 KM godišnje odnosno 300,00 KM mjesečno' and it has no other receipts not deemed income; st. 3 splits the deduction. Two duties on one entry (counts / does not count) that nothing honours together. Both paragraphs are the original 48/21 text of one rulebook (20/22 čl. 3 changed only čl. 21 st. 1, 2 and 4), with no clause on priority; their conditions cross (čl. 69 st. 2 does not require divorced parents and stops at 300,00 KM; čl. 21 st. 8 reaches any amount of alimony but only divorced parents), so lex specialis picks neither and posterior does not apply within one act (unsettled_within_act_of_incomparable). Exactly at the boundary: for a child of divorced parents living with one of them with no other receipts, the paragraphs collide iff the alimony is 300,00 KM (collide_iff); below it st. 9 applies and both give the mother a share (no_collision_below), above it čl. 69 st. 1 agrees with čl. 21 st. 8 (no_collision_above). Readings: (1) the boundary words as printed ('manji od' excludes 300,00 KM, 'ne prelazi' includes it), amounts in fening; (2) čl. 21 st. 9 is an exception to st. 8, kept as an Exception; (3) neither paragraph's words confine it to the monthly card or to the annual return; čl. 66 st. 1 ties the annual deduction to the card, so both decide one status. The finding's doubt (čl. 21 confined to the card, čl. 69 to the annual return) would leave a card the annual rule contradicts rather than no clash; (4) the witness's alimony is the same each month, so the yearly and monthly figures give the same answer. Zakon o Poreznoj upravi čl. 2 st. 1 (priority in listed procedural matters) says nothing on dependants and does not reach a clash inside one rulebook. Related, not formalized: the law, čl. 24 st. 3 ('ne prelaze iznos osnovnog ličnog odbitka') and st. 4 (equal split among all who support), agrees with čl. 69 at this boundary; and law čl. 24 st. 3 counts 'drugi prihodi koji se, u smislu ovog Zakona, ne smatraju dohotkom', a list (čl. 5) that does not name alimony, so whether the law counts alimony at all is a further question not decided here. The same boundary recurs in čl. 21 st. 7 ('niži od 300,00 KM' for a former spouse) against čl. 65 st. 4 ('ne prelaze'). Low severity: one boundary amount, though a common court-ordered figure. Cross-check (MH-603): a second module written without reading this one (BihLaw.Findings.Bih0483CrossCheck) proves the same conflict, on the same witness (a divorced father pays exactly 300,00 KM a month, 3.600,00 KM a year, for a child with no other receipts who lives with the mother). Same conditions: čl. 21 st. 8 with divorced parents, the child living with the parent, the other parent paying alimony, and st. 9 ('manji od 300,00 KM', alimony with other receipts) as an Exception; čl. 69 st. 2 with the child living with one parent, alimony not above 300,00 KM ('ne prelazi', inclusive) and no other receipts not deemed income. Same reading: chapter II and chapter VI decide one status, because the deduction is the factor of the Porezna kartica used both monthly (čl. 21 st. 1-2, čl. 23 st. 1) and for the annual base (čl. 66 st. 1). Same priority: one act, the conditions cross, unsettled_within_act_of_incomparable. Differences, none of which removes the conflict: (1) the cross-check adds to both norms alike that the custodial parent is a resident taxpayer (law čl. 2 st. 3-4, čl. 24 st. 1-2); (2) it states the other parent's payment as its own field where this module reads it from a positive amount; (3) it requires both the monthly 300,00 KM and the yearly 3.600,00 KM of čl. 69 st. 2 (the narrower reading of 'odnosno'), where this module takes the monthly figure, the alimony being the same each month; (4) its conduct is the custodial parent's share in percent (0 under čl. 21 st. 8, 50 under čl. 69 st. 3) and it puts 'ukoliko se roditelji ne dogovore drugačije' into čl. 69's conditions, where this module's Bool conduct (counts or not) leaves the split aside; an agreement giving the custodial parent nothing would make the two agree on the share, but not on whether the child is her dependant, and the witness has no agreement. Neither module dates the witness beyond the tax year; both paragraphs are the 48/21 text in force since June 2021. Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0483",
+    "theorem": "BihLaw.Findings.Bih0483.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0483CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0483CrossCheck.conflict",
+      "issue": "MH-603"
+    }
+  }
+}

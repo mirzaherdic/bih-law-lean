@@ -1,0 +1,77 @@
+{
+  "id": "BIH-0001",
+  "title": "Enforceability of a decision without a time limit: the 15 days counted from issue (čl. 259 st. 5 sentence 2) and from enforceability (sentence 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 259 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Ako rješenjem nije određen rok za izvršenje radnje, rješenje postaje izvršno u roku od 15 dana od dana donošenja rješenja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 259 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Rješenjem ostavljeni rok za izvršenje rješenja, odnosno propisani rok od 15 dana za izvršenje počinje teći od dana kad rješenje, u smislu st. 3. i 4. ovog člana, postane izvršno."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 259 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Rješenje doneseno u upravnom postupku izvršava se pošto postane izvršno."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 259 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Prvostepeno rješenje postaje izvršno: 1) istekom roka za žalbu, ako žalba nije izjavljena;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 219 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "U toku roka za žalbu rješenje se ne može izvršiti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 219 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Izuzetno, rješenje se može izvršiti u žalbenom roku, kao i pošto je žalba izjavljena, ako je to zakonom predviđeno ili ako bi usljed odgađanja izvršenja bila nanesena kojoj stranci šteta koja se ne bi mogla popraviti."
+    }
+  ],
+  "explanation": "Both sentences of čl. 259 st. 5 govern the same decisions: a decision that orders an act but sets no time limit for it (the dispositive must set one, čl. 199 st. 4, so the case is a defective but real decision; sentence 2 presupposes it). Sentence 2 makes such a decision enforceable within 15 days 'od dana donošenja rješenja', i.e. counts the 15 days from the day of issue. Sentence 3 starts the same 'propisani rok od 15 dana za izvršenje' (the only 15-day period the paragraph prescribes) on the day the decision becomes enforceable under st. 3 and 4, which for an appealable first-instance decision not appealed is the day the appeal period, counted from service (čl. 218), runs out. Witness (Lean, BihLaw.Findings.Bih0001.conflict): a first-instance decision is issued on 1 March, served on 10 March, and not appealed; sentence 2 counts the 15 days from 1 March, sentence 3 from 25 March. BihLaw.Findings.Bih0001.conflict_whenever_appealable proves the same for every appealable first-instance decision without a time limit that is not appealed and is served no earlier than it is issued. Sentence 2 cannot be read as a 'zakonom predviđeno' exception (čl. 219 st. 2) to the ban on execution during the appeal period (čl. 219 st. 1): the exception is 'izuzetno', sentence 2 covers every decision without a time limit, and sentence 3 of the same paragraph ties the 15 days to enforceability under st. 3 and 4, i.e. to the end of the appeal period; where the law means a decision to be executed during the appeal period it says so ('ako žalba ne odgađa izvršenje', which the dispositive must state). Read on its own, sentence 2 with st. 2 would permit execution during the appeal period, which čl. 219 st. 1 forbids (BihLaw.Findings.Bih0001.execution_in_appeal_period: execution on 17 March in the witness; the encoded exceptions of čl. 219 st. 2, another law or irreparable harm, are absent). No override in the act settles which start day applies. Sentence 3 is probably the rule the legislator meant and 'od dana donošenja' in sentence 2 a slip carried over into all three laws; as enacted, the paragraph fixes two first days for one period, which moves the day the decision may be executed (here 17 March or 10 April) and every period counted from enforceability. Through čl. 260 st. 4 the paragraph also applies to zaključci. The FBiH (čl. 267 st. 4, BIH-0002) and Brčko (čl. 250 st. 4, BIH-0003) laws carry the same sentences; that is a parallel in separate legal orders, not a conflict between them. Text: the Parliamentary Assembly's unofficial consolidated text (August 2016). Cross-check (MH-265): a second formalization written without seeing the first, BihLaw.Findings.Bih0001CrossCheck, proves the conflict too (BihLaw.Findings.Bih0001CrossCheck.conflict, a GenuineConflict). Its witness: a decision issued on day 1, served on day 3, not appealed; sentence 2 ends the 15 days on day 16, sentence 3 starts them on day 18 (st. 3 tač. 1) and ends them on day 33. Both read the same conditions: a decision ordering an act with no time limit (both sentences; čl. 199 st. 4 requires a time limit, so the case is a defective decision), enforceability under st. 3 for a first-instance decision (service where no appeal lies or the appeal does not suspend execution, otherwise the end of the 15-day appeal period counted from service, čl. 218, days counted under čl. 91 st. 2), second-instance decisions (st. 4) left out. Differences: (1) the first module's conduct is the first day of the 15 days and the second's their last day, the same choice shifted by 15. (2) The second also models st. 3 tač. 4 (appeal dismissed or rejected, enforceable on service of that decision), and proves the collision for every such decision served after the day of issue whichever point of st. 3 applies and whether or not the appeal suspends execution (BihLaw.Findings.Bih0001CrossCheck.collide_of_served_after); it also marks the boundary: served on the day of issue, the two sentences still collide where the appeal suspends execution and is not filed, and agree where it does not suspend execution (collide_same_day_suspensive, no_collision_same_day_nonsuspensive). (3) The first module counts only a law as taking away the appeal's suspensive effect (čl. 219 st. 2, first ground) and keeps irreparable harm as a separate field used only by execution_in_appeal_period; the second treats an order to execute pending appeal on the ground of irreparable harm as making the appeal non-suspensive (tač. 3). The witnesses have neither, so the conflict does not depend on the difference. (4) An error in the first module, fixed there: it restricted sentence 3 alone to the cases it models (enforceableDay ≠ none). Under the priority rules of MH-261 that makes sentence 3 strictly narrower than sentence 2, so lex specialis would settle the pair, although the restriction is a limit of the model and not a condition of sentence 3 (both sentences govern the same decisions). MH-265 puts the restriction in sentence 2 too and adds BihLaw.Findings.Bih0001.genuine (GenuineConflict: two sentences of one paragraph with the same conditions, neither yielding, are settled by no rule). Neither formalization leaves out a condition that removes the conflict.",
+  "explanation_bs": "Obje rečenice čl. 259 st. 5 uređuju ista rješenja: rješenje kojim se nalaže neka radnja, a ne određuje rok za njeno izvršenje (dispozitiv mora odrediti taj rok, čl. 199 st. 4, pa je riječ o manjkavom, ali stvarnom rješenju; rečenica 2 takav slučaj pretpostavlja). Rečenica 2 čini takvo rješenje izvršnim u roku od 15 dana 'od dana donošenja rješenja', tj. računa 15 dana od dana donošenja. Rečenica 3 isti 'propisani rok od 15 dana za izvršenje' (jedini rok od 15 dana koji stav propisuje) počinje računati od dana kad rješenje postane izvršno u smislu st. 3 i 4, a to je, za prvostepeno rješenje protiv kojeg je žalba dopuštena, a nije izjavljena, dan kad istekne rok za žalbu, koji se računa od dostavljanja (čl. 218). Primjer situacije (svjedok prvog dokaza): prvostepeno rješenje doneseno je 1. marta, dostavljeno 10. marta i protiv njega nije izjavljena žalba; rečenica 2 računa 15 dana od 1. marta, rečenica 3 od 25. marta. Prvi dokaz isto dokazuje i za svako prvostepeno rješenje protiv kojeg je žalba dopuštena, kojim nije određen rok za izvršenje, protiv kojeg žalba nije izjavljena i koje nije dostavljeno prije dana donošenja. Rečenica 2 ne može se čitati kao izuzetak 'zakonom predviđeno' (čl. 219 st. 2) od zabrane izvršenja u toku roka za žalbu (čl. 219 st. 1): izuzetak važi 'Izuzetno', rečenica 2 obuhvata svako rješenje bez roka za izvršenje, a rečenica 3 istog stava veže 15 dana za izvršnost u smislu st. 3 i 4, tj. za istek roka za žalbu; kad zakon hoće da se rješenje izvrši u toku roka za žalbu, on to kaže ('ako žalba ne odgađa izvršenje', što mora biti navedeno u dispozitivu). Čitana sama za sebe, rečenica 2 zajedno sa st. 2 dozvoljavala bi izvršenje u toku roka za žalbu, što čl. 219 st. 1 zabranjuje (to je posebno dokazano: u primjeru izvršenje 17. marta; kodirani izuzeci iz čl. 219 st. 2, drugi zakon ili šteta koja se ne bi mogla popraviti, nisu prisutni). Nijedna odredba akta o prednosti ne rješava koji se početni dan primjenjuje. Rečenica 3 je vjerovatno pravilo koje je zakonodavac htio, a 'od dana donošenja' u rečenici 2 omaška prenesena u sva tri zakona; kako je usvojen, stav određuje dva prva dana za jedan rok, što pomjera dan kad se rješenje smije izvršiti (ovdje 17. mart ili 10. april) i svaki rok koji se računa od izvršnosti. Putem čl. 260 st. 4 stav se primjenjuje i na zaključke. Zakon FBiH (čl. 267 st. 4, BIH-0002) i zakon Brčko distrikta (čl. 250 st. 4, BIH-0003) sadrže iste rečenice; to je paralela u odvojenim pravnim porecima, a ne sukob među njima. Tekst: neslužbeni prečišćeni tekst Parlamentarne skupštine (august 2016). Nezavisna provjera: druga formalizacija, napisana bez uvida u prvu, takođe dokazuje sukob, i to kao pravi sukob. Njen primjer situacije: rješenje doneseno 1. dana, dostavljeno 3. dana, žalba nije izjavljena; po rečenici 2 rok od 15 dana završava se 16. dana, a po rečenici 3 počinje 18. dana (st. 3 tač. 1) i završava se 33. dana. Obje formalizacije čitaju iste uslove: rješenje kojim se nalaže radnja bez roka za izvršenje (obje rečenice; čl. 199 st. 4 zahtijeva rok, pa je to manjkavo rješenje), izvršnost prvostepenog rješenja po st. 3 (dostavljanje kad žalba nije dopuštena ili ne odgađa izvršenje, inače istek roka za žalbu od 15 dana koji se računa od dostavljanja, čl. 218, pri čemu se dani računaju po čl. 91 st. 2), dok su drugostepena rješenja (st. 4) ostavljena izvan. Razlike: (1) ponašanje koje posmatra prvi modul je prvi dan roka od 15 dana, a drugi modul njegov posljednji dan, što je isti izbor pomjeren za 15 dana. (2) Drugi modul modeluje i st. 3 tač. 4 (žalba odbačena ili odbijena, rješenje izvršno dostavom tog rješenja) i dokazuje sukob za svako takvo rješenje dostavljeno poslije dana donošenja, bez obzira na to koja se tačka st. 3 primjenjuje i da li žalba odgađa izvršenje; on određuje i granicu: ako je rješenje dostavljeno na dan donošenja, dvije rečenice se i dalje sukobljavaju kad žalba odgađa izvršenje i nije izjavljena, a slažu se kad žalba ne odgađa izvršenje. (3) Prvi modul samo zakon uzima kao osnov koji žalbi oduzima suspenzivno dejstvo (čl. 219 st. 2, prvi osnov), a štetu koja se ne bi mogla popraviti drži kao posebno polje koje koristi samo dokaz o izvršenju u toku roka za žalbu; drugi modul nalog da se rješenje izvrši uprkos žalbi zbog štete koja se ne bi mogla popraviti tretira kao da žalba ne odgađa izvršenje (tač. 3). Primjeri nemaju ni jedno ni drugo, pa sukob ne zavisi od te razlike. (4) Greška u prvom modulu, tamo ispravljena: on je samo rečenicu 3 ograničio na slučajeve koje modeluje (da postoji dan izvršnosti). Po pravilima o prednosti koje projekat primjenjuje to rečenicu 3 čini strogo užom od rečenice 2, pa bi lex specialis riješio par, iako je to ograničenje granica modela, a ne uslov rečenice 3 (obje rečenice uređuju ista rješenja). Pri nezavisnoj provjeri isto ograničenje uneseno je i u rečenicu 2 i dodan je dokaz da je riječ o pravom sukobu (dvije rečenice jednog stava sa istim uslovima, od kojih nijedna ne ustupa, ne rješava nijedno pravilo o prednosti). Nijedna formalizacija ne izostavlja uslov koji bi otklonio sukob.",
+  "found_in": "MH-61",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0001",
+    "theorem": "BihLaw.Findings.Bih0001.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0001CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0001CrossCheck.conflict",
+      "issue": "MH-265"
+    }
+  }
+}

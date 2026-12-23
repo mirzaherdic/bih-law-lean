@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0039",
+  "title": "Electronic submissions: lodged when the authority sends the receipt (čl. 57a st. 3) vs timely if received in the system before the deadline (st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 57a st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20izmj%20dop%20Zak%20oup_la.zip",
+      "quote": "Електронским путем достављен поднесак сматра се поднесеним у тренутку када је орган странци послао потврду о пријему поднеска."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 57a st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20izmj%20dop%20Zak%20oup_la.zip",
+      "quote": "Сматра се да је поднесак предат електронским путем благовремен ако је до истека рока примљен у систему за пријем поднесака."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 90 st. 1",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Поднесак је поднесен у року ако је пре него што је рок истекао предат надлежном органу."
+    }
+  ],
+  "explanation": "Both paragraphs were inserted by 66/18 čl. 6. An appeal sent electronically reaches the authority's system at 23:00 on the last day of the appeal period; the authority sends the receipt the next morning. Under st. 3 with čl. 90 st. 1 the appeal is lodged after the period expired and would have to be dismissed as late (čl. 219 st. 2); under st. 6 it is timely. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). MH-407: the corpus now records this act in Cyrillic, as the gazette prints it (the 13/02 pages are the Cyrillic edition), under the title 'Закон о општем управном поступку'; the norms' quotes were converted letter for letter and are checked against it by scripts/check_findings.py, while the words quoted in this explanation are the Latin transliteration the corpus held when it was written.",
+  "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0039.settled (Settled st. 6 over st. 3 by specialis; collide shows the collision on whether an electronic appeal was lodged in time, more_specific the strict inclusion). St. 3 fixes the moment of lodging for every question that turns on it (timeliness under čl. 90 st. 1, the start of the period for deciding under čl. 206 st. 1, and others); st. 6 sentence 2 answers only timeliness, by the reception in the system, so it is the special rule for that question and st. 3 keeps its effect elsewhere.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0039",
+    "theorem": "BihLaw.Findings.Bih0039.settled"
+  },
+  "found_in": "MH-66",
+  "found_at": "2026-12-14"
+}

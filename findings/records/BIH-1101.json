@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1101",
+  "title": "End of compulsory primary education: compulsory for all children from six to eighteen (Hercegovačko-neretvanski kanton Zakon o osnovnom odgoju i obrazovanju čl. 5 st. 2) vs the obligation of a pupil who turns fifteen ends, as a rule, with the current school year (čl. 56 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 5 st. 2",
+      "quote": "Osnovno obrazovanje i odgoj obvezno je za svu djecu od navršenih šest (6) do navršenih osamnaest (18) godina života."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 56 st. 2",
+      "quote": "Učeniku koji navrši petnaest (15) godina života, u pravilu, prestaje obveza osnovnog školovanja istekom tekuće školske godine."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 5 st. 1",
+      "quote": "Obvezno osnovno obrazovanje i odgoj traje, u pravilu, devet (9) godina."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 52",
+      "quote": "brinuti se da redovito pohađa nastavu i da obavlja druge školske obveze utvrđene nastavnim planom i programom."
+    }
+  ],
+  "explanation": "Found in MH-858 (documentation/leads/mh-858-hnk-primary.md). Text: UNOFFICIAL. The corpus holds the Zavod za školstvo Mostar's consolidation to 7/16 (7/22 applied from the Assembly's minutes); no gazette page was read, so the cited provisions must be compared with the gazette before certification. Both provisions are the same in the second consolidation as far as corpus meta.json records. Which amending act wrote čl. 5 st. 2 is not known; its upper limit follows the framework law's definition of a child (18/03 čl. 16 st. 6), while čl. 56 st. 2 has the limit of the older school laws. Addressees: the pupil and the parents, who must see that the child attends (čl. 52), and the school. Reading: čl. 56 st. 2 ends the obligation, so the pupil may stop attending; čl. 5 st. 2 keeps primary education compulsory until eighteen for a child who has not finished it. Witness: a pupil who repeated one grade turns fifteen in February 2026 and finishes the eighth grade in June 2026. For 2026/27 čl. 56 st. 2 says the obligation ended on 31 August 2026; čl. 5 st. 2 says primary education is compulsory for this child, who is fifteen and has not finished it. Controls: a pupil who finishes the ninth grade in the school year of the fifteenth birthday; a fourteen-year-old (both: compulsory). Priority: one act, and neither provision refers to the other. Lex specialis does not settle it plainly: čl. 56 st. 2 speaks of every pupil who reaches fifteen, so as an exception it would leave the words 'do navršenih osamnaest (18) godina' of čl. 5 st. 2 without effect for pupils. Doubts: (1) 'u pravilu' in čl. 56 st. 2 may be read as leaving room for čl. 5 st. 2 in the case of a pupil who has not finished; then nothing collides, but the text does not say when the rule yields; (2) čl. 56 st. 2 may be read as the special rule on pupils, with čl. 5 st. 2 as the general age range; (3) the canton's adult education law (4/18 čl. 4 tač. e) treats persons over fifteen without primary education as adults, which speaks for čl. 56 st. 2. Not claimed against the framework law: with the eight years of 18/03 čl. 16 st. 2, even a child whose start was deferred by a year has eight school years behind it at the end of the school year in which it turns fifteen (as MH-146 found for the RS).",
+  "found_in": "MH-858",
+  "found_at": "2026-12-22"
+}

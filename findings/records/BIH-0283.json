@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0283",
+  "title": "Founder of a secondary school whose conditions for work are not met: the minister sets an 'appropriate period' to remove the shortcomings (USK Zakon o srednjem obrazovanju čl. 31 st. 5) vs the request is deemed withdrawn if they are not removed within 30 days of delivery of that decision (čl. 31 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 31 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Ako se utvrdi da srednja škola u osnivanju ne ispunjava uvjete navedene u zakonu, pedagoškim standardima i normativima te drugim aktima, ministar će rješenjem odrediti primjeren rok za otklanjanje utvrđenih nedostataka i o tome obavijestiti osnivača."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 31 st. 6",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Smatra se da je osnivač odustao od zahtjeva ukoliko u roku od 30 dana od dana dostavljanja rješenja iz stava (5) ovog člana ne otkloni utvrđene nedostatke."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 31 st. 7",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Komisija iz stava (2) ovog člana će u roku kraćem od 15 dana razmotriti dostavljene dokaze o otklanjanju utvrđenih nedostataka i utvrditi da li su ispunjeni uvjeti za početak rada i dalji rad srednje škole u osnivanju i o tome obavijestiti ministra, koji će na osnovu dostavljenog izvještaja donijeti rješenje u skladu sa zakonom."
+    }
+  ],
+  "explanation": "Proved in MH-646 (BihLaw.Findings.Bih0283.conflict, GenuineConflict, under the hypothesis that the minister has determined the period set appropriate; open term listed). Found in MH-474. Addressees: the minister and the expert commission deciding on a founder's request for the decision that a secondary school meets the conditions to start work (čl. 31 st. 1–4), and the founder. st. 5: if the school does not meet the conditions, 'ministar će rješenjem odrediti primjeren rok za otklanjanje utvrđenih nedostataka'; st. 6: the founder 'smatra se da … je odustao od zahtjeva' if the shortcomings are not removed 'u roku od 30 dana od dana dostavljanja rješenja iz stava (5)'; st. 7: the commission examines the evidence of their removal within 15 days and the minister decides. Witness: the commission finds that the school has no gymnasium; building one takes months, and the minister, by decision under st. 5, sets 120 days as the appropriate period. The founder completes the gym on day 90 and submits the evidence. Under the decision and st. 7 the commission must examine it and the minister decide on the merits; under st. 6 the request was deemed withdrawn on day 31, so there is nothing to decide. Priority rules considered: one article, no posterior; no express clause; st. 6 refers to the decision of st. 5 itself, so neither is narrower. Open term: 'primjeren rok', decided by the minister in the decision under st. 5, under court review (st. 8: administrative dispute); the collision exists only where the minister determines a period longer than 30 days as appropriate (a certify session must take that determination as a hypothesis, docs/method.md 'Open terms'). Doubt: st. 6 may be read as an implied cap (the appropriate period cannot exceed 30 days); compare čl. 24 st. 6, which caps a period expressly. Text: 29/25, original. Reading taken in MH-646: st. 5 with st. 7 as one duty: evidence of removal delivered within the period the decision under st. 5 set as 'primjeren' is examined by the commission and decided on by the minister ('će … razmotriti', 'će … donijeti rješenje'); st. 6 as a duty not to decide on the merits once the 30 days from delivery passed without removal (the request is deemed withdrawn). The implied-cap reading (st. 6 limits the appropriate period to 30 days) is not taken: the act writes such a cap expressly where it means one (čl. 24 st. 6 'Rok za otklanjanje nedostataka iz stava (5) ovog člana ne može biti duži od 30 dana', with the same deemed withdrawal in čl. 24 st. 7), and čl. 31 has none; if the minister keeps to 30 days or less there is no collision (control no_collision_thirty_day_period). Witness: a period of 120 days determined appropriate, the gymnasium completed and the evidence delivered on day 90. Priority: one article, crossing conditions (removal on day 20 of a 60-day period: st. 5/7 only; a 20-day period without removal: st. 6 only), no clause: unsettled_within_act_of_incomparable; the comparison takes the 60-day period as appropriate too (hypothesis h_early, as in BIH-0111). Controls: no_collision_within_thirty, no_collision_thirty_day_period. Cross-check (MH-650): certified. The second formalization (BihLaw.Findings.Bih0283CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict with the same conditions: čl. 31 st. 5 with st. 7 as the Ministry's duty to have the commission examine the evidence and the minister decide where the shortcomings were removed within the period the rješenje set and the minister determined appropriate ('primjeren rok', an open term); st. 6 as the duty to treat the request as withdrawn where they were not removed within 30 days of delivery (never, or on day 31 or later); 'u roku od 30 dana' met by a removal on day 30; the same priority argument (unsettled_within_act_of_incomparable). Differences, none of which removes the collision: (1) the second puts the open term on the rješenje alone (the shortcomings and the period), the first on the whole request; so the second needs one determination (60 days appropriate) for both the witness and the comparison of the scopes, the first two (h, h_early). Whether a period is appropriate does not depend on when the founder removes the shortcomings, so the second's placement is the closer one; the claim is the same. (2) The second writes 'the school does not meet the conditions and the rješenje of st. 5 was delivered' into both scopes; the first assumes it in the situation type. (3) Witnesses: 60 days, removal on day 45 (second); 120 days, day 90 (first): the same class (a period over 30 days, removal after day 30 within it), each falling under the other's conditions. (4) The second's control is general (no_collision_of_period_le_30: no period of at most 30 days collides, whatever the day of removal), the first's an instance. The second session reached the implied-cap question independently and left it open as a reading; the first's argument from čl. 24 st. 6 ('Rok za otklanjanje nedostataka iz stava (5) ovog člana ne može biti duži od 30 dana od dana dostavljanja obavijesti', checked in corpus) that the act writes such a cap expressly where it means one supports not reading one into čl. 31. The conflict rests, in both, on the minister determining a period over 30 days appropriate.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0283",
+    "theorem": "BihLaw.Findings.Bih0283.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0283CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0283CrossCheck.conflict",
+      "issue": "MH-650"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "primjeren rok",
+      "article": "Zakon o srednjem obrazovanju čl. 31 st. 5",
+      "decided_by": "the minister of education, in the decision under čl. 31 st. 5 (no appeal; administrative dispute, st. 8)",
+      "why": "the law gives no criteria for the period and, unlike čl. 24 st. 6, no maximum"
+    }
+  ]
+}

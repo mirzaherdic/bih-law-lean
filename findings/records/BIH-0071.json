@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0071",
+  "title": "E-auction in the competitive request: price lowered after the deadline (Pravilnik o e-aukciji čl. 3 tač. a, 4 st. 1, 11) vs one price that cannot be changed, no negotiation on price (ZJN čl. 89 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 89 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Svaki ponuđač može ponuditi samo jednu cijenu, i to ukupnu cijenu, koju ne može mijenjati nakon isteka roka za dostavu ponuda. Ugovorni organ ne može pregovarati o ponudi, kao ni o cijeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o uslovima i načinu korištenja e-aukcije",
+      "gazette": "Službeni glasnik BiH 80/23",
+      "article": "čl. 4 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/IdLowgF1MSo=",
+      "quote": "E-Aukciju je moguće koristiti u postupku dodjele ugovora/okvirnog sporazuma putem otvorenog i ograničenog postupka, pregovaračkog postupka sa objavom obavještenja o nabavci, konkurentskog zahtjeva za dostavu ponuda"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o uslovima i načinu korištenja e-aukcije",
+      "gazette": "Službeni glasnik BiH 80/23",
+      "article": "čl. 3 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/IdLowgF1MSo=",
+      "quote": "\"E-Aukcija\" je elektronski proces provođenja dijela postupka javne nabavke, koji uključuje podnošenje novih cijena, izmijenjenih naniže, i/ili novih vrijednosti određenih elemenata ponude, a odvija se nakon početne ocjene ponuda"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o uslovima i načinu korištenja e-aukcije",
+      "gazette": "Službeni glasnik BiH 80/23",
+      "article": "čl. 11",
+      "url": "https://www.sluzbenilist.ba/page/akt/IdLowgF1MSo=",
+      "quote": "dužan je predvidjeti provođenje e-Aukcije za najmanje 60% postupaka javne nabavke."
+    }
+  ],
+  "explanation": "A contracting authority runs a competitive request for tenders (konkurentski zahtjev, ZJN čl. 87 st. 2, 88, 89), lowest price, with three acceptable tenders, and holds an e-auction as the Council of Ministers' rulebook of 80/23 allows (čl. 4 st. 1) and, for authorities whose lowest-price procedures are mostly competitive requests, requires (čl. 11: at least 60 % of such procedures). In the e-auction the tenderers submit new, lower prices after the initial evaluation (čl. 3 tač. a, čl. 10). ZJN čl. 89 st. 2 lets each tenderer offer one total price that it cannot change after the deadline for tenders. So the rulebook permits (and through čl. 11 may require) what the law forbids in this procedure. The rulebook's basis, ZJN čl. 123 st. 2 ('Elektronske nabavke, elektronska aukcija … način, rokovi i početak primjene'), delegates the manner of e-auctions but contains no clause letting the bylaw set aside čl. 89 st. 2; specialis does not reach across ranks. Open and restricted procedures are not affected (no such rule in the law). Doubt: a reader may hold that čl. 123 st. 2 implies e-auctions in every procedure; the law never says so for the competitive request. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-115 (BihLaw.Findings.Bih0071, `conflict`): proved genuine by rank (`unsettled_of_rank_ne`; `law_prevails`). The rulebook's permission encodes all of čl. 4 st. 1–4 (procedure listed in st. 1, e-auction foreseen in the notice and the tender documents, at least two acceptable tenders, not intellectual work that cannot be ranked automatically) and the 0,1–10 % step of čl. 10 st. 1; the law's duty is čl. 89 st. 2, first sentence (no change of the one total price after the deadline), in the competitive request only (`no_collision_open`). The 60 % duty of čl. 11 is not needed for the collision. The doubt stays for the cross-check: whether ZJN čl. 123 st. 2, delegating 'elektronska aukcija, način, rokovi i početak primjene' to the Council of Ministers, can be read as letting the bylaw introduce price changes in a procedure whose own article forbids them; no clause of the law says so, so no `yields` is encoded. Cross-checked in MH-312 (BihLaw.Findings.Bih0071CrossCheck, `conflict`, GenuineConflict; `law_prevails`), written from the claim and the articles before the first module was opened. Both take the law's duty from the first sentence of čl. 89 st. 2 in the competitive request, and the rulebook's permission with all of čl. 4 st. 1–4 (procedures of st. 1, at least two acceptable tenders, no intellectual work that cannot be ranked automatically, e-auction foreseen in the notice and the tender documents), čl. 3 tač. a and the 0,1–10 % step of čl. 10 st. 1; same witness (a 5 % cut in a competitive request). The doubt the first session left for the cross-check, whether ZJN čl. 123 st. 2 lets the bylaw set aside čl. 89 st. 2, was weighed independently and answered the same way: it delegates 'način, rokovi i početak primjene' of the e-auction, names no procedure and has no clause on čl. 89, so no `yields`. Differences, none removing the conflict: the cross-check states the phase in the situation (the law's scope: after the deadline for tenders; the rulebook's: after the initial evaluation), the first module in the conduct (a lowering after the deadline); the cross-check's procedure type also names the negotiated procedure without notice, competitive dialogue and direct agreement, the first groups them as 'other'. Certified.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0071",
+    "theorem": "BihLaw.Findings.Bih0071.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0071CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0071CrossCheck.conflict",
+      "issue": "MH-312"
+    }
+  }
+}

@@ -35,6 +35,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts"))
 
 TECHNIQUES = ["semantic", "finite_case", "threshold_grid", "dead_rule", "impossible_duty", "definition_defect", "gap",
@@ -122,7 +124,7 @@ def act_dirs_of(finding: dict, corpus) -> list[str]:
 def screen_findings(directory: Path, root: Path) -> list[dict]:
     from check_findings import Corpus  # scripts/check_findings.py
     corpus = Corpus(root / "corpus")
-    findings = read_json(root / "findings/findings.json", [])
+    findings = findings_store.load(root, [])
     steps = directory / "steps"
     triage = {r["act"]: r for r in read_jsonl(steps / "triage.jsonl")}
     defs = read_json(steps / "definitions.json", {"acts": {}})["acts"]

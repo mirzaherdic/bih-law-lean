@@ -52,7 +52,7 @@ as new issues (step 4) and say so in the report.
 
 ## 3. Check
 
-Run in the worktree. First rewrite the generated files (Lean modules generated from data, `FINDINGS.md`, the ledger,
+Run in the worktree. First rewrite the generated files (Lean modules generated from data, `findings/findings.json`, `FINDINGS.md`, the ledger,
 the import and source indexes), and commit what changed with your work; never edit one by hand:
 
 ```bash
@@ -101,7 +101,8 @@ is how the project keeps running without its owner.
    `python3 scripts/check_all.py --preflight && git push -u origin HEAD`: a failed preflight stops it.
    When the branch is behind or conflicts with `main`, commit your work, then
    `git fetch origin && python3 scripts/integrate.py --merge origin/main`: it merges, rebuilds the generated files instead of
-   merging them, and commits. A conflict in a canonical file (findings, corpus, progress) it lists and leaves to you.
+   merging them, and commits. A conflict in a canonical file (`findings/records/`, corpus, progress) it lists and leaves to you:
+   read both sides, never drop one. An id both sides took: yours gets a new one (`documentation/findings-storage.md`).
 2. Hand the PR to the merge queue, with the Bash tool's `timeout` at 600000:
 
    ```bash

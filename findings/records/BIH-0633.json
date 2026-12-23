@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0633",
+  "title": "Municipalities' 5% of the charge for the use of state forests: the Uredba o šumama pays it to the municipality 'na čijoj teritoriji se ostvaruje prihod' (čl. 47 st. 1 tač. c), the Ministry's Naputak 44/10 splits it by the revenue 'na području općina na kojima je izvršena sječa' (point 14 st. 2), leaving out a municipality where non-wood forest products were collected and nothing was felled",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 47 st. 1 tač. c",
+      "quote": "Naknada za korištenje državnih šuma iz člana 33. ove Uredbe obračunava se od prihoda od drveta računajući cijenu drveta na panju i prihoda ostvarenog od nedrvnih šumskih proizvoda i uplaćuje se u sljedećim iznosima: … 5,0 % na namjenski račun općine na čijoj teritoriji se ostvaruje prihod."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+      "gazette": "Službene novine Federacije BiH 44/10",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
+      "article": "čl. 14 st. 2",
+      "quote": "Ukupna visina naknade koja se uplaćuje općinama se raspoređuje proporcionalno ostvarenom prihodu na području općina na kojima je izvršena sječa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+      "gazette": "Službene novine Federacije BiH 44/10",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
+      "article": "čl. 14 st. 1 tač. c",
+      "quote": "Visina naknade iznosi ukupno 7 % od osnovice i uplaćuje se kako slijedi: … 5,0 % od osnovice na račune općina na kojima je ostvaren prihod."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma",
+      "gazette": "Službene novine Federacije BiH 44/10",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/Sumarstvo-pravilnici/naputak4410.pdf",
+      "article": "čl. 11",
+      "quote": "Mjesto nastanka obveze plaćanja naknade je općina gdje se nalazi šuma u kojoj je izvršena sječa, odnosno u kojoj su prikupljeni nedrvni šumski proizvodi."
+    }
+  ],
+  "explanation": "Found in MH-711 (lead read in MH-705). The charge for the use of state forests is 7% of the forest user's revenue from wood (at the stumpage price) and from non-wood forest products (Uredba čl. 33); the Uredba pays 1,0 points of that revenue to the Federation, 1,0 to the canton and '5,0 % na namjenski račun općine na čijoj teritoriji se ostvaruje prihod' (čl. 47 st. 1 tač. c): each municipality receives 5% of the revenue earned on its territory. The Ministry's Naputak 44/10 repeats this in point 14 st. 1 tač. c ('na račune općina na kojima je ostvaren prihod') and places the obligation in the municipality where the forest of the felling lies, 'odnosno u kojoj su prikupljeni nedrvni šumski proizvodi' (point 11), but its point 14 st. 2 splits the whole municipal amount 'proporcionalno ostvarenom prihodu na području općina na kojima je izvršena sječa'. Situation: in a quarter a cantonal forestry company earns revenue R_A from non-wood products (medicinal herbs, mushrooms; Uredba čl. 22) collected in state forest in municipality A, where it fells nothing that quarter, and revenue R_B from felling in municipality B. Under čl. 47 st. 1 tač. c, A receives 5% of R_A and B 5% of R_B; under point 14 st. 2 the municipal total, 5% of R_A + R_B, is split among the municipalities where felling took place, so B receives all of it and A nothing. One split of the one charge cannot follow both keys (Outcomes.exact: each rule fixes the municipalities' amounts). Lex superior names the Uredba (decree against the instruction issued under it); the conflict stays genuine. Readings to weigh: (1) point 14 st. 2 may be read with st. 1 tač. c as a loose description of the municipalities where revenue was earned (most of it from felling), only fixing the proportional key among them; then A takes its share and nothing collides. The words 'na kojima je izvršena sječa' name felling, and point 11 shows the Naputak knows the other place, the collection of non-wood products; the literal reading is the one recorded, and the doubt is real. (2) Where revenue from non-wood products is 'earned' (čl. 47 st. 1 tač. c 'na čijoj teritoriji se ostvaruje prihod') is read as the municipality where they were collected, as point 11 places the obligation; if it were read as the place of sale or the company's seat, the witness changes but the Naputak's felling key still differs wherever that place is not a felling municipality. (3) A payer could pay A its 5% and still split the full municipal total among the felling municipalities, paying A's share twice; that pays more than the 7% charge both acts fix (point 14 st. 1 'ukupno 7 %') and is not read as honouring both. (4) Neither act says over which period 'na kojima je izvršena sječa' is judged; the witness uses the quarter of the payment (čl. 47 st. 2, point 12). Intra-act, point 14 st. 1 tač. c and st. 2 differ in the same way. Severity low: only revenue from non-wood products earned where nothing is felled in the period. Window: the Naputak applied from 29. 7. 2010 (point 54: the day after publication in 44/10 of 28. 7. 2010) and the Uredba until six months after the Constitutional Court's judgment U-28/10 was published (34/11 of 6. 6. 2011; reckoned, not printed: corpus/fbih/uredba-o-sumama meta.json); the provisions compared have one text throughout that window (26/10 and 38/10 came before it, 60/11 changed only čl. 4 st. 2 and čl. 31 st. 1). Whether the Naputak outlived the Uredba is not settled and not needed. Text: the Naputak is the Ministry's retyped Croatian copy, not the gazette page; the Uredba is 83/09 with 26/10, 38/10 and 60/11 applied by hand (33/10, a correction, not read). Its points 1-54 are cited as 'čl. N', as corpus/ stores them. Formalized in MH-716 (BihLaw.Findings.Bih0633): one quarterly payment by the user of state forests with revenue in two municipalities, A (non-wood products, no felling) and B (felling); conduct the amounts paid to A's and B's accounts. Čl. 47 st. 1 tač. c: each exactly 5% of its own revenue; point 14 st. 2 read literally: the municipal total, 5% of all the revenue, shared among the felling municipalities in proportion to their revenue. Witness: 10.000 KM in A, 90.000 KM in B, paid 15. 10. 2010: A 500 KM under the Uredba, nothing under the Naputak. Both scopes carry the same model restriction (felling in A or B, without which point 14 st. 2 gives no key). Dated and prioritised as BIH-0632 (the decree outranks the instruction issued under its čl. 46 st. 5; lex posterior points to the Naputak; neither settled); čl. 46 st. 5 delegates the manner, time limits and procedure of payment, not the municipality that receives the share. Controls: where felling took place in both municipalities the keys agree (no_collision_if_felling_everywhere), and on the harmonising reading (doubt (1)) nothing collides (no_collision_on_harmonising_reading). The finding rests on the literal reading of 'na kojima je izvršena sječa'. Cross-checked in MH-721 (BihLaw.Findings.Bih0633CrossCheck, written and committed before this module and explanation were opened): two municipalities, the revenue earned on each one's territory and whether felling was done in each; čl. 47 st. 1 tač. c as 100 · toMi = 5 · revMi, point 14 st. 1 tač. c with st. 2 as the municipal 5% of the whole revenue (point 13) shared in proportion to the revenue of the municipalities where felling was done (the same equations as the first module); witness 100,00 KM from wood felled in M1 and 100,00 KM from non-wood products earned in M2 with no felling there: M2 owed 5,00 KM under the Uredba, nothing under the Naputak. Priority the same way (outranks from the preamble and point 1; posterior to the Naputak; equal scopes; čl. 46 st. 5 delegates the manner, time limits and procedure, not the recipients, and is not a yields). Both modules take point 14 st. 2 literally ('na kojima je izvršena sječa') and leave open, in the same way, where non-wood revenue is earned (the witness only needs non-wood revenue earned on the territory of a municipality with no felling). Differences, none removing the conflict: (1) the first module puts 'felling in A or B' in both scopes (without felling st. 2 gives no key); the cross-check keeps the scopes to the user of state forests and lets st. 2's equations ask nothing where nothing was felled; in both the scopes are equal, so no specialis arises. (2) The first module dates the payment (15. 10. 2010) and has a field for the charge of čl. 33; the cross-check places the quarter in the window in prose. (3) The first module proves the harmonising reading of doubt (1) removes the collision; the cross-check did not consider that reading, reading st. 2's words as clear. Certified on the literal reading of point 14 st. 2, which both formalizations took independently; doubt (1) stays recorded above.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0633",
+    "theorem": "BihLaw.Findings.Bih0633.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0633CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0633CrossCheck.conflict",
+      "issue": "MH-721"
+    }
+  },
+  "found_in": "MH-711",
+  "found_at": "2026-12-20"
+}

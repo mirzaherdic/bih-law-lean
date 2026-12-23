@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0191",
+  "title": "Survivor's pension after a deceased pensioner: from the first day of the month after death (FBiH ZPIO čl. 108 st. 2) vs paid from the day the conditions are met (čl. 112), for a widow who meets them later (čl. 70 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 108 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Pravo na porodičnu penziju iza umrlog korisnika prava član porodice stiče od prvog dana narednog mjeseca od dana smrti, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana ispunjenja uslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 112",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Penzija se isplaćuje od dana ispunjenja uslova propisanih za sticanje penzije, ako je zahtjev podnijet u roku od tri mjeseca od dana ispunjenja uslova"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 70 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Udovica koja do smrti supruga nije navršila 50 ali je imala navršenih 45 godina života ima pravo na porodičnu penziju kad navrši 50 godina života."
+    }
+  ],
+  "explanation": "Rejected in MH-460 (BihLaw.Findings.Bih0191.settled); see rejected_reason; the čl. 108 st. 2 / čl. 70 st. 6 collision is BIH-0256. Situation: a pension request filed within three months of the day its conditions were met (the late-request branches left out for both norms alike); conduct: the start day. Candidate analysis (MH-133): Addressee: the insurer, which fixes in its decision the day from which a survivor's pension runs. Čl. 108 st. 2: after the death of a pension beneficiary ('korisnik prava') the family member 'stiče' the survivor's pension 'od prvog dana narednog mjeseca od dana smrti', provided the request is filed within three months 'od dana ispunjenja uslova'. Čl. 112: a pension is paid 'od dana ispunjenja uslova propisanih za sticanje penzije' if the request is filed within three months of that day. Čl. 70 st. 6 (cited for the witness; the pair is čl. 108 st. 2 / čl. 112): a widow who was at least 45 but under 50 at her husband's death 'ima pravo na porodičnu penziju kad navrši 50 godina života'. Witness: an old-age pensioner dies on 10 May 2023. His widow is 47. She turns 50 on 3 February 2026 and files on 20 March 2026, within three months of that day. Čl. 108 st. 3 (late request) does not apply. Čl. 108 st. 2, whose only condition (a request within three months of meeting the conditions) is met, gives the pension from 1 June 2023. Čl. 112 (and čl. 70 st. 6) gives it from 3 February 2026. The decision must fix one start date, and the arrears from June 2023 to February 2026 are owed under one rule and barred by the other. The same happens for a widow under čl. 70 st. 2, 3 or 7, a widower under čl. 71 st. 2, 3, 6 or 7, and anyone whose conditions are met after the death. Priority rules considered: (a) In the ordinary case, where the conditions are met on the day of death, čl. 108 st. 2 (month after death) and čl. 112 (day of death) also differ. Lex specialis settles that case, with čl. 118 st. 2 (the deceased's pension is paid for the whole month of death), so it is not part of this candidate. (b) In the witness, specialis would favour čl. 108 st. 2 over čl. 112, but then it pays a pension for 32 months in which no condition of čl. 70 held, against čl. 4 st. 2 and čl. 70 st. 6 itself, which is more special still. (c) For the posthumous child (čl. 70 st. 8) the act has an express rule (čl. 110 st. 3), and none for the later-conditions case. Doubts a certify session must weigh: čl. 108 st. 2 may be read as presupposing that the conditions are met at death, so that it does not govern the witness. Against that, the paragraph counts its own deadline from 'dana ispunjenja uslova', which shows the drafter knew that this day can differ from the death, and čl. 108 st. 1 (deceased insured person) starts 'od dana kad su ispunjeni uslovi'. If the presupposition reading is taken, no rule of čl. 108 gives a start date for the witness, and čl. 112 applies alone. Text: not an official consolidated text. Čl. 70, 108 and 112 are as published in 13/18, unchanged by 90/21–6/26.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0191",
+    "theorem": "BihLaw.Findings.Bih0191.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-460): BihLaw.Findings.Bih0191.settled (and not_genuine). The pair as recorded, čl. 108 st. 2 against čl. 112, collides wherever a family member of a deceased pensioner files in time and the conditions were met on another day than the first day of the month after the death (collide_of; the widow who turns 50 later, and the ordinary case of conditions met on the day of death, alike). But čl. 108 st. 2 governs one kind of pension (family), after one kind of deceased (a pension beneficiary), on a timely request, and čl. 112 every pension on a timely request: strictly narrower, one act, no clause on priority, so lex specialis settles the collision for čl. 108 st. 2. The act reads them so: čl. 110 st. 3 uses the same 'prvog dana narednog mjeseca od dana smrti korisnika penzije', and čl. 118 st. 2 pays the deceased's own pension for the whole month of death. What remains once čl. 108 st. 2 prevails is a collision with čl. 70 st. 6 ('ima pravo na porodičnu penziju kad navrši 50 godina života'), which this finding cited only for its witness and which specialis does not settle (the conditions cross); it is recorded as BIH-0256."
+}

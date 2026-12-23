@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1190",
+  "title": "Remedy against a decision on recognition of a foreign qualification in Zapadnohercegovački kanton: objection within eight days (Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 9 st. 7) vs an appeal within 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o priznavanju inozemnih obrazovnih kvalifikacija",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/18",
+      "article": "čl. 9 st. 7",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf",
+      "quote": "Protiv rješenja iz stavka (1) ovog članka stranka ima pravo podnijeti prigovor u roku od osam dana Ministarstvu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o priznavanju inozemnih obrazovnih kvalifikacija",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/18",
+      "article": "čl. 9 st. 9",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf",
+      "quote": "Rješenje iz stavka (8) ovog članka je konačno u upravnom postupku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe. Samo zakonom može se propisati da u pojedinim upravnim stvarima žalba nije dopuštena, i to ako se na drugi način osigura zaštita prava i zakonitosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same family as BIH-0809 (the canton's police law) and BIH-0933. Addressees: the Ministry's commission that decides the objection and the applicant. The decision on recognition is a 'rješenje' under the Zakon o upravnom postupku (čl. 9 st. 2). Witness: a refusal is delivered on day 0 and the applicant objects on day 10: late under čl. 9 st. 7, in time under ZUP čl. 227 st. 1. Doubts: (1) 'prigovor' to the same Ministry is not called an appeal; it does an appeal's work, since the decision on it is final in the administrative procedure (st. 9), but if it is another remedy, čl. 227 does not set its period and the question is instead whether čl. 11 st. 1 lets a cantonal law shut out the appeal; (2) ZUP čl. 227 yields 'ako zakonom nije drugačije određeno', and whether a cantonal law is such a law is open (against: čl. 2 and čl. 1 st. 2; for: čl. 222 st. 2), as in BIH-0381 and BIH-0396; the session that decides BIH-0381 decides this one too. Text: corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija (17/18, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

@@ -63,6 +63,8 @@ STEPS = [
     Step("indexes", "fast", "python3 scripts/indexes.py --check",
          "import indexes and the source index are current (MH-953)"),
     Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
+    Step("findings file", "fast", "python3 scripts/findings_store.py build --check",
+         "finding records are well formed, published ids stay, findings.json is current (MH-958)"),
     Step("proof shortcuts", "fast", "python3 scripts/audit/run.py --source-only",
          "source scan for proof shortcuts (the built library is audited in the lean stage)"),
     Step("schema tests", "fast", tests("schema"), "finding model (fictional defect kinds), quotes"),
@@ -93,6 +95,8 @@ STEPS = [
 
     Step("integration tests", "tests", tests("integration"),
          "derived files after merging two branches equal a clean rebuild (MH-953)"),
+    Step("findings store tests", "tests", tests("findings"),
+         "one file per finding: concurrent changes, ids, invalid files, branches from before the split (MH-958)"),
     Step("merge queue tests", "tests", tests("merging"),
          "simulated PRs: stale, conflicting, main moving, killed worker; only commits CI passed reach main (MH-957)"),
     Step("screening tests", "tests", tests("screening"), "applicable-analysis records, with negative controls"),
@@ -143,11 +147,11 @@ def report(res: Result, cmd: str, out: str, logs: Path) -> None:
     text = out if out.endswith("\n") or not out else out + "\n"
     if res.code == 0:
         last = next((line.strip() for line in reversed(out.splitlines()) if line.strip()), "")
-        print(f"ok    {res.name:18} {res.secs:6.1f}s  {last[:100]}")
+        print(f"ok    {res.name:20} {res.secs:6.1f}s  {last[:100]}")
         if in_actions():
             print(f"::group::{res.name}: {cmd}\n{text}::endgroup::")
     else:
-        print(f"FAIL  {res.name:18} {res.secs:6.1f}s  exit {res.code}: {cmd}\n"
+        print(f"FAIL  {res.name:20} {res.secs:6.1f}s  exit {res.code}: {cmd}\n"
               f"----- output ({logs / (res.name.replace(' ', '-') + '.log')}) -----\n{text}----- end -----")
         if in_actions():
             print(f"::error title=Check failed: {res.name}::exit {res.code}; reproduce with: {cmd}")
@@ -238,7 +242,7 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     if args.list:
         for s in STEPS:
-            print(f"{s.stage:6} {s.name:18} {s.cmd}\n{'':26}{s.what}")
+            print(f"{s.stage:6} {s.name:20} {s.cmd}\n{'':28}{s.what}")
         return 0
     base = Path(os.environ.get("TMPDIR") or tempfile.gettempdir()) / "check_all"
     base.mkdir(parents=True, exist_ok=True)

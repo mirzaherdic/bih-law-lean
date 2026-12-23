@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0469",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 11 st. 7 counts the three months that make the provision of services a permanent establishment only as a continuous period (breaks over seven days interrupt it), while Zakon o porezu na dobit čl. 6 st. 4 counts a period or periods totalling more than three months in any twelve months.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 6 st. 4",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "ukoliko se djelatnost odnosi na isti ili povezani projekt u Federaciji u periodu ili periodima koji ukupno traju duže od tri mjeseca u bilo kojem dvanaestomjesečnom periodu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 11 st. 7",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Razdoblje od tri mjeseca iz stava (2) tačka c) ovoga člana smatra se kontinuirano razdoblje u kojem jedan mjesec slijedi drugi, pri čemu se prekidi do sedam dana ne smatraju prekidom kontinuiteta."
+    }
+  ],
+  "explanation": "Proved in MH-567 and cross-checked in MH-576, both on the reading stated here. Situation: the staff of a consulting company resident in a state with which BiH has no double-tax treaty work at a client's offices in Sarajevo on one project from 1 February to 31 March 2026 and from 1 May to 30 June 2026 (a 30-day break in April); the company has no fixed place of its own in the Federation. Why it collides: under law čl. 6 st. 4 the periods total more than three months in twelve ('u periodu ili periodima koji ukupno traju duže od tri mjeseca'), so the services are a permanent establishment: a business unit that is a profit taxpayer (čl. 3 st. 3) and must file returns (čl. 49 st. 1; čl. 6 st. 9 lets the Tax Administration determine the status if it does not). Under rulebook čl. 11 st. 7 the three months count only as a continuous run ('kontinuirano razdoblje u kojem jedan mjesec slijedi drugi'; breaks of up to seven days bridged; 'tri mjeseca zaredom'), so the 30-day break leaves no run longer than three months, no permanent establishment and no duty to register or file; the fees are taxed by withholding instead (rulebook čl. 55 st. 4 tač. b). The rulebook allows what the law forbids (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: the rulebook's definition is read a contrario as a permission not to file where it finds no permanent establishment; st. 7 is read as replacing the sum of periods its own st. 2 tač. c repeats from the law (its second sentence leaves no reading in which separate periods are added). Doubts: a treaty (law čl. 35) displaces the rule for treaty states, hence the treaty-less witness; work at a fixed place of the company's own would be a permanent establishment on another ground (law čl. 6 st. 1-2), hence the witness has none; whether the staff are FBiH income taxpayers (rulebook čl. 11 st. 10) does not matter, as that paragraph also denies a business unit. Date: no amending rulebook touches čl. 11 (88/16 text, read in MH-567 against the amending acts' instructions), and law čl. 6 is the 15/16 text: both govern since 2016. Controls in the module: no collision where the break is at most seven days (no_collision_short_break), where one period alone exceeds three months (no_collision_one_long_period), or for a treaty state (no_collision_with_treaty). Cross-check (MH-576): a second module written without reading this one (BihLaw.Findings.Bih0469CrossCheck) proves the same permission conflict on the same reading. Both encode law čl. 6 st. 4 as a duty to file as the business unit for services through staff on the same or a connected project whose periods total more than three months in twelve, with čl. 6 st. 5 and the treaty priority of čl. 35 st. 1 as exceptions; both read rulebook čl. 11 st. 2 tač. c with st. 7 a contrario as a permission not to file where there is no continuous three-month run (breaks of up to seven days bridged) and no other ground of a permanent establishment; both rest on unsettled_of_rank_ne. Differences, none of which removes the collision: (1) the first module counts the two periods in months and the break in days (longestRun); the second takes 'total over three months' and 'a continuous three-month run' as yes/no facts, with the same witness in words (two two-month periods, a break of more than seven days). (2) The second gives the rulebook's permission the law's exceptions too, and excludes every other ground of a permanent establishment (fixed place, construction site, dependent agent) where the first excludes a fixed place only; in the witness neither holds. (3) The second grounds the duty to file on čl. 6 st. 9 with čl. 3 st. 3 rather than čl. 49 st. 1, and notes that čl. 3 st. 3 adds 'i koja je rezident Federacije', a term čl. 5 defines only for legal persons: read literally it would leave no business unit of a non-resident a taxpayer, which čl. 6 st. 9 contradicts, so it does not remove the duty. Both read rulebook čl. 11 st. 10 as adding a case of no business unit, not as taking one out of the permission.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0469",
+    "theorem": "BihLaw.Findings.Bih0469.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0469CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0469CrossCheck.conflict",
+      "issue": "MH-576"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1335",
+  "title": "Student member of the governing board of a public university in Kanton Sarajevo: chosen by the assembly of the students' parliament (Zakon o studentskom organizovanju čl. 27 tač. a, čl. 29 st. 4 tač. f) vs appointed by the senate, under the state law after a public competition (Zakon o visokom obrazovanju čl. 58 st. 2, 5; Okvirni zakon o visokom obrazovanju čl. 15 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/10",
+      "article": "čl. 29 st. 4 tač. f",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+      "quote": "bira studentske predstavnike u Upravni odbor, Senat i druge organe i tijela visokoškolske ustanove"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Senat univerziteta imenuje i razrješava članove upravnog odbora na mandat od četiri godine, u javnoj i transparentnoj proceduri javnog konkursa."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "article": "čl. 58 st. 2",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "quote": "a ostale članove imenuje senat univerziteta od kojih je jedan predstavnik redovnih studenta"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 11/10",
+      "article": "čl. 27 tač. a",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+      "quote": "bira studentske predstavnike u Upravni odbor, Senat i druge organe i tijela visokoškolske ustanove"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "article": "čl. 60 st. 5",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "quote": "Predstavnike studenata u senatu biraju, odnosno imenuju predstavnička tijela studenata visokoškolske ustanove"
+    }
+  ],
+  "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressees: the senate and the students' parliament of a public university. Witness: the parliament's assembly elects student A to the board; the public competition the senate must hold ends with student B ranked first. If the senate appoints B, the parliament's election is without effect; if it appoints A, the appointment does not follow the competition. The cantonal higher education law gives the choice to the students' bodies only for the senate (čl. 60 st. 5) and leaves the board's student member to the senate (čl. 58 st. 2, 5), which supports reading the difference as meant. Priority: against the state law, two legal orders. Within the canton the higher education law (2022) is later, the student law (2010) special for student representatives; no clause orders them, and čl. 29 of the higher education law still applies the student law by name for the parliament's financing. Doubts: (1) 'bira' and 'imenuje' may be two steps, the parliament electing and the senate appointing whom it elected; (2) the statute regulates the choice (čl. 58 st. 5) and may build the parliament's election in; (3) whether the state law's competition is meant for the student member at all; the term of the same member is BIH-0832. Text: corpus/state and corpus/canton-sarajevo; 11/10 transcribed from a scan.",
+  "found_in": "MH-949",
+  "found_at": "2026-12-23"
+}

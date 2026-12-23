@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0181",
+  "title": "Replacement health card: a fixed 10 KM (Pravilnik o … elektronske zdravstvene kartice čl. 26 st. 4, 52/25) vs the actual cost of making the card (ZZO čl. 26 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+      "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_dopuni_Pravilnika_o_utvrdjivanju_svojstva_osig._lica__i_EZK.pdf",
+      "article": "čl. 26 st. 4",
+      "quote": "Трошкове израде нове картице у случају из става 2. овог члана Фонд наплаћује у износу од 10 КМ."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+      "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+      "article": "čl. 26 st. 2",
+      "quote": "Трошкове израде нове картице након поништавања оштећене, украдене или изгубљене картице или у случају промјене личних података сноси осигурано лице или његов законски заступник."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+      "article": "čl. 26 st. 3",
+      "quote": "Troškovi izdavanja zdravstvene kartice se naplaćuju u visini stvarnih troškova izrade zdravstvene kartice."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-437 (BihLaw.Findings.Bih0181.conflict, genuine by rank: unsettled_of_rank_ne); cross-checked in MH-442 (see the end). The law's duty is ZZO čl. 26 st. 3 (the amount charged is the actual cost of making the card), conditioned only on an established insured status (st. 1); the rulebook's duty is čl. 26 st. 4 (10 KM for a new card in a case of st. 2). Doubt (1) answered by modelling: the actual cost is a field of the situation, in fening, not a constant; a new card of st. 2 collides exactly when its actual cost is not 10 KM (collide_iff), and the witness takes 7 KM. So the finding is a conflict in the rule (a flat amount where the law sets a measure); whether the Fund's actual cost per card differs from 10 KM today is a fact corpus/ does not hold. Doubt (2) answered: a new card of st. 2 is 'izdavanje' in the sense of ZZO čl. 26 st. 3, because the rulebook's own st. 3 calls the cards of st. 1 and 2 'издавање здравствене картице', its čl. 27 st. 1 has one request 'за издавање или замјену', and ZZO čl. 106 speaks of 'usluge izdavanja/zamjene zdravstvene kartice iz člana 26.'. First cards do not collide (no_collision_outside_st2; their conflict is BIH-0180). Lex superior names the law (law_prevails) but does not settle. Candidate analysis (MH-426): Addressee of both: the Health Insurance Fund of RS when it charges for a new card that replaces a damaged, stolen or lost one, or after a change of personal data (bylaw čl. 26 st. 2, čl. 28 st. 1–2). The law fixes the amount by a fact: the costs of issuing a card 'se naplaćuju u visini stvarnih troškova izrade zdravstvene kartice' (ZZO čl. 26 st. 3). The bylaw's st. 3 repeats this for st. 1 and 2, but st. 4, added by 52/25 (in force 1. 7. 2025), fixes the charge for the st. 2 cases at 10 KM. Inside the bylaw st. 4 is the special rule and prevails over st. 3 (settled). Against the law it is a bylaw replacing a cost-based amount with a flat one: wherever the actual cost of making a card is not 10 KM, the Fund cannot charge both the actual cost (law) and 10 KM (bylaw). Witness: a person reports a lost card (bylaw čl. 28 st. 2) and asks for a new one; the actual cost of making the card is, say, 7 KM (or 14 KM). The law requires a charge of 7 KM, the bylaw 10 KM. No priority rule settles it: the law leaves no room for the bylaw on the amount (čl. 26 st. 5 empowers it to regulate the procedure, look, content, issue and use of the card), and lex superior decides without settling. Doubts for certify: (1) the conflict exists only if the actual cost differs from 10 KM. The actual cost is a fact the Fund knows and corpus does not; 52/25 gives no reasons, and the Fund may have set 10 KM as its actual cost per card. A formalization must take the actual cost as a variable of the situation (or an open term determined by the Fund's costing) and say so; it cannot assume a value. (2) Whether a new card after cancellation is 'izdavanje' in the sense of čl. 26 st. 3: ZZO čl. 106 speaks of 'usluge izdavanja/zamjene zdravstvene kartice', which could set replacement apart, but the bylaw's own st. 3 calls the st. 2 cards 'издавање', and a replacement card is issued like any other (bylaw čl. 27 st. 1 'Захтјев за издавање или замјену'). Related: BIH-0180 (first card) and BIH-0182 (who pays for a replacement card), same article. Text: ZZO as in corpus/ (not an official consolidated text: 93/22 with 132/22 and 67/26 applied by hand, MH-341); bylaw 48/23 with 72/23 and 52/25 applied (st. 4 inserted by 52/25 čl. 1; Cyrillic of 48/23 transcribed by hand, 52/25 read from its text layer, MH-416). Cross-check (MH-442): BihLaw.Findings.Bih0181CrossCheck, written from the claim and corpus/ before this module was opened, proves the same genuine conflict by rank (unsettled_of_rank_ne) with the same witness class: a new card of rulebook čl. 26 st. 2 for a person whose insured status is established, whose actual cost of making is not 10 KM (its conflict_iff, as the first module's collide_iff: the collision holds exactly when the actual cost is not 1.000 fening). Same conditions: the law's duty needs only an established insured status and covers first and new cards alike (st. 1, 3; both modules read a new card as 'izdavanje' for the same reasons: the rulebook's own st. 3, ZZO čl. 106 'izdavanja/zamjene'); the rulebook's duty needs an established status and a case of st. 2; the conduct is the amount charged in fening and both fix one amount. Same reading of the actual cost as a fact of the situation that corpus/ does not hold. Differences, none of which changes the result: the witness's actual cost (7 KM in the first module, 12 KM in the cross-check, both only illustrations); the cross-check notes that the two norms govern together only from 1 July 2025 (52/25 čl. 2), the first module gives the date in its header. Certified.",
+  "found_in": "MH-426",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0181",
+    "theorem": "BihLaw.Findings.Bih0181.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0181CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0181CrossCheck.conflict",
+      "issue": "MH-442"
+    }
+  }
+}

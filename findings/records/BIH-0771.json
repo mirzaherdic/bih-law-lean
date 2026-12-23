@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0771",
+  "title": "Prostorni plan Bosne i Hercegovine 1981–2000 in Srednjobosanski kanton after the cantonal spatial plan is adopted but before the Prostorni plan Federacije: ceases to apply in the canton's area (SBK Zakon o prostornom uređenju čl. 113) vs applies until the Prostorni plan Federacije is adopted (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 115 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "article": "čl. 113",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+      "quote": "Usvajanjem prostornoga plana Kantona (član 20. ovoga zakona) prestaje se primjenjivati Prostorni plan Bosne i Hercegovine za period od 1981. do 2000. godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 115 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Do donošenja Prostornog plana Federacije primjenjuje se Prostorni plan Bosne i Hercegovine za period od 1981. do 2000. godine u dijelu koji nije u suprotnosti sa Ustavom Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 28 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Planski dokument užeg područja usaglašava se sa planskim dokumentom šireg područja, a u slučaju njihove neusaglašenosti primjenjuje se planski dokument šireg područja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 116a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-200 (comparison of the transitional provisions of the SBK Zakon o prostornom uređenju with the FBiH framework law). Situation: the Prostorni plan Srednjobosanskog kantona has been adopted (čl. 17 makes it mandatory) while the Prostorni plan Federacije has not; the cantonal Ministry decides an urban planning consent for an intervention where the cantonal plan and the Prostorni plan BiH 1981–2000 differ. SBK čl. 113 says that with the adoption of the cantonal plan the 1981–2000 plan 'prestaje se primjenjivati … u dijelu koji se odnosi na područje Kantona'; FBiH čl. 115 st. 1 says that until the Prostorni plan Federacije is adopted the 1981–2000 plan 'primjenjuje se' (in the part not contrary to the Constitution of the Federation), and čl. 28 st. 1 applies the wider plan where a narrower one is not in harmony with it. The authority must apply the old plan under the federal law and may not under the cantonal one. Priority: two legal orders; no clause yields (the federal law's own 'Do donošenja' names only the federal plan); unsettled_of_order_ne would be the shape; FBiH čl. 116a obliges the cantons to align their laws. Doubts: (1) FBiH čl. 115 st. 1 may keep the old plan only in the place of the federal plan, for what that plan would govern (areas of significance for the Federation, čl. 115 st. 2), and a plan for the period to 2000 may have little operative content left; SBK čl. 113 speaks of the whole canton's area, not of a subject; (2) whether and when the cantonal plan was adopted, and that no federal plan exists, are facts not in corpus/; on the text the clash exists whenever the cantonal plan comes first; (3) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550, BIH-0695 and BIH-0722. The other cantons' acts in corpus/ phrase the rule the other way round ('Do donošenja Prostornog plana Kantona primjenjuje se …': USK čl. 187, BPK čl. 184 st. 2, ZP čl. 195 st. 2) and state no cessation. Severity low: the 1981–2000 plan is old and its practical weight now small. Texts: corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju (11/14 with the Zakon o izmjeni i dopuni 1/25 applied in MH-199: čl. 60 st. (4) inserted, čl. 116 replaced) and corpus/canton-srednjobosanski/zakon-o-gradjenju (10/14 with the Zakon o dopunama 1/25 applied in MH-199); neither has an official consolidated text (meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-200",
+  "found_at": "2026-12-20"
+}

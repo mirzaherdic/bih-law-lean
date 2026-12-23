@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0132",
+  "title": "Second one-year ban on loans to shareholders, counted from when a related party became a shareholder (Odluka o licima u posebnom odnosu FBiH čl. 3 tač. g) vs the law's single ban in the bank's first year (ZoB čl. 93 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije za bankarstvo Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 89/24",
+      "article": "čl. 3 tač. g",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_usl_i_ogr_lica_u_pos_odnosu_i_obav_obavj_bos_05_11_24_mZG.pdf",
+      "quote": "da je zabranjeno da banka odobrava kredite dioničarima prije isteka roka od godinu dana od dana kada je počela da posluje, kao i prije isteka roka od godinu dana od kada je lice u posebnom odnosu postalo dioničar banke;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 93 st. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Zabranjeno je da banka odobrava kredite svojim dioničarima prije isteka roka od jedne godine od dana kada je počela da posluje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 93 st. 9",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Agencija propisuje bliže uslove i ograničenja u obavljanju poslova sa licima u posebnom odnosu sa bankom."
+    }
+  ],
+  "explanation": "MH-120 lead: a bank operating for years lends to a company that became a related shareholder six months ago; the law's ban has expired, the decision's second ban applies. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "rejected_reason": "Settled by an express authorisation: the law lets the Agency prescribe 'bliže uslove i ograničenja' for business with persons in a special relationship (ZoB čl. 93 st. 9), and grants no right to lend to shareholders after the first year; the decision adds an authorised restriction, which the bank honours together with čl. 93 st. 7 by not lending. (The RS counterpart, whose law delegates only the 'način obavlјanja poslova', is kept as a candidate.)",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

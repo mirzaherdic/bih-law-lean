@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0042",
+  "title": "Appeal against first-instance decisions of republic administrative bodies only where a law provides it (čl. 212 st. 1) vs the ministry decides appeals against first-instance decisions of republic administrations (čl. 213 st. 4, 50/10)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 212 st. 1",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Против првостепеног решења републичког органа управе или републичке организације, може се изјавити жалба само кад је то законом предвиђено, као и у случају кад је реч о управној ствари у којој је искључен управни спор."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 213 st. 4",
+      "url": "https://web.archive.org/web/20260106203807id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/IzmenaZakonOp%C5%A1tiUpravniPostupak5010.pdf",
+      "quote": "О жалби на првостепено рјешење републичке управе и републичке управне организације рјешава надлежно министарство."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 211 st. 1",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Против решења донесеног у првом степену странка има право жалбе."
+    }
+  ],
+  "explanation": "50/10 čl. 23 gave čl. 213 st. 4 its present text, naming the competent ministry as the appeal body for first-instance decisions of a 'republička uprava' and a 'republička upravna organizacija', while čl. 212 st. 1 (13/02, with 'republičkog organa uprave' from 50/10 čl. 1) admits an appeal against first-instance decisions of a republic administrative body only where a law provides it or court review is excluded. Read as a grant of appeal, st. 4 would allow what čl. 212 st. 1 excludes. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). MH-407: the corpus now records this act in Cyrillic, as the gazette prints it (the 13/02 pages are the Cyrillic edition), under the title 'Закон о општем управном поступку'; the norms' quotes were converted letter for letter and are checked against it by scripts/check_findings.py, while the words quoted in this explanation are the Latin transliteration the corpus held when it was written.",
+  "rejected_reason": "No conflict: čl. 213 st. 4 is a competence rule (who decides an appeal), not a permission to appeal; it applies to the appeals that are admissible, under čl. 212 st. 1 or another law, and čl. 212 st. 1 is in turn the special rule on admissibility, in line with čl. 12 st. 2 ('Ako nema organa uprave drugog stepena, žalba protiv prvostepenog rešenja može se izjaviti samo kad je to zakonom predviđeno'). Whether a 'republička uprava' is a 'republički organ uprave' (Zakon o republičkoj upravi, not in the corpus) does not change this.",
+  "found_in": "MH-66",
+  "found_at": "2026-12-14"
+}

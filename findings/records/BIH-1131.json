@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1131",
+  "title": "Advisory council of a vocational school: chosen from representatives of the local labour market (state Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 18 st. 1) vs in Zapadnohercegovački kanton composed of representatives of the school, the town or municipality and the local labour market as permanent members (Zakon o srednjem strukovnom obrazovanju i obuci čl. 16 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 18 st. 1",
+      "quote": "Savjetodavno vijeće izabrano je od predstavnika lokalnog tržišta rada koje je u vezi sa obrazovanjem određenih profila zanimanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+      "article": "čl. 16 st. 2",
+      "quote": "Općinsko/gradsko savjetodavno vijeće sastavljeno je od predstavnika ustanove za srednje strukovno obrazovanje i obuku, grada/općine i predstavnika lokalnog tržišta rada kao stalnih članova"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o srednjem strukovnom obrazovanju i obuci u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 2/25",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/05/Zakon-o-srednjem-strukovnoj-obrazovanju-i-obuci-u-ZZH.pdf",
+      "article": "čl. 16 st. 1",
+      "quote": "svaka ustanova za srednje strukovno obrazovanje i obuku osniva općinsko/gradsko savjetodavno vijeće"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 24",
+      "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH"
+    }
+  ],
+  "explanation": "Found in MH-862. Text: the ŽZH law as published in 2/25, applied from the school year 2025/2026 (čl. 58), no amendment found (corpus meta.json). Addressee: every vocational school, which must form the council under both laws (63/08 čl. 18 st. 1, ŽZH čl. 16 st. 1). It is one body: its tasks (planning the content of programmes, advice on training, links between the school and the local labour market) and the rule that the statute sets its composition and the appointment procedure are the same in 63/08 čl. 18 st. 2 and ŽZH čl. 16 st. 3. 63/08 has it chosen from representatives of the local labour market linked with the school's occupations; ŽZH makes representatives of the school itself and of the town or municipality permanent members too. Witness: a technical school in Široki Brijeg forms its council in 2026. With a school and a town representative it is not chosen from labour-market representatives; without them it lacks permanent members the cantonal law requires. Priority: two legal orders, no clause of either act yields; 63/08 binds the cantons by its own words (čl. 24); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubts: (1) 63/08 čl. 18 st. 1 can be read as a minimum (the labour market must be represented), and its st. 2 leaves the composition to the statute; on that reading a mixed council honours both; (2) the canton names the council after the municipality, but each school founds its own. Severity low: the council only advises.",
+  "found_in": "MH-862",
+  "found_at": "2026-12-22"
+}

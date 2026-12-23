@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0501",
+  "title": "Interest on a late general VAT refund: Zakon o PDV čl. 52 st. 7 runs it from the day after 30 days from filing the return, while Pravilnik o primjeni Zakona o PDV čl. 92 st. 5 runs it from the day after the refund deadline expires, which for a general refund is 60 days after the filing deadline (Zakon čl. 52 st. 4).",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 52 st. 7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Obveznik, koji ne primi razliku u PDV-u u roku iz st. 3. i 4. ovog člana, ima pravo na kamatu po stopi propisanoj zakonom kojim se regulira stopa zatezne kamate, počevši od prvog dana nakon isteka roka od 30 dana od dana podnošenja prijave za PDV."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 52 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Svaki dospjeli povrat iz stava 1. ovog člana, na zahtjev obveznika, vrši se najkasnije u roku od 60 dana po isteku roka za predaju prijave za PDV."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 92 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Ako Uprava ne izvrši povrat razlike ulaznog poreza u propisanim rokovima, obveznik PDV-a ima pravo na propisanu kamatu koja počinje teći prvog dana po isteku rokova za povrat do dana prenosa sredstava na račun PDV obveznika."
+    }
+  ],
+  "explanation": "Proved in MH-591 on the readings stated here (BihLaw/Findings/Bih0501.lean). Found in MH-541. Situation: a trader that is not an exporter files its VAT return for February 2026 on 10 March, the last day (law čl. 39 st. 2), with input tax above output tax, and asks for the refund (rulebook čl. 90 st. 2). St. 4's deadline ('najkasnije u roku od 60 dana po isteku roka za predaju prijave') ends on 9 May; the UIO pays on 20 May. Why it collides: law čl. 52 st. 7 gives interest 'počevši od prvog dana nakon isteka roka od 30 dana od dana podnošenja prijave', from 10 April; rulebook čl. 92 st. 5 lets interest run 'prvog dana po isteku rokova za povrat', from 10 May. Interest starting 10 May, which the rulebook allows, leaves unpaid the interest for 10 April–9 May that the law grants. Law čl. 52 st. 9 and čl. 70 st. 2 let UIO set the conditions and manner of refunds, not move the start of interest st. 7 fixes; neither is a clause st. 7 yields to. Bylaw against law: unsettled_of_rank_ne. Readings: st. 7's 'u roku iz st. 3. i 4.' names two paragraphs with their own deadlines (st. 3 an unused tax credit after six months, st. 4 a requested refund); a taxpayer is under one of them, so it is read as 'the deadline of st. 3 or st. 4, whichever applies' (requiring both would leave st. 7 with no case); for a requested refund the condition is that it was not received within st. 4's deadline. Days are counted without the first day: 30 days from filing on day f end on f+30, so the law's interest starts on f+31; st. 4's deadline from the filing deadline d ends on d+60, so the rulebook's interest starts on d+61. Law st. 7 is read as a duty on UIO to pay interest for every day from f+31; the rulebook as allowing interest from d+61 (a permission), so the kind stays permission_conflict. The exporters of st. 6 (30 days from filing, where the two starts coincide) are left out of both scopes. Controls (module): no collision for a return filed 30 or more days after its deadline (the rulebook's start is then no later than the law's) or for a refund paid within st. 4's deadline. Doubts: st. 7's start (30 days from filing) precedes st. 4's own deadline, which looks like a rule written for the exporters of st. 6; the rulebook may have meant to correct it, but the law's words on the start are plain. Dates: law čl. 39 and 52 are the text of 9/05 (none of the amending laws 35/05, 100/08, 33/17, 46/23, 80/23, 20/25 touches them; read in MH-591 in the Authority's copies, the 9/05 copy prints 'u roku iz stava 3. i 4.'). Rulebook čl. 92 st. 5 is the text of 93/05 (then st. 3), renumbered by 35/08 čl. 19. Both govern in 2026. Cross-checked in MH-594 (BihLaw.Findings.Bih0501CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; collide_of_on_time for every return filed on time; control no_collision_exporter), written from the claim and the articles before the first module was opened. Certified: both modules take as conduct the first day for which UIO pays interest, read law čl. 52 st. 7 as a duty to pay from day f+31 (30 days from filing counted from the next day) and rulebook čl. 92 st. 5 as allowing interest from the day after the refund deadline, which for a requested general refund is law st. 4's, day d+61 from the filing deadline d; both require a requested refund not received within st. 4's deadline, find no clause either norm yields to (st. 9 delegates the conditions and manner of refunds) and show the clash for any return filed on time (the first module up to 29 days late). Differences, none of which matters: the cross-check keeps exporters in both scopes and makes the rulebook's deadline st. 6's 30 days from filing for them, so that for exporters the two starts coincide (no_collision_exporter), where the first module leaves exporters out of both scopes; it folds 'a refund is due' into 'requested' and writes 'not refunded in time' as a fact rather than from the day paid. Witnesses: cross-check the January 2026 return filed on 10 February, first module the February return filed on 10 March; each falls under the other's conditions.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0501",
+    "theorem": "BihLaw.Findings.Bih0501.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0501CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0501CrossCheck.conflict",
+      "issue": "MH-594"
+    }
+  }
+}

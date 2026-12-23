@@ -66,7 +66,7 @@ project cannot decide, and the packets ask it.
    an act changed since they were made), regenerate them with `python3 scripts/legal_review/packets.py` and send the
    new ones.
 4. When a response arrives, store it unchanged in `responses/` (`responses/BIH-xxxx.md` or the signed PDF), then enter
-   the lawyer's verdict in the finding's `legal_review` in `findings/findings.json`: `reviewer` (name and
+   the lawyer's verdict in the finding's `legal_review` (`scripts/findings_store.py update`): `reviewer` (name and
    qualification), `date` (of the response), `verdict` (as the lawyer ticked it), `note` (the lawyer's main reason, in
    their words, and the file in `responses/`). Run `python3 scripts/check_findings.py` and
    `python3 scripts/render_report.py`. Only the lawyer's own verdict goes there: an agent session never writes

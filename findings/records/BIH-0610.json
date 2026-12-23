@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0610",
+  "title": "Time limit for the duties on payments of public revenues from abroad (Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH tač. 10.4.5, inserted by 36/24): six months from the entry into force of \"ovog pravilnika\", the rulebook in force since August 2020",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/24 (tač. 10.4–10.4.5 inserted after 10.3)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a737d-izmena-36-24.pdf",
+      "article": "čl. 10 st. 4",
+      "quote": "10.4.5. Obaveza po tač. 10.4. do 10.4.4. je u roku najduže šest (6) mjeseci od dana stupanja na snagu ovog pravilnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/24 (tač. 10.4–10.4.5 inserted after 10.3)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a737d-izmena-36-24.pdf",
+      "article": "čl. 10 st. 4",
+      "quote": "10.4.4. Banke ne mogu prihvatati uplate iz inostranstva ukoliko nisu sva polja platnog naloga popunjena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+      "article": "čl. 13 st. 3",
+      "quote": "13.3. Ovaj Pravilnik stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a payer from abroad, or a bank in the Federation receiving from abroad a payment order for a public revenue of the Federation, on or after 18 May 2024, the day 36/24 entered into force (published 17. 5. 2024, in force 18. 5. 2024: the footnote of the consolidation to 84/26)",
+    "why_impossible": "tač. 10.4.5, inserted by 36/24, sets the duties of tač. 10.4 to 10.4.4 (a payment order from abroad with every element of a domestic one, BA39 before the account, banks refusing incomplete orders) 'u roku najduže šest (6) mjeseci od dana stupanja na snagu ovog pravilnika'. Inserted into the rulebook, 'ovog pravilnika' names the rulebook 54/20, which entered into force on the day after its publication of 7. 8. 2020 (tač. 13.3), so the six months ended in February 2021, more than three years before 36/24 created the duties; no conduct meets them within that time limit"
+  },
+  "explanation": "The Federal Ministry of Finance's Pravilnik o izmjenama i dopunama 36/24 inserted after tač. 10.3 of the Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH the points 10.4 to 10.4.5 on payments of public revenues from abroad, the last of which reads 'Obaveza po tač. 10.4. do 10.4.4. je u roku najduže šest (6) mjeseci od dana stupanja na snagu ovog pravilnika.' Text inserted into an act speaks as that act, so 'ovog pravilnika' is the rulebook 54/20 (published 7. 8. 2020 per the act list of Službene novine FBiH, in force the next day, tač. 13.3), and the time limit ran out in February 2021; 36/24 was published on 17. 5. 2024 (act list) and entered into force the next day (its tač. 3). The obligations could not be met within a time limit that had ended before they existed. Doubts: (1) the drafter most probably meant six months from the entry into force of 36/24 (a transition period for banks and payers), and a reader may take 'ovog pravilnika' in the amending act's own sense; (2) tač. 10.4.5 can be read as a grace period rather than a deadline, in which case its having run out only means that tač. 10.4 to 10.4.4 applied at once, and nothing is impossible; (3) tač. 10.4.5 names no addressee. Not a mechanical error of findings/lint.json: the linter reads only dated deadlines ('najkasnije do <date>'), not periods counted from an event. Text: the Tax Administration's copy of 36/24 (retyped, headed '(“Službene novine Federacie BiH”, broj: 36/24)') and its consolidation to 84/26, which prints tač. 10.4.5 word for word; read on 2026-12-19 (MH-688). Certify (MH-690): proved as BihLaw.Findings.Bih0610.defect (ImpossibleDuty), on the literal reading ('ovog pravilnika' in the inserted point is the rulebook, in force 8 August 2020 under tač. 13.3; the six months end 8 February 2021), as BIH-0409, BIH-0597 and BIH-0598 were proved. 'U roku najduže' read as a time limit within which the obligation is met: the rulebook defers a duty's start in other words ('primjenjivat će se od 01.01.2021. godine', tač. 13.1), so doubt (2), a deferral, is not the reading the words give. Dates: 54/20 of 7 August 2020 (act list, meta.json); 36/24 published 17 May 2024 and in force 18 May 2024 per the consolidation's footnote 2 (corpus raw source: 'Objavljen u \"Službenim novinama Federacije BiH\" 17.05.2024. godine – stupio na snagu 18.05.2024. godine'); 36/24's own text is not in corpus/. Addressee (doubt 3): a bank in the Federation receiving payments of public revenues from abroad (10.4.4 'Banke', 10.4.2 'banke vrše unos informacija'); the payer abroad gives the same result. Conduct: the day from which the bank meets tač. 10.4 to 10.4.4; a practice already in place counts if it began by 8 February 2021, a new one begins at the earliest on 18 May 2024. Witness: such a bank on 18 May 2024 that had not met the points before (defect), or had from 2022 (defect_adapted_late). Control: counted from 36/24's entry into force (to 18 November 2024) the duty is meetable (amendingRulebook_meetable); doubt (1) is that reading. Cross-check (MH-693): proved again, blind, as BihLaw.Findings.Bih0610CrossCheck.defect (ImpossibleDuty), on the same reading ('ovog pravilnika' in the inserted tač. 10.4.5 is the rulebook 54/20, in force 8 August 2020 under tač. 13.3; 'u roku najduže šest (6) mjeseci' a time limit within which the obligations of tač. 10.4 to 10.4.4 are met; the six months end 8 February 2021, which the second module also bounds: 184 days, the most six months hold, end on the same day). Same witness class: a bank in the Federation receiving payments of public revenues from abroad, on 36/24's entry into force, that had not already met the points by 8 February 2021; each witness falls under the other's applies (the second's scope also takes the payer abroad of tač. 10.4.1 to 10.4.3, the first notes it gives the same result). Differences, none of which removes the defect: (1) the compliance condition: the second counts meeting the obligations only from 36/24's entry into force (before it there was no obligation to meet), the first also counts a practice a bank already had if it began by 8 February 2021 (adaptedSince); the first's is the more generous condition, and its witness, a bank without such a practice, is a case of both, so the difference narrows the class of banks for which the duty is impossible to those that had not already followed tač. 10.4 to 10.4.4 by February 2021 and does not remove the defect; (2) the date of 36/24's entry into force: the first uses 18 May 2024 from the consolidation's footnote 2, which corpus/ leaves out of the text (the act's meta.json says so; this session found the date only in the screening record documentation/screening/mh-688.json, not in a corpus file), the second proves the defect for any day of entry into force in 2024 or later (impossibleAt_of_in_force_2024), which the issue number 36/24 alone gives, and takes the claim's day only for its witness. Both prove the reading counted from 36/24's entry into force meetable (amendingRulebook_meetable, amending_act_reading_meetable); neither formalizes a sunset or a deferral reading.",
+  "found_in": "MH-688",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0610",
+    "theorem": "BihLaw.Findings.Bih0610.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0610CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0610CrossCheck.defect",
+      "issue": "MH-693"
+    }
+  }
+}

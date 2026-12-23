@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1013",
+  "title": "Who decides on the salary of the ZDK police commissioner: the minister (ZDK Zakon o unutrašnjim poslovima čl. 20 st. 2 tač. o) vs the police commissioner, whose decision sets the salary of every police officer (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 12 st. 2, as amended by 4/22)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+      "article": "čl. 20 st. 2 tač. o",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475",
+      "quote": "odlučuje o sljedećim pravima iz radnog odnosa policijskog komesara: plaći, naknadama, godišnjem odmoru i drugim odsustvima u skladu sa zakonom"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7635",
+      "quote": "Plaća iz stava (1) ovog člana utvrđuje se rješenjem koje donosi policijski komesar."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 31 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7635",
+      "quote": "Rješenja iz stava (1) ovog člana donosi policijski komesar."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 2 tač. a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "„policijski službenik“, je policijski službenik zaposlen u Upravi policije Ministarstva"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+      "article": "čl. 39 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475",
+      "quote": "Vlada Kantona donosi rješenje o imenovanju policijskog komesara i dodjeli čina generalni inspektor policije"
+    }
+  ],
+  "explanation": "Found in MH-843 (documentation/leads/mh-843-zdk-police-pay.md). Situation: the monthly salary, or an allowance of čl. 31 st. 1, of the officer who is now police commissioner. He heads the Police Administration and holds the rank of generalni inspektor policije (ZUP čl. 39 st. 1), the first pay grade of the pay law's čl. 9; ZUP čl. 39 st. 4 makes an exception for him from the Zakon o policijskim službenicima, so that law otherwise covers him. The ZUP has the minister decide on his pay and allowances; the pay law has the salary of a police officer set by a decision the police commissioner makes, so he would decide on his own. One decision is made by one body: no conduct honours both. Origin: until 4/22 the pay law named the minister in čl. 12 st. 2 and čl. 31 st. 2 and the two laws agreed. Priority: two laws of the canton. The ZUP (13/18) is earlier and special for the commissioner; the words of the pay law are later (4/22, in force 5. 2. 2022) and general. No clause says which prevails, which is the case of lex posterior generalis against lex prior specialis. The later amendments of the ZUP (8/23) did not touch čl. 20. Doubts: the special rule may be taken to stand beside the later general one (ZUP čl. 22 st. 1 tač. e already has the commissioner decide on the rights of police officers in general, next to čl. 20 st. 2 tač. o); and 'u skladu sa zakonom' in tač. o may be read as referring to the pay law also for who decides, though the words fix the minister as the one who does.",
+  "found_in": "MH-843",
+  "found_at": "2026-12-22"
+}

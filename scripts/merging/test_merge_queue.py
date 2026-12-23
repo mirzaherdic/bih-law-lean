@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts/integration"))
 import integrate  # noqa: E402
 import merge_queue as mq  # noqa: E402
-from test_integrate import ENV, make_repository, write_json  # noqa: E402
+from test_integrate import ENV, change_finding, make_repository  # noqa: E402
 
 PREFLIGHT = """import pathlib, sys
 sys.exit("BROKEN is here" if pathlib.Path("BROKEN").exists() else 0)
@@ -160,10 +160,8 @@ class Queue(unittest.TestCase):
     @staticmethod
     def title(text):
         def change(root):
-            path = root / "findings/findings.json"
-            findings = json.loads(path.read_text(encoding="utf8"))
-            findings[0]["title"] = text
-            write_json(path, findings)
+            change_finding(root, "BIH-9101", title=text)
+            subprocess.run([sys.executable, "scripts/findings_store.py", "build"], cwd=root, check=True, capture_output=True)
         return change
 
     # --- the acceptance case
@@ -182,7 +180,7 @@ class Queue(unittest.TestCase):
             self.assertIn(f"import BihLaw.Findings.Bih{n}\n", index)
         self.assertEqual(re.findall(r"MH-(\d+)", self.main_file(integrate.PROGRESS)), ["9203", "9202", "9201", "1"])
         self.assertIn("Title of 3", self.main_file("FINDINGS.md"))
-        self.assertIn("findings/findings.json", self.store.get(4)["message"])
+        self.assertIn("findings/records/BIH-9101.json", self.store.get(4)["message"])
         self.assertEqual(self.origin_git("rev-parse", "pr-4").strip(), conflicting)    # nothing pushed
         # One CI run per merged PR, on the commit that is now on main; none for the conflict.
         self.assertEqual(self.origin_git("rev-list", "--reverse", f"{self.start}..main").split(), self.hub.asked)

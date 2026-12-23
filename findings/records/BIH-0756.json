@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0756",
+  "title": "The term 'univerzitet': limited to institutions with at least five study programmes in at least three listed scientific areas (Okvirni zakon o visokom obrazovanju čl. 10 st. 2) vs a university in the field of arts may be founded if it has all three levels of study in at least three areas of art (Srednjobosanski kanton Zakon o visokom obrazovanju čl. 11 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 10 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "odnosi se na visokoškolsku ustanovu koja realizira najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti – prirodne nauke, tehničke nauke, biomedicina i zdravstvo, biotehničke nauke, društvene nauke i humanističke nauke."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 11 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "Iznimno od stava (2) ovoga člana, univerzitet u polju umjetnosti može se osnovati ako ima sve tri nivoa studija iz najmanje triju područja umjetnosti."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "te koja realizira najmanje pet različitih studijskih programa iz najmanje triju naučnih područja – prirodnih nauka, tehničkih nauka, društvenih nauka, biomedicine i zdravstva te biotehničkih i humanističkih nauka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "ovaj zakon ustanovljuje osnovne principe i standarde za stjecanje visokog obrazovanja u Kantonu, u skladu s Okvirnim zakonom o visokom obrazovanju u Bosni i Hercegovini"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: founders of higher education institutions seated in the Srednjobosanski kanton (čl. 15 st. 1, 5) and the cantonal Ministry and Government that decide on the founding and issue the licence (čl. 18–26). What each provision says: the framework law restricts the term 'univerzitet' to an institution that does teaching and research, offers degrees of all three cycles and 'realizira najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti' of six listed scientific areas (čl. 10 st. 2). The SBK law copies that definition (čl. 11 st. 2) and then, 'Iznimno od stava (2) ovoga člana', lets a university in the field of arts be founded 'ako ima sve tri nivoa studija iz najmanje triju područja umjetnosti' (st. 3), areas of art that are not among the scientific areas st. 2 lists. Witness: a founder asks to found a 'univerzitet' with first, second and third cycles in music, fine arts and drama only, and no programme in a scientific area: SBK čl. 11 st. 3 allows it to be founded as a university; the framework's term does not reach it, since it runs no five programmes in three of the listed scientific areas. Same shape as BIH-0668 (TK), BIH-0706 (ZDK) and BIH-0739 (BPK), all candidates. Doubts: (1) whether 'ograničen je … odnosi se na' in framework čl. 10 restricts what may be founded and licensed as a university or only defines a word; (2) whether the arts areas could be counted as 'humanističke nauke'; the SBK law sets them apart from the scientific areas ('Iznimno'). No arts university is known in the canton (čl. 152 lists none). Binding force: the framework law binds the cantons by its own words (čl. 63 st. 1: cantonal higher education laws 'uskladit će se s odredbama ovog zakona'), and the SBK law itself says it sets its standards 'u skladu s Okvirnim zakonom' (čl. 3 st. 1) and applies the framework to what it does not regulate (čl. 162); education is not a State competence under čl. III st. 1 of the BiH Constitution, and whether the State may bind the cantons here is left open, as in the certified findings of the same kind (BIH-0276 to BIH-0280); if it may not, the pair is a divergence, not a conflict. Priority: the norms belong to different legal orders, so neither specialis nor posterior orders them (the SBK law of 2013 is later, but posterior does not reach across orders); a collision is a defect of the cantonal norm, not a settled case. Versions: the SBK law as in corpus is the original 4/13, never amended (amendment check of MH-193 to 13/26, meta.json); the framework law is 59/07 with 59/09 applied by hand as in corpus (59/09 changed only čl. 6 and 61).",
+  "found_in": "MH-194",
+  "found_at": "2026-12-20"
+}

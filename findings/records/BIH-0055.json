@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0055",
+  "title": "Overtime of a pregnant worker or a parent of a young child: not allowed (Zakon o radu čl. 38 st. 3) vs allowed with written voluntary consent (čl. 38 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 38 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Nije dozvoljen prekovremeni rad maloljetnom radniku, trudnici, majci odnosno usvojitelju djeteta do tri godine života, kao i samohranom roditelju, samohranom usvojitelju i licu kojem je na osnovu rješenja nadležnog organa dijete povjereno na čuvanje i odgoj, do šest godina života djeteta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 38 st. 4",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Trudnica, majka, odnosno usvojitelj djeteta do tri godine života, kao i samohrani roditelj, samohrani usvojitelj i lice kojem je na osnovu rješenja nadležnog organa dijete povjereno na čuvanje i odgoj, do šest godina života djeteta, može raditi prekovremeno ako da pisanu izjavu o dobrovoljnom pristanku na takav rad."
+    }
+  ],
+  "explanation": "A pregnant worker who gives written consent to overtime is forbidden it by st. 3 and allowed it by st. 4. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text.",
+  "rejected_reason": "Settled by lex specialis within one paragraph pair: st. 4 covers the same persons as st. 3 except minors, and only with written voluntary consent, so its scope is strictly narrower and it prevails; for minors st. 3 stays absolute.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

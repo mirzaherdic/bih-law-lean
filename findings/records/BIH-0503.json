@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0503",
+  "title": "First-home VAT refund: Zakon o PDV čl. 54a st. 1–2 grants a refund of the VAT on the first newly built home, without limits, while Pravilnik o primjeni Zakona o PDV čl. 105a st. 3, 5, 17 and 18 cap it at 40 m² (plus 15 m² per household member) and at a maximum price and amount.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 54a st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Punoljetno fizičko lice koje je državljanin Bosne i Hercegovine sa stalnim mjestom prebivališta u Bosni i Hercegovini, koje je kupac stambenog objekta, ima pravo na povrat PDV-a prilikom kupovine prvog stambenog objekta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 105a st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Pravo iz stava (1) ovog člana kupac može ostvariti za površinu stana do 40 m², a ukoliko se odluči da to pravo koristi i za članove njegovog porodičnog domaćinstva tada se površina može uvećati za 15 m² po članu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 105a st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "pravo na povrat PDV-a može da ostvari srazmjerno do iznosa PDV-a koji odgovara površini stana iz stava (3) ovog člana"
+    }
+  ],
+  "explanation": "Proved in MH-553 and cross-checked in MH-566, both on the reading stated here. Situation: an adult BiH citizen resident in BiH, living alone and never having owned a home, buys in 2026 a newly built 70 m² flat from a seller who reports and pays the VAT, pays the full price, which includes 17.000,00 KM of VAT, and asks UIO for the refund after the rulebook's čl. 105a (45/26, published 30. 6. 2026) came into force. Why it collides: law čl. 54a st. 1 (inserted by 20/25) gives such a buyer 'pravo na povrat PDV-a prilikom kupovine prvog stambenog objekta', with no limit of area, price or amount; rulebook čl. 105a st. 3 and 5 allow the refund only for 40 m² (plus 15 m² per household member claimed for), here 40/70 of the VAT, 9.714,28 KM. UIO decides one amount (st. 12): none honours both. Lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: 'povrat PDV-a prilikom kupovine' is read as the refund of the VAT charged on that purchase, and encoded in its weakest form, a floor (UIO must refund at least that VAT), so the collision does not rest on the law forbidding more. The law's čl. 54a st. 5 lets the Upravni odbor UIO 'bliže regulirati uslovi i način povrata PDV-a': read as working out the conditions st. 1–2 set and the procedure, not as leave to cut down the amount st. 1 grants. This is the decisive reading: if the delegation of 'uslovi' covered limits on the amount, there would be no contradiction. St. 17–18 (maximum price × 55 m²) cap the refund further and are not modelled; other narrowings (st. 6 tač. b, the seller's payment of the VAT; st. 19, a deadline of 30 June of the following year) are mandate questions not claimed here. Control: a flat no larger than the allowed area is outside st. 5 (no_collision_within_area). Not read: 20/25 čl. 3 (it obliges the Upravni odbor to adopt the bylaw) beyond what the consolidation reports, and 45/26 čl. 2 (its entry into force). Cross-check (MH-566): a second module written without reading this one (BihLaw.Findings.Bih0503CrossCheck) proves the same duty conflict on the same reading of the delegation: both read čl. 54a st. 5 ('bliže regulirati uslovi i način povrata') as leave to work out the conditions st. 1 and 2 set and the procedure, not to cap the amount, and both say that on the other reading there would be no contradiction. Both encode the law's conditions (adult BiH citizen resident in BiH, buyer, newly built residential home, the first) and the rulebook's st. 3 and 5 (above 40 m² plus 15 m² per member claimed for, at most the VAT share of the allowed area), with the rulebook's st. 1, 2, 6 b and c in its scope, and rest on unsettled_of_rank_ne. Differences, none of which removes the collision: the first encodes the law's refund as a floor (at least the VAT charged), the second as the exact VAT; the second also puts in the rulebook's duty the ceilings of st. 17 and 18 (as amounts given with the situation, which its witness does not reach) and the exclusions of st. 9 in its scope, which the first leaves out (they can only lower the refund or remove the rulebook's norm, never create the clash). Witnesses: 70 m² and 17.000,00 KM of VAT (first), 60 m² and 30.000,00 KM (second), each a single buyer.",
+  "explanation_bs": "Dokazano u prvom dokazu i potvrđeno nezavisnom provjerom, oboje na tumačenju koje je ovdje navedeno. Situacija: punoljetni državljanin BiH sa stalnim mjestom prebivališta u BiH, koji živi sam i nikada nije imao stan u vlasništvu, kupuje 2026. godine novoizgrađeni stan od 70 m² od prodavca koji prijavljuje i plaća PDV, isplaćuje punu cijenu, koja uključuje 17.000,00 KM PDV-a, i traži od UIO povrat nakon što je stupio na snagu čl. 105a pravilnika (45/26, objavljen 30. 6. 2026). Zašto se odredbe sukobljavaju: čl. 54a st. 1 zakona (unesen zakonom 20/25) takvom kupcu daje 'pravo na povrat PDV-a prilikom kupovine prvog stambenog objekta', bez ograničenja površine, cijene ili iznosa; čl. 105a st. 3 i 5 pravilnika dopuštaju povrat samo za 40 m² (uvećano za 15 m² po članu porodičnog domaćinstva za kojeg se pravo koristi), ovdje 40/70 PDV-a, 9.714,28 KM. UIO o zahtjevu odlučuje rješenjem, o jednom iznosu (st. 12): nijedan iznos ne poštuje obje odredbe. Lex specialis i lex posterior ne djeluju između propisa različitog ranga (odredbe su različitog ranga i nijedno pravilo o prednosti ne rješava sukob). Tumačenja: 'povrat PDV-a prilikom kupovine' čita se kao povrat PDV-a obračunatog na tu kupovinu i kodira se u svom najslabijem obliku, kao donja granica (UIO mora vratiti najmanje taj PDV), tako da sukob ne počiva na tome da zakon zabranjuje veći povrat. Čl. 54a st. 5 zakona ovlašćuje Upravni odbor UIO da donese propise kojima će se 'bliže regulirati uslovi i način povrata PDV-a': to se čita kao razrada uslova koje postavljaju st. 1–2 i postupka, a ne kao ovlaštenje da se umanji iznos koji daje st. 1. To je odlučujuće tumačenje: kada bi prenošenje ovlaštenja za 'uslovi' obuhvatalo i ograničenja iznosa, suprotnosti ne bi bilo. St. 17–18 (maksimalna cijena × 55 m²) dodatno ograničavaju povrat i nisu modelirani; druga suženja (st. 6 tač. b, plaćanje PDV-a od strane prodavca; st. 19, rok do 30. juna naredne godine) pitanja su granica ovlaštenja za donošenje podzakonskog akta, koja se ovdje ne tvrde. Kontrolni slučaj: stan koji nije veći od dopuštene površine izvan je st. 5 (tu sukoba nema). Nije pročitano: čl. 3 zakona 20/25 (koji obavezuje Upravni odbor da donese podzakonski akt), osim onoga što o njemu navodi prečišćeni tekst, i čl. 2 pravilnika 45/26 (njegovo stupanje na snagu). Nezavisna provjera: druga formalizacija, napisana bez čitanja prve, dokazuje isti sukob obaveza na istom tumačenju prenošenja ovlaštenja: obje čitaju čl. 54a st. 5 ('bliže regulirati uslovi i način povrata') kao ovlaštenje da se razrade uslovi koje postavljaju st. 1 i 2 i postupak, a ne da se ograniči iznos, i obje navode da po drugom tumačenju suprotnosti ne bi bilo. Obje kodiraju uslove iz zakona (punoljetni državljanin BiH sa stalnim mjestom prebivališta u BiH, kupac, novoizgrađeni stambeni objekat, prvi) i st. 3 i 5 pravilnika (preko 40 m² uvećano za 15 m² po članu za kojeg se pravo koristi, najviše dio PDV-a koji odgovara dopuštenoj površini), sa st. 1, 2 i 6 tač. b i c pravilnika u području primjene njegove norme, i počivaju na istom zaključku da su odredbe različitog ranga i da nijedno pravilo o prednosti ne rješava sukob. Razlike, od kojih nijedna ne otklanja sukob: prva kodira povrat iz zakona kao donju granicu (najmanje obračunati PDV), druga kao tačan iznos PDV-a; druga u obavezu iz pravilnika unosi i gornje granice iz st. 17 i 18 (kao iznose koji su dati uz situaciju, a koje njen primjer situacije ne dostiže), a u područje primjene isključenja iz st. 9, što prva izostavlja (ona mogu samo umanjiti povrat ili isključiti normu pravilnika, nikada stvoriti sukob). Primjeri situacije (svjedoci dokaza): 70 m² i 17.000,00 KM PDV-a (prva), 60 m² i 30.000,00 KM (druga), u oba slučaja jedan kupac bez članova domaćinstva.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0503",
+    "theorem": "BihLaw.Findings.Bih0503.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0503CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0503CrossCheck.conflict",
+      "issue": "MH-566"
+    }
+  }
+}

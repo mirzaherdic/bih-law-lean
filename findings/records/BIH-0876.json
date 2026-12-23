@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0876",
+  "title": "Dismissal of the director of a health institution when the governing board fails to dismiss within 30 days of learning of a ground: decided by the Vlada Županije on the minister's proposal (HBŽ Zakon o zdravstvenoj zaštiti čl. 47 st. 3) vs by rješenje of the competent minister of health (FBiH Zakon o zdravstvenoj zaštiti čl. 69 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 47 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Ako Upravno vijeće ne razriješi ravnatelja iz razloga propisanih u stavku 2. ovog članka u roku od 30 dana od dana saznanja za neki od ovih razloga, odluku o razrješenju ravnatelja donosi Vlada Županije, na prijedlog ministra zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 69 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Ako upravni odbor ne razriješi direktora iz razloga propisanih u stavu 2. ovoga člana u roku od 30 dana od dana saznanja za neki od razloga, rješenje o razrješenju direktora donosi nadležni ministar zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 69 st. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Protiv rješenja iz stava 3. ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor."
+    }
+  ],
+  "explanation": "Found in MH-232 (documentation/leads/mh-232-hbz-health.md). Same shape as the certified BIH-0460 (Županija Posavska) and the candidate BIH-0683 (Tuzlanski kanton). Situation: in 2026 the health inspector finds that the director of the Županijska bolnica Livno, an institution the canton founded, breached the regulations (a ground of both HBŽ čl. 47 st. 2 alineja 6 and FBiH čl. 69 st. 2 alineja 8); the board learns of it and does not dismiss the director within 30 days. Who then dismisses: under HBŽ čl. 47 st. 3 the Vlada Županije, by a decision, on the minister of health's proposal; under FBiH čl. 69 st. 3 the competent minister of health, by a rješenje (no appeal, administrative dispute: st. 4). One dismissal is made by one body; whichever acts, the other norm's allocation is not honoured, and the minister's proposal to the government is not his rješenje. The federal Zakon o zdravstvenoj zaštiti governs health care in the whole Federation (čl. 1); health is a shared competence in which the Federation sets policy and enacts laws (FBiH Constitution čl. III.2 tač. b, III.3), and the provisions cited name cantonal or municipal bodies and institutions. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm to apply without making the collision disappear (subordinate illegality), as in BIH-0458 and BIH-0460. Whether a contrary cantonal provision is void or awaits harmonisation is a constitutional question; the collision of the texts stands either way. Dates: čl. 47 is the 11/05 text (in force 28. 12. 2005); 10/22 rewrote čl. 43 to 46 after the federal text but left čl. 47; FBiH čl. 69 applies since 10. 8. 2010. Under HBŽ čl. 51 st. 1 the management provisions also apply to private and mixed institutions; the collision is shown on a canton-owned one, where 'nadležni ministar zdravstva' is the cantonal minister (FBiH čl. 66 st. 4). The grounds of the two st. 2 differ (the federal list is longer); the witness uses a ground both share. Doubt: whether the federal text is read as naming only the competent ministry's power, leaving the form of the act open, is a reading; 'rješenje ... donosi nadležni ministar' names the minister as the deciding body.",
+  "found_in": "MH-232",
+  "found_at": "2026-12-21"
+}

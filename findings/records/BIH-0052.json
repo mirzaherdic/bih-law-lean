@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0052",
+  "title": "Non-selected candidate's remedies: complaint within 8 days and suit within 30 days (Uredba čl. 14 st. 1 and 4) vs a worker's request within 30 days and suit within a further 90 days for any breach of a right from employment (Zakon o radu čl. 114 st. 1–2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/19, 9/21, 53/21",
+      "article": "čl. 14 st. 1",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_o_postupku_prijema_u_radni_odnos_u_javnom_sektoru_u_fbih_sl_novine_fbih_br_13_19-2.pdf",
+      "quote": "Kandidat koji je nezadovoljan odlukom iz člana 12. stav (4) ove uredbe, može u roku od 8 dana od dana prijema obavijesti, izjaviti prigovor poslodavcu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 13/19, 9/21, 53/21",
+      "article": "čl. 14 st. 4",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Uredba_o_postupku_prijema_u_radni_odnos_u_javnom_sektoru_u_fbih_sl_novine_fbih_br_13_19-2.pdf",
+      "quote": "Odluka donesena po prigovoru je konačna i protiv iste se može podnijeti tužba nadležnom sudu u roku od 30 dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 114 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Radnik koji smatra da mu je poslodavac povrijedio neko pravo iz radnog odnosa može u roku od 30 dana od dana dostavljanja odluke kojom je povrijeđeno njegovo pravo, odnosno od dana saznanja za povredu prava zahtijevati od poslodavca ostvarivanje tog prava."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 114 st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "radnik može u daljem roku od 90 dana podnijeti tužbu pred nadležnim sudom."
+    }
+  ],
+  "explanation": "Considered because a worker of the same employer may apply to an advertised post: if non-selection were a breach of a right from his employment, the Uredba's 8 + 30 days and the law's 30 + 90 days would govern the same complaint and suit. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text. Text of the Uredba: the Federal Administration for Inspection Affairs' consolidation of 13/19, 9/21 and 53/21 (fuzip.gov.ba), not an official consolidated text.",
+  "rejected_reason": "No overlap once both are read in full: the Uredba's complaint is the remedy of a candidate (kandidat) against the decision on admission to employment (prijem u radni odnos, čl. 12 st. 4), which grants or refuses a new employment and decides no right from the applicant's existing employment; čl. 114 protects a worker's rights from his own employment relationship. Outside candidates are not 'radnik' at all. An existing worker's claim that a selection breached a right he holds under his collective agreement or pravilnik o radu is a claim under čl. 114 about that right, not a complaint against the selection, so the two time limits do not govern the same act.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0163",
+  "title": "Specialist-consultative care in occupational medicine and gynaecology: in outpatient institutions (zavodi, domovi zdravlja) (Odluka o osnovnom paketu čl. VII st. 5) vs only in hospital institutions (čl. VII st. 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o utvrđivanju osnovnog paketa zdravstvenih prava",
+      "gazette": "Službene novine Federacije BiH 21/09",
+      "article": "čl. VII st. 5",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1132_odluka-o-utvrdjivanju-osnovnog-paketa-zdr-prava-21-09.pdf",
+      "quote": "Osigurane osobe ostvaruju pravo na zdravstvene usluge iz specijalističko-konsultativne zdravstvene zaštite, u pravilu, u okviru bolničkih zdravstvenih ustanova, osim djelatnosti pedijatrije, medicine rada, ginekologije i djelatnosti stomatologije, koje ostvaruju u okviru vanbolničkih zdravstvenih ustanova tipa zavoda i domova zdravlja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o utvrđivanju osnovnog paketa zdravstvenih prava",
+      "gazette": "Službene novine Federacije BiH 21/09",
+      "article": "čl. VII st. 6",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1132_odluka-o-utvrdjivanju-osnovnog-paketa-zdr-prava-21-09.pdf",
+      "quote": "Pravo na zdravstvene usluge specijalističko-konsultativne djelatnosti iz interne medicine, pedijatrije, opće i abdominalne kirurgije, neurologije, ORL, oftalmologije, ortopedije i dermatologije, osigurane osobe ostvaruju u zdravstvenim ustanovama, u općini u kojoj imaju prebivalište."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o utvrđivanju osnovnog paketa zdravstvenih prava",
+      "gazette": "Službene novine Federacije BiH 21/09",
+      "article": "čl. VII st. 7",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1132_odluka-o-utvrdjivanju-osnovnog-paketa-zdr-prava-21-09.pdf",
+      "quote": "Pravo na zdravstvene usluge iz ostalih specijalističko-konsultativnih djelatnosti se mogu ostvariti samo u okviru bolničkih zdravstvenih ustanova."
+    }
+  ],
+  "explanation": "Rejected in MH-443 (see rejected_reason). The candidate's analysis (MH-127): Witness: an insured woman with a referral for a specialist-consultative gynaecological examination (čl. VII st. 1 item 11) is examined in the dom zdravlja of her municipality, with which the cantonal institute has a contract. St. 5 places gynaecology and occupational medicine (and dentistry) in outpatient institutions 'tipa zavoda i domova zdravlja', as an exception to the hospital rule. St. 6 lists the specialties exercised in an institution in the municipality of residence (internal medicine, paediatrics, general and abdominal surgery, neurology, ORL, ophthalmology, orthopaedics, dermatology); gynaecology and occupational medicine are not on it. St. 7 then says the 'ostalih' specialist-consultative specialties 'se mogu ostvariti samo u okviru bolničkih zdravstvenih ustanova'. Read as the specialties other than those of st. 6, st. 7 forbids outside hospitals exactly what st. 5 places in outpatient institutions; 'bolničke' and 'vanbolničke' institutions are disjoint, so the same service cannot satisfy both. 'U pravilu' in st. 5 qualifies the hospital rule, not the exception, and st. 7 has no 'izuzetno' or 'osim'. Doubts: 'ostalih' may be meant as the specialties other than those of st. 5's exception and st. 6 together, which removes the collision (the likely drafting intent); and whether the stomatology specialties of st. 2 count among the 'ostalih' (dentistry is in st. 5's exception too). Low practical weight: it decides where the package service may be contracted and used, not whether it is covered. Text: the Croatian version as published in Službene novine FBiH 21/09 (the Bosnian copy agrees point by point, meta.json); no amending act found.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0163",
+    "theorem": "BihLaw.Findings.Bih0163.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-443): BihLaw.Findings.Bih0163.compatible (and no_genuine). Read as the specialties other than those of st. 6 alone, 'ostalih' in čl. VII st. 7 forbids outside hospitals what st. 5 places in outpatient institutions for occupational medicine, gynaecology and stomatology (literal_collides), and it does so in every case of those three, leaving st. 5's exception only paediatrics, which st. 6 names anyway (literal_empties_exception); stomatology (st. 2) would become a hospital-only service. St. 7 follows st. 5 and st. 6, both of which name specialties, and 'ostalih' refers back to the specialties named before it: those of st. 5's exception and of st. 6. Read so, st. 5 sets the hospital rule ('u pravilu') and its outpatient exception, st. 6 the place for the specialties it lists, and st. 7 makes the hospital rule strict ('samo') for the specialties neither paragraph names, and the paragraphs never collide (compatible). The first reading would leave st. 5's exception without effect, so the second is the act's own."
+}

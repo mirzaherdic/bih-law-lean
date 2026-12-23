@@ -1,0 +1,76 @@
+{
+  "id": "BIH-1103",
+  "title": "Changing primary school on the parents' request: attending the enrolment-area school is compulsory, an exemption only by the competent ministry in exceptional cases where needed to protect the child's rights (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 12 st. 1–3) vs in Hercegovačko-neretvanski kanton the teachers' council of the school the pupil moves to decides, with no condition on the reason (Zakon o osnovnom odgoju i obrazovanju čl. 55)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Svi učenici u dobi obaveznog pohađanja nastave upisuju se u školu u upisnom području u kojem su nastanjeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Pohađanje određene škole je obavezno, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Na zahtjev roditelja djeteta, nadležno ministarstvo može, u iznimnim slučajevima, dijete izuzeti od obaveze pohađanja određene škole iz ovog člana, ako je to potrebno da bi se zaštitila prava djeteta i ako se nađe da je to najbolje u interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 55 st. 1",
+      "quote": "Učenik, u tijeku školovanja, može prijeći iz jedne u drugu osnovnu školu, a zahtjev za prelazak podnosi roditelj, odnosno skrbnik učenika."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 55 st. 2",
+      "quote": "Odluku iz stavka 1. ovoga članka donosi učiteljsko vijeće škole u koju učenik prelazi."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 22a st. 5",
+      "quote": "Pohađanje određene škole je obvezno osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je predviđeno ovim Zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-858 (documentation/leads/mh-858-hnk-primary.md). Text: UNOFFICIAL. The corpus holds the Zavod za školstvo Mostar's consolidation to 7/16 (7/22 applied from the Assembly's minutes); no gazette page was read, so the cited provisions must be compared with the gazette before certification. čl. 55 is not among the provisions where the second consolidation differs; čl. 22a is: the schools' copy has four more paragraphs, among them an exemption from the enrolment area by the Ministry. If they are in force, HNK has the framework's rule as well, and čl. 55 may be only the procedure for a move already allowed. Same subject as the certified BIH-0298 (RS) and the candidates BIH-0783 (ŽZH), BIH-0822 (KS) and BIH-1061 (SBK, MH-852). Addressees: the teachers' council of the receiving school and the parents. Witness: a fourth-grader of public school A in Čapljina, living in A's enrolment area, whose parents ask for a move to public school B in another area because it is nearer to their work; the family does not move house. B's teachers' council agrees. HNK allows the move; the framework makes attendance at A compulsory unless the competent ministry exempts the child in an exceptional case to protect its rights, and no ministry was asked. Controls: a family that moves into B's area; a move to a private school; an exemption by the Ministry. Priority: two legal orders, so neither lex specialis nor lex posterior orders them; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the HNK act names it (čl. 5 st. 5, čl. 8 st. 2, čl. 57a); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Within the HNK act no conflict is claimed: the exemption 'predviđeno ovim Zakonom' of čl. 22a st. 5 can include čl. 55. Doubts: (1) čl. 55 may be the procedure for moves allowed on other grounds (a change of residence); its words set no such limit; (2) the missing paragraphs of čl. 22a, above: compare the gazette (5/04) first; (3) framework čl. 12 may be read as a rule on first enrolment only, against which its st. 2 speaks of attendance.",
+  "found_in": "MH-858",
+  "found_at": "2026-12-22"
+}

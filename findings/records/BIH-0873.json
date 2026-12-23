@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0873",
+  "title": "Institution short of teachers, licensed with at least half of them for three years: it may not issue public documents (Kanton 10 Zakon o visokom obrazovanju čl. 25 st. 4) vs on a student's request it issues a public document on the completed part of the study programme (čl. 44 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 25 st. 4",
+      "quote": "Visokoškolska ustanova koja ne ispunjava uvjete iz stavka (1), (2) i (3) ne može izdavati javne isprave."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 44 st. 2",
+      "quote": "Na zahtjev studenta, visokoškolska ustanova izdaje javnu ispravu o savladanom dijelu studijskog programa, koja sadrži podatke o razini, prirodi i sadržaju studija, kao i postignute rezultate."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 25 st. 5",
+      "quote": "Sveučilištu i visokoj školi koja nema u radnom odnosu najmanje dvije trećine potrebnog broja nastavnika, a ima najmanje polovicu, može se izdati rješenje o odobrenju osnivanja i početka rada i obavljanja djelatnosti i dozvola za rad uz uvjet da u razdoblju od tri godine zapošljava nastavnike do potrebnog broja"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 25 st. 2",
+      "quote": "Sveučilište i visoka škola mogu početi s radom i obavljanjem djelatnosti ako ispunjava kadrovske uvjete i ima u radnom odnosu najmanje dvije trećine od ukupnog broja nastavnika potrebnih za izvođenje nastave na obveznim nastavnim predmetima utvrđenim nastavnim planom za sve cikluse koje organizira, osim na umjetničkim akademijama."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 26 st. 3",
+      "quote": "Visokoškolska ustanova može izvršiti upis studenata i početi sa radom nakon upisa u Registar Ministarstva i Sudski registar."
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). Addressee: a university or college licensed under čl. 25 st. 5 (at least half but less than two thirds of the teachers it needs), within its three years. Witness: a college with 55 % of the teachers it needs receives the decision and licence under st. 5 in 2026, is registered and enrols students (čl. 26 st. 3). In 2027 a student who passed the first year asks for a public document on the completed part of the programme: čl. 44 st. 2 requires the institution to issue it ('izdaje'); čl. 25 st. 4 forbids an institution that does not meet st. 2's staffing condition to issue public documents, and st. 5 states in its own words that this one does not ('koja nema … najmanje dvije trećine'). No conduct honours both. The same holds for an operating institution the Ministry finds below the conditions (čl. 28 st. 2), during the remedy period of at least six months. Priority: one act, one version, no clause; st. 5 is an exception to st. 2 for the decision and licence only and says nothing of st. 4; lex specialis does not decide between st. 4 and čl. 44 st. 2 because their scopes cross (an institution meeting st. 2 with a request falls only under čl. 44 st. 2; one below st. 2 with no request only under st. 4), as in BIH-0336. Twin of BIH-0796 (ŽZH), with Kanton 10's numbers (two thirds for universities and colleges alike; at least one half for three years, where ŽZH had a third or a quarter and five years); shape of the certified BIH-0336 (RS). Doubts: 'ne ispunjava uvjete iz stavka (1), (2) i (3)' could be read as failing all three paragraphs together (the natural reading is failing any condition they set); st. 5 may be read as treating the licensed institution as meeting the conditions for its three years, though its words state the shortfall.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

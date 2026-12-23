@@ -1,0 +1,66 @@
+{
+  "id": "BIH-0580",
+  "title": "Instructions for use of medical devices: required for every device on the market by the state Zakon o lijekovima i medicinskim sredstvima (čl. 113 st. 1), dispensed with by the Pravilnik o medicinskim sredstvima for class I and IIa devices usable safely without them and for every device handled by professional staff (čl. 53 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "article": "čl. 53 st. 5",
+      "quote": "Iznimno, uputstvo nije potrebno za medicinske proizvode klase I i IIa, ako je iste moguće sigurno upotrijebljavati bez upute. Uputstvo nije potrebno ni za medicinska sredstva kojim rukuje stručno osoblje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 113 st. 1",
+      "quote": "Svako medicinsko sredstvo koje je u prometu u BiH mora biti na vanjskom i unutrašnjem pakovanju označeno kao takvo na jednom od jezika u službenoj upotrebi u BiH i imati priloženo uputstvo za upotrebu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 113 st. 4",
+      "quote": "Sadržaj i način označavanja vanjskog i unutrašnjeg pakovanja medicinskog sredstva, kao i sadržaj uputstva za upotrebu, propisuje ministar civilnih poslova BiH, na prijedlog Stručnog vijeća Agencije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 4/10, 21/22",
+      "url": "https://www.sluzbenilist.ba/page/akt/G6iS6vOUz88=",
+      "article": "čl. 53 st. 1",
+      "quote": "Svako medicinsko sredstvo koje je u prometu u BiH mora biti kao takvo označeno na vanjskom i unutarnjem pakiranju na jednom od jezika u službenoj uporabi u BiH i imati priloženo uputstvo za upotrebu."
+    }
+  ],
+  "explanation": "Found in MH-644 (law against its bylaw). Situation: a wholesaler places on the market in BiH a class IIb infusion pump intended for hospitals, which only professional staff handle, without instructions for use. Law čl. 113 st. 1: every medical device on the market in BiH must 'imati priloženo uputstvo za upotrebu', with no exception (čl. 103 exempts trial and custom-made devices only from the conformity marking, not from instructions); čl. 113 st. 3 fixes the minimum content of the instructions. Rulebook čl. 53 st. 1 repeats the law's duty word for word, and st. 5 then provides 'Iznimno, uputstvo nije potrebno' for class I and IIa devices that can be used safely without instructions and, in a second sentence without a class limit, for every device 'kojim rukuje stručno osoblje'. The pump falls under the second sentence (no instructions needed) and under the law (instructions required): the bylaw permits what the law forbids. The authorising clause, čl. 113 st. 4, lets the minister prescribe the content and manner of labelling and 'sadržaj uputstva za upotrebu', not whether instructions are attached. Inside the rulebook st. 5 is an exception to st. 1 ('Iznimno'), not a conflict; against the law it is a bylaw norm of lower rank, so lex superior names the law's rule but does not settle (unsettled_of_rank_ne). Doubts: the exemption mirrors Annex I of Directive 93/42/EEC (not BiH law and not in corpus/); reading 'sadržaj uputstva' so widely that it covers 'no instructions' would remove the conflict, a reading the text does not support. The first sentence (class I and IIa usable safely without instructions) collides in the same way and is a second witness. Severity medium: it decides whether hospital and professional devices may be marketed without instructions in an official language. Formalized in MH-648 (BihLaw.Findings.Bih0580.conflict, GenuineConflict): witness a class IIb infusion pump handled only by professional staff, on the market without instructions (st. 5 second sentence); a second witness under the first sentence (class I walking aids, rulebook čl. 9 tač. 3, usable safely without instructions) is proved too (collide_first_sentence). Law čl. 103 (trial and custom-made devices need no marking) is written as an exception to čl. 113 st. 1 on the safe side; the witnesses are neither. Priority: unsettled_of_rank_ne. Control: a class IIb device handled by lay users is outside st. 5. Cross-checked in MH-652 (BihLaw.Findings.Bih0580CrossCheck.conflict, GenuineConflict), written blind from the claim and the articles: both modules read čl. 53 st. 5 as two alternative cases, both write law čl. 103 as an exception to čl. 113 st. 1 on the safe side, and both prove the conflict under the second sentence (a device handled by professional staff, on the market without instructions). Differences: (1) the witness class: the first module's witness is a class IIb pump, which falls under the second sentence only on the reading that the sentence has no class limit; the cross-check's witness is a class IIa device handled by professional staff, which falls under st. 5 on that reading and on the narrower one that would limit the second sentence to classes I and IIa, and it proves the wider reading's class III case too (collide_classIII); so the conflict does not depend on that reading. Each witness falls under the other module's norms (both are devices on the market handled by professional staff, outside čl. 103). (2) 'ako je iste moguće sigurno upotrijebljavati bez upute' is a judgement (of the manufacturer in the conformity assessment and of the Agency at registration): the cross-check writes it as an OpenTerm; the first module had it as a plain Bool set true in its second witness (collide_first_sentence, class I walking aids), which hides the determination. Corrected in the first module in MH-652: the term is now OpenTerm safeUse and collide_first_sentence takes Determined [safeUse] crutches as a hypothesis; the main conflict theorems of both modules do not use the term (their witnesses fall under the second sentence), and the term is listed in open_terms for the first sentence only. (3) The cross-check's conduct also records the labels (the rulebook dispenses only with the instructions, st. 1 still asks for the labels); the first models the instructions alone; the collision is the same. (4) The cross-check encodes the rulebook's scope clause čl. 3 st. 7; the witnesses are outside it. Priority: both unsettled_of_rank_ne. Certified. MH-653 ingested and read whole the Agency's later rulebooks on devices (71/12 with ispravka 64/13, corpus/state/pravilnik-o-proizvodnji-i-prometu-na-veliko-medicinskih-sredstava; 75/18, corpus/state/pravilnik-o-dobroj-distributivnoj-praksi-gdp-medicinskih-sredstava; 58/12, corpus/state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva). None repeals, repeats or changes the exemption of 4/10 čl. 53 st. 5: 71/12 čl. 18 repeals only čl. 29-33 and 75-84 of 4/10, and no article of the three restates which devices need instructions for use. Two provisions presuppose that some devices on the market have none, in line with čl. 53 st. 5: 71/12 čl. 11 st. 2 'Na ostalim prodajnim mjestima mogu se prodavati medicinska sredstva za koja nije neophodno da imaju priloženo uputstvo za upotrebu …' and 75/18 čl. 27 st. 2 (the wholesaler checks before delivery that the device is labelled 'i sa uputstvom za upotrebu, ako je primjenjivo'). The doubt is settled: the exemption the finding rests on is still the bylaw's, unchanged, and the later rulebooks add bylaw text that relies on it (71/12 čl. 11 st. 2 could be cited with čl. 53 st. 5; not added here). MH-653 did not open the Lean modules.",
+  "status": "certified",
+  "found_in": "MH-644",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0580",
+    "theorem": "BihLaw.Findings.Bih0580.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0580CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0580CrossCheck.conflict",
+      "issue": "MH-652"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "ako je iste moguće sigurno upotrijebljavati bez upute",
+      "article": "čl. 53 st. 5",
+      "decided_by": "the manufacturer in the conformity assessment, and the Agency when it registers the device",
+      "why": "whether a device can be used safely without instructions is a technical and medical judgement; only the first sentence of st. 5 uses it, and only the second witness (collide_first_sentence, class I walking aids) takes it as determined; the conflict theorems of both modules rest on the second sentence (a device handled by professional staff) and do not use it"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0361",
+  "title": "Make-up exam of a final-grade pupil in June, August 'or in a period the teachers' council sets' (RS Pravilnik o ocjenjivanju 24/19, čl. 42 st. 2) vs in the June or August examination period (Zakon o srednjem obrazovanju i vaspitanju čl. 77 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о оцјењивању ученика у настави и полагању испита у средњој школи",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 42 st. 2",
+      "url": "https://web.archive.org/web/20260113123713id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20ocjenjivanju%20-%20srednje%202019.pdf",
+      "quote": "Ученици који нису завршни разред, полажу поправни испит у августовском, а ученици завршног разреда, у јунском или августовском испитном року или у року који одреди наставничко вијеће."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 77 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Učenik u avgustu polaže popravni ispit u školi u kojoj stiče obrazovanje, a učenik završnog razreda u junskom ili avgustovskom ispitnom roku."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 141 st. 2 tač. 8",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Nastavničko vijeće: … 8) određuje vanredni ispitni rok"
+    }
+  ],
+  "explanation": "Drafted from lead 4 of documentation/leads/mh-145-education-bylaws.md (grading section) and rejected by the reader. Addressees: the teachers' council and final-grade pupils who must take a make-up exam. The law: a final-grade pupil takes the make-up exam 'u junskom ili avgustovskom ispitnom roku' (čl. 77 st. 4); if he fails in August he may continue as a part-time pupil, paying costs (st. 6, čl. 97 st. 3 tač. 3). The rulebook adds 'или у року који одреди наставничко вијеће'. Read alone, that is a third period the law does not give. But the law gives the teachers' council the power to set an extraordinary examination period: 'Nastavničko vijeće … 8) određuje vanredni ispitni rok' (čl. 141 st. 2 tač. 8). The rulebook's period set by the teachers' council is that extraordinary period. Any tension is between two provisions of the law (čl. 77 st. 4 and čl. 141 st. 2 tač. 8), which read together say that the June and August periods are the regular ones and the council may add an extraordinary one. Text: the rulebook 24/19 (unamended). Law text: Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by the corpus (not an official consolidated text); čl. 77 st. 4 and čl. 141 st. 2 tač. 8 are the 2018 text.",
+  "rejected_reason": "No collision between the bylaw and the law: the period the rulebook lets the teachers' council set is the 'vanredni ispitni rok' the law itself lets the teachers' council determine (čl. 141 st. 2 tač. 8). Within the law, čl. 141 st. 2 tač. 8 reads as an addition to the regular periods of čl. 77 st. 4, not against them. A session that reads čl. 141 st. 2 tač. 8 as excluding make-up exams of final-grade pupils could reopen it as a law_vs_law (intra_act) question.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

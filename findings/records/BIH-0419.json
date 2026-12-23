@@ -1,0 +1,55 @@
+{
+  "id": "BIH-0419",
+  "title": "USK spatial planning law: 'Investitor' is the person in whose name a building is built (čl. 4 tač. qq) and the person in whose name and for whose account it is built (čl. 91 st. 1), while čl. 91 st. 2 calls the developer who builds in its own name for an unknown buyer an 'investitor'",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 4 tač. qq",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Investitor je pravna ili fizička osoba u čije ime se gradi građevina i vrše drugi zahvati u prostoru."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 91 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Investitor je pravna ili fizička osoba u čije ime i za čiji račun se gradi građevina i vrše drugi zahvati u prostoru u skladu sa odredbama ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "article": "čl. 91 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "quote": "Investitor koji gradi u svoje ime, a za račun nepoznatog kupca (stanovi i druge građevine za tržište) može biti projektant i izvođač, dok reviziju glavnog projekta i stručni nadzor mora povjeriti neovisnoj pravnoj osobi registrovanoj za poslove projektovanja i nadzora."
+    }
+  ],
+  "defect": {
+    "term": "Investitor",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Witness: a company builds flats for the market, in its own name and for the account of buyers not yet known (the case čl. 91 st. 2 names). čl. 4 tač. qq makes it the investitor: the building is built in its name. čl. 91 st. 1 excludes it: the building is not built for its account. No meaning of the term satisfies both definitions on this case, and čl. 91 st. 2, which addresses 'Investitor koji gradi u svoje ime, a za račun nepoznatog kupca', presupposes the first. The difference matters: the investor's duties (the building permit, prijava građenja, stručni nadzor, tehnički pregled) and st. 2's own rule on independent revision and supervision attach to the investitor.",
+    "reading": "Both provisions are read as definitions of one term in the act's whole scope: čl. 4 opens the act's glossary, and čl. 91 st. 1, under the heading '(Investitor)', has the same form ('Investitor je'). On that reading the failure stands. If čl. 91 st. 1 is read as describing the typical investor only (st. 2 then shows the act does not mean it as a full condition), čl. 4 tač. qq alone fixes the meaning and nothing fails; the certify stage weighs that reading."
+  },
+  "explanation": "Rejected in MH-534 (BihLaw.Findings.Bih0419.sufficient_satisfiable, sufficient_determined; full_unsatisfiable proves the failure on the candidate's reading). Candidate analysis (MH-509): definitions.py flagged the two definitions of 'investitor' in one scope (čl. 4 tač. qq, čl. 91); the articles were reread in corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (8/25 consolidated, with 8/26, which changed only čl. 91 st. 5). Who is affected: developers that build for the market, and the bodies that issue permits to them. Witness: a company builds a block of flats for sale in its own name; it is the investitor under čl. 4 tač. qq and čl. 91 st. 2, and not under čl. 91 st. 1, which needs the building to be built for its account. Read literally, no meaning of 'Investitor' satisfies both definitions; on the reading that čl. 91 st. 1 describes only the ordinary case, there is no defect. The Sarajevo Canton law has the narrower wording only ('u čije ime i za čiji račun', čl. 107); a difference between cantons is no defect. Twin lead weighed in MH-534 and not added: 'Nadzorni organ' in čl. 4 tač. tt ('obavlja nadzor nad izvođenjem radova u građevinarstvu') and čl. 95 st. 1 ('u ime investitora obavlja nadzor nad građenjem objekta'). The only supervision of works the act knows besides the inspections' (čl. 148-154, by inspectors) is the supervision of construction that the investor provides and entrusts (čl. 91 st. 2, 4, 5; čl. 95 st. 2; čl. 121 st. 1; čl. 124 tač. d; čl. 136 st. 3; čl. 169 tač. a, b; čl. 170), so read as the act's supervision tač. tt's cases are those of čl. 95 st. 1 and the two definitions fix one meaning (the module's doc comment).",
+  "found_in": "MH-509",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0419",
+    "theorem": "BihLaw.Findings.Bih0419.sufficient_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-534): BihLaw.Findings.Bih0419.sufficient_satisfiable (and sufficient_determined). On the candidate's reading, čl. 91 st. 1 a full definition, the definitions have no meaning (full_unsatisfiable: a company that builds flats for the market in its own name and for the account of buyers not yet known). But the act does not read čl. 91 st. 1 so: the next paragraph of the same article names that company an investor and gives it a rule of its own ('Investitor koji gradi u svoje ime, a za račun nepoznatog kupca (stanovi i druge građevine za tržište) može biti projektant i izvođač, dok reviziju glavnog projekta i stručni nadzor mora povjeriti neovisnoj pravnoj osobi', čl. 91 st. 2), and čl. 170 st. 1 fines the 'pravna osoba koja gradi za nepoznatog kupca' that breaks that rule. Read as a condition, st. 1 would leave st. 2 without a case. Read as the act applies it, st. 1 describes the ordinary investor (a sufficient condition: whoever builds in his own name and for his own account is an investor) and čl. 4 tač. qq ('u čije ime se gradi') says who is one: the definitions have a meaning and fix it. The twin 'Nadzorni organ' (čl. 4 tač. tt, čl. 95 st. 1) was weighed and is not a defect (explanation)."
+}

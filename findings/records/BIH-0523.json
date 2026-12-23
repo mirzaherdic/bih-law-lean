@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0523",
+  "title": "Director of the Uprava to adopt the professional-examination rulebook and the rulebook on the real-estate price register 'u roku od šest mjeseci od dana stupanja na snagu ovog zakona' (RS Zakon o premjeru i katastru Republike Srpske čl. 179a st. 1, inserted by 110/16): read in the act, the six months ended on 3 August 2012, four years before the duty existed (30 December 2016)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "article": "čl. 179a st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "quote": "(1) Direktor Uprave donijeće u roku od šest mjeseci od dana stupanja na snagu ovog zakona:\na) Pravilnik o polaganju stručnog ispita za lica geodetske struke i lica poljoprivredne i šumarske struke za poslove katastarskog klasiranja, bonitiranja i komasacionu procjenu zemljišta, sa programom o polaganju stručnog ispita iz člana 10. stav 2. ovog zakona i\nb) Pravilnik o sadržaju i načinu vođenja registra cijena nepokretnosti iz člana 118a. ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "article": "čl. 201",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the director of the Uprava on 30 December 2016, when 110/16 entered into force, with no rulebook on the content and keeping of the register of real-estate prices of čl. 118a (itself inserted by 110/16 čl. 21)",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 201, the eighth day after its publication in Službeni glasnik Republike Srpske 6/12 on 26 January 2012 (meta.json), i.e. 3 February 2012; the six months ended on 3 August 2012, and the duty exists only from 110/16 (published 22 December 2016, in force on the eighth day by its čl. 24, 30 December 2016; meta.json), so no conduct after the duty arose meets its time limit, and no rulebook on a register the act did not yet know could be adopted in 2012"
+  },
+  "explanation": "Edit '110/16 čl. 23' (insert_article čl. 179a after čl. 179, chapter XIV 'Ovlašćenje za donošenje podzakonskih akata') in scripts/corpus/amendments/rs-zakon-o-premjeru-i-katastru-republike-srpske.json; 110/16's last article only fixes its entry into force (meta.json). Same act and shape as BIH-0445 (čl. 179v, 90/23). The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Whether the rulebooks were adopted after 30 December 2016 is not verified against corpus/ (not ingested). Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Proved in MH-558 on the literal reading (Lean BihLaw.Findings.Bih0523). čl. 179a is a whole article 110/16 čl. 23 wrote into chapter XIV of the act, the BIH-0409 shape and the same act as BIH-0445 (čl. 179v, 90/23). Lean: 6/12 (26 January 2012) in force on 3 February 2012 (čl. 201) and 110/16 (adopted 13 October 2016, Broj: 02/1-021-1174/16; published 22 December 2016; its čl. 24; meta.json) in force on 30 December 2016 are proved as addDays 8; the six months (plusMonths of BIH-0409) ran to 3 August 2012. st. 1 governs the director of the Uprava on any day from 30 December 2016; st. 2 keeps older bylaws in use and is not an exception. The module formalizes item b) (the rulebook on the register of real-estate prices of čl. 118a, an article 110/16 čl. 21 inserted), whose adoption in time is necessary to comply: complying means that a director who already has it needs nothing, and otherwise that it is adopted on a calendar day no later than the last day of the six months and not before čl. 118a was adopted by the National Assembly (13 October 2016). `defect` proves the duty impossible for the director on 30 December 2016 without that rulebook. Control `amendingLaw_meetable`: counted from 110/16's entry into force (to 30 June 2017) the duty can be met. Cross-check (MH-569, BihLaw.Findings.Bih0523CrossCheck): written from the claim in MH-569 and the articles in corpus/ before this module, the explanation or the FINDINGS.md entry were read, committed building on its own (commit 'MH-569: Blind cross-check modules'), then compared. Both prove `defect : ImpossibleDuty` on the same reading (čl. 179a is an article of the act; 'ovog zakona' is the act, in force 3 February 2012 under čl. 201; the six months end on 3 August 2012; 110/16, published 22 December 2016, in force 30 December 2016 under its čl. 24), with the same addressee (the director of the Uprava; no other condition; both read st. 2 as interim, not an exception), the same witness class (the director on 30 December 2016 without the rulebook on the register of real-estate prices of čl. 118a; each witness falls under the other's applies) and the same control (counted from 110/16, to 30 June 2017, meetable). Differences, none of which changes the result: (1) this module encodes only item b), a necessary part of compliance; the cross-check encodes both items as joined by 'i' and proves the defect for any situation without the register rulebook whatever the state of item a) (`impossibleAt_of_noRegisterRulebook`). (2) The floor here is the Assembly's adoption of 110/16 (13 October 2016); the cross-check takes 30 December 2016 from the witness. The floor here is the better one; both fall after 3 August 2012. (3) The cross-check proves the defect for any count ending before 30 December 2016 and any count up to a year. Certified on the literal reading, as BIH-0409, BIH-0410, BIH-0421 and BIH-0429.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0523",
+    "theorem": "BihLaw.Findings.Bih0523.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0523CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0523CrossCheck.defect",
+      "issue": "MH-569"
+    }
+  },
+  "found_in": "MH-543",
+  "found_at": "2026-12-17"
+}

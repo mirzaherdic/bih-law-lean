@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0453",
+  "title": "Inspector's identity card: its form and content prescribed by the Federal Minister of Justice (Zakon o organizaciji organa uprave čl. 120 st. 2) vs by a rulebook of the director of the Federalna uprava za inspekcijske poslove with the Government's consent (Zakon o inspekcijama FBiH čl. 34 st. 4): settled for the Zakon o inspekcijama by ZOOU čl. 117",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 120 st. 2",
+      "quote": "Federalni ministar pravde propisuje oblik i sadržaj iskaznice, a iskaznicu inspektoru izdaje rukovodilac organa uprave u čijoj je nadležnosti pojedina inspekcija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 34 st. 4",
+      "quote": "Oblik i sadržaj iskaznice i značke regulirat će se pravilnikom koji donosi direktor Federalne uprave, uz saglasnost Vlade Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 34 st. 2",
+      "quote": "Glavnim inspektorima i inspektorima iskaznicu i značku izdaje direktor Federalne uprave, odnosno rukovodilac organa nadležnog za obavljanje inspekcijskih poslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 117",
+      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 180",
+      "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "explanation": "Compared under MH-539. The ZOOU has the Federal Minister of Justice prescribe the form and content of every inspector's identity card, issued by the head of the body (čl. 120 st. 2). The ZI gives the inspectors of the Federal Administration a card and a badge whose form and content a rulebook of the director fixes, with the Government's consent (čl. 34 st. 4), issued by the director (st. 2). Witness: the identity card of a federal inspector of the Federal Administration: one form, and two laws naming different bodies to fix it (collide). Who issues the card (head of the body, ZOOU; director, ZI) is the same person for the Federal Administration, whose head is its director (ZI čl. 20). Settled: the ZOOU's inspection articles apply only where 'zakonom o organiziranju tih inspekcija' nothing else is provided (čl. 117), and the ZI is that law for the Federal Administration's inspections (ZI čl. 1, 17, 25), so the ZOOU norm yields (express); the ZI is also the later act (prevails_posterior); nothing points back (settled). For inspectors organised in other federal bodies of administration (ZI čl. 168), the ZI applies to the manner of inspection unless a special law provides otherwise; their identity cards were not modelled. Texts: the ZI as in corpus (73/14 from the Government of FBiH's register, with the judgment U-1/15, 19/17, applied: MH-530), the ZOOU as published (35/05, MH-513); neither has an amending act in the act lists read.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0453",
+    "theorem": "BihLaw.Findings.Bih0453.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0453.settled (Settled ZI čl. 34 st. 4 over ZOOU čl. 120 st. 2 by the ZOOU's express deference in čl. 117, with lex posterior pointing the same way, prevails_posterior; nothing points to the ZOOU) and not_genuine.",
+  "found_in": "MH-539",
+  "found_at": "2026-12-17"
+}

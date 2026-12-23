@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0140",
+  "title": "Unsecured exposure limit of 10 % of Tier 1: applies to all exposures (ZoB čl. 90 st. 2) vs exposures to the Central Bank, the Council of Ministers, the entity, Brčko and cantonal governments left out (Odluka o upravljanju kreditnim rizikom FBiH čl. 16 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 90 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Najveći dopušteni iznos kredita koji nije osiguran kolateralom u skladu sa propisima Agencije prema jednom licu ili grupi povezanih lica ne smije biti veći od 10% osnovnog kapitala banke."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+      "gazette": "Službene novine Federacije BiH 100/25",
+      "article": "čl. 16 st. 3",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+      "quote": "Za sve izloženosti osim izloženosti prema Centralnoj banci Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju kreditnim rizikom i utvrđivanju očekivanih kreditnih gubitaka",
+      "gazette": "Službene novine Federacije BiH 100/25",
+      "article": "čl. 1 st. 6",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_upr_kr_23_12_25_za_uo_bos_Omt.pdf",
+      "quote": "Na pitanja vezana za upravlјanje kreditnim rizikom u bankama koja nisu definirana ovom odlukom, a definirana su Zakonom o bankama ili drugim podzakonskim propisima, primjenjivat će se odredbe tog zakona ili drugog podzakonskog propisa."
+    }
+  ],
+  "explanation": "An unsecured loan to a canton government of 18 % of Tier 1: outside the decision's 10 % rule, above the law's. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "rejected_reason": "No permission in the decision: čl. 16 st. 3 only does not apply its own limit (and its collateral rule for the excess) to these exposures; it does not allow exceeding the law's, and its čl. 1 st. 6 sends what it does not regulate back to the Zakon o bankama, so the law's 10 % applies to them. (Contrast the large-exposure decision, whose 300 % cap shows a real exemption; separate candidate.)",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

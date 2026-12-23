@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0454",
+  "title": "Appeal against an inspector's conclusion allowing execution for security: eight days under the general rule for appealable conclusions (Zakon o inspekcijama FBiH čl. 136 st. 1 and 3) vs three days (čl. 155 st. 4): settled by lex specialis",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 136 st. 1",
+      "quote": "Na rješenje federalnog inspektora o naloženim upravnim mjerama može se izjaviti žalba u roku osam dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 136 st. 3",
+      "quote": "Odredbe st. 1), 2) i 3) ovog člana odnose se i na zaključak inspektora protiv kojeg je dopuštena žalba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 155 st. 4",
+      "quote": "Protiv zaključka o izvršenju upravne mjere radi osiguranja može se izjaviti posebna žalba u roku tri dana od dana uručenja, a izjavljena žalba ne odgađa izvršenje rješenja."
+    }
+  ],
+  "explanation": "Within the Zakon o inspekcijama (MH-539, the issue's lead on appeal deadlines). čl. 136 st. 1 allows an appeal against a federal inspector's decision on administrative measures within eight days of receipt, and st. 3 extends st. 1 to 3 to every 'zaključak inspektora protiv kojeg je dopuštena žalba' (it names its own st. 3 too, a harmless self-reference). čl. 155 st. 4 allows a special appeal against the conclusion allowing execution for security within three days of delivery. Witness: a federal inspector's conclusion allowing execution for security, appealed on the fifth day after delivery: in time under čl. 136 st. 1 and 3, late under čl. 155 st. 4 (collide). Settled: one act, no clause on priority, and čl. 155 st. 4 governs one kind of appealable conclusion while čl. 136 st. 3 governs them all, so lex specialis decides for čl. 155 st. 4 (settled, by settled_specialis_within_act). The other conclusions of the act are either not appealable by a special appeal (čl. 69 st. 3, 80 st. 4, 91 st. 2, 96 st. 3, 103 st. 5, 144 st. 3, 146 st. 6, 156 st. 2, 157 st. 2) or name no deadline of their own; the FBiH Zakon o upravnom postupku (čl. 220 st. 2, the deadline for a decision; čl. 227 st. 1, 15 days 'ako zakonom nije drugačije određeno') gives way to both. The situation type keeps to federal inspectors' conclusions, for both norms alike. Text: the ZI as in corpus (73/14 with U-1/15, 19/17, applied: MH-530).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0454",
+    "theorem": "BihLaw.Findings.Bih0454.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0454.settled (Settled čl. 155 st. 4 over čl. 136 st. 1 and 3 by lex specialis within one act, settled_specialis_within_act) and not_genuine.",
+  "found_in": "MH-539",
+  "found_at": "2026-12-17"
+}

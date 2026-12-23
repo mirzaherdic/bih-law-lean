@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0829",
+  "title": "Teaching in a foreign language in a secondary vocational school: only 'Dio nastavnih predmeta i sadržaja' may be taught in a world language, with the competent ministry's approval (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 8 st. 5) vs 'Nastava ili dio nastave može se realizirati i na stranom jeziku, uz saglasnost Ministarstva' (Kanton Sarajevo Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 7 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 8 st. 5",
+      "quote": "Dio nastavnih predmeta i sadržaja, utvrđenih nastavnim planom i programom, može se, osim na jezicima konstitutivnih naroda u BiH, izvoditi i na nekom od svjetskih jezika uz odobrenje nadležnog ministarstva."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 7 st. 4",
+      "quote": "Nastava ili dio nastave može se realizirati i na stranom jeziku, uz saglasnost Ministarstva."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 7 st. 1",
+      "quote": "Nastava i drugi oblici odgojno-obrazovnog rada u školi realiziraju se na jednom od tri službena jezika Federacije BiH: bosanski jezik, hrvatski jezik i srpski jezik, a po potrebi i znakovni jezik."
+    }
+  ],
+  "explanation": "Candidate only, not formalized; rests on a reading (doubt). Addressees: the cantonal Ministry consenting and the vocational school teaching. Witness: a public secondary technical school (KS čl. 22 st. 2 tač. c) obtains the Ministry's consent to teach every subject of one class in English. KS čl. 7 st. 4 permits it ('Nastava ili dio nastave'); 63/08 čl. 8 st. 5 permits a world language only for a part of the subjects and contents, beside the constituent peoples' languages. 63/08 binds the canton through čl. 24 (cantonal laws 'bit će usaglašeni sa odredbama ovog zakona'); a secondary technical and vocational school is an institution of VET (čl. 2 tač. b). Control: a school teaching only a part in English honours both. Doubt: the collision needs 63/08 čl. 8 st. 5 read as an exhaustive permission (as BIH-0661 doubt 1); read as a mere permission for a part it says nothing against teaching the whole. Related to BIH-0661 (TK) and BIH-0729 (BPK), which turned on a missing approval or a missing 'part'; here the approval is required and only the extent collides. Priority: two legal orders; neither yields expressly. Whether the State could bind cantonal education law is not decided here.",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

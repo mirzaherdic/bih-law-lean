@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0867",
+  "title": "Re-election of a rector or college director: elected for four years 'i može biti ponovo izabran', with no limit (Okvirni zakon o visokom obrazovanju čl. 18 st. 5) vs Kanton 10 lets the rector and the director or dean of a college be re-elected 'još jedanput' only (Zakon o visokom obrazovanju čl. 56 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 18 st. 5",
+      "quote": "Rektor, odnosno direktor bira se na mandat od četiri godine i može biti ponovo izabran."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 56 st. 1",
+      "quote": "Rektora sveučilišta i ravnatelja/dekana visoke škole bira senat na temelju javnog natječaja, na mandat od četiri godine i mogu biti ponovo izabrani još jedanput."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). Addressee: the senate electing the rector of a university or the director (ravnatelj/dekan) of a college under the act (čl. 2 st. 1, čl. 62 st. 1; framework čl. 16 st. 2, čl. 18 st. 1). Framework čl. 18 st. 5 makes a rector or director re-electable with no number (the framework counts where it means to: čl. 33 'bez mogućnosti reizbora'); Kanton 10 čl. 56 st. 1 allows re-election 'još jedanput', at most two mandates in all. Witness: a professor elected rector of a public university under the act for 2018–2022 and re-elected for 2022–2026 stands in 2026, after a public competition, for a third mandate: the framework allows the senate to elect him, Kanton 10 forbids it. Control: the first re-election is allowed by both. Twin of BIH-0790 (ŽZH, same words); shape of the certified BIH-0326 (RS) and of BIH-0701 (ZDK). Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields to the other; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings (MH-149). Within Kanton 10, čl. 6's autonomy to choose bodies and set their mandates yields to čl. 56 st. 1 as the special rule. Doubt: the reading of BIH-0326 that the framework leaves the number of mandates to the institution's autonomy (framework čl. 22); here the canton's law sets the limit, not the institution. The transitional čl. 157 st. 3 (officials of the Sveučilište u Mostaru elected 'po ranijim propisima') does not reach the witness.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

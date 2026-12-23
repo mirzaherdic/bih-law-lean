@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0031",
+  "title": "Banking system regulated by RS (RS čl. 68 t. 7) vs the Central Bank of BiH as sole authority for monetary policy (BiH čl. VII, čl. III st. 1 d)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 68 tač. 7",
+      "quote": "bankarski i poreski sistem;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. VII",
+      "quote": "Centralna banka Bosne i Hercegovine je jedina ovlaštena institucija za štampanje novca i monetarnu politiku na cijelom području Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "RS čl. 68 t. 7 lists the banking and tax system among matters RS regulates; the BiH Constitution reserves issuing currency and monetary policy to the Central Bank of BiH.",
+  "rejected_reason": "No overlap in the constitutional texts: the BiH Constitution assigns monetary policy and currency issue (čl. VII, čl. III st. 1 d) and customs policy (čl. III st. 1 c) to BiH but says nothing on the banking system or other taxes, which under čl. III st. 3 a remain with the entities; RS čl. 68 does not claim monetary policy or currency issue. Indirect taxation was later transferred to BiH by state laws not in corpus/; re-check 'poreski sistem' when the indirect taxation sweep ingests them.",
+  "found_in": "MH-63",
+  "found_at": "2026-12-14"
+}

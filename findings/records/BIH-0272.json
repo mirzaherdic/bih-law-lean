@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0272",
+  "title": "Bookkeeper's share of a post for a secondary school of exactly 300 pupils: 0,33 for a school 'do 300 učenika' vs 0,66 for one 'od 300 do 600 učenika' (USK Pedagoški standardi i normativi za srednje obrazovanje čl. 30 st. 3, as replaced by 28/24)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+      "article": "čl. 30 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66fe4d3e1b3ca_28.pdf",
+      "quote": "Škola koja ima do 300 učenika priznaje joj se 0,33 izvršioca."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+      "article": "čl. 30 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66fe4d3e1b3ca_28.pdf",
+      "quote": "Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca."
+    }
+  ],
+  "explanation": "Formalized in MH-156 (BihLaw.Findings.Bih0272.conflict, GenuineConflict). Addressee: the Ministry and the school, which fix the posts the budget finances. Pedagoški standardi i normativi za srednje obrazovanje čl. 30 as replaced by 28/24 čl. 4 (2/23 with 23/23 and 28/24 applied in corpus, not an official consolidated text) st. 2: 'Ovisno o veličini škole, odnosno o broju učenika, broj izvršilaca knjigovođa se utvrđuje u rasponu od 0,33 do 1 izvršioca.'; st. 3: 'Škola koja ima do 300 učenika priznaje joj se 0,33 izvršioca. Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca. Škola koja ima više od 600 učenika, priznaje joj se 1 izvršilac.' Witness: a secondary school with exactly 300 pupils falls under the first two sentences, so 0,33 and 0,66 of a post are recognised; st. 2 makes the number a function of the pupil count, so each sentence fixes the share, and no share is both. St. 4 (0,03 for each class above the optimum) adds a separate share and changes no band. Priority: one paragraph (28/24 replaced the article as a whole, so the sentences are of one date), no posterior; no clause on priority; neither band contains the other: unsettled_within_act_of_incomparable. Doubt: inclusion of the endpoint is a reading. The standards were adopted under the Zakon o srednjem obrazovanju 17/12 and stay in application under 29/25 čl. 197 st. 2 until new ones are adopted. Threshold search (MH-156): the schedule usk-psso-30 finds the same collision at exactly 300 pupils and nowhere else, with no gap (BihLaw.Discovery.UskPsso30.genuine_c30_3_s1_c30_3_s2). MH-452 lead. Cross-check (MH-621): certified. The second formalization (BihLaw.Findings.Bih0272CrossCheck.conflict, written before the first module was opened, with the ClassRule template of BihLaw.Patterns.Numeric) proves the same genuine conflict: the same witness (a secondary school of the canton with exactly 300 pupils), the same bands of čl. 30 st. 3 as replaced by 28/24 ('do 300' inclusive, 'od 300 do 600' inclusive, 'više od 600' exclusive), the same outcomes (0,33 against 0,66 of a post), st. 4 (and, in the second, čl. 32 st. 2) treated as additions on top of the base share, and the same priority argument (one paragraph, replaced as a whole, so no posterior; bands that cross; no clause). Differences, none of which removes the collision: (1) the second adds the scope (a secondary school of the canton) to all three sentences alike and notes that whether st. 3's 'Škola' also reaches a pupils' home (čl. 35 st. 2: 'Đački dom nije jednak školi') does not matter for a school witness; (2) the first records that the standards stay in application under the Zakon o srednjem obrazovanju 29/25 čl. 197 st. 2 ('Do donošenja pedagoških standarda iz ovog propisa primjenjivat će se postojeći Pedagoški standardi za srednje obrazovanje … 2/23, 23/23 i 28/24'), which the second session did not consider while formalizing and then checked in corpus/: the provision is applicable today.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0272",
+    "theorem": "BihLaw.Findings.Bih0272.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0272CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0272CrossCheck.conflict",
+      "issue": "MH-621"
+    }
+  }
+}

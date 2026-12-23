@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0178",
+  "title": "Appointment of a public health institution's director is final with no appeal (Brčko Zakon o zdravstvenoj zaštiti čl. 79 st. 6) vs a candidate's protection before the Basic Court (čl. 79 st. 7): compatible",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 79 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Odluka iz stava 4 ovog člana je konačna i protiv nje se ne može izjaviti žalba."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 5/23 (prečišćeni tekst), 7/23, 31/24, 38/26",
+      "article": "čl. 79 st. 7",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenoj%20zas--titi%20Brc--ko%20Distrikta%20BiH/09B5-23%20Zakon%20o%20zdravstvenoj%20zas--titi%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Protiv odluke iz stava 4 ovog člana učesnik konkursa može ostvariti zaštitu pred Osnovnim sudom Brčko distrikta BiH."
+    }
+  ],
+  "explanation": "Lead from MH-125 (no appeal in čl. 79 st. 6 yet the Basic Court in st. 7). St. 6 excludes an appeal (žalba, an administrative remedy to a higher body) and makes the board's decision final; st. 7 gives the candidate judicial protection before the Basic Court. Finality and exclusion of an appeal are the usual precondition for court protection, so a candidate who goes to court does what st. 7 allows and nothing st. 6 forbids. Text: the official consolidated text 5/23 (čl. 79 is not amended by 7/23, 31/24 or 38/26).",
+  "rejected_reason": "No collision: čl. 79 st. 6 excludes an administrative appeal ('žalba') and st. 7 grants court protection; these are different remedies, and finality without an appeal is the ordinary gateway to a court. Rejected by prose: the distinction between appeal and judicial protection is a matter of the remedies' kinds, not encodable as an override.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

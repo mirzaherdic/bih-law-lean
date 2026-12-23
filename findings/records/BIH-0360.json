@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0360",
+  "title": "Pedagogical norms for religious schools set by the religious communities (RS Uredba o pedagoškim normativima za srednje obrazovanje 4/11, čl. 12 tač. а) vs the Government adopts the decree on pedagogical norms for secondary education (Zakon o srednjem obrazovanju i vaspitanju čl. 16 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Уредба о педагошким нормативима за средње образовање",
+      "gazette": "Službeni glasnik Republike Srpske 4/11",
+      "article": "čl. 12",
+      "url": "https://web.archive.org/web/20260113121748id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/PAO/Documents/%D0%A3%D1%80%D0%B5%D0%B4%D0%B1%D0%B0%20%D0%BE%20%D0%BF%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D1%88%D0%BA%D0%B8%D0%BC%20%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%B8%D0%BC%D0%B0%20%D0%B7%D0%B0%20%D1%81%D1%80%D0%B5%D0%B4%D1%9A%D0%B5%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%B8%20%D0%B2%D0%B0%D1%81%D0%BF%D0%B8%D1%82%D0%B0%D1%9A%D0%B5.pdf",
+      "quote": "Педагошки нормативи за: … а) вјерске школе утврђују надлежне вјерске заједнице у складу са наставним планом и програмом и"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 16 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Vlada, na prijedlog Ministarstva, donosi Uredbu o pedagoškim standardima za srednje obrazovanje i vaspitanje i Uredbu o pedagoškim normativima za srednje obrazovanje i vaspitanje."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 175",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Do donošenja propisa iz čl. 172, 173. i 174. ovog zakona, primjenjivaće se podzakonski propisi doneseni na osnovu Zakona o srednjem obrazovanju i vaspitanju („Službeni glasnik Republike Srpske“, br. 74/08, 106/09, 104/11 i 33/14), koji nisu u suprotnosti sa odredbama ovog zakona."
+    }
+  ],
+  "explanation": "Drafted from lead 13 of documentation/leads/mh-145-education-bylaws.md (Uredba section) and rejected by the reader. Addressees: the Government, the religious communities that found religious schools (law čl. 31 st. 1 tač. 6–7), and those schools. The Uredba was adopted on 28 December 2010 under čl. 14 st. 4 of the 2008 law (74/08, 106/09, not in corpus/); its čl. 12 tač. а leaves the pedagogical norms for religious schools to 'надлежне вјерске заједнице'. The 2018 law has the Government adopt the decree on pedagogical norms (čl. 16 st. 2, within a year: čl. 172 st. 1) and gives a church only a proposal for the religious-instruction programme (čl. 31 st. 8). A collision would be: a religious community sets norms for its school that the Government's decree did not set. The 2018 law itself decides it: until the new decree is adopted 'primjenjivaće se podzakonski propisi doneseni na osnovu Zakona … 74/08, 106/09, 104/11 i 33/14, koji nisu u suprotnosti sa odredbama ovog zakona' (čl. 175). If čl. 12 tač. а is contrary to čl. 16 st. 2 it simply does not apply under čl. 175; if it is not, there is no collision. Either way no situation is governed by two contrary rules in force. Text: the Uredba 4/11, transcribed by hand from the gazette pages (meta.json); no amending act known. Law text: Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by the corpus (not an official consolidated text); čl. 16 and 175 are the 2018 text.",
+  "rejected_reason": "Settled by the law's own transitional clause, not by rank: čl. 175 keeps the bylaws adopted under the 2008 law only where they 'nisu u suprotnosti sa odredbama ovog zakona', a partial express repeal of whatever in them is contrary. A contrary čl. 12 tač. а is not applied; a non-contrary one collides with nothing. Also, čl. 16 st. 2 is a duty of the Government to adopt a decree, not a prohibition on the content of an existing one. The same reasoning applies to every other provision of the Uredba measured against the 2018 law (čl. 10 tač. б, čl. 12 tač. б, čl. 14).",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

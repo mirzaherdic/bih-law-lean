@@ -132,7 +132,7 @@ def plan() -> list[dict]:
         "Statute already in `corpus/`. Look for entity or district provisions that contradict a state provision on a "
         "matter both govern, and for competence conflicts. Extract the norms of the articles you compare into "
         "`norms.jsonl` first. Record competence conflicts as `candidate` with kind `competence` (they cannot be "
-        "certified). Done when every candidate is in `findings/findings.json` and the PR is merged." + SCREENING,
+        "certified). Done when every candidate is in `findings/records/` and the PR is merged." + SCREENING,
         ["MH-59"])
     add("admin-certify-1", "Certify: administrative procedure (batch 1)",
         "Phase 4, administrative procedure. Formalize and prove up to 5 `candidate` findings of the administrative "
@@ -150,7 +150,7 @@ def plan() -> list[dict]:
     add("admin-candidates-rest", "Find candidates: administrative procedure (RS law and bylaws)",
         "Phase 4, administrative procedure, stage 3, the parts MH-61 left out. Compare the norms of the RS Zakon o "
         "opštem upravnom postupku within the act (norms from MH-60), and each administrative procedure bylaw against "
-        "the law it implements and within itself. Add every candidate to `findings/findings.json` with all fields; "
+        "the law it implements and within itself. Add every candidate to `findings/records/` with all fields; "
         "record nothing for differences between legal orders. If candidates remain uncertified after the existing "
         "certify batches, file the next \"Certify: administrative procedure (batch N)\"." + SCREENING,
         ["MH-60", "admin-extract-bylaws"])
@@ -177,7 +177,7 @@ def plan() -> list[dict]:
         add(f"{k}-candidates", f"Find candidates: {name}",
             f"Phase 4, {name} sweep, stage 3. Compare the {name} norms: within each act, act vs its bylaws, act vs "
             "its amendments, and entity or district vs state where the state law binds them. Add every candidate to "
-            "`findings/findings.json` with all fields; record nothing for FBiH/RS divergences." + SCREENING,
+            "`findings/records/` with all fields; record nothing for FBiH/RS divergences." + SCREENING,
             [f"{k}-extract-laws", f"{k}-extract-bylaws"])
         add(f"{k}-certify-1", f"Certify: {name} (batch 1)",
             f"Phase 4, {name} sweep, stage 4. Formalize and prove up to 5 `candidate` findings of the {name} sweep, "
@@ -201,7 +201,7 @@ def plan() -> list[dict]:
             add(f"{c}-{slug}-candidates", f"{canton}: find candidates in {name}",
                 f"Phase 5. Compare the canton's {name} norms within each act and against the FBiH and state laws in "
                 "`corpus/` that bind the canton (ingest a missing FBiH framework law first, or file it). Add the "
-                "candidates to `findings/findings.json`." + SCREENING, [f"{c}-{slug}-ingest"])
+                "candidates to `findings/records/`." + SCREENING, [f"{c}-{slug}-ingest"])
         add(f"{c}-certify-1", f"{canton}: certify (batch 1)",
             f"Phase 5. Formalize and prove up to 5 `candidate` findings of {canton}, or reject them. If "
             f"candidates remain, file \"{canton}: certify (batch 2)\"." + CROSS_CHECK,
@@ -211,7 +211,7 @@ def plan() -> list[dict]:
         "Phase 6 of `docs/roadmap.md`, as in the earlier maintenance rounds, for all acts in `corpus/INDEX.md`."
         + MAINTENANCE_CHECKS)
     add("plan-next", "Plan: review coverage and file the next backlog",
-        "The planned backlog is worked through. Review `corpus/INDEX.md`, `findings/findings.json` and "
+        "The planned backlog is worked through. Review `corpus/INDEX.md`, `findings/records/` and "
         "`docs/progress.md`: which domains and legal orders are thin, which candidate kinds were most often rejected, "
         "which sources failed. Update `docs/roadmap.md` with a phase 7 (more domains, deeper bylaw coverage, a "
         "maintenance round every month), add its issues to `scripts/plan_backlog.py`, run it, and file this same "

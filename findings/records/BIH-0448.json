@@ -1,0 +1,70 @@
+{
+  "id": "BIH-0448",
+  "title": "Request for deferred payment of indirect taxes with a principal debt of exactly 30.000 KM: neither the Odsjek za prinudnu naplatu (debt 'preko 30.000 KM') nor the regional Grupe za prinudnu naplatu (debt 'ispod 30.000 KM') is made competent to decide it (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 24 st. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Organizacione jedinice za prinudnu naplatu nadležne su za donošenje odluke o zahtjevu za odgođeno plaćanje, i to:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 24 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Odsjek za prinudnu naplatu - kada je glavni dug preko 30.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 24 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Grupe za prinudnu naplatu - kada je glavni dug ispod 30.000 KM"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 25 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Zahtjev za odgođeno plaćanje podnosi se nadležnoj organizacionoj jedinici za prinudnu naplatu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 2 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "\"organizacione jedinice za prinudnu naplatu\" - Odsjek za prinudnu naplatu u Središnjem uredu i grupe za prinudnu naplatu u regionalnim centrima UIO"
+    }
+  ],
+  "defect": {
+    "domain": "every request for deferred payment (odgoda plaćanja or plaćanje u ratama, čl. 23 st. 1–2) of an obligation or debt for indirect taxes, other revenue and fees: čl. 24 st. 1 makes the organisational units for enforced collection competent to decide such requests and divides them between the two kinds of unit by the principal debt; čl. 25 st. 1 has every request lodged with 'nadležnoj organizacionoj jedinici'",
+    "domain_norm": 1,
+    "situation": "A taxpayer whose principal debt for VAT is exactly 30.000,00 KM asks for payment in instalments (čl. 23 st. 1, čl. 25). Under čl. 24 st. 1 tač. a the Odsjek za prinudnu naplatu in the Central Office decides 'kada je glavni dug preko 30.000 KM'; under tač. b the Grupe za prinudnu naplatu in the regional centres decide 'kada je glavni dug ispod 30.000 KM'. A debt of exactly 30.000 KM is neither above nor below the threshold, so the rulebook names no unit competent to decide the request, nor the unit with which it is to be lodged (čl. 25 st. 1).",
+    "searched": [
+      "the whole Pravilnik (čl. 1–95, Službeni glasnik BiH 35/20), in particular čl. 2 tač. b (the two kinds of unit), čl. 8 (units act under the competences the laws and this rulebook give), čl. 23–29 (deferred payment), čl. 37 st. 1 (enforcement reports go to the regional group), čl. 40, 84 (other competences of the group heads), čl. 94 st. 2 (repeals the earlier Odluka o nadležnosti za rješavanje zahtjeva za odgodu plaćanja i plaćanje u ratama, Službeni glasnik BiH 42/06, not in corpus/)",
+      "the discovery schedule scripts/discovery/schedules/pppnip-24.json (čl. 24 st. 1 on a grid of the principal debt): checkGaps over every request finds exactly one value with no unit, 30.000 KM (also counted in fening: 3.000.000), BihLaw/Discovery/Pppnip24.lean",
+      "Zakon o postupku indirektnog oporezivanja čl. 35 st. 1 and 7 (in corpus/, not extracted): deferral 'u skladu s odredbama propisanim podzakonskim aktima'; 'UIO je dužan donijeti rješenje … u roku od mjesec dana' (the Authority as a whole, no internal unit)",
+      "Zakon o postupku prinudne naplate indirektnih poreza (in corpus/, not extracted): no rule on which unit decides a request for deferred payment"
+    ],
+    "not_discretion": "Čl. 24 st. 1 allocates the competence itself, by a threshold, and leaves no choice to the Authority or the taxpayer; no residual rule ('u ostalim slučajevima') covers the remaining amount, and no other article of the rulebook speaks of the competence for these requests. The law makes the UIO as a whole competent (ZPIO čl. 35 st. 7), so the request will be decided by the Authority; the gap is in the rulebook's internal allocation, which also tells the taxpayer where to lodge the request (čl. 25 st. 1)."
+  },
+  "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-531 (Lexifina retrospective sweep MH-509, continuation 1): the schedule pppnip-24 writes čl. 24 st. 1 tač. a and b as two bands of the principal debt ('preko 30.000 KM' strictly above, 'ispod 30.000 KM' strictly below, as the words say) with the domain of st. 1 (every request for deferred payment), and Lean's checkGaps finds one value without an outcome, 30.000 KM; counted in fening the hole is still the single amount 30.000,00 KM, so it is not a fening artefact of bands written in whole KM (contrast the holes of ZJN čl. 108 st. 1, MH-355). Addressees: the Indirect Taxation Authority's Odsjek za prinudnu naplatu (Central Office) and the grupe za prinudnu naplatu (regional centres), and taxpayers who lodge requests (čl. 25 st. 1). What a certify or review session must weigh: (1) Severity is low: the law makes the Authority as a whole competent (Zakon o postupku indirektnog oporezivanja čl. 35 st. 7), so a request of exactly 30.000 KM will be decided; the defect is the missing internal allocation and the uncertain place of lodging. (2) A reader may take one band as inclusive by practice; the text does not: 'preko' is above, 'ispod' below, and neither paragraph uses 'do' or 'od'. (3) The earlier Odluka o nadležnosti (Službeni glasnik BiH 42/06), repealed by čl. 94 st. 2, is not in corpus/ and is no longer in force. (4) A gap has no proof predicate: the finding stays a candidate (scripts/check_findings.py). Text: Službeni glasnik BiH 35/20 as published on sluzbenilist.ba (the Latin text of the act page; no amendments in corpus/), as meta.json records.",
+  "found_in": "MH-531",
+  "found_at": "2026-12-17"
+}

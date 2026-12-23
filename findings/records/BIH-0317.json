@@ -1,0 +1,85 @@
+{
+  "id": "BIH-0317",
+  "title": "Citizenship as a condition for applying for a teacher's post: the law admits any person who meets the general conditions of the labour law and the special conditions of the education law, foreigners included (RS Zakon o srednjem obrazovanju i vaspitanju čl. 104 st. 1; Zakon o radu čl. 26, čl. 31) vs the candidate must be a citizen of Republika Srpska or of Bosnia and Herzegovina (Pravilnik o postupku za prijem u radni odnos u srednjoj školi čl. 5 st. 1 tač. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 104 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Poslove nastavnika može da obavlja lice koje, osim opštih uslova utvrđenih opštim propisom o radu, ispunjava i sljedeće posebne uslove:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Radni odnos može da se zasnuje sa licem koje ima najmanje 15 godina, odgovarajuću zdravstvenu sposobnost i koje ispunjava druge uslove utvrđene posebnim zakonom, opštim aktom poslodavca, aktom o sistematizaciji ili posebnom odlukom poslodavca."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 31",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Strani državljanin ili lice bez državljanstva može da zasnuje radni odnos pod uslovima utvrđenim ovim zakonom i posebnim zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку за пријем у радни однос у средњој школи и начину бодовања критеријума за пријем",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 5 st. 1 tač. 1",
+      "url": "https://web.archive.org/web/20260113132523id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20postupku%20prijema%20u%20radni%20odnos%20u%20srednj.%20skolama.pdf",
+      "quote": "Општи услови које кандидат треба да испуњава приликом пријављивања на јавни конкурс су: … да је држављанин Републике Српске или Босне и Херцеговине, а то се доказује увјерењем о држављанству,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 108 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Ministar donosi pravilnik o postupku za prijem u radni odnos u srednjoj školi i načinu bodovanja kriterijuma za prijem."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 103 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Na prava i dužnosti zaposlenih u školi koje nisu uređene ovim zakonom primjenjuje se opšti propis o radu i kolektivni ugovor za zaposlene u prosvjeti i kulturi."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o zapošljavanju stranih državljana i lica bez državljanstva",
+      "gazette": "Službeni glasnik Republike Srpske 24/09, 117/11, 56/22",
+      "article": "čl. 10 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_zaposljavanju_stranih_drzavljanima_0.zip",
+      "quote": "Stranci sa odobrenim stalnim boravkom u BiH, stranci sa odobrenom međunarodnom zaštitom u BiH i stranci sa odobrenom privremenom zaštitom imaju pravo na rad u Republici Srpskoj kao i njeni građani, bez obaveze pribavljanja radne dozvole."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-586 (BihLaw.Findings.Bih0317.conflict, genuine: bylaw against law, unsettled_of_rank_ne). Situation: a candidate for a vacant teacher's post in an RS public secondary school filled by public competition (law čl. 106 st. 1; rulebook čl. 1-2). Conduct: whether the school employs him on the post. Law čl. 104 st. 1 is read as a permission: a person who meets the general conditions of the labour law and the special conditions may do a teacher's work, so the school may employ him; the general conditions are Zakon o radu čl. 26 (age 15, health, conditions of a special law or of the employer's own general act, systematisation act or decision) and, for a foreigner, čl. 31 with the Zakon o zapošljavanju stranih državljana i lica bez državljanstva (work permit, čl. 4, or none: čl. 10 st. 2 gives foreigners with approved permanent residence in BiH 'pravo na rad u Republici Srpskoj kao i njeni građani'). Law čl. 102 st. 4 is an exception of the permission. The rulebook's čl. 5 st. 1 tač. 1 with čl. 7 st. 2 and čl. 20 st. 1 (only candidates who meet the conditions are ranked) and law čl. 108 st. 3 (the director employs from the rank list) is encoded as a duty not to employ a candidate who is not a citizen of RS or BiH. Witness: a Serbian citizen only, with approved permanent residence in BiH (no work permit needed), 26, with a 240-ECTS degree in mathematics from the University of Banja Luka and a medical certificate, applies for a mathematics intern's post (no professional examination needed, čl. 104 st. 1 tač. 3) at a public grammar school whose own acts set no condition he does not meet. Doubts weighed: (1) answered by MH-580 (the foreigners' law adds a permit, not a citizenship bar; the witness needs none). (2) A school's own act may lawfully add a condition under Zakon o radu čl. 26: encoded as a field of the law's permission, so such a school is outside it (control no_collision_school_act); the rulebook is not such an act (the employer is the school, čl. 103 st. 1) and not a 'posebni zakon'. (3) Whether the minister's mandate (čl. 108 st. 5: procedure and scoring) covers eligibility conditions at all: a legality question, not needed for the collision. Zakon o radu čl. 19 (no unequal treatment of a job seeker for national origin and 'drugih obilježja koja nisu u neposrednoj vezi sa prirodom radnog odnosa') points the same way and is not needed. Controls: a citizen, a school act requiring citizenship, a foreigner without a needed permit: no collision. Cross-checked in MH-592 (BihLaw.Findings.Bih0317CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls no_collision_citizen, no_collision_without_right_to_work), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict on a foreigner with approved permanent residence in BiH (no work permit needed, Zakon o zapošljavanju stranih državljana i lica bez državljanstva čl. 10 st. 2) who meets every other condition, and encode the same conditions: law čl. 104 st. 1 as a permission, its general conditions read through čl. 103 st. 2 as Zakon o radu čl. 26 (at least 15, health, the employer's own acts) and čl. 31 with the foreigners' law (a work permit, čl. 4, or an exemption), the degree, the medical certificate, the professional exam or a trainee competition; čl. 102 st. 4 as an exception; rulebook čl. 5 st. 1 tač. 1 as a duty not to admit or employ a candidate who is not a citizen of RS or BiH. Both read the rulebook as none of the sources Zakon o radu čl. 26 lets add conditions, and čl. 108 st. 5 as no clause by which the law yields. Differences, none of which matters: the conduct is 'admitted to the selection as meeting the conditions' in the cross-check and 'employed through the competition' in the first module (the same step, law čl. 108 st. 2-3); the cross-check's witness applies for an experienced teacher's post with the professional exam, the first module's for a trainee's post; the cross-check lists the foreigner's statuses (citizen, permanent residence, protection, work permit, none) where the first module has one field, and keeps health and the medical certificate apart; the first module adds the control of a school act that requires citizenship (no_collision_school_act), which the cross-check encodes as the field employerConditions without a control. Candidate's analysis (MH-146): Addressees: the hiring committee and the director of a public secondary school (law čl. 106, 108), and candidates. What each provision requires: the education law lets a person perform a teacher's work who meets the general conditions of the general labour regulation and the special conditions it lists (degree, medical certificate, professional examination; čl. 104 st. 1; for professional associates čl. 105 st. 2); neither it nor its čl. 102 st. 4 names citizenship. The RS Zakon o radu sets as general conditions age 15 and health, and 'druge uslove utvrđene posebnim zakonom, opštim aktom poslodavca, aktom o sistematizaciji ili posebnom odlukom poslodavca' (čl. 26), and lets a foreign citizen or stateless person be employed under the conditions of that law and a special law (čl. 31). The hiring rulebook, made under čl. 108 st. 5 (procedure and scoring), makes citizenship of RS or BiH a general condition for applying (čl. 5 st. 1 tač. 1); a candidate who does not meet the conditions is not ranked (čl. 7 st. 2, čl. 20 st. 1). Witness: a citizen of the Republic of Serbia only, living in Bijeljina with the permit the law on the employment of foreigners requires (that law is not in corpus; the witness assumes its conditions are met), with a 240-ECTS degree in mathematics and the professional examination, applies for a vacant mathematics post. The education law and the labour law allow him to be employed; the rulebook excludes him at the application stage. Priority rules considered: superior decides for the laws and does not settle; specialis and posterior do not reach across ranks; the ministerial rulebook is none of the acts that Zakon o radu čl. 26 allows to add conditions (a special law, the employer's general act, its systematisation act or decision). Doubts a certify session must weigh: (1) The RS law on the employment of foreign citizens (not in corpus) must be read: if it barred foreigners from such posts the collision would go. (2) A school's own general or systematisation act might lawfully set a citizenship condition under Zakon o radu čl. 26; the rulebook makes it a condition everywhere. (3) Whether the condition is a matter of 'postupak za prijem' within the minister's mandate is a further, legality question, not needed for the collision. Text: the law as in corpus: 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by hand (not an official consolidated text); Zakon o radu as in corpus (1/16 with its amendments and two Constitutional Court decisions applied; not an official consolidated text); the hiring rulebook 24/19 as signed, the Ministry's own copy, not checked against the gazette page, not amended since (meta.json). MH-580: the RS Zakon o zapošljavanju stranih državljana i lica bez državljanstva (24/09, 117/11, 56/22; not an official consolidated text) is now in corpus. It bars no foreigner from a teacher's post. A foreigner is anyone without the citizenship of Republika Srpska or BiH (čl. 1 st. 2). Besides the general conditions of law, collective agreement and the employer's general acts, the foreigner must hold a work permit (čl. 4). The Employment Institute's branch issues it on the employer's request, within the annual quota (čl. 5 st. 2–3), but not while unemployed persons with the appropriate qualifications are registered, unless they refuse the job (čl. 6 st. 3). Foreigners with approved permanent residence, international protection or temporary protection in BiH need no permit (čl. 10 st. 2, added by 117/11), nor does the foreign spouse or child of a citizen with approved residence (čl. 10 tač. p). So doubt (1) is answered: the law adds the permit, not a citizenship bar. A certify session can keep the witness (a permit holder) or use one who needs no permit (čl. 10 st. 2).",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0317",
+    "theorem": "BihLaw.Findings.Bih0317.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0317CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0317CrossCheck.conflict",
+      "issue": "MH-592"
+    }
+  }
+}

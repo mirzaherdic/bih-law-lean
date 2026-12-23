@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0801",
+  "title": "Lease of part of a health institution's premises and equipment to another health institution founded by the Županija: by decision of the governing board 'bez javnog natječaja' (ŽZH Zakon o zdravstvenoj zaštiti čl. 114 st. 2) vs only after the director's public announcement collecting offers (FBiH Zakon o zdravstvenoj zaštiti čl. 136 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+      "article": "čl. 114 st. 2",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+      "quote": "Davanje u najam dijela zdravstvenih ustanova drugim zdravstvenim ustanovama čiji je osnivač Županija obavlja se, nakon pribavljenog pozitivnog mišljenja Ministra, odlukom upravnoga vijeća zdravstvene ustanove iz članka 112. stavka (2) i (3) ovoga Zakona, bez javnog natječaja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/13, 21/17, 23/20, 19/22",
+      "article": "čl. 112 st. 1",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%203-13.pdf",
+      "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u najam (u daljnjem tekstu: jedinica najma), ukoliko to ne remeti obavljanje njezine registrirane djelatnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 136 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Nakon pribavljenog mišljenja nadležnog ministra zdravstva i odluke upravnog odbora zdravstvene ustanove iz člana 134. st. 2. i 3. ovog zakona, direktor zdravstvene ustanove raspisuje javni oglas kojim oglašava prikupljanje ponuda za davanje u zakup jedinica zakupa, u skladu s ovim zakonom, propisima donijetim na osnovu ovog zakona, kao i propisima o javnim nabavkama Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 134 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Odluka upravnog odbora zdravstvene ustanove iz stava 2. ovog člana donosi se uz prethodno pribavljeno pozitivno mišljenje kantonalnog ministra za zdravstvene ustanove primarne zdravstvene zaštite i kantonalne zdravstvene zavode"
+    }
+  ],
+  "explanation": "Found in MH-214. Situation: in 2027 a dom zdravlja founded by the Županija Zapadnohercegovačka has surplus space, which its governing board has determined for the year with the Minister's positive opinion (cantonal čl. 112 st. 2-3, federal čl. 134 st. 2-3: for a primary-care institution the opinion is the cantonal minister's under both). It leases a surgery with its equipment to the Zavod za javno zdravstvo Županije, another institution the Županija founded, by decision of the board and without any public call. Why it collides: cantonal čl. 114 st. 2 provides that such a lease to another institution founded by the Županija is made by the board's decision 'bez javnog natječaja', so it permits the lease without a public call; federal čl. 136 st. 1 requires that after the minister's opinion and the board's decision 'direktor zdravstvene ustanove raspisuje javni oglas kojim oglašava prikupljanje ponuda za davanje u zakup jedinica zakupa', with no exception for lessees founded by the same founder, so it forbids a lease of a unit not preceded by a public call. The federal lease chapter (čl. 134-136) covers the canton's institutions (čl. 134 st. 3 names the cantonal minister's opinion for primary-care institutions and cantonal institutes). Which law binds: the federal law governs health care in the whole Federation (čl. 1: 'na teritoriji Federacije Bosne i Hercegovine') and health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority 'ima pravo utvrđivati politiku i donositi zakone' (čl. III.3 st. 3); the cantonal law governs it in the Županija (čl. 1) and itself grounds the right to health care on 'Zakona o zdravstvenoj zaštiti donesenog na razini Federacije Bosne i Hercegovine' (čl. 3 st. 1). Two legal orders, neither yields: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in MH-588's BIH-0458 and BIH-0461): unsettled_of_order_ne. Readings: the cantonal 'najam' / 'jedinica najma' and the federal 'zakup' / 'jedinica zakupa' are the same thing (part of an institution's premises and equipment let to another; the cantonal penal clause čl. 194 st. 1 tač. j itself says 'daje u zakup jedinice zakupa' for čl. 112-114), and the cantonal 'javni natječaj' and the federal 'javni oglas' are the same public call for offers. Cantonal čl. 114 st. 2 is read as a permission (the narrower claim); read as a duty not to call for offers it would collide as a duty conflict too. Control: a lease to a private institution or practitioner needs a public call under both (cantonal čl. 114 st. 1), no collision. Dates: both are original texts (3/13 in force 16. 2. 2013; 46/10). Doubts: whether a lease between two public institutions of one founder is a 'zakup' the federal public-call rule was meant to reach; its words make no exception. Severity low.",
+  "found_in": "MH-214",
+  "found_at": "2026-12-21"
+}

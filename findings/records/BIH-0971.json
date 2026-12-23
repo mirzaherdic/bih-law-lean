@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0971",
+  "title": "Reserve of the cantonal health insurance institute lent out as a commercial loan: no use other than liquidity and losses 'bez saglasnosti ministra zdravstva' (TK Zakon o Zavodu zdravstvenog osiguranja čl. 13 st. 2) vs the reserve 'mogu biti korišćena za komercijalne pozajmice' (FBiH Zakon o zdravstvenom osiguranju čl. 107)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+      "article": "čl. 13 st. 2",
+      "url": "https://web.archive.org/web/20240808050009/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1999/sl_novine_14-1999.pdf",
+      "quote": "Sredstva rezerve služe za osiguravanje tekuće likvidnosti, za pokriće gubitaka i ne mogu biti korišćena za druge svrhe bez saglasnosti ministra zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 107",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Sredstva rezerve služe za osiguravanje tekuće likvidnosti, za pokriće gubitaka i mogu biti korišćena za komercijalne pozajmice."
+    }
+  ],
+  "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the institute's board decides to place part of the reserve as a commercial loan; the cantonal minister of health has not consented. Why it collides: the two sentences are the same up to their last clause. Where the federal one allows commercial loans, the cantonal one forbids every use other than liquidity and losses without the minister's consent, and a commercial loan is such another use. So the federal law allows what the cantonal law forbids. Federal čl. 106 st. 2 gives the supervision of the use of the reserve to the institute's own board and names no consent. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes; the cantonal law founds the institute 'u skladu' with it (čl. 3 st. 1, čl. 9 st. 1) but has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Doubts: the cantonal rule may be read as an additional safeguard within what federal law leaves open (the federal 'mogu' would then only say that the use is not excluded), in which case both are met by asking for consent; the claim rests on reading čl. 107 as a complete permission. With the minister's consent there is no collision. Text: 14/99 with 15/13, 7/15 and 14/16 applied by scripts/corpus/amend.py (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+  "found_in": "MH-836",
+  "found_at": "2026-12-22"
+}

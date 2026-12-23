@@ -95,8 +95,8 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   rule out. The grid's priority verdict compares the rules' conditions, so when the measure is the conduct both rules
   judge (a notice in days, a class size), a special rule that lowers a floor can come out 'genuine' although it is
   *lex specialis* at the level of the norms' situations (`rs-zor-192`, BIH-0061): reread the verdict.
-- A raw collision is matched against `findings.json` and exported as a draft
-  (`documentation/discovery/mh-394-candidates.json`); a new one enters `findings.json` as `candidate` only
+- A raw collision is matched against the findings and exported as a draft
+  (`documentation/discovery/mh-394-candidates.json`); a new one is added (`findings.md`) as `candidate` only
   after the articles are reread, and is certified only through the cross-check. A gap needs the domain's quote and
   a reading the text itself fixes (the fening holes of ZJN čl. 108 st. 1 are not candidates).
 - The pilot, its numbers and the decision: `documentation/discovery/mh-355.md`; features: `mh-374.md`; sets and

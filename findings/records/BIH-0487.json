@@ -1,0 +1,68 @@
+{
+  "id": "BIH-0487",
+  "title": "Pravilnik o procedurama prinudne naplate poreznih obaveza čl. 30 st. 1 tač. 4 and čl. 37 st. 1 tač. 1–2 exempt a natural person's wages from seizure only up to 250 KM a month and allow seizure of half of the part above 250 KM, while Zakon o Poreznoj upravi FBiH čl. 43 st. 5 (250,00 KM raised to 300,00 KM by 40/10 čl. 19) exempts wages up to 300 KM a month from enforced collection.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 43 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Imovina fizičkih lica koja se izuzima od postupaka prinudne naplate je:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 43 st. 5 alineja 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "- plaće u iznosu do 300,00 KM mjesečno,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o procedurama prinudne naplate poreznih obaveza",
+      "gazette": "Službene novine Federacije BiH 50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25",
+      "article": "čl. 37 st. 1 tač. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/5c793-pravilnik-o-procedurama-prinudne-naplate-preciscen-27.pdf",
+      "quote": "1) Zapljena se ne nalaže prema članu 43. stav 5. Zakona ako primanja ne prelaze mjesečni iznos od 250 KM;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o procedurama prinudne naplate poreznih obaveza",
+      "gazette": "Službene novine Federacije BiH 50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25",
+      "article": "čl. 37 st. 1 tač. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/5c793-pravilnik-o-procedurama-prinudne-naplate-preciscen-27.pdf",
+      "quote": "2) Ako su mjesečna primanja od 250 KM do 500 KM, plijeni se 50% od iznosa primanja većih od 250 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o procedurama prinudne naplate poreznih obaveza",
+      "gazette": "Službene novine Federacije BiH 50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25",
+      "article": "čl. 30 st. 1 tač. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/5c793-pravilnik-o-procedurama-prinudne-naplate-preciscen-27.pdf",
+      "quote": "4) plate ili naknade i druga lična primanja u iznosu do 250 KM mjesečno i"
+    }
+  ],
+  "explanation": "Proved in MH-553 and cross-checked in MH-566, both on the reading stated here. Situation: in 2026 the Tax Administration of FBiH collects an unpaid tax debt from a natural person by seizing the person's wage, which is 290,00 KM net a month. Why it collides: under law čl. 43 st. 5 ('plaće u iznosu do 300,00 KM mjesečno', since 40/10 čl. 19 replaced '250,00 KM') the wage is exempt from enforced collection; rulebook čl. 37 st. 1 tač. 2 lets the Service seize half of the part above 250 KM, 20,00 KM a month (čl. 30 st. 1 tač. 4 and čl. 37 st. 1 tač. 1 protect only 250 KM). The rulebook allows what the law forbids. Its čl. 37 st. 1 tač. 1 even cites 'članu 43. stav 5. Zakona' for its 250 KM: čl. 30 and 37 are the 50/02 text (none of the seven amending rulebooks changed them) and keep the figure the law had before 40/10. Law čl. 95 st. 3 forbids bylaws to contradict the tax laws; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne); the general reference of rulebook čl. 2 does not subordinate the specific contrary figure. Readings: the law's amount is read as the net wage, as the rulebook reads it (it seizes 'iz neto primanja' and gives its 250 KM as the law's figure), and 'do' as inclusive. The law's words also allow the reading that the first 300 KM of any wage is exempt; on both readings nothing may be seized from a wage of at most 300 KM, and only such wages are modelled (on the second reading wages above 300 KM may collide too; not claimed). Rulebook čl. 37 st. 1 tač. 2 is read as a permission (the article sets 'ograničenja' on a seizure the Service may order); read as a duty to seize that half it collides all the same. The collision is claimed for wages ('plaće') only, not for the rulebook's wider 'naknade i druga lična primanja'; the module proves it confined to net wages above 250 and up to 300 KM (only_between_250_and_300). Severity medium (amendment drift, but it reaches every low-wage debtor). Cross-check (MH-566): a second module written without reading this one (BihLaw.Findings.Bih0487CrossCheck) proves the same permission conflict. Both read the law's indent and the rulebook on the net monthly wage, read čl. 37 st. 1 tač. 2 as a permission, put the same shared conditions in both norms (natural person, enforced collection of a tax debt opened, seizure of the wage; the second splits 'payment order served and unpaid' and 'decision opening collection' into two fields) and rest on unsettled_of_rank_ne. Differences, none of which removes the collision: the first restricts the law's scope to wages of at most 300 KM, where both readings of 'plaće u iznosu do 300,00 KM mjesečno' (whole wage exempt; first 300 KM protected) forbid any seizure; the second models both readings over all wages (lawProtected, the main theorem; lawWhole, conflict_whole) and notes that on the protected-amount reading the collision reaches wages up to 349,98 KM. The first's permission allows up to half of the part above 250 KM, the second's exactly that half rounded down to the fening; the first starts tač. 2 at 250 KM inclusive ('od 250 KM'), the second just above 250 KM (tač. 1), which differ only at 250 KM, where half of nothing is nothing. Witnesses 290 KM (first) and 280 KM (second).",
+  "explanation_bs": "Dokazano u prvom dokazu i potvrđeno nezavisnom provjerom, oboje na tumačenju koje je ovdje navedeno. Situacija: Porezna uprava FBiH 2026. godine prinudno naplaćuje neplaćenu poreznu obavezu fizičkog lica zapljenom njegove plaće, koja iznosi 290,00 KM neto mjesečno. Zašto se odredbe sukobljavaju: po čl. 43 st. 5 zakona ('plaće u iznosu do 300,00 KM mjesečno', otkako je 40/10 čl. 19 zamijenio '250,00 KM') plaća je izuzeta od postupaka prinudne naplate; čl. 37 st. 1 tač. 2 pravilnika dozvoljava Službi da zaplijeni polovinu dijela iznad 250 KM, 20,00 KM mjesečno (čl. 30 st. 1 tač. 4 i čl. 37 st. 1 tač. 1 štite samo 250 KM). Pravilnik dozvoljava ono što zakon zabranjuje. Njegov čl. 37 st. 1 tač. 1 za svojih 250 KM čak se poziva na 'članu 43. stav 5. Zakona': čl. 30 i 37 su tekst iz 50/02 (nijedan od sedam pravilnika o izmjenama nije ih mijenjao) i zadržavaju iznos koji je zakon imao prije 40/10. Čl. 95 st. 3 zakona propisuje da podzakonski akti ne mogu biti u suprotnosti sa poreznim zakonima; lex specialis i lex posterior ne djeluju između propisa različitog ranga (odredbe su različitog ranga i nijedno pravilo o prednosti ne rješava sukob); opšte upućivanje iz čl. 2 pravilnika ne podređuje zakonu posebni, suprotni iznos. Tumačenja: iznos iz zakona čita se kao neto plaća, kako ga čita i pravilnik (on plijeni 'iz neto primanja' i svojih 250 KM navodi kao iznos iz zakona), a riječ 'do' kao uključivo. Riječi zakona dopuštaju i tumačenje da je izuzeto prvih 300 KM svake plaće; po oba tumačenja od plaće od najviše 300 KM ne smije se ništa zaplijeniti, i modelirane su samo takve plaće (po drugom tumačenju i plaće iznad 300 KM mogu biti u sukobu; to se ne tvrdi). Čl. 37 st. 1 tač. 2 pravilnika čita se kao dozvola (član postavlja 'ograničenja' za zapljenu koju Služba može naložiti); čitan kao obaveza da se ta polovina zaplijeni, jednako se sukobljava sa zakonom. Sukob se tvrdi samo za plaće ('plaće'), ne za šire 'naknade i druga lična primanja' iz pravilnika; formalizacija dokazuje da je sukob ograničen na neto plaće iznad 250 i do 300 KM. Težina srednja (zaostajanje pravilnika za izmjenom zakona, ali pogađa svakog dužnika s niskom plaćom). Nezavisna provjera: druga formalizacija, napisana bez čitanja prve, dokazuje isti sukob dozvole i zabrane. Obje čitaju alineju zakona i pravilnik kao odnos prema neto mjesečnoj plaći, čl. 37 st. 1 tač. 2 čitaju kao dozvolu, u obje norme unose iste zajedničke uslove (fizičko lice, pokrenut postupak prinudne naplate porezne obaveze, zapljena plaće; druga razdvaja 'uručen i neplaćen nalog za plaćanje' i 'rješenje o pokretanju postupka prinudne naplate' u dva polja) i počivaju na istom zaključku da su odredbe različitog ranga i da nijedno pravilo o prednosti ne rješava sukob. Razlike, od kojih nijedna ne otklanja sukob: prva ograničava područje primjene zakona na plaće od najviše 300 KM, gdje oba tumačenja riječi 'plaće u iznosu do 300,00 KM mjesečno' (izuzeta je cijela plaća; zaštićeno je prvih 300 KM) zabranjuju svaku zapljenu; druga modelira oba tumačenja za sve plaće (tumačenje o zaštićenom iznosu u glavnom teoremu, tumačenje o cijeloj plaći u posebnom) i bilježi da po tumačenju o zaštićenom iznosu sukob obuhvata plaće do 349,98 KM. Dozvola u prvoj dopušta zapljenu do polovine dijela iznad 250 KM, u drugoj tačno tu polovinu zaokruženu naniže na fening; prva tač. 2 počinje od 250 KM uključivo ('od 250 KM'), druga tek iznad 250 KM (tač. 1), što se razlikuje samo kod 250 KM, gdje je polovina od ničega ništa. Primjeri situacije (svjedoci dokaza): 290 KM (prva) i 280 KM (druga).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0487",
+    "theorem": "BihLaw.Findings.Bih0487.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0487CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0487CrossCheck.conflict",
+      "issue": "MH-566"
+    }
+  }
+}

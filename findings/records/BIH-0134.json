@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0134",
+  "title": "Notice of the appointment of a head of a control function: without delay and at the latest within eight working days (ZoB čl. 85 st. 3) vs immediately and at the latest within eight days (Odluka o sistemu internog upravljanja FBiH čl. 39 st. 7)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 85 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Banka je dužna bez odgode, a najkasnije u roku od osam radnih dana, obavijestiti Agenciju o imenovanju lica odgovornih za rad svake kontrolne funkcije te o razlozima za zamjenu tih lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o sistemu internog upravljanja u banci",
+      "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+      "article": "čl. 39 st. 7",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+      "quote": "Banka je dužna da odmah, a najkasnije u roku od osam dana od imenovanja rukovodioca organizacione jedinice svake kontrolne funkcije, obavijesti Agenciju o imenovanju"
+    }
+  ],
+  "explanation": "MH-120 lead: an appointment on a Thursday, notice on the tenth calendar day (sixth working day): within the law's limit, outside the decision's. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "rejected_reason": "Both can be honoured: both oblige the bank to notify without delay ('bez odgode' / 'odmah'), and the outer limits are caps on that duty, not a time the law grants; notifying within eight calendar days satisfies both.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

@@ -1,12 +1,24 @@
 # Method: recording a finding
 
-Part of the method (`docs/method.md`). Read whenever an issue adds or changes an entry of `findings/findings.json`.
+Part of the method (`docs/method.md`). Read whenever an issue adds or changes a finding.
 The defect kinds are in `defects.md`.
 
 ## Recording a finding
 
-`findings/findings.json` holds one object per finding (schema checked by
-`scripts/check_findings.py`):
+Each finding is one file, `findings/records/BIH-0007.json` (schema checked by `scripts/check_findings.py`). Write it only
+through `scripts/findings_store.py`, which validates it first and writes nothing when something is wrong:
+
+```bash
+python3 scripts/findings_store.py add new.json              # an object or a list; leave `id` out: it gets a free one
+python3 scripts/findings_store.py reserve 5 --issue MH-123  # when the ids are needed before (modules, notes)
+python3 scripts/findings_store.py update BIH-0007 change.json   # only the changed fields; null removes one; `-` reads stdin
+python3 scripts/findings_store.py withdraw BIH-0007         # only a finding that never was on main
+```
+
+Never pick an id by looking for the highest one (other sessions do the same at that moment), and never edit
+`findings/findings.json`: it is generated from the records for readers outside, and a hand edit there is refused. A list
+(`norms`, `open_terms`) is replaced whole by `update`. Merges, branches from before MH-958 and rollback:
+`documentation/findings-storage.md`.
 
 ```json
 {
@@ -57,7 +69,7 @@ The defect kinds are in `defects.md`.
 - `status: rejected` needs `rejected_reason`. Keep rejected candidates: they stop the next
   session from re-proposing them.
 
-After any change run `python3 scripts/render_report.py` so `FINDINGS.md` stays current.
+After any change run `python3 scripts/check_all.py --regenerate` so `FINDINGS.md` and the ledger stay current.
 
 ## Four separate axes
 

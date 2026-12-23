@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0773",
+  "title": "Exceptions from the cycle structure: only the medical-group first cycle, valued up to 360 ECTS (Okvirni zakon o visokom obrazovanju čl. 5 st. 1, 3) vs Hercegovačko-neretvanski kanton exempts 'izuzetno i drugi studiji o čemu odlučuje visokoškolska ustanova' (Zakon o visokom obrazovanju čl. 103 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "prvi ciklus vodi do akademskog zvanja završenog dodiplomskog studija [the degree of Bachelor] ili ekvivalenta, stečenog nakon najmanje tri i najviše četiri godine redovnog studija nakon sticanja svjedočanstva o završenoj srednjoj školi, koji se vrednuje sa najmanje 180 odnosno 240 ECTS bodova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 3",
+      "quote": "Iz odredbi stava 1. ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje do 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/12",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94P1CS5A2KEBAWQG0D9Z0SC.pdf",
+      "article": "čl. 103 st. 3",
+      "quote": "Iz odredbi stava 1. ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje sa 360 ECTS bodova, te izuzetno i drugi studiji o čemu odlučuje visokoškolska ustanova."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Hercegovačko-neretvanskom kantonu",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/12",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94P1CS5A2KEBAWQG0D9Z0SC.pdf",
+      "article": "čl. 103 st. 1 tač. a",
+      "quote": "prvi ciklus ili dodiplomski studij vodi do akademskog zvanja završenog dodiplomskog studija svršenik prvog stepena - the degree of Bachelor ili ekvivalenta, stečenog nakon najmanje tri (3) i najviše četiri (4) godine studija nakon sticanja svjedočanstva o završenoj srednjoj školi, koji se vrednuje s najmanje 180 odnosno 240 ECTS bodova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-203 (documentation/leads/mh-203-hnk-higher.md). Text: the HNK act as published in 4/12, never amended (meta.json amendment check), in force on the eighth day after its publication on 13 April 2012 (čl. 141), so from 21 April 2012; the framework law as in corpus/state/ (59/07, 59/09). Addressees: the higher education institution deciding on its studies, and the Ministry licensing and accrediting them (čl. 25 st. 2, čl. 26). The HNK act copies the framework's cycle structure (čl. 103 st. 1, as framework čl. 5 st. 1: a first cycle of three to four years and 180 or 240 ECTS, a second of 60 or 120 ECTS summing to 300, a third of 180) and its medical exception (st. 3, '360' where the framework has 'do 360', which 360 meets), and then adds to st. 3 'te izuzetno i drugi studiji o čemu odlučuje visokoškolska ustanova': the institution may exempt other studies from st. 1. Witness: a public university in the canton decides, as an exception under st. 3, that its first-cycle study of law lasts five years and carries 300 ECTS (ten semesters of 30, čl. 103 st. 2). The HNK act allows it; under the framework a first cycle lasts at most four years of full-time study and carries 180 or 240 ECTS (čl. 5 st. 1), and the only study exempted from st. 1 is the first cycle of the medical group of sciences (st. 3), to which law does not belong. Control: a study the institution keeps within st. 1 (four years, 240 ECTS) meets both, and the medical-group exception as such is no clash (360 is 'do 360'). Shape of BIH-0667 and BIH-0738 (integrated programmes beyond the framework's exception, candidates) and of the certified BIH-0328 and BIH-0540. Binding force: different legal orders, so neither specialis nor posterior orders them, and neither act has a clause deferring to the other (the HNK act names no framework law); the framework binds by its own terms (čl. 63 st. 1), and whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in BIH-0326 and BIH-0328. Doubts: (1) 'izuzetno' is a permission the institution exercises; the witness needs an institution that uses it for a non-medical study (none is known to have; the clause has no criteria and no limit on what the exempted study may carry). (2) Which fields belong to the 'medicinska grupa nauka' neither act says; the witness uses law, which is plainly outside it. (3) The exemption might be read as meant only for integrated studies of the medical type (pharmacy, dentistry, veterinary medicine); the words 'drugi studiji' carry no such limit.",
+  "found_in": "MH-203",
+  "found_at": "2026-12-20"
+}

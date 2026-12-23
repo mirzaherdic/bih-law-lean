@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0089",
+  "title": "Contract modification: allowed up to 30 % (ZJN čl. 75 st. 5 tač. c) vs not possible for price increases up to 5 % (goods, services) or 10 % (works) (ZJN čl. 75 st. 6–7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 75 st. 5 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "svako povećanje cijene nije veće od 30% vrijednosti prvobitnog ugovora i ne može imati za cilј izbjegavanje primjene ovog zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 75 st. 6",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Izmjena ugovora u smislu stava (5) ovog člana nije moguća ako je riječ o povećanju cijena do 5% vrijednosti prvobitnog ugovora robe i usluga, odnosno do 10% vrijednosti prvobitnog ugovora o javnoj nabavci radova."
+    }
+  ],
+  "explanation": "Lead of MH-112: an unforeseeable price rise of 4 % on a goods contract meets st. 5 (up to 30 %) and st. 6 (no modification up to 5 %). Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+  "rejected_reason": "Settled by an express exception: st. 6 says itself that a modification 'u smislu stava (5)' is not possible for increases up to 5 % / 10 %, and st. 7 limits a claim above that to the excess; read together they give one band (the supplier bears the first 5 % / 10 %, the excess up to 30 % may be modified). The `express` rule decides it.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15"
+}

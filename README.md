@@ -20,7 +20,7 @@ not legal advice. No finding has been reviewed by a lawyer yet; review packets f
 
 ```bash
 lake build                          # checks every proof
-python3 scripts/check_findings.py   # checks findings.json against the Lean sources
+python3 scripts/check_findings.py   # checks the findings against the Lean sources
 python3 scripts/audit/run.py        # no proof shortcut; theorems use only Lean's standard axioms
 python3 scripts/render_report.py    # regenerates FINDINGS.md
 ```

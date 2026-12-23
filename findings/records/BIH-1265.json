@@ -1,0 +1,85 @@
+{
+  "id": "BIH-1265",
+  "title": "Entering a new research organisation in the register in Tuzlanski kanton: only one that already has the required researchers employed full time (Zakon o naučnoistraživačkom radu čl. 39, 41, 54, 59) vs statements of intent to enter employment also prove the required number of researchers (state instruction on minimum conditions for research activity čl. 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkom radu",
+      "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+      "article": "čl. 39 st. 1 tač. c",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+      "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje četiri naučna radnika kompetentna za oblast nauke kojom se institut bavi"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkom radu",
+      "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+      "article": "čl. 59 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+      "quote": "u Registar se upisuju samo organizacije koje ispunjavaju uslove za obavljanje naučnoistraživačkog rada, u skladu sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+      "gazette": "Službeni glasnik BiH 17/15",
+      "article": "čl. 5 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+      "quote": "ugovore o radu naučnih radnika sa naučnom organizacijom ili iskaze namjere o zasnivanju radnog odnosa sa naučnom organizacijom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+      "gazette": "Službeni glasnik BiH 17/15",
+      "article": "čl. 2 st. 2 tač. d",
+      "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+      "quote": "dokaze o osiguranom potrebnom broju naučnih radnika u skladu sa članom 5. ovog uputstva."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+      "gazette": "Službeni glasnik BiH 17/15",
+      "article": "čl. 6",
+      "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+      "quote": "donijet će ili uskladiti postojeće propise o uvjetima za obavljanje naučne djelatnosti, u skladu sa ovim uputstvom."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkom radu",
+      "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+      "article": "čl. 41 st. 1 tač. c",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+      "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje pet naučnih radnika kompetentnih za istraživanje i razvoj iz oblasti nauka kojom se institut bavi"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkom radu",
+      "gazette": "Službene novine Tuzlanskog kantona 14/17, 8/21, 16/22, 9/23, 3/24, 2/25, 18/25",
+      "article": "čl. 54 st. 1 tač. b",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%2014%20-%202017.pdf",
+      "quote": "ima u radnom odnosu sa punim radnim vremenom najmanje tri istraživača kompetentna za istraživanje i razvoj"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 43/09",
+      "article": "čl. 12 st. 2",
+      "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+      "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+    }
+  ],
+  "explanation": "Found in MH-886 (documentation/leads/mh-886-research-instructions.md). Addressees: a research organisation applying for entry in the register and the cantonal Ministry that keeps it. The state instruction lists what is filed with the application; for the researchers it takes either their employment contracts or statements of intent to enter employment. The cantonal law enters only organisations that meet its conditions, and an institute meets them when it 'ima u radnom odnosu sa punim radnim vremenom' four researchers (five for a development institute, three for a centre). Witness: a newly founded institute in Tuzla in the natural sciences has its premises, equipment and programmes, and files signed statements of intent of four suitable researchers who will leave their present employers once the institute is entered. Under the instruction the required number is proved; under čl. 39 and 59 the Ministry must refuse the entry. Priority: two legal orders; čl. 6 of the instruction and framework čl. 12 st. 2 have the cantons bring their rules into accordance with it. Doubts: (1) the instruction concerns minimum conditions, and a canton asking for contracts may only be stricter; (2) čl. 5 is about evidence, not about the condition itself, whose number it leaves to other rules, and 'osiguran' may cover staff to come while the canton asks for staff present; (3) čl. 39 says when an institute may do research in the general interest, so an organisation could be founded, though not entered, before it employs anyone; (4) the implementing rule of čl. 59 st. 4 was not found; (5) whether the State may bind the cantons in this field is left open. Text: corpus/state (17/15, Bosnian edition, compared with the print); the cantonal law with its amendments to 18/25; the framework law in the Croatian edition.",
+  "found_in": "MH-886",
+  "found_at": "2026-12-22"
+}

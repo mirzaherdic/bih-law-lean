@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0734",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "Employment contract of academic staff: fixed-term, for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 4) vs Bosansko-podrinjski kanton Goražde obliges the rector or director to conclude a contract of indefinite duration at the staff member's request, within three months (Закон о високом образовању čl. 86 st. 3–4)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 4",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 86 st. 3",
+      "quote": "Ако је то за њега повољније, са лицем из става (2) овог члана, на његов захтјев, закључиће се уговор о раду на неодређено вријеме, с тим да такав уговор престаје уколико лице није стекло услове за напредовање у више академско звање или није реизабрано у исто звање."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 86 st. 4",
+      "quote": "ректор/директор високошколске установе дужан је исти закључити најкасније у року од три мјесеца од дана подношења захтјева"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 86 st. 2",
+      "quote": "Академско особље закључује уговор о раду с високошколском установом на одређено вријеме и то на период за који је изабрано."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C2); the shape of BIH-0663 (Tuzlanski kanton, the same words). Addressee: the rector or director concluding the contract (BPK čl. 86 st. 4, čl. 97 st. 1). Witness: a docent elected in 2026 for five years (čl. 75 st. 1 tač. д) asks for a contract of indefinite duration; čl. 86 st. 3–4 oblige the rector to conclude it within three months; framework čl. 33 st. 4 requires a contract 'na određeno vrijeme, i to na period na koji je izabran'. One contract is either fixed-term or not. Within the BPK act st. 3 is the exception to st. 2 (specialis, no intra-act pair). The framework's own pair for full professors (čl. 33 st. 2 vs st. 4) is the rejected BIH-0366 (specialis); the witness is a docent, not a full professor. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: (1) the BPK indefinite contract ends when the person is not promoted or re-elected, so in substance it follows the election; a certify session must decide whether 'na određeno vrijeme' in the framework is the legal form of the contract (read so here, since the framework names it) or only its tie to the period. Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

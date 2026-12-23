@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1359",
+  "title": "Ending the employment of an employee (namještenik) in Tuzlanski kanton while an appeal is pending: the appeal does not delay the decision (TK Zakon o državnoj službi čl. 57 st. 3, 85 st. 1) vs it delays it except in three cases (FBiH Zakon o namještenicima čl. 71 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 57 st. 3",
+      "quote": "Жалба не одлаже извршење рјешења."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 85 st. 1",
+      "quote": "Одредбе овог закона о државним службеницима, које се односе на права и дужности, неспопјивост са дужностима, оцјену рада, прекобројност, стручно усавршавање, престанак радног односа, дисциплинску одговорност, дисциплински поступак и суспензију"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 71 st. 4",
+      "quote": "Izjavljena žalba odlaže izvršenje rješenja, osim u slučajevima iz člana 70. stav (1) tačke 4), 9) i 10)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the head of the body. Witness: employment is ended for two consecutive negative appraisals; the employee appeals on day 10. The cantonal law lets the head carry the decision out; the federal law keeps the employee in employment until the appeal is decided, because negative appraisals (čl. 70 tač. 8) are not among its exceptions (retirement, prison, disciplinary dismissal). Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. ",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

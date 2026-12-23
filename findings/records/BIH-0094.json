@@ -1,0 +1,48 @@
+{
+  "id": "BIH-0094",
+  "title": "Replacing a supervisory board member whose consent the Agency revoked: the general meeting must appoint a new member at its first, urgently convened session (ZoB čl. 53 st. 4) vs only a person with the Agency's prior consent may be appointed (ZoB čl. 51 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 53 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Ako Agencija ukine saglasnost za imenovanje člana nadzornog odbora, skupština banke dužna je, na prvoj narednoj sjednici, koja mora biti hitno sazvana, donijeti odluku o razrješenju člana nadzornog odbora i imenovanju novog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 51 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Članom nadzornog odbora banke može biti imenovano samo lice koje je dobilo prethodnu saglasnost Agencije"
+    }
+  ],
+  "explanation": "The Agency revokes a supervisory board member's consent on 1 March (čl. 53 st. 1); the bank has no candidate with consent. The urgently convened meeting can be held on 15 March at the earliest (14 days' notice, čl. 44 st. 3), while a consent requires a documented application (čl. 51 st. 3) and the law sets the Agency no deadline. At that session čl. 53 st. 4 obliges the meeting to appoint a new member; čl. 51 st. 1 forbids appointing anyone without prior consent. Unlike the management board (čl. 65 st. 12, an acting chair without consent for up to 90 days), the law gives the supervisory board no interim rule, and čl. 52 st. 2 (dismiss now, apply within 30 days) concerns changes the bank starts. Priority: one act; čl. 53 st. 4 is narrower but has no 'bez prethodne saglasnosti', so whether it overrides čl. 51 st. 1 is unclear. Open term: 'hitno sazvana' — if urgency allows waiting until a candidate has consent, the collision disappears. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-338 (BihLaw.Findings.Bih0094.conflict), on the hypothesis that 'hitno sazvana' is determined not to allow the bank to await the consent procedure (Odluka 90/17 čl. 6 st. 15–16: interview, decision within 30 days of a complete application); if it does allow that, the meeting appoints a consented candidate at the later session and nothing collides (compatible_if_waiting_allowed). Specialis: over all appointments čl. 53 st. 4 would be narrower than čl. 51 st. 1 and the framework would let it prevail, i.e. require an appointment without consent. Not taken: čl. 53 st. 4 has no 'bez prethodne saglasnosti', and the law says so expressly where it allows an appointment without consent (čl. 65 st. 12; čl. 69 st. 7), so the two are cumulative rules, not rule and exception; the situation type is the first meeting after a revocation and the conditions are the same there (unsettled_within_act). The cross-check should weigh that choice. Cross-check (MH-339, BihLaw.Findings.Bih0094CrossCheck, written before reading the first module): certified. Both prove the same GenuineConflict on the same situation type (the first general meeting after a revocation), with unsettled_within_act. The cross-check reached the specialis question independently and decided it the same way: over every appointment čl. 53 st. 4 would be the narrower norm and the framework's specialis would require an appointment without consent, but čl. 53 st. 4 says when the seat is filled, not who may fill it, and the law waives prior consent only in terms (čl. 65 st. 12, 'bez prethodne saglasnosti Agencije'); the two are cumulative rules. Differences: (a) the cross-check as first committed took 'no candidate with consent at the session' as a plain fact and so proved the conflict without a hypothesis; that hid the timing question, which 'hitno sazvana' governs (a session may wait for the consent procedure if that is still urgent). The first module's reading is right: the cross-check now has the same open term (urgent, a hypothesis of conflict) and proves the other determination harmless (compatible_if_waiting_urgent). (b) The cross-check's first version also said the Odluka sets no deadline for supervisory board candidates; čl. 6 st. 16 sets 30 days from a complete application, as the first module says. Corrected. (c) The cross-check also has the meeting's duty to dismiss the member in čl. 53 st. 4's conduct; the first module leaves it out, which does not matter (dismissal is possible in every case and the collision is about the appointment). No condition either leaves out removes the conflict; it rests on the open term 'hitno sazvana', listed in open_terms.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0094",
+    "theorem": "BihLaw.Findings.Bih0094.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0094CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0094CrossCheck.conflict",
+      "issue": "MH-339"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "koja mora biti hitno sazvana",
+      "article": "ZoB čl. 53 st. 4",
+      "decided_by": "Agencija za bankarstvo FBiH in supervision, under review of the courts",
+      "why": "the law fixes no period; whether awaiting the consent procedure (up to 30 days from a complete application, Odluka 90/17 čl. 6 st. 16) is still urgent is a judgement. The conflict rests on its being determined not to allow that wait"
+    }
+  ]
+}

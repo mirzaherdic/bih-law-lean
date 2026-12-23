@@ -1,0 +1,81 @@
+{
+  "id": "BIH-0590",
+  "title": "Expected and foreseeable adverse events of medical devices: to be reported to the Agency by every legal and natural person who discovers or suspects them under the state Zakon o lijekovima i medicinskim sredstvima (čl. 72 st. 1, applied to devices by čl. 121 st. 1), not to be reported under the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (čl. 10 st. 1 tač. e)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 10 st. 1 tač. e",
+      "quote": "Neželjene pojave koje nije potrebno prijavljivati su: … e) očekivane i predvidljive neželjene pojave, ako su:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 72 st. 1",
+      "quote": "Nosilac dozvole za stavljanje lijeka u promet, medicinsko osoblje, kao i svako pravno i fizičko lice koje pri svom radu otkrije neželjene efekte lijeka ili na njih posumnja, dužno je o tome izvijestiti Agenciju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 121 st. 1",
+      "quote": "Odredbe člana 72. stav (1) ovog Zakona koje se odnose na farmakovigilancu na odgovarajući način primjenjuju se i na medicinska sredstva, odnosno postupak materiovigilance."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 121 st. 2",
+      "quote": "Način i postupak obavještavanja o neželjenim pojavama prilikom korištenja medicinskih sredstava, načini reagiranja na njih, obaveze medicinskog osoblja, dobavljača i način organizacije sistema praćenja neželjenih pojava pri upotrebi medicinskih sredstava i reagiranja na njih, odnosno sistema materiovigilance propisuje Stručno vijeće, na prijedlog direktora Agencije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 4 tač. 2",
+      "quote": "Neželjena pojava vezana uz medicinsko sredstvo je svako nepravilno djelovanje"
+    }
+  ],
+  "explanation": "Found in MH-670 (law against its bylaw). Situation: the BiH holder of the registration of an orthopaedic implant learns from a hospital that the implant caused, in a patient in whom it was used as intended, a known side effect that could seriously worsen the patient's health; the effect is clearly stated in the labelling, clinically well known as expected, documented in the technical file with a risk assessment and clinically acceptable for the patient (rulebook čl. 10 st. 1 tač. e 1–4). Law čl. 72 st. 1, which čl. 121 st. 1 applies 'na odgovarajući način' to devices: every 'pravno i fizičko lice koje pri svom radu otkrije neželjene efekte … ili na njih posumnja, dužno je o tome izvijestiti Agenciju', without exception (čl. 133 st. 1 tač. b fines the failure for devices too). Rulebook čl. 10 st. 1: 'Neželjene pojave koje nije potrebno prijavljivati su: … e) očekivane i predvidljive neželjene pojave, ako su:' items 1–4. The rulebook calls them adverse events itself, and by its definition (čl. 4 tač. 2) an adverse event is one that could cause or has caused death or serious deterioration, so they are adverse effects in the law's sense on any reading. The bylaw releases from the report the law requires: a permission against a duty. The authorising clause, čl. 121 st. 2, leaves to the Expert Council the 'Način i postupak obavještavanja' and the organisation of the system, not whether an adverse effect is reported; it is the same shape as BIH-0580 (law čl. 113 st. 1 against the instructions the rulebook 4/10 čl. 53 st. 5 dispenses with). Priority: lex superior names the law's rule and does not settle (unsettled_of_rank_ne). Inside the rulebook čl. 10 is the exception to the duty of čl. 5 st. 2 and čl. 6 st. 3 tač. b (schedule pnp-ms-prijava, variant noexc), not a conflict. Doubts: (1) 'na odgovarajući način' (čl. 121 st. 1) lets the duty be adapted to devices; read as allowing exceptions, it would remove the conflict, a reading the words ('appropriately', of a duty without exceptions) do not support; (2) the law defines 'neželjena reakcija na lijek' as one in prescribed use (čl. 2 tač. vv) and leaves 'neželjeni efekti' undefined; the witness's effect arises in intended use, inside either reading; (3) the release follows the EU vigilance guidance for manufacturers (MEDDEV 2.12-1, not BiH law, not in corpus/). The other releases of čl. 10 st. 1 (tač. a, c, d, f), čl. 12 st. 3 and čl. 13 meet the law in the same way where they cover adverse effects of the device; tač. e is the clearest witness and the only one recorded. Severity medium: it decides whether known side effects of devices reach the Agency's register. Formalized in MH-678 (BihLaw.Findings.Bih0590.conflict, GenuineConflict, under the hypothesis Determined [clinicallyKnown, clinicallyAcceptable] witness): witness, the manufacturer of an orthopaedic implant learns in its vigilance work of a known side effect, in intended use, that could seriously worsen a patient's health, stated in the labelling and documented in the technical file with a risk assessment, decided on with a clinical expert. The manufacturer is fixed in the situation type for both norms (čl. 10 stands in Chapter II on the manufacturer; the law reaches 'svako pravno … lice koje pri svom radu otkrije'); a manufacturer is the clearest addressee of both, and the witness of the finding as recorded (the BiH registration holder) is replaced by it. Items 1 and 3 of tač. e are facts, items 2 ('klinički dobro poznate kao očekivane …') and 4 ('klinički prihvatljivi u smislu koristi za pojedinačnog pacijenta') open terms; the four items are read together and čl. 10 st. 2 (a clinical expert in the decision) as a further condition, both narrowing the release (safe side). 'Na odgovarajući način' (law čl. 121 st. 1) is read as adapting the duty to devices, not as leave to carve exceptions out of it (doubt 1 above). Priority: unsettled_of_rank_ne. Controls: no collision for an event not stated in the labelling or decided without a clinical expert. Cross-check MH-681 (blind; BihLaw.Findings.Bih0590CrossCheck.conflict, GenuineConflict under the hypothesis Determined [clinicallyWellKnown, clinicallyAcceptable] witness, written and committed before the first module and this explanation were opened): proves the conflict on the same norms (law čl. 72 st. 1 with čl. 121 st. 1 against 58/12 čl. 10 st. 1 tač. e with čl. 4 tač. 2) and by the same priority argument (unsettled_of_rank_ne). Agreed: the law's duty reaches every legal or natural person who discovers or suspects an undesired effect of a device in its work, without exception or threshold; 'na odgovarajući način' adapts the duty to devices and does not license exceptions; čl. 121 st. 2 delegates the 'način i postupak obavještavanja', not whether to report; the addressee of the release is the manufacturer (čl. 10 in Chapter II, st. 2 speaking to it), and whether it frees others is left open; the four items of tač. e are read together; the witness is a manufacturer that learns in its work of a known, labelled side effect, in intended use, that could seriously worsen a patient's health. Differences: (1) items 2 and 4 of tač. e: the first module writes them as open terms; the blind cross-check wrote them, and the lead-in 'očekivane i predvidljive', as facts set in the witness; after the comparison items 2 and 4 were changed to open terms as formalizing.md requires, and the lead-in is read through the items ('ako su'), as the first module reads it (the blind version stays in the history, commit d405d4bf). (2) The first module adds čl. 10 st. 2 (a clinical expert in the decision) as a condition of the release (safe side); the cross-check reads it as a step of the manufacturer's decision, not a condition; a witness that meets it (the first's) is under both. (3) The cross-check fixes the addressee through a field of the situation and restricts the release to the manufacturer, the first fixes the manufacturer in the situation type for both norms; different ranks, so it does not touch priority. (4) The cross-check writes the start dates (29. 7. 2008, 7. 8. 2012) and keeps the law's notion (an undesired effect of the device) apart from the rulebook's adverse event (čl. 4 tač. 2, which adds labelling inaccuracies and the potential for death or serious deterioration); the witness is both. Each module's witness falls under the other's norms. No condition either module leaves out removes the conflict. Certified.",
+  "status": "certified",
+  "found_in": "MH-670",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0590",
+    "theorem": "BihLaw.Findings.Bih0590.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0590CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0590CrossCheck.conflict",
+      "issue": "MH-681"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "klinički dobro poznate kao očekivane uz određenu kvalitativnu i kvantitativnu predvidljivost kad se proizvod koristi i radi kako je predviđeno",
+      "article": "čl. 10 st. 1 tač. e",
+      "decided_by": "the manufacturer with a clinical expert (čl. 10 st. 2), under the Agency's supervision",
+      "why": "whether an event is clinically well known as expected, with some predictability, is a clinical judgement; the conflict theorem takes it as a hypothesis"
+    },
+    {
+      "term": "klinički prihvatljivi u smislu koristi za pojedinačnog pacijenta",
+      "article": "čl. 10 st. 1 tač. e",
+      "decided_by": "the manufacturer with a clinical expert (čl. 10 st. 2), under the Agency's supervision",
+      "why": "whether an event is clinically acceptable against the benefit to the patient is a clinical judgement; the conflict theorem takes it as a hypothesis"
+    }
+  ]
+}

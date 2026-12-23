@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0295",
+  "title": "School board members: office held voluntarily and without compensation (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 5; Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 16 st. 4) vs Brčko pays members a fee for attending sessions of the board (Brčko Zakon o obrazovanju u osnovnim i srednjim školama čl. 125 st. 12-13)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 51 st. 5",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Vršenje dužnosti člana školskog odbora je dobrovoljno i bez naknade."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 16 st. 4",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Obavljanje dužnosti članova školskog odbora je dobrovoljno i besplatno."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+      "article": "čl. 125 st. 12",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Dužnost člana školskog odbora vrši se uz naknadu putnih troškova i prisutnosti na sjednicama školskog odbora."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o obrazovanju u osnovnim i srednjim školama Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 27/26, 35/26 (ispravka)",
+      "article": "čl. 125 st. 13",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama/10B21-24%20Zakon%20o%20obrazovanju%20u%20osnovnim%20i%20srednjim%20s--kolama%20Brc--ko%20distrikta%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Način obračuna navedenih troškova, uređuje se odlukom gradonačelnika, a na prijedlog Odjeljenja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-547 (BihLaw.Findings.Bih0295.conflict, against 18/03 čl. 51 st. 5; conflict_vocational, the same against 63/08 čl. 16 st. 4 for a secondary vocational school; genuine: state law against District law, unsettled_of_order_ne). Situation: a member of the school board of a Brčko school and a session he attended (and whether the school is a vocational school within 63/08 čl. 2 tač. b). Conduct: whether he is paid a fee for attending the session. The framework norms are duties that no such payment is made ('bez naknade', 'besplatno'); Brčko čl. 125 st. 12 is written as a permission to pay the fee (the weaker reading of 'vrši se uz naknadu … prisutnosti na sjednicama'). Doubt (1) answered: travel costs are left out of both norms (a reimbursement of an expense is arguably no 'naknada' for the office); the proof rests on the attendance fee alone, which is a payment for doing the member's work. Doubt (2): st. 13 leaves only the method of calculation to the Mayor, so the entitlement does not wait for the decision (not in corpus). Witness: a parent member of a District primary school's board attends a session. Control: no_collision_without_session. Binding force for the District: framework čl. 1 st. 16 and čl. 59 st. 3; the Statut of Brčko District čl. 1 st. 4 ('Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine') makes the framework prevail by rank (lex superior), which decides which norm to apply but does not settle the collision; whether the State could bind the District in education is the constitutional question noted below, not decided here. The State-competence doubt stands: education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities (čl. III st. 3 tač. a); no provision in corpus ranks a framework law above entity law, so Lean proves no Prevails and the conflict is genuine only in the sense that no reconciling rule decides it; the finding takes the framework law as binding on its own terms. Notes from MH-146 follow. Candidate only, not formalized. Addressees: members of school boards of Brčko schools, the Mayor (who sets the calculation, čl. 125 st. 13) and the schools that pay. What each provision requires: both framework laws make the office of a school board member voluntary and unpaid ('bez naknade', 18/03 čl. 51 st. 5; 'besplatno', 63/08 čl. 16 st. 4). The Brčko law has the office performed 'uz naknadu putnih troškova i prisutnosti na sjednicama' (čl. 125 st. 12): members receive their travel costs and a payment for attending sessions. Witness: a parent member of the board of a Brčko primary school attends a session and is paid the attendance fee fixed by the Mayor's decision under čl. 125 st. 13. The Brčko law gives the member a right to that payment; the framework law forbids compensation for the office. The school cannot both pay and not pay. Priority rules considered: different legal orders; specialis and posterior do not apply. The framework laws prevail by rank if they bind Brčko (superior, which does not settle). No express clause. Doubts a certify session must weigh: (1) Reimbursing travel costs is arguably not a 'naknada' for the office (it repays an expense), so the witness rests on the attendance fee only; the Brčko words 'naknadu … prisutnosti na sjednicama' are a payment for taking part. Where the Mayor's decision sets only travel costs the pair does not meet. (2) The Mayor's decision is not in corpus; the fee's amount does not matter. (3) Whether the state could bind the entities and Brčko in education at all is a constitutional question (education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities, čl. III st. 3 tač. a; čl. III st. 5 tač. a on additional competences may be argued); this finding takes the framework law as binding on its own terms (čl. 1 st. 16, čl. 59 st. 3) and does not decide that question. The RS laws keep the office unpaid (RS ZOVO čl. 147 st. 18, RS ZSO čl. 128 st. 10), so there is no RS twin. Text: 18/03 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). 63/08 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). Brčko law, official consolidated text 21/24 with 27/26 applied by hand (meta.json); 27/26 changed only čl. 55, 56 and 148b. Cross-checked in MH-561 (BihLaw.Findings.Bih0295CrossCheck.conflict, and conflict_vet for 63/08 čl. 16 st. 4; GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both modules read 'bez naknade' and 'besplatno' as duties that no payment is made for holding the office, both write Brčko čl. 125 st. 12 as a permission to pay the attendance fee, and both leave the reimbursement of travel costs out as the repayment of an expense, so the conflict rests on the fee for attending sessions alone; the conduct is the same (paid for attendance or not). Differences, none of which removes the conflict: (a) the second module makes the Mayor's decision on the method of calculation (st. 13) a condition of the Brčko permission, the first does not (st. 13 leaves only the calculation to the Mayor); the extra condition only narrows the permission, and the witness has the decision. (b) The first module adds that the member attended the session; the second takes it as the subject of the conduct (paid for attending). (c) The second writes the framework's binding force on the District as a condition (a school registered for primary or secondary education, čl. 1 st. 16) and the school's being a Brčko school as another; the first takes both as given for a Brčko board member. (d) The second's witness is a member of a Brčko secondary technical school's board, used for both theorems; the first uses a primary school for 18/03 and a vocational school for 63/08. Same legal conditions otherwise. The State-competence doubt above stands; the second module, like the first, takes the framework law as binding on its own terms.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0295",
+    "theorem": "BihLaw.Findings.Bih0295.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0295CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0295CrossCheck.conflict",
+      "issue": "MH-561"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0634",
+  "title": "Daily charge per tonne for meat processing on a day of exactly 3 tonnes: 10,00 KM 'do 3 tone' (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 8 tač. 1) vs 8,00 KM 'od 3 do 10 tona' (tač. 2); the bands also share 10 tonnes",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 8 tač. 1",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu prerade mesa u objektima, gdje se meso obrađuje, prerađuje i dorađuje plaća se dnevno naknada po toni proizvoda u visini: … 1. do 3 tone 10,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 8 tač. 2",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu prerade mesa u objektima, gdje se meso obrađuje, prerađuje i dorađuje plaća se dnevno naknada po toni proizvoda u visini: … 2. od 3 do 10 tona 8,00 KM"
+    }
+  ],
+  "explanation": "Formalized in MH-719 (BihLaw.Findings.Bih0634.conflict, GenuineConflict): situation a day in a meat-processing establishment with the examination carried out and the day's product in kg; conduct the rate per tonne in fening; witness exactly 3.000 kg, where tač. 1 fixes 10,00 KM and tač. 2 8,00 KM per tonne; neither band narrower (2.000 kg in tač. 1 only, 5.000 kg in tač. 2 only), one act, no priority clause: unsettled_within_act_of_incomparable. The module proves the overlap of tač. 1 and 2 is only 3.000 kg (overlap_only_at_3000) and the same collision at 10 t (also_at_10000). Scale: read as bands of the day's quantity, 3 t is in both; read as a progressive scale counted in started tonnes (as tač. 4 counts them), the third tonne is in both too; only a scale over a continuous quantity, where the shared point has no width, removes the collision. Reading (MH-719): 'do N' includes N where the next band begins 'od N', and 'od N' includes N; the rulebook supports it, since where its drafter wanted bands that do not touch the next band starts one unit up (čl. 10 tač. 1, eggs: 'do 1.000 kg', 'od 1.001 kg do 1.500 kg', 'od 1.501 kg'; čl. 5 st. 1 tač. 5, poultry: 'do 2000 komada', 'od 2001'), which shows 'do' and 'od' each take their own number; against it, čl. 5 writes 'do uključujući' where it stresses inclusion, and a reader may take a plain 'do N' next to 'od N' to stop just below N, which removes the collision. Found in MH-714. Raw collision of the discovery schedule scripts/discovery/schedules/fbih-vet-naknade-8.json (fresh Lean search in MH-714, BihLaw/Discovery/FbihVetNaknade8.lean: overlaps at 3 and 10 tonnes (genuine_c8_1_c8_2, genuine_c8_2_c8_3), each with the verdict GenuineConflictAt; no gap), reread against the article. Addressees: the owner or user of the registered establishment, or the person the examination concerns, who must pay the invoice within 15 days (čl. 29 st. 1), and the cantonal veterinary inspector or the authorised veterinarian of the veterinary organisation who computes the charge on Obrazac 1 or 2 (čl. 2, čl. 21 st. 1, čl. 22). čl. 8 charges meat-processing establishments daily per tonne of product: tač. 1 'do 3 tone' 10,00 KM, tač. 2 'od 3 do 10 tona' 8,00 KM, tač. 3 'od 10 do 15 tona' 6,00 KM, tač. 4 'za svaku započetu tonu iznad 15 tona' 4,00 KM. Witness: a day with exactly 3 tonnes of product (counted in started tonnes, as tač. 4 counts them). Read 'do' and 'od' inclusively, tač. 1 fixes 10,00 KM per tonne and tač. 2 8,00 KM; one day's charge carries one rate, so no computation honours both. The same holds at 10 tonnes (tač. 2 8,00 KM against tač. 3 6,00 KM); it is not recorded separately. Priority: two points of one list in one article of one act, with one date; neither band contains the other; no clause of the rulebook decides between them, and none is the special rule of the other. Doubt: 'do N' may be read as stopping below N where the next band begins 'od N' (a continuous ladder, the likely intent); the text does not say so, and the method reads 'do' and 'od' inclusively (BIH-0270, BIH-0601). Severity low: one rate against another at the exact end points of the bands. Text: the corpus text of 51/11 (čl. 5-19 are not amended by 55/12, 5/16 or 62/21), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5111.pdf), whose three language texts print the same bands. Cross-checked in MH-723 (BihLaw.Findings.Bih0634CrossCheck.conflict : GenuineConflict), written from the claim and čl. 1-34 of the rulebook without the first module. Both formalize čl. 8 tač. 1 and 2 as rates per tonne in fening (1.000 against 800) on the day's product in kg, with the same conditions (an examination and control of meat processing in an establishment where meat is worked, processed and finished, 'i' read as written), the same witness (a day of exactly 3.000 kg), the same crossing situations (2.000 kg and 5.000 kg) and the same priority argument (one act, no priority clause: unsettled_within_act_of_incomparable); both prove the same collision at 10 t (tač. 2 against tač. 3). Both read 'do N' and 'od N' inclusive; the cross-check adds to the first module's evidence (čl. 10 tač. 1, čl. 5 st. 1 tač. 5) the lists that end a class 'do x' and start the next 'preko x' (čl. 10 tač. 3 'do 3 t' / 'preko 3 t', čl. 11 st. 1 'do 50.000 litara' / 'Preko 50.000', čl. 18 'Od 25 do 50 t' / 'Preko 50 t'), which show that a plain 'do x' includes x in this act. The cross-check also encodes čl. 1 (territory of the Federation) and čl. 3 (an examination prescribed by the acts it names) as conditions of both points, which the first module leaves implicit; and it notes, besides čl. 4 st. 1-2, čl. 21 st. 2 (−90 % in establishments registered for export with HACCP or ISO), which names this article: these apply to both points alike and scale both amounts by one factor, so they cannot remove the clash (adjusted_*_differ). Difference in the reading of the scale, resolved: written blind, the cross-check left open a graduated reading (the first 3 tonnes at 10,00 KM, the next at 8,00 KM), under which, over a continuous quantity, the bands charge disjoint parts of the product and nothing collides (graduated_parts_split). The first module's answer is right: the act counts started tonnes ('za svaku započetu tonu', čl. 7 st. 1, 3, 4 and čl. 8 tač. 4) and charges no fraction of a tonne, so a graduated reading charges the started tonnes one by one, and with inclusive ends the third tonne falls under both points (graduated_started_tonne_collide, added after the comparison). The conflict holds on the class reading and on the graduated reading in started tonnes. Only the exclusive reading of 'do' removes it, and the act's lists exclude that reading. Certified.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0634",
+    "theorem": "BihLaw.Findings.Bih0634.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0634CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0634CrossCheck.conflict",
+      "issue": "MH-723"
+    }
+  }
+}

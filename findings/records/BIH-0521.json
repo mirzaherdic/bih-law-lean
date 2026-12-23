@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0521",
+  "title": "Minister to adopt four rulebooks 'у року од шест мјесеци од дана ступања на снагу овог закона' (RS Zakon o poljoprivrednom zemljištu čl. 78a, inserted by 58/19): read in the act, the six months ended on 4 April 2007, twelve years before the duty existed (17 July 2019)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "article": "čl. 78a",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_poljoprivrednom_zemljistu_2.zip",
+      "quote": "Министар у року од шест мјесеци од дана ступања на снагу овог закона доноси:\nа) Правилник о начину израде, садржају и доношењу програма за израду основе (члан 10. став 2),\nб) Правилник о методологији за успостављање и праћење стања пољопривредног земљишта (члан 16а. став 5),\nв) Правилник о начину вођења евиденције о промјени намјене пољопривредног земљишта (члан 30. став 7),\nг) Правилник о поступку замјене пољопривредног земљишта у својини Републике (члан 70. став 5)."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "article": "čl. 83",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_poljoprivrednom_zemljistu_2.zip",
+      "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Minister on 17 July 2019, when 58/19 entered into force, with no rulebook on the methodology for establishing and monitoring the state of agricultural land (čl. 16a st. 5, itself inserted by 58/19 čl. 8)",
+    "why_impossible": "read as a provision of the act, 'ступања на снагу овог закона' is the act's entry into force under čl. 83, the eighth day after its publication in 93/06 (26 September 2006), i.e. 4 October 2006; the six months ended on 4 April 2007; the duty exists only from 58/19 (published 9 July 2019, in force on the eighth day, 17 July 2019), and two of the rulebooks rest on provisions 58/19 itself inserted, so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "Edit '58/19 čl. 30' (insert_article čl. 78a after čl. 78) in scripts/corpus/amendments/rs-zakon-o-poljoprivrednom-zemljistu.json, from the Assembly's adopted text compared with the gazette page (meta.json). The BIH-0409 shape: a whole article written into the act's transitional chapter (IX) with 'овог закона'. The rulebooks under čl. 16a st. 5 and čl. 30 st. 7 rest on paragraphs 58/19 introduced (edits '58/19 čl. 8' and the replacement of čl. 30), so they could not have been adopted by 2007 at all. The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Whether the rulebooks were adopted after 17 July 2019 is not verified (they are not in corpus/). Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Proved in MH-558 on the literal reading (Lean BihLaw.Findings.Bih0521). čl. 78a is a whole article 58/19 čl. 30 wrote into the act's transitional and final provisions (part IX), the BIH-0409 shape. Lean: 93/06 in force on 4 October 2006 (čl. 83) and 58/19 (adopted 27 June 2019, Broj: 02/1-021-649/19; published 9 July 2019; meta.json) in force on 17 July 2019 are proved as addDays 8; the six months (plusMonths of BIH-0409) ran to 4 April 2007. The article governs the minister on any day from 17 July 2019. It names four rulebooks; the module formalizes item б) (the rulebook of čl. 16a st. 5, a paragraph 58/19 čl. 8 inserted), whose adoption in time is necessary to comply, so its impossibility is the article's: complying means that a minister who already has that rulebook needs nothing, and otherwise that it is adopted on a calendar day no later than the last day of the six months and not before čl. 16a st. 5 was adopted by the National Assembly (27 June 2019). `defect` proves the duty impossible for the minister on 17 July 2019 without that rulebook. Control `amendingLaw_meetable`: counted from 58/19's entry into force (to 17 January 2020) the duty can be met. Item г) cites 'члан 70. став 5', where the basis for the exchange rulebook is printed in čl. 70 st. 6 (st. 5 is the exchange contract): a wrong paragraph number, not part of this finding. Cross-check (MH-569, BihLaw.Findings.Bih0521CrossCheck): written from the claim in MH-569 and the articles in corpus/ before this module, the explanation or the FINDINGS.md entry were read, committed building on its own (commit 'MH-569: Blind cross-check modules'), then compared. Both prove `defect : ImpossibleDuty` on the same reading (čl. 78a is an article of the act; 'овог закона' is the act, in force 4 October 2006 under čl. 83; the six months end on 4 April 2007; 58/19, published 9 July 2019, in force 17 July 2019), with the same addressee (the minister; no other condition, no exception), the same witness class (the minister on 17 July 2019 without the methodology rulebook of čl. 16a st. 5; each witness falls under the other's applies) and the same control (counted from 58/19, to 17 January 2020, meetable). Differences, none of which changes the result: (1) this module encodes only item б), a necessary part of compliance; the cross-check encodes all four items as joined ('доноси: а) …, б) …, в) …, г) …'), each adopted in time or already adopted, the methodology rulebook with the consent of the environment ministry (čl. 16a st. 5), and proves the defect for any situation without the methodology rulebook whatever the state of the other three (`impossibleAt_of_noMethodology`): the same class, the full compliance condition. (2) The floor here is the Assembly's adoption of 58/19 (27 June 2019); the cross-check takes 17 July 2019 from the witness. The floor here is the better one; both fall after 4 April 2007. (3) The cross-check proves the defect for any count ending before 17 July 2019 and any count up to a year. Certified on the literal reading, as BIH-0409, BIH-0410, BIH-0421 and BIH-0429.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0521",
+    "theorem": "BihLaw.Findings.Bih0521.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0521CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0521CrossCheck.defect",
+      "issue": "MH-569"
+    }
+  },
+  "found_in": "MH-543",
+  "found_at": "2026-12-17"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1112",
+  "title": "Professional exam of secondary-school teachers owed only by those first employed 'nakon stupanja na snagu akta iz člana 97. stava 4.' (Hercegovačko-neretvanski kanton Zakon o srednjoškolskom odgoju i obrazovanju čl. 114): since an amendment moved the Ministry's regulation to st. 5, st. 4 only ends the employment of a trainee who fails to pass and names no act",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o srednjoškolskom odgoju i obrazovanju",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 8/00, 4/04, 5/04, 8/06",
+      "article": "čl. 114",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48AYTK5HQTBQ4S1A0JNSNMY.pdf",
+      "quote": "Obaveza polaganja stručnog ispita iz člana 97. ovog zakona odnosi se na nastavnike koji prvi put zasnivaju radni odnos u struci, nakon stupanja na snagu akta iz člana 97. stava 4. ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o srednjoškolskom odgoju i obrazovanju",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 8/00, 4/04, 5/04, 8/06",
+      "article": "čl. 97 st. 4",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48AYTK5HQTBQ4S1A0JNSNMY.pdf",
+      "quote": "Pripravniku koji ne položi stručni ispit u roku od šest (6) mjeseci od dana kada je stekao pravo polaganja stručnog ispita, prestaje radni odnos u srednjoj školi."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o srednjoškolskom odgoju i obrazovanju",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 8/00, 4/04, 5/04, 8/06",
+      "article": "čl. 97 st. 5",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48AYTK5HQTBQ4S1A0JNSNMY.pdf",
+      "quote": "Program, način i uslove polaganja stručnog ispita uređuje Ministarstvo posebnim propisom."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "nakon stupanja na snagu akta iz člana 97. stava 4. ovog zakona",
+    "why_unsatisfiable": "čl. 97 st. 4 only says that a trainee who does not pass the exam within six months loses the employment; it provides for no act that could enter into force, so no teacher is first employed 'nakon stupanja na snagu akta iz člana 97. stava 4.'; the Ministry's regulation on the exam is in st. 5"
+  },
+  "explanation": "Found in MH-859 (documentation/leads/mh-859-hnk-secondary.md). Text: not from the gazette. The HNK law is read in the unofficial consolidation its Ministry of Education posts (8/00 with 4/04, 5/04, 8/06); the gazette pages and the amending acts were not found (corpus meta.json). Addressees: the teachers of secondary schools employed in the profession for the first time, and the schools. Čl. 114 limits the duty to pass the professional exam of čl. 97 to teachers first employed after 'the act of čl. 97 st. 4' enters into force. In the present čl. 97 the fourth paragraph is the end of a trainee's employment and names no act; the regulation is the fifth. The cause can be seen in the Ministry's copy of the Croatian text of 8/00 as adopted: there čl. 97 had four paragraphs (the traineeship and the right to sit the exam were one), st. 4 was the regulation, and čl. 114 fitted. An amending act (4/04, 5/04 or 8/06; which one was not found) rewrote čl. 97 in five paragraphs and left čl. 114. Both unofficial consolidations, the Ministry's and the Zavod's, have the five paragraphs and 'stava 4.'. The paragraphs of the act carry no numbers and are counted by position, as the act itself counts them. Same shape as the certified BIH-0431 (a reference to a paragraph that names no decision after renumbering). Read as written, čl. 114 has no case; read as meant ('stava 5.'), it lives, and practice will read it so, hence severity low. Doubts: (1) whether the plain drafting intent lets a reader take st. 5, the question every finding of this shape leaves to the strict reading; (2) the paragraph count rests on the line breaks of two unofficial copies, which agree; the gazette would settle it.",
+  "found_in": "MH-859",
+  "found_at": "2026-12-22"
+}

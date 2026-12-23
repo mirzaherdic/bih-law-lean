@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0972",
+  "title": "Obligations that arose in health insurance work after 31 December 1993 and before the cantonal institute began to work: 'Zavod ne preuzima obaveze' (TK Zakon o Zavodu zdravstvenog osiguranja čl. 23 st. 2) vs the cantonal institutes 'preuzimaju prava, obaveze i sredstva' that arose up to the day they began to work (FBiH Zakon o zdravstvenom osiguranju čl. 121 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+      "article": "čl. 23 st. 2",
+      "url": "https://web.archive.org/web/20240808050009/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1999/sl_novine_14-1999.pdf",
+      "quote": "Zavod ne preuzima obaveze nastale poslije 31. 12. 1993. godine, kao dana prestanka rada fondova zdravstvenog osiguranja, do početka rada Kantonalnog zavoda."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o Zavodu zdravstvenog osiguranja Tuzlanskog kantona",
+      "gazette": "Službene novine Tuzlanskog kantona 14/99, 15/13, 7/15, 14/16",
+      "article": "čl. 23 st. 3",
+      "url": "https://web.archive.org/web/20240808050009/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1999/sl_novine_14-1999.pdf",
+      "quote": "Obaveze iz stava 2. ovog člana, nastale u periodu kada su kantonalni organi raspolagali sredstvima doprinosa za zdravstveno osiguranje, padaju na teret kantonalnog budžeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 121 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Pored sredstava iz stava 1. ovog člana kantonalni zavodi osiguranja odnosno Federalni zavod osiguranja i reosiguranja preuzimaju prava, obaveze i sredstva ostvarena tokom rada na poslovima zdravstvenog osiguranja do dana početka rada kantonalnog zavoda osiguranja odnosno Federalnog zavoda osiguranja i reosiguranja."
+    }
+  ],
+  "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: a debt for health services arose in 1996, in the work of the cantonal bodies that then ran health insurance in the canton; the institute founded by the 1999 law begins to work. Why it collides: under the federal law the cantonal institute takes over the obligations that arose in health insurance work up to the day it began to work; under the cantonal law it does not take over exactly the obligations of that period (after 31 December 1993 until it began to work), which st. 3 puts on the cantonal budget. The same obligation cannot be taken over and not taken over. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes; the cantonal law founds the institute 'u skladu' with it (čl. 3 st. 1, čl. 9 st. 1) but has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Within the cantonal law there is no conflict: st. 2 is the exception to the general takeover of st. 1. Severity low: a transitional rule on old debts, of interest only for claims still open. Doubts: the federal st. 2 may be read as covering only obligations of the bodies the institute legally succeeds ('ostvarena tokom rada na poslovima zdravstvenog osiguranja' names no body), and the day an institute that already worked before the 1999 law 'began to work' is a fact outside corpus/. Text: 14/99 with 15/13, 7/15 and 14/16 applied by scripts/corpus/amend.py (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+  "found_in": "MH-836",
+  "found_at": "2026-12-22"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0528",
+  "title": "Government and local assemblies to adopt the regulations on disposal below market price for investment projects 'у року од три мјесеца од дана ступања на снагу овог закона' (RS Zakon o stvarnim pravima čl. 348 st. 11, inserted by 60/15): read in the act, the three months ended on 4 April 2009, six years before the duty existed (7 August 2015)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 348 st. 11",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Прописе из става 10. овог члана, Влада и скупштина јединице локалне самоуправе донијеће у року од три мјесеца од дана ступања на снагу овог закона."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 357",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о стварним правима",
+      "gazette": "Službeni glasnik Republike Srpske 124/08, 3/09 (Ispravka), 58/09, 95/11, 60/15, 18/16 (Odluka Ustavnog suda), 107/19, 1/21 (Odluka Ustavnog suda), 119/21 (Odluka Ustavnog suda), 21/26",
+      "article": "čl. 348 st. 10",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_stvarnim_pravima_0.zip",
+      "quote": "Детаљније услове и начин за отуђење непокретности из става 7. овог члана, за непокретности у својини Републике, уредбом прописује Влада за непокретности у својини Републике, односно правилником скупштине јединице локалне самоуправе за непокретности у својини јединице локалне самоуправе."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Government (for Republic property) or the assembly of a local self-government unit (for its property) on 7 August 2015, when 60/15 entered into force, without the regulation of st. 10 on the conditions and manner of disposal under st. 7",
+    "why_impossible": "read as a provision of the act, 'ступања на снагу овог закона' is the act's entry into force under čl. 357, the eighth day after its publication in Službeni glasnik Republike Srpske 124/08 on 27 December 2008 (meta.json), i.e. 4 January 2009; the three months ended on 4 April 2009; the duty, and the power of st. 7 it implements, exist only from 60/15 (published 30 July 2015, in force on the eighth day, 7 August 2015; meta.json), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "Edits '60/15 čl. 2' (st. 7 to 11 inserted into čl. 348) in scripts/corpus/amendments/rs-zakon-o-stvarnim-pravima.json. Same act and amending law as BIH-0446 (čl. 348a st. 4), recorded apart because BIH-0446 is already proved. The clause of čl. 357 deferring the act's application to 1 January 2010 (removed by the Constitutional Court of RS, U-105/20, 119/21) concerned application, not entry into force. The addressees are every local assembly as well as the Government; a unit that never disposes of property below market price may not need the rulebook, but st. 11 is worded as a duty ('донијеће'). The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Lean (BihLaw.Findings.Bih0528, MH-559): the edits '60/15 čl. 2' (st. 7 to 11 inserted into čl. 348) and the dates in meta.json were reread (60/15 adopted 16 July 2015, Broj: 02/1-021-898/15, published 30 July 2015, in force on the eighth day, 7 August 2015). On the act's reading the three months run from 4 January 2009 (čl. 357; 124/08 published 27 December 2008) to 4 April 2009. The paragraph governs the Government and every local assembly from 60/15's entry into force; complying means having the regulation of st. 10 already or adopting it on a calendar day no later than the last day of the three months and not before the National Assembly adopted st. 7 and 10 (16 July 2015). Witness: the Government on 7 August 2015 without the уредба of st. 10. Control `amendingLaw_meetable`: counted from 60/15's entry into force (to 7 November 2015) the duty can be met. The module follows BIH-0446 (čl. 348a st. 4 of the same amending law). Cross-check (MH-570): a second formalization written without the first module or this explanation (BihLaw.Findings.Bih0528CrossCheck, committed before the comparison) proves `defect : ImpossibleDuty duty` on the same reading: the words an amending law writes into the act speak of the act, so the period runs from the act's entry into force (4 January 2009, čl. 357; 124/08 published 27 December 2008) and ended on 4 April 2009, while the duty governs only from 7 August 2015. Same conditions (the Government or the assembly of a local self-government unit; no exception: st. 6 and the clause 'ако посебним законом није другачије одређено' qualify st. 1 in both readings), same witness class (the Government on 7 August 2015 without the уредба of st. 10; the cross-check also proves a local assembly, defect_localAssembly; each witness falls under the other's applies), same compliance condition up to its floor. Both note that čl. 357's former dates of application (1 July 2009, 1 January 2010) would give a period ending long before 2015. Differences, none of which changes the result: (1) The floor of compliance is the National Assembly's adoption of 60/15 (16 July 2015) here and 60/15's entry into force (7 August 2015) there, where the cross-check's situation has the regulation of st. 10 not adopted on that day (the claim's situation) and compliance requires a day on or after it only in that case; this module's floor is weaker, so its proof needs less. (2) 'Regulation already adopted' is a way of complying here (a disjunct of the compliance condition) and a field of the situation there; the witness has it false in both. (3) This module puts the day in the situation and requires it on or after 7 August 2015 in the scope; the cross-check's situation is the day the duty arises. (4) This module counts the period with plusMonths; the cross-check fixes 4 April 2009 by hand and proves the defect for any period end before 7 August 2015 (impossible_of_periodEnd). (5) This module's addressee is one Boolean for 'the Government or a local assembly'; the cross-check names them apart. Both modules prove the amending-law reading meetable and say the legislature evidently meant it; the defect is the text as written. Certified on that reading, as BIH-0409, BIH-0444, BIH-0445 and BIH-0446. Publication dates rechecked in MH-570 on the act lists of Službeni glasnik Republike Srpske (gazette_toc.py).",
+  "found_in": "MH-543",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0528",
+    "theorem": "BihLaw.Findings.Bih0528.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0528CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0528CrossCheck.defect",
+      "issue": "MH-570"
+    }
+  }
+}

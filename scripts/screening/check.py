@@ -18,7 +18,7 @@ technique of `docs/method/candidates.md` "Applicable analysis" what was done on 
   deferred            not done in this issue; `issue` names the Linear issue that will do it
 
 **This script never searches.** It checks that a record is complete and that its evidence exists and agrees
-with `corpus/` and `findings/findings.json`; a passing check says the record is well formed, not that the
+with `corpus/` and `findings/records/`; a passing check says the record is well formed, not that the
 search was run again. A fresh search is the issue's own work (`scripts/discovery/run.py --search`,
 `scripts/corpus/definitions.py`, reading the articles).
 
@@ -37,7 +37,7 @@ Checks:
 - optional entry fields for the coverage ledger (scripts/ledger/ledger.py, MH-507): `whole_act` (a boolean; not on a
   deferral), `acts` (a subset of the record's acts), `replaces` (issue ids); optional technique `amendment_regression` (a `scripts/lint/amendment.py` or `scripts/maintenance/delta.py` run);
 - every finding with `found_at` on or after ENFORCED_FROM is listed under `findings` in the record of its
-  `found_in` issue: a candidate cannot enter `findings.json` without its issue's record.
+  `found_in` issue: a candidate cannot be added without its issue's record.
 """
 from __future__ import annotations
 
@@ -51,6 +51,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts/corpus"))
 
 RECORDS = "documentation/screening"
@@ -121,7 +123,7 @@ def coverage_of(dirs, root: Path) -> dict[Path, dict]:
 
 
 def load_findings(root: Path) -> dict[str, dict]:
-    return {f["id"]: f for f in json.loads((root / "findings/findings.json").read_text(encoding="utf8"))}
+    return {f["id"]: f for f in findings_store.load(root)}
 
 
 def current_acts(recs: list, root: Path) -> set[Path]:

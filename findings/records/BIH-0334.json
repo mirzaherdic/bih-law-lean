@@ -1,0 +1,85 @@
+{
+  "id": "BIH-0334",
+  "title": "Re-election of a docent, associate professor and college lecturer in Brčko: 'with the possibility of re-election', unlimited (Okvirni zakon o visokom obrazovanju čl. 33 st. 1 and 3) vs 'with the possibility of one re-election', after which no new contract may be concluded (Brčko Zakon o visokom obrazovanju čl. 120 st. 1 and 3, čl. 135 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 1",
+      "quote": "docent na period od pet godina s mogućnošću ponovnog izbora; … vanredni profesor na period od šest godina s mogućnošću ponovnog izbora;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 3",
+      "quote": "predavač visoke škole na period od pet godina s mogućnošću ponovnog izbora;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 120 st. 1",
+      "quote": "Akademsko osoblje na univerzitetu bira se na određeni izborni period i to: … docent na period od pet godina s mogućnošću jednog ponovnog izbora; … vanredni profesor na period od šest godina s mogućnošću jednog ponovnog izbora;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 120 st. 3",
+      "quote": "predavač visoke škole na period od pet godina s mogućnošću jednog ponovnog izbora;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 135 st. 1",
+      "quote": "Kada član akademskog osoblja nakon isteka izbornog perioda iz člana 129 stava 2 ne bude izabran u isto ili više zvanje, visokoškolska ustanova ne može sa njim zaključiti ugovor o radu"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 1 st. 4",
+      "quote": "Ustav Bosne i Hercegovine, kao i važeći zakoni i odluke institucija Bosne i Hercegovine, direktno su primjenljivi na cijeloj teritoriji Distrikta. Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 158",
+      "quote": "Na pitanja koja nisu propisana ovim zakonom primjenjuje se Okvirni zakon"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-562 on a stated reading of the framework (BihLaw.Findings.Bih0334.conflict for the docent, conflict_lecturer for the college lecturer, both on Reading.possibility; genuine: state law against District law, unsettled_of_order_ne; on the other reading no_collision_notExcluded proves there is no collision in any situation). Situation: a docent, associate professor or college lecturer of a non-theological institution in Brčko District (čl. 163 st. 1) whose term ends and who stands for the same title: the title, how many times he has been elected to it, whether he meets its conditions. Conduct: whether the senate (čl. 53 st. 1 tač. h) re-elects him. Brčko reading: 's mogućnošću jednog ponovnog izbora' (čl. 120 st. 1 tač. d, e; st. 3 tač. b) excludes a second re-election; 'jednog' is the only change from the framework's words, and čl. 135 st. 1 bars a contract with one not elected. Framework reading taken on doubt (1): 's mogućnošću ponovnog izbora' grants a possibility with no number, since the same paragraph limits re-election expressly where it means to. On the other reading (re-election only not excluded, the number left to the lower legislator) one re-election honours the framework, and a cross-check that takes it rejects the finding with no_collision_notExcluded. Doubt (2) answered: Brčko čl. 158 applies the framework only where the Brčko law is silent; the binding force rests on Statut čl. 1 st. 4 (District laws must comply with state laws), which orders no norm in the sense of the priority rules, so lex superior is not encoded as settling. Witness: a docent of the Brčko District university, elected and re-elected once under the consolidated text 21/24, not promoted, applies again at the end of his second term and meets the conditions; on the possibility reading the framework allows his re-election, Brčko čl. 120 st. 1 tač. d forbids it. Whether elections before the amendment that wrote 'jednog' count towards the limit is not read from corpus (the act's history is not ingested), so the witness's elections fall under 21/24. Control: no_collision_first_reelection. Whether the State was competent to enact čl. 33 is not decided. Sweep notes (MH-146, MH-488): MH-144 framework lead 22 and Brčko lead 1 (čl. 68–164). Addressee: the senate of a higher education institution in Brčko District deciding a re-election (čl. 53 st. 1 tač. h). What each provision requires: framework čl. 33 elects a docent, an associate professor and a college lecturer 'with the possibility of re-election', with no limit, while it limits re-election expressly for the assistant, lector and senior assistant. Brčko čl. 120 st. 1 tač. d and e and st. 3 tač. b allow one re-election. Brčko copies the rest of framework čl. 33 word for word (čl. 120 st. 1 tač. a–c, f, st. 2), so the word 'jednog' is a deliberate change. Witness: a docent of the Brčko university elected in 2014 and re-elected in 2019 applies again in 2024 for docent and meets the conditions. The framework allows the senate to re-elect him; Brčko čl. 120 st. 1 tač. d forbids it, and čl. 135 st. 1 bars a new employment contract. Why the framework binds Brčko: framework čl. 63 st. 1 names only RS and cantonal laws, so it does not bind Brčko by its words; but Statut Brčko distrikta čl. 1 st. 4 makes the laws of BiH institutions directly applicable in the District and requires District laws to comply with them, and the Brčko law itself applies the framework to matters it does not regulate (čl. 158). Whether the state was competent to enact the framework norm is a constitutional question not decided here. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) as for the RS twin: whether 'mogućnost ponovnog izbora' is a possibility the District may not narrow, or only a statement that re-election is not excluded. (2) Brčko čl. 158 applies the framework only to matters the Brčko law does not regulate; this matter it regulates, so the clash rests on Statut čl. 1 st. 4. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. Brčko law as in corpus: the official consolidated text 21/24 with 4/26 applied by hand (4/26 changed only čl. 12–14, čl. 35 and čl. 35a). Cross-checked in MH-572 (BihLaw.Findings.Bih0334CrossCheck.conflict for a docent re-elected once, conflict_lecturer for a college lecturer re-elected once; GenuineConflict, unsettled_of_order_ne; prevails; control no_collision_first_reelection), written from the claim and the articles before the first module was opened. Both read framework čl. 33 st. 1 and 3 's mogućnošću ponovnog izbora' as a permission with no number (the reading of BIH-0325, taken independently by both sessions) and Brčko čl. 120 st. 1 tač. d, e and st. 3 tač. b 's mogućnošću jednog ponovnog izbora' with čl. 135 st. 1 as a prohibition of a second re-election; both prove the conflict for a docent and for a college lecturer re-elected once; both read Brčko čl. 158 as not applying (the Brčko law regulates the number) and keep the Brčko theological exception (čl. 163 st. 1). Differences, none of which removes the collision: (1) Statut Brčko distrikta čl. 1 st. 4 ('Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine'): the second module encodes it as `outranks` on the state norm over Brčko norms (Defeasible.lean's StateConstitutionOver says Brčko priority is to be given that way) and proves Prevails for the state permission in the witness; the first does not encode it. Superior does not reconcile, so both prove the conflict genuine; the second only adds which norm is applied (the state permission), and that reading of the Statut is the more faithful one. (2) The first conditions the framework permission on eligibility, the second not (as in BIH-0325). (3) The second adds the framework's theological exception (čl. 65 st. 1) and the university/visoka škola conditions. (4) The first also proves no collision on the other reading (no_collision_notExcluded); the certification rests on the possibility reading. Whether elections before the amendment that wrote 'jednog' count is decided by neither module (both witnesses are elected under 21/24). The State-competence doubt is unchanged and decided by neither module: both take the framework law as binding on its own terms and prove only that no reconciling rule decides the collision. Certified means proved twice from formal versions of the texts, not that the State could bind the District in higher education.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0334",
+    "theorem": "BihLaw.Findings.Bih0334.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0334CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0334CrossCheck.conflict",
+      "issue": "MH-572"
+    }
+  }
+}

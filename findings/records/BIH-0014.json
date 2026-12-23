@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0014",
+  "title": "Second-instance interruption order: no special appeal (čl. 135 st. 1) vs appeal against every interruption order (čl. 139a st. 4)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 135 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "O prekidu postupka donosi se zaključak, protiv kog je dopuštena posebna žalba, osim ako je zaključak donio drugostepeni organ."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 139a st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Protiv zaključka kojim se prekida postupak dozvoljena je žalba, koja ne zadržava izvršenje zaključka."
+    }
+  ],
+  "explanation": "A second-instance body interrupts the procedure because of a preliminary question (čl. 139a st. 1 tač. 4). čl. 135 st. 1 excludes a special appeal against its order; čl. 139a st. 4, added in 2016, allows an appeal against an order interrupting the procedure without exception.",
+  "rejected_reason": "Proved in Lean (MH-268): BihLaw.Findings.Bih0014.settled (Settled čl. 135 st. 1 over čl. 139a st. 4 by specialis, on the candidate's reading of 'osim ako' as excluding the appeal; on the other reading čl. 135 st. 1 forbids nothing and there is no collision). Lex posterior plays no part: both are provisions of one consolidated act. Resolved by settled principle: čl. 135 st. 1 is the special rule (preliminary questions, orders of a second-instance body) and a later general rule does not displace an earlier special one; a second-instance body also has no body above it in the procedure to hear such an appeal.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0014",
+    "theorem": "BihLaw.Findings.Bih0014.settled"
+  },
+  "found_in": "MH-61",
+  "found_at": "2026-12-14"
+}

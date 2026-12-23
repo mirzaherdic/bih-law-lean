@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0460",
+  "title": "Dismissal of the director when the management board fails to dismiss within 30 days: decided by the Vlada Županije Posavske, the city or the municipal council on the minister's proposal (ZP Zakon o zdravstvenoj zaštiti čl. 44 st. 3, as amended by 7/26) vs by rješenje of the competent minister of health (FBiH Zakon o zdravstvenoj zaštiti čl. 69 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 44 st. 3",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Ako Upravno vijeće ne razriješi ravnatelja, iz razloga propisanih u stavku 2. ovoga članka, u roku od 30 dana od dana saznanja za neki od ovih razloga odluku o razrješenju ravnatelja donosi Vlada Županije Posavske, odnosno Gradsko vijeće ili, Općinsko vijeće, na prijedlog ministra."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 69 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Ako upravni odbor ne razriješi direktora iz razloga propisanih u stavu 2. ovoga člana u roku od 30 dana od dana saznanja za neki od razloga, rješenje o razrješenju direktora donosi nadležni ministar zdravstva."
+    }
+  ],
+  "explanation": "Proved in MH-614 on the readings stated here. Found in MH-541 (recorded as a permission conflict; formalized as a duty conflict, see Readings). Situation: in the autumn of 2026 the director of the Županijska bolnica Orašje, a health institution founded and owned by the Županija, asks to be relieved of his post, a ground of dismissal under both cantonal čl. 44 st. 2 and federal čl. 69 st. 2; the board does not dismiss him within 30 days. Why both govern: the federal law governs health care in the whole Federation (čl. 1) and the management of the canton's own institutions (čl. 64 st. 4 and 7 name the board of an institution 'u svojini kantona'); čl. 69 st. 2-4 bind every board and give the dismissal, when the board fails, to 'nadležni ministar zdravstva', whose rješenje can be challenged only in an administrative dispute. The cantonal law governs health care in the Županija (čl. 1) and every institution with an Upravno vijeće; its čl. 44 st. 3 gives the same decision, on the same trigger, to the Vlada Županije (the city or municipal council for their institutions) on the minister's proposal. Why it collides: one dismissal cannot be the act of the cantonal government and of the minister; each text names one body for it, so each is a duty on who dismisses, and no conduct honours both. Two legal orders, neither defers (cantonal čl. 44 has no clause on federal law; federal čl. 69 no proviso for cantonal law): unsettled_of_order_ne (theorem conflict). Dates: cantonal čl. 44 st. 3 is the 6/03 text, with 7/26 čl. 17 (in force 13.6.2026) inserting the city council and writing 'ministra' for 'Županijskog ministra zdravstva'; the Vlada Županije is named in both wordings. Federal čl. 69 is the 46/10 text (in force 10.8.2010); no transitional article of the federal law orders the cantons to align their laws. Readings: 'nadležni ministar zdravstva' for an institution of a canton is read as the cantonal minister, as the federal law distributes competence by founder elsewhere (čl. 57 st. 1-3, čl. 64 st. 6-7); on the reading that it is the federal minister the collision stands too (conflict_federalMinisterReading). The cantonal minister's proposal is read as a step before the government's decision, not the dismissing act. 'Vlada Županije Posavske, odnosno Gradsko vijeće ili, Općinsko vijeće' is read distributively by owner. Grounds only one law lists are left out (one flag for a ground both list). Controls: no collision while the board can still act, or for an institution of the Federation; the municipal case collides too. Doubts: the collision concerns which body within the canton decides, which some would treat as cantonal self-organisation in a shared competence (FBiH Constitution čl. III.2 tač. b); no constitutional priority clause is encoded, and whether the cantonal text must yield is left open. The two texts collide either way. Severity low. Cross-checked in MH-617 (BihLaw.Findings.Bih0460CrossCheck.conflict; GenuineConflict, unsettled_of_order_ne; controls collide_city, no_collision_board_in_time, no_collision_federal_founder), written from the claim and the articles before the first module was opened. Certified: both modules restrict cantonal čl. 44 st. 3 to institutions of the Županija, a city or a municipality, read 'Vlada Županije Posavske, odnosno Gradsko vijeće ili, Općinsko vijeće' distributively by founder (with čl. 34 and čl. 40 st. 3), treat the minister's proposal as a step before the government's decision, take as trigger a ground both st. 2 lists share (the director's own request, worded alike) and the board's failure to dismiss within 30 days of learning of it, and model each paragraph as a duty on which body decides the dismissal; both find no clause either text yields to. The witnesses (an institution of the Županija whose director asks to be dismissed, the board inactive for 30 days) are the same class. Differences, none of which matters: the first module fixes 'nadležni ministar zdravstva' by a Reading (cantonal minister taken, federal minister proved too); the cross-check's federal duty is met by either minister at once, a weaker duty that collides all the same, since the government or a council is not a minister. The cross-check keeps the grounds only one list has as separate values instead of one flag for a common ground, and adds the condition that the institution is on the Županija's territory to both norms (the first module leaves it implicit in the owner). The cross-check did not read federal čl. 64, which the first module cites for the board of a cantonal institution; federal čl. 69 st. 2 binds 'Upravni odbor' of every institution regardless. The competence doubt stated above (cantonal self-organisation in a shared competence) stands; it does not make the texts agree.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0460",
+    "theorem": "BihLaw.Findings.Bih0460.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0460CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0460CrossCheck.conflict",
+      "issue": "MH-617"
+    }
+  }
+}

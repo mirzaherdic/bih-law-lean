@@ -1,0 +1,70 @@
+{
+  "id": "BIH-0111",
+  "title": "A failing bank in Republika Srpska: the Agency must open restructuring when its conditions are met (ZB RS čl. 231 st. 1) vs it must open compulsory liquidation, with withdrawal of the licence, when the bank cannot continue and bankruptcy conditions are not met (ZB RS čl. 265 st. 1 tač. 2, st. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 231 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Agencija donosi odluku o pokretanju postupka restrukturiranja banke kada utvrdi da su ispunjeni slјedeći uslovi:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 265 st. 1 tač. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "ako banka ne može ili vjerovatno neće moći nastaviti poslovanje, a nisu ispunjeni uslovi za otvaranje stečajnog postupka i"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 265 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Istovremeno sa pokretanjem postupka prinudne likvidacije i imenovanjem likvidacionog upravnika Agencija donosi i rješenje o oduzimanju dozvole za rad banke."
+    }
+  ],
+  "explanation": "Bank X is illiquid (čl. 231 st. 3 tač. 3) but solvent, its account is not blocked and it meets its capital requirements, so no bankruptcy ground of čl. 272 st. 2 applies; the Agency finds that no other measure would help in a reasonable time and that restructuring is in the public interest (X performs critical functions). Čl. 231 st. 1 obliges the Agency to open restructuring, whose tools need a going concern that keeps its licence (sale of shares, bail-in 'za njeno dalјe nesmetano poslovanje', a special administrator); čl. 265 st. 1 tač. 2 obliges it ('pokreće') to open compulsory liquidation of a bank that cannot continue when bankruptcy conditions are not met, withdrawing the licence (st. 4, čl. 30 st. 1 tač. 3) and ending the powers of the bank's organs (st. 5–6). The law carves restructuring out of other mandatory rules (čl. 30 st. 1 tač. 7 'osim u slučaju donošenja odluke o restrukturiranju banke'; čl. 272 st. 2 'ako nisu ispunjeni uslovi za restrukturiranje banke') but not out of čl. 265 or čl. 30 st. 1 tač. 3. One act; the scopes cross (čl. 231 also needs no alternative measure and a public interest, čl. 265 tač. 2 the absence of bankruptcy grounds). Doubts: the list in čl. 265 st. 1 ends with 'i', which a reader could take as cumulative (tač. 1 and 3 would then also be needed); and the open terms of čl. 231 st. 1 tač. 2–3, st. 4 ('nije razumno očekivati …', 'javnom interesu') are the Agency's determinations: the conflict holds if the Agency determines them so. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). Formalized in MH-332 (BihLaw.Findings.Bih0111.conflict): conduct is the procedure the Agency opens, restructuring and compulsory liquidation excluding each other (čl. 231 st. 4 compares them as alternatives; a bank in restructuring keeps its licence until čl. 30 st. 1 tač. 4–5 and its organs' powers pass to a special administrator, čl. 239 st. 4, whereas liquidation withdraws the licence at once and hands every power to a liquidator, čl. 265 st. 4–6). The liquidation norm encodes čl. 265 st. 1 tač. 2 together with tač. 3, so the witness falls under it whether the final 'i' joins alternatives (as in čl. 30 st. 1 and čl. 265 st. 2) or makes tač. 3 a condition of tač. 2; only the reading that also requires tač. 1 (a provisional administrator's report) removes the conflict. 'Uslovi za otvaranje stečajnog postupka' read as the grounds of čl. 272 st. 2 tač. 1–3 (read to include 'ako nisu ispunjeni uslovi za restrukturiranje banke', they would never be met where restructuring is due, which only widens the overlap). The theorem takes the Agency's determinations as hypotheses: the two open terms of čl. 231 st. 1 met for the witness and for a bank whose shareholders could liquidate it voluntarily, public interest not met for the same bank without critical functions, and no objective circumstances of imminent insolvency (čl. 272 st. 2 tač. 2); these show the scopes cross (unsettled_within_act_of_incomparable). Cross-check (MH-333, BihLaw.Findings.Bih0111CrossCheck, written before reading the first module): not certified; the outcome turns on two readings the text leaves open. (1) 'uslovi za otvaranje stečajnog postupka' (čl. 265 st. 1 tač. 2). Čl. 272 st. 2 lets the Agency file for bankruptcy 'ako nisu ispunjeni uslovi za restrukturiranje banke i kada utvrdi postojanje jednog od slјedećih razloga'. Read as those conditions in full, they are never met where restructuring is due, so every bank under čl. 231 st. 1 is also under čl. 265 st. 1 tač. 2: the restructuring duty covers a strict part of the liquidation duty's cases (the part where the Agency also finds no alternative measure and a public interest), and within one act, rank and legal order the narrower norm prevails (lex specialis). The cross-check proves this: Bih0111CrossCheck.settled gives Settled restructuring liquidation, and not_genuine rules out a genuine conflict in any situation (given one failing bank whose restructuring the Agency does not find in the public interest and that it does not find about to become insolvent). The first module considered this reading but said it 'only widens the overlap'. That is true, but it also nests the two scopes, which settles the collision. Read as the grounds of čl. 272 st. 2 tač. 1–3 only (the first module's reading), the scopes cross (an insolvent bank due for restructuring is under čl. 231 only) and the conflict is genuine; the cross-check proves that too (Bih0111CrossCheck.conflict_if_grounds_only). The words favour the full reading (the law calls the grounds 'razlozi': čl. 263 st. 4, čl. 277 st. 2), but čl. 265 st. 2 uses 'a nisu ispunjeni uslovi za otvaranje stečajnog postupka' (tač. 3) and 'a ne postoje razlozi za otvaranje stečajnog postupka' (tač. 4) for one thing. (2) Tač. 3 of čl. 265 st. 1 ('ako nisu ispunjeni uslovi za sprovođenje dobrovolјne likvidacije'). It cannot be a case of its own (it would order every sound bank liquidated), so it conditions tač. 2, as both modules encode it. If its conditions include the Agency's consent (čl. 260 st. 5: carrying out 'može započeti samo nakon pribavlјanja saglasnosti Agencije'), they are never met by a bank that holds its licence, since the consent ends the licence (st. 7) and a 'banka' is a company with a licence (čl. 2 tač. 1). Then the first module's comparison bank 'voluntaryBank' (shareholders' decision, sufficient funds, the Agency's consent, and restructuring due) is not a bank restructuring can reach. Read as the general meeting's decision and sufficient funds alone, that bank is under čl. 231 and not čl. 265, the scopes cross again, and the conflict is genuine whatever the reading of (1). The lex specialis reading is backed by the law's design: restructuring is chosen where its goals could not be achieved 'u istoj mjeri sprovođenjem likvidacionog ili stečajnog postupka' (čl. 231 st. 4), and the law carves restructuring out of licence withdrawal for insolvency (čl. 30 st. 1 tač. 7) and out of bankruptcy (čl. 272 st. 2). Other differences, which do not change the result: the cross-check states the clash through the licence (a bank in restructuring keeps it, čl. 2 tač. 1, čl. 30 st. 1 tač. 4, 5, 7; compulsory liquidation withdraws it, čl. 265 st. 4), the first module through an exclusive choice of procedure; the cross-check spells out all four failure criteria of čl. 231 st. 3, the first module tač. 3 and 'another ground'; the cross-check first wrote the capital ground of čl. 272 st. 2 tač. 3 as a plain Bool and left out the imminent-insolvency branch of tač. 2, and both were made open terms after the comparison, as in the first module. A note in the first module records the cross-check. The finding stays a candidate: it is a conflict only if 'uslovi' means the grounds alone or the voluntary-liquidation conditions do not include the consent. Otherwise the drafting is uneven (čl. 265 lacks the carve-out čl. 272 has) but lex specialis decides it.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0111",
+    "theorem": "BihLaw.Findings.Bih0111.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "nije razumno očekivati da bi bilo koja druga mjera … mogle u razumnom roku otkloniti smetnje za nastavak poslovanja banke",
+      "article": "čl. 231 st. 1 tač. 2",
+      "decided_by": "Agencija za bankarstvo Republike Srpske",
+      "why": "a forecast 'uzimajući u obzir sve okolnosti pojedinačnog slučaja'; the law gives no criteria"
+    },
+    {
+      "term": "da je restrukturiranje banke u javnom interesu",
+      "article": "čl. 231 st. 1 tač. 3, st. 4",
+      "decided_by": "Agencija za bankarstvo Republike Srpske",
+      "why": "st. 4 ties it to financial stability and to goals not achievable to the same extent by liquidation or bankruptcy: an assessment"
+    },
+    {
+      "term": "postoje objektivne okolnosti na osnovu kojih se utvrđuje da će u kratkom periodu biti nesolventna",
+      "article": "čl. 272 st. 2 tač. 2",
+      "decided_by": "Agencija za bankarstvo Republike Srpske",
+      "why": "a forecast; 'kratak period' is not defined (the theorem assumes the Agency finds no such circumstances)"
+    },
+    {
+      "term": "ako procijeni da neće biti sposobna da ispunjava svoje dospjele novčane obaveze",
+      "article": "čl. 272 st. 2 tač. 3",
+      "decided_by": "Agencija za bankarstvo Republike Srpske",
+      "why": "the Agency's assessment of future solvency (not needed by the theorem: the witness has no capital shortfall)"
+    }
+  ]
+}

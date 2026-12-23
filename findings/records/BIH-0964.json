@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0964",
+  "title": "End of employment of a Kanton 10 civil servant aged 65 (or with 40 years of pensionable service) who appeals against the decision: on the day the final ('pravomoćno') decision is delivered (HBŽ Zakon o državnim službenicima i namještenicima čl. 66 st. 1 tač. b) vs at once, because here the appeal does not delay execution (čl. 67 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "article": "čl. 66 st. 1 tač. b",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "quote": "Državnom službeniku prestaje radni odnos u tijelu državne službe u sljedećim slučajevima: … kada navrši 65 godina života bez obzira na godine mirovinskog staža, odnosno kada navrši 40 godina mirovinskog staža bez obzira na godine života- na dan dostave pravomoćnog rješenja o prestanku radnog odnosa zbog ispunjenja navedenih uvjeta;"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "article": "čl. 67 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "quote": "Državni službenik iz stavka 1. ovoga članka može u roku od 15 dana od primitka rješenja o prestanku radnog odnosa da podnese žalbu Odboru za žalbe. Žalba odlaže izvršenje rješenja izuzev slučajeva prestanka radnog odnosa iz članka 66. stavak (1) točka b) ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 1/14, 5/16, 1/22, 10/22",
+      "article": "čl. 67 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
+      "quote": "Državnom službeniku prestaje radni odnos, po prethodno pribavljenom mišljenju Agencije, o čemu rukovoditelj tijela državne službe donosi rješenje."
+    }
+  ],
+  "explanation": "Found in MH-832. Addressee: the head of the state service body, who makes the decision ending the employment (čl. 67 st. 1) and must then either keep the servant at work and on pay or end the employment. Čl. 66 st. 1 tač. b fixes the day for this one ground: 'na dan dostave pravomoćnog rješenja'. Čl. 67 st. 2 says that an appeal delays execution, except in the cases of tač. b: there the decision is carried out although an appeal is pending. Witness: a servant turns 65, receives the decision on day 0 and appeals on day 10. While the appeal is undecided the decision is not 'pravomoćno', so under čl. 66 the employment runs on; under čl. 67 st. 2 the decision is executed all the same, so the employment has ended. On day 20 the servant cannot be both employed and not employed. Priority: one act and one date (both provisions as 1/14 published them); each names exactly this ground, so neither is more special; no clause decides. Doubts: 'pravomoćno' may be a slip for a decision that can be executed, which would remove the clash, though read as 'konačno' the clash with a pending appeal remains; or čl. 67 st. 2 may be read as the special rule on the effect of the appeal and čl. 66 as fixing the day only when no appeal is filed. The text says neither.",
+  "found_in": "MH-832",
+  "found_at": "2026-12-22"
+}

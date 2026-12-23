@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0525",
+  "title": "Every geodetic organisation to align its business with the conditions of the act 'u roku od godinu dana od dana stupanja na snagu ovog zakona', on pain of annulment and deletion (RS Zakon o premjeru i katastru Republike Srpske čl. 195 st. 2, inserted by 90/23): read in the act, the year ended on 3 February 2013, ten years before the duty existed (17 October 2023)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "article": "čl. 195 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "quote": "Geodetska organizacija dužna je da uskladi svoje poslovanje sa uslovima propisanim ovim zakonom u roku od godinu dana od dana stupanja na snagu ovog zakona, a u protivnom, Uprava poništava rješenje o ispunjenosti uslova za rad i briše je iz evidencije geodetskih organizacija."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "article": "čl. 201",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske”."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "article": "čl. 195 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "quote": "Geodetska organizacija koja je registrovana do dana stupanja na snagu ovog zakona dužna je da uskladi svoje poslovanje sa uslovima propisanim ovim zakonom u roku od pet godina od dana stupanja na snagu ovog zakona, a u protivnom Uprava poništava rješenje o ispunjenosti uslova za rad i briše je iz evidencije geodetskih organizacija."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a geodetic organisation that on 17 October 2023, when 90/23 entered into force, does not meet a condition for work as 90/23 changed it",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force on 3 February 2012 (čl. 201; 6/12 published 26 January 2012), so the year ended on 3 February 2013; the duty in st. 2 exists only from 90/23 (published 9 October 2023, in force on the eighth day, 17 October 2023; meta.json), so an organisation not in line on that day cannot align within the period, and conditions written in 2023 could not be met by 2013; the paragraph attaches the sanction ('Uprava poništava rješenje o ispunjenosti uslova za rad i briše je iz evidencije')"
+  },
+  "explanation": "Edit '90/23 čl. 46' in scripts/corpus/amendments/rs-zakon-o-premjeru-i-katastru-republike-srpske.json: the former single paragraph is numbered (1) and a new st. 2 is inserted. St. 1 (6/12 text) gave organisations registered before 2012 five years from the act's entry into force; st. 2 binds every geodetic organisation and has no such limit. The BIH-0409 shape with a sanction attached, hence severity medium: read literally, the Uprava must annul the licence of every organisation that was out of line on 17 October 2023 without any period to comply. Same amending law as BIH-0445 (čl. 179v), recorded apart because BIH-0445 is already proved. The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Lean (BihLaw.Findings.Bih0525, MH-559): 90/23 was read again on the Assembly's adopted text: čl. 46 ('U članu 195. u stavu 1. ispred riječi: „Geodetska“ dodaje se broj 1 u obostranoj zagradi. Poslije stava 1. dodaje novi stav 2. koji glasi: …'), čl. 47 (the consolidated text within 90 days), čl. 48 (in force on the eighth day after publication), 'Datum: 28. septembar 2023. godine'. On the act's reading the year runs from 3 February 2012 to 3 February 2013. The paragraph governs every geodetic organisation from 90/23's entry into force (17 October 2023); complying means already meeting the conditions as they stand after 90/23, or coming into line on a calendar day no later than the last day of the year and not before the National Assembly adopted the conditions 90/23 wrote (28 September 2023). The witness class is concrete: 90/23 čl. 11 rewrote čl. 17 st. 5 (former st. 4) so that cadastral classification and soil grading need an employed or engaged 'diplomirani inženjer poljoprivrede', where the 6/12 text (read on the Assembly's .doc) accepted agricultural studies 'u trajanju od najmanje dvije godine'; an organisation licensed under the old text with such an employee is out of line on 17 October 2023. Whether any such organisation existed is not verified. Control `amendingLaw_meetable`: counted from 90/23's entry into force (to 17 October 2024) the duty can be met. The sanction is not modelled; it is the consequence that makes the severity medium. Cross-check (MH-570): a second formalization written without the first module or this explanation (BihLaw.Findings.Bih0525CrossCheck, committed before the comparison) proves `defect : ImpossibleDuty duty` on the same reading: the words an amending law writes into the act speak of the act, so the period runs from the act's entry into force (3 February 2012, čl. 201) and ended on 3 February 2013, while the duty governs only from 17 October 2023. Same conditions (the addressee is a geodetic organisation; the sanction is not a condition in either), same witness class (a geodetic organisation out of line with a condition for work as 90/23 worded it on 17 October 2023; each witness falls under the other's applies, the first module's example being one registered after 3 February 2012), same compliance condition up to its floor. Differences, none of which changes the result: (1) The floor of compliance is the National Assembly's adoption of 90/23 (28 September 2023) here and 90/23's entry into force (17 October 2023) there, where the cross-check's situation has the organisation not in line with the conditions for work on that day (the claim's situation) and compliance requires a day on or after it only in that case; this module's floor is weaker, so its proof needs less. (2) 'Already meets the conditions' is a way of complying here (a disjunct of the compliance condition) and a field of the situation there; the witness has it false in both. (3) This module puts the day in the situation and requires it on or after 17 October 2023 in the scope; the cross-check's situation is the day the duty arises. (4) This module counts the period with plusMonths; the cross-check fixes 3 February 2013 by hand and proves the defect for any period end before 17 October 2023 (impossible_of_periodEnd). (5) st. 1 (organisations registered by the act's entry into force, five years): this module reads it as not carving cases out of st. 2; the cross-check writes it as an Exception (the reading most favourable to the duty, since it can only remove cases) and takes a witness registered later. The text does not settle whether st. 1 is the special rule for its organisations; on either reading an organisation registered after 3 February 2012 is a witness, so the finding does not depend on it. Both modules prove the amending-law reading meetable and say the legislature evidently meant it; the defect is the text as written. Certified on that reading, as BIH-0409, BIH-0444, BIH-0445 and BIH-0446. Publication dates rechecked in MH-570 on the act lists of Službeni glasnik Republike Srpske (gazette_toc.py).",
+  "found_in": "MH-543",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0525",
+    "theorem": "BihLaw.Findings.Bih0525.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0525CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0525CrossCheck.defect",
+      "issue": "MH-570"
+    }
+  }
+}

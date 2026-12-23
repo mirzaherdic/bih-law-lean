@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0499",
+  "title": "Adjustment period for real property: Zakon o PDV čl. 36 st. 2–3 runs it ten years from the tax period of the deduction, while Pravilnik o primjeni Zakona o PDV čl. 76 st. 1 counts ten calendar years including the year use began.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 36 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "a u slučaju nepokretne imovine, deset godina od momenta početka upotrebe objekata"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 36 st. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Momenat početka upotrebe opreme i objekata iz stava 2. ovog člana smatra se poreskim periodom u kojem je izvršen odbitak ulaznog poreza."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 76 st. 1",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "U slučaju nepokretne imovine, radi se o periodu od deset kalendarskih godina, uključujući godinu početka upotrebe objekta."
+    }
+  ],
+  "explanation": "Proved in MH-591 on the readings stated here (BihLaw/Findings/Bih0499.lean). Found in MH-541 (recorded as a duty conflict; formalized as a permission conflict, see Readings). Situation: a VAT taxpayer buys a new office building and deducts the input VAT in its return for December 2016; it starts using the building that month. In March 2026 it starts letting the building as flats for more than 60 days, a supply exempt under law čl. 25 st. 1 tač. 3 with no deduction (čl. 32 st. 4 tač. 1), so it no longer meets the conditions for the deduction; the adjustment is far above the 5% floor of čl. 36 st. 5. Why it collides: under law čl. 36 st. 2–3 the ten years run from the tax period of the deduction (a calendar month, čl. 38 st. 1), December 2016, so March 2026 is within them and the taxpayer must adjust. Under rulebook čl. 76 st. 1 ('period od deset kalendarskih godina, uključujući godinu početka upotrebe objekta') the period is 2016–2025, so in 2026 no adjustment is due. Law čl. 36 st. 6 lets UIO regulate the adjustment 'bliže', not shorten the statutory period; neither it nor čl. 70 st. 2 is a clause the law yields to. Bylaw against law: unsettled_of_rank_ne. Readings: months counted as year*12+(month-1), ten years as 120 calendar months; the law's period read as ending before the tenth anniversary month of the deduction's tax period (the anniversary month left out, the narrower reading, against the conflict). The rulebook defines the law's period; a change after its period gives no adjustment, so the rulebook is read as allowing the taxpayer not to adjust there (a permission) and the kind is permission_conflict. The witness's start of use (rulebook čl. 76 st. 2, proved by the books) and deduction fall in the same month, so the rulebook's year of start and the law's deemed moment agree. Controls (module): no collision where the deduction falls in January of the year use began (the periods then coincide: no_collision_january), for a change within the rulebook's ten calendar years, or for an adjustment below 5%. The gap is at most eleven months, so severity stays low. The equipment period ('pet godina od kalendarske godine') is not claimed. Dates: law čl. 36 is the text of 9/05; the amending laws 35/05 (čl. 29, 32, 72–83), 100/08 (čl. 29, 32), 33/17 (čl. 26), 46/23 (čl. 5), 80/23 (čl. 57) and 20/25 (čl. 54a, 67) were read in MH-591 in the Indirect Taxation Authority's copies (uino.gov.ba) and the 9/05 copy has čl. 36 word for word. Rulebook čl. 76 st. 1 is the text of 35/08 čl. 17; 47/22 čl. 6 replaced only st. 2 and edited st. 3. Both govern in 2026. Cross-checked in MH-594 (BihLaw.Findings.Bih0499CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls no_collision_december_2029, no_collision_under_floor), written from the claim and the articles before the first module was opened. Certified: both modules read law čl. 36 st. 2–3 as a duty to adjust when the conditions cease in a month from the deduction's tax period to before the month ten years (120 calendar months) after it, and rulebook čl. 76 st. 1 a contrario as a permission not to adjust for a change in a calendar year after the ten calendar years beginning with the year use began; both apply the 5 % floor of law st. 5 (rulebook st. 3), find no clause either norm yields to (st. 6 and čl. 70 st. 2 delegate closer regulation, not a shorter period) and prove permission against duty. Each witness falls under the other's conditions: the cross-check's (use and deduction in 2020, deduction in March 2020, change in January 2030) and the first module's (December 2016, change March 2026) both show the counting alone differs, with the start of use in the year of the deduction. Differences, none of which matters: the cross-check writes the 5 % floor as a condition of the duty's scope where the first module writes it as an exception (same paragraph, same effect); its permission does not require that the conditions ceased (broader, true in both witnesses); it counts months from January 2000 rather than year*12+(month−1).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0499",
+    "theorem": "BihLaw.Findings.Bih0499.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0499CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0499CrossCheck.conflict",
+      "issue": "MH-594"
+    }
+  }
+}

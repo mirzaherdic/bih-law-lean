@@ -1,0 +1,64 @@
+{
+  "id": "BIH-0962",
+  "title": "Salary base of a Kanton 10 police officer when the Government and the union have not agreed for more than 90 days: the earlier base stays in force 'a najdulje 90 dana', and no provision gives a base afterwards (K10 Zakon o plaćama i naknadama policijskih službenika čl. 8 st. 3)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+      "article": "čl. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+      "quote": "Ovim Zakonom uređuju se plaće i naknade, platni razredi i koeficijenti za platne razrede policijskih službenika Ministarstva unutarnjih poslova Kantona 10"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/narodne-novine-1.pdf",
+      "quote": "Osnovna plaću policijskog službenika utvrđuje se množenjem osnovice za plaću iz članka 8. Zakona i boda za obračun plaće s utvrđenim koeficijentom platnog razreda iz članka 9. Zakona"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+      "quote": "Visinu osnovice za obračun plaće policijskog službenika utvrđuje Vlada u dogovoru sa Sindikatom djelatnika Ministarstva unutarnjih poslova Hercegbosanske županije ( u daljnjem tekstu: Sindikat) za svaku proračunsku godinu prije donošenja Proračuna za narednu fiskalnu godinu, primjenjuje se od 01.01. za svaku narednu godinu ili Odlukom o privremenom financiranju, pri čemu visina osnovice ne može biti niža od prethodno dogovorene, odnosno važeće."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 8/22, 1/24",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/narodne-novine-broj-8.pdf",
+      "quote": "Ukoliko se Vlada i Sindikat ne dogovore o osnovici iz stavka (1) ovog članka, ranije dogovorena osnovica ostaje na snazi do dogovora Vlade i Sindikata, a najdulje 90 dana."
+    }
+  ],
+  "defect": {
+    "domain": "the pay of the police officers of the Ministry (čl. 1); within it the base for the calculation of the basic salary, which čl. 6 st. 1 needs for every officer and čl. 8 sets",
+    "domain_norm": 1,
+    "situation": "The Government and the union negotiate the base for a budget year and do not agree. The earlier base stays in force under čl. 8 st. 3. On day 91 there is still no agreement. The minister must set the officer's salary for that month (čl. 12 st. 2), and čl. 6 st. 1 asks for a base that no provision gives any more.",
+    "searched": [
+      "Pay law čl. 3 st. 2 (a uniform payout coefficient by the Government: a percentage of salaries, not a base)",
+      "čl. 6 st. 3–4 (the floor of 70 % of the average net salary: a bound on the product, which still needs a base)",
+      "čl. 8 st. 1 (the base not lower than the earlier one: binds the setting), st. 2 (the point, by the budget execution law), st. 4 (renewed negotiations at one side's request)",
+      "čl. 34 st. 2 (harmonising the Collective Agreement within 30 days)",
+      "Zakon o policijskim službenicima Kantona 10 čl. 95–97 (refer to the pay law, the agreement and labour law)",
+      "FBiH Zakon o radu čl. 75–78 (pay by collective agreement, rulebook or contract; the minimum wage)",
+      "not in corpus/ and not read: the Collective Agreement, the cantonal Zakon o radu 10/22 (MH-898), the budget users' pay law (MH-885)"
+    ],
+    "not_discretion": "St. 1 lets the Government set the base only 'u dogovoru sa Sindikatom', and st. 3 regulates the lack of agreement itself, with an end date. No provision lets the Government set the base alone after that date, so the open amount is not left to anyone's choice."
+  },
+  "explanation": "Found in MH-832. A `gap` is a candidate only. Every basic salary is a product whose first factor is the base of čl. 8 (čl. 6 st. 1). Čl. 8 st. 1 has the Government set it in agreement with the union for each budget year; st. 3 covers the case of no agreement: the earlier base stays in force until the agreement, 'a najdulje 90 dana'. When the 90 days end without agreement, the earlier base has ended and no rule names another. Doubts: the last words of st. 1 ('ne može biti niža od prethodno dogovorene, odnosno važeće') may be read as keeping the earlier amount as a floor for whatever is set, but they bind the setting and give no base while none is set; the legislator may have meant the 90 days as pressure to agree; and the start of the 90 days is not stated. The Collective Agreement and the canton's Zakon o radu (10/22, MH-898) are not in corpus/ and may hold a rule: MH-900 looks.",
+  "found_in": "MH-832",
+  "found_at": "2026-12-22"
+}

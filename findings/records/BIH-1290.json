@@ -1,0 +1,63 @@
+{
+  "id": "BIH-1290",
+  "title": "School in Zapadnohercegovački kanton that uses a textbook the minister has not approved: fined 5.000–10.000 KM (Zakon o udžbenicima čl. 27 st. 1) vs 1.000–10.000 KM (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 102 st. 2 tač. e; Zakon o odgoju i obrazovanju u srednjoj školi čl. 111 st. 2 tač. d)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o udžbenicima i drugim nastavnim sredstvima za osnovne i srednje škole u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/09, 11/24",
+      "article": "čl. 27 st. 1",
+      "url": "https://www.skupstina-zzh.ba/Documents/2024/6948/Prijedlog%20Zakona%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20Udzbenicima%20i%20drugim%20nastavnim%20sredstvima%20za%20osnovn...pdf",
+      "quote": "Novčanom kaznom od 5.000,00 do 10.000,00 KM, kaznit će se za prekršaj, obrazovna ustanova u kojoj je u uporabi udžbenik ili nastavno sredstvo koje je u suprotnosti sa čl. 15. stavak 1. i čl. 25. ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 102 st. 2 tač. e",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+      "quote": "ako se u školi upotrebljavaju udžbenici koje nije odobrio ministar (članak 41.)"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 102 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+      "quote": "Novčanom kaznom od 1000,00 KM do 10000,00 KM kaznit će se za prekršaj škola kao pravna osoba"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 111 st. 2 tač. d",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "ako se u školi upotrebljavaju udžbenici koje nije odobrio ministar - članak 49."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 111 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "Novčanom kaznom od 1000,00 KM do 10000,00 KM kaznit će se za prekršaj škola kao pravna osoba"
+    }
+  ],
+  "explanation": "Found in MH-940 (documentation/leads/mh-940-zzh-textbooks.md). Addressee: the misdemeanour court that fines the school. Both laws punish a school in which a textbook without the minister's approval is in use. Witness: a primary school teaches from a textbook the minister never approved. A fine of 1.500 KM is allowed by the primary law and below the floor of the textbook law, the shape of the certified BIH-0274 (collide_primary, collide_secondary). The school laws are the later acts (in force 24 November 2017; the textbook law 11 March 2009), and each covers only one kind of school and only textbooks, while the textbook law covers both, other teaching aids and breaches of čl. 25; no clause orders them. The later and narrower rule applies, so the court fines under the school law. The responsible person's ranges (textbook law čl. 27 st. 2: 1.000–3.000 KM; primary law čl. 102 st. 1, secondary law čl. 111 st. 1: 500–5.000 KM) are settled the same way and are not modelled. Readings: 'u suprotnosti sa čl. 15. stavak 1.' means in use without the minister's decision. One could call the textbook law the special law for its subject; its fine is still wider in every condition, and with it as the special law the earlier special rule would stand against a later general one. 11/24 amended all three laws and left the three fines as they were. The FBiH Zakon o prekršajima is not in the corpus (MH-939). Text: the acts in corpus/canton-zapadnohercegovacki, amendments applied, no official consolidated text; čl. 27 is transcribed by hand from the gazette scan, its amounts read again on p. 82.",
+  "rejected_reason": "Proved in Lean (MH-940): BihLaw.Findings.Bih1290.settled (Settled primary law čl. 102 st. 2 tač. e, and secondary law čl. 111 st. 2 tač. d, over textbook law čl. 27 st. 1 by lex posterior, with lex specialis pointing the same way, specialis_primary, specialis_secondary; nothing points to the textbook law) and not_genuine.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1290",
+    "theorem": "BihLaw.Findings.Bih1290.settled"
+  },
+  "found_in": "MH-940",
+  "found_at": "2026-12-22"
+}

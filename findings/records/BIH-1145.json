@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1145",
+  "title": "Director of a kindergarten in Hercegovačko-neretvanski kanton: viša education and the conditions for an educator or associate suffice (Zakon o predškolskom odgoju čl. 47 st. 1) vs the director must hold a higher degree in preschool education, pedagogy, special pedagogy or psychology, or exceptionally be an outstanding preschool teacher (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 47 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "koja mora imati visoku ili višu stručnu spremu"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 37 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktor predškolske ustanove mora imati visoku stručnu spremu iz oblasti predškolskog odgoja, pedagogije, specijalne pedagogije ili psihologije. Izuzetno, za direktora predškolske ustanove može biti imenovan istaknuti, u praksi dokazani nastavnik predškolskog odgoja i obrazovanja."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 28 st. 2 tač. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "odgojitelji s višom stručnom spremom za rad s djecom"
+    }
+  ],
+  "explanation": "Found in MH-860. Same family as the certified BIH-0262, BIH-0342, BIH-0345 and BIH-0560. Addressee: the governing board, which appoints the director (čl. 47 st. 3). Čl. 47 st. 1 admits a person with viša education who meets the conditions for an educator (viša, čl. 28 st. 2 item 1) and has three years in preschool education, or five years in social activities. The framework law requires visoka education in one of four fields. Witness: the board appoints an educator with viša education and four years of ordinary service. Doubts: (1) the framework exception for an 'istaknuti, u praksi dokazani nastavnik predškolskog odgoja' covers some educators with viša education; the witness, with no distinction, is outside it; (2) the grammar of čl. 47 st. 1 lets the second alternative (five years in social activities) be read as free of the educator's conditions; the finding does not need that reading. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju (5/00, never amended as far as the lists read show; a hand transcription of the gazette scan). A new preschool law was still a proposal before the Government in May 2026 (documentation/leads/mh-860-hnk-education.md, section 1). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+  "found_in": "MH-860",
+  "found_at": "2026-12-22"
+}

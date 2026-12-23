@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0813",
+  "title": "Building ban adopted with the decision to make, amend or supplement a planning document in Zapadnohercegovački kanton: lasts until the document is adopted, with no time limit (ŽZH Zakon o prostornom uređenju čl. 12 st. 1–3, čl. 37 st. 4) vs a building ban applies until the planning document is adopted, at most two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Zabrana građenja iz stavka (1) ovog članka traje do usvajanja odgovarajućeg dokumenta prostornog uređenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 23 st. 4",
+      "quote": "Donošenjem odluke o pristupanju izradi planskog dokumenta zakonodavna tijela iz stava 1. ovog člana, po potrebi, donose i odluku o zabrani građenja na prostoru ili dijelu prostora za koji se plan izrađuje. Odluka o zabrani građenja primjenjuje se do donošenja planskog dokumenta a najduže u trajanju od dvije godine."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Skupština Županije, odnosno vijeće jedinice lokalne samouprave mogu zabraniti građenje na određenim dijelovima područja kada je to neophodno za budući razvoj naselja, izgradnju prometnica, uređenje voda, zaštitu prirodnog i graditeljskog nasljeđa i slično, prilikom donošenja odluka o pristupanju izradi, izmjeni ili dopuni dokumenata prostornog uređenja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Zabranom građenja na područjima iz stavka (1) ovog članka se ne dozvoljava nikakva izgradnja, osim zahvata u prostoru koji se izvode u svrhu sigurnosti i zadovoljenja osnovnih životnih potreba stanovništva."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+      "article": "čl. 37 st. 4",
+      "quote": "Odluka o zabrani građenja primjenjuje se do donošenja detaljnog plana prostornog uređenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 23 st. 1",
+      "quote": "Odluku o pristupanju izradi planskog dokumenta donosi Parlament, zakonodavno tijelo kantona ili općinsko vijeće."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 116a",
+      "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-218 (comparison of the ŽZH Zakon o prostornom uređenju with the FBiH framework law); the twin of BIH-0767 (SBK, three years), sharper: the ŽZH law sets no limit at all. Situation: a municipal council in Županija Zapadnohercegovačka, adopting the decision to make a regulation plan, bans building in the plan's area (čl. 12 st. (1), čl. 37 st. (4)); two years and a month later the plan is not adopted and an owner asks for a location permit for a house there. Under čl. 12 st. (3) the ban 'traje do usvajanja odgovarajućeg dokumenta prostornog uređenja' and under čl. 37 st. (4) it 'primjenjuje se do donošenja detaljnog plana', so it still applies and 'se ne dozvoljava nikakva izgradnja' (st. (2)); under FBiH čl. 23 st. 4, which ties the ban to the same decision ('Donošenjem odluke o pristupanju izradi planskog dokumenta') and binds the cantonal legislature and the municipal council (st. 1), the ban applies 'najduže u trajanju od dvije godine' and has ceased. The cantonal law lets the ban (and the authority applying it to refuse the permit) run on; the federal law forbids a ban beyond two years. The detailed plans are planning documents of the FBiH law (čl. 7 tač. 7). Priority: two legal orders, no clause of either yields; the federal framework law may prevail in the shared competence, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne, as in BIH-0722, BIH-0725 and BIH-0767); FBiH čl. 116a obliges the cantons to align their laws, and the ŽZH law of 2024 is later but cannot by that derogate from the framework law. Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550, BIH-0695, BIH-0722 and BIH-0767, though čl. 23 names the cantonal legislature and the municipal council; (2) a council may set its own ban a term of two years or less, but čl. 12 st. (3) fixes the duration by law, so a ban adopted without a term runs until the plan. Severity medium: it decides whether owners may build after the second year of a plan's making. Texts: corpus/canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju and corpus/canton-zapadnohercegovacki/zakon-o-gradjenju (both Narodne novine ŽZH 7/24, in force 30. 3. 2024, with their Zakon o izmjenama i dopunama 23/25, in force 29. 10. 2025, applied in MH-217; neither has an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-218",
+  "found_at": "2026-12-21"
+}

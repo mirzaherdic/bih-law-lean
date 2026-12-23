@@ -1,0 +1,69 @@
+{
+  "id": "BIH-0533",
+  "title": "Tie for the highest number of votes between two candidates of one constitutive people in the direct election of the members of the Presidency of BiH (Izborni zakon BiH čl. 8.1) or of the President and Vice-Presidents of RS (čl. 12.3): the act settles every other tie by lot and gives no outcome for this one",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 1.1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Ovim zakonom uređuje se izbor članova i delegata Parlamentarne skupštine Bosne i Hercegovine i članova Predsjedništva Bosne i Hercegovine, te utvrđuju principi koji važe za izbore na svim nivoima vlasti u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 8.1 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Izabran je bošnjački i hrvatski kandidat koji dobije najveći broj glasova među kandidatima iz istog konstitutivnog naroda."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 8.1 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Izabran je kandidat koji dobije najveći broj glasova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 12.3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Bira se kandidat iz reda svakog konstitutivnog naroda koji dobije najveći broj glasova. Između ta tri (3) kandidata, po jedan iz svakog konstitutivnog naroda, za predsjednika se bira kandidat koji dobije najveći broj glasova, a dva kandidata koji se po broju osvojenih glasova nalaze na drugom i trećem mjestu biraju se za potpredsjednike."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 9.8 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Ako prilikom raspodjele u skladu sa čl. 9.5, 9.6 i 9.7 ovog zakona budu dobijeni identični količnici, mandat se dodjeljuje žrijebanjem."
+    }
+  ],
+  "defect": {
+    "domain": "the election of the members of the Presidency of Bosnia and Herzegovina, which čl. 1.1 says the act governs ('Ovim zakonom uređuje se izbor … članova Predsjedništva Bosne i Hercegovine'), and the direct elections chapter 12 governs for the President and Vice-Presidents of Republika Srpska",
+    "domain_norm": 1,
+    "situation": "In the Federation, after the counts and recounts (čl. 5.29, 5.30) are final, the two Croat candidates with the most votes have exactly the same number of valid votes. čl. 8.1 st. 1 elects 'hrvatski kandidat koji dobije najveći broj glasova među kandidatima iz istog konstitutivnog naroda'; two candidates share the highest number, so the rule elects neither or both, and the Presidency has one Croat member. The same holds for the Serb member (čl. 8.1 st. 2) and for the RS President and Vice-Presidents (čl. 12.3, where a tie also leaves the ranking of the three open).",
+    "searched": [
+      "the whole act as consolidated (307 articles), every provision on ties: čl. 9.8 st. 1, 9.12g st. 3, 9.15, 9.17, 10.7 st. 1, 11.7 st. 1, 13.5 st. 3 and 13.14 st. 15, each of which settles a tie by lot ('žrijebanjem') for its own procedure only",
+      "čl. 2.9 (competences of the CEC: 'donosi administrativne propise za provedbu ovog zakona', 'utvrđuje i potvrđuje rezultate'), čl. 5.29 (results determined after the time for complaints and recounts; the CEC's regulations fix the order of determination and publication, not the winner)",
+      "chapter 14 (čl. 14.1, 14.2: repeat elections after annulment, postponed elections where voting was not held), chapter 8 and chapter 12 in full"
+    ],
+    "not_discretion": "The CEC's power to adopt administrative regulations 'za provedbu ovog zakona' and to determine results lets it implement the act's own rules, not choose between two candidates the act leaves equal; no residual clause ('u ostalim slučajevima') or general tie rule exists, and the act's lot provisions are each tied to their own allocation ('prilikom raspodjele u skladu sa čl. 9.5, 9.6 i 9.7'). Applying čl. 9.8 st. 1 by analogy is a reading, not a norm of the act. A repeat or postponed election (chapter 14) needs an annulment or a failure to vote, neither of which a tie is."
+  },
+  "explanation": "Candidate only (gap is a candidate-only kind). The situation is rare: hundreds of thousands of votes and the recounts of čl. 5.30 make an exact final tie unlikely, but the act's own practice of settling every other tie by lot shows the drafters saw the case elsewhere. Doubts: the CEC's results rules (not in corpus/, not read) may settle it; a reader may apply čl. 9.8 st. 1 by analogy. Text: the technical consolidated text (May 2024), cited by the gazette numbers. Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. ",
+  "found_in": "MH-543",
+  "found_at": "2026-12-17"
+}

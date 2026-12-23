@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0733",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "Election of academic staff 'u svim slučajevima' by public competition (Okvirni zakon o visokom obrazovanju čl. 34) vs Bosansko-podrinjski kanton Goražde elects academic staff to a higher title and re-elects them by an internal competition, and exempts promotion and re-election from the public competition (Закон о високом образовању čl. 76 st. 6, čl. 86 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 34",
+      "quote": "Izbor akademskog osoblja se u svim slučajevima vrši javnim konkursom, u skladu s kriterijima određenim zakonom, statutom visokoškolske ustanove i općeprihvaćenim standardima u datoj struci."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 76 st. 6",
+      "quote": "Избор у више звање и реизбор академског особља проводи се објављивањем интерног конкурса на начин утврђен статутом."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 86 st. 1",
+      "quote": "Радни однос у високошколској установи заснива се путем јавног конкурса, односно јавног огласа који се објављује у дневном листу и на веб страници универзитета, изузев у случају напредовања или реизбора."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 76 st. 1",
+      "quote": "Избор академског особља које заснива радни однос на високошколској установи врши се јавним конкурсом"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 32",
+      "quote": "Prilikom izbora u isto ili više zvanje uzimaju se u obzir samo objavljeni radovi"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 152 st. 1",
+      "quote": "ако не покрене и проведе поступак за избор академског особља у исто или више звање у складу са одредбама члана 76. овог Закона"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C1); the shape of BIH-0662 (Tuzlanski kanton, the same words). Addressee: the higher education institution, whose senate elects academic staff on the proposal of the unit's council (BPK čl. 63 st. 1 tač. г, čl. 78 st. 6, 9); čl. 152 st. 1 tač. ц fines an institution that does not run the election to the same or a higher title 'у складу са одредбама члана 76.'. Witness: a docent at a public university in the canton whose five-year period (čl. 75 st. 1 tač. д) ends in 2027 and who seeks re-election, or who meets the conditions for associate professor. BPK čl. 76 st. 6 requires an internal competition published as the statute says; framework čl. 34 requires a public competition 'u svim slučajevima'. The BPK act sets the two apart (a public competition for those who enter employment, čl. 76 st. 1–2, in a daily paper and on the website; čl. 86 st. 1 exempts promotion and re-election from it), so one competition cannot be both. The framework treats re-election and promotion as election ('Prilikom izbora u isto ili više zvanje', čl. 32) and admits no exception in čl. 34. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: (1) whether an internal competition could be published so widely that it is in substance public (the act leaves the manner to the statute); read here as the act contrasts it with the public one. (2) Not claimed: čl. 77 st. 1 (election to a title of a person engaged without an employment contract, the procedure left to the statute, which may provide a public competition). Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

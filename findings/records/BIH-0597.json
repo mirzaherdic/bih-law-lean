@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0597",
+  "title": "Government of FBiH to prescribe how seized property is handed over to the Federation 'u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona' (Zakon o Poreznoj upravi FBiH čl. 55 st. 2, inserted by 40/10): read in the act, the 60 days ran from its entry into force on 27 July 2002 and ended on 25 September 2002, eight years before 40/10 wrote the duty",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 55 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/26bos.html",
+      "quote": "Način i postupak davanja i preuzimanja zaplijenjene imovine iz stava 1. ovog člana propisat će Vlada Federacije podzakonskim aktom u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 99",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH''"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Government of the Federation on 22 July 2010, the day 40/10 entered into force, with no bylaw yet adopted under čl. 55 st. 2 on the manner and procedure of handing over and taking over seized property given to the Federation",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 99, the eighth day after its publication in Službene novine FBiH 33/02 (19 July 2002, the gazette's act list), i.e. 27 July 2002; the 60 days ended on 25 September 2002. The duty exists only from 40/10 (čl. 27 inserts st. 2 into čl. 55), an issue of 14 July 2010 (the gazette's act list) that entered into force on the eighth day, 22 July 2010 (its čl. 48), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "40/10 čl. 27, read on the Government's register page of 40/10 (2010/zakoni/26bos.html, a source of meta.json): 'U članu 55. iza stava 1. dodaje se novi stav 2. koji glasi: „ Način i postupak davanja i preuzimanja zaplijenjene imovine iz stava 1. ovog člana propisat će Vlada Federacije podzakonskim aktom u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona.'' Dosadašnji stav 2. postaje stav 3.' The paragraph is new: 33/02 had no such duty (edit '40/10 čl. 27' in scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json). 40/10 has 48 articles; čl. 47 asks for a consolidated text and čl. 48 reads 'Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH“.'; it restates no period of its own. Dates: 33/02 appeared on 19 July 2002 and 40/10 on 14 July 2010 (gazette_toc.py, act lists of Službene novine FBiH 2002 and 2010, read in MH-683); the act entered into force on 27 July 2002 (čl. 99: eighth day, the day of publication not counted), so the 60 days ended on 25 September 2002; 40/10 entered into force on 22 July 2010. The finding rests on the literal reading on which BIH-0409, BIH-0429, BIH-0447 and BIH-0514 were certified: words an amending act writes into the act as its own text speak of the act, so 'ovog zakona' in čl. 55 st. 2 (next to 'iz stava 1. ovog člana') is the Zakon o Poreznoj upravi and its entry into force the act's. The alternative (the 60 days run from 40/10's entry into force, to 20 September 2010) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it. Whether the Government adopted such a bylaw, before or after 40/10, is not verified (no such bylaw is in corpus/); the scope is not empty whenever none was adopted on the day the duty arose, and a later bylaw does not meet a period that ended in 2002. Čl. 97 ('Podzakonski akti iz ovog zakona donijet će se u roku od 30 dana od dana stupanja na snagu ovog zakona.', 33/02) is original text and not affected. Same pattern in this act: BIH-0598 (čl. 96 st. 2, also written by 40/10). Found in MH-683. Certify (MH-684): proved as BihLaw.Findings.Bih0597.defect (ImpossibleDuty), on the literal reading, as BIH-0595. Read again in MH-684: 40/10 čl. 27 (inserts čl. 55 st. 2), čl. 47 and čl. 48 ('Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH“.') on the register page 2010/zakoni/26bos.html; 40/10 čl. 1 amends the act '(''Službene novine Federacije BiH, br.: 33/02, 28/04 i 57/09)', so it was voted no earlier than 2009; 33/02 čl. 55 had two paragraphs and no bylaw duty (register page of 33/02). Gazette act lists (gazette_toc.py, MH-684): 33/02 of 19.7.2002, 40/10 of 14.7.2010. Witness: the Government of the Federation on 22 July 2010 with no bylaw on handing over seized property in force; complying means a bylaw published no later than 25 September 2002 (27 July 2002 plus 60 days) and not before 1 January 2009 (deadline_act, voted40Bound); a bylaw already in force counts only if published within the period. Counted from the act's first day of application (26 August 2002, čl. 99) the period still ends in 2002. Control: counted from 40/10's entry into force the 60 days end on 20 September 2010 and the duty is meetable (amendingLaw_meetable). The act lists of Službene novine FBiH for 2002 and 2010 to 2011 show no act with 'zaplijenj…' in its title (2012 likewise, issue 072 unchecked); whether the Government adopted such a bylaw under another title is not verified and does not matter. Čl. 97 (all bylaws within 30 days of the act's entry into force, 33/02) gives a shorter period from the same day and changes nothing. Cross-check (MH-686, BihLaw.Findings.Bih0597CrossCheck.defect, ImpossibleDuty, written blind) proves the same impossible duty on the same reading: čl. 55 st. 2 is a paragraph of the act (40/10 čl. 27 inserts it, čl. 47 has the act consolidated; 'ovog zakona' in the act names the act, as in čl. 55 st. 1 'propisanim ovim zakonom', čl. 97 and the čl. 66 st. 7 words 40/10 wrote), so the 60 days run from 27 July 2002 (33/02 of 19.07.2002, the 2002 register; čl. 99, eighth day) to 25 September 2002, while the paragraph is in the act from 22 July 2010 (40/10 in the issue of 14.7.2010, gazette_toc.py rerun in MH-686; its čl. 48, read again on the register page). Same addressee (the Government of the Federation), no exception in either, same compliance (a bylaw on the manner and procedure of handing over and taking over the seized property of st. 1, adopted within the period), same witness class (the Government on 22 July 2010 with no such bylaw; each witness falls under the other's applies). Differences, none of which changes the result: (1) the floor of compliance is 1 January 2009 in the first module (40/10 voted no earlier, its čl. 1 citing 57/09), the day the paragraph governs (22 July 2010) in the cross-check, where the day is in the compliance condition rather than the scope; the first module's floor is the weaker assumption. (2) A bylaw already in force counts in the first module only if published within the period, in the cross-check if adopted under st. 2 (the witness has none in both). (3) The cross-check also proves the defect when the period is counted from the act's application (60 days to 25 October 2002, periodEnd_from_application_before), which the first module states in prose. Both prove the amending-law reading meetable (60 days to 20 September 2010). Certified on the literal reading, as BIH-0409, BIH-0595 and the other 'stupanja na snagu ovog zakona' findings.",
+  "found_in": "MH-683",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0597",
+    "theorem": "BihLaw.Findings.Bih0597.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0597CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0597CrossCheck.defect",
+      "issue": "MH-686"
+    }
+  }
+}

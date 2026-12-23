@@ -1,0 +1,65 @@
+{
+  "id": "BIH-0194",
+  "title": "Insured farmer: every registered holder of a farm (RS ZPIO čl. 10 st. 1 tač. g, 'u daljem tekstu: osiguranik poljoprivrednik') vs only the holder of a commercial farm, aged up to 50 at registration (or able to reach 15 years of service by 65), in general good health and not insured on another basis (čl. 14 and its st. 2, 82/13)",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 10 st. 1 tač. g",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Osiguranik u obaveznom osiguranju je: … lice koje obavlja poljoprivrednu djelatnost i koje je upisano u Registar poljoprivrednih gazdinstava kao nosilac poljoprivrednog gazdinstva (u daljem tekstu: osiguranik poljoprivrednik)"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 14",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Osiguranik poljoprivrednik je lice koje obavlja poljoprivrednu proizvodnju i koje je upisano u Registar poljoprivrednih gazdinstava kao nosilac komercijalnog poljoprivrednog gazdinstva, pod uslovom da na dan prijave na osiguranje nije stariji od 50 godina života, da ima opštu zdravstvenu sposobnost i da nije obavezno osiguran po drugom osnovu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Izuzetno od stava 1. ovog člana, osiguranik poljoprivrednik je i lice starije od 50 godina života, pod uslovom da je na dan prijave na osiguranje navršio ili da do 65 godina života može navršiti najmanje 15 godina staža osiguranja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 19",
+      "url": "https://web.archive.org/web/20260119030659id_/http://www.fondpiors.org/wp-content/uploads/2025/08/121-zakon-o-izm%D1%98enama-i-dopunama-zakona-o-penzi%D1%98skom-i-invalidskom-osiguranju-sluzbeni-glasnik-republike-srpske-bro%D1%98-10315.pdf",
+      "quote": "Lice koje nije osiguranik u obaveznom osiguranju može se osigurati na dobrovoljno osiguranje"
+    }
+  ],
+  "defect": {
+    "term": "osiguranik poljoprivrednik",
+    "definition_norms": [
+      1,
+      2,
+      3
+    ],
+    "failure": "unsatisfiable",
+    "why": "Witness A: a holder of a commercial farm entered in the Register, aged 58 on the day of registration, with 3 years of staž osiguranja, so he cannot reach 15 years by 65. čl. 10 st. 1 tač. g makes him an insured person in compulsory insurance and names him 'osiguranik poljoprivrednik' (he farms and is a registered holder). čl. 14 st. 1 excludes him (over 50 on the day of registration), and st. 2 does not take him back in (15 years cannot be reached). Witness B (since 82/13): a registered holder of a farm that is not commercial, aged 40, healthy, not otherwise insured: čl. 10 includes him, čl. 14 st. 1 ('nosilac komercijalnog poljoprivrednog gazdinstva') excludes him. On either witness no meaning of the term satisfies both definitions. The difference has effects: under čl. 10 he is compulsorily insured, so čl. 19 bars him from voluntary insurance; under čl. 14 he is not, so čl. 19 lets him take it (A is under 65; B is under 65 and healthy).",
+    "reading": "Both provisions are read as definitions of the one term in the act's scope. čl. 10 st. 1 confers the status ('Osiguranik u obaveznom osiguranju je:'), so tač. g is at least a sufficient condition, and it names the category 'osiguranik poljoprivrednik'. čl. 14 st. 1 is a full definition ('Osiguranik poljoprivrednik je … pod uslovom da'), and st. 2 is its exception. Its 'Izuzetno od stava 1' would be needless if čl. 10 st. 1 tač. g sufficed. The failure rests on reading tač. g as sufficient. If tač. g is read only as an index of the categories that čl. 11–14 define (necessary conditions), čl. 14's meaning satisfies both definitions and nothing fails."
+  },
+  "explanation": "Rejected in MH-464 (BihLaw.Findings.Bih0194.index_satisfiable, index_determined; sufficient_unsatisfiable proves the failure on the candidate's reading). Candidate analysis (MH-133): The first paragraph of čl. 14 is printed without a number (82/13 added a numbered '(2)'), so it is cited as 'čl. 14' and called st. 1 in prose. Addressees: farmers and the Fund. The Fund registers insured persons (čl. 16, via the Jedinstveni sistem) and decides on voluntary insurance (čl. 21 st. 4). čl. 10 st. 1 lists the insured persons in compulsory insurance. Its tač. g covers any person who farms and is entered in the Register as 'nosilac poljoprivrednog gazdinstva', and names that person 'osiguranik poljoprivrednik'. čl. 14 defines the same term more narrowly: a holder of a 'komercijalnog' farm (82/13 čl. 1), aged at most 50 on the day of registration, in general good health, and not insured on another basis. St. 2 (82/13) takes in older farmers who can reach 15 years of staž osiguranja by 65. Witnesses and the effect on voluntary insurance (čl. 19): see defect.why. Priority rules considered. (a) Specialis: čl. 14 is the more detailed rule, and a certify session may read the section as an index (čl. 10) followed by definitions (čl. 11–14). Then čl. 14 governs and nothing fails; this is the main doubt. Against this: čl. 11–13 restate their čl. 10 points without new conditions, and only čl. 14 adds them. čl. 10 tač. g states conditions of its own (farming, registration as holder) rather than only naming a category. And 82/13 narrowed čl. 14 to commercial farms but left čl. 10 and čl. 11 tač. g ('kod nosioca poljoprivrednog gazdinstva') unchanged. (b) čl. 10 st. 2 orders several bases of insurance; it does not decide who is a farmer. No express clause links the two. Doubts: the age and health conditions were already in čl. 14 in 134/11 (the 82/13 edit changed only 'nosilac poljoprivrednog' and added st. 2), so the collision predates 82/13 and the scope is intra_act; 82/13 widened it with Witness B. The Register's categories, including what a commercial farm is, are set by agricultural regulations that are not in corpus/. Witness A does not depend on them. The contributions a farmer owes are set by a separate law (čl. 154), not in corpus/. Severity medium: whether many small farmers are compulsorily insured or may insure voluntarily. Text: čl. 14 as amended by 82/13 čl. 1; čl. 19 as replaced by 103/15 čl. 2; čl. 10 as in 134/11. Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0194",
+    "theorem": "BihLaw.Findings.Bih0194.index_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-464): BihLaw.Findings.Bih0194.index_satisfiable (and index_determined). On the candidate's reading, čl. 10 st. 1 tač. g a sufficient condition, the definitions have no meaning (sufficient_unsatisfiable: a commercial farmer who registers at 58 and cannot reach 15 years of staž). But the act does not read čl. 10 st. 1 so: its points name the categories ('u daljem tekstu: osiguranik radnik', '… samostalnih djelatnosti', '… vjerski službenik', '… poljoprivrednik') and čl. 11–14, each opening 'Osiguranik … je', define them, and čl. 11 and 12 reach persons čl. 10's descriptions do not: čl. 11 tač. d (elected or appointed officials paid for the office), tač. z (temporary and occasional jobs, which the Zakon o radu RS čl. 204 st. 1 has done under a contract of their own, not 'ugovor o radu') and tač. i (youth cooperatives) against čl. 10 tač. a 'lice zaposleno na osnovu ugovora o radu ili drugog akta poslodavca'; čl. 12 tač. g (members of management or supervisory boards) and tač. d (contracts for work) against čl. 10 tač. b 'lice koje obavlja samostalnu djelatnost'. Read as the act reads its other categories, čl. 10 tač. g names the category and čl. 14 (with st. 2) defines it: the definitions have a meaning and fix it. The FBiH twin was dropped in MH-133 on the same reading. A registered holder čl. 14 does not take in is not compulsorily insured as a farmer and may insure voluntarily (čl. 19); that is policy, not a defect of the definitions."
+}

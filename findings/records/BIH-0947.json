@@ -1,0 +1,85 @@
+{
+  "id": "BIH-0947",
+  "title": "Request for legalisation in Tuzlanski kanton: the applicant must enclose a copy of the cadastral plan and the possession sheet, within six months at the latest (TK Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina čl. 7 st. 1, čl. 5 st. 2) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina",
+      "gazette": "Službene novine Tuzlanskog kantona 3/26 – prečišćeni tekst",
+      "article": "čl. 7 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_3-2026.pdf",
+      "quote": "Uz zahtjev za legalizaciju prilaže se: - kopija katastarskog plana, - posjedovni list."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina",
+      "gazette": "Službene novine Tuzlanskog kantona 3/26 – prečišćeni tekst",
+      "article": "čl. 5 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_3-2026.pdf",
+      "quote": "Dokumenti koji se prilažu uz zahtjev za legalizaciju, predviđeni člankom 7. ovog zakona, mogu se naknadno priložiti, najkasnije u roku od 6 mjeseci od dana podnošenja zahtjeva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o uvjetima i postupku legalizacije bespravno izgrađenih građevina",
+      "gazette": "Službene novine Tuzlanskog kantona 3/26 – prečišćeni tekst",
+      "article": "čl. 13 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_3-2026.pdf",
+      "quote": "U postupku legalizacije bespravno izgrađene građevine primjenjuju se odredbe Zakona o upravnom postupku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-840 (documentation/leads/mh-840-tk-legalisation.md); the twin of BIH-0852 (Kanton Sarajevo) and BIH-0901 (Kanton 10), to be decided the same way. Situation: the owner of an illegally built house asks the municipal service for legalisation and encloses neither the copy of the cadastral plan nor the possession sheet ('posjedovni list'). Čl. 7 st. 1 makes both an enclosure of the request, and čl. 5 st. 2 lets them come later, 'najkasnije u roku od 6 mjeseci'. ZUP čl. 158 st. 4 forbids requiring a party to obtain certificates and other public documents on facts of which administrative bodies keep official records, and has the body obtain the data itself (also čl. 14). The possession sheet is the clearer case: it is the extract that states who is recorded in the cadastre as possessor. The act has no clause by which the body obtains the two documents. The body cannot both require them and refrain from requiring them. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1), cantonal procedural rules must be in line with it (čl. 1 st. 2) and only a special federal law may depart from it (čl. 2). The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as BIH-0818). The legalisation law itself applies ZUP to the procedure (čl. 13 st. 3) and has no clause by which it prevails; its čl. 27 refers what it does not regulate to the cantonal spatial planning law, not to ZUP. The two ZUP provisions were written by 61/22. Doubts: (1) as in BIH-0852, the cadastre law, which says who keeps these records, is not in corpus/; that the documents are public documents on facts in official records rests on their nature; (2) 'prilaže se' names no consequence for a missing document (ZUP's general rules on incomplete requests apply), so the clash lies in the requirement; (3) a body that obtains the documents itself arguably also gives čl. 7 st. 1 its effect, since the provision is passive. Not part of the finding: the title documents of čl. 7 st. 3 tač. c), which may come from the land register kept by the courts. MH-895 looks for the same shape in the canton's spatial planning law. Severity low: an applicant can usually obtain both documents. Texts: corpus/canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina (3/26, official consolidated text; its amending laws were not read, MH-740); corpus/fbih/zakon-o-upravnom-postupku.",
+  "found_in": "MH-840",
+  "found_at": "2026-12-22"
+}

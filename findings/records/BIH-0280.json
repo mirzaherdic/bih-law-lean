@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0280",
+  "title": "Assistant and senior assistant kept in the title after the election period: the cooperative term may be extended by two or three years (USK Zakon o visokom obrazovanju 26/24 čl. 96 st. 3) vs assistant for four years 'bez mogućnosti reizbora', senior assistant re-elected only with a third-cycle degree, employment only for the period of election (state Okvirni zakon o visokom obrazovanju čl. 33 st. 1, 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 96 st. 3 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Period na koji se može produžiti saradnički staž: a) akademskom osoblju u zvanju asistenta moguće je produžiti saradnički staž u trajanju od dvije godine nakon isteka postojećeg izbornog mandatnog perioda, uz uslov da su upisali drugi ili treći ciklus studija;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Period na koji se bira akademsko osoblje na univerzitetu je: - asistent na period od četiri godine bez mogućnosti reizbora; - viši asistent na period od pet godina s mogućnošću ponovnog izbora isključivo ako postigne stepen trećeg ciklusa;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 4",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    }
+  ],
+  "explanation": "Proved in MH-641 (BihLaw.Findings.Bih0280.conflict, GenuineConflict, for the assistant; conflict_senior for the senior assistant with a registered thesis), on the binding force of the framework law taken by the certified BIH-0276, BIH-0279 and BIH-0324. Found in MH-474. Addressee: the university as employer and the Senate. USK 26/24 čl. 96 st. 1 tač. b: assistant elected for four years 'bez mogućnosti ponovnog izbora'; st. 3 tač. a: an assistant's 'saradnički staž' may be extended by two years after the election period, if the assistant has enrolled in the second or third cycle; tač. b: a senior assistant's by three years, if enrolled in the third cycle or with a registered doctoral thesis. State čl. 33 st. 1: 'asistent na period od četiri godine bez mogućnosti reizbora; viši asistent na period od pet godina s mogućnošću ponovnog izbora isključivo ako postigne stepen trećeg ciklusa'; st. 4: academic staff conclude an employment contract 'na određeno vrijeme, i to na period na koji je izabran'. Witness: an assistant whose four-year term ends, enrolled in a second-cycle study, has the term extended by two years and keeps working as assistant; USK čl. 96 st. 3 tač. a allows it; state čl. 33 bars a second term in the title and ties the contract to the period of election. Likewise a senior assistant with a registered thesis but no doctorate, kept three more years. Priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them. Whether the state framework law prevails is the open question MH-149 recorded with BIH-0269 and the other canton-vs-state candidates, which a certify session must settle once: the framework law binds the cantons by its own terms (čl. 63 st. 1: cantonal higher education laws 'uskladit će se s odredbama ovog zakona' within six months; st. 2 leaves to the cantons only 'pitanja … koja nisu regulirana ovim zakonom'), and the cantonal act refers to it (26/24 čl. 1 st. 2: its principles and standards are set 'u skladu sa relevantnim odredbama i principima Okvirnog zakona'); `superior` across legal orders is not built in and needs an `outranks` clause read in a constitution (docs/method.md). If the framework law is held binding, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is a divergence of two orders and no finding. Doubts: an 'extension of the cooperative term' is not in form a re-election, and the state law's bar on keeping the assistant beyond the period is drawn from st. 1 and st. 4 together, not stated in so many words; a certify session must decide whether an extension is a second period in the title. Low severity for that reason. Text: 26/24, original; state law 59/07 with 59/09 (as consolidated in corpus). Reading taken in MH-641 (the doubt above): an assistant is a 'saradničko zvanje' (USK čl. 91 st. 1 heading), so extending the 'saradnički staž' 'nakon isteka postojećeg izbornog mandatnog perioda' keeps the person in the title, and employed in it, after the period; whether called a longer period or a second one, the framework allows neither: it fixes the assistant's period at four years without re-election (čl. 33 st. 1) and ties the contract to the period of election (st. 4), and its st. 4 second sentence (a new contract for those elected to the same or a higher title) does not reach an assistant who cannot be re-elected and is not elected higher. So the framework's bar rests on the fixed period and st. 4, not on the word 're-election' alone. USK čl. 91 st. 4 (time limits 'za izbor' extended for maternity leave and the like) and čl. 139 st. 1 (titles kept until the period ends) do not reach the witness. Witness: an assistant at a faculty of the University of Bihać, elected under 26/24, enrolled in a master's study, kept 72 months in the title. Controls: no_collision_not_enrolled, no_collision_senior_with_degree. Severity raised to medium: with the doubt answered, the extension is an ordinary case for every enrolled assistant and senior assistant. Cross-check (MH-645): certified. The second formalization (BihLaw.Findings.Bih0280CrossCheck.conflict for the assistant, seniorConflict for the senior assistant, written and committed before the first module was opened) proves the same genuine conflict: USK čl. 96 st. 3 tač. a as a permission to keep an assistant at a university, whose election period has expired and who has enrolled in the second or third cycle, two more years in the title; state čl. 33 st. 1 and 4 as the duty not to keep an assistant past the four-year period of election, read together (the period fixed without re-election, the contract only for the period of election, the new contract of st. 4 only for someone elected to the same or a higher title, which the witness is not); the same binding force of the framework law (čl. 63 st. 1), with USK čl. 1 st. 2 read as a statement of conformity and not as a clause by which the cantonal norm yields; the same priority argument (unsettled_of_order_ne); the same senior-assistant case (tač. b against čl. 33 st. 1 second indent, without the third-cycle degree). Differences, none of which removes the collision: (1) the second gives the state norm the exception of framework čl. 65 (theological faculties, schools and academies are outside the law); the first leaves it out; the witness (a faculty of a university, not theological) is outside it in both. (2) The conduct: the first counts the months served in the title (at most 48 against at most 72), the second whether the person is kept in the title past the period; on the witness these are the same. (3) The second puts the expired period and the absence of an election to a higher title in the scopes; the first expresses them through the months. (4) The witnesses differ in the cycle (the first's assistant is enrolled in the second cycle, the second's in the third); both are under 'drugi ili treći ciklus'. The open question MH-474 recorded (whether the framework law binds the canton) is answered by both as the certified BIH-0276, BIH-0279 and BIH-0324 answer it; neither module proves `Prevails` for the state norm.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0280",
+    "theorem": "BihLaw.Findings.Bih0280.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0280CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0280CrossCheck.conflict",
+      "issue": "MH-645"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0123",
+  "title": "External AML audit: not required of obliged entities with four or fewer employees that are not financial institutions (AML law čl. 55 st. 2, 5) vs required of every obliged entity under the FBiH Agency, exchange offices included (FBiH Agency AML decision čl. 12 st. 1, čl. 3 st. 1 tač. b)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 55 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Obaveze iz stava (2) ovog člana ne odnose se na obveznike s četiri i manje zaposlenih, ako obveznik nije finansijska institucija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službene novine Federacije BiH 79/24",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+      "quote": "Obveznici su dužni da sa nezavisnim vanjskim revizorskim društvima ugovore i obavljanje revizije i ocjene usklađenosti poslovanja sa zahtjevima za sprečavanje pranja novca i finansiranja terorističkih aktivnosti"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službene novine Federacije BiH 79/24",
+      "article": "čl. 3 st. 1 tač. b",
+      "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+      "quote": "mikrokreditne organizacije, lizing društva, mjenjače, faktoring društva;"
+    }
+  ],
+  "explanation": "An exchange office in the FBiH run by a sole trader with two employees (the Zakon o Agenciji FBiH čl. 2 tač. h counts entrepreneurs with a contract with a bank as exchange offices). A sole trader is not a legal person and so not a 'finansijska institucija' (law čl. 4 tač. pp), and with four or fewer employees the law exempts him from the duty of independent internal and external audit (čl. 55 st. 5, which removes 'obaveze iz stava (2)' altogether). The FBiH Agency's decision applies to exchange offices (čl. 3 st. 1 tač. b) and obliges every obliged entity to contract an external AML audit (čl. 12 st. 1), with no exemption (its proportionality clause, čl. 15 st. 4, covers policies only). The RS decision does not cover exchange offices (no finding there). Doubt: the law states an exemption from a duty, and a supervisor might argue it may still require an audit under its own powers; but the decision's basis (law čl. 93, 101) does not authorise removing a statutory exemption. Entity agency decision against state law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decision: FBiH 79/24. Rejected in MH-332: see rejected_reason (st. 5 removes the law's duty, it is not a permission; the audit honours both).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0123",
+    "theorem": "BihLaw.Findings.Bih0123.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-332): BihLaw.Findings.Bih0123.compatible. Read as a permission to go without an external AML audit, čl. 55 st. 5 of the AML law would collide with the FBiH Agency decision's čl. 12 st. 1 for a small exchange office (literal_collides, literal_genuine record the candidate's reading). But st. 5 says only that 'Obaveze iz stava (2) ovog člana ne odnose se na obveznike s četiri i manje zaposlenih, ako obveznik nije finansijska institucija': it removes the law's own duty and grants no freedom from audit. St. 2 itself expects others to require the audit: 'kada obveznik ili nadzorni organ obveznika procijeni da je … potrebno …, a obavezno kada je zakonom ili podzakonskim aktima kojima se uređuje djelatnost obveznika propisana obaveza postojanja interne i eksterne revizije'. An exchange office that contracts the audit the decision requires honours both texts in every situation. Whether the Agency may impose the audit on an entity the law exempts is a question of its competence, not a conflict of norms."
+}

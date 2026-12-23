@@ -1,0 +1,75 @@
+{
+  "id": "BIH-0547",
+  "title": "Location information for the part, in one municipality, of transport, communal or energy infrastructure of significance for the Canton (or with a considerable effect on its environment) that runs through two or more municipalities: the request goes to the Ministry (USK Zakon o prostornom uređenju i građenju čl. 64 st. 3 tač. a, c) and to the municipal authority (čl. 64 st. 4, an exception from tač. b only)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 64 st. 3",
+      "quote": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: a) izgradnju građevina i vršenje drugih zahvata od značaja za Kanton, … c) izgradnju građevina i vršenje drugih zahvata koji mogu u znatnoj mjeri uticati na okoliš Kantona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 64 st. 4",
+      "quote": "Iznimno, od odredbi stava (3) tačka b) ovoga člana za građevine saobraćajne, komunalne i energetske infrastrukture zahtjev za izdavanje lokacijske informacije se podnosi općinskom organu uprave nadležnom za poslove prostornog uređenja za dio infrastrukture koji se odnosi na područje te općine."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 64 st. 3 tač. b",
+      "quote": "Zahtjev za izdavanje lokacijske informacije podnosi se Ministarstvu za: … izgradnju građevina i vršenje drugih zahvata koji će se vršiti na područjima dvije ili više općina"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 64 st. 6",
+      "quote": "Građevine i zahvate iz stava (3) tačke a) i c) ovog člana, utvrdit će Vlada Kantona posebnim propisom u roku od šest mjeseci od dana stupanja na snagu ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71 st. 4",
+      "quote": "Iznimno, od odredbe člana 64. stav (3) tačka b), za građevine saobraćajne, komunalne i energetske infrastrukture zahtjev za izdavanje urbanističke saglasnosti se podnosi općinskom / gradskom organu uprave nadležnom za poslove prostornog uređenja za dio infrastrukture koji se odnosi na područje te općine, ako ista čini zasebnu funkcionalnu cjelinu."
+    }
+  ],
+  "explanation": "Proved in MH-625 (BihLaw.Findings.Bih0547.conflict : GenuineConflict, resting on the open term 'od značaja za Kanton') and cross-checked in MH-626 (BihLaw.Findings.Bih0547CrossCheck.conflict : GenuineConflict st3a st4), written from the claim and čl. 64 without the first module. Both encode the same norms and conditions: tač. a, the works are of significance for the Canton as the Government's regulation of st. 6 lists them, no exception, the request goes to the Ministry; st. 4, transport, communal or energy infrastructure, on the areas of two or more municipalities (the cases of tač. b it departs from), the request for the part relating to one municipality's area, the request goes to that municipal authority; the conduct is the one body that receives and decides the request (st. 7). Both witnesses are of one class (listed infrastructure through two municipalities, the request for the part in one: the first a regional water main, the cross-check a regional road), each falls under the other's conditions, and both prove the pair unsettled by unsettled_within_act_of_incomparable with the same two crossing cases (a listed building that is not such infrastructure; such infrastructure that is not listed). Differences: (a) the first module writes 'od značaja za Kanton' as an OpenTerm decided by the regulation and takes the three determinations as hypotheses; the cross-check treats the listing as a fact about the works (a Bool), so its theorem holds for works the regulation lists and its crossing cases assume, as the first's hypotheses do, that the regulation lists a building that is not such infrastructure and leaves some such infrastructure unlisted. The open term and the first module's control settled_if_all_listed (were every such infrastructure section listed, st. 4 would be narrower and lex specialis would settle it for the municipal authority) stay: the finding holds only as the regulation determines, and the regulation was not read by either session. (b) The cross-check also proves tač. c against st. 4 (conflict_c: works with a considerable effect on the Canton's environment, not under the federal Uredba; that condition too is fixed by the st. 6 regulation), which the first module only describes; and writes tač. b with st. 4 as its Exception and proves they never collide (st3b_st4_apart). (c) The reconciling reading the first session asked to test (st. 4 confined to works the Ministry would take only under tač. b): the cross-check proves that on it st. 4 collides with neither tač. a nor tač. c (apart_on_exception_only_reading). Both sessions find that reading is not written in st. 4, whose conditions are met in the witness, and the method's reconciling rules (specialis, posterior, express) do not give it: the conflict is proved on the text, and that a body must add the restriction to resolve it is the defect. It is the main doubt, with the regulation: a body applying the act would most likely keep cantonal works with the Ministry. Certified on that basis. Lean: a request has the building it concerns and three features (transport, communal or energy infrastructure; over two or more municipalities; for the part in one municipality); the conduct is the body the request goes to and that decides it (st. 7: 'Ministarstvo, odnosno općinski organ … dužni su zahtjev … riješiti'), the Ministry or the municipal authority. Tač. a: scope 'od značaja za Kanton' (an OpenTerm decided by the Government's regulation of st. 6), no exception (st. 4 names tač. b only), duty: the Ministry. St. 4: scope infrastructure ∧ two or more municipalities (the case of tač. b it departs from) ∧ the part in one municipality, duty: the municipal authority. The theorem takes three determinations as hypotheses: the regional water main of the witness is listed (the collision); a building that is not such infrastructure (a cantonal hospital) is listed, so tač. a is not narrower than st. 4; and some infrastructure section over two municipalities (a local road) is not listed, so st. 4 is not narrower than tač. a; then unsettled_within_act_of_incomparable (one act, no clause). Control settled_if_all_listed: were every infrastructure section over several municipalities listed, st. 4 would be strictly narrower and lex specialis would settle the pair for the municipal authority, so the finding depends on what the regulation lists. Reading: 'Iznimno, od odredbi stava (3) tačka b)' is an exception of tač. b alone; the reading that confines st. 4 to buildings for which the Ministry would be competent only under tač. b adds a condition st. 4 does not write and would resolve the collision; the cross-check should test it. Earlier note (MH-155): Found in MH-155 by the finite-case schedule scripts/discovery/schedules/usk-zpug-64.json (BihLaw.Discovery.UskZpug64: the raw collision of čl. 64 st. 3 and st. 4 at three of the 16 feature assignments, priority verdict genuine) and reread. Situation: a regional water main (communal infrastructure) that the Government's regulation under čl. 64 st. 6 lists among the buildings of significance for the Canton runs through the municipalities of Bihać and Cazin; the investor asks for the location information for the section in Cazin. Čl. 64 st. 3 tač. a: the request for a building of significance for the Canton 'podnosi se Ministarstvu', and the Ministry issues it (st. 5, st. 7). Čl. 64 st. 4: for transport, communal and energy infrastructure the request for the part in one municipality 'se podnosi općinskom organu uprave' of that municipality. Both fix the one body that receives and decides the one request, as BIH-0461 read two provisions on the body that decides an appeal; they cannot both be followed. St. 4 departs expressly from tač. b only ('Iznimno, od odredbi stava (3) tačka b)'), the case of a building over two or more municipalities; it names no exception from tač. a or c, and tač. a and c name none for st. 4. Same act, so posterior does not apply; the conditions cross (a building of significance for the Canton need not be infrastructure over two municipalities, and such infrastructure need not be of significance for the Canton), so specialis does not decide either (unsettled_within_act_of_incomparable). The same holds with tač. c (an intervention with a considerable effect on the Canton's environment, outside the federal Uredba). Reading and doubt: a reader may take 'Iznimno, od odredbi stava (3) tačka b)' to confine st. 4 to buildings for which the Ministry would be competent only under tač. b, so that tač. a and c keep the request with the Ministry; that reading resolves the collision, but the text does not say it, and st. 4's own conditions (infrastructure, two or more municipalities) are met. Whether a building is 'od značaja za Kanton' or has a considerable effect on the environment is fixed by the Government's regulation (st. 6), not read here (not in corpus/): a formalization should take it as given for the witness or as an open term decided by that regulation. The urban planning consent has the same structure (čl. 71 st. 3 with čl. 64 st. 3, and the exception of čl. 71 st. 4 from tač. b, with the further condition 'ako ista čini zasebnu funkcionalnu cjelinu'); for the building permit čl. 108 st. 2 sends every building of čl. 64 st. 3 to the Ministry with no exception, which does not collide with a municipal location information (different acts). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+  "found_in": "MH-155",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0547",
+    "theorem": "BihLaw.Findings.Bih0547.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0547CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0547CrossCheck.conflict",
+      "issue": "MH-626"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "od značaja za Kanton",
+      "article": "čl. 64 st. 3 tač. a",
+      "decided_by": "the Government of the Canton, by the special regulation of čl. 64 st. 6 (not in corpus/)",
+      "why": "the law leaves the list of buildings and interventions of significance for the Canton to the Government's regulation"
+    }
+  ]
+}

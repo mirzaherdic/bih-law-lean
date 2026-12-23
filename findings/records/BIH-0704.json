@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0704",
+  "title": "Minimum conditions for full professor: 'uspješno mentorstvo' of second- and third-cycle candidates (Okvirni zakon o visokom obrazovanju čl. 28) vs 'uspješno mentorstvo ili komentorstvo' (ZDK Zakon o visokom obrazovanju čl. 83 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 28",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "te uspješno mentorstvo kandidata za stepen drugog i trećeg ciklusa."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 83 tač. a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "te uspješno mentorstvo ili komentorstvo kandidata za stepen drugog i trećeg ciklusa;"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 83 tač. b",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "te mentorstvo kandidata za stepen drugog ciklusa;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "The senate electing full professors. The framework law's minimum conditions for full professor include successful mentorship of candidates for the second- and third-cycle degree (čl. 28). The ZDK law copies the conditions word for word but accepts 'mentorstvo ili komentorstvo' (čl. 83 tač. a), while for associate professor it asks for mentorship alone (tač. b), so the act itself treats co-mentorship as something other than mentorship. Witness: an associate professor with a full election period, two books and eight papers since his election, who was co-mentor (not mentor) of one master's and one doctoral candidate who defended: the ZDK law lets the senate elect him full professor, the framework's minimum condition is not met. Same shape as a limb of the certified BIH-0327 (RS) and of BIH-0665 (TK, candidate). Doubts: the framework does not define 'mentorstvo'; a co-mentor shares the mentoring, and a certify session may hold a co-mentorship to be a mentorship in the framework's sense (then no collision). Binding force: the framework law binds the cantons by its own words (čl. 63, harmonisation of cantonal laws); whether the State may bind the cantons in education is left open here as in the certified findings of the same shape; if it does not, the pair is a divergence, not a conflict.",
+  "found_in": "MH-176",
+  "found_at": "2026-12-20"
+}

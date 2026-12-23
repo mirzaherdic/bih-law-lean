@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0374",
+  "title": "Compulsory preschool year: preschool education in the year before primary school is compulsory for all children (state Okvirni zakon čl. 16 st. 1) vs the RS programme for children before school is organised for children not otherwise covered and run where enough children apply (RS čl. 30 st. 1, čl. 31 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 16 st. 1",
+      "quote": "U godini pred polazak u osnovnu školu, predškolski odgoj i obrazovanje obavezno je za svu djecu predškolskog uzrasta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 16 st. 2",
+      "quote": "Uvjete i načine finansiranja, programe i vrijeme trajanja predškolskog odgoja i obrazovanja, reguliraju odgovarajućim zakonom nadležne obrazovne vlasti."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "article": "čl. 30 st. 1",
+      "quote": "Program za djecu pred polazak u školu organizuje se za djecu koja nisu obuhvaćena nekim oblikom predškolskog vaspitanja i obrazovanja i koja nisu pohađala cjeloviti razvojni program"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "article": "čl. 31 st. 2",
+      "quote": "Izbor ustanove vrši se na osnovu broja prijavljene djece za pohađanje Programa iz člana 30. stav 1. ovog zakona"
+    }
+  ],
+  "explanation": "Drafted from lead 1 of the MH-144 notes on the RS preschool law. Addressees: the RS legislature and Ministry, institutions and parents. The claimed collision: 88/07 makes preschool education compulsory in the year before primary school. The RS law makes no attendance compulsory. Its programme is for children not otherwise covered (čl. 30 st. 1), lasts at least three months (st. 3), is attended by children who 'prijavi' (st. 6), and is run in institutions chosen by the number of children registered (čl. 31 st. 2). The RS primary law says a school 'može organizovati' such a programme (čl. 60 st. 1). Binding force: 88/07 čl. 3 obliges the competent education authorities of the RS, the cantons and Brčko District, and the institutions registered for preschool education, to apply and respect 'principe i norme utvrđene ovim zakonom'; čl. 51 obliged the RS, the cantons and the District to adopt harmonised laws within six months of its entry into force (21 November 2007, čl. 55); čl. 1 st. 2 forbids lowering its principles, aims and standards; čl. 53 st. 2 extends it to private institutions. Whether the State had the competence to bind them in preschool education is a constitutional question this draft does not decide. Text: RS 100/25 with 59/26 applied by hand; 88/07 as published.",
+  "rejected_reason": "No RS norm collides (rejected by prose). The RS law nowhere says that attendance is optional, and it does not forbid making it compulsory. It organises the programme for every child not otherwise covered (čl. 30 st. 1) and the Ministry funds it (čl. 105 st. 1), which fits compulsory attendance. 'Prijavi' and the choice of institutions by registrations describe how the programme is run, not a permission to stay away. What is missing is an RS rule making attendance compulsory: a duty on parents and a sanction such as Brčko čl. 51d. So the framework law's demand on the RS to legislate (čl. 16 st. 2, čl. 51) is unmet by omission. That is a failure to implement, which the method does not record as a conflict. The duration, at least three months, is left to the RS by čl. 16 st. 2. A session that finds an RS provision excluding compulsion may reopen it.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

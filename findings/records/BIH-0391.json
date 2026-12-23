@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0391",
+  "title": "National composition of USK police officers: by the 1991 census (USK Zakon o policijskim službenicima čl. 4) vs the composition of all employees of the Ministry and the Police Administration by the last census (USK Zakon o unutrašnjim poslovima čl. 5); no staffing meets both where the other employees are too few to offset the police officers' 1991 shares",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Struktura policijskih službenika u policijskom organu odražava nacionalni sastav stanovništva na teritoriji koju obuhvata Kanton prema popisu iz 1991. godine."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Sastav zaposlenih u Ministarstvu i Upravi policije odražava nacionalnu strukturu stanovništva na teritoriji koju obuhvata Kanton, prema posljednjem popisu stanovništva u Bosni i Hercegovini."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Ovaj Zakon primjenjuje se na policijske službenike zaposlene u Upravi policije Ministarstva unutrašnjih poslova Kantona (u daljem tekstu i za potrebe ovog Zakona: policijski organ)."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 73 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Policijski službenici su zaposlenici Uprave policije ovlašteni da primjenjuju policijske ovlasti, propisane Zakonom o policijskim službenicima Unsko-sanskog kantona i postupaju kao ovlaštena službena lica po posebnim propisima."
+    }
+  ],
+  "explanation": "Proved in MH-651 (BihLaw.Findings.Bih0391.conflict, GenuineConflict; conflict_of_gap for every situation of the class); cross-checked in MH-666 (BihLaw.Findings.Bih0391CrossCheck.conflict), see 'Cross-check (MH-666)' at the end. The model counts, for one people, the police officers of the police body and the other employees ZUP čl. 5 counts with them (all employees of the Ministry and the Administration together, or those of the Police Administration alone: the two readings differ only in that number). ZPS čl. 4 fixes the people's share among the police officers at its 1991 share, ZUP čl. 5 its share among all counted employees at its last-census share. conflict_of_gap: wherever the people's 1991 quota among the police officers alone exceeds its last-census quota among all counted employees, no staffing meets both, because the members among the police officers already exceed what the last census allows for all. The witness uses illustrative figures (1.000 police officers, 200 others, 300 and 50 per mille); the real headcounts and census figures are not legal texts and are not in corpus/, so whether the USK Ministry is in that class today is a fact the theorem does not decide (no_collision_many_others: with 5.000 others the two can be met). Priority: ZPS čl. 4 is the more special (its scope needs police officers, the ZUP's any employees: zps_moreSpecific), ZUP čl. 5 the later (13. 9. 2006 against 9. 9. 2016: zup_later), so unsettled_specialis_posterior. Express clause: ZUP čl. 73 st. 2 sentence 2 ('Radno pravni status policijskih službenika uređen je Zakonom o policijskim službenicima …') is not read as taking the composition out of čl. 5: st. 3 says the same of the civil servants and namještenici and st. 1 names only these three categories, so if the composition were part of 'radno pravni status' čl. 5 would have no case. The FBiH Constitution sides with ZPS čl. 4 (BIH-0390). Earlier notes (MH-153): Addressee: the director of the Police Administration, who recruits and appoints police officers (ZPS čl. 43, 58; ZUP čl. 26 st. 3 tač. g), and the minister, who decides on the other employees of the Ministry (ZUP čl. 24 st. 3 tač. d). ZPS čl. 4: the structure of the police officers in the police body reflects the national composition of the population of the canton's territory 'prema popisu iz 1991. godine'. ZUP čl. 5: the composition of the employees of the Ministry and the Police Administration reflects it 'prema posljednjem popisu stanovništva u Bosni i Hercegovini'. Police officers are employees of the Police Administration (ZUP čl. 73 st. 2; ZPS čl. 2 st. 1), so both provisions bind their composition. Witness: as in BIH-0390, a people whose share differs between the 1991 and the 2013 census results, and police officers who make up most of the employees of the Police Administration (a headcount not in corpus/), recruited to the 1991 shares (ZPS) while all employees of the Ministry and the Administration together must show the 2013 shares (ZUP). Priority: one legal order, one rank, two acts. Specialis points to ZPS čl. 4 (police officers only, a part of the employees ZUP čl. 5 covers); posterior points to ZUP čl. 5: the ZUP is the act of 2016 (13/16, in force on the eighth day after 1. 9. 2016), the ZPS the act of 2006 (14/06), and čl. 4 was not changed by the amending laws 31/18 (read in Službeni glasnik USK 31/18, which changes čl. 94, 122 and adds 104a–104b) or 8/24 (read in issue 8/24, item 314); 5/08 and 3/14, not read, are earlier than 2016 either way. An earlier special rule against a later general one is not settled (`unsettled_specialis_posterior`, docs/method.md). Neither yields expressly. The FBiH Constitution sides with ZPS čl. 4 (BIH-0390), which a certify session may note with `Prevails`, but superior rank does not settle a conflict between the two cantonal norms. Doubts: (1) the two provisions measure different groups: police officers (ZPS) and all employees of the Ministry and the Administration together (ZUP; or each of the two, a reading the text leaves open). No composition satisfies both only where the other employees are too few to make up the difference, which depends on headcounts not in corpus/, or if ZUP čl. 5 is read as binding every category of employees; (2) the census figures are not in corpus/ (BIH-0390). Text: ZPS 27/24 – prečišćeni tekst; ZUP 13/16 (čl. 5, 73 not amended). Cross-check (MH-666): certified. The second formalization (BihLaw.Findings.Bih0391CrossCheck.conflict, written and committed before the first module or this explanation was opened) proves the same genuine conflict with the same conditions: ZPS čl. 4 governs where the police organ has police officers (čl. 2 st. 1) and fixes their shares at the 1991 census shares; ZUP čl. 5 governs the employees of the Ministry and the Police Administration together, police officers included (čl. 73 st. 1, 2), and fixes their shares at the last census shares; 'odražava' read alike as shares equal to the census shares; the same class of situations (the second's no_staffing_of_excess is the first's conflict_of_gap: a group whose 1991 quota among the police officers exceeds its last-census quota among all employees); hypothetical census shares and headcounts, neither being in corpus/; ZUP čl. 73 st. 2 not read as a clause by which čl. 5 yields (the first: st. 3 would then leave čl. 5 no case; the second: the composition of the whole staff is not a police officer's labour-law status, and čl. 5 names the Police Administration's employees itself); the same priority (specialis to ZPS čl. 4, its scope needing police officers; posterior to ZUP čl. 5; unsettled_specialis_posterior). Differences, none of which removes the collision: (1) the second models all four groups and fixes the numbers of posts as the rulebook sets them (ZUP čl. 73 st. 4), a staffing being a filling of those posts; the first models one group and the headcounts as situation facts. The clash is the same, and the second shows each article alone can be met in its witness (police_satisfiable, ministry_satisfiable), so the collision is not an artefact of whole numbers. (2) Shares per cent (second) against per mille (first). (3) Dates: the first sets the ZPS at 13. 9. 2006 (14/06) and reports 31/18 and 8/24 as leaving čl. 4 unchanged; 14/06 and 31/18 are not in corpus/, so the second takes the ZPS's day of entry into force as a parameter bounded by its čl. 126 st. 5 ('nakon stupanja na snagu ovog Zakona, a prije 1. 1. 2007. godine') and proves the conflict for every such day; Norm.enacted is the act's entry into force, so the amending laws do not change it. The second adds settled_of_later: were the ZPS dated after 9. 9. 2016 it would be both special and later and the collision settled, so the conflict rests on the ZUP being the later act. (4) Both note the reading of ZUP čl. 5 as each body separately (the Police Administration's own staff) gives the same collision with the Police Administration's other employees as the offsetting group. Doubt left as it was: whether the USK Ministry is in the class today depends on its headcounts and on the 2013 census shares, facts not in corpus/.",
+  "found_in": "MH-153",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0391",
+    "theorem": "BihLaw.Findings.Bih0391.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0391CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0391CrossCheck.conflict",
+      "issue": "MH-666"
+    }
+  }
+}

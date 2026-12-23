@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0546",
+  "title": "Public call on inspection of the conceptual design 'ukoliko u postupku sudjeluje više od 10 stranaka iz stava (2) ovog člana' (USK Zakon o prostornom uređenju i građenju čl. 71a st. 6): st. 2 reads only 'Briše se.' and names no parties, so no procedure has more than ten of them",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71a st. 6",
+      "quote": "Izuzetno, ukoliko u postupku sudjeluje više od 10 stranaka iz stava (2) ovog člana, organ kod kojeg se vodi postupak izdavanja urbanističke saglasnosti poziva stranke radi uvida u idejni projekat putem javnog poziva."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71a st. 2",
+      "quote": "Briše se."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+      "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+      "article": "čl. 71a st. 4",
+      "quote": "Nadležni organ kod kojeg se vodi postupak izdavanja urbanističke saglasnosti dužan je stranke u postupku pozvati na uvid u idejni projekat javnim pozivom, koji sadrži mjesto i vrijeme uvida u projekat, naziv investitora, te vrstu i lokaciju građevine."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ukoliko u postupku sudjeluje više od 10 stranaka iz stava (2) ovog člana",
+    "why_unsatisfiable": "čl. 71a st. 2 reads in full 'Briše se.' and names no person or class of persons, so no party is one 'iz stava (2)' and more than ten such parties never take part in a procedure; the condition of st. 6 can never hold"
+  },
+  "explanation": "Proved in MH-625 (BihLaw.Findings.Bih0546.defect : DeadRule) and cross-checked in MH-626 (BihLaw.Findings.Bih0546CrossCheck.defect : DeadRule), written from the claim and čl. 71a without the first module. Both take the strict reading: a party 'iz stava (2)' is one whom st. 2 makes a party (the cross-check: as 'u roku iz stava (5) ovog člana' in st. 7 and 'u roku iz stava (8) ovog člana' in čl. 64 st. 9 name what that paragraph provides); st. 2 ('Briše se.') makes no one a party, st. 3 (the Municipality or the Canton) is the only paragraph of čl. 71a that does, so the number of such parties is 0 in every procedure and 'više od 10' never holds; both show the loose reading (all parties to the procedure) would make the rule live with eleven parties (loose_live, repaired_live). Differences, none affecting the result: the first module classifies parties by kind (investor, Municipality or Canton, other) and which paragraph describes each kind; the cross-check by the provision that makes each a party (čl. 71a st. 3 or a provision outside čl. 71a). The cross-check adds that even if the Municipality and the Canton were counted with st. 2's class ('smatra se i'), they are two, not more than ten, and st. 3 is itself dead (BIH-0545). The first module reads 'Izuzetno' as an exception to the invitations of st. 5, the cross-check notes that st. 4 already requires a public call; neither is a condition of st. 6. Certified on the strict reading. Lean: a procedure is the list of its parties by kind (the investor of st. 8, 'Općina, odnosno Kanton' of st. 3, any other party); which paragraph of čl. 71a describes which kind (st. 3 the Municipality or the Canton; st. 2, 'Briše se.', none; no other paragraph says who is a party); 'stranke iz stava (2)' on the strict reading (BIH-0408: a party the paragraph names or describes) are the parties of a kind st. 2 describes, so their number is 0 in every procedure (none_from_st2) and 'više od 10' never holds. Control: on the loose reading ('stranke iz stava (2)' as all the parties to the procedure, i.e. those st. 2 presumably listed before 3/16 deleted it) a procedure with eleven parties falls under st. 6 (loose_live). The loose reading takes its meaning from a text the law no longer contains, so it is stated, not taken; the cross-check should say which reading it takes. Earlier note (MH-155): Found in MH-155 (lead of the MH-154 extraction). St. 6 lets the authority invite the parties to inspect the conceptual design by a public call, 'exceptionally', where more than ten parties 'iz stava (2)' take part. St. 2 was deleted by an amending law before the consolidated text 8/25 ('Briše se.', see BIH-0545). On the reading the project takes for this formula (BIH-0408: 'lice iz stava N.' is a person the paragraph names or describes), no party is 'iz stava (2)', and the rule's condition never holds. Doubt and practical effect: st. 4 already obliges the authority to invite the parties by a public call in every procedure, and st. 5 adds individual invitations 'strankama iz stava (2)' (an invitation to nobody on the same reading, which leaves the public call of st. 5 intact, so st. 5 is not dead); the loss of st. 6 changes nothing an authority must do. On a loose reading ('stranke iz stava (2)' as the parties st. 2 used to list, i.e. the parties to the procedure) st. 6 has cases (a procedure with eleven parties), and a cross-check should state which reading it takes, as BIH-0408 did. The deleted text was not read (amending laws 3/16 to 1/25 not in corpus/). Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied by hand, MH-154; not an official consolidation as it stands, meta.json).",
+  "found_in": "MH-155",
+  "found_at": "2026-12-18",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0546",
+    "theorem": "BihLaw.Findings.Bih0546.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0546CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0546CrossCheck.defect",
+      "issue": "MH-626"
+    }
+  }
+}

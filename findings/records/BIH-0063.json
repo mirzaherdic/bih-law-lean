@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0063",
+  "title": "Work booklet on termination: returned at the latest within five days of the end of employment (Pravilnik o radnoj knjižici čl. 5 st. 2) vs handed over 'prilikom prestanka radnog odnosa' and never withheld (Zakon o radu čl. 262)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о радној књижици",
+      "gazette": "Službeni glasnik Republike Srpske 31/16",
+      "article": "čl. 5 st. 2",
+      "url": "https://web.archive.org/web/20240424180811id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-knjizica.pdf",
+      "quote": "Најкасније у року од пет дана од дана престанка радног односа послодавац враћа раднику радну књижицу са уписаним подацима о трајању радног односа."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 262 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Prilikom prestanka radnog odnosa radnika, poslodavac je dužan da u radnu knjižicu upiše vrijeme koje je radnik proveo u radnom odnosu i da to ovjeri svojim potpisom i pečatom i da mu preda radnu knjižicu uz potvrdu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 262 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Poslodavac ne može zadržati radnu knjižicu radnika ni u slučaju ako prema radniku ima bilo kakvo potraživanje"
+    }
+  ],
+  "explanation": "Lead from MH-70: the rulebook lets the employer return the booklet up to five days after employment ends, while the law requires the entry, certification and handover on termination and forbids withholding it. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). Text of the rulebook: the Ministry's posting of the gazette page (Wayback Machine), corpus/SOURCES.md 'Labour bylaws'.",
+  "rejected_reason": "Both can be honoured and no conduct the rulebook allows is one the law forbids: 'prilikom prestanka' ties the duty to the termination without fixing its day (it cannot mean the same day where employment ends by force of law, on death or by delivery on the notice board), and five days is an outer limit within that occasion; čl. 262 st. 2 forbids withholding the booklet as leverage for a claim, not the time needed to make the entry. Returning the booklet on the day employment ends honours both.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

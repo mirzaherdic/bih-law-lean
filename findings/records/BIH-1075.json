@@ -1,0 +1,36 @@
+{
+  "id": "BIH-1075",
+  "title": "Secondary schools sharing a building to unite their management and administration 'Danom stupanja na snagu ovoga zakona' (Srednjobosanski kanton Zakon o srednjoj školi čl. 9a st. 1, inserted by 17/04): read in the act, that day was in 2001, three years before the duty existed",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 9a st. 1",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-izmjenama-i-dopunama-zakona-o-srednjem-skolstvu.pdf",
+      "quote": "Danom stupanja na snagu ovoga zakona, ujedinit će se rukovodstvo i uprava u svim školama koje koriste istu školsku zgradu"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 127",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "quote": "Ovaj zakon stupa na snagu osmoga dana od dana objavljivanja"
+    }
+  ],
+  "explanation": "Found in MH-855 (documentation/leads/mh-855-sbk-secondary.md). Text: the Bosnian edition of the Zakon o srednjoj školi 11/01 with 17/04 (in force 31 December 2004) applied in MH-766, transcribed from the Ministry's scans (no consolidated text). The amending law 15/12 is missing; corpus meta.json infers that it rewrote čl. 64 only, so a change to the provisions cited here is unlikely but not excluded. 17/04 čl. 4 inserted čl. 9a. Inside the act 'ovaj zakon' is the Zakon o srednjoj školi, whose entry into force čl. 127 fixes: the eighth day from publication in 11/01 (24 August 2001), 1 September 2001. The duty arose on 31 December 2004, when 17/04 entered into force (or on 4 August 2004, counting from the High Representative's Decision that 17/04 confirms), so no union carried out after the duty arose falls on the day it names. Same shape as the certified BIH-0556 to BIH-0558 (Posavski) and BIH-0443 and BIH-0444 (RS); the primary school law has the same sentence (čl. 4a st. 1, MH-852). Doubts: the legislature evidently meant the day the amending law entered into force, and on that reading the duty could be met; the finding rests on the literal reading of the words in the act they stand in. The sentence may also be read as ordering the union by operation of law, with no conduct of the schools needed.",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "Two public secondary schools that use the same school building on 31 December 2004, the day čl. 9a entered into force.",
+    "why_impossible": "The union is to happen on the day 'ovoga zakona' entered into force. In the act the sentence stands in, that day is 1 September 2001 (čl. 127, publication in 11/01 on 24 August 2001), which had passed when the duty was enacted by 17/04."
+  },
+  "found_in": "MH-855",
+  "found_at": "2026-12-22"
+}

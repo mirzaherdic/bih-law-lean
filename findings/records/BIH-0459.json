@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0459",
+  "title": "Remuneration of management board members of health institutions in Županija Posavska: set by the cantonal Minister of Health (ZP Zakon o zdravstvenoj zaštiti čl. 40 st. 4, applied by the minister's Odluka 4/23 for the hospital, the Zavod and the domovi zdravlja) vs set by the cantonal government on the minister's proposal for cantonal institutions and by the municipal council for municipal ones (FBiH Zakon o zdravstvenoj zaštiti čl. 64 st. 12 and 13)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 40 st. 4",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Visinu nadoknade za rad članova Upravnog vijeća utvrđuje Županijski ministar zdravstva, a isplaćuje se iz sredstava zdravstvene ustanove."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 64 st. 12",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Mjesečnu naknadu za rad predsjednika i članova upravnog odbora zdravstvenih ustanova iz stava 4. ovog člana utvrđuje vlada kantona, na prijedlog kantonalnog ministra."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 64 st. 13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Mjesečnu naknadu za rad predsjednika i članova upravnog odbora zdravstvenih ustanova iz stava 5. ovog člana utvrđuje opštinsko vijeće, na prijedlog opštinskog načelnika."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Odluka o utvrđivanju visine naknade upravnih vijeća zdravstvenih ustanova u Županiji Posavskoj",
+      "gazette": "Narodne novine Županije Posavske 4/23",
+      "article": "čl. I",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2023/Narodne novine ŽP br. 4_.pdf)",
+      "quote": "Ovom Odlukom utvrđuje se visina mjesečne neto naknade upravnih vijeća zdravstvenih ustanova u Županiji Posavskoj kako slijedi:"
+    }
+  ],
+  "explanation": "Proved in MH-591 on the readings stated here (BihLaw/Findings/Bih0459.lean). Found in MH-541 (recorded as a permission conflict; formalized as a duty conflict, see Readings). Situation: the monthly fee of the board members of a health institution owned by Županija Posavska (founded by the Assembly of the Županija, cantonal čl. 34 st. 1) is fixed, as the cantonal minister did for the Županija's institutions by the Odluka 4/23, adopted 'Na temelju članka 40. stavak 4.' and applied from 1.4.2023. Why it collides: cantonal čl. 40 st. 4 has the cantonal Minister of Health fix it ('utvrđuje Županijski ministar zdravstva'); federal čl. 64 st. 12 has the cantonal government fix it on the minister's proposal ('utvrđuje vlada kantona, na prijedlog kantonalnog ministra'). One act cannot be fixed both by the minister alone and by the government. For a municipal institution federal st. 13 gives the act to the municipal council on the municipal head's proposal (conflict_municipal). Two legal orders, neither yields: unsettled_of_order_ne. Does the federal allocation exclude a ministerial act? Yes, on its words: st. 12 gives the minister one role, the proposal, and the act that fixes the fee to the government; st. 11–13 assign the act for each kind of owner to a collegial body on a proposal. A fee fixed by the minister alone is not fixed by the government on the minister's proposal, and the minister's decision (in force on adoption) is a final act, not a proposal. Readings: both provisions are read as competence norms naming the one body that fixes the fee, a duty on who fixes it, so the kind is duty_conflict. The cantonal 'Upravno vijeće' and the federal 'upravni odbor' are the same board (cantonal čl. 40 st. 1, federal čl. 64 st. 1). Cantonal čl. 40 st. 3 has members appointed 'sukladno važećim propisima Federacije Bosne i Hercegovine', but st. 4 on the fee has no such words; the federal st. 12 has no proviso for cantonal law; no constitutional priority clause is encoded, as in MH-588's BIH-0458 and BIH-0461. Where the texts agree (the fee is paid from the institution's funds: cantonal st. 4, federal st. 14) nothing collides. Controls (module): the federal rule for canton-owned institutions does not reach a municipal one, and the two federal allocations never govern the same institution. The witness is stated for an institution owned by the Županija, without naming one: ownership of the institutions the Odluka lists was not checked against their founding acts. Dates: cantonal čl. 40 st. 4 is the text of 6/03 (the amending laws edited only st. 2 and 3, each as one paragraph, so st. 4 kept its number and words); federal čl. 64 is the text of 46/10; both govern from 2010. Cross-checked in MH-594 (BihLaw.Findings.Bih0459CrossCheck.conflict and conflict_municipal; GenuineConflict, unsettled_of_order_ne; control no_collision_private), written from the claim and the articles before the first module was opened. Certified: both modules read cantonal čl. 40 st. 4 and federal čl. 64 st. 12 (and st. 13) as naming the one body that fixes the board members' remuneration, a duty, so the kind is duty_conflict: the cantonal minister against the cantonal government on the minister's proposal for an institution owned by the canton, and against the municipal council for a municipal one; both treat the cantonal 'Upravno vijeće' and the federal 'upravni odbor' as the same board, read cantonal st. 3's 'sukladno važećim propisima Federacije' as concerning appointment only and federal st. 17 as concerning election, recall and mandate, and use the Odluka 4/23 only as evidence that the cantonal rule is applied. Witnesses: an institution founded and owned by the Županija (the cross-check names the Županijska bolnica u Orašju as an example; the first module names none, its ownership not being checked against the founding act) and a municipal dom zdravlja. Differences, none of which matters: the cross-check takes as conduct the setting body only, where the first module also records who proposed; it keeps 'in the competence of the Županija, a Grad or an Općina' and the owner as separate facts.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0459",
+    "theorem": "BihLaw.Findings.Bih0459.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0459CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0459CrossCheck.conflict",
+      "issue": "MH-594"
+    }
+  }
+}

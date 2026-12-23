@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0601",
+  "title": "Annual leave of a Posavski police officer with exactly five years of insurance service: increased by 2 working days 'od 3 do 5 godina' (ZP Zakon o policijskim službenicima čl. 108 st. 2 tač. a) vs by 4 working days 'od 5 do 10 godina' (tač. b); the bands also share 10, 15 and 20 years",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 17/25",
+      "article": "čl. 108 st. 2 tač. a",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+      "quote": "Polazni temelj godišnjeg odmora policijskog službenika iz stavka (1) ovog članka, uvećava se ovisno o dužini staža osiguranja sa efektivnim trajanjem i ostalim uvjetima na slijedeći način: a) od 3 do 5 godina = 2 radna dana;"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 17/25",
+      "article": "čl. 108 st. 2 tač. b",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+      "quote": "Polazni temelj godišnjeg odmora policijskog službenika iz stavka (1) ovog članka, uvećava se ovisno o dužini staža osiguranja sa efektivnim trajanjem i ostalim uvjetima na slijedeći način: … b) od 5 do 10 godina = 4 radna dana;"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 17/25",
+      "article": "čl. 108 st. 5",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 17.pdf)",
+      "quote": "Trajanje i raspored godišnjih odmora za tekuću godinu utvrđuju se rješenjem koje donosi ravnatelj policije na početku tekuće godine za svakog policijskog službenika."
+    }
+  ],
+  "explanation": "Found in MH-162 (Posavski internal affairs candidate search). Raw collision of the discovery schedule scripts/discovery/schedules/zp-zps-108.json (fresh Lean search in MH-162, BihLaw/Discovery/ZpZps108.lean: overlaps at 5, 10, 15 and 20 years, each with the verdict GenuineConflictAt; no gap from 3 years up), reread against the article. Addressee: the police director, who fixes each officer's leave for the year by rješenje (čl. 108 st. 5). St. 2 increases the base leave of st. 1 by the officer's insurance service of effective duration in bands: tač. a 'od 3 do 5 godina = 2 radna dana', tač. b 'od 5 do 10 godina = 4 radna dana', tač. c 'od 10 do 15' 5 days, tač. d 'od 15 do 20' 6 days, tač. e 'od 20 do 25' 8 days, tač. f 'više od 25' 10 days. Witness: an officer with exactly five years of effective insurance service at the start of the year. Read 'od … do' as both ends inclusive (the method's reading of 'od' and 'do'), tač. a gives an increase of two working days and tač. b of four; the bands are alternatives (each says by how much the leave 'uvećava se' for that service), and the rješenje fixes one duration, so no decision honours both. Priority: one act and date; neither band contains the other; no clause decides (the ZPS has no more-favourable-rule clause such as USK ZPS čl. 97 st. 2, which settled BIH-0392). The same holds at 10 (tač. b 4 vs tač. c 5 days), 15 (5 vs 6) and 20 years (6 vs 8); they are not recorded one by one. Doubt: 'do 5 godina' may be read as exclusive where the next band begins with the same number ('od 5'), which removes every collision; the text does not say which. Severity low: two days of leave at four points of a career.",
+  "found_in": "MH-162",
+  "found_at": "2026-12-19"
+}

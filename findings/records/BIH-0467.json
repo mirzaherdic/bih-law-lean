@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0467",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 50 st. 1 and 2 forbid the legal successor in a merger or absorption to use the merged or absorbed taxpayer's tax loss, while Zakon o porezu na dobit čl. 26 st. 2 passes the merged and absorbed taxpayers' rights to the successors and čl. 27 st. 2 determines the liability as if there had been no status change where taxation is continuous.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 26 st. 2",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Prava i obaveze spojenih, pripojenih ili podijeljenih obveznika preuzimaju pravni sljednici iz porezno-pravnog odnosa."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 27 st. 2",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Ukoliko postoji kontinuitet u oporezivanju prilikom spajanja, pripajanja, podjele i promjene oblika pravnog lica, te obveznik nastavlja djelatnost, porezna obaveza se utvrđuje na način kao i da nije bilo statusne promjene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 50 st. 2",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Porezni obveznik kojem se pripaja drugi porezni obveznik, ne može koristiti porezni gubitak pripojenog kao umanjenje svoje buduće porezne osnovice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 50 st. 1",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Porezni obveznik - pravni sljednik spojenih poreznih obveznika ne može koristiti porezni gubitak poreznog obveznika koji je spojen kao umanjenje svoje buduće porezne osnovice."
+    }
+  ],
+  "explanation": "Proved in MH-577 on the reading stated here; cross-checked in MH-582 (below). Situation: company A, an FBiH taxpayer, showed a tax loss of 200.000,00 KM in its 2023 tax balance and has not used it; in 2025 it is absorbed by company B, which keeps A's book values of assets and liabilities (continuity, law čl. 27 st. 3) and carries on A's activity; B wants to deduct A's loss in its 2025 tax balance. Why it collides: under law čl. 25 st. 1 the loss 'može koristiti za umanjenje porezne osnovice u budućim obračunskim periodima, a ne duže od pet godina'; čl. 26 st. 2 passes the rights of the merged and absorbed taxpayers to the successors, and with continuity and continued activity čl. 27 st. 2 determines the liability 'kao i da nije bilo statusne promjene', so B may deduct A's loss within the five years. Rulebook čl. 50 st. 2 forbids the absorbing taxpayer to use the absorbed taxpayer's loss (st. 1 the same for a merger: conflict_merger). The rulebook forbids what the law allows (duty against permission); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). The rulebook itself keeps the loss with continuity only for a change of form (čl. 50 st. 4). Readings: a carried-forward tax loss is read as a right 'iz porezno-pravnog odnosa' within čl. 26 st. 2, and čl. 27 st. 2 as reaching the successor's use of the predecessor's loss; the law's permission is encoded with continuity and continued activity, so the claim does not rest on čl. 26 st. 2 alone. Doubts: both readings could be contested (the law has no anti-loss-trafficking rule either way); on a reading that keeps losses out of both provisions there is no collision. Division (st. 3) is left out: a loss split among successors needs a rule on the split that neither text gives. Date: no amending rulebook touches čl. 50 (88/16 text, read in MH-567 against the amending acts' instructions), law čl. 25 to 27 are the 15/16 text: both govern since 2016. Controls in the module: no collision without continuity of taxation (no_collision_without_continuity) or for a change of legal form (no_collision_change_of_form). Cross-checked in MH-582 (BihLaw.Findings.Bih0467CrossCheck.conflict for the merger, rulebook čl. 50 st. 1, and conflict_absorption for st. 2; GenuineConflict, unsettled_of_rank_ne; controls no_collision_without_continuity, no_collision_expired), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict for the merger and for the absorption, on the same conditions: merger or absorption, the predecessor's loss shown in its tax balance, arisen in the Federation and within five years (čl. 25 st. 1, 3, 4), continuity of taxation (book values kept, čl. 27 st. 3) and the activity continued (čl. 27 st. 2). Both read the loss carry-forward as a right 'iz porezno-pravnog odnosa' passed by čl. 26 st. 2 and čl. 27 st. 2 as reaching its use by the successor, encode the law's permission with continuity so the claim does not rest on čl. 26 st. 2 alone, and the rulebook's paragraphs as prohibitions with no continuity condition. Differences, none of which removes the collision: (1) the first's main theorem is the absorption (conflict) and the merger conflict_merger; the second's the reverse. (2) The second splits the loss flags (shown, within five years, arisen in the Federation) and adds division to the status-change type (outside both norms); the first has one flag and change of form. (3) The second's rulebook norms ask only that the predecessor had a loss, the first's that it is usable; the collision needs a usable loss in both. The doubt the first records (a reading that keeps losses out of čl. 26 st. 2 and čl. 27 st. 2 removes the collision) is shared: the second rests on the same reading.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0467",
+    "theorem": "BihLaw.Findings.Bih0467.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0467CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0467CrossCheck.conflict",
+      "issue": "MH-582"
+    }
+  }
+}

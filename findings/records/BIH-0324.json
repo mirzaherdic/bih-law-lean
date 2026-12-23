@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0324",
+  "title": "Re-election of a lector and a senior assistant at a university: lector without re-election, senior assistant re-elected only after a doctorate (Okvirni zakon o visokom obrazovanju čl. 33 st. 1) vs both may be re-elected once, with no doctorate condition (RS Zakon o visokom obrazovanju čl. 89 tač. 4 and 5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 1",
+      "quote": "Period na koji se bira akademsko osoblje na univerzitetu je: … viši asistent na period od pet godina s mogućnošću ponovnog izbora isključivo ako postigne stepen trećeg ciklusa; … lektor na period od pet godina bez mogućnosti reizbora;"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 89 tač. 4",
+      "quote": "viši asistent – na period od pet godina, sa mogućnošću jednog ponovnog izbora,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 89 tač. 5",
+      "quote": "lektor – na period od pet godina, sa mogućnošću jednog ponovnog izbora."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 79 st. 8",
+      "quote": "Saradnička zvanja na univerzitetu su: asistent, umjetnički saradnik, viši asistent, viši umjetnički saradnik i lektor"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-519 (BihLaw.Findings.Bih0324.conflict for the lector, conflict_seniorAssistant for the senior assistant; genuine: state law against entity law, unsettled_of_order_ne; control no_collision_with_doctorate: a senior assistant who has reached the third cycle collides with nothing). Situation: a member of a university's academic staff in Republika Srpska whose term ends and who stands for the same title: the title (lector or senior assistant), the number of earlier elections to it, and whether he has reached the third cycle. Conduct: whether the senate re-elects him. Framework čl. 33 st. 1: 'lektor … bez mogućnosti reizbora' (a prohibition) and 'viši asistent … s mogućnošću ponovnog izbora isključivo ako postigne stepen trećeg ciklusa' ('isključivo' makes it a prohibition without the third cycle; no a contrario reading of a bare permission is needed). RS čl. 89 tač. 5 and 4: lector and senior assistant 'sa mogućnošću jednog ponovnog izbora', permissions with no third-cycle condition (čl. 81 st. 1 tač. 5 asks only for the second cycle or a master's degree). Witnesses: a lector elected once, and a senior assistant elected once without a doctorate; the RS law allows their re-election, the framework forbids it. Reading: čl. 33 st. 1 regulates the terms and re-election itself and is not a minimum guarantee left to RS law (čl. 63 st. 2 leaves to RS law only what the framework does not regulate); a cross-check that reads it as a minimum removes the collision. RS čl. 138 st. 1 (titles under the earlier law kept until their terms end) does not govern re-election. Doubt, the State's competence (from MH-146, not decided here): education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities (čl. III st. 3 tač. a); no provision in corpus ranks a state framework law above entity law, so Lean proves no Prevails here and the conflict is genuine only in the sense that no reconciling rule decides it. The finding takes the framework law as binding on its own terms (čl. 63 st. 1) and is a defect only if it binds; a cross-check should keep this doubt in explanation. Cross-checked in MH-526 (BihLaw.Findings.Bih0324CrossCheck.conflict for the lector, conflict_seniorAssistant for the senior assistant; GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 33 st. 1 'bez mogućnosti reizbora' and 'isključivo ako postigne stepen trećeg ciklusa' as prohibitions and RS čl. 89 tač. 4 and 5 'sa mogućnošću jednog ponovnog izbora' as permissions with no degree condition (čl. 81 st. 1 tač. 5 and 6 ask for the second cycle), and both prove the conflict for a lector elected once and for a senior assistant elected once without a doctorate. Differences, none of which removes the collision: (1) the second module writes one duty for both titles (the third-cycle condition in the compliance condition) and one permission for both, the first two pairs of norms (the third cycle in the senior assistant's scope); the two are equivalent on these situations. (2) The second counts earlier re-elections (0), the first earlier elections (1). (3) The second adds the theological exceptions (framework čl. 65, RS čl. 150 st. 1) and the university and RS conditions into the scopes. RS čl. 138 (titles under the earlier law kept until their terms end; election conditions for those past half their term) governs neither the number of re-elections nor a person elected under the 2020 law, as both witnesses are. The State's competence doubt above is unchanged and not decided by either module: both take the framework law as binding on its own terms (čl. 63 st. 1) and prove only that no reconciling rule decides the collision; Lean proves no Prevails. Certified means proved twice from formal versions of the texts, not that the State could bind the entity in higher education. Candidate's analysis (MH-146): Candidate only, not formalized. MH-144 framework lead 21 and RS lead 19. Addressee: the senate of a university in Republika Srpska electing academic staff (čl. 54 st. 1 tač. 11, čl. 95 st. 3). What each provision requires: framework čl. 33 st. 1 elects a senior assistant (viši asistent) for five years 'with the possibility of re-election only if he attains the third-cycle degree', and a lector for five years 'without the possibility of re-election'. RS čl. 89 elects both for five years 'sa mogućnošću jednog ponovnog izbora', with no doctorate condition for the senior assistant. Witness 1: a lector at the University of Banja Luka whose five-year term ends in 2026 applies in the re-election competition and meets the RS conditions (čl. 81 st. 1 tač. 6). RS law allows the senate to re-elect him once; the framework forbids any re-election of a lector. Witness 2: a senior assistant with a second-cycle degree and no doctorate, at the end of his first five-year term. RS law allows one re-election; the framework allows re-election only after the doctorate. In both cases the RS law permits an election the framework forbids. Why the framework binds here: čl. 63 st. 1 obliges RS laws on higher education to be harmonised with it; the cited framework article addresses the institutions themselves, not only the legislator. Whether the state was competent to bind entity higher-education law at all is a constitutional question not decided here; čl. 63 st. 2 leaves to RS law only matters the framework does not regulate. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) framework čl. 33 might be read as setting only minimum guarantees, leaving re-election rules to RS law (čl. 63 st. 2); its 'bez mogućnosti reizbora' and 'isključivo ako' are prohibitions, not minima. (2) Transitional rules: RS čl. 138 st. 1 keeps titles elected under the earlier law until their terms end; it does not reach re-election. (3) The RS titles umjetnički saradnik and viši umjetnički saradnik (čl. 79 st. 8, čl. 89 tač. 1 and 3) have no framework counterpart; that is noted separately, not claimed here. The Brčko law (čl. 120 st. 1 tač. b and c) copies the framework, so no Brčko pair. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. RS law as in corpus: 67/20 with 107/24 applied by hand (MH-240), checked against both gazette pages, not an official consolidated text. 107/24 did not change čl. 89; it changed čl. 79 st. 5–7, not st. 8.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0324",
+    "theorem": "BihLaw.Findings.Bih0324.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0324CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0324CrossCheck.conflict",
+      "issue": "MH-526"
+    }
+  }
+}

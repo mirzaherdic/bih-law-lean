@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0092",
+  "title": "Liability of an external administrator: liable to the bank for damage unless he proves he acted conscientiously, through ZoB čl. 171 st. 8 and čl. 56 st. 9, vs not liable unless intent or gross negligence is proven by a final decision (Zakon o Agenciji FBiH čl. 8 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 171 st. 8",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Na eksternog upravnika primjenjuju se odredbe ovoga zakona koje se odnose na odredbe člana 67. stav (1) ovoga zakona i odredbe čl. 55. i 56. ovoga zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 56 st. 9",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Članovi nadzornog odbora banke solidarno odgovaraju banci za štetu koja nastane kao poslјedica činjenja, nečinjenja ili propuštanja ispunjavanja njihovih dužnosti, osim ako ne dokažu da su u ispunjavanju svojih dužnosti obavlјanja nadzora nad upravlјanjem bankom postupali savjesno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/17",
+      "article": "čl. 8 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+      "quote": "ne odgovaraju za štetu koja nastane prilikom obavlјanja dužnosti u primjeni propisa kojima se uređuju banke"
+    }
+  ],
+  "explanation": "An external administrator appointed by the Agency (ZoB čl. 171) negligently, but not grossly, lets a collateral lapse, and the bank sues him. ZoB čl. 171 st. 8 applies čl. 56 to him, and čl. 56 st. 9 makes him liable unless he proves he acted conscientiously (ordinary fault, burden on him). The Zakon o Agenciji čl. 8 st. 2 names 'privremene/eksterne upravnike' and excludes their liability unless a final decision proves intent or gross negligence (and st. 3 keeps that after their duties end). The court cannot both award and refuse the claim. Reconciling attempt: čl. 171 st. 8 cites only čl. 67 st. 1 of the management-board article (duties, not liability), which hints that only duties were meant; but it imports čl. 55 and 56 whole, liability paragraph included. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general (it covers the Agency, its staff, advisers, administrators and liquidators): unsettled (posterior generalis against prior specialis). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-122 (BihLaw.Findings.Bih0092.conflict, GenuineConflict by unsettled_specialis_posterior): the fault standards are the deontic content (ZoB: liable exactly when due care is not proven; ZoA: liable only if intent or gross negligence is proven by a final decision), the scopes the persons and damage governed (ZoB: external administrators only; ZoA: every person of čl. 8 st. 2), so ZoB is strictly narrower; witness: ordinary negligence. ZoB čl. 67 st. 3 is not applied to the administrator (čl. 171 st. 8 cites only čl. 67 st. 1). Cross-checked in MH-325 (BihLaw.Findings.Bih0092CrossCheck, written before reading this module): the same two duties of the court (ZoB čl. 171 st. 8 with čl. 56 st. 9: liable unless he proves conscientious conduct; ZoA čl. 8 st. 2: not liable unless intent or gross negligence is proven by a final decision), the same witness (ordinary negligence of an external administrator, damage to the bank, no proof of due care) and the same priority proof (`unsettled_specialis_posterior`). Same readings: čl. 56 applies whole through čl. 171 st. 8, liability paragraph included, while čl. 67 is imported only in st. 1. Differences, none removing the conflict: the cross-check's ZoB scope also names the bank as the damaged party and the damage as following from a breach of duty (this module's 'damageInDuties' covers both), and it adds ZoA čl. 52 as an exception (not met in the witness). Its ZoA duty reads 'liable exactly when intent or gross negligence is finally established', which overstates čl. 8 st. 2: the article only excludes liability outside those cases, and whether the person is then liable follows from the general rules; this module's 'liable only if proven' is the right reading. The two readings agree in the witness, so the conflict stands either way. The cross-check also proves that where gross fault is established and due care is not proven both norms make him liable (`agree_on_gross`): the collision is the band of ordinary negligence.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0092",
+    "theorem": "BihLaw.Findings.Bih0092.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0092CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0092CrossCheck.conflict",
+      "issue": "MH-325"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-1087",
+  "title": "Adult education providers registered in Srednjobosanski kanton to align their general acts 'u roku od jedne godine od dana stupanja na snagu ovoga zakona' (Zakon o obrazovanju odraslih osoba čl. 47a st. 1, inserted by 10/21): read in the act, the year ended on 22 April 2018, more than three years before the duty existed (20 October 2021)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih osoba",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/17, 10/21",
+      "article": "čl. 47a st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2021/Slubene%20novine%20SBK%20br.10%20%20-%202021.pdf",
+      "quote": "Organizatori obrazovanja odraslih osoba koji su registrovani na području Kantona obavezni su uskladiti svoje opće akte s ovim zakonom u roku od jedne godine od dana stupanja na snagu ovoga zakona te, nakon usklađivanja, podnijeti zahtjev za upis u Registar organizatora obrazovanja odraslih osoba, koji vodi Ministarstvo."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih osoba",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/17, 10/21",
+      "article": "čl. 49",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf",
+      "quote": "Ovaj zakon stupa na snagu osmoga dana od dana objave u \"Službenim novinama Srednjobosanskog kantona\"."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a provider of adult education first registered in the canton in 2020 whose general acts are not aligned with the law on 20 October 2021, when 10/21 entered into force",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovoga zakona' is 22 April 2017 (čl. 49; 5/17 published on 14 April 2017), so the year ended on 22 April 2018; the duty exists only from 20 October 2021, so a provider not aligned on that day cannot align within the period"
+  },
+  "explanation": "Found in MH-857. The shape of the certified BIH-0409, BIH-0421, BIH-0525 and their siblings: an amending law writes into the act a period counted from 'this law's' entry into force. 5/17 was published on 14 April 2017 and entered into force on 22 April 2017; 10/21 was adopted on 15 September 2021, published on 12 October 2021 and entered into force on 20 October 2021 (meta.json). 10/21 has no transitional article of its own: its articles edit čl. 8, 14, 18 and insert čl. 47a, and čl. 5 is its entry into force. The finding rests on the literal reading those findings were certified on (words an amending act writes into the act speak of the act). Doubt: the evident intent is one year from 10/21, to 20 October 2022, and the norm in norms.jsonl is recorded with that reading; if the certify session holds it, the finding is to be rejected, as BIH-0409 would be. Čl. 47 st. 2 (5/17) already gave institutions one year from the act's entry into force; čl. 47a reaches every registered provider. Low severity: a transitional duty with no sanction. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json).",
+  "found_in": "MH-857",
+  "found_at": "2026-12-22"
+}

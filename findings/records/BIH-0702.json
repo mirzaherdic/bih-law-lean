@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0702",
+  "title": "Term of the governing board members the university senate appoints: four years (Okvirni zakon o visokom obrazovanju čl. 15 st. 2) vs tied to the term of the founder's members, and a replacement only for the rest of the current board's term (ZDK Zakon o visokom obrazovanju čl. 52 st. 5, čl. 53 st. 4, as 5/25 worded them)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Senat univerziteta imenuje i razrješava članove upravnog odbora na mandat od četiri godine, u javnoj i transparentnoj proceduri javnog konkursa."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 52 st. 5",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "Mandat članova upravnog odbora koje imenuje osnivač je četiri godine, a mandat članova upravnog odbora koje imenuje senat je vezan za mandat članova upravnog odbora koje imenuje osnivač."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 53 st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "Mandat člana upravnog odbora koji je imenovan na mjesto razriješenog člana upravnog odbora iz stavova (2) i (3) ovog člana, traje do isteka mandata aktuelnog upravnog odbora."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 52 st. 3",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "a dva predstavnika iz reda stalno uposlenih i jednog predstavnika iz reda studenata imenuje senat visokoškolske ustanove u javnoj i transparentnoj proceduri javnog konkursa u skladu sa statutom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "The senate of a public university appointing its three members of the governing board (two staff, one student; čl. 52 st. 3). The framework law has the senate appoint board members 'na mandat od četiri godine' (čl. 15 st. 2). Since 5/25 the ZDK law ties the term of the senate's members to the term of the members the founder appoints (čl. 52 st. 5; 12/22 had said four years for all) and limits a replacement for a dismissed member to the rest of the current board's term (čl. 53 st. 4). Witnesses: (a) the Government appoints its four members on 1 March 2026 and the senate, after its public competition, appoints its three on 1 June 2026: under the ZDK law their term ends with the founder members' on 28 February 2030 (three years and nine months), under the framework it is four years; (b) a staff member appointed by the senate is dismissed under the statute two years into the board's term and replaced: the ZDK term is two years, the framework's four. A term has one length; no appointment honours both. Same shape as the certified BIH-0322 (RS one-year student member). Doubts: a replacement for the rest of a term is a common device the framework does not mention, so witness (b) is weaker than (a); the founder members' term is not fixed by čl. 15 st. 2 (BIH-0365 rejected that reading). Temporal: both ZDK provisions are 5/25's, governing from its entry into force (the day is not in corpus). Binding force: the framework law binds the cantons by its own words (čl. 63, harmonisation of cantonal laws); whether the State may bind the cantons in education is left open here as in the certified findings of the same shape; if it does not, the pair is a divergence, not a conflict.",
+  "found_in": "MH-176",
+  "found_at": "2026-12-20"
+}

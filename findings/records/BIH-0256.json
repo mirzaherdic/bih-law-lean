@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0256",
+  "title": "Survivor's pension after a deceased pensioner: from the first day of the month after death (FBiH ZPIO čl. 108 st. 2) vs a right only when the widow turns 50, for a widow aged 45 to 49 at the death (čl. 70 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 108 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Pravo na porodičnu penziju iza umrlog korisnika prava član porodice stiče od prvog dana narednog mjeseca od dana smrti, pod uslovom da je zahtjev za ostvarivanje prava podnesen u roku od tri mjeseca od dana ispunjenja uslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 70 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Udovica koja do smrti supruga nije navršila 50 ali je imala navršenih 45 godina života ima pravo na porodičnu penziju kad navrši 50 godina života."
+    }
+  ],
+  "explanation": "Rejected in MH-464 (BihLaw.Findings.Bih0256.compatible, no_genuine; literal_collides and literal_unsettled show the collision on the literal reading and that no priority rule settles it). Situation: the widow of a deceased man (other family members left out for both norms alike), whether the deceased was a pension beneficiary, her age at the death, whether she meets another condition of čl. 70 at the death or before turning 50, a timely request, and the two days as day numbers; conduct: the start day. Candidate analysis (MH-460): Addressee: the insurer, which fixes in its decision the day from which a family pension runs. Čl. 108 st. 2: after the death of a pension beneficiary the family member 'stiče' the family pension 'od prvog dana narednog mjeseca od dana smrti', provided the request is filed within three months 'od dana ispunjenja uslova'. Čl. 70 st. 6: a widow who was at least 45 but under 50 at her husband's death 'ima pravo na porodičnu penziju kad navrši 50 godina života'. Witness: an old-age pensioner dies on 10 May 2023; his widow, 47, turns 50 on 3 February 2026 and files on 20 March 2026, within three months of that day. Čl. 108 st. 2 gives the pension from 1 June 2023; čl. 70 st. 6 gives no right before 3 February 2026. The decision must fix one start day, and the arrears from June 2023 to February 2026 are owed under one provision and barred by the other. Priority rules considered: no clause on priority; one act, so not posterior; the conditions cross (čl. 70 st. 6 also covers the widow of a deceased insured person who was not a beneficiary, and a late request; čl. 108 st. 2 covers every family member), so specialis does not settle it on the provisions' own conditions. The same arises for a widow under čl. 70 st. 2, 3 or 7 and a widower under čl. 71 whose conditions are met after the death. For the posthumous child the act has an express rule (čl. 110 st. 3), none for this case. Doubts a certify session must weigh: (1) čl. 108 st. 2 may presuppose that the conditions are met at the death, so that it does not govern the witness; then čl. 108 has no rule for her, and čl. 112 (from the day the conditions are met) applies. Against that, the paragraph counts its own time limit from 'dana ispunjenja uslova', which shows the drafter knew that day can differ from the death, and čl. 108 st. 1 (deceased insured person) starts 'od dana kad su ispunjeni uslovi'. (2) čl. 70 st. 6 may be read as the more special rule in substance (it names exactly the widow whose conditions come later) though not in its formal conditions; a certify session must decide whether a priority rule then reaches it, and if so say which. (3) čl. 4 st. 2 (rights only 'pod uslovima propisanim ovim zakonom') supports čl. 70 st. 6. Text: čl. 70 and 108 as published in 13/18, unchanged by 90/21–6/26. Not an official consolidated text.",
+  "found_in": "MH-460",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0256",
+    "theorem": "BihLaw.Findings.Bih0256.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-464): BihLaw.Findings.Bih0256.compatible (and no_genuine). Read on its words alone, čl. 108 st. 2 gives the widow of a pensioner who was 45 to 49 at his death the family pension from the month after the death, years before čl. 70 st. 6 gives her the right ('kad navrši 50 godina života'), and the conditions cross, so specialis does not settle it (literal_collides, literal_unsettled). But the act reads čl. 108 st. 2 as fixing the moment for a family member who has the right at the death, not as backdating a right whose conditions are met later: čl. 110 st. 3 gives the one later-conditions case the act backdates to a pensioner's death, the mother of a child born after it (čl. 70 st. 8), an express rule ('prvog dana narednog mjeseca od dana smrti korisnika penzije, ukoliko je zahtjev podnijela u roku od tri mjeseca od dana rođenja djeteta'), which would repeat čl. 108 st. 2 word for word if st. 2 already covered every later day of meeting the conditions; čl. 70 st. 6 names the moment itself, and with čl. 4 st. 2 ('pod uslovima propisanim ovim zakonom') the widow has no right before; the backdating reading would pay the widow of a pensioner for up to five years in which no condition held while the widow of an insured person in the same position starts at 50 (čl. 108 st. 1); and čl. 108 st. 3 too pays only 'ako su na taj dan ispunjeni uslovi'. On that reading čl. 108 st. 2 governs only a family member who meets the conditions on the day of death, which the widow of čl. 70 st. 6 never does: no collision in any situation. Her pension runs from her fiftieth birthday (čl. 70 st. 6, čl. 112). The counter-argument, that st. 2's time limit runs 'od dana ispunjenja uslova', is answered by the paragraph copying st. 1's formula: for the family member it governs that day is the day of death. So čl. 70 st. 6 does not need to be the special rule in substance; the question does not arise."
+}

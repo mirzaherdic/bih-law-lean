@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0451",
+  "title": "Appeal against a cantonal inspector's decision applying a federal law: to the competent federal inspector (Zakon o organizaciji organa uprave čl. 126 st. 2 tač. 2) vs decided by the director of the Federalna uprava za inspekcijske poslove (Zakon o inspekcijama FBiH čl. 137 st. 2, čl. 18 tač. 19): settled for the later Zakon o inspekcijama",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 126 st. 2 tač. 2",
+      "quote": "ako je rješenje donio kantonalni inspektor, a odnosi se na primjenu federalnog zakona žalba se izjavljuje nadležnom federalnom inspektoru"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 137 st. 2",
+      "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 18 tač. 19",
+      "quote": "rješava o žalbama na rješenja kantonalnih inspektora donesenih na osnovu federalnih propisa;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 178 st. 3",
+      "quote": "Danom stupanja na snagu ovog zakona prestaju važiti svi federalni zakoni u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 180",
+      "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "explanation": "Compared under MH-539 (the Zakon o inspekcijama Federacije BiH, ZI, against the inspection articles of the Zakon o organizaciji organa uprave, ZOOU, čl. 117–136). Where a cantonal inspector decides under a federal law, the ZOOU sends the appeal to 'nadležnom federalnom inspektoru' (čl. 126 st. 2 tač. 2); the ZI has the director of the Federal Administration for Inspection Affairs decide it (čl. 137 st. 2; the Administration's task list, čl. 18 tač. 19, says the same). Witness: a cantonal market inspector orders a trader to remove defects under a federal law and the trader appeals: one body decides the appeal and the two laws name different ones (collide). Settled: both are laws of the Federation, the ZI is the later act (in force 11 September 2014, the day after its publication in 73/14 of 10 September 2014, čl. 180; the ZOOU on 28 June 2005), so lex posterior decides for it and nothing points back (settled). The ZI's repeal of 'svi federalni zakoni u dijelu koji regulira jedinstveni postupak i procesne radnje inspekcijskog nadzora' (čl. 178 st. 3) reaches the ZOOU's appeal rule too and points the same way. The ZOOU's own deference (čl. 117, to 'zakonom o organiziranju tih inspekcija') is not relied on here: the law that organises a cantonal inspection is a cantonal law. The ZI's wider case (decisions under BiH regulations) is left out of the situation type for both norms alike. The FBiH Zakon o upravnom postupku agrees with the ZI's choice of a federal body (čl. 224 st. 4: appeals against cantonal bodies' decisions under federal law go to the competent federal body) and leaves the body to the special law (čl. 222 st. 4). Texts: the ZI as in corpus (73/14 from the Government of FBiH's register, with the judgment U-1/15, 19/17, applied: MH-530), the ZOOU as published (35/05, MH-513); neither has an amending act in the act lists read.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0451",
+    "theorem": "BihLaw.Findings.Bih0451.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0451.settled (Settled ZI čl. 137 st. 2 over ZOOU čl. 126 st. 2 tač. 2 by lex posterior; nothing points to the ZOOU) and not_genuine. The ZI's repeal clause čl. 178 st. 3 points the same way.",
+  "found_in": "MH-539",
+  "found_at": "2026-12-17"
+}

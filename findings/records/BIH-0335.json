@@ -1,0 +1,75 @@
+{
+  "id": "BIH-0335",
+  "title": "Mentoring for associate and full professor in Brčko: mentoring of second-cycle (and for a full professor also third-cycle) candidates is a minimum condition (Okvirni zakon o visokom obrazovanju čl. 28 st. 1) vs a candidate who for objective reasons could not mentor may replace mentoring with three additional papers (Brčko Zakon o visokom obrazovanju čl. 135 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 28 st. 1",
+      "quote": "Minimalni uslovi za izbor akademskog osoblja u naučnonastavna zvanja na visokoškolskoj ustanovi su: … vanredni profesor: proveden najmanje jedan izborni period u zvanju docenta, te najmanje pet naučnih radova objavljenih u priznatim publikacijama, objavljena knjiga i originalni stručni uspjeh kao što je projekat, patent ili originalni metod, sve nakon izbora u zvanje docenta, mentorstvo kandidata za stepen drugog ciklusa; … te uspješno mentorstvo kandidata za stepen drugog i trećeg ciklusa."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 135 st. 2",
+      "quote": "U slučaju da kandidat pri izboru u zvanja iz objektivnih razloga nije mogao ispuniti uslov mentorstva za drugi, odnosno treći ciklus studija, uvodi se ekvivalencija, odnosno supstitucija mentorstva sa tri dodatna naučna rada objavljena u priznatim publikacijama, u odnosu na minimalne uslove utvrđene zakonom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 135 st. 3",
+      "quote": "Objektivni razlozi definiraju se statutom visokoškolske ustanove."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 121 st. 2",
+      "quote": "Minimalni uslovi za izbor u naučno-nastavna zvanja propisani su odredbom člana 28 Okvirnog zakona o visokom obrazovanju u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 1 st. 4",
+      "quote": "Ustav Bosne i Hercegovine, kao i važeći zakoni i odluke institucija Bosne i Hercegovine, direktno su primjenljivi na cijeloj teritoriji Distrikta. Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-562, on the determination of an open term (BihLaw.Findings.Bih0335.conflict, which takes Determined [objectiveReasons] witness as a hypothesis; genuine: state law against District law, unsettled_of_order_ne). Situation: a docent of a non-theological higher education institution in Brčko District (čl. 163 st. 1) applying for associate professor: one term as docent, papers since, a published book, an original professional achievement, second-cycle mentoring. Conduct: whether the senate (čl. 53 st. 1 tač. h) elects him. Readings taken: framework čl. 28 st. 1 'minimalni uslovi' makes mentoring of a second-cycle candidate necessary (as in BIH-0327); it names no equivalent, so doubt (2), that the substitution is an equivalent the framework tolerates, is answered no. Brčko čl. 135 st. 2 is read as a permission to elect, in place of the mentoring, a candidate with three papers beyond the five of čl. 121 st. 1 tač. e (eight in all) who meets the other minimum conditions. Doubt (1): 'iz objektivnih razloga' is an OpenTerm decided by the senate under the reasons the institution's statute defines (st. 3); no statute is in corpus, so the conflict holds only if a statute admits a reason such as the witness's and the senate finds it met. Witness: a docent at a faculty with no second-cycle programme in his field, eight papers, a book and a patent, no mentoring; if the statute counts the missing programme as an objective reason, čl. 135 st. 2 lets the senate elect him, while the framework forbids the election. Controls: no_collision_with_mentoring, no_collision_without_extra_papers (five papers only). The full-professor limb (third-cycle mentoring replaced) has the same shape and is not formalized separately. Doubt (3) (the dropped 'uspješno' in čl. 121 st. 1 tač. f) is not claimed. Within the Brčko law čl. 121 st. 2 says the minimum conditions are those of framework čl. 28, which supports the framework's reading but does not order the norms. The binding force for Brčko rests on Statut čl. 1 st. 4 (District laws comply with state laws), not on framework čl. 63 st. 1, which names only RS and cantonal laws; Brčko čl. 158 applies the framework only where the Brčko law is silent, and here it is not. Whether the State was competent to enact čl. 28 is not decided; lex superior is not encoded as settling (unsettled_of_order_ne). Sweep notes (MH-146, MH-488): MH-144 Brčko lead 2 (čl. 68–164). Addressee: the senate of a higher education institution in Brčko District electing an associate or full professor. What each provision requires: framework čl. 28 st. 1 makes mentoring of a second-cycle candidate a minimum condition for associate professor, and successful mentoring of second- and third-cycle candidates one for full professor. Brčko čl. 121 st. 1 tač. e–f repeats these conditions and st. 2 says the minimum conditions are those of framework čl. 28. Brčko čl. 135 st. 2 nevertheless lets a candidate who 'iz objektivnih razloga' could not meet the mentoring condition replace it with three additional papers in recognised publications; the statute defines the objective reasons (st. 3). Witness: a docent at a faculty of the Brčko university that has no second-cycle programme cannot mentor a master's candidate; the statute lists the absence of a second cycle as an objective reason. With eight papers instead of five and the other conditions met, Brčko čl. 135 st. 2 lets the senate elect him associate professor without any mentoring. The framework forbids it: mentoring is a minimum condition. Why the framework binds Brčko: framework čl. 63 st. 1 names only RS and cantonal laws, so it does not bind Brčko by its words; but Statut Brčko distrikta čl. 1 st. 4 makes the laws of BiH institutions directly applicable in the District and requires District laws to comply with them, and the Brčko law itself applies the framework to matters it does not regulate (čl. 158). Whether the state was competent to enact the framework norm is a constitutional question not decided here. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Within the Brčko law čl. 135 st. 2 is special to čl. 121, but that settles nothing against the framework. Doubts a certify session must weigh: (1) 'objektivni razlozi' is an open term the statute fills; the witness needs a statute that admits a reason such as the one above (an OpenTerm decided by the institution). (2) A session may treat the substitution as an equivalent the framework's 'minimalni uslovi' tolerate; the framework names no equivalent. (3) The Brčko text drops 'uspješno' before mentoring for full professor (čl. 121 st. 1 tač. f); that slip is not claimed. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. Brčko law as in corpus: the official consolidated text 21/24 with 4/26 applied by hand (4/26 changed only čl. 12–14, čl. 35 and čl. 35a). Cross-checked in MH-572 (BihLaw.Findings.Bih0335CrossCheck.conflict, which takes Determined [objectiveReasons] witness as a hypothesis; GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 28 st. 1 as making second-cycle mentoring a minimum condition with no equivalent, Brčko čl. 135 st. 2 as a permission to elect, in place of the mentoring, a candidate with three papers beyond the minimum (eight for associate professor) who meets the other minimum conditions of čl. 121 st. 1 tač. e, and 'iz objektivnih razloga' as an OpenTerm decided by the institution under its statute (čl. 135 st. 3); both witnesses are a docent with one term, eight papers, a book, an original professional achievement and no mentoring. The open term is the same (term words identical; the second names the institution's election bodies, čl. 130–132, the first the senate), so open_terms is unchanged: the conflict holds only if a statute admits a reason such as the witness's and the institution finds it met. Differences, none of which removes the collision: (1) Statut čl. 1 st. 4 is encoded by the second as `outranks` on the state norm (as in BIH-0334), not by the first; superior does not reconcile, so both prove the conflict genuine. (2) The second's Brčko permission also covers the full-professor limb (eleven papers in place of second- and third-cycle mentoring) but proves only the associate-professor witness, as the first does. (3) The second encodes every minimum condition in the framework duty and adds the framework's theological exception (čl. 65 st. 1); the first encodes only the mentoring condition and the Brčko theological exception in the scope. The State-competence doubt is unchanged and decided by neither module: both take the framework law as binding on its own terms and prove only that no reconciling rule decides the collision. Certified means proved twice from formal versions of the texts, not that the State could bind the District in higher education.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0335",
+    "theorem": "BihLaw.Findings.Bih0335.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0335CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0335CrossCheck.conflict",
+      "issue": "MH-572"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "iz objektivnih razloga nije mogao ispuniti uslov mentorstva",
+      "article": "Brčko Zakon o visokom obrazovanju čl. 135 st. 2, 3",
+      "decided_by": "the senate of the higher education institution, applying the reasons its statute defines (čl. 135 st. 3)",
+      "why": "the law names no reason; it leaves them to each institution's statute, and no statute is in corpus"
+    }
+  ]
+}

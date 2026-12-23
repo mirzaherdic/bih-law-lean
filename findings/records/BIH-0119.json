@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0119",
+  "title": "Client due diligence when money laundering is suspected: required whatever the deviations, exemptions or thresholds (AML law čl. 12 st. 1 tač. e) vs not to be continued if the obliged entity reasonably believes it would tip off the client (Pravilnik čl. 17 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Obveznik iz člana 5. ovog zakona dužan je preduzeti mjere identifikacije i praćenja klijenta prilikom:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 12 st. 1 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "postojanja sumnje na pranje novca ili finansiranje terorističkih aktivnosti bez obzira na iznos transakcije ili sredstava, bez obzira na sva moguća odstupanja, izuzeća ili pragove."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 17 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "U slučajevima kada obveznik ustanovi sumnju na pranje novca, finansiranje terorističkih aktivnosti ili finansiranje širenja oružja za masovno uništenje i opravdano vjeruju da će provođenje postupka identifikacije i praćenja klijenta inicirati dojavu klijentu, neće nastaviti postupak i podnijet će izvještaj o sumnjivoj transakciji."
+    }
+  ],
+  "explanation": "An existing client's instruction makes the bank suspect money laundering, and the bank reasonably believes that asking for the source of funds would alert the client. The law obliges it to carry out client due diligence 'prilikom postojanja sumnje', 'bez obzira na sva moguća odstupanja, izuzeća ili pragove' (čl. 12 st. 1 tač. e; also čl. 15 st. 9); the Pravilnik obliges it not to continue the procedure and to file a suspicious transaction report (čl. 17 st. 3, the FATF tipping-off rule, which the law does not contain). The bank cannot both continue and stop. The law's tipping-off ban (čl. 88) forbids disclosing reports and FIU measures, not performing due diligence, so it does not reconcile them; čl. 14 st. 4 (refuse or end the relationship when due diligence cannot be done) presupposes inability, not a duty to stop. The law excludes exemptions expressly, and specialis does not reach across ranks. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. The two entity banking agencies' AML decisions contain a wider version of the same rule (separate finding). Formalized in MH-328 (BihLaw.Findings.Bih0119): 'opravdano vjeruju da će … inicirati dojavu klijentu' is an open term determined by the obliged entity. Doubt left to the cross-check: čl. 88 st. 1 tač. f also forbids disclosing 'da je u toku ili je moguća analiza'; a reader who takes the measures themselves as such a disclosure would see the collision inside the law (čl. 12 against čl. 88), which the Pravilnik resolves. Cross-checked in MH-329 (BihLaw.Findings.Bih0119CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision and the same open term ('opravdano vjeruju …', determined by the obliged entity), taken as a hypothesis. Same readings: 'neće nastaviti postupak' is a duty; the report the Pravilnik also requires is compatible with the law (čl. 42) and does not enter the clash; čl. 88 forbids disclosure, not the measures. On the doubt above the cross-check agrees with this module: asking the questions čl. 11 requires tells the client nothing of a report or an analysis, and even a collision of čl. 12 and čl. 88 inside the law would not let a bylaw make an exception the law excludes ('bez obzira na sva moguća odstupanja, izuzeća'). Differences: the cross-check has an obliged entity of čl. 5 as a field (this module fixes a bank in the type), models the Pravilnik's wider suspicion (proliferation financing) as a disjunct the witness does not use, and puts the report into the Pravilnik's compliant conduct; it does not restrict the witness to an existing client, where this module does so that refusing a new client (čl. 14 st. 4) is out of the picture: the safer witness, which the cross-check's also covers. Same legal conditions. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0119",
+    "theorem": "BihLaw.Findings.Bih0119.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0119CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0119CrossCheck.conflict",
+      "issue": "MH-329"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "opravdano vjeruju da će provođenje postupka identifikacije i praćenja klijenta inicirati dojavu klijentu",
+      "article": "Pravilnik čl. 17 st. 3",
+      "decided_by": "the obliged entity, under review by its supervisory body (AML law čl. 93)",
+      "why": "a justified belief about how the client will react; the Pravilnik gives no criteria"
+    }
+  ]
+}

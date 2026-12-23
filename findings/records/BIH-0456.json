@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0456",
+  "title": "From 1. 1. 2027 the FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra (5/20 as replaced by 1/26) čl. 29 lets only a specialist of family medicine, or a specialist of another branch with additional training, lead the family medicine team. The FBiH Zakon o zdravstvenoj zaštiti čl. 87 st. 3 expressly allows a team made of a doctor of medicine without specialisation who has additional family-medicine training.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 87 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Izuzetno od stava 2. ovog člana, tim porodične medicine može da čini specijalista druge grane medicine sa dodatnom edukacijom iz porodične medicine, odnosno doktor medicine sa dodatnom edukacijom iz porodične medicine i najmanje jedna medicinska sestra-tehničar, koja ima dodatnu edukaciju iz porodične medicine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 29",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "Usluge zdravstvene zaštite u ambulanti porodične medicine pruža tim porodične medicine: jedan doktor medicine specijalista porodične medicine ili doktor medicine specijalista druge grane medicine sa završenom dodatnom edukacijom iz porodične medicine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 238 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Do uspostavljanja modela porodične medicine na teritoriji Federacije poslove i zadatke porodične medicine mogu obavljati i doktori medicine, odnosno specijalisti opšte medicine."
+    }
+  ],
+  "explanation": "Proved in MH-588 on the readings stated here. Found in MH-541. Situation: on 1 March 2027 a dom zdravlja runs a family medicine clinic whose team is a doctor of medicine without specialisation who has completed the additional training in family medicine, an SSS nurse with the PAT training and a third of a VSS nurse for promotion and prevention. Why it collides: law čl. 87 st. 3 ('Izuzetno od stava 2. … tim porodične medicine može da čini … doktor medicine sa dodatnom edukacijom iz porodične medicine i najmanje jedna medicinska sestra-tehničar …') allows such a team. Rulebook čl. 29 as replaced by 1/26 čl. 1, applied from 1. 1. 2027 (1/26 čl. 21), with čl. 1 st. 2 ('minimum uvjeta koje mora ispunjavati zdravstvena ustanova'), requires the team's doctor to be a family-medicine specialist or 'doktor medicine specijalista druge grane medicine sa završenom dodatnom edukacijom'. A doctor without specialisation is neither, so the institution fails a minimum staffing condition: the bylaw forbids what the law allows. The 5/20 text of čl. 29 still allowed 'doktor medicine sa završenom dodatnom edukacijom' and matched the law; 1/26 dropped it while the law stayed unchanged. Law čl. 55 st. 4 delegates only 'Bliži uslovi … kadra'; no clause yields. No lex specialis or posterior across ranks (unsettled_of_rank_ne). Readings: the conduct is the qualification of the team's doctor; the nurses are left out, since the law sets only a floor ('najmanje jedna') that the rulebook's PAT nurse and 0,33 VSS nurse meet, and the added 0,33 VSS nurse is read as a more detailed staffing condition čl. 55 st. 4 allows, not as a collision. 'odnosno' in st. 3 is read as 'or'. The rulebook governs health institutions (čl. 1), so the witness is a dom zdravlja, not a private practice (law čl. 86 st. 2). The rulebook norm is dated with the generated validity group of 1/26 (applied from 1. 1. 2027, time = the day the team works). Law čl. 238 st. 1 points the same way as čl. 87 st. 3 and is not needed for the proof. Controls (module): no collision before 1. 1. 2027 (no_collision_before_2027); a team led by a trained specialist of another branch meets both, so only the doctor of medicine without specialisation collides (collision_only_doctorTrained); a private practice is outside the rulebook. Doubts: (1) 1/26 čl. 20 tač. b lets a dom zdravlja that meets the new conditions apply them during 2026, from a day the act does not fix; not modelled (it can only widen the window). The meta.json note records 1/26 čl. 19 (12 months to align). (2) One could read čl. 87 st. 3 as permissive towards the founder only and the minister's minimum conditions as a legitimate tightening under čl. 55 st. 4; against this, the law fixes the team's make-up itself and 'izuzetno … može' is a statutory permission. (3) Whether the family medicine model counts as 'uspostavljen' (čl. 238) is a fact the text leaves open; čl. 87 st. 3 does not depend on it. Cross-checked in MH-590 (BihLaw.Findings.Bih0456CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; rulebook dated with group1; controls no_collision_2026, specialist_other_ok, no_collision_private_practice), written from the claim and the articles before the first module was opened. Certified: both modules read law čl. 87 st. 3 as a permission for a team whose doctor is a trained specialist of another branch or a doctor of medicine without specialisation with the additional training, and rulebook čl. 29 (1/26, applied from 1. 1. 2027 by group1) with čl. 1 as a duty on a health institution's clinic to have a family-medicine specialist or a trained specialist of another branch; both witnesses are a dom zdravlja clinic in 2027 whose doctor is a trained doctor of medicine without specialisation; both read čl. 55 st. 4 as no clause the law yields to, leave čl. 238 st. 1 aside as pointing the same way, and do not model the earlier start of 1/26 čl. 20 tač. b. Differences, none of which matters: the cross-check keeps the nurses in the conduct (the law's at least one trained nurse; the rulebook's PAT nurse and 0,33 VSS nurse) and its witness team meets them, so the clash is the doctor alone, which the first module shows by leaving the nurses out; its witness day is 15. 1. 2027, the first module's 1. 3. 2027.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0456",
+    "theorem": "BihLaw.Findings.Bih0456.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0456CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0456CrossCheck.conflict",
+      "issue": "MH-590"
+    }
+  }
+}

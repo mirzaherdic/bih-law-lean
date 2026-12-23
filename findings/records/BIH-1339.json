@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1339",
+  "title": "Appeal of a research institute against the education inspectorate's decision in Kanton Sarajevo: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt (Zakon o naučnoistraživačkoj djelatnosti čl. 35 st. 6)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 227 st. 1",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o naučnoistraživačkoj djelatnosti",
+      "gazette": "Službene novine Kantona Sarajevo 26/16",
+      "article": "čl. 35 st. 6",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+      "quote": "Protiv rješenja inspekcije može se izjaviti žalba Ministarstvu u roku od osam dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    }
+  ],
+  "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). One of the group of BIH-0381 and BIH-0827 (shorter cantonal periods for an appeal). Addressee: the Ministry, which decides the appeal. Witness: the inspectorate orders an institute to undo an election to a title; the decision is delivered on Monday 2 March 2026 and the institute appeals on Friday 13 March. Under čl. 35 st. 6 the period ended on 10 March and the Ministry must dismiss the appeal as late; under the ZUP it runs to 17 March and the Ministry must decide it. The ZUP binds the bodies of cantonal administration by its čl. 1 st. 1. Priority: two legal orders; the ZUP period yields 'ako zakonom nije drugačije određeno'. Whether a cantonal law is such a law is the open question of the whole group: ZUP čl. 2 allows departures only by a special federal law and čl. 1 st. 2 leaves the cantons supplementary rules, while čl. 222 st. 2 leaves the right of appeal against decisions under cantonal laws to cantonal law. If any law is meant, the express clause settles the pair and a certify session rejects it. The FBiH Zakon o inspekcijama sets eight days too (čl. 136 st. 1), but for federal inspectors only, so it is no basis for the cantonal period. The same question arises for čl. 35 st. 7 (the appeal does not suspend the decision); not recorded apart. Text: ZUP from the consolidated text in corpus/fbih; corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16).",
+  "found_in": "MH-949",
+  "found_at": "2026-12-23"
+}

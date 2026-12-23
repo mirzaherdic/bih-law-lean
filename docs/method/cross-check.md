@@ -5,8 +5,8 @@ cross-check issue, before anything else of the finding.
 
 ## Procedure: cross-check
 
-Do **not** open the first module (`BihLaw/Findings/<Id>.lean`), the finding's `explanation`, its `FINDINGS.md` entry
-or findings-website card, or the certifying PR until your own `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim
+Do **not** open the first module (`BihLaw/Findings/<Id>.lean`), the finding's `explanation` or its file in `findings/records/`,
+its `FINDINGS.md` entry or findings-website card, or the certifying PR until your own `BihLaw/Findings/<Id>CrossCheck.lean` builds and is committed. Work from the claim
 and the articles in the issue body (`python3 scripts/show.py finding <Id> --blind`,
 `python3 scripts/show.py article <act dir> "<citation>" --whole`). Then compare the two, record differences in
 `explanation`, and set `lean.cross_check` and `certified`, or send the finding back to `candidate` or `rejected`

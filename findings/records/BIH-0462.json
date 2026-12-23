@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0462",
+  "title": "Re-appointment of the director of a health institution: the same person may be re-appointed after the mandate expires, with no limit since 7/26 deleted ', ali najviše za još jedno mandatno razdoblje' (ZP Zakon o zdravstvenoj zaštiti čl. 42 st. 2) vs 'ali najviše za još jedan mandatni period' (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 12)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 42 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Po isteku mandata ista osoba može, na temelju javnoga oglasa, ponovno biti imenovana za ravnatelja u istoj zdravstvenoj ustanovi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 66 st. 12",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Po isteku mandata isto lice može, na osnovu javnog oglasa, ponovo biti imenovano za direktora u istoj zdravstvenoj ustanovi, ali najviše za još jedan mandatni period."
+    }
+  ],
+  "explanation": "Proved in MH-591 on the readings stated here (BihLaw/Findings/Bih0462.lean). Found in MH-541. Situation: in the autumn of 2026 the second consecutive four-year mandate (federal čl. 66 st. 11) of the director of a health institution in Županija Posavska expires; the director is a doctor with more than five years' experience. After a public announcement the board appoints the same person again, for a third mandate. Why it collides: cantonal čl. 42 st. 2, as 7/26 čl. 16 left it from 13 June 2026 (', ali najviše za još jedno mandatno razdoblje' deleted), allows 'po isteku mandata' the re-appointment of the same person in the same institution with no limit; federal čl. 66 st. 12 allows it 'ali najviše za još jedan mandatni period', so it forbids the third. Two legal orders, neither yields: unsettled_of_order_ne. Bars add up? Two bars on appointment add up (BIH-0402), and a general permission next to another text's bar can be read as saying only that its own text does not forbid. Čl. 42 st. 2 is not such a permission for the third mandate: it is the sentence that carried the limit, and 7/26 struck the limit out of it, so it now expressly takes in the re-appointment of a director whose second mandate has expired, which the federal sentence of identical structure forbids; read so, the two do not add up. The other reading (the deletion only removes the cantonal bar and leaves the federal one in force) would make the 2026 amendment change nothing where it was meant to. That reading decides the claim. Which law binds: the federal law governs health care in the whole Federation (čl. 1) and its čl. 66 names directors of institutions founded by a canton or a municipality (st. 4–5); health is a shared competence (FBiH Constitution čl. III.2 tač. b). No clause of cantonal čl. 41–42 defers to federal law on the number of mandates (čl. 41 st. 1 'na temelju javnoga oglasa sukladno zakonu' concerns the announcement); no constitutional priority clause is encoded, as in MH-588's BIH-0458 and BIH-0461. Readings: the federal 'najviše za još jedan mandatni period' is read a contrario as a prohibition of a further appointment of a person who has completed two mandates, counted as consecutive mandates in the same institution (the narrowest reading). The federal director's qualifications (čl. 66 st. 6) differ from the cantonal ones (čl. 42 st. 1); not claimed. Controls (module): no collision for a first re-appointment; the cantonal text before 7/26 (1/13 čl. 4, with the limit) never collided with the federal one (no_collision_before_7_26). Dates: 7/26 issue of 5 June 2026, in force on the eighth day after publication (7/26 čl. 29), 13 June 2026; federal čl. 66 is the text of 46/10. Cross-checked in MH-594 (BihLaw.Findings.Bih0462CrossCheck.conflict; GenuineConflict, unsettled_of_order_ne; control no_collision_first_reappointment), written from the claim and the articles before the first module was opened. Certified: both modules read cantonal čl. 42 st. 2 (as 7/26 čl. 16 left it) as a permission to re-appoint the same person, qualified under st. 1, on a public notice after any expired mandate, and federal čl. 66 st. 12's 'ali najviše za još jedan mandatni period' a contrario as a prohibition of a further appointment of a person who has served two consecutive mandates in the same institution; both read cantonal čl. 41 st. 1 'sukladno zakonu' as concerning the public notice and find no clause either norm yields to; both note that reading the deleted limit back in would undo the 2026 amendment. The witnesses (a qualified director re-appointed on a public notice after a second mandate) are the same class. Difference, which does not matter: the cross-check formalizes only the text in force since 7/26 and has no date; the first module also shows the 1/13 text never collided (no_collision_before_7_26).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0462",
+    "theorem": "BihLaw.Findings.Bih0462.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0462CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0462CrossCheck.conflict",
+      "issue": "MH-594"
+    }
+  }
+}

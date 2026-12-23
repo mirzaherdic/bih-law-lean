@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0575",
+  "title": "Health worker on especially hard jobs (microbiology laboratory, radiology, TB dispensary, hygiene-epidemiology) whose working time has expired and whose replacement has not come: may not leave the post (ZP Zakon o zdravstvenoj zaštiti čl. 68 st. 7; Naputak 11/25 čl. 14 st. 1) vs 'ne smije na takvim poslovima raditi prekovremeno' (Naputak 11/25 čl. 5 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 68 st. 7",
+      "quote": "Zdravstveni djelatnici ne mogu napustiti radno mjesto dok ne dobiju zamjenu, iako je njihovo radno vrijeme proteklo, ako bi time bila dovedena u pitanje sigurnost pružanja zdravstvene zaštite građanima."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+      "article": "čl. 5 st. 2",
+      "quote": "Djelatnik koji radi na poslovima iz stavka (1) ovog članka ne smije na takvim poslovima raditi prekovremeno niti se smije na takvim poslovima uposliti kod drugog poslodavca."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+      "article": "čl. 5 st. 1",
+      "quote": "Pod poslovima i radnim zadacima sa posebno otežanim uvjetima rada smatraju se: … poslovi u mikrobiološkom laboratoriju;"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+      "article": "čl. 14 st. 1",
+      "quote": "Djelatnik uposlen u javnoj zdravstvenoj ustanovi ne može napustiti radno mjesto dok ne dobije zamjenu, iako je njegovo radno vrijeme isteklo, ako bi time bilo dovedeno u pitanje osiguranje kontinuirane zdravstvene zaštite."
+    }
+  ],
+  "explanation": "Found in MH-160. Situation: a laboratory technician of the microbiology laboratory of a public hospital of the Županija finishes the shift; the technician of the next shift does not come, and leaving the laboratory would put at risk the safety of the care given to patients (pending urgent analyses). Why it collides: the law forbids leaving the post until the replacement comes although working time has expired ('ne mogu napustiti radno mjesto dok ne dobiju zamjenu, iako je njihovo radno vrijeme proteklo', čl. 68 st. 7; leaving is a serious breach, st. 8; the institution is fined if it lets them leave, čl. 121 st. 1 tač. 7), and the Naputak repeats the duty for every worker of a public health institution (čl. 14 st. 1). The Naputak, issued under čl. 68 st. 9, also says that a worker on the jobs it lists as especially hard, among them 'poslovi u mikrobiološkom laboratoriju', 'ne smije na takvim poslovima raditi prekovremeno' (čl. 5 st. 2). Staying at the post after full working time is work beyond full working time, which the FBiH Zakon o radu calls overtime ('radi duže od punog radnog vremena (prekovremeni rad)', čl. 38 st. 1). The worker can neither leave (law, čl. 14) nor stay (čl. 5 st. 2): no conduct honours both. Law against bylaw: the law prevails (*lex superior*) without settling, so the bylaw is unlawful in that case; within the Naputak, čl. 14 st. 1 and čl. 5 st. 2 cross (one narrower in its situation, the other in its workers), so neither is the special rule. Readings: 'ne može napustiti radno mjesto' is read as staying at work on the post, not as mere presence; 'prekovremeno' as work beyond full working time as the Zakon o radu defines it. Doubts: a reader might hold that the replacement duty is meant to be met by the institution's scheduling, but the situation arises exactly when the replacement fails to come; the Naputak names no exception to čl. 5 st. 2. Proved in MH-628 (BihLaw.Findings.Bih0575.conflict: GenuineConflict, unsettled_of_rank_ne), on the hypothesis that the institution determines the law's condition 'ako bi time bila dovedena u pitanje sigurnost pružanja zdravstvene zaštite građanima' to hold (an OpenTerm, listed in open_terms): the conflict exists only where the body so determines. Encoded: law čl. 68 st. 7 as a duty to stay on the post, working, for a health worker whose working time has expired and whose replacement has not come, where leaving would put at risk the safety of care; Naputak čl. 5 st. 2 as a duty not to stay working for a worker on a job of čl. 5 st. 1 whose full working time has expired. Readings, quoted in the module: (1) 'ne mogu napustiti radno mjesto' is staying at work on the post; (2) staying at work after the full working time has expired is 'prekovremeno': work 'duže od punog radnog vremena', which the FBiH Zakon o radu calls overtime ('radnik je, na zahtijev poslodavca, obavezan da radi duže od punog radnog vremena (prekovremeni rad)', čl. 38 st. 1), and which the Naputak itself lists for exactly this case ('Radno vrijeme duže od punog radnog vremena može se uvesti u slučajevima: … zamjene iznenada odsutnog radnika', čl. 6). Naputak čl. 6 is not read as an exception to čl. 5 st. 2: čl. 5 st. 2 ('ne smije') is the rule for the hard jobs and names no exception. The witness's shift completes the worker's full working time. Controls: no collision for a worker not on a job of čl. 5 st. 1 (no_collision_ordinary_job) or once the replacement has come (no_collision_replaced). Date: the Naputak entered into force on adoption, 6.8.2025 (čl. 17); čl. 68 st. 7 is unchanged 2003 text; both govern together since then. The Naputak's own čl. 14 st. 1 (the same duty to stay, for public institutions) collides with its čl. 5 st. 2 too; that intra-act pair is within this finding's situation and is not recorded separately. Cross-check (MH-631): a second module written without reading this one (BihLaw.Findings.Bih0575CrossCheck, `conflict (h : Determined [safetyAtRisk] witness) : GenuineConflict lawStay noOvertime`) proves the same duty conflict on the same readings: law čl. 68 st. 7 a duty not to leave the post for a health worker whose working time has expired and whose replacement has not come, where leaving would put the safety of care at risk (the same open term, decided by the institution); Naputak čl. 5 st. 2 a duty not to stay beyond full working time on the jobs of čl. 5 st. 1 ('prekovremeno' as work longer than full working time, Naputak čl. 6; staying on the post is work); čl. 6 not an exception to čl. 5 st. 2 (read as the special rule for the hard jobs); the same witness (a full-time worker of the microbiology laboratory of a public health institution of the Županija), unsettled_of_rank_ne. Differences, none of which changes the result: (1) the cross-check keeps 'the full working time is done' as its own fact in the compliance of čl. 5 st. 2 and the Naputak's scope (a health institution of the Županija, čl. 1) as its own condition; the first module folds full time into 'working time expired' and the institution into 'health worker'; (2) the cross-check takes the overtime meaning from the Naputak's own čl. 6 ('Radno vrijeme duže od punog radnog vremena'), the first module also from the FBiH Zakon o radu čl. 38 st. 1; (3) the cross-check also proves the intra-act pair the explanation mentions, Naputak čl. 14 st. 1 against čl. 5 st. 2 (conflict_naputak, unsettled_within_act_of_incomparable), resting on the Naputak's own open term 'ako bi time bilo dovedeno u pitanje osiguranje kontinuirane zdravstvene zaštite' (added to open_terms) at the witness and at a worker of another unit. The certified theorem is the law-against-Naputak pair; like the first module it holds only where the institution determines the law's term met.",
+  "found_in": "MH-160",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0575",
+    "theorem": "BihLaw.Findings.Bih0575.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0575CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0575CrossCheck.conflict",
+      "issue": "MH-631"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "ako bi time bila dovedena u pitanje sigurnost pružanja zdravstvene zaštite građanima",
+      "article": "čl. 68 st. 7",
+      "decided_by": "the health institution (the head of the unit) when the shift ends; the employer in a disciplinary procedure for the serious breach of st. 8, under court review",
+      "why": "an assessment of the risk to the safety of care in the circumstances of the case; the law gives no criteria"
+    },
+    {
+      "term": "ako bi time bilo dovedeno u pitanje osiguranje kontinuirane zdravstvene zaštite",
+      "article": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske čl. 14 st. 1",
+      "decided_by": "the health institution (head of the unit, director), reviewed in disciplinary and labour proceedings",
+      "why": "an evaluation of the risk to care in the case; the Naputak gives no criteria (used only by the cross-check's theorem conflict_naputak on the intra-Naputak pair)"
+    }
+  ]
+}

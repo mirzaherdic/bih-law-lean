@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1252",
+  "title": "Independent researcher without a scientific title in Kanton 10: a natural person may do research only with a scientific title (Zakon o znanstvenoistraživačkoj djelatnosti čl. 9 st. 2) vs scientific work is subject to no restrictions or formal requirements except those arising from standards and ethics, human rights, safety and the environment (state framework law on scientific research čl. 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o znanstvenoistraživačkoj djelatnosti",
+      "gazette": "Narodne novine Hercegbosanske županije 5/99",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf",
+      "quote": "Znanstvenoistraživačkim radom može se baviti i fizička osoba samostalno osobnim radom, odnosno osobnim radom i sredstvima u vlasništvu građana, ako ima znanstveno zvanje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 43/09",
+      "article": "čl. 4",
+      "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+      "quote": "Znanstveni rad ne podliježe nikakvim ograničenjima ili formalnim zahtjevima, osim onih koji proizlaze iz poštovanja standarda i etičnosti u znanstvenoistraživačkom radu, zaštite ljudskih prava, zaštiti osobne i opće sigurnosti na radu, te zaštiti okoliša."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o znanstvenoistraživačkoj djelatnosti",
+      "gazette": "Narodne novine Hercegbosanske županije 5/99",
+      "article": "čl. 8",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf",
+      "quote": "Znanstvenoistraživački rad obavljaju znanstvenici i istraživači, koji su izabrani u odgovarajuće znanstveno odnosno istraživačko zvanje, u skladu sa Zakonom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o znanstvenoistraživačkoj djelatnosti",
+      "gazette": "Narodne novine Hercegbosanske županije 5/99",
+      "article": "čl. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20znanstveno%20istra%C5%BEiva%C4%8Dkoj%20djelatnosti.pdf",
+      "quote": "sloboda znanstvenoistraživačkog rada"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 43/09",
+      "article": "čl. 12 st. 2",
+      "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+      "quote": "pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 43/09",
+      "article": "čl. 21",
+      "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+      "quote": "svojim će zakonima o znanstvenoistraživačkoj djelatnosti urediti pitanja koja nisu propisana ovim Zakonom"
+    }
+  ],
+  "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-0924 (Tuzlanski kanton). Addressees: a natural person who does research on their own and the cantonal authority. Čl. 9 st. 2 opens research to natural persons 'ako ima znanstveno zvanje', and čl. 8 names only elected scientists and researchers; read so, a person without a title may not do it. The framework law frees scientific work from formal requirements save four grounds, and a title gained by election is a formal requirement. Witness: a retired teacher in Livno with a university degree and no title carries out and publishes, at their own cost, a study of the local dialect that raises no question of ethics, safety or the environment. The framework law allows it, čl. 9 st. 2 does not. Priority: two legal orders; framework čl. 21 leaves the cantons only what the framework does not regulate. Doubts: (1) framework čl. 12 st. 2 has the cantons adopt rulebooks on minimum conditions for engaging in research, so some conditions are meant to be lawful, though they are set by rulebook under state guidelines and the law is older (5/99); (2) 'poštovanja standarda' may cover the qualification of the researcher; (3) čl. 9 st. 2 may only give access to the statute and funding of the act: čl. 45 fines no natural person; (4) čl. 2 of the same act names the freedom of research as a principle, not recorded as a pair of its own; (5) whether the State may bind the cantons in this field is left open. Text: corpus/canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti (5/99, no amending or repealing act found), paragraphs by position; the framework law as in corpus/state/ (43/09, Croatian edition).",
+  "found_in": "MH-883",
+  "found_at": "2026-12-22"
+}

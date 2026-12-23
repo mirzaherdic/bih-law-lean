@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0679",
+  "title": "Finding that a faculty's internal unit meets the conditions to provide health care for teaching: made by the cantonal Ministry ('утврђује Министарство', TK Zakon o zdravstvenoj zaštiti čl. 106 st. 2) vs by the Federal Ministry of Health (FBiH Zakon o zdravstvenoj zaštiti čl. 112 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 106 st. 2",
+      "quote": "Испуњеност услова за обављање здравствене дјелатности из става (1) овог члана утврђује Министарство."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 112 st. 2",
+      "quote": "Ispunjenost uslova za obavljanje zdravstvene djelatnosti iz stava 1. ovog člana utvrđuje Federalno ministarstvo."
+    }
+  ],
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: the Faculty of Medicine of the University of Tuzla sets up an internal unit providing health care for its teaching (TK čl. 106 st. 1, FBiH čl. 112 st. 1, same words) and asks for the finding that the unit meets the conditions of space, equipment and staff. The federal law, which governs health care throughout the Federation (čl. 1), gives that finding to the Federal Ministry of Health (čl. 112 st. 2; the rulebook on the conditions is the federal minister's, čl. 112 st. 3, which TK čl. 106 st. 3 repeats). The cantonal law, copied from it, gives the same finding to 'Министарство'. The act never introduces 'Министарство' with 'у даљем тексту', but uses it throughout for the cantonal Ministry of Health: čl. 60 st. 3 item а) and st. 4 item ц) (board members 'испред Министарства' and 'Министарства', where FBiH čl. 64 st. 4 and 5 say 'kantonalnog ministarstva'), čl. 159 st. 6 and čl. 161 st. 2 (where FBiH čl. 173 and 175 say 'nadležni kantonalni ministar'). One finding cannot be the act of both ministries; each text names one body, so each is a duty on who decides, and neither defers to the other (čl. 106 is not among the provisions čl. 220 hands to 'the body competent under the regulations in force'). As BIH-0463 (the conditions rješenje for a jointly founded university hospital). Doubt: the penal provision čl. 214 st. 1 describes the same approval as given by 'надлежног органа у складу са важећим прописима (члан 106. овог закона)', which a reader may take as showing that čl. 106 st. 2 was meant to defer to the federal body; read so, there is no conflict, but čl. 106 st. 2 itself says 'Министарство'. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

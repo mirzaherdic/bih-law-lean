@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0479",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 88 st. 1 tač. c requires production equipment to be both bought and put into use in the year for which the 30% investment reduction is claimed, while Zakon o porezu na dobit čl. 36 st. 2 and 3 grant the reduction in the year of investment.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 36 st. 2",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Poreznom obvezniku koji izvrši investiranje iz vlastitih sredstava u proizvodnu opremu u vrijednosti više od 50% ostvarene dobiti tekućeg poreznog perioda, umanjuje se obaveza obračunatog porez na dobit za 30% iznosa u godini investiranja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 36 st. 3",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Pod investiranjem u proizvodnu opremu iz stava (2) ovog člana podrazumijeva se kupovina stalnih sredstava i to: postrojenja i opreme, uz izuzetak putničkih automobila, koju obveznik kupuje vlastitim sredstvima u svrhu obavljanja proizvodne djelatnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 88 st. 1 tač. c",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "proizvodna oprema je kupljena i stavljena u upotrebu u godini za koju se traži umanjenje porezne obaveze."
+    }
+  ],
+  "explanation": "Proved in MH-595 on the readings stated here. Found in MH-541. Situation: a manufacturer with a 2025 profit of 1.000.000 KM before tax buys from its own funds a production line for 600.000 KM, delivered and paid in December 2025, and puts it into use in February 2026 after installation; no dividend, census or loss carried forward under čl. 36 st. 6, and no other incentive of čl. 36 for 2025 (st. 8). Why it collides: law čl. 36 st. 2 reduces the computed tax by 30% 'u godini investiranja' for a taxpayer 'koji izvrši investiranje iz vlastitih sredstava u proizvodnu opremu u vrijednosti više od 50% ostvarene dobiti tekućeg poreznog perioda', and st. 3 says what that investment is: 'kupovina stalnih sredstava i to: postrojenja i opreme, uz izuzetak putničkih automobila, koju obveznik kupuje vlastitim sredstvima u svrhu obavljanja proizvodne djelatnosti'. The purchase was in 2025, so the 2025 tax is reduced. Rulebook čl. 88 st. 1 reduces it only 'prema sljedećim kumulativno ispunjenim uslovima', tač. c 'proizvodna oprema je kupljena i stavljena u upotrebu u godini za koju se traži umanjenje porezne obaveze': not in use in 2025, so no reduction for 2025, and none for 2026 either (not bought in 2026; rulebook_no_year). The rulebook forbids what the law allows (permission against duty); bylaw against law, no clause yields (unsettled_of_rank_ne). Readings: st. 3's 'u svrhu obavljanja proizvodne djelatnosti' is the purpose of the purchase, not use within the year: equipment bought for production and installed in the next January was bought for that purpose; the investment is the purchase ('podrazumijeva se kupovina'). Rulebook čl. 88 st. 1 read a contrario ('kumulativno'). St. 9 delegates only the form of the overview of incentives 'kao i postupak dokazivanja' (a procedure of proof), čl. 60 st. 1 procedures for using incentives; tač. c is written as a condition of the reduction, not a means of proof, and whether a delegation could carry it does not matter for the collision (lex superior names the law). The law measures the value against 'ostvarene dobiti tekućeg poreznog perioda', the rulebook against 'ostvarene dobiti prije oporezivanja'; the witness exceeds half of either. Dates: čl. 88 is the 88/16 text (no amending rulebook names it); law čl. 36 the 15/16 text; both govern since 2016. Controls in the module: no_collision_same_year, no_collision_other_incentive (st. 8, an exception of the law's norm, as is st. 6), no_collision_not_own_funds. Cross-check (MH-596): a second module written without reading this one (BihLaw.Findings.Bih0479CrossCheck) proves the same conflict, and also that the rulebook allows the reduction in no year for its witness (no_year_under_bylaw). Same conditions: plant or equipment, not a passenger car, bought from own funds for production, worth more than half the period's profit; the law's reduction for the year of purchase ('u godini investiranja', the investment being the purchase, st. 3); the rulebook's for a year only if the equipment was bought and put into use in it (tač. c). Same readings: the law a permission, the rulebook a contrario a prohibition; 'u svrhu obavljanja proizvodne djelatnosti' the purpose of the purchase; bylaw against law, unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) the cross-check puts čl. 36 st. 8 (one incentive of čl. 36 per period) into the law's conditions where this module makes it an exception, and leaves st. 6 out (a later loss of the right, false in both witnesses); (2) it encodes the rulebook's own-funds test (st. 2, NPA ≥ NIA + NFA) and its definition of production equipment (st. 3, used directly as means of work) as conditions of the rulebook's norm, true in its witness, where this module has one field for each; (3) it measures both values against one profit, reading čl. 2 st. 2 tač. i ('dobit' is total profit before tax) as making the law's and the rulebook's measures the same, where this module keeps two fields; (4) the witnesses are the same case (a 600.000 KM line bought in December 2025 against a 1.000.000 KM profit, put into use in 2026). Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0479",
+    "theorem": "BihLaw.Findings.Bih0479.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0479CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0479CrossCheck.conflict",
+      "issue": "MH-596"
+    }
+  }
+}

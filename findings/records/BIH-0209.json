@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0209",
+  "title": "Youth-cooperative work by pupils and students under 26: insured employee with full compulsory insurance (RS ZPIO čl. 11 tač. i) vs insured only for invalidity from an injury at work or an occupational disease (čl. 17 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 11 tač. i",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Osiguranik radnik je: … lice do navršenih 26 godina života koje, u skladu sa zakonom, obavlja poslove preko omladinske zadruge, odnosno bez obzira na godine života ako nije na redovnom školovanju."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 17 tač. e",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Lice je obavezno osigurano za slučaj invalidnosti zbog povrede na radu i profesionalne bolesti dok se nalazi u sljedećim okolnostima: … za vrijeme obavljanja privremenih i povremenih poslova preko omladinskih zadruga do navršenih 26 godina života ako se nalazi na redovnom školovanju,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 136",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Lice koje u skladu sa ovim zakonom ispuni uslove za ostvarivanje prava na penziju po više osnova može, po sopstvenom izboru, koristiti samo jedno od tih prava."
+    }
+  ],
+  "explanation": "Lead 1 of documentation/leads/mh-131-pension.md (čl. 1–43). A student aged 20 in regular schooling works through a youth cooperative. čl. 11 tač. i makes him an 'osiguranik radnik' (the under-26 branch has no schooling condition; 'odnosno … ako nije na redovnom školovanju' extends cover to older persons who are not in school). čl. 17 tač. e covers him 'za slučaj invalidnosti zbog povrede na radu i profesionalne bolesti'. He fits both. See rejected_reason. Text: čl. 11, 17 and 136 as in 134/11 (103/15 čl. 1 changed only čl. 11 tač. v). Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+  "rejected_reason": "No conduct is forbidden by one and required by the other (not proved; rejected by prose). čl. 17 adds cover for a risk 'dok se nalazi u sljedećim okolnostima'. It does not limit the insurance of a person insured on another basis: an employee who joins a rescue action (tač. a) keeps his full insurance. No article says a čl. 17 person has only those rights. Full cover under čl. 11 includes the invalidity risk of čl. 17, so treating the student as an insured employee honours both. Where the status changes the result (the floor of čl. 68 for an invalidity pension 'kao osiguranik iz člana 17'), čl. 136 lets the person who meets the conditions on several grounds choose. What remains is the contribution owed for such work, which čl. 154 leaves to a separate law (not in corpus/), and a drafting overlap that makes čl. 17 tač. e redundant.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

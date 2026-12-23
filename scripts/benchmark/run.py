@@ -21,6 +21,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 CASES = ROOT / "scripts/benchmark/cases.json"
 
 
@@ -29,7 +31,7 @@ def load_cases(path: Path = CASES) -> dict:
 
 
 def findings_by_id(root: Path = ROOT) -> dict:
-    return {f["id"]: f for f in json.loads((root / "findings/findings.json").read_text(encoding="utf8"))}
+    return {f["id"]: f for f in findings_store.load(root)}
 
 
 def code_lines(text: str) -> int:

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0892",
+  "title": "Pension of a Kanton 10 police officer: the personal coefficient from the five most favourable annual salaries earned as a police officer (K10 Zakon o policijskim službenicima čl. 105 st. 2) vs the sum of all annual personal coefficients divided by the period for which they were calculated (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 45 st. 1, 46 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23",
+      "article": "čl. 105 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "Policijskom službeniku iz stavka (1) ovog članka osobni koeficijent za ostvarivanje prava na mirovinu utvrdit će se na temelju pet godišnjih plaća ostvarenih u svojstvu policijskog službenika koje su za policijskog službenika najpovoljnije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 45 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Lični koeficijent osiguranika utvrđuje se tako što se zbir godišnjih ličnih koeficijenata podijeli sa periodom za koji su obračunati."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 46 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Godišnji lični koeficijent utvrđuje se tako što se ukupan iznos plaća, odnosno osnovica osiguranja osiguranika, počev od 1. januara 1970. godine"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona 10",
+      "gazette": "Narodne novine Hercegbosanske županije 11/23",
+      "article": "čl. 105 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/01/Narodne-novine-11.pdf",
+      "quote": "Policijski službenik je u smislu umirovljenja osoba definirana u članku 2. Zakona o mirovinskom i invalidskom osiguranju i pravo na mirovinu ostvaruje pod uvjetima utvrđenim Zakonom o mirovinskom i invalidskom osiguranju i ovim Zakonom, pod uvjetom daje:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 2 tač. k",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Policijski službenik, u smislu ovog zakona, je lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja"
+    }
+  ],
+  "explanation": "Found in MH-234 (Kanton 10 internal affairs candidate search); the Kanton 10 counterpart of BIH-0855 (Sarajevo), BIH-0807 (ŽZH), BIH-0762 (SBK), BIH-0744 (BPK), BIH-0713 (ZDK), BIH-0688 (Tuzlanski) and BIH-0604 (Posavski); read BIH-0604's explanation for the priority question, which is the same here. Text: čl. 105 of 11/23 as published (in force 30. 12. 2023, after the FBiH ZPIO 13/18 and its amendments to 19/22); the K10 law names the federal act by its Croatian title, 'Zakon o mirovinskom i invalidskom osiguranju', read as the FBiH Zakon o penzijskom i invalidskom osiguranju (the canton has no pension law of its own). Addressee: the pension insurer (Federalni zavod za penzijsko i invalidsko osiguranje) deciding the old-age pension of a Kanton 10 police officer who meets čl. 105 st. 1 (at least 15 years of uninterrupted insurance service as a police officer and the status at retirement). Čl. 105 st. 2: his personal coefficient is set on the basis of the five annual salaries earned as a police officer that are most favourable to him (st. 3 extends it to an officer declared a category I invalid after an injury on duty). FBiH ZPIO čl. 45 st. 1: the insured person's personal coefficient is the sum of the annual personal coefficients divided by the period for which they were calculated; čl. 46 st. 1: annual coefficients run from 1 January 1970. ZPIO čl. 2 tač. k leaves the definition of a police officer to the special law, not the calculation of the pension. Witness: an officer with 30 years of insurance service whose five best years differ from his average; the two rules give different coefficients, and one pension is decided. Priority: different legal orders; the canton has no competence for pension insurance (a federal law, binding cantons), so lex superior points to the federal law and leaves the conflict genuine (BIH-0604). Doubt: whether ZPIO elsewhere lets a special law set the coefficient for police officers (BIH-0604 read čl. 2, 34, 36–40, 43–46 and found no such clause); if the certify session finds one, the pair is settled. Severity medium: the amount of a pension.",
+  "found_in": "MH-234",
+  "found_at": "2026-12-21"
+}

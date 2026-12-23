@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0171",
+  "title": "Emergency teams: one per 10 000 inhabitants (Pravilnik o osnovama standarda i normativa čl. 13 st. 1) vs one per 12 000 up to 80 000 in large municipalities (čl. 13 st. 5 tač. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+      "gazette": "Službeni glasnik Republike Srpske 48/24",
+      "article": "čl. 13 st. 1",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+      "quote": "Радни тим дома здравља обезбјеђује прехоспитално хитно збрињавање обољелих и повријеђених континуирано од 00 до 24 часа, за 10.000 становника."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о основама стандарда и норматива здравствене заштите из обавезног здравственог осигурања",
+      "gazette": "Službeni glasnik Republike Srpske 48/24",
+      "article": "čl. 13 st. 5 tač. 3",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2026/11/Pravilnik_o_osnovama_standarda_i_normativa_zdravstvene_zastite_iz_obaveznog_zdravstvenog_osiguranja.pdf",
+      "quote": "у општинама са 75.000 и више становника, гдје је могуће обезбиједити пет и више тимова, тимови раде у редовно радно вријеме у току 24 часа, уз обезбјеђење услуга ургентне медицине, а примјењује се правило, односно норма: један тим на 12.000 становника у срединама до 80.000 становника, а на сваких још 20.000 становника – још по један тим"
+    }
+  ],
+  "explanation": "Lead from MH-126. In a municipality of 80 000 inhabitants, st. 1 gives eight pre-hospital emergency teams and st. 5 tač. 3 item 2 gives about seven. For 200 000 inhabitants, st. 1 gives 20 teams and item 2 about 13 (six to 80 000, then one per further 20 000). The figures differ, but the provisions do not collide (see rejected_reason). Text: bylaw 48/24 as published.",
+  "rejected_reason": "Settled by lex specialis inside the same article (not proved; reject by prose, a later session may encode it as Settled). St. 5 tač. 3 item 2 applies only to municipalities with 75 000 or more inhabitants where five or more teams can be secured. It says expressly that there the norm 'један тим на 12.000 становника у срединама до 80.000 становника' (plus one per further 20 000) 'примјењује се'. St. 5 opens by making the organisation depend on the number of teams and inhabitants. St. 1 is the general staffing norm for every other place. The two overlap only where the special norm governs, so no situation is left to both.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

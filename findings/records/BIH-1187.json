@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1187",
+  "title": "Governing board of a municipal kindergarten in Zapadnohercegovački kanton: five to seven members, at least half appointed by the founder from its own ranks and the parents (Zakon o predškolskom odgoju i naobrazbi čl. 31 st. 2–3) vs parity of the founder, the parents' council and the professional staff (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 36 st. 2), which a board of five or seven cannot meet",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 31 st. 3",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Najmanje polovicu članova upravnog vijeća imenuje osnivač iz vlastitih redova i redova roditelja djece korisnika usluga, a ostali članovi upravnog vijeća biraju se tajnim glasovanjem iz reda odgojitelja i stručnih suradnika dječjeg vrtića."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 36 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Članovi upravnog odbora biraju se na osnovu javnog konkursa po principu paritetne zastupljenosti osnivača, vijeća roditelja i stručnog osoblja predškolske ustanove"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 31 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Upravno vijeće ima od 5 do 7 članova"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 31 st. 5",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Sastav i broj članova upravnog vijeća, način izbora, odnosno imenovanja njegovih članova, način rada i donošenja odluka utvrđuje se aktom o osnivanju i statutom dječjeg vrtića."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Twin of BIH-0261 (certified), BIH-0567 and BIH-0672. Addressee: the municipality that founds a kindergarten and fixes the size and composition of the board in the founding act. Čl. 31 allows five, six or seven members and any split with at least half appointed by the founder. Parity of three groups, read as equal numbers ('paritetna', as in BIH-0261), is possible only with six. Witness: a board of seven, four from the municipality, one parent and two educators: čl. 31 allows it, framework čl. 36 st. 2 does not, also on the looser reading of near-equal shares. Doubts: (1) čl. 31 may be read as an outer range inside which the founder must choose a composition the framework law allows (two, two and two), which reconciles them; (2) the framework article covers public institutions only, and čl. 35 exempts private founders' kindergartens from the rules on the manner of choice. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

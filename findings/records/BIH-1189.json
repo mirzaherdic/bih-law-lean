@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1189",
+  "title": "Oral decision of an education inspector in an urgent case in Zapadnohercegovački kanton: written only if a party asks, within eight days of a request that may come 60 days later (Zakon o prosvjetnoj inspekciji čl. 29 st. 3–4) vs a written decision must follow within eight days of the oral one (FBiH Zakon o upravnom postupku čl. 212)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/14",
+      "article": "čl. 29 st. 4",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-prosvjetnoj-inspekciji.pdf",
+      "quote": "Na zahtjev stranke usmeno će se rješenje izdati u pisanome obliku u roku od osam dana od dana podnošenja zahtjeva. Taj se zahtjev može podnijeti u roku od 60 dana od dana donošenja usmenoga rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 212",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "može donijeti rješenje i usmeno i narediti njegovo izvršenje bez odgađanja, s tim što je dužan donijeti pismeno rješenje najkasnije u roku od osam dana od dana donošenja usmenog rješenja"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/14",
+      "article": "čl. 29 st. 3",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-prosvjetnoj-inspekciji.pdf",
+      "quote": "U iznimno žurnim slučajevima, kad se radi o poduzimanju mjera radi osiguranja javnog reda, mira i sigurnosti ili radi otklanjanja neposredne opasnosti za život i zdravlje ljudi ili za imovinu, rješenje iz stavka (1) ovoga članka može se donijeti i usmeno. Usmeno se rješenje mora unijeti u zapisnik."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/14",
+      "article": "čl. 4 st. 8",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-prosvjetnoj-inspekciji.pdf",
+      "quote": "Zakon o upravnom postupku shodno se primjenjuje na obavljanje inspekcijskog nadzora u svim pitanjima koja nisu drugačije propisana ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Addressee: the education inspector who decides orally. Both rules cover the same urgent cases (public peace and safety, immediate danger to life, health or property). The cantonal law asks for a written decision only at a party's request, so it lets the inspector leave the oral decision unwritten, or write it up to 68 days later. ZUP čl. 212 requires the written decision within eight days of the oral one, with or without a request. Witness: on 1 March an inspector orally forbids work in a dangerous classroom and enters it in the record; nobody asks for a written decision; on 10 March the inspector has none: allowed by čl. 29 st. 4, late under ZUP čl. 212. Writing the decision within eight days unasked meets both, so the clash is a permission against a duty. Doubts: (1) the permission is an a contrario reading of 'na zahtjev stranke'; (2) čl. 4 st. 8 keeps the cantonal rule where the two differ, but ZUP čl. 2 admits a departure only by a special federal law and čl. 1 st. 2 only cantonal rules that conform to it; (3) the entry in the record is written, but it is not a decision with reasons and instruction on appeal. The FBiH Zakon o inspekcijama čl. 124 has three days; it yields to special laws (čl. 6 st. 1, 168 st. 3) and is not part of the pair. Text: corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji (7/14, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

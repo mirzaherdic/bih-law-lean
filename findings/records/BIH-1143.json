@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1143",
+  "title": "Educator's post in Hercegovačko-neretvanski kanton for which no qualified person applies: a person who does not meet the conditions may be chosen, for as long as six-monthly competitions fail (Zakon o predškolskom odgoju čl. 30 st. 4) vs educators working with children must hold a higher qualification in preschool education (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 54 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 30 st. 4",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "Ako se na raspisani natječaj ne javi osoba koja ispunjava uvjete utvrđene ovim Zakonom i drugim propisom, može se izabrati osoba koja ne ispunjava propisane uvjete"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 54 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Stupanjem na snagu ovog zakona, odgajatelji koji rade s djecom u odgojno-obrazovnom procesu moraju imati visoku stručnu spremu u oblasti predškolskog odgoja."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BDRSCP6MTDF7M4AZR6WHG.pdf",
+      "quote": "Odgojitelji i stručni suradnici biraju se na temelju javnog natječaja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 54 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Prijelazni period za zaposlene s neodgovarajućom stručnom spremom regulira se zakonom koji utvrde nadležne obrazovne vlasti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 30",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "U realizaciji programa odgojno-obrazovnog rada mogu učestvovati i lica s visokom, višom i srednjom stručnom spremom vaspitno-obrazovnog i medicinskog smjera u svojstvu asistenta i volontera."
+    }
+  ],
+  "explanation": "Found in MH-860. Same shape as the certified BIH-0561 (Posavski) and BIH-0347 (RS). Addressee: the kindergarten's governing board, which chooses educators (čl. 31 st. 1). Čl. 30 st. 4 lets it choose a person who does not meet the conditions, with the duty to repeat the competition at least every six months until the post is filled; there is no end date. The framework law requires every educator working with children to have visoka education in preschool education, and čl. 30 lets others take part only as assistants or volunteers. Witness: nobody qualified applies in Jablanica in 2026; the board chooses a person with a gymnasium certificate who leads a group for a year. Doubts: (1) framework čl. 54 st. 3 (transition for staff with unsuitable education) read widely, as in BIH-0561; čl. 30 st. 4 gives the person no period to qualify; (2) the person might be said to do the work without being an 'odgajatelj', but čl. 30 st. 1 and 4 fill the educator's post. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-predskolskom-odgoju (5/00, never amended as far as the lists read show; a hand transcription of the gazette scan). A new preschool law was still a proposal before the Government in May 2026 (documentation/leads/mh-860-hnk-education.md, section 1). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+  "found_in": "MH-860",
+  "found_at": "2026-12-22"
+}

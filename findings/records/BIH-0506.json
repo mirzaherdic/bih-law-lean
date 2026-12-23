@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0506",
+  "title": "Putarina for motorways on petrol and diesel: 0,10 KM per litre (Pravilnik o primjeni Zakona o akcizama čl. 59 st. 2 tač. b) vs 0,25 KM per litre for motorways and other roads (Zakon o akcizama čl. 35 st. 2 tač. b, since 91/17); the bylaw's own čl. 66a st. 2 tač. k applies 0,25 KM",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+      "article": "čl. 59 st. 2 tač. b",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+      "quote": "putarina za izgradnju autoputeva u iznosu od 0,10 KM po jednom litru."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 49/09, 49/14, 60/14, 91/17, 50/22",
+      "article": "čl. 35 st. 2 tač. b",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=6ea2c02f-7013-4eed-abc3-48f331fb7372&langTag=bs",
+      "quote": "0,25 KM po litru proizvoda, odnosno kilogramu tečnog naftnog plina za izgradnju autoputeva i za izgradnju i rekonstrukciju drugih puteva"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o akcizama u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 50/09, 80/11, 48/12, 74/14, 85/17, 4/18, 3/21, 62/21, 85/22",
+      "article": "čl. 66a st. 2 tač. k",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/2_Akciza/2_Pravilnici/B/B-1-Pravilnik-o-primjeni-zakona-o-akcizama-u-Bosni-i-HercegoviniSluzbeni-glasnik-BiH-broj-5009.pdf",
+      "quote": "cestarina za izgradnju autocesta i za izgradnju i rekonstrukciju drugih cesta od 0,25 KM po litru proizvoda, odnosno kilogramu tečnog naftnog plina obračunata u skladu sa Zakonom iz stava (1) ovog člana"
+    }
+  ],
+  "explanation": "Proved in MH-577 on the reading stated here; cross-checked in MH-582 (below). The twin of BIH-0505. Situation: in 2026 a refinery in BiH sells 1.000 l of Eurodiesel to a filling station (no exempt use under law čl. 36 st. 1) and must compute the putarina on its invoice and in its return. Why it collides: law čl. 35 st. 2 tač. b fixes the second component of the putarina at 0,25 KM per litre ('za izgradnju autoputeva i za izgradnju i rekonstrukciju drugih puteva'), 250,00 KM; rulebook čl. 59 st. 2 tač. b says putarina 'za izgradnju autoputeva' 'se obračunava i plaća' at 0,10 KM per litre, 100,00 KM. One amount is assessed: no assessment honours both. The rulebook is of lower rank; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: the two tač. b are read as the same component, the second beside the road part of 0,15 KM in both acts (as in BIH-0505); read instead as the law's motorway share of 0,20 KM, the rulebook's 0,10 KM still differs. Doubts: čl. 59 can be read as obsolete and silently displaced by the law (it is not applied in practice); that explains the defect but does not remove it, as the text is in force and unamended. The rulebook's own čl. 66a (4/18) uses 0,25 KM 'u skladu sa Zakonom' 91/17 for stocks and calls 0,10 KM the rate 'prema ranije važećim propisima', so the act also carries two rates for one tax. Date: law čl. 35 is the text of 91/17 čl. 7 (read in MH-577 on the act's page on sluzbenilist.ba; 91/17 published 26.12.2017, in force on the eighth day, applied 'od prvog radnog dana mjeseca koji slijedi nakon njegovog stupanja na snagu', i.e. from 1.2.2018); 50/22 changes čl. 22, 23 and 46a only (read on its act page). Rulebook čl. 59 st. 2 is the 50/09 text (48/12 čl. 18 edits st. 1 only). Both govern together since 1.2.2018. Controls in the module: the rules collide exactly for a positive quantity of petrol or diesel outside the exempt use (collide_iff), and not for exempt diesel (no_collision_if_exempt). Cross-checked in MH-582 (BihLaw.Findings.Bih0506CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; also totals_differ, control no_collision_exempt_diesel), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict on motor petrol or diesel outside the exempt use (the second a litre of unleaded petrol, the first 1.000 l of diesel), with law čl. 36 st. 1 and rulebook čl. 60 st. 1 as exceptions of both norms, and both read the two tač. b as the second component beside the road part of 0,15 KM, noting that the law's motorway share alone (0,20 KM) still differs from 0,10 KM. Differences, none of which removes the collision: (1) the second assesses per litre in both components (0,15 + 0,25 against 0,15 + 0,10 KM) and proves the totals differ too (40 against 25 fening); the first models the second component on a quantity of litres with the Numeric patterns and proves the exact collision condition (collide_iff). (2) The second lets the law's norm reach LPG and biofuels (law čl. 35 st. 1) and the rulebook's only petrol and diesel (čl. 59 st. 1 with čl. 3 and 4); the first restricts both to petrol and diesel. The witness is petrol or diesel in both. (3) Both treat čl. 66a st. 2 tač. j and k as a transitional list showing the bylaw knows the 0,25 KM, not as an exception to čl. 59.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0506",
+    "theorem": "BihLaw.Findings.Bih0506.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0506CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0506CrossCheck.conflict",
+      "issue": "MH-582"
+    }
+  }
+}

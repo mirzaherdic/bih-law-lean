@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0265",
+  "title": "Fine on a preschool institution that obstructs supervision: 1.000–7.000 KM, responsible person 1.000–5.000 KM, as a graver offence (USK Zakon o predškolskom odgoju i obrazovanju čl. 87 st. 1 tač. v, st. 2) vs 1.000–4.000 KM, responsible person 500–1.000 KM, as a lighter offence (čl. 88 st. 1 tač. c, st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 87 st. 1 tač. v",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Novčanom kaznom u iznosu od 1.000,00 KM do 7.000,00 KM kaznit će se za prekršaj predškolska ustanova ako: v) ne omogući vršenje nadzora, u skladu sa članom 37., 38., 39. i 40. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 88 st. 1 tač. c",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Novčanom kaznom od 1.000,00 do 4.000,00 KM kaznit će se za prekršaj predškolska ustanova, ako: c) onemogući nesmetano i potpuno obavljanje nadzora u skladu sa članom 37. ovog Zakona"
+    }
+  ],
+  "explanation": "Rejected in MH-622 (see rejected_reason); the candidate as recorded: Addressee: the misdemeanour court fixing the fine. čl. 87 st. 1 tač. v (heading 'Kazne za teže prekršaje'): 1.000–7.000 KM for an institution that 'ne omogući vršenje nadzora, u skladu sa članom 37., 38., 39. i 40.'; st. 2: the responsible person 1.000–5.000 KM. čl. 88 st. 1 tač. c (heading 'Kazne za lakše prekršaje'): 1.000–4.000 KM for an institution that 'onemogući nesmetano i potpuno obavljanje nadzora u skladu sa članom 37.'; st. 2: the responsible person 500–1.000 KM. čl. 37 st. 1–2 names the supervision (legality, inspection, professional). Witness: a public kindergarten's director refuses the cantonal education inspector entry and access to the records: the institution has both not enabled supervision under čl. 37 (tač. v) and made its unhindered and complete performance impossible (tač. c). A fine of 5.000 KM on the institution is allowed by čl. 87 and above the ceiling of čl. 88; a fine of 700 KM on the director is allowed by čl. 88 st. 2 and below the floor of čl. 87 st. 2 (the ranges overlap only at 1.000 KM for the person and 1.000–4.000 KM for the institution, so the collision is between what one provision allows and the other forbids, as in BIH-0096). Priority rules considered: one act, no posterior; no express clause; the conditions cross (tač. v cites čl. 37–40, tač. c only čl. 37; tač. c also covers partial hindrance, tač. v a failure to enable at all), so specialis does not decide. Doubt: the headings may be read as dividing the cases (a total refusal is graver, a hindrance lighter); a certify session must decide whether a total refusal, which also makes complete supervision impossible, falls under both. Text: 5/26, original, not amended.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0265",
+    "theorem": "BihLaw.Findings.Bih0265.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-622): BihLaw.Findings.Bih0265.not_genuine (Settled čl. 87 st. 1 tač. v over čl. 88 st. 1 tač. c by specialis: BihLaw.Findings.Bih0265.settled, more_specific). Both points concern the same supervision (čl. 37 st. 2 names the three kinds that čl. 38 to 40 regulate). 'Ne omogući vršenje nadzora' (not enabling the supervision to be carried out at all) is a case of 'onemogući nesmetano i potpuno obavljanje nadzora' (making its unhindered and complete performance impossible), and a supervision carried out but hindered or left incomplete falls only under tač. c; so tač. v is strictly narrower, as the headings say ('teže' for the total refusal, 'lakše' for the hindrance). In a total refusal both govern and collide (collide: 5.000 KM allowed by tač. v, above tač. c's ceiling), and lex specialis within the act gives the graver range. The responsible person's ranges (čl. 87 st. 2, čl. 88 st. 2) follow the same points and are settled the same way."
+}

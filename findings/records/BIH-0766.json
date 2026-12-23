@@ -1,0 +1,93 @@
+{
+  "id": "BIH-0766",
+  "title": "Solar panels of more than 23 kW for the investor's own needs on the roof of an existing building, not larger than the roof: no urban planning consent is issued for them (SBK Zakon o prostornom uređenju čl. 60 st. 4 tač. b, 1/25) vs the investor must obtain an urban planning consent, which is their building permit and without which the use permit is refused (SBK Zakon o građenju čl. 31 st. 1 tač. n, st. 2 and 4, čl. 50 st. 2, čl. 54 st. 3 tač. a, 1/25)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "article": "čl. 60 st. 4 tač. b",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202025-1.pdf",
+      "quote": "Izuzetno od stava (1) ovog člana, postavljanje solarnih panela na krovu postojećeg objekta čija površina ne prelazi površinu krova ne izdaje se urbanistička saglasnost za: … solarne panele za vlastite potrebe."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 31 st. 1 tač. n",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202025-1.pdf",
+      "quote": "Izuzetno od odredbi člana 30. ovoga zakona, odobrenje za građenje nije potrebno: … za postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 31 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "Za građevine iz stava (1) ovoga člana investitor je obavezan pribaviti urbanističku saglasnost"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 31 st. 4",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202025-1.pdf",
+      "quote": "Urbanistička saglasnost za građevine iz tačke n) stava (1) ovog člana ima važenje odobrenja za građenje."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 50 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202025-1.pdf",
+      "quote": "Izuzetno od stava (1) ovog člana, za postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, odobrenje za upotrebu se izdaje nakon izdate urbanističke saglasnosti."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 54 st. 3 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/novine%202025-1.pdf",
+      "quote": "Zahtjev za izdavanje upotrebne dozvole za građevine – postavljanje solarnih panela na krov postojećeg objekta instalirane snage preko 23 kW, čija površina ne prelazi površinu krova, odbiće se: … ako za građevinu nije izdata urbanistička saglasnost;"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o građenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+      "article": "čl. 70 st. 1 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+      "quote": "ako se gradi ili je izgrađena bez odobrenja za građenje, odnosno urbanističke saglasnosti građevina iz člana 31. ovoga zakona;"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+      "article": "čl. 60 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+      "quote": "Svaki zahvat u prostoru provodi se u skladu s dokumentima prostornog uređenja, posebnim propisima i urbanističkom saglasnosti."
+    }
+  ],
+  "explanation": "Found in MH-200 by reading the two 1/25 amending laws of Srednjobosanski kanton together (three reading ranges found it independently). Situation: after 14. 1. 2025 a firm places a 40 kW photovoltaic array for its own consumption on the roof of its existing hall, the panels covering less than the roof. The case meets both new rules: the Zakon o prostornom uređenju čl. 60 st. (4) (inserted by its Zakon o izmjeni i dopuni 1/25) says, 'Izuzetno od stava (1)' (every intervention in space only in accordance with an urban planning consent), that no urban planning consent is issued for roof panels not larger than the roof of up to and including 23 kW (tač. a) or for own needs (tač. b, at any power); the Zakon o građenju (its Zakon o dopunama 1/25) frees roof panels of more than 23 kW from the building permit (čl. 31 st. (1) tač. n), but keeps for them, as for every work of st. (1), the investor's duty to obtain an urban planning consent (st. (2)), adds the documents to enclose with the request for it (st. (3)), makes that consent their building permit (st. (4)), issues the use permit only after the consent (čl. 50 st. (2)), refuses the use permit where no consent was issued (čl. 54 st. (3) tač. a)), and the inspector must order the removal of a work of čl. 31 built without its consent (čl. 70 st. (1) tač. a)). Under the spatial planning law the firm may place its own-needs panels without a consent (and the authority may not issue one); under the construction law it may not place them without one, nor use them without the use permit that needs it. On power alone the two laws fit ('do i uključivo 23 kW' and 'preko 23 kW' meet with no gap or overlap); the clash comes only from tač. b, whose test (own needs) cuts across the power threshold. Priority: both amending laws were adopted at the Assembly's session of 18. 12. 2024, published in 1/25 on 6. 1. 2025 and entered into force on 14. 1. 2025, so lex posterior does not order them; neither rule is the special one (own-needs panels of any power against panels above 23 kW for any purpose: the sets overlap and neither contains the other); each 'Izuzetno' departs only from its own law's general rule (čl. 60 st. (1), čl. 30), and neither law names the other. Doubts: (1) 'za vlastite potrebe' is defined in neither law (an open term: a body decides whether a given array serves own needs; the case of a firm consuming all it produces plainly does); (2) čl. 60 st. (4) may be read only as freeing the investor from the consent, not as forbidding the authority to issue one; the construction law would then still be met by issuing one on request, but 'ne izdaje se' is the act's wording for 'not issued' (as in čl. 67 st. (4)), and on that reading the authority has no basis to issue it. Severity medium: every own-needs rooftop array above 23 kW is concerned, a common case since 2025. Texts: corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju (11/14 with the Zakon o izmjeni i dopuni 1/25 applied in MH-199: čl. 60 st. (4) inserted, čl. 116 replaced) and corpus/canton-srednjobosanski/zakon-o-gradjenju (10/14 with the Zakon o dopunama 1/25 applied in MH-199); neither has an official consolidated text (meta.json).",
+  "open_terms": [
+    {
+      "term": "za vlastite potrebe",
+      "article": "čl. 60 st. 4 tač. b",
+      "decided_by": "the municipal service or Ministry deciding whether a consent is issued, under court review",
+      "why": "neither the Zakon o prostornom uređenju nor the Zakon o građenju defines own needs"
+    }
+  ],
+  "found_in": "MH-200",
+  "found_at": "2026-12-20"
+}

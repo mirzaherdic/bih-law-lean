@@ -1,0 +1,43 @@
+{
+  "id": "BIH-0480",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 6 st. 2 makes a non-resident's business unit taxable only on profit from operations in FBiH territory, while čl. 45 st. 1 of the same rulebook taxes all its revenue including revenue of that unit earned outside FBiH.",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 6 st. 2",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Poslovna jedinica nerezidenta prema članu 6. Zakona je porezni obveznik, ukoliko se mjesto stvarne uprave i nadzora poslovanja nalazi na teritoriju Federacije, samo za dobit koju je ona ostvarila poslovanjem na teritoriju Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 45 st. 1",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Svi prihodi nerezidentnih pravnih osoba koje imaju poslovnu jedinicu na teritoriju Federacije su predmet oporezivanja, uključujući i prihode te poslovne jedinice ostvarene izvan teritorija Federacije."
+    }
+  ],
+  "explanation": "Proved in MH-613 on the readings stated here. Found in MH-541. Situation: the Sarajevo business unit of a foreign company, managed in Sarajevo, sends its own fitters to Banja Luka (Republika Srpska) for a two-month installation job in 2026 and invoices 200.000 KM. Why it collides: Pravilnik o primjeni Zakona o porezu na dobit čl. 6 st. 2: the unit is a taxpayer 'samo za dobit koju je ona ostvarila poslovanjem na teritoriju Federacije', and the job was carried out outside it, so the unit may leave the revenue out; čl. 45 st. 1: revenue of the unit 'ostvarene izvan teritorija Federacije' is expressly taxable, so it must be included. One allows what the other forbids (permission against duty, kind unchanged). Same act, rank and date (88/16; neither article amended), the same conditions on the stated reading, neither yields: unsettled_within_act. Readings: (1) 'poslovanjem na teritoriju Federacije' read territorially (Reading.territorial): so the article's heading ('Ograničeni porezni obveznik'), the rulebook's definition of limited tax liability (čl. 4 tač. f: the right of the state 'na čijem teritoriju je ostvaren prihod'), and st. 1's use of the same words for the RS and Brčko branch read it. Read as the unit's own operations wherever the revenue arises (Reading.unitOperations), 'samo' shuts out only the head office's profit and nothing collides (no_collision_on_unitOperations); that reconciles the two articles but leaves 'Ograničeni' and čl. 4 tač. f without effect. (2) Čl. 45 st. 1 is encoded by its clause naming the case ('uključujući i prihode te poslovne jedinice ostvarene izvan teritorija Federacije'); the first limb ('Svi prihodi') adds revenue earned in the Federation, which both articles tax. A clause that names the very case is no general rule a narrower one carves out of, so lex specialis has nothing to work on; čl. 45 st. 3 ('U svrhu stava (1) … prihodi ostvareni na teritoriju Federacije uključuju …') muddles st. 1 but takes nothing out of its express clause. (3) The situation type is the revenue of a unit that is a taxpayer under law čl. 3 st. 3 ('koja je rezident Federacije') and managed in the Federation (čl. 6 st. 2's condition; law čl. 5 st. 1 tač. 2), a restriction of both norms alike. The law itself (čl. 3 st. 3, čl. 7 st. 3 and 8) does not limit the unit's base to the Federation (contrast čl. 3 st. 2 for the RS/Brčko branch): it sides with čl. 45 st. 1, which suggests čl. 6 st. 2 also narrows the law (a law-vs-bylaw question, recorded since as candidate BIH-0570 in MH-619); it decides nothing between two provisions of its bylaw. Zakon o Poreznoj upravi FBiH čl. 2 st. 1 (priority in procedural areas) does not reach the tax base. Control: revenue earned in the Federation (no_collision_inside). Low severity. Cross-check (MH-616): certified. A second module written without reading this one (BihLaw.Findings.Bih0480CrossCheck) proves the same genuine conflict (conflict; unsettled_within_act). Its witness (a resident business unit of a non-resident, managed in the Federation, earns revenue on a contract its staff perform in Republika Srpska) is this module's witness. Both read 'poslovanjem na teritoriju Federacije' territorially (the cross-check keeps 'earned outside the Federation' and 'not earned by operations in the Federation' as two facts and its witness meets both; this module's Reading.territorial), and both read čl. 6 st. 2 as a permission to leave the item out and čl. 45 st. 1 as a duty to include it. The priority question is decided the same way by different routes, and the conflict rests on it in both: (1) this module restricts the situation type to units that are taxpayers under law čl. 3 st. 3 and managed in the Federation, and encodes čl. 45 st. 1 by its clause naming the case; (2) the cross-check encodes the whole of čl. 45 st. 1 but reads it with the scope articles it relies on: a non-resident's revenue is taxed through its unit only where the unit is a resident taxpayer (law čl. 3 st. 3; law čl. 38 st. 1 keeps revenue attributable to the unit out of the withholding tax), and for a unit the rulebook's test of residence is the place of effective management (čl. 6 st. 2), so both norms govern the same units. Read without that condition, čl. 45 st. 1 is broader and čl. 6 st. 2 lex specialis (settled_if_broad_45 in the cross-check). That reading does not reconcile the articles: čl. 45 st. 1's express clause on the unit's outside revenue would then reach only units that are not taxpayers at all under čl. 6 st. 2 and law čl. 3 st. 3. A remaining doubt, noted for a reader: law čl. 5 st. 1 tač. 1 makes a legal person resident also by a seat registered in the Federation; if it were applied to a registered branch managed abroad, čl. 45 st. 1 would reach units čl. 6 st. 2 does not, and specialis could be argued for those; neither module takes a unit (which is not a legal person) to be resident by registration. Other differences: none of substance (non-residence and the business unit of law čl. 6 are explicit conditions in the cross-check, the type in this module).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0480",
+    "theorem": "BihLaw.Findings.Bih0480.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0480CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0480CrossCheck.conflict",
+      "issue": "MH-616"
+    }
+  },
+  "related": [
+    "BIH-0570"
+  ]
+}

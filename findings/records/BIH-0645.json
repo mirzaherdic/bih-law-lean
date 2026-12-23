@@ -1,0 +1,52 @@
+{
+  "id": "BIH-0645",
+  "title": "Daily charge for examining eggs at the place of production when a day's quantity is more than 3.000 kg and not more than 5.000 kg: tač. 1 c ends 'do 3.000 kg' and d begins 'iznad 5.000 kg', so no amount is set (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 10 tač. 1)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 1",
+      "quote": "Ovim pravilnikom određuju se visine naknada za obavezne veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 10 tač. 1",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu namirnica životinjskog porijekla na mjestu proizvodnje plaća se dnevno naknada za: 1. Jaja: … c) od 1.501 kg do 3.000 kg 20,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 10 tač. 1",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu namirnica životinjskog porijekla na mjestu proizvodnje plaća se dnevno naknada za: 1. Jaja: … d) iznad 5.000 kg do 10.000 kg 30,00 KM"
+    }
+  ],
+  "defect": {
+    "domain": "the amounts of the charges for the obligatory veterinary-health examinations and control in the Federation (čl. 1), here the daily charge for eggs examined at the place of production, which čl. 10 tač. 1 sets for every day by the quantity of eggs",
+    "domain_norm": 1,
+    "situation": "An egg producer in the Federation has 4.000 kg of eggs examined and controlled at the place of production on one day. Čl. 10 tač. 1 sets a) 'do 1.000 kg' 10,00 KM, b) 'od 1.001 kg do 1.500 kg' 15,00 KM, c) 'od 1.501 kg do 3.000 kg' 20,00 KM, d) 'iznad 5.000 kg do 10.000 kg' 30,00 KM and e) 0,005 KM for every started kg above 10.000 kg; no point covers 3.001 to 5.000 kg, so the rulebook sets no charge for that day.",
+    "searched": [
+      "the whole rulebook (51/11 with 55/12, 5/16 and 62/21 applied), every article: čl. 4 (surcharge), čl. 5-19 (the other charges), čl. 21 st. 2 (reduction), čl. 25",
+      "the discovery schedule scripts/discovery/schedules/fbih-vet-naknade-10-1.json (MH-714): checkGaps over every day's quantity in whole kg finds 3001 kg as the first point of the hole (BihLaw/Discovery/FbihVetNaknade10_1.lean, text_gaps_0)",
+      "the three language texts of 51/11 on the gazette pages (vet-prav5111.pdf, read in MH-714): all print c) 'do 3.000 kg' and d) 'iznad 5.000 kg'",
+      "the amending rulebooks 55/12, 5/16 and 62/21 (none amends čl. 10)"
+    ],
+    "not_discretion": "The rulebook fixes each charge itself and leaves the inspector or veterinarian no discretion to set an amount; no residual rule of the act prices an examination its lists leave out, and the laws it implements (Zakon o veterinarstvu 46/00; the state Zakon o veterinarstvu u BiH 34/02) are not in corpus/ and were not read, so whether one of them fixes a fallback amount is not known. The hole is 2.000 kg wide, not an artefact of whole-kilogram bands; the likely intent is a band 'od 3.001 kg do 5.000 kg' that fell out of the list."
+  },
+  "explanation": "Candidate only, not formalized (a gap has no proof predicate). Found in MH-714 (the lead read in MH-707). Addressees: egg producers whose eggs are examined at the place of production, who pay the charge (čl. 29 st. 1), and the cantonal veterinary inspector or authorised veterinarian who computes it (čl. 21 st. 1, čl. 22). What a review session must weigh: (1) No reading closes the hole: c) ends at 3.000 kg and d) begins above 5.000 kg; the letters run on (c, d), so a band seems to have been dropped in drafting. (2) The daily quantity is read as the eggs examined that day (the lead-in 'plaća se dnevno naknada'). (3) Severity low: a producer can pay a charge between the neighbouring amounts, but the rulebook gives the authority no amount to invoice. The holes between 'do 1.000 kg' and 'od 1.001 kg' (and 1.500/1.501) for a fractional kilogram are not recorded: the bands are written in whole kilograms and e) counts started kilograms. Text: the corpus text of 51/11 (čl. 5-19 are not amended by 55/12, 5/16 or 62/21), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5111.pdf), whose three language texts print the same bands.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20"
+}

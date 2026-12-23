@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1385",
+  "title": "End of employment by age of an employee (namještenik) in Unsko-sanski kanton: at 65 with at least 20 years of insurance (USK Zakon o državnoj službi čl. 52 tač. b, čl. 84 st. 1) vs at 65 with at least 15 years of insurance or 20 of pensionable service (FBiH Zakon o namještenicima čl. 70 st. 1 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 52 tač. b",
+      "quote": "kada navrši 65 godina života i najmanje 20 godina staža osiguranja, odnosno navrši 40 godina staža osiguranja bez obzira na godine života,"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "article": "čl. 84 st. 1",
+      "quote": "prestanak radnog odnosa, disciplinsku odgovornost, krivični postupak, suspenziju, odgovornost za materijalnu štetu i medijaciju i druge odgovarajuće odredbe, primjenjuju se i na namještenike u organima državne službe, ako ovim Zakonom nije drugačije propisano."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 70 st. 1 tač. 4",
+      "quote": "kada navrši 65 godina života i najmanje 15 godina staža osiguranja, odnosno najmanje 20 godina penzijskog staža ili kada navrši 40 godina staža osiguranja bez obzira na godine života."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the head of the body, who must decide on the end of employment. Witness: an employee turns 65 with 17 years of insurance. Employment ends under the federal law and goes on under the cantonal one. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Further doubt: the entitlement rules of the pension insurance law were not compared; the pair concerns only when employment ends.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

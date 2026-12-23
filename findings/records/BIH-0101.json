@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0101",
+  "title": "Supervisory board member employed by another bank: barred only for banks in BiH, with the exception of the persons in st. 3 (ZoB čl. 49 st. 1) vs barred for any other bank, without exception (Odluka o saglasnostima čl. 6 st. 13)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 49 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Član nadzornog odbora ne može biti zaposlenik niti prokurista te banke, a ni druge banke u BiH, izuzev lica iz stava (3) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 6 st. 13",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+      "quote": "Član nadzornog odbora ne može biti zaposlenik i/ili prokurista te banke niti druge banke."
+    }
+  ],
+  "explanation": "A foreign parent bank nominates one of its employees to the supervisory board of its FBiH subsidiary (a common arrangement in banking groups). The law bars a supervisory board member from being an employee or procurator of that bank or of 'druge banke u BiH' (čl. 49 st. 1, unchanged since 27/17), so an employee of a bank abroad is not barred; the Agency's decision of November 2017 drops 'u BiH' and the exception, so the candidate is ineligible and the Agency must refuse consent (čl. 6 st. 17 tač. a). Inside the decision, čl. 6 st. 14 tač. h asks only for a statement that the candidate is not an employee 'izuzev u slučajevima propisanim Zakonom', which softens but does not remove the third sentence of st. 13; čl. 9 st. 1 tač. f makes becoming such an employee a revocation ground. The decision's bases (ZoB čl. 48 st. 15, čl. 51) authorise conditions on expertise, reputation and the procedure, not new incompatibilities. Doubt: as with the five-company limit, the law sets a bar rather than an entitlement; the conflict is the decision's wider bar where the law drew the line at banks in BiH. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-334: see rejected_reason (the law's čl. 49 st. 1 is a bar, not an entitlement; not appointing honours both).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0101",
+    "theorem": "BihLaw.Findings.Bih0101.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0101.compatible. Read as an entitlement, ZoB čl. 49 st. 1 ('Član nadzornog odbora ne može biti zaposlenik niti prokurista te banke, a ni druge banke u BiH, izuzev lica iz stava (3) ovog člana') would collide with the decision's čl. 6 st. 13 ('… niti druge banke') for an employee of a foreign parent bank (literal_collides, literal_genuine record that reading). But čl. 49 st. 1 is a bar: what it does not bar it does not grant. The law obliges no one to appoint or approve a particular candidate (the Agency 'odlučuje', čl. 51 st. 5) and itself lets the Agency refuse a candidate whom the assessment shows unsuitable 'u skladu sa podzakonskim propisom Agencije' (čl. 51 st. 6 tač. b). Not appointing a candidate the decision bars honours both texts in every situation, and a candidate employed by no bank may be appointed under both (both_allow_unemployed). The decision itself asks only for a statement that the candidate is no such employee 'izuzev u slučajevima propisanim Zakonom' (čl. 6 st. 14 tač. h). Whether the Agency may add an incompatibility the law did not write is a question of its bylaw-making power, not a conflict of norms."
+}

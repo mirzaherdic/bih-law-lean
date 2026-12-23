@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0977",
+  "title": "Cantonal ministry of health to adopt the instruction on applying the UKC founder law 'u roku od 30 (trideset) dana od dana stupanja na snagu ovog Zakona' (TK founder law of the UKC čl. 25a, inserted by 1/98): read in the act, the 30 days ended on 28 August 1997, five months before the duty existed (6 February 1998)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+      "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+      "article": "čl. 25a",
+      "url": "https://web.archive.org/web/20240808010323/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1998/sl_novine_1-1998.pdf",
+      "quote": "Ministarstvo zdravstva Kantona će u roku od 30 ( trideset ) dana od dana stupanja na snagu ovog Zakona donijeti Uputstvo o primjeni odredaba ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+      "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+      "article": "čl. 26",
+      "url": "https://web.archive.org/web/20240808012219/https://skupstinatk.gov.ba/Dokumenti/sl_novine/1997/sl_novine_9-1997.pdf",
+      "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Tuzlansko-podrinjskog kantona”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the cantonal Ministry of Health on 6 February 1998, when 1/98 inserts čl. 25a, with no instruction on applying the law adopted",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog Zakona' is the act's entry into force under čl. 26, the eighth day after its publication in 9/97 of 21 July 1997, i.e. 29 July 1997; the 30 days ended on 28 August 1997, before 1/98 created the duty on 6 February 1998, so an instruction adopted on or after the day the duty arises is always late"
+  },
+  "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). 1/98 čl. 2 inserted čl. 25a into the law of 9/97: the Ministry is to adopt an instruction on applying the law's provisions within 30 days of the entry into force 'ovog Zakona'. Inside the act 'ovaj Zakon' is the law of 9/97 (the same sentence's 'odredaba ovog Zakona' can only mean it), in force on 29 July 1997 (čl. 26; issue of 21 July 1997); the period ended on 28 August 1997. 1/98 entered into force on the day of its publication, 6 February 1998 (its čl. 3), so the period had run out before the duty existed. The shape of the certified BIH-0429 (90 days in federal čl. 35 st. 2, as replaced by 7/02) and BIH-0425. Doubt, as there: the other reading counts from the entry into force of the amending law, evidently what was meant (to 8 March 1998), and the norm in norms.jsonl is extracted on that reading; it needs 'ovog Zakona' to name the amending law although the words stand in the amended one. The finding rests on the literal reading. Severity low: a spent transitional duty with no sanction. Text: 9/97, 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text).",
+  "found_in": "MH-836",
+  "found_at": "2026-12-22"
+}

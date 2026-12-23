@@ -1,0 +1,53 @@
+{
+  "id": "BIH-0093",
+  "title": "Order to sell shares acquired without consent: an appeal against an Agency act suspends it (Zakon o Agenciji FBiH čl. 12 st. 4) vs the acquirer loses all rights from the shares from receipt of the order (ZoB čl. 37 st. 4, 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Agenciji za bankarstvo Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/17",
+      "article": "čl. 12 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/18.html",
+      "quote": "Žalba na akt Agencije ima odloženo dejstvo, osim u slučajevima iz stava (3) ovog člana kao i u svim drugim slučajevima gdje bi odlaganje izvršenja rješenja moglo imati posljedice na finansijsku stabilnost u kojim žalba ne odlaže izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 37 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Od prijema rješenja iz stava (1) ovog člana sticalac ne može ostvarivati nikakva prava ni iz jedne dionice za koju je naložena prodaja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 37 st. 5 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "obezbijedi da sticalac iz stava (1) ovog člana ne ostvaruje nikakva prava ni iz jedne dionice za koju je dat nalog za prodaju,"
+    }
+  ],
+  "explanation": "A person acquires 15 % of a bank's shares without the Agency's prior consent; the Agency orders the sale (ZoB čl. 37 st. 1), the order is received on 1 March and appealed within 15 days (Zakon o Agenciji čl. 12 st. 2; a sale order is not among the acts of st. 3, which take eight days and no suspension). At a general meeting on 20 March, ZoB obliges the bank to keep the acquirer from voting (čl. 37 st. 4, st. 5 tač. a: 'od prijema rješenja'); under the Zakon o Agenciji the appealed order is suspended, so the acquirer keeps his rights. ZoB čl. 6 st. 2 itself sends appeals to the rules on the Agency. Reconciling readings: the loss of rights may be a statutory effect of receipt rather than execution of the order (but st. 4 ties it expressly to receipt, not finality); and the Agency may find that delay 'moglo imati posljedice na finansijsku stabilnost' (an open term the Agency decides, reviewed by its second-instance commission), in which case the appeal does not suspend and there is no conflict. Priority: ZoB 27/17 earlier and special, Zakon o Agenciji 75/17 later and general: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-338: see rejected_reason.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0093",
+    "theorem": "BihLaw.Findings.Bih0093.compatible"
+  },
+  "open_terms": [
+    {
+      "term": "gdje bi odlaganje izvršenja rješenja moglo imati posljedice na finansijsku stabilnost",
+      "article": "Zakon o Agenciji čl. 12 st. 4",
+      "decided_by": "Agencija za bankarstvo FBiH, on appeal its second-instance commission (čl. 13)",
+      "why": "an assessment of possible consequences; st. 5 only says such cases concern urgent measures and harm that cannot be prevented otherwise. Used only in the reading not taken (collides_if_suspends_effects); compatible does not rest on it"
+    }
+  ],
+  "rejected_reason": "Proved in Lean (MH-338): BihLaw.Findings.Bih0093.compatible. Zakon o Agenciji čl. 12 st. 4–5 say what the suspensive effect of an appeal is: its exceptions are cases where 'odlaganje izvršenja rješenja' could harm financial stability, 'u kojim žalba ne odlaže izvršenje rješenja'. An appeal postpones the execution of the act, what the act orders: a sale order orders the acquirer to sell and deliver proof of the sale (ZoB čl. 37 st. 1), and pending the appeal the sale cannot be enforced. The loss of rights is not ordered by the act; ZoB čl. 37 st. 4 attaches it by law to the receipt of the order ('Od prijema rješenja'), not to its finality, and the article builds an interim regime on that, running from receipt until the sale (monthly reports 'od prijema rješenja … do isteka određenog roka za prodaju dionica', st. 5 tač. b; the voting delegate 'Izuzetno od stava (4)' whose mandate lasts until the sale, st. 6, 9). Pending the appeal nobody enforces the sale and the acquirer exercises no rights: both are honoured. On the finding's reading (the suspensive effect also suspends the statutory effects of the act) they collide (collides_if_suspends_effects), but the framework settles it: one legal order and rank, the Zakon o Agenciji (in force 12 October 2017) is later than the ZoB (20 April 2017), and the conditions cross (čl. 37 st. 4 governs from receipt whether or not an appeal is lodged), so lex posterior decides for the Zakon o Agenciji and nothing points back (settled_if_suspends_effects; ZoB čl. 6 st. 2 sends the appeal procedure to the law on the Agency). On neither reading is there a genuine conflict."
+}

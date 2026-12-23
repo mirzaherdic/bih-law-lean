@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1261",
+  "title": "Supervision of driving schools and vehicle inspection stations in Zapadnohercegovački kanton: administrative and expert supervision by the Ministry of Internal Affairs (ŽZH Zakon o unutarnjim poslovima čl. 10) vs by the authority for education and by the ministry for transport (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 177 st. 7, 219 st. 5, 239a st. 1)",
+  "kind": "competence",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 10",
+      "url": "https://web.archive.org/web/2020id_/http://mupzzh.ba:80/wp-content/uploads/2015/05/Zakon-o-unutarnjim-poslovima1.pdf",
+      "quote": "vrši upravni i stručni nadzor nad radom auto – škola, stanica za tehnički pregled motornih vozila i ovlaštenih stručnih organizacija,"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 177 st. 7",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "Kontrolu nad provođenjem propisa iz stava (1) ovog člana provode organi nadležni za obrazovanje, putem stručnog organa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 219 st. 5",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "Odobrenje za rad, nadzor nad radom stanica tehničkog pregleda motornih i priključnih vozila izdaju i vrše entitetska i kantonalna ministarstva i ministarstvo Brčko Distrikta Bosne i Hercegovine, nadležna za saobraćaj."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 239a st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "organ nadležan za obrazovanje rješenjem će odrediti da se utvrđeni nedostaci otklone"
+    }
+  ],
+  "explanation": "Found in MH-871 (Zapadnohercegovački kanton internal affairs, part 3; documentation/leads/mh-871-zzh-internal-affairs.md). Text: the interior law is 12/03 with 1/04, 16/08, 14/16 and 15/21 applied in this project (no official consolidated text). Čl. 10 (23rd indent) stands as published in 12/03. The state law is read in the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus meta.json). The interior law gives the cantonal Ministry of Internal Affairs 'upravni i stručni nadzor' over driving schools and inspection stations. The state law gives control of driver training to the authorities for education (čl. 177 st. 7), which also order defects removed and can suspend training (čl. 239a st. 1–3), and gives approval and supervision of inspection stations to the ministries for transport (čl. 219 st. 5; čl. 239a st. 5–6 on suspending their work). Situation: a driving school or an inspection station works in the canton and is to be supervised. Recorded as `competence`, not as a duty conflict: two supervisors can both visit one school, so the two texts can be obeyed side by side unless the state law's allocation is exclusive. That it is exclusive is the natural reading (it names one body for each task, with its powers), but the text does not say 'samo'. Under it the cantonal law gives the Ministry a task the state law gives others. Priority: the state law is the higher one, and čl. 255 st. 1 ordered laws to be brought into line. Doubts: (1) the exclusivity just named; (2) traffic law čl. 9 tač. 37 leaves the choice of the competent body to cantonal law too, but the interior law calls the Ministry neither the authority for education nor the ministry for transport; (3) the police keep traffic control (čl. 2 st. 2), and a narrower 'nadzor' tied to it would not collide. A `competence` finding is a candidate only.",
+  "found_in": "MH-871",
+  "found_at": "2026-12-22"
+}

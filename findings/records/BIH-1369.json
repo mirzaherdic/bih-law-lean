@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1369",
+  "title": "Unexcused absence of an employee (namještenik) in Zapadnohercegovački kanton for two days in a row: a severe breach of duty, punishable up to dismissal (ŽZH Zakon o državnim službenicima čl. 61 st. 4 tač. g, ŽZH Zakon o namještenicima čl. 51 st. 1) vs a light breach, punishable only by a warning or public warning (FBiH Zakon o namještenicima čl. 53 st. 2 tač. 4, 54)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "article": "čl. 61 st. 4 tač. g",
+      "quote": "neopravdan izostanak s posla dva ili više dana."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o namještenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21 – pročišćeni tekst (16/08, 14/13, 6/20)",
+      "url": "https://uip-zzh.com/files/zakoni/23/6-21b.pdf",
+      "article": "čl. 51 st. 1",
+      "quote": "koje se odnose na stegovnu odgovornost državnih službenika, primjenjuju se i na namještenike u tijelima državne službe u Županiji Zapadnohercegovačkoj."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "article": "čl. 63 st. 2 tač. d",
+      "quote": "prestanak radnog odnosa u državnoj službi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 53 st. 2 tač. 4",
+      "quote": "neopravdan izostanak sa posla dva dana uzastopno ili tri dana tokom jednog mjeseca;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 54 st. 1 tač. 1",
+      "quote": "za lahke povrede službene dužnosti izriču se disciplinske mjere: - opomena, - javna opomena;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the body that conducts the disciplinary procedure. The cantonal law applies the rules on civil servants' discipline to employees (čl. 51 st. 1). Witness: an administrative employee is absent without excuse on Monday and Tuesday. The breach must be classed and sanctioned as severe under one law, as light under the other; dismissal is open under the first and excluded under the second. Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. Further doubt: the last paragraph of federal čl. 53 makes the civil servants' breaches of the Zakon o državnoj službi severe for employees too, and that law lists 'neopravdan izostanak s posla' without days (its čl. 55 st. 2 tač. h); the express item for exactly two days is read here as the special rule. The federal čl. 52 lets other laws add breaches, not reclass those it lists.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

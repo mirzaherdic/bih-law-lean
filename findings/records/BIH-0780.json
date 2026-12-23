@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0780",
+  "title": "Interim decision of the federal minister in a conflict of competence between the HNK Ministry of Internal Affairs and the Federal Ministry: applied 'do odluke Vlade Federacije' (HNK Zakon o unutrašnjim poslovima čl. 8) vs applied until the decision of the Constitutional Court of the Federation, which decides the conflict (FBiH Zakon o unutrašnjim poslovima čl. 6 st. 1–2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+      "article": "čl. 8",
+      "quote": "U slučaju sukoba nadležnosti između Ministarstva i Federalnog ministarstva, ako je neophodno hitno postupanje, do odluke Vlade Federacije, primjenjivat će se odluka koju donose ministar unutrašnjih poslova Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 81/14",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+      "article": "čl. 6 st. 1",
+      "quote": "U slučaju sukoba nadležnosti u obavljanju poslova iz člana 3. st. (2) i (3) ovog zakona između Federalnog ministarstva i kantonalnog ministarstva, Ustavni sud Federacije Bosne i Hercegovine riješit će to svojom odlukom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 81/14",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+      "article": "čl. 6 st. 2",
+      "quote": "Ako je potrebno hitno postupiti radi sprečavanja nastanka neotklonjivih štetnih posljedica, do odluke Ustavnog suda Federacije Bosne i Hercegovine primjenjivat će se odluka koju donese ministar."
+    }
+  ],
+  "explanation": "Found in MH-207 (documentation/leads/mh-207-hnk-internal-affairs.md). Text: HNK čl. 8 is in the Ministry of Internal Affairs' unofficial consolidated text to 6/08 (the gazette issues 2/98 … 6/08 were not read; neither 5/22 nor 12/25 touched čl. 8), so the wording rests on that consolidation (corpus/notes/canton-hercegovacko-neretvanski.md); the federal law is 81/14 as published, not amended, in force on the eighth day after publication (čl. 103). Addressee: the HNK Ministry of Internal Affairs, which has to know whether an interim decision of the federal minister still binds it. HNK čl. 8: in a conflict of competence between the Ministry and the Federal Ministry, where urgent action is needed, the federal minister's decision applies 'do odluke Vlade Federacije', i.e. until the Government of the Federation decides. FBiH čl. 6: a conflict of competence between the Federal Ministry and a cantonal ministry over the tasks of čl. 3 st. 2 and 3 (shared tasks: citizenship, personal names, registers, security agencies, fire-protection inspection, explosives and dangerous goods …) is decided by the Constitutional Court of the Federation (st. 1); where urgent action is needed to prevent irreparable harm, the minister's decision applies until the Court's decision (st. 2). The FBiH Constitution gives disputes between a canton and the federal authorities to the Constitutional Court (čl. IV.C.10 st. 1 tač. b), and the FBiH Zakon o upravnom postupku gives conflicts of competence in administrative procedure between federal and cantonal bodies to the Supreme Court (čl. 28 tač. 4); no provision read gives the Government of the Federation this decision. Witness: the HNK Ministry and the Federal Ministry both claim a shared task of čl. 3 st. 2 (say, a licence under the law on security agencies); the federal minister adopts an urgent interim decision assigning it to the Federal Ministry; the Constitutional Court then decides that the HNK Ministry is competent; the Government of the Federation has adopted nothing. Under FBiH čl. 6 st. 2 the interim decision applied only until the Court's decision and no longer binds; under HNK čl. 8 it applies until a decision of the Government that has not come, so the HNK Ministry must keep applying it. No conduct of the HNK Ministry honours both (the reverse witness: the Government 'decides' before the Court, ending the interim decision under HNK čl. 8 while FBiH čl. 6 st. 2 keeps it). Priority: different legal orders (a cantonal and a federal law), so specialis and posterior do not order them; lex superior points to the federal law and leaves the conflict genuine (the cantonal provision is unlawful where it collides). Overlap: only for shared tasks (FBiH čl. 6 covers no other conflict; HNK čl. 8 covers every conflict, cf. BIH-0404, where the USK article repeated the federal rule and was rejected for want of a collision). Doubts for the certify session: (1) 'do odluke Vlade Federacije' may be a remnant of an earlier federal law (the 1996 or 49/05 laws were not read) rather than a rule meant to survive 81/14; that explains the collision, it does not remove it; (2) one may read the Court's decision as binding on its own constitutional force (Ustav FBiH), so that the HNK Ministry follows it whatever čl. 8 says: that is lex superior, which decides which norm to apply but does not settle (docs/method/formalizing.md); (3) the witness needs an interim decision of the federal minister that outlives the Court's decision under the cantonal text, a rare, procedural case: severity low.",
+  "found_in": "MH-207",
+  "found_at": "2026-12-20"
+}

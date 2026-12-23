@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0060",
+  "title": "Fine for an employer that does not adopt and publish a pravilnik o radu 'u smislu člana 3. stav 4.' (čl. 264 st. 1 tač. 3) vs čl. 3 st. 4, under which an employer that refused the representative union's initiative may not regulate rights by pravilnik o radu",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 264 st. 1 tač. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "3) ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4. ovog zakona;"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 3 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Poslodavac koji ne prihvati inicijativu reprezentativnog sindikata za pristupanje pregovorima za zaključenje kolektivnog ugovora ne može pravilnikom o radu da uredi prava i obaveze iz radnog odnosa."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Pravilnikom o radu, u skladu sa zakonom, uređuju se prava, obaveze i odgovornosti iz radnog odnosa ako:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 3 st. 6",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Pravilnik o radu donosi nadležni organ poslodavca određen statutom, odnosno drugim internim aktom i lice koje samostalno obavlja preduzetničku djelatnost, ako zapošljava više od 15 radnika."
+    }
+  ],
+  "explanation": "The penal provision fines an employer 'ako ne donese i ne objavi pravilnik o radu u smislu člana 3. stav 4.'; čl. 3 st. 4 speaks only of an employer that refused the representative union's initiative to negotiate a collective agreement, and forbids that employer to regulate rights and duties by pravilnik o radu. Witness: an employer with more than 15 workers refuses the representative union's initiative. Adopting a pravilnik o radu breaks čl. 3 st. 4; not adopting one is the offence of čl. 264 st. 1 tač. 3 as printed. No conduct escapes both. The reference was probably meant for čl. 3 st. 2 (when rights are regulated by pravilnik o radu) or st. 6 (who adopts it); the linter does not see it because čl. 3 st. 4 exists. Doubt: a penal clause may be read as only punishing a duty the cited paragraph contains, and st. 4 contains none to adopt; on that reading the clause is empty and the finding should be rejected. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). Formalized in MH-282 (BihLaw.Findings.Bih0060, `conflict`) on the literal reading: the clause concerns the employers čl. 3 st. 4 describes and, fining an omission, requires them to adopt and publish a pravilnik o radu; st. 4 forbids the same employers to regulate rights by pravilnik. Same conditions, opposite contents, one act, no clause on priority. Entrepreneurs with 15 workers or fewer, who adopt no pravilnik (st. 6), are left out of both norms alike. The empty reading is proved too (`no_collision_if_empty`): if a penal clause only punishes a duty written elsewhere, and st. 4 has none, the offence has no case and nothing collides; the finding would then be rejected as a dead reference rather than a conflict. That doubt is kept for the cross-check. Cross-checked in MH-284 (BihLaw.Findings.Bih0060CrossCheck, `conflict`), written without seeing the first module: the same literal reading (the duty behind čl. 264 st. 1 tač. 3 bears on the employer čl. 3 st. 4 describes) and the same conditions, čl. 3 st. 6 (an entrepreneur adopts a pravilnik only with more than 15 workers) put into both norms alike so that neither looks more special. Differences that change nothing: the cross-check's conduct has adoption and publication (the fine names both: 'ne donese i ne objavi'), the first only adoption; the cross-check makes čl. 1 st. 1 ('ako posebnim zakonima nije drugačije određeno') an exception to both. On the first module's doubt, the empty reading (`no_collision_if_empty`): a misdemeanour clause in this act states the offence itself ('ako ne donese i ne objavi pravilnik o radu'), as each item of čl. 264 st. 1 does, rather than only pointing at a duty written elsewhere, so the literal reading is kept. On either reading the provision cannot be applied as printed (a fine for not doing what čl. 3 st. 4 forbids, or a fine with no case); the conflict is the literal one.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0060",
+    "theorem": "BihLaw.Findings.Bih0060.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0060CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0060CrossCheck.conflict",
+      "issue": "MH-284"
+    }
+  }
+}

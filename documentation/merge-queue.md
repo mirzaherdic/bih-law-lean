@@ -13,7 +13,8 @@ run. The queue therefore runs on the host where all delivery sessions run.
 
 1. `land` records the PR and its head commit at the end of the queue and starts the worker if none runs.
 2. The worker fetches `main`, merges the PR into it with `main`'s own `scripts/integrate.py --merge`. Derived files are
-   rebuilt. A conflict in a canonical file, a repeated finding id or invalid JSON ends the attempt as `conflict`, with
+   rebuilt. A PR from before MH-958 has its changes of `findings/findings.json` moved into the records
+   (`documentation/findings-storage.md`). A conflict in a canonical file, a finding id both took or invalid JSON ends the attempt as `conflict`, with
    the files listed and nothing pushed. The only canonical file it combines is `docs/progress.md`, and only when both
    sides did nothing but add session lines.
 3. The result becomes one commit on `main`'s tip, the **candidate**. The preflight runs on it; a failure costs no CI run.

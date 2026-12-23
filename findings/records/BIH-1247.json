@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1247",
+  "title": "Request for recognition of a school document in Kanton 10: the Ministry may require a birth certificate and a certificate of citizenship (Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava čl. 8 st. 2) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+      "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+      "article": "čl. 8 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+      "quote": "može, ukoliko ocijeni za potrebito, od podnositelja zahtjeva tražiti … druge relevantne dokaze važne za vođenje i okončanje postupka (rodni list, uvjerenje o državljanstvu i slično)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava",
+      "gazette": "Narodne novine Hercegbosanske županije 11/06, 5/09",
+      "article": "čl. 19",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20nostrifikaciji%20i%20ekvivalenciji%20obrazovnih%20isprava.pdf",
+      "quote": "primjenjuju se odredbe Zakona o upravnom postupku (\"Službene novine FBiH\", broj: 2/98. i 48/99.), ako ovim Zakonom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-883 (documentation/leads/mh-883-kanton-10-education.md). The family of BIH-1191 (Zapadnohercegovački kanton) and BIH-0901. Addressees: the Ministry and the applicant. Birth and citizenship are facts in registers that municipal bodies keep; the cantonal law allows the Ministry to ask the applicant for the certificates, ZUP forbids it and has the body obtain the data. Witness: a citizen born in Livno who finished secondary school in Split asks for recognition, and the Ministry asks for a birth certificate. The Ministry honours both by not using its permission. Čl. 158 st. 4 and the second sentence of čl. 14 were written by 61/22. Doubts: (1) for a person born abroad there may be no domestic register, and then nothing collides; (2) čl. 19 keeps the cantonal rule where it differs, but ZUP čl. 2 admits a departure only by a special federal law; (3) čl. 19 cites the ZUP of 2/98 and 48/99, before 61/22; read as a dynamic reference; (4) 'tražiti' could be read as asking for a certificate the applicant already holds. Paragraphs are counted by position (meta.json). Text: corpus/canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava (11/06 with 5/09 applied; not an official consolidated text).",
+  "found_in": "MH-883",
+  "found_at": "2026-12-22"
+}

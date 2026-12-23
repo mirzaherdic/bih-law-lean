@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0536",
+  "title": "Floor area per bed for a child of seven: tač. b gives 4,5 m2 to children 'od 2 do 6 godina' and tač. c 5,0 m2 to adults and children 'stariju od 7 godina', leaving children older than 6 and not older than 7 without an area (FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama čl. 145)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 145",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "U bolesničkim sobama za svaku bolesničku postelju osigurava se površina:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 145",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "b) za djecu od 2 do 6 godina - 4,5 m2"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 145",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "c) za odrasle i djecu stariju od 7 godina, odvojeno po spolu - 5,0 m2"
+    }
+  ],
+  "defect": {
+    "domain": "every bed in a patient room of a health institution ('za svaku bolesničku postelju'), other than the beds of tač. d–f (adults with infectious diseases, persons of reduced functional ability, intensive care): tač. a–c sort them by the patient's age from newborns to adults",
+    "domain_norm": 1,
+    "situation": "A health institution in the Federation fits out a paediatric patient room for children aged six to seven. Tač. a requires 4,0 m2 per bed for newborns and children 'do 2 godine', tač. b 4,5 m2 for children 'od 2 do 6 godina', tač. c 5,0 m2 for adults and children 'stariju od 7 godina'. A bed for a child of seven (counted in completed years), or for a child older than six and not older than seven (counted as continuous age), falls under none of them, so the rulebook sets no area for it.",
+    "searched": [
+      "the rulebook's chapter on in-patient rooms around čl. 145 (Službene novine FBiH 5/20 with 1/26 applied; 1/26 does not amend čl. 145) and its tač. d–f",
+      "the discovery schedule scripts/discovery/schedules/fbih-pbu-145.json (MH-548): tač. a–c on a grid of the patient's age in years; checkGaps over every bed finds exactly 7 years; the overlap at exactly 2 years (tač. a and b) is no conflict, since the areas are minimum conditions and 4,5 m2 meets both, BihLaw/Discovery/FbihPbu145.lean"
+    ],
+    "not_discretion": "The article fixes the area per bed itself and leaves the institution and the inspector no choice; no residual rule gives an area for other patients (tač. d–f name other categories). Tač. b ends at 6 and tač. c begins above 7, two different numbers, so the hole does not depend on whether 'do' or 'stariji od' is inclusive: it is the child of seven in completed years, or the seventh year of life in continuous age."
+  },
+  "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-548 (Lexifina retrospective sweep MH-509, continuation 6, the counted-unit groups that touch no finding; triage group čl. 145/period): the schedule fbih-pbu-145 writes čl. 145 tač. a–c as bands of the patient's age ('do 2 godine' at most 2, 'od 2 do 6 godina' 2 to 6, 'stariju od 7 godina' above 7), and Lean's checkGaps finds 7 years without an area. Addressees: health institutions that are founded or operate in the Federation, and the Federal Ministry of Health and inspectors who check the conditions. What a review session must weigh: (1) Only one reading closes the hole: 'od 2 do 6 godina' in completed years (until the seventh birthday) together with 'starije od 7 godina' read as 'from the seventh birthday'; the words do not say so, and the method reads 'stariji od' as strictly above. The likely intent is a continuous ladder (a slip for 'od 2 do 7' or 'starije od 6'). (2) Severity is low: the institution can meet the larger area (5,0 m2) and comply with any reading. (3) The meeting of tač. a and b at exactly 2 years is not recorded: the areas are minimum conditions ('bližim uvjetima'), so a bed with 4,5 m2 meets both. (4) A gap has no proof predicate: the finding stays a candidate. Text: the corpus text of 5/20 with 1/26 applied (transcribed from the gazette pages, MH-524; not an official consolidated text).",
+  "found_in": "MH-548",
+  "found_at": "2026-12-17"
+}

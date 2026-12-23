@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1186",
+  "title": "Fee for the compulsory preschool year in Zapadnohercegovački kanton: a municipal kindergarten charges parents for its services, with no exception for the year before school (Zakon o predškolskom odgoju i naobrazbi čl. 44 st. 4) vs parents may support the programmes financially except compulsory preschool education (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 41 tač. a, čl. 16 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 44 st. 4",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Dječji vrtić, koji je osnovala općina, naplaćuje svoje usluge od roditelja - korisnika usluga, sukladno mjerilima koje utvrđuje općinsko vijeće."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 41",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Programi predškolskog odgoja i obrazovanja, izuzev obaveznog predškolskog odgoja, finansijski se mogu podržavati i na sljedeći način"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 41 tač. a",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "od roditelja djece predškolske dobi zavisno od socijalnog statusa"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 16 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "U godini pred polazak u osnovnu školu, predškolski odgoj i obrazovanje obavezno je za svu djecu predškolskog uzrasta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 42",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Sredstva za realizaciju kraćih i specijaliziranih programa rada i troškove ishrane djece osiguravaju korisnici usluga."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Addressees: a municipal kindergarten and the parents of a child in the year before school. Čl. 44 st. 4 has the kindergarten charge for its services, whatever the child's age; the law of 1998 knows no compulsory year. The framework law makes that year compulsory and takes it out of the programmes parents may support. Witness: a child of five and a half attends a regular group in Široki Brijeg in the year before school and the kindergarten charges the parents for the educational programme. Doubts: (1) the prohibition is an a contrario reading of 'izuzev obaveznog predškolskog odgoja'; (2) the criteria are the municipal council's, which could set the price at nothing for that year, and then both are met; (3) framework čl. 42 has users pay for shorter and specialised programmes and for meals, so those fees are not reached; (4) framework čl. 16 st. 2 leaves the conditions and ways of financing to the authorities' law. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

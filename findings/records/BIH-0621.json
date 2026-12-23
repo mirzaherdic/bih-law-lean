@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0621",
+  "title": "'Privatne šume' defined twice in the old FBiH Zakon o šumama (20/02): čl. 44 st. 1 forests owned by natural persons ('vlasništvu fizičkih lica (u daljem tekstu: privatne šume)'), čl. 44 st. 3 every forest whose owner, natural or legal person, proves ownership from the land register, so a forest of a company is private under one and not under the other",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "article": "čl. 44 st. 1",
+      "quote": "Šume i šumsko zemljište su u državnom vlasništvu (u daljem tekstu: državne šume) i vlasništvu fizičkih lica (u daljem tekstu: privatne šume)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "article": "čl. 44 st. 3",
+      "quote": "Privatne šume, u smislu ovog zakona, su sve šume i šumsko zemljište za koje fizičko ili pravno lice valjanim dokumentima iz zemljišne knjige i katastra nekretnina dokaže da je vlasnik šume."
+    }
+  ],
+  "defect": {
+    "term": "privatne šume",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Both provisions fix the meaning of the term for the whole law: st. 1 introduces it ('u daljem tekstu') for forests owned by natural persons, st. 3 defines it 'u smislu ovog zakona' as every forest whose owner, a natural or a legal person, proves ownership with land-register and cadastre documents. A forest owned by a company (a legal person other than the Federation) and registered in its name is a private forest by st. 3 and not by st. 1 (nor a state forest: st. 1 and 2 give those to the Federation); no meaning of the term agrees with both on it. The law expects such owners: čl. 3 tač. 20 ('Vlasnici šume su sva pravna i fizička lica koja imaju legalno registrovano pravo vlasništva') and čl. 44 st. 6 (a gift 'od bilo kog fizičkog ili pravnog lica').",
+    "reading": "St. 1's abbreviation is read as a definition of equal rank with st. 3 (the law uses 'privatne šume' from st. 1 on, in čl. 44 st. 4 and 8, 45 st. 4, 47 and elsewhere, without saying which paragraph it takes), and 'pravno lice' in st. 3 as any legal person, a company included. Read the other way, st. 1 as a description of the usual owners that st. 3 completes, the term has one meaning (st. 3) and there is no defect; the act does not say which it takes. The Federation itself is a legal person proving ownership in the land register; reading st. 3 to make state forests private too is not taken (st. 2 gives state forests to the Federation and the law treats them apart throughout)."
+  },
+  "explanation": "Proved in MH-712 on the reading stated in defect.reading (BihLaw.Findings.Bih0621.defect, DefinitionUnsatisfiable (privatneSume .abbreviation)). The set holds both definitions of 'privatne šume' (čl. 44 st. 1's abbreviation read as a definition, and čl. 44 st. 3) and the defined terms they use in the same scope: 'šuma' (čl. 2 st. 1, with st. 2 and 4), 'šumsko zemljište' (čl. 2 st. 3) and 'vlasnik šume' (čl. 3 tač. 20, 'sva pravna i fizička lica koja imaju legalno registrovano pravo vlasništva'). Witness: 20 ha of forest owned by a company (a legal person other than the Federation, a canton or a municipality), its ownership entered in the land register in the company's name and shown by an extract from the land register and the cadastre; it is a private forest by st. 3 and not by st. 1. The other reading is proved as the control: with st. 1's abbreviation read as a description that st. 3 completes, the definitions have a meaning (st3Only_satisfiable) and fix it (st3Only_determined). The state is kept apart from 'pravno lice' in st. 3 (st. 2 gives state forests to the Federation, st. 6 makes cantonal and municipal forests state forests); on the reading that st. 3 takes the Federation too, a state forest would be a second witness. Temporal scope: both paragraphs are of the first text (20/02, not changed by 29/03 or 37/04) and governed together from 30. 5. 2002 until six months after U-26/08 (36/09), so the defect held for the law's whole window (documentation/screening/mh-706.json, temporal_scope). Found in MH-706 (extraction and screening of the rest of the law; MH-699 noted the pair and deferred it). The law (Službene novine Federacije BiH 20/02, with 29/03 and 37/04 applied by hand in corpus/, no official consolidated text) splits forests by ownership in čl. 44 st. 1 into state forests and forests 'u vlasništvu fizičkih lica', named 'privatne šume', and two paragraphs later defines 'privatne šume, u smislu ovog zakona' as every forest whose owner, 'fizičko ili pravno lice', proves ownership from the land register and cadastre. For a forest owned and registered by a company the two disagree: private by st. 3, by st. 1 neither private nor state. The difference matters: private forests are managed by their owners with the cantonal administration doing the professional work (čl. 47), pay 15% for simple biological reproduction to the cantonal budget (čl. 26 st. 4) and have their own plans (čl. 20 st. 5, 75). definitions.py lists only st. 3 (D022) and does not take st. 1's abbreviation as a definition, so the pair was compared by reading. The finding rests on the reading in defect.reading; read as one definition (st. 3) with st. 1 as a loose description, the term is determinate. The law applied from 30. 5. 2002 until six months after the Constitutional Court's judgment U-26/08 (36/09 of 27. 5. 2009; meta.json notes). The Uredba o šumama 83/09 has a twin (čl. 27 st. 1 'u privatnom vlasništvu', čl. 30 st. 1 'fizičko ili pravno lice … dokaže vlasništvo'), not recorded: there both name private ownership, and the only difference is the proof from the land register, read as how ownership is shown (documentation/screening/mh-706.json). Severity low. Cross-checked in MH-717 (BihLaw.Findings.Bih0621CrossCheck.defect, DefinitionUnsatisfiable (privateForests .definition)), written blind from the claim and corpus/fbih/zakon-o-sumama, then compared with the first module. Both hold the same two definitions of 'privatne šume' for the whole law (čl. 44 st. 1's 'u daljem tekstu' abbreviation and čl. 44 st. 3 'u smislu ovog zakona'; a search of the act for 'privatn' finds no third), with the same meaning of each (st. 1: forest or forest land and the owner a natural person; st. 3: forest or forest land, the owner a natural person or a legal person other than the Federation, a canton or a municipality whose forests are state forests, proof from the land register and the cadastre, and the owner a 'vlasnik šume' of čl. 3 tač. 20), on the same reading (st. 1 a definition of equal rank with st. 3; the cross-check's St1.definition is the first module's Reading.abbreviation) and with the same failure (unsatisfiable). The witnesses agree: a company's forest, its ownership registered in its name and shown from the land register and the cadastre (companyForest, sumaPreduzeca); each falls under the other's proof. The other reading is proved determined in both (description_determined, st3Only_determined). Differences, none bearing on the result: (1) the cross-check takes 'šuma' and 'šumsko zemljište' (čl. 2 st. 1-4) as one term with one fact, the first module as two terms ('šumsko zemljište', čl. 2 st. 3, including land covered by forest); the witness is covered forest in both, so the split does not matter. (2) The first module's čl. 3 tač. 20 also asks that the owner be a natural or non-public legal person; the cross-check's asks only registered ownership of forest land ('sva pravna i fizička lica' covers the Federation too), and leaves the exclusion of the state to st. 3, where both put it; for a company the two agree. (3) On the other reading the first module keeps st. 1 in the set as a definition that adds nothing (m .privatneSume x), the cross-check drops it; the same set of meanings. (4) The cross-check notes a second case where the definitions disagree on the claim's reading, a natural person who owns forest and cannot prove it from the registers (private by st. 1, not by st. 3); neither proof rests on it. The finding rests on the reading in defect.reading; a difference of reading did not arise.",
+  "found_in": "MH-706",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0621",
+    "theorem": "BihLaw.Findings.Bih0621.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0621CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0621CrossCheck.defect",
+      "issue": "MH-717"
+    }
+  }
+}

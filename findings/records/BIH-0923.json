@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0923",
+  "title": "Rulebook on the detailed conditions of premises, equipment and staff for pharmacies in the Županija Zapadnohercegovačka: made by the cantonal minister of health (ŽZH Zakon o ljekarničkoj djelatnosti čl. 12 st. 4, čl. 66 st. 1 tač. a) vs by the federal minister of health (FBiH Zakon o apotekarskoj djelatnosti čl. 12 st. 4, čl. 70 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ljekarničkoj djelatnosti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+      "article": "čl. 12 st. 4",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+      "quote": "Bliže uvjete glede prostora, opreme i kadra, kao i kriterije za osnivanje i obavljanje ljekarničke djelatnosti u ljekarnama zdravstvenim ustanovama i ljekarnama u privatnoj praksi za područje Županije iz stavka (1) ovog članka, pravilnikom utvrđuje ministar zdravstva, rada i socijalne skrbi Županije"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ljekarničkoj djelatnosti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+      "article": "čl. 66 st. 1",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+      "quote": "ministar će donijeti provedbene propise na temelju ovog Zakona kojima se regulira sljedeće:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "article": "čl. 12 st. 4",
+      "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+      "quote": "Bliže uslove u pogledu prostora, opreme i kadra, kao i kriterije za osnivanje i obavljanje apotekarske djelatnosti u apotekama zdravstvenim ustanovama i apotekama u privatnoj praksi, iz stava 1. ovog člana pravilnikom utvrđuje federalni ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "article": "čl. 11 st. 2",
+      "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+      "quote": "Kantonalnim propisima može se bliže odrediti osnivanje apoteke kao zdravstvene ustanove na primarnom nivou zdravstvene zaštite, saglasno propisima o zdravstvenoj zaštiti."
+    }
+  ],
+  "explanation": "Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: the two ministers and every pharmacy in the Županija Zapadnohercegovačka, which must know whose rulebook sets its premises, equipment and staff. Situation: the detailed conditions of premises, equipment and staff for a pharmacy in the canton are set by rulebook. Why it collides: cantonal čl. 12 st. 4 has 'ministar zdravstva, rada i socijalne skrbi Županije' set them, for the area of the Županija, within three months (čl. 66 st. 1 tač. a); federal čl. 12 st. 4 has the federal minister set the same conditions, for the same two kinds of pharmacy, in the same words (and čl. 70 st. 1 orders him to do so within twelve months). Each text names one body for the one rulebook, so each is read as a duty on who makes it, and no conduct honours both (the shape of the certified BIH-0459 and BIH-0463). Which law binds: the federal law governs pharmacy activity 'na teritoriji Federacije Bosne i Hercegovine' (čl. 1 st. 1), so also in the Županija; health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority may set policy and make laws (čl. III.3); the cantonal law governs the same activity 'na prostoru Županije Zapadnohercegovačke' (čl. 1 st. 1). It names the state law and the health care and insurance regulations, but nowhere the federal pharmacy law, and has no clause yielding to it. Two legal orders: lex posterior and lex specialis do not order their norms and no constitutional priority clause is encoded (as in the certified BIH-0459 and BIH-0461). The nearest thing to such a clause is federal čl. 11 st. 2, which lets cantonal regulations specify the founding of a primary-level pharmacy; it is about 'osnivanje' and does not mention premises, equipment or staff, which čl. 12 st. 4 gives to the federal minister, so the claim is limited to those and leaves 'kriterije za osnivanje' out. Reading (it decides the claim): the power is exclusive, one set of detailed conditions made by one minister. Doubts: (1) read cumulatively, the federal minister makes a rulebook for the Federation and the cantonal minister one for the canton, a pharmacy can meet both, and nothing collides unless the rulebooks differ; MH-214 dropped a similar pair in the cantonal health law (čl. 113 against federal čl. 135) for that reason, but there the bodies made two different rulebooks and here one and the same; (2) čl. 11 st. 2 may be read more widely, as opening the whole subject to the canton; (3) the question borders on competence. Not in corpus: the federal rulebook 44/12 with 23/13, 27/14 and 36/19 (MH-873) and any cantonal rulebook made under čl. 12 st. 4. Dates: the cantonal law is in force from 8. 4. 2021 (6/21, čl. 69), the federal one from 22. 7. 2010 (40/10, čl. 74); no amendment of either was found, so both govern together from 8. 4. 2021. Severity low: a question of who makes the bylaw; a practical clash needs two rulebooks that differ.",
+  "found_in": "MH-803",
+  "found_at": "2026-12-22"
+}

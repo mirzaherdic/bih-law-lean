@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0358",
+  "title": "Free schooling: in public secondary schools schooling of regular pupils is free (RS Zakon o srednjem obrazovanju i vaspitanju čl. 158 st. 5) vs a regular pupil who repeats a grade pays an enrolment fee equal to the lowest wage (čl. 163 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 158 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "U javnim srednjim školama školovanje redovnih učenika je besplatno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 163 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Redovni učenik koji ponavlja razred plaća upisninu za ponavljanje razreda u visini najniže plate u Republici za tekuću školsku godinu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 161 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Škola može na početku školske godine od učenika naplatiti participaciju, a prikupljena sredstva će koristiti za osiguranje učenika, kupovinu svjedočanstava, diploma, svesaka i slično."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 134 st. 1 tač. 12",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "škola naplati od učenika nadoknadu štete ili upisninu suprotno ovom zakonu"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 163 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Direktor škole može osloboditi učenika iz stava 1. ovog člana plaćanja upisnine u opravdanim slučajevima."
+    }
+  ],
+  "explanation": "Drafted by the MH-146 reader (cluster C) from lead 18 of documentation/leads/mh-144-education.md (čl. 91–179) and rejected at once, so that it is not proposed again. Addressees: a regular pupil of a public secondary school who repeats a grade, and the school. What each provision requires: čl. 158 st. 5 makes schooling of regular pupils in public schools free. čl. 163 st. 1 obliges a regular pupil who repeats a grade to pay an enrolment fee equal to the lowest wage; the director may exempt him 'u opravdanim slučajevima' (st. 3), and the money buys textbooks for pupils in social need and prizes (st. 2). čl. 161 st. 3 lets the school charge a participation at the start of the year for insurance, certificates, diplomas, notebooks and the like. Witness: a regular pupil of a public gimnazija fails the popravni exam, repeats the second grade (čl. 77 st. 2, 10, 11) and is not exempted: čl. 163 st. 1 requires him to pay the enrolment fee, čl. 158 st. 5 entitles him to free schooling. Priority rules considered: both provisions are of one act (čl. 158 as replaced by 55/23 čl. 43, čl. 163 as in 41/18), so posterior does not apply. Specialis settles it: see rejected_reason. The participation of čl. 161 st. 3 pays for items čl. 161 st. 1 already puts on pupils and parents (insurance, notebooks, personal equipment), not for schooling, so it does not collide with čl. 158 st. 5. Text: amendments applied by hand as recorded in meta.json. Not an official consolidated text.",
+  "rejected_reason": "Settled by lex specialis within the act (not proved; rejected by prose). čl. 158 st. 5 covers every regular pupil of a public school; čl. 163 st. 1 covers only the regular pupil 'koji ponavlja razred' and only the enrolment fee for repeating, so its scope lies strictly inside that of čl. 158 st. 5 and it prevails for that case. The act confirms the reading: čl. 134 st. 1 tač. 12 dismisses a director whose school charges 'upisninu suprotno ovom zakonu' and čl. 168 st. 1 tač. 15 fines charges 'suprotno čl. 158. i 161.', both presupposing a lawful upisnina. A session that reads 'školovanje' in čl. 158 st. 5 as excluding any fee whatever, so that čl. 163 st. 1 is not an exception but a contradiction, may reopen it.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

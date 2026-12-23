@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0975",
+  "title": "Expert council of the UKC Tuzla: made up of the directors of the organisational units (TK founder law of the UKC čl. 19 st. 2, as replaced by 6/02) vs appointed on the proposal of the heads of the units 'uz ravnopravnu zastupljenost oba pola' (FBiH Zakon o zdravstvenoj zaštiti čl. 73 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+      "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+      "article": "čl. 19 st. 2",
+      "url": "https://web.archive.org/web/20240808020046/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2002/sl_novine_6-2002.pdf",
+      "quote": "Stručno vijeće imenuje direktor i čine ga direktori organizacionih jedinica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 73 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Članove stručnog vijeća, na prijedlog šefova organizacionih jedinica zdravstvene ustanove, uz ravnopravnu zastupljenost oba pola, imenuje direktor."
+    }
+  ],
+  "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the director of the UKC Tuzla appoints the expert council while all directors of the organisational units are of one sex. Why it collides: the 1997 law fixes who the members are, the directors of the organisational units, so the council then has members of one sex only; the federal law has the director appoint members proposed by the heads of units with equal representation of both sexes. No council meets both. Where the unit directors happen to be balanced, both can be met (they can propose themselves), so the collision is confined to an unbalanced group. Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Which law binds: the federal law governs every health institution in the Federation (čl. 1, čl. 73 st. 1). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Inside the canton, TK 12/25 čl. 67 st. 2 repeats the federal rule; whether the council, an advisory organ of the director, belongs to the management čl. 221 st. 3 keeps as it was is open, and čl. 221 st. 2 gives the UKC 36 months to align with the 2025 law. Doubts: 'ravnopravna zastupljenost' is not defined (an all-male or all-female council fails it on any reading, which is why the situation is chosen so); 'čine ga direktori' is read as an exclusive list; federal čl. 237 st. 1's 24 months for alignment have ended. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+  "found_in": "MH-836",
+  "found_at": "2026-12-22"
+}

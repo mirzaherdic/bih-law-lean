@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0931",
+  "title": "Investor in Hercegovačko-neretvanski kanton who learns of building land from the call for its auction: a principled urban planning consent must be obtained before the land is put up for auction (Zakon o prostornom uređenju čl. 51 st. 3), which has already happened",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "article": "čl. 51 st. 3",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "quote": "Za gradnju na zemljištu koje se stječe licitacijom ili neposrednom pogodbom, investitor pribavlja načelnu urbanističku suglasnost prije dodjeljivanja ili stavljanja na licitaciju odnosnog zemljišta."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "article": "čl. 51 st. 4",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "quote": "Urbanističkom suglasnošću iz stavka 3. ovoga članka utvrđuju se osnovni uvjeti za gradnju na odnosnom zemljištu. Investitor, koji je postao vlasnik zemljišta putem licitacije ili neposrednom pogodbom, zatražit će dopunu rješenja o urbanističkoj suglasnosti iz stavka 3. ovoga članka, elementima i uvjetima koji nisu bili poznati prilikom utvrđivanja osnovnih uvjeta za gradnju."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a builder first learns from the published call that a municipality in the canton is auctioning a building parcel, wins the auction and wants to build on the parcel",
+    "why_impossible": "čl. 51 st. 3 requires the investor to obtain the principled urban planning consent before the land is put up for auction; the builder became an investor for this land only through the auction already under way, so the time in which the consent had to be obtained was over before the duty reached the builder"
+  },
+  "explanation": "Found in MH-789 (reading of the HNK Zakon o prostornom uređenju for duties a person in their scope cannot meet). Situation: a municipality puts a parcel up for auction; a builder learns of it from the call, bids and wins, and wants to build. Under čl. 51 st. 3 the investor obtains the principled urban planning consent before the land is put up for auction, and st. 4 has the investor who became owner through the auction ask for a supplement of that consent. The builder was not an investor for this land before the call and could not have asked for the consent in time; when the duty reaches the builder, its moment has passed. Other laws put the step on someone who can take it: ŽZH Zakon o prostornom uređenju čl. 49 (ex officio) and SBK Zakon o prostornom uređenju čl. 64 st. 4 (the owner). Doubts: (1) 'prije dodjeljivanja ili stavljanja na licitaciju' has two alternatives, and the consent might be obtained before the award, after the call; but for an auction the text names the putting up for auction and keeps the award for direct agreement; (2) the evident sense may be that the seller, or any prospective investor, obtains the consent and the winner takes it over; the text says 'investitor' and st. 4 addresses the same investor; (3) an investor who asks before the auction for land the canton or municipality plans to sell can comply, so the duty is impossible only in this class of cases. Severity low. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json).",
+  "found_in": "MH-789",
+  "found_at": "2026-12-22"
+}

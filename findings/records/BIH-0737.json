@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0737",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "Works taken into account at re-election: only those 'u vremenu od posljednjeg izbora' (Okvirni zakon o visokom obrazovanju čl. 32) vs Bosansko-podrinjski kanton Goražde takes into account in the re-election procedure 'и раније испуњени услови за исто научно-наставно звање' (Закон о високом образовању čl. 75 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 32",
+      "quote": "Prilikom izbora u isto ili više zvanje uzimaju se u obzir samo objavljeni radovi, knjige i rezultati vlastitih istraživanja u primjeni, projekti, te mentorstva, odnosno javno predstavljeni oblici umjetničkog stvaralaštva u vremenu od posljednjeg izbora."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 75 st. 4",
+      "quote": "У поступку реизбора узимају се у обзир и раније испуњени услови за исто научно-наставно звање."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 28",
+      "quote": "docent: naučni stepen doktora u datoj oblasti, najmanje tri naučna rada objavljena u priznatim publikacijama, pokazane nastavničke sposobnosti;"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 81 st. 3",
+      "quote": "Услови за избор у академско звање који су наведени у ставу (2) овог члана узимају се у обзир само уколико су настали у времену од посљедњег избора у звање."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 75 st. 1",
+      "quote": "доцент на период од пет година с могућношћу поновног избора"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C5). No earlier finding has this shape; the Tuzlanski kanton act has the same sentence (čl. 74 st. 4), not compared in MH-167. Addressee: the senate electing academic staff (BPK čl. 63 st. 1 tač. г, čl. 78 st. 9; framework čl. 16 st. 2). Framework čl. 32: in an election to the same or a higher title only published works, books, results, projects and mentoring 'u vremenu od posljednjeg izbora' are taken into account; čl. 28 makes three papers a minimum condition for docent. BPK čl. 75 st. 4: in the re-election procedure the conditions fulfilled earlier for the same title are 'also' ('и') taken into account. Witness: a docent elected in 2021 on three papers published in 2018–2020 has published nothing since; at his re-election in 2026 BPK čl. 75 st. 4 lets the senate count the three earlier papers, so he meets the docent conditions (čl. 81 st. 1 tač. ц) and may be re-elected; under framework čl. 32 only papers since 2021 count, he has none, and he does not meet čl. 28. Control: a docent with three papers since his last election is re-electable under both. Within the BPK act, čl. 81 st. 3 copies framework čl. 32 for the items of čl. 81 st. 2 (works, books, projects, mentoring); against it čl. 75 st. 4 is read as the special rule for re-election (no intra-act pair claimed; see doubt 2). Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: (1) a reading that removes the collision: 'раније испуњени услови' means conditions other than works (the doctorate, teaching ability), which framework čl. 32 does not limit; it is set aside here because those conditions count at any election without saying so and the word 'и' ('also') adds the earlier ones to the new, but a certify session may take it, and then rejects. (2) If specialis is held not to settle čl. 75 st. 4 against čl. 81 st. 3 (the scopes cross: čl. 75 st. 4 only re-election but every condition, čl. 81 st. 3 re-election and promotion but only works), the same witness is also an intra_act pair; čl. 152 st. 1 tač. д fines an election contrary to čl. 81, not one contrary to čl. 75. Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

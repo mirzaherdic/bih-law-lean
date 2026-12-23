@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0804",
+  "title": "Annual leave of a ŽZH police officer with exactly five years of working experience: 21 working days 'Od 3 do 5 godina' vs 22 'Od 5 do 7 godina' (ŽZH Zakon o policijskim službenicima čl. 101 st. 2, the table as set by 21/21); the rows also share 3, 7, 10, 12, 15 and 20 years",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "article": "čl. 101 st. 2",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjene-Zakona-o-policijskim-sluzbenicima-21-21.pdf",
+      "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … Od 3 do 5 godina | 21"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "article": "čl. 101 st. 2",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjene-Zakona-o-policijskim-sluzbenicima-21-21.pdf",
+      "quote": "Godišnji odmor na koji policijski službenici imaju pravo određen je kako slijedi u tabeli: … Od 5 do 7 godina | 22"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "article": "čl. 101 st. 2",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjene-Zakona-o-policijskim-sluzbenicima-21-21.pdf",
+      "quote": "Od 6 mjeseci do 3 godine | 20"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "article": "čl. 101 st. 1",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "quote": "Policijski službenici imaju pravo na najmanje 20 a najviše 30 radnih dana plaćenoga godišnjeg odmora, ovisno od dužine radnog iskustva."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "article": "čl. 101 st. 5",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "quote": "Trajanje i raspored godišnjih odmora za narednu godinu utvrđuju se prije kraja tekuće godine."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 8/07, 16/07, 13/08, 17/08, 12/15, 4/18, 21/21, 29/21, 27/23, 2/25",
+      "article": "čl. 97",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Zakon-o-policijskim-sluzbenicima-8-07.pdf",
+      "quote": "Zakon o radu Županije Zapadnohercegovačke, ostali zakoni i kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ukoliko nije drugačije određeno ovim Zakonom."
+    }
+  ],
+  "explanation": "Found in MH-216 (Zapadnohercegovački kanton internal affairs candidate search) by the threshold-grid search of schedule zzh-zps-101 (BihLaw.Discovery.ZzhZps101: overlaps at 5, 7, 10, 12, 15 and 20 years, no gap from 3 years) and reread against the article; the ŽZH counterpart of BIH-0759 (SBK), BIH-0742 (BPK), BIH-0710 (ZDK), BIH-0601 (Posavski) and BIH-0685 (Tuzlanski). Text: čl. 101 st. 2 of 8/07 is a table of two columns ('Godine radnog iskustva | Radni dani', one row per line); 21/21 čl. 6 replaced the days row by row (meta.json); the row bounds are those of 8/07. Addressee: the police body, which fixes each officer's leave for the next year before the end of the current one (čl. 101 st. 5). The rows are 'Od 6 mjeseci do 3 godine | 20', 'Od 3 do 5 godina | 21', 'Od 5 do 7 godina | 22', 'Od 7 do 10 godina | 23', 'Od 10 do 12 godina | 24', 'Od 12 do 15 godina | 25', 'Od 15 do 20 godina | 27', 'Od 20 do 25 godina | 29' and 'Preko 25 godina | 30'. Witness: an officer with exactly five years of working experience when the leave for the year is fixed. Read 'od … do' as both ends inclusive (the method's reading of 'od' and 'do'), the table gives 21 and 22 working days; the rows are alternatives and fix one number of days, so no decision honours both. Priority: one act and one provision; neither row contains the other; no clause decides: the law has no more-favourable-right clause, and the labour law applies to police officers only 'ukoliko nije drugačije određeno ovim Zakonom' (čl. 97; the 'Zakon o radu Županije Zapadnohercegovačke' it names is not in corpus/, and the FBiH Zakon o radu yields to another law, čl. 1). The same holds at 7, 10, 12, 15 and 20 years (grid) and at 3 years between the first two rows (read by hand: the first row counts months and years, which the grid does not convert); they are not recorded one by one. Doubt: 'do 5 godina' may be read as exclusive where the next row begins with the same number ('Od 5'), which removes every collision; the text does not say which. St. 1 (20 to 30 days) agrees with every row. Severity low: one day of leave at seven points of a career.",
+  "found_in": "MH-216",
+  "found_at": "2026-12-21"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0623",
+  "title": "Charge for excluding forest from a management area paid 'u namjenski fond kantona' (old FBiH Zakon o šumama čl. 19 st. 8) after 29/03 made the same charge revenue of the Federation and cantonal budgets (čl. 60 st. 1 tač. c) and removed the fund's definition from čl. 4 st. 9",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/13%20boszakon%20o%20sumama.htm",
+      "article": "čl. 19 st. 8",
+      "quote": "Radi smanjenja šumskog fonda i ograničenja korištenja zbog izdvajanja šuma iz područja podnosilac zahtjeva za izdvajanje dijela šuma iz područja uplatit će naknadu u namjenski fond kantona, osim ako je izvršena uplata naknade iz člana 4. stav 9. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o šumama",
+      "gazette": "Službene novine Federacije BiH 20/02, 29/03, 37/04",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/30bos.htm",
+      "article": "čl. 60 st. 1 tač. c",
+      "quote": "Prihodi budžeta Federacije i budžeta kantona su: … naknade iz člana 4. stav 9., člana 19. stav 8., člana. 26. st. 3. i 4. i člana 45. stav 3.;"
+    }
+  ],
+  "explanation": "Rejected in MH-712; see rejected_reason. Found in MH-706 (lead noted in MH-699). As published (20/02), čl. 4 st. 9 created 'namjenski fond za unapređenje šumarstva Federacije (u daljem tekstu: namjenski fond Federacije)' and the cantonal fund, and čl. 60 st. 1 listed the charges of čl. 4 st. 9, 19 st. 8, 26 st. 3-4 and 45 st. 3 as 'Prihodi namjenskog fonda Federacije i namjenskih fondova kantona'; čl. 19 st. 8 made the applicant for exclusion of forest from a forest management area pay its charge into the cantonal fund, which agreed. 29/03 čl. 1 replaced the funds by 'budžet Federacije' and 'budžet kantona' in fourteen listed paragraphs, among them čl. 4 st. 9 (the fund's definition is gone) and čl. 60 st. 1 (now 'Prihodi budžeta Federacije i budžeta kantona su'), but not čl. 19 st. 8 (meta.json notes; scripts/corpus/amendments/fbih-zakon-o-sumama.json). After 29/03 the applicant must pay the charge into the cantonal earmarked fund (čl. 19 st. 8), while the same charge is revenue of the Federation and cantonal budgets (čl. 60 st. 1 tač. c, with the payments 'u skladu sa posebnim propisom Federalnog ministarstva finansija', st. 5); one payment goes to one account. Doubts, written for the certify session: (1) čl. 60 st. 1 classifies revenue; that it fixes the account the charge is paid to is a reading; (2) the 'namjenski fond kantona' may be read as the earmarked part of the cantonal budget that 29/03 put in place of the fund (the purpose limit of čl. 19 st. 9 survives in the budget), and then one payment to the cantonal budget honours both and there is no conflict; (3) čl. 60 st. 1 names the Federation budget too but sets no share for this charge (čl. 60 st. 4's 20/80 covers only st. 2 and 3). The same leftover of the funds is in čl. 17 st. 3, 57 st. 1 tač. l, 59 st. 1 tač. l, 61 st. 1-4 (spending from the funds) and čl. 71 st. 1 tač. 25 (a fine for not paying 'u prihode namjenskih fondova za šumarstvo (član 60. st. 2., 3. i 4.)', while čl. 60 st. 4 now pays to the budgets); these spend or punish and set no second account for this charge, so they are not recorded apart. Provisions of one act are not ordered by lex posterior (formalizing.md). The law ceased to apply six months after judgment U-26/08 (36/09 of 27. 5. 2009); both norms governed from 29/03 (in force 2003) to then. Severity low.",
+  "found_in": "MH-706",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0623",
+    "theorem": "BihLaw.Findings.Bih0623.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-712): BihLaw.Findings.Bih0623.not_genuine (BihLaw.Findings.Bih0623.no_collision). Rejected on the act's reading of 'namjenski fond kantona' in čl. 19 st. 8 after 29/03 (doubts 1 and 2 of the candidate decide it). (1) The amended act sets up no fund apart from the budgets: the funds were named only in čl. 4 st. 9 ('namjenskog fonda za unapređenje šumarstva Federacije (u daljem tekstu: namjenski fond Federacije)' and the cantonal counterpart), and 29/03 čl. 1 put 'budžeta Federacije' and 'budžeta kantona' in their place, so the surviving words 'namjenski fond kantona' (čl. 17 st. 3, 19 st. 8, 59 st. 1 tač. l, 61) have no referent in the act but earmarked budget revenue. (2) The amended act writes an earmarked revenue as revenue of a budget whose use is limited, on a special account of the budget: čl. 4 st. 9 ('prihod budžeta Federacije, u iznosu od 40% odnosno budžeta kantona, u iznosu od 60% i ista se mogu koristiti samo u svrhu kupovine šuma'), čl. 26 st. 4 ('na poseban račun budžeta kantona'), čl. 45 st. 3, čl. 60 st. 4; čl. 19 st. 9 limits the use of this charge the same way ('sredstva se mogu koristiti samo za kupovinu i podizanje novih šuma u granicama istog šumskogospodarskog područja'). (3) Čl. 60 st. 1 tač. c says whose revenue the listed charges are and sets no other account for this one (payments follow the Ministry of Finance's regulation, st. 5); its 'budžeta Federacije i budžeta kantona' is shared out by the articles it lists, and čl. 19 st. 8 names the canton. Read so, the charge is revenue of the cantonal budget, earmarked by st. 9, and one payment into the cantonal budget kept for that purpose honours both provisions in every situation, even with čl. 60 st. 1 tač. c read as a duty to pay into a budget. The candidate's reading (a cantonal fund apart from the budget, and čl. 60 fixing the account) is encoded as the control (candidate_reading_collides); it needs a fund the amended act no longer creates or feeds, on which čl. 19 st. 8 would ask for a payment into an account the act does not have rather than collide with čl. 60. Both provisions governed from 29/03 until six months after U-26/08 (36/09); the rejection holds on every day of that window."
+}

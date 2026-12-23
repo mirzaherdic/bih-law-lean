@@ -1,0 +1,69 @@
+{
+  "id": "BIH-0143",
+  "title": "Annual-leave decision due 'najkasnije do 30. maja tekuće godine' (Brčko Zakon o radu čl. 65 st. 2): impossible for a worker whose employment begins after 30 May",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 65 st. 2",
+      "quote": "Poslodavac je dužan pisanom odlukom obavijestiti radnika o trajanju godišnjeg odmora i periodu njegovog korištenja najkasnije do 30. maja tekuće godine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 2 tač. c",
+      "quote": "„radni odnos” je odnos između poslodavca i radnika, koji se zasniva zaključivanjem ugovora o radu i stupanjem radnika na rad;"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 62 st. 3",
+      "quote": "Do trenutka dok radnik ne ostvari pravo na godišnji odmor u skladu sa stavom 1 ovog člana, ima pravo na najmanje jedan dan godišnjeg odmora za svaki navršeni mjesec dana rada u toj kalendarskoj godini."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 173 st. 1 tač. aaa",
+      "quote": "ne donese pisanu odluku u skladu s članom 65 stavom 2 ovog zakona"
+    }
+  ],
+  "quote_exceptions": [
+    {
+      "norm": 4,
+      "reason": "In čl. 173 st. 1 the points from 'aa)' on run on in the line of point 'z)' in the corpus text, so check_norms cannot read point 'aaa)' and the quote is checked against the whole article."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a worker whose employment with the employer begins on 1 July of a common year (day 182); the worker has annual leave for that year (čl. 62 st. 3: one day for each completed month of work in it)",
+    "why_impossible": "čl. 65 st. 2 requires the written decision to inform the worker by 30 May of the current year, but on every day up to 30 May the person was not yet the employer's worker (čl. 2 tač. b, c: the employment relationship arises with the contract and the start of work); no decision day is both no later than 30 May and a day on which the addressee is a worker"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih0143",
+    "theorem": "BihLaw.Findings.Bih0143.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0143CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0143CrossCheck.defect",
+      "issue": "MH-373"
+    }
+  },
+  "explanation": "Every year, every worker whose employment begins after 30 May. Čl. 61 st. 1 gives annual leave 'za svaku kalendarsku godinu' and čl. 62 st. 3 gives a worker who has not yet completed six months at least one day for each completed month in that calendar year, so a worker hired on 1 July has leave for that year (and may use part of it until 30 June of the next year, čl. 64 st. 2). Čl. 65 st. 2 obliges the employer, without any condition, to inform 'radnika' by written decision of the duration and period of the leave 'najkasnije do 30. maja tekuće godine', and čl. 173 st. 1 tač. aaa fines an employer that does not issue that decision. Before the employment began the person was not the employer's worker (čl. 2 tač. b, c), so for this worker the deadline had passed before the duty could arise: no conduct complies, and the employer is exposed to a fine for the year of hiring. The act has no rule for workers hired after 30 May and no exception to čl. 65 st. 2. Reading: the duty is read as applying to every worker of the year, as written; a reading that limits it to workers employed on 30 May adds a condition the text does not have (and would leave the hired-later worker with no decision at all). The model counts days of the year (30 May is day 150, or 151 in a leap year) and takes the person to be a worker from the first day of employment, which only helps compliance. Text: the Zakon o radu Brčko distrikta BiH, official consolidated text 12/25, as in corpus/. Cross-check (MH-373): a second module written without reading this one (BihLaw.Findings.Bih0143CrossCheck) proves the same impossible duty. Both read 'radnika' as every worker of the year (neither limits the duty to workers employed on 30 May), take 30 May as day 150 of a common year (151 in a leap year), and require the deciding day to be no later than 30 May and one on which the addressee is the employer's worker; both witnesses are a worker employed from 1 July (day 182) of a common year, and each falls under the other's scope. Differences, none of which changes the result: the cross-check separates the day the contract is concluded from the day work starts (čl. 2 tač. c needs both; the first module's single start day is the later of the two, the same condition); it adds to the scope that the worker has at least one day of leave for the year (narrower, met by the witness: six days under čl. 62 st. 3) and to compliance that the decision is written and states both the length and the period (the first module leaves these out, which only helps compliance); the first module requires the decision day to fall in the current year (day 1 or later), which the cross-check leaves out (implied in the witness by the worker condition). The cross-check also proves the defect for every worker with leave whose contract is concluded after 30 May, and that a worker employed by 30 May can be informed in time. Certified on this reading; the other reading (the duty covers only workers employed on 30 May, leaving later hires with no decision) is not taken by either module, since the text sets no such condition.",
+  "found_in": "MH-366",
+  "found_at": "2026-12-16"
+}

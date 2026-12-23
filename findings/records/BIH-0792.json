@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0792",
+  "title": "The term 'univerzitet' applies to an institution with at least five study programmes in at least three listed scientific areas (Okvirni zakon o visokom obrazovanju čl. 10 st. 2) vs Zapadnohercegovački kanton lets a university in the field of arts be founded if it has all three levels of study in at least three areas of art (Zakon o visokom obrazovanju čl. 10 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 10 st. 2",
+      "quote": "odnosi se na visokoškolsku ustanovu koja realizira najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti – prirodne nauke, tehničke nauke, biomedicina i zdravstvo, biotehničke nauke, društvene nauke i humanističke nauke."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 10 st. 3",
+      "quote": "Izuzetno od stavka (1) ovog članka sveučilište u polju umjetnosti može se osnovati ako ima sve tri razine studija iz najmanje tri područja umjetnosti."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "koja realizira najmanje pet različitih studijskih programa iz barem tri znanstvena područja – prirodne znanosti, tehničke znanosti, društvene znanosti, biomedicina i zdravstvo, biotehničke i humanističke znanosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-higher.md). Text: the ŽZH Zakon o visokom obrazovanju as published in 10/09 (6 July 2009), no amending act found (meta.json); the framework law as in corpus/state/ (59/07, 59/09). Addressees: the founder (čl. 15) and the Ministry licensing 'vrsta visokoškolske ustanove' (čl. 28 st. 2). ŽZH čl. 10 st. 2 copies the framework's definition of a university (five programmes in three of six listed scientific areas); st. 3 lets a university 'u polju umjetnosti' be founded if it has all three levels of study in at least three areas of art (its 'Izuzetno od stavka (1)' read as meant for st. 2: a wrong reference, mechanical). Witness: a founder sets up a 'sveučilište' with first, second and third cycles in music, fine arts and drama only: ŽZH st. 3 allows it; the framework limits the term to institutions with five programmes in three of the listed scientific areas, none of which is the arts (ŽZH itself sets 'područja umjetnosti' apart from 'znanstvena područja'). Same shape as BIH-0706 (ZDK), BIH-0668 (TK), BIH-0739 (BPK). Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings. Doubt as BIH-0668/0706: 'ograničen je … odnosi se na' read as a restriction on what may be founded and called a university.",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

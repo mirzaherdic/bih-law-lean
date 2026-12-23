@@ -1,0 +1,85 @@
+{
+  "id": "BIH-0293",
+  "title": "Who appoints the director of a public secondary school: the school board (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 52 st. 1; for vocational schools also Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 17 st. 1) vs the RS Government on the minister's proposal (RS Zakon o srednjem obrazovanju i vaspitanju čl. 130 st. 2, čl. 128 st. 1 tač. 10)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 52 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktora javne škole imenuje školski odbor, po proceduri koja se bliže uređuje zakonima entiteta, kantona, Brčko Distrikta BiH i općim aktima škole."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 17 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Direktora javne škole imenuje školski odbor u skladu sa Statutom/pravilima škole i odgovarajućim zakonima koje donose nadležne obrazovne vlasti koji uključuju i reguliranje mandata direktora."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 24",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH kao i drugi odgovarajući propisi kojima se uređuje organizacije srednjeg stručnog obrazovanja i osposobljavanja bit će usaglašeni sa odredbama ovog zakona"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 130 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Na prijedlog ministra, Vlada imenuje za direktora jednog od kandidata sa spiska iz člana 128. stav 1. tačka 10) ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 128 st. 1 tač. 10",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "ministru dostavlja dokumentaciju i spisak kandidata koji ispunjavaju uslove konkursa za imenovanje direktora"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 131 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Školski odbor privatne škole imenuje direktora škole."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-512 (BihLaw.Findings.Bih0293.conflict, and conflict_vocational for 63/08 čl. 17 st. 1; genuine: state law against entity law, unsettled_of_order_ne). Situation: a secondary school in Republika Srpska whose director is to be appointed: whether it is public, and whether it is a vocational school within 63/08 čl. 2 tač. b (needed only by the 63/08 norm). Conduct: the organ that issues the act appointing the director, one value; the reading is that an appointment is one act of one organ, so naming two different organs leaves no conduct that honours both. 18/03 čl. 52 st. 1 and 63/08 čl. 17 st. 1: the board appoints the director of a public school (they name the same organ and do not collide with each other). RS čl. 130 st. 2: the Government appoints on the minister's proposal; čl. 131 st. 1 (the board of a private school appoints) is encoded as its exception. Witness: a public secondary technical school whose director's term ends. Readings as in BIH-0292: 'po proceduri' (18/03) and 'u skladu sa … odgovarajućim zakonima … koji uključuju i reguliranje mandata direktora' (63/08) leave the procedure and the term to the entity, not the appointing organ; 18/03 čl. 50 st. 1 is the general clause. A cross-check that reads them otherwise removes the collision and keeps the finding a candidate. BIH-0292 and BIH-0293 stand or fall together. Doubt, the State's competence (from MH-146, not decided here): education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities (čl. III st. 3 tač. a); no provision in corpus ranks a state framework law above entity or District law, so Lean proves no Prevails here and the conflict is genuine only in the sense that no reconciling rule decides it. The finding takes the framework law as binding on its own terms and is a defect only if it binds; until docs/roadmap.md settles how such a collision is treated, a cross-check should keep this doubt in explanation. Cross-checked in MH-518 (BihLaw.Findings.Bih0293CrossCheck.conflict for 18/03 čl. 52 st. 1, conflict_vocational for 63/08 čl. 17 st. 1; GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read the appointment as one act issued by one organ (the conduct is the appointing organ), and both read the framework law's 'po proceduri'/'po postupku' as leaving the procedure, not the choice of the appointing organ, to the entity or District law, so neither module sets `yields` and the norms, of different legal orders, are never settled (unsettled_of_order_ne). Both encode RS čl. 131 st. 1 (private school) as the exception to čl. 130 st. 2. Differences, none of which removes the collision: (1) the second module adds to the RS scope the list delivered (čl. 128 st. 1 tač. 10) and the minister's proposal (otherwise čl. 130 st. 3, 4); the first leaves it at every school of the law. (2) The first module's witness for 18/03 is a technical school; the second's is a gymnasium, so its main theorem does not depend on whether 18/03 reaches vocational schools directly (its čl. 59 st. 5 extended its principles to 'škole srednjeg usmjerenog obrazovanja' only until a special law, which 63/08 is); the second also proves the 18/03 collision at the technical school (conflict_at_vocational). The State's competence doubt above is unchanged and not decided by either module: both take the framework law as binding on its own terms and prove only that no reconciling rule decides the collision; Lean proves no Prevails. Certified means proved twice from formal versions of the texts, not that the State could bind the entity or District in education. Candidate's analysis (MH-146): Addressees: the school board and the RS Government (with the minister) for every public secondary school in RS. What each provision requires: the framework law has the school board appoint the director of a public school, the procedure being left to entity law (18/03 čl. 52 st. 1). For secondary vocational and technical schools the later framework law says the same and adds that the relevant laws regulate the director's term (63/08 čl. 17 st. 1; its čl. 15 st. 1 also refers to 18/03 čl. 50-52; harmonisation in 63/08 čl. 24). The RS law gives the board the competition and the list of eligible candidates (čl. 128 st. 1 tač. 8-10, čl. 130 st. 1) and the appointment to the Government on the minister's proposal (čl. 130 st. 2); only a private school's board appoints its director (čl. 131 st. 1). Witness: the board of a public secondary technical school in Doboj announces a competition and sends the minister the list of eligible candidates. The Government appoints one of them on the minister's proposal. Under both framework laws the board appoints; under the RS law it cannot. One office, one appointing act; no conduct honours both. Priority rules considered: different legal orders; specialis and posterior do not apply. Between the two framework laws there is no clash (both name the board). The framework laws prevail by rank if they bind RS (superior, which does not settle). Neither framework law's reference to entity laws ('po proceduri', 'odgovarajućim zakonima … koji uključuju i reguliranje mandata direktora') leaves the appointing body to them. Doubts a certify session must weigh: (1) as in the primary-school draft, a broad reading of 'procedure'; (2) the board's list binds the Government; (3) Whether the state could bind the entities and Brčko in education at all is a constitutional question (education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities, čl. III st. 3 tač. a; čl. III st. 5 tač. a on additional competences may be argued); this finding takes the framework law as binding on its own terms (čl. 1 st. 16, čl. 59 st. 3) and does not decide that question. (4) This is the twin of the RS primary-school draft (čl. 150 st. 4); they stand or fall together. Text: 18/03 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). 63/08 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). RS Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by hand (meta.json); the amendment edits do not touch čl. 127, 128 or 130. Not an official consolidated text.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0293",
+    "theorem": "BihLaw.Findings.Bih0293.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0293CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0293CrossCheck.conflict",
+      "issue": "MH-518"
+    }
+  }
+}

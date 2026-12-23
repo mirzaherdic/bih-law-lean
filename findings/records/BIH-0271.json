@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0271",
+  "title": "Bookkeeper's share of a post for a primary school of exactly 300 pupils: 0,33 for a school 'do 300 učenika' vs 0,66 for one 'od 300 do 600 učenika' (USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 41 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+      "article": "čl. 41 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+      "quote": "Škola koja ima do 300 učenika, priznaje joj se 0,33 izvršioca."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+      "article": "čl. 41 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+      "quote": "Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca."
+    }
+  ],
+  "explanation": "Formalized in MH-156 (BihLaw.Findings.Bih0271.conflict, GenuineConflict). Addressee: the school's director, who decides 'o priznatom broju izvršilaca za školsku godinu' (čl. 40 st. 2), and the Ministry that finances the posts. Pedagoški standardi i normativi za osnovno obrazovanje (20/24, original) čl. 41 st. 2: 'Ovisno o veličini škole, odnosno o broju učenika, broj izvršilaca knjigovođa se utvrđuje u rasponu od 0,33 do 1 izvršioca.'; st. 3: 'Škola koja ima do 300 učenika, priznaje joj se 0,33 izvršioca. Škola koja ima od 300 do 600 učenika, priznaje joj se 0,66 izvršioca. Škola koja ima više od 600 učenika, priznaje joj se 1 izvršilac.' Witness: a primary school with exactly 300 pupils falls under the first two sentences (both endpoints inclusive on the ordinary reading of 'do' and 'od'), so 0,33 and 0,66 of a bookkeeper's post are recognised; st. 2 makes the number a function of the pupil count, so each sentence fixes the share (read as an entitlement, 'priznaje joj se 0,33' is still exactly 0,33), and no share is both. 600 is in the second band only ('više od 600'). The additions of čl. 42 st. 2–5 (0,03 for each class above the optimum, 0,10 for an inclusion centre, extended stay or adult education) are separate shares on top of this base and change no band. Priority: one paragraph, no posterior; no clause on priority; neither band contains the other (200 pupils in the first only, 400 in the second only): unsettled_within_act_of_incomparable. Doubt: as for every 'do N' / 'od N' boundary, inclusion is a reading. The norms.jsonl entries call the sentences permissions ('is entitled to'); the module reads them as fixing the recognised number, for the reason above. Threshold search (MH-156): the schedule usk-pson-41-knj (scripts/discovery/schedules/usk-pson-41-knj.json) finds the same collision on a grid of the pupil count, at exactly 300 pupils and nowhere else, with no gap (BihLaw.Discovery.UskPson41Knj.genuine_c41_3_s1_c41_3_s2). The same schedule is in the secondary standards čl. 30 st. 3 (BIH-0272). Cross-check (MH-621): certified. The second formalization (BihLaw.Findings.Bih0271CrossCheck.conflict, written before the first module was opened, with the ClassRule template of BihLaw.Patterns.Numeric) proves the same genuine conflict: the same witness (a primary school of the canton with exactly 300 pupils), the same bands ('do 300' inclusive, 'od 300 do 600' inclusive, 'više od 600' exclusive), the same outcomes (0,33 against 0,66 of a bookkeeper's post, counted in hundredths), the same treatment of čl. 42 st. 2–5 (additions on top of st. 3's base share, not modelled, changing no band) and the same priority argument (one paragraph, bands that cross, no clause: unsettled_within_act_of_incomparable through genuine_of_one_act). Differences, none of which removes the collision: (1) the second adds the bylaw's scope (a primary school of the canton) to all three sentences alike; (2) its incomparability witnesses are 200 and 500 pupils, the first's 200 and 400; (3) the first also proves the overlap is the single count 300. Both read 'priznaje joj se 0,33 izvršioca' as fixing the base share, not a minimum, and both name the inclusion of the endpoint as the reading the finding rests on.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0271",
+    "theorem": "BihLaw.Findings.Bih0271.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0271CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0271CrossCheck.conflict",
+      "issue": "MH-621"
+    }
+  }
+}

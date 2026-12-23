@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0576",
+  "title": "Compensatory day for work on the weekly rest day: within a period agreed by employer and worker 'koji ne može biti duži od dvije sedmice' (FBiH Zakon o radu čl. 46 st. 1) vs used 'naknadno prema odluci voditelja organizacijske jedinice' with no time limit when it cannot be used in the following week (Naputak 11/25 čl. 10 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 46 st. 1",
+      "quote": "Radnik ima pravo na sedmični odmor u trajanju od najmanje 24 sata neprekidno, a ako je neophodno da radi na dan svog sedmičnog odmora, osigurava mu se jedan dan u periodu određenom prema dogovoru poslodavca i radnika koji ne može biti duži od dvije sedmice."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+      "article": "čl. 10 st. 4",
+      "quote": "Ako djelatnik radi potrebe posla ne može koristiti tjedni odmor na način iz stavka (3) ovoga članka, može ga koristiti naknadno prema odluci voditelja organizacijske jedinice u kojoj radi."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+      "article": "čl. 10 st. 3",
+      "quote": "Ako je prijeko potrebno da djelatnik radi na dan (dane) tjednog odmora, osigurava mu se korištenje tjednog odmora tijekom sljedećeg tjedna."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Naputak o radnom vremenu u zdravstvenim ustanovama Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2025/Narodne novine ŽP br. 11.pdf)",
+      "article": "čl. 10 st. 5",
+      "quote": "Djelatniku se, u svakom slučaju, mora osigurati korištenje tjednog odmora nakon 14 dana neprekidnog rada."
+    }
+  ],
+  "explanation": "Found in MH-160. Situation: a nurse of a public dom zdravlja of the Županija works on Sunday, her day of weekly rest (Naputak čl. 10 st. 2: 'u pravilu, su subota i nedjelja'), because the work cannot wait; in the following week the unit cannot spare her, and the head of the unit decides that she takes the day four weeks later; in between she has her ordinary weekends off, so she never works 14 days without a break. Why it collides: the FBiH Zakon o radu, which governs the employment of every worker in the Federation and to which the Naputak itself refers for weekly rest ('sukladno odredbama važećeg Federalnog Zakona o radu', čl. 10 st. 1), gives a worker who must work on the weekly rest day 'jedan dan u periodu određenom prema dogovoru poslodavca i radnika koji ne može biti duži od dvije sedmice' (čl. 46 st. 1) and forbids taking the weekly rest away (st. 3). The Naputak first gives the day in the following week (čl. 10 st. 3, within the two weeks), but where that is not possible lets it be used 'naknadno prema odluci voditelja organizacijske jedinice' (st. 4): later, with no limit, and by the head's decision rather than an agreement. Its only bound, 'nakon 14 dana neprekidnog rada' (st. 5), applies to continuous work and does not reach this case. The Naputak allows a compensatory day after the two weeks the federal law sets as the longest period: permission against duty. The cantonal minister's instruction (issued under the cantonal Zakon o zdravstvenoj zaštiti čl. 68 st. 9, which lets the ministry set the start, end and schedule of working time) is below the federal law; no priority rule of one legal order and rank settles it. Readings: 'naknadno' is read as not bounded by two weeks (the paragraph exists for the case where the following week is not possible, and st. 5 would be needless if st. 4 were bounded); the two weeks of čl. 46 st. 1 are counted from the rest day worked. Doubts: whether the FBiH Zakon o radu prevails over a cantonal health bylaw on working time is read here from its general scope; a reader who reads 'naknadno' within the two weeks finds no conflict. Rejected in MH-628: see rejected_reason (BihLaw.Findings.Bih0576.not_genuine). The head's decision ('prema odluci voditelja') against the federal law's agreement ('prema dogovoru poslodavca i radnika') is read the same way, as fixing the day within the period the law leaves to employer and worker; it was not part of the claim.",
+  "found_in": "MH-160",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0576",
+    "theorem": "BihLaw.Findings.Bih0576.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-628): BihLaw.Findings.Bih0576.not_genuine, on the reading of 'naknadno' in Naputak čl. 10 st. 4 within the period of FBiH Zakon o radu čl. 46 st. 1. The finding rested on reading 'naknadno' as not bounded by the two weeks, and the text does not carry that reading: 'naknadno' ('later') names no time and does not say the day may be used after two weeks; a silent bylaw is read within the law above it, and the Naputak says so itself (weekly rest 'u trajanju sukladno odredbama važećeg Federalnog Zakona o radu', čl. 10 st. 1; schedules 'u skladu sa važećim Federalnim Zakonom o radu', čl. 3 st. 3). The candidate's argument that st. 5 ('mora osigurati korištenje tjednog odmora nakon 14 dana neprekidnog rada') would be needless if st. 4 were bounded does not hold: st. 5 is stricter than the two weeks in its own case (a worker who works 14 days without a break, weekend included, must rest on day 15, while the compensatory day for the weekend worked on days 6-7 would be due only by day 20 or 21 under čl. 46 st. 1), so each paragraph keeps a role with st. 4 bounded. Read so, st. 4 lets the head of the unit fix, after the following week, a day within the period of čl. 46 st. 1, and allows nothing the federal law forbids (no_collision; both norms govern the same case, both_apply). The module also encodes the candidate's reading and shows its collision (collide_unbounded: a day four weeks later), so the rejection is seen to rest on the reading."
+}

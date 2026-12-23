@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0812",
+  "title": "Minister to adopt the instruction on assistance to other bodies (čl. 15a) and the decision on the pay supplement (čl. 31) 'U roku tri mjeseca od dana stupanja na snagu ovog Zakona' (ŽZH Zakon o unutarnjim poslovima čl. 39 st. 1, as replaced by 16/08): read in the act, the period ended on 8 April 2004, four years before the duties and their legal bases existed (11 November 2008)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 39 st. 1",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjena-Zakona-o-unutarnjim-poslovima-16-08.pdf",
+      "quote": "U roku tri mjeseca od dana stupanja na snagu ovog Zakona ministar će donijeti sljedeće podzakonske propise: … Instrukciju o pružanju pomoći drugim tijelima uprave i pravnim osobama (članak 15. a),"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 15a st. 4",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjena-Zakona-o-unutarnjim-poslovima-16-08.pdf",
+      "quote": "Način i opseg pružanja pomoći, kao i postupanje policijskih službenika detaljnije će propisati instrukcija koju, na prijedlog policijskog komesara, donosi ministar."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 42",
+      "url": "https://web.archive.org/web/2020id_/http://mupzzh.ba:80/wp-content/uploads/2015/05/Zakon-o-unutarnjim-poslovima1.pdf",
+      "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objave u «Narodnim novinama Županije Zapadnohercegovačke»."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 39 st. 1",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjena-Zakona-o-unutarnjim-poslovima-16-08.pdf",
+      "quote": "U roku tri mjeseca od dana stupanja na snagu ovog Zakona ministar će donijeti sljedeće podzakonske propise: … Odluku o dodatku na plaću za državne službenike i namještenike (članak 31)."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 12/03, 1/04 (ispravka), 16/08, 14/16, 15/21",
+      "article": "čl. 31 st. 3",
+      "url": "https://mupzzh.gov.ba/wp-content/uploads/Izmjena-Zakona-o-unutarnjim-poslovima-16-08.pdf",
+      "quote": "Dodatak iz stavka 2. ovog članka određuje ministar posebnim aktom."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "The minister on 11 November 2008, the day 16/08 entered into force, without the instruction of čl. 15a st. 4. Čl. 39 st. 1 (as 16/08 čl. 28 replaced it) obliges him to adopt it 'U roku tri mjeseca od dana stupanja na snagu ovog Zakona'; inside the act 'ovaj Zakon' is the Zakon o unutarnjim poslovima, published on 31 December 2003 and in force on the eighth day after publication (čl. 42): 8 January 2004, so the period ended on 8 April 2004. The duty and its legal basis exist only from 16/08: čl. 15a was inserted by 16/08 čl. 9 and čl. 39 st. 1 written by 16/08 čl. 28; 16/08 was adopted by the Assembly on 3 November 2008 (Broj: 01-XVIII-805/08), published on 10 November 2008 and in force on the next day (its čl. 32), and has no provision of its own on the period.",
+    "why_impossible": "Complying means adopting an instruction 'iz članka 15. a' (an instruction on the legal basis of čl. 15a st. 4) on a day no later than 8 April 2004 and not before the Assembly adopted čl. 15a (3 November 2008: an act cannot be adopted on a legal basis that is not yet a law's text); no day meets both. The same holds for the decision on the pay supplement of čl. 31 (inserted by 16/08 čl. 21), norms 4 and 5, which stands or falls with it."
+  },
+  "explanation": "Found in MH-216 (Zapadnohercegovački kanton internal affairs candidate search) by reading the act's dates (impossible_duty and temporal_scope); the BIH-0409/BIH-0410 shape (a period counted from the act's entry into force for a duty an amending law wrote later), on a text rebuilt in corpus/ as BIH-0409's was (no official consolidated text of the ŽZH law exists; MH-215 applied 1/04, 16/08, 14/16 and 15/21 to 12/03 with scripts/corpus/amend.py). 16/08 deleted chapter VII with old čl. 33–52 and the old transitional čl. 38 and 39, renumbered old čl. 88 and 90 as čl. 38 and 39 and replaced both whole (16/08 čl. 27, 28; edit list scripts/corpus/amendments/canton-zapadnohercegovacki-zakon-o-unutarnjim-poslovima.json); new čl. 39 st. 1 lists three bylaws due 'U roku tri mjeseca od dana stupanja na snagu ovog Zakona': the instruction on assistance to other bodies (čl. 15a, inserted by 16/08 čl. 9), the decision on the pay supplement for civil servants and employees (čl. 31, inserted by 16/08 čl. 21) and the rulebook on awards (čl. 35, inserted by 16/08 čl. 25); st. 2 the internal-organisation rulebook (čl. 12a, inserted by 16/08 čl. 5) within one month. 16/08's adoption date and its final article were read in the Ministry's posted gazette pages (mupzzh.gov.ba, Izmjena-Zakona-o-unutarnjim-poslovima-16-08.pdf: 'Široki Brijeg, 03.studenoga 2008', after čl. 32 'Ovaj Zakon stupa na snagu narednog dana od dana objave'); 12/03's date from its running head (meta.json). On the literal reading, the one BIH-0409, BIH-0410 and BIH-0517 were certified on (words an amending act writes into the act as the act's own text speak of the act), every period of čl. 39 ended in 2004 (st. 1 on 8 April, st. 2 on 8 February). Recorded for the instruction of čl. 15a (norm 1) and the decision of čl. 31 (norm 4), whose subjects 16/08 wrote. Not recorded: the rulebook on awards and the internal-organisation rulebook, whose subjects the 2003 text already had (old čl. 74 on praise and awards, old čl. 14 on the rulebook with its police part on the commissioner's proposal: meta.json, paragraph list), so a reader may hold that acts adopted in 2004 met them in substance; and čl. 38 (the Government's regulation on persons and objects under čl. 5, text of 12/03), which could be met in 2004. Doubts: (1) the evident intent is three months from 16/08's entry into force (to 11 February 2009); if the certify session holds that reading it rejects the finding, as it would BIH-0409; (2) the 2003 text also provided for assistance to other bodies (old čl. 12) and may have called for an instruction then; an instruction of 2004 is not one adopted on čl. 15a, but a reader may count it. Whether the instruction or the decision exists is not verified (no bylaw of this act is in corpus/). Severity low: a deadline for bylaws. Note (MH-871): čl. 31 ended on 1 June 2026 (Zakon o plaćama i naknadama korisnika Proračuna 14/26, čl. 57 st. (1) tač. a, čl. 60), so from that day the decision of čl. 31 has no legal basis; čl. 39 still names it. The finding holds for the time before, and for the instruction of čl. 15a throughout.",
+  "found_in": "MH-216",
+  "found_at": "2026-12-21"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0404",
+  "title": "Conflicts of competence of the USK Ministry of Internal Affairs: any conflict with the Federal Ministry or another cantonal ministry, with the federal minister's interim decision applying (USK Zakon o unutrašnjim poslovima čl. 11) vs conflicts with the Federal Ministry over the shared tasks of čl. 3 st. 2 and 3 (FBiH Zakon o unutrašnjim poslovima čl. 6): no collision",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "U slučaju sukoba nadležnosti između Federalnog ministarstva unutrašnjih poslova i Ministarstva i između drugog kantonalnog ministarstva unutrašnjih poslova (u daljem tekstu: kantonalno ministarstvo) i Ministarstva, Ustavni sud Federacije Bosne i Hercegovine riješit će to svojom odlukom."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Ako je potrebno hitno postupiti radi sprečavanja nastanka neotklonjivih štetnih posljedica do odluke Ustavnog suda Federacije Bosne i Hercegovine primjenjivat će se odluka koju donosi ministar Federalnog ministarstva unutrašnjih poslova."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 81/14",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+      "quote": "U slučaju sukoba nadležnosti u obavljanju poslova iz člana 3. st. (2) i (3) ovog zakona između Federalnog ministarstva i kantonalnog ministarstva, Ustavni sud Federacije Bosne i Hercegovine riješit će to svojom odlukom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 81/14",
+      "article": "čl. 6 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/44.htm",
+      "quote": "Ako je potrebno hitno postupiti radi sprečavanja nastanka neotklonjivih štetnih posljedica, do odluke Ustavnog suda Federacije Bosne i Hercegovine primjenjivat će se odluka koju donese ministar."
+    }
+  ],
+  "explanation": "Compared under MH-500 (the issue's starting point: USK ZUP čl. 11 against 81/14 čl. 6). The USK article copies the federal one and widens it: every conflict of competence between the USK Ministry and the Federal Ministry or another cantonal ministry goes to the Constitutional Court of the Federation, and in urgent cases the federal minister's decision applies until the Court decides (st. 1–2), the federal minister informing the federal Prime Minister and the cantonal minister concerned (st. 3, as 81/14 čl. 6 st. 3). 81/14 čl. 6 covers only conflicts between the Federal Ministry and a cantonal ministry over the tasks of its čl. 3 st. 2 and 3. Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); 81/14 as published (MH-499).",
+  "rejected_reason": "No collision. Where both apply (a conflict between the Federal Ministry and the USK Ministry over a shared task of 81/14 čl. 3 st. 2 or 3) they say the same. Beyond that the USK article covers conflicts 81/14 does not address: 81/14 neither forbids the USK Ministry to follow an interim decision of the federal minister nor gives one effect, so the two laws prescribe nothing incompatible. Whether a cantonal law may give the federal minister an interim say in a dispute between two cantons (Ustav FBiH čl. IV.C.10 st. 1 tač. a gives disputes between cantons to the Constitutional Court) is a competence question about the USK law alone; it binds only the USK Ministry and was not recorded.",
+  "found_in": "MH-500",
+  "found_at": "2026-12-17"
+}

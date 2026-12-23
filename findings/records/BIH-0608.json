@@ -1,0 +1,81 @@
+{
+  "id": "BIH-0608",
+  "title": "Tax on salary of a resident by 183 days' stay who is domiciled outside the Federation, payable \"prema mjestu prebivališta\" (Zakon o porezu na dohodak čl. 37 st. 1), where the payment rules have no account or municipality code for a place outside the Federation and name the payer's municipality instead",
+  "kind": "impossible_duty",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/2.html",
+      "article": "čl. 37 st. 1",
+      "quote": "Porez na dohodak od nesamostalne djelatnosti koji ostvare rezidenti iz člana 2. stav (3) ovoga Zakona, a koji je utvrđen u skladu sa članom 27. ovog Zakona, plaća se prema mjestu prebivališta poreznog obveznika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/2.html",
+      "article": "čl. 2 st. 3",
+      "quote": "Rezidentom Federacije, u smislu ovog Zakona, smatra se fizičko lice koje: … na teritoriji Federacije neprekidno ili sa prekidima boravi 183 ili više dana u bilo kojem poreznom periodu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 (unchanged by the amending acts to 84/26)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+      "article": "čl. 3.3 st. 10",
+      "quote": "Prihodi iz tačke 3.3.2. ovog pravilnika uplaćuju se u korist računa javnih prihoda kantonalnog budžeta, a u platni nalog se unosi šifra općine prema prebivalištu/boravištu fizičkog lica. Izuzetno, kod uplate poreza na dohodak fizičkih lica koji imaju prebivalište izvan teritorije Federacije u platni nalog se unosi šifra općine isplatioca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "6 Račun primaoca/primatelja: Podnosilac platnog naloga upisuje jedan od brojeva računa javnih prihoda koji su sastavni dio ovog pravilnika. … 14 Općina: Prilikom uplate pojedinih vrsta javnih prihoda, lice upisuje šifre općina koje su sastavni dio ovog pravilnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 (unchanged by the amending acts to 84/26)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+      "article": "čl. 12.2",
+      "quote": "Šifre općina … Općina Šifra općine … UNSKO-SANSKI KANTON … KANTON 10"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "article": "čl. 28 st. 4",
+      "quote": "(4) Ukoliko porezni obveznik nema prebivalište u Federaciji, uplata akontacije poreza na dohodak od nesamostalne djelatnosti vrši se prema sjedištu poslodavca."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a citizen of BiH domiciled abroad (so neither a resident under čl. 2 st. 4, which needs a domicile in the Republika Srpska or Brčko, nor a foreign national under čl. 37 st. 2) who stays 183 days or more in the Federation in the tax period and earns a salary from an employer seated in the Federation, the tax determined and withheld under čl. 27",
+    "why_impossible": "čl. 37 st. 1 has this tax paid 'prema mjestu prebivališta poreznog obveznika', here a place outside the Federation. A public revenue of the Federation is paid to an account of the payment rulebook with the code of a municipality of its list (Pravilnik o načinu uplate tač. 10.2 fields 6 and 14, tač. 1.2, 1.4); income tax goes to the account of a cantonal budget with the municipality code of the domicile or residence (tač. 3.3.10), and the codes are those of the 79 municipalities and cities of the ten cantons (tač. 12.2). No account or code belongs to a place outside the Federation, so no payment order can pay by the place of domicile; for exactly this case both bylaws name another place: the payer's municipality (tač. 3.3.10, second sentence) and the employer's seat (Pravilnik o primjeni Zakona o porezu na dohodak čl. 28 st. 4)"
+  },
+  "explanation": "Čl. 37 st. 1 of the FBiH Zakon o porezu na dohodak sends the tax on salary of residents under čl. 2 st. 3 to the place of the taxpayer's domicile ('prema mjestu prebivališta'). A resident under čl. 2 st. 3 tač. 2 (183 days' stay) need not be domiciled in the Federation. The rules that say how income tax is paid name no place outside it: the Federal Ministry of Finance's Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH sends income tax to the public revenue account of a cantonal budget with the code of the municipality of the person's domicile or residence (tač. 3.3.10), lists the accounts of the ten cantons (tač. 12.1.2) and the codes of the 79 municipalities of the Federation only (tač. 12.2), and lets a payment order carry only its own accounts and codes (tač. 10.2 fields 6 and 14). For persons domiciled outside the Federation it says instead: 'u platni nalog se unosi šifra općine isplatioca' (tač. 3.3.10, second sentence); the Pravilnik o primjeni Zakona o porezu na dohodak čl. 28 st. 4 says the advance is paid by the employer's seat. So such a taxpayer cannot pay at the place st. 1 names, and the bylaws pay elsewhere. The witness is chosen outside BIH-0599 (st. 1 against st. 2, for foreign nationals and čl. 2 st. 4 residents, whose tax st. 2 sends to the employer's seat): a BiH citizen domiciled abroad. Doubts: (1) 'plaća se prema mjestu prebivališta' may be read as a rule on which budget the revenue belongs to, which the bylaws carry out for persons without a domicile in the Federation by naming the payer's municipality; on that reading the defect is the bylaws departing from the law (law_vs_bylaw) rather than an impossible duty, and whether a bylaw may fill the case is a question for the courts; (2) the bylaw's first sentence also accepts the place of residence ('boravište') where the law says domicile; (3) a resident by stay whose employer is seated outside the Federation is not covered by either bylaw's fallback either. Related leads not screened here: čl. 36 st. 1 (the annual return is filed with the unit 'prema mjestu plaćanja poreza na dohodak utvrđenom u članu 37') and čl. 35 st. 8 (refund by the ministry of finance of the canton of the domicile). Text: the Zakon o porezu na dohodak as in corpus/ (the Tax Administration's consolidation corrected to the Government register's texts of 10/08 … 65/13, MH-291); the Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH as the Tax Administration's unofficial consolidation to 84/26 (MH-688), whose tač. 1, 3.3.1-3.3.11, 10.1, 12.2 and 13 are word for word the original 54/20 and whose tač. 10.2 differs from it only in field 10 (57/24); read on 2026-12-19. Certify (MH-690): proved as BihLaw.Findings.Bih0608.defect (ImpossibleDuty), on the reading that st. 1 governs every resident under čl. 2 st. 3, as it says (7/13 wrote 'iz člana 2. stav (3)', tač. 2 included). Duty: the tax on salary of a čl. 2 st. 3 resident, determined under čl. 27, čl. 3 as the exception. Compliance: a payment order the payment rulebook allows (an account of a cantonal budget, tač. 3.3.10, 10.2 field 6; a code of tač. 12.2, field 14; tač. 1.2, 1.4, 10.1) whose municipality code names the taxpayer's place of prebivalište; the 79 codes of tač. 12.2 (listed in the module) all stand under the ten cantons. Witness: a BiH citizen with a prebivalište (permanent home) in Germany who stays 200 days in the Federation working for a Tuzla company. Prebivalište read with the Pravilnik o poreznoj rezidentnosti čl. 8 st. 1 ('s namjerom da tamo stalno živi'): a 183-day place of stay is 'mjesto boravka' (čl. 9), not prebivalište. The law gives a fallback for persons domiciled outside the Federation where it wants one (čl. 37 st. 6, prizes: 'prema sjedištu isplatioca'); st. 1 has none. Control: read as governing only taxpayers with a prebivalište in the Federation (the place rule as a rule on which Federation budget the revenue belongs to, leaving the others to the bylaws), the duty is meetable (fbihDomicile_meetable). Doubt (1) above is that reading; the finding rests on the text. Doubt (2) does not change the result: the bylaw's 'boravište' is not the law's prebivalište, and the bylaws' fallbacks pay by another place. Cross-check (MH-693): proved again, blind, as BihLaw.Findings.Bih0608CrossCheck.defect (ImpossibleDuty), on the same reading (st. 1 governs every resident under čl. 2 st. 3, tač. 2 included; prebivalište is the domicile, not the boravište). Same conditions: the salary tax of a čl. 2 st. 3 resident (tač. 1 or 2; tač. 3 needs a domicile in the Federation and lies inside tač. 1), determined under čl. 27. Same compliance condition: an order of the payment rulebook (field 6 an account of the rulebook, field 14 a code of tač. 12.2, tač. 1.2, 1.4, 10.1) whose code names the place of prebivalište, and every one of the 79 codes of tač. 12.2 names a municipality of the Federation (the second module copies the table row by row with its cantons and proves it, placeOfCode_federation). Same witness class: a BiH citizen domiciled abroad (not a returnee, not a foreign national) staying 200 days in the Federation and earning a salary from an employer seated there; each witness falls under the other's applies. Differences, none of which removes the defect: (1) exceptions: the first module takes čl. 3 (diplomats, OHR employees) as the exception, the second takes čl. 37 st. 2 (čl. 2 st. 4 residents and foreign nationals, paid by the employer's seat) as an exception to st. 1 (the narrower reading of st. 1; the text does not order the two paragraphs, BIH-0599); neither witness falls under čl. 3 (st. 1 needs a domicile in the Federation, st. 2 an OHR employment) or st. 2, so each module's witness is a case of both; (2) the second ties the account to the canton of the code's municipality (tač. 3.3.10 with 12.1.2), the first lets any of the ten cantonal accounts go with any code; the impossibility rests on the code alone in both; (3) the second proves the bylaws' fallback order (the employer's municipality, tač. 3.3.10 second sentence, Pravilnik o primjeni čl. 28 st. 4) allowed and not compliant, and a Federation domicile meetable; the first proves the reading 'only taxpayers domiciled in the Federation' meetable (fbihDomicile_meetable). Doubt (1) of the explanation (a rule on which budget the revenue belongs to) is the reading neither module takes; both rest on the text, so the finding is certified on the text and the doubt stays written above.",
+  "found_in": "MH-688",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0608",
+    "theorem": "BihLaw.Findings.Bih0608.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0608CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0608CrossCheck.defect",
+      "issue": "MH-693"
+    }
+  }
+}

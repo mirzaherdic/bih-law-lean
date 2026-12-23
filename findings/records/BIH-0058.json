@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0058",
+  "title": "Registration of collective agreements: every collective agreement and its amendments registered with the ministry (Zakon o radu čl. 255 st. 1) vs an employer-level agreement entered in the register only if the agreement itself provides for it (Pravilnik o registraciji kolektivnih ugovora čl. 2 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 255 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Kolektivni ugovori, kao i njihove izmjene i dopune, registruju se kod ministarstva."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 239 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Kolektivni ugovor se zaključuje kao opšti, posebni i kolektivni ugovor kod poslodavca."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 255 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Sadržinu i postupak registracije kolektivnih ugovora pravilnikom propisuje ministar."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 240 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Kolektivni ugovor kod poslodavca zaključuju poslodavac i reprezentativni sindikati kod poslodavca."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о регистрацији колективних уговора",
+      "gazette": "Službeni glasnik Republike Srpske 40/16",
+      "article": "čl. 2 st. 2",
+      "url": "https://web.archive.org/web/20240413002555id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Registracija-KU.pdf",
+      "quote": "Колективни уговор код послодавца, као и његове измјене могу се уписати у Регистар уколико је таква могућност предвиђена тим колективним уговором."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о регистрацији колективних уговора",
+      "gazette": "Službeni glasnik Republike Srpske 40/16",
+      "article": "čl. 1",
+      "url": "https://web.archive.org/web/20240413002555id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Registracija-KU.pdf",
+      "quote": "Овим правилником прописују се поступак и начин уписа колективних уговора у Регистар колективних уговора"
+    }
+  ],
+  "explanation": "The law requires collective agreements and their amendments to be registered with the ministry (čl. 255 st. 1), with no distinction between the general, special and employer-level agreements (čl. 240 st. 1–4; publication differs, čl. 256). The minister's rulebook, adopted to prescribe the content and procedure of registration (čl. 255 st. 2), makes the entry of an employer-level agreement in the Register (upis u Registar, i.e. the registration, čl. 1) optional and conditional: it 'may be entered if the agreement provides for that possibility' (čl. 2 st. 2). Witness: an employer and the representative union conclude an employer-level agreement that says nothing about registration. Under the law it must be registered; under the rulebook it may not be entered (the condition fails), or at least need not be. The rulebook allows leaving unregistered what the law requires registered. Superior decides for the law; different ranks, not settled. Čl. 256 st. 2 lets employer-level agreements govern how they are published at the employer, not whether they are registered. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). Text of the rulebook: the Ministry's posting of the gazette page (Wayback Machine), corpus/SOURCES.md 'Labour bylaws'. Formalized in MH-279 (BihLaw.Findings.Bih0058.conflict, GenuineConflict; law_prevails). Registration with the ministry (law) is read as the entry in the Register (rulebook): the rulebook is the pravilnik of čl. 255 st. 2 (its preamble cites čl. 255) and calls the entry of amendments 'регистровање' (čl. 5 st. 2). Čl. 239 st. 1 names the agreement at the employer as a kind of collective agreement, so čl. 255 st. 1 covers it. Witness: an agreement at the employer that says nothing about registration, left unregistered: the rulebook allows it (entry is a 'may', conditional on a clause the agreement lacks), the law forbids it (conflict). On the strict reading of čl. 2 st. 2 (an agreement providing no possibility of entry is not entered) no conduct honours both (conflict_strict). Cross-checked in MH-281 (BihLaw.Findings.Bih0058CrossCheck.conflict, GenuineConflict; unregistered_allowed_with_clause; law_prevails), written from the claim and the articles before the first module was opened. Both read čl. 255 st. 1 with čl. 239 st. 1 as a duty to register every collective agreement of any kind, registration as entry in the Register (rulebook čl. 1), and čl. 2 st. 2 as allowing an employer-level agreement to stay unregistered; same witness (an employer-level agreement silent on registration, left unregistered). Differences, none removing the conflict: (1) the cross-check's permission also allows entry where the agreement provides for it (not needed for the collision) and shows that even then it may stay out ('могу'); the first proves the strict 'only if' reading as a duty too (conflict_strict); (2) the cross-check encodes the law's čl. 1 st. 1 ('ako posebnim zakonima nije drugačije određeno') as an exception for a special law and a yields to other laws, which does not reach the rulebook (a bylaw). The first module's gazette string omits the '(odluka Ustavnog suda RS)' notes; cosmetic. Certified.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0058",
+    "theorem": "BihLaw.Findings.Bih0058.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0058CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0058CrossCheck.conflict",
+      "issue": "MH-281"
+    }
+  }
+}

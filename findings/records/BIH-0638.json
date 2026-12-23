@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0638",
+  "title": "Monthly charge in a fish-product establishment with exactly 1 tonne in the month: 30,00 KM 'do 1 tone' (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 13 tač. 1) vs 40,00 KM 'od 1 do 2 tone' (tač. 2); the bands also share 2 tonnes",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 13 tač. 1",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu u objektima za obradu, preradu ili doradu ribljih proizvoda plaća se mjesečna naknada u visini: … 1. do 1 tone 30,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 13 tač. 2",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu u objektima za obradu, preradu ili doradu ribljih proizvoda plaća se mjesečna naknada u visini: … 2. od 1 do 2 tone 40,00 KM"
+    }
+  ],
+  "explanation": "Formalized in MH-719 (BihLaw.Findings.Bih0638.conflict, GenuineConflict): situation a month in a fish-product establishment with the examination carried out and the month's quantity in kg; conduct the month's charge in fening; witness exactly 1.000 kg, where tač. 1 fixes 30,00 KM and tač. 2 40,00 KM; neither band narrower (500 kg in tač. 1 only, 1.500 kg in tač. 2 only), one act, no priority clause: unsettled_within_act_of_incomparable. The module proves the overlap of tač. 1 and 2 is only 1.000 kg (overlap_only_at_1000), the same collision at 2 t (also_at_2000), and that tač. 3 and 4 ('iznad 5 tona') do not share 5 t (point3_ends_at_5000). Reading (MH-719): 'do N' includes N where the next band begins 'od N', and 'od N' includes N; the rulebook supports it, since where its drafter wanted bands that do not touch the next band starts one unit up (čl. 10 tač. 1, eggs: 'do 1.000 kg', 'od 1.001 kg do 1.500 kg', 'od 1.501 kg'; čl. 5 st. 1 tač. 5, poultry: 'do 2000 komada', 'od 2001'), which shows 'do' and 'od' each take their own number; against it, čl. 5 writes 'do uključujući' where it stresses inclusion, and a reader may take a plain 'do N' next to 'od N' to stop just below N, which removes the collision. Found in MH-714. Raw collision of the discovery schedule scripts/discovery/schedules/fbih-vet-naknade-13.json (fresh Lean search in MH-714, BihLaw/Discovery/FbihVetNaknade13.lean: overlaps at 1 and 2 tonnes (genuine_c13_1_c13_2, genuine_c13_2_c13_3), each with the verdict GenuineConflictAt; no gap), reread against the article. Addressees: the owner or user of the registered establishment, or the person the examination concerns, who must pay the invoice within 15 days (čl. 29 st. 1), and the cantonal veterinary inspector or the authorised veterinarian of the veterinary organisation who computes the charge on Obrazac 1 or 2 (čl. 2, čl. 21 st. 1, čl. 22). čl. 13 charges establishments handling or processing fish products monthly: tač. 1 'do 1 tone' 30,00 KM, tač. 2 'od 1 do 2 tone' 40,00 KM, tač. 3 'od 2 do 5 tona' 80,00 KM, tač. 4 'za svaku započetu tonu iznad 5 tona' 8,00 KM. Witness: an establishment with exactly 1 tonne in a month. Read inclusively, tač. 1 fixes 30,00 KM and tač. 2 40,00 KM. The same holds at 2 tonnes (40,00 against 80,00 KM). Priority: two points of one list in one article of one act, with one date; neither band contains the other; no clause of the rulebook decides between them, and none is the special rule of the other. Doubt: 'do N' may be read as stopping below N where the next band begins 'od N' (a continuous ladder, the likely intent); the text does not say so, and the method reads 'do' and 'od' inclusively (BIH-0270, BIH-0601). Severity low: one rate against another at the exact end points of the bands. Text: the corpus text of 51/11 (čl. 5-19 are not amended by 55/12, 5/16 or 62/21), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5111.pdf), whose three language texts print the same bands. Cross-checked in MH-723 (BihLaw.Findings.Bih0638CrossCheck.conflict : GenuineConflict), written from the claim and čl. 1-34 of the rulebook without the first module. Both formalize čl. 13 tač. 1 and 2 as monthly lump sums in fening (3.000 against 4.000) on the month's quantity of fish products in kg, with the same conditions (an establishment for working, processing or finishing fish products, 'ili'; the examination carried out), the same witness (exactly 1.000 kg), the same crossing situations (500 kg and 1.500 kg), the same priority argument (one act, no priority clause: unsettled_within_act_of_incomparable), and the same further collision at 2 t (tač. 2 against tač. 3). Both read 'do N' and 'od N' inclusive; the cross-check adds to the first module's evidence (čl. 10 tač. 1, čl. 5 st. 1 tač. 5) the lists that end a class 'do x' and start the next 'preko x' (čl. 10 tač. 3 'do 3 t' / 'preko 3 t', čl. 11 st. 1 'do 50.000 litara' / 'Preko 50.000', čl. 18 'Od 25 do 50 t' / 'Preko 50 t'), which show that a plain 'do x' includes x in this act. The cross-check also encodes čl. 1 (territory of the Federation) and čl. 3 (an examination prescribed by the acts it names) as conditions of both points, which the first module leaves implicit; and it notes, besides čl. 4 st. 1-2, čl. 21 st. 2 (−90 % in establishments registered for export with HACCP or ISO), which names this article: these apply to both points alike and scale both amounts by one factor, so they cannot remove the clash (adjusted_*_differ). The cross-check also sets out why the points are classes of the month's quantity, not graduated bands: they fix lump sums, and tač. 4's rate per started tonne above 5 t adds to tač. 3's sum. No difference removes the conflict. Certified.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0638",
+    "theorem": "BihLaw.Findings.Bih0638.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0638CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0638CrossCheck.conflict",
+      "issue": "MH-723"
+    }
+  }
+}

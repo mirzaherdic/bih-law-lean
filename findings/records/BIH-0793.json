@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0793",
+  "title": "Employment contract of academic staff: fixed-term, for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 4) vs Zapadnohercegovački kanton: fixed-term 'ako ugovorom nije drukčije određeno', so the contract may provide another term or none (Zakon o visokom obrazovanju čl. 71 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 4",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 71 st. 2",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, ako ugovorom nije drukčije određeno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 70 st. 1 tač. d",
+      "quote": "docent na razdoblje od pet godina s mogućnošću reizbora;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-higher.md). Text: the ŽZH Zakon o visokom obrazovanju as published in 10/09 (6 July 2009), no amending act found (meta.json); the framework law as in corpus/state/ (59/07, 59/09). Addressees: a private higher education institution under the act (čl. 15 st. 3: institutions 'mogu biti javne i privatne') and a member of its academic staff concluding the contract. ŽZH čl. 71 st. 2 copies framework čl. 33 st. 4 but replaces 'i to na period na koji je izabran' by 'ako ugovorom nije drukčije određeno'. Witness: a docent elected for five years (čl. 70 st. 1 tač. d) at a private university in the canton concludes in 2026 a contract of indefinite duration, as the contract provides (or a one-year contract): ŽZH allows it, the framework requires a fixed-term contract for the period of election. Controls: a full professor (indefinite under both, BIH-0366); a public institution, where čl. 82 st. 1 ('na razdoblje kako je određeno člankom 70.') is read as the special rule fixing the term, so the public case honours the framework. Nearest: BIH-0663 (TK) and BIH-0734 (BPK), duties to conclude indefinite contracts; here a permission. Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings. Doubts: 'ugovorom' may be a misprint for 'zakonom' or mean a collective agreement; on its words it lets the contract set the term. If čl. 82 st. 1 fixes only the period of the post and not the contract's term, the witness extends to public institutions.",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

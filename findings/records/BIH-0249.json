@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0249",
+  "title": "Enumerators of the mass valuation entering buildings: no entry without the right holder's consent unless a law expressly allows it (RS Pravilnik … masovne procjene vrijednosti nepokretnosti čl. 16v st. 3) vs the right holder's duty to allow access (Zakon o premjeru i katastru RS čl. 118v st. 8)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о начину оснивања и одржавања система масовне процјене вриједности непокретности и садржају и начину вођења Регистра процијењених вриједности непокретности",
+      "gazette": "Službeni glasnik Republike Srpske 92/24, 81/26",
+      "url": "https://www.rgurs.org/uploads/laws/208_1.%20%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%9D%D0%98%D0%9A%20%D0%9E%20%D0%9D%D0%90%D0%A7%D0%98%D0%9D%D0%A3%20%D0%9E%D0%A1%D0%9D%D0%98%D0%92%D0%90%D0%8A%D0%90%20%D0%98%20%D0%9E%D0%94%D0%A0%D0%96%D0%90%D0%92%D0%90%D0%8A%D0%90%20%D0%A1%D0%98%D0%A1%D0%A2%D0%95%D0%9C%D0%90%20%D0%9C%D0%90%D0%A1%20%D0%9F%D0%A0%D0%9E%D0%A6%20%D0%92%D0%A0%D0%98%D0%88%20%D0%A1%D0%90%20%D0%98%D0%97%D0%9C%D0%88%D0%95%D0%9D%D0%90%D0%9C%D0%90%20%D0%98%20%D0%94%D0%9E%D0%9F%D0%A3%D0%9D%D0%90%D0%9C%D0%90.pdf",
+      "article": "čl. 16v st. 3",
+      "quote": "Без сагласности имаоца права пописивач не може улазити у објекат или ограђени простор, осим ако је то изричито дозвољено законом."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 118v st. 8",
+      "quote": "Imalac prava na nepokretnosti dužan je licima koja rade na poslovima identifikacije nepokretnosti i prikupljanja neophodnih podataka iz stava 6. ovog člana dozvoliti pristup nepokretnosti i prikupljanje podataka."
+    }
+  ],
+  "explanation": "Lead of mh-138-property-bylaws.md (rulebook čl. 16v st. 3 against law čl. 118v st. 8). The law (90/23) obliges the right holder to allow the persons identifying real property for the mass valuation access to it. The rulebook (čl. 16v, inserted by 81/26) forbids the enumerator to enter a building or fenced area without the holder's consent 'осим ако је то изричито дозвољено законом'. Read quickly, the bylaw seems to withdraw an access the law grants. Text: law as in corpus; rulebook 92/24 with 81/26.",
+  "rejected_reason": "No collision (not proved; rejected by prose). The two norms address different persons and can both be honoured. The law puts a duty on the right holder to allow access; the rulebook restrains the enumerator from entering by himself without consent. When the holder consents (as the law obliges him to), the enumerator enters, and both are honoured. When the holder refuses, he breaches the law, and the enumerator does not force entry, which the law does not authorise. The rulebook also yields expressly ('осим ако је то изричито дозвољено законом'), so a statute allowing entry would prevail by its own terms.",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

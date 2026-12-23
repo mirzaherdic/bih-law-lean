@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0512",
+  "title": "Appeal against the sale order: allowed against every decision of the head of the enforcement unit except the third-party decision (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 6 st. 2), and the head issues the sale order (čl. 69 st. 1), vs no appeal against the 'odluka o prodaji' (Zakon o postupku prinudne naplate indirektnih poreza čl. 22 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Na odluke šefa organizacione jedinice za prinudnu naplatu dozvoljena je žalba osim na odluku o zahtjevu za potraživanje prava treće strane propisanu odredbom člana 40. stav (1) ovog Pravilnika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 69 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Šef organizacione jedinice za prinudnu naplatu izdaje nalog za prodaju zaplijenjene imovine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 89/05, 62/11",
+      "article": "čl. 22 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+      "quote": "Protiv naloga za prinudnu naplatu, pisane izjave o zapljeni i odluke o prodaji ne može se uložiti žalba."
+    }
+  ],
+  "explanation": "Proved in MH-613 on the reading stated here. Found in MH-541. Situation: in May 2026 the head of the Grupa za prinudnu naplatu of a UIO regional centre issues the order for the sale of a debtor's seized lorry (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 69 st. 1), naming the date and place of the auction, and serves it on the debtor, who lodges an appeal against it. Why it collides: rulebook čl. 6 st. 2: 'Na odluke šefa organizacione jedinice za prinudnu naplatu dozvoljena je žalba osim na odluku o zahtjevu za potraživanje prava treće strane' (čl. 40 st. 1), so the appeal is allowed. Zakon o postupku prinudne naplate indirektnih poreza čl. 22 st. 2: 'Protiv naloga za prinudnu naplatu, pisane izjave o zapljeni i odluke o prodaji ne može se uložiti žalba' (only the objection of st. 2–3, and an appeal against the rješenje rejecting it, st. 6). The rulebook allows what the law forbids (permission against duty, kind unchanged). The Director's bylaw under law čl. 23 st. 3, against its law, neither yields: unsettled_of_rank_ne. Readings: (1) 'odluke' in čl. 6 st. 2 by its words (Reading.everyDecision): every act by which the head decides, the sale order included; both acts call the sale act a decision ('odluka o prodaji', law čl. 16 st. 2 and čl. 22 st. 2), and the rulebook calls even its third-party rješenje an 'odluka' issued 'u formi rješenja' (čl. 40 st. 1), so 'odluka' is the genus. Read narrowly (Reading.rjesenjaOnly): only the head's rješenja, and the sale order, which the law calls an 'upravna radnja', is none; for it speaks that čl. 6 st. 2 excepts only the third-party rješenje and not the enforcement order and seizure statement the law also shields. On it nothing collides (no_collision_on_rjesenjaOnly). (2) The rulebook's 'nalog za prodaju' (čl. 69, also 'nalog o prodaji', st. 7) is the law's 'odluka o prodaji': the act ordering the sale, with its date and place, served on the debtor; the rulebook has no other act deciding on the sale. (3) The Zakon o upravnom postupku does not apply to enforcement (law čl. 2 st. 4), so the appeal is the rulebook's own; the rulebook names no objection anywhere. On the stated reading the enforcement order and the seizure statement collide too where the head issues them (collide_enforcementOrder). Controls: the third-party rješenje (no_collision_thirdParty), another rješenje of the head (no_collision_otherRjesenje), an act not issued by the head (no_collision_not_by_head). MH-610 read the same two acts for BIH-0513. Dates: the law as last amended by 62/11, the rulebook 35/20 unamended; both govern in 2026. Low severity. Cross-check (MH-616): certified. A second module written without reading this one (BihLaw.Findings.Bih0512CrossCheck) proves the same genuine conflict (conflict; unsettled_of_rank_ne). Its witness (the head of an organisational unit for enforced collection issues an order to sell seized property, and the debtor appeals) is this module's witness. Both read the rulebook's 'nalog za prodaju' (čl. 69 st. 1) as the law's 'odluka o prodaji' (čl. 16 st. 2, čl. 22 st. 2); the cross-check adds that the ten days for the objection from receipt of the decision on sale (law čl. 22 st. 3) match the ten days between service of the order and the sale (rulebook čl. 69 st. 6). Both read 'odluke šefa' in čl. 6 st. 2 as every decision of the head, the sale order included (this module's Reading.everyDecision), and both keep the third-party exception of the same sentence as an Exception. Differences, none of which removes the conflict: (1) This module also shields the enforcement order and the seizure statement (collide_enforcementOrder); the cross-check models only the sale order, a decision rejecting an objection (law čl. 22 st. 6, outside the bar: no_collision_objection) and other decisions. (2) This module states the narrow reading (Reading.rjesenjaOnly, no collision) and the argument for it; the cross-check did not take it: the rulebook itself calls a rješenje an 'odluka' (čl. 40 st. 1) and the law calls the sale act a decision, so 'odluke' is the genus. (3) The cross-check adds 'enforced collection of indirect taxes' to both scopes; no effect.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0512",
+    "theorem": "BihLaw.Findings.Bih0512.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0512CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0512CrossCheck.conflict",
+      "issue": "MH-616"
+    }
+  }
+}

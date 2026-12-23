@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0370",
+  "title": "Selection competition not completed within the deadlines of čl. 91: fine of 3,000–9,000 KM (RS Zakon o visokom obrazovanju čl. 131 st. 1 tač. 12) vs fine of 5,000–15,000 KM for the same conduct (čl. 132 st. 1 tač. 7)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 131 st. 1 tač. 12",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Novčanom kaznom od 3.000 KM do 9.000 KM kazniće se za prekršaj visokoškolska ustanova ako: … ne raspiše i ne okonča konkurs za izbor nastavnika i saradnika u skladu sa članom 91. ovog zakona,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 132 st. 1 tač. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Novčanom kaznom od 5.000 KM do 15.000 KM kazniće se za prekršaj visokoškolska ustanova ako: … ako ne sprovede procedure izbora u zvanja na način i u rokovima kako je propisano članom 91. ovog zakona,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 131 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Za prekršaj iz stava 1. ovog člana kazniće se i odgovorno lice u visokoškolskoj ustanovi, novčanom kaznom od 1.500 KM do 3.000 KM."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 132 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Za prekršaj iz stava 1. ovog člana kazniće se odgovorno lice u visokoškolskoj ustanovi novčanom kaznom od 3.000 KM do 5.000 KM."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 91 st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Visokoškolska ustanova dužna je da sprovede procedure izbora u zvanja u roku od šest mjeseci od dana raspisivanja konkursa."
+    }
+  ],
+  "explanation": "Drafted from lead 3 of 'RS Zakon o visokom obrazovanju, čl. 75–152' (mh-144-education.md); rejected by the reader. Addressee: the misdemeanour court. An institution that calls a competition and does not complete it within six months plus the two months of čl. 91 st. 8 fits čl. 132 st. 1 tač. 7. It may also fit čl. 131 st. 1 tač. 12, if 'ne raspiše i ne okonča' is read as 'or'; read as cumulative, tač. 12 reaches only an institution that neither calls nor completes the competition. The ranges differ: 3,000–9,000 KM against 5,000–15,000 KM for the institution, and 1,500–3,000 KM against 3,000–5,000 KM for the responsible person. Text: the 67/20 act with 107/24 applied by hand as recorded in meta.json (not an official consolidated text); the 67/20 and 107/24 wordings were compared in the adopted texts kept from MH-240. Coordinator's note (MH-146): the earlier 67/20 wordings cited here were read in the National Assembly's adopted texts of 67/20 and 107/24 that the ingest session MH-240 used, which are not in corpus/ (corpus/ holds the act with 107/24 applied and the edit list scripts/corpus/amendments/rs-zakon-o-visokom-obrazovanju.json, which gives the new wordings only). The collision rests on the current text in corpus/ alone; the history is context, not verified against corpus/.",
+  "rejected_reason": "No collision of duties. The two provisions are penalty norms for the misdemeanour court, and their ranges overlap: 5,000–9,000 KM for the institution, and exactly 3,000 KM for the responsible person. So a single fine within the overlap honours both ranges. Whether one act is punished under one provision or both is a question of concurrence of misdemeanours, decided by the general misdemeanour law (not in corpus). Neither provision displaces it. For a missed deadline, čl. 132 st. 1 tač. 7 ('u rokovima') is the more specific rule. The double listing is a drafting overlap, not a defect of the kinds recorded.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

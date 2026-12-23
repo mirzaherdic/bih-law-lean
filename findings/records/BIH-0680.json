@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0680",
+  "title": "Governing board of a health institution owned by a local self-government unit when the mayor or municipal head proposes no members within 30 days: appointed by the municipal or city council on the proposal of its own commission (TK Zakon o zdravstvenoj zaštiti čl. 60 st. 8) vs appointed by the municipal council on the municipal head's proposal (FBiH Zakon o zdravstvenoj zaštiti čl. 64 st. 8)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 60 st. 8",
+      "quote": "Уколико начелник/градоначелник не достави приједлог општинском/градском вијећу у року од 30 дана од истека мандата управног одбора, оснивач општинско/градско вијеће ће извршити именовање чланова управног одбора на приједлог Комисије за избор и именовања општинског/градског вијећа"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 64 st. 8",
+      "quote": "Predsjednika i članove upravnog odbora zdravstvene ustanove iz stava 5. ovog člana imenuje i razrješava opštinsko vijeće, na prijedlog opštinskog načelnika."
+    }
+  ],
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: the mandate of the governing board of a dom zdravlja founded by a municipality of Tuzlanski kanton expires and the municipal head sends the council no proposal within 30 days. The federal law (čl. 64 st. 5 and 8) has the board of a municipal institution appointed and dismissed by the municipal council 'na prijedlog opštinskog načelnika': the head's proposal is the condition of the appointment. The cantonal law repeats that rule (TK čl. 60 st. 4 and st. 8 first sentence) and adds that if the head proposes no one within 30 days the council appoints the members on the proposal of its Commission for elections and appointments, 'с тим да је приједлог министра здравства Кантона и здравствене установе обавезујући за вијећа ЈЛС'. In that case the cantonal law allows (indeed obliges) an appointment the federal law allows only on the head's proposal. Two legal orders, neither defers (the federal article has no proviso for cantonal law). Doubts: the federal law is silent on a head who does not propose, so the cantonal rule may be read as filling a gap the federal law left rather than overriding its condition; whether 'na prijedlog' makes the head's proposal a condition without which the council may not appoint (a contrario) is a reading. Compare BIH-0460 (a cantonal fallback body for dismissing a director, certified). Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

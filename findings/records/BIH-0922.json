@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0922",
+  "title": "Pharmacy that meets no geographic and demographic criteria: may operate if it meets the five listed conditions (ŽZH Zakon o ljekarničkoj djelatnosti čl. 12 st. 1 tač. a–e) vs may operate only if 'zadovoljene geografske i demografske kriterije' as well (FBiH Zakon o apotekarskoj djelatnosti čl. 12 st. 1 tač. 6)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ljekarničkoj djelatnosti",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 6/21",
+      "article": "čl. 12 st. 1",
+      "url": "https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20ljekarni%C4%8Dkoj%20djelatnosti.pdf",
+      "quote": "Ljekarna zdravstvena ustanova može obavljati ljekarničku djelatnost ako ispunjava uvjete propisane ovim Zakonom, i to:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "article": "čl. 12 st. 1 tač. 6",
+      "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+      "quote": "Apoteka zdravstvena ustanova može obavljati apotekarsku djelatnost, ako ispunjava uslove propisane ovim zakonom, i to: … zadovoljene geografske i demografske kriterije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o apotekarskoj djelatnosti",
+      "gazette": "Službene novine Federacije BiH 40/10",
+      "article": "čl. 65 st. 1",
+      "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+      "quote": "obavlja apotekarsku djelatnost odnosno promet medicinskih sredstava, a ne ispunjava uslove propisane ovim zakonom (čl. 12. i 24.)"
+    }
+  ],
+  "explanation": "Found in MH-803 (documentation/leads/mh-803-zzh-pharmacy.md). Who is affected: founders of pharmacies, the cantonal minister who verifies them, and existing pharmacies nearby. Situation: a pharmacy (health institution) in the Županija Zapadnohercegovačka has the staff, premises, equipment, stock, safety standards and waste system of the law, but is opened where the federal geographic and demographic criteria are not met. Why it collides: cantonal čl. 12 st. 1 copies federal čl. 12 st. 1 word for word and lists the conditions, tač. a) to e) equal to federal tač. 1) to 5), but leaves out federal tač. 6), 'zadovoljene geografske i demografske kriterije'. Under the cantonal text a pharmacy that meets a) to e) 'može obavljati ljekarničku djelatnost'; under the federal one it may not, and a legal person that operates without the conditions of čl. 12 commits an offence (federal čl. 65 st. 1 item 1, 10.000 to 15.000 KM). Which law binds: the federal law governs pharmacy activity 'na teritoriji Federacije Bosne i Hercegovine' (čl. 1 st. 1), so also in the Županija; health is a shared competence (FBiH Constitution čl. III.2 tač. b) in which the federal authority may set policy and make laws (čl. III.3); the cantonal law governs the same activity 'na prostoru Županije Zapadnohercegovačke' (čl. 1 st. 1). It names the state law and the health care and insurance regulations, but nowhere the federal pharmacy law, and has no clause yielding to it. Two legal orders: lex posterior and lex specialis do not order their norms and no constitutional priority clause is encoded (as in the certified BIH-0459 and BIH-0461). Readings (they decide the claim): cantonal 'može obavljati … ako ispunjava uvjete propisane ovim Zakonom, i to:' is read as a permission whose conditions are the complete list that follows; the federal sentence is read as forbidding the activity when one of its conditions fails, as its čl. 65 confirms. Doubts: (1) a condition left out can be read as mere silence, with the federal one added to the list (MH-214 dropped such omissions in the cantonal health law, where the text was a duty 'mora imati' and not a permission with a closed list); a founder who meets all six conditions honours both laws; (2) cantonal čl. 12 st. 4 lets the cantonal minister set 'kriterije za osnivanje' by rulebook, and that rulebook, not in corpus, may contain geographic and demographic criteria; (3) federal čl. 11 st. 2 lets cantonal regulations specify the founding of a primary-level pharmacy ('bliže odrediti'), which is read as adding detail, not as removing a federal condition; (4) the law does not say what the criteria are; the federal rulebook 44/12 does or should (MH-873), and if none were set tač. 6) could not be applied. Dates: the cantonal law is in force from 8. 4. 2021 (6/21, čl. 69), the federal one from 22. 7. 2010 (40/10, čl. 74); no amendment of either was found, so both govern together from 8. 4. 2021. Severity medium: it decides where pharmacies may be opened, but only when the criteria are not met.",
+  "found_in": "MH-803",
+  "found_at": "2026-12-22"
+}

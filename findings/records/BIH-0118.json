@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0118",
+  "title": "Verification of a client's identity: before any transaction, deferred only during the establishment of a low-risk relationship or for an account kept free of transactions (AML law čl. 14 st. 1–3) vs deferred until transactions exceed an internally set threshold or a reasonable time has passed (Pravilnik čl. 29 st. 3 tač. a podtač. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 14 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Provjeru identiteta klijenta i stvarnog vlasnika iz člana 11. ovog zakona obveznik iz člana 5. ovog zakona dužan je izvršiti prije uspostave poslovnog odnosa ili izvršenja transakcije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 14 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "može otvoriti račun pod uslovom da postoje odgovarajući zaštitni mehanizmi koji osiguravaju da klijenti ili neko u njihovo ime ne provodi transakcije dok nije postignuta potpuna usklađenost sa zahtjevima identifikacije i praćenja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 29 st. 3 tač. a podtač. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "provjerom identiteta klijenta i/ili stvarnog vlasnika klijenta kada transakcije premaše internom politikom utvrđeni prag ili po isteku razumnog roka."
+    }
+  ],
+  "explanation": "A bank opens an account for a low-risk natural person under simplified measures; its internal policy defers verification of identity until the client's transactions exceed 5 000 KM, and the client makes three transfers of 1 000 KM before being verified. The Council of Ministers' Pravilnik allows this (čl. 29 st. 2–3 tač. a podtač. 2). The law requires verification before a transaction (čl. 14 st. 1); its exceptions allow verification during the establishment of a low-risk relationship 'što je prije moguće nakon prvog kontakta' (st. 2) and an account opened by a financial institution on which no transactions run until identification is complete (st. 3), and the law fines a breach (čl. 100). Simplified measures (law čl. 30, 36) do not derogate from čl. 14. Doubt: the Pravilnik's own safeguards include not delaying identification 'u slučaju kada se relevantnim zakonodavstvom u Bosni i Hercegovini … propisuje prikupljanje takvih informacija' (podtač. 2, item 5), which a reader may take as deferring to čl. 14; read so, the deferral clause would have no case left. The Pravilnik's basis (law čl. 101 st. 1; delegations in čl. 29 st. 3 and 30 st. 6 on enhanced measures and low-risk factors) does not reach verification timing. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Left as candidate by MH-328: besides item 5, the deferral may be read as a way of verifying 'u toku uspostave poslovnog odnosa … što je prije moguće' at low risk (law čl. 14 st. 2, which the Pravilnik's podtač. 1 and 2 both place under 'prilagodbu vremena'); whether transactions under the threshold before verification still fall within the establishment of the relationship is a reading the cross-check of a formalization would have to settle, so the conflict was not formalized. Rejected in MH-336: see rejected_reason (item 5 of podtač. 2 keeps the deferral out wherever the law prescribes identification).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0118",
+    "theorem": "BihLaw.Findings.Bih0118.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-336): BihLaw.Findings.Bih0118.compatible. Item 5 of Pravilnik čl. 29 st. 3 tač. a podtač. 2 ('U tom slučaju obveznik mora osigurati da: … 5. ne odgađa identifikaciju i praćenje klijenta u slučaju kada se relevantnim zakonodavstvom u Bosni i Hercegovini … propisuje prikupljanje takvih informacija') is a condition of the deferral itself: it is allowed only where no law requires the information at that time. The AML law requires identification, with the timing of čl. 14 st. 1–3, in every case of čl. 12 st. 1 (a business relationship, a transaction of 30 000 KM or more, a transfer of 2 000 KM or more, doubt, suspicion), so the deferral and the law's timing never govern the same case. Read so, podtač. 2 keeps a field of its own: occasional transactions below the law's thresholds, where the law requires no identification and the obliged entity may set an internal threshold (podtač. 1 is the law's čl. 14 st. 2); MH-334's doubt that this reading leaves podtač. 2 no case beyond podtač. 1 is answered by the thresholds of čl. 12. Read without item 5 the deferral would collide with čl. 14 st. 1 for a low-risk client's account used before verification, and the collision would be genuine (literal_collides, literal_genuine)."
+}

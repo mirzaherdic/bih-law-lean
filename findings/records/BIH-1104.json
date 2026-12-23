@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1104",
+  "title": "Who sets the enrolment areas of primary schools: the decision on the school network (Hercegovačko-neretvanski kanton Zakon o osnovnom odgoju i obrazovanju čl. 22 st. 5), which the canton's Assembly adopts (čl. 22 st. 2), vs the founder (čl. 22a st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 22 st. 5",
+      "quote": "Odlukom o mreži osnovnih škola utvrđuju se statusna obilježja osnovnih škola i upisana područja iz kojih su učenici obvezni pohađati školu."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 22 st. 2",
+      "quote": "Vrstu i broj osnovnih škola na svome području (u daljnjem tekstu: mreža osnovnih škola) utvrđuje Skupština Županije na prijedlog Vlade"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 22a st. 2",
+      "quote": "Upisno područje određuje osnivač poštujući pri tom načelo da učenik pohađa najbližu osnovnu školu."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 22a st. 1",
+      "quote": "Sve javne osnovne škole imaju upisno područje."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 17 st. 1",
+      "quote": "Osnovnu školu, kao javnu ustanovu, osniva općina uz prethodnu suglasnost Ministarstva."
+    }
+  ],
+  "explanation": "Found in MH-858 (documentation/leads/mh-858-hnk-primary.md). Text: UNOFFICIAL. The corpus holds the Zavod za školstvo Mostar's consolidation to 7/16 (7/22 applied from the Assembly's minutes); no gazette page was read, so the cited provisions must be compared with the gazette before certification. This finding rests on provisions where the two consolidations differ: the schools' copy has no paragraph on the decision on the network in čl. 22 (corpus meta.json), so čl. 22 st. 5 may not be in force beside čl. 22a. Check the gazette (4/04, 5/04) before anything else; if st. 5 was replaced, reject. Addressees: the canton's Assembly and the founder, for most schools the municipality (čl. 17 st. 1). Read as printed, the area from which pupils must attend a school is set in the Assembly's decision on the network, and the same area is set by the founder. Witness: a public primary school founded by the municipality of Konjic: who sets its area? The conduct is the act that sets it and the organ that adopts it; one area has one deciding organ, as in the certified BIH-0268 (who adopts a rulebook). 'Upisana područja' in čl. 22 st. 5 is read as the 'upisno područje' of čl. 22a (a slip; both are the areas whose pupils must attend the school). Controls: a private school (no enrolment area, čl. 22a st. 1). Priority: one act, and neither article refers to the other; both govern the areas of public primary schools, so neither is the special rule; the dates of the two texts are not known, so lex posterior cannot be applied. Doubts: (1) the text, above; (2) the two may be read as steps: the founder proposes or determines the area and the Assembly's decision records it (the founder may start the initiative, čl. 22 st. 3); the words 'utvrđuju se' and 'određuje' do not say so; the ŽZH law, which orders such steps expressly, was read so in MH-212.",
+  "found_in": "MH-858",
+  "found_at": "2026-12-22"
+}

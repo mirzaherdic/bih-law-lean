@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0553",
+  "title": "Who appoints the director of a public school: the school board (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 52 st. 1) vs the minister himself in Županija Posavska where the board's proposal is not sent within two months of the competition or the minister refuses consent (Zakon o osnovnom školstvu čl. 82 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 52 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktora javne škole imenuje školski odbor, po proceduri koja se bliže uređuje zakonima entiteta, kantona, Brčko Distrikta BiH i općim aktima škole."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 82 st. 5",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "quote": "Ako prijedlog za imenovanje ne bude dostavljen ministru na suglasnost, najkasnije dva mjeseca od isteka natječajnog roka, odnosno kad ministar uskrati suglasnost, sam će imenovati ravnatelja."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 82 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2022/Narodne novine ŽP br. 11_ .pdf)",
+      "quote": "a imenuje ga i razrješava Školski odbor uz suglasnost ministra."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Proved in MH-600 (BihLaw.Findings.Bih0553.conflict) on the readings stated here, reusing the shape of BIH-0292 (certified, RS). Found in MH-158. Addressees: the minister of education of Županija Posavska and the school board of a public primary school. ZP čl. 82 st. 1: the board appoints and dismisses the director 'uz suglasnost ministra' (also čl. 81 st. 4: the board 'traži suglasnost od ministra za imenovanje izabranog kandidata'); st. 5: if the proposal is not sent to the minister within two months of the end of the competition, 'odnosno kad ministar uskrati suglasnost, sam će imenovati ravnatelja'. State čl. 52 st. 1: 'Direktora javne škole imenuje školski odbor', the procedure being left to cantonal law and the school's acts. Encoded: the conduct is the organ issuing the appointing act (one appointment, one organ, as BIH-0292); the framework norm fixes the board for a public school; the cantonal norm fixes the minister where the proposal is late or consent was refused ('odnosno' joins two cases). Witness: a public primary school founded by a municipality of the canton; the board selects a candidate after the competition and asks for consent in time; the minister refuses it and must appoint the director himself under st. 5. Control: with the minister's consent the fallback does not govern and the board appoints, as the framework law has it; outside the two fallback cases the cantonal law agrees with the framework law (the minister's consent is part of the procedure the framework law leaves to cantonal law). Binding force and priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (`unsettled_of_order_ne`). Education is not a state competence under čl. III st. 1 of the BiH Constitution (powers not expressly given to the institutions of BiH belong to the entities, čl. III st. 3 tač. a), but the framework law binds the cantons by its own terms (čl. 1 st. 16: the competent education authorities of the cantons 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'; čl. 59 st. 3: cantonal laws 'uskladit će se s odredbama ovog zakona'), and the cantonal act itself refers to it (čl. 4 st. 2, čl. 19 st. 1 cite the 'Okvirni zakon'). The module does not decide whether the State could bind the cantons in education: if the framework law binds, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is no finding (as for the certified BIH-0289 to BIH-0292). Doubts: (1) 'sam će imenovati' has no expressed subject; read with the clause before it ('kad ministar uskrati suglasnost') the subject is the minister; (2) framework čl. 50 st. 1 leaves the organs and procedures of management to cantonal law; read as the general clause, it does not displace čl. 52 st. 1, which names the appointing organ (as in BIH-0292); (3) the first fallback (no proposal within two months) can be read as covering a board that fails to act, where a substitute appointment may be argued to be implied, but the words cover the refusal of consent alike, and the witness uses the refusal. Text: 12/19 with 11/22 (čl. 82 st. 2); state law 18/03 as in corpus. Cross-checked in MH-606 (BihLaw.Findings.Bih0553CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both make the conduct the organ that appoints the director (one appointment, one organ), read 'sam će imenovati ravnatelja' of ZP čl. 82 st. 5 as the minister's duty to appoint in either case joined by 'odnosno' (the proposal not sent within two months of the end of the competition, or consent refused), read 'po proceduri koja se bliže uređuje zakonima … kantona' of framework čl. 52 st. 1 as leaving the procedure, not the appointing organ, to cantonal law (no yields clause), limit the framework norm to public schools, and find no clause ordering the norms of the two legal orders. Differences, none of which removes the collision: (a) the witness takes the refusal of consent in the first and the proposal not sent in time in the second, the two cases of the same disjunction, each within both modules' conditions; (b) the second adds flags for a school in BiH and a school of Županija Posavska, which the first builds into its situation type; (c) the first also cites framework čl. 50 st. 1 as the general clause, which the second did not read as relevant; neither treats it as displacing čl. 52 st. 1.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0553",
+    "theorem": "BihLaw.Findings.Bih0553.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0553CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0553CrossCheck.conflict",
+      "issue": "MH-606"
+    }
+  },
+  "found_in": "MH-158",
+  "found_at": "2026-12-18"
+}

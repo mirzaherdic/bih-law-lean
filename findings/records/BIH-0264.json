@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0264",
+  "title": "Educators in preschool institutions: any VI or VII degree or Bologna cycle suffices (USK Zakon o predškolskom odgoju i obrazovanju čl. 48 st. 4) vs the post only for a degree of a teaching branch, or a teachers' faculty, educator branch (čl. 41 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 48 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Poslove odgajatelja u predškolskoj ustanovi mogu obavljati lica koja, pored općih uvjeta u pogledu stručne spreme, imaju završen VI ili VII stepen stručne spreme, odnosno I, II ili III ciklus bolonjskog sistema obrazovanja ili ekvivalent."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 41 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Radno mjesto odgajatelja u predškolskoj ustanovi može imati osoba koja, uz opće uvjete propisane ovim Zakonom, ima višu (VI) ili visoku školsku spremu (VII) nastavničkog smjera, odnosno osoba sa završenim I, II i III ciklusom bolonjskog visokoobrazovnog procesa ili ekvivalent na nastavničkom fakultetu - smjer odgajatelj."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 42 st. 1 tač. c",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "da ima odgovarajuću diplomu, odnosno stepen stručne spreme utvrđen ovim Zakonom ili Pedagoškim standardima i normativima za predškolski odgoj i obrazovanje"
+    }
+  ],
+  "explanation": "Rejected in MH-630 (see rejected_reason). Earlier note (MH-149): Candidate only, not formalized. Addressee: the preschool institution that hires an educator (čl. 43). čl. 48 st. 4: 'Poslove odgajatelja … mogu obavljati lica koja … imaju završen VI ili VII stepen stručne spreme, odnosno I, II ili III ciklus bolonjskog sistema obrazovanja ili ekvivalent' (no field). čl. 41 st. 2: 'Radno mjesto odgajatelja … može imati osoba koja … ima višu (VI) ili visoku školsku spremu (VII) nastavničkog smjera, odnosno … na nastavničkom fakultetu - smjer odgajatelj'; read a contrario (a list of who may hold the post; the norm is cited as čl. 41 st. 2 and used a contrario), a person without a teaching-branch degree may not. Witness: a graduate economist (VII, faculty of economics) applies for an educator post in a public kindergarten: čl. 48 st. 4 allows the hiring, čl. 41 st. 2 forbids it. Priority rules considered: one act, no posterior; no express clause; the conditions cross (čl. 48 st. 4 covers degrees of every branch, čl. 41 st. 2 a contrario also covers persons with secondary school only), so specialis does not decide on the provisions' own conditions. Doubts: (1) čl. 48 st. 4 may be read as fixing only the level, to be combined with the branch of čl. 41 st. 2 ('pored općih uvjeta u pogledu stručne spreme'), which reconciles them; its words state a sufficient condition ('mogu obavljati lica koja … imaju'), and čl. 48 st. 1 leaves the 'stepen stručne spreme' to the standards, which makes st. 4 a third rule. (2) The a contrario reading of čl. 41 st. 2 is a reading. Text: 5/26, original, not amended.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0264",
+    "theorem": "BihLaw.Findings.Bih0264.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-630): BihLaw.Findings.Bih0264.not_genuine (BihLaw.Findings.Bih0264.no_collision). The candidate read čl. 48 st. 4 as a sufficient condition of its own (any VI or VII degree, of any branch). Its words do not carry that reading: it applies 'pored općih uvjeta u pogledu stručne spreme', besides the general condition on qualifications, and the act's one such condition is čl. 42 st. 1 tač. c, 'odgovarajuću diplomu, odnosno stepen stručne spreme utvrđen ovim Zakonom ili Pedagoškim standardima i normativima'. For an educator the diploma this law fixes is the one of čl. 41 st. 2 (teaching branch, or a teachers' faculty, educator branch), and the Pedagoški standardi i normativi za predškolski odgoj i obrazovanje (27/18, 31/21, 26/22, 25/25) čl. X st. 4 fix the preschool branch; neither accepts a degree of another branch. So čl. 48 st. 4 adds the level to an appropriate diploma and never allows a person without one: every person it allows holds the diploma čl. 41 st. 2 names, and the two never collide, even with čl. 41 st. 2 read a contrario. The graduate economist of the candidate has no appropriate diploma and is allowed by neither paragraph. The module also encodes the candidate's reading (čl. 48 st. 4 without the general condition) and shows its collision (candidate_reading_collides), so the rejection is seen to rest on the words 'pored općih uvjeta u pogledu stručne spreme'."
+}

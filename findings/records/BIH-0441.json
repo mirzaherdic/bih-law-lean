@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0441",
+  "title": "Local self-government unit a party to the building-permit procedure 'ako ispunjava neki od uvjeta iz stava 4. ovog člana' (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 56 st. 4): since 4/10 deleted st. 2 and renumbered, the reference names st. 4 itself, which states no condition, so the rule applies to nothing",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 56 st. 4",
+      "quote": "Strankom u postupku smatra se i jedinica lokalne samouprave, ako ispunjava neki od uvjeta iz stava 4. ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 56 st. 3",
+      "quote": "Strankama u postupku iz stava 3. ovog člana smatraju se: pravno i/ili fizičko lice na čiji zahtjev se vodi postupak izdavanja odobrenja za građenje, vlasnik nekretnine i nosilac drugih stvarnih prava na nekretnini za koju se izdaje dozvola, kao i vlasnik i nosilac drugih stvarnih prava na nekretnini koja neposredno graniči sa nekretninom za koju se izdaje odobrenje za građenje."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ako ispunjava neki od uvjeta iz stava 4. ovog člana",
+    "why_unsatisfiable": "since 4/10 čl. 27 deleted čl. 56 st. 2 and made the former st. 3 to 8 st. 2 to 7, the paragraph that grants the status is itself st. 4, and 'neki od uvjeta iz stava 4.' refers to it; st. 4 states no condition other than that reference, so nothing satisfies it (the circle has no case to start from) and the local self-government unit is never made a party by this rule; the list of conditions it was written for (owner or holder of a real right on the plot or a neighbouring plot) is now st. 3"
+  },
+  "explanation": "Proved in MH-544 and cross-checked in MH-554, both on the reading stated here. In 2/06 čl. 56 had eight paragraphs: st. 2 ('Ako Ministarstvo prilikom …', the procedure where the main design departs from the conditions), st. 3 (the inspection of the main design), st. 4 (the parties: 'Strankama u postupku iz stava 3. ovog člana smatraju se: … vlasnik nekretnine … kao i vlasnik i nosilac drugih stvarnih prava na nekretnini koja neposredno graniči …') and st. 5, the local self-government unit as a party 'ako ispunjava neki od uvjeta iz stava 4.' 4/10 čl. 27 deleted st. 2 and renumbered ('Dosadašnji st. 3. do 8. postaju st. 2. do 7.', edit '4/10 čl. 27' in the act's edit list), without changing the references: the parties' list now says 'iz stava 3.' of itself (harmless: it still names the parties itself) and the local unit's paragraph, now st. 4, says 'iz stava 4.' of itself. Read as written its condition holds in no case: a dead rule of the BIH-0407 shape (a reference left unchanged when an amendment renumbered its target), which scripts/lint does not catch because st. 4 exists. Doubt: a reader will take 'stava 4.' as a slip for st. 3 and apply it so; even so the rule adds little, since a local unit that owns the plot or a neighbouring one, or holds a real right on it, is already a party under st. 3. The finding records what the text says, as BIH-0407 does. Text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 from the Government register with the amending laws applied by scripts/corpus/fbih_spatial.py; no official consolidated text, meta.json). Lean (BihLaw.Findings.Bih0441): the paragraphs of čl. 56 as renumbered by 4/10 čl. 27 and the conditions each states, verbatim: st. 3 lists the applicant, the owner and the holders of other real rights on the plot, and the owner and holders of other real rights on a neighbouring plot; st. 1, 2 and 5–7 state no condition of party status; st. 4 states none but the reference 'neki od uvjeta iz stava 4.' itself. The rule's conditions are that the body is a local self-government unit and that it meets one of the conditions st. 4 states; `defect` proves they never hold. The reading, stated in the module: 'neki od uvjeta iz stava N.' is one of the conditions paragraph N lists (a condition met only by meeting itself has no case to start from, so the self-reference adds none). Controls: `repaired_live` (with 'stava 3.' a local unit that owns the plot is a party) and `subjectReading_live` (if the subject of st. 4, 'jedinica lokalne samouprave', counts as one of its conditions, every local unit is a party and the rule lives, though the proviso 'ako ispunjava …' then says nothing). The finding rests on the first reading. Cross-check (MH-554): a second module written without reading this one (BihLaw.Findings.Bih0441CrossCheck) proves the same dead rule on the same reading: 'neki od uvjeta iz stava 4.' are the conditions st. 4 states, and st. 4's only condition is that reference itself; both prove the repaired reference ('iz stava 3.') live with a local unit that owns the plot. Same conditions (a local self-government unit that meets one of the conditions of st. 4; the conditions of st. 3: the applicant, the owner or holder of another real right in the plot, the owner or holder of another real right in a directly neighbouring plot). Differences, none of which changes the result: (1) this module lets st. 4 state no condition at all; the cross-check lists the self-reference as st. 4's one condition and reads which conditions are met as the least relation the text gives (an inductive predicate), proving that the circle is never entered (not_meets_st4). The two are the same reading: a condition met only by meeting itself has no case to start from, as this module's explanation says. (2) This module splits the owner and the holder of another real right into separate conditions; the cross-check joins each pair ('vlasnik … i nosilac drugih stvarnih prava' read as alternatives), which plays no part in the defect. (3) This module also proves the subject reading ('jedinica lokalne samouprave' itself counted as a condition 'iz stava 4.') live; the cross-check does not consider it a reading of the text, since the proviso 'ako ispunjava neki od uvjeta' would then add nothing to the subject, and this module rejects it for the same reason. Certified on the reading stated.",
+  "found_in": "MH-533",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0441",
+    "theorem": "BihLaw.Findings.Bih0441.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0441CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0441CrossCheck.defect",
+      "issue": "MH-554"
+    }
+  }
+}

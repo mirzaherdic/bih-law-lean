@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0152",
+  "title": "The Fund may pay emergency care in non-contracted institutions (ZZO čl. 46 st. 3) vs the Fund fined for not paying it (ZZO čl. 112 st. 1 tač. 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 46 st. 3",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "Zdravstvenim ustanovama u Republici sa kojima nije zaključen ugovor o pružanju i finansiranju zdravstvene zaštite, Fond može platiti usluge hitnog zbrinjavanja po cjenovniku iz člana 45. ovog zakona"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 112 st. 1 tač. 7",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+      "quote": "Novčanom kaznom od 2.000 KM do 10.000 KM kazniće se za prekršaj Fond ako: … 7) iz sredstava obaveznog zdravstvenog osiguranja ne plati zdravstvene usluge pružene osiguranom licu pri ukazivanju hitnog zbrinjavanja u zdravstvenoj ustanovi sa kojom Fond nema zaključen ugovor"
+    }
+  ],
+  "explanation": "Rejected in MH-128 (see rejected_reason). The candidate's analysis: who: the Fund (and its responsible person, čl. 112 st. 2). Witness: an insured person receives emergency care in a private institution in the Republic that has no contract with the Fund. The institution bills the Fund, and the Fund declines to pay. čl. 46 st. 3 (as replaced by 67/26 čl. 19) leaves the payment to the Fund ('Fond može platiti'), so declining is allowed. Its context agrees: rights are exercised in contracted institutions (čl. 28 st. 2), and payment to non-contracted ones is an exception. čl. 112 st. 1 tač. 7 makes it an offence, with a fine of 2 000 to 10 000 KM, for the Fund not to pay for emergency care given to an insured person in a non-contracted institution. Its wording has no qualifier ('u skladu sa ovim zakonom' or similar). One provision allows what the other forbids. Both are in the same act. 67/26 re-enacted čl. 46 with 'može' and left čl. 112 unchanged, so the amended text holds both. No express clause decides between them. Doubts: (1) 'može' may be an empowerment, authorising a payment the contract system would otherwise bar, rather than a discretion. On that reading čl. 112 tač. 7 shows that the payment is due, and the conflict goes. (2) The penal clause may be read narrowly under the principle of legality: there is no offence without a substantive duty, and čl. 46 st. 3 states none. That also removes the conflict, but leaves tač. 7 nearly empty. (3) Whether ZZO čl. 20 st. 1 tač. 10 (persons needing emergency care are insured) or čl. 51 st. 1 tač. 2 (emergency care without co-payment) found a duty to pay a non-contracted provider. Neither says who pays. Text: ZZO: not an official consolidated text, 93/22 with 132/22 and 67/26 applied (corpus/rs/zakon-o-obaveznom-zdravstvenom-osiguranju).",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0152",
+    "theorem": "BihLaw.Findings.Bih0152.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-128): BihLaw.Findings.Bih0152.compatible. Read as a discretion (pay or decline), čl. 46 st. 3 collides with čl. 112 st. 1 tač. 7 (discretion_reading_collides). But the same 'Fond može platiti' governs a second object, 'troškove zdravstvene zaštite pružene u skladu sa članom 64. stav 4. ovog zakona', inserted by the same amending law 67/26 (its čl. 19 and 28): under čl. 64 st. 4 the insured person 'ostvaruje pristup zdravstvenoj zaštiti u Republici na osnovu rješenja Fonda' in an institution the Fund has no contract with, care the Fund itself grants by decision. Its payment cannot be left to the Fund's choice, and one 'može' is not an empowerment for one object and a discretion for the other. Čl. 46 st. 3 lifts the bar of the contract system (rights are exercised in contracted institutions, čl. 28 st. 2; contracts govern payment, čl. 46 st. 1) and fixes the price (the price list of čl. 45); čl. 112 st. 1 tač. 7 shows the payment for emergency care of an insured person is due. Paying honours both in every situation (compatible). Doubt (2) of the candidate (no offence without a substantive duty) is answered the same way: the duty is the payment čl. 46 st. 3 authorises and čl. 112 st. 1 tač. 7 enforces."
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0788",
+  "title": "Founding a private secondary school: besides the cantonal Assembly and the municipal/city councils only 'domaće pravne i fizičke osobe' may found one (Zapadnohercegovački kanton Zakon o odgoju i obrazovanju u srednjoj školi čl. 21 st. 2) vs 'Privatnu školu mogu osnovati domaće i strane fizičke i pravne osobe' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 30)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 30",
+      "quote": "Privatnu školu mogu osnovati domaće i strane fizičke i pravne osobe, u skladu s principima i standardima utvrđenim ovim zakonom i ostalim uslovima i kriterijima utvrđenim u propisima u oblasti obrazovanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 21 st. 2",
+      "quote": "Pored slučajeva iz stavka (1) ovog članka srednju školu mogu osnovati i domaće pravne i fizičke osobe uz prethodno pribavljenu suglasnost Ministarstva."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "article": "čl. 21 st. 1",
+      "quote": "Srednju školu mogu osnovati Skupština Županije i općinska/gradska vijeća"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-secondary.md). Text: the ŽZH act as published in 20/17 (in force 24 November 2017) with the Zakon o izmjenama i dopunama 11/24 applied in MH-211 (corpus meta.json); the cited provisions were not changed by 11/24 unless said. 11/24 changed čl. 21 st. 1 only in its last words ('uz prethodnu suglasnost Vlade'), not quoted here. Addressees: a would-be founder of a private secondary school and the Ministry that gives the prior consent (čl. 21 st. 2–3). čl. 21 names who may found a secondary school: the Assembly and the municipal/city councils (st. 1) and, 'pored slučajeva iz stavka (1)', domestic legal and natural persons (st. 2); read as the article's closed list of founders, the express word 'domaće' leaves foreign persons out, and private schools exist in the act only as founded under it (čl. 24 st. 1). Framework čl. 30 lets foreign natural and legal persons found a private school. Witness: a company registered in Zagreb asks the Ministry in 2027 for consent to found a private secondary school in Ljubuški: the framework permits a foreign legal person to found it; ŽZH admits only domestic persons, so the Ministry cannot consent. Control: a company registered in Ljubuški may found it under both. Priority: two legal orders, so neither lex specialis nor lex posterior orders them, and neither act defers to the other; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the ŽZH act names it as a basis of the schools' work (čl. 4); whether the State may bind the cantons in education is left open, as in the earlier canton findings. The ŽZH institutions law applies only 'ako ovim Zakonom nije drugačije određeno' (čl. 1 st. 4) and is not in corpus. Doubts: the exclusion is read a contrario from a list of permitted founders; read as non-exhaustive, the act is silent on foreign founders and there is no collision. The framework's permission is 'u skladu s … ostalim uslovima i kriterijima utvrđenim u propisima u oblasti obrazovanja'; a condition that excludes a whole class of founders reads as a denial of the permission rather than a condition on it, but the point is open. A foreign person can found a domestic company that founds the school; that is a workaround, not a reconciliation. Primary čl. 15 st. 1 names only public founders; it was not proposed (private founding there runs through čl. 1 st. 4, MH-212 primary leads file).",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0490",
+  "title": "RS Pravilnik o amortizaciji stalnih sredstava u poreske svrhe čl. 7 st. 5 puts pooled assets in use before 2017 into their group at the undepreciated tax value wherever it differs from book value, while Zakon o porezu na dobit čl. 61a fixes the opening base of the group at their book value on 1 January 2017.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 61a",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Osnovicu za obračun amortizacije stalnih sredstava iz člana 12. stav 3. ovog zakona prilikom formiranja grupe sredstava čini njihova knjigovodstvena vrijednost na dan 1. januar 2017. godine."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о амортизацији сталних средстава у пореске сврхе",
+      "gazette": "Službeni glasnik Republike Srpske 96/17",
+      "article": "čl. 7 st. 5",
+      "url": "https://web.archive.org/web/20220121164907id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%B0%D0%BC%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%98%D0%B8%20%D1%81%D1%82%D0%B0%D0%BB%D0%BD%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0%20%D1%83%20%D0%BF%D0%BE%D1%80%D0%B5%D1%81%D0%BA%D0%B5%20%D1%81%D0%B2%D1%80%D1%85%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2096-17.pdf",
+      "quote": "Уколико се књиговодствена вриједност сталних средстава из става 3. овог члана разликује од њихове неотписане вриједности у пореске сврхе, наведена средства се на дан 1. јануар 2017. године сврставају у одговарајућу групу по њиховој неотписаној вриједности у пореске сврхе."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о амортизацији сталних средстава у пореске сврхе",
+      "gazette": "Službeni glasnik Republike Srpske 96/17",
+      "article": "čl. 7 st. 3",
+      "url": "https://web.archive.org/web/20220121164907id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%B0%D0%BC%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%98%D0%B8%20%D1%81%D1%82%D0%B0%D0%BB%D0%BD%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0%20%D1%83%20%D0%BF%D0%BE%D1%80%D0%B5%D1%81%D0%BA%D0%B5%20%D1%81%D0%B2%D1%80%D1%85%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2096-17.pdf",
+      "quote": "Стална средства из чл. 5. и 6. овог правилника која су стављена у употребу до 31. децембра 2016. године сврставају се у одговарајућу групу по њиховој књиговодственој (садашњој) вриједности"
+    }
+  ],
+  "explanation": "Proved in MH-588 on the readings stated here. Found in MH-541. Situation: a company has a server bought in 2014; on 1 January 2017 its book value under the accounting rules is 4.000 KM and its undepreciated value under the earlier tax depreciation rules 3.430 KM. It forms the 40% group of law čl. 12 st. 3 tač. 1 for its 2017 balance. Why it collides: law čl. 61a (1/17, in force 1.1.2017): the opening base of the group is the assets' book value on 1 January 2017, 4.000 KM. Rulebook čl. 7 st. 5 (96/17): because the two values differ, the asset enters at its undepreciated tax value, 3.430 KM. One amount cannot be both (clash_exactly, in fening). Čl. 61a has no proviso and the delegation (čl. 12a st. 9, st. 8 before 58/19: 'detaljnije propisuje poreski tretman amortizacije') does not let the Minister replace the base the law sets; no clause yields. No lex specialis or posterior across ranks (unsettled_of_rank_ne). Readings: the law's 'prilikom formiranja grupe sredstava' and the rulebook's st. 3 ('stavljena u upotrebu do 31. decembra 2016') are read as the same assets, held when the group is formed on 1 January 2017. The witness has no revaluation amounts, so rulebook st. 4 (book value without revaluation) does not change the book value; st. 4 is not modelled. Controls (module): collide_iff (for a pooled asset held at formation, the texts collide exactly when the two values differ); no collision where they are equal, or for an asset depreciated individually (law čl. 12 st. 1). Doubts: rulebook čl. 7 st. 4 also narrows čl. 61a but can be read together with law čl. 7 st. 1 t. 4 and čl. 9 t. 11, which keep revaluations out of the tax base; st. 5 cannot be read that way. The rule is transitional (group formation on 1 January 2017), but its effect carries through every later group balance. RS has no free act lists, so a later amendment or repeal of the rulebook cannot be excluded (corpus meta.json). Dates: law čl. 61a and čl. 12 as replaced are 1/17 (in force 1.1.2017), not changed since; the rulebook entered into force on the eighth day after its publication in 96/17 (signed 13.10.2017). Both govern the 2017 balance drawn up after the rulebook's entry into force. Cross-checked in MH-590 (BihLaw.Findings.Bih0490CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls no_collision_equal_values, no_collision_acquired_later), written from the claim and the articles before the first module was opened. Certified: both modules read law čl. 61a as fixing the entry value of a pooled asset (čl. 12 st. 3; rulebook čl. 5, 6) held when the groups are formed at its book value on 1 January 2017, and rulebook čl. 7 st. 5 (with st. 3) as fixing it at the undepreciated tax value wherever the two differ; both witnesses are a pooled asset in use before 2017 without revaluation amounts whose book value exceeds its tax value; both read čl. 12a st. 9 ('detaljnije') as no clause čl. 61a yields to and place the conduct in the 2017 computation made after the rulebook entered into force. Differences, none of which matters: the cross-check models rulebook st. 4 (the book value without value adjustments) as a field, zero in its witness, where the first module leaves st. 4 out for the same reason; it writes the time of the computation (while the rulebook is in force) as a condition of both norms where the first module states it in prose; its witness is equipment (6.000 KM book, 4.000 KM tax), the first module's a server (4.000 KM, 3.430 KM). Both note st. 4 as a possible second departure from čl. 61a for revalued assets, not claimed.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0490",
+    "theorem": "BihLaw.Findings.Bih0490.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0490CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0490CrossCheck.conflict",
+      "issue": "MH-590"
+    }
+  }
+}

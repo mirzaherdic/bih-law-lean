@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0684",
+  "title": "Tasks the federal law gives the federal chamber, given to the cantonal chamber: common licensing criteria, the single register of licensed members of all cantonal chambers and the method and conditions for managing new health technologies (TK Zakon o zdravstvenoj zaštiti čl. 207 st. 6) vs 'Federalna komora utvrđuje' the same (FBiH Zakon o zdravstvenoj zaštiti čl. 221 st. 6), which TK čl. 208 itself keeps for the federal chamber",
+  "kind": "competence",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 207 st. 6",
+      "quote": "Кантонална комора утврђује: а) критерије за лиценцирање чланова коморе, … ц) води јединствен регистар лиценцираних чланова кантоналних комора, … е) начин и услове за управљање новим здравственим технологијама,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 221 st. 6",
+      "quote": "Federalna komora utvrđuje: • zajedničke kriterijume za licenciranje članova kantonalnih komora; … • vodi jedinstven registar licenciranih članova kantonalnih komora; … • način i uslove za upravljanje novim zdravstvenim tehnologijama;"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 208",
+      "quote": "Коморе обављају сљедеће послове: … цертификују чланове коморе за управљање новим здравственим технологијама на основу начина и услова за управљање новим здравственим технологијама које утврђује федерална комора, … по службеној дужности издају, обнављају и одузимају лиценце својим члановима на основу заједничких критерија надлежне федералне коморе,"
+    }
+  ],
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). The federal law lets chambers be formed for a canton and for the Federation (čl. 221 st. 2 and 4) and gives the federal chamber the tasks that must be common: the common criteria for licensing members of the cantonal chambers, the content of the register, keeping the single register of licensed members of the cantonal chambers, the common content of continuing education, and the method and conditions for managing new health technologies (čl. 221 st. 6); the cantonal chambers license and certify their members on the federal chamber's criteria and conditions (čl. 222). The TK law copies the list but gives it to the cantonal chamber, which exists only for the canton's territory (čl. 207 st. 4): 'Кантонална комора утврђује' criteria for licensing, keeps 'јединствен регистар лиценцираних чланова кантоналних комора' (of all cantonal chambers), and sets the method and conditions for new health technologies (st. 6 items а, ц, е). Čl. 208 items д) and и), copied from federal čl. 222, keep the federal chamber's conditions and common criteria as the basis of certification and licensing, and čl. 209 item д) speaks of 'заједничким критеријима лиценцирања утврђеним од надлежне кантоналне коморе'. A canton assigning to its own chamber a register of the members of other cantons' chambers, and the setting of conditions the federal law reserves to the federal chamber, is a question of competence between the canton and the Federation in a shared field: recorded as `competence`, never to be certified. Doubts: the cantonal criteria and conditions can be read as implementing the federal ones (the harmonising reading of čl. 208), which removes most of the clash but not the single register of all cantonal chambers. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

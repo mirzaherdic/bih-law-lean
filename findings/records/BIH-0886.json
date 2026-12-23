@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0886",
+  "title": "Private practice of a general nurse-technician in patient nursing: only 'prema naputku i stručnom nadzoru ovlaštenog doktora medicine', practice without that supervision being an offence (HBŽ Zakon o zdravstvenoj zaštiti čl. 91 st. 1, čl. 129 alineja 2) vs general nurses-technicians 'poslove zdravstvene njege bolesnika obavljaju samostalno' (FBiH Zakon o zdravstvenoj zaštiti čl. 164 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 91 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Zdravstveni djelatnici više i srednje stručne spreme mogu obavljati privatnu praksu sukladno svom stručnom zvanju, a prema naputku i stručnom nadzoru ovlaštenog doktora medicine ili doktora stomatologije, na način i pod uvjetima reguliranim zasebnim ugovorom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 129 alineja 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Novčanom kaznom u iznosu od 500 do 2.000 KM kaznit će se za prekršaj privatni zdravstveni djelatnik ako: … obavlja privatnu praksu bez nadzora doktora medicine i doktora stomatolog ije (članak 91. stavak 1.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 164 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Medicinske sestre - tehničari opšteg smjera iz stava 1. ovog člana poslove zdravstvene njege bolesnika obavljaju samostalno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 164 st. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Medicinske sestre - tehničari i zubni tehničari iz stava 1. ovog člana poslove privatne prakse obavljaju prema uputama i stručnom nadzoru doktora medicine ili doktora stomatologije, na način i pod uslovima utvrđenim posebnim ugovorom."
+    }
+  ],
+  "explanation": "Found in MH-232 (documentation/leads/mh-232-hbz-health.md). Situation: in 2026 a general nurse-technician (secondary education, 'opšteg smjera') with an approved private practice in Livno nurses patients at home without a contract placing her under a doctor's instructions and supervision. FBiH čl. 164 st. 3 lets general nurses-technicians do patient nursing 'samostalno', set against st. 4, which puts the other private practice of nurses and dental technicians under a doctor's instructions and supervision. HBŽ čl. 91 st. 1 allows private practice of every health worker of higher or secondary education only 'prema naputku i stručnom nadzoru' of a doctor under a separate contract, and čl. 129 alineja 2 fines practice without that supervision. The unsupervised nursing is allowed by the federal norm and forbidden by the cantonal one. The federal Zakon o zdravstvenoj zaštiti governs health care in the whole Federation (čl. 1); health is a shared competence in which the Federation sets policy and enacts laws (FBiH Constitution čl. III.2 tač. b, III.3), and the provisions cited name cantonal or municipal bodies and institutions. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm to apply without making the collision disappear (subordinate illegality), as in BIH-0458 and BIH-0460. Whether a contrary cantonal provision is void or awaits harmonisation is a constitutional question; the collision of the texts stands either way. The cantonal čl. 92 st. 1 (approval once the conditions 'propisani ovim Zakonom i važećim propisima' are met, read in MH-541 as taking in the federal conditions) does not help here: it adds the federal conditions to the cantonal ones and does not drop the cantonal supervision. Dates: 11/05 text; the federal article applies since 10. 8. 2010. Readings and doubts: 'samostalno' is read as a permission to work without supervision, as the contrast with st. 4 shows; on a reading that it describes only the nurse's professional autonomy within a supervised practice, the norms can be met together. Severity low.",
+  "found_in": "MH-232",
+  "found_at": "2026-12-21"
+}

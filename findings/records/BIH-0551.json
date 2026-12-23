@@ -1,0 +1,85 @@
+{
+  "id": "BIH-0551",
+  "title": "School-starting age: compulsory education begins in the calendar year in which the child turns six by 1 April, one year earlier only on the parents' initiative or with their consent (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 2, 4) vs Županija Posavska enrols in the first grade every child who is six by the start of the first grade, and parents must enrol it (Zakon o osnovnom školstvu čl. 40 st. 1, čl. 41 st. 1 and 8)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obavezno obrazovanje počinje u kalendarskoj godini u kojoj dijete do 1. aprila navršava šest godina života"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 4",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Nadležne obrazovne vlasti, na inicijativu ili uz saglasnost roditelja i uz konsultacije s drugim stručnim i nadležnim institucijama, mogu dozvoliti jednu godinu ranijeg ili odgođenog početka obaveznog obrazovanja, ukoliko je to u najboljem interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 40 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2022/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "U prvi razred osnovne škole upisuju se djeca koja će do polaska u prvi razred imati punih šest (6) godina."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 41 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2022/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Roditelji, odnosno staratelji, dužni su u propisanom roku upisati dijete u osnovnu školu"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 41 st. 8",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2022/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Roditelj koji bez opravdanog razloga ne obavlja obveze iz stavka 1. ovoga članka, čini prekršaj za koji mu nadležni sud može izreći novčanu kaznu do 500,00 KM."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 38 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "quote": "Školska godina počinje 01. rujna, a završava 31. kolovoza sljedeće godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Proved in MH-600 (BihLaw.Findings.Bih0551.conflict) on the readings stated here, reusing the shape of BIH-0289 (certified, RS). Found in MH-158. Addressees: the parents, who must enrol a child of school age (ZP čl. 41 st. 1, a misdemeanour under st. 8), the school and the municipal/city education service of Županija Posavska. ZP čl. 40 st. 1: 'U prvi razred osnovne škole upisuju se djeca koja će do polaska u prvi razred imati punih šest (6) godina'; the first grade starts with the school year on 1 September (čl. 38 st. 1), and st. 5 confirms the cut-off by letting parents ask only for a child who 'do 31. kolovoza tekuće godine ne navršava šest (6) godina'. 'Do polaska' is read as by 31 August (a child born on 1 September is left out, which only narrows the cantonal norm). The only way out in the act is a deferral decided by rješenje of the municipal/city service on the commission's proposal (st. 3, 4), encoded as the cantonal norm's exception; 'bez opravdanog razloga' in čl. 41 st. 8 qualifies the fine, not the duty of st. 1. State čl. 16 st. 2: compulsory education 'počinje u kalendarskoj godini u kojoj dijete do 1. aprila navršava šest godina života'; st. 4: the competent authorities 'na inicijativu ili uz saglasnost roditelja' may allow a start one year earlier or later. Reading taken (the cut-off reading on which BIH-0289 was certified twice): a child who turns six after 1 April begins in the next calendar year, and a start in the year of its sixth birthday is the 'jednu godinu ranijeg … početka' of st. 4, encoded as the framework norm's exception for any authority's permission (without the parents' initiative, the consultation or the best-interest test, which only narrows the framework norm). Witness: a child born on 15 May 2020 in Orašje, fit for school, with no authority's permission of an earlier start and no deferral. It is six on 15 May 2026, before the first grade starts on 1 September 2026, so ZP čl. 40 st. 1 with čl. 41 st. 1 requires its enrolment for 2026/27 on pain of a fine; under state čl. 16 st. 2 its compulsory education begins in 2027 (six by 1 April 2027), and a 2026 start needs a permission under st. 4. The same holds for every child born between 2 April and 31 August. Controls in the module: a child born in February (six by 1 April) and one born in October (not six by 31 August) are in no collision, nor is a child with a permission or a deferral. Binding force and priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (`unsettled_of_order_ne`). Education is not a state competence under čl. III st. 1 of the BiH Constitution (powers not expressly given to the institutions of BiH belong to the entities, čl. III st. 3 tač. a), but the framework law binds the cantons by its own terms (čl. 1 st. 16: the competent education authorities of the cantons 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'; čl. 59 st. 3: cantonal laws 'uskladit će se s odredbama ovog zakona'), and the cantonal act itself refers to it (čl. 4 st. 2, čl. 19 st. 1 cite the 'Okvirni zakon'). The module does not decide whether the State could bind the cantons in education: if the framework law binds, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is no finding (as for the certified BIH-0289 to BIH-0292). Doubts: (1) the cut-off reading of state čl. 16 st. 2; (2) the cantonal Pravilnik o upisu djece u osnovnu školu (čl. 40 st. 6) is not in corpus and may soften the rule in practice, but cannot change the law's words. Text: 12/19 (consolidated text) with 11/22 (čl. 40 st. 6 added) and 14/22 (terms); state law 18/03 as in corpus. Cross-checked in MH-606 (BihLaw.Findings.Bih0551CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both take the cut-off reading of framework čl. 16 st. 2 (a child who turns six after 1 April begins in the next calendar year), make st. 4 an Exception to it, read 'do polaska u prvi razred' of ZP čl. 40 st. 1 as six by 31 August (the school year starts on 1 September, čl. 38 st. 1; st. 5 draws the line at 31 August), make the deferral of čl. 40 st. 3, 4 an Exception to the cantonal duty (with čl. 41 st. 1, 8), treat 'bez opravdanog razloga' of čl. 41 st. 8 as a condition of the fine only, and use the same witness class: a child of Županija Posavska turning six between 2 April and 31 August (both 15 May), with no allowance and no deferral; different legal orders, no clause ordering them. Differences, none of which removes the collision: (a) the conduct is a Bool 'enrolled in this year' in the first, the start year in the second; the first writes the framework norm only for the April–August cohort (a duty not to begin), the second for every child in BiH (the start year of st. 2); (b) the first writes the st. 4 exception as any authority's allowance, the second as an allowance on the parents' initiative or with their consent, as st. 4 says; both leave out the consultations and the best-interest test, which only widens the exception, and neither witness has an allowance; (c) the second adds flags for a child in BiH and a child of Županija Posavska, which the first builds into its situation type; (d) the witness year is 2026 in the first and 2027 in the second.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0551",
+    "theorem": "BihLaw.Findings.Bih0551.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0551CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0551CrossCheck.conflict",
+      "issue": "MH-606"
+    }
+  },
+  "found_in": "MH-158",
+  "found_at": "2026-12-18"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0496",
+  "title": "Below-market consideration: Zakon o PDV čl. 20 st. 8 makes market value the base whenever the consideration is lower, while Pravilnik o primjeni Zakona o PDV čl. 22 st. 3 applies that rule 'samo' to related-party supplies where the relationship caused the low price.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 20 st. 8",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "Ako je naknada za promet dobara ili usluga manja od tržišne vrijednosti ili ako je promet izvršen bez naknade, osnovica je tržišna vrijednost dobara, odnosno usluga u momentu njihovog prometa, bez PDV-a."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 22 st. 3",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Član 20. stav (8) Zakona odnosi se samo na promet dobara ili usluga koji uključuje postojanje porodičnih ili drugih bliskih ličnih veza, te odnosa upravljanja, vlasništva, članstva, finansijskih ili pravnih odnosa između dobavljača i kupca"
+    }
+  ],
+  "explanation": "Proved in MH-604 on the readings stated here. Found in MH-541. Situation: in March 2026 a VAT-registered dealer in Sarajevo sells a machine to a company it has no family, management, ownership, membership, financial or legal tie with, for a contract price of 600,00 KM without VAT, to win the company for a later service contract. The dealer bought the machine for 800,00 KM, and it and its competitors sell the same machine to other customers at the same stage of trade, under fair competition, for 1.000,00 KM; the invoice states 600,00 KM as the price, with no discount. Why it collides: Zakon o PDV čl. 20 st. 8 makes the market value (1.000,00 KM) the base whenever the consideration is lower; rulebook čl. 22 st. 3 says st. 8 'odnosi se samo' on supplies between related parties where the relationship, not a commercial reason, caused the low value, so here the base is the consideration under law čl. 20 st. 1 (600,00 KM). Two duties fixing one base; no return can state both. Bylaw against its law, neither yields: unsettled_of_rank_ne. Every taxable supply below market value between unrelated parties without an invoice discount collides (collide_of_unrelated). Readings: (1) market value as the rulebook itself defines it (čl. 22 st. 4, the price at the same stage under fair competition), and the witness's price is also below the dealer's purchase price, so it is below market value on that definition too; (2) law čl. 20 st. 10 tač. 1 (discounts given on the invoice at the latest at the supply are not in the base) is read as the special rule for invoice discounts and kept as an Exception of st. 8; it removes those cases (no_collision_invoice_discount) and the witness has none; (3) the only delegations, čl. 70 st. 2 (rules for carrying out the law) and čl. 20 st. 16 (goods taken for private use), do not let the Authority switch off st. 8 for unrelated parties. Controls: a listed relationship that caused the low price (no_collision_if_relation_caused) and a price at or above market value (no_collision_at_market_value). Dates: rulebook čl. 22 st. 3 and 4 were written by 35/08 (replacing čl. 22) and not changed since; the witness is in 2026. The rulebook's rule follows the EU VAT directive's optional related-party rule, which the BiH law did not adopt. The rulebook also takes free supplies between unrelated parties out of st. 8 (not formalized). Low severity: few unrelated-party sales are priced below market value outside invoice discounts. Cross-checked in MH-609 (BihLaw.Findings.Bih0496CrossCheck.conflict, GenuineConflict, unsettled_of_rank_ne), written from the claim and the articles before the first module was opened. Both read law čl. 20 st. 8 as a duty to report the market value as the base whenever the consideration is lower, with no condition on a relationship; both read rulebook čl. 22 st. 3 ('odnosi se samo na …') as leaving the consideration of law čl. 20 st. 1 as the base for an unrelated party or a commercially caused low price; both, independently, treat law čl. 20 st. 10 tač. 1 (invoice discounts) as an Exception of st. 8 and give a witness whose low price is the agreed price, not an invoice discount; same witness class (a sale for money below market value to an unrelated buyer, for a commercial reason). Differences, none of which removes the collision: (a) the first has two flags (a listed relationship, and that it caused the low price), the second one flag for both together; the rulebook needs both, so the conditions are the same; (b) the second also excludes the other bases of law čl. 20 st. 3 to 7 (payment in kind, exchange, a supplier not established in BiH, čl. 5, 6, 9), the first does not name them (its witness is an ordinary sale for money, outside them); (c) the first's rulebook norm also requires the consideration below market value, the second's does not (it adds nothing where the law's norm applies).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0496",
+    "theorem": "BihLaw.Findings.Bih0496.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0496CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0496CrossCheck.conflict",
+      "issue": "MH-609"
+    }
+  }
+}

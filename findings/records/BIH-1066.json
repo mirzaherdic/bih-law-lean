@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1066",
+  "title": "General success of a pupil whose average is exactly 2,50: 'dobar (3)' with an average of at least 2,50 vs 'dovoljan (2)' with an average 'od 2,00 do 2,50' (Srednjobosanski kanton Zakon o osnovnoj školi čl. 45 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 45 st. 3",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "quote": "dobar (3) ako je postigao prosječnu ocjenu najmanje 2,50"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 45 st. 3",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "quote": "dovoljan (2) ako je postigao prosječnu ocjenu od 2,00 do 2,50"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 45 st. 1",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "quote": "Opći uspjeh učenika utvrđuje se na osnovu prosjeka prolaznih ocjena iz svih nastavnih predmeta."
+    }
+  ],
+  "explanation": "Found in MH-852 (documentation/leads/mh-852-sbk-primary.md). Text: the Bosnian edition of 11/01 with 17/04 (in force 31 December 2004) applied in MH-765, transcribed from the Ministry's scans (corpus meta.json; no consolidated text); čl. 6–12 and 92–99 are missing from the source, so a rule there that bears on this finding cannot be excluded. čl. 45 stands as in 11/01. Addressees: the class teacher or class council that establishes the general success, and the pupil. Witness: a sixth-grader with ten subjects, five graded 2 and five graded 3 (none failing): the average is exactly 2,50. The third line gives 'dobar', the fourth 'dovoljan'; a grade is completed with one general success, so both cannot be entered. Same shape as the certified BIH-0270 and BIH-0271 (two bands sharing their end). Controls: 2,49 ('dovoljan' only) and 2,60. Priority: two lines of one paragraph, neither narrower than the other, no clause for the shared value. Main doubt: the first three lines have only a lower end ('najmanje' 4,50, 3,50, 2,50), so the list works only if it is read from the top, the first line reached giving the success; read so, 2,50 is 'dobar', the fourth line is reached only below 2,50, and nothing collides. That reading is why the lists with lower ends only in the other school laws were dropped (MH-158, MH-167, MH-176, MH-221). Here the last line has an upper end of its own, 'do 2,50', which that reading leaves without effect at 2,50. If the certifying session finds the top-down reading settled, reject. The Ministry's bylaw on assessment (čl. 43 st. 4) is not in corpus.",
+  "found_in": "MH-852",
+  "found_at": "2026-12-22"
+}

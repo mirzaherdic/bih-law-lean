@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0297",
+  "title": "School board composition: members from staff, founder, local community and parents 'po principu ravnopravne zastupljenosti' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 3) vs RS fixes two staff, two founder, two parent members and one local-community member in secondary schools (RS Zakon o srednjem obrazovanju i vaspitanju čl. 127 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 51 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Članovi školskog odbora biraju se iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, u skladu sa zakonom propisanom procedurom, a po principu ravnopravne zastupljenosti predstavnika navedenih struktura."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 127 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Školski odbor ima sedam članova koje za javne škole u ime osnivača imenuje Ministarstvo, i to: … jedan član na prijedlog jedinice lokalne samouprave."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 59 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Svi zakoni u entitetima, kantonima i Brčko Distriktu BiH, kao i drugi odgovarajući propisi iz oblasti obrazovanja uskladit će se s odredbama ovog zakona, najkasnije u roku od šest mjeseci po stupanju na snagu ovog zakona."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the RS Ministry of Education and Culture, which appoints the boards of public schools in the founder's name, and the bodies that propose members. What each provision requires: the framework law has board members chosen from four groups, staff, founder, local community and parents, 'po principu ravnopravne zastupljenosti predstavnika navedenih struktura' (čl. 51 st. 3); only the procedure is left to law. The RS law fixes a board of seven: two members proposed by the staff, two in the founder's name, two parents proposed by the parents' council and one member proposed by the local self-government unit (čl. 127 st. 2). The local community thus has one seat where each other group has two. Witness: the Ministry appoints the board of a public secondary (for instance a gimnazija) school in RS. The RS law requires exactly the 2/2/2/1 split; the framework law requires the four groups to be represented equally. Seven seats cannot be shared equally among four groups, and the RS split gives the local community half the seats of the others, so no appointment honours both. Priority rules considered: different legal orders; specialis and posterior do not apply. The framework law prevails by rank if it binds RS (superior, which does not settle). No express clause. Doubts a certify session must weigh: (1) 'Ravnopravna zastupljenost' may mean representation on an equal footing rather than an equal number of seats; on that reading one seat of seven may suffice and there is no conflict. This reading decides the finding. (2) The framework law speaks of members who 'biraju se', the RS law of members appointed on proposals; the procedure is delegated, so this is not part of the claim. (3) Whether the state could bind the entities and Brčko in education at all is a constitutional question (education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities, čl. III st. 3 tač. a; čl. III st. 5 tač. a on additional competences may be argued); this finding takes the framework law as binding on its own terms (čl. 1 st. 16, čl. 59 st. 3) and does not decide that question. (4) Twin of the RS primary-school draft (čl. 147 st. 2). The witness is a gimnazija: for vocational and technical schools 63/08 čl. 16 st. 2 (later and special within the state order) lists the groups, adding the labour market, without the equality principle, although its čl. 15 st. 1 refers back to 18/03 čl. 50-52. Text: 18/03 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). RS Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by hand (meta.json); the amendment edits do not touch čl. 127, 128 or 130. Not an official consolidated text. Decision (MH-489): rejected with the five other findings on the same words; the reading and its reasons are in rejected_reason. Formalized in MH-489 (BihLaw.Findings.Bih0297): collide_strict on the equal-numbers reading, compatible and no_genuine on the balanced one.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "rejected_reason": "Proved in Lean (MH-489): BihLaw.Findings.Bih0297.compatible (and no_genuine: no GenuineConflictAt in any situation). Rejected on the reading of '(po / na) principu ravnopravne zastupljenosti predstavnika navedenih struktura', decided once for the six findings that rest on these words (BIH-0259, BIH-0260, BIH-0296, BIH-0297, BIH-0343, BIH-0351): the principle asks for representation as near equal as the board's size allows (every group represented, none more than one member ahead of another), not for the same number of members from each group. Reasons, all read in corpus: (1) the only provisions that say when 'ravnopravna zastupljenost' exists, in the state Izborni zakon BiH, do not take it as equal numbers: one sex at 'najmanje 40%' of a candidate list (čl. 4.19 st. 3, čl. 4.24 st. 2) and, in a commission or polling board of three, one sex 'zastupljen s 1/3' (čl. 2.14 st. 1, čl. 2.19 st. 13), a split of two to one, one member ahead; (2) legislators require 'ravnopravna zastupljenost' in bodies that cannot be split equally: a procurement commission whose number of members 'mora biti neparan' (state Pravilnik o uspostavljanju i radu komisije za nabavke čl. 6 st. 1), the Federal ethics committee of five (FBiH Zakon o zdravstvenoj zaštiti čl. 77 st. 2 and 3), an ethics committee of at least nine (čl. 75 st. 2), the RS council of 15 (RS Zakon o osnovnom vaspitanju i obrazovanju čl. 15 st. 1); (3) where equal numbers are meant, the texts use another word: 'po principu paritetne zastupljenosti' (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 36 st. 2), 'na paritetnom osnovu' (FBiH Constitution čl. IV.A.18, RS Constitution čl. 70); (4) every legislature in corpus that applied the framework law's words fixed a board its groups cannot share equally and gave them the most even split its size allows: Brčko District five members of four groups (school) and of three groups (preschool), copying the words beside the number; Republika Srpska seven of four, 2/2/2/1; Unsko-sanski kanton five of four, two from the staff and one from each other group, citing the framework law in the same article; (5) in the two Brčko acts the number (st. 4) and the principle (st. 6) are paragraphs of one article, and read as equal numbers st. 6 could never be honoured by any board. On that reading the RS board of a public secondary school (čl. 127 st. 2: two members each from the staff, the founder and the parents, one on the proposal of the local self-government unit) meets čl. 51 st. 3, and the two never collide; whether the framework law binds Republika Srpska need not be decided. collide_strict shows the candidate's collision on the equal-numbers reading.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0297",
+    "theorem": "BihLaw.Findings.Bih0297.compatible"
+  }
+}

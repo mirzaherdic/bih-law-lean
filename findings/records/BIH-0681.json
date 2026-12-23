@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0681",
+  "title": "Consent to the appointment of the director of a health institution founded by a local self-government unit when the mayor or municipal head gives none within 30 days: given by the municipal or city council (TK Zakon o zdravstvenoj zaštiti čl. 62 st. 4) vs the board appoints only with the municipal head's prior consent (FBiH Zakon o zdravstvenoj zaštiti čl. 66 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 62 st. 4",
+      "quote": "Уколико начелник/градоначелник не достави сагласност управном одбору у року од 30 дана од дана тражења сагласности, сагласност даје општинско/градско вијеће."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 66 st. 5",
+      "quote": "Direktora zdravstvene ustanove čiji je osnivač opština, imenuje upravni odbor zdravstvene ustanove, uz prethodnu saglasnost opštinskog načelnika."
+    }
+  ],
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: the governing board of a municipal dom zdravlja in Tuzlanski kanton selects a director after the public competition and asks the municipal head for consent; the head does not answer within 30 days. Under the federal law (čl. 66 st. 5) the board appoints the director of an institution a municipality founded 'uz prethodnu saglasnost opštinskog načelnika': without that consent it may not appoint. The cantonal law repeats the rule (TK čl. 62 st. 4 first sentence) and adds that if the head gives no consent within 30 days the municipal or city council gives it; the board may then appoint the director with the council's consent and without the head's, which the federal rule does not allow. Two legal orders; neither defers. Doubts: the federal law says nothing of a head who stays silent, so the cantonal sentence may be read as filling a procedural gap; whether the head's consent is a condition that only he can meet is a reading. Note: the article prints this sentence unnumbered after st. (4); corpus/notes/canton-tuzlanski.md keeps it as a line of st. 4. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0355",
+  "title": "Minimum size of a special class: three pupils (RS Zakon o osnovnom vaspitanju i obrazovanju čl. 49 st. 2) vs six pupils, three only for classes with multiple disabilities and combined classes (čl. 99 st. 1 and 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 49 st. 2",
+      "quote": "Maksimalan broj učenika u posebnom odjeljenju je deset, a minimalan tri i to zavisi od vrste smetnji koju imaju učenici."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 99 st. 1",
+      "quote": "U posebnom odjeljenju i odjeljenju u osnovnim školama za djecu sa smetnjama u razvoju iz člana 95. tačka 2) ovog zakona, može da bude od šest do deset učenika u zavisnosti od vrste i stepena smetnji koje učenik ima."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 99 st. 2",
+      "quote": "Izuzetno od stava 1. ovog člana, odjeljenje u koje su uključeni učenici sa višestrukim smetnjama u razvoju i kombinovano odjeljenje može imati od tri do šest učenika"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 49 st. 3",
+      "quote": "Ukoliko škola nema uslove da formira posebno odjeljenje, učenik iz stava 1. ovog člana može se uputiti u najbližu školu u kojoj ima mogućnost školovanja u posebnom odjeljenju"
+    }
+  ],
+  "explanation": "Drafted from lead 1 of documentation/leads/mh-144-education.md ('RS Zakon o osnovnom vaspitanju i obrazovanju, čl. 1–105'). Addressees: the ordinary school forming a special class (čl. 3 tač. 18: a class for pupils with developmental disabilities), and the Ministry that consents to the classes (čl. 48 st. 9). What each provision says: čl. 49 st. 2 puts the special class between three and ten pupils, the figure 'zavisi od vrste smetnji'. čl. 99 st. 1 puts a special class (and a class in a school for children with disabilities) at six to ten 'u zavisnosti od vrste i stepena smetnji'; st. 2 allows three to six for classes with pupils with multiple disabilities and for combined classes. Apparent collision: a special class of four pupils with intellectual impairment (one kind of disability, one grade) is inside the frame of čl. 49 st. 2 and outside čl. 99 st. 1 and 2. Why it is no conflict: both provisions are limits, and the limits are nested: every size čl. 99 allows (6-10, or 3-6) lies inside the 3-10 of čl. 49 st. 2, so a school honours both by keeping to čl. 99. čl. 49 st. 2 grants no right to a class of three in every case: it says the minimum depends on the kind of disability, and čl. 99 st. 2 names the kinds for which three applies. Where a special class cannot be formed, čl. 49 st. 3 and 4 say what happens to the pupil. Text: the 81/22 law with 59/26 applied by hand (MH-241), as recorded in meta.json; not an official consolidated text. 59/26 changed only čl. 114 st. 5, čl. 122 st. 2 and 4, čl. 123 st. 7, 10 and 11 and inserted čl. 198a, 201a and 205a, so the provisions cited here are as published in 81/22.",
+  "rejected_reason": "No permission meets a prohibition. čl. 49 st. 2 sets the outer frame for special classes ('minimalan tri i to zavisi od vrste smetnji') and leaves the minimum for each kind of disability open; čl. 99 st. 1-2 fills it in (six in general, three for multiple disabilities and combined classes). Every class size čl. 99 allows also satisfies čl. 49 st. 2, so both are honoured by applying čl. 99; čl. 49 st. 3-4 govern the pupil for whom no special class can be formed. A session that reads čl. 49 st. 2 as permitting three pupils whatever the disability may reopen it as a permission_conflict; the words 'zavisi od vrste smetnji' are against that reading. The wrong reference in čl. 99 st. 1 ('člana 95. tačka 2)', meant čl. 94 tač. 2) is mechanical and does not change this.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

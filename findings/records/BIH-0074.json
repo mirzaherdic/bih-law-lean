@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0074",
+  "title": "Tender guarantee per lot: allowed when the procurement (the sum of the lots) is worth 100 000 KM or more (ZJN čl. 61 st. 2, 15 st. 2 tač. d) vs only for lots worth 100 000 KM or more (Pravilnik o formi garancije čl. 2 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 61 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Ugovorni organ može zahtijevati da se ponuda garantira odgovarajućom garancijom za ozbiljnost ponude. Garancija za ozbiljnost ponude ne može se zahtijevati ako je vrijednost nabavke manja od 100.000,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 15 st. 2 tač. d",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Ako je javna nabavka robe, usluga ili radova podijeljena u nekoliko lotova, procijenjena vrijednost predstavlja zbir svih takvih lotova i ona se koristi za određivanje vrijednosnog razreda te nabavke;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora",
+      "gazette": "Službeni glasnik BiH 90/14",
+      "article": "čl. 2 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/Sgztz5k76kjn45hWfM9kcVHM=",
+      "quote": "U slučaju da je predmet nabavke podijeljen u lotove, garancija za ozbiljnost ponude se dostavlja za svaki lot pojedinačno, ukoliko se zahtijeva, samo ako je vrijednost lota jednaka ili veća od 100.000,00 KM."
+    }
+  ],
+  "explanation": "A procurement of 300 000 KM is split into a lot of 250 000 KM and a lot of 50 000 KM. ZJN čl. 61 st. 2 lets the contracting authority require a tender guarantee unless 'vrijednost nabavke' is below 100 000 KM, and čl. 15 st. 2 tač. d makes the value of a lotted procurement the sum of its lots; so the law allows a guarantee for the 50 000 KM lot. The Agency's rulebook (90/14) allows a per-lot guarantee only for lots of 100 000 KM or more, so it forbids what the law allows. Its basis, ZJN čl. 61 st. 6, covers only the forms of guarantees. Doubt: 'vrijednost nabavke' in čl. 61 st. 2 may be read per lot (the value of what each tenderer is bidding for), in which case the rulebook only repeats the law. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-115 (BihLaw.Findings.Bih0074, `conflict`): proved genuine by rank (`unsettled_of_rank_ne`; `law_prevails`), on the reading of 'vrijednost nabavke' in čl. 61 st. 2 as the value of the procurement, which čl. 15 st. 2 tač. d makes the sum of the lots. That reading is supported by čl. 108 st. 3, where the law says expressly when a lot's value counts ('procijenjenoj vrijednosti lota na koji se žali'). On the per-lot reading the rulebook only repeats the law (`no_collision_if_per_lot`). The rulebook's čl. 1 st. 2 ('u slučajevima i pod uslovima predviđenim u članu 61. Zakona') states its scope and is not a clause yielding to the law. Cross-checked in MH-312 (BihLaw.Findings.Bih0074CrossCheck, `conflict`, GenuineConflict; `law_prevails`), written from the claim and the articles before the first module was opened. Both read 'vrijednost nabavke' in čl. 61 st. 2 as the value of the procurement, which čl. 15 st. 2 tač. d makes the sum of the lots; the cross-check found its own support for that reading in čl. 61 itself (st. 3 caps the amount by the 'procijenjene vrijednosti ugovora', so the article tells the procurement's value from the contract's) and in čl. 2 st. 1 tač. t (a lot is a 'dio predmeta nabavke'); the first module's čl. 108 st. 3 (the appeal fee on the 'procijenjenoj vrijednosti lota') was checked and agrees. Both treat the rulebook's čl. 1 st. 2 as a statement of scope, not a yields clause. Differences, none removing the conflict: (1) the cross-check's permission also encodes the cap of čl. 61 st. 3 (at most 1,5 %, 750 KM for a lot of 50 000 KM), the first module allows any guarantee; (2) the cross-check's rulebook scope requires a procurement divided into lots ('podijeljen u lotove', at least two lots, the lot one of them), the first module's only that the lot is not worth more than the procurement, which also takes in an undivided procurement, harmlessly since its duty is met whenever the lot reaches 100 000 KM; (3) witnesses differ (three lots of 50 000 KM; one of 250 000 and one of 50 000 KM). Certified, on the reading of 'vrijednost nabavke' as the procurement's value (on the per-lot reading nothing collides: `Bih0074.no_collision_if_per_lot`).",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0074",
+    "theorem": "BihLaw.Findings.Bih0074.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0074CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0074CrossCheck.conflict",
+      "issue": "MH-312"
+    }
+  }
+}

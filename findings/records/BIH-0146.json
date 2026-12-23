@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0146",
+  "title": "Duty to ensure use of annual leave before a fixed-term employment ends or the worker retires (Brčko Zakon o radu čl. 67 st. 2), where the worker is unfit for work until the end",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 67 st. 2",
+      "quote": "Radniku kojem prestaje radni odnos zbog ispunjavanja uslova za odlazak u starosnu penziju i radniku kojem prestaje radni odnos na određeno vrijeme, poslodavac je dužan osigurati korištenje godišnjeg odmora prije prestanka radnog odnosa, odnosno sticanja uslova za starosnu penziju."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 63 st. 3",
+      "quote": "U trajanje godišnjeg odmora ne uračunava se vrijeme privremene spriječenosti za rad, vrijeme praznika i drugih neradnih dana, kao i drugo vrijeme odsustvovanja s rada koje se radniku priznaje u staž osiguranja."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 67 st. 4",
+      "quote": "Izuzetno od stavova 1 i 2 ovog člana poslodavac i radnik mogu zaključiti pisani sporazum da radniku bude isplaćena naknada za neiskorišteni godišnji odmor."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a fixed-term worker temporarily unfit for work (sick leave) without interruption from the start of the calendar year until the fixed term expires, who does not agree to payment instead of leave",
+    "why_impossible": "leave cannot run during temporary unfitness for work (čl. 63 st. 3), and on every day before the end of employment the worker is unfit, so no leave can be used before the employment ends; the only exception (čl. 67 st. 4) needs a written agreement the worker can refuse"
+  },
+  "explanation": "Candidate only, not formalized. A fixed-term worker (or one who retires) is on sick leave without interruption from 1 January until the employment ends. Čl. 67 st. 2 obliges the employer to 'osigurati korištenje godišnjeg odmora prije prestanka radnog odnosa', and čl. 173 st. 1 tač. ccc fines an employer that does not. Leave cannot run during temporary unfitness for work (čl. 63 st. 3; čl. 63 st. 4 lets interrupted leave continue after the unfitness, which here ends with or after the employment), so no day before the end can be a day of leave. Čl. 67 st. 4 allows payment instead of leave only by a written agreement of both. Doubts that keep it a candidate: 'osigurati korištenje' may be read as a duty to make use possible (schedule and allow it) rather than to bring about its use, and čl. 67 st. 3 itself foresees leave not used 'zbog okolnosti navedenih u stavovima 1 i 2' and compensates it; on that reading the employer complies by offering the leave and the duty is not impossible. Text: the Zakon o radu Brčko distrikta BiH, official consolidated text 12/25, as in corpus/.",
+  "found_in": "MH-366",
+  "found_at": "2026-12-16"
+}

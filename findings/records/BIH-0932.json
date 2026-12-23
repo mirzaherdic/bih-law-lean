@@ -1,0 +1,94 @@
+{
+  "id": "BIH-0932",
+  "title": "Request for a building permit in Hercegovačko-neretvanski kanton without a copy of the cadastral plan: the investor must supply it or the request is refused (Zakon o gradnji čl. 33 st. 2 tač. b, st. 3 tač. b, čl. 37 st. 2–3, 5 tač. a) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "article": "čl. 37 st. 2",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "quote": "Nadležno tijelo uprave iz stavka 1. ovoga članka dužno je u roku od 15 dana od dana podnošenja zahtjeva podnosioca pisano izvijestiti ako ne ispunjava propisane uvjete za izdavanje odobrenja za gradnju, odnosno obavijestiti ga o potrebi dopune zahtjeva s traženim dokumentima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "article": "čl. 33 st. 2 tač. b",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "quote": "kopija katastarskog plana s jasno definiranom katastarskom česticom na kojoj će biti izgrađena građevina,"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "article": "čl. 33 st. 3 tač. b",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "quote": "kopija katastarskog plana s jasno definiranom katastarskom česticom na kojoj će biti izgrađena građevina,"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "article": "čl. 37 st. 5 tač. a",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "quote": "investitor u roku od 15 dana od zatražene dopune iz stavka 3. ovoga članka ne upotpuni zahtjev,"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "article": "čl. 37 st. 6",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "quote": "U postupku izdavanja odobrenja za gradnju primjenjuju se propisi o upravnom postupku, ukoliko odredbama ovoga Zakona nije drugačije utvrđeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+    }
+  ],
+  "explanation": "Found in MH-789 (the document lists of the HNK Zakon o gradnji, ZG, reread with the twin table; the shape was first recorded after MH-209 searched this act); the twin of BIH-0852 (KS) and BIH-0901 (Kanton 10). Situation: an investor asks the city service in Mostar for a building permit for a house and does not enclose the copy of the cadastral plan. Under ZG čl. 37 st. (2) the service must tell the investor in writing within 15 days that the request must be completed with the required documents; if it is not completed within 15 days, the request is refused (čl. 37 st. (3), st. (5) tač. a)). Under ZUP čl. 158 st. (4) a party may not be required to obtain public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (also čl. 14). The cadastral plan is an official record kept by cadastral administrative bodies. The service cannot both call for the copy and refrain from requiring it. Priority: ZUP binds municipal services; cantonal rules must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2), so ZG čl. 37 st. (6) cannot widen that; the 61/22 text is also later. The higher norm names the norm to apply without settling the conflict (unsettled_of_order_ne). Doubts: (1) the cadastre law, which says which body keeps the plan, is not in corpus/; (2) a copy of the plan may be read as a drawing, not a certificate ('uvjerenje i druge javne isprave'), though the cadastral body issues it; (3) 's jasno definiranom katastarskom česticom na kojoj će biti izgrađena građevina' may ask for something the investor adds to the copy, which no record holds. The ZPU čl. 52 asks for no cadastral document, so the consent request is not affected. Severity low: the copy is easy to obtain; the clash only decides a refusal. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji (4/13 with 16/25 applied in MH-208; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+  "found_in": "MH-789",
+  "found_at": "2026-12-22"
+}

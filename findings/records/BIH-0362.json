@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0362",
+  "title": "Distribution of class teacherships decided by the director on the teachers' council's proposal (RS Pravilnik o 40-časovnoj radnoj sedmici, čl. 7 st. 2 as replaced by 74/22) vs adopted by the teachers' council (Zakon o srednjem obrazovanju i vaspitanju čl. 141 st. 2 tač. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о 40-часовној радној седмици у средњој школи",
+      "gazette": "Službeni glasnik Republike Srpske 82/21, 74/22, 70/23, 80/25",
+      "article": "čl. 7 st. 2",
+      "url": "https://web.archive.org/web/20260113123014id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/PAO/PublishingImages/Pages/Srednje_obrazovanje/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%2040-%D1%87%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D0%BE%D1%98%20%D1%80%D0%B0%D0%B4%D0%BD%D0%BE%D1%98%20%D1%81%D0%B5%D0%B4%D0%BC%D0%B8%D1%86%D0%B8%20%D1%83%20%D1%81%D1%80%D0%B5%D0%B4%D1%9A%D0%BE%D1%98%20%D1%88%D0%BA%D0%BE%D0%BB%D0%B8.pdf",
+      "quote": "Директор школе на приједлог наставничког вијећа доноси одлуку о распореду одјељењских старјешинстава, водећи рачуна о најбољем интересу ученика."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 141 st. 2 tač. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Nastavničko vijeće: … 2) usvaja raspored odjeljenskih starješinstava,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 132 st. 3 tač. 27",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Osim poslova utvrđenih zakonom kojim se uređuje sistem javnih službi, direktor: … 27) na prijedlog nastavničkog vijeća donosi odluku o rasporedu odjeljenskih starješinstava."
+    }
+  ],
+  "explanation": "Drafted from lead 4 of the 40-hour week and financing section of documentation/leads/mh-145-education-bylaws.md and rejected by the reader. Addressees: the director and the teachers' council of a secondary school. The rulebook (čl. 7 st. 2 as replaced by 74/22) says the director 'на приједлог наставничког вијећа доноси одлуку о распореду одјељењских старјешинстава'. The lead set this against the law's čl. 141 st. 2 tač. 2 (the teachers' council 'usvaja raspored odjeljenskih starješinstava'). But the law also says, among the director's tasks, that he 'na prijedlog nastavničkog vijeća donosi odluku o rasporedu odjeljenskih starješinstava' (čl. 132 st. 3 tač. 27); the rulebook copies that provision word for word. Read together, the law sets two steps: the council adopts the distribution as its proposal, and the director gives it the form of a decision. The rulebook follows the same two steps. Text: the rulebook 82/21 with 74/22, 70/23 and 80/25 applied. Law text: Zakon o srednjem obrazovanju i vaspitanju 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by the corpus (not an official consolidated text); čl. 132 and čl. 141 are the 2018 text.",
+  "rejected_reason": "No collision between the bylaw and the law: čl. 7 st. 2 reproduces the law's own čl. 132 st. 3 tač. 27. The law's čl. 141 st. 2 tač. 2 and čl. 132 st. 3 tač. 27 are reconcilable as two steps of one procedure (the council adopts the distribution, which is its proposal; the director decides on that proposal), so there is no law_vs_law conflict either.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

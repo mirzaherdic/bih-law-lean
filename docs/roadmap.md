@@ -37,7 +37,7 @@ is the plan those sessions follow.
       applies (finite cases; thresholds, permissions, sets and shares; dead rules; impossible duties;
       definitions; gaps; temporal scope; joint compliance), recorded in `documentation/screening/<issue>.json`
       (`docs/method/candidates.md`, "Applicable analysis in every candidate search"), then the coverage ledger rebuilt
-      (`python3 scripts/ledger/ledger.py`, `documentation/ledger/`). Candidates into `findings.json`. A stage may
+      (`python3 scripts/ledger/ledger.py`, `documentation/ledger/`). Candidates into `findings/records/`. A stage may
       run its supported searches as a bulk batch (`scripts/bulk/batch.py`, `documentation/bulk/README.md`).
    4. *Certify <domain> (batch N)*: up to 5 candidates per issue formalized and proved (they stay
       `candidate` with `lean` set), or rejected.

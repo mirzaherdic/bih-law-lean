@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0277",
+  "title": "Election of an associate professor with a patent or original method instead of a published book (USK Zakon o visokom obrazovanju 26/24 čl. 91 st. 1 tač. e: 'knjigu … ili patent') vs a published book and an original achievement such as a patent (state Okvirni zakon o visokom obrazovanju čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 91 st. 1 tač. e",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Minimalni uslovi za izbor akademskog osoblja u naučno-nastavna i saradnička zvanja na univerzitetu su: e) za vanrednog profesora može biti biran kandidat koji: … - ima objavljenu knjigu (naučnu knjigu ili univerzitetski udžbenik) ili patent, odnosno originalni metod u odgovarajućoj naučnoj oblasti, priznat kao zaštićena intelektualna svojina, nakon izbora u zvanje docenta,"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 28",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Minimalni uslovi za izbor akademskog osoblja u naučnonastavna zvanja na visokoškolskoj ustanovi su: … - vanredni profesor: proveden najmanje jedan izborni period u zvanju docenta, te najmanje pet naučnih radova objavljenih u priznatim publikacijama, objavljena knjiga i originalni stručni uspjeh kao što je projekat, patent ili originalni metod, sve nakon izbora u zvanje docenta, mentorstvo kandidata za stepen drugog ciklusa;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "article": "čl. 139 st. 2",
+      "quote": "Započeti izbor u zvanje nastavnika, saradnika i profesora emeritusa prema propisima koji su važili do dana stupanja na snagu ovog Zakona okončat će se prema tim propisima, u roku od šest mjeseci od dana stupanja na snagu ovog Zakona."
+    }
+  ],
+  "explanation": "Proved in MH-633 (BihLaw.Findings.Bih0277.conflict, GenuineConflict), on the reading of 'minimalni uslovi' of the certified BIH-0327 (RS). Cross-checked in MH-634 (BihLaw.Findings.Bih0277CrossCheck.conflict : GenuineConflict), see 'Cross-check (MH-634)' below. Found in MH-474. Addressee: the senate electing academic staff (USK 26/24 čl. 79 st. 2 tač. h), and the candidate. USK čl. 91 st. 1 tač. e: 'za vanrednog profesora može biti biran kandidat koji' has served an election period as docent, has five reviewed papers after it, 'ima objavljenu knjigu (naučnu knjigu ili univerzitetski udžbenik) ili patent, odnosno originalni metod … priznat kao zaštićena intelektualna svojina', a project and a second-cycle mentorship (a permission). State čl. 28 (minimum conditions): an election period as docent, five papers, 'objavljena knjiga i originalni stručni uspjeh kao što je projekat, patent ili originalni metod, sve nakon izbora u zvanje docenta', and a second-cycle mentorship. Reading: 'minimalni uslovi' makes each listed condition necessary (BIH-0327, certified twice), so the framework forbids electing an associate professor without a published book; its 'originalni stručni uspjeh kao što je …' is met by the witness's project and patent alike, so the finding does not rest on how that open list is read. The cantonal 'ili patent' lets a patent stand for the book. The cantonal st. 2 (extra papers for a missing mentorship) and čl. 96 st. 2 (early election) only widen the permission and are left out. USK čl. 139 st. 2 (elections begun under the earlier rules finish under them) is an exception of the cantonal permission. Witness: a docent of the Technical Faculty of the University of Bihać, elected in 2020, who has served his period, has six reviewed papers, a registered patent, an international project and a mentored master's thesis since, and no book, is a candidate in a competition announced in 2026: the cantonal law allows his election, the framework forbids it. Controls: no_collision_with_book, no_collision_begunEarlier. Binding force and priority: framework čl. 63 st. 1 (cantonal laws 'uskladit će se s odredbama ovog zakona'; st. 2 leaves to the cantons only what it does not regulate); the cantonal act sets its standards 'u skladu sa relevantnim odredbama i principima Okvirnog zakona' (čl. 1 st. 2). Two legal orders, no clause of either act ordering them: unsettled_of_order_ne. Whether the State could bind the cantons in higher education is a constitutional question the module does not decide. Text: 26/24, original; state law 59/07 with 59/09 (as consolidated in corpus). Cross-check (MH-634): certified. The second formalization (BihLaw.Findings.Bih0277CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict: USK čl. 91 st. 1 tač. e as a permission to elect an associate professor who has served a period as docent, five reviewed papers, a book or a patent or original method recognised as protected intellectual property, a project and a second-cycle mentorship, with čl. 139 st. 2 as its exception; state čl. 28 'minimalni uslovi' as a duty not to elect a candidate without a published book and an original achievement; the same witness class (a docent after a full period with the papers, a protected patent, a project and a mentorship, but no book, the election begun under 26/24); the same priority argument (unsettled_of_order_ne). Differences, none of which removes the collision: (1) the second keeps two paper counts, in 'naučnim časopisima i zbornicima sa recenzijom' (USK) and in 'priznatim publikacijama' (state), the first one count; both witnesses meet both (six and five papers). (2) The second reads 'originalni stručni uspjeh kao što je projekat, patent ili originalni metod' as a project or a patent or method, as the first does; both witnesses have both. (3) The second notes that a stricter senate rulebook under čl. 95 st. 1 could require a book but would be a bylaw; the collision is between the laws. Both leave čl. 91 st. 2 (extra papers for a missing mentorship) out of the model. Both formalizations take the same readings.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0277",
+    "theorem": "BihLaw.Findings.Bih0277.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0277CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0277CrossCheck.conflict",
+      "issue": "MH-634"
+    }
+  }
+}

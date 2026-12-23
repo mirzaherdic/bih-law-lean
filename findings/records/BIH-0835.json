@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0835",
+  "title": "Election to associate or full professor: at least one election period spent in the lower title (Okvirni zakon o visokom obrazovanju čl. 28) vs Kanton Sarajevo gives a docent or associate professor the right to be elected to the higher title before his period ends, once he has spent two thirds of it (Zakon o visokom obrazovanju čl. 128)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 28",
+      "quote": "vanredni profesor: proveden najmanje jedan izborni period u zvanju docenta … redovni profesor: proveden najmanje jedan izborni period u zvanju vanrednog profesora"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 128",
+      "quote": "Član akademskog osoblja u zvanju docenta i vanrednog profesora ima pravo biti izabran u više zvanje i prije isteka perioda na koji je biran ukoliko je u zvanju na visokoškolskoj ustanovi u kojoj je biran u zvanje proveo dvije trećine izbornog perioda"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressee: the senate electing academic staff. Witness: a docent elected on 1 October 2022 for five years who by 1 February 2026 (40 of 60 months) has met every condition for associate professor without substitutions and published the further papers čl. 128 tač. a asks; KS čl. 128 gives him the right to be elected now; framework čl. 28 requires a full election period as docent (to 1 October 2027). Likewise an associate professor after four of six years (čl. 128 tač. b). Within KS, čl. 128 is the special rule to čl. 112 st. 2 tač. e–f, which repeat the framework's words (no intra-act pair). Doubts: binding force; whether 'izborni period' in the framework could mean the time actually served (BIH-0279 rejected that reading). Mirrors BIH-0279 (USK, certified, after half the period). Why the framework binds here: Okvirni zakon o visokom obrazovanju čl. 63 st. 1 requires cantonal laws on higher education to be harmonised with it, st. 2 leaving to them only what it does not regulate; the KS act never names the framework law and has no clause applying it. Priority: specialis and posterior do not reach across legal orders; neither text yields expressly. Whether the State could bind cantonal higher-education law is a constitutional question not decided here (as BIH-0326, BIH-0330, BIH-0701).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

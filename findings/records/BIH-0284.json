@@ -1,0 +1,48 @@
+{
+  "id": "BIH-0284",
+  "title": "Class size in a secondary school not founded by the Canton: the school board may not exceed the maximum of the standards (USK Zakon o srednjem obrazovanju čl. 62 st. 2) vs the minister may consent to a class larger than prescribed (Pedagoški standardi i normativi za srednje obrazovanje čl. 10 st. 2 tač. a)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 62 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "U školama čiji osnivač nije Kanton broj učenika u odjeljenju utvrđuje školski odbor, s tim što broj učenika ne može biti veći od maksimalnog broja predviđenog standardima i normativima."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+      "article": "čl. 10 st. 2 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/63dbf6d14c2aa_02.pdf",
+      "quote": "Ministar može, u izuzetnim okolnostima, dati saglasnost za formiranje odjeljenja sa manjim ili većim brojem učenika od propisanog za školsku godinu."
+    }
+  ],
+  "explanation": "Proved in MH-641 (BihLaw.Findings.Bih0284.conflict, GenuineConflict, under the hypothesis that the minister has determined the circumstances exceptional; open term listed). Found in MH-474. Addressees: the board of a secondary school not founded by the Canton (a private school, or one founded by a city or municipality), and the minister. Law 29/25 čl. 62 st. 1: the number of pupils in a class is set by the standards; st. 2: in schools whose founder is not the Canton the board sets it, 's tim što broj učenika ne može biti veći od maksimalnog broja predviđenog standardima i normativima'. Standards čl. 10 st. 2 tač. a (gymnasiums, technical and mixed schools): a regular class has 20 minimum, 28 optimum, 35 maximum pupils, and 'Ministar može, u izuzetnim okolnostima, dati saglasnost za formiranje odjeljenja sa manjim ili većim brojem učenika od propisanog za školsku godinu' (the same table holds the class sizes for art schools under tač. b). The standards were adopted under the repealed law 17/12 and apply 'do donošenja pedagoških standarda iz ovog propisa' (law čl. 197 st. 2). Witness: a private gymnasium has 38 applicants for its first grade; the minister, citing exceptional circumstances, consents to one class of 38 and the board sets 38. The standards allow it; law čl. 62 st. 2 forbids a class above the standards' maximum (35). Priority: law against bylaw: `superior` names the law as the norm to apply but does not settle the collision (docs/method.md), and specialis and posterior do not reach across ranks (`unsettled_of_rank_ne`). Doubt: 'maksimalnog broja predviđenog standardima' may be read to include the standards' own exception (the maximum as the minister may raise it), which would remove the clash; the law's words name the maximum, and the exception is a consent to depart from what is 'propisano'. Text: law 29/25, original; standards 2/23 with 23/23 and 28/24 applied (čl. 10 not amended). Reading taken in MH-641 (the doubt above): the standards' table gives the maximum as a number (35 for a regular class in a gymnasium, technical or mixed school); the minister's consent is a departure 'od propisanog', not a further maximum, so law čl. 62 st. 2 caps a class of a school the Canton did not found at 35, while st. 1 refers the Canton's own schools to the standards as a whole, the consent included (the other reading would make st. 2's proviso add nothing to st. 1). The standards apply 'u svim srednjim školama Unsko-sanskog kantona' (čl. 1 st. 1), so the consent reaches private schools. Controls: no_collision_canton_school, no_collision_smaller (a consent to a smaller class). Cross-check (MH-645): certified. The second formalization (BihLaw.Findings.Bih0284CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict under the same hypothesis, that the minister has determined the circumstances exceptional (the same open term 'u izuzetnim okolnostima', decided by the minister): standards čl. 10 st. 2 tač. a as a permission to form, with the minister's consent, a regular class of a gymnasium, technical or mixed school larger than the prescribed maximum of 35 (the standards reach all secondary schools of the canton, čl. 1 st. 1); law čl. 62 st. 2 as the duty of a school whose founder is not the Canton not to exceed 35; the same reading of 'maksimalnog broja predviđenog standardima i normativima' (the number in the table; the consent is a departure 'od propisanog', not a raised maximum), reached independently; the standards applied under law čl. 197 st. 2; the same priority argument (unsettled_of_rank_ne). Differences, none of which removes the collision: (1) the second puts the school kind of tač. a, the regular class and the day (the law in force from 1. 1. 2026, the standards from 2. 2. 2023) in the scopes; the first restricts its situation type to tač. a and leaves the day out; the witnesses (a private gymnasium, 2026/27) fall under both. (2) The conduct: the first has the consented size in the situation and the permission allows that size (38); the second has the consent in the conduct and allows a class of any size with it (36). (3) The second also proves that the law is the norm to apply (law_prevails, by superior, which does not reconcile).",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0284",
+    "theorem": "BihLaw.Findings.Bih0284.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0284CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0284CrossCheck.conflict",
+      "issue": "MH-645"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "u izuzetnim okolnostima",
+      "article": "Pedagoški standardi i normativi za srednje obrazovanje čl. 10 st. 2 tač. a",
+      "decided_by": "the minister of education, when deciding on the consent",
+      "why": "the standards give no criteria for exceptional circumstances"
+    }
+  ]
+}

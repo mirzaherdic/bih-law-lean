@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0407",
+  "title": "Project coordinator appointed by 'правно лице из члана 110. став 7.' (RS Zakon o uređenju prostora i građenju čl. 111 st. 5): since 84/19 čl. 110 st. 7 names no legal person (it gives a natural person the status of associate designer), so st. 5 applies to nothing",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о уређењу простора и грађењу",
+      "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+      "article": "čl. 111 st. 5",
+      "quote": "Ако у изради техничке документације учествује више правних лица, правно лице из члана 110. став 7. овог закона је дужно да именује координатора пројекта."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о уређењу простора и грађењу",
+      "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+      "article": "čl. 110 st. 7",
+      "quote": "Лице које има одговарајућу стручну спрему са високим образовањем … стиче својство пројектанта сарадника."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о уређењу простора и грађењу",
+      "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zak%20o%20izmj%20i%20dop%20Zak%20o%20uredjenju%20prostora%20i%20gradjenju_ci.zip",
+      "article": "čl. 110 st. 8",
+      "quote": "Уколико правно лице које врши израду техничке документације нема лиценцу за сваку фазу пројекта, може на основу уговора ангажовати друга правна лица која имају лиценцу за фазе пројекта које нису обухваћене његовом лиценцом."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о уређењу простора и грађењу",
+      "gazette": "Službeni glasnik Republike Srpske 40/13, 2/15 (Odluka Ustavnog suda RS), 106/15, 3/16 (ispravka), 104/18 (Odluka Ustavnog suda RS), 84/19",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-uredjenju-prostora-i-gradjenju",
+      "article": "čl. 179 st. 1",
+      "quote": "не закључи уговор у складу са чланом 108. ст. 2. и 3. овог закона или уговор из члана 110. став 7. овог закона"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "правно лице из члана 110. став 7. овог закона",
+    "why_unsatisfiable": "čl. 110 st. 7 as renumbered by 84/19 čl. 15 is the rule that a person with higher education, one year of experience and the professional examination 'стиче својство пројектанта сарадника': it names no legal person, so no legal person is one 'из члана 110. став 7.'; the legal person that engages other legal persons by contract for the phases its licence does not cover is in st. 8"
+  },
+  "explanation": "Proved in MH-529, cross-checked in MH-537. čl. 111 st. 5 obliges, where several legal persons take part in making the technical documentation, 'правно лице из члана 110. став 7.' to appoint a project coordinator (and čl. 111 st. 6 extends the main designer's responsibility of st. 4 to that coordinator). In 40/13, čl. 110 st. 7 was the rule that a legal person without a licence for every phase may engage other licensed legal persons by contract, so the reference named the lead legal person. 84/19 čl. 15 inserted a new st. 5 into čl. 110 and stated 'Досадашњи ст. 5, 6. и 7. постају ст. 6, 7. и 8.' (read in the Assembly's adopted Cyrillic text of 84/19, the source meta.json names); it did not change čl. 111 st. 5. Since 18 October 2019 (84/19 in force on the eighth day after publication on 10 October 2019) st. 7 is the former st. 6, which names no legal person: it gives a natural person the status of associate designer ('пројектант сарадник'), on qualities only a natural person has (higher education, a year of work experience, the professional examination; st. 4 licenses 'физичким лицима' on the same qualifications). Lean (BihLaw.Findings.Bih0407): the situations are a making of technical documentation and a participant named by a paragraph of čl. 110, of the kind that paragraph names (st. 7: natural only; st. 6 and st. 9 left open); the rule's three conditions (several legal persons take part, the addressee is a legal person, it is the person of st. 7) bind one addressee, and `defect` proves they never hold together. Control `repaired_live`: with 'став 8.' the rule has cases. The finding records what the text says, as BIH-0145 does; a reader who takes the reference as a plain misprint for st. 8 applies the rule. The same shift leaves the second offence of čl. 179 st. 1 item е) ('уговор из члана 110. став 7.') without a contract to refer to; that item is not recorded apart, as its first alternative (the contract of čl. 108 st. 2 and 3) still applies. Lint does not catch it: st. 7 exists. Text: the Zakon o uređenju prostora i građenju as rebuilt in corpus/rs/zakon-o-uredjenju-prostora-i-gradjenju (40/13 with U-82/13, 106/15, the correction 3/16, U-3/16 and 84/19 applied by scripts/corpus/rs_spatial_planning.py; no official consolidated text exists, meta.json). Cross-check (MH-537): a second module written without reading this one (BihLaw.Findings.Bih0407CrossCheck.defect : DeadRule) proves the same dead rule. Same rule (čl. 111 st. 5, 40/13 text, not amended), same three conditions binding one addressee (more than one legal person takes part, the addressee is a legal person, it is the person of čl. 110 st. 7), the same reading of st. 7 as a natural person only, and the same control (with 'став 8.' a firm that engages another licensed firm by contract is a case). Differences, none of which changes the result: (1) this module identifies a participant by the paragraph of čl. 110 that names it and the kind that paragraph names (a table over st. 1–9); the cross-check describes the participant by st. 7's own qualities (a degree, at least one year of experience, the passed professional examination) and states as invariants that a legal person has neither a degree nor the examination, from čl. 110 st. 4 and čl. 112 st. 3 (licences 'физичким лицима' on those qualities) and čl. 110 st. 2 t. в) and st. 3 t. в) (a legal person qualifies through the engineers it employs, 'има у радном односу'); both rest on the same reading of st. 7, the cross-check's ties it to the qualities the paragraph lists. (2) 'више правних лица' is a flag here and at least two legal persons there; the defect does not use it. Both note čl. 179 st. 1 item е) ('уговор из члана 110. став 7.'), shifted by the same renumbering. Certified.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0407",
+    "theorem": "BihLaw.Findings.Bih0407.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0407CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0407CrossCheck.defect",
+      "issue": "MH-537"
+    }
+  },
+  "found_in": "MH-520",
+  "found_at": "2026-12-17"
+}

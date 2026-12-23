@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0278",
+  "title": "Election of an associate professor without the second-cycle mentorship the state law requires: for 'objective reasons' (no second cycle at the faculty, no thesis registered, not assigned as mentor) one more paper in citation databases replaces it (USK Zakon o visokom obrazovanju 26/24 čl. 91 st. 2, st. 3) vs mentorship of a second-cycle candidate as a minimum condition (state Okvirni zakon o visokom obrazovanju čl. 28)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 91 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Ukoliko kandidat za napredovanje u zvanje vanrednog ili redovnog profesora iz objektivnih razloga nije ispunio uslov mentorstvo na drugom ciklusu, onda je dužan objaviti još jedan rad u citatnim bazama, a ukoliko nije ispunio mentorstvo na trećem ciklusu, onda je kandidat dužan objaviti još dva rada u priznatim publikacijama, kao prvi autor, koje su indeksirane u citatnim bazama ili još dva mentorstva na drugom ciklusu, računajući od posljednjeg izbora."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 91 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Objektivni razlozi za neispunjavanje uslova mentorstva iz stava (2) ovog člana su: a) ako na fakultetu nije organiziran studij drugog i trećeg ciklusa, odnosno postdiplomski studij;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 28",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Minimalni uslovi za izbor akademskog osoblja u naučnonastavna zvanja na visokoškolskoj ustanovi su: … mentorstvo kandidata za stepen drugog ciklusa; - redovni profesor: proveden najmanje jedan izborni period u zvanju vanrednog profesora, najmanje dvije objavljene knjige, najmanje osam naučnih radova objavljenih u priznatim publikacijama, sve nakon sticanja zvanja vanrednog profesora, te uspješno mentorstvo kandidata za stepen drugog i trećeg ciklusa."
+    }
+  ],
+  "explanation": "Proved once in MH-635 (BihLaw.Findings.Bih0278.conflict, GenuineConflict), on the reading of 'minimalni uslovi' of the certified BIH-0327 (RS) and BIH-0335 (Brčko, mentorship). Found in MH-474. Title narrowed in MH-635 to the associate-professor case the module proves; the full-professor cases of the first title (the third-cycle substitute of st. 2, and USK čl. 91 st. 1 tač. f asking only third-cycle mentorship where the framework asks second- and third-cycle) rest on the same reading and are not formalized. Addressee: the senate electing academic staff (USK 26/24 čl. 79 st. 2 tač. h), and the candidate. USK čl. 91 st. 1 tač. e: 'za vanrednog profesora može biti biran kandidat koji' has a full period as docent, five reviewed papers, a book or a patent, a project, and 'mentorstvo kandidata za stepen drugog ciklusa' (a permission). st. 2: a candidate for associate or full professor who 'iz objektivnih razloga nije ispunio uslov mentorstvo na drugom ciklusu, onda je dužan objaviti još jedan rad u citatnim bazama'; st. 3 lists the objective reasons (a. no second- and third-cycle study at the faculty; b. no candidate registered a thesis in the field; c. not assigned as mentor because of the number of candidates). State čl. 28 (minimum conditions): the same period, papers and 'objavljena knjiga i originalni stručni uspjeh …', and 'mentorstvo kandidata za stepen drugog ciklusa'. Reading: st. 2 belongs to the conditions for election ('kandidat za napredovanje u zvanje vanrednog …'): for a candidate with an objective reason, the extra paper takes the place of the mentorship among the conditions of tač. e (read as a duty with no effect on the election it would say nothing). 'Minimalni uslovi' makes each framework condition necessary (BIH-0327, BIH-0335), and the framework makes no exception for the objective reasons. USK čl. 139 st. 2 is an exception of the cantonal permission. Witness: a docent of a faculty of the University of Bihać at which no second- or third-cycle study is organised, who has served her period and has six reviewed papers (one beyond the five indexed in citation databases), a textbook and a domestic project, and no mentorship, is a candidate in a competition announced in 2026: the cantonal law allows her election, the framework forbids it. Controls: no_collision_with_mentorship, no_collision_without_objective_reason, no_collision_begunEarlier. Doubt kept: the objective reasons may be thought to make the framework condition impossible to meet at such a faculty; the framework makes no exception for them and still forbids the election, so the collision stands; whether such a faculty can lawfully have associate professors at all is a policy consequence, not a reconciling rule. Binding force and priority: framework čl. 63 st. 1 (cantonal laws 'uskladit će se s odredbama ovog zakona'; st. 2 leaves to the cantons only what it does not regulate); the cantonal act sets its standards 'u skladu sa relevantnim odredbama i principima Okvirnog zakona' (čl. 1 st. 2). Two legal orders, no clause of either act ordering them: unsettled_of_order_ne. Whether the State could bind the cantons in higher education is a constitutional question the module does not decide (the reading MH-633 took for BIH-0276 and BIH-0277, as the certified RS, Brčko and Posavina findings do). Text: 26/24, original; state law 59/07 with 59/09 (as consolidated in corpus). Cross-check (MH-640): certified. The second formalization (BihLaw.Findings.Bih0278CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict: USK čl. 91 st. 1 tač. e with st. 2 and st. 3 as a permission to elect a docent who for an objective reason of st. 3 (a closed list of facts, no open term) has no second-cycle mentorship and has published one more paper in citation databases; state čl. 28 'minimalni uslovi' as a prohibition of electing a candidate without second-cycle mentorship; the same reading of st. 2 (the extra paper replaces the mentorship among the conditions of tač. e); čl. 139 st. 2 as the exception of the cantonal permission; the same witness class (a docent at a faculty without second-cycle study, one full five-year period, six indexed papers, a book and a project since the election as docent, no mentorship, election begun under 26/24); the same priority argument (unsettled_of_order_ne). Differences, none of which removes the collision: (1) the second puts state čl. 65 (theological faculties, schools and academies excluded) and 'at a university' in the state norm's scope; the first leaves them out. A faculty of the University of Bihać that is not theological meets both. (2) The second's witness also has a patent, so it meets the state's 'originalni stručni uspjeh' on any reading; the first's has the project only, which čl. 28 names ('kao što je projekat'). (3) The first counts papers and the extra cited paper separately (five plus a flag); the second counts indexed papers (six). (4) The first's cantonal norm also covers candidates with the mentorship; the second only the substitute branch. Both formalizations take the same readings.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0278",
+    "theorem": "BihLaw.Findings.Bih0278.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0278CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0278CrossCheck.conflict",
+      "issue": "MH-640"
+    }
+  }
+}

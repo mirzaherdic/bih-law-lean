@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0735",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "Assistant and senior assistant kept in the title beyond the election period at their request: two and five more years (Bosansko-podrinjski kanton Goražde Закон о високом образовању čl. 75 st. 5–6) vs assistant elected for four years without re-election, senior assistant re-elected only with a third-cycle degree, the contract only for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 1, 4)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 1",
+      "quote": "asistent na period od četiri godine bez mogućnosti reizbora; - viši asistent na period od pet godina s mogućnošću ponovnog izbora isključivo ako postigne stepen trećeg ciklusa"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 4",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 75 st. 5",
+      "quote": "Ако није стекао услове за избор у више звање, асистенту ће се, на његов захтјев, период на који је изабран продужити за двије године."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 75 st. 6",
+      "quote": "Ако није стекао услове за избор у више звање, вишем асистенту ће се, на његов захтјев, период на који је изабран продужити за пет година."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 75 st. 1",
+      "quote": "асистент на период од четири године без могућности реизбора"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 78 st. 6",
+      "quote": "Приједлог за покретање поступка за избор у више звање, реизбор и продужење периода на који је изабран асистент, односно виши асистент, подноси сенату"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C3); the shape of BIH-0664 (Tuzlanski kanton, the same words) and of the certified BIH-0280 (USK 'moguće je'). Here the extension is mandatory on request ('ће се … продужити'), so a duty_conflict. Addressee: the institution (the senate on the council's proposal, BPK čl. 78 st. 6, which names the 'продужење периода на који је изабран асистент, односно виши асистент'). Witness: an assistant elected in 2026 for four years who by 2030 has not met the conditions for senior assistant asks for the extension: BPK st. 5 extends his period to six years; the framework fixes four years without re-election and ties the contract to that period. Likewise a senior assistant without a doctorate kept ten years in all (BPK st. 6), where the framework allows a second period only with a third-cycle degree. Within the BPK act st. 5–6 are the special rule to st. 1 tač. а–б (no intra-act pair). Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: as in BIH-0280: an extension of the period is not in form a re-election; the bar is drawn from framework st. 1 (the fixed period) and st. 4 (the contract for that period) together. Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

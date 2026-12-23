@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0061",
+  "title": "Notice when a worker resigns: not shorter than 15 calendar days except in the case of čl. 171 st. 3 (čl. 192 st. 2) vs resignation for the employer's breach delivered at least one day before the leaving day (čl. 178 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 192 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Otkazni rok ne može biti kraći od 15 kalendarskih dana ako otkaz ugovora o radu daje radnik, osim u slučaju iz člana 171. stav 3. niti kraći od 30 kalendarskih dana ako otkaz ugovora o radu daje poslodavac."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 178 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "U slučaju da radnik otkazuje ugovor o radu zbog povrede obaveza od strane poslodavca koje proizilaze iz ovog zakona, drugih propisa, opštih akata i ugovora o radu, otkaz se poslodavcu može dostaviti najmanje jedan dan prije dana koji je radnik naveo kao dan prestanka radnog odnosa ."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "article": "čl. 171 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "quote": "Smatra se da je radnik odbio ponudu za zaključivanje aneksa ugovora ako se ne izjasni u roku iz stava 2. ovog člana."
+    }
+  ],
+  "explanation": "A worker who resigns because the employer breached its obligations may give one day's notice under čl. 178 st. 3, while čl. 192 st. 2 sets a 15-day minimum for any resignation 'osim u slučaju iz člana 171. stav 3.' — a paragraph on a refused offer of an annex, which is no resignation; the exception evidently meant čl. 178 st. 3. Text: the corpus's hand consolidation of the RS Zakon o radu (1/16 with 66/18, 91/21, 119/21, 112/23, 39/24, 28/26 and 59/26 applied, MH-256), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md).",
+  "rejected_reason": "Settled by lex specialis: čl. 178 st. 3 governs only resignations for the employer's breach (delivered within 15 days of learning of it, st. 4) and is strictly narrower than čl. 192 st. 2, which covers every resignation; the wrong reference in čl. 192 st. 2 removes the express exception but not the special rule.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

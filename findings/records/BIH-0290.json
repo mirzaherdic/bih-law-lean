@@ -1,0 +1,84 @@
+{
+  "id": "BIH-0290",
+  "title": "Deferring or advancing school start: only by the competent authorities on the parents' initiative or with their consent (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 4) vs by the school's enrolment commission whenever it judges it in the child's best interest, without the parents (RS Zakon o osnovnom vaspitanju i obrazovanju čl. 68 st. 8, 11)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 4",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Nadležne obrazovne vlasti, na inicijativu ili uz saglasnost roditelja i uz konsultacije s drugim stručnim i nadležnim institucijama, mogu dozvoliti jednu godinu ranijeg ili odgođenog početka obaveznog obrazovanja, ukoliko je to u najboljem interesu djeteta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obavezno obrazovanje počinje u kalendarskoj godini u kojoj dijete do 1. aprila navršava šest godina života"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "article": "čl. 68 st. 8",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "quote": "U prvi razred se mogu upisati i djeca mlađa od šest godina ili se može odgoditi upis, ukoliko komisija za upis djece u prvi razred procijeni da je to u najboljem interesu djeteta."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "article": "čl. 68 st. 11",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "quote": "Komisiju za upis djece u prvi razred imenuje direktor škole."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "article": "čl. 68 st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "quote": "Na zahtjev roditelja, u prvi razred mogu biti upisana i djeca koja do kraja tekuće godine navršavaju šest godina"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-536 (BihLaw.Findings.Bih0290.conflict, which takes the open term of RS čl. 68 st. 8 as determined in the witness; genuine: state law against entity law, unsettled_of_order_ne). Situation: a child in RS and the year of the enrolment in question, whether the parents proposed or consented to a deferral, whether an organ of government (framework čl. 1 st. 16) allowed it; conduct: whether the child begins the first grade that year. Framework čl. 16 st. 2 (cut-off reading, as BIH-0289) is a duty that a child six by 1 April begins that year; st. 4 is its Exception, written as an authority's permission on the parents' initiative or with their consent (the consultation and best-interest test dropped, which only narrows the norm). RS čl. 68 st. 8 is a permission to defer the enrolment of a child of enrolment age (st. 6) on the commission's assessment of the child's best interest (an OpenTerm, decided by the commission), with no consent of the parents (contrast st. 7 'Na zahtjev roditelja'). Witness: a child born on 10 January 2019, enrolment of 2025, parents asking for enrolment, the commission assessing a deferral to 2026 in the child's best interest. Controls: no_collision_with_consent; consent_alone_not_enough (the commission is not an organ of government, doubt 3). Doubt (2) (a parent's right to be heard read into čl. 68) is not taken: the text does not say so. The State-competence doubt stands. Cross-checked in MH-546 (BihLaw.Findings.Bih0290CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 16 st. 2 with st. 4 as allowing a start one year earlier or later only as an allowance of the competent education authorities on the parents' initiative or with their consent (the consultations and the best-interest test left out, which only makes the framework allow more); both read RS čl. 68 st. 8 as a permission with no parental condition (contrast st. 7 'Na zahtjev roditelja'), limited to one year (st. 10), and the commission appointed by the school director (st. 11) as not a 'nadležna obrazovna vlast' (čl. 1 st. 16 names the authorities and the schools apart); both use a child six by 1 April (10 January / 10 February), a deferral the commission assesses, and parents who neither ask for nor consent to it; and both show that the parents' consent alone does not remove the clash (consent_alone_not_enough; clash_with_consent). Differences, none of which removes the collision: (a) the commission's assessment is an OpenTerm in the first, whose theorem takes it as determined in the witness (open_terms), and a fact of the situation in the second (the commission has made the assessment 'komisija … procijeni', the act of a named body); both prove the conflict exactly where the commission assesses a deferral in the child's best interest, so the difference is one of presentation, and the open term stays listed. (b) The second's conduct names the deciding body and covers the earlier enrolment of a younger child as well as the deferral; the first's is whether the child begins that year. (c) The first writes the framework norm for the cohort six by 1 April of the year; the second for every child in BiH. The State's competence doubt is unchanged and decided by neither module. Notes from MH-146 follow. Addressees: the school's enrolment commission in RS (three members, appointed by the school director, čl. 68 st. 11-12) and the parents. What each provision requires: the framework law allows a start of compulsory education one year earlier or later only by 'nadležne obrazovne vlasti', 'na inicijativu ili uz saglasnost roditelja', after consultations, in the child's best interest (čl. 16 st. 4); otherwise the start is fixed by čl. 16 st. 2. The RS law lets children under six be enrolled, or enrolment be deferred, whenever the school's commission judges it in the child's best interest (čl. 68 st. 8, at most one year, st. 10). St. 8 does not ask for the parents' request or consent, while st. 7 (children turning six by the end of the year) does ('Na zahtjev roditelja'); the contrast shows st. 8 does not presuppose it. Witness: a child born on 10 January 2019 turns six before 1 April 2025, so compulsory education begins in 2025 (framework čl. 16 st. 2; also RS čl. 68 st. 6). The parents ask for enrolment in 2025. The school's commission judges a deferral to 2026 in the child's best interest. RS čl. 68 st. 8 allows the deferral; framework čl. 16 st. 4 does not, since the parents neither proposed nor consented, and the commission is not an education authority. Priority rules considered: different legal orders; specialis and posterior do not apply. The framework law prevails by rank if it binds RS (superior, which does not settle). No express clause. Doubts a certify session must weigh: (1) The open term 'u najboljem interesu djeteta' is in both norms; the witness needs only the missing consent, not a different judgment of the interest. (2) The RS law may be read with čl. 67 st. 2 and the general right of parents to be heard (not stated in čl. 68) so that the commission acts only on a parent's request; the text does not say so. (3) The framework's 'nadležne obrazovne vlasti' (defined in čl. 1 st. 16 as the organs of government competent for organising the education system) are not a school commission; this is a second point of collision. (4) Whether the state could bind the entities and Brčko in education at all is a constitutional question (education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities, čl. III st. 3 tač. a; čl. III st. 5 tač. a on additional competences may be argued); this finding takes the framework law as binding on its own terms (čl. 1 st. 16, čl. 59 st. 3) and does not decide that question. Text: 18/03 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). RS Zakon o osnovnom vaspitanju i obrazovanju 81/22 with 59/26 applied by hand (meta.json); 59/26 changed none of the cited articles. Not an official consolidated text.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0290",
+    "theorem": "BihLaw.Findings.Bih0290.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0290CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0290CrossCheck.conflict",
+      "issue": "MH-546"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "ukoliko komisija za upis djece u prvi razred procijeni da je to u najboljem interesu djeteta",
+      "article": "čl. 68 st. 8",
+      "decided_by": "the school's commission for enrolment in the first grade (RS čl. 68 st. 11, 12)",
+      "why": "an assessment of the child's best interest; the act gives no criteria. The theorem takes it as determined in the witness (a deferral to the next school year)"
+    }
+  ]
+}

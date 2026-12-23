@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0330",
+  "title": "Police entry into a higher education institution: without the rector's or director's approval the police have no access, save to prevent or stop a crime (Okvirni zakon o visokom obrazovanju čl. 23 st. 2, 3) vs police may enter without the institution's permission on a court order (RS Zakon o visokom obrazovanju čl. 7 st. 2; st. 3, arrest and rescue without an order, not formalized)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 23 st. 2",
+      "quote": "Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 23 st. 3",
+      "quote": "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere, s tim da se o preduzetim radnjama odmah obavijesti uprava univerziteta, odnosno visoke škole."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 7 st. 2",
+      "quote": "Policijski službenici mogu ući u prostorije visokoškolske ustanove, bez dozvole nadležnog organa visokoškolske ustanove, na osnovu naloga suda."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 7 st. 3",
+      "quote": "Izuzetno od stava 2. ovog člana, policijski službenici mogu ući u prostorije visokoškolske ustanove, bez dozvole nadležnog organa visokoškolske ustanove i bez naloga suda ako je to neophodno radi lišavanja slobode učinioca krivičnog djela ili radi spasavanja ljudi i imovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-527 for the court-order case (BihLaw.Findings.Bih0330.conflict; genuine: state law against entity law, unsettled_of_order_ne; controls no_collision_with_approval and no_collision_stopping_crime). Situation: RS police officers who would enter a university or college in Republika Srpska: whether the rector, the director or a person they authorised approved, whether a court ordered the measure, whether the entry aims to prevent or stop a crime. Conduct: the police enter (framework 'pristup', RS 'ući u prostorije'). Framework čl. 23 st. 2 is a prohibition without approval; st. 3 is an Exception for every entry aimed at preventing or stopping a crime ('neophodne mjere' dropped, which only narrows the framework norm). RS čl. 7 st. 2 is a permission to enter on a court order without the institution's permission. Witness: a court orders a search of a faculty's offices in a bribery investigation over examinations already held; the rector refuses approval: the RS law allows the entry, the framework forbids it. Reading: framework st. 2 names no court order among the cases that open access, and its words cover a court-ordered entry; the criminal procedure codes are not in corpus and were not read (doubt 1 below): a reading that the framework cannot bar court-ordered measures removes this witness. RS čl. 7 st. 3 (arrest and rescue without an order, 'ako je to neophodno', an open term) is not formalized. Doubt, the State's competence (from MH-146, not decided here): education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities (čl. III st. 3 tač. a); no provision in corpus ranks a state framework law above entity law, so Lean proves no Prevails here and the conflict is genuine only in the sense that no reconciling rule decides it. The finding takes the framework law as binding on its own terms and is a defect only if it binds; a cross-check should keep this doubt in explanation. Cross-checked in MH-535 (BihLaw.Findings.Bih0330CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 23 st. 2 as a prohibition on police entry without the approval of the rector, the director or a person they authorised (the RS 'dozvola nadležnog organa' taken as the same fact), st. 3 as the only Exception (preventing or stopping a crime, 'neophodne mjere' dropped in both), RS čl. 7 st. 2 as a permission to enter on a court order, and both leave RS st. 3 (arrest, rescue) unformalized and use the same witness class: a court-ordered search for an offence already committed, the rector not approving, no crime being prevented or stopped. Differences, none of which removes the collision: the second module adds to the framework norm's scope a licensed institution (čl. 23 st. 1 'licenciranih') and the police, and to the RS norm's scope an RS institution, the police and the absence of the institution's permission; the first puts these in the situation type (its RS permission also covers entry with permission, which only widens it). Neither module sets `yields`: no clause of either act gives way to the other. Doubt (1) below (criminal procedure codes, not in corpus) is kept: a reading that a court order always opens access would remove this witness, but the framework's words name no such case and the RS law is no state law that could narrow it. The State's competence doubt is unchanged and decided by neither module; certified means proved twice from formal versions of the texts, not that the State could bind the entity in higher education. Candidate's analysis (MH-146): Candidate only, not formalized. Found in the sweep (the Brčko twin is MH-144 Brčko lead 12). Addressees: RS police officers, and the institution's management deciding on access. What each provision requires: framework čl. 23 st. 2 denies the police and other prosecuting organs access to a university or college without the approval of the rector, the director or a person they authorised; st. 3 allows necessary measures without it only to prevent a crime or stop one in progress. RS čl. 7 st. 2 lets police officers enter without the institution's permission on a court order; st. 3 lets them enter without permission or order where necessary to arrest the perpetrator of a crime or to save people and property. Witness: in a bribery investigation over examinations already held, a court orders a search of a faculty's offices at the University of Banja Luka; the rector refuses approval. RS čl. 7 st. 2 permits the police to enter on the order; framework čl. 23 forbids access without the rector's approval, and the exception of st. 3 does not apply (no crime is being prevented or stopped). The same for an arrest of a suspect of a completed crime who is in the building (RS st. 3). Why the framework binds here: čl. 63 st. 1 obliges RS laws on higher education to be harmonised with it; the cited framework article addresses the institutions themselves, not only the legislator. Whether the state was competent to bind entity higher-education law at all is a constitutional question not decided here; čl. 63 st. 2 leaves to RS law only matters the framework does not regulate. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) criminal procedure: the criminal procedure codes (not in corpus, not read) let courts order searches of any premises; a session may hold that a framework law on higher education cannot be read to bar court-ordered measures, and that RS čl. 7 only restates procedural law. That would reduce the framework norm to entry without an order, and the conflict would remain only for RS st. 3 (arrest, rescue). (2) Rescue of people and property is plausibly outside 'organi za gonjenje i sprečavanje krivičnih djela' acting as such. (3) Competence of the state over police matters in an education law. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. RS law as in corpus: 67/20 with 107/24 applied by hand (MH-240), checked against both gazette pages, not an official consolidated text. 107/24 did not change čl. 7.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0330",
+    "theorem": "BihLaw.Findings.Bih0330.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0330CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0330CrossCheck.conflict",
+      "issue": "MH-535"
+    }
+  }
+}

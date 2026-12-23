@@ -15,6 +15,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_findings  # noqa: E402
 
@@ -106,7 +108,7 @@ class Quotes(unittest.TestCase):
         self.assertTrue(check_findings.check_norms.quote_in("Rok je osam dana.", texts[0]))
 
     def test_every_finding_passes(self):
-        findings = json.loads((ROOT / "findings" / "findings.json").read_text(encoding="utf8"))
+        findings = findings_store.load(ROOT)
         corpus = check_findings.Corpus(ROOT / "corpus")
         out: list[str] = []
         for f in findings:

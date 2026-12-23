@@ -122,7 +122,7 @@ that bypass the kernel. `python3 scripts/audit/run.py` (in CI after `lake build`
 2. An audit of the built environment (`scripts/audit/Check.lean.tmpl`): every declaration of a `BihLaw`
    module depends on no axiom but Lean's standard three (`propext`, `Quot.sound`, `Classical.choice`);
    none is an axiom or unsafe (the compiler's own auxiliaries aside); opaque constants only from
-   `ALLOWED_OPAQUE` in `run.py`; and every theorem `findings.json` and `lint.json` name exists as a theorem.
+   `ALLOWED_OPAQUE` in `run.py`; and every theorem the findings and `lint.json` name exists as a theorem.
 
 **Axioms and open terms differ.** An axiom asserts a proposition without proof; every theorem may use it,
 and it shows only in `#print axioms`. `OpenTerm.Holds` is an opaque *constant*: it asserts nothing, so

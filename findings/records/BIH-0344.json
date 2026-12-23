@@ -1,0 +1,94 @@
+{
+  "id": "BIH-0344",
+  "title": "Director of a public preschool institution in the RS: appointed by the governing board (state Okvirni zakon čl. 37 st. 1) vs appointed and dismissed by the founder after a public competition (RS Zakon o predškolskom vaspitanju i obrazovanju čl. 86 st. 2, čl. 87 st. 8)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 37 st. 1",
+      "quote": "Direktora predškolske ustanove imenuje upravni odbor po postupku koji se određuje zakonima ili propisima Republike Srpske, kantona u Federaciji Bosne i Hercegovine i Brčko Distrikta i općim aktima predškolske ustanove."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "article": "čl. 86 st. 2",
+      "quote": "Direktora javne predškolske ustanove imenuje i razrješava osnivač na period od četiri godine i uz prethodno sproveden postupak javne konkurencije."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "article": "čl. 87 st. 8",
+      "quote": "Osnivač javne predškolske ustanove imenuje direktora."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "article": "čl. 94 st. 1",
+      "quote": "Predškolskom ustanovom čiji je osnivač Republika ili jedinica lokalne samouprave upravlja upravni odbor."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 36 st. 1",
+      "quote": "Organ upravljanja u javnoj predškolskoj ustanovi je upravni odbor."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 3",
+      "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 51",
+      "quote": "Republika Srpska, kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 37 st. 4",
+      "quote": "Direktora privatne predškolske ustanove imenuje osnivač."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-512 (BihLaw.Findings.Bih0344.conflict, genuine: state law against entity law, unsettled_of_order_ne). Situation: a preschool institution whose director is to be appointed, with one feature, whether it is public. Conduct: the organ that issues the act appointing the director, one value; the reading is that an appointment is one act of one organ, so naming two different organs leaves no conduct that honours both. 88/07 čl. 37 st. 1: the governing board appoints the director; it covers every preschool institution, and its st. 4 (the founder appoints the director of a private one) is encoded as its exception. The other norm: the founder after a public competition (RS čl. 86 st. 2, čl. 87 st. 8). The RS governing board, appointed by the founder (čl. 94 st. 2), is another organ than the founder, and its tasks (čl. 95) do not include appointing. Witness: a public preschool institution whose director's term ends. Doubt (2) of the candidate, the general delegation of 88/07 čl. 35 st. 1-2 ('nadležnosti tijela', 'organa rukovođenja'): not taken, because čl. 37 st. 1 names the appointing organ and leaves only the procedure ('po postupku') to the laws of the competent authorities; a cross-check that reads čl. 35 as governing removes the collision and keeps the finding a candidate. Doubt (3), whether the framework reaches only the choosing and not the formal act: the verb 'imenuje' is the same in both acts and the model's conduct is the appointing act. Doubt, the State's competence (from MH-146, not decided here): education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH, and powers not expressly given to them belong to the entities (čl. III st. 3 tač. a); no provision in corpus ranks a state framework law above entity or District law, so Lean proves no Prevails here and the conflict is genuine only in the sense that no reconciling rule decides it. The finding takes the framework law as binding on its own terms and is a defect only if it binds; until docs/roadmap.md settles how such a collision is treated, a cross-check should keep this doubt in explanation. Cross-checked in MH-518 (BihLaw.Findings.Bih0344CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read the appointment as one act issued by one organ (the conduct is the appointing organ), and both read the framework law's 'po proceduri'/'po postupku' as leaving the procedure, not the choice of the appointing organ, to the entity or District law, so neither module sets `yields` and the norms, of different legal orders, are never settled (unsettled_of_order_ne). Both encode 88/07 čl. 37 st. 4 (private institution) as the exception to st. 1, read the RS founder (the Republic or a local self-government unit, čl. 12 st. 3) as an organ other than the upravni odbor it appoints (čl. 94 st. 1, 2; čl. 95), and use a public institution founded by a local self-government unit as witness. Differences, none of which removes the collision: the second module adds to the RS norm's scope the public competition held ('uz prethodno sproveden postupak javne konkurencije', čl. 86 st. 2; čl. 87 st. 6) and the director's (not an acting director's, čl. 88 st. 1) appointment, and to the state norm's scope an institution registered for preschool education (88/07 čl. 3); the first leaves them implicit. The State's competence doubt above is unchanged and not decided by either module: both take the framework law as binding on its own terms and prove only that no reconciling rule decides the collision; Lean proves no Prevails. Certified means proved twice from formal versions of the texts, not that the State could bind the entity or District in education. Candidate's analysis (MH-146): Addressees: the founder (the Republic or a local self-government unit, RS čl. 12 st. 3) and the governing board of a public preschool institution. What each provision requires: 88/07 čl. 37 st. 1 names the governing board as the organ that appoints the director and leaves the procedure to RS law; čl. 36 st. 1 gives every public institution a governing board. RS čl. 86 st. 2 and čl. 87 st. 8 give the appointment (and dismissal, čl. 90 st. 1) to the founder after a public competition the founder runs (čl. 87 st. 6-7); the founder is fined if it appoints no director (čl. 111 st. 3 tač. 5). An RS public institution does have a governing board (čl. 94 st. 1-2), but its tasks (čl. 95) do not include appointing the director. Binding force: 88/07 čl. 3 obliges the competent education authorities of the RS, the cantons and Brčko District, and the institutions registered for preschool education, to apply and respect 'principe i norme utvrđene ovim zakonom'; čl. 51 obliged the RS, the cantons and the District to adopt harmonised laws within six months of its entry into force (21 November 2007, čl. 55); čl. 1 st. 2 forbids lowering its principles, aims and standards; čl. 53 st. 2 extends it to private institutions. Whether the State had the competence to bind them in preschool education is a constitutional question this draft does not decide. Witness: the mandate of the director of a kindergarten founded by a municipality ends in 2026. The founder announces the competition three months ahead and must appoint the director (RS čl. 87 st. 6-8). Under 88/07 the governing board appoints. One appointment, one appointing organ: an appointment by the founder is not one by the board, and the RS law gives the board no such power, so no conduct honours both. Priority rules considered: the two norms belong to different legal orders, so specialis and posterior (same order and rank) do not apply; neither act has an express clause ordering them (the entity law does not mention the framework law); no provision read here ranks the framework law above entity or District law, so superior does not settle it either. Whether the framework law prevails turns on the competence question above. The RS law (100/25, in force 26 November 2025) was enacted eighteen years after the framework law. Doubts a certify session must weigh: (1) the State's competence to fix organs of RS institutions. (2) 88/07 čl. 35 st. 1-2 leaves the competences of bodies and organs to the competent authorities' laws; a session may read čl. 37 st. 1 as subject to it, though its own words name the board. (3) The Brčko law has the same pattern (gradonačelnik appoints, Brčko čl. 38 st. 2), drafted separately; these are separate legal orders, each against the state law. Text: RS 100/25 with 59/26 applied by hand (MH-423; 59/26 did not touch these articles); 88/07 as published; neither is an official consolidated text.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0344",
+    "theorem": "BihLaw.Findings.Bih0344.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0344CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0344CrossCheck.conflict",
+      "issue": "MH-518"
+    }
+  }
+}

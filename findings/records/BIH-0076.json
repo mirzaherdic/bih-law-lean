@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0076",
+  "title": "Direct agreement not in the procurement plan: a special decision opening the procedure (ZJN čl. 17 st. 3–4) vs no written decision opening a direct agreement (ZJN čl. 18 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 17 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Izuzetno od stava (1) ovog člana, za nabavke koje nisu predviđene u planu nabavki ugovorni organ donosi posebnu odluku o pokretanju postupka javne nabavke kojom mijenja plan javnih nabavki."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 18 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "U postupku direktnog sporazuma ugovorni organ ne donosi odluku ili rješenje o pokretanju postupka u pisanoj formi."
+    }
+  ],
+  "explanation": "A contracting authority buys office supplies worth 2 000 KM by direct agreement (ZJN čl. 87 st. 3, čl. 90); the purchase is not in its procurement plan. čl. 17 st. 3 requires a special decision on opening the procurement procedure, which amends the plan and contains the plan's data (st. 4) and is published as an amendment to the plan (st. 7); čl. 18 st. 3 says that in a direct agreement the authority adopts no written decision on opening the procedure. Both paragraphs were written by 59/22 and neither refers to the other; their scopes cross (unplanned purchases; direct agreements), so neither is the special rule. Doubt: the čl. 17 decision is chiefly an amendment of the plan, and a reader may hold that it is not the 'odluka … o pokretanju postupka' that čl. 18 st. 3 dispenses with, or that it need not be in writing (a decision that amends a published plan hardly can be oral). The 2014 rulebook on direct agreement (90/14 čl. 4 st. 3) required a written decision, but 59/22 čl. 58 tač. b repealed it. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-313 (BihLaw.Findings.Bih0076): conduct is whether a written decision opening the procedure is adopted. The čl. 17 st. 3 decision is taken to be written: it holds the plan's data (st. 4), amends the published plan and is published on the portal (st. 5, 7), and čl. 2 tač. s calls 'u pisanoj formi' any readable, copyable expression in words or numbers, electronic ones included. Čl. 18 st. 3 is read as written ('ne donosi' as a rule, like 'donosi' in čl. 17 st. 3); read as a mere dispensation from čl. 18 st. 1 (an exception, no rule of its own), the collision disappears (`no_collision_if_dispensation`). The conditions cross (unplanned purchases; direct agreements), so `unsettled_within_act_of_incomparable`. Cross-checked in MH-314 (BihLaw.Findings.Bih0076CrossCheck, written before reading this module): the same two duties (čl. 17 st. 3 for every unplanned purchase, čl. 18 st. 3 for every direct agreement), crossing scopes, `unsettled_within_act_of_incomparable`. Both read the čl. 17 st. 3 decision as written (st. 4: the plan's data; st. 7: amendments of the plan published on the portal; the first module also cites čl. 2 tač. s, read in the corpus: 'u pisanoj formi' is any readable, copyable expression in words or numbers) and čl. 18 st. 3's 'ne donosi' as a rule, not a mere dispensation from st. 1. The cross-check notes that čl. 18 st. 3 uses the very words of čl. 17 st. 3 ('odluku … o pokretanju postupka') and is not limited to the st. 1 decision. Differences, none removing the conflict: the cross-check's situation also carries the value (witness: goods for 3 000 KM, the first: 2 000 KM); it has no counterpart of `no_collision_if_dispensation`. Certified on the reading of čl. 18 st. 3 as a rule; the doubt above (the plan-amending decision as something other than the decision čl. 18 st. 3 speaks of) stays.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0076",
+    "theorem": "BihLaw.Findings.Bih0076.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0076CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0076CrossCheck.conflict",
+      "issue": "MH-314"
+    }
+  }
+}

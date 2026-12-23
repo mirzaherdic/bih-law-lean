@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0353",
+  "title": "Vocational school boards: members from staff, founder, local community and parents with equal representation, applied to vocational schools by reference (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 3; Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 15 st. 1) vs members from staff, founders, parents, local community and the labour market, no equality rule (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 16 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 51 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Članovi školskog odbora biraju se iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, u skladu sa zakonom propisanom procedurom, a po principu ravnopravne zastupljenosti predstavnika navedenih struktura."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 16 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Članovi školskog odbora biraju se u skladu sa zakonom propisanim procedurama među uposlenima u školi, osnivačima škole, roditeljima, predstavnicima lokalne zajednice i tržišta rada."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 15 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Školom upravlja školski odbor, rukovodi direktor škole koji je izabran i djeluje u skladu sa čl. 50. do 52. Okvirnog zakona o osnovnom i srednjem obrazovanju u Bosni i Hercegovini."
+    }
+  ],
+  "explanation": "Lead 13 of documentation/leads/mh-144-education.md, weighed by the MH-146 reader A. Addressees: the authorities and procedures that choose the boards of secondary vocational and technical schools. What each provision requires: 18/03 čl. 51 st. 3 draws board members from four groups with equal representation. 63/08 čl. 16 st. 2 draws them from five groups (adding labour-market representatives) and says nothing of equality. 63/08 čl. 15 st. 1 says the board (or only the director: 'koji je izabran' may refer to either) is chosen and acts under 18/03 čl. 50-52, so a vocational school may seem bound by both lists. Witness considered: a vocational school's board with a labour-market member and unequal group sizes meets 63/08 čl. 16 st. 2 but not 18/03 čl. 51 st. 3. Text: 18/03 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). 63/08 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json).",
+  "rejected_reason": "Settled by specialis and posterior within the state legal order (not proved; rejected by prose). Both are state laws of the same rank; 63/08 (in force August 2008) is later than 18/03 (July 2003), and its čl. 16 st. 2 governs only the boards of institutions of secondary vocational education and training (63/08 čl. 1, čl. 2 tač. b), a strict part of the schools 18/03 čl. 51 covers. Both rules point to 63/08 čl. 16 st. 2. Inside 63/08, čl. 16 st. 2 is the special rule on the board's members against the general reference in čl. 15 st. 1. 18/03 itself anticipated a special law for these schools (čl. 59 st. 5).",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

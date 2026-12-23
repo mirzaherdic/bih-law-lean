@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0192",
+  "title": "Increase of pre-2018 pensions acquired on 31 July 1998: +10% for rights acquired 'do 31.07.1998.' (FBiH ZPIO čl. 140 st. 2) vs +5% for rights acquired 'od 31.07.1998.' (čl. 140 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 140 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili do 31.07.1998. godine, zakonski iznos penzije se povećava za 10%"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 140 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Korisnicima prava iz penzijskog i invalidskog osiguranja, koji su prava ostvarili od 31.07.1998. godine do 31.12.2007. godine, zakonski iznos penzije se povećava za 5%"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-134 (BihLaw.Findings.Bih0192.conflict, genuine within one act: the classes cross, genuine_of_one_act); cross-checked in MH-453 (see the end). Written as two class rules (BihLaw.Patterns.Numeric) on the day the right was acquired, in calendar days since 1 January 1970 (31 July 1998 is day 10 438, 31 December 2007 day 13 878), with the article's common condition that the right was acquired under the earlier regulations (st. 1); the outcomes are an increase of the statutory amount by 10 % (st. 2) and by 5 % (st. 3). 'Do 31.07.1998.' in st. 2 is read inclusive, as st. 3 must read its own 'do 31.12.2007.'. On the exclusive reading the classes are disjoint and nothing collides (no_collision_if_do_exclusive), so the finding rests on the inclusive reading. The collision is confined to rights acquired on 31 July 1998 (only_on_jul31). The 1998 law (29/98), whose date the boundary probably tracks, is not in corpus and was not read. Candidate analysis (MH-133): Addressee: the insurer, which determines the statutory amount ('zakonski iznos') of pensions acquired under earlier regulations. The increased amount is then adjusted 'po odredbama ovog zakona', so it carries forward into every later payment. St. 2: for rights acquired 'do 31.07.1998. godine' the statutory amount is increased by 10%. St. 3: for rights acquired 'od 31.07.1998. godine do 31.12.2007. godine' it is increased by 5%. Witness: a pension acquired from 31 July 1998 (for example, under the rule then in force, the first day after insurance ended on 30 July 1998). Both ranges contain that day. 'Do' is read inclusively, as st. 3 itself must read 'do 31.12.2007.' (otherwise 31 December 2007 belongs to no range). The amount can be increased by 10% or by 5%, not both. Applying both cumulatively (15.5%) matches neither. Priority rules considered: neither range contains the other, so there is no specialis. Neither paragraph has an 'izuzetno' or 'osim ako' clause. St. 1 (reached amount) is general to both and decides nothing. Doubts a certify session must weigh: (1) 'do' might be read exclusively ('until', not 'up to and including'). The same reading in st. 3 would leave 31 December 2007 outside both st. 3 and the act's later rules, which argues against it. (2) The boundary probably tracks the entry into force of the earlier law 29/98, which I have not read in corpus, so that law's date cannot settle the reading here. (3) The case is narrow (rights acquired on one day), but every affected pension still carries the difference. Text: not an official consolidated text. Čl. 140 as published in 13/18, unchanged by 90/21–6/26. Cross-check (MH-453): a second formalization (BihLaw.Findings.Bih0192CrossCheck), written from the claim and corpus/ and committed before the first module was opened, proves the same genuine duty conflict within one act (unsettled_within_act_of_incomparable: the bands cross) with the same conditions, reading and witness. Conditions in both: a beneficiary whose right was acquired under the regulations applied before the law (st. 1), the day of acquisition up to and including 31 July 1998 (st. 2) or from 31 July 1998 up to and including 31 December 2007 (st. 3); outcomes 10 % and 5 % of the statutory amount, not cumulative. Both read 'do' as inclusive because st. 3's own 'do 31.12.2007.' must be, and both prove the exclusive reading free of the collision (no_collision_if_do_exclusive; the cross-check's no_overlap_if_exclusive). Differences, none of legal weight: the cross-check counts days from 1 January 1998 (31 July 1998 is day 211, 31 December 2007 day 3651), the first module from 1 January 1970 (day 10 438 and 13 878; both counts checked to give the same dates); the cross-check writes the increase in whole percent, the first module in basis points through BihLaw.Patterns.Numeric; the first module sets enacted (irrelevant within one act). Both confine the collision to the one day (collide_iff; only_on_jul31). Certified.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0192",
+    "theorem": "BihLaw.Findings.Bih0192.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0192CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0192CrossCheck.conflict",
+      "issue": "MH-453"
+    }
+  }
+}

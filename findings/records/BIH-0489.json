@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0489",
+  "title": "Pravilnik o procedurama prinudne naplate poreznih obaveza čl. 33 st. 5 limits the liability of a transferee who knew that property was transferred to evade tax to the market value of the transferred property, while Zakon o Poreznoj upravi FBiH čl. 31 st. 1 makes such a transferee liable for the transferor's tax obligations without a limit.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 31 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Lice koje kupi ili primi na poklon imovinu (primalac) drugog lica (prenositelja) odgovorno je za porezne obaveze prenositelja, ako je znalo ili imalo razlog da zna da je prenositelj ovu imovinu prenio na primaoca u cilju izbjegavanja plaćanja porezne obaveze."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o procedurama prinudne naplate poreznih obaveza",
+      "gazette": "Službene novine Federacije BiH 50/02, 54/03, 31/11, 38/16, 69/17, 18/21, 30/24, 27/25",
+      "article": "čl. 33 st. 5",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/5c793-pravilnik-o-procedurama-prinudne-naplate-preciscen-27.pdf",
+      "quote": "Odgovornost primaoca je ograničena na tržišnu vrijednost prenesene imovine."
+    }
+  ],
+  "explanation": "Proved in MH-610 on the readings stated here. Found in MH-541. Situation: a trader in Zenica owes 100.000 KM of assessed income tax; after the assessment he gives his brother a flat worth 20.000 KM on the market, the brother knowing the gift is made so that the Tax Administration cannot seize it. Collection from the trader fails, and the collection service decides on the brother's liability (rulebook čl. 7, čl. 33 st. 2–4). Why it collides: Zakon o Poreznoj upravi FBiH čl. 31 st. 1 makes the transferee 'odgovorno … za porezne obaveze prenositelja' (100.000 KM); Pravilnik o procedurama prinudne naplate poreznih obaveza čl. 33 st. 5 limits the liability to the market value of the property (20.000 KM). Both fix the amount of the decision; no amount meets both wherever the debt exceeds the value (collide_iff). The kind is corrected from permission_conflict to duty_conflict: both norms are duties on the decision's amount ('ograničena na' is a ceiling); read from the transferee's side, the rulebook allows refusing payment above the value, which the law forbids, the same collision. Law čl. 31 st. 2 delegates to bylaws only 'Postupak dokazivanja' (the procedure of proof), not the extent; where the law caps a secondary liability it says so (čl. 30 st. 2: 'neće prelaziti iznos sredstava …'), and čl. 29 makes the director liable in full; čl. 95 st. 3: bylaws may not contradict the tax laws. Bylaw against its law, neither yields: unsettled_of_rank_ne. Readings: (1) čl. 31 st. 1 as written (Reading.literal): liability for the transferor's unpaid obligations, all of them. Read as liability to the extent of the value received (Reading.receivedValue), the usual measure of transferee liability, the cap only states the law and nothing collides (no_collision_on_receivedValue). (2) The rulebook's 'u svrhu utaje poreznih obaveza' restates the law's 'u cilju izbjegavanja plaćanja porezne obaveze' (čl. 33 st. 1 says 'prema članu 31. Zakona'); read as one condition. (3) The rulebook's subsidiarity (čl. 7) decides when the liability is established, not its extent; the witness is the decision after collection from the taxpayer failed. ZPU čl. 2 st. 1 orders the law against other laws, not against its own bylaw, and decides nothing here. Controls: value at least the debt (no_collision_if_value_covers), transferee who did not know (no_collision_if_not_knowing). Dates: rulebook čl. 33 is the 50/02 text (the amending rulebooks wrote čl. 17, 18, 38, 47–53, 64, 65, 69; 31/11 inserted čl. 53a and 27/25 wrote čl. 76–78 and 83–86b, both read again in MH-610). Low severity. Cross-check (MH-612): certified. A second module written without reading this one (BihLaw.Findings.Bih0489CrossCheck) proves the same genuine conflict (conflict; unsettled_of_rank_ne; control no_collision_of_le). Its witness (a debt of 100.000 KM, property worth 40.000 KM given to a transferee who knew it was done to evade tax) is of this module's witness class, and both read čl. 31 st. 1 as liability for the transferor's obligations in full (this module's Reading.literal), on the same grounds: čl. 30 st. 2 caps a secondary liability expressly and čl. 31 does not, and st. 2 delegates only the procedure of proof. Differences, none of which removes the conflict: (1) Modality: the cross-check reads the law as a permission (the Tax Administration may hold the transferee liable for the whole debt) against the rulebook's ceiling as a duty, the weaker premise; this module reads both as duties on the decision's amount and records the kind duty_conflict. Both collide exactly where the debt exceeds the value, so the conflict holds on either modality; the kind stays duty_conflict. (2) The cross-check keeps 'u cilju izbjegavanja plaćanja' (law) and 'u svrhu utaje' (rulebook) as two facts, the witness meeting both; this module reads them as one condition. Evasion is a case of avoiding payment, so the rulebook's case lies within the law's either way. (3) This module adds the subsidiarity step (rulebook čl. 7: the decision after collection from the taxpayer failed); the cross-check does not model it, and the witness meets it, so it changes no outcome.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0489",
+    "theorem": "BihLaw.Findings.Bih0489.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0489CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0489CrossCheck.conflict",
+      "issue": "MH-612"
+    }
+  }
+}

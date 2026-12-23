@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0318",
+  "title": "Pending criminal proceedings as a bar to applying for a school post: the law bars a person against whom proceedings are pending only for listed offences (RS Zakon o srednjem obrazovanju i vaspitanju čl. 102 st. 4, čl. 104 st. 1) vs the rulebook also bars proceedings for offences against dignity and morality and for non-sexual violence against a child or minor (Pravilnik o postupku za prijem u radni odnos u srednjoj školi čl. 5 st. 1 tač. 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 102 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Rad u školi ne može obavljati lice koje je pravosnažnom presudom osuđivano ili ako je protiv njega pokrenut krivični postupak za krivična djela učinjena protiv službene dužnosti, protiv polnog integriteta, seksualnog zlostavljanja i iskorištavanja djeteta, falsifikovanje javne isprave, nedozvoljena proizvodnja i promet opojnih droga, omogućavanje uživanja opojnih droga"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 104 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Poslove nastavnika može da obavlja lice koje, osim opštih uslova utvrđenih opštim propisom o radu, ispunjava i sljedeće posebne uslove:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку за пријем у радни однос у средњој школи и начину бодовања критеријума за пријем",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 5 st. 1 tač. 6",
+      "url": "https://web.archive.org/web/20260113132523id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20postupku%20prijema%20u%20radni%20odnos%20u%20srednj.%20skolama.pdf",
+      "quote": "Општи услови које кандидат треба да испуњава приликом пријављивања на јавни конкурс су: … увјерење да против њега није покренут кривични поступак за дјела учињена против достојанства личности, морала, службене дужности, полног интегритета, злостављања дјетета, полног и другог насиља над дјететом или малољетним лицем."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку за пријем у радни однос у средњој школи и начину бодовања критеријума за пријем",
+      "gazette": "Službeni glasnik Republike Srpske 24/19",
+      "article": "čl. 5 st. 1 tač. 4",
+      "url": "https://web.archive.org/web/20260113132523id_/https://vladars.rs/sr-SP-Cyrl/Vlada/Ministarstva/mpk/Documents/Pravilnik%20o%20postupku%20prijema%20u%20radni%20odnos%20u%20srednj.%20skolama.pdf",
+      "quote": "да није осуђиван правоснажном пресудом за кривична дјела учињена против достојанства личности, морала, службене дужности, трговине људима, злостављања дјетета, полног и другог насиља над дјететом или малољетним лицем, злоупотребе опојних средстава,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Krivični zakonik Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 64/17, 104/18 (Odluka Ustavnog suda), 15/21, 89/21, 73/23, 105/24 (Odluka Ustavnog suda), 19/25, 31/25, 85/25 (Odluka Ustavnog suda), 92/25, 25/26, 78/26",
+      "article": "čl. 187 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Krivicni%20zakonik%20Republike%20Srpske_la.zip",
+      "quote": "Roditelj, usvojilac, staralac ili drugo lice koje zlostavlja dijete ili ga prinuđava na pretjeran rad ili rad koji ne odgovara uzrastu maloljetnog lica ili na prosjačenje, ili ga iz koristoljublja navodi na vršenje drugih radnji koje su štetne za njegov razvoj, kazniće se kaznom zatvora od šest mjeseci do pet godina."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-586 (BihLaw.Findings.Bih0318.conflict, genuine: bylaw against law, unsettled_of_rank_ne). Situation: a candidate for a vacant teacher's post in an RS public secondary school filled by public competition, who meets every other condition, and the offence for which criminal proceedings are pending against him; conviction and the register as fields. Conduct: whether the school employs him. Law čl. 104 st. 1 is read as a permission (as in BIH-0317) with čl. 102 st. 4 as its exception; the rulebook's čl. 5 st. 1 tač. 6 with čl. 7 st. 2, čl. 20 st. 1 and law čl. 108 st. 3 as a duty not to employ a candidate against whom proceedings are pending for an offence of its list. Witness offence, from the Criminal Code now in corpus (MH-584): zapuštanje i zlostavljanje djeteta, KZ čl. 187 st. 2 (a parent or other person who 'zlostavlja dijete'), in GLAVA XVI (against marriage and family): outside the law's offences against official duty (GLAVA XXV), against sexual integrity (GLAVA XIV) and of sexual abuse and exploitation of a child (GLAVA XV), and neither forgery of a public document nor a drug offence; inside the rulebook's 'злостављања дјетета', the offence's own name. This replaces the bodily-harm witness the candidate suggested, whose place under 'другог насиља над … малољетним лицем' would need a reading. Witness: proceedings under čl. 187 st. 2 are pending against a qualified candidate for a physics post (abuse of his own child, non-sexual); he has no conviction and is not in the register. Doubts weighed: (1) the law's list as a minimum the procedure may extend: not taken; 'ne može obavljati lice …' sets a bar, čl. 108 st. 5 gives the minister procedure and scoring, and the law writes a wider bar where it wants one ('protiv koga se vodi krivični postupak' for the founder of a private school, čl. 19 st. 2; the same list for the director, čl. 129 st. 2 tač. 3). A school's own act under Zakon o radu čl. 26 is kept as a field (true in the witness). (2) answered from the Criminal Code as above. (3) the rulebook's omission of forgery and drugs collides with nothing (control no_collision_forgery). Offences the module does not place (the rulebook's 'достојанства личности, морала', chapter names of the former code) are kept outside the rulebook's list, which can only remove collisions. Cross-checked in MH-592 (BihLaw.Findings.Bih0318CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls no_collision_sexual_integrity, no_collision_no_proceedings), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict on the same witness offence, abuse of a child by a parent or other person (KZ RS čl. 187 st. 2, GLAVA XVI, against marriage and family), with proceedings pending against a candidate who meets every other condition, has no conviction and is not in the register; both read law čl. 102 st. 4 as a closed list and as an exception to the permission of čl. 104 st. 1, and place čl. 187 st. 2 outside each of its items (official duty, sexual integrity, sexual abuse and exploitation of a child, forgery, the two drug offences) and inside the rulebook's 'злостављања дјетета' (čl. 5 st. 1 tač. 6), encoded as a duty not to admit or employ. Differences, none of which matters: the conduct ('admitted to the selection' against 'employed through the competition'); the cross-check keeps the conviction as an offence (barred only for the law's offences) where the first module has one field for a barring conviction; the cross-check places an offence 'against dignity or morality' on the rulebook's list, which the first module leaves unplaced (as 'other', outside it), and neither witness depends on it; the first module also cites čl. 19 st. 2 and čl. 129 st. 2 tač. 3 of the law in support of the closed-list reading, and adds the forgery control (the rulebook's omission collides with nothing). Candidate's analysis (MH-146): Addressees: the hiring committee and director of a public secondary school, and candidates for posts of teacher, professional associate, secretary and accountant (rulebook čl. 2). What each provision requires: the law (čl. 102 st. 4 as replaced by 55/23) bars from work in a school a person against whom criminal proceedings are pending for offences against official duty, against sexual integrity, sexual abuse and exploitation of a child, forgery of a public document, and two drug offences; otherwise a person who meets the conditions of čl. 104 st. 1 (or čl. 105 st. 2, čl. 124) may do the work. The rulebook (24/19, not adapted to 55/23) makes the absence of pending proceedings for a different list a general condition for applying: offences 'против достојанства личности, морала', 'злостављања дјетета, полног и другог насиља над дјететом или малољетним лицем' (tač. 6). Witness: criminal proceedings are pending against a candidate for a physics post for a non-sexual offence of violence against a 16-year-old (for instance bodily harm in a fight). The RS Criminal Code is now in corpus in part (MH-584: corpus/rs/krivicni-zakonik-republike-srpske, 64/17 with its amendments to GLAVA XI, XII, XIV, XV, XVI and XXV; the chapters on forgery of documents and on drugs are not ingested), so a certify session can name the offence there: e.g. tjelesna povreda (čl. 131 st. 1) in GLAVA XII 'Krivična djela protiv života i tijela', outside GLAVA XIV (protiv polnog integriteta), GLAVA XV (seksualnog zlostavljanja i iskorištavanja djeteta) and GLAVA XXV (protiv službene dužnosti); čl. 123 st. 1 tač. 7 defines a child victim as a person under eighteen and the code defines no 'maloljetno lice'; čl. 187 st. 2 (zlostavljanje djeteta) and čl. 190 st. 3 (domestic violence against a child), in GLAVA XVI, are offences to weigh against the rulebook's 'злостављања дјетета'. The law does not bar him; the rulebook excludes his application. The pending-proceedings bar is used for the witness because it is unambiguous: in čl. 102 st. 4 the words 'za krivična djela …' may qualify only the proceedings, so that any conviction bars (then the rulebook's conviction list in tač. 4, which adds 'трговине људима', is narrower than the law and collides with nothing). Priority rules considered: superior decides for the law and does not settle; specialis and posterior do not reach across ranks; the law's bar is a list of offences with no power for the minister to extend it, and čl. 108 st. 5 empowers the minister to regulate procedure and scoring. The rulebook's lists use chapter names of the former criminal code ('достојанства личности и морала'), which makes their reach uncertain. Doubts a certify session must weigh: (1) The law's čl. 102 st. 4 may be read as a minimum that the hiring procedure may extend in the interest of pupils; its wording ('ne može obavljati lice …') sets a bar, not a list of permitted bars. (2) The witness offence must be checked against the Criminal Code (in corpus in part since MH-584). (3) The rulebook also omits 'falsifikovanje javne isprave' and the drug offences of the law; that omission collides with nothing, because the law's bar applies directly. Text: the law as in corpus: 41/18 with 35/20, 92/20, 55/23 and 59/26 applied by hand (not an official consolidated text); the hiring rulebook 24/19 as signed, the Ministry's own copy, not checked against the gazette page, not amended since (meta.json). MH-580: the RS Krivični zakonik is still not in corpus. It is 64/17 with ten later amending laws and Constitutional Court decisions, among them 92/25, whose text was not found. Its ingest is filed as MH-584, with the sources found (the National Assembly's adopted texts, the BiH Prosecutor's Office copy of 64/17). MH-584: ingested in part (the six chapters above, 63 articles, with 15/21, 73/23, 31/25 and the Constitutional Court's U-73/23 applied); 92/25 is the Zakon o prestanku važenja zakona, which repeals the code's supplement 19/25 (čl. 278a), a chapter not ingested.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0318",
+    "theorem": "BihLaw.Findings.Bih0318.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0318CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0318CrossCheck.conflict",
+      "issue": "MH-592"
+    }
+  }
+}

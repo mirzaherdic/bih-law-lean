@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0368",
+  "title": "Student who missed 45 ECTS: right to enrol in the next year with up to 15 ECTS or two courses carried over (RS Zakon o visokom obrazovanju čl. 75 st. 2) vs a student who does not meet the conditions for the next year repeats it (čl. 75 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 75 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zak_o_visokom_obrazovanju_hp_la.zip",
+      "quote": "Student koji nije ostvario uslove za upis naredne godine studija iz stava 1. ovog člana, ima pravo upisa naredne godine sa pravom prenosa 15 ECTS bodova, bez obzira na to koliko je predmeta iskazano brojem bodova koji se prenose ili sa pravom prenosa najviše dva predmeta, bez obzira na to sa koliko bodova su iskazani ti predmeti."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 75 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zak_o_visokom_obrazovanju_hp_la.zip",
+      "quote": "U slučaju da student ne ispuni uslove za upis naredne godine studija, obnavlja godinu i ima pravo da prati nastavu i polaže ispite iz naredne godine studija do broja ECTS bodova koje je ostvario u prethodnoj godini studija."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 75 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat_zakon_o_izmj_i_dop_zak_o_visokom_obrazovanju_hp_la.zip",
+      "quote": "Student stiče uslove za upis naredne godine studija ako je u studijskoj godini u koju je upisan ostvario najmanje 45 ECTS bodova."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 143",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Student koji nije ostvario uslov za upis naredne godine studija iz člana 75. stav 1. ovog zakona ima pravo upisa naredne godine pod uslovima:"
+    }
+  ],
+  "explanation": "Drafted from lead 1 of 'RS Zakon o visokom obrazovanju, čl. 75–152' (mh-144-education.md); rejected by the reader. Addressees: the institution enrolling the student and the student. In words both paragraphs have the same trigger: st. 2 'nije ostvario uslove za upis naredne godine studija iz stava 1.', st. 3 'ne ispuni uslove za upis naredne godine studija'. A student with 40 ECTS and two courses outstanding would, read literally, both have the right to enrol in the next year (st. 2) and have to repeat (st. 3). History: in 67/20 the repeat rule was čl. 75 st. 2, and the carry-over existed only as the transitional rule of čl. 143 (2020/21: 25 ECTS or three courses; 2021/22 and 2022/23: 15 ECTS or two courses). 107/24 made the second scheme permanent as st. 2 and moved the repeat rule, unchanged, to st. 3. A drafting oddity, not recorded: in a year worth at least 60 ECTS (čl. 15 st. 3, čl. 16 st. 1), a student with fewer than 45 ECTS has at least 16 outstanding. So the first limb of st. 2 (15 ECTS 'bez obzira na to koliko je predmeta') seems usable only where the ECTS earned 'u studijskoj godini' are counted per academic year, as for a repeater. The second limb (two courses) is the working one. Text: the 67/20 act with 107/24 applied by hand as recorded in meta.json (not an official consolidated text); the 67/20 and 107/24 wordings were compared in the adopted texts kept from MH-240. Coordinator's note (MH-146): the earlier 67/20 wordings cited here were read in the National Assembly's adopted texts of 67/20 and 107/24 that the ingest session MH-240 used, which are not in corpus/ (corpus/ holds the act with 107/24 applied and the edit list scripts/corpus/amendments/rs-zakon-o-visokom-obrazovanju.json, which gives the new wordings only). The collision rests on the current text in corpus/ alone; the history is context, not verified against corpus/.",
+  "rejected_reason": "Settled by lex specialis within the article (not proved; rejected by prose). St. 2 grants enrolment in the next year only within the carry-over it allows ('sa pravom prenosa 15 ECTS bodova … ili sa pravom prenosa najviše dva predmeta'). A student whose outstanding obligations fit one of the limits is a strict subset of the students who missed the conditions of st. 1, and for them st. 2 prevails. St. 3 keeps every student whose outstanding obligations exceed both limits. The history confirms the reading: 67/20 had the same repeat rule beside the transitional carry-over of čl. 143, which used the same words. 107/24 made the carry-over permanent and kept the repeat rule as the residue. A session that reads the carry-over limits as the content of the right, not as its condition, would find identical scopes and could reopen the pair.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0486",
+  "title": "Pravilnik o mišljenjima Porezne uprave čl. 24 st. 3 tač. b) (specific opinions) and čl. 17 st. 1 tač. b) (advance opinions) forbid the Tax Administration to give a taxpayer any opinion or answer on a question while an inspection, assessment, appeal or court proceeding on it is pending, while Zakon o Poreznoj upravi FBiH čl. 96 st. 1 obliges it, at the taxpayer's request, to give opinions and answers on the application of the tax regulations, with no exception.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 96 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Porezna uprava dužna je, na zahtjev poreznih obveznika, davati mišljenja i odgovore na pitanja u vezi sa primjenom propisa kojima se reguliraju porezi, doprinosi i takse, a za čiju naplatu i kontrolu je nadležna."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o mišljenjima Porezne uprave",
+      "gazette": "Službene novine Federacije BiH 32/24, 67/24",
+      "article": "čl. 24 st. 3 tač. b",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/9850f-pravilnik-o-misljenjima-porezne-uprave.pdf",
+      "quote": "b) je u toku ili inspekcijski nadzor ili postupak pred drugostepenim organom ili sudom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o mišljenjima Porezne uprave",
+      "gazette": "Službene novine Federacije BiH 32/24, 67/24",
+      "article": "čl. 24 st. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/9850f-pravilnik-o-misljenjima-porezne-uprave.pdf",
+      "quote": "(3) Specifično porezno mišljenje ne može biti izdato ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o mišljenjima Porezne uprave",
+      "gazette": "Službene novine Federacije BiH 32/24, 67/24",
+      "article": "čl. 17 st. 1 tač. b",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/9850f-pravilnik-o-misljenjima-porezne-uprave.pdf",
+      "quote": "b) se Zahtjev za prethodno porezno mišljenje odnosi na predmet započetog nadzora ili razreza ili predmet sudskog postupka, ili postupka povodom pravnih lijekova u kojem sudjeluje podnosilac zahtjeva kao stranka;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o mišljenjima Porezne uprave",
+      "gazette": "Službene novine Federacije BiH 32/24, 67/24",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/9850f-pravilnik-o-misljenjima-porezne-uprave.pdf",
+      "quote": "(2) Specifično porezno mišljenje predstavlja odgovor Porezne uprave koji je informativnog karaktera i nije obavezujući za organizacione jedinice Porezne uprave."
+    }
+  ],
+  "explanation": "Proved in MH-610 on the readings stated here. Found in MH-541. Situation: a company in Mostar is under a field inspection of its 2024 profit tax, which examines the consultancy fees it booked in 2024; in March 2025 it asks the Odsjek za porezna mišljenja in writing whether those fees are a recognised expense. Why it collides: Zakon o Poreznoj upravi FBiH čl. 96 st. 1 makes it a duty ('dužna je') to give opinions and answers on the taxpayer's request; Pravilnik o mišljenjima Porezne uprave čl. 24 st. 3 tač. b says the specific opinion, which čl. 24 st. 2 calls the PU's 'odgovor', 'ne može biti izdato' while an inspection, appeal or court case is pending (with čl. 28 st. 1 and 4: on the question asked). The fees were booked, so only a specific opinion can answer: an advance opinion is by definition on a transaction that has not happened (čl. 6 st. 1, čl. 16 st. 1, čl. 17 st. 1 tač. a; for the subject of an inspection also čl. 17 st. 1 tač. b), and the general opinion is the Ministry's, on the PU's initiative (čl. 6 st. 2, čl. 31). Answering and not issuing cannot both be done (two duties). Bylaw against its law, neither yields: unsettled_of_rank_ne. Readings: (1) čl. 96 as written (Reading.literal): st. 1 a duty owed on each request; st. 2 delegates 'način i postupak davanja mišljenja' (manner and procedure), not grounds for refusal; čl. 95 st. 3 bars bylaws contrary to the tax laws. Read broadly (Reading.procedureIncludesBars), 'način i postupak' takes in admissibility conditions such as a pending proceeding on the question, and nothing collides (no_collision_on_procedureIncludesBars); the bar serves an evident purpose (not to prejudge a pending inspection), but the law states no exception. (2) The law's answer is given in one of the rulebook's forms (čl. 1 st. 1, 4, 6, 24 st. 2, 25 'zahtjev za odgovor'). (3) Tač. b read narrowly with čl. 28 (the proceeding concerns the question asked) still covers the witness. The formal conflict is law čl. 96 st. 1 against čl. 24 st. 3 tač. b on a question about a transaction that has happened. On a question about a planned transaction an advance opinion would also meet the law (no_collision_if_planned); there čl. 17 st. 1 tač. b and čl. 24 st. 3 tač. b bar both forms together, a collision of three norms that is not formalized. ZPU čl. 2 st. 1 (priority of the law's provisions on 'porezna mišljenja' over other laws) does not order the law against its own bylaw. Control: nothing pending (no_collision_if_nothing_pending). Dates: the rulebook is 32/24 (67/24 replaced only the form), applied from 1 June 2024; law čl. 96 as consolidated. Low severity. Cross-check (MH-612): certified. A second module written without reading this one (BihLaw.Findings.Bih0486CrossCheck) proves the same genuine conflict between law čl. 96 st. 1 and rulebook čl. 24 st. 3 tač. b (conflict; unsettled_of_rank_ne; control no_collision_no_inspection). Its witness (a company under a profit-tax inspection asks how an item under inspection is treated, a transaction that has happened) is this module's witness, and both read čl. 96 st. 2 ('način i postupak') as delegating manner and procedure, not grounds for refusing (this module's Reading.literal), and both tie the pending inspection to the question asked (čl. 28 st. 1). Differences, none of which removes the conflict: (1) Conduct: this module separates the forms of answer (specific opinion, advance opinion) and shows that on a question about a past transaction only the specific opinion is open; the cross-check has one flag ('answers') and reaches the same point by reading čl. 5 (every advice to a taxpayer on its own situation is a tax opinion) with čl. 6 and čl. 24 st. 1–2 (the answer to a concrete question is the specific opinion, or for an intended transaction the advance opinion; the general opinion is the Ministry's). (2) The cross-check adds conflict_advance (law against čl. 17 st. 1 tač. b for an intended transaction under inspection); with its single flag it reads tač. b as barring any answer, while this module rightly notes that a specific opinion would also be open there and is barred by čl. 24 st. 3 tač. b, so that case is the law against both bars together (three norms). The finding rests on conflict alone, as recorded. (3) This module states the broad reading (Reading.procedureIncludesBars, no collision); the cross-check rejects it for the same reason (the law states no exception, and st. 2 delegates only manner and procedure).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0486",
+    "theorem": "BihLaw.Findings.Bih0486.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0486CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0486CrossCheck.conflict",
+      "issue": "MH-612"
+    }
+  }
+}

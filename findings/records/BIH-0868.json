@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0868",
+  "title": "Legal personality of a scientific institute within a university: a scientific institute, a research unit of the university, may have the status of a legal person set by the founding act (Kanton 10 Zakon o visokom obrazovanju čl. 65 st. 3, 5) vs from one year after the framework law's entry into force the units of a higher education institution have no legal personality independent of the institution (Okvirni zakon o visokom obrazovanju čl. 20 st. 1–2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 65 st. 5",
+      "quote": "Znanstveni institut može imati status pravne osobe što se utvrđuje osnivačkim aktom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 65 st. 3",
+      "quote": "Znanstveni institut je znanstveno istraživačka ustrojbena jedinica sveučilišta koja obavlja fundamenta1na, primijenjena i razvojna istraživanja iz odgovarajućeg znanstvenog područja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 20 st. 2",
+      "quote": "S ciljem promocije i osiguranja integracije akademskog, finansijskog i prostornog planiranja i razvoja ustanove, godinu dana nakon stupanja na snagu ovog zakona, takve jedinice neće imati pravni subjektivitet nezavisno od ustanove."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 20 st. 1",
+      "quote": "Statut visokoškolske ustanove predviđa organizacionu strukturu unutar ustanove koju čine jedinice koje mogu biti fakulteti, instituti, centri, akademije ili škole."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). ('fundamenta1na' is the file's slip for 'fundamentalna'.) Addressees: the founders of a university under the act (čl. 2 st. 1), who adopt or amend its founding act, and the registering court. Kanton 10 čl. 65 st. 4 denies units legal personality ('Ustroj bene jedinice ne mogu imati status pravne osobe', as printed) and st. 5 makes the scientific institute, a unit by the definition of st. 3, the exception; čl. 157 st. 1 shows such institutes exist ('znanstvene ustroj bene jedinice (instituti) i druge pravne osobe u sastavu Sveučilišta'). The framework (čl. 20 st. 1–2) lists institutes among the units and from one year after its entry into force (August 2008, reckoned, before the Kanton 10 act) gives them no legal personality independent of the institution. Witness: in 2026 the founders amend the founding act so that a scientific institute of the university is a legal person: Kanton 10 allows it, the framework forbids it. Twin of BIH-0791 (ŽZH, same words); shape of BIH-0566 (Posavski) and BIH-0757 (SBK). Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields to the other; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings (MH-149). Doubts (as BIH-0566): 'nezavisno od ustanove' may be read as allowing a personality dependent on the institution; 'osnivačkim aktom' as the founding act of a separate person; binding force.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

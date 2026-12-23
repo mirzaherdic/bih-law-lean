@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1192",
+  "title": "Person aged 16 without finished primary school who has lived in Zapadnohercegovački kanton for less than a year: the budget funds primary education for adults only for those resident at least a year, and participants bear the costs (Zakon o obrazovanju odraslih čl. 31 st. 1, čl. 30 st. 1) vs primary education is provided free of charge to every child, a child being anyone under 18 (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 5–6)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/15",
+      "article": "čl. 30 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/07/Zakon-o-obrazovanju-odraslih.pdf",
+      "quote": "Troškove pohađanja obrazovanja odraslih snose polaznici, poslodavac kod kojega je uposlen ili Zavod za zapošljavanje, a mogu i drugi subjekti sukladno mogućnostima"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 5",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obavezno obrazovanje je besplatno. Besplatno osnovno obrazovanje osigurava se svoj djeci."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 6",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Dijete u smislu ovog zakona je svaka osoba do navršene osamnaeste godine života."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/15",
+      "article": "čl. 31 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/07/Zakon-o-obrazovanju-odraslih.pdf",
+      "quote": "sredstva za troškove izvođenja programa osnovnog obrazovanja odraslih za sve polaznike do 18 godina života, koji imaju prebivalište u Županiji Zapadnohercegovačkoj najmanje godinu dana"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/15",
+      "article": "čl. 2 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2025/07/Zakon-o-obrazovanju-odraslih.pdf",
+      "quote": "Odrasli u smislu ovoga Zakona su osobe starije od 15 godina, koje nisu redoviti učenici."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 20 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obrazovanje odraslih detaljnije će biti regulirano zakonima entiteta, kantona i Brčko Distrikta Bosne i Hercegovine, u skladu s principima i standardima definiranim ovim zakonom."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Twin of BIH-0988 (Zeničko-dobojski). Addressees: the canton as educational authority and the institution that runs primary education for adults. A person over 15 who is not a regular pupil is an adult (čl. 2 st. 2). The budget funds the programme for participants up to 18 with at least a year of residence; the others, or an employer or the employment service, bear the costs (čl. 30 st. 1). The framework law provides free primary education to all children, and a child is anyone under 18. Witness: a person of 16 who left school in the eighth grade moves from Mostar to Ljubuški in June 2026 and enrols in September in primary education for adults for a fee. Doubts: (1) framework čl. 20 leaves adult education to the cantons, but in line with its principles and standards; (2) čl. 31 is what the budget must hold and does not forbid funding others; the clash is between the permission to charge and the state duty; (3) the child might return to a regular primary school free of charge; (4) the binding force of the framework law, as for BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih (17/15, gazette pages; no amending act found); corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

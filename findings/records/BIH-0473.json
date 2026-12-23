@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0473",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 37 st. 2 says that a financial institution which withdraws its lawsuit, enforcement motion or bankruptcy claim shall not increase its tax base for previously deducted impairments that still meet Zakon o porezu na dobit čl. 16, while čl. 22 st. 1 of the law puts written-off receivables under čl. 16 into the tax base when the creditor withdraws.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 22 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Sva otpisana potraživanja iz čl. 16. i 17. ovog zakona koja su bila iskazana kao porezno priznat rashod, a koja se kasnije naplate ili za koja povjerilac povuče tužbu ili prijedlog za izvršenje ili prijavu u stečajnu ili likvidacijsku masu, ulaze u poreznu osnovicu poreznog obveznika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 37 st. 2",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "porezni obveznik neće uvećati poreznu osnovicu za te rashode ukoliko ti rashodi ispunjavaju uslove iz člana 16. Zakona."
+    }
+  ],
+  "explanation": "Proved in MH-610 on the readings stated here. Found in MH-541. The twin of BIH-0472 (rulebook čl. 39 st. 2 and law čl. 17). Situation: a bank in Sarajevo lent 200.000 KM to a company; the exposure defaulted in 2023, the bank assigned it to credit-risk level 3 under the Banking Agency's decision and impaired it in full, a recognised expense in its 2023 tax balance under FBiH Zakon o porezu na dobit čl. 16 st. 1, and filed an enforcement motion. In April 2025, finding no assets, it withdraws the motion; the exposure stays at level 3 and impaired. Why it collides: law čl. 22 st. 1 puts 'Sva otpisana potraživanja iz čl. 16. i 17.' that were recognised into the base when the creditor withdraws the lawsuit, enforcement motion or bankruptcy claim, with no exception; rulebook čl. 37 st. 2 says the financial institution 'neće uvećati poreznu osnovicu' where the impairment still meets law čl. 16. Increasing and not increasing cannot both be done (two duties). Bylaw against its law (delegation čl. 60 st. 1: the base, procedures and 'druga pitanja od značaja za primjenu', no leave for exceptions to čl. 22), neither yields: unsettled_of_rank_ne. Readings: (1) 'neće uvećati' is a duty (Modality.duty): čl. 37 uses the indicative for every one of its commands ('uvećava', 'ne ulazi', 'će uvećati' in st. 1, 3, 4), its two sentences in st. 2 fix the base in both cases, the second ('U suprotnom … uvećat će') a duty beyond doubt; where the rulebook only lifts a duty it says 'osim u slučaju' (čl. 39 st. 2); so the kind stays duty_conflict. Read as a permission not to increase, it still collides with the literal law (conflict_on_permission). (2) Law čl. 22 st. 1 as written (Reading.literal): every recognised write-off of čl. 16 and 17 enters the base on withdrawal. Read by its purpose, as reversing only a deduction whose ground withdrawal removed (Reading.groundLost), nothing collides (no_collision_on_groundLost); but for čl. 16 the ground is the risk level, never a lawsuit, so that reading would leave the law's express words 'povuče tužbu …' without effect for čl. 16 write-offs. (3) 'uslove iz člana 16. Zakona' are law čl. 16 st. 1 (15/20 text: accounting rules, credit-risk level 3) at the time of the withdrawal. (4) No new deduction follows the increase in the same period, so the outcomes differ by the amount. Zakon o Poreznoj upravi FBiH čl. 2 st. 1 has no provision on the base or write-offs and does not decide the case. Controls: impairment no longer meeting čl. 16 (no_collision_if_article16_lost; the rulebook's second sentence then requires the increase), not a financial institution (no_collision_if_not_financial), no withdrawal (no_collision_without_withdrawal). Dates: rulebook čl. 37 is the 88/16 text (no amending rulebook names it); law čl. 22 is 15/16, čl. 16 st. 1 the 15/20 text; both govern in 2025. Low severity. Cross-check (MH-612): certified. A second module written without reading this one (BihLaw.Findings.Bih0473CrossCheck) proves the same genuine conflict (conflict; unsettled_of_rank_ne; controls no_collision_otherwise for the rulebook's second sentence, no_collision_not_written_off). Its witness (a bank withdraws its enforcement motion on a written-off loan whose level-3 impairment it deducted earlier and which still meets čl. 16) is a case of this module's witness, and both read law čl. 22 st. 1 as written (this module's Reading.literal) and 'neće uvećati' as a duty. Differences, none of which removes the conflict: (1) the cross-check encodes two more conditions of čl. 22 st. 1, that the receivable is 'otpisano' (written off) and that it is one 'iz čl. 16. i 17.'; this module's law scope has only 'deducted earlier' and 'withdrawn', treating the čl. 16 impairment as the write-off. The law's own words 'otpisana potraživanja iz čl. 16.' name čl. 16, which deducts impairments, so a čl. 16 impairment is what the law calls a write-off; the cross-check's witness meets both conditions and falls under this module's scope, so the omission only widens this module's law norm and changes no outcome. (2) This module also proves the conflict on the permission reading of 'neće uvećati' (conflict_on_permission) and states the purposive reading (Reading.groundLost, no collision); the cross-check states neither, and agrees that the purposive reading would leave 'povuče tužbu …' without effect for čl. 16. (3) Conduct: the same flag (whether the base is increased).",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0473",
+    "theorem": "BihLaw.Findings.Bih0473.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0473CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0473CrossCheck.conflict",
+      "issue": "MH-612"
+    }
+  }
+}

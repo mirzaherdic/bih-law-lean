@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0827",
+  "title": "Appeal against the teachers' council's decision imposing a council reprimand, a transfer to another class or school, or exclusion from secondary school: 15 days 'ako zakonom nije drugačije određeno' (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs 'u roku od tri dana od dana dostavljanja rješenja', the board dismissing a late appeal (Kanton Sarajevo Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 95 st. 1, 2, 3 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "article": "čl. 227 st. 1",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 95 st. 2",
+      "quote": "Na rješenje o izricanju odgojno-disciplinskih mjera iz stava (1) ovog člana, učenik, odnosno njegov roditelj može izjaviti žalbu školskom odboru škole u roku od tri dana od dana dostavljanja rješenja."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 95 st. 3 tač. a",
+      "quote": "odbacuje žalbu kao nedopuštenu, neurednu ili neblagovremenu"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "article": "čl. 95 st. 1",
+      "quote": "Odgojno-disciplinske mjere iz člana 94. stav (2) tač. d), e), f) i g) ovog zakona izriče nastavničko vijeće posebnim rješenjem."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressee: the school board deciding an appeal of a pupil or parent against the teachers' council's 'posebno rješenje' imposing one of the measures of KS čl. 94 st. 2 tač. d to g (KS čl. 95 st. 1–3); the board's decision is final, an administrative dispute lies against it (st. 5). Witness: a secondary pupil is excluded ('isključenje iz srednje škole', čl. 94 st. 2 tač. g) by a decision delivered on Monday 2 March 2026; the parent appeals on Friday 6 March. KS: the three days ended on 5 March; the board must dismiss the appeal as late (st. 3 tač. a) and the exclusion becomes final. ZUP: the appeal is in time (to 17 March) and the board must decide it on the merits (ZUP čl. 236 st. 1–2). No decision of the board honours both. Why the ZUP applies: ZUP čl. 1 st. 3 binds institutions ('ustanove') deciding in administrative matters under public powers entrusted by law, as a public school does when it decides a pupil's status by 'rješenje' with a second instance and an administrative dispute (KS čl. 95 st. 1, 5); the KS act has no clause applying or excluding the ZUP. Priority: different legal orders (the Federation and the Canton), so neither specialis nor posterior orders them; the ZUP period yields 'ako zakonom nije drugačije određeno'. Whether a cantonal law is such a 'zakon' is the open question set out in BIH-0381 (USK, the same measures and three days): ZUP čl. 2 allows deviations 'samo izuzetno, posebnim federalnim zakonom' and čl. 1 st. 2 lets cantonal bodies adopt only supplementary rules; čl. 222 st. 2 leaves the right of appeal against first-instance decisions of cantonal institutions under cantonal laws to cantonal law. If 'zakonom' is read with čl. 2 as a federal law only, the collision is genuine; if any law, the express clause settles it and a certify session rejects it with a Settled theorem. The group (BIH-0381, BIH-0382 and this one) waits for one reading. Whether the Federation could bind cantonal procedure is a competence question not settled here. Text: ZUP from the consolidated text published by Općina Centar Sarajevo (corpus meta).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

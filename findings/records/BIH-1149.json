@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1149",
+  "title": "Appeal against an education inspector's decision in Hercegovačko-neretvanski kanton that applies a federal or state law: allowed to the cantonal minister (Zakon o prosvjetnoj inspekciji čl. 28 st. 1) vs decided by the director of the Federal Inspection Administration (FBiH Zakon o inspekcijama čl. 137 st. 2; see also Zakon o upravnom postupku čl. 224 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/04, 9/22",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf",
+      "quote": "Protiv rješenja inspektora dopuštena je žalba ministru."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "article": "čl. 137 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 224 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prosvjetnoj inspekciji",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 4/04, 9/22",
+      "article": "čl. 9 st. 2",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01K94RXXCHW703PN7SN72NHGZ0.pdf",
+      "quote": "Inspektori obavljaju inspekcijski nadzor u skladu s odredbama ovog Zakona, zakona kojima se reguliše oblast odgoja i obrazovanja, Zakona o kantonalnoj upravi, Zakona o upravnom postupku, Zakona o radu i drugim propisima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "quote": "Inspekcijski nadzor, prema ovom zakonu, vrše organi nadležni za obavljanje inspekcijskih poslova, osim inspekcija koje su na drugi način organizirane u skladu sa posebnim zakonima radi vršenja inspekcijskog nadzora."
+    }
+  ],
+  "explanation": "Found in MH-860. Same family as BIH-0461 (certified) and BIH-0800 (candidate). Addressees: the school or kindergarten that appeals and the two bodies named to decide. The cantonal law sends every appeal to the minister and makes the minister's decision final (čl. 28 st. 2). Education inspectors also apply federal and state law: čl. 9 st. 2 names the Zakon o radu, and the state framework laws give the inspection its own tasks. Witness: an education inspector orders a school in Mostar to end an employment rule contrary to the FBiH Zakon o radu; the school's appeal goes to the cantonal minister under čl. 28 and to the director of the Federal administration under čl. 137 st. 2. For decisions under cantonal law there is no clash (ZUP čl. 224 st. 1). Doubts: (1) Zakon o inspekcijama čl. 6 st. 1 leaves out inspections 'na drugi način organizirane u skladu sa posebnim zakonima', and čl. 168 st. 3 lets a special law provide otherwise for an inspection inside another body: if the cantonal law is such a law, čl. 137 may not govern, and ZUP čl. 224 st. 4 then remains; (2) that an education inspector may decide under the Zakon o radu at all rests on čl. 9 st. 2; (3) for the framework preschool law, its own čl. 49 st. 2 sends the complaint to the 'nadležno ministarstvo', so the witness is not taken from it; (4) the federal law is later (73/14), the cantonal law narrower. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji (4/04 as the Ministry's typed copy, not the gazette page, with 9/22 applied, which did not touch čl. 9 and 28).",
+  "found_in": "MH-860",
+  "found_at": "2026-12-22"
+}

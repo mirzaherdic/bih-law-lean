@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0510",
+  "title": "Request for deferred payment after seized property has been taken (decision delivered): lodged in time up to the sale order (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 25 st. 1 tač. b) vs UIO 'will reject in writing' any such request once the decision on taking the property has been delivered to the debtor (Zakon o postupku indirektnog oporezivanja čl. 35 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 25 st. 1 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "b) za dug u periodu prinudne naplate - najkasnije do izdavanja naloga za prodaju zaplijenjene imovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Plaćanje duga tokom redovnog ili perioda prinudne naplate, po zahtjevu dužnika, može se odgoditi ili platiti u ratama, uz ispunjenje propisanih uvjeta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 35 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "UIO će odbiti u pisanoj formi bilo koji zahtjev za odgođeno plaćanje koji podnese obveznik indirektnog poreza u periodu prinudne naplate kada je rješenje o oduzimanju imovine uručeno dužniku."
+    }
+  ],
+  "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: in 2026 a company owes 3.000 KM of VAT (principal) in enforced collection. On 2 March the UIO seizes its delivery van, takes it to the UIO's premises and serves the written statement of seizure (rulebook čl. 45 st. 7, čl. 65). On 10 March, before any sale order, it lodges a complete request to pay in twelve monthly instalments; with a principal under 5.000 KM it owes no security (rulebook čl. 27). Why it collides: rulebook čl. 25 st. 1 tač. b makes a request in the enforcement period timely 'najkasnije do izdavanja naloga za prodaju zaplijenjene imovine', and čl. 23 st. 1 and čl. 28 st. 1 let the UIO grant it ('može se odgoditi ili platiti u ratama, uz ispunjenje propisanih uvjeta'). Law čl. 35 st. 5 says the UIO 'će odbiti u pisanoj formi bilo koji zahtjev' lodged in the enforcement period 'kada je rješenje o oduzimanju imovine uručeno dužniku'. The rulebook allows the grant the law forbids. The law leaves deferral to bylaws (čl. 35 st. 1 'u skladu s odredbama propisanim podzakonskim aktima'), but not the cut-off of st. 5. The rulebook is of lower rank; lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne); its general čl. 5 (the procedure follows the ZPIO, the ZPNIP and the rulebook) is not a clause subordinating čl. 25. Readings: 'rješenje o oduzimanju imovine' names no act of the enforcement laws; the ZPNIP (89/05, adopted with the ZPIO) and the rulebook take property by the written statement of seizure ('pisana izjava o zapljeni', ZPNIP čl. 14; 'o pljenidbi', rulebook čl. 45 st. 7), after which movables are deposited as 'oduzeta imovina' (rulebook čl. 65 st. 1). The law's condition is read as met once a statement of seizure of property taken from the debtor is served; the witness is a vehicle taken away. Law čl. 35 st. 5 is a duty to refuse; rulebook čl. 25 st. 1 tač. b with čl. 23 st. 1 a permission to grant, with its conditions (complete request, security or the čl. 27 exemption) encoded. Controls (module): the rules collide exactly for a complete request lodged after the taking was served and before the sale order (collide_iff); no collision before the taking or after the sale order. Doubts: whether a garnishment of a bank account or wages (rulebook čl. 49, 54), where nothing is taken away, also counts as 'oduzimanje' is left open; the witness does not need it. If 'rješenje o oduzimanju imovine' were read as an act that does not exist in enforcement, law čl. 35 st. 5 would govern nothing and the collision would disappear; that reading leaves the law's sentence without effect. Dates: ZPIO čl. 35 is the 89/05 text (100/13 changed only čl. 10, 11, 52); the rulebook 35/20 (19.6.2020) is in force from 27.6.2020 (čl. 95) and unamended, so both govern together from then. Cross-checked in MH-587 (BihLaw.Findings.Bih0510CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls no_collision_after_sale_order, no_collision_before_taking), written from the claim and the articles before this finding's first module and explanation were opened. Certified: both modules prove the conflict on the same reading. Both read 'rješenje o oduzimanju imovine', an act neither the Zakon o postupku prinudne naplate nor the rulebook names, as the act by which seized property is taken from the debtor (the written statement of seizure, ZPNIP čl. 14 st. 2, rulebook čl. 45 st. 7, with čl. 65 st. 1 'oduzete imovine do njene prodaje'), served before the sale order, which is issued only for seized property (rulebook čl. 69 st. 1); both read rulebook čl. 25 st. 1 tač. b with čl. 23 st. 1 as a permission to grant a timely request when the prescribed conditions are met, and law čl. 35 st. 5 as a duty to refuse; both leave rulebook čl. 5 as no yielding clause. Differences: (1) the first module splits the conditions into formal completeness (čl. 25 st. 2–3) and a security or the čl. 27 exemption; the second has one flag for the prescribed conditions (čl. 25 st. 2–4, čl. 26–27). Same cases. (2) The second adds law čl. 35 st. 2 (no deferral of tax paid by stamped documents) as an exception to the rulebook's permission; the first leaves it out. It does not remove the collision: the witness (VAT, excise) is not paid by stamped documents. (3) Conduct: the first a Bool 'grants', the second grant/refuse; the same. The doubt both modules state stays: on a reading of 'rješenje o oduzimanju imovine' as an act that can only follow the sale order, the window would be empty.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0510",
+    "theorem": "BihLaw.Findings.Bih0510.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0510CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0510CrossCheck.conflict",
+      "issue": "MH-587"
+    }
+  }
+}

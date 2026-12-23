@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0102",
+  "title": "Acting member of a bank's management board: only a person with the Agency's prior consent may be appointed, the exception being an acting chair for up to 90 days (ZoB čl. 66 st. 1–2, čl. 65 st. 12) vs the bank must appoint an acting member without consent, with no time limit (Odluka o saglasnostima čl. 8 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 66 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Članom uprave banke može biti imenovano samo lice koje je dobilo prethodnu saglasnost Agencije za obavlјanje funkcije člana uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 65 st. 12",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "nadzorni odbor banke može, bez prethodne saglasnosti Agencije, imenovati novog predsjednika uprave kao vršioca dužnosti najduže na period od 90 dana od dana imenovanja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje i odbijanje izdavanja saglasnosti za izbor odnosno imenovanje članova nadzornog odbora i uprave banke i ukidanje izdatih saglasnosti",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 8 st. 6",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izbor_no_i_uprava_bos.pdf",
+      "quote": "Banka je dužna, u ovom slučaju, imenovati vršioca dužnosti člana uprave bez saglasnosti Agencije"
+    }
+  ],
+  "explanation": "A bank dismisses a management board member mid-term and has no candidate. The Agency's decision obliges it to appoint an acting member without consent and to apply for consent for a new candidate '45 dana prije isteka mandata vršioca dužnosti', setting no limit on that mandate (čl. 8 st. 6); the law allows only persons with prior consent on the management board (čl. 66 st. 1). Even if čl. 66 st. 2 ('na odgovarajući način primjenjuju se odredbe člana 65') carries the acting-chair rule of čl. 65 st. 12 over to members, the law allows an acting appointee without consent for at most 90 days; an acting member for, say, six months is allowed by the decision and forbidden by the law. Within the window the two agree (a 90-day acting member without consent), so the conflict lies beyond 90 days, or wholly if čl. 65 st. 12 does not carry over. Law čl. 69 st. 7 (acting member after the Agency revokes consent) is another case. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-338 (BihLaw.Findings.Bih0102.conflict). Readings decided: an acting appointment is an appointment under čl. 66 st. 1 (čl. 65 st. 12 needs an express 'bez prethodne saglasnosti Agencije' for the acting chair); čl. 66 st. 2 applies čl. 65 'na izdavanje prethodne saglasnosti', to the issuing of consent (st. 2–11), and does not carry st. 12, an exception to needing consent, over to members; čl. 69 st. 7 (acting member after a revocation) is another case. So the Odluka's acting member without consent collides with the law from the day of appointment. On the other reading (st. 12 carried over: 90 days) the Odluka still allows a longer acting mandate (it leaves it to the bank), so a six-month acting member collides too (conflict_if_carried_over); only that reading together with reading the Odluka's undefined mandate as 90 days removes the conflict (compatible_if_carried_over_and_limited). Bylaw against law: unsettled_of_rank_ne. Cross-check (MH-339, BihLaw.Findings.Bih0102CrossCheck, written before reading the first module): certified. Both prove the same GenuineConflict (the Odluka's permission against the law's duty, unsettled_of_rank_ne). Both read an acting appointment as an appointment under čl. 66 st. 1, because čl. 65 st. 12 needs an express 'bez prethodne saglasnosti' for the acting chair. Differences: (a) the first module's main theorem takes čl. 66 st. 2 as not carrying čl. 65 st. 12 over to members (conflict from the first day) and proves the other reading too (conflict_if_carried_over); the cross-check's main theorem takes the reading more favourable to the Odluka (st. 12 carried over, 90 days) and doubts it in prose. Both prove the conflict on that reading, with an acting member for 180 days (first) or 120 days (cross-check), so the choice does not decide the outcome. (b) The cross-check's law norm keeps the carried-over rule's 'mora ispunjavati uslove za imenovanje članova uprave', and its witness meets them; the first module leaves that condition out of its carried-over norm, which only makes the law more permissive, so its conflict_if_carried_over is if anything stronger. (c) The cross-check's Odluka norm states 'u toku trajanja mandata predsjednika uprave' and excludes revocation cases (čl. 69 st. 7 of the law, čl. 10 st. 4 of the Odluka) in its scope; the first module keeps them in its field description and doc comment. Same conditions. (d) The cross-check also proves that the law is applied where they collide (law_prevails, lex superior).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0102",
+    "theorem": "BihLaw.Findings.Bih0102.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0102CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0102CrossCheck.conflict",
+      "issue": "MH-339"
+    }
+  }
+}

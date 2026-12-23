@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0611",
+  "title": "Profit tax of an insurance company: kind 711912 in the activity table of tač. 3.1.5 (65.1 Osiguranje), which tač. 3.1.2 names the profit tax of microcredit organisations, against kind 711913, the profit tax of insurance companies (Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 (unchanged by the amending acts to 84/26: the Tax Administration's copy of 54/20 prints the same words)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+      "article": "čl. 3.1 st. 5",
+      "quote": "uplaćuju pravna lica koja su u skladu sa Klasifikacijom djelatnosti Bosne i Hercegovine 2010 razvrstana prema sljedećim djelatnostima koje obavljaju: … 65 Osiguranje, reosiguranje i penzijski fondovi, osim obaveznog socijalnog osiguranja … 65.1. Osiguranje 711912"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 (unchanged by the amending acts to 84/26: the Tax Administration's copy of 54/20 prints the same words)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+      "article": "čl. 3.1 st. 2",
+      "quote": "Vrste javnih prihoda od poreza na dobit su: … 2. Porez na dobit mikrokreditnih organizacija 711912 … 3. Porez na dobit društava za osiguranje imovine i lica 711913"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 (unchanged by the amending acts to 84/26: the Tax Administration's copy of 54/20 prints the same words)",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/a111e-pravilnik-o-nacinu-uplate-pripadnosti-i-raspodjele-javnih-prihoda-u-federaciji-bosne-i-hercegovine-.pdf",
+      "article": "čl. 3.1 st. 3",
+      "quote": "Prihodi iz tačke 3.1.2. rbr od 1. do 9. ovog pravilnika uplaćuju se u korist računa budžeta Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+      "article": "čl. 10 st. 2",
+      "quote": "11 Vrsta prihoda: Vrsta javnih prihoda propisana ovim pravilnikom"
+    }
+  ],
+  "explanation": "The FBiH payment rulebook lists the kinds of profit-tax revenue with their codes (tač. 3.1.2): 711912 is 'Porez na dobit mikrokreditnih organizacija' and 711913 'Porez na dobit društava za osiguranje imovine i lica'. A payment order carries the kind of revenue the rulebook prescribes (tač. 10.2, field 11). Tač. 3.1.5 then says which legal persons pay the federal kinds of tač. 3.1.3, by their activity under the Klasifikacija djelatnosti BiH 2010, and gives each activity its kind: '65.1. Osiguranje 711912'. So an insurance company (a društvo za osiguranje imovine i lica, activity 65.1) paying profit tax has to enter 711913 by the list of tač. 3.1.2 and 711912 by the table of tač. 3.1.5; one field takes one code, so it cannot follow both. The table gives 711913 to no activity at all, while reinsurance (65.2) gets its own kind 711914 and banks and microcredit organisations (64.1, 64.9) share 711911/711912, which suggests a slip in the table (711912 for 711913). Doubts: (1) tač. 3.1.5 sorts by activity and might be read as the more special rule; but it names the same taxpayers as tač. 3.1.2 (insurers), so neither is narrower, both are points of one act adopted together, and following the table would book insurers' tax as microcredit organisations' tax; (2) both kinds are paid to the Federation budget (tač. 3.1.3), so the clash affects the classification of the revenue, not which budget receives it: low severity; (3) the table is so in the original 54/20 (the Tax Administration's copy, read for this issue) and in the consolidation to 84/26; no amending act was found to change tač. 3.1 (MH-688's reading of the 25 amending acts). Text: the Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u FBiH as the Tax Administration's unofficial consolidation to 84/26 (corpus/, MH-688, MH-691), the original 54/20 read on the Tax Administration's copy for the points marked 54/20; read on 2026-12-19. Certify (MH-694): proved as BihLaw.Findings.Bih0611.conflict (GenuineConflict) between the table of tač. 3.1.5 ('65.1. Osiguranje 711912') and the list of tač. 3.1.2 (rbr 3, 'Porez na dobit društava za osiguranje imovine i lica 711913'), each read with tač. 10.1 and field 11 of tač. 10.2 ('Vrsta javnih prihoda propisana ovim pravilnikom'). Both norms have the same conditions, a legal person classified in 65.1 Osiguranje paying its profit tax: the table splits area 65 as the list splits the institutions (65.1 against rbr 3, 65.2 Reosiguranje against rbr 4, 711914 in both), so an insurance company of rbr 3 is a legal person of 65.1. Witness: an insurance company paying an advance of profit tax to the Federation budget; one field 11 cannot carry both kinds. Unsettled by unsettled_within_act: one act, rank and legal order, the same conditions, no clause on priority. Doubt (1), tač. 3.1.5 as the special rule, is answered in the module: the conditions are the same, so neither is narrower, and the table gives 711913 to no activity at all (table_never_711913), so reading it as special would leave rbr 3 without a taxpayer. Cross-check (MH-696): proved independently as BihLaw.Findings.Bih0611CrossCheck.conflict (GenuineConflict), written blind from the claim and the corpus text. Same two duties (tač. 3.1.5 '65.1. Osiguranje 711912' with tač. 3.1.3 and field 11 of tač. 10.2; tač. 3.1.2 rbr 3 '711913' with tač. 10.1 and field 11), same conduct (the kind in field 11), same witness (an insurance company classified in 65.1 paying its federal profit tax). One difference of modelling: the first module gives both norms one condition (a legal person classified in 65.1 is the insurance company of rbr 3) and uses unsettled_within_act; the cross-check keeps 'classified in 65.1' and 'društvo za osiguranje imovine i lica' as separate facts, so the conditions cross as written and unsettled_within_act_of_incomparable applies, and proves the same-conditions reading too (genuine_if_same_conditions). On either reading no rule settles the collision; the first module's table_never_711913 answers the specialis doubt in addition. No condition either module leaves out removes the conflict: certified. The first module's source note said meta.json records tač. 3.1 as unchanged; meta.json lists only tač. 1.1-1.4, 3.3.1-3.3.11, 10.1, 12.2 and 13 as compared with 54/20, so tač. 3.1 rests on MH-694's reading of the Tax Administration's copy of 54/20 (not re-read in MH-696); the note was corrected.",
+  "found_in": "MH-692",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0611",
+    "theorem": "BihLaw.Findings.Bih0611.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0611CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0611CrossCheck.conflict",
+      "issue": "MH-696"
+    }
+  }
+}

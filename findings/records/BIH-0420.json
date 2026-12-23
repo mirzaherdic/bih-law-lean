@@ -1,0 +1,64 @@
+{
+  "id": "BIH-0420",
+  "title": "RS Zakon o sportu: 'sportista' is anyone who engages in sports activities, recreation included (čl. 21 st. 1 tač. 5, tač. 1) and only a person who engages in sport, prepares for competitions and takes part in them (čl. 24 st. 1), while čl. 21 tač. 8 defines 'sportista takmičar' as the sportista who competes",
+  "kind": "definition_defect",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sportu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 79/20",
+      "article": "čl. 21 st. 1 tač. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip",
+      "quote": "sportista je lice koje se bavi sportskim aktivnostima,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sportu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 79/20",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip",
+      "quote": "Sportista je lice koje se bavi sportom, priprema za sportska takmičenja i učestvuje u njima."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sportu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 79/20",
+      "article": "čl. 21 st. 1 tač. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip",
+      "quote": "sportska aktivnost je svaki oblik fizičke aktivnosti koja obuhvata fizičko vježbanje, sportski trening, ostvarivanje rezultata na takmičenju, sportsko-rekreativna aktivnost, sportska manifestacija ili stručno usavršavanje i osposobljavanje građana"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o sportu Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 79/20",
+      "article": "čl. 21 st. 1 tač. 8",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Pr%20zakona%20o%20sportu%20RS%20-%20lat_la.zip",
+      "quote": "sportista takmičar je sportista koji učestvuje na sportskom takmičenju kao član sportske organizacije ili samostalno, u skladu sa sportskim pravilima,"
+    }
+  ],
+  "defect": {
+    "term": "sportista",
+    "definition_norms": [
+      1,
+      2
+    ],
+    "failure": "unsatisfiable",
+    "why": "Witness: a member of a recreational running club who trains three times a week and never enters a competition. Under čl. 21 st. 1 tač. 5 with tač. 1 (sportska aktivnost includes 'fizičko vježbanje' and 'sportsko-rekreativna aktivnost') the person is a sportista; under čl. 24 st. 1 the person is not, for not preparing for or taking part in competitions. No meaning of the term satisfies both definitions on this case. čl. 21 tač. 8, which defines 'sportista takmičar' as a sportista who competes, presupposes that a sportista need not compete. The difference matters: čl. 35 st. 1 forbids exposing a sportista to activities that endanger health (fined under čl. 165 tač. 1), and čl. 30 st. 1 (fined under čl. 163 st. 1 tač. 1) requires insurance of the sportista.",
+    "reading": "Both provisions are read as definitions of one term in the act's scope: čl. 21 st. 1 lists the meanings 'Pojedini pojmovi koji se koriste u ovom zakonu', and čl. 24 st. 1, under the heading 'Sportista', has the same form ('Sportista je'). On that reading the failure stands. If čl. 24 st. 1 is read as describing the sportista the chapter on athletes is about rather than as a condition, čl. 21 alone fixes the meaning and nothing fails; the certify stage weighs that reading."
+  },
+  "explanation": "Rejected in MH-534 (BihLaw.Findings.Bih0420.description_satisfiable, description_determined; full_unsatisfiable proves the failure on the candidate's reading). Candidate analysis (MH-509): definitions.py flagged the two definitions of 'sportista' (čl. 21 st. 1 tač. 5, čl. 24); the articles were reread in corpus/rs/zakon-o-sportu-republike-srpske (79/20, no amendment; norms extracted for čl. 21, 24, 30, 35, 120-124 and the penal items, MH-433). Who is affected: recreational athletes and the clubs, organisers and other persons that the act's duties towards 'sportista' bind (čl. 30, 35, 120). Witness: a recreational runner who never competes is a sportista under čl. 21 st. 1 tač. 5 and not under čl. 24 st. 1. Read literally, no meaning of 'sportista' satisfies both definitions; on the reading that čl. 24 st. 1 only describes, there is no defect. Not related to BIH-0151 (health care of athletes outside compulsory insurance), which turns on the rulebook, not on this definition.",
+  "found_in": "MH-509",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0420",
+    "theorem": "BihLaw.Findings.Bih0420.description_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-534): BihLaw.Findings.Bih0420.description_satisfiable (and description_determined). On the candidate's reading, čl. 24 st. 1 a full definition, the definitions have no meaning (full_unsatisfiable: a recreational runner who trains on his own and never competes engages in 'fizičko vježbanje', a sports activity under čl. 21 st. 1 tač. 1, so tač. 5 makes him a sportista, and he neither prepares for nor takes part in competitions). But the act does not read čl. 24 st. 1 so: it speaks throughout of athletes who do not compete. čl. 21 st. 1 tač. 8 defines 'sportista takmičar' as the 'sportista koji učestvuje na sportskom takmičenju' and the act gives that narrower class duties of its own (čl. 53 st. 2, čl. 120 st. 3, 4, 6, čl. 124, čl. 164 st. 1 tač. 11); čl. 25 st. 2 sets apart the amateur who 'učestvuje u takmičenjima'; čl. 130 st. 1 and 2 speak of the sportista who has stopped, or not yet stopped, competing ('prestankom takmičarskog bavljenja sportom', 'Sportista koji se takmičarski bavi sportom'); čl. 24 st. 2 and 3 speak of 'sportskim aktivnostima' as tač. 5 does. Read as a condition, st. 1 would empty those provisions. Read as the act applies it, st. 1 describes the competitor the chapter is mostly about, and tač. 5 with tač. 1 says who is an athlete: the definitions have a meaning and fix it (read as a sufficient condition the result is the same, since taking part in competitions is 'ostvarivanje rezultata na takmičenju', a sports activity)."
+}

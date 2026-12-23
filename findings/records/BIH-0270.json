@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0270",
+  "title": "Primary school director's pay supplement for a school of exactly 400 pupils: 10 % for a school 'do 400 učenika' vs 15 % for one 'od 400 do 600 učenika' (USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 40 st. 5 tač. a–b)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+      "article": "čl. 40 st. 5 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+      "quote": "Direktoru se priznaje dodatak na platu kako slijedi: a) škola koja ima do 400 učenika, priznaje se dodatak na platu direktoru škole od 10%,"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+      "article": "čl. 40 st. 5 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+      "quote": "Direktoru se priznaje dodatak na platu kako slijedi: b) škola koja ima od 400 do 600 učenika, priznaje se dodatak na platu direktoru škole od 15%,"
+    }
+  ],
+  "explanation": "Formalized in MH-156 (BihLaw.Findings.Bih0270.conflict, GenuineConflict). Addressee: the school and the Ministry, which compute the director's pay. Pedagoški standardi i normativi za osnovno obrazovanje (20/24, original, no amending act found) čl. 40 st. 5: 'Direktoru se priznaje dodatak na platu kako slijedi': tač. a 'škola koja ima do 400 učenika … od 10%', tač. b 'škola koja ima od 400 do 600 učenika … od 15%', tač. c 'preko 600 učenika … od 20%'. Witness: a primary school with exactly 400 pupils. 'do 400' and 'od 400' both include 400 on their ordinary reading, so the supplement is 10 % under tač. a and 15 % under tač. b; one pay carries one supplement, so each point is read as fixing the rate recognised (a duty on the body computing the pay), and no rate is both. Priority: one paragraph of one act, no posterior; no clause on priority; neither band contains the other (300 pupils in tač. a only, 500 in tač. b only): unsettled_within_act_of_incomparable. The module proves the overlap is the single count 400 (overlap_only_at_400) and that tač. b and c never meet (b_c_apart). Doubt: whether 'do 400' includes 400 is a reading; it is the ordinary one, and the same bylaw writes 'manje od 250' where it means below (čl. 11 st. 5) and 'više od 600' where it means above (čl. 41 st. 3). The discovery schedule usk-pson-40 (MH-525) finds the same collision on a grid of the pupil count, at exactly 400 pupils and nowhere else, with no gap (BihLaw.Discovery.UskPson40.genuine_c40_5_a_c40_5_b). Cross-check (MH-621): certified. The second formalization (BihLaw.Findings.Bih0270CrossCheck.conflict, written before the first module was opened, with the ClassRule template of BihLaw.Patterns.Numeric) proves the same genuine conflict: the same witness (a primary school of the canton with exactly 400 pupils), the same bands ('do 400' inclusive, 'od 400 do 600' inclusive at both ends, 'preko 600' exclusive), the same outcomes read as one exact rate each (10 % against 15 %), and the same priority argument (one paragraph, bands that cross at 300 and 500 pupils, no clause: unsettled_within_act_of_incomparable through genuine_of_one_act). Differences, none of which removes the collision: (1) the second adds the bylaw's scope (a primary school of the canton, čl. 1) as a condition of all three points alike and counts the rate in basis points; the first leaves the scope implicit and counts whole per cent. (2) Controls: both prove tač. b and c never meet; the first proves the overlap is the single count 400, the second that below 400 tač. b does not apply. (3) The second supports the inclusive reading of 'do 400' from the paragraph itself (c begins 'preko 600', so b's 'do 600' includes 600); the first from the bylaw's 'manje od 250' (čl. 11 st. 5) and 'više od 600' (čl. 41 st. 3). Both name the inclusion of the endpoint as the reading the finding rests on.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0270",
+    "theorem": "BihLaw.Findings.Bih0270.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0270CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0270CrossCheck.conflict",
+      "issue": "MH-621"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0065",
+  "title": "Annual leave: increases for service and other criteria capped at thirty working days (čl. 61 st. 3) vs one extra day for every three years of service on the leave of st. 1 (čl. 61 st. 6), which exceeds thirty days after 33 years",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "article": "čl. 61 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Za svaku kalendarsku godinu radnik ima pravo na plaćeni godišnji odmor u trajanju od najmanje (dvadeset) 20 radnih dana."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "article": "čl. 61 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Radnik ima pravo na uvećanje godišnjeg odmora po osnovu radnog staža, složenosti poslova, drugih kriterija u skladu sa zakonom ili općim aktom, ali ne duže od trideset (30) radnih dana, ukoliko posebnim zakonom nije drugačije utvrđeno."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o radu Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 12/25 (prečišćeni tekst: 34/19, 2/21, 6/21, 15/22)",
+      "article": "čl. 61 st. 6",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20radu%20Brc--ko%20Distrikta%20BiH/03B12-25%20Zakon%20o%20radu%20Brc--ko%20distrikta%20Bosne%20i%20Hercegovine%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Godišnji odmor iz stava 1 ovoga člana uvećava se po osnovu radnoga staža za po jedan dan na tri godine navršenog radnog staža."
+    }
+  ],
+  "explanation": "St. 1 gives at least 20 working days of annual leave; st. 6 increases that leave by one day for every three completed years of service; st. 3 lets leave be increased for service, complexity of work and other criteria 'ali ne duže od trideset (30) radnih dana', unless a special law provides otherwise. Witness: a worker on ordinary (st. 1) jobs with 33 completed years of service and no other increase. St. 6 requires at least 20 + 11 = 31 days; st. 3 allows at most 30. At 39 years the gap is 33 against 30. Granting 31 breaks st. 3, granting 30 breaks st. 6; the employer is fined for denying leave (čl. 173). Priority: st. 3's reservation is for a 'poseban zakon', not another paragraph of the same act; one act, so no posterior. Specialis is unclear: st. 6 is narrower in persons (st. 1 workers) but st. 3 names the same ground ('po osnovu radnog staža'), so st. 6 can as well be read as a rate working inside the cap. Doubt: if 'ne duže od 30' capped the increase rather than the total leave, nothing collides; the total reading is the natural one ('uvećanje godišnjeg odmora ... ne duže od'). The consolidated text does not mark which amendment added st. 6. Text: the official consolidated text of the Brčko Zakon o radu, Službeni glasnik Brčko distrikta 12/25 (34/19, 2/21, 6/21, 15/22). Rejected in MH-72 (rejected_reason): st. 6 is strictly narrower than st. 3 (st. 3 also covers the leave of st. 2 and st. 4), so lex specialis settles the collision for st. 6; the 'same ground' noted above does not make st. 3 the narrower rule.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0065",
+    "theorem": "BihLaw.Findings.Bih0065.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-72): BihLaw.Findings.Bih0065.settled (Settled st. 6 over st. 3 by lex specialis); collide shows the collision (a worker on the leave of st. 1 with 33 completed years: at least 31 days under st. 6, at most 30 under st. 3). St. 3 speaks of every worker ('Radnik ima pravo na uvećanje godišnjeg odmora …'), whatever the base leave (st. 1, st. 2 hazardous jobs, st. 4 minors); st. 6 only of 'Godišnji odmor iz stava 1' and only of the increase for service. St. 6 is strictly narrower, in the same act; st. 3's reservation is for a 'poseban zakon', not for another paragraph of the law, and it does not say it prevails over st. 6 ('izuzetno', 'bez obzira na'). So a worker on the leave of st. 1 gets one day per three years of service even beyond thirty days, and st. 3's cap governs the other increases. The opposite reading (st. 6 as a rate working inside st. 3's cap) has no clause to rest on; it would be an interpretive priority of a cap over a specific entitlement that the four rules do not give."
+}

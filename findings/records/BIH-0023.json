@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0023",
+  "title": "Voting by dual citizens who live abroad: every RS citizen aged 18 'ima pravo da bira' (RS čl. 29 st. 1) vs dual citizens may vote in the entities only if BiH is their state of residence (BiH čl. I st. 7 tač. d)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 29 st. 1",
+      "quote": "Građanin koji je navršio 18 godina života ima pravo da bira i da bude biran."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 29 st. 3",
+      "quote": "Biračko pravo na osnovu člana 29. stiče se nakon prethodnog prebivališta u određenom mjestu u trajanju koje se utvrđuje zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. I st. 7 tač. d",
+      "quote": "Lica sa dvojnim državljanstvom mogu glasati u Bosni i Hercegovini i u entitetima samo ako je Bosna i Hercegovina država njihovog prebivališta."
+    }
+  ],
+  "explanation": "Witness: a person aged 18 or more who is a citizen of RS (and so of BiH, BiH čl. I st. 7 tač. a) and of another state, who had residence in an RS municipality for the period the law requires and now lives in that other state. RS čl. 29 st. 1 gives every RS citizen of 18 the right to vote; st. 3 adds only that the right is acquired after prior residence ('prethodnog prebivališta') of a legal duration. BiH čl. I st. 7 tač. d lets persons with dual citizenship vote in BiH and in the entities only if BiH is their state of residence. Neither provision has an exception for the other; under BiH čl. III st. 3 tač. b the BiH rule would prevail. Doubts: st. 3 may be read as requiring current residence lasting for the legal period, in which case BiH is the state of residence and the situations do not overlap; voter registration and out-of-country voting are governed by the election law (Izborni zakon BiH, not in corpus/), which may already apply the residence condition; a constitutional right to vote is commonly read subject to the conditions of electoral law. Election law (MH-243): the Izborni zakon Bosne i Hercegovine (Službeni glasnik BiH 23/01 … 24/24, now in corpus/; the provisions below checked against the gazette texts) sets the principles for elections at all levels of government (čl. 1.1) and its chapters 9A–13 govern the elections of the entity legislatures and presidents and of cantonal and municipal bodies. čl. 1.4 gives every citizen of BiH aged 18 the right to vote, to be exercised only by those entered in the Central Voters' Register (st. 2). čl. 1.5 st. 1 lets voters vote in person in the municipality of their residence; st. 2 lets a citizen who lives temporarily abroad vote in person or by post for the municipality of former residence only if they still have registered residence there when applying to vote from abroad; st. 6 repeats the constitutional rule: 'Državljanin Bosne i Hercegovine, koji ima dvojno državljanstvo u skladu sa članom I 7d Ustava Bosne i Hercegovine, ima pravo glasati, samo ako je Bosna i Hercegovina država njegovog prebivališta.' Residence (prebivalište) is the municipality, city or district where a citizen settles intending to live there permanently (čl. 1.1a tač. 9); entry in the register ex officio covers only citizens with registered residence in BiH, including those temporarily abroad (čl. 3.2 st. 3, čl. 3.9 st. 1-2), and voters abroad must apply for each election (čl. 3.15). So the state law that governs who votes in entity elections already applies the residence condition to dual citizens: the witness (a dual citizen whose residence is in the other state) is not admitted to vote in entity elections, while a dual citizen only temporarily abroad keeps a registered residence in BiH and may vote by post or at a consulate. The law does not define 'država prebivališta' beyond čl. 1.1a tač. 9. For certification: this supports reading the entity provision as a right exercised under the electoral law, which follows BiH čl. I st. 7 tač. d, rather than a norm that permits what the BiH Constitution forbids. For RS čl. 29 st. 3, the election law requires registered residence in BiH, not a period of prior residence; no provision of the consolidated text fixes a minimum duration of residence (searched for prebivalište with days, months or years: only čl. 3.12 on moving within 45 days before election day), so the RS Constitution's 'u trajanju koje se utvrđuje zakonom' is not filled by this law.",
+  "found_in": "MH-63",
+  "found_at": "2026-12-14",
+  "rejected_reason": "Read in full, RS čl. 29 does not permit what BiH čl. I st. 7 tač. d forbids (MH-245). St. 1 grants the vote to every citizen of 18 in general terms, and st. 3 itself makes the right depend on residence ('nakon prethodnog prebivališta u određenom mjestu') for a duration left to law; RS čl. 49 st. 1 adds that where the Constitution leaves the conditions of a right to law, it is exercised under them. BiH čl. I st. 7 tač. d is the specific rule for one class of citizens, dual citizens, in the constitution the entities must comply with (čl. III st. 3 tač. b); a general grant of the vote is read subject to it, as a general rule is read subject to a specific one, whichever way st. 3 is read (current or only past residence). The law that governs who votes in entity elections (Izborni zakon BiH čl. 1.1: principles for elections at all levels of government; čl. 1.4 st. 2: the right is exercised only by those in the Central Voters' Register) applies the BiH rule in the same words (čl. 1.5 st. 6: 'ima pravo glasati, samo ako je Bosna i Hercegovina država njegovog prebivališta'). No RS provision fixes a contrary rule for dual citizens. RS čl. 49 st. 3 (the provision more favourable to the individual applies) does not change this: it applies where the rights provisions of the two constitutions differ, and read together these do not. Contrast BIH-0022, certified: there the entity provision expressly permits the very conduct the BiH rule forbids and has no content left under it; here the entity provision keeps its whole content for every citizen the specific rule does not reach."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0040",
+  "title": "Request rejected when the party offers no evidence in the later time limit (čl. 125 st. 3) vs the official's duty to take necessary evidence and official-record data ex officio (čl. 124 st. 2–3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 125 st. 3",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Ако странка није у накнадно одређеном року предложила, односно поднела доказе, орган ће закључком одбацити захтев."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 125 st. 2",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Од странке се неће тражити да поднесе доказе, које брже и лакше може прибавити орган, нити да подноси јавне исправе које органи нису дужни издавати по члану 160. овог закона."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 124 st. 2",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Службено лице одредиће по службеној дужности извођење сваког доказа ако оцени да је то потребно ради разрешења ствари."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 124 st. 3",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Службено лице прибавиће по службеној дужности податке о чињеницама о којима се води службена евиденција."
+    }
+  ],
+  "explanation": "Lead from MH-60. A party who, after being called (čl. 125 st. 2), does not offer or submit evidence within the later time limit has its request rejected by conclusion (st. 3), while the official must order ex officio any evidence needed to resolve the matter and obtain ex officio the data on facts kept in official records (čl. 124 st. 2–3) and the true state of affairs must be established (čl. 8). The state (čl. 128 st. 3) and FBiH (čl. 135 st. 3) laws provide the opposite: the authority may not reject the request for that reason and must decide the matter; that is a divergence between legal orders. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). MH-407: the corpus now records this act in Cyrillic, as the gazette prints it (the 13/02 pages are the Cyrillic edition), under the title 'Закон о општем управном поступку'; the norms' quotes were converted letter for letter and are checked against it by scripts/check_findings.py, while the words quoted in this explanation are the Latin transliteration the corpus held when it was written.",
+  "rejected_reason": "No conflict once both are read in full: for facts in official records and evidence the authority can obtain faster, the party is not asked for evidence (čl. 125 st. 2 sentence 3, čl. 124 st. 3), so no later time limit is set and st. 3 does not apply; for the evidence the party must offer, st. 3 is the specific rule on the party's default and limits the general ex officio inquiry. The duties can also be honoured together (taking evidence does not prevent the rejection), so no situation leaves no lawful conduct.",
+  "found_in": "MH-66",
+  "found_at": "2026-12-14"
+}

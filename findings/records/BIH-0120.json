@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0120",
+  "title": "Client due diligence when money laundering is suspected: required whatever the exemptions (AML law čl. 12 st. 1 tač. e) vs to be stopped whenever it would make the client suspect a report to the FIU (FBiH and RS banking agencies' AML decisions čl. 18 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 12 st. 1 tač. e",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "postojanja sumnje na pranje novca ili finansiranje terorističkih aktivnosti bez obzira na iznos transakcije ili sredstava, bez obzira na sva moguća odstupanja, izuzeća ili pragove."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o upravljanju rizikom od pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službene novine Federacije BiH 79/24",
+      "article": "čl. 18 st. 5",
+      "url": "https://www.fba.ba/upload/docs/6bos_scen_odluka_o_upravljanju_rizikom_od_pranja_novca_i_finansiranja_teroristickih_aktivnosti_pDl.pdf",
+      "quote": "obveznici su dužni da obustave poduzimanje tih radnji i mjera i o tome sastave službenu zabilješku u pismenoj formi, koju odmah i bez odlaganja treba dostaviti FOO-u."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о управљању ризиком од прања новца и финансирања терористичких активности",
+      "gazette": "Službeni glasnik Republike Srpske 22/24",
+      "article": "čl. 18 st. 5",
+      "url": "https://abrs.ba/wp-content/uploads/2024/03/OdlUprRizSPNFTA.pdf",
+      "quote": "обвезници су дужни да обуставе предузимање тих радњи и мјера и о томе саставе службену забиљешку у писменој форми, коју одмах и без одлагања треба доставити ФОО-у."
+    }
+  ],
+  "explanation": "A bank in either entity comes to suspect money laundering by an existing client and judges that the remaining checks (source of funds, purpose of the transaction) would make the client realise that data are being collected for the FIU. The banking agencies' decisions oblige the bank to stop those checks and send a note to the FIU (FBiH 79/24 and RS 22/24, čl. 18 st. 5, identical in substance); the state law, which binds banks in both entities as obliged entities (čl. 5), obliges it to carry out due diligence because of the suspicion, whatever the exemptions (čl. 12 st. 1 tač. e; čl. 11 st. 4). At onboarding the bank could refuse the relationship (law čl. 14 st. 4) and honour both, so the witness is an existing client; the decisions do not tell the bank to end the relationship. The decisions' trigger does not even require a suspicion, only that the measures might cause the client to suspect. The law's tipping-off ban (čl. 88) is no exception to due diligence. Entity agency decision against state law: the state law prevails where they collide (superior), which does not settle the conflict. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The decisions cite the law 13/24 and its čl. 93 and 101 as their basis. Formalized in MH-328 (BihLaw.Findings.Bih0120): the decisions' condition ('Ako bi sprovođenje mjera … izazvalo sumnju kod klijenta …') is an open term, a forecast the bank makes; the čl. 88 doubt of BIH-0119 applies here too. Cross-checked in MH-329 (BihLaw.Findings.Bih0120CrossCheck.conflict for FBiH and .conflict_rs for RS, written from the claim and the articles before this module was opened): the same collision, each decision's condition an open term determined by the obliged entity and taken as a hypothesis. Same readings: the decisions' rule needs no suspicion, the witness has one; 'dužni su da obustave' is a duty, the note to the FIU compatible with the law; čl. 88 is no exception to čl. 12 st. 1 tač. e. Differences: the cross-check keeps the obliged entity and the supervising agency (decisions čl. 3 st. 1) as fields and proves the two collisions as two theorems with a witness each, where this module fixes a bank in the type and proves both in one theorem; its witness is not restricted to an existing client (this module's is, the safer choice: a new client could be refused under čl. 14 st. 4). The prose above says the state law prevails 'by superior': `Basis.superior` reaches across legal orders only through a constitution's priority clause, so neither module proves `Prevails`, and this module's comment now says so. Same legal conditions. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0120",
+    "theorem": "BihLaw.Findings.Bih0120.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0120CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0120CrossCheck.conflict",
+      "issue": "MH-329"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "Ako bi sprovođenje mjera identifikacije i praćenja izazvalo sumnju kod klijenta da obveznik sprovodi radnje i mjere radi dostavljanja podataka FOO-u",
+      "article": "FBiH decision čl. 18 st. 5",
+      "decided_by": "the bank, under the supervision of the Agencija za bankarstvo FBiH",
+      "why": "a forecast of the client's reaction; the decision gives no criteria"
+    },
+    {
+      "term": "Ако би спровођење мјера идентификације и праћења изазвало сумњу код клијента да обвезник спроводи радње и мјере ради достављања података ФОО-у",
+      "article": "RS decision čl. 18 st. 5",
+      "decided_by": "the bank, under the supervision of the Agencija za bankarstvo Republike Srpske",
+      "why": "a forecast of the client's reaction; the decision gives no criteria"
+    }
+  ]
+}

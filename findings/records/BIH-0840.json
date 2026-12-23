@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0840",
+  "title": "Police entry into a higher education institution: without the approval of the rector, director or a person they authorised, no access, save measures to prevent or stop a crime (Okvirni zakon o visokom obrazovanju čl. 23 st. 2, 3) vs Kanton Sarajevo allows entry on a valid court order, and on the approval of a dean (Zakon o visokom obrazovanju čl. 11 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 23 st. 2",
+      "quote": "Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 23 st. 3",
+      "quote": "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere, s tim da se o preduzetim radnjama odmah obavijesti uprava univerziteta, odnosno visoke škole."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 11 st. 2",
+      "quote": "Bez odobrenja rektora univerziteta, dekana organizacione jedinice, direktora visoke škole ili lica koje su oni posebno ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela ne smiju ući u objekte i prostore visokoškolskih ustanova, osim u slučaju kada imaju validan sudski nalog."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the police and prosecuting bodies entering institutions in the canton. Witnesses: (a) the cantonal police, on a court order to search a faculty's offices in a bribery investigation over examinations already held, enter while the rector refuses approval: KS allows ('osim u slučaju kada imaju validan sudski nalog'), the framework denies access without the rector's approval, its only exception being measures to prevent or stop a crime; (b) the police enter a faculty with the dean's approval while the rector has neither approved nor authorised the dean: KS names the dean as an approving officer in his own right, the framework the rector, the director or a person they authorised. Doubts: (1) as BIH-0330: the criminal procedure codes are not in corpus; a reading that the framework cannot bar court-ordered measures removes witness (a); (2) for (b), a statute may make every dean a person the rector authorises (then both are honoured); KS's words make the dean an independent approver; (3) binding force. Not claimed: KS čl. 11 st. 3 ('krivičnog djela koje je u toku') is narrower than framework st. 3. Mirrors BIH-0330 (RS, certified) for witness (a). Why the framework binds here: Okvirni zakon o visokom obrazovanju čl. 63 st. 1 requires cantonal laws on higher education to be harmonised with it, st. 2 leaving to them only what it does not regulate; the KS act never names the framework law and has no clause applying it. Priority: specialis and posterior do not reach across legal orders; neither text yields expressly. Whether the State could bind cantonal higher-education law is a constitutional question not decided here (as BIH-0326, BIH-0330, BIH-0701).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

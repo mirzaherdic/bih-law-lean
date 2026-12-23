@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0443",
+  "title": "Minister to align the bylaws, and schools their general acts, 'U roku do 30 dana od dana stupanja na snagu ovog zakona' (RS Zakon o osnovnom vaspitanju i obrazovanju čl. 201a and 205a, inserted by 59/26): read in the act, the period ended on 2 October 2022, before the duties existed (4 July 2026)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20osnovnom%20vaspit_0.zip",
+      "article": "čl. 201a",
+      "quote": "U roku do 30 dana od dana stupanja na snagu ovog zakona ministar će uskladiti podzakonske akte sa odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 207",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/javna_rasprava/Zak%20o%20izmj%20i%20dop%20Zak%20o%20osnovnom%20vaspit_0.zip",
+      "article": "čl. 205a",
+      "quote": "U roku do 30 dana od dana stupanja na snagu ovog zakona škole su dužne uskladiti svoje opšte akte sa odredbama ovog zakona."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a bylaw of the minister under the act (for instance on the professional examination, whose internship and fees 59/26 changed in čl. 122 and 123) that still states the rule 59/26 replaced on 4 July 2026, when čl. 201a enters into force",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 207, the eighth day after its publication in Službeni glasnik Republike Srpske 81/22 on 25 August 2022, i.e. 2 September 2022; the 30 days ended on 2 October 2022, and the duty exists only from the entry into force of 59/26 (published 26 June 2026, in force on the eighth day, 4 July 2026), so no conduct after the duty arises meets its time limit, and no bylaw could be aligned in 2022 with provisions 59/26 added in 2026"
+  },
+  "explanation": "Proved in MH-544 and cross-checked in MH-554, both on the reading stated here. 59/26 čl. 5 and 6 inserted čl. 201a and čl. 205a into GLAVA XIX (transitional and final provisions) of the 81/22 act, worded as the act's own text (edits '59/26 čl. 5' and '59/26 čl. 6' in scripts/corpus/amendments/rs-zakon-o-osnovnom-vaspitanju-i-obrazovanju.json, from the National Assembly's adopted text of 59/26, meta.json). Inside the act, 'ovaj zakon' is the Zakon o osnovnom vaspitanju i obrazovanju, in force from 2 September 2022 (81/22 of 25 August 2022, čl. 207: eighth day); the 30 days ran to 2 October 2022. The duties exist only from 4 July 2026 (59/26 of 26 June 2026, eighth day, meta.json). čl. 205a (schools' general acts) has the same shape and is recorded in this finding as norm 3, not apart; on the literal reading it also collides with čl. 205 (nine months from the bylaws), a further sign that the words count from 59/26. meta.json records the reading the corpus took: in čl. 198a, 201a and 205a 'ovog zakona' means the amending law 59/26, kept as published. Whether any bylaw or school act was out of line on 4 July 2026 is not verified (the bylaws are not in corpus/); the scope is not empty whenever one was. The literal reading is the one the finding rests on; the alternative (the period counts from the amending law's entry into force) is what the legislature evidently meant, but it needs 'ovaj zakon' to name the amending law although the words stand in the amended act as its own text. If the certify session holds the second reading, the finding is to be rejected with it, as BIH-0409 would be. Found by the MH-533 reading of the retrospective sweep's leads (scripts/bulk/reading_screen.py, 'deadlines' marked amended) and reread against the article, the edit list and meta.json. 59/26 read in the Assembly's adopted text in MH-544 (Broj: 02/1-021-797/26, 17 June 2026): its čl. 1–3 change čl. 114, 122 and 123, čl. 4–6 insert čl. 198a, 201a and 205a, and čl. 7 only fixes its entry into force ('Ovaj zakon stupa na snagu osmog dana od dana objavljivanja …'); it has no period of its own. Lean (BihLaw.Findings.Bih0443): the dates are Temporal Dates (81/22 in force addDays 8 of 25 August 2022, 2 September 2022; 59/26 addDays 8 of 26 June 2026, 4 July 2026; the 30 days addDays 30, to 2 October 2022). čl. 201a governs the minister on any day from 4 July 2026; complying means that a bylaw departing from no provision 59/26 wrote needs nothing, and otherwise that the aligning bylaw is adopted on a calendar day no later than the last day of the 30 days and not before the National Assembly adopted the provisions it is aligned with (17 June 2026; any later bound only makes compliance harder). `defect` proves the duty impossible for the minister on 4 July 2026 with a bylaw that departs from a provision as 59/26 wrote it; `defect_205a` proves the same for a school's general act under čl. 205a. Controls `amendingLaw_meetable` and `schools_amendingLaw_meetable`: counted from 59/26's entry into force (to 3 August 2026), both duties can be met. Cross-check (MH-554): a second module written without reading this one (BihLaw.Findings.Bih0443CrossCheck) proves the same impossible duty on the same reading: čl. 201a (and čl. 205a) are articles of the act, so 'stupanja na snagu ovog zakona' is 2 September 2022 (čl. 207, addDays 8 of 25 August 2022) and the 30 days end on 2 October 2022 (addDays 30), while the duties govern from 4 July 2026 (addDays 8 of 26 June 2026). Same conditions (the minister with a bylaw under the act, a school with its general act, not in line with the act as 59/26 left it; no exception; 'ministar će uskladiti' read as a duty, as 'Ministar će … donijeti' in čl. 201), same witness class (such a bylaw on 4 July 2026; each witness falls under the other's applies), same compliance condition up to its floor; both prove čl. 205a impossible too (defect_205a here, schools_defect there). Differences, none of which changes the result: (1) the floor of compliance is the Assembly's adoption of 59/26 (17 June 2026) here and 59/26's entry into force (4 July 2026, for a bylaw still not in line that day) there; this module's earlier floor is the better one, as it needs no assumption about the situation. (2) This module puts 'departs from a provision 59/26 wrote' in the compliance condition; the cross-check puts 'not in line on 4 July 2026' in the scope; the governed-and-impossible cases are the same. (3) The cross-check's proof holds for any count of the 30 days that ends before 4 July 2026 (impossible_of_periodEnd), and it takes 59/26's dates from meta.json, while this module also cites 59/26 čl. 7 from the Assembly's adopted text, which corpus/ records only through its edit list and meta.json. Both modules state that the legislature evidently meant the other reading, which meta.json records as the corpus's reading of 'ovog zakona' in čl. 198a, 201a and 205a (counted from 59/26 the duties are meetable: amendingLaw_meetable here, amending_law_reading_meetable there); the defect is the text as written. Certified on that reading, as BIH-0409 and BIH-0421.",
+  "found_in": "MH-533",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0443",
+    "theorem": "BihLaw.Findings.Bih0443.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0443CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0443CrossCheck.defect",
+      "issue": "MH-554"
+    }
+  }
+}

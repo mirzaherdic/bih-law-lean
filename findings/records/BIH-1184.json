@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1184",
+  "title": "Foreign person as founder of a kindergarten in Zapadnohercegovački kanton: only municipalities and domestic persons may found one (Zakon o predškolskom odgoju i naobrazbi čl. 6) vs a private preschool institution may be founded by domestic and foreign persons (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 18 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 6 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Dječji vrtić mogu osnovati: 1. općine, 2. domaće pravne i fizičke osobe."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 18 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Privatnu predškolsku ustanovu mogu osnovati domaća i strana fizička i pravna lica, u skladu s principima utvrđenim ovim zakonom i ostalim uvjetima i kriterijima utvrđenim u propisima u oblasti odgoja i obrazovanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 6 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Dječji vrtić mogu zajednički osnovati općine i domaća fizička i pravna osoba."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same shape as BIH-0788 (the canton's secondary school law). Addressee: a foreign person who wants to found a kindergarten, and the authorities that decide on it. Čl. 6 lists who may found a kindergarten; read a contrario it excludes foreign persons, and st. 2 repeats 'domaća' for joint founding. The framework law expressly allows them. Witness: a Croatian association asks to found a kindergarten in Široki Brijeg. Doubts: (1) the prohibition is an a contrario reading of a list of permissions, though 'domaće' has no other effect; (2) the framework permission is subject to the conditions of education regulations, and the canton could call domestic status one, which would empty the word 'strana'; (3) a foreign person can found a domestic company that founds the kindergarten. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

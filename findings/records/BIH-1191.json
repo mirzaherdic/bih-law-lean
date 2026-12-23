@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1191",
+  "title": "Request for recognition of a foreign qualification in Zapadnohercegovački kanton after a change of name: the applicant must enclose a certified copy of the marriage certificate or another document proving the change (Zakon o priznavanju inozemnih obrazovnih kvalifikacija čl. 7 st. 1 tač. g) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o priznavanju inozemnih obrazovnih kvalifikacija",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 17/18",
+      "article": "čl. 7 st. 1 tač. g",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija.pdf",
+      "quote": "ovjerena preslika vjenčanog lista ili drugog dokumenta kojim se dokazuje promjena imena i/ ili prezimena, ako je do promjene došlo"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same family as BIH-0947. Addressee: the Ministry, which receives the request, and the applicant. A marriage or another change of name is a fact in the registers of births and marriages, which municipal administrative bodies keep; proof of it is a public document. The cantonal law has the applicant enclose it; ZUP forbids the body to require it and has it obtained ex officio. Witness: a person who took a spouse's surname in Široki Brijeg in 2022 asks for recognition of a diploma issued earlier in Zagreb in the birth surname. Doubts: (1) an applicant who already holds the certificate obtains nothing new and is only asked to copy it; (2) for a change made abroad no domestic register may exist, and then there is no clash; (3) 'drugog dokumenta' could be a private paper, though hardly one that proves a change of name; (4) the list can be read as naming what the file must hold, which the Ministry can complete itself. Text: corpus/canton-zapadnohercegovacki/zakon-o-priznavanju-inozemnih-obrazovnih-kvalifikacija (17/18, gazette pages; no amending act found); corpus/fbih/zakon-o-upravnom-postupku.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

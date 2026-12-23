@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1002",
+  "title": "Chair of a faculty's teaching council: associates and students may not be appointed (ZDK Zakon o visokom obrazovanju čl. 70 st. 6) vs elected from among the council's members, only the dean and vice-deans excluded (ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 21b st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 70 st. 6",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "dekan, prodekani, saradnici i studenti ne mogu biti imenovani za predsjedavajućeg."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o Javnoj ustanovi Univerzitet u Zenici",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/18 – prečišćeni tekst, 10/18, 13/21, 12/26",
+      "article": "čl. 21b st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7449",
+      "quote": "Predsjedavajući se bira iz reda članova vijeća, s tim da dekan i prodekani ne mogu biti imenovani za predsjedavajućeg."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o Javnoj ustanovi Univerzitet u Zenici",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/18 – prečišćeni tekst, 10/18, 13/21, 12/26",
+      "article": "čl. 21b st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7449",
+      "quote": "Vijeće čine nastavnici i predstavnici saradnika"
+    }
+  ],
+  "explanation": "Addressees: the teaching council of a faculty of the University of Zenica electing its chair. Under University law čl. 21b st. 4 the chair is elected from among the members, and the only members excluded are the dean and the vice-deans; associates' representatives and students' representatives are members (st. 2), so either may be elected. ZVO čl. 70 st. 6 also elects the chair from among the members but bars associates and students too. Witness: the council elects a senior assistant, a member as an associates' representative. The University law allows it, the ZVO forbids it. Control: electing a professor who is neither dean nor vice-dean is lawful under both, so the council can always comply; the clash is between a permission and a prohibition. Priority: both are laws of the same Assembly. The University-law articles 21a–21i were inserted by 6/09 (published 27 April 2009, its čl. 15, read in the gazette in MH-842) and are the special law for one university; the ZVO (12/22, published 7 July 2022) is the later general law on every institution in the canton. Lex posterior points to the ZVO, lex specialis to the University law, and neither act has a clause saying which prevails: the later general against the earlier special, unsettled in docs/method/conflicts.md. The law 12/26 aligned several University-law articles with the ZVO but left this one. Doubt for certification: ZVO čl. 156 st. 1 obliges existing institutions to align 'svoju organizaciju, rad, opće akte' with the ZVO within six months; that is a duty on the institution, not a priority rule between the two laws, but if it is read as one (or ZVO čl. 155, which applies other regulations to matters the ZVO does not regulate, a contrario), the pair is settled for the ZVO and is to be rejected. Other doubt: the permission is read from 'iz reda članova' with its two named exceptions; if čl. 21b st. 4 is read as silent on associates and students, the ZVO only adds a condition and nothing collides.",
+  "found_in": "MH-842",
+  "found_at": "2026-12-22"
+}

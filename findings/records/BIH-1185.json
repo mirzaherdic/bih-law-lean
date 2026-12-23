@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1185",
+  "title": "Script of kindergartens in Zapadnohercegovački kanton: educational work is done in the Latin script (Zakon o predškolskom odgoju i naobrazbi čl. 4) vs the language and culture of every constituent people are included in the preschool institution (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 10), Cyrillic being an official script too (Ustav Federacije BiH čl. I.6)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 4",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "U dječjim vrtićima odgojno-obrazovni rad obavlja se na službenom jeziku i latiničnom pismu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 10",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Jezik i kultura svih konstitutivnih naroda i svake nacionalne manjine koja živi u Bosni i Hercegovini poštivat će se i uključivati u predškolsku ustanovu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. I.6 st. 1",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Službeni jezici Federacije Bosne i Hercegovine su: bosanski jezik, hrvatski jezik i srpski jezik. Službena pisma su latinica i ćirilica."
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Weaker twin of the Hercegovačko-neretvanski preschool law's rule on language and script (searched in MH-860). Addressee: a kindergarten of the canton. Čl. 4 fixes the Latin script for all educational work. The framework law has the language and culture of all constituent peoples included in the institution, and the Constitution makes Cyrillic an official script. Witness: a kindergarten uses picture books in Cyrillic with a group whose parents ask for work in Serbian: outside čl. 4, within what framework čl. 10 orders. Doubts: (1) čl. 4 does not name the official language, so it can be read to cover all three of today; only the script is fixed; (2) framework čl. 10 names language and culture, not script, and children of this age do not yet read: songs and stories in Serbian would meet it without Cyrillic; (3) 'uključivati' may ask for less than doing the work in that script; (4) between čl. 4 and the Constitution lex superior names the norm to apply. The law of 1998 is older than the constitutional amendments. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0225",
+  "title": "Usurped agricultural land at the exposure of cadastral data: entered as property of the local self-government unit (RS Pravilnik o načinu osnivanja i održavanja katastra nepokretnosti čl. 49 st. 1 tač. б) vs as property of Republika Srpska (Zakon o premjeru i katastru RS čl. 85b st. 1 tač. b)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о начину оснивања и одржавања катастра непокретности Републике Српске",
+      "gazette": "Službeni glasnik Republike Srpske 11/14, 25/14, 31/15",
+      "url": "https://www.rgurs.org/uploads/laws/136_1.%20%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83%20%D0%BE%D1%81%D0%BD%D0%B8%D0%B2%D0%B0%D1%9A%D0%B0%20%D0%B8%20%D0%BE%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%B0%D1%9A%D0%B0%20%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%B0%20%D0%BD%D0%B5%D0%BF%D0%BE%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5%20%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5%20%D1%81%D0%B0%20%D0%B8%D0%B7%D0%BC%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%B4%D0%BE%D0%BF%D1%83%D0%BD%D0%B0%D0%BC%D0%B0.pdf",
+      "article": "čl. 49 st. 1",
+      "quote": "Када се у поступку излагања података за неку непокретност утврди да представља узурпацију друштвене, односно државне својине, Комисија ће изложити податке о непокретности и утврдити право на тој непокретности на сљедећи начин: … пољопривредно земљиште, ако је на терену означено и снимљено као парцела, уписаће се у привремени лист непокретности као својина јединице локалне самоуправе"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 85b st. 1 tač. b",
+      "quote": "Kada se u postupku izlaganja podataka za neku nepokretnost utvrdi da predstavlja uzurpaciju društvene, odnosno državne svojine, Komisija izlaže podatke o nepokretnosti i utvrđuje pravo na toj nepokretnosti na sljedeći način: … poljoprivredno zemljište, ako je na terenu označeno i snimljeno kao parcela, upisuje se u privremeni list nepokretnosti kao svojina Republike Srpske"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 179a st. 2",
+      "quote": "Do usklađivanja podzakonskih akata sa ovim zakonom primjenjivaće se propisi doneseni na osnovu važećeg Zakona, ukoliko nisu u suprotnosti sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 179v st. 3",
+      "quote": "Do usklađivanja podzakonskih akata iz čl. 179, 179a. i 179b. sa odredbama ovog zakona primjenjivaće se važeći podzakonski akti."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-140 (BihLaw.Findings.Bih0225.conflict, genuine by rank: unsettled_of_rank_ne); cross-checked in MH-465 (see the end). Both duties have the same conditions, those both texts share word for word: the exposure finds a usurpation of social or state property, on agricultural land marked on the ground and surveyed as a parcel. The law's duty is čl. 85b st. 1 tač. b (enter Republika Srpska as owner), the rulebook's čl. 49 st. 1 tač. б (enter the local self-government unit). Conduct: the owner entered in the temporary property sheet; the note on the usurper and the administrative procedure is the same in both and is not modelled. They collide on every such parcel (collide_iff). Doubt (1), weighed: 90/23 čl. 179v st. 3 keeps the existing bylaws in application until they are aligned; that keeps the rulebook governing (so both norms govern today), but it is no clause by which the law yields to the rulebook, so it does not settle the collision. Doubt (2) stays as written: the RS law on agricultural land is not in corpus/; the finding rests on the two quoted texts, each of which fixes the owner to be entered. Lex superior names the law (law_prevails) but does not settle. Candidate analysis (MH-139): Lead (read) of mh-138-property-bylaws.md. Addressee: the commission for the exposure of data on real property and the determination of rights (komisija za izlaganje), which fills in the temporary property sheet (privremeni list nepokretnosti) that becomes part of its decision (law čl. 86 st. 2). What each provision requires: the rulebook (čl. 49 st. 1 tač. б, as 25/14 replaced čl. 49) says usurped agricultural land that is marked and surveyed as a parcel 'уписаће се ... као својина јединице локалне самоуправе'. The law (čl. 85b st. 1 tač. b, inserted by 110/16) says the same land 'upisuje se ... kao svojina Republike Srpske'. Both add a note (zabilježba) on the usurper and the pending administrative procedure; only the owner differs. Witness: during the exposure in a cadastral municipality the commission finds that a surveyed agricultural parcel is a usurpation of state property. The law requires it to enter Republika Srpska as owner; the rulebook requires it to enter the municipality. A temporary sheet names one owner of the parcel, so no entry honours both. Dates: the rulebook text is 25/14 (in force April 2014), made under the 6/12 law, which then had no čl. 85b; 110/16 (in force 30 December 2016) inserted čl. 85b, and 62/18 changed only tač. v and st. 3 of it (after the Constitutional Court decision U-6/17), leaving tač. b. So the collision exists since 110/16 and is in force today. Priority: the rulebook is a bylaw of the director of the Republic Administration under čl. 179 tač. ž; lex superior names the law, but a bylaw against its law is a genuine conflict. 110/16 čl. 179a st. 2 keeps earlier bylaws only 'ukoliko nisu u suprotnosti sa ovim zakonom', which points to the law. Doubts a certify session must weigh: (1) 90/23 čl. 179v st. 3 says the existing bylaws apply until they are aligned, without that proviso; it could be read as keeping the rulebook in force, but it names no rule of the rulebook and cannot be read as letting a bylaw override čl. 85b. (2) Whether RS or the local unit owns state agricultural land is also a matter of the law on agricultural land, which was not read here; the finding rests only on the two texts quoted. Related, not part of this finding: the rulebook's čl. 49 st. 1 tač. в (unmarked usurped land entered as joint property of RS or the local unit and the usurper) copies the rule the Constitutional Court found unconstitutional in law čl. 85b st. 1 tač. v (U-6/17) and 62/18 deleted; the law is now silent on that case, so it is no collision with a law norm. Also compatible: rulebook čl. 49 st. 2 'одмах' and law čl. 85b st. 2 'bez odgađanja, a najkasnije u roku od sedam dana' (immediate notice honours both). Text read: law as in corpus (6/12 with 110/16, 62/18, 90/23 applied by hand, not an official consolidated text); rulebook 11/14 with 25/14 and 31/15 applied. Cross-check (MH-465): a second formalization (BihLaw.Findings.Bih0225CrossCheck), written from the claim and corpus/ and committed before the first module was opened, proves the same genuine duty conflict by rank with the same conditions (a usurpation of social or state property found in the exposure, agricultural land, marked on the ground and surveyed as a parcel) and the same conduct (the owner entered in the temporary property sheet); both prove that every such parcel is a collision (collide_iff; collide_of). Both read the transitional clauses alike: čl. 179a st. 2 ('ukoliko nisu u suprotnosti sa ovim zakonom') restates lex superior for earlier bylaws and is no clause by which the rulebook gives way, and čl. 179v st. 3 (90/23) keeps the existing bylaws in application, so both norms govern. Differences: the cross-check writes the exposure procedure as a condition (the first module in the situation type), and proves what the other reading would give: if čl. 179a st. 2 were encoded as an express yields clause of the rulebook, the law would prevail by express and the collision would be settled (settled_if_yields). Neither module takes that reading: the clause is the law's, it adds nothing to lex superior, and it does not make the rulebook's provision subsidiary by its own words; a bylaw left contrary to its law after the law changed is the defect recorded here. Certified.",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0225",
+    "theorem": "BihLaw.Findings.Bih0225.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0225CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0225CrossCheck.conflict",
+      "issue": "MH-465"
+    }
+  }
+}

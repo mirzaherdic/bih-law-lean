@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0105",
+  "title": "Payment of a bank's founding capital: into the Agency's account at the Central Bank (ZoB čl. 13 st. 1 tač. d) vs foreign-currency payments into the Agency's account at a commercial bank in the FBiH (Odluka o dozvoli za rad banke čl. 11 st. 2 tač. d)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 13 st. 1 tač. d",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "iznos uplaćenog osnivačkog kapitala propisan ovim zakonom nije prethodno uplaćen na račun Agencije kod Centralne banke pod uslovima propisanim od Agencije,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i postupku za izdavanje, odbijanje izdavanja i ukidanje dozvole za rad banke",
+      "gazette": "Službene novine Federacije BiH 90/17",
+      "article": "čl. 11 st. 2 tač. d",
+      "url": "https://www.fba.ba/images/banke_podzakonski_2/Odluka_Izdavanje_i_ukidanje_bankarske_dozvole_bos.pdf",
+      "quote": "Uplata u stranoj valuti vrši se na račun Agencije kod poslovne banke u Federaciji BiH"
+    }
+  ],
+  "explanation": "Founders pay the founding capital in euro into the Agency's account at a commercial bank, as the Agency's decision provides for foreign-currency payments (čl. 11 st. 2 tač. d). The law obliges the Agency to refuse the licence if the founding capital was not first paid 'na račun Agencije kod Centralne banke' (čl. 13 st. 1 tač. d). 'Pod uslovima propisanim od Agencije' delegates the conditions of payment, not the account the law names. Doubt: the Central Bank of BiH may not keep foreign-currency accounts for the Agency, in which case the decision fills a practical gap; the text of the law still names the Central Bank. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-334: see rejected_reason (the decision fixes the account for a foreign-currency payment and keeps the law's refusal grounds; paying in KM into the Central Bank account honours both).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0105",
+    "theorem": "BihLaw.Findings.Bih0105.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0105.compatible. Read as letting founders meet the capital condition by paying foreign currency into the Agency's account at a commercial bank, the decision's čl. 11 st. 2 tač. d would collide with ZoB čl. 13 st. 1 tač. d (refusal unless the capital was 'prethodno uplaćen na račun Agencije kod Centralne banke'; literal_collides, literal_genuine record that reading). But the decision only says where a foreign-currency payment goes ('Uplata u stranoj valuti vrši se na račun Agencije kod poslovne banke u Federaciji BiH, a u domaćoj valuti na račun Agencije kod Centralne banke Bosne i Hercegovine'); it obliges no one to pay in foreign currency and does not say that such a payment suffices for the licence, and its own čl. 14 st. 1 tač. a keeps every condition the law prescribes as a ground for refusal. Founders paying in KM into the Central Bank account honour both and may be licensed (km_honours_both); in every situation, the account that goes with the currency and a licence only on a Central Bank payment honour both. Timing: the decision's čl. 14 st. 1 tač. e also requires the capital to be 'prethodno uplaćen', so the Agency's notice of a positive outcome (čl. 11 st. 2 tač. d) precedes the licence."
+}

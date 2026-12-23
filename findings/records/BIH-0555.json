@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0555",
+  "title": "Leaving religious education during the school year: pupils attend religious classes only if they accord with their or their parents' convictions (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 9 st. 2) vs in Županija Posavska a chosen religious education is compulsory until the end of primary school, a change or withdrawal only at the start of a school year (Zakon o osnovnom školstvu čl. 24 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 9 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Imajući na umu različitost ubjeđenja/vjerovanja u BiH, učenici će pohađati časove vjeronauke samo ako su u skladu s njihovim ubjeđenjem ili ubjeđenjima njihovih roditelja."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 24 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "quote": "Za učenike čiji su roditelji, odnosno staratelji izabrali određeni vjeronauk, nastava tog vjeronauka postaje obvezan predmet do kraja osnovnog obrazovanja, osim ako roditelj ili staratelj na početku neke školske godine zatraži promjenu vrste vjeronauka ili prestanak pohađanja nastave vjeronauka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Proved in MH-600 (BihLaw.Findings.Bih0555.conflict) on the readings stated here; the theorem takes as its hypothesis that the classes no longer accord with the pupil's and the parents' convictions (an open term, listed in open_terms). Found in MH-158. Kind changed from duty_conflict to permission_conflict in MH-600 (see the framework reading below). Addressees: the primary school, which organises the subject and records attendance, the pupil and the parents (čl. 41 st. 1: they must see that the child 'redovno pohađa nastavu'). ZP čl. 24 st. 2: once the parents have chosen a religious education at enrolment (st. 1), it 'postaje obvezan predmet do kraja osnovnog obrazovanja, osim ako roditelj ili staratelj na početku neke školske godine zatraži promjenu vrste vjeronauka ili prestanak pohađanja', encoded as a duty to attend with the request at the start of the current school year as its exception. State čl. 9 st. 2: pupils 'će pohađati časove vjeronauke samo ako su u skladu s njihovim ubjeđenjem ili ubjeđenjima njihovih roditelja'; st. 4: pupils who do not wish to attend are not to be disadvantaged. Read as a permission (a right) not to attend classes that do not accord with those convictions; the literal 'samo ako' could be read as a duty not to attend, which collides in the same witness, so the weaker reading is used. The conviction is an open term determined by the pupil and the parents by their declaration; the witness has it fail for both, so the 'ili' (whose conviction counts) does not matter. Witness: parents chose Catholic religious education when their child enrolled; in November of the third grade the parents and the child tell the school that attending no longer accords with their convictions and ask that the child stop. Under ZP čl. 24 st. 2 the subject stays compulsory until the start of the next school year (September); under state čl. 9 st. 2 the child may stop from November. Controls: a request at the start of the year, or classes that still accord with the convictions: no collision. Binding force and priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (`unsettled_of_order_ne`). Education is not a state competence under čl. III st. 1 of the BiH Constitution (powers not expressly given to the institutions of BiH belong to the entities, čl. III st. 3 tač. a), but the framework law binds the cantons by its own terms (čl. 1 st. 16: the competent education authorities of the cantons 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'; čl. 59 st. 3: cantonal laws 'uskladit će se s odredbama ovog zakona'), and the cantonal act itself refers to it (čl. 4 st. 2, čl. 19 st. 1 cite the 'Okvirni zakon'). The module does not decide whether the State could bind the cantons in education: if the framework law binds, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is no finding (as for the certified BIH-0289 to BIH-0292). Doubts: (1) the conviction is a matter for the pupil and the parents; the conflict holds only if their mid-year declaration counts as a determination that the classes no longer accord; (2) the cantonal rule may be read as fixing only when a declared change takes effect, a procedure the framework law does not regulate; on that reading the framework norm is met by the choice made at the start of each year (the open term holds until then) and there is no conflict; (3) the state text does not say when a change of conviction must be honoured. Text: 12/19 (consolidated text), not amended; state law 18/03 as in corpus. Cross-checked in MH-606 (BihLaw.Findings.Bih0555CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 9 st. 2 (with st. 4) as a permission not to attend religious classes that do not accord with the pupil's or the parents' convictions, at any point of the school year; read ZP čl. 24 st. 2 as a duty to attend the chosen religious education, with the request at the start of a school year as its Exception; and use the same witness class (a pupil whose parents chose a religious education at enrolment, who in the course of the school year declare that it no longer accords with their convictions, and made no request at the start of the year); different legal orders, no clause ordering them. Differences, none of which removes the collision: (a) the first treats the accord with the convictions as an OpenTerm determined by the pupil and the parents (the theorem takes its failure as a hypothesis); the second as a plain flag set by the parents' declaration; the condition is the same, the first is the more careful encoding (open_terms lists it); (b) the first adds a flag that the pupil is still in primary education ('do kraja osnovnog obrazovanja'), the second a flag for a pupil in BiH and one for a pupil of Županija Posavska. The doubts above remain; in particular (2), the reading of čl. 24 st. 2 as fixing only when a declared change takes effect, is not adopted by either module.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0555",
+    "theorem": "BihLaw.Findings.Bih0555.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0555CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0555CrossCheck.conflict",
+      "issue": "MH-606"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "u skladu s njihovim ubjeđenjem ili ubjeđenjima njihovih roditelja",
+      "article": "čl. 9 st. 2",
+      "decided_by": "the pupil and the parents, by their declaration to the school",
+      "why": "a matter of conviction and conscience; the law gives no criteria and the school cannot verify it; the theorem takes its failure in the witness as a hypothesis"
+    }
+  ],
+  "found_in": "MH-158",
+  "found_at": "2026-12-18"
+}

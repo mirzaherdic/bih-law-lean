@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0022",
+  "title": "Death penalty: the RS Constitution allows it 'izuzetno' (čl. 11 st. 2) vs the European Convention and its protocols directly applicable with priority over all other law (BiH Constitution čl. II st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "constitution",
+      "act": "Ustav Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 21/92 – prečišćeni tekst, 28/94, 8/96, 13/96, 15/96, 16/96, 21/96, 21/02, 26/02, 30/02, 31/02, 69/02, 31/03, 98/03, 115/05, 117/05",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumeti/kodeks/ustav_republike_srpske_lat.pdf",
+      "article": "čl. 11 st. 2",
+      "quote": "Smrtna kazna može se izuzetno propisati i izreći samo za najteže oblike teških krivičnih djela."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. II st. 2",
+      "quote": "Prava i slobode predviđeni u Evropskoj konvenciji za zaštitu ljudskih prava i osnovnih sloboda i u njenim protokolima se direktno primjenjuju u Bosni i Hercegovini. Ovi akti imaju prioritet nad svim ostalim zakonima."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. III st. 3 tač. b",
+      "quote": "Entiteti i sve njihove administrativne jedinice će se u potpunosti pridržavati ovog Ustava, kojim se stavljaju van snage zakonske odredbe Bosne i Hercegovine i ustavne i zkonske odredbe entiteta koje mu nisu saglasne"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Protokol 13. Evropske konvencije o zaštiti ljudskih prava i osnovnih sloboda, koji se odnosi na ukidanje smrtne kazne u svim okolnostima",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 8/03",
+      "article": "čl. 1",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=8&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "quote": "Smrtna kazna se ukida. Niko neće biti osuđen na ovakvu kaznu niti pogubljen."
+    }
+  ],
+  "explanation": "Who is affected: the National Assembly of RS, which makes criminal law, and the RS courts. RS Constitution čl. 11 st. 2 allows the death penalty to be prescribed and imposed, exceptionally ('izuzetno'), only for the most serious forms of grave criminal offences; it names no other condition (not war). Protocol 13 to the European Convention, ratified by BiH (Službeni glasnik BiH – Međunarodni ugovori 8/03, Presidency decision 01-1205-17/03 of 28 May 2003 with the Protocol's Bosnian text; consent of the Parliamentary Assembly 42/03, Međunarodni ugovori 10/03), abolishes it: 'Smrtna kazna se ukida. Niko neće biti osuđen na ovakvu kaznu niti pogubljen.' (čl. 1); no derogation under Article 15 of the Convention, so also not in war (čl. 2); no reservations (čl. 3); its čl. 1-4 count as additional articles of the Convention between the parties (čl. 5). The BiH Constitution makes the rights and freedoms of the Convention 'i u njenim protokolima' directly applicable in BiH with priority over all other law (čl. II st. 2), subjects all courts and authorities, including those acting within the entities, to them (čl. II st. 6), and binds the entities to comply fully with it, superseding inconsistent entity constitutional provisions (čl. III st. 3 tač. b). Witness (Lean, BihLaw.Findings.Bih0022.conflict): the National Assembly of RS prescribes, or an RS court imposes, the death penalty in a case treated as exceptional, for the gravest form of a grave criminal offence committed in peacetime. čl. 11 st. 2 permits it; Protocol 13 čl. 1 forbids it. Because Protocol 13 has no wartime exception, every case čl. 11 st. 2 covers is a conflict (theorem conflict_everywhere). The candidate's doubts, settled in MH-245: (1) whether 'njenim protokolima' reaches a protocol adopted in 2002, after the Constitution (1995): by Protocol 13 čl. 5 its rule is an additional article of the Convention itself for every party, and BiH is a party by ratification, so it is part of the Convention that čl. II st. 2 applies; no case law of the Constitutional Court was needed (none is in corpus/). (2) Protocol 6 čl. 2 (death penalty for acts in time of war, if the law so provides) is the exception Protocol 13 removes (its preamble says so); the ICCPR Second Optional Protocol (the 1989 protocol listed in Aneks I item 7 of the BiH Constitution) points the same way, but its ratification was not read in a gazette, so it is not one of the formalized norms. (3) The RS text read, the National Assembly's consolidation, already carries Amendment CXXII (48/11) in čl. 79, so it is later than 27/08, and the maintenance check found no later amendment (corpus/MAINTENANCE.md; a new Constitution is only in draft). Neither priority rule removes the conflict: RS čl. 49 st. 3 ('U slučaju različitosti u odredbama o pravima i slobodama između Ustava Republike Srpske i Ustava Bosne i Hercegovine, primjenjuju se one odredbe koje su za pojedinca povoljnije') and BiH čl. III st. 3 tač. b both decide which provision prevails, and both point to Protocol 13. Under either, čl. 11 st. 2 has no case left in which it can be applied; it is not a special rule that the general one leaves room for (compare BIH-0023/0024, rejected). The finding records a provision of the RS Constitution that permits what the BiH constitutional order forbids in every case it covers. Not checked: whether any RS law now prescribes the death penalty (no RS criminal code in corpus/); the date Protocol 13 entered into force for BiH (the deposit date is not in the gazette; ratified in 2003, and the treaty series act lists show no later act on it through 2026). Cross-check (MH-267), finding back to candidate: a second formalization written without this one (BihLaw.Findings.Bih0022CrossCheck) proves the same collision (collide: RS čl. 11 st. 2 allows prescribing and imposing the death penalty for the gravest forms of grave crimes, BiH Constitution čl. II st. 2 with Protocol 13 čl. 1 forbids it; 'najteži oblici' encoded as an open term for the RS legislature and court) and, read without RS čl. 49 st. 3, that it is genuine (genuine_without_art49, as BihLaw.Findings.Bih0022.genuine). It then encodes čl. 49 st. 3 as what docs/method.md calls a yields clause: čl. 11 st. 2 is a provision on rights (chapter II, a limit of the right to life of st. 1), čl. II st. 2 of the BiH Constitution is one too and makes the Protocol's ban part of the right to life it guarantees, and the ban is the more favourable to the person tried. So the RS Constitution itself makes its provision give way: the express basis, which reconciles, with no rule pointing to the RS norm (settled), and the collision is no genuine conflict in any situation (not_genuine); the BiH provision is the one applied (prevails). The two formalizations differ on that clause alone. The first discussed it in prose (written before MH-261, which separated reconciling rules from lex superior) and held that it, like BiH čl. III st. 3 tač. b, only decides which provision prevails, since it leaves čl. 11 st. 2 no case in which it can be applied; its MH-261 genuine theorem encodes no yields clause. The second follows the MH-261 rule that a clause by which a norm gives way to another is an express basis that settles the collision; BIH-0033 (rejected) read čl. 49 st. 3 the same way ('RS čl. 49 st. 3 itself directs the authority to the BiH provision'). Both readings are defensible: the first sees a provision of the RS Constitution that permits, in every case it covers, what the BiH Constitution forbids and supersedes (čl. III st. 3 tač. b; čl. XII st. 2 required the entities to bring their constitutions in line); the second sees the RS Constitution itself directing every authority to the ban, so that no one is ever bound to act against either text. Which holds is a question of method (does a yields clause that leaves the yielding norm no case at all, the norm also being unconstitutional, reconcile?), not of the text, so the finding stays a candidate until the owner decides it; both modules build and lean is left set. Other differences, none of which changes the result: the first adds 'izuzetno' as a separate condition, the second reads it with 'samo' as the limit the gravest-forms condition already states; the first gives Protocol 13 the rank of a law with an outranks clause, the second treats čl. II st. 2 with the Protocol as a provision of the BiH Constitution.",
+  "explanation_bs": "Ustav RS (čl. 11 st. 2) dopušta da se smrtna kazna izuzetno propiše i izrekne za najteže oblike teških krivičnih djela. Protokol 13, koji je BiH ratificirala (Službeni glasnik BiH – Međunarodni ugovori 8/03), u čl. 1 propisuje: 'Smrtna kazna se ukida. Niko neće biti osuđen na ovakvu kaznu niti pogubljen.', bez izuzetka za vrijeme rata (čl. 2), bez rezervi (čl. 3), a po čl. 5 njegove odredbe su dodatni članovi Konvencije. Ustav BiH (čl. II st. 2) propisuje direktnu primjenu Konvencije i njenih protokola i njihov prioritet nad svim ostalim zakonima, a entiteti se moraju u potpunosti pridržavati Ustava BiH (čl. III st. 3 tač. b). Svaki slučaj na koji se odnosi čl. 11 st. 2 Ustava RS je zato u sukobu s Protokolom 13; pravila o prednosti (čl. 49 st. 3 Ustava RS, čl. III st. 3 tač. b Ustava BiH) određuju da prevladava Protokol 13, ali ne otklanjaju sukob. Certificirano u MH-245 na jednoj formalizaciji; unakrsnom provjerom (MH-267) vraćeno u kandidate: druga formalizacija čl. 49 st. 3 Ustava RS čita kao odredbu kojom odredba Ustava RS ustupa mjesto povoljnijoj odredbi Ustava BiH, pa je sukob po pravilima metode razriješen (BihLaw.Findings.Bih0022CrossCheck.not_genuine). Da li takva odredba sukob razrješava ili samo određuje koja odredba prevladava, ostaje vlasniku projekta da odluči.",
+  "found_in": "MH-63",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0022",
+    "theorem": "BihLaw.Findings.Bih0022.conflict"
+  }
+}

@@ -50,6 +50,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts/screening"))
 sys.path.insert(0, str(ROOT / "scripts/corpus"))
 
@@ -166,7 +168,7 @@ def prior_findings(root: Path, acts: dict[str, dict]) -> dict[str, list[str]]:
     for rel, a in acts.items():
         by_title[(jur_key(a["jurisdiction"]), a["title"].strip().lower())] = rel
     out: dict[str, set[str]] = {}
-    for f in read_json(root / "findings/findings.json"):
+    for f in findings_store.load(root):
         for n in f.get("norms", []):
             rel = by_title.get((jur_key(str(n.get("jurisdiction", ""))), str(n.get("act", "")).strip().lower()))
             if rel:

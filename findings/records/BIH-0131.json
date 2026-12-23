@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0131",
+  "title": "Regulatory capital floor: regulatory capital may not fall below the founding capital required for a licence (Odluka o izračunavanju kapitala banke FBiH čl. 32) vs the law's minimum of 15 000 000 KM is 'minimalni osnovni kapital' (ZoB čl. 24 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o izračunavanju kapitala banke",
+      "gazette": "Službene novine Federacije BiH 98/23, 13/24",
+      "article": "čl. 32",
+      "url": "https://www.fba.ba/upload/docs/pb102_odluka_o_izracunavanju_kapitala_banke_15_12_23_za_uo_bos_3ns.pdf",
+      "quote": "Regulatorni kapital banke ne smije pasti ispod iznosa osnivačkog kapitala koji se u skladu sa odredbama zakonskog propisa zahtijeva prilikom izdavanja dozvole za rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 24 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Minimalni iznos uplaćenog osnivačkog kapitala banke i iznos kapitala koji banka mora minimalno održavati, ne može biti ispod 15.000.000,00 KM (minimalni osnovni kapital)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 240 st. 1 tač. c",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "ne održava iznos regulatornog kapitala u skladu sa članom 24. stav (2) ovog zakona;"
+    }
+  ],
+  "explanation": "MH-120 lead: the decision floors regulatory (total) capital at the founding capital, while the law calls its 15 000 000 KM minimum 'osnovni' (Tier 1) capital. A bank with 14 000 000 KM Tier 1 and 2 000 000 KM Tier 2 meets the decision's floor but not, read literally, the law's. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "rejected_reason": "Both can be honoured: both are floors (duties), and a bank that keeps 15 000 000 KM of Tier 1 capital meets both; the decision forbids nothing the law requires and permits nothing the law forbids. The law itself enforces čl. 24 st. 2 as regulatory capital (čl. 240 st. 1 tač. c), so the decision follows the law's own reading.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

@@ -28,6 +28,7 @@ A batch session should never run here; if one does, report `not_deployed` with t
   deploys it on every push to `main`; `scripts/site/test_site.py` (CI) checks that it prints exactly the findings.
   The domain is the main one of each cited act's `domains.json` (`corpus/README.md`; checked by
   `scripts/corpus/legal_domains.py check`, MH-955).
-- `findings/findings.json`: the machine-readable findings.
+- `findings/findings.json`: the machine-readable findings, generated from one file per finding in `findings/records/`
+  (`documentation/findings-storage.md`).
 - `corpus/INDEX.md`: which acts are ingested, with versions.
 - `docs/progress.md`: what each issue did.

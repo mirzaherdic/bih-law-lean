@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0493",
+  "title": "RS Pravilnik o postupku, načinu obračuna i ostvarivanja prava na oslobađanje i prava na odbitak od poreske osnovice poreza na dohodak čl. 14 tač. 9 exempts the final life-insurance payout except the premiums for which the base deduction was actually used, while Zakon o porezu na dohodak čl. 8 st. 4 tač. 10 excludes from the exemption the premiums paid up to 1.200 KM a year whether or not the deduction was used.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 8 st. 4 tač. 10",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "konačnu isplatu životnog osiguranja, osim iznosa uplaćene premije životnog osiguranja do 1.200 KM godišnje,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку, начину обрачуна и остваривања права на ослобађање и права на одбитак од пореске основице пореза на доходак",
+      "gazette": "Službeni glasnik Republike Srpske 68/18, 6/20, 17/22",
+      "article": "čl. 14 tač. 9",
+      "url": "https://web.archive.org/web/20220120121118id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%BE%D1%81%D1%82%D0%B2%D0%B0%D1%80%D0%B0%D0%B2%D0%B0%D1%9A%D1%83%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%BE%D1%81%D0%BB%D0%BE%D0%B1%D0%B0%D1%92%D0%B0%D1%9A%D0%B5%20%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%80%D0%B5%D1%81%D0%BA%D0%B5%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B8%D1%86%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2068-18.pdf",
+      "quote": "коначну исплату животног осигурања, осим износа уплаћене премије животног осигурања за који је претходно остварено умањење пореске основице по истом основу,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službeni glasnik Republike Srpske 60/15, 5/16, 66/18, 105/19, 123/20, 49/21, 119/21, 56/22, 112/23, 110/24, 114/25",
+      "article": "čl. 2 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Prijedlog_zakona_o_porezu_na_dohodak_0.zip",
+      "quote": "Poreska oslobađanja i olakšice mogu se uvoditi samo ovim zakonom."
+    }
+  ],
+  "explanation": "Proved in MH-597 on the readings stated here. Found in MH-541. Situation: a person paid a life-insurance premium of 1.000 KM a year from 2019 to 2025 (7.000 KM) and never claimed the deduction of law čl. 10 st. 1; in 2026 the final payout is 8.000 KM. Why it collides: law čl. 8 st. 4 tač. 10 exempts 'konačnu isplatu životnog osiguranja, osim iznosa uplaćene premije životnog osiguranja do 1.200 KM godišnje', so 7.000 KM of the payout is outside the exemption and taxed as other income (čl. 52 tač. 11, 13 % under čl. 4 st. 3, withheld at payment under čl. 59 st. 2 tač. 2); only 1.000 KM is exempt. Rulebook čl. 14 tač. 9 excepts only 'износа уплаћене премије животног осигурања за који је претходно остварено умањење пореске основице по истом основу', none here, so the whole 8.000 KM is exempt. Leaving 8.000 KM untaxed is allowed by the rulebook and forbidden by the law (mayUpTo against atMost); bylaw against law, no clause yields (unsettled_of_rank_ne). They collide wherever fewer premiums were deducted than paid within the cap and the payout exceeds the deducted ones (collide_of); where every premium within the cap was deducted they agree (no_collision_all_deducted). Delegation: čl. 10 st. 12 lets the minister prescribe 'postupak, način obračuna i ostvarivanja prava na odbitak od poreske osnovice i prava na oslobađanje iz člana 8.'; čl. 2 st. 4: 'Poreska oslobađanja i olakšice mogu se uvoditi samo ovim zakonom.' The procedure and method of an exemption are not its extent. Wording on the witness's day: tač. 10's words are the 60/15 text (st. 3 tač. 9 until 105/19 made st. 3 st. 4; tač. 10 since 112/23, from 1 January 2024); 114/25 changed other points; the deduction of čl. 10 st. 1 (1.200 KM a year) has existed since 66/18 (1 September 2018), so the witness could have claimed it every year. Rulebook čl. 14 tač. 9 is the 68/18 text (in force 1 September 2018; 6/20 changed tač. 1, 17/22 added tač. 15-17); no later amending rulebook found, but RS has no free act lists. Readings: (1) the law measures the non-exempt part by the premiums paid, each year's up to 1.200 KM, with no condition on the deduction having been used; (2) an exemption permits not paying tax on what it covers. Doubts: the law's exception can be read by its purpose as aimed only at premiums that were deducted (the rulebook's words); on that reading nothing collides (no_collision_on_purposive_reading). The law's words do not say so. Low severity. Cross-check (MH-603): a second module written without reading this one (BihLaw.Findings.Bih0493CrossCheck) proves the same conflict. Its witness: a final life-insurance payout to an RS taxpayer, looked at for one year of the policy in which 1.000,00 KM of premiums were paid and none deducted; the law leaves those 1.000,00 KM out of the exemption (taxed), the rulebook exempts them. Same conditions (a final payout of life insurance) and the same readings: law čl. 8 st. 4 tač. 10 measures the non-exempt part by the premiums paid, each year's up to 1.200 KM, with no condition on the deduction of čl. 10 st. 1; the rulebook's čl. 14 tač. 9 takes out only premiums deducted; the exemption is a permission; the non-exempt part is taxed as other income; čl. 2 st. 4 reserves exemptions to the law and čl. 10 st. 12 delegates procedure only. Bylaw against law, unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) the cross-check counts the taxed part of one year's premiums (min(premiums, 1.200 KM) under the law, the deducted premiums under the rulebook), where this module counts the untaxed part of the whole payout over all years (atMost / mayUpTo); (2) it cites čl. 51 (definition of other income) where this module cites čl. 52 tač. 11; (3) it adds that the recipient is a taxpayer to both norms. The purposive reading (only deducted premiums are left out, as the rulebook says), on which nothing collides, is noted by both and taken by neither. Controls agree: where every premium within the cap was deducted, nothing clashes. Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0493",
+    "theorem": "BihLaw.Findings.Bih0493.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0493CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0493CrossCheck.conflict",
+      "issue": "MH-603"
+    }
+  }
+}

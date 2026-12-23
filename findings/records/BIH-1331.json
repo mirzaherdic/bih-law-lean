@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1331",
+  "title": "Textbook ranked first by the reviewers in Kanton Sarajevo: the Ministry approves it on the reviewers' opinions and it must be the only one in use (Zakon o udžbenicima čl. 14 st. 1, čl. 15 st. 1) vs a school may use only textbooks approved also on the proposal of the Institute (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 30 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+      "article": "čl. 15 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+      "quote": "uz obavezu da prvorangirani udžbenik isključivo bude u upotrebi"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 30 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "U školi se mogu koristiti samo školski udžbenici i druga nastavna sredstva čiju je upotrebu odobrilo Ministarstvo u skladu sa zakonom i standardima i normativima i na prijedlog Instituta."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+      "article": "čl. 14 st. 1",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+      "quote": "Na osnovu mišljenja i ocjena stručnog tima recenzenata o rukopisu udžbenika, radnih udžbenika i drugih nastavnih sredstava, Ministarstvo donosi rješenje o upotrebi udžbenika, radnih udžbenika i drugih nastavnih sredstava."
+    }
+  ],
+  "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressees: the Ministry that approves and the school that uses the textbook. The textbook law builds approval on the opinions and marks of the reviewers alone and names no proposal of the Institute anywhere (čl. 11–19 read whole); the best-ranked title must then be the one in use. The later school law admits only textbooks approved also on the Institute's proposal. Witness: four reviewers rank a history textbook first, the Ministry approves it and lists it; the Institute made no proposal. Under čl. 15 st. 1 the school must use it and no other; under čl. 30 st. 1 it may not. Priority: the school law is later and general, the textbook law earlier and special (lex posterior generalis against lex prior specialis); no clause orders them. Doubts: (1) both can be honoured if the Ministry obtains the Institute's proposal inside the textbook procedure, which nothing in the textbook law forbids; the witness needs a case where it did not; (2) 'u skladu sa zakonom' may refer the whole procedure to the textbook law, the Institute's proposal then being about standards only; (3) čl. 30 st. 1 may be addressed to the Ministry's internal work, not a condition the school must check. Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
+  "found_in": "MH-949",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "BIH-0388",
+  "title": "Equipment of the eye diseases department of the Cantonal Hospital: computerised perimeter, fundus camera, ultrasound and operating microscope listed as required ('treba raspolagati sljedećom opremom') and again as to be had only 'po mogućnosti' in the same list (USK Pravilnik o uvjetima za rad Kantonalne bolnice čl. 75)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za rad Kantonalne bolnice",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 21/17, 24/20",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a2500c1e42c7_21.pdf",
+      "article": "čl. 75",
+      "quote": "Odjel za očne bolesti treba raspolagati sljedećom opremom: … • operacioni mikroskop, • UZV aparat, • kompjuterizirani perimetar, • fundus kamera,"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za rad Kantonalne bolnice",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 21/17, 24/20",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a2500c1e42c7_21.pdf",
+      "article": "čl. 75",
+      "quote": "• te po mogućnosti: ultrazvučni aparat, kompjuterizirani perimetar, OCT, fundus kamera uz dodatak operacionog mikroskopa."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o uvjetima za rad Kantonalne bolnice",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 12/17",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab34ca13f8_12.pdf",
+      "article": "čl. 5 st. 1",
+      "quote": "Uvjete za organizovanje i rad Kantonalne bolnice, iznad nivoa opće i specijalne bolnice, propisat će pravilnikom kantonalni ministar zdravstva, te će istim utvrditi: a) uvjete prostora, opreme i kadra pojedinih medicinskih djelatnosti;"
+    }
+  ],
+  "explanation": "Rejected in MH-627 (see rejected_reason). Earlier note (MH-151, MH-496): Addressee: the Cantonal Hospital, for its eye diseases department (čl. 3 st. 3 tač. 7 makes the department mandatory). čl. 75 lists the equipment the department 'treba raspolagati' (in this rulebook 'treba' states the conditions, as in the floor areas of čl. 35-55), among them an operating microscope, an ultrasound device ('UZV aparat'), a computerised perimeter and a fundus camera; the list's last item then names an ultrasound device ('ultrazvučni aparat'), a computerised perimeter, OCT and a fundus camera with an operating microscope as equipment to be had only 'po mogućnosti' (where possible). Witness: the department has no fundus camera (or no computerised perimeter) because the hospital cannot procure one. Under the last item that is lawful (the device is wanted only where possible); under the list's earlier items the department fails an equipment condition of the rulebook (verification, čl. 92-94). Priority: one provision, so posterior does not apply; the earlier items and the last item have the same addressee and no other condition, so specialis does not decide; no express clause. Doubt: 'po mogućnosti' may be read as a soft duty (have it if you can) rather than a permission to go without it; on that reading the department with no device it could procure is in breach of both and there is no conflict, only a redundancy. The list probably joins a base list and a cantonal-level list (the same rulebook lists 'keratometar' twice in this article), but the text does not say which prevails. The OCT, named only in the last item, is not part of the candidate. Severity low. MH-496 read the federal rulebook (Službene novine FBiH 5/20): the ophthalmology surgery of a polyclinic must have a list of equipment 'te po mogućnosti: ultrazvučni aparat, kompjuterizirani perimetar, OCT, fundus kamera' (čl. 104 st. 1), and the ophthalmology department of a general hospital a room for minor procedures 'opremljen sukladno članku 104. ovog pravilnika uz dodatak operacijskog mikroskopa' (čl. 151 tač. c). The cantonal last item splices the two federal phrases, so the 'po mogućnosti' devices are the federal optional ones, and the earlier cantonal items make them mandatory at the cantonal level; the operating microscope, which the cantonal grammar puts under 'po mogućnosti', is required by the federal rulebook. This supports reading the earlier items as the cantonal condition, and bears on the doubt above; it does not by itself settle the collision inside the cantonal rulebook.",
+  "found_in": "MH-151",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0388",
+    "theorem": "BihLaw.Findings.Bih0388.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-627): BihLaw.Findings.Bih0388.not_genuine (BihLaw.Findings.Bih0388.no_collision). The whole list of čl. 75, its last item included, hangs on one verb, 'treba raspolagati', which in this rulebook states its conditions; 'po mogućnosti' qualifies that duty for the items of the last line and does not say the department may do without them (as čl. 20 st. 4 'može imati i' does for spaces). So the article states two duties on the four devices named twice (ultrasound, computerised perimeter, fundus camera, operating microscope): to have them and to have them where possible. A department that has the four devices meets both in every situation, however 'po mogućnosti' is judged, so they never collide; the repetition is a drafting redundancy, not a conflict.",
+  "open_terms": [
+    {
+      "term": "po mogućnosti",
+      "article": "čl. 75",
+      "decided_by": "the hospital, and in the verification procedure the minister on the expert commission's record (čl. 92-93)",
+      "why": "the rulebook gives no criterion for what is possible"
+    }
+  ]
+}

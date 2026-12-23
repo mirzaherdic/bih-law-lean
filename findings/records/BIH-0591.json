@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0591",
+  "title": "Misuse of a medical device that is also unusual use and led to a death: to be reported by the manufacturer under the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva čl. 12 st. 1, not to be reported under its čl. 13 (adverse events arising from unusual use)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 12 st. 1",
+      "quote": "Proizvođač treba prijaviti Agenciji pogrešno korištenje medicinskog sredstva koje je dovelo do smrti ili do ozbiljnog pogoršanja zdravstvenog stanja ili do ozbiljne prijetnje javnom zdravlju."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 13",
+      "quote": "Neželjene pojave proizašle iz neuobičajene upotrebe medicinskog sredstva nije potrebno prijavljivati Agenciji."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 4 tač. 3",
+      "quote": "Neuobičajena upotreba je upotreba medicinskog sredstva od strane onog ko rukuje sa medicinskim sredstvom ili korisnika, a koje nije u skladu sa namjenom medicinskog sredstva."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 4 tač. 15",
+      "quote": "Pogrešno korištenje medicinskog sredstva je postupak ili nedostatak postupka koji dovodi do rezultata drugačijeg od predviđenog od strane proizvođača, ili rezultata koji je rukovatelj očekivao od medicinskog sredstva."
+    }
+  ],
+  "explanation": "Found in MH-670 by the finite-case search (schedule pnp-ms-prijava, raw collision čl. 12 st. 1 against čl. 13, witness: misuse with a serious outcome that is also unusual use), then reread. Situation: in a hospital an operator uses a ventilator intended and labelled for adults on a newborn; the setting gives a volume the newborn cannot take and the newborn dies; the manufacturer learns of it. The use is not in accordance with the device's purpose, so it is 'neuobičajena upotreba' (čl. 4 tač. 3), and it is an act that led to a result different from the one the manufacturer intended, so it is 'pogrešno korištenje' (čl. 4 tač. 15). Čl. 12 st. 1: 'Proizvođač treba prijaviti Agenciji pogrešno korištenje … koje je dovelo do smrti'; čl. 13: 'Neželjene pojave proizašle iz neuobičajene upotrebe medicinskog sredstva nije potrebno prijavljivati Agenciji'. One rule requires the report and the other releases from it: a permission against a duty. Priority: one act of one date; no specialis, since each rule has cases the other lacks (misuse within the purpose; unusual use without a serious outcome) and neither situation set lies inside the other's; no clause orders them (čl. 12 st. 3, the release for misuse without a serious outcome, does not reach the witness). Doubts: the rulebook follows the EU vigilance guidance (MEDDEV 2.12-1, not BiH law, not in corpus/), which tells reportable 'use error' from non-reportable 'abnormal use' by whether the act lies beyond the manufacturer's risk control; the rulebook's definitions draw no such line, and a reading that kept the two apart (unusual use: use outside the purpose; misuse: an error in use within it) would remove the overlap, but the words of tač. 15 ('postupak ili nedostatak postupka koji dovodi do rezultata drugačijeg od predviđenog od strane proizvođača') include a use outside the purpose. Both rules stand in Chapter II on the manufacturer. Severity medium: deaths and serious harm from off-label use, a narrow but grave class of events. Formalized in MH-678 (BihLaw.Findings.Bih0591.conflict, GenuineConflict): witness, an adult ventilator used on a newborn, which dies; the manufacturer learns of it. The manufacturer is fixed in the situation type for both norms (both stand in Chapter II; čl. 12 st. 1 names it). The definitions are applied as written: the use is outside the device's purpose (unusual use, čl. 4 tač. 3) and an act leading to a result the manufacturer did not intend (misuse, tač. 15); the device's action that caused the death is read as an adverse event (čl. 4 tač. 2, 'drugo neželjeno djelovanje medicinskog sredstva … koja je već prouzrokovala smrt'), a reading the cross-check should weigh. čl. 10 st. 1 is written as an exception to čl. 12 st. 1 to stay on the safe side (the witness is none of its kinds); čl. 12 st. 3 releases only non-serious misuse and does not reach the witness. Priority: one act; neither scope inside the other (not_moreSpecific_release: an adverse event from unusual use that could have caused but did not cause serious harm is under čl. 13 only; not_moreSpecific_duty: a serious misuse within the device's purpose is under čl. 12 st. 1 only); unsettled_within_act_of_incomparable. Controls: no collision for a misuse without a serious outcome or for use within the purpose. Cross-check MH-681 (blind; BihLaw.Findings.Bih0591CrossCheck.conflict, GenuineConflict, written and committed before the first module and this explanation were opened): proves the conflict on the same provisions (čl. 12 st. 1 with čl. 4 tač. 15 against čl. 13 with čl. 4 tač. 2 and 3) and by the same priority argument (one act; neither scope inside the other, shown by the same two cases, a serious misuse within the device's purpose and an adverse event from unusual use that caused no serious harm; unsettled_within_act_of_incomparable). Agreed: the definitions of unusual use and misuse are applied as written and overlap (a use against the purpose that leads to a result the manufacturer did not intend is both); 'treba prijaviti' is a duty; the addressee is the manufacturer for both norms alike; the device's undesired action that caused the death is an adverse event in the sense of čl. 4 tač. 2 ('drugo neželjeno djelovanje medicinskog sredstva'), the reading the first session left for the cross-check to weigh, taken independently here; the doubt (a reading that divides uses into kinds would remove the overlap, and the rulebook has no words for it) is recorded by both. Differences: (1) the first module writes čl. 10 st. 1 as an exception to čl. 12 st. 1 (safe side); the cross-check does not; its witness (a nurse uses an infusion pump for a purpose the manufacturer did not intend, the pump delivers a dose other than the one set, the patient dies, 1. 6. 2015) is none of the kinds of čl. 10 st. 1, so it collides under the first module's norms too, as the first's witness (an adult ventilator used on a newborn, who dies) does under the cross-check's. (2) The cross-check splits the outcome into death, serious deterioration and serious threat to public health and the adverse event into its parts (undesired action or labelling inaccuracy, potential for serious harm, arising from the use); the first module uses one field for each condition; the conditions are the same. (3) The cross-check writes the start date (7. 8. 2012). No condition either module leaves out removes the conflict. Certified.",
+  "status": "certified",
+  "found_in": "MH-670",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0591",
+    "theorem": "BihLaw.Findings.Bih0591.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0591CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0591CrossCheck.conflict",
+      "issue": "MH-681"
+    }
+  }
+}

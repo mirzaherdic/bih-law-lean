@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0037",
+  "title": "Who may be a proxy: only attorneys, legal-aid staff, a legal person's employees and a natural person's spouse or relatives (čl. 46 st. 1, 50/10) vs a household member or employee of the party allowed to act as proxy (čl. 47 st. 3, 2002)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 46 st. 1",
+      "url": "https://web.archive.org/web/20260106203807id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/IzmenaZakonOp%C5%A1tiUpravniPostupak5010.pdf",
+      "quote": "Пуномоћник може бити адвокат, адвокатско друштво или запослени код службе за бесплатну правну помоћ, за правна лица запослени код тог правног лица, а за физичка лица брачни, односно ванбрачни супружник странке или сродник странке по крви или по тазбини."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 47 st. 3",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Изузетно, службено лице које води поступак или обавља поједине радње у поступку може допустити да у име странке, као њен пуномоћник, изврши одређену радњу без приложене пуномоћи члан њене породице или домаћинства или лице које је у радном односу са њом, ако нема сумње у постојање и обим пуномоћи."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 45 st. 1",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Странка, односно њен законски заступник може одредити пуномоћника који ће је заступати у поступку, осим у радњама у којима је потребно да сама странка даје изјаве."
+    }
+  ],
+  "explanation": "50/10 čl. 8 replaced čl. 46 st. 1, which had begun 'Punomoćnik može biti svako lice' (amendment log, scripts/corpus/amendments/rs-zakon-o-opstem-upravnom-postupku.json), with a closed list: an attorney, a law firm or an employee of the free legal aid service; for legal persons their employees; for natural persons the spouse or unmarried partner or a relative by blood or marriage. čl. 47 st. 3 (text of 13/02, not changed) still lets the official 'izuzetno' allow 'član njene porodice ili domaćinstva ili lice koje je u radnom odnosu sa njom' to perform a particular act 'kao njen punomoćnik' without a written power of attorney, where there is no doubt about its existence and scope. Witness: the party is a natural person (e.g. an entrepreneur, preduzetnik); her employee, who is not related to her, comes to hand in on her behalf documents the authority asked for, and the official, having no doubt that he is authorised, allows it under čl. 47 st. 3. St. 3 permits him to act as her proxy; čl. 46 st. 1 allows a natural person's proxy to be only an attorney, law firm, legal-aid employee, spouse, partner or relative, which he is not. The same holds for a household member who is not a relative (e.g. a lodger). For a legal person's employee, and for family members who are relatives, the two agree. Doubt, why this stays a candidate: čl. 47 st. 3 can be read only as an exception to the form of the power of attorney (proof of authority), in which case it cannot widen the circle of čl. 46 st. 1 and the persons it names outside that circle are left without effect; or as a special exception ('Izuzetno') that survives the narrower list, in which case čl. 46 st. 1 is not the closed list its 2010 wording suggests. The act does not settle which; the amendment narrowed čl. 46 st. 1 without adjusting čl. 47 st. 3. Severity medium: it decides whether acts performed by such persons bind the party (čl. 45 st. 2). The state, FBiH and Brčko laws keep 'svaka osoba / svako lice koje je potpuno poslovno sposobno' (a divergence between legal orders, not a conflict). Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). MH-407: the corpus now records this act in Cyrillic, as the gazette prints it (the 13/02 pages are the Cyrillic edition), under the title 'Закон о општем управном поступку'; the norms' quotes were converted letter for letter and are checked against it by scripts/check_findings.py, while the words quoted in this explanation are the Latin transliteration the corpus held when it was written.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0037",
+    "theorem": "BihLaw.Findings.Bih0037.not_genuine"
+  },
+  "found_in": "MH-66",
+  "found_at": "2026-12-14",
+  "rejected_reason": "Proved in Lean (MH-268) on both readings below: BihLaw.Findings.Bih0037.not_genuine (st. 3 read as relaxing only the proof of a valid punomoć: no collision with čl. 46 st. 1 in any situation) and BihLaw.Findings.Bih0037.settled_B (st. 3 read as a substantive exception: it collides, collide_B, and lex specialis settles it for st. 3). No overlap once čl. 47 is read in full (MH-255): čl. 47 st. 3 relaxes only the proof of a proxy's authority, not the circle of persons who may be proxies. čl. 46 governs the person (st. 1 'Punomoćnik može biti …', st. 2 the unauthorised practitioner who 'se pojavi kao punomoćnik'); čl. 47 and 48 govern the instrument, the punomoć: its form (čl. 47 st. 1 'pismeno ili usmeno na zapisnik'), the signature of a party who cannot sign (st. 2), its proof (čl. 48: private document, certification, defects cured under čl. 56). St. 3 is the exception ('Izuzetno') to st. 1: the official may let a family or household member or the party's employee act 'kao njen punomoćnik … bez priložene punomoći', and only 'ako nema sumnje u postojanje i obim punomoći'; if that person files a request or contradicts the party, 'od njega će se zatražiti da u određenom roku naknadno podnese punomoć'. The paragraph thus presupposes an existing, valid authorisation and only defers its production; a person who under čl. 46 st. 1 cannot be a proxy (a natural person's employee or household member who is not a spouse, partner or relative) has no punomoć whose existence could be beyond doubt, so st. 3 does not reach him and permits nothing čl. 46 st. 1 forbids. For the persons it does reach (a legal person's employee, family members who are relatives) the two agree. Read the other way, as a substantive exception that lets those persons act although čl. 46 st. 1 excludes them, st. 3 would be the narrower rule (one particular act, the official's leave, no doubt about the authority, named persons) and, marked 'Izuzetno', would prevail over the general list; either way no unresolved conflict remains. What is left is a drafting flaw: since 50/10 čl. 8 replaced 'Punomoćnik može biti svako lice', the words 'domaćinstva' and 'lice koje je u radnom odnosu sa njom' in čl. 47 st. 3 have effect only within the narrower circle of čl. 46 st. 1."
+}

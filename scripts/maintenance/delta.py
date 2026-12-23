@@ -57,6 +57,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts" / "lint"))
 sys.path.insert(0, str(ROOT / "scripts" / "corpus"))
 import amend  # noqa: E402
@@ -67,7 +69,6 @@ import validity  # noqa: E402
 GAZETTE_NO = re.compile(r"\b\d{1,3}/\d{2}\b")
 PROVISION = re.compile(r"^(čl\. [0-9]+[a-zа-ш]?)(?: st\. ([0-9]+))?(?: (?:tač|al)\. ([^ ]+))?")
 LEDGER = "documentation/ledger/ledger.jsonl"
-FINDINGS = "findings/findings.json"
 LEAN_DIR = ROOT / "BihLaw" / "Maintenance"
 LEAN_INDEX = ROOT / "BihLaw" / "Maintenance.lean"
 
@@ -659,7 +660,7 @@ def act_titles(tree_root: Path) -> dict[tuple, str]:
 
 def build(issue: str, acts: list[str], before: Tree, after_root: Path, corpus: list, base: str) -> dict:
     after = Tree(after_root)
-    findings = after.json(FINDINGS, [])
+    findings = findings_store.load(after_root, [])
     ledger_rows = before.jsonl(LEDGER) or []
     titles = act_titles(after_root)
     deltas = [act_delta(rel, before, after, corpus, findings, ledger_rows, titles, after_root / "corpus" / rel)

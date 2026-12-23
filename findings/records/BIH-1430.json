@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1430",
+  "title": "Driving exams in Hercegovačko-neretvanski kanton: among the internal affairs for which the Ministry of Internal Affairs' Administration is responsible (HNK Zakon o unutrašnjim poslovima čl. 2 tač. 6, čl. 3 st. 3) vs carried out and organised by the cantonal authority for education, which appoints the examination commission (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 179 st. 1–2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+      "article": "čl. 2 tač. 6",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+      "quote": "Unutrašnji poslovi iz nadležnosti Kantona su: … Zadaće i poslovi u vezi sa: … vozačkim ispitima i izdavanjem vozačkih dozvola"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+      "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+      "article": "čl. 3 st. 3",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+      "quote": "Uprava za administraciju i podršku odgovorna je za poslove i zadaće navedene u članu 2. stav 1. tačka 6."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 179 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "Za poslove provođenja i organiziranja polaganja vozačkog ispita odgovorni su organi entiteta, kantona i Brčko Distrikta Bosne i Hercegovine, nadležni za obrazovanje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+      "article": "čl. 179 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+      "quote": "Polaganje vozačkog ispita vrši se pred komisijom koju imenuju organi iz stava (1) ovog člana"
+    }
+  ],
+  "explanation": "Found in MH-880 (documentation/leads/mh-880-hnk-interior-tasks.md); counterpart of BIH-1260 (Zapadnohercegovački kanton). Text: the interior law is the Ministry's unofficial consolidation to 6/08 (Bosnian edition), with 5/22 and 12/25 applied in this project; the issues 2/98 to 6/08 were not read, so neither the wording cited here nor the issue that wrote it is checked against the gazette. 5/22 and 12/25 did not touch these provisions. The state law is read in the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus meta.json); it applies since six months after its entry into force (čl. 256). Interior law: tasks 'u vezi sa … vozačkim ispitima' are internal affairs of the canton, carried out by units of the Ministry of Internal Affairs (čl. 3 st. 1), and its Administration 'odgovorna je' for them (čl. 3 st. 3). State law: the authorities 'nadležni za obrazovanje' 'odgovorni su' for carrying out and organising the exam, which is taken before a commission they appoint. Witness: a candidate who has finished training in the canton applies to take the exam. Under the interior law the Ministry of Internal Affairs answers for the exam; under the state law the education authority does, before its own commission. If the interior law means holding the exam, one exam has one organiser and no conduct honours both. Priority: a cantonal and a state law, so neither specialis nor posterior settles the pair; the state law prevails as the higher one, and its čl. 255 st. 1 told the competent bodies to bring their laws into line within six months. Doubts for the certify session: (1) 'zadaće i poslovi u vezi sa' is wide and may mean only connected tasks (checking the exam certificate before a licence is issued); this is weaker wording than 'polaganje vozačkih ispita' in BIH-1260, but the item names the issuing of licences separately; (2) čl. 2 may be read as a list of fields whose content the special laws give (čl. 2 tač. 1: carrying out the laws of BiH), as BIH-0400 was; (3) traffic law čl. 9 tač. 37 leaves the choice of the competent body to cantonal law too, but the interior law does not make the Ministry the authority for education. Decide it together with BIH-1260. Which body holds the exams in practice was not checked.",
+  "found_in": "MH-880",
+  "found_at": "2026-12-23"
+}

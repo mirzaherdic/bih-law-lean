@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0669",
+  "title": "Full-time student who renewed the same year twice without meeting the conditions for the next: full-time status ends (Okvirni zakon o visokom obrazovanju čl. 41 st. 2) vs Tuzlanski kanton lets him continue on request 'u statusu redovnog studenta koji se sam finansira' (Zakon o visokom obrazovanju čl. 117 st. 2-3, čl. 2 st. 1 tač. u)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 41 st. 2",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Status redovnog studenta prestaje i kada redovni student dva puta obnovi istu studijsku godinu i ne stekne uslove za upis u višu godinu studija."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 117 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Lice koje je izgubilo status redovnog studenta na javnoj visokoškolskoj ustanovi iz razloga utvrđenog u stavu (2) ovog člana, može na zahtjev nastaviti započeti studij u statusu redovnog studenta koji se sam finansira."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Status redovnog studenta prestaje kada redovni student dva puta obnovi istu studijsku godinu i ne stekne uslove za upis u višu godinu studija."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 2 st. 1 tač. u",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Redovan student je student koji se finansira iz budžeta Kantona ili se samostalno finansira"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-higher.md, C9). Addressees: the public institution deciding on the student's status, and the student. Witness: a full-time student at a public TK institution renews his second year twice without meeting the conditions for the third; on request he goes on studying as a self-financed full-time student (TK čl. 117 st. 3, with st. 4–5); under TK čl. 2 st. 1 tač. u a self-financed student is still 'redovan'. Framework čl. 41 st. 2 ends his full-time status in that very case. TK st. 2 copies the framework sentence and st. 3 gives the status back at once, on request, without enrolment by competition. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other. The framework law binds by its own terms (čl. 63: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: (1) the framework may only bar the status as it stood (in TK terms the budget-financed one), not a fresh full-time status on other terms; TK draws its line at financing, which a certify session may accept, and then rejects. (2) The framework does not say the status can never be regained. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

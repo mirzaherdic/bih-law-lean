@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0598",
+  "title": "Federal Minister of Finance to prescribe the manner and procedure of the Tax Administration's opinions 'u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona' (Zakon o Poreznoj upravi FBiH čl. 96 st. 2, as 40/10 rewrote čl. 96): read in the act, the 60 days ended on 25 September 2002, eight years before 40/10 wrote the duty",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 96 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/26bos.html",
+      "quote": "Način i postupak davanja mišljenja iz prethodnog stava propisat će ministar podzakonskim aktom u roku od šezdeset (60) dana od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 99",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u ''Službenim novinama Federacije BiH''"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 96 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/26bos.html",
+      "quote": "Porezna uprava dužna je, na zahtjev poreznih obveznika, davati mišljenja i odgovore na pitanja u vezi sa primjenom propisa kojima se reguliraju porezi, doprinosi i takse, a za čiju naplatu i kontrolu je nadležna."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Federal Minister of Finance on 22 July 2010, the day 40/10 entered into force, with no bylaw adopted under the rewritten čl. 96 st. 2 on the manner and procedure of giving the opinions st. 1 now makes a duty",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 99, the eighth day after its publication in Službene novine FBiH 33/02 (19 July 2002, the gazette's act list), i.e. 27 July 2002; the 60 days ended on 25 September 2002. The duty exists only from 40/10 (čl. 46 replaces čl. 96), an issue of 14 July 2010 that entered into force on the eighth day, 22 July 2010 (its čl. 48), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "40/10 čl. 46, read on the Government's register page of 40/10 (2010/zakoni/26bos.html, a source of meta.json): 'Član 96. mijenja se i glasi:' followed by st. 1 (the Tax Administration 'dužna je … davati mišljenja i odgovore') and st. 2 as quoted. The 33/02 article it replaced began 'Porezna uprava može izdavati' (the 'expect' words of edit '40/10 čl. 46' in scripts/corpus/amendments/fbih-zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine.json): 40/10 made giving opinions a duty and wrote the Minister's bylaw duty with its 60 days, so the lead is not of the weak kind whose period words are original text. 40/10 restates no period of its own (čl. 47 consolidated text, čl. 48 entry into force on the eighth day). Dates: 33/02 of 19 July 2002, in force 27 July 2002 (čl. 99), so the 60 days ended on 25 September 2002; 40/10 of 14 July 2010, in force 22 July 2010 (gazette_toc.py act lists, read in MH-683). Reading: as in BIH-0597, BIH-0429, BIH-0447 and BIH-0595, 'ovog zakona' in a paragraph the amending act writes into the act is the act; the alternative (60 days from 40/10's entry into force) is what the legislature evidently meant, and if the certify session holds it, the finding is to be rejected with it. A rulebook on opinions existed before 40/10: the Pravilnik o mišljenjima Porezne uprave (32/24) čl. 35 repeals the 'Pravilnik o uslovima, postupku i naknadama za mišljenja Porezne uprave (\"Službene novine Federacije BiH\", broj 54/03)'. That rulebook is not in corpus/ and was not read; it was adopted in 2003, after the period of 2002 had ended and under the earlier permission, so on the literal reading it does not meet the period either; whether the certify session counts a rulebook already in force as compliance with a duty to prescribe is a reading to state. The current rulebook (32/24, in corpus/) came in 2024. Related: BIH-0486 (that rulebook against čl. 96 st. 1, certified); BIH-0597 (čl. 55 st. 2, the same pattern from 40/10). Found in MH-683. Certify (MH-684): proved as BihLaw.Findings.Bih0598.defect (ImpossibleDuty), on the literal reading, as BIH-0595 and BIH-0597 (dates and the vote bound from BihLaw.Findings.Bih0597). Read again in MH-684: 40/10 čl. 46 ('Član 96. mijenja se i glasi:' with both paragraphs) and čl. 48 on the register page of 40/10; the 33/02 čl. 96 ('Porezna uprava može izdavati mišljenja poreznim obveznicima …', 'Uvjeti i naknade za mišljenje Porezne uprave za porezne obveznike će se utvrditi podzakonskim aktima.') on the register page of 33/02. The rulebook already in force, decided: the Pravilnik o uvjetima, postupku i naknadama za mišljenja Porezne uprave appeared in Službene novine FBiH 54/03 of 31.10.2003 (gazette_toc.py, MH-684) and was in force on 22 July 2010 (repealed by 32/24 čl. 35). The module counts a bylaw already in force as compliance only if it was published within the period (a bylaw prescribes from its publication); 54/03 appeared more than a year after 25 September 2002, so the duty is impossible with it (defect: the Minister on 22 July 2010 with 54/03 in force) and without it (defect_without_rulebook). Whether 54/03, adopted under the old permissive čl. 96 on conditions and fees, prescribes 'način i postupak davanja mišljenja' at all is therefore not needed and not verified (54/03 is not in corpus/). The act lists of 2002 show no act with 'mišljenj…' in its title. The duty was met only in 2024: Pravilnik o mišljenjima Porezne uprave 32/24 čl. 1 st. 1 ('Ovim pravilnikom bliže se uređuju način i postupak davanja mišljenja …'). Control: counted from 40/10's entry into force (to 20 September 2010) the duty is meetable (amendingLaw_meetable). Cross-check (MH-686, BihLaw.Findings.Bih0598CrossCheck.defect, ImpossibleDuty, written blind) proves the same impossible duty on the same reading: 40/10 čl. 46 replaces čl. 96 of the act and its čl. 47 has the act consolidated, so 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 99 (27 July 2002; 60 days to 25 September 2002), while the rewritten čl. 96 is in the act from 22 July 2010 (40/10 of 14.7.2010, its čl. 48). Same addressee (the minister, the Federal Minister of Finance), no exception in either, same compliance (a bylaw on the manner and procedure of giving the opinions of st. 1, adopted within the period), same witness class (the minister on 22 July 2010 with no bylaw adopted under the rewritten st. 2; the first module's witness with 54/03 in force falls under the cross-check's applies, whose scope is only the addressee, and the cross-check's witness under the first's). Differences, none of which changes the result: (1) floor of compliance 1 January 2009 (first module) against the day the paragraph governs, 22 July 2010 (cross-check), as in BIH-0597. (2) A bylaw already in force: the first module counts one only if published within the period, so 54/03 (31.10.2003) does not help; the cross-check counts only a bylaw adopted under the rewritten st. 2, which 54/03, adopted in 2003 under the old permissive čl. 96, is not. Both ways the 2003 rulebook does not meet the duty, and the first module proves the defect with it in force and without it. (3) The cross-check also proves the defect counted from the act's application (to 25 October 2002). (4) The blind cross-check took 'ministar' from čl. 3 tač. (13) ('Ministarstvo') and čl. 95 st. 1; after the comparison its doc comment cites the definition the first module uses, čl. 4 st. 2 ('federalnog ministra finansija (u daljnjem tekstu: ministar)'), with the same result. Both prove the amending-law reading meetable (to 20 September 2010). Certified on the literal reading, as BIH-0597 and BIH-0595.",
+  "found_in": "MH-683",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0598",
+    "theorem": "BihLaw.Findings.Bih0598.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0598CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0598CrossCheck.defect",
+      "issue": "MH-686"
+    }
+  }
+}

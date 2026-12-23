@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0354",
+  "title": "Moving to a school of another occupation or level: on conditions the competent minister sets by decision (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 7 st. 4) vs time spent in a programme recognised 'bez uslovljavanja' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 13 st. 2-3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 7 st. 4",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Uslove za prelazak iz škole u školu različitog zanimanja ili nivoa obrazovanja utvrđuje odlukom nadležni ministar."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 13 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Vrijeme obrazovanja u odgovarajućem obrazovnom programu, koje nije okončano dodjelom svjedočanstva ili diplome, priznaje se, bez uslovljavanja, za dalji nastavak i završetak obrazovanja u tom istom programu na cijeloj teritoriji Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 13 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Učeniku koji prelazi iz jednog obrazovnog programa u drugi, u okviru iste struke, vrijeme obrazovanja u prethodnom obrazovnom programu priznaje se za dalji nastavak obrazovanja na cijeloj teritoriji Bosne i Hercegovine, u skladu s nastavnim planom i programom i drugim uslovima utvrđenim važećim propisima."
+    }
+  ],
+  "explanation": "Lead 14 of documentation/leads/mh-144-education.md, weighed by the MH-146 reader A. Addressees: the competent minister and the schools receiving a pupil who moves. What each provision requires: 63/08 čl. 7 st. 4 lets the minister set conditions for moving to a school of a different occupation or level. 18/03 čl. 13 st. 2 recognises time spent in a programme 'bez uslovljavanja' for continuing in the same programme; st. 3 recognises it for another programme in the same field 'u skladu s nastavnim planom i programom i drugim uslovima utvrđenim važećim propisima'. The lead suggested an overlap where the occupation changes within the same field. Text: 18/03 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json). 63/08 as published (the APOSO copy, not checked against the gazette page; no amending law, meta.json).",
+  "rejected_reason": "The situations do not overlap where one norm forbids what the other allows. 18/03 čl. 13 st. 2 ('bez uslovljavanja') covers only continuing 'u tom istom programu'; a move to a school of a different occupation or level is never a move within the same programme. A change of occupation within the same field falls under st. 3, which itself subjects recognition to the curriculum and 'drugim uslovima utvrđenim važećim propisima', and a minister's decision under 63/08 čl. 7 st. 4 is such a condition. Were a session to find an overlap, 63/08 (2008, special for vocational schools) would prevail over 18/03 (2003) by specialis and posterior alike.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

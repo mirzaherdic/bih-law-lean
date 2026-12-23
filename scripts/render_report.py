@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Renders FINDINGS.md from findings/findings.json. `--check` fails if FINDINGS.md is stale."""
+"""Renders FINDINGS.md from the findings (findings/records/). `--check` fails if FINDINGS.md is stale."""
 import json
 import sys
 from collections import Counter
@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import findings_store  # noqa: E402
 from check_findings import PROOF_PREDICATE  # noqa: E402  kinds that can be proved and certified
 NAMES = {"state": "BiH (state)", "fbih": "Federation of BiH", "rs": "Republika Srpska", "brcko": "Brčko District"}
 ORDER = {"high": 0, "medium": 1, "low": 2}
@@ -150,7 +151,7 @@ def render_lint() -> list[str]:
 
 
 def main() -> int:
-    text = render(json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8")))
+    text = render(findings_store.load(ROOT))
     target = ROOT / "FINDINGS.md"
     if "--check" in sys.argv:
         if not target.exists() or target.read_text(encoding="utf8") != text:

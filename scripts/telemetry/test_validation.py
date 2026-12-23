@@ -161,7 +161,7 @@ class Running(unittest.TestCase):
 
 
 class Json(unittest.TestCase):
-    """The invalid JSON two merged branches leave in findings/findings.json, and its relatives."""
+    """The invalid JSON two merged branches left in findings/findings.json, and its relatives."""
 
     def test_lost_comma_and_conflict_marker_are_located(self):
         self.assertEqual(check_json.check_text("findings/findings.json", '[\n {"id": "BIH-0001"}\n {"id": "BIH-0002"}\n]'),

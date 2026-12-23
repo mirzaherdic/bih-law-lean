@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0127",
+  "title": "Reports by notaries and lawyers: every document made to transfer the right to manage or dispose of property (AML law čl. 44 tač. c) vs only gifts of money of 30 000 KM or more, transfers of company shares and transfers of a company's property (Pravilnik čl. 34 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 44 tač. c",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "za svaku ispravu sačinjenu s ciljem prijenosa prava upravljanja i raspolaganja imovinom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 34 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "dostaviti FOO sve isprave sačinjene s ciljem prenosa prava upravljanja i raspolaganja imovinom i to:"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 34 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "isprave kojima je cilj poklon novca u iznosu ili protivvrijednosti od 30.000 KM ili više;"
+    }
+  ],
+  "explanation": "A notary certifies a deed of gift of 10 000 KM in money. The law obliges notaries, lawyers and law firms to send the FIU, within eight days, information on 'svaku ispravu' made to transfer the right to manage and dispose of property (čl. 44 tač. c), and fines failure (čl. 100); the Pravilnik, expressly 'u smislu člana 44. tačka c)', lists the documents to be sent 'i to' (namely) gifts of money of 30 000 KM or more, transfers of company shares and transfers of a company's property (čl. 34 st. 1), so the 10 000 KM gift is outside the duty. A notary who reports everything satisfies both, so the conflict is between the law's duty and the Pravilnik's narrower list read as exhaustive. The law sets thresholds only for tač. a and b (30 000 KM); for tač. c it sets none, and its delegations do not authorise one. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Formalized in MH-332 (BihLaw.Findings.Bih0127.conflict) with another witness: a notarised general power of attorney by which a natural person gives another the right to manage and dispose of her flat, which is squarely a document 'sačinjena s ciljem prijenosa prava upravljanja i raspolaganja imovinom' and none of the Pravilnik's three kinds, so the conflict does not depend on whether a gift deed falls under tač. c. 'u smislu člana 44. tačka c) … sve isprave … i to:' read as a closed list (with 'sve', 'i to' means 'namely', and the 30 000 KM threshold for gifts makes sense only as a limit of the duty); the Pravilnik's st. 2 (reports on suspicion 'u svim drugim situacijama') is an exception to its release. Failing to send what čl. 44 requires is an offence (čl. 100 st. 3 tač. i, st. 8). A state bylaw against the state law, neither yielding (unsettled_of_rank_ne). Cross-check (MH-333, BihLaw.Findings.Bih0127CrossCheck, written before reading the first module): certified. The cross-check proves the same GenuineConflict (Pravilnik permission against the law's duty, unsettled_of_rank_ne) with another witness. A lawyer drafts, for a client, a contract giving 9 000 KM in money. The Pravilnik itself counts gifts of money among the documents of tač. c (st. 1 tač. a, 'u smislu člana 44. tačka c)'), so the witness does not depend on whether a power of attorney 'transfers' the right to manage and dispose. Because st. 2 binds notaries only, the theorem needs no open term. Both read 'sve isprave … i to:' as a closed list. Read as examples, the Pravilnik would add nothing and the 30 000 KM threshold would be pointless. Differences: (a) the first module modelled notaries only; the cross-check covers notaries, lawyers and law firms, with the conditions on which they are obliged entities (čl. 5 st. 1 tač. o) 4)) in both norms alike. (b) The first module left the Pravilnik's 'Pored isprava iz člana 44. tač. a) i b)' out of the permission's scope. It did not matter for its witness, but it was fixed there (pointAOrB). (c) The first module encoded the notary's suspicion (st. 2) as a plain Bool that the witness set to false. It is now an OpenTerm, and its theorem takes the notary's finding of no suspicion as a hypothesis (open_terms). (d) The cross-check also proves that the law prevails where they collide (law_prevails, lex superior), so the Pravilnik is unlawful there. No condition either module leaves out removes the conflict.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0127",
+    "theorem": "BihLaw.Findings.Bih0127.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0127CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0127CrossCheck.conflict",
+      "issue": "MH-333"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "Ako postoji sumnja da se radi o pranju novca ili finansiranju terorističkih aktivnosti ili finansiranju širenja oružja za masovno uništenje",
+      "article": "Pravilnik čl. 34 st. 2",
+      "decided_by": "the notary, under the FIU's and the supervisors' review",
+      "why": "suspicion is the notary's own assessment, with no formal test. The first module's theorem assumes the notary finds none. The cross-check's witness is a lawyer, whom st. 2 does not bind, so its theorem needs no determination"
+    }
+  ]
+}

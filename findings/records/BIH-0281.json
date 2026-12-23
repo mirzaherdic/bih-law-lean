@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0281",
+  "title": "Vacancy in a public secondary school that cannot be filled from the Ministry's list of surplus staff: advertised by public competition (USK Zakon o srednjem obrazovanju čl. 126 st. 6) vs by an internal notice first, and by public competition only if that fails (čl. 127 st. 5, 9)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 126 st. 6",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Ukoliko se popunjavanje upražnjenog radnog mjesta u skladu sa stavom (2) ovog člana ne može realizirati, upražnjeno mjesto oglašava se putem javnog konkursa nakon prethodno pribavljene saglasnosti Ministarstva za raspisivanje javnog konkursa."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 29/25",
+      "article": "čl. 127 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/694921e11ca08_29.pdf",
+      "quote": "Ukoliko se popunjavanje upražnjenog radnog mjesta u skladu sa stavom (4) ovog člana ne može realizirati, upražnjeno mjesto se oglašava putem internog oglasa za prijem u radni odnos, uz saglasnost Ministarstva, koji se oglašava na stranici Ministarstva."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: a public secondary school filling a vacancy, and the Ministry giving consent. čl. 126 st. 2–3: a vacancy in a school that is a public institution is first filled from the 'jedinstvene rang-liste uposlenika za čijim radom je potpuno ili djelimično prestala potreba … koja se vodi u Ministarstvu'; st. 6: if that cannot be done, 'upražnjeno mjesto oglašava se putem javnog konkursa' after the Ministry's consent; st. 8: the competition follows the minister's rulebook on hiring. čl. 127 st. 3–4: staff are taken over from the 'spiska zaposlenika za čijim je radom djelomično ili potpuno prestala potreba … koji se vodi u Ministarstvu', which a public secondary school must use first; st. 5: if that cannot be done, the vacancy 'se oglašava putem internog oglasa', open to permanent staff of primary and secondary schools of the canton (st. 6), at least seven days (st. 7), under the minister's rulebook on internal notices (st. 8; čl. 194 st. 1 tač. ll lists it apart from the hiring rulebook, tač. jj); st. 9: 'Ukoliko se upražnjeno radno mjesto u školi ne popuni internim oglasom, radno mjesto se popunjava putem javnog konkursa.' The two lists are, on their words, the same Ministry list of surplus staff. Witness: a public gymnasium has a vacant post for a mathematics teacher; nobody suitable is on the Ministry's list. Under čl. 126 st. 6 the school must now advertise the post by public competition; under čl. 127 st. 5 it must advertise it by internal notice, and a public competition is allowed only if the internal notice fails (st. 9). If a permanent teacher of another school answers the internal notice and is hired, no public competition is held (contrary to čl. 126 st. 6); if the school goes to public competition at once, it skips the internal notice (contrary to čl. 127 st. 5). Priority rules considered: one act, no posterior; no express clause; both provisions govern a vacancy in a public secondary school after the same list, so neither is narrower and specialis does not decide. (čl. 127 st. 1–2, internal transfer within the school, has its own narrower conditions and is not part of this pair.) Doubt: čl. 126 st. 6 may be read loosely as 'in the end a public competition', with the internal notice of čl. 127 an unstated step before it; the text of čl. 126 st. 6 names no such step. The primary law 19/23 (čl. 111) has only the internal-notice sequence. Text: 29/25, original. Left by MH-641 (not proved): the two duties may be met together. čl. 126 st. 6 requires the vacancy to be advertised by public competition once the Ministry's list fails, but sets no time limit; čl. 127 st. 5 and 9 require an internal notice first and a public competition if the notice does not fill the post. A school that runs the internal notice, hires none of its applicants, and then advertises the public competition meets both. The collision exists only if čl. 127 obliges the school to hire an eligible internal applicant (then čl. 126 st. 6's public competition never comes), which the text does not say. Prove it only with that reading settled, or reject with a joint-compliance theorem. Rejected in MH-646 (BihLaw.Findings.Bih0281.not_genuine): the joint-compliance reading MH-641 named; see rejected_reason.",
+  "status": "rejected",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0281",
+    "theorem": "BihLaw.Findings.Bih0281.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-646): BihLaw.Findings.Bih0281.not_genuine, by no_collision (joint compliance in every case). čl. 126 st. 6 ('upražnjeno mjesto oglašava se putem javnog konkursa') and čl. 127 st. 5, 9 ('se oglašava putem internog oglasa'; 'Ukoliko se upražnjeno radno mjesto u školi ne popuni internim oglasom, radno mjesto se popunjava putem javnog konkursa') are duties to advertise the vacancy after the Ministry's list fails; neither sets a time limit, and neither obliges the school to hire an applicant to the internal notice (čl. 127 st. 9 is conditional; 'dužna je' appears in čl. 127 st. 4 for the list, not for the internal notice). A school that advertises the internal notice, does not fill the post from it, and then advertises the public competition meets both in every case. On the reading the text does not support (a duty to hire an eligible internal applicant) the two would collide (collide_on_hiring_duty_reading); it is not taken."
+}

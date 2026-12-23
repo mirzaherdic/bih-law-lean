@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0108",
+  "title": "Group of connected clients: persons one of whom controls the others form one group unless the contrary is proven (ZoB čl. 2 tač. u) vs a government and the entities it controls need not be treated as one group, 'neovisno o' that definition (Odluka o velikim izloženostima čl. 3 st. 8–9)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 2 tač. u alineja 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "dva ili više fizičkih ili pravnih lica koje, ako se ne dokaže drugačije, predstavlјaju jedan rizik, jer jedno od njih, direktno ili indirektno, ima kontrolu nad drugim licem ili drugim licima"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 90 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnika smanjenja kreditnog rizika ne smije prelaziti 25% osnovnog kapitala banke."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o velikim izloženostima",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "čl. 3 st. 8",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+      "quote": "neovisno o članu 2. tačka u) alineja 1) i 2) Zakona o bankama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o velikim izloženostima",
+      "gazette": "Službene novine Federacije BiH 98/25",
+      "article": "čl. 3 st. 9",
+      "url": "https://www.fba.ba/upload/docs/1_odl_o_velikim_izlozenostima_16_12_25_za_uo_bos_YDJ.pdf",
+      "quote": "Odredbe iz stava (8) ovog člana se odnose i na Vladu FBiH, Vladu Republike Srpske, Vladu Brčko distrikta i vlade kantona u FBiH."
+    }
+  ],
+  "explanation": "Two companies are controlled by the FBiH Government; a bank lends each an amount of 15 % of its Tier 1 capital and has not shown that they are separate risks. Under the law the Government and both companies are one group of connected clients (control, rebuttable only by proof: čl. 2 tač. u alineja 1), so the exposure is 30 % and breaches the 25 % limit (čl. 90 st. 1). The Agency's decision provides, expressly 'neovisno o' that definition, that a government and the persons it controls need not be treated as one group but as separate groups of the government with each of them (čl. 3 st. 8–9), so each exposure is 15 % and allowed. The decision's own exception for a bank that documents separate risks (čl. 3 st. 10) matches the law's rebuttal; st. 8 needs no proof. The law's delegation (čl. 90 st. 7: conditions and manner of calculating large exposures) does not reach redefining the group the law defines. There is no conflict where the bank proves, case by case, that the companies are not one risk. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). The decision: 98/25. Formalized in MH-328 (BihLaw.Findings.Bih0108): the witness there is three Government-controlled companies whose bonds the bank holds at 9 % of Tier 1 capital each (27 % together), so that the 10 % limit on credits not secured by collateral (čl. 90 st. 2) plays no part; the Government (the Federation whose shareholder rights it exercises) is read as the controlling person of the law's definition, as the decision itself reads it (čl. 3 st. 8, čl. 4 st. 3 tač. c), and the exposures are taken as not exempt (decision čl. 14) and not in the trading book. Cross-checked in MH-329 (BihLaw.Findings.Bih0108CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision (a cantonal government there, the FBiH Government here, directly controlling two companies that neither control nor depend on each other; no exposure to the government; 15 % of Tier 1 to each, 30 % together; no rebuttal). Same readings: a government is a controlling 'lice' of čl. 2 tač. u alineja 1, as the decision's 'neovisno o' presupposes; 'ako se ne dokaže drugačije' is a rebuttal by proof the witness lacks, and st. 10 of the decision is a separate route; the companies must not be grouped on another basis (a condition of the permission). Differences: the cross-check keeps the bank (seat in FBiH, Agency licence), the listed government of st. 8–9 and the trading-book exception (ZoB čl. 90 st. 3, as an Exception) as fields, where this module fixes them in the type for both norms; its permission allows each separate group only with the government's exposure added ('uključujući centralnu vladu'), the stricter reading, where this module bounds each company's exposure alone (the same with no government exposure). The cross-check's witness does not say how the 15 % claims are held; read as bonds or collateralised claims, as here, so that the 10 % limit on credits without collateral (čl. 90 st. 2) is not in play. Same legal conditions. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0108",
+    "theorem": "BihLaw.Findings.Bih0108.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0108CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0108CrossCheck.conflict",
+      "issue": "MH-329"
+    }
+  }
+}

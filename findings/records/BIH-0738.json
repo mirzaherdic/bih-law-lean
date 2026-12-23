@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0738",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "ECTS of the first and second cycle: together 300, with an exception only for the medical group up to 360 (Okvirni zakon o visokom obrazovanju čl. 5 st. 1, 3) vs Bosansko-podrinjski kanton Goražde integrated first-and-second-cycle programmes of 'најмање пет година' carrying 'најмање 300 ЕЦТС бодова' (Закон о високом образовању čl. 123 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "drugi ciklus vodi do akademskog zvanja magistra ili ekvivalenta, stečenog nakon završenog dodiplomskog studija, traje jednu ili dvije godine, a vrednuje se sa 60 odnosno 120 ECTS bodova, i to tako da u zbiru s prvim ciklusom nosi 300 ECTS bodova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 3",
+      "quote": "Iz odredbi stava 1. ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje do 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 123 st. 3",
+      "quote": "Интегрисани студијски програми првог и другог циклуса студија трају најмање пет година и њиховим завршетком се стиче најмање 300 ЕЦТС бодова."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 123 st. 5",
+      "quote": "Из одредби става (1) овог члана изузима се студиј медицинске групе наука у првом циклусу, који се вреднује за фармацију са 300 ЕЦТС бодова, а за медицину са 360 ЕЦТС бодова."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 123 st. 2",
+      "quote": "Један семестар студија носи 30 ЕЦТС бодова у сваком циклусу."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C6); the shape of BIH-0667 (Tuzlanski kanton, the same words) and of the certified BIH-0328 (RS 'najmanje 300' vs '300') and BIH-0540. Addressees: the institution adopting the programme (senate, BPK čl. 63 st. 1 tač. е, čl. 139 st. 1) and the Ministry licensing it (čl. 26). Witness: an integrated programme outside the medical group, of eleven semesters and 330 ECTS (one semester carries 30 ECTS, BPK čl. 123 st. 2; framework čl. 5 st. 2). BPK st. 3 allows it ('најмање'); under the framework the two cycles together carry 300 ECTS, and its only exception is the medical group (st. 3). Control: a five-year 300-ECTS integrated programme meets both; BPK st. 5 (pharmacy 300, medicine 360) is within the framework's 'do 360'. Within the BPK act st. 3 is the special rule to st. 1 tač. б. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: the framework knows no integrated programmes, so its sum rule is applied to a programme that is both cycles at once (as in BIH-0540 and BIH-0667); whether a field belongs to the 'medicinska grupa nauka' neither act says. Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0116",
+  "title": "Additional capital for a trading-book excess lasting up to ten days: 200 % of the requirement (Odluka o velikim izloženostima RS čl. 8 st. 2) vs the factors of Table 1 'in the period of 10 days' (čl. 8 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о великим изложеностима",
+      "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+      "article": "čl. 8 st. 2",
+      "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+      "quote": "Ако прекорачење није трајало дуже од 10 дана, додатни капитални захтјев износи 200% износа захтјева из става 1. за наведене ставке."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о великим изложеностима",
+      "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+      "article": "čl. 8 st. 3",
+      "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+      "quote": "У периоду од 10 дана од настанка прекорачења, ставке које чине прекорачење, одабране у складу са ставом 1. овог члана, распоређују се у одговарајуће редове у колони 1. Табеле 1."
+    }
+  ],
+  "explanation": "On day 5 of a trading-book excess (čl. 6 st. 3) of 50 % of Tier 1 capital, st. 2 ('није трајало дуже од 10 дана') sets the additional capital requirement at 200 % of the specific-risk requirement of the items in excess, while st. 3 ('У периоду од 10 дана од настанка прекорачења') multiplies the items in the higher bands of Table 1 by larger factors (300 % from 40 % to 60 % of Tier 1, up to 900 %) in the same ten days. No single amount satisfies both. Same window, so specialis does not decide; one act. The model (CRR art. 397(3)) and čl. 9 st. 1 ('када наведене изложености трају дуже од 10 дана') suggest st. 3 was meant for longer excesses: a corrective reading, hence low severity. MH-120 lead; the FBiH decision has the same slip (separate finding BIH-0109; FBiH/RS difference not recorded). Text: Odluka o velikim izloženostima 106/25 with 103/26 as in corpus/ (103/26 changed only st. 4 of čl. 6, 300 % to 350 %, and did not touch čl. 8). Formalized in MH-330 (BihLaw.Findings.Bih0116), as BIH-0109: the conduct is the additional requirement the bank calculates; both paragraphs read as at most ten days, the excess wholly from the trading book, so the conditions are the same (unsettled_within_act). Witness: excess items up to 40 % of Tier 1 with a specific-risk requirement of 40 000 KM and from 40 % to 50 % with 10 000 KM: 100 000 KM under st. 2, 110 000 KM under st. 3. Doubt for the cross-check: own funds covering the larger amount meet the ratios under either paragraph, so the clash is in the calculation; čl. 1 st. 1 calls the rules 'минимални захтјеви', and if that lets the bank calculate the larger amount, st. 3's amount honours both and the candidate should be rejected. The decision has no clause that the bank may apply stricter requirements. Cross-checked in MH-331 (BihLaw.Findings.Bih0116CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision and readings as for BIH-0109 (day 5 of a 50 % excess wholly from the trading book; both paragraphs 'at most ten days'; each fixes the amount; unsettled_within_act). Differences: the cross-check models the items and the allocation of st. 3 (as in BihLaw.Findings.Bih0109CrossCheck), where this module takes the requirement per row as given; it adds, to both norms alike, the bank's seat in RS and licence (čl. 1 st. 2, which this module states in prose only), the 500 % cap of čl. 6 st. 3 tač. 3, and that the decision applies (čl. 22 st. 1: 'примјењује се у складу са примјеном члана 292а. Закона о банкама Републике Српске', the nine months to adjust to the law as amended by 45/25, in force in June 2025, long past). None removes the collision. A correction to the text note above: 103/26 also amends čl. 2 and 21 and inserts čl. 3a–3c (scripts/corpus/amendments/rs-odluka-o-velikim-izlozenostima.json); within čl. 6 it changes only st. 4, and it leaves čl. 8 alone. On the doubt above: the RS čl. 1 st. 1 does count the calculation of the additional capital requirement among the 'минимални захтјеви у управљању великим изложеностима', a stronger hook than the FBiH text; but st. 2 ('износи') and st. 3 ('једнак је') fix an amount, and as no factor of Table 1 is below 200 % a 'take the larger amount' reading would leave st. 2 with no effect at all, which disapplies a paragraph rather than reconciling the two. The conflict stands as printed. Same legal conditions. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0116",
+    "theorem": "BihLaw.Findings.Bih0116.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0116CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0116CrossCheck.conflict",
+      "issue": "MH-331"
+    }
+  }
+}

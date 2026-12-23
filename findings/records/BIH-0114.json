@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0114",
+  "title": "Large exposure limit: exposure to one person or group may not exceed 25 % of Tier 1 after credit risk mitigation (ZB RS čl. 107 st. 1) vs 0 %-weighted government and similar exposures, and exposures guaranteed by them, exempt from the 25 % limit, subject to a 350 % aggregate cap (Odluka o velikim izloženostima RS čl. 11, čl. 6 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 107 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Zabranjeno je da izloženost banke prema jednom licu ili grupi povezanih lica nakon primjene tehnike smanjenja kreditnog rizika prelazi 25% njenog osnovnog kapitala."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 109 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Banka može, u izuzetnom slučaju, u knjizi trgovanja prekoračiti izloženost iz člana 107. ovog zakona ako su ispunjeni slјedeći uslovi:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о великим изложеностима",
+      "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+      "article": "čl. 11",
+      "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+      "quote": "Сљедеће изложености изузете су од примјене члана 6. став 1. ове oдлуке:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о великим изложеностима",
+      "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+      "article": "čl. 11 tač. 1",
+      "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+      "quote": "ставке имовине које представљају потраживања од централне владе, централне банке, регионалне владе или локалних власти и субјеката јавног сектора"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о великим изложеностима",
+      "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+      "article": "čl. 11 tač. 4",
+      "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+      "quote": "остале изложености према лицима из т. 1. и 2. овог става или за које гарантују та лица,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о великим изложеностима",
+      "gazette": "Službeni glasnik Republike Srpske 106/25, 103/26",
+      "article": "čl. 6 st. 4",
+      "url": "https://abrs.ba/wp-content/uploads/2025/12/UO223OdlVelIzlozenosti03122025.pdf",
+      "quote": "не смије прелазити 350% основног капитала банке"
+    }
+  ],
+  "explanation": "A bank lends a company in KM an amount equal to 40 % of its Tier 1 capital, guaranteed on first demand by the Government of Republika Srpska, whose KM exposures carry a 0 % risk weight under the capital decision. The Agency's decision exempts such exposures from its 25 % limit (čl. 11 tač. 1, 3, 4; restating ZB RS čl. 107 st. 1 in its čl. 6 st. 1) and caps the governments together at 350 % (čl. 6 st. 4 as 103/26 čl. 3 worded it from 11. 11. 2026; 300 % before that day), so the loan is allowed; the law forbids any exposure above 25 % of Tier 1 after credit risk mitigation (čl. 107 st. 1), its only exception the trading book (čl. 109 st. 1). The law's delegations (čl. 106 st. 1 deductions 'u skladu sa propisima Agencije', čl. 109 st. 5 'postupak i način obračuna') cover calculating exposures, not exempting them; the decision still requires reporting the exempt large exposures (čl. 21 st. 1). Bylaw against law: unsettled. Text: the Zakon o bankama Republike Srpske as in corpus/ (4/17 with 19/18, 54/19, 63/24 and 45/25 applied; see its meta.json). The decision: 106/25 with 103/26 (čl. 11 not changed; čl. 6 st. 4 changed from 300 % to 350 % from 11. 11. 2026). Formalized in MH-326 (BihLaw.Findings.Bih0114.conflict, GenuineConflict by unsettled_of_rank_ne) on čl. 11 tač. 1 with the 350 % cap of čl. 6 st. 4 (from 11. 11. 2026): witness RS Government bonds in KM, 0 %-weighted (capital decision čl. 54 st. 4, čl. 55 st. 2), 60 % of Tier 1, banking book, the bank's only government exposure (a direct holding rather than the guaranteed loan above, so no credit risk mitigation question arises). The trading-book exception (čl. 109 st. 1) is an Exception taken as holding for every trading-book exposure. Cross-checked in MH-327 (BihLaw.Findings.Bih0114CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision (a banking-book claim on the RS Government in KM, 0 %-weighted, 40 % of Tier 1 there, 60 % here, the bank's only government exposure, čl. 11 tač. 1). Same readings: čl. 109 st. 5 delegates calculation, not exemption; čl. 1 st. 3 of the decision is a gap rule; the guaranteed exposures of tač. 3 and 4 are left aside because the law's own credit risk mitigation may reduce them. Differences: the cross-check's trading-book exception holds only when all conditions of čl. 109 st. 1 tač. 1–4 are met, this module's for every trading-book exposure (both only narrow the law); the 350 % cap is in the permission's conduct there, in its scope here. Same legal conditions. Both witnesses (40 % and 60 % of Tier 1) are below the 350 % cap and the 300 % that applied before 11. 11. 2026; the cross-check's header said 103/26 did not touch čl. 6, corrected in MH-408. Neither module encodes ZB RS čl. 107 st. 2 ('Najveći dopušteni iznos kreditnih potraživanja koji nije obezbijeđen kolateralom … može biti najviše do 15% osnovnog kapitala banke'), which binds the exempt claims too when they are unsecured credit claims (MH-397, BihLaw.Benchmark.Bih0114.genuine_unsecured). The decision applies as ZB RS čl. 292a provides (its čl. 22 st. 1); the witness is a situation after that. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0114",
+    "theorem": "BihLaw.Findings.Bih0114.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0114CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0114CrossCheck.conflict",
+      "issue": "MH-327"
+    }
+  }
+}

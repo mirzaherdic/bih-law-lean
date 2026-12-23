@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0667",
+  "title": "ECTS of the first and second cycle: together 300, with an exception only for the medical group up to 360 (Okvirni zakon o visokom obrazovanju čl. 5 st. 1, 3) vs Tuzlanski kanton integrated first-and-second-cycle programmes of 'najmanje pet godina' carrying 'najmanje 300 ECTS bodova' (Zakon o visokom obrazovanju čl. 121 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "drugi ciklus vodi do akademskog zvanja magistra ili ekvivalenta, stečenog nakon završenog dodiplomskog studija, traje jednu ili dvije godine, a vrednuje se sa 60 odnosno 120 ECTS bodova, i to tako da u zbiru s prvim ciklusom nosi 300 ECTS bodova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 5 st. 3",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Iz odredbi stava 1. ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje do 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 121 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Integrisani studijski programi prvog i drugog ciklusa studija traju najmanje pet godina i njihovim završetkom se stiče najmanje 300 ECTS bodova."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 121 st. 5",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Iz odredbi stava (1) ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje za farmaciju sa 300 ECTS bodova a za medicinu sa 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-higher.md, C6). Shape of the certified BIH-0328 (RS 'najmanje 300' vs '300') and BIH-0540 (USK). Addressees: the institution adopting the programme and the Ministry licensing it. Witness: an integrated programme outside the medical group, of eleven semesters and 330 ECTS (one semester carries 30 ECTS, TK čl. 121 st. 2; framework čl. 5 st. 2). TK st. 3 allows it ('najmanje'); under the framework the two cycles together carry 300 ECTS, and its only exception is the medical group (st. 3). Control: a five-year 300-ECTS integrated programme meets both. Within the TK act st. 3 is the special rule to st. 1 tač. b. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other. The framework law binds by its own terms (čl. 63: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: the framework knows no integrated programmes, so its sum rule is applied to a programme that is both cycles at once (as in BIH-0540); whether a field belongs to the 'medicinska grupa nauka' the act does not say. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

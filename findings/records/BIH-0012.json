@@ -1,0 +1,48 @@
+{
+  "id": "BIH-0012",
+  "title": "Temporary conclusion 'prije donošenja rješenja' (čl. 272 st. 1 sentence 1) vs duty to attach the decision to it (sentence 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 272 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "organ nadležan za donošenje rješenja o obavezi stranke može, prije donošenja rješenja o toj obavezi, donijeti privremeni zaključak radi osiguranja izvršenja obaveze."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 272 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Pri donošenju privremenog zaključka nadležni organ je dužan da vodi računa o odredbi člana 237 ovog zakona i priloži rješenje uz zaključak."
+    }
+  ],
+  "explanation": "Sentence 1 of čl. 272 st. 1 lets the body competent for a decision on a party's obligation issue, before it issues that decision ('prije donošenja rješenja o toj obavezi'), a temporary conclusion securing enforcement, where the obligation exists or is at least probable and the party may frustrate or seriously hinder enforcement. Sentence 2 obliges it, when issuing the temporary conclusion, to 'priloži rješenje uz zaključak' (attach the decision to the conclusion), with no condition of its own. Witness (Lean, BihLaw.Findings.Bih0012.conflict): an obligation has been made probable, the party threatens to sell off property, and the competent body, which has not yet decided on the obligation, issues a temporary conclusion. Sentence 1 allows this; sentence 2 requires attaching a decision that does not exist. BihLaw.Findings.Bih0012.conflict_everywhere proves that every use of sentence 1 breaches sentence 2. No override and no other reading in the act: st. 2 (security) and st. 3 (appeal, čl. 269 st. 3 and čl. 270) presuppose the conclusion of sentence 1, and sentence 1 calls the decision 'rješenje o toj obavezi', the only decision sentence 2 can mean. The state (čl. 280 st. 1) and FBiH (čl. 289 st. 1) laws instead oblige the body to 'obrazložiti zaključak' (give reasons) and refer to their rule on the least onerous means (state čl. 261, FBiH čl. 270; Brčko's counterpart is čl. 253); Brčko's reference to čl. 237 (reopening of proceedings) fits nothing here and was not encoded, since it only adds a duty. The cross-references in this part of the Brčko law are shifted elsewhere too (čl. 272 st. 2 cites čl. 189 st. 2, which is on consent of another body, not on security). Checked against the official consolidated text, Službeni glasnik Brčko distrikta BiH 48/11 (Bosnian edition, PDF in the Assembly's register, https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/12B48-11%20Zakon%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH,%20prec--is--c-en%20tekst.pdf): čl. 272 st. 1 has both sentences in the same substance ('… dužan je voditi računa o odredbi člana 237 ovog zakona i priložiti rješenje uz zaključak'); 21/18 and 23/19 did not change čl. 272 (corpus meta.json). The quotes are from the corpus text, the Assembly's unofficial consolidated version, whose wording follows another language edition in places. Severity medium: read literally, the provision cannot be used at all, so a party can contest every temporary conclusion issued under it. Cross-check (MH-267): a second formalization written without this one (BihLaw.Findings.Bih0012CrossCheck.conflict, a GenuineConflict) proves the same collision, and BihLaw.Findings.Bih0012CrossCheck.collide_whenever proves, like conflict_everywhere here, that every use of sentence 1 breaches sentence 2. Same conditions (the obligation existing or made probable, the danger, the competent organ, the decision on the obligation not yet adopted) and the same reading of 'rješenje' as the decision on the obligation; both leave the reference to čl. 237 and st. 2 unencoded for the same reasons. Differences: (1) the second encodes the danger as an open term (only the organ can find it; listed in open_terms), the first as a plain field; since both sentences share it, the conflict holds in every case where the organ finds the danger, and in none where it does not. (2) The second gives sentence 2 the same conditions as sentence 1, 'prije donošenja rješenja' included, since sentence 2 speaks of the same conclusion ('Pri donošenju privremenog zaključka'); the first had left that condition out of the duty, which made the duty's conditions strictly broader and, as Norms, the permission the special rule (a lex specialis that does not exist: sentence 2 governs exactly the conclusions of sentence 1). Fixed in the first module in MH-267; its conflict theorems are unchanged, and BihLaw.Findings.Bih0012.genuine (added in MH-267) lifts its PermissionConflict to a GenuineConflict. Neither leaves out a condition that removes the conflict.",
+  "found_in": "MH-61",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0012",
+    "theorem": "BihLaw.Findings.Bih0012.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0012CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0012CrossCheck.conflict",
+      "issue": "MH-267"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "postoji opasnost da će obavezana stranka raspolaganjem imovine, dogovorom s trećim licima ili na drugi način, osujetiti ili znatno otežati izvršenje te obaveze",
+      "article": "čl. 272 st. 1",
+      "decided_by": "the organ competent to decide on the party's obligation, under appeal (čl. 272 st. 3 with čl. 269 st. 3)",
+      "why": "a forecast of the party's conduct ('opasnost', 'znatno otežati'); the act gives no criteria. Both sentences share the condition, so wherever the organ finds the danger the permission cannot be used without breaching the duty (BihLaw.Findings.Bih0012CrossCheck.collide_whenever needs no determination)"
+    }
+  ]
+}

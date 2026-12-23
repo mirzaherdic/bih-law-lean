@@ -1,0 +1,85 @@
+{
+  "id": "BIH-1321",
+  "title": "Suit of a worker in Kanton 10 whose request the employer did not grant: may be brought with no time limit (K10 Zakon o radu čl. 114 st. 2, 116 st. 2) vs within a further 90 days (FBiH Zakon o radu čl. 114 st. 2, 116 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 114 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "ne udovolji tom zahtjevu, radnik može podnijeti tužbu pred mjerodavnim sudom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 114 st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "ne udovolji tom zahtjevu, radnik može u daljem roku od 90 dana podnijeti tužbu pred nadležnim sudom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 116 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "radnik ima pravo podnijeti tužbu mjerodavnom sudu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 116 st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "radnik ima pravo da podnese tužbu nadležnom sudu, u rokovima iz člana 114. ovog zakona koji teku od dana okončanja postupka mirenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 114 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Zaštitu povrijeđenog prava pred nadležnim sudom ne može zahtijevati radnik koji prethodno poslodavcu nije podnio zahtjev iz stava 1. ovog člana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drugačije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 181",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Nadležni organi kantona donijet će odnosno uskladiti propise sa ovim zakonom"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+    }
+  ],
+  "explanation": "Found in MH-973 (documentation/leads/mh-973-kanton-10-labour.md). Addressee: the worker who sues and the court that decides whether the suit is in time. Witness: a worker dismissed in Tomislavgrad asks the employer in time to withdraw the dismissal, the employer does not answer within 30 days, and the worker sues on the 120th day after that. The cantonal law allows the suit without a period; the federal law allows it only within 90 days. The same difference stands in čl. 116 st. 2 after a failed settlement. The federal 90 days are read as a limit (a suit afterwards is not allowed); this is an a contrario reading of 'može u daljem roku od 90 dana'. The cantonal law also leaves out the federal st. 3 (no suit without a prior request, money claims excepted); its silence is not relied on. Doubt of its own: the cantonal silence on a period may be an omission that the federal 90 days fill, since the two texts otherwise agree word for word; then there is no clash. The witness claim is no money claim, so the three-year limitation of čl. 115 of both laws does not matter. Both laws govern employment contracts in the canton: the federal law names cantonal bodies and regulations throughout (čl. 20a st. 4, 63, 103, 138a, 161) and orders the cantons to align theirs (čl. 181). Priority: two legal orders, so lex posterior and lex specialis do not order the norms; lex superior would name the federal norm to apply without removing the clash. Common doubt of the MH-973 candidates: each law applies 'if another law does not provide otherwise' (čl. 1 of both). If a cantonal labour law is a 'drugi zakon' for the federal one, the federal norm yields and the pair is settled for the cantonal norm; earlier sessions read cantonal special laws so (MH-189, MH-947). Here the canton regulates the same general subject: on that reading the federal law would have nothing left to govern in the canton, which its čl. 181 and its delegations to the cantons speak against. Read the other way round, the cantonal čl. 1 yields to the federal law. The certifying session must settle this reading first. Labour law is not named in the division of powers (Ustav FBiH čl. III.1, III.2, III.4); 'socijalna politika' is shared (III.2 e) and what is not given to the Federation is the cantons' (III.4). The texts disagree either way. Dates: the cantonal law is in force since 21. 9. 2022 (čl. 179; published 13. 9. 2022); the federal čl. 114 has its present wording again since 44/22 (June 2022), so both govern together from 21. 9. 2022.",
+  "found_in": "MH-973",
+  "found_at": "2026-12-23"
+}

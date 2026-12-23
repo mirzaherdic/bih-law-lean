@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0376",
+  "title": "Educators with twenty or more years' service: may work until retirement (Brčko Zakon o predškolskom vaspitanju i obrazovanju čl. 54 st. 1) vs the employment of 'Licu iz stava 1' ends by law if it does not acquire the qualification within the period of st. 2 (čl. 54 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+      "article": "čl. 54 st. 1",
+      "quote": "Zatečeni odgajatelj i stručni saradnik koji ima dvadeset i više godina staža u predškolskim ustanovama na dan donošenja ovog zakona može obavljati posao do odlaska u penziju."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+      "article": "čl. 54 st. 3",
+      "quote": "Licu iz stava 1 ovog člana prestaje radni odnos po sili zakona, ukoliko ne stekne potrebnu stručnu spremu u roku iz stava 2 ovog člana."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 13/07, 19/07, 39/08, 21/10, 48/16, 22/17, 24/20, 13/21, 13/22, 31/23, 31/25",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20preds--kolskom%20odgoju%20i%20obrazovanju/01B13-07%20Zakon%20o%20preds--kolskom%20obrazovanju%20Brc--ko%20Distrikta%20BiH.pdf",
+      "article": "čl. 54 st. 2",
+      "quote": "Zatečeni odgajatelj i stručni saradnik koji stupanjem na snagu ovog zakona ima manje od dvadeset godina staža u predškolskim ustanovama dužan je steći stručnu spremu propisanu organizacionim planom, da bi zadržao status, u roku od pet godina od dana donošenja ovoga zakona."
+    }
+  ],
+  "explanation": "Drafted from lead 8 of the MH-144 notes on the Brčko law. Addressees: educators and stručni saradnici in post when the law was adopted, and the institution. As printed, st. 1 lets those with twenty or more years' service work until retirement, while st. 3 ends 'by law' the employment of 'Licu iz stava 1' who has not acquired the qualification within st. 2's five years. St. 4 likewise ends the employment of persons of st. 1 who do not pass the professional examination within a year. Text: čl. 54 as replaced by 39/08 čl. 24, applied by hand (MH-424); not an official consolidated text.",
+  "rejected_reason": "No genuine conflict on either reading (rejected by prose). As printed, st. 3 covers only those persons of st. 1 who do not acquire the qualification within five years. Its scope lies strictly inside st. 1's, so it prevails by lex specialis. That reading leaves st. 1 almost empty, which shows st. 3 means 'stava 2': the persons with fewer than twenty years, whose duty to qualify st. 2 sets. On that reading st. 1 and st. 3 do not meet, and the reference is a wrong cross-reference for scripts/lint. St. 4 adds a duty to pass the professional examination, which st. 1's permission does not exclude; it is narrower too. All the periods ended long ago (five years from the law's adoption, one year from its entry into force).",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

@@ -23,6 +23,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 OUT = ROOT / "docs/paper"
 STATUSES = ["certified", "proven_once", "candidate", "rejected"]
 ORDERS = ["state", "fbih", "rs", "brcko", "canton-unsko-sanski", "canton-posavski", "canton-sarajevo"]
@@ -52,7 +54,7 @@ def table(counter: Counter, rows: list, cols: list) -> dict:
 
 
 def findings_stats(tree: Path) -> dict:
-    F = json.loads((tree / "findings/findings.json").read_text(encoding="utf8"))
+    F = findings_store.load(tree)
     st = Counter(proof_status(f) for f in F)
     kinds = sorted({f["kind"] for f in F}, key=lambda k: -sum(1 for f in F if f["kind"] == k))
     scopes = sorted({f["scope"] for f in F}, key=lambda k: -sum(1 for f in F if f["scope"] == k))

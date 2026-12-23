@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0103",
+  "title": "Business policy of a bank: the supervisory board proposes it and submits it to the general meeting for final adoption (ZoB čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3) vs the supervisory board adopts it (Odluka o sistemu internog upravljanja čl. 71 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 55 tač. d",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "utvrđuje prijedlog poslovne politike i strategiju banke i plan poslovanja i podnosi skupštini banke na konačno usvajanje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 45 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Skupština banke ne može nadležnosti iz stava (1) ovog člana prenijeti na drugi organ banke."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o sistemu internog upravljanja u banci",
+      "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+      "article": "čl. 71 st. 1",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+      "quote": "Nadzorni odbor banke donosi poslovnu politiku banke"
+    }
+  ],
+  "explanation": "A bank's supervisory board adopts the annual business policy and does not put it to the general meeting. Under the Agency's governance decision (čl. 71, headed 'Usvajanje poslovne politike banke') that is how a business policy is adopted; under the law the supervisory board only fixes the proposal and submits it 'na konačno usvajanje' to the general meeting (čl. 55 tač. d; the meeting decides it under čl. 45 st. 1 tač. s and may not transfer its competences, st. 3), so the policy lacks final adoption. 22/25 changed only tač. m of čl. 55; the decision (39/21, amended 35/25) postdates the text it contradicts. Doubt: if 'donosi' is read as 'adopts its proposal', the two can be read together. Bylaw against law: unsettled. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Rejected in MH-332: see rejected_reason (the decision's 'donosi' does not exclude the submission to the general meeting; doing both honours both).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0103",
+    "theorem": "BihLaw.Findings.Bih0103.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-332): BihLaw.Findings.Bih0103.compatible. Read as final adoption by the supervisory board, the decision's čl. 71 st. 1 ('Nadzorni odbor banke donosi poslovnu politiku banke, prethodno procjenjujući da li ista omogućava provođenje poslovne strategije banke') would collide with the law's čl. 55 tač. d (literal_collides, literal_genuine record that reading). But the decision says nothing of the general meeting: it requires the board to adopt the policy after assessing it against the strategy, neither calls that act final nor excludes the submission the law requires, sets 'minimalni zahtjevi' (čl. 1 st. 1) and leaves matters other regulations govern to them (čl. 1 st. 5). A board that assesses and adopts the policy and submits it to the general meeting, which adopts it 'na konačno usvajanje' (čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3), honours both texts in every situation. The wording differs ('donosi' against 'utvrđuje prijedlog'); the norms do not collide."
+}

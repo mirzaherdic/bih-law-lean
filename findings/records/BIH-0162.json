@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0162",
+  "title": "Work-injury wage compensation after 14 months of continuous incapacity: the employer pays until the insured is fit for work or invalidity is finally decided, for the whole sick leave (ZZO čl. 58, čl. 36 tač. 4) vs a right only up to 14 months in the čl. 58 case (ZZO čl. 60 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 58",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknadu plaće zbod povrede na radu ili oboljenja od profesionalne bolesti obračunava i isplaćuje iz svojih sredstava pravno, odnosno fizičko lice kod kojeg je zaposlen osiguranik, sve dok osiguranik nije radno sposoban, odnosno do pravosnažnosti odluke nadležnog organa o utvrđivanju invalidnosti osiguranika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 36 tač. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Kod povreda na radu, ili oboljenja od profesionalne bolesti, osiguranicima se obavezno osigurava: … naknada plaće za svo vrijeme trajanja bolovanja prouzrokovanog povredom na radu, odnosno oboljenjem od profesionalne bolesti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 60 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Osiguranik ima pravo na naknadu plaće na teret sredstava kantonalnog zavoda osiguranja odnosno na teret sredstava pravnog ili fizičkog lica u slučaju iz člana 58. ovog zakona, do navršenih 14 mjeseci neprekidnog trajanja privremene spriječenosti za rad."
+    }
+  ],
+  "explanation": "Rejected in MH-432 (see rejected_reason). The candidate's analysis (MH-127): Witness: an employee injured at work is continuously unfit for work; after 12 months the chosen doctor refers him to the pension and invalidity body (čl. 60 st. 1), which has not decided (or has found no invalidity while he remains unfit, so temporary incapacity continues, čl. 43 st. 2). In month 15 he is still unfit and there is no final decision on invalidity. čl. 58 obliges the employer to pay the compensation from its own funds 'sve dok osiguranik nije radno sposoban, odnosno do pravosnažnosti odluke ... o utvrđivanju invalidnosti', and čl. 36 tač. 4 secures it 'za svo vrijeme trajanja bolovanja prouzrokovanog povredom na radu' (the employer funds it in full, čl. 81 st. 1). čl. 60 st. 2 grants the right, expressly 'u slučaju iz člana 58.', only 'do navršenih 14 mjeseci neprekidnog trajanja privremene spriječenosti za rad', so after month 14 the employer is not obliged (permitted not to pay) where čl. 58 obliges it to pay. The fallback of čl. 60 st. 3 (the cantonal institute 'će i dalje isplaćivati' if the pension body misses its 60-day term, with a refund from that body) speaks of the institute continuing its own payment and does not obviously reach the employer-paid čl. 58 case; if it does, it moves the payer, not the duration, and the conflict with čl. 58 (employer pays) remains in another form. No 'izuzetno' or 'osim ako' joins the articles. Doubts for the certify session: čl. 60 st. 2 names the čl. 58 case expressly, which may be read as a deliberate cap on čl. 58 (specialis by express reference), the same act capping work-injury compensation after termination of employment at 12 months (čl. 44 st. 2); against that, čl. 36 tač. 4 and čl. 58 are themselves the special rules for work injuries and fix the end by fitness or a final invalidity decision. Whether a 'nema pravo' limit is formalized as a permission not to pay is a modelling choice. All three provisions are 1997 texts untouched by the amending acts. Text of the ZZO: not an official consolidated text; 30/97 with 7/02, 70/08, 48/11, 36/18 and 61/22 applied (MH-340).",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0162",
+    "theorem": "BihLaw.Findings.Bih0162.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-432): BihLaw.Findings.Bih0162.settled (and no_genuine). Read a contrario, čl. 60 st. 2 allows the employer not to pay the work-injury compensation after 14 completed months of continuous incapacity, where čl. 58 and čl. 36 tač. 4 oblige payment, and the norms collide in month 15 (collide_employer, collide_whole_sick_leave). But čl. 60 st. 2 names 'slučaj iz člana 58.' expressly and adds one condition, the 14 completed months: its conditions are strictly narrower than those of čl. 58 and of čl. 36 tač. 4. All three are provisions of one act, rank and legal order with no clause on priority, so lex specialis settles the collision for čl. 60 st. 2 (settled_specialis_within_act), and there is no genuine conflict in any situation. The act caps work-injury compensation in the same way after the end of employment ('a ne duže od 12 mjeseci', čl. 44 st. 2). Read without the a contrario step, čl. 60 st. 2 is a grant and nothing collides."
+}

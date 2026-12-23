@@ -1,0 +1,51 @@
+{
+  "id": "BIH-0535",
+  "title": "Leave to nurse a sick child of exactly 15 years: neither the 30 days for a child younger than 15 (RS Zakon o obaveznom zdravstvenom osiguranju čl. 73 st. 1 tač. 1) nor the 14 days for a child older than 15 (tač. 2) is the prescribed duration",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 73 st. 1",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "U slučaju utvrđene potrebe njege oboljelog člana uže porodice odsustvo sa rada se osiguraniku može odobriti neprekidno ili po potrebi sa prekidima u toku kalendarske godine u propisanom trajanju, i to:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 73 st. 1 tač. 1",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "za svako dijete mlađe od 15 godina – najduže do 30 dana,"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 73 st. 1 tač. 2",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "za svako dijete starije od 15 godina – najduže do 14 dana,"
+    }
+  ],
+  "defect": {
+    "domain": "every sick child of an insured person whose need of nursing is established ('za svako dijete'), other than the children of tač. 3 (a severe condition established by a tertiary-level institution): st. 1 grants the leave only 'u propisanom trajanju' and prescribes it by the child's age",
+    "domain_norm": 1,
+    "situation": "An insured worker in Republika Srpska asks for leave to nurse a sick child whose need of nursing the family doctor has established; the child is exactly 15 years old and the tertiary-level finding of tač. 3 does not exist. Tač. 1 prescribes up to 30 days 'za svako dijete mlađe od 15 godina', tač. 2 up to 14 days 'za svako dijete starije od 15 godina'. A child of exactly 15 years is neither younger nor older than 15, so no duration is prescribed, and st. 1 allows the leave only in the prescribed duration.",
+    "searched": [
+      "RS Zakon o obaveznom zdravstvenom osiguranju (93/22, 132/22, 67/26) čl. 73 as 67/26 čl. 32 replaced it: st. 1 tač. 1–4, st. 2 (the limits do not apply to the cases of čl. 74 st. 6), st. 3–5 (which parent uses the leave)",
+      "čl. 74 (who establishes temporary incapacity; st. 6, hospital treatment and accompanying a child, the cases outside the limits)",
+      "the discovery schedule scripts/discovery/schedules/rs-zozo-73.json (MH-548): tač. 1 and 2 on a grid of the child's age in years; checkGaps over every child finds exactly 15 years and nothing else, BihLaw/Discovery/RsZozo73.lean"
+    ],
+    "not_discretion": "Tač. 1 and 2 fix the duration themselves by an age threshold and leave the Fund and the doctor no choice of duration; no residual rule gives a duration for other children, and st. 1 permits the leave only 'u propisanom trajanju'. Both items use the same number with strict words ('mlađe od', 'starije od'), so the hole is the single value of exactly 15 years in any unit (the 15th birthday counted in days, the sixteenth year of life counted in completed years)."
+  },
+  "explanation": "Candidate only, not formalized. Found by the threshold-grid search of MH-548 (Lexifina retrospective sweep MH-509, continuation 6, the counted-unit groups that touch no finding; triage group čl. 73/period): the schedule rs-zozo-73 writes čl. 73 st. 1 tač. 1 and 2 as bands of the child's age ('mlađe od 15 godina' strictly below, 'starije od 15 godina' strictly above, as the words say; the same paragraph writes 'do navršenih 18 godina' in tač. 3 where it means an inclusive bound), and Lean's checkGaps finds 15 years without a duration. Addressees: the insured worker, the employer and the Fund (čl. 74), which grant and pay the leave. What a review session must weigh: (1) The reading of 'starije od 15 godina'. In everyday usage a child 'older than 15' may be read as one who has turned 15; on that reading tač. 1 and 2 meet and the hole closes. The words do not say so, and the method reads 'stariji od' as strictly above (docs/method.md, 'Deterministic discovery'), as BIH-0449 reads 'preko 25'. (2) Counted in days the hole is one day a year per child (the 15th birthday), so severity is low; counted in completed years it is a whole year of age, which is unlikely to be meant. (3) Tač. 3 (a child up to 18 with a severe condition established by a tertiary institution, up to four months) covers only those children. (4) A gap has no proof predicate: the finding stays a candidate (scripts/check_findings.py). Text: čl. 73 as replaced by 67/26 čl. 32 (corpus text of 93/22 with 132/22 and 67/26 applied; not an official consolidated text).",
+  "found_in": "MH-548",
+  "found_at": "2026-12-17"
+}

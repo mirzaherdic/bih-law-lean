@@ -1,0 +1,52 @@
+{
+  "id": "BIH-0495",
+  "title": "Food donations to registered intermediaries: Zakon o PDV čl. 5 st. 2 tač. 3 says they are not a supply for consideration, without limit, while Pravilnik o primjeni Zakona o PDV čl. 11a st. 5 (with st. 2 and st. 6) treats them as untaxed only up to 3% of the previous year's supplies, so VAT falls due on the excess.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 5 st. 2 tač. 3",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "davanje poklona u hrani kao donacija koju poreski obveznik u svrhu sprečavanja njenog uništavanja, zaštite okoliša i pomoći krajnjim primateljima donira isključivo posrednicima u doniranju hrane registriranim za prikupljanje i pružanje humanitarne pomoći"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 11a st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Porezno priznatim rashodom poreznog obveznika iz stava (1) ovog člana smatra se isporuka hrane u iznosu do 3% od vrijednosti ukupnih isporuka dobara i pruženih usluga (bez PDV) izvršenih tokom prethodne godine."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 11a st. 6",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "izvršiti obračun PDV na razliku vrijednosti ukupne donacije koja prelazi iznos od 3% isporuka dobara i pruženih usluga (bez PDV) izvršenih za prethodnu godinu"
+    }
+  ],
+  "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541. Situation: a supermarket company registered for VAT opened in January 2025 (it did not trade in 2024). Its 2025 supplies were 1.000.000 KM without VAT. During 2025 it gave food worth 50.000 KM, each time with at most five days to the 'upotrijebiti do' date, to a non-profit public kitchen registered for collecting and distributing food aid. Why it collides: under law čl. 5 st. 2 tač. 3 (46/23) a food donation 'isključivo posrednicima u doniranju hrane registriranim za prikupljanje i pružanje humanitarne pomoći' 'ne smatra se prometom dobara uz naknadu', without limit, so no VAT is due on any of it. Rulebook čl. 11a st. 6 (62/23) obliges a donor that 'nije poslovao u prethodnoj godini' to compute VAT, in its March 2026 return at the latest, 'na razliku vrijednosti ukupne donacije koja prelazi iznos od 3% isporuka': here on 20.000 KM. The rulebook forbids what the law allows. The law's delegation (46/23 čl. 2: a bylaw 'za njegovo provođenje'; čl. 70 st. 2) does not authorise a cap. No lex specialis or posterior across ranks (unsettled_of_rank_ne). Readings: law čl. 5 st. 2 tač. 3 is a permission (reporting no VAT base on the donation is lawful); its purposes are a fact of the donation, and the witness meets the rulebook's own objective test of them (st. 2). Rulebook st. 6 is a duty (VAT base = the excess). 'Za prethodnu godinu' in st. 6 is read as the donation year (the year before the March return); on the other reading (the year before the donation year) the 3% is of nothing and the whole donation is taxed, so the witness collides on both (collide_other_reading). 3% is computed in whole fening. Controls (module): no collision for donations within 3%, for a donor that traded the year before (st. 6 does not reach it), or for food given to an unregistered recipient. Doubts: for donors that traded the year before, st. 5 recognises only 3% of the previous year's supplies as 'porezno priznati rashod', and the excess would fall back under law čl. 5 st. 1 as a deemed supply; no sentence of the rulebook says so for them, so that case is a reading and is not formalized. St. 2 (at most five days or 5% of the shelf life left) narrows the law's purpose clause in the same direction and is a further candidate question, not part of this proof. Dates: 46/23 (30.6.2023) entered into force on the eighth day but 'primjenjuje se od dana stupanja na snagu podzakonskog akta'; 62/23 (8.9.2023), the implementing rulebook that inserted čl. 11a, entered into force on the eighth day, 16.9.2023. Both read in MH-583 on sluzbenilist.ba; both govern together from 16.9.2023; later amendments do not touch them. Cross-checked in MH-587 (BihLaw.Findings.Bih0495CrossCheck.conflict_newTaxpayer, the same rulebook provision as the first module; GenuineConflict, unsettled_of_rank_ne; control within_cap_agrees), written from the claim and the articles before this finding's first module and explanation were opened. Certified for rulebook čl. 11a st. 6: both modules encode law čl. 5 st. 2 tač. 3 as a permission to report no VAT base on food a taxpayer donates, for the law's purposes, only to registered intermediaries, with no limit, and st. 6 as a duty to account VAT on the value above 3% of the supplies for a donor that did not operate in the previous year; both take the 3% in whole fening rounded down and read 'za prethodnu godinu' as the year st. 6 names for such a donor (the first also proves the other reading, `collide_other_reading`). Differences: (1) the second's st. 6 norm adds the rulebook's documentation conditions (form I-DH, the intermediary's statement, st. 7–9) and that the input VAT is deductible; the first leaves them out. The witnesses meet them, so they do not remove the collision. (2) The case of a donor that operated in the previous year: the first module describes it and does not formalize it; the second proves it (BihLaw.Findings.Bih0495CrossCheck.conflict) on the reading of st. 5 a contrario with st. 6 ('porezno priznati rashod' is the part on which no VAT is due; the value above 3% of the previous year's supplies falls back under law čl. 5 st. 1). That case rests on one formalization and on that reading only, and is not covered by this certification. (3) Witnesses: the first 50.000 KM donated against 1.000.000 KM of supplies (base 20.000 KM); the second 5.000 KM against 100.000 KM (base 2.000 KM). The case of donors that traded the previous year (čl. 11a st. 5 a contrario), which BihLaw.Findings.Bih0495CrossCheck.conflict proves and this certification does not cover, was split into candidate BIH-0544 in MH-589.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0495",
+    "theorem": "BihLaw.Findings.Bih0495.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0495CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0495CrossCheck.conflict_newTaxpayer",
+      "issue": "MH-587"
+    }
+  },
+  "related": [
+    "BIH-0544"
+  ]
+}

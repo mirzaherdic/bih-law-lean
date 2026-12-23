@@ -1,0 +1,100 @@
+{
+  "id": "BIH-0581",
+  "title": "Fine for failing to submit a periodic safety report on a medical device (state Zakon o lijekovima i medicinskim sredstvima čl. 133 st. 1 tač. c, '(član 121. stav (1))'): čl. 121 st. 1 applies to devices only čl. 72 st. 1 (adverse-effect reports), and no provision of the law requires periodic safety reports on devices, so the offence's device branch has no case",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 133 st. 1 tač. c",
+      "quote": "Novčanom kaznom u iznosu od 10.000 KM do 20.000 KM kaznit će se pravno lice, nosilac dozvole za stavljanje lijeka, odnosno medicinskog sredstva u promet ili drugo pravno lice koje: … propusti podnijeti periodični izvještaj o sigurnosti lijeka, odnosno medicinskog sredstva (član 121. stav (1))."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 121 st. 1",
+      "quote": "Odredbe člana 72. stav (1) ovog Zakona koje se odnose na farmakovigilancu na odgovarajući način primjenjuju se i na medicinska sredstva, odnosno postupak materiovigilance."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 72 st. 1",
+      "quote": "Nosilac dozvole za stavljanje lijeka u promet, medicinsko osoblje, kao i svako pravno i fizičko lice koje pri svom radu otkrije neželjene efekte lijeka ili na njih posumnja, dužno je o tome izvijestiti Agenciju"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 72 st. 2",
+      "quote": "Nosioci dozvole za promet dužni su podnositi Agenciji periodične izvještaje o sigurnosti lijeka u utvrđenim periodima ili na njen zahtjev."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 121 st. 2",
+      "quote": "Način i postupak obavještavanja o neželjenim pojavama prilikom korištenja medicinskih sredstava, načini reagiranja na njih, obaveze medicinskog osoblja, dobavljača i način organizacije sistema praćenja neželjenih pojava pri upotrebi medicinskih sredstava i reagiranja na njih, odnosno sistema materiovigilance propisuje Stručno vijeće, na prijedlog direktora Agencije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 4 tač. 11",
+      "quote": "Periodični izvještaj je alternativni način izvještavanja, dogovoren između proizvođača i Agencije, radi izvještavanja o sličnim neželjenim pojavama s istim proizvodom ili tipom proizvoda na konsolidiran način"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 8",
+      "quote": "Agencija može od proizvođača prihvatiti periodični izvještaj ili izvještaj o trendu nakon što je uslijedila jedna ili više prijava koju su ocijenili proizvođač i Agencija. Proizvođač i Agencija dogovaraju oblik i učestalost izvješćivanja za određene tipove medicinskog sredstva i neželjene pojave."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa, vigilansa medicinskih sredstava)",
+      "gazette": "Službeni glasnik BiH 58/12",
+      "url": "https://www.sluzbenilist.ba/page/akt/s1DybcHMdvw=",
+      "article": "čl. 5 st. 2",
+      "quote": "Kada su ispunjeni kriteriji iz prethodne tačke, sudionici u sistemu vigilanse medicinskih sredstava su dužni prijaviti Agenciji tu neželjenu pojavu"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "propusti podnijeti periodični izvještaj o sigurnosti lijeka, odnosno medicinskog sredstva (član 121. stav (1))",
+    "why_unsatisfiable": "an omission offence needs a duty that was not performed; the offence names the duty it sanctions, čl. 121 st. 1, which applies to devices only the provisions of 'člana 72. stav (1)', the duty to report adverse effects, and not čl. 72 st. 2, the duty to submit periodic safety reports, which binds 'Nosioci dozvole za promet' of a medicine; no other article of the law (čl. 96–123, the device chapter, read in full) requires a periodic safety report on a medical device, and devices have no 'dozvola za stavljanje u promet' at all (they are entered in a register, čl. 112), so no legal person ever fails a duty to submit a periodic safety report on a medical device under čl. 121 st. 1, and the device branch of tač. c has no case"
+  },
+  "explanation": "Found in MH-644 from the lead in its issue body (MH-636). Čl. 133 st. 1 tač. c fines a legal person that 'propusti podnijeti periodični izvještaj o sigurnosti lijeka, odnosno medicinskog sredstva (član 121. stav (1))'. The cited paragraph, čl. 121 st. 1, applies 'Odredbe člana 72. stav (1)' (the duty of everyone who detects adverse effects to report them to the Agency) to devices; the periodic safety report is a separate duty in čl. 72 st. 2, for medicines only. The law's device chapter (čl. 96–123, read in full) has no periodic-report duty. So, on the literal reading, the device branch of tač. c describes the omission of a duty that does not exist: it never applies (dead_rule on the rule's own conditions). Readings a certify session must weigh: (1) the medicine branch lives if the citation is read as a slip for čl. 72 st. 2 (the duty exists there, although čl. 2 tač. uu literally gives 'nosilac dozvole za promet' to wholesale-permit holders); this finding concerns only the device branch, which no corrected reference revives within the law; (2) čl. 121 st. 2 lets the Expert Council prescribe the duties of suppliers in materiovigilance, so a bylaw could impose periodic reports on devices (the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva 58/12, which corpus/state/pravilnik-o-medicinskim-sredstvima/meta.json names, is not in corpus/ and was not read); whether an offence whose citation names čl. 121 st. 1 reaches a duty laid down only in a bylaw is itself doubtful under the legality principle. The wrong citation is also a mechanical error (it points to a paragraph that does not hold the duty); MH-636's lint run did not list it. Severity low. Formalized in MH-648 (BihLaw.Findings.Bih0581.defect, DeadRule) on the literal reading: the omitted report must be one the provision cited (čl. 121 st. 1) required, and that provision requires, for devices, only adverse-effect reports. Controls: with the citation read as a slip for čl. 72 st. 2 the device branch is still dead (dead_corrected) and the medicine branch lives (medicine_live_corrected). On the literal reading the medicine branch is dead as well (čl. 121 st. 1 concerns devices only); this finding records only the device branch, which no corrected reading within the law revives. The bylaw doubt (2) stays: a duty imposed by the Pravilnik 58/12 under čl. 121 st. 2 was not read, and the model counts only duties under čl. 121 st. 1, as the offence's citation says. Cross-checked in MH-652 (BihLaw.Findings.Bih0581CrossCheck.defect, DeadRule), written blind from the claim (the finding's defect) and the articles: both modules read tač. c as an omission offence whose duty is the one the citation names, both model what čl. 72 st. 1, čl. 72 st. 2 and čl. 121 st. 1 require on each product and kind of report in the same way, and both prove the device branch dead from the formal conditions on the literal reading, the device branch still dead with the citation corrected to čl. 72 st. 2 (the cross-check: with any of the three provisions, deviceBranch_dead_any), and the medicine branch live with čl. 72 st. 2. The first module carries the requirement as an invariant of the situation (underRequiringProvision), the cross-check as a condition of the offence's scope; the conditions are the same. The cross-check adds: the medicine branch on the literal reading is dead too (medicine_branch_dead), which shows the citation is a slip at least for medicines (a finding the first module's explanation names but does not prove); and a control that the device branch would live had čl. 121 st. 1 applied all of čl. 72 to devices (whole_cl72_reading_live), which the text does not do ('stav (1)'). On the bylaw doubt (2): čl. 121 st. 2, the device counterpart of čl. 72 st. 3, delegates the reporting of adverse events, the duties of staff and suppliers and the organisation of the system, but leaves out the words 'način podnošenja i sadržaj periodičnog izvještaja' that čl. 72 st. 3 has for medicines, so the law gives no basis for a periodic device report in a bylaw either; the materiovigilance rulebook (rulebook čl. 86 st. 2 names a 'Pravilnik o načinu prikupljanja i praćenja neželjenih djejstava lijekova i medicinskih sredstava') is still not in corpus/ and was not read. Both modules rest on the same reading, the one the citation writes. Certified. MH-653 ingested and read whole the rulebook čl. 121 st. 2 delegates, the Pravilnik o praćenju neželjenih pojava vezanih za medicinska sredstva (materiovigilansa) (Službeni glasnik BiH 58/12, adopted 'Na osnovu člana 121.' of the law, in force 7. 8. 2012; corpus/state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva). It imposes no periodic safety report on devices in the sense of čl. 72 st. 2 (a report in set periods or on request, binding marketing authorisation holders): reading (2) is not borne out. But it does create a device 'periodični izvještaj': čl. 4 tač. 11 'Periodični izvještaj je alternativni način izvještavanja, dogovoren između proizvođača i Agencije, radi izvještavanja o sličnim neželjenim pojavama s istim proizvodom ili tipom proizvoda na konsolidiran način …'; čl. 8 'Agencija može od proizvođača prihvatiti periodični izvještaj ili izvještaj o trendu … Proizvođač i Agencija dogovaraju oblik i učestalost izvješćivanja …'; čl. 9 st. 1 the cases where it is acceptable. Once agreed, a manufacturer (a legal person, 71/12 čl. 1 st. 2) that does not submit the agreed periodic report omits a periodic report on the adverse events of a device within the materiovigilance system of čl. 121, which a court could read as 'propusti podnijeti periodični izvještaj o sigurnosti … medicinskog sredstva (član 121. stav (1))'. The better reading may still be that this omission is the failure to report adverse events (čl. 72 st. 1, sanctioned by tač. b) and not a 'periodični izvještaj o sigurnosti' (the rulebook's report is an agreed form of adverse-event reporting, not a safety report in set periods), but from 7. 8. 2012 the device branch of tač. c has a candidate case that the finding's claim 'no other article … requires a periodic safety report on a medical device' does not address. The doubt is not settled in the finding's favour; MH-669 rechecks the finding against 58/12 čl. 4 tač. 11, 8 and 9 (candidate or rejected); the cross-check MH-652 certified it without this rulebook. MH-653 did not open the Lean modules. MH-669 rechecked the finding against 58/12 (čl. 1–21 reread, with the law's čl. 72, 121 and 133) and rejected it: from 7. 8. 2012 a manufacturer that agreed periodic reporting with the Agency (58/12 čl. 4 tač. 11, čl. 8, čl. 9) and does not submit the agreed periodic report falls under the device branch of tač. c on its words, because the rulebook's periodic report is an agreed form of the adverse-event duty čl. 121 st. 1 lays down for devices. The first module now carries the reading `rulebook` (Provision.requiresR, SituationR, fineDeviceRulebook) with live_rulebook (¬ DeadRule) and the control dead_rulebook_unagreed; lean.theorem points to live_rulebook. Reasons in rejected_reason.",
+  "status": "rejected",
+  "found_in": "MH-644",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0581",
+    "theorem": "BihLaw.Findings.Bih0581.live_rulebook",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0581CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0581CrossCheck.defect",
+      "issue": "MH-652"
+    }
+  },
+  "rejected_reason": "Proved in Lean (MH-669): BihLaw.Findings.Bih0581.live_rulebook (¬ DeadRule of the device branch of čl. 133 st. 1 tač. c, on the literal reading of '(član 121. stav (1))' with čl. 121 st. 1 read together with the rulebook that carries it out). The materiovigilance rulebook (Službeni glasnik BiH 58/12, adopted 'Na osnovu člana 121.' of the law, in force 7. 8. 2012, never amended) carries out the adverse-event duty čl. 121 st. 1 applies to devices (čl. 5 st. 2 'sudionici u sistemu vigilanse medicinskih sredstava su dužni prijaviti Agenciji tu neželjenu pojavu'; čl. 6 st. 3 tač. b for manufacturers) and creates a device 'periodični izvještaj': čl. 4 tač. 11 defines it as an 'alternativni način izvještavanja, dogovoren između proizvođača i Agencije' on similar adverse events of one product or type, and čl. 8 lets the Agency accept it, the manufacturer and the Agency agreeing 'oblik i učestalost izvješćivanja' (čl. 9: the cases where it is acceptable; čl. 9 st. 2 'prelaska na periodično sažeto izvješćivanje'). Once agreed, the manufacturer (a legal person) discharges its čl. 121 st. 1 duty by submitting, in an agreed frequency, a periodic report on its device's adverse events, that is on the device's safety (čl. 2: the system serves 'zaštite zdravlja i sigurnosti pacijenta'). A manufacturer that does not submit the agreed periodic report meets, on their own words, every condition of the device branch: a legal person that 'propusti podnijeti periodični izvještaj o sigurnosti … medicinskog sredstva' under the duty čl. 121 st. 1 lays down. The claim's premise ('čl. 121 st. 1 applies to devices only čl. 72 st. 1 … no provision requires a periodic safety report on a medical device') no longer holds from 7. 8. 2012: the periodic report is a form of the very duty the citation names. The dead rule could survive only if 'periodični izvještaj o sigurnosti' were read to mean a report of the čl. 72 st. 2 kind (set periods or on request, by a marketing-authorisation holder) and to exclude the rulebook's agreed periodic report; that is a court's reading of the offence's words, which no formal condition fixes, and an open term can never be what kills a rule (docs/method/defects.md). The overlap with tač. b (the same omission is a failure to report adverse events) does not empty tač. c: two offences may cover one conduct. The claim was not limited to 29. 7. 2008 – 6. 8. 2012: a rule whose cases depend on a bylaw the law calls for is not dead in its text, and the earlier 'Pravilnik o načinu prikupljanja i praćenja neželjenih djejstava lijekova i medicinskih sredstava' (named in Pravilnik o medicinskim sredstvima čl. 86 st. 2) is not in corpus/ and was not read, so the earlier window could not be shown empty. Control: without an agreement on periodic reporting, or before 58/12 governs, the device branch still has no case (dead_rulebook_unagreed). The theorems on the reading without the rulebook (defect, dead_corrected, medicine_live_corrected; the cross-check's defect) still build and are kept; the wrong citation itself remains a question for the linter (the medicine branch names čl. 121 st. 1 although the medicine duty is čl. 72 st. 2)."
+}

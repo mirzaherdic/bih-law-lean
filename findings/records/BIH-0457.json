@@ -1,0 +1,48 @@
+{
+  "id": "BIH-0457",
+  "title": "Two staffing rules for the same patronage (community nursing) activity in the FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra. Čl. 37 (unamended) lets polyvalent patronage be provided by a nurse with first-cycle higher education or a viša nurse, and exceptionally by an SSS nurse with patronage training. Čl. 66 st. 1 (as replaced by 1/26, from 1. 1. 2027) requires the patronage activity to be provided by a team of two nurses with first-cycle higher education (VSS), one with additional training in community care and one in palliative care.",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 37",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "Polivalentnu patronažnu zaštitu pruža medicinska sestra-tehničar sa završenim prvim ciklusom visokog obrazovanja ili viša medicinska sestra-tehničar ili, izuzetno, medicinska sestra-tehničar SSS sa dodatnom edukacijom za polivalentne patronažne sestre"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20, 1/26",
+      "article": "čl. 66 st. 1",
+      "url": "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/pravilnik_prostor_kadar_i_oprema_za_zdr._ustanove_sl._nov._fbih_5-20.pdf",
+      "quote": "(1) Patronažnu djelatnost, odnosno zdravstvenu njegu u zajednici, koja obuhvata zdravstvenu njegu u kući i palijativnu njegu, pruža radni tim u sljedećem sastavu:\na) jedna medicinska sestra/tehničar za završenim prvim ciklusom VSS sa dodatnom edukacijom iz zdravstvene njege u zajednici i\nb) jedna medicinska sestra/tehničar za završenim prvim ciklusom VSS sa dodatnom edukacijom iz palijativne njege."
+    }
+  ],
+  "explanation": "Proved in MH-613 on the reading stated here. Found in MH-541. Situation: on 1 March 2027 the patronage service of a dom zdravlja ('služba sestara u zajednici'), staffed with three viša nurses and no first-cycle VSS nurse with community-care or palliative training, visits a bedridden patient at home to dress a pressure ulcer. Why it collides: čl. 37 (5/20, unamended): 'Polivalentnu patronažnu zaštitu pruža medicinska sestra-tehničar sa završenim prvim ciklusom visokog obrazovanja ili viša medicinska sestra-tehničar ili, izuzetno, medicinska sestra-tehničar SSS sa dodatnom edukacijom …', so the service may be staffed so. Čl. 66 st. 1 (as replaced by 1/26 čl. 8, applied from 1. 1. 2027), with čl. 1 st. 2 (minimum conditions the institution must meet): 'Patronažnu djelatnost, odnosno zdravstvenu njegu u zajednici, koja obuhvata zdravstvenu njegu u kući i palijativnu njegu, pruža radni tim' of two first-cycle VSS nurses, one with community-care and one with palliative training, so the service fails it. One allows what the other forbids (permission against duty, kind unchanged). Same act, legal order and rank; the same conditions on the stated reading; neither yields; lex posterior does not order provisions of one act once 1/26 is consolidated into it: unsettled_within_act. Title restated: the collision does not need the SSS limb; čl. 37 allows a service of viša nurses (or of first-cycle nurses without the trainings) outright, and that is the witness of conflict. The SSS limb ('izuzetno', an open term: the article names no case) collides where the term is determined to be met (sss_allowed_refused); conflict does not rest on it. Readings: (1) čl. 66 st. 1 staffs the whole patronage activity (Reading.wholeActivity): its object is 'Patronažnu djelatnost', 'odnosno' gives it a second name, the relative clause set off by commas describes what it comprises, and its title is čl. 37's ('Stručni kadar za patronažnu djelatnost') with the new name added. Read as staffing only home and palliative care (Reading.homeAndPalliativeOnly: čl. 66 stands under the sub-title 'k) Djelatnost palijativne njege u domu zdravlja', and 'koja obuhvata …' can be read as restricting), čl. 66 is the narrower provision and lex specialis settles the collision for it, leaving čl. 37 the preventive visits (settled_on_homeAndPalliativeOnly, no_genuine_on_homeAndPalliativeOnly): no defect on that reading. (2) Čl. 66 sets a minimum: a service that has the team may use other nurses too (team_honours_both); the collision is in staffing without the team, which čl. 37 allows. (3) The witness is home care, which čl. 37's service gives (čl. 36 st. 1, 3, 8) and which both readings put under čl. 66. Dates: čl. 66 dated with the generated group1 (1/26 in force 17. 1. 2026, applied from 1. 1. 2027, čl. 21); 1/26 čl. 20 tač. b (an earlier start in 2026 for some domovi zdravlja) not modelled; the witness day is also after twelve months from 1/26's entry into force (the alignment period MH-516 records for 1/26 čl. 19, whose text is not in corpus/). Control: before 1. 1. 2027 (no_collision_before_2027). The 5/20 čl. 66 staffed palliative care only; 1/26 turned it into a second staffing rule for patronage and left čl. 37 as it was. Low severity. The quote of čl. 66 keeps the corpus's decomposed 'č' (c + combining caron) in 'tehničar'. Cross-check (MH-616): certified. A second module written without reading this one (BihLaw.Findings.Bih0457CrossCheck) proves the same genuine conflict (conflict; unsettled_within_act with settled_dated; both norms dated, čl. 37 with the act's dates and čl. 66 with group1). Its witness (on 1. 3. 2027 a dom zdravlja's patronage activity provided by one viša nurse) falls under this module's collide_of. Both read čl. 37 and čl. 66 st. 1 as staffing one activity (this module's Reading.wholeActivity: the same heading 'Stručni kadar za patronažnu djelatnost', čl. 36 calls the service 'služba sestara u zajednici'), čl. 37 as a permission listing qualifications and čl. 66 st. 1 with čl. 1 st. 2 as a minimum duty, and both note that a team under čl. 66 meets čl. 37 too, so the collision is in staffing without the team. Differences, none of which removes the conflict: (1) 'izuzetno' for the SSS limb: an OpenTerm here; the blind cross-check listed the SSS nurse as allowed without it, which widened its permission beyond the text but was not used (its witness is a viša nurse, as this module's is). This module's treatment is the right one, and the cross-check module was corrected after the comparison to take 'izuzetno' as an OpenTerm too; conflict uses neither. (2) This module states the narrower reading of čl. 66 (Reading.homeAndPalliativeOnly), on which lex specialis settles the collision for čl. 66; the cross-check did not take it: the object of st. 1 is 'Patronažnu djelatnost', 'odnosno' renames it and 'koja obuhvata' describes what it comprises. The finding rests on the whole-activity reading in both. (3) This module leaves čl. 37 undated; the cross-check dates it with the act's dates (from 30. 1. 2020, unrepealed); no effect on a 2027 witness. (4) Care kinds (preventive, home, palliative) are modelled here, not in the cross-check, whose witness is the activity as a whole.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0457",
+    "theorem": "BihLaw.Findings.Bih0457.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0457CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0457CrossCheck.conflict",
+      "issue": "MH-616"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "izuzetno",
+      "article": "čl. 37",
+      "decided_by": "the dom zdravlja staffing the service, subject to the cantonal or federal minister of health deciding whether it meets the staffing conditions (rulebook čl. 217)",
+      "why": "the article names no case in which the exception applies. Only the SSS limb rests on it (BihLaw.Findings.Bih0457.sss_allowed_refused takes it as a hypothesis); the theorem conflict does not use it (its witness staffs the service with viša nurses, which čl. 37 allows outright)"
+    }
+  ]
+}

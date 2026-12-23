@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0126",
+  "title": "Family members of a politically exposed person: the law's closest family members are spouses and partners, parents, children and their spouses and partners (AML law čl. 4 tač. u, čl. 34 st. 5) vs the Pravilnik adds siblings, grandparents, grandchildren, in-laws and others for enhanced due diligence (Pravilnik čl. 25 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 4 tač. u",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "\"najbliži članovi porodice\" lica navedenih u tač. s) i t) ovog člana su bračni i vanbračni partneri, roditelji, djeca i njihovi bračni i vanbračni partneri;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 30 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Obveznici iz člana 5. ovog zakona mogu primijeniti pojednostavljene mjere identifikacije i praćenja klijenta samo ako su identificirani niži nivoi rizika, adekvatnom analizom rizika koju je izvršio obveznik."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju Zakona o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 8/26",
+      "article": "čl. 25 st. 5",
+      "url": "https://www.sluzbenilist.ba/page/akt/dqohz4nh78h771NRZTYCg=",
+      "quote": "U svrhu provođenja mjera pojačane identifikacije i praćenja prema politički eksponiranim licima, članovima porodice politički eksponiranih lica smatraju se:"
+    }
+  ],
+  "explanation": "A minister's brother opens an account; the bank's own risk analysis rates him low risk. The law applies its PEP measures to the PEP and the 'najbliži članovi porodice' it defines exhaustively ('su …': spouses and partners, parents, children and their spouses and partners; čl. 4 tač. u, čl. 34 st. 5), and allows simplified measures where the obliged entity's analysis finds lower risk (čl. 30 st. 1). The Pravilnik counts siblings, grandparents, grandchildren, parents- and children-in-law, adoptive relations and household relatives as PEP family members for enhanced measures (čl. 25 st. 5), which then must be applied (written approval of senior management, source of wealth; law čl. 34 st. 2 via Pravilnik čl. 23 st. 6) and exclude simplified ones (Pravilnik čl. 29 st. 5). The law's delegations (čl. 29 st. 3: content and manner of enhanced measures; čl. 34 st. 6: list of public functions) do not reach widening the defined circle. Doubt: a stricter bylaw usually honours the law; the conflict is that it removes the option the law leaves to the obliged entity's risk analysis for persons outside the statutory definition. Bylaw against law: unsettled. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. The Pravilnik: 8/26. Rejected in MH-334: see rejected_reason (law čl. 30 st. 1 restricts simplified measures and grants no right to them; enhanced measures honour both).",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0126",
+    "theorem": "BihLaw.Findings.Bih0126.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-334): BihLaw.Findings.Bih0126.compatible. Read as a right to simplified measures for any client the obliged entity's analysis rates low, AML law čl. 30 st. 1 would collide with the Pravilnik's čl. 25 st. 5 (with čl. 23 st. 1, 6 and čl. 29 st. 5) for a minister's brother (literal_collides, literal_genuine record that reading). But 'mogu primijeniti pojednostavljene mjere … samo ako su identificirani niži nivoi rizika' restricts simplified measures and grants no right to them. Nothing in the law forbids enhanced measures for a client outside the statutory circle of čl. 4 tač. u: čl. 29 st. 2 requires them 'i u drugim slučajevima', and the law leaves the low-risk factors (čl. 30 st. 6) and the content and manner of enhanced measures (čl. 29 st. 3) to the Council of Ministers, which wrote the Pravilnik. Enhanced measures honour the law's restriction, its PEP-family duty (čl. 34 st. 5) and the Pravilnik in every situation (compatible, compatible_pep). The Pravilnik's čl. 23 st. 6 ('kako su propisane članom 34. Zakona') against its čl. 25 st. 5 is a drafting tension inside the Pravilnik; whether the Council of Ministers may widen a term the law defines is a question of its delegation, not a conflict of norms."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0393",
+  "title": "USK police officer graded 'ne zadovoljava' again at the three-month re-evaluation: internal transfer allowed instead of termination (USK Zakon o policijskim službenicima čl. 82 st. 1 tač. a) vs employment ends after two consecutive negative grades under čl. 82 (čl. 122 st. 1 tač. d)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 82 st. 1 tač. a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "U slučaju da je policijski službenik dobio ocjenu rada „ne zadovoljava“, bit će ponovo ocijenjen tri mjeseca nakon godišnje procjene rada. … Po isteku tog roka, ukoliko nije došlo do zadovoljavajućeg stepena poboljšanja u radu, može se poduzeti sljedeće: a) interni premještaj unutar policijskog organa u skladu sa činom policijskog službenika;"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 122 st. 1 tač. d",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Radni odnos policijskog službenika prestaje u sljedećim slučajevima: … d) kada dva puta uzastopno dobije negativnu ocjenu za rad prema članu 82.;"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 82 st. 1 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "b) prestanak radnog odnosa."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 81 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Policijski službenik ocjenjuje se sljedećim ocjenama: a) ne zadovoljava;"
+    }
+  ],
+  "explanation": "Rejected in MH-627 (see rejected_reason). Earlier note (MH-153): Addressee: the director of the Police Administration, who decides on the employment of police officers (ZUP čl. 26 st. 3 tač. g) and on the evaluation (ZPS čl. 81 st. 3). ZPS čl. 82 st. 1: an officer graded 'ne zadovoljava' (the only negative grade, čl. 81 st. 1) is graded again three months after the annual evaluation; if by then his work has not improved to a satisfactory degree, 'može se poduzeti sljedeće: a) interni premještaj … b) prestanak radnog odnosa'. čl. 122 st. 1: employment 'prestaje' in listed cases, among them tač. d) 'kada dva puta uzastopno dobije negativnu ocjenu za rad prema članu 82.'. Witness: an officer graded 'ne zadovoljava' in the annual evaluation is graded 'ne zadovoljava' again at the re-evaluation of čl. 82. These are two consecutive negative grades under čl. 82, so his employment ends by čl. 122 st. 1 tač. d; čl. 82 st. 1 tač. a allows the director instead to transfer him within the police body and keep him employed. One norm allows what the other excludes. Priority: one act, so no posterior; the two describe the same case (the second negative grade under čl. 82), so neither scope is narrower and specialis does not decide (`unsettled_within_act`); neither yields expressly. Doubts: (1) čl. 122 st. 1 lists both events that end employment by themselves (death, tač. k; the age limit, tač. c) and grounds that need a decision (a final disciplinary sanction, tač. h; surplus, tač. f); a certify session may read tač. d as the ground for the decision of čl. 82 st. 1 tač. b, taken only if the director chooses termination, which removes the collision but leaves 'prestaje' without effect in tač. d; (2) 'dva puta uzastopno' may be read as two consecutive annual evaluations each followed by a failed re-evaluation, which leaves a narrower collision (the second such cycle) under the same question. čl. 82 and čl. 122 st. 1 tač. d not changed by 31/18 (which changed čl. 122 tač. c, g, h and added i–k) or 8/24 (both read). Text: 27/24 – prečišćeni tekst.",
+  "found_in": "MH-153",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0393",
+    "theorem": "BihLaw.Findings.Bih0393.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-627): BihLaw.Findings.Bih0393.not_genuine, by BihLaw.Findings.Bih0393.settled (lex specialis within one act). Reading: the 'negativnu ocjenu za rad prema članu 82' is the grade čl. 82 itself gives, the re-evaluation three months after an annual 'ne zadovoljava' ('bit će ponovo ocijenjen'), negative where 'nije došlo do zadovoljavajućeg stepena poboljšanja u radu'; the annual grade is given under čl. 80-81. 'Dva puta uzastopno' is then two such failed re-evaluations in a row, two consecutive cycles. So čl. 82 st. 1 gives the director the choice of transfer or termination after the first failed cycle, and čl. 122 st. 1 tač. d ends the employment after the second: tač. d's conditions (this cycle and the immediately preceding one failed) are strictly narrower than čl. 82 st. 1's (this cycle failed), one act, rank and legal order, no clause on priority, so specialis settles the collision for tač. d. The other reading (the annual 'ne zadovoljava' and the failed re-evaluation are the two grades) gives both the same conditions and a genuine conflict (control genuine_if_one_cycle), but then the transfer of čl. 82 st. 1 tač. a could never lawfully be chosen and tač. b would repeat tač. d; a reading that leaves a provision of the same act with no case is the weaker one, and it is not taken."
+}

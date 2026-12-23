@@ -1,0 +1,71 @@
+{
+  "id": "BIH-0452",
+  "title": "Inspection on a person's request: the inspector 'je obavezan izvršiti inspekcijski nadzor' on every request (Zakon o organizaciji organa uprave čl. 121 st. 2–3) vs inspects on a request to protect the applicant's rights 'ako ocijeni opravdanim' (Zakon o inspekcijama FBiH čl. 86 st. 1): settled for the Zakon o inspekcijama by ZOOU čl. 117",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 121 st. 3",
+      "quote": "Po zahtjevu, odnosno inicijativi iz stava 2. ovog člana inspektor je obavezan izvršiti inspekcijski nadzor i preduzeti odgovarajuće mjere i o tome pisano obavijestiti podnosioca zahtjeva, odnosno inicijative u roku od 15 dana od dana prijema zahtjeva ili inicijative."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 121 st. 2",
+      "quote": "Svako fizičko i pravno lice ima pravo podnijeti zahtjev, ili inicijativu inspektoru da izvrši određeni inspekcijski nadzor i preduzme upravne mjere za koje je ovlašteno zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 86 st. 1",
+      "quote": "Inspektor, ako ocijeni opravdanim, izvršit će inspekcijski nadzor na pisani ili usmeni zahtjev pravnog i fizičkog lica koje radi zaštite svojih prava ili pravnih interesa traži da se izvrši inspekcijski nadzor."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 117",
+      "quote": "Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave, kao i na inspekcije organizirane u okviru posebnih uprava za inspekcije, ali samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 180",
+      "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u \"Službenim novinama Federacije BiH\"."
+    }
+  ],
+  "explanation": "Compared under MH-539. The ZOOU lets every natural and legal person ask an inspector to carry out an inspection (čl. 121 st. 2) and obliges the inspector to do it and to inform the applicant within 15 days of receipt (st. 3). The ZI has the inspector carry out the inspection on the request of a person who seeks it to protect his own rights or legal interests 'ako ocijeni opravdanim' (čl. 86 st. 1); read a contrario it allows him not to inspect where he does not judge the request justified. Its other request articles do not collide: čl. 84 (written requests; the applicant informed within 15 days of the end of the inspection, a second ceiling the ZOOU's 15 days from receipt can be met with) and čl. 85 (repeated petitions taken up only with new facts, a narrower rule that also falls under čl. 117). Witness: a company asks a federal labour inspector of the Federal Administration to inspect a competitor to protect its own interests, and the inspector does not judge the inspection justified: the ZOOU obliges him to inspect, the ZI allows him not to (collide, on the hypothesis that he so judges: 'ako ocijeni opravdanim' is an open term). Settled: the ZOOU's inspection articles apply 'samo u pitanjima koja zakonom o organiziranju tih inspekcija nisu drugačije uređena' (čl. 117), and the ZI is the law organising the federal inspections of the Federal Administration (ZI čl. 1, 17, 25), so the ZOOU norm yields (express); the ZI is also the later act and its norm the narrower one (prevails_posterior, prevails_specialis); nothing points back (settled). The ZI's repeal of federal laws in the part on the single inspection procedure (čl. 178 st. 3) points the same way. Texts: the ZI as in corpus (73/14 from the Government of FBiH's register, with the judgment U-1/15, 19/17, applied: MH-530), the ZOOU as published (35/05, MH-513); neither has an amending act in the act lists read.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0452",
+    "theorem": "BihLaw.Findings.Bih0452.settled"
+  },
+  "open_terms": [
+    {
+      "term": "ako ocijeni opravdanim",
+      "article": "Zakon o inspekcijama FBiH čl. 86 st. 1",
+      "decided_by": "the inspector to whom the request is made, under review on appeal and in an administrative dispute",
+      "why": "the law gives no criteria for when an inspection on a person's request is justified"
+    }
+  ],
+  "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0452.settled (Settled ZI čl. 86 st. 1, read a contrario, over ZOOU čl. 121 st. 3 by the ZOOU's express deference in čl. 117, with lex posterior and lex specialis pointing the same way, prevails_posterior, prevails_specialis; nothing points to the ZOOU) and not_genuine. The collision itself rests on the open term 'ako ocijeni opravdanim'.",
+  "found_in": "MH-539",
+  "found_at": "2026-12-17"
+}

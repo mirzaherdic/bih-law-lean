@@ -1,0 +1,55 @@
+{
+  "id": "BIH-0208",
+  "title": "Invalidity pension after 58 for reduced capacity 'sa pravom na prekvalifikaciju ili dokvalifikaciju' (RS ZPIO čl. 60 st. 2) vs requalification provided only 'do navršenih 58 godina života' (čl. 56 st. 2): a dead rule?",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 60 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Pravo na invalidsku penziju ima osiguranik kome je poslije 58. godine života utvrđena smanjena radna sposobnost sa pravom na prekvalifikaciju ili dokvalifikaciju pod uslovom da do nastanka invalidnosti ima pet godina staža osiguranja ili deset godina penzijskog staža."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 56 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Prekvalifikacija ili dokvalifikacija se obezbjeđuje osiguraniku do navršenih 58 godina života."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 56 st. 1",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Osiguranik sa smanjenom radnom sposobnošću ima pravo na prekvalifikaciju ili dokvalifikaciju ukoliko se, s obzirom na njegovu stručnu spremu i smanjenu radnu sposobnost, može osposobiti za rad na drugom radnom mjestu sa punim radnim vremenom."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању",
+      "gazette": "Službeni glasnik Republike Srpske 71/23",
+      "article": "čl. 15 st. 3 tač. 5",
+      "url": "http://www.fondpiors.org/wp-content/uploads/2025/08/uredba.pdf",
+      "quote": "Налазом, оцјеном и мишљењем вјештак у првостепеном поступку може да утврди да: … постоји инвалидност - смањена радна способност у смислу члана 49. став 2. Закона, са преквалификацијом или доквалификацијом,"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "sa pravom na prekvalifikaciju ili dokvalifikaciju",
+    "why_unsatisfiable": "Proposed reading (lead 4 of MH-131, čl. 44–79): after 58 nobody has a right to requalification, because čl. 56 st. 2 provides it only up to 58. So the condition 'poslije 58. godine života … sa pravom na prekvalifikaciju' could never hold."
+  },
+  "explanation": "Lead 4 of documentation/leads/mh-131-pension.md (čl. 44–79). Read literally, čl. 60 st. 2 grants an invalidity pension to an insured person whose reduced capacity 'with a right to requalification' is established after 58. čl. 56 st. 2 provides requalification only up to 58. Witness tried: an insured person aged 60, with 30 years of service, whose reduced capacity could be overcome only by requalification. See rejected_reason. Text: čl. 56 and 60 st. 2 as in 134/11; Uredba 71/23 as published. Text: not an official consolidated text; the corpus version 134/11 with 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) and 105/24 (U-76/23) applied by hand (meta.json).",
+  "rejected_reason": "The act's own reading saves the condition (not proved; rejected by prose). čl. 56 st. 1 states when the right to requalification exists: the insured person can be trained for full-time work on another job. čl. 56 st. 2 says only until when requalification 'se obezbjeđuje', that is, until when it is provided. It does not make the right's condition fail. čl. 49 st. 2 defines reduced capacity 'sa ili bez prekvalifikacije ili dokvalifikacije'. čl. 89 then withholds the reduced-capacity rights from anyone who meets the conditions for an invalidity pension. So the scheme is coherent: after 58, the pension of čl. 60 st. 2 replaces requalification for this category of reduced capacity. The implementing Uredba (71/23) čl. 15 st. 3 tač. 5 has the assessor find 'смањена радна способност … са преквалификацијом или доквалификацијом', with no age limit, so the category is established in practice for persons over 58. A dead rule needs the conditions to fail as written, on every reading the act suggests. The wording 'sa pravom' is loose, but it is not a dead condition.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

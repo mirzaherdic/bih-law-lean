@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0470",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 11 st. 10 says that work done by persons seconded from abroad who are income tax payers is not a non-resident's business unit under Zakon o porezu na dobit čl. 6 st. 4, while that provision makes the provision of services through employees for more than three months a permanent establishment, and such employees are always income tax payers (Zakon o porezu na dohodak čl. 2 st. 1 tač. 3).",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 6 st. 4",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Pojam stalno mjesto poslovanja obuhvaća i pružanje usluga, uključujući i savjetodavne usluge od pravnog lica putem zaposlenih ili drugog lica koje je u tu svrhu angažiralo pravno lice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 11 st. 10",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Ne smatra se poslovnom jedinicom nerezidenta iz člana 6. stava (4) Zakona obavljanje poslova osoba upućenih iz inozemstva, koji su obveznici poreza na dohodak prema propisima koji uređuju oporezivanje fizičkih osoba."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 2 st. 1 tač. 3",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "nerezident koji obavlja nesamostalnu djelatnost na teritoriji Federacije"
+    }
+  ],
+  "explanation": "Proved in MH-577 on the reading stated here; cross-checked in MH-582 (below). Situation: an engineering company resident in a state with which BiH has no double-tax treaty sends three of its employees to Mostar from 1 March to 31 July 2026 to give technical consulting on one project for an FBiH client; it has no office of its own in the Federation and its activity is not preparatory or auxiliary. As non-residents doing dependent work in the Federation the engineers are FBiH income taxpayers (Zakon o porezu na dohodak čl. 2 st. 1 tač. 3; the income tax rulebook's čl. 83 st. 4 names 'zaposlenike - nerezidentne porezne obveznike, koji su upućeni na rad u … Federaciju'). Why it collides: under law čl. 6 st. 4 five months of services through employees on one project are a permanent establishment, a business unit that is a profit taxpayer (čl. 3 st. 3) and must register and file returns (čl. 49 st. 1; čl. 6 st. 9 lets the Tax Administration determine the status if it does not); under rulebook čl. 11 st. 10 'obavljanje poslova osoba upućenih iz inozemstva, koji su obveznici poreza na dohodak' is no business unit under čl. 6 st. 4, so the company need not register or file. The rulebook allows what the law forbids (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: st. 10 ('Ne smatra se …') is read as a permission not to file; 'osobe upućene iz inozemstva' is read literally, the non-resident's own seconded employees included. Doubts: st. 10 may have been meant for secondments where the FBiH recipient becomes the economic employer and the work is the recipient's, not the non-resident's; on that reading there are no services of the non-resident and no collision, but the text does not say so. A treaty (law čl. 35) displaces the rule for treaty states, hence the treaty-less witness. Five months exceed three months on either reading of the law's period (sum or continuous run, BIH-0469). Date: no amending rulebook touches čl. 11 (88/16 text, read in MH-567 against the amending acts' instructions), law čl. 6 is the 15/16 text: both govern since 2016. Controls in the module: no collision for services of at most three months (no_collision_short), for work not done by persons seconded from abroad (no_collision_if_not_seconded), or for a treaty state (no_collision_with_treaty). Cross-checked in MH-582 (BihLaw.Findings.Bih0470CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; also bylaw_covers_seconded_employees, controls no_collision_auxiliary, no_collision_short, no_collision_treaty), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict on the same kind of witness (a non-resident without a treaty with BiH whose own employees, sent from abroad, provide services on one project in the Federation for five months, not merely preparatory or auxiliary). Both read law čl. 6 st. 4 with st. 1 as making such services a business unit of the non-resident, rulebook čl. 11 st. 10 ('Ne smatra se …') as a permission to treat them as none, 'osobe upućene iz inozemstva' literally (the non-resident's own seconded employees), and both encode čl. 6 st. 5 as an exception. Differences, none of which removes the collision: (1) the second left out the treaty priority of law čl. 35 st. 1 when written blind; the first is right to have it, and it was added to the second after the comparison as an exception of the law's norm (treatyPriority, control no_collision_treaty), the proof unchanged but for the extra hypothesis. (2) The second does not take 'the persons are income taxpayers' as a free fact: it derives it from Zakon o porezu na dohodak čl. 2 st. 1 tač. 1 and 3 (a resident not exempt under čl. 3, or a non-resident doing dependent work in the Federation) and proves that the rulebook's condition holds in every čl. 6 st. 4 case run through seconded employees (taxpayer_of_employee, bylaw_covers_seconded_employees): the rulebook empties st. 4 for them, which is the claim's 'always'. (3) The first's conduct is registering and filing as the business unit (with čl. 3 st. 3 and čl. 49 st. 1), the second's the treatment of the activity as a business unit; the same clash. (4) The first counts the period in whole calendar months (3 < totalMonths), the second keeps 'duže od tri mjeseca' as a yes/no fact, so it also covers three months and some days; five months fall under both. The doubt the first records (st. 10 meant for secondments where the FBiH recipient is the economic employer) is not in the words on either formalization.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0470",
+    "theorem": "BihLaw.Findings.Bih0470.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0470CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0470CrossCheck.conflict",
+      "issue": "MH-582"
+    }
+  }
+}

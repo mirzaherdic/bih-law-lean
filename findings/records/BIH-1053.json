@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1053",
+  "title": "Extended health insurance carried out by the ZDK institute: the one determined 'aktom Vlade' (ZDK Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje čl. 15 st. 1 alineja 9) vs the one the canton's legislature introduces and determines by its decision (FBiH Zakon o zdravstvenom osiguranju čl. 77 st. 1, čl. 103 st. 1 alineja 8)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o osnivanju javne ustanove Kantonalni zavod za zdravstveno osiguranje",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 11/97, 2/98, 11/98",
+      "article": "čl. 15 st. 1 alineja 9",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=6866",
+      "quote": "sprovodi prošireno zdravstveno osiguranje utvrđeno aktom Vlade"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 77 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Ukoliko zakonodavno tijelo kantona, saglasno članu 8. ovog zakona uvede prošireno zdravstveno osiguranje, odlukom će odrediti vidove zdravstvene zaštite, odnosno prava i pogodnosti koja se osiguravaju proširenim zdravstvenim osiguranjem, visinu doprinosa za prošireno zdravstveno osiguranje, uvjete i način pristupanja proširenom obaveznom zdravstvenom osiguranju, kao i način poslovanja proširenog zdravstvenog osiguranja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 103 st. 1 alineja 8",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "provodi prošireno zdravstveno osiguranje ako je utvrđeno odlukom zakonodavnog tijela kantona"
+    }
+  ],
+  "explanation": "Found in MH-853 (documentation/leads/mh-853-zdk-health-insurance-institute.md). Situation: extended health insurance is to be set up in the canton and the institute's governing board is to carry it out. Why it collides: the cantonal law has the board carry out the extended insurance that an act of the Government determines; the federal law has the canton's legislature introduce it and determine by its own decision the kinds of care, the contribution, the conditions of joining and the way it is run, and has the board carry it out if it is determined so. The kinds of care and the contribution are fixed either by the Government's act or by the Assembly's decision. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes and their organs; the cantonal law has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). The Tuzlanski kanton law has the federal rule ('ako je uvedeno odlukom Skupštine Kantona', its čl. 17). Severity low: no extended insurance introduced in the canton is recorded in corpus/. Main doubt: the cantonal provision is a duty of the board and names the Government's act only in passing; if the Assembly introduces the insurance and the Government's act works out details under that decision, both can be followed. The claim rests on reading 'utvrđeno aktom Vlade' as naming the body that determines it, against the federal list of what the legislature itself determines. If the question is seen as one of the Government's competence only, the kind would be `competence`. Does the 1997 law still govern? Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. The institute's founding law is read as not ended by it: federal čl. 15 has every canton's institute founded, the canton's Assembly amended this law as a law in force on 20 February and 7 August 1998, and gazette acts up to 2026 cite it (corpus notes, MH-746). The certifying session should settle this first. Text: 11/97 with 2/98 and 11/98 applied, transcribed by hand from scans (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+  "found_in": "MH-853",
+  "found_at": "2026-12-22"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0024",
+  "title": "Voting by dual citizens who live abroad: 'Svi građani' have the right 'da biraju i da budu birani' (FBiH čl. II.A.2 st. 2 b) vs dual citizens may vote in the entities only if BiH is their state of residence (BiH čl. I st. 7 tač. d)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "article": "čl. II.A.2 st. 2 tač. b",
+      "quote": "politička prava: da učestvuju u javnim poslovima; da imaju jednak pristup javnim službama; da biraju i da budu birani."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "constitution",
+      "act": "Ustav Bosne i Hercegovine",
+      "gazette": "Aneks 4 Općeg okvirnog sporazuma za mir u Bosni i Hercegovini (14. 12. 1995.); Amandman I: Službeni glasnik BiH 25/09",
+      "url": "https://www.ustavnisud.ba/uploads/documents/ustav-bih-bs_1611076095.pdf",
+      "article": "čl. I st. 7 tač. d",
+      "quote": "Lica sa dvojnim državljanstvom mogu glasati u Bosni i Hercegovini i u entitetima samo ako je Bosna i Hercegovina država njihovog prebivališta."
+    }
+  ],
+  "explanation": "Witness: a citizen of the Federation (and so of BiH) who also holds the citizenship of another state and lives there. FBiH čl. II.A.2 st. 2 b gives all citizens the political right to vote and be elected, with no residence condition. BiH čl. I st. 7 tač. d lets persons with dual citizenship vote in the entities only if BiH is their state of residence. FBiH čl. II.A.5 c repeats the BiH conditions for holding a second citizenship but says nothing about voting. Doubts: FBiH čl. II.A.1 introduces the catalogue as applying the rights of BiH čl. II in the Federation, and the catalogue may be read as subject to the BiH Constitution and electoral law; the election law (not in corpus/) governs who may register; 'građani' may be read as the electorate defined by law. Unlike RS čl. 29 st. 3, the FBiH text has no residence clause at all. Election law (MH-243): the Izborni zakon Bosne i Hercegovine (Službeni glasnik BiH 23/01 … 24/24, now in corpus/; the provisions below checked against the gazette texts) sets the principles for elections at all levels of government (čl. 1.1) and its chapters 9A–13 govern the elections of the entity legislatures and presidents and of cantonal and municipal bodies. čl. 1.4 gives every citizen of BiH aged 18 the right to vote, to be exercised only by those entered in the Central Voters' Register (st. 2). čl. 1.5 st. 1 lets voters vote in person in the municipality of their residence; st. 2 lets a citizen who lives temporarily abroad vote in person or by post for the municipality of former residence only if they still have registered residence there when applying to vote from abroad; st. 6 repeats the constitutional rule: 'Državljanin Bosne i Hercegovine, koji ima dvojno državljanstvo u skladu sa članom I 7d Ustava Bosne i Hercegovine, ima pravo glasati, samo ako je Bosna i Hercegovina država njegovog prebivališta.' Residence (prebivalište) is the municipality, city or district where a citizen settles intending to live there permanently (čl. 1.1a tač. 9); entry in the register ex officio covers only citizens with registered residence in BiH, including those temporarily abroad (čl. 3.2 st. 3, čl. 3.9 st. 1-2), and voters abroad must apply for each election (čl. 3.15). So the state law that governs who votes in entity elections already applies the residence condition to dual citizens: the witness (a dual citizen whose residence is in the other state) is not admitted to vote in entity elections, while a dual citizen only temporarily abroad keeps a registered residence in BiH and may vote by post or at a consulate. The law does not define 'država prebivališta' beyond čl. 1.1a tač. 9. For certification: this supports reading the entity provision as a right exercised under the electoral law, which follows BiH čl. I st. 7 tač. d, rather than a norm that permits what the BiH Constitution forbids.",
+  "found_in": "MH-63",
+  "found_at": "2026-12-14",
+  "rejected_reason": "Read in full, FBiH čl. II.A.2 st. 2 tač. b does not permit what BiH čl. I st. 7 tač. d forbids (MH-245). It is a general catalogue right ('Svi građani uživaju … da biraju i da budu birani'); čl. II.A.1 introduces the catalogue as applying in the Federation the principles, rights and freedoms of BiH čl. II, which apply throughout BiH, and čl. II.A.5 tač. c ties the second citizenship of Federation citizens to the conditions of the BiH Constitution. BiH čl. I st. 7 tač. d is the specific rule for dual citizens in the constitution the entities must comply with (čl. III st. 3 tač. b); the general catalogue right is read subject to it, as a general rule is read subject to a specific one. The law that governs who votes in entity elections (Izborni zakon BiH čl. 1.1: principles for elections at all levels of government; čl. 1.4 st. 2: the right is exercised only by those in the Central Voters' Register) applies the BiH rule in the same words (čl. 1.5 st. 6: 'ima pravo glasati, samo ako je Bosna i Hercegovina država njegovog prebivališta'). Nothing in the FBiH Constitution fixes a contrary rule for dual citizens. Contrast BIH-0022, certified: there the entity provision expressly permits the very conduct the BiH rule forbids and has no content left under it; here the entity provision keeps its whole content for every citizen the specific rule does not reach."
+}

@@ -1,0 +1,75 @@
+{
+  "id": "BIH-0161",
+  "title": "Late report to the chosen doctor after a control examination: deemed intentional prevention of recovery, so wage compensation is suspended (Pravilnik čl. 14 st. 1–2 with ZZO čl. 45 st. 1, čl. 61 st. 1) vs compensation due while incapacity lasts unless a ground of the law's list holds (ZZO čl. 43 st. 1, čl. 45 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja",
+      "gazette": "Službene novine Federacije BiH 31/02, 20/19",
+      "article": "čl. 14 st. 1",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1129_pravilnik-o-nacinu-ostvarivanja-prava-iz-obveznog-zdr-osiduranja-31-02.pdf",
+      "quote": "Osigurano lice je dužno da se javlja u zakazano vrijeme radi pregleda, kontrolnih pregleda odnosno liječenja u smislu odredaba ovog pravilnika i da se najkasnije u roku od 48 časova po obavljenom kontrolnom pregledu odnosno liječenju ili u zakazanom terminu javi izabranom doktoru medicine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu ostvarivanja prava iz obaveznog zdravstvenog osiguranja",
+      "gazette": "Službene novine Federacije BiH 31/02, 20/19",
+      "article": "čl. 14 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251121_1129_pravilnik-o-nacinu-ostvarivanja-prava-iz-obveznog-zdr-osiduranja-31-02.pdf",
+      "quote": "Nepridržavanje obaveza iz stava 1. ovog člana, bez opravdanog razloga, smatra se namjernim spriječavanjem ozdravljenja odnosno osposobljavanja, u smislu člana 45. stav 1. alineja druga Zakona o zdravstvenom osiguranju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 45 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Osiguranik nema pravo na naknadu plaće ako: … namjerno sprječava ozdravljenje, odnosno osposobljavanje,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 43 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće u slučajevima iz člana 42. ovog zakona pripada osiguraniku od prvog dana privremene spriječenosti za rad i dok ta spriječenost traje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 61 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Kad se utvrdi da postoje činjenice iz člana 45. stav 1. ovog zakona, kantonalni zavod osiguranja odnosno pravno ili fizičko lice koje vrši isplatu naknade plaće na teret svojih sredstava, obustavlja isplatu te naknade."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-443 (BihLaw.Findings.Bih0161.conflict, genuine by rank: unsettled_of_rank_ne, on the hypothesis that the payer determines 'bez opravdanog razloga'); cross-checked in MH-446 (see the end). The law's duty is ZZO čl. 43 st. 1 with čl. 42 st. 1–2 and čl. 43 st. 2: the payer pays the compensation while the incapacity lasts; each of the six grounds of čl. 45 st. 1 is an Exception. The rulebook's duty is čl. 14 st. 2 with st. 1, carried to its consequence by ZZO čl. 61 st. 1: a breach of the duty to come at the scheduled time or to report within 48 hours after a control examination, without a justified reason and established by the payer, is deemed intentional prevention of recovery, so the payer suspends. Witness: an employee reports to the chosen doctor on the fourth day after a control examination, through forgetfulness and with no intent to delay recovery; the doctor did not call the employee (alineja 4) and neither the doctor nor the controller found a breach of the treatment instructions (alineja 5), which answers doubt (2). Reading taken: 'namjerno' in čl. 45 st. 1 alineja 2 is the person's intent, a fact proved in the procedure like 'svjesno' in alineja 1, so it is a Bool; where intent is in fact present, the law's own ground removes the compensation and nothing collides (no_collision_if_intent), so the conflict lies exactly in the cases the deeming adds. Doubt (1) answered: the minister's basis (ZZO čl. 35 st. 4, čl. 122) is the manner of exercising rights, and the law's list in čl. 45 st. 1 is closed ('nema pravo … ako:'); a fiction that turns a negligent omission into the law's intentional ground changes who loses the right. Doubt (3): 'bez opravdanog razloga' is an open term and a hypothesis of the theorem; it does not let the person rebut intent, since the rulebook deems intent from the omission alone. Lex superior names the law (law_prevails) but does not settle. Candidate analysis (MH-127): Witness: an employee on sick leave who receives wage compensation (ZZO čl. 42 st. 1 tač. 1) attends a specialist control examination and, through negligence and without a justified reason but with no intent to delay recovery, reports to the chosen doctor on the fourth day instead of within 48 hours. The chosen doctor did not call him (ZZO čl. 45 st. 1 alineja 4) and neither the doctor nor the institute's controller has found that he disregards treatment instructions (alineja 5). Under the law none of the six grounds of čl. 45 st. 1 holds (alineja 2 requires that he 'namjerno' prevents recovery), so compensation is due 'dok ta spriječenost traje' (čl. 43 st. 1) and the payer must keep paying. Under Pravilnik čl. 14 st. 2 the omission 'smatra se' intentional prevention of recovery under čl. 45 st. 1 alineja 2, so the payer must suspend payment (ZZO čl. 61 st. 1); the same deeming also brings in the offence of ZZO čl. 117 tač. 1. Paying and suspending cannot both be done. The bylaw turns a negligent omission into the law's intentional ground by an irrebuttable fiction; the law's list in čl. 45 st. 1 is closed ('nema pravo ... ako:'), and the Pravilnik's basis (ZZO čl. 35 st. 4, čl. 122: the manner of exercising rights) is procedural. No express clause or specialis rule settles it; lex superior names the law but does not settle (method). Doubts: (1) 'namjerno' is the law's own open term, and the certify session must decide whether the minister may concretise it this way; (2) if the duty to report is part of the chosen doctor's treatment instructions and the doctor or controller makes a finding, alineja 5 applies and the outcomes agree (the witness must exclude such a finding); (3) 'bez opravdanog razloga' might be read as leaving room to rebut intent, which would remove the collision. Both govern today (ZZO čl. 43, 45, 61 are 1997 texts untouched by the amending acts; Pravilnik čl. 14 is the 31/02 text). Text of the ZZO: not an official consolidated text; 30/97 with 7/02, 70/08, 48/11, 36/18 and 61/22 applied (MH-340); Pravilnik 31/02 with 20/19 applied, not consolidated. Cross-check (MH-446): a second formalization (BihLaw.Findings.Bih0161CrossCheck), written from the claim and corpus/ and committed before the first module was opened, proves the same genuine duty conflict by rank with a witness of the same class: an employee receiving compensation reports to the chosen doctor on the fourth day after a control examination, through forgetfulness, with no intent and no other ground of čl. 45 st. 1; the doctor made no call. It rests on the same open term ('bez opravdanog razloga', Pravilnik čl. 14 st. 2) and reads 'namjerno' the same way, as a fact (a Bool in both). The law norm is the same: čl. 43 st. 1 with čl. 42 st. 1–2 and čl. 43 st. 2, the six grounds of čl. 45 st. 1 as exceptions (one Exception with six disjuncts in the cross-check, six in the first), alineja 4 with its own open term. Differences: the first module's rulebook norm also requires that the payer has established the breach (čl. 61 st. 1 'Kad se utvrdi', st. 2). The cross-check left that out; it is a condition of the duty to suspend and the first module is right to include it. It holds in both witnesses (the controller establishes the late report), so it does not remove the conflict. The cross-check splits the breach into the two duties of čl. 14 st. 1 (a missed appointment; no report within 48 hours after a control examination or treatment) and adds to the rulebook norm insurance with a cantonal institute (Pravilnik čl. 2) and the pay day of čl. 42 st. 2; the first module has one flag for the breach. Its controls agree with the first's: intent in fact removes the collision (no_collision_if_intent), and so does a timely report (no_collision_if_in_time). Certified.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0161",
+    "theorem": "BihLaw.Findings.Bih0161.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0161CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0161CrossCheck.conflict",
+      "issue": "MH-446"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "bez opravdanog razloga",
+      "article": "Pravilnik čl. 14 st. 2",
+      "decided_by": "the payer of the wage compensation (the cantonal institute's or the employer's controller, ZZO čl. 61 st. 2), under the review of čl. 61 st. 4",
+      "why": "the rulebook gives no criteria for a justified reason; the conflict rests on the payer's determining that the person had none"
+    }
+  ]
+}

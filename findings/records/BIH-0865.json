@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0865",
+  "title": "Pupils of vocational and art schools who achieved excellent success throughout secondary education are exempt from the final exam (Kanton 10 Zakon o srednjem školstvu čl. 90 st. 4, st. 3) vs secondary vocational education and training ends by taking the final exam/matura (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 11 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20srednjem%20%C5%A1kolstvu.pdf",
+      "article": "čl. 90 st. 4",
+      "quote": "Učenik koji je tijekom cijelog srednjoškolskog obrazovanja postigao odličan uspjeh oslobađa se polaganja mature, odnosno završnog ispita."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20srednjem%20%C5%A1kolstvu.pdf",
+      "article": "čl. 90 st. 3",
+      "quote": "Završni ispit polaže učenik strukovne i umjetničke škole."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 11 st. 2",
+      "quote": "Srednje stručno obrazovanje i obuka završavaju se polaganjem završnog ispita/mature."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 2 tač. b",
+      "quote": "Institucija srednjeg stručnog obrazovanja i obuke je srednja škola organizirana kao srednja tehnička i stručna škola, umjetnička škola, škole posebne namjene i druge vrste škola"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20srednjem%20%C5%A1kolstvu.pdf",
+      "article": "čl. 22 st. 3",
+      "quote": "Strukovne škole su tehničke, industrijske, obrtničke i druge"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "article": "čl. 24",
+      "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH"
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-secondary.md). Text: the Kanton 10 act as the Assembly adopted it in 12/04 (31 December 2004), read on the scan against the High Representative's 7/04 text, with the Zakon o izmjenama i dopunama 12/08 applied in MH-229 (corpus meta.json; no consolidated text, amendments applied by the ingest session; no later amending act found in the archive to 2025, the 2026 issues not read). After 12/08 deleted čl. 15 the articles are cited in the renumbered order of the corpus. Addressees: a Kanton 10 vocational school (technical, industrial, crafts and others, čl. 22 st. 3) or art school and its pupil. The act makes every pupil take the matura or the final exam (čl. 90 st. 1), the final exam for vocational and art pupils (st. 3; also čl. 26, čl. 33), and exempts the pupil who achieved excellent success throughout secondary education (st. 4). 63/08 čl. 11 st. 2 has vocational education end by taking the final exam/matura in every VET institution of čl. 2 tač. b. Witness: a pupil of a four-year technical school in Livno with general success 'odličan' in each of the four grades completes in June 2027 without the final exam: Kanton 10 permits it, 63/08 has vocational education end by taking the exam. Controls: a pupil with one year 'vrlo dobar' takes the exam under both; a gymnasium pupil exempt from the matura is outside 63/08 čl. 2 tač. b. Same shape as the certified BIH-0559 (ŽP) and the candidates BIH-0700 (ZDK) and BIH-0786 (ŽZH); as in ŽZH the exemption rests on success alone. Priority: two legal orders, neither lex specialis nor lex posterior orders them, and no clause of either act yields; within the act st. 4 is the express exception to st. 1 and 3 (settled there). 63/08 čl. 11 st. 3 ('Pravila i procedure ocjenjivanja i ispitivanja određuju nadležne obrazovne vlasti') is read, as in BIH-0559 and its cross-check, as rules on how the exam is taken, not a power to dispense with it. 63/08 binds the cantons by its own terms (čl. 24 asked them to harmonise within six months); whether the State may bind the cantons in education is left open. Doubts: 'završavaju se polaganjem' read as a requirement (as BIH-0559); čl. 90 st. 4 is 2004 text, and 12/08 (December 2008, after 63/08) amended the act without touching čl. 90; no Kanton 10 law on vocational education is in corpus, and the act cites none; the minister's rules on the exams (čl. 90 st. 5) are not in corpus, and a bylaw cannot remove the statutory exemption.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

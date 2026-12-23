@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0206",
+  "title": "Commercial-bank account for payments abroad allowed 'izuzetno od člana 125. stav (1)' (FBiH ZPIO čl. 114 st. 4) vs financial operations through the accounts of the Federation budget (čl. 130 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 114 st. 4",
+      "url": "https://fbihvlada.gov.ba/bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-penzijsko-invalidskom-osiguranju",
+      "quote": "Izuzetno od člana 125. stav (1) ovog zakona, nosilac osiguranja može isključivo za isplatu penzija i drugih primanja iz penzijskog osiguranja korisnicima u inostranstvu koristiti račun u poslovnoj banci u Bosni i Hercegovini, otvoren uz saglasnost Federalnog ministarstva finansija-Federalnog ministarstva financija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 130 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Finansijsko poslovanje nosioca osiguranja obavlja se preko računa budžeta Federacije."
+    }
+  ],
+  "explanation": "Lead 2 of mh-131-pension.md, FBiH čl. 110–153. 6/26 čl. 8 added čl. 114 st. 4: the insurer may use an account in a commercial bank in BiH, opened with the consent of the Federal Ministry of Finance, exclusively to pay pensions and other benefits to beneficiaries abroad. It is framed as an exception to čl. 125 st. 1, which (as 6/26 čl. 10 wrote it) lists what the funds are used for (tač. a–f) and says nothing about accounts. The rule on accounts is čl. 130 st. 1 ('Finansijsko poslovanje nosioca osiguranja obavlja se preko računa budžeta Federacije'). Read literally, st. 4 permits what čl. 130 st. 1 forbids, and its express exception points at the wrong provision. Witness: monthly pension payments to beneficiaries in Germany through such a commercial-bank account. Text: not an official consolidated text. Čl. 114 st. 4 inserted by 6/26 čl. 8 (applied from 1 January 2026); čl. 130 st. 1 as published in 13/18.",
+  "rejected_reason": "Settled by lex specialis inside the act (not proved; prose only, a later session may encode it as Settled). Čl. 114 st. 4 covers only one class of the insurer's operations, payments to beneficiaries abroad, under an extra condition (the Ministry's consent). It opens with 'Izuzetno', which shows it is meant to override the general rule on accounts. The rule it overrides is čl. 130 st. 1 (or the treasury rules of čl. 124 st. 1). The citation of čl. 125 st. 1 is a mechanical slip in the reference, not a collision. Čl. 124 st. 2 concerns incoming revenues paid into the budget and does not overlap with outgoing payments abroad.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "BIH-0578",
+  "title": "Offence of a health institution that 'prestane obavljati zdravstvenu djelatnost suprotno odredbi članka 47. Federalnog zakona' (ZP Zakon o zdravstvenoj zaštiti čl. 121 st. 1 tač. 6): čl. 47 of the federal Zakon o zdravstvenoj zaštiti 46/10 governs alternative medicine and says nothing on ceasing an activity",
+  "kind": "dead_rule",
+  "scope": "cross_jurisdiction",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 121 st. 1 tač. 6",
+      "quote": "Novčanom kaznom u iznosu od 500 do 2.000 KM, kaznit će se za prekršaj zdravstvena ustanova ako: … prestane obavljati zdravstvenu djelatnost suprotno odredbi članka 47. Federalnog zakona;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 47",
+      "quote": "Dozvoljene su samo one metode i postupci alternativne medicine koji:"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "article": "čl. 85",
+      "quote": "Strani državljani mogu specijalizirati pod uvjetima utvrđenim ugovorom između Županije Posavske i strane zemlje, sukladno članku 159. Federalnog zakona o zdravstvenoj zaštiti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 60",
+      "quote": "Zdravstvena ustanova prestaje sa radom ako:"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "prestane obavljati zdravstvenu djelatnost suprotno odredbi članka 47. Federalnog zakona",
+    "why_unsatisfiable": "read with the federal Zakon o zdravstvenoj zaštiti in force (46/10, as the cantonal legislature read 'Federalni zakon o zdravstvenoj zaštiti' when 13/19 čl. 14 changed the reference of čl. 85 from '114.' to '159.', the 46/10 article on foreign specialists), čl. 47 only says which methods of alternative medicine are allowed, who may perform them, the federal rulebook, supervision and licences; it has no rule on when or how a health institution may cease an activity, so no cessation is 'suprotno odredbi članka 47.' and neither the institution nor its responsible person (st. 2) can commit the offence; the federal rule on cessation is čl. 60"
+  },
+  "explanation": "Found in MH-160 (reading of the whole law for single-provision defects, documentation/leads/mh-160-zp-health-law.md). The act never defines 'Federalni zakon'. Read with the federal law in force, the reference of tač. 6 points to 46/10 čl. 47, on alternative medicine, which no cessation of a health activity can contravene; the offence and the responsible person's fine of st. 2 for it apply to nothing. Doubt to record: tač. 6 is original 2003 text, written when the federal law was the Zakon o zdravstvenoj zaštiti 29/97, which 46/10 čl. 248 ended ('prestaje primjena Zakona o zdravstvenoj zaštiti (\"Službene novine Federacije BiH\", broj 29/97)'); 29/97 is not in corpus/ and its čl. 47 has not been read, so no claim is made about it. On a static reading (the 1997 law) the reference names a provision that no longer applies, and whether that keeps the old rule alive inside the cantonal offence is a further reading. The finding rests on the dynamic reading, which the 2019 amendment of čl. 85 itself adopted; a certifying session must decide whether that reading holds, as BIH-0145 and BIH-0431 did for internal references. Severity low: other offences (čl. 121 st. 1 tač. 5 and 7) and the federal law's own rules still reach most unlawful closures. Proved in MH-628 on the dynamic reading only (BihLaw.Findings.Bih0578.defect: DeadRule of čl. 121 st. 1 tač. 6, read with 46/10 čl. 47). Decision on the reading: the dynamic reading is taken because the act names no gazette and defines no 'Federalni zakon', the federal law it was written under (29/97) no longer applies (46/10 čl. 248), and the cantonal legislature itself read 'Federalni zakon o zdravstvenoj zaštiti' as 46/10 when 13/19 čl. 14 changed čl. 85's '114.' to '159.' (46/10 čl. 159 is on foreign specialists, the subject of čl. 85). The static reading is not proved or refuted: 29/97 is not in corpus/. Encoded: an act of a health institution classified by what the federal articles regulate (ceasing its health activity, applying a method of alternative medicine with the three properties of čl. 47 st. 1, an unlicensed performer of čl. 47 st. 2); 'suprotno odredbi članka N.' holds when article N has a rule the act breaches; čl. 47 st. 3-5 address the federal minister, the cantonal ministry and the licence rules. No cessation breaches čl. 47, so the rule's conditions (a health institution, a cessation, contrary to čl. 47) never hold together. Controls: read with 46/10 čl. 60 (when a health institution ceases to work), the rule is live (repaired_live); čl. 47 can be breached by other acts (art47_breachable). Note: the other references to the 'Federalni zakon' the 13/19 and 7/26 amendments left unchanged fit 46/10 no better (čl. 89 'članka 37. st. 2. i 3. Federalnog zakona', on the primary-care network, where 46/10 čl. 37 is on occupational health care; čl. 128 tač. 1-3, 'članak 11. stavak 3.', 'članak 118. stavak 3.', 'članak 129. stavak 2. točka 6.', where 46/10 čl. 11 st. 3 is on investment criteria, čl. 118 st. 3 on transfusion and čl. 129 st. 2 has no points): they were written for 29/97 and only čl. 85 was updated. They are authorisations and a transitional duty, not offences; not recorded here. Cross-check (MH-631): a second module written without reading this one (BihLaw.Findings.Bih0578CrossCheck, `defect : DeadRule offence`) proves the same dead rule on the same reading: 'Federalni zakon' as the federal Zakon o zdravstvenoj zaštiti in force, 46/10 (29/97 ceased to apply under 46/10 čl. 248; the canton's 13/19 čl. 14 read čl. 85's reference as 46/10 čl. 159; 13/19 also refers in čl. 18 st. 3 to the federal law on alternative medicine, the subject of 46/10 čl. 47), the same conditions (a health institution; a cessation of its health activity; contrary to a provision of čl. 47), the same reading of čl. 47 (st. 1-2 breached only by a method not allowed or an unpermitted performer, st. 3-4 binding the federal minister and the cantonal ministry), and the same control (read with 46/10 čl. 60 the offence is live: cl60_reading_live, repaired_live). Differences, none of which changes the result: (1) the cross-check lets st. 5 (the licence rules) be breached by an unlicensed performer of a method too, the first module treats st. 3-5 as never breached by an institution's act; neither lets a cessation breach any paragraph; (2) the cross-check's acts include 'any other act' and its cessation carries both facts of čl. 60 (a ground of st. 1, the decision of st. 2) apart; (3) the first module adds a control that čl. 47 can be breached by other acts. Both leave the static reading (29/97, not in corpus/) unproved and unrefuted: on it the reference would name a provision that no longer applies, or, if read as incorporating 29/97's čl. 47, a text not read here. The finding is certified on the dynamic reading only.",
+  "found_in": "MH-160",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0578",
+    "theorem": "BihLaw.Findings.Bih0578.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0578CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0578CrossCheck.defect",
+      "issue": "MH-631"
+    }
+  }
+}

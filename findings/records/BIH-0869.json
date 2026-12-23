@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0869",
+  "title": "The term 'univerzitet' applies to an institution with at least five study programmes in at least three listed scientific areas (Okvirni zakon o visokom obrazovanju čl. 10 st. 2) vs Kanton 10 lets a university in the field of arts be founded if it has all three levels of study in at least three areas of art (Zakon o visokom obrazovanju čl. 10 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 10 st. 2",
+      "quote": "odnosi se na visokoškolsku ustanovu koja realizira najmanje pet različitih studijskih programa iz najmanje tri naučne oblasti – prirodne nauke, tehničke nauke, biomedicina i zdravstvo, biotehničke nauke, društvene nauke i humanističke nauke."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 10 st. 3",
+      "quote": "Izuzetno od stavka (1) ovog članka sveučilište u polju umjetnosti može se osnovati ako ima sve tri razine studija iz najmanje tri područja umjetnosti."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 33 st. 2",
+      "quote": "Licencom se utvrđuju vrsta visokoškolske ustanove, akreditirani studijski programi kao i stupnjevi i diplome koje se mogu dodjeljivati."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). Addressees: the founder of a higher education institution (čl. 15–23) and the Ministry, whose licence fixes 'vrsta visokoškolske ustanove' (čl. 33 st. 2). Kanton 10 čl. 10 st. 2 repeats the framework's rule (five programmes in three scientific areas); st. 3 makes an express exception for a university in the field of arts (its 'od stavka (1)' means st. 2, a mechanical slip). Witness: a founder sets up a 'sveučilište' with first, second and third cycles in music, fine arts and drama only: Kanton 10 st. 3 allows it; the framework limits the term to institutions with five programmes in three of the six listed scientific areas, and the arts are not among them (Kanton 10 itself sets 'područja umjetnosti' apart from 'znanstvena područja'). Twin of BIH-0792 (ŽZH, same words and numbers); shape of BIH-0706, BIH-0668, BIH-0739. Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields to the other; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings (MH-149). Doubts (as BIH-0792): whether 'ograničen je … odnosi se na' restricts what may be founded or only the use of the name; binding force. No arts university is known under the act.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

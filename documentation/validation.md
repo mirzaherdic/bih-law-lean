@@ -17,7 +17,7 @@
 |---|---|
 | `json` | every JSON and JSON Lines file parses, ids unique (`scripts/check_json.py`) |
 | `fast` | findings (schema, ids, references, quotes), legal domains of the acts, source index and instructions, screening records, ledger, report and other generated files, the short test suites |
-| `tests` | the longer test suites that need no Lean: screening (negative controls), corpus tooling |
+| `tests` | the longer test suites that need no Lean: merging, finding records, screening (negative controls), corpus tooling |
 | `lean` | `lake build`, proof audit, the audit's negative controls, the discovery tests (tampered answers must not compile) |
 
 All failures of a stage are reported; a failed stage stops the later ones. Verification never writes a tracked file
@@ -36,6 +36,7 @@ reads and writes. `check_all.py --regenerate` runs it.
 
 | Generator | Writes | From |
 |---|---|---|
+| `scripts/findings_store.py build` | `findings/findings.json` | `findings/records/*.json` (`documentation/findings-storage.md`) |
 | `scripts/indexes.py` | `BihLaw/Findings.lean`, `BihLaw/Maintenance.lean`, `corpus/sources/README.md` | the modules in the two folders; the section headings of `corpus/sources/*.md` |
 | `scripts/lint/gen_lean.py` | `BihLaw/Lint/Generated*` | `findings/lint.json`, the acts' texts |
 | `scripts/corpus/validity_lean.py` | `BihLaw/Validity/Generated*` | the acts' `meta.json` and texts |

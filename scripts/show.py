@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Targeted reads of the large files (MH-637, MH-639): findings, provisions, articles, an act's contents.
 
-`findings/findings.json` is about 4 MB and an act's `articles.jsonl` can be hundreds of kilobytes; reading
+`findings/findings.json`, generated from the files of `findings/records/`, is about 8 MB and an act's `articles.jsonl` can
+be hundreds of kilobytes; reading
 them whole costs a session most of its context. This prints only what was asked for.
 
   show.py finding BIH-0123 [BIH-0124 …]          the whole finding, as JSON (several ids: a JSON list)
@@ -40,6 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import findings_store  # noqa: E402
 
 # What a cross-check session may read of a finding before its own module is committed: the claim (title,
 # kind, a defect kind's `defect`, as scripts/cross_check_issue.py prints it) and where the articles are. Never
@@ -49,7 +51,7 @@ BLIND_NORM_FIELDS = ("jurisdiction", "rank", "act", "gazette", "article", "url")
 
 
 def load_findings() -> list[dict]:
-    return json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))
+    return findings_store.load(ROOT)
 
 
 def blind(f: dict) -> dict:

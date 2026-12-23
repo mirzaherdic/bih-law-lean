@@ -6,7 +6,7 @@ the official text.
 1. **Corpus**: official texts, split into articles (`corpus/`, `corpus/README.md`).
 2. **Norm extraction**: each article's norms (`corpus/<…>/norms.jsonl`), every paragraph and list item linked to a
    norm or a review record (`scripts/corpus/coverage.py`).
-3. **Candidates**: pairs of norms that may conflict, and defects of single provisions (`findings/findings.json`,
+3. **Candidates**: pairs of norms that may conflict, and defects of single provisions (`findings/records/`,
    status `candidate`), searched with every technique that applies and recorded in the issue's applicable-analysis
    record (`documentation/screening/`).
 4. **Formalization**: a Lean theorem proving the conflict between the formal versions (`BihLaw/Findings/<Id>.lean`;
@@ -36,8 +36,9 @@ module, a finding, a lint entry) reads its module first, whatever the issue type
   theorems follow from their statements, not that the statements say what the articles say.
 - **Blind review.** A finding is `certified` only when two independent formalizations prove it; only a cross-check
   session sets `certified`, never the session that proved it. A cross-check session does not open the first
-  module, the finding's `explanation`/`explanation_bs`, its `FINDINGS.md` entry or findings-website card, or the certifying PR and
-  `docs/progress.md` line until its own module builds and is committed (`docs/method/cross-check.md`). Before that
+  module, the finding's `explanation`/`explanation_bs` (so not its file in `findings/records/`), its
+  `FINDINGS.md` entry or findings-website card, or the certifying PR and `docs/progress.md` line until its own module
+  builds and is committed (`docs/method/cross-check.md`). Before that
   it reads findings only through `python3 scripts/cross_check_issue.py` or `python3 scripts/show.py finding --blind`.
 - **Searches.** A tool's hit is a lead, never a finding; a technique not searched is never reported as "no
   defect"; checks (`scripts/screening/check.py`, `run.py --check`, `batch.py check`) never stand in for a search.
@@ -48,12 +49,13 @@ module, a finding, a lint entry) reads its module first, whatever the issue type
 ## Reading the repository economically
 
 Large files are read by query, not whole, unless the work needs all of them (an extraction reads every article of
-its act): `findings/findings.json` (4 MB), `FINDINGS.md`, `findings/lint.json`,
+its act): `findings/findings.json` (8 MB, generated), `FINDINGS.md`, `findings/lint.json`,
 `documentation/ledger/*.jsonl`, `docs/progress.md`, an act's `articles.jsonl` or `norms.jsonl`, bulk `candidates.json`,
 build logs.
 
 - `python3 scripts/show.py finding BIH-0123 [--fields …] [--blind]`: one finding (`--blind` leaves out everything a
   cross-check session may not see before its module is committed).
+- `python3 scripts/findings_store.py add|update|reserve`: the only way to write a finding (`docs/method/findings.md`).
 - `python3 scripts/show.py article <act dir> "čl. 12 st. 1"`: one provision (`--norms` adds its norms).
 - `python3 scripts/show.py articles <act dir> 12 13 "Prilog 1"` or `--from 12 --to 40` (all entries without
   either): whole entries, in pages under the CLI's inline limit, each page ending with the command for the next;

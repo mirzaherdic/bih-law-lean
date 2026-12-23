@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0016",
+  "title": "No appeal against first-instance decisions of the Houses of Parliament and the Council of Ministers (čl. 214 st. 4) vs appeal must be allowed where court review is excluded (čl. 214 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 214 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Protiv rješenja domova Parlamentarne skupštine Bosne i Hercegovine i rješenja Vijeća ministara Bosne i Hercegovine donesenog u prvom stepenu ne može se izjaviti žalba."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16",
+      "article": "čl. 214 st. 6",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Žalba mora biti dozvoljena protiv svih prvostepenih rješenja u kojima je zakonom isključen upravni spor."
+    }
+  ],
+  "explanation": "A first-instance decision of the Council of Ministers in a matter where some law excludes an administrative dispute: st. 4 excludes an appeal, st. 6 says an appeal must be allowed.",
+  "rejected_reason": "Different addressees: st. 6, like st. 2 and 3, directs the legislature that regulates appeal rights in the sectoral laws of st. 1 ('mora biti dozvoljena'), while st. 4 is a rule applied in procedures. A clash would arise only between st. 4 and a future law excluding court review of such decisions (law_vs_law), and no such law is in the corpus. Compare Brčko čl. 209 st. 2–3 (BIH-0010), where the matching sentence is a direct permission.",
+  "found_in": "MH-61",
+  "found_at": "2026-12-14"
+}

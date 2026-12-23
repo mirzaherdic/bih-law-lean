@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1302",
+  "title": "Pay of a Zapadnohercegovački kanton civil servant suspended both in disciplinary and in criminal proceedings on the same facts: 70% of the salary (ŽZH Zakon o državnim službenicima čl. 65 st. 3 tač. a) vs the full salary until the disciplinary proceedings end (čl. 65a st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 65 st. 3 tač. a",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "državni službenik koji je suspendiran ili koji se nalazi u pritvoru ima pravo na 70% plaće, a ako bude oslobođen odgovornosti ima pravo na razliku do pune plaće za period u kojem je bio suspendiran"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 65a st. 3",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "Suspenzija traje do okončanja stegovnog postupka za koje vrijeme državni službenik prima puni iznos plaće."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 65 st. 1 tač. a",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "rukovoditelj tijela državne službe, dužan je državnog službenika odmah suspendirati u slučaju: … ako je protiv njega pokrenut kazneni postupak za kazneno djelo počinjeno u vršenju službene dužnosti"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 65a st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "Državni službenik može biti suspendiran ako je protiv njega pokrenut stegovni postupak zbog povrede službene dužnosti za koju je predviđena stegovna kazna prestanka radnog odnosa"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+      "article": "čl. 64 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+      "quote": "U slučaju da se protiv državnog službenika pokrene kazneni postupak na temelju istih činjenica koje se razmatraju u stegovnom postupku, svi pokrenuti stegovni postupci protiv tog državnog službenika se suspendiraju."
+    }
+  ],
+  "explanation": "Found in MH-947. Addressee: the state service body that pays the suspended servant. Witness: disciplinary proceedings for a severe breach are open and the head suspends the servant under čl. 65a. Criminal proceedings for an offence in the performance of official duty then start on the same facts: the head must suspend at once (čl. 65 st. 1 a), and the disciplinary proceedings are stayed, not ended (čl. 64 st. 1, 65 st. 3 b). For the next month čl. 65 st. 3 a) gives 70% of the salary, with the rest only on acquittal; čl. 65a st. 3 says the suspension it regulates lasts until the disciplinary proceedings end and the servant receives the full salary in that time. The overlap is the ordinary case, because čl. 65 speaks of criminal proceedings 'sukladno članku 64', that is on the facts of the disciplinary case. Search: schedule zzh-zds-65 finds this collision, priority verdict genuine. Priority: one act; the conditions cross (each suspension can exist without the other), so neither is more special; čl. 65a was added by 8/13, čl. 65 is of 2008; no clause orders them. Doubts: the suspension of čl. 65 may be read as replacing that of čl. 65a from the day it is ordered; and 'ima pravo na 70% plaće' may be read as a minimum the full salary also meets, though the rule on the difference after acquittal speaks against that.",
+  "found_in": "MH-947",
+  "found_at": "2026-12-22"
+}

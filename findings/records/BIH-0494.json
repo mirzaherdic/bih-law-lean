@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0494",
+  "title": "RS Pravilnik o transfernim cijenama i metodama za njihovo utvrđivanje čl. 12 st. 5 allows the transfer-pricing documentation to be submitted on paper, while Zakon o porezu na dobit čl. 34 st. 2, as replaced by 114/25 (in force 1 January 2026), requires it to be submitted to the Tax Administration in electronic form.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 34 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Poreski obveznik je dužan dokumentaciju i analize o transfernim cijenama iz stava 1. ovog člana dostaviti u elektronskom obliku Poreskoj upravi u roku od 30 dana od dana prijema zahtjeva Poreske uprave za njihovo dostavljanje"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о трансферним цијенама и методама за њихово утврђивање",
+      "gazette": "Službeni glasnik Republike Srpske 47/16",
+      "article": "čl. 12 st. 5",
+      "url": "https://web.archive.org/web/20220120131448id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%B5%D1%80%D0%BD%D0%B8%D0%BC%20%D1%86%D0%B8%D1%98%D0%B5%D0%BD%D0%B0%D0%BC%D0%B0%20%D0%B8%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B0%D0%BC%D0%B0%20%D0%B7%D0%B0%20%D1%9A%D0%B8%D1%85%D0%BE%D0%B2%D0%BE%20%D1%83%D1%82%D0%B2%D1%80%D1%92%D0%B8%D0%B2%D0%B0%D1%9A%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2047-16.pdf",
+      "quote": "Документација о трансферним цијенама може бити поднесена у папирној или електронској форми."
+    }
+  ],
+  "explanation": "Proved in MH-595 on the readings stated here. Found in MH-541. Situation: a company in Banja Luka bought goods for 400.000 KM from its parent in 2025; on 2 March 2026 it receives the Tax Administration's request for its transfer-pricing documentation and on 25 March 2026 delivers it on paper. Why it collides: law čl. 34 st. 2 as replaced by 114/25 čl. 10: 'Poreski obveznik je dužan dokumentaciju i analize o transfernim cijenama iz stava 1. ovog člana dostaviti u elektronskom obliku Poreskoj upravi u roku od 30 dana od dana prijema zahtjeva …' (st. 1: transactions with related persons over 50.000 KM a year); rulebook čl. 12 st. 5: 'Документација о трансферним цијенама може бити поднесена у папирној или електронској форми.' The rulebook allows paper, which does not comply with the law's duty of form (permission against duty). The rulebook (47/16, adopted under law čl. 35) is older than 114/25 and no amendment adapted it; lex posterior and lex specialis do not reach across ranks and no clause yields (unsettled_of_rank_ne). Dates: 114/25 'stupa na snagu 1. januara 2026. godine' (čl. 18; its čl. 1–18 read in MH-595 in the National Assembly's adopted text) and has no transitional provision and no provision on bylaws; before it, 94/15 čl. 34 st. 2 (read on the gazette page) required delivery within 30 days of the request and set no form, and 1/17, 58/19 and 48/24 did not touch čl. 34. So the collision begins on 1 January 2026 (control no_collision_before_2026). The rulebook is in force since the eighth day after its publication (čl. 14). Later amendments of the rulebook: the act lists of Službeni glasnik Republike Srpske 2016–2026 were searched for titles with 'трансферн' (scripts/corpus/gazette_toc.py --gazette rs --match TRANSFERN, MH-595; 1 330 issue pages read: the only match is 47/2016 of 13 June 2016, the rulebook itself; nine issues list no act and their PDFs were not conclusive, so they stay unchecked: 2016/075, 099; 2018/055, 110; 2020/113; 2021/003; 2022/116; 2024/074, 104. So no amendment or repeal is known, with those nine issues as the gap). Readings: čl. 34 st. 2 is a duty of form (delivery 'u elektronskom obliku' is part of what it requires); whether a paper delivery is also 'not delivering' for the offence of čl. 58 st. 1 tač. 2 is not needed. Rulebook st. 5 is a permission. Zakon o poreskom postupku Republike Srpske čl. 21 st. 3 allows the electronic form for submissions ('mogu se dostavljati i podnositi u elektronskom obliku') and gives no right to paper against a law that requires the electronic form; it has no priority clause. Controls in the module: no_collision_before_2026, no_collision_small (50.000 KM or less). Cross-check (MH-596): a second module written without reading this one (BihLaw.Findings.Bih0494CrossCheck) proves the same conflict. Same conditions: an RS profit taxpayer whose transactions with related persons exceed 50.000 KM in the tax year (čl. 34 st. 1 as worded by 114/25), its transfer-pricing documentation submitted to the Tax Administration, on or after 1 January 2026 when 114/25 replaced st. 2; the rulebook's permission for any taxpayer with controlled transactions (čl. 2 st. 1, čl. 12 st. 3). Same readings: st. 2 a duty of form ('u elektronskom obliku'), rulebook st. 5 a permission of paper or electronic form; bylaw against law (adopted under čl. 35 before 114/25), unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) this module dates the situation by the request (a request of March 2026 for the 2025 documentation, relying on its reading of 114/25's čl. 1–18: no transitional provision), the cross-check by the submission and with a witness wholly after 114/25 (documentation for 2026 submitted on paper on 15 September 2027, within nine months of the year's end), so it does not depend on the transitional question; (2) the cross-check also covers a submission made without a request (the nine-month deadline of st. 2); (3) the cross-check did not read Zakon o poreskom postupku RS čl. 21 st. 3, which this module weighs (it allows the electronic form and gives no right to paper). Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0494",
+    "theorem": "BihLaw.Findings.Bih0494.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0494CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0494CrossCheck.conflict",
+      "issue": "MH-596"
+    }
+  }
+}

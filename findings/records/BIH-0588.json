@@ -1,0 +1,75 @@
+{
+  "id": "BIH-0588",
+  "title": "Import of unregistered Class I medical devices by any legal or natural person on the approval of the Agency's director: allowed by the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (čl. 13 st. 7), forbidden by the state Zakon o lijekovima i medicinskim sredstvima (čl. 108 st. 2, with čl. 107 counting import as trade)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 13 st. 7",
+      "quote": "Uvoz medicinskih sredstava koja nisu upisana u Registar medicinskih sredstava, a koja spadaju u Klasu I (sa niskim stepenom rizika), mogu uvoziti i druge pravne i fizičke osobe, po odobrenju direktora Agencije, neovisno od uvjeta propisanih u stavu (3) ovog člana i člana 15. stav (1) tačka c), ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 108 st. 2",
+      "quote": "Zabranjen je promet medicinskih sredstava koja nisu usklađena s propisanim općim i posebnim zahtjevima iz Zakona o tehničkim zahtjevima za proizvode i ocjenjivanje usklađenosti, ovog Zakona, kao i propisa donesenih na osnovu ovih zakona, odnosno promet medicinskih sredstava koja nisu upisana u registar medicinskih sredstava koji vodi Agencija."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 107",
+      "quote": "Promet medicinskih sredstava obuhvata promet na malo i na veliko, uključujući uvoz i izvoz."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 108 st. 1",
+      "quote": "Promet medicinskih sredstava na veliko obuhvata nabavku, skladištenje, transport i prodaju medicinskih sredstava, kao i izvoz i uvoz."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o lijekovima i medicinskim sredstvima",
+      "gazette": "Službeni glasnik BiH 58/08",
+      "url": "https://almbih.gov.ba/wp-content/uploads/2023/09/zakon_o_lijekovima_bih_bo.pdf",
+      "article": "čl. 112 st. 3",
+      "quote": "Sadržaj dokumentacije i postupak prijave djelatnosti proizvodnje i prometa medicinskih sredstava na veliko i postupak njihove verifikacije propisuje ministar civilnih poslova BiH, na prijedlog Stručnog vijeća Agencije."
+    }
+  ],
+  "explanation": "Found in MH-670 (law against its bylaw), the lead MH-668 left to this search. Situation: a specialised shop for medical devices, a legal person not entered in the Agency's register of wholesalers, imports for sale a batch of non-sterile Class I bandages that are not entered in the Registar medicinskih sredstava, with the approval of the Agency's director after the Agency has assessed the import as justified. Rulebook čl. 13 st. 7: unregistered Class I devices 'mogu uvoziti i druge pravne i fizičke osobe, po odobrenju direktora Agencije, neovisno od uvjeta propisanih u stavu (3)' (the list of applicants: registered wholesalers, natural persons on a health institution's proposal, health institutions) 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan'. Law čl. 108 st. 2 forbids 'promet medicinskih sredstava koja nisu upisana u registar medicinskih sredstava koji vodi Agencija', and čl. 107 and čl. 108 st. 1 count import as trade; no provision of the law allows the import of unregistered devices (the import of unauthorised medicines, čl. 66, is for medicines; the law's chapter on devices has no counterpart). The bylaw permits what the law forbids. Not a duplicate of BIH-0579, which rests on čl. 13 st. 2 with čl. 14 st. 1 (the Agency's consent in the listed urgent, individual-treatment and research cases, applicants of st. 3): st. 7 is a separate permission whose cases lie outside that one (an applicant not in st. 3, an import for resale that is none of the cases of čl. 14 st. 1), so the witness here is one BIH-0579's permission does not reach; BIH-0579's explanation names st. 7 as a widening it does not formalize. Priority: a bylaw against the law; lex superior names the law's rule but does not settle (unsettled_of_rank_ne); the authorising clauses the rulebook cites (law čl. 106 st. 5 and čl. 112 st. 3) delegate the documentation and procedure for registering production and wholesale, not exceptions to čl. 108 st. 2. Inside the rulebook st. 7 is the narrower case of čl. 6 st. 2 and čl. 12 tač. a (an import of unregistered devices is trade in them, čl. 6 st. 1), so that pair is settled by specialis and not part of this finding. Doubts: (1) 'ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan' is an open term (the Agency's assessment): the conflict holds only where the Agency assesses the import as justified, which a formalization takes as determined in its witness; (2) whether a natural person's import for own use is 'promet' (BIH-0579, doubt 1) does not arise: the witness is a legal person importing for resale; (3) st. 7 cites 'člana 15. stav (1) tačka c)' though čl. 15 has no numbered paragraphs, a slip read as čl. 15 tač. c (the end user's statement), which does not touch the permission. Severity medium: it lets the Agency open the BiH market to unregistered Class I devices for any importer. Formalized in MH-678 (BihLaw.Findings.Bih0588.conflict, GenuineConflict, under the hypothesis Determined [justified] witness): witness, on 19. 12. 2026, a trading company that is none of the applicants of 71/12 čl. 13 st. 3 imports, on the director's approval, non-sterile Class I bandages not entered in the register of medical devices that a hospital urgently needs (čl. 14 st. 1 tač. a); not humanitarian, not for a clinical trial. St. 7 is read narrowly, to stay on the safe side: it frees the import from st. 3 and čl. 15 tač. c only, as it says, so the cases of čl. 14 st. 1 are kept as a condition (that keeps the doubt whether an import for resale outside those cases is covered out of the proof), and humanitarian and trial imports (čl. 14 st. 2) are kept out. The Agency's assessment ('ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan') is an open term taken as determined in the witness. The law's prohibition has the exceptions of čl. 87 st. 2 (humanitarian) and, on the safe side as in BIH-0579, clinical trials. The rulebook's permission is dated by its generated validity (from 19. 9. 2012). Priority: unsettled_of_rank_ne. Controls: no collision for a device not of Class I, without the director's approval, before 19. 9. 2012, or for a humanitarian import; witness_outside_st3 records that the witness is no case of BIH-0579's permission. Cross-check MH-681 (blind; BihLaw.Findings.Bih0588CrossCheck.conflict, GenuineConflict under the hypothesis Determined [justified] witness, written and committed before the first module and this explanation were opened): proves the conflict on the same norms (71/12 čl. 13 st. 7 against law čl. 108 st. 2 with čl. 107 and čl. 108 st. 1) and by the same priority argument (state bylaw against the state law, neither yields: unsettled_of_rank_ne). Agreed: the law's conditions (a medical device not entered in the Agency's register, every import being trade, no condition on importer or class), its humanitarian exception (čl. 87 st. 2, read broadly), no device provision of the law that lets unregistered devices in, and the delegations the rulebook cites (čl. 106 st. 5, čl. 112 st. 3) giving no such power; the permission's conditions (unregistered, Class I, the director's approval, the Agency's assessment, any legal or natural person as importer, humanitarian and clinical-trial imports kept out by čl. 14 st. 2) and its start on 19. 9. 2012; the rulebook's own čl. 6 st. 2 and čl. 12 tač. a kept out. Differences: (1) the first module keeps the cases of čl. 14 st. 1 as a condition of st. 7 (narrow reading, safe side); the cross-check does not (st. 7 is a route of its own, the director's approval with the Agency's own criterion 'opravdan', and čl. 14 st. 1 lists when the Agency gives the consent of st. 2). The first module's witness (a trading company outside st. 3 importing unregistered Class I bandages a hospital urgently needs, čl. 14 st. 1 tač. a, 19. 12. 2026) falls under the cross-check's norms; the cross-check's witness (a trading company outside st. 3, 1. 3. 2014, no case of čl. 14 st. 1 named) falls under the first only on the wide reading. The reading does not decide the finding: on the narrow one the conflict stands on the cases of čl. 14 st. 1. (2) The Agency's assessment: the blind cross-check wrote it as a fact (a Bool the witness set), reasoning that it is the Agency's own act; after the comparison it was changed to the open term `justified`, as the first module has it and formalizing.md requires for a condition only a body can decide (the blind version stays in the history, commit d405d4bf). (3) The first module writes clinical-trial imports as an exception to the law (safe side); the cross-check excludes them from the permission only; the collision set is the same. (4) Dating: the first dates the permission with the generated validity, the cross-check writes both start dates (29. 7. 2008, 19. 9. 2012) in the scopes; the same days. The cross-check also proves that the law governs every situation st. 7 governs (law_applies_wherever_permission): the permission is unlawful in its whole field. No condition either module leaves out removes the conflict. Certified.",
+  "status": "certified",
+  "found_in": "MH-670",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0588",
+    "theorem": "BihLaw.Findings.Bih0588.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0588CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0588CrossCheck.conflict",
+      "issue": "MH-681"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "ukoliko Agencija stručno procijeni da je navedeni uvoz opravdan",
+      "article": "čl. 13 st. 7",
+      "decided_by": "the Agency for Medicinal Products and Medical Devices of BiH, in its expert assessment before the director approves the import",
+      "why": "whether an import is justified is an expert judgement the rulebook gives no criteria for; the conflict holds where the Agency assesses the import as justified, which the theorem takes as a hypothesis"
+    }
+  ]
+}

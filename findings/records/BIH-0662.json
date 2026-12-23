@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0662",
+  "title": "Election of academic staff 'u svim slučajevima' by public competition (Okvirni zakon o visokom obrazovanju čl. 34) vs Tuzlanski kanton elects academic staff to a higher title and re-elects them by an internal competition, and exempts promotion and re-election from the public competition (Zakon o visokom obrazovanju čl. 75 st. 6, čl. 85 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 34",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Izbor akademskog osoblja se u svim slučajevima vrši javnim konkursom, u skladu s kriterijima određenim zakonom, statutom visokoškolske ustanove i općeprihvaćenim standardima u datoj struci."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 75 st. 6",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Izbor u više zvanje i reizbor akademskog osoblja provodi se objavljivanjem internog konkursa na način utvrđen statutom."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 85 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Radni odnos u javnoj visokoškolskoj ustanovi zasniva se putem javnog konkursa, odnosno javnog oglasa, izuzev u slučaju napredovanja ili reizbora."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 75 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Izbor akademskog osoblja koje zasniva radni odnos na visokoškolskoj ustanovi vrši se javnim konkursom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-higher.md, C1). Addressee: the higher education institution (the senate elects on the proposal of the unit's council, TK čl. 63, 77; čl. 151 st. 1 tač. a fines an institution that does not run the election 'u skladu sa odredbama člana 75'). Witness: a docent at the Univerzitet u Tuzli whose five-year period (TK čl. 74 st. 1 tač. d) ends in 2027 and who seeks re-election, or who meets the conditions for associate professor. TK čl. 75 st. 6 requires an internal competition published as the statute says; framework čl. 34 requires a public competition 'u svim slučajevima'. The TK act sets the two apart (public competition for those who enter employment, čl. 75 st. 1–2, in a daily paper and on the website; čl. 85 st. 1 exempts promotion and re-election from it), so one competition cannot be both. The framework treats re-election and promotion as election ('Prilikom izbora u isto ili više zvanje', čl. 32) and admits no exception in čl. 34. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other. The framework law binds by its own terms (čl. 63: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: (1) whether an internal competition could be published so widely that it is in substance public (the act leaves the manner to the statute); read here as the act contrasts it with the public one. (2) Not claimed: čl. 75a (14/25), taking over a title held at another public institution without a public competition, framed as an engagement, not an election. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

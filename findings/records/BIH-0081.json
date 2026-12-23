@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0081",
+  "title": "Direct agreement rulebook (90/14): 6 000 KM a year, a written opening decision and a contract above 1 000 KM (čl. 2, 4 st. 3, 7) vs ZJN čl. 87 st. 3, 18 st. 3, 90 st. 5 as amended by 59/22",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku direktnog sporazuma",
+      "gazette": "Službeni glasnik BiH 90/14",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/Np6FZDFrrohz4nh78h77I=",
+      "quote": "Postupak direktnog sporazuma se može provesti kada je procijenjena vrijednost istovrsnih roba, usluga ili radova na godišnjem nivou jednaka ili manja od 6.000,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 87 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku direktnog sporazuma",
+      "gazette": "Službeni glasnik BiH 90/14",
+      "article": "čl. 4 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/Np6FZDFrrohz4nh78h77I=",
+      "quote": "Postupak direktnog sporazuma započinje donošenjem odluke ili rješenja u pisanom obliku koje sadrži sve elemente iz člana 18. stav (1) Zakona."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 18 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "U postupku direktnog sporazuma ugovorni organ ne donosi odluku ili rješenje o pokretanju postupka u pisanoj formi."
+    }
+  ],
+  "explanation": "Lead of MH-113: the Agency's rulebook on direct agreement (90/14) sets an annual cap of 6 000 KM for like purchases (čl. 2), opens the procedure by a written decision (čl. 4 st. 3) and requires a contract above 1 000 KM (čl. 7 tač. b), where the law as amended by 59/22 allows 6 000 KM per purchase and 10 000 KM a year (čl. 87 st. 3), adopts no written decision (čl. 18 st. 3) and deems the agreement concluded by the invoice (čl. 90 st. 5). The collisions are real as texts, but the rulebook is no longer in force.",
+  "rejected_reason": "Repealed: the Zakon o izmjenama i dopunama Zakona o javnim nabavkama 59/22, čl. 58 tač. b, provides that 'Danom početka primjene ovog zakona prestaju važiti: … b) Pravilnik o postupku direktnog sporazuma (\"Službeni glasnik BiH\", broj 90/14)' (quoted in the rulebook's meta.json, read on the 59/22 act page). Since 59/22 applies (three months after its entry into force, 59/22 čl. 59), the rulebook no longer governs any direct agreement; the law's provisions apply alone.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15"
+}

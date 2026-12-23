@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0329",
+  "title": "ECTS per semester and of the third cycle: a semester carries 30 ECTS and the third cycle 180 (Okvirni zakon o visokom obrazovanju čl. 5 st. 1–2) vs at least 30 and at least 180 (RS Zakon o visokom obrazovanju čl. 16 st. 1, 7)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 2",
+      "quote": "Jedan semestar studija nosi 30 ECTS bodova u svakom ciklusu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "treći ciklus vodi do akademskog zvanja doktora ili ekvivalenta, traje tri godine i vrednuje se sa 180 ECTS bodova."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 16 st. 1",
+      "quote": "Jedan semestar studija vrednuje se sa najmanje 30 ECTS bodova u svakom ciklusu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 16 st. 7",
+      "quote": "Studije trećeg ciklusa izvode se nakon akademskog studija drugog ciklusa, odnosno integrisanog studija, traju tri godine i vrednuju se sa najmanje 180 ECTS bodova."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 15 st. 3",
+      "quote": "Zbir od 60 ECTS bodova odgovara prosječnom ukupnom angažovanju studenta u okviru 40-časovne radne sedmice tokom jedne akademske godine"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-536 for the third cycle and the semester only (BihLaw.Findings.Bih0329.conflict; genuine: state law against entity law, unsettled_of_order_ne). Situation: a three-year third-cycle programme in RS; conduct: its ECTS per semester and in all. Framework čl. 5 st. 1 (third indent) and st. 2 together are a duty: 30 per semester, 180 in all. RS čl. 16 st. 1 and 7 are read as a permission of every value at or above 30 and 180. Witness: a three-year doctoral programme of six semesters of 35 ECTS, 210 in all. Reading taken on doubt (1): RS čl. 15 st. 2 and 3 calibrate the credit (one ECTS 'po pravilu' 30 hours; 60 ECTS correspond to a full-time year) and do not cap a semester's credits; čl. 16 st. 1 is the act's express rule on that value and its 'najmanje' would have no effect if čl. 15 st. 3 were a ceiling. On that other reading there is no collision. Control: framework_credits_allowed_by_rs (30 and 180 meet both). The medicine part of the claim (framework st. 3 'do 360' against RS st. 6 'najmanje 360' for integrated medicine) is not formalized: whether an RS integrated study is the framework's 'studij medicinske grupe nauka u prvom ciklusu' is doubt (2), unresolved. The State-competence doubt stands as for BIH-0328. Cross-checked in MH-546 (BihLaw.Findings.Bih0329CrossCheck.conflict for the semester, conflict_third_cycle and conflict_medicine; GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Certified for the semester and the third cycle: both modules prove them. Both read framework čl. 5 st. 2 ('nosi 30') and st. 1 third indent ('traje tri godine i vrednuje se sa 180') as exact values and RS čl. 16 st. 1 and 7 ('najmanje 30', 'najmanje 180') as permissions of every value at or above the floor; both read RS čl. 15 st. 2–3 as calibrating the credit, not capping it (doubt 1); and both use 35 ECTS a semester and 210 for a three-year doctorate. Differences, none of which removes the collision: (a) the first joins the semester and the total in one third-cycle pair; the second proves the semester pair for every cycle (witness: a first-cycle semester of 35 ECTS) and the third cycle separately. (b) The second adds flags for a programme in BiH and an RS programme. The medicine part is NOT certified: the first left it unformalized (doubt 2); the second proves conflict_medicine (390 ECTS for an RS integrated study of dentistry or medicine, against the framework's 'do 360') only on the reading that an RS integrated study of medicine or dentistry is the framework's 'studij medicinske grupe nauka u prvom ciklusu'. Other readings stand: the framework, which knows no integrated studies, may not govern them at all (čl. 63 st. 2), or may treat them as a first plus a second cycle. A proof on one reading by one session does not certify. MH-556 split the medicine pair (framework čl. 5 st. 3 'do 360' against RS čl. 16 st. 6 'najmanje 360') into its own candidate, BIH-0540, with the readings weighed there; this finding's title and norms no longer name it, and conflict_medicine stays in the cross-check module as the one proof of that pair so far. The State's competence doubt is unchanged and decided by neither module. Notes from MH-146 follow. MH-144 framework lead 23 (second part). Addressee: a higher education institution in Republika Srpska adopting a study programme, and the licensing and accrediting bodies. What each provision requires: framework čl. 5 st. 2 gives a semester 30 ECTS in every cycle; st. 1 gives the three-year third cycle 180 ECTS; st. 3 gives first-cycle medicine 'do 360'. RS čl. 16 st. 1 makes the semester 'najmanje 30', st. 7 the three-year third cycle 'najmanje 180', and st. 6 integrated medicine and dentistry 'najmanje 360'. Witness: a university adopts a three-year doctoral programme of 210 ECTS (35 ECTS per semester). RS čl. 16 st. 1 and 7 permit it; the framework forbids it (30 per semester, 180 in total). Likewise a six-and-a-half-year integrated medicine programme of 390 ECTS: RS permits it, framework st. 3 caps first-cycle medicine at 360. Why the framework binds here: čl. 63 st. 1 obliges RS laws on higher education to be harmonised with it; the cited framework article addresses the institutions themselves, not only the legislator. Whether the state was competent to bind entity higher-education law at all is a constitutional question not decided here; čl. 63 st. 2 leaves to RS law only matters the framework does not regulate. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) RS čl. 15 st. 3 itself equates 60 ECTS with a year's workload, so a semester above 30 ECTS sits badly with the RS law too; the permission may be dead in practice. (2) Integrated studies (first and second cycle in one programme) are an RS construct; framework st. 3 speaks of medicine 'u prvom ciklusu', so the medicine part may not overlap. (3) Low weight: few if any programmes use the room. Brčko čl. 67 copies the framework. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. RS law as in corpus: 67/20 with 107/24 applied by hand (MH-240), checked against both gazette pages, not an official consolidated text. 107/24 did not change čl. 15 or čl. 16.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0329",
+    "theorem": "BihLaw.Findings.Bih0329.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0329CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0329CrossCheck.conflict",
+      "issue": "MH-546"
+    }
+  }
+}

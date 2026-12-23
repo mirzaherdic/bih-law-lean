@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0498",
+  "title": "Later transfers of an unfinished building: Zakon o PDV čl. 25 tač. 2 exempts every transfer of real property except the first transfer of newly built property, while Pravilnik o primjeni Zakona o PDV čl. 33 st. 2 (with čl. 8 st. 1 tač. a) denies the exemption to every transfer of an unfinished building.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 9/05, 35/05, 100/08, 33/17, 46/23, 80/23, 20/25",
+      "article": "čl. 25 tač. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=5426be0d-4bfe-46ae-a2f1-d2a7545cce55&langTag=bs",
+      "quote": "promet nepokretne imovine, izuzev prvog prijenosa prava svojine ili prava raspolaganja novoizgrađenom nepokretnom imovinom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 33 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "Oslobađanje iz stava (1) ovog člana ne odnosi se na promet objekta i/ili ekonomski djeljive cjeline u sklopu objekata iz člana 8. stav (1) tačka a) ovog pravilnika, neovisno od eventualne upotrebe."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dodatu vrijednost",
+      "gazette": "Službeni glasnik BiH 93/05, 21/06, 60/06, 6/07, 100/07, 35/08, 65/10, 85/17, 44/20, 47/22, 87/22, 62/23, 25/25, 45/26",
+      "article": "čl. 8 st. 1 tač. a",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/2_Porezi/1_PDV/2_Pravilnici/B/B-1-Pravilnik_o_primjeni_Zakona_o_PDV_9305-b.pdf",
+      "quote": "nedovršen građevinski objekat i/ili ekonomski djeljiva cjelina u sklopu objekata u bilo kojoj fazi izgradnje"
+    }
+  ],
+  "explanation": "Proved in MH-583 on the readings stated here; cross-check pending. Found in MH-541 (recorded as a duty conflict; formalized as a permission conflict, see Readings). Situation: in 2026 developer A, registered for VAT, sells the unfinished shell of an apartment building to developer B, which is the first transfer. B does no work on it and resells the still unfinished shell to company C. Why it collides: B's sale is a supply of real property that is not the first transfer of newly built property, so law čl. 25 tač. 2 exempts it and B may invoice it without VAT. Rulebook čl. 33 st. 2 (47/22) says the exemption 'ne odnosi se na promet objekta … iz člana 8. stav (1) tačka a)' (an unfinished building in any phase of construction) 'neovisno od eventualne upotrebe', so B must charge VAT. The rulebook forbids what the law allows. Law čl. 31 lets UIO set 'uslove za primjenu oslobađanja' and čl. 70 st. 2 'kriterije u vezi s oslobađanjima', not remove an exemption the law grants for a class of supplies. No lex specialis or posterior across ranks (unsettled_of_rank_ne). Readings: law čl. 25 tač. 2 is read as a permission (an exempt supply may be invoiced without VAT); whether the law also forbids charging VAT on it is left open, so the finding's kind is permission_conflict rather than duty_conflict. The law does not define 'novoizgrađena'; the law's exception is read with rulebook čl. 8 st. 1 tač. a (an unfinished building is newly built), which widens the law's exception and works against the conflict; on the reading that an unfinished building is not 'novoizgrađena' the law exempts even its first transfer, and the witness collides on both (collide_either_reading). Controls (module): no collision for the first transfer of a newly built (also unfinished) building, taxable under both, or for a finished building, which st. 2 does not reach. Doubts: 'neovisno od eventualne upotrebe' suggests the drafter had in mind the two-year use test of čl. 8 st. 1 tač. b for first transfers; the sentence itself covers every transfer of an unfinished building. If B completed works before reselling, the resale could be argued to be a first transfer of a new object; the witness excludes that. Dates: rulebook čl. 8 st. 1 and čl. 33 st. 1–2 are the text of 47/22 (19.7.2022), in force on the eighth day, 27.7.2022 (read in MH-583 in the issue's PDF on sluzbenilist.ba); later amendments leave them (25/25 replaced only čl. 33 st. 3). Law čl. 25 is read in the current consolidation; both govern together from 27.7.2022. Cross-checked in MH-587 (BihLaw.Findings.Bih0498CrossCheck.conflict, and conflict_not_newlyBuilt for the reading on which an unfinished building is not 'novoizgrađena'; GenuineConflict, unsettled_of_rank_ne; control first_transfer_no_collision), written from the claim and the articles before this finding's first module and explanation were opened. Certified: the two modules are the same in substance. Both encode law čl. 25 tač. 2 as a permission to charge no VAT on a supply of real property that is not the first transfer of newly built property, and rulebook čl. 33 st. 2 with čl. 8 st. 1 tač. a as a duty to charge VAT on any supply of an unfinished building; both show the collision does not depend on whether the law's 'novoizgrađena' covers unfinished buildings; both take the second transfer of an unfinished shell as the witness. Differences: (1) the second adds to both norms alike that the supplier is a taxpayer supplying in the course of business for consideration (law čl. 3 tač. 1); the first's situation is already a supply by a VAT taxpayer. (2) The second session read law čl. 31 ('UIO propisuje uslove za primjenu oslobađanja propisanih čl. 24. - 30. ovog zakona') and čl. 70 st. 2 only after its module was built; it agrees with the first that a power to set the conditions for applying an exemption is no clause the law's exemption yields to and does not let the UIO take a class of supplies out of it.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0498",
+    "theorem": "BihLaw.Findings.Bih0498.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0498CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0498CrossCheck.conflict",
+      "issue": "MH-587"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0442",
+  "title": "Duty of the 'Организација, предузеће и установа из става 3. овог члана' to give fertiliser recommendations with the test report (RS Zakon o poljoprivrednom zemljištu čl. 20 st. 5): since 58/19 renumbered čl. 20, st. 3 names no organisation, enterprise or institution, so the duty governs no one",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-poljoprivrednom-zemljistu",
+      "article": "čl. 20 st. 5",
+      "quote": "(5) Организација, предузеће и установа из става 3. овог члана дужна је да уз извјештај о резултатима испитивања даје и препоруку за употребу појединих врста минералних и органских ђубрива, као и мјере за побољшање хемијских и биолошких својстава земљишта."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-poljoprivrednom-zemljistu",
+      "article": "čl. 20 st. 3",
+      "quote": "(3) Контрола плодности обрадивог пољопривредног земљишта и утврђивање количине унесених минералних ђубрива и пестицида врши се под условима, на начин и према методама утврђеним посебним прописом који доноси Министарство."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-izmjenama-i-dopunama-zakona-o-poljoprivrednom-zemljistu",
+      "article": "čl. 20 st. 2",
+      "quote": "(2) Утврђивање стања и контролу плодности обрадивог пољопривредног земљишта и количине унесених минералних ђубрива и пестицида из става 1. овог члана може да врши организација, предузеће и установа која има одговарајућу опрему и стручне кадрове и коју овласти Министарство."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Организација, предузеће и установа из става 3. овог члана",
+    "why_unsatisfiable": "58/19 čl. 10 deleted čl. 20 st. 2 and made the former st. 3 to 6 st. 2 to 5 ('Досадашњи ст. 3, 4, 5. и 6. постају ст. 2, 3, 4. и 5.') without changing the reference in the former st. 6; st. 3 is now the rule that the fertility control is carried out under the conditions, in the manner and by the methods of a special regulation of the Ministry, and names no organisation, enterprise or institution, so none is one 'из става 3.' (the authorised organisation, enterprise or institution is in st. 2)"
+  },
+  "explanation": "Proved in MH-544 and cross-checked in MH-554, both on the strict reading stated here. čl. 20 st. 5 obliges 'Организација, предузеће и установа из става 3. овог члана' to give, with the report on the test results, recommendations on mineral and organic fertilisers and measures to improve the soil. Before 58/19 the reference named the paragraph that lets an organisation, enterprise or institution with suitable equipment and staff, authorised by the Ministry, carry out the fertility control. 58/19 čl. 10 replaced st. 1, deleted st. 2 and renumbered the rest (edits '58/19 čl. 10' in scripts/corpus/amendments/rs-zakon-o-poljoprivrednom-zemljistu.json; 58/19 in force on the eighth day after publication, meta.json), so that paragraph is now st. 2 and st. 3 is the Ministry's regulation on conditions and methods. Read as written the addressee condition of st. 5 holds for no one and the duty governs no case: the BIH-0407 shape, not caught by scripts/lint because st. 3 exists. Doubt: the reference is plainly meant as st. 2, and a loose reading ('the bodies that carry out the control st. 3 speaks of') gives the rule its cases; the finding records what the text says, as BIH-0407 does. Text: corpus/rs/zakon-o-poljoprivrednom-zemljistu (93/06 with the amending laws applied by hand; no official consolidated text, meta.json). Lean (BihLaw.Findings.Bih0442): the paragraphs of čl. 20 as renumbered by 58/19 čl. 10 and the addressees each names, verbatim: st. 1 the owner or user of at least one hectare of arable land entered in the register of farms, st. 2 the organisation, enterprise or institution with suitable equipment and staff authorised by the Ministry, st. 3 and 4 the Ministry (as maker of the regulation and of the closer conditions), st. 5 no one of its own. The duty's conditions are that the addressee is an organisation, enterprise or institution and one st. 3 names; `defect` proves they never hold. Controls: `repaired_live` (with 'става 2.' an authorised organisation reporting on a test is bound) and `loose_live` (read as the bodies that carry out the control st. 3 speaks of, the rule lives). The finding rests on the strict reading and says so, as BIH-0432 does. Cross-check (MH-554): a second module written without reading this one (BihLaw.Findings.Bih0442CrossCheck) proves the same dead rule on the same reading: 'Организација, предузеће и установа из става 3.' is such a body that st. 3 names, and st. 3 names only the Ministry, as maker of the special regulation, which is no organisation, enterprise or institution; both prove the repaired reference ('из става 2.') live with the authorised organisation. Differences, none of which changes the result: (1) this module writes the condition as 'an organisation, enterprise or institution, named in st. 3, that is the authorised organisation of st. 2', with the judgment that only the st. 2 body is such a body put into the scope; the cross-check writes it as the text does ('is an organisation, enterprise or institution' and 'named in st. 3'), with whether each addressee is such a body a function of the addressee (the Ministry not; the owner or user of st. 1 counted as one, since an enterprise may own land, the case least favourable to the defect). Both rest on the same point: the Ministry is not an 'организација, предузеће и установа'. (2) Both read 'организација, предузеће и установа' as alternatives (as in st. 2) and note that the joined reading only makes the rule deader. (3) Both reject the loose reading ('the body that carries out the control st. 3 speaks of', proved live here as loose_live): st. 3 is in the passive ('врши се') and names no one who carries out the control, so the loose reading adds an addressee the paragraph does not name; it is what the drafters meant, as the repaired reference is. Certified on the strict reading, as BIH-0431 and BIH-0432.",
+  "found_in": "MH-533",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0442",
+    "theorem": "BihLaw.Findings.Bih0442.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0442CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0442CrossCheck.defect",
+      "issue": "MH-554"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0187",
+  "title": "Invalidity pension after an injury at work with under 15 years of insurance: determined for 15 years of staž osiguranja (FBiH ZPIO čl. 61) vs for 40 years (čl. 62)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 61",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Osiguraniku koji ima manje od 15 godina staža osiguranja invalidska penzija se određuje za staž osiguranja od 15 godina, koja ne može biti manja od iznosa najniže penzije određene u skladu sa ovim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 62",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Osiguraniku kod koga je invalidnost prouzrokovana povredom na radu ili profesionalnom bolešću invalidska penzija se određuje za staž osiguranja od 40 godina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 58 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Osiguranik, kod koga je utvrđena I. kategorija invalidnosti stiče pravo na invalidsku penziju: … ako je invalidnost prouzrokovana povredom na radu ili profesionalnom bolešću, bez obzira na dužinu penzijskog staža"
+    }
+  ],
+  "explanation": "Rejected in MH-454 (BihLaw.Findings.Bih0187.compatible, no_genuine; literal_collides shows the collision on the literal reading). Candidate analysis (MH-133): Addressee: the insurer (nosilac osiguranja), which decides on rights and sets their amount (čl. 100 st. 1). What each provision requires: čl. 61 says that for an insured person with less than 15 years of staž osiguranja the invalidity pension 'se određuje za staž osiguranja od 15 godina' (and not below the lowest pension). čl. 62 says that where invalidity was caused by an injury at work or an occupational disease, the invalidity pension 'se određuje za staž osiguranja od 40 godina'. Both fix the staž on which the amount is computed (čl. 60: as an old-age pension; čl. 43 and čl. 44 st. 2: personal coefficient times staž osiguranja, times the value of the point). Neither has 'izuzetno od', 'osim' or a reference to the other. Witness: an employee aged 27 with 6 years of staž osiguranja loses his working capacity (I. kategorija, čl. 48 st. 3) after an accident at work. Under čl. 58 st. 1 tač. a he has the right whatever his staž. čl. 61 governs him (under 15 years) and so does čl. 62 (injury at work). The insurer must compute his personal points on 15 years or on 40 years. One decision cannot do both, and before any floor the two amounts differ by the factor 40/15. A second witness: a person insured only under čl. 17 (for example a student in practical training, tač. c) who usually has little or no staž osiguranja and is disabled by an injury at work. čl. 66 assumes such persons receive an invalidity pension. Priority rules considered: lex specialis does not order the two. čl. 61 covers short staž from any cause and čl. 62 covers work causes with any staž; the classes overlap and neither contains the other. There is no express clause. Lex posterior does not apply inside one act, and both articles are 13/18 text anyway. Doubts a certify session must weigh: (1) The purposive reading is strong. čl. 58 st. 1 tač. a makes staž irrelevant for work injuries and čl. 62 gives them a full 40-year pension. So čl. 61 may be read as meant only for invalidity from a non-work cause (where staž conditions apply, čl. 58 st. 1 tač. b and st. 2), or as a floor ('at least 15 years') that čl. 62 exceeds. On either reading the insurer uses 40 years and nothing collides. The text supports neither restriction: 'se određuje za staž osiguranja od 15 godina' fixes a figure; it does not set a minimum. (2) The minimum invalidity pension (čl. 81 st. 4, at least 90% of the average pension, 6/26) narrows the gap in money for low earners, but not the clash of the two computation rules. (3) The insurer probably applies čl. 62 in practice; if so this is a drafting defect with little practical effect, and severity could be lowered. Severity low (as for the RS pair of the same shape, BIH-0195): the insurer most likely applies čl. 62. Text: čl. 58, 60, 61 and 62 as in 13/18; no amending law changed them (amendment record in meta.json). Not an official consolidated text.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0187",
+    "theorem": "BihLaw.Findings.Bih0187.compatible"
+  },
+  "rejected_reason": "Proved in Lean (MH-454): BihLaw.Findings.Bih0187.compatible (and no_genuine). Read alone, čl. 61 'se određuje za staž osiguranja od 15 godina' fixes a figure, and for a worker with six years of staž disabled by an accident at work it collides with čl. 62's 40 years (literal_collides). But the act heads čl. 61 '(Najniži iznos invalidske penzije)', the lowest amount of an invalidity pension; the heading is part of the enacted text and states what the article is for, a minimum below which the invalidity pension of a short career does not fall (its second clause, 'koja ne može biti manja od iznosa najniže penzije', is a floor of the same kind). Read so, čl. 61 requires a pension for at least 15 years, and the pension for 40 years that čl. 62 (headed 'Invalidska penzija u slučaju povrede na radu ili profesionalne bolesti') requires honours both: no collision in any situation. The RS twin, BIH-0195, has no headings and stays a candidate (proved on the literal reading)."
+}

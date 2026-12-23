@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0837",
+  "title": "ECTS of the second cycle: 60 or 120 ECTS, 300 together with the first cycle (Okvirni zakon o visokom obrazovanju čl. 5 st. 1) vs Kanton Sarajevo 'najmanje 60, odnosno najmanje 120', 'najmanje 300' in sum (Zakon o visokom obrazovanju čl. 89 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "traje jednu ili dvije godine, a vrednuje se sa 60 odnosno 120 ECTS bodova, i to tako da u zbiru s prvim ciklusom nosi 300 ECTS bodova"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 89 st. 2",
+      "quote": "Drugi ciklus iz člana 88. tačka b) ovog zakona traje jednu ili dvije studijske godine, a vrednuje se sa najmanje 60, odnosno najmanje 120 ECTS bodova i to tako da u zbiru s prvim ciklusom studija nosi najmanje 300 ECTS bodova."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the senate and councils adopting study programmes (KS čl. 61 st. 1, čl. 69 st. 1). Witness: a two-year master's programme of 130 ECTS after a 180-ECTS first cycle (310 in sum); KS čl. 89 st. 2 allows it ('najmanje'); the framework fixes 120 and 300. Control: a programme of exactly 120 after 180 ECTS (300): both allow. Doubts: as BIH-0328 (the framework's values read as fixed, not minima); KS čl. 92 st. 3 recognises extra ECTS a student earns by his own choices, which is the student's record, not the programme's value; binding force. The MH-220 lead that 60 ECTS after a 180-ECTS first cycle cannot reach 300 is not a defect: the sum decides which first and second cycles go together. Mirrors BIH-0328 (RS, certified, the same 'najmanje'). Why the framework binds here: Okvirni zakon o visokom obrazovanju čl. 63 st. 1 requires cantonal laws on higher education to be harmonised with it, st. 2 leaving to them only what it does not regulate; the KS act never names the framework law and has no clause applying it. Priority: specialis and posterior do not reach across legal orders; neither text yields expressly. Whether the State could bind cantonal higher-education law is a constitutional question not decided here (as BIH-0326, BIH-0330, BIH-0701).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

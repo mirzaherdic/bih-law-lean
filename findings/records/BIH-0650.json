@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0650",
+  "title": "Charge for the obligatory examination of animals loaded into a vehicle when the consignment is heavier than 25 tonnes: both weight lists of čl. 6 end with 'od 10 do 25 t', so no amount is set (Pravilnik o visini i načinu raspodjele naknada za svjedodžbu, FBiH 55/12, čl. 6)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja",
+      "gazette": "Službene novine Federacije BiH 55/12",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512.pdf",
+      "article": "čl. 1",
+      "quote": "Ovim se Pravilnikom određuju visina naknada za izdavanje svjedodžbe o zdravstvenom stanju životinje na teritoriji Federacije Bosne i Hercegovine (u daljem tekstu: Federacija), način njihovog obračunavanja, te način prikupljanja i plaćanja naknada, način raspodjele i namjena sredstva i visina naknade za obavljeni veterinarski pregled i kontrolu životinja prilikom utovara radi prijevoza u unutrašnjem prometu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja",
+      "gazette": "Službene novine Federacije BiH 55/12",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512.pdf",
+      "article": "čl. 6 st. 1 tač. a",
+      "quote": "Utovar životinja u namjensko prevozno sredstvo podliježe obaveznom veterinarskom pregledu i kontroli za koji se plaća naknada u visini: a) za kopitare, papkare, perad, kuniće, divljač i ptice i to: 1.. od 10 do 25 t 20 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini i načinu raspodjele naknada za svjedodžbu o zdravstvenom stanju životinja",
+      "gazette": "Službene novine Federacije BiH 55/12",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5512.pdf",
+      "article": "čl. 6 st. 1 tač. b",
+      "quote": "1.. od 10 do 25 t 35 KM"
+    }
+  ],
+  "defect": {
+    "domain": "the amounts of the charges the rulebook sets (čl. 1: the charge for the examination and control of animals on loading for transport in internal trade, and the other charges of the rulebook), here the charge čl. 6 sets for animals loaded into a vehicle (the obligatory examination on loading), by the weight of the consignment",
+    "domain_norm": 1,
+    "situation": "A load of 30 tonnes of live animals (fish in a tank vessel, or cattle in a rail wagon) is loaded for transport in internal trade and examined on loading. čl. 6 tač. a and b price consignments only 'od 10 do 25 t', 'od 5 do 10 t', 'od 2,5 do 5 t' and 'do 2,5 t'; nothing above 25 t, so no charge is set.",
+    "searched": [
+      "the whole rulebook (55/12, no amending act): čl. 3 (certificate charges per animal), čl. 5, 6, 7, 8, 9, 10",
+      "the gazette pages of 55/12 (vet-prav5512a.pdf, act no. 1213, read in MH-714)"
+    ],
+    "not_discretion": "The rulebook fixes each charge itself and leaves the inspector or veterinarian no discretion to set an amount; no residual rule of the act prices an examination its lists leave out, and the laws it implements (Zakon o veterinarstvu 46/00; the state Zakon o veterinarstvu u BiH 34/02) are not in corpus/ and were not read, so whether one of them fixes a fallback amount is not known. The rulebook defines no consignment and does not say that a heavier one is charged as two."
+  },
+  "explanation": "Candidate only, not formalized (a gap has no proof predicate). Found in MH-714 by reading (lead from MH-707; band ends at 2,5 t, not taken by the threshold grid). The charge is the veterinary organisation's revenue (čl. 8 st. 1). Addressees: the owner of the animals, who must pay the invoice within 15 days (čl. 13), and the veterinary inspector or the veterinary organisation that computes the charge (čl. 5, 8 st. 3, čl. 10). What a review session must weigh: (1) Loads above 25 t of live animals in one vehicle are rare by road, possible by rail or water; the case is narrow. (2) Reading 'od 10 do 25 t' as the top band for every heavier consignment is a repair the text does not make. Severity low. The meeting of the bands at 2,5, 5 and 10 t is a separate duty_conflict candidate. Text: the corpus text of 55/12 (no amending act), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5512a.pdf, act no. 1213).",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20"
+}

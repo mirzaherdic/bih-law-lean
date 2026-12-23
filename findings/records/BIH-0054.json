@@ -1,0 +1,61 @@
+{
+  "id": "BIH-0054",
+  "title": "Pregnant worker or worker on maternity leave: no dismissal during pregnancy, maternity leave or the use of the rights of čl. 63–65 (Zakon o radu čl. 60 st. 1) vs dismissal without notice for a serious breach of duties (čl. 97 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 60 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Poslodavac ne može odbiti da zaposli ženu zbog njene trudnoće niti može za vrijeme trudnoće, korištenja porođajnog odsustva, te za vrijeme korištenja prava iz čl."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 60 st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Prestanak ugovora o radu na određeno vrijeme ne smatra se otkazom ugovora o radu u smislu stava 1. ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 97 st. 1",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Poslodavac može otkazati ugovor o radu radniku, bez obaveze poštivanja otkaznog roka, u slučaju da je radnik odgovoran za teži prijestup ili za težu povredu radnih obaveza iz ugovora o radu, a koji su takve prirode da ne bi bilo osnovano očekivati od poslodavca da nastavi radni odnos."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 100",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "U slučajevima iz čl. 97. i 99. ovog zakona, ugovor o radu može se otkazati u roku od 60 dana od dana saznanja za činjenicu zbog koje se daje otkaz, ali najduže u roku od jedne godine od dana učinjene povrede."
+    }
+  ],
+  "explanation": "Čl. 60 st. 1 forbids the employer to dismiss a woman during pregnancy, maternity leave or the use of the rights of čl. 63–65 (and a worker using those rights); its only carve-out is the expiry of a fixed-term contract (st. 2). Čl. 97 st. 1 allows dismissal without notice of any worker responsible for a serious offence or serious breach of duties that makes continued employment unreasonable. Witness: a pregnant worker is responsible for theft of the employer's property, a serious breach under the employer's pravilnik o radu (čl. 97 st. 4). Čl. 97 allows the dismissal; čl. 60 forbids it. The scopes cross (one is limited by the person, the other by the ground), so neither is strictly narrower and specialis does not decide; same act, no posterior; neither refers to the other. Doubt: the common reading treats the protection as absolute (a permission to dismiss for cause does not override a protected status the law sets without exception), which would be an interpretive priority the four rules do not encode; the certify session should decide whether to prove the collision genuine or reject it on that reading. The corpus text of st. 1 breaks the line after 'čl.' before '63., 64. i 65.', so the quote ends there. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text. Formalized in MH-282 (BihLaw.Findings.Bih0054, `conflict`): proved genuine, resting on the open term of čl. 97 st. 1, determined in the witness and for the same theft by a worker with no protected status (which shows čl. 97 is not narrower than čl. 60, so specialis does not decide). The permission also encodes čl. 100 (60 days from learning, a year from the breach) and čl. 101 (the worker heard). The doubt is kept and should decide certification: on the absolute reading of čl. 60 st. 1 the collision is settled (`settled_if_absolute`, encoded as an express override the act does not write) and the finding is rejected; on a reading limited by the article's heading ('Zabrana nejednakog postupanja') to dismissals because of pregnancy, the theft dismissal falls outside čl. 60. The second limb of st. 1 has no 'zbog', so the temporal reading was formalized. Elsewhere the act qualifies a dismissal protection expressly (čl. 103: a union representative may be dismissed with the ministry's prior consent); čl. 60 is unqualified, which argues for the absolute reading. Cross-checked in MH-284 (BihLaw.Findings.Bih0054CrossCheck, `conflict`), written without seeing the first module: it proves the same genuine collision with the same conditions (čl. 60 st. 1: pregnancy, maternity leave or the rights of čl. 63–65; čl. 97 st. 1 with st. 4, čl. 100 and čl. 101; the same open term; the same temporal reading of 'za vrijeme'; scopes that cross, so specialis does not decide). Differences that change nothing: the cross-check makes the open term a property of the breach, so one determination serves both the witness and the unprotected worker; it adds čl. 1 ('ako drugim zakonom … nije drugačije određeno') as an exception to both; and it models dismissal with notice as a third act. The finding stays candidate on the doubt the first session left to the cross-check: whether čl. 60 st. 1 prevails over čl. 97 st. 1 as an unwritten priority of a protective norm (the protection read as absolute, as the act does not qualify it while it qualifies other dismissal protections, e.g. čl. 103). On that reading the legal order settles the collision and it is no defect; on the literal reading it is a genuine conflict. Neither formalization can decide between them: the act writes no clause, and the four priority rules do not encode an interpretive priority of protective norms. A wrong certification costs more than a missed one (docs/method.md), so the finding waits for that question to be settled for the method as a whole (the same question as BIH-0066).",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0054",
+    "theorem": "BihLaw.Findings.Bih0054.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "a koji su takve prirode da ne bi bilo osnovano očekivati od poslodavca da nastavi radni odnos",
+      "article": "čl. 97 st. 1",
+      "decided_by": "the employer, under review by the court in a dismissal dispute (čl. 102: the employer bears the burden of proof)",
+      "why": "a judgement of the weight of the breach in the circumstances; the act gives no criteria. The theorem takes it as determined in the witness and for the same theft by a worker with no protected status"
+    }
+  ]
+}

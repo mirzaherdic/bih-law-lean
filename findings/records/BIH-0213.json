@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0213",
+  "title": "Request to establish jobs with increased duration: the employer may file (Zakon o PIO RS čl. 34 st. 2) vs the employer must file where the risk assessment finds an irremovable increased risk (Pravilnik o postupku čl. 3 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања радних мјеста на којима се стаж осигурања рачуна са увећаним трајањем",
+      "gazette": "Službeni glasnik Republike Srpske 57/13, 45/14",
+      "article": "čl. 3 st. 2",
+      "url": "https://web.archive.org/web/20180821002717id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mpb/PAO/Documents/Pravilnik-Radna-mjesta-uvecani-staz.pdf",
+      "quote": "Послодавац је обавезан да поднесе захтјев за утврђивање радних мјеста, односно послова на којима се стаж осигурања рачуна са увећаним трајањем, уколико је актом о процјени ризика у смислу прописа у области заштите на раду утврђено да на радном мјесту, односно послу постоји повећани ризик који се не може отклонити и поред предузетих општих и посебних мјера заштите, односно уколико је актом о процјени ризика предложено подношење захтјева за утврђивање радних мјеста, односно послова на којима се стаж осигурања рачуна са увећаним трајањем."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 34 st. 2",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Zahtjev za utvrđivanje radnih mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem može da podnese poslodavac, inspektor rada, sindikat i zainteresovani radnik."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 34 st. 8",
+      "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-penzijskom-i-invalidskom-osiguranju",
+      "quote": "Postupak utvrđivanja i postupak revizije radnih mjesta na kojima se staž osiguranja računa sa uvećanim trajanjem, vrste rizika kod kojih se može uvećavati staž, neophodnu dokumentaciju za donošenje rješenja iz stava 1. ovog člana i uslove koje moraju ispunjavati ovlašćene organizacije iz stava 7. ovog člana ministar uređuje pravilnikom."
+    }
+  ],
+  "explanation": "Lead 4 of the MH-132 bylaw leads (mh-131-pension.md). The law lists who 'može da podnese' the request (employer, labour inspector, trade union, interested worker). The bylaw obliges the employer to file it where the risk assessment act finds an increased risk that cannot be removed despite all measures, or proposes the request. Its čl. 3 st. 3 lets the others file if the employer does not. The lead asked whether the bylaw goes beyond its authorisation. Text: bylaw 57/13; law čl. 34 st. 2 is base text 134/11, st. 8 has its cross-reference as changed by 82/13 čl. 2.",
+  "rejected_reason": "No conflict; rejected by prose. Čl. 34 st. 2 names who has standing to file; it gives the employer no freedom to refrain that a duty could take away. A duty to file in some cases is compatible with a power to file: filing honours both, so there is neither a duty conflict nor a permission conflict. Who must start the procedure is part of the 'postupak utvrđivanja' that čl. 34 st. 8 leaves to the minister, so the duty has a basis. The bylaw attaches no sanction to it, and the law's penalty clause (čl. 170) does not reach it. 'Competence' in the method's sense is a body acting outside its constitutional competence, which this is not.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

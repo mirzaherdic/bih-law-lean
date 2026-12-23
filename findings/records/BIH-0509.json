@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0509",
+  "title": "Bank guarantee after deferred payment is granted: the decision is deemed revoked if the guarantee is not delivered within 15 days of receipt (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 26 st. 4) vs the decision must warn that deferral ends if the guarantee is not lodged within 15 working days (čl. 28 st. 4 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 26 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Garancija banke se dostavlja UIO u roku od 15 dana od dana prijema rješenja kojim se odobrava odgođeno plaćanje."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 26 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Ukoliko se garancija banke ne dostavi u propisanom roku rješenje o odgođenom plaćanju se smatra ukinutim, o čemu se ne donosi posebna odluka."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 28 st. 4 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "upozorenje da će odgođeno plaćanje biti ukinuto bez prethodne najave, ukoliko se odgovarajuća garancija ne podnese u roku od 15 radnih dana od dana prijema rješenja"
+    }
+  ],
+  "explanation": "Proved in MH-597 on one stated reading of čl. 28 st. 4 tač. a, the other reading giving no conflict (below). Found in MH-541. Situation: a debtor owing 60.000 KM receives on Monday 5 October 2026 a decision granting payment in instalments secured by a bank guarantee, and delivers the guarantee on Friday 23 October: the 18th calendar day after receipt and the 14th working day. Why it collides: čl. 26 st. 4: 'Garancija banke se dostavlja UIO u roku od 15 dana od dana prijema rješenja kojim se odobrava odgođeno plaćanje. Ukoliko se garancija banke ne dostavi u propisanom roku rješenje o odgođenom plaćanju se smatra ukinutim, o čemu se ne donosi posebna odluka.' The 15 days ended on Tuesday 20 October (day of receipt not counted, Zakon o upravnom postupku BiH čl. 91 st. 2; a working day, so no move under čl. 92 st. 2), so the deferral ended by force of the rulebook. Čl. 28 st. 4 tač. a requires the decision to contain the 'upozorenje da će odgođeno plaćanje biti ukinuto bez prethodne najave, ukoliko se odgovarajuća garancija ne podnese u roku od 15 radnih dana od dana prijema rješenja'; read as fixing the time limit the decision gives, the guarantee lodged on working day 14 is in time and the deferral stands. Two duties on one treatment of the deferral (revoked / standing) that nothing honours together: kind duty_conflict, as recorded. Both paragraphs are the 35/20 text of one rulebook, neither has a clause on priority, and their conditions cross (late in calendar days, in time in working days), so lex specialis picks neither (unsettled_within_act_of_incomparable). Readings: (1) '15 dana' are calendar days: the same rulebook writes '15 radnih dana' when it means working days, and ZUP BiH čl. 92 st. 1 lets Sundays and holidays run; the witness does not depend on whether the day of receipt is counted (then 19 calendar days, 15 working days) or on a holiday in the span (it would only lower the working days). (2) Open reading (Reading in the module): čl. 28 st. 4 tač. a read as fixing the time limit ('u roku od 15 radnih dana' as the whole period in which lodging is in time; 'bez prethodne najave' makes the warning the debtor's only notice) gives the conflict (Reading.timeLimit). Read literally as a bare 'if', the warning only says what happens after 15 working days and is silent on earlier lodging; on that reading it is information the rulebook makes misleading, and nothing collides (no_collision_on_informationOnly). The text does not settle it beyond doubt, so the finding is a conflict on Reading.timeLimit. Čl. 27 (principal debt below 5.000 KM: no security; also Zakon o postupku indirektnog oporezivanja čl. 47 st. 3) is an exception of both. The laws (Zakon o postupku indirektnog oporezivanja čl. 35 and 47; Zakon o postupku prinudne naplate indirektnih poreza) set no time limit for the guarantee. Doubts: the warning in an issued decision may bind the UIO by itself as an individual act, but the rulebook still prescribes two incompatible limits. Controls: no_collision_within_15_days, no_collision_after_15_working_days, no_collision_exempt, no_collision_on_informationOnly. Low severity: a drafting slip. Cross-check (MH-603): a second module written without reading this one (BihLaw.Findings.Bih0509CrossCheck) proves the same conflict, on the same witness pattern (a deferral of a 50.000,00 KM debt on a bank guarantee, the decision received on a Monday, the guarantee delivered on the 18th calendar day, which is the 14th working day). Same reading, reached independently: čl. 28 st. 4 tač. a fixes the time limit the decision gives the debtor, so a guarantee lodged within 15 working days keeps the deferral; the cross-check supports it further with čl. 28 st. 1 (the decision fixes the conditions) and čl. 25 st. 7 ('odobreni uvjeti se ne mogu mijenjati'). Both read '15 dana' in čl. 26 st. 4 as calendar days because the act writes 'radnih dana' where it means them; both put čl. 27 (principal below 5.000 KM) as an Exception of both norms; both: one act, conditions crossing, unsettled_within_act_of_incomparable. Differences, none of which removes the conflict: (1) the cross-check computes the working days from the weekday of receipt and the public holidays falling on weekdays, where this module takes calendar and working days as two given measures; (2) it does not model ZUP BiH čl. 92 st. 2 (a last day on a Sunday, holiday or non-working day moves to the next working day), so its čl. 26 st. 4 is broader where the 15th day is not a working day; in both witnesses the 15th day is a Tuesday; (3) its čl. 28 norm requires that the debtor meet every other condition of the decision (čl. 28 st. 2-3, st. 4 tač. b, čl. 29) and also reaches a third party's guarantee ('odgovarajuća garancija'), where this module's is limited to the bank guarantee; (4) its conduct is the UIO's treatment of the deferral, as here. The informationOnly reading (the warning only informs), on which nothing collides, remains as this module states it; both modules read the warning as a time limit, so it is not a difference between them. Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0509",
+    "theorem": "BihLaw.Findings.Bih0509.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0509CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0509CrossCheck.conflict",
+      "issue": "MH-603"
+    }
+  }
+}

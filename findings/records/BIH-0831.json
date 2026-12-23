@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0831",
+  "title": "Who may be elected rector: 'nastavnik u naučnonastavnom zvanju redovnog profesora' (Okvirni zakon o visokom obrazovanju čl. 18 st. 2) vs Kanton Sarajevo also admits, at a public university, a scientific adviser ('naučno zvanje naučnog savjetnika') or a full professor in an art-teaching title with a doctorate, and at a private university an associate professor or senior research fellow (Zakon o visokom obrazovanju čl. 63 st. 2, 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 18 st. 2",
+      "quote": "Za rektora može biti izabran nastavnik u naučnonastavnom zvanju redovnog profesora koji ispunjava uslove za to zvanje na univerzitetu na kojem se prijavljuje."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 63 st. 2",
+      "quote": "Za rektora javnog univerziteta može biti izabran član akademskog osoblja koji ima izbor u naučno-nastavno zvanje redovnog profesora, naučno zvanje naučnog savjetnika ili u umjetničko-nastavno zvanje redovnog profesora sa odbranjenim doktoratom umjetnosti, odnosno nauka, koji je u radnom odnosu sa punim radnim vremenom na tom univerzitetu."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 63 st. 3",
+      "quote": "Za rektora privatnog univerziteta može biti izabran član akademskog osoblja koji ima izbor u naučno-nastavno zvanje vanrednog ili redovnog profesora, naučno zvanje naučnog savjetnika ili višeg naučnog saradnika te u umjetničko-nastavno zvanje vanrednog ili redovnog profesora"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressee: the senate electing the rector (KS čl. 63 st. 1). Reading: 'Za rektora može biti izabran X' is an eligibility list (only X), as the KS act itself writes it for the director and the dean (čl. 63 st. 4, čl. 70 st. 4–5); KS st. 2 widens X. Witness: a scientific adviser employed full time at a scientific institute that is a member of the Univerzitet u Sarajevu, holding no teaching title, stands for rector; KS čl. 63 st. 2 lets the senate elect him; framework čl. 18 st. 2 admits only a teacher in the scientific-teaching title of full professor. KS čl. 111 st. 3 calls only the holders of the titles of čl. 111 st. 2 tač. a–c 'nastavnici', and scientific titles are acquired under another law (čl. 131 st. 1). Second witness: a full professor in an art-teaching title at the Akademija scenskih umjetnosti with a doctorate of arts: KS allows, the framework names the 'naučnonastavno' title only (it keeps the art titles apart, čl. 27 st. 2, čl. 29). Control: a full professor in a scientific-teaching title is eligible under both. Doubts: (1) whether framework čl. 18 st. 2 reaches private universities (st. 1 speaks of the public one; st. 2 is unqualified): the private-university limb (KS st. 3) rests on reading st. 2 as general; the public-university witnesses do not; (2) a certify session may hold that an art-teaching full professor counts (framework čl. 27 st. 2 groups 'naučnonastavna i umjetnička zvanja'); then only the scientific-adviser witness remains; (3) binding force. No earlier finding has this shape. Why the framework binds here: Okvirni zakon o visokom obrazovanju čl. 63 st. 1 requires cantonal laws on higher education to be harmonised with it, st. 2 leaving to them only what it does not regulate; the KS act never names the framework law and has no clause applying it. Priority: specialis and posterior do not reach across legal orders; neither text yields expressly. Whether the State could bind cantonal higher-education law is a constitutional question not decided here (as BIH-0326, BIH-0330, BIH-0701).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

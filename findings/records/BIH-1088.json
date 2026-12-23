@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1088",
+  "title": "Sixteen-year-old without finished primary school who has lived in Srednjobosanski kanton for less than a year: the canton must fund primary education for adults only for those resident at least a year, and funds may come from the participants (Zakon o obrazovanju odraslih osoba čl. 41 st. 1 tač. a, čl. 40 st. 2) vs primary education is provided free of charge to every child, a child being anyone under 18 (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 5–6)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih osoba",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/17, 10/21",
+      "article": "čl. 40 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf",
+      "quote": "Sredstva za finansiranje obrazovanja odraslih osoba mogu biti osigurana iz javnih sredstava, sredstava poslodavaca, polaznika i drugih izvora u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 5",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obavezno obrazovanje je besplatno. Besplatno osnovno obrazovanje osigurava se svoj djeci."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 6",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Dijete u smislu ovog zakona je svaka osoba do navršene osamnaeste godine života."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih osoba",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/17, 10/21",
+      "article": "čl. 41 st. 1 tač. a",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf",
+      "quote": "za troškove izvođenja programa osnovnog obrazovanja odraslih za osobe koje imaju neprekidno mjesto prebivališta na području Kantona najmanje godinu dana prije raspisivanja javnoga poziva"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o obrazovanju odraslih osoba",
+      "gazette": "Službene novine Srednjobosanskog kantona 5/17, 10/21",
+      "article": "čl. 19 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_5_2017.pdf",
+      "quote": "može biti osoba starija od 15 godina koja nije završila osnovno obrazovanje"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 20 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obrazovanje odraslih detaljnije će biti regulirano zakonima entiteta, kantona i Brčko Distrikta Bosne i Hercegovine, u skladu s principima i standardima definiranim ovim zakonom."
+    }
+  ],
+  "explanation": "Found in MH-857. The shape of BIH-0988 (Zeničko-dobojski kanton). Addressees: the canton as educational authority and the provider that runs primary education for adults. A person over 15 without primary school may be a participant (čl. 19 st. 3). The budget must cover the programme only for persons resident in the canton for a year before the public call; the contract sets the participant's tuition (čl. 21 tač. c) and čl. 40 st. 2 allows funds from participants; čl. 43 st. 1 tač. h fines charging only for costs that public funds cover. Witness: a person of 16 who left school in the seventh grade moves from Zenica to Travnik in June 2026 and enrols in September in primary education for adults, for which the provider charges tuition. Doubts: (1) framework čl. 20 leaves adult education to the cantons, but 'u skladu s principima i standardima' of the framework; (2) čl. 41 st. 1 tač. a is a minimum and does not forbid funding others, and čl. 40 st. 2 only allows participants' funds and adds 'u skladu sa zakonom', which could take in the framework law: the clash is between that permission and the state duty; (3) a regular primary school might still admit the child free of charge. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini (18/03).",
+  "found_in": "MH-857",
+  "found_at": "2026-12-22"
+}

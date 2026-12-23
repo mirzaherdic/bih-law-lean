@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0777",
+  "title": "Professional exam of engineers who design, audit, build, supervise or maintain buildings in Hercegovačko-neretvanski kanton: doctors and masters of science are relieved only of the professional part of the exam (HNK Zakon o gradnji čl. 22 st. 1–2), while the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 30 st. 3) exempts doctors and masters of science in planning and building from the exam",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 22 st. 1",
+      "quote": "Inženjeri raznih specijalnosti koji obavljaju poslove projektiranja, kontrole projekta, gradnje, nadzora nad gradnjom i održavanja građevine moraju imati položen stručni ispit."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 22 st. 2",
+      "quote": "Doktori znanosti i magistri oslobađaju se stručnog dijela ispita za znanstvenui stručnu oblast u koju spadaju njihovi magistarski i doktorski radovi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 30 st. 3",
+      "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 30 st. 1",
+      "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 18 st. 2",
+      "quote": "Projektiranjem građevina i drugih zahvata u prostoru može se baviti pravna osoba, registrirana za tu djelatnost, ako pored općih uvjeta ispunjava i uvjet da u radnom odnosu ima najmanje po jednog diplomiranog inženjera, sa položenim stručnim ispitom i pet godina radnog iskustva na odgovarajućim poslovima"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o gradnji",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/13, 16/25",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2013-broj-4-Narodne-novine-3-23.pdf",
+      "article": "čl. 22 st. 3",
+      "quote": "Stručni ispit se polaže po pravilniku i programima koje donosi ovo Ministarstvo."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 116a",
+      "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-209 (comparison of the HNK Zakon o gradnji with the FBiH framework law); the twin of BIH-0550 (USK), BIH-0656 (Posavski), BIH-0696 (TK), BIH-0721 (ZDK), BIH-0752 (BPK) and BIH-0769 (SBK), with a difference: the HNK act has an exemption of its own, but a partial one. Situation: an engineer with a doctorate in civil engineering whose thesis is in structural engineering, who has never sat the professional exam, is to be the responsible designer at a design firm in Mostar (čl. 18 st. 2), the supervising engineer (čl. 20 st. 1) or the site manager (čl. 19 st. 5) on a building the city permits. FBiH čl. 30 st. 1 requires the exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja' from taking it ('od polaganja stručnog ispita oslobađaju se'). HNK čl. 22 st. (1) requires every engineer who designs, audits, builds, supervises or maintains a building to have passed the exam; st. (2) relieves doctors and masters only of 'stručnog dijela ispita' for the field of their thesis, so they must still sit and pass the rest of the exam (the general part) to have 'položen stručni ispit'; čl. 18 st. (2), (4), čl. 19 st. (5), čl. 20 st. (1), (2) and čl. 51 st. (4) make the passed exam a condition of the designer, the site manager, the supervising engineer and the members of the technical inspection commission. The engineer may do the work without any exam under the federal law and may not under the cantonal one until he passes the general part. The second limb of FBiH st. 3 (an exam passed elsewhere in BiH) raises no conflict: HNK čl. 22 st. (4) recognises an exam passed 'pred drugim tijelima nadležnim za oblast gradnje na području BiH'. Two legal orders; neither yields in the text, so a formalization would use unsettled_of_order_ne (FBiH čl. 116a obliges the cantons to align their laws). Doubts, as in BIH-0550, BIH-0696 and BIH-0769: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1) and its building is that 'iz nadležnosti Federacije' (čl. 34 st. 2), so its exemption may be read as one from the federal duty only; (2) st. 3 may be only an exemption from the federal duty of st. 1, not a permission to work that a cantonal law must respect; (3) the HNK exam is taken under a rulebook and programmes of the cantonal Ministry (čl. 22 st. (3)), while FBiH čl. 30 st. 2 gives the conditions, the procedure and the programme of the exam to a regulation of the federal minister; whether the cantonal Ministry adopted such a rulebook, and whether it repeats or widens the exemption, was not checked (no cantonal exam rulebook is in corpus/). Severity low: a narrow group of engineers. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-gradnji (4/13, the Croatian edition, with the Zakon o dopuni 16/25 applied in MH-208; no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-209",
+  "found_at": "2026-12-20"
+}

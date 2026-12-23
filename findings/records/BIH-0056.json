@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0056",
+  "title": "Director employed for a fixed term: employment lasts until the end of the term for which the director is elected (Zakon o radu čl. 27 st. 3) vs no fixed-term contract longer than three years (čl. 22 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 22 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Ugovor o radu na određeno vrijeme ne može se zaključiti za period duži od tri godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 27 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Radni odnos na određeno vrijeme traje do isteka roka na koji je izabran direktor, odnosno do njegovog razrješenja."
+    }
+  ],
+  "explanation": "A director elected for four years and employed for a fixed term: čl. 27 st. 3 makes the employment last four years, čl. 22 st. 3 forbids a fixed-term contract longer than three. Čl. 27 st. 4 excludes chapters IV–VII and XI for directors, not the provisions on contracts. Text: the corpus's consolidation of the FBiH Zakon o radu (26/16 as adopted with 89/18, 44/22 and 39/24 applied, scripts/corpus), not an official consolidated text.",
+  "rejected_reason": "Settled by lex specialis: čl. 27 st. 3 governs only the fixed-term employment of a director (čl. 27 st. 1) and is strictly narrower than čl. 22 st. 3, which covers every fixed-term contract; čl. 27 st. 2 also allows the director to be employed for an indefinite term, which honours both.",
+  "found_in": "MH-71",
+  "found_at": "2026-12-14"
+}

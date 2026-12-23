@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0205",
+  "title": "Commuting injuries: injury at work 'na redovnom putu od stana do mjesta rada' (FBiH ZPIO čl. 49 st. 1 tač. b) vs excluded 'kao i na redovnom putu od stana do mjesta rada' (čl. 49 st. 2 tač. a)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 49 st. 1 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Povredom na radu smatra se: … povreda koju osiguranik pretrpi na redovnom putu od stana do mjesta rada i obratno, odnosno radi obavljanja djelatnosti na osnovu koje je osiguran"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službene novine Federacije BiH 13/18, 90/21, 19/22, 47/24, 19/25, 6/26",
+      "article": "čl. 49 st. 2 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2018/zakoni/7.htm",
+      "quote": "Povredom na radu u smislu ovog zakona, ne smatra se povreda na radu ukoliko je prouzrokovana: … namjerno ili iz krajnje nepažnje osiguranika koji je obavljao radne obaveze, kao i na redovnom putu od stana do mjesta rada i obratno"
+    }
+  ],
+  "explanation": "Lead čl. 40–71 no. 2 of mh-131-pension.md. čl. 49 st. 1 tač. b counts as an injury at work an injury the insured suffers 'na redovnom putu od stana do mjesta rada i obratno'. čl. 49 st. 2 tač. a says an injury is not an injury at work if caused 'namjerno ili iz krajnje nepažnje osiguranika koji je obavljao radne obaveze, kao i na redovnom putu od stana do mjesta rada i obratno'. Read alone, the trailing clause could exclude every commuting injury, which would leave st. 1 tač. b with no case. Text: čl. 49 st. 1 tač. b and st. 2 as in 13/18 (19/22 changed only the full stop of st. 1 tač. b to a comma when it added tač. c). Not an official consolidated text.",
+  "rejected_reason": "No collision on the reading the sentence supports, and an express exclusion would decide it on any reading (not proved; rejected by prose). St. 2 lists causes ('ukoliko je prouzrokovana:'), and tač. a names one cause, intent or gross negligence of the insured. 'kao i na redovnom putu' adds where that cause counts: while performing work duties and also on the commute. A place is not a cause, so the clause cannot stand alone as a cause. So a commuting injury is excluded only where the insured caused it by intent or gross negligence, and st. 1 tač. b keeps every other commuting injury. Even on the literal reading, st. 2 is the act's own exclusion from st. 1 ('Povredom na radu u smislu ovog zakona, ne smatra se'), so it decides the situation, and a rule only an exception empties is not a dead rule (docs/method.md). A drafting clarification would help, but it is not a conflict.",
+  "found_in": "MH-133",
+  "found_at": "2026-12-17"
+}

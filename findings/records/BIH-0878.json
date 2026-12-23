@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0878",
+  "title": "Temporary suspension of private practice: permitted for illness, military service or another justified reason, with notice to the ministry only if absent more than 30 working days in a year (HBŽ Zakon o zdravstvenoj zaštiti čl. 100 st. 1) vs an offence to suspend work 'bez rješenja ministarstva zdravstva (članak 100. stavak 2.)' (čl. 129 alineja 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 100 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Zdravstveni djelatnici, koji obavljaju privatnu praksu, mogu privremeno obustaviti rad zbog bolesti, vojne obaveze ili drugog opravdanog razloga. O toj činjenici dužni su izvijestiti ministarstvo zdravstva, ako su odsutni više od 30 radnih dana u tijeku godine."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 100 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Ministarstvo zdravstva će utvrditi postoje li uvjeti za privremenu obustavu rada i o tome donijeti rješenje."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 129 alineja 7",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Novčanom kaznom u iznosu od 500 do 2.000 KM kaznit će se za prekršaj privatni zdravstveni djelatnik ako: … privremeno obustavi rad bez rješenja ministarstva zdravstva (članak 100. stavak 2.);"
+    }
+  ],
+  "explanation": "Found in MH-232 (documentation/leads/mh-232-hbz-health.md). Same template as the certified BIH-0464 (Županija Posavska čl. 95 and 123), with one difference: here the offence cites st. 2, not st. 1. Situation: in 2026 a private general practitioner in Livno falls ill and stays away 40 working days; on the 31st working day he notifies the cantonal ministry, which has not yet decided. Čl. 100 st. 1 permits the suspension for illness and asks only for the notice above 30 working days, which he gave; čl. 129 alineja 7 fines (500 to 2.000 KM) the practitioner who 'privremeno obustavi rad bez rješenja ministarstva zdravstva'. Until the rješenje comes, the one suspension is allowed by st. 1 and punished by the offence. A shorter absence (ten working days, no notice due) collides too on the literal reading of alineja 7. One act, so lex posterior does not apply; the conditions cross (a practitioner with a ground and no rješenje is under both, one with a rješenje and no ground of st. 1 only under the ministry's decision), so neither is lex specialis; no exception clause. Readings: (1) notice reading, taken: st. 1 permits on its grounds alone and st. 2 is the ministry's duty to check once it learns of the suspension (st. 1 names no rješenje; illness starts without one). (2) prior-decision reading: every suspension needs a prior rješenje, st. 1 only names the grounds; then nothing collides, but a practitioner who falls ill suddenly cannot lawfully stop work, a different problem not claimed. (3) The bracket reading of the rejected BIH-0166 (FBiH čl. 173 and 229, where the federal text fixes when a request is due): alineja 7 sanctions a suspension without the rješenje st. 2 calls for; on it the short absence is not reached, but the notified 40-day absence before the decision is (the witness). Dates: both provisions are the 11/05 text. Severity low.",
+  "found_in": "MH-232",
+  "found_at": "2026-12-21"
+}

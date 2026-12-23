@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0239",
+  "title": "Ownership acquired outside the land register: by prescription after ten years, registration then claimed (FBiH Zakon o stvarnim pravima čl. 58 st. 1, čl. 52 st. 1) vs ownership and other rights on immovables arise only upon registration (Zakon o zemljišnim knjigama FBiH čl. 5 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 58 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Samostalni posjednik stiče dosjelošću pravo vlasništva na nekretnini, ako mu je posjed zakonit i savjestan, a nije pribavljen silom, prijetnjom ili zloupotrebom povjerenja, protekom deset godina neprekidnoga posjedovanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 52 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Sticalac prava vlasništva na nekretnini na osnovu zakona, nasljeđivanja, pravosnažne odluke suda ili konačne odluke drugog nadležnog organa, ovlašten je zahtijevati upis stečenoga prava vlasništva u zemljišne knjige."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+      "article": "čl. 5 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
+      "quote": "Vlasništvo i druga prava na nekretninama nastaju tek sa upisom u zemljišnu knjigu, uključujući i ona koja su predviđena u članu 87. ovoga Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+      "article": "čl. 5 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
+      "quote": "Odredbom stava 1. ovog člana se ne diraju propisi o sticanju vlasništva odnosno drugih prava po osnovu nasljeđivanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+      "article": "čl. 371 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "U slučaju kolizije odredbi ovog zakona sa odredbama drugog propisa primjenjivat će se odredbe ovog zakona."
+    }
+  ],
+  "explanation": "Found in the sweep, not a lead of mh-137-property.md. The FBiH Zakon o zemljišnim knjigama (19/03) makes registration constitutive: ownership and other rights on immovables arise only with registration (čl. 5 st. 1), with an exception only for inheritance (st. 2). The Zakon o stvarnim pravima (66/13) lets ownership of an immovable be acquired without registration by law, a court decision or another body's decision (čl. 23 st. 3-4, čl. 52 st. 1, which gives such an acquirer a claim to have the ownership he has already acquired registered), in particular by prescription after ten years of lawful, good-faith, peaceful possession (čl. 58 st. 1) or twenty years of good-faith possession (st. 2). Witness: a possessor completes ten years of lawful and good-faith independent possession of a parcel registered in another's name, and before he applies for registration the registered owner sells or mortgages the parcel. Under ZSP čl. 58 st. 1 he is the owner; under ZZK čl. 5 st. 1 he is not until registered. Text: ZSP čl. 52, 58 and 371 st. 3 as in 66/13 (čl. 371 st. 1 was replaced by 100/13, st. 3 kept); ZZK čl. 5 as in 19/03, untouched by 54/04 and 61/22. Neither is an official consolidated text.",
+  "rejected_reason": "Settled for the Zakon o stvarnim pravima by every priority rule that reaches the pair, all pointing the same way (not proved; rejected by prose because this candidate-stage sweep writes no Lean module; a later session can prove Settled). Posterior: both are FBiH laws of the same rank; ZSP 66/13 entered into force on 5 September 2013, ZZK čl. 5 is 2003 text that neither 54/04 nor 61/22 changed. Express: ZSP čl. 371 st. 3 'U slučaju kolizije odredbi ovog zakona sa odredbama drugog propisa primjenjivat će se odredbe ovog zakona.' Specialis: acquisition by prescription (čl. 58) is narrower than the general rule on how rights on immovables arise. Third parties who rely on the register are protected by ZSP čl. 52 st. 2, which keeps the unregistered acquirer from opposing a good-faith person who applied for registration first, so in the witness the buyer or mortgagee in good faith prevails over the possessor without any collision between the two laws. The same holds for the other acquisitions outside the register in ZSP (čl. 23 st. 4, čl. 209-211 for servitudes).",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

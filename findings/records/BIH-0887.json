@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0887",
+  "title": "Fine for a health institution that does not carry out internal supervision: 500 to 2.000 KM (HBŽ Zakon o zdravstvenoj zaštiti čl. 127 st. 1 alineja 11, with čl. 107 st. 1) vs 10.000 to 15.000 KM for the same conduct (FBiH Zakon o zdravstvenoj zaštiti čl. 225 st. 1 tač. 25, with čl. 192 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 127 st. 1 alineja 11",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Novčanom kaznom u iznosu od 500 do 2.000 KM, kaznit će se za prekršaj zdravstvena ustanova ako: … ne provodi unutarnji nadzor nad radom svojih organizacijskih jedinica i zdravstvenih djelatnika (članak 108.);"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Hercegbosanske županije 11/05, 10/22",
+      "article": "čl. 107 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2005/NN_11_2005.pdf",
+      "quote": "Zdravstvena ustanova obavezno provodi unutarnji nadzor nad stručnim radom svojih organizacijskih jedinica i zdravstvenih djelatnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 225 st. 1 tač. 25",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Novčanom kaznom od 10.000,00 do 15.000,00 KM biće kažnjena za prekršaj zdravstvena ustanova ako: … ne vrši unutrašnji nadzor, odnosno ne donosi godišnji program provjere stručnog rada u zdravstvenoj ustanovi (čl. 192. i 193. ovog zakona)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 192 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Zdravstvena ustanova obavezno provodi unutrašnji nadzor nad radom svojih organizacionih jedinica i zdravstvenih radnika."
+    }
+  ],
+  "explanation": "Found in MH-232 (documentation/leads/mh-232-hbz-health.md). Same shape as the candidate BIH-0709 (Zeničko-dobojski kanton). Who is affected: the misdemeanour court that fines a health institution in Kanton 10, and the institution. Situation: in 2026 the Dom zdravlja Livno carries out no internal supervision of its units and health workers. Both laws impose that duty in nearly the same words (HBŽ čl. 107 st. 1, FBiH čl. 192 st. 1) and punish its breach: HBŽ čl. 127 st. 1 alineja 11 with 500 to 2.000 KM, FBiH čl. 225 st. 1 tač. 25 with 10.000 to 15.000 KM. No amount lies in both ranges: whatever fine the court imposes breaks one of the provisions. The responsible person's ranges meet at 500 KM (HBŽ st. 2: 250 to 500; FBiH st. 2: 500 to 3.000), so for that person there is no conflict. The federal Zakon o zdravstvenoj zaštiti governs health care in the whole Federation (čl. 1); health is a shared competence in which the Federation sets policy and enacts laws (FBiH Constitution čl. III.2 tač. b, III.3), and the provisions cited name cantonal or municipal bodies and institutions. Two legal orders: lex posterior and lex specialis do not order them, and lex superior names the federal norm to apply without making the collision disappear (subordinate illegality), as in BIH-0458 and BIH-0460. Whether a contrary cantonal provision is void or awaits harmonisation is a constitutional question; the collision of the texts stands either way. The same disjoint ranges recur for other conducts both laws punish: no emergency medical aid including transport (HBŽ alineja 2, čl. 35; FBiH tač. 4, čl. 50), starting work before the rješenje on conditions (HBŽ alineja 5; FBiH tač. 6) and not performing a mandatory autopsy (HBŽ alineja 13, čl. 122 st. 2; FBiH čl. 226 st. 1 tač. 2, 5.000 to 10.000 KM). They are the same collision of the two penal articles on other conducts and are named here rather than recorded apart. The private practitioner's ranges (HBŽ čl. 129: 500 to 2.000; FBiH čl. 229: 300 to 1.500) and the health worker's on-the-spot fine (HBŽ čl. 130: 300 KM; FBiH čl. 230: 250 to 1.000) overlap, so no collision there. Dates: the cantonal provisions are the 11/05 text; the federal ones apply since 10. 8. 2010. Doubts: the FBiH Zakon o prekršajima is not in corpus/; a rule there on misdemeanours two legal orders both define, or on which range governs, could settle it and has not been read. The cantonal bracket cites čl. 108 (who supervises) for the duty of čl. 107 st. 1; read as citing the internal-supervision provisions together.",
+  "found_in": "MH-232",
+  "found_at": "2026-12-21"
+}

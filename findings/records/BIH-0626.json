@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0626",
+  "title": "Offence of a natural person that 'vrši sječu šume suprotno odredbama člana 6. stav 7.' (FBiH Uredba o šumama čl. 56 tač. 3): since 26/10 renumbered čl. 6, st. 7 is the appeal against a decision and no felling can be contrary to it",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 56",
+      "quote": "Novčanom kaznom u iznosu od 200 - 1.500 KM kaznit će se za prekršaj fizičko lice ako: … vrši sječu šume suprotno odredbama člana 6. stav 7.;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 7",
+      "quote": "(7) Protiv rješenja iz stava 4. ovog člana može se izjaviti žalba Federalnom ministarstvu u roku od osam dana od dana prijema istog."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 8",
+      "quote": "(8) Stabla u šumi mogu se sjeći tek poslije izvršene doznake, izrade projekta za izvođenje i obavještavanja kantonalne uprave i jedinice lokalne samouprave na čijem se području vrši sječa."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "vrši sječu šume suprotno odredbama člana 6. stav 7.",
+    "why_unsatisfiable": "Čl. 6 st. 7 (as renumbered by 26/10 čl. 2) gives a right of appeal against a decision; it says nothing on felling, so no felling by a natural person is 'suprotno odredbama člana 6. stav 7.' and the offence of item 3 can never be committed. The felling rule it cited in 83/09 is now st. 8."
+  },
+  "explanation": "Found in MH-706. The natural-person twin of BIH-0625: čl. 56 item 3 fines a natural person 200 to 1.500 KM for felling contrary to čl. 6 st. 7, which since 26/10 čl. 2 renumbered čl. 6 st. 3-7 as 4-8 is the appeal against a decision (BIH-0624); the felling rule ('Stabla u šumi mogu se sjeći tek poslije izvršene doznake, izrade projekta za izvođenje i obavještavanja …') is now st. 8. Read as written, item 3 has no case; read as meant ('stav 8.'), it fines felling before marking, project and notice. Item 2 of the same article ('vrši sječu bez prethodno izdatog rješenja i doznake (član 6. stav 4.)') states its conduct in words, so its stale reference changes nothing and is not recorded. Severity low. Text: corpus/fbih/uredba-o-sumama (83/09 with 26/10, 38/10, 60/11 applied by hand). Formalized in MH-713 (BihLaw.Findings.Bih0626), the same model as BIH-0625 for a natural person: no felling is contrary to čl. 6 st. 7, so item 3 holds in no situation (DeadRule); read with 'stav 8.' it lives (repaired_live). Cross-checked in MH-718 (BihLaw.Findings.Bih0626CrossCheck.defect : DeadRule), written from the claim and čl. 6 and 56 without the first module, on the cross-check model of BIH-0625 for a natural person. The conditions (a natural person; a felling contrary to čl. 6 st. 7), the reading and the control ('stav 8.', st8_reading_live) agree with the first module, and the cross-check proves the open-appeal reading dead too (defect_appeal). Both note that item 2 of the same article cites čl. 6 st. 4 by its 83/09 number but defines its offence in words, so it is live and not this finding. Differences as for BIH-0625, none affecting the result. Not read by either session: the correction 33/10 (an untitled 'ISPRAVKU' in the act list of 7. 6. 2010, text not free; corpus/sources/fbih.md, MH-699); 38/10 and 60/11 cite the Uredba without it, so it amended no provision, but whether it corrected the printed 26/10 is not known.",
+  "found_in": "MH-706",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0626",
+    "theorem": "BihLaw.Findings.Bih0626.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0626CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0626CrossCheck.defect",
+      "issue": "MH-718"
+    }
+  }
+}

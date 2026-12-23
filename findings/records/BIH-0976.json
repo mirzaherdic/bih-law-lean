@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0976",
+  "title": "Lease of part of the capacities of the UKC Tuzla: 'vrši osnivač' (TK founder law of the UKC čl. 10 st. 3, as replaced by 6/02) vs the health institution itself 'može dio svojih … kapaciteta … izdati u zakup', by decision of its board and director (FBiH Zakon o zdravstvenoj zaštiti čl. 134 st. 1, čl. 136 st. 1-2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju prava osnivača nad Javnom zdravstvenom ustanovom Klinički centar Tuzla",
+      "gazette": "Službene novine Tuzlansko-podrinjskog kantona 9/97, 1/98; Službene novine Tuzlanskog kantona 6/02",
+      "article": "čl. 10 st. 3",
+      "url": "https://web.archive.org/web/20240808020046/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2002/sl_novine_6-2002.pdf",
+      "quote": "Prodaju i davanje u zakup kapaciteta ili dijela kapaciteta Kliničkog centra, kao i zasnivanje prava zaloga na pokretnim, nepokretnim stvarima i pravima, vrši osnivač."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 134 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Zdravstvena ustanova može dio svojih zdravstvenih i nezdravstvenih kapaciteta (prostora i opreme) izdati u zakup (u daljnjem tekstu: jedinica zakupa), ukoliko to ne remeti obavljanje njene registrovane djelatnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 136 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Odluku o početku davanja u zakup jedinica zakupa donosi direktor zdravstvene ustanove."
+    }
+  ],
+  "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the board of the UKC Tuzla has established surplus premises for the year with the federal minister's positive opinion (federal čl. 134 st. 2-3), the director has published the call and decides to let a unit; the founder has not let it. Why it collides: the federal law allows the institution itself to let part of its capacities and gives the decisions to its board and director; the 1997 law says that letting capacities or a part of them is done by the founder, so the institution may not do it. Which law binds: federal čl. 134 covers every health institution and names hospitals (st. 3). Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Does the 1997 law still govern? No law repeals it; the Assembly's 2013 decision that took the founder's rights over with the Federation was itself repealed in 2023 (9/23, item 597), and TK Zakon o zdravstvenoj zaštiti 12/25 čl. 221 st. 3 keeps the management of the UKC in the hands of the competent bodies 'на начин и под условима утврђеним на дан ступања на снагу овог закона' until the founder's rights are taken over (corpus/notes/canton-tuzlanski.md, MH-731). The 1997 law is the only cantonal act found that sets such conditions, so it is read as governing. Inside the canton, TK 12/25 čl. 120 and 122 repeat the federal rule for all institutions without mentioning the UKC; the 1997 law is older but special, and čl. 221 st. 3 keeps the earlier conditions only for 'право управљања и руковођења', so which of the two cantonal rules prevails is unclear; if the 2025 law does, the 1997 paragraph no longer governs and the candidate falls. Other doubts: 'vrši osnivač' is read as reserving the act to the founder, not merely as requiring its consent; the founder owns the property (čl. 10 st. 2), and an owner's rule on its own property may be seen as standing beside the federal procedure; federal čl. 234 st. 3 keeps the founder's rights with the bodies competent under earlier regulations until the takeover. Text: the 1997 law with 1/98 and 6/02 applied by scripts/corpus/amend.py (no official consolidated text); federal law 46/10 with 75/13.",
+  "found_in": "MH-836",
+  "found_at": "2026-12-22"
+}

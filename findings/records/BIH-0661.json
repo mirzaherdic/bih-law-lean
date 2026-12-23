@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0661",
+  "title": "Teaching in a foreign language: a part of the subjects of a vocational school may be taught in a world language, with the approval of the competent ministry (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 8 st. 5) vs Tuzlanski kanton lets international and private schools teach in a foreign language, the official languages being studied as subjects, without approval (Zakon o srednjem obrazovanju i odgoju čl. 7 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 8 st. 5",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Dio nastavnih predmeta i sadržaja, utvrđenih nastavnim planom i programom, može se, osim na jezicima konstitutivnih naroda u BiH, izvoditi i na nekom od svjetskih jezika uz odobrenje nadležnog ministarstva."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+      "article": "čl. 7 st. 7",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Изузетно, међународне и приватне школе могу наставу изводити на страном језику уз обавезно изучавање језика из става (1) овог члана."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 11/20, 8/21, 11/21, 22/21, 5/22, 10/22, 11/22, 9/23, 12/23, 5/25, 18/25",
+      "article": "čl. 7 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Настава у школи се изводи на службеним језицима Босне и Херцеговине: босанском, хрватском и српском језику"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Institucija srednjeg stručnog obrazovanja i obuke je srednja škola organizirana kao srednja tehnička i stručna škola, umjetnička škola, škole posebne namjene i druge vrste škola"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o srednjem stručnom obrazovanju i obuci u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 63/08",
+      "article": "čl. 24",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-srednjem-stru%C4%8Dnom-obrazovanju.pdf",
+      "quote": "Svi zakoni u entitetu Republici Srpskoj, kantonima u Federaciji BiH i Brčko Distriktu BiH kao i drugi odgovarajući propisi kojima se uređuje organizacije srednjeg stručnog obrazovanja i osposobljavanja bit će usaglašeni sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-secondary.md, candidate B). Addressees: a private secondary vocational school in the canton and the Ministry that supervises it. Witness: a private four-year technical school in Tuzla (a 'srednja tehnička škola', so a VET institution under 63/08 čl. 2 tač. b) that teaches every subject in English, with Bosnian, Croatian and Serbian taught as subjects, and holds no approval of the Ministry. TK čl. 7 st. 7 allows it ('Изузетно' to st. 1; the only condition is the compulsory study of the official languages). 63/08 čl. 8 st. 5 allows teaching in a world language only for 'dio nastavnih predmeta i sadržaja', next to ('osim na') the constituent peoples' languages, and only 'uz odobrenje nadležnog ministarstva'. One allows what the other, read as an exhaustive permission, forbids. Binding force: different legal orders, no clause of either defers to the other; 63/08 binds the cantons by its own terms (čl. 24: cantonal laws 'bit će usaglašeni sa odredbama ovog zakona'; čl. 2 tač. d takes the competent authorities of 18/03, whose čl. 1 obliges them to apply its norms). Whether the State could bind the cantons in education is the question MH-149 left open (if not, no finding). Doubts: (1) the decisive reading: 63/08 čl. 8 st. 5 is worded as a permission; that more than a part, or teaching without approval, is forbidden follows only if it is exhaustive against the background of teaching in the constituent peoples' languages (18/03 čl. 7 st. 1). (2) A school teaching only a part in English with approval honours both, so the witness must teach the whole or most of it. (3) International schools are usually general schools, outside 63/08; the witness is a technical school. (4) The USK rule (MH-474) was found compatible with 63/08; the TK rule differs in requiring no approval and no 'part'. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

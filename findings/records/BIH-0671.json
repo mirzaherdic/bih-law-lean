@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0671",
+  "title": "Director of a preschool institution: a degree in preschool education, pedagogy, special pedagogy or psychology, or exceptionally an outstanding preschool teacher (Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 2) vs Tuzlanski kanton also admits a degree in the social sciences (Zakon o predškolskom odgoju i obrazovanju čl. 67 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 37 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktor predškolske ustanove mora imati visoku stručnu spremu iz oblasti predškolskog odgoja, pedagogije, specijalne pedagogije ili psihologije. Izuzetno, za direktora predškolske ustanove može biti imenovan istaknuti, u praksi dokazani nastavnik predškolskog odgoja i obrazovanja."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о предшколском одгоју и образовању",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+      "article": "čl. 67 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "из области предшколског одгоја, педагогије, специјалне педагогије, психологије или друштвених наука"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 51",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-preschool.md, P1). Same shape as the certified BIH-0560, BIH-0342 and BIH-0345. Addressee: the governing board appointing the director of a public preschool institution (TK čl. 66). Witness: a candidate with a university degree in sociology (a social science), five years' experience in the profession after the degree and organisational ability, not a preschool teacher; TK čl. 67 st. 1 allows the board to appoint him ('може бити именовано лице које … има високу стручну спрему … из области … или друштвених наука'); framework čl. 37 st. 2 requires a degree in preschool education, pedagogy, special pedagogy or psychology ('mora imati'), its only exception being an outstanding, proven preschool teacher. Through TK čl. 69 st. 2 the same conditions apply to an acting director. Binding force: different legal orders, no clause of either act defers to the other. The framework law binds the cantons by its own terms (čl. 3: the competent education authorities of the cantons 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'; čl. 51: the cantons 'obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom'); whether the State could bind them is the question MH-149 left open (if not, no finding). Doubts: (1) 'да се истиче организационим способностима' is an open term of the TK side; the witness meets it. (2) Pedagogy and psychology are themselves social or humanistic sciences in some classifications, but the TK list names them apart from 'друштвених наука', which therefore adds other fields. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

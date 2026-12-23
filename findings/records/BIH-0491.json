@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0491",
+  "title": "RS Pravilnik o amortizaciji stalnih sredstava u poreske svrhe čl. 7 st. 7–8 add an asset bought during the year to its degressive group only pro rata to the months of use, the rest in the next year, while Zakon o porezu na dobit čl. 12 st. 4 tač. 1 increases the group value in the tax period by the asset's acquisition value.",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 12 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "Osnovicu za obračun amortizacije stalnih sredstava iz stava 3. ovog člana predstavlja neamortizovana vrijednost grupe sredstava u poreskom periodu, pri čemu se vrijednost grupe sredstava:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službeni glasnik Republike Srpske 94/15, 1/17, 58/19, 48/24, 114/25",
+      "article": "čl. 12 st. 4 tač. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_porezu_na_dobit_8.zip",
+      "quote": "uvećava za nabavnu vrijednost sredstva"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о амортизацији сталних средстава у пореске сврхе",
+      "gazette": "Službeni glasnik Republike Srpske 96/17",
+      "article": "čl. 7 st. 7",
+      "url": "https://web.archive.org/web/20220121164907id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%B0%D0%BC%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%98%D0%B8%20%D1%81%D1%82%D0%B0%D0%BB%D0%BD%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0%20%D1%83%20%D0%BF%D0%BE%D1%80%D0%B5%D1%81%D0%BA%D0%B5%20%D1%81%D0%B2%D1%80%D1%85%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2096-17.pdf",
+      "quote": "Стална средства која су набављена у току пореског периода, односно код којих је улагање извршено у току пореског периода сврставају се у одговарајућу групу, почевши од првог дана у сљедећем мјесецу, у износу набавне вриједности, односно висини улагања која одговара сразмјерно броју мјесеци употребе у том пореском периоду."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о амортизацији сталних средстава у пореске сврхе",
+      "gazette": "Službeni glasnik Republike Srpske 96/17",
+      "article": "čl. 7 st. 8",
+      "url": "https://web.archive.org/web/20220121164907id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mf/PAO/PublishingImages/Pages/default/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%BE%20%D0%B0%D0%BC%D0%BE%D1%80%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%98%D0%B8%20%D1%81%D1%82%D0%B0%D0%BB%D0%BD%D0%B8%D1%85%20%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B0%20%D1%83%20%D0%BF%D0%BE%D1%80%D0%B5%D1%81%D0%BA%D0%B5%20%D1%81%D0%B2%D1%80%D1%85%D0%B5%20%D0%A1%D0%93%20%D0%A0%D0%A1%2096-17.pdf",
+      "quote": "Преостали износ набавне вриједности сталних средстава из става 7. овог члана сврстава се у одговарајућу групу средстава у сљедећем пореском периоду."
+    }
+  ],
+  "explanation": "Proved in MH-597 on the readings stated here. Found in MH-541. Situation: in July 2026 a company buys equipment (the 20 % group of law čl. 12 st. 3 tač. 2) for 12.000 KM, puts it into use at once, and computes the 2026 depreciation base of the group. Why it collides: law čl. 12 st. 4: the base is 'neamortizovana vrijednost grupe sredstava u poreskom periodu, pri čemu se vrijednost grupe sredstava: 1) uvećava za nabavnu vrijednost sredstva', so the 2026 group value grows by 12.000 KM (2.400 KM of depreciation). Rulebook čl. 7 st. 7: assets acquired during the period enter the group 'почевши од првог дана у сљедећем мјесецу, у износу набавне вриједности … која одговара сразмјерно броју мјесеци употребе у том пореском периоду', five months from 1 August, 5.000 KM (1.000 KM); st. 8 moves the other 7.000 KM to 2027. Two fixed amounts for one period (clash_exactly); bylaw against law, no clause yields (unsettled_of_rank_ne). Every asset bought during the period with a positive value collides (collide_of: at most 11 months of use, so the share is below the value, share_lt); over the two periods the rulebook enters the whole value (share_add_remainder), so the texts differ in when, not how much. Delegation: law čl. 12a st. 9 ('Ministar donosi pravilnik kojim se detaljnije propisuje poreski tretman amortizacije stalnih sredstava'; st. 8 when 1/17 čl. 6 inserted čl. 12a and when the rulebook cites it, renumbered by 58/19 čl. 4 without change of words; čl. 61 tač. 2 names the rulebook) read as letting the Minister settle what the law leaves open, not change the amount the law fixes. Who wrote what: law čl. 12 is the text of 1/17 čl. 5 (in force 1 January 2017), unchanged since (58/19 touches čl. 12a only, 48/24 and 114/25 neither); rulebook čl. 7 is the 96/17 text (in force on the eighth day after publication, October 2017; no amending act found, but RS has no free act lists). Readings: (1) law st. 4 tač. 1 fixes the increase of the period of acquisition as the whole acquisition value ('za nabavnu vrijednost sredstva', not a share). The other reading, that 'u poreskom periodu' leaves open when the value enters so that the split over two periods is mere detail, would remove the conflict; the words name the amount, so the module takes the first. (2) Months of use counted from the first day of the next month; the rulebook gives no rounding rule (the model rounds down in fening; the witness's share is exact). Same shape as BIH-0490 (rulebook čl. 7 st. 5 against law čl. 61a). Controls: no_collision_zero_value, no_collision_individual (assets depreciated individually, law čl. 12 st. 1). Low severity. Cross-check (MH-603): a second module written without reading this one (BihLaw.Findings.Bih0491CrossCheck) proves the same conflict, on a like witness (equipment of the 20 % group bought for 12.000,00 KM in June, six months of use from 1 July: 12.000 KM into this year's group under the law, 6.000 KM under the rulebook). Same conditions: an asset of a degressive group (law čl. 12 st. 3; rulebook čl. 5, 6) acquired during the tax period. Same reading: law čl. 12 st. 4 tač. 1 names the amount ('za nabavnu vrijednost sredstva', the whole value) for the group value of the period of acquisition; rulebook čl. 7 st. 7-8 enter only the share for the months of use, counted from the first day of the next month, so at most 11. Bylaw against law, neither yields (čl. 12a st. 9 lets the Minister regulate 'detaljnije'): unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) the cross-check adds to both norms alike that the acquirer is a profit taxpayer, that the asset is a fixed asset (life over 12 months, čl. 12a st. 1) and depreciable (čl. 12a st. 2, 3, 5); (2) it states the rulebook's share without division (12 × increase = value × months), where this module rounds down in fening; both witnesses' shares are exact; (3) both prove that every acquisition with a positive value collides (clash_of_lt here, collide_of there). The other reading (the law leaves open when the value enters, so the split is detail), on which nothing collides, is noted by both and taken by neither: the words fix the amount. Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0491",
+    "theorem": "BihLaw.Findings.Bih0491.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0491CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0491CrossCheck.conflict",
+      "issue": "MH-603"
+    }
+  }
+}

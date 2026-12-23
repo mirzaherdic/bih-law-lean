@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1342",
+  "title": "Filling a vacant post of an employee (namještenik) in Tuzlanski kanton without an internal advertisement: take-over by agreement, the head choosing the way (TK Zakon o državnoj službi čl. 71 st. 4, 72 st. 2) vs first by take-over through an internal advertisement (FBiH Zakon o namještenicima čl. 21 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 71 st. 4",
+      "quote": "Орган државне службе може, на основу писменог споразума са другим органом државне службе у Кантону, независно од нивоа власти и уз сагласност намјештеника, преузети намјештеника са сличног радног мјеста"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "article": "čl. 72 st. 2",
+      "quote": "на начин за који се у зависности од конкретне потребе и ситуације одлучи руководилац органа државне службе."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 21 st. 1",
+      "quote": "Popuna upražnjenog radnog mjesta u organu državne službe prvo se vrši putem preuzimanja namještenika iz drugog organa državne službe o čemu se objavljuje interni oglas."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 74 st. 1 tač. 5",
+      "quote": "popunu upražnjenog radnog mjesta namještenika izvrši preuzimanjem namještenika iz drugog organa državne službe bez objavljivanja internog oglasa (član 21.);"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o namještenicima u organima državne službe u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/05, 103/21",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/32bos.htm",
+      "article": "čl. 1",
+      "quote": "Ovim Zakonom uređuje se radno-pravni status namještenika u organima državne uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija), kantona, grada i općina"
+    }
+  ],
+  "explanation": "Found in MH-936. Addressee: the head of the body. Witness: a post of an employee is vacant and nobody in the body is moved to it. The head takes over an employee of another body by a written agreement and publishes nothing: the cantonal law allows it, the federal law asks for an internal advertisement and fines the head who fills the post by take-over without one (čl. 74 st. 1 tač. 5). Applicability: the federal employees law names the bodies of the cantons, cities and municipalities itself (čl. 1), told the cantons to repeal their own laws on employees (čl. 79), and was left so when 103/21 amended it after U-27/09. That judgment struck the same words from čl. 1 of the Zakon o državnoj službi only. Main doubt: a law journal reports its reasoning as this: the matter is one of joint competence (Ustav FBiH čl. III.2, social policy) and the Parliament of the Federation regulated it for the cantons without their consent. On that ground the employees law would fall for the cantons too; no judgment says so in anything read here, and until one does the law stands as written. The judgment itself could not be read (the Court's site did not answer). If the federal law does not bind the canton, the pair falls. Priority: two legal orders, so specialis and posterior do not order the norms. An internal advertisement could be added voluntarily, so the cantonal rule permits what the federal one forbids rather than forbidding what it orders.",
+  "found_in": "MH-936",
+  "found_at": "2026-12-23"
+}

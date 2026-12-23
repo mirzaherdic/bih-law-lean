@@ -1,0 +1,79 @@
+{
+  "id": "BIH-0616",
+  "title": "Income tax paid in Kanton Sarajevo: the canton gets 'najviše 65,54%' (Zakon o pripadnosti javnih prihoda u FBiH čl. 10 tač. b) and its local self-government units '1,79%' (čl. 24 st. 4), so 32,67% of it belongs to nobody under the law",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/19bos.htm",
+      "quote": "Ovim Zakonom uređuje se pripadnost javnih prihoda koji su ustanovljeni zakonima na teritoriji Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+      "article": "čl. 10 tač. b",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/13bos.htm",
+      "quote": "b) najviše 65,54% od poreza na dohodak uplaćenog u svakom kantonu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+      "article": "čl. 24 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/11.html",
+      "quote": "Jedinicama lokalne samouprave u Kantonu Sarajevo pripada 1,79% prihoda na osnovu poreza na dohodak."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+      "article": "čl. 13 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/13bos.htm",
+      "quote": "a) najmanje 34,46% od poreza na dohodak uplaćenog u svakoj jedinici lokalne samouprave"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pripadnosti javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 22/06, 43/08, 22/09, 35/14, 94/15, 17/22",
+      "article": "čl. 13 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/11.html",
+      "quote": "Kantoni mogu donijeti propise kojima se jedinicama lokalne samouprave povećava udio u raspodjeli prihoda po osnovu poreza na dohodak."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 54/20 … 84/26 (unofficial consolidation of the Tax Administration to 84/26)",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/26102026PRECISCENI%20Pravilnik%20o%20na%C4%8Dinu%20uplate%20pripadnosti%20i%20raspodjele%20javnih%20prihoda%20u%20FBiH%20NOVI%20PRECICENI%2084-26.pdf",
+      "article": "čl. 3.3 st. 11",
+      "quote": "Prihode iz tačke 3.3.2. ovog pravilnika raspoređuje kantonalni trezor u korist kantonalnih i općinskih budžeta u omjeru i na način utvrđen Zakonom o pripadnosti javnih prihoda i kantonalnim propisima."
+    }
+  ],
+  "defect": {
+    "domain": "the belonging (pripadnost) of the public revenues established by laws in the Federation, among them income tax, which the law shares between the canton (čl. 10 tač. b) and the local self-government units (čl. 13 st. 1 tač. a, čl. 24 st. 4)",
+    "domain_norm": 1,
+    "situation": "100 KM of income tax paid in Kanton Sarajevo (paid to the cantonal budget account with a Sarajevo municipality's code, rulebook tač. 3.3.10). Kanton Sarajevo has adopted no regulation under čl. 13 st. 2 raising its municipalities' share. Čl. 24 st. 4 gives the local self-government units in Kanton Sarajevo 1,79 KM, and čl. 10 tač. b gives the canton at most 65,54 KM. The other 32,67 KM belong, under the law, to no one.",
+    "searched": [
+      "Zakon o pripadnosti javnih prihoda čl. 1-26, every provision (corpus/, MH-695): čl. 4 (the Federation: income tax not listed; tač. h 'drugi prihodi predviđeni zakonom i drugim propisima Federacije'), čl. 5 (income tax governed by special federal laws), čl. 10 (the cantons: tač. b; tač. h other revenues under federal and cantonal regulations), čl. 13 st. 1-4 (the units: tač. a, st. 2 cantons may increase the units' share), čl. 24 st. 1-4 (Kanton Sarajevo), čl. 3 (distribution among the Federation, cantons and units), čl. 14",
+      "Zakon o porezu na dohodak čl. 37 (where the tax is paid: by domicile, the payer's seat; it does not say to whom it belongs) (corpus/)",
+      "Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda tač. 3.3.1-3.3.12 (paid to the cantonal budget; distributed by the cantonal treasury 'u omjeru i na način utvrđen Zakonom o pripadnosti javnih prihoda i kantonalnim propisima') (corpus/)",
+      "the history of these provisions: 22/06 (čl. 10 tač. b 71,5% of wage tax without 'najviše', čl. 13 st. 1 tač. a 'Najmanje 28,5%', čl. 24 st. 2 '0%'), 22/09 čl. 2-4, 35/14 čl. 12 (register pages, sources of meta.json)"
+    ],
+    "not_discretion": "Not silence: the act says it governs the belonging of public revenues (čl. 1) and shares income tax between cantons and units in čl. 10, 13 and 24. Not a discretion of the canton: čl. 13 st. 2 lets a canton raise the units' share, not its own, and the canton's cap 'najviše 65,54%' is the law's; a cantonal regulation that gives the canton more would breach it. No residual rule assigns income tax: čl. 4 lists none for the Federation, and the 'drugi prihodi' items (čl. 4 tač. h, 10 tač. h, 13 st. 1 tač. h) refer to revenues other acts provide for. The rulebook (tač. 3.3.11) defers the shares to the law and cantonal regulations."
+  },
+  "explanation": "The FBiH Zakon o pripadnosti javnih prihoda splits income tax between the canton and its local self-government units: the canton gets 'najviše 65,54%' of the income tax paid in it (čl. 10 tač. b, 22/09 čl. 2) and every unit 'najmanje 34,46%' of the tax paid in it (čl. 13 st. 1 tač. a, 22/09 čl. 3); the two figures add up to 100%. For Kanton Sarajevo čl. 24 st. 4 (35/14 čl. 12) gives the units '1,79%'. Read with čl. 13 st. 1 tač. a, čl. 24 st. 4 is the special rule for Kanton Sarajevo's units (it names them; čl. 13 names all units) and lowers their floor; but nothing lowers or lifts the canton's cap in čl. 10 tač. b, which speaks of every canton. So of the income tax paid in Kanton Sarajevo at most 65,54% belongs to the canton and 1,79% to its units, and 32,67% has no owner in the law; the payment rulebook only sends the tax to the cantonal budget and leaves the split to the law and cantonal regulations (tač. 3.3.10, 3.3.11). The canton can close the hole only by raising its units' share under čl. 13 st. 2, to at least 34,46% in all; without such a regulation the remainder has no outcome. Doubts: (1) the evident intent (22/06 gave Kanton Sarajevo's units 0% of wage tax, the canton 71,5%, its units' single-account share going to the canton under the 22/06 čl. 24 st. 1) is that Kanton Sarajevo keeps the rest; a reader may take čl. 24 st. 4 as fixing the canton's share too (98,21%), and then the cap of čl. 10 tač. b would be displaced by the special rule for this canton, not a gap; 'najviše', written by 22/09, makes that reading harder. (2) Whether Kanton Sarajevo has a regulation under čl. 13 st. 2 is not known (no cantonal act of Kanton Sarajevo on revenue shares is in corpus/); the situation assumes none. (3) Same shape in 22/06 (71,5% + 0% for Kanton Sarajevo). Text: the law 22/06 with 22/09, 35/14, 94/15 and 17/22 applied (corpus/, MH-695; 43/08 does not touch these articles), from the Government of FBiH's register pages; read on 2026-12-19. Related: the payment rulebook's tač. 3.3.10-3.3.11 (BIH-0608, BIH-0609, BIH-0612 concern the place of payment, not the shares).",
+  "found_in": "MH-695",
+  "found_at": "2026-12-19"
+}

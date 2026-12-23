@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1181",
+  "title": "Director of a kindergarten in Zapadnohercegovački kanton: may be a person who meets the conditions for an educator, for whom viša education is enough (Zakon o predškolskom odgoju i naobrazbi čl. 34 st. 1, čl. 23 st. 2) vs must have visoka education in preschool education, pedagogy, special pedagogy or psychology (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 37 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 34 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "Za ravnatelja dječjeg vrtića može biti imenovana osoba koja ispunjava uvjete za odgojitelja ili stručnog suradnika te ima najmanje 5 godina radnog staža u odgojno-obrazovnoj djelatnosti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 37 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Direktor predškolske ustanove mora imati visoku stručnu spremu iz oblasti predškolskog odgoja, pedagogije, specijalne pedagogije ili psihologije. Izuzetno, za direktora predškolske ustanove može biti imenovan istaknuti, u praksi dokazani nastavnik predškolskog odgoja i obrazovanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i naobrazbi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/98",
+      "article": "čl. 23 st. 2",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/10/Zakon-o-predskolskom-odgoju-i-naobrazbi.pdf",
+      "quote": "odgojitelji djece od prve godine do polaska u osnovnu školu s višom stručnom spremom"
+    }
+  ],
+  "explanation": "Found in MH-866 (documentation/leads/mh-866-zzh-education.md). Same family as the certified BIH-0262, BIH-0342, BIH-0345 and BIH-0560. Addressee: whoever appoints the director. An educator needs viša education (čl. 23 st. 2), so čl. 34 st. 1 admits a director with viša education and five years of service. Witness: an educator with viša education and six years of ordinary service is appointed director. Doubts: (1) the framework exception for an 'istaknuti, u praksi dokazani nastavnik' covers some educators with viša education; the witness, with no distinction, is outside it; (2) čl. 23 st. 3 lets the minister set the kind of education, and a regulation (not read) could ask for more. Binding force: the framework law obliges the cantons' education authorities to apply its norms (čl. 3) and to align their laws within six months (čl. 51); whether the State could bind them in education is the constitutional question left open for the certified BIH-0341 to BIH-0347. Text: corpus/canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi (7/98, transcribed by hand from the gazette scan; its paragraphs carry no numbers and are counted by position; no amending act was found, but the lists of the older gazette years are incomplete, see its meta.json); corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini.",
+  "found_in": "MH-866",
+  "found_at": "2026-12-22"
+}

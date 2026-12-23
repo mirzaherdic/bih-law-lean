@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0465",
+  "title": "Recognition of a vježbenički staž done abroad: the minister's rješenje 'je konačno u upravnom postupku i protiv kojeg se može pokrenuti upravni spor' (ZP Zakon o zdravstvenoj zaštiti čl. 77a st. 2) vs 'Protiv Rješenja ... može se izjaviti žalba Drugostupanjskoj upravnoj komisiji Županije Posavske' (Pravilnik 9/13 on recognition of staž and exam abroad čl. 6 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 77a st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Županijski ministar zdravstva utvrđuje rješenjem priznavanje vježbeničkog staža iz stavka 1. ovoga članka koje je konačno u upravnom postupku i protiv kojeg se može pokrenuti upravni spor."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima i načinu priznavanja vježbeničkog staža i stručnog ispita zdravstvenih djelatnika sa završenom višom i srednjom stručnom spremom koji je obavljen i položen u inozemstvu",
+      "gazette": "Narodne novine Županije Posavske 9/13",
+      "article": "čl. 6 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2013/Narodne Novine NN Broj 9-13.pdf)",
+      "quote": "Protiv Rješenja iz stava 1. ovog članka može se izjaviti žalba Drugostupanjskoj upravnoj komisiji Županije Posavske u roku od 15 dana od dana prijema."
+    }
+  ],
+  "explanation": "Proved in MH-577 on the reading stated here; cross-checked in MH-582 (below). Situation: a nurse who finished secondary nursing school in Croatia (diploma recognised) and did the internship there asks the minister of health of the Županija Posavska in 2026 to recognise it; the minister recognises only part of it (law čl. 77a st. 1 'u cijelosti ili djelomice', rulebook čl. 7 st. 1). Why it collides: under law čl. 77a st. 2 the minister's rješenje on recognising the vježbenički staž 'je konačno u upravnom postupku i protiv kojeg se može pokrenuti upravni spor'; under the FBiH Zakon o upravnom postupku, which binds cantonal bodies (čl. 1 st. 1), a rješenje 'konačno u upravnom postupku' is one 'protiv kojeg se ne može izjaviti redovno pravno sredstvo (žalba)' (čl. 12), and only a law may exclude the appeal (čl. 11 st. 1), as čl. 77a st. 2 does. Rulebook čl. 6 st. 2, adopted under čl. 77a st. 5, says of the same rješenje: 'može se izjaviti žalba Drugostupanjskoj upravnoj komisiji Županije Posavske u roku od 15 dana od dana prijema'. The rulebook allows what the law forbids (permission against duty); lex specialis and posterior do not reach across ranks of the same canton (unsettled_of_rank_ne). Readings: 'konačno u upravnom postupku' is read with ZUP čl. 12 as excluding the appeal; the rulebook's rješenje (čl. 6 st. 1) is the law's (čl. 77a st. 2), the rulebook regulating that very recognition. Doubts: none on the texts; whether the commission would in practice reject such an appeal depends on the administrative procedure law, which follows the law's qualification. The rulebook's appeal against the later rješenje on admission to the professional exam (čl. 8 st. 4) is not the law's recognition of an exam passed abroad (čl. 77a st. 3-4) and is not claimed. Date: čl. 77a was inserted by 1/13 čl. 8 (in force in February 2013) and is unchanged by 13/19 and 7/26; the rulebook (9/13) entered into force on the eighth day after 20 November 2013 and has no amending act: both govern together since then. Controls in the module: no collision for a health worker with university education, whom the rulebook does not cover (no_collision_university), or for a request made before the rulebook (čl. 10, no_collision_earlier_request). Cross-checked in MH-582 (BihLaw.Findings.Bih0465CrossCheck.conflict; GenuineConflict, unsettled_of_rank_ne; controls no_collision_university, no_collision_earlier_request), written from the claim and the articles before the first module was opened. Certified: both modules prove the conflict on a health worker with secondary education whose traineeship done abroad the minister recognises by rješenje after the rulebook entered into force. Both read law čl. 77a st. 2 'konačno u upravnom postupku' with Zakon o upravnom postupku čl. 12 as excluding the appeal (encoded as a duty: no appeal), rulebook čl. 6 st. 2 'može se izjaviti žalba' as a permission, and the rulebook's rješenje (čl. 5 st. 1, čl. 6 st. 1) as the law's, for workers of higher and secondary education. Differences, none of which removes the collision: (1) the second left out the rulebook's transitional čl. 10 (requests made before it are decided under the earlier rules) when written blind; the first is right to have it as an exception of the rulebook's permission, and it was added to the second after the comparison (earlierRequest, control no_collision_earlier_request), the proof unchanged but for the extra hypothesis. (2) The second gives the education level as three values (university, higher, secondary), the first as one flag; the same scope. (3) The first also cites ZUP čl. 11 st. 1 (only a law may exclude the appeal); the second rests on čl. 12 alone. The same conclusion.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0465",
+    "theorem": "BihLaw.Findings.Bih0465.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0465CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0465CrossCheck.conflict",
+      "issue": "MH-582"
+    }
+  }
+}

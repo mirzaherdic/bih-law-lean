@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0520",
+  "title": "Minister to adopt the rulebook on leasing agricultural land in Republic ownership 'у року од шест мјесеци од дана ступања на снагу овог закона' (RS Zakon o poljoprivrednom zemljištu čl. 78 item ђ), added by 5/12 to the 93/06 lead-in): the six months ended on 4 April 2007, almost five years before the duty existed (31 January 2012)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "article": "čl. 78",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_poljoprivrednom_zemljistu_2.zip",
+      "quote": "Министар ће у року од шест мјесеци од дана ступања на снагу овог закона донијети прописе: … ђ) Правилник о условима и начину давања у закуп пољопривредног земљишта у својини Републике"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о пољопривредном земљишту",
+      "gazette": "Službeni glasnik Republike Srpske 93/06, 86/07, 14/10, 5/12, 58/19, Službeni glasnik BiH (U-8/19), 119/21, 106/22",
+      "article": "čl. 83",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_poljoprivrednom_zemljistu_2.zip",
+      "quote": "Овај закон ступа на снагу осмог дана од дана објављивања у “Службеном гласнику Републике Српске”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Minister on 31 January 2012, when 5/12 entered into force, with no rulebook on the conditions and manner of leasing agricultural land in Republic ownership",
+    "why_impossible": "5/12 čl. 21 added the item (then е), relettered ђ) by 58/19 čl. 29) under the lead-in of čl. 78, whose period runs 'од дана ступања на снагу овог закона'; the act entered into force under čl. 83 on the eighth day after its publication in Službeni glasnik Republike Srpske 93/06 on 26 September 2006 (meta.json), i.e. 4 October 2006, so the six months ended on 4 April 2007; the duty exists only from 5/12 (published 23 January 2012, in force on the eighth day, 31 January 2012), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "Edits '5/12 čl. 21' in scripts/corpus/amendments/rs-zakon-o-poljoprivrednom-zemljistu.json: the lead-in's 'Министарство ће' becomes 'Министар ће' and a new last item 'е) Правилник о условима и начину давања у закуп пољопривредног земљишта у својини Републике' is added; 58/19 čl. 29 deleted item а) and relettered the rest, so the item is now ђ). 5/12 was applied from its gazette page (meta.json); it has no period of its own for the item. The BIH-0410 shape: an item added under a lead-in whose period runs from the original act. 5/12 also moved items а)–д) from the Ministry to the Minister; those duties existed since 2006 and are not recorded. The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Whether the rulebook was adopted after 31 January 2012 is not verified (it is not in corpus/). Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Proved in MH-558 on the literal reading (Lean BihLaw.Findings.Bih0520). The lead-in of čl. 78 is the text of 93/06 (5/12 čl. 21 only changed its 'Министарство ће' to 'Министар ће'), so the BIH-0410 shape: one lead-in names one day, the act's entry into force (čl. 83, eighth day after 93/06 of 26 September 2006: 4 October 2006). The rulebook's legal basis, čl. 59 st. 4 ('Министар доноси правилник којим се прописују услови и начин давања у закуп пољопривредног земљишта у својини Републике.'), is in the text 5/12 čl. 11 wrote when it replaced čl. 59 whole (edit '5/12 čl. 11'); no edit of 86/07 or 14/10 touches čl. 59, and the 93/06 article, read in MH-558 in the Assembly's adopted text that is the corpus's base source (Zakon_o_poljoprivrednom_zemljistu_2.zip, meta.json), gave the decisions on leasing to the Government and named no rulebook. Lean: 93/06 in force on 4 October 2006 and 5/12 (adopted 15 December 2011, Broj: 01-2019/11; published 23 January 2012; meta.json) in force on 31 January 2012 are proved as addDays 8; the six months (plusMonths of BIH-0409) ran to 4 April 2007. The item governs the minister on any day from 31 January 2012; complying means that a minister who already has the rulebook needs nothing, and otherwise that it is adopted on a calendar day no later than the last day of the six months and not before čl. 59 st. 4 was adopted by the National Assembly (15 December 2011). `defect` proves the duty impossible for the minister on 31 January 2012 without the lease rulebook. Control `amendingLaw_meetable`: counted from 5/12's entry into force (to 31 July 2012) the duty can be met. Cross-check (MH-569, BihLaw.Findings.Bih0520CrossCheck): written from the claim in MH-569 and the articles in corpus/ before this module, the explanation or the FINDINGS.md entry were read, committed building on its own (commit 'MH-569: Blind cross-check modules'), then compared. Both prove `defect : ImpossibleDuty` on the same reading (the lead-in of čl. 78 is 93/06's text; 'овог закона' is the act, in force 4 October 2006 under čl. 83; the six months end on 4 April 2007; 5/12, published 23 January 2012, in force 31 January 2012), with the same addressee (the minister; no other condition, no exception; the other items of čl. 78 left out by both), the same witness class (the minister on 31 January 2012 without the lease rulebook; each witness falls under the other's applies), the same compliance condition up to its floor, and the same control (counted from 5/12, to 31 July 2012, meetable). Differences, none of which changes the result: (1) the floor here is the Assembly's adoption of 5/12 (15 December 2011), resting on čl. 59 st. 4 as 5/12 čl. 11 wrote it (the cross-check checked the edit '5/12 čl. 11' and the paragraph in corpus/ afterwards: 'Министар доноси правилник којим се прописују услови и начин давања у закуп …'); the cross-check did not use čl. 59 and takes 31 January 2012 as the floor from the witness (no rulebook on that day). The floor here is the better one; both fall after 4 April 2007. (2) The cross-check proves the defect for any count of the six months ending before 31 January 2012 and any count up to a year. (3) Day in scope here, in the compliance condition there. Certified on the literal reading, as BIH-0409, BIH-0410, BIH-0421 and BIH-0429.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0520",
+    "theorem": "BihLaw.Findings.Bih0520.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0520CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0520CrossCheck.defect",
+      "issue": "MH-569"
+    }
+  },
+  "found_in": "MH-543",
+  "found_at": "2026-12-17"
+}

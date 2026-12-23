@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0871",
+  "title": "Split of a subject's 100 points between coursework and the final exam: the study programme sets it, with pre-exam obligations at no less than 30 and no more than 70 points (Kanton 10 Zakon o visokom obrazovanju čl. 138 st. 4) vs every subject carries 70 points earned during teaching and 30 on the final exam (čl. 138 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 138 st. 4",
+      "quote": "Studij skim programom utvrđuje se odnos bodova stečenih u predispitnim obvezama i na ispitu, s tim da predispitne obveze ne mogu iznositi manje od 30 ni više od 70 bodova."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 138 st. 5",
+      "quote": "Svaki predmet ukupno nosi 100 obrazovnih bodova, koje student kroz aktivnost tijekom nastave ostvaruje 70, a na završnom ispitu 30 obrazovnih bodova"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 138 st. 7",
+      "quote": "na obvezni završni ispit izlazi student koji je tijekom nastave ostvario od 40.0 do 70.0 %"
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). ('Studij skim' is the file's slip for 'Studijskim'.) Addressees: the faculty or art-teaching council that adopts a study programme with the senate's prior consent (čl. 130 st. 1; the programme fixes the manner of examination for each subject), and the institution grading under it. St. 4 lets the programme set the split, pre-exam obligations between 30 and 70 points; st. 5 gives every subject 70 points from activity during teaching and 30 on the final exam, without qualifier, and st. 7's frame (40.0 to 70.0 % during teaching to sit the final exam) matches st. 5. Witness: a programme adopted in 2026 gives a subject 50 pre-exam points and 50 on the final exam: st. 4 allows it, st. 5 requires 70/30. Since 70/30 honours both, this is a permission against a duty. With st. 4's lower range (30–39 pre-exam points) no student could reach st. 7's 40.0 %, as the BIH-0565 remark notes. Priority: one act, one article, equal scopes, no clause: unsettled within the act. Twin of BIH-0794 (ŽZH); shape of the certified BIH-0565 (Posavski) and BIH-0758 (SBK). Doubts: st. 5 may be read as describing a model split; 'predispitne obveze' and 'aktivnost tijekom nastave' are read as the same points (st. 3 'prati se kontinuirano tijekom nastave' supports it).",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

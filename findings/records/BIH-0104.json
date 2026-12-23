@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0104",
+  "title": "Heads of a bank's control functions: persons performing control functions may not be persons in a special relationship with the bank (Odluka o sistemu internog upravljanja čl. 39 st. 2) vs the bank must appoint heads of control functions (čl. 39 st. 3), who are key function holders (čl. 2 st. 1 tač. mm) and so persons in a special relationship (ZoB čl. 2 tač. v podtač. 5)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o sistemu internog upravljanja u banci",
+      "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+      "article": "čl. 39 st. 2",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+      "quote": "Lica koja obavlјaju poslove kontrolnih funkcija ne mogu biti lica u posebnom odnosu sa bankom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o sistemu internog upravljanja u banci",
+      "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+      "article": "čl. 39 st. 3",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+      "quote": "Banka je obavezna imenovati lica odgovorna za rad kontrolnih funkcija, odnosno rukovodioce."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o sistemu internog upravljanja u banci",
+      "gazette": "Službene novine Federacije BiH 39/21, 35/25",
+      "article": "čl. 2 st. 1 tač. mm",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_sistemu_internog_upravljanja_u_banci_uo_12_05_21_bos_final_uVz.pdf",
+      "quote": "Nosioci ključnih funkcija su lica koja nisu članovi organa banke, ali imaju značajan utjecaj na poslovanje banke i uključuju rukovodioce kontrolnih funkcija"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 2 tač. v podtač. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "član nadzornog odbora, član uprave banke, nosilac klјučnih funkcija banke, prokurista banke i članovi uže porodice tih lica"
+    }
+  ],
+  "explanation": "A bank appoints a head of its risk-management function, as čl. 39 st. 3 requires (also ZoB čl. 83 st. 4). By the decision's own definition the head of a control function is a key function holder (čl. 2 st. 1 tač. mm), and the law makes every key function holder a person in a special relationship with the bank (ZoB čl. 2 tač. v podtač. 5, a definition the decision adopts, čl. 2 st. 2). The head performs control-function work, which čl. 39 st. 2 forbids to persons in a special relationship. Appointing breaches st. 2, not appointing breaches st. 3. One act, neither paragraph narrower than the other. The law itself uses the narrower 'lica povezana sa bankom' for control functions (ZoB čl. 85 st. 5); a purposive reading of st. 2 as 'other' special relationships (owners, board members, their family) removes the collision, which is why the severity is low. Text: Odluka o sistemu internog upravljanja u banci 39/21 with 35/25 as in corpus/. Formalized in MH-336 (BihLaw.Findings.Bih0104.conflict) on the literal reading: the decision does not define 'lica u posebnom odnosu sa bankom', so it takes the law's list (čl. 2 st. 2), which includes every key function holder (ZoB čl. 2 tač. v podtač. 5); the decision's own definition makes heads of control functions key function holders (čl. 2 st. 1 tač. mm, restating the law's criterion of čl. 2 tač. aa); heads perform the function's work (čl. 39 st. 5 groups the head with the unit's employees; čl. 40 st. 3, 5 make heads submit and sign its reports). Both paragraphs bind every bank, in one article: unsettled_within_act. The purposive reading (special relationships other than the one the control function itself creates) reads the defined term against both definitions, so it is noted as the likely practical resolution of a drafting slip, not taken as the reading of the text. Cross-check (MH-337, BihLaw.Findings.Bih0104CrossCheck.conflict, written and committed before this module was opened): same literal reading (čl. 2 st. 2 takes the law's 'lica u posebnom odnosu', podtač. 5 names key function holders, tač. mm makes heads of control functions key function holders, meeting the law's tač. aa), same conditions (a bank seated in the Federation with the Agency's licence, čl. 1 st. 2), same priority result (`unsettled_within_act`). Differences: the cross-check also covers a head who is a member of the management or supervisory board (not a key function holder under tač. mm or aa, but in podtač. 5 directly as 'član nadzornog odbora, član uprave banke'), so the conflict does not depend on the head being outside the bank's organs; it models the other staff's special relationships as a free field of the conduct instead of fixing them as absent. Neither changes the result. Both note that ZoB čl. 85 st. 5 uses the narrower 'lica povezana sa bankom' for persons appointed to control functions; the purposive reading stays the likely practical resolution, hence the low severity. No condition either leaves out removes the conflict. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0104",
+    "theorem": "BihLaw.Findings.Bih0104.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0104CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0104CrossCheck.conflict",
+      "issue": "MH-337"
+    }
+  }
+}

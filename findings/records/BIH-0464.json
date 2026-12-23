@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0464",
+  "title": "Temporary suspension of private practice: permitted for illness or another justified reason, with notice to the Ministry only if absent more than 30 working days (ZP Zakon o zdravstvenoj zaštiti čl. 95 st. 1) vs an offence to suspend work 'bez rješenja nadležnog tijela' (čl. 123 tač. 7, citing čl. 95 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 95 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "Zdravstveni djelatnici koji obavljaju privatnu praksu mogu privremeno obustaviti rad zbog bolesti, vojne obveze ili drugog opravdanog razloga."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 95 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "O toj činjenici dužni su izvijestiti Županijsko ministarstvo, ako su odsutni više od 30 radnih dana u tijeku godine."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Narodne novine Županije Posavske 6/03, 1/13, 13/19, 7/26",
+      "article": "čl. 123 tač. 7",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2000-2009/2003/Broj 6-03.doc, 2010-2019/2013/Narodne Novine NN Broj 1-13.pdf, 2010-2019/2019/Narodne novine ŽP broj 13_.pdf, 2026/Narodne novine ŽP br. 7.pdf)",
+      "quote": "privremeno obustavi rad bez rješenja nadležnog tijela (članak 95. stavak 1.);"
+    }
+  ],
+  "explanation": "Proved in MH-614 on the reading stated here (Reading.notice); on the other reading there is no collision. Found in MH-541. Situation: in 2026 a doctor of private general practice in Orašje falls ill and closes his surgery for ten working days, his only absence that year; he notifies nobody (not required for 30 working days or fewer) and the Ministry issues no rješenje. Why it collides: čl. 95 st. 1 permits a private health worker to suspend work for illness, military service or another justified reason, and asks for a notice to the Županijsko ministarstvo only for absences over 30 working days in a year; čl. 123 st. 1 tač. 7 makes it an offence (500 to 2,000 KM) to suspend work 'bez rješenja nadležnog tijela (članak 95. stavak 1.)', which states the prohibition it sanctions. The one suspension is allowed by the one and forbidden by the other. One act, so lex posterior does not apply; the conditions cross (a practitioner with no ground and no rješenje is under the prohibition only, a sick one with a rješenje under the permission only), so neither is lex specialis; no exception or deferring clause: unsettled_within_act_of_incomparable (theorem conflict). The collision also holds for a 40-day absence notified before the Ministry decides (collide_long_notified). Dates: čl. 95 and čl. 123 are the 6/03 text, untouched by 1/13, 13/19 and 7/26. Readings (the issue asked whether every suspension needs a rješenje): on Reading.notice, taken, st. 1 permits the suspension on its grounds alone and st. 2 ('Županijsko ministarstvo će utvrditi postoje li razlozi za privremenu obustavu rada i o tome donijeti rješenje') is the Ministry's duty to check once it learns of it: st. 1 names no rješenje, its own notice duty arises only above 30 working days, so the Ministry need not learn of a shorter absence and cannot decide on it, and illness begins without notice. On Reading.priorDecision every suspension needs a prior rješenje and st. 1 permits suspension only once decided; for it speaks čl. 123 tač. 7 itself, citing st. 1 as the rule broken. On that reading nothing collides anywhere (no_collision_priorDecision), but a practitioner who falls ill suddenly and has no rješenje may not suspend at all, a different defect not claimed here. 'drugog opravdanog razloga' is left out of the model (an open term the Ministry decides; it only widens the permission); 'nadležno tijelo' is read as the Županijsko ministarstvo of čl. 95 st. 2. Doubts: the reading of st. 2 decides the finding; 'privremena obustava' might also be read as a formal status distinct from short absences, but st. 1 itself measures it by days of absence. Severity low. Cross-checked in MH-617 (BihLaw.Findings.Bih0464CrossCheck.conflict; GenuineConflict, unsettled_within_act; controls withRjesenje_honours_both, settled_if_offence_covers_every_suspension), written from the claim and the articles before the first module was opened. Certified: both modules read čl. 95 st. 1 as permitting a temporary suspension for illness or military service with no rješenje (the notice duty arising only above 30 working days, st. 2's rješenje following a notice: the first module's Reading.notice), read čl. 123 st. 1 tač. 7 as the prohibition of suspending work without a rješenje of the competent body, leave 'drugog opravdanog razloga' out of the situation type for both norms alike, and use the same witness (a private doctor ill for ten working days, no notice, no rješenje). Difference in the priority proof, which the reader should know: the first module puts the existence of a rješenje in the situation, so the offence governs any private practitioner without one and the scopes cross (unsettled_within_act_of_incomparable); the cross-check puts the rješenje in the conduct and reads the offence's citation '(članak 95. stavak 1.)' as giving it the suspension of čl. 95 st. 1 (same conditions, unsettled_within_act). Both prove the collision genuine. The cross-check also proves that if the rješenje is conduct and the offence is read as covering every suspension whatever the reason, the permission is strictly narrower and lex specialis settles the collision (settled_if_offence_covers_every_suspension): on that combination the offence would reach only suspensions without a ground of čl. 95 st. 1. That reading is not taken because the offence cites čl. 95 st. 1 as the provision it enforces, so it was written for the very suspensions st. 1 allows; it is recorded as a doubt next to Reading.priorDecision. Smaller difference: the cross-check makes the notice above 30 working days part of what the permission allows, the first module a separate duty; the witness needs no notice either way.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0464",
+    "theorem": "BihLaw.Findings.Bih0464.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0464CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0464CrossCheck.conflict",
+      "issue": "MH-617"
+    }
+  }
+}

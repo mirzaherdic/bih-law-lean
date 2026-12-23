@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0477",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 93 st. 10 excludes the new-employment incentive for employees for whom the taxpayer uses a benefit or subsidy under other regulations, a condition Zakon o porezu na dobit čl. 37 st. 1 does not set.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 37 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Porezni obveznik ima pravo na porezno priznati rashod u visini dvostrukog iznosa bruto-plaće isplaćene novoprimljenim zaposlenima ukoliko ispunjava sljedeće uvjete i to:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 93 st. 10",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Porezni poticaj iz člana 37. Zakona se ne primjenjuje na novozaposlene radnike za koje porezni obveznik koristi povlasticu ili subvencije po osnovu drugih propisa."
+    }
+  ],
+  "explanation": "Proved in MH-595 on the readings stated here. Found in MH-541. Situation: a company employs a previously unemployed person full time on a 12-month contract; the person never worked for the company or a related person, and the company pays the whole gross salary itself. For that person it uses a benefit under another regulation that reimburses no part of the salary (an employment programme or a relief). Why it collides: law čl. 37 st. 1 gives the right to deduct twice the gross salary 'isplaćene novoprimljenim zaposlenima' under its two conditions, which hold; the law has no clause against combining the incentive with other benefits (čl. 36 st. 8, one incentive per period, speaks only of čl. 36's own two). Rulebook čl. 93 st. 10: 'Porezni poticaj iz člana 37. Zakona se ne primjenjuje na novozaposlene radnike za koje porezni obveznik koristi povlasticu ili subvencije po osnovu drugih propisa.' The rulebook forbids what the law allows (permission against duty); bylaw against law, no clause yields (unsettled_of_rank_ne). The 'isplaćena' question: the dative 'isplaćene novoprimljenim zaposlenima' names the person paid; the salary is the one the employer pays under the employment contract, and a subsidy reimbursing part of it is paid to the employer by someone else, so it does not make the salary paid by anyone but the employer. The words answer the question that way, and collide_with_salary_subsidy shows the collision for a salary co-financing subsidy on that reading; but the proof of conflict does not rest on it, since the witness's benefit reimburses nothing of the salary and st. 10 excludes it too ('povlasticu ili subvencije', any benefit for the worker). On the contrary reading (only the part the employer bears is 'isplaćena') the collision would shrink for salary subsidies to the subsidised part, and remain for every other benefit. Delegation: čl. 60 st. 1 (procedures for using incentives, other questions of application) does not carry a further condition of the right; it does not matter for the collision (lex superior names the law). Dates: st. 10 is the 88/16 text (printed there as st. 8; 94/19 čl. 6 inserted st. 7 and 39/26 čl. 2 st. 8, each renumbering it; no amending act words it); law čl. 37 is the 15/16 text; both govern since 2016. Controls in the module: no_collision_without_other_benefit, no_collision_short_contract, no_collision_if_employed_before. Cross-check (MH-596): a second module written without reading this one (BihLaw.Findings.Bih0477CrossCheck) proves the same conflict. Same conditions: a profit taxpayer of the Federation, a newly hired employee paid a gross salary, a contract of at least 12 months full time (tač. a), not employed by the taxpayer or a related person in the previous five years (tač. b); the rulebook's prohibition stated only for such employees for whom the taxpayer uses a benefit or subsidy under other regulations. Same readings: čl. 37 st. 1 a permission, čl. 93 st. 10 a duty not to claim, čl. 36 st. 8 limited to čl. 36's own incentives (the cross-check also notes rulebook čl. 98 st. 2, which allows the čl. 37 incentive together with one of čl. 36, not a subsidy under other regulations); bylaw against law, unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) this module separates a benefit that reimburses part of the salary (coversSalary) and proves the conflict without it, a salary subsidy on the reading that the employer still pays the salary (collide_with_salary_subsidy); the cross-check does not draw the distinction and its witness (an employment subsidy under another regulation) is either case, so its proof stands on this module's witness too; (2) field names and the split of tač. a into months and full time differ. Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0477",
+    "theorem": "BihLaw.Findings.Bih0477.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0477CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0477CrossCheck.conflict",
+      "issue": "MH-596"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0276",
+  "title": "Lektor at a university: elected for five years 'with re-election without limit' (USK Zakon o visokom obrazovanju 26/24 čl. 96 st. 1 tač. e) vs 'bez mogućnosti reizbora' (state Okvirni zakon o visokom obrazovanju čl. 33 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "article": "čl. 96 st. 1 tač. e",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "quote": "Period na koji se bira akademsko osoblje na univerzitetu je: e) lektor – na period od pet godina s mogućnošću ponovnog izbora bez ograničavanja broja izbora;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Period na koji se bira akademsko osoblje na univerzitetu je: … - lektor na period od pet godina bez mogućnosti reizbora;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju na području Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 26/24",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf",
+      "article": "čl. 139 st. 2",
+      "quote": "Započeti izbor u zvanje nastavnika, saradnika i profesora emeritusa prema propisima koji su važili do dana stupanja na snagu ovog Zakona okončat će se prema tim propisima, u roku od šest mjeseci od dana stupanja na snagu ovog Zakona."
+    }
+  ],
+  "explanation": "Proved in MH-633 (BihLaw.Findings.Bih0276.conflict, GenuineConflict; conflict_third for a later election), in the shape of the certified BIH-0324 (RS). Cross-checked in MH-634 (BihLaw.Findings.Bih0276CrossCheck.conflict : GenuineConflict), see 'Cross-check (MH-634)' below. Found in MH-474. Addressee: the senate of a university in the canton, which elects the academic staff (USK 26/24 čl. 79 st. 2 tač. h), and the lektor. USK čl. 96 st. 1 tač. e: a lektor is elected 'na period od pet godina s mogućnošću ponovnog izbora bez ograničavanja broja izbora', a permission to re-elect any number of times. State čl. 33 st. 1: 'lektor na period od pet godina bez mogućnosti reizbora', a prohibition (as BIH-0324 reads it, certified twice). The minimum conditions for the title are the same (a second-cycle degree: USK čl. 91 st. 1 tač. c, state čl. 28). Transitional: USK čl. 139 st. 2 (elections begun under the earlier rules finish under them) is encoded as an exception of the cantonal permission; st. 1 keeps titles until their terms end; st. 4 to 6 concern re-elections under an authentic interpretation of the earlier law and do not reach a lektor first elected under 26/24. Witness: a lektor for English at a faculty of the University of Bihać, first elected under 26/24 in 2025, whose five-year term ends in 2030 and who applies in the competition for the same title; the cantonal law allows his re-election, the framework forbids it. Controls: no_collision_first (a first election), no_collision_begunEarlier. Reading: framework čl. 33 st. 1 fixes the term and re-election itself; čl. 63 st. 2 leaves to the cantons only 'pitanja … koja nisu regulirana ovim zakonom'. Binding force and priority: framework čl. 63 st. 1 (cantonal laws 'uskladit će se s odredbama ovog zakona'); the cantonal act sets its standards 'u skladu sa relevantnim odredbama i principima Okvirnog zakona' (čl. 1 st. 2). Two legal orders, no clause of either act ordering them: unsettled_of_order_ne. Whether the State could bind the cantons in higher education is a constitutional question the module does not decide, as in BIH-0324. Text: 26/24, original; state law 59/07 with 59/09 (as consolidated in corpus). Cross-check (MH-634): certified. The second formalization (BihLaw.Findings.Bih0276CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict: USK čl. 96 st. 1 tač. e as a permission to re-elect a lektor at a university, with čl. 139 st. 2 (elections begun under the earlier rules) as its exception; state čl. 33 st. 1 'bez mogućnosti reizbora' as a prohibition of that re-election; the same witness (a lektor first elected under 26/24 whose five-year term ends, the re-election begun under 26/24); the same priority argument (two legal orders, neither yielding; čl. 63 st. 2 leaves to the cantons only what the framework does not regulate: unsettled_of_order_ne). Differences, none of which removes the collision: (1) the second adds to the cantonal permission that the candidate meets the conditions for the title (čl. 91 st. 1 tač. c) and of čl. 95 st. 3 (50% of the conditions for the higher title on election to the same title), which only narrows it and holds in the witness; the first leaves them out. (2) The first counts earlier elections (and proves the conflict at a fourth election too, conflict_third); the second marks the election as a re-election. Both have the first election as a control. Both formalizations take the same readings.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0276",
+    "theorem": "BihLaw.Findings.Bih0276.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0276CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0276CrossCheck.conflict",
+      "issue": "MH-634"
+    }
+  }
+}

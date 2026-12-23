@@ -1,0 +1,66 @@
+{
+  "id": "BIH-0286",
+  "title": "Director of a preschool institution: five years' experience and a teaching, economic or legal degree (USK Zakon o predškolskom odgoju i obrazovanju čl. 65 st. 3) vs three years' experience and a teaching degree (Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XII st. 1)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 65 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Za direktora predškolske ustanove može biti imenovano lice koje, pored općih uvjeta, u pogledu stručne spreme ima VI ili VII stepen stručne spreme odnosno I, II i III ciklus bolonjskog visokoobrazovnog procesa ili ekvivalent nastavničkog, ekonomskog ili pravnog usmjerenja odnosno ispunjava uvjete stručne spreme stručnog saradnika iz oblasti pedagogije, specijalne pedagogije ili psihologije i ima najmanje pet godina radnog iskustva u struci."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/18, 31/21, 26/22, 25/25",
+      "article": "čl. XII st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5b926791e8532_27.pdf",
+      "quote": "Za direktora predškolske ustanove može biti imenovano lice koje pored općih uvjeta ima i višu ili visoku školu nastavnog smjera i najmanje tri godine radnog iskustva u struci."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 65 st. 6",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Izuzetno, za direktora predškolske ustanove može biti imenovan istaknuti, u praksi dokazani nastavnik/profesor predškolskog odgoja i obrazovanja i ima najmanje pet godina radnog iskustva na poslovima u nastavi ili na pedagoško-psihološkim poslovima ili drugim poslovima stručnog saradnika"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 96 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Do donošenja Pedagoških standarda i normativa iz člana 35. ovog Zakona primjenjivat će se postojeći Pedagoški standardi i normativi za predškolski odgoj i obrazovanje"
+    }
+  ],
+  "explanation": "Proved in MH-646 (BihLaw.Findings.Bih0286.conflict, GenuineConflict). Found in MH-474. Addressee: the governing board appointing the director of a public preschool institution (law čl. 65 st. 1), and the founder of a private one. Law 5/26 čl. 65 st. 3: the director may be a person with a VI or VII degree or a Bologna cycle 'nastavničkog, ekonomskog ili pravnog usmjerenja', or meeting the conditions for a pedagogue, special pedagogue or psychologist, 'i ima najmanje pet godina radnog iskustva u struci'. Standards čl. XII st. 1 (27/18, kept in application by law čl. 96 st. 2 until new standards are adopted): 'višu ili visoku školu nastavnog smjera i najmanje tri godine radnog iskustva u struci'. Witness: a preschool teacher with a VII degree and four years' experience applies for director of a public kindergarten; the standards allow the board to appoint the candidate; the law forbids it (five years). The other way, a lawyer with five years' experience meets the law and not the standards; the permission of the law and the standards' condition then clash too, but the law prevails by rank. The law is later (2026) and higher; the standards date from 2018, before the 5/26 law, which ended the application of the earlier preschool laws (3/97 with amendments and 8/10, čl. 96 st. 1). Priority: law against bylaw: `superior` names the law as the norm to apply but does not settle the collision (docs/method.md), and specialis and posterior do not reach across ranks (`unsettled_of_rank_ne`). The pair with the state framework law (čl. 37 st. 2) is BIH-0262. Doubt: law čl. 96 st. 2 keeps the old standards in application 'do donošenja' of new ones without saying 'where not contrary to this law'; a certify session may read the rank rule as making the old standards' director clause simply inapplicable, which is the `superior` outcome and still a finding under docs/method.md. Text: law 5/26, original; standards 27/18 with 31/21, 26/22 and 25/25 applied (čl. XII as in corpus). Reading taken in MH-646: the law's 'može biti imenovano' in čl. 65 st. 3 closes the circle of who may be appointed, because st. 6 opens with 'Izuzetno' and admits, as an exception, an outstanding preschool teacher st. 3 does not cover; an exception presupposes a closed rule. So the law forbids appointing a candidate who meets neither st. 3 nor st. 6, and both need at least five years. The standards' identical words, with no exception and no 'samo', are read as BIH-0262 (certified) read the law's: a permission. Whether both are only necessary conditions (which could be met together by a teaching graduate with five years) is so answered: the law's is closed, the standards' is a permission, and the collision is the standards allowing what the law forbids. Witness: a preschool teacher with a VII level degree in preschool education (a teaching orientation, 'nastavnog smjera'), the general conditions and four years' experience in a kindergarten: the standards allow the appointment, the law forbids it (conflict_outstanding: even an outstanding teacher of st. 6 with four years). The opposite case (a lawyer or economist with five years) is no collision on this reading, the standards' clause forbidding nothing. Law čl. 42 st. 1 tač. c (diploma 'utvrđen ovim Zakonom ili Pedagoškim standardima') concerns the diploma, not the years of experience. Priority: unsettled_of_rank_ne (law against the bylaw it keeps in application, čl. 96 st. 2). Control: no_collision_five_years. Cross-check (MH-650): certified. The second formalization (BihLaw.Findings.Bih0286CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict with the same conditions: the law's čl. 65 st. 3 as an exhaustive eligibility rule (general conditions; VI or VII level, a Bologna cycle or equivalent of teaching, economic or legal orientation, or the expert associate's qualification in pedagogy, special pedagogy or psychology; and five years in the profession), with st. 6 ('Izuzetno') admitting a prominent preschool teacher with five years; the standards' čl. XII st. 1 as a permission (general conditions, 'viša ili visoka škola' of teaching orientation read as the VI/VII level, three years in the profession); the same witness class (a teaching degree and four years); the same priority argument (unsettled_of_rank_ne). Differences, none of which removes the collision: (1) the second writes st. 6 as an Exception of the law's norm, with its qualities ('istaknuti, u praksi dokazani … da se ističe svojim radom …') as an OpenTerm and the years in teaching or expert associate work as their own number; the first folds st. 6 into the law's compliance condition with the qualities as a Bool and one number of years. Neither theorem needs the qualities: both witnesses have four years and st. 6 needs five (the first shows it with conflict_outstanding, the second by the exception failing on the years). (2) The second adds to the standards' scope that no new standards under čl. 35 have been adopted (čl. 96 st. 2 keeps the 2018 standards only until then; control no_collision_new_standards); the first leaves it to the situation (none adopted to 28/26, the act's meta). (3) The second also proves conflict_reverse on the reading that the standards' clause sets eligibility conditions too (a lawyer with ten years: the law allows, the standards forbid); the first does not take that reading, reading 'može biti imenovano' in the standards as a permission only, as the second's main theorem does. The first's note that the general conditions of čl. 42 st. 1 tač. c ('odgovarajuću diplomu, odnosno stepen stručne spreme utvrđen ovim Zakonom ili Pedagoškim standardima') concern the diploma, not the years, was checked in corpus and holds.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0286",
+    "theorem": "BihLaw.Findings.Bih0286.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0286CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0286CrossCheck.conflict",
+      "issue": "MH-650"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "istaknuti, u praksi dokazani nastavnik/profesor predškolskog odgoja i obrazovanja … da se ističe svojim radom, sposobnostima organizacije odgojno-obrazovnog rada o čemu posjeduje mjerljive pokazatelje",
+      "article": "Zakon o predškolskom odgoju i obrazovanju čl. 65 st. 6",
+      "decided_by": "the body that appoints the director (the governing board of a public institution, the founder of a private one, čl. 65 st. 1 and 7)",
+      "why": "an evaluation the law leaves to the appointing body; used only in the cross-check module's exception (st. 6), which fails on the years in the witness, so neither conflict theorem depends on it"
+    }
+  ]
+}

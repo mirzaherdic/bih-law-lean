@@ -1,0 +1,94 @@
+{
+  "id": "BIH-0540",
+  "title": "ECTS of a study of medicine: the first-cycle study of the medical group of sciences is valued up to 360 ECTS (Okvirni zakon o visokom obrazovanju čl. 5 st. 3) vs integrated studies of medicine and dentistry are valued at least 360 ECTS, with no ceiling (RS Zakon o visokom obrazovanju čl. 16 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 3",
+      "quote": "Iz odredbi stava 1. ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje do 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 16 st. 6",
+      "quote": "Izuzetak od st. 2. i 5. ovog člana su integrisane studije koje se izvode kao jedinstveni studijski program koji obuhvata prvi i drugi ciklus studija i vrednuje se sa najmanje 300 ECTS bodova, odnosno integrisani studiji medicine i stomatologije koji se vrednuju sa najmanje 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "Visoko obrazovanje organizira se u tri ciklusa: … prvi ciklus vodi do akademskog zvanja završenog dodiplomskog studija [the degree of Bachelor] ili ekvivalenta, stečenog nakon najmanje tri i najviše četiri godine redovnog studija nakon sticanja svjedočanstva o završenoj srednjoj školi"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "drugi ciklus vodi do akademskog zvanja magistra ili ekvivalenta, stečenog nakon završenog dodiplomskog studija, traje jednu ili dvije godine, a vrednuje se sa 60 odnosno 120 ECTS bodova, i to tako da u zbiru s prvim ciklusom nosi 300 ECTS bodova"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 2",
+      "quote": "Jedan semestar studija nosi 30 ECTS bodova u svakom ciklusu."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "article": "čl. 16 st. 7",
+      "quote": "Studije trećeg ciklusa izvode se nakon akademskog studija drugog ciklusa, odnosno integrisanog studija"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 2",
+      "quote": "Sva pitanja iz oblasti visokog obrazovanja koja nisu regulirana ovim zakonom regulirat će se zakonima na nivou Republike Srpske i kantona."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-573 on reading (a) below (BihLaw.Findings.Bih0540.conflict, on Reading.medicalStudy; genuine: state law against entity law, unsettled_of_order_ne; on reading (c) no_collision_notRegulated proves there is no collision in any situation; control value360_meets_both: the common 360-ECTS programme meets both norms on either reading). Situation: a study programme of medicine in Republika Srpska entered after secondary school, and whether it is one integrated programme covering the first and second cycle. Conduct: its ECTS value. RS čl. 16 st. 6 'najmanje 360' read as a permission of every value at or above 360 (as BIH-0329 reads 'najmanje'). Framework čl. 5 st. 3 'do 360' read as a duty of at most 360; the collision holds also if 'do 360' is only the bound of the exemption, because a study above 360 falls back under st. 1 and st. 2 (at most four years of 30-ECTS semesters, 240), so 'at most 360' is the weaker duty and the witness breaks both. Witness: an integrated study of medicine of thirteen 30-ECTS semesters, 390 ECTS. The module was written without opening BihLaw.Findings.Bih0329CrossCheck (conflict_medicine). The finding rests on reading (a); reading (c), the čl. 63 st. 2 reading, removes it, and a cross-check that takes (c) rejects the finding with no_collision_notRegulated. Split from BIH-0329 in MH-556 (the medicine part of MH-144 framework lead 23, found in MH-146; certified there for the semester and the third cycle only). Addressee: a university in Republika Srpska adopting an integrated study programme of medicine (senate, RS čl. 54 st. 1 tač. 5), and the bodies licensing and accrediting it. What each provision says: the framework organises higher education in three cycles (čl. 5 st. 1): a first cycle of at least three and at most four years of full-time study after secondary school, a second cycle that with the first carries 300 ECTS, and a third; a semester carries 30 ECTS in every cycle (st. 2); st. 3 exempts from st. 1 'studij medicinske grupe nauka u prvom ciklusu koji se vrednuje do 360 ECTS bodova'. RS čl. 16 st. 6 makes an exception from st. 2 and 5 (first and second cycle) for integrated studies, one study programme covering the first and the second cycle, valued at least 300 ECTS, and integrated studies of medicine and dentistry, valued at least 360; the act names no ceiling. Witness: an RS university adopts an integrated study of medicine of thirteen semesters of 30 ECTS, 390 ECTS in all. RS čl. 16 st. 6 (and st. 1, 'najmanje 30' a semester) permits it; the framework forbids it. Reading taken (a): the framework knows no integrated studies; st. 3 names the study of medicine entered after secondary school ('u prvom ciklusu': the cycle one enters first) and takes it out of the three-cycle frame of st. 1 because it is longer than a first cycle (st. 1 allows four years, st. 2 thirty ECTS a semester, so at most 240). An RS integrated study of medicine is that study: one programme from secondary school to the degree, with the third cycle after it (RS čl. 16 st. 7; the framework does not say what its third cycle follows). On (a) the 390-ECTS study is forbidden whether 'do 360' is read as a ceiling of its own (a duty: at most 360) or only as the bound of the exemption: a study above 360 is not exempted, falls back under st. 1 and st. 2, and a first cycle of four years of 30-ECTS semesters cannot carry 390. Reading (b): the integrated study is a first plus a second cycle of st. 1, so its sum is 300 (second indent, 'u zbiru s prvim ciklusom nosi 300'). Then RS st. 6 collides more widely (the RS floor of 360 is itself above 300, and the general integrated floor 'najmanje 300' allows 310, the pattern of BIH-0328), and 390 is forbidden too; a mixed reading on which st. 3 exempts the medical part and a second cycle follows it on top is not in the text (st. 3 values the medical study itself). The witness 390 collides on (a) and on (b). Reading (c), which removes the collision: integrated studies are a matter the framework does not regulate, left to RS law by čl. 63 st. 2. Against it: čl. 5 st. 1 says higher education 'organizira se u tri ciklusa', which leaves no fourth kind of study, and st. 3 is the framework's own rule for the medical study after secondary school, so its ECTS value is regulated; RS's name for the study does not take it out of the framework. A certify session should state (a) and give (c) as the reading on which no collision exists. Doubts a certify session must weigh: (1) reading (c) above. (2) Whether dentistry belongs to the 'medicinska grupa nauka' (the framework does not define it; čl. 10 st. 2 lists the field 'biomedicina i zdravstvo'): the witness is a study of medicine, so the finding does not rest on it. (3) Low weight: the RS floor equals the framework's 360, so the common six-year 360-ECTS programme meets both; how many RS programmes exceed 360 is not known. (4) The State's competence to bind entity higher-education law, as for BIH-0328 and BIH-0329: no provision in corpus ranks the framework above entity law; the framework binds on its own terms (čl. 63 st. 1), and čl. 63 st. 2 leaves to RS law only what the framework does not regulate. Priority rules considered: specialis and posterior do not reach across legal orders; neither text has an express clause yielding to the other; a proof would use unsettled_of_order_ne, as BIH-0329. Proof so far: BihLaw.Findings.Bih0329CrossCheck.conflict_medicine (MH-546) proves the pair on reading (a), with an integrated study of dentistry of 390 ECTS as witness; it was written as a cross-check of BIH-0329, not as this finding's first module, and it is not this finding's `lean`. The certify session writes BihLaw/Findings/Bih0540.lean; the later cross-check session must not open that module or the Medicine section of BihLaw/Findings/Bih0329CrossCheck.lean before its own module builds. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. RS law as in corpus: 67/20 with 107/24 applied by hand (MH-240), checked against both gazette pages, not an official consolidated text; 107/24 did not change čl. 16. Cross-checked in MH-579 (BihLaw.Findings.Bih0540CrossCheck.conflict; GenuineConflict, unsettled_of_order_ne; controls both_honoured_at_360, no_collision_other), written from the claim and the articles before this finding's first module and the Medicine section of BihLaw.Findings.Bih0329CrossCheck were opened. Certified: three formalizations made independently (MH-546 conflict_medicine, MH-573 and MH-579) now prove the pair, all on reading (a). Both modules compared here read framework čl. 5 st. 3 'do 360 ECTS bodova' as a duty of at most 360 and RS čl. 16 st. 6 'najmanje 360 ECTS bodova' as a permission of every value at or above 360; both take the RS integrated study of medicine, entered after secondary school, as the framework's 'studij medicinske grupe nauka u prvom ciklusu' (the second on the same ground, found independently: the framework has no integrated study, so the six-year study of medicine is in its terms this first-cycle study, and the value of a study programme is a matter st. 3 regulates, so čl. 63 st. 2 does not hand it to RS law); both use a study of medicine of 390 ECTS (thirteen semesters of 30) as witness and note that 360 itself meets both. Differences, none of which removes the collision: (1) the first encodes the reading as a parameter and proves reading (c) collision-free (no_collision_notRegulated); the second encodes reading (a) in its situation flags (medicalGroup, firstCycleStudy for the framework; integrated and the discipline for RS) and sets them in the witness. (2) The second adds the theological exceptions (framework čl. 65 st. 1, RS čl. 150 st. 1) and lets the RS norm reach dentistry, which the first leaves out of its situation type; the witness is medicine in both. (3) The first adds that the collision survives if 'do 360' is only the bound of the exemption (above 360 the study falls back under st. 1 and st. 2, at most 240); the second notes that st. 2 (30 a semester) does not decide the pair since 390 = 13 x 30. Doubt that stays with the certification: reading (c), on which the framework does not govern integrated studies at all and no_collision_notRegulated holds; neither session takes it. The State-competence doubt is decided by neither module.",
+  "found_in": "MH-556",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0540",
+    "theorem": "BihLaw.Findings.Bih0540.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0540CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0540CrossCheck.conflict",
+      "issue": "MH-579"
+    }
+  }
+}

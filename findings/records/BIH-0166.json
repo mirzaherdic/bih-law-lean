@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0166",
+  "title": "Private practice may suspend work and needs a ruling only after 30 working days (FBiH Zakon o zdravstvenoj zaštiti čl. 173 st. 1, 3, 4, 6) vs a fine for suspending work without the cantonal minister's ruling (čl. 229 st. 1 tač. 8)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 173 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Zdravstveni radnici koji obavljaju privatnu praksu mogu privremeno obustaviti rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 173 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "O toj činjenici zdravstveni radnik obavezan je obavijestiti nadležnog kantonalnog ministra, ako je odsutan više od 30 radnih dana neprekidno u toku godine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 173 st. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Zdravstveni radnik obavezan je podnijeti zahtjev za privremenom obustavom rada najkasnije u roku od osam dana od isteka roka iz stava 3. ovog člana"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 229 st. 1 tač. 8",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Novčanom kaznom od 300,00 do 1.500,00 KM biće kažnjen za prekršaj privatni zdravstveni radnik ako: … 8) privremeno obustavi rad bez rješenja nadležnog kantonalnog ministra (član 173. ovog zakona);"
+    }
+  ],
+  "explanation": "Rejected in MH-451 (see rejected_reason). The candidate's analysis (MH-127): Who: a health worker in private practice in the Federation. Witness: a private doctor falls ill and stops work for 20 working days (or for 35 working days, having filed the request on day 33 and the minister not having ruled yet). čl. 173 st. 1 and 2 allow private health workers to suspend work temporarily (for illness among other reasons). The duties attached to it start only beyond 30 working days of continuous absence: notice to the cantonal minister (st. 3) and a request within eight days after that period (st. 4); the minister then rules (st. 6). So a suspension of up to 30 working days, and the days until the request is due and decided, are lawful with no ruling. čl. 229 st. 1 tač. 8 makes it an offence (300 to 1 500 KM, and under st. 2 a ban of up to six months) for a private health worker to 'privremeno obustavi rad bez rješenja nadležnog kantonalnog ministra'. In the witness situation the suspension is permitted by čl. 173 and its description in čl. 229 tač. 8 is met word for word. No 'izuzetno' or 'osim' clause links them; neither is special to the other. Doubts for the certify session: (1) the bracket '(član 173. ovog zakona)' may be read as limiting the offence to suspensions in breach of čl. 173 (a reconciling reading the certifier must weigh; the Brčko act words the same offence 'privremeno obustavi rad suprotno članu 147', which shows the reconciled wording is possible but is not the FBiH text); (2) whether a short absence (čl. 171 'odsutnosti') is a 'privremena obustava' at all; čl. 173 st. 2 lists illness as a ground for suspension and st. 3 counts absence, so the two seem to be the same thing. If the bracket reading prevails, reject with that reason. Text: not an official consolidated text, 46/10 with 75/13 applied (75/13 replaces only čl. 53).",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "rejected_reason": "Proved in Lean (MH-451): BihLaw.Findings.Bih0166.compatible (and no_genuine). Read literally, čl. 229 st. 1 tač. 8 fines every suspension without the cantonal minister's ruling: a doctor ill for 20 working days, of whom čl. 173 asks nothing (literal_collides), and every worker who complies with čl. 173 to the letter, absent more than 30 working days and having filed the request in time, until the ruling comes, since the request is due only after 30 working days (st. 3–4) and the ruling follows it (st. 6) (literal_punishes_compliance). With its bracket '(član 173. ovog zakona)', which names the provision breached as the other points of čl. 229 st. 1 do (tač. 6 '(član 171. ovog zakona)', tač. 7 'postupi suprotno odredbi člana 172.'), tač. 8 sanctions a suspension without the ruling čl. 173 calls for: beyond 30 working days with no request in time, or after a refusal; čl. 171 ('u slučaju odsutnosti ili privremene obustave rada') also tells a short absence from a suspension. Read so, čl. 173 read in full and tač. 8 never collide (compatible). The literal reading would punish the conduct čl. 173 prescribes, so the bracket reading is the act's.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0166",
+    "theorem": "BihLaw.Findings.Bih0166.compatible"
+  }
+}

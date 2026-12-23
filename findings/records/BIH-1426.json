@@ -1,0 +1,63 @@
+{
+  "id": "BIH-1426",
+  "title": "Head of a body in Unsko-sanski kanton to employ the next candidate from the reserve list when an employee (namještenik) fails the three-month probation (USK Zakon o državnoj službi čl. 78 st. 5), although that list is kept for three months from the day the employment decision became final, before which no probation can start (čl. 77 st. 3, 4)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "article": "čl. 78 st. 5",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "quote": "rukovodilac organa državne službe prima u radni odnos sljedećeg najuspješnijeg kandidata sa rezervne liste iz člana 77. stav (4) ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "article": "čl. 77 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "quote": "predstavljaju rezervnu listu uspješnih kandidata i ta lista se čuva tri mjeseca od dana konačnosti rješenja o prijemu namještenika, a najduže do isteka probnog rada"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "article": "čl. 78 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "quote": "Namještenici koji se primaju u radni odnos putem javnog oglasa podliježu obavezi probnog rada koji traje tri mjeseca."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "article": "čl. 77 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "quote": "Namještenik stupa na posao nakon što rješenje o prijemu u radni odnos postane konačno."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+      "article": "čl. 78 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab380a97e5_14.pdf",
+      "quote": "ako je ocjena ne zadovoljava u tom slučaju donosi rješenje o prestanku radnog odnosa tom namješteniku"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the employment decision became final on 1 March, the employee started on 5 March, served the whole three-month probation and was dismissed after 5 June for an unsatisfactory grade",
+    "why_impossible": "čl. 78 st. 5 asks for a candidate from the list of čl. 77 st. 4, but that list is kept three months from the day the decision became final (to 1 June), and the probation starts only after that day and lasts three months, so when it has run its course there is no list to employ from"
+  },
+  "explanation": "Found in MH-984. The Unsko-sanski counterpart of the like candidate for Tuzlanski kanton (MH-979). Addressee: the head of a state service body. The candidates who met the conditions but were not employed form the reserve list, kept three months from the day the employment decision became final 'a najduže do isteka probnog rada' (čl. 77 st. 4). The employee starts work only after the decision is final (čl. 77 st. 3) and is on probation for three months (čl. 78 st. 1). If the grade is unsatisfactory, the head ends the employment, after obtaining the opinion of the union or the mediator (čl. 78 st. 4), and 'prima u radni odnos' the next candidate from that list (st. 5). Situation: the decision becomes final on 1 March, the employee starts on 5 March, serves the whole probation to 5 June, is graded unsatisfactory and dismissed after that; the list was kept until 1 June. The probation cannot run its course within the life of the list, because it starts later and lasts as long. The duty can be met only if the grade is given and the employment ended before the three months are over, which čl. 78 does not require. Doubts: (1) čl. 77 st. 4 may be read as a rule on keeping the document, so that a candidate can still be called after it; against this, 'najduže' sets an upper limit and čl. 78 st. 5 refers to that list; (2) 'a najduže do isteka probnog rada' may be read as extending the list to the end of the probation, and then a decision on its last day still finds it; as worded it limits the three months. Civil servants: the reserve list of čl. 40 st. 4 has no period, so čl. 41 st. 4 raises no such question. Severity low: the head can advertise the post again.",
+  "found_in": "MH-984",
+  "found_at": "2026-12-23"
+}

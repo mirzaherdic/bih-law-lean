@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0300",
+  "title": "Transfer after the parents move: a pupil who transfers to another school under RS Zakon o srednjem obrazovanju i vaspitanju čl. 84 st. 7 must pass the subject difference by 30 April of the current school year or lose regular status (čl. 84 st. 11), which a pupil who transfers after 30 April cannot do",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 84 st. 11",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Učenici iz st. 3, 4, 6. i 7. ovog člana obavezni su da polože razliku predmeta najkasnije do 30. aprila tekuće školske godine, a ako razliku predmeta ne polože do tog roka, gube status redovnih učenika."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 84 st. 7",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Škola će omogućiti prelazak učenika iz škole i nastavak školovanja u drugoj školi ako je mjesto u kojem se nalazi škola postalo mjesto prebivališta roditelja učenika"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 84 st. 9",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Učeniku iz stava 7. ovog člana dozvoliće se nastavak školovanja u drugoj školi, ako u mjestu u koje učenik prelazi ne postoji škola koju je prethodno pohađao, uz obavezu da položi ispite iz predmeta koji nisu bili zastupljeni u školi iz koje dolazi."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 84 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Učenik, odnosno roditelj može u toku školovanja podnijeti zahtjev za prelazak u drugu školu radi završavanja početog školovanja."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o srednjem obrazovanju i vaspitanju",
+      "gazette": "Službeni glasnik Republike Srpske 41/18, 35/20, 92/20, 55/23, 59/26",
+      "article": "čl. 48 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20srednjem%20obrazovanju%20i%20vaspitanju_la.zip",
+      "quote": "Školska godina traje od 1. septembra do 31. avgusta naredne kalendarske godine."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A pupil in the second grade of an agricultural school in town A. On 10 May 2027 his parents register their permanent residence (prebivalište) in town B, which has no agricultural school, only a technical school with other subjects. On the parents' request (čl. 84 st. 1) the pupil transfers to the technical school in B in the second half of May 2027; the school must enable it (čl. 84 st. 7) and he must pass exams in the subjects his old school did not teach (čl. 84 st. 9). He is a pupil 'iz st. 7' with a subject difference, so čl. 84 st. 11 governs him.",
+    "why_impossible": "čl. 84 st. 11 requires the difference to be passed 'najkasnije do 30. aprila tekuće školske godine', and the current school year is 1 September 2026 to 31 August 2027 (čl. 48 st. 1). The transfer, and so the difference the receiving school sets, arises only after 30 April 2027; on no day up to 30 April was he that school's pupil or the difference fixed. No conduct meets the deadline, and the same paragraph attaches the loss of regular status to missing it."
+  },
+  "explanation": "Formalized and proved in MH-505 (BihLaw.Findings.Bih0300.defect : ImpossibleDuty). Situation: a pupil who transfers under čl. 84 st. 7, whether there is a subject difference (st. 9), the day the parents' residence moved, and whether the minister has issued an order under čl. 80 st. 11 setting other dates for the exam. Days are YYYYMMDD keys. Duty: čl. 84 st. 11 for pupils of st. 7 with a difference. Exception: an order under čl. 80 st. 11 (the difference exams are dopunski exams, čl. 80 st. 1 tač. 5 and st. 7); whether an order exists is a fact, and the witness has none. 'tekuće školske godine' is the school year in progress on the day of the move (čl. 48 st. 1), so the deadline is 30 April of that school year (deadlineOf). Compliance is what st. 11 asks and what the act makes possible: the difference passed no later than that 30 April, and not before the move, since only the move makes him a pupil of st. 7 and fixes the difference (the subjects of the new school 'koji nisu bili zastupljeni u školi iz koje dolazi', st. 9; exams set by the new school's teachers' council, st. 2). Witness: the parents move on 10 May 2027 to a town without an agricultural school; the deadline is 30 April 2027; no day is both. Controls: a move on 10 March 2027 can be complied with (meetable_before_deadline), an autumn move runs to 30 April of the next year (autumn_move_deadline), and impossible_only_after_deadline shows the defect arises only for moves after 30 April. Doubts of the candidate: (1) reading 'tekuće školske godine' as the next school year for a late transfer: not taken, the words name the year in progress; (2) the minister's order is the exception above, so the defect holds where no order is made; (3) st. 11 is worded as a duty ('obavezni su da polože'); (4) extramural schooling (čl. 97 st. 2) softens the effect, not the impossibility; (5) a bylaw cannot extend a statutory date. Candidate's analysis (MH-146): Addressees: the pupil who transfers (and his parent, who files the request), and the receiving school, whose teachers' council examines the difference. What each provision requires: čl. 84 st. 1 lets a pupil or parent request a transfer 'u toku školovanja', with no time limit. čl. 84 st. 7 obliges the school to enable transfer and continuation in another school when the parents' residence moves to the place of that school; st. 9 allows continuation in a school of another kind where the place has no school of the kind the pupil attended, 'uz obavezu da položi ispite iz predmeta koji nisu bili zastupljeni'. čl. 84 st. 11 obliges the pupils of st. 3, 4, 6 and 7 to pass the subject difference by 30 April of the current school year, failing which they lose regular status. Witness: see defect.situation. A move registered after 30 April and a transfer in May or June are ordinary (families move at any time; čl. 85 st. 1 completes the transfer within eight days of the ispisnica). For the pupils of st. 3, 4 and 6 the rule works: they change after completing the first or second grade ('poslije završenog prvog, odnosno drugog razreda'), so the 30 April deadline falls in the following school year. Only st. 7 lets the transfer happen in the middle of the year, and for a transfer after 30 April the deadline has already passed. Priority rules considered: an impossible duty needs no partner. čl. 84 st. 2 (dopunski exams 'u rokovima i na način utvrđen odlukom nastavničkog vijeća') is the general rule; st. 11 is the special one for the pupils it names and fixes the outer date itself, so the council cannot set a later date. No provision excepts late transfers: čl. 77 st. 8–9 (illness) concern the popravni exam, čl. 80 st. 11 lets the minister set other exam dates only in an emergency or 'drugim opravdanim slučajevima' by order (a doubt below). Doubts a certify session must weigh: (1) 'tekuće školske godine' might be read as the school year in which the pupil can still sit the exams, so a late transfer runs to 30 April of the next school year; the words point to the year in progress (čl. 48 st. 1). (2) čl. 80 st. 11 lets the minister, with the Government's consent, set other exam dates 'u drugim opravdanim slučajevima' by order: if that reaches the difference exams of one pupil, compliance becomes possible but depends on an order; the paragraph speaks of the exams of čl. 80 st. 1, which include the dopunski exam (st. 7). That would make the defect depend on an open term ('drugim opravdanim slučajevima', decided by the minister). (3) Losing regular status may be read as a consequence, not a duty; but st. 11 is worded as a duty ('obavezni su da polože'). (4) The pupil keeps a route: under čl. 97 st. 2 a person under 18 who lost regular status may continue as an extramural pupil. That softens the effect, not the impossibility. (5) The bylaws (Pravilnik o ocjenjivanju učenika u nastavi i polaganju ispita, čl. 78 st. 11) were not read for this candidate (readers D1/D2); they cannot extend a statutory date. Text: čl. 48 and 84 as in 41/18; no amending act changed them (amendments 35/20, 92/20, 55/23, 59/26 applied by hand as recorded in meta.json). Not an official consolidated text. Cross-check (MH-511): a second module written without reading this one (BihLaw.Findings.Bih0300CrossCheck.defect : ImpossibleDuty) proves the same impossible duty. Same duty (čl. 84 st. 11 for a pupil of st. 7 with a subject difference, st. 9), same exception (a minister's order under čl. 80 st. 11), same reading of 'tekuće školske godine' (the school year in progress, čl. 48 st. 1) and the same compliance condition: passed by 30 April of that year and not before the event that makes the difference exist. Differences, none of which changes the result: (1) the floor of compliance is the move of the parents' residence here and the request to transfer (čl. 84 st. 1, which must follow the residence certificate of st. 7) there; the request comes no earlier than the move, so the cross-check's floor is later and its witness class (requests after 30 April) contains this module's (moves after 30 April); this module's weaker floor is the better one, as the impossibility then holds without relying on when the request is made. Each witness falls under the other's applies (move 10 May 2027, request 12 May 2027). (2) The cross-check counts days within the school year (1 September = day 0, with February's length as a field) instead of YYYYMMDD keys; both give 30 April 2027 as the deadline for the witness. (3) The cross-check also encodes st. 9's condition that the new place has no school of the kind the pupil attended, and that the request falls within the school year; the witness meets both, so this module's wider scope is harmless. Both prove the control that a pupil whose move (request) falls by 30 April can comply (meetable_before_deadline; possible_by_deadline), so the defect is exactly the late transfers. Certified.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0300",
+    "theorem": "BihLaw.Findings.Bih0300.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0300CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0300CrossCheck.defect",
+      "issue": "MH-511"
+    }
+  }
+}

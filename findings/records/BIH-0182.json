@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0182",
+  "title": "Who pays for a family member's replacement health card: the insured person or the legal representative (Pravilnik o … elektronske zdravstvene kartice čl. 26 st. 2) vs the osiguranik (ZZO čl. 26 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+      "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+      "article": "čl. 26 st. 2",
+      "quote": "Трошкове израде нове картице након поништавања оштећене, украдене или изгубљене картице или у случају промјене личних података сноси осигурано лице или његов законски заступник."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о поступку утврђивања својства осигураног лица, вођењу података у матичној евиденцији и изгледу, садржају и поступку издавања и употребе електронске здравствене картице",
+      "gazette": "Službeni glasnik Republike Srpske 48/23, 72/23, 11/24, 52/25, 102/25",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik-utvrdjivanje-svojstva-osig-lica.pdf",
+      "article": "čl. 2 st. 2",
+      "quote": "Осигурано лице је осигураник, те члан породице или члан породичног домаћинства осигураника, као и друго лице којем се, у складу са Законом, обезбјеђује право на здравствену заштиту из обавезног здравственог осигурања."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2025/12/Zakon-o-obaveznom-zdravst_siguranju-22.pdf",
+      "article": "čl. 26 st. 4",
+      "quote": "Troškove izdavanja zdravstvene kartice snosi osiguranik, u slučaju izdavanja zdravstvene kartice za osiguranika, i u slučaju izdavanja zdravstvene kartice za osigurano lice."
+    }
+  ],
+  "explanation": "Formalized and proved in MH-437 (BihLaw.Findings.Bih0182.conflict, genuine by rank: unsettled_of_rank_ne); cross-checked in MH-442 (see the end). The law's duty is ZZO čl. 26 st. 4 (the osiguranik is charged, for his own card and for the card of an insured person), conditioned only on an established insured status; the rulebook's duty is čl. 26 st. 2 (for a new card after cancellation or a change of personal data, the insured person or the legal representative is charged, either honouring it). Persons are modelled by number (holder, osiguranik, legal representative). The witness is the adult wife of an employee, insured through him (ZZO čl. 19 st. 1, 4), with no legal representative. No collision for the osiguranik's own card (no_collision_own_card) or where the osiguranik is the holder's legal representative, as for a child (no_collision_rep_is_osiguranik). Doubt (1) answered: a new card of st. 2 is 'izdavanje' under ZZO čl. 26 st. 4 (the rulebook's own čl. 26 st. 3 calls the st. 2 cards 'издавање'; its čl. 27 st. 1 has one request 'за издавање или замјену'). Doubt (2) answered: 'snosi' names the person the Fund charges, since both acts say the Fund charges ('se naplaćuju', ZZO čl. 26 st. 3; 'Фонд наплаћује', rulebook čl. 26 st. 3–4), and for the osiguranik's own card the law can mean nothing else. Lex superior names the law (law_prevails) but does not settle. Candidate analysis (MH-426): Addressee of both: the Health Insurance Fund of RS when it charges for a new card that replaces a damaged, stolen or lost card or follows a change of personal data. The law puts the cost of issuing a card on the osiguranik (the contributor, ZZO čl. 14 st. 1), expressly also where the card is for an insured person insured through the osiguranik ('i u slučaju izdavanja zdravstvene kartice za osigurano lice', čl. 26 st. 4). The bylaw puts the cost of such a new card on 'осигурано лице или његов законски заступник' (čl. 26 st. 2), and 'осигурано лице' includes the osiguranik's family and household members (bylaw čl. 2 st. 2, as ZZO čl. 14 st. 2). Witness: the adult spouse of an employee, insured as a member of the employee's close family (ZZO čl. 19 st. 1, 4), loses the card and asks for a new one (bylaw čl. 28 st. 2, čl. 27 st. 1). Under the law the employee bears the cost; under the bylaw the spouse does. For an osiguranik's own card, or a child whose legal representative is the osiguranik, the two agree; for an adult family member they name different debtors, and the Fund cannot charge the cost to both or to either without breaking the other rule. No priority rule settles it: the law gives the bylaw no power over the cost (čl. 26 st. 5), and lex superior decides without settling. Doubts for certify: (1) whether a replacement card is 'izdavanje' in the sense of čl. 26 st. 4 (ZZO čl. 106 says 'izdavanja/zamjene'; the bylaw's own st. 3 calls the st. 2 cards 'издавање'); if replacement were outside st. 4, the law would be silent and the bylaw free. (2) Whether 'snosi' in the law fixes the debtor towards the Fund or only the final bearer of the cost within the family. Related: BIH-0180 and BIH-0181, same article. Text: ZZO as in corpus/ (not an official consolidated text: 93/22 with 132/22 and 67/26 applied by hand, MH-341); bylaw 48/23 with 72/23 and 52/25 applied (čl. 2 and čl. 26 st. 2 unchanged since 48/23; Cyrillic transcribed by hand, MH-416). Cross-check (MH-442): BihLaw.Findings.Bih0182CrossCheck, written from the claim and corpus/ before this module was opened, proves the same genuine conflict by rank (unsettled_of_rank_ne) with the same witness class: an adult family member of an osiguranik, insured through the osiguranik, with no legal representative, getting a new card in a case of rulebook čl. 26 st. 2. Both modules model persons by number (holder, osiguranik, legal representative) and the conduct as the one person who bears the cost, read the rulebook's 'осигурано лице или његов законски заступник' as allowing either, and prove the same two controls (the osiguranik's own card; a holder whose legal representative is the osiguranik). Same conditions: the law's duty needs only an established insured status, for the osiguranik's card and an insured person's card, first or new; the rulebook's duty needs an established status and a case of st. 2. Differences, none of which changes the result: the cross-check's situation records how the holder is insured (as osiguranik or as a family member, ZZO čl. 14 st. 2), and its law duty requires one of the two, which every case of the type meets, so the scopes cover the same cases; the first module cites ZZO čl. 19 for the spouse's family insurance, the cross-check čl. 14 st. 2 only. Certified.",
+  "found_in": "MH-426",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0182",
+    "theorem": "BihLaw.Findings.Bih0182.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0182CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0182CrossCheck.conflict",
+      "issue": "MH-442"
+    }
+  }
+}

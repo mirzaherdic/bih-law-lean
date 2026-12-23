@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0980",
+  "title": "Educators in preschool institutions of Zeničko-dobojski kanton: a VI-level (viša) qualification in preschool education suffices (Zakon o predškolskom odgoju i obrazovanju čl. 42 st. 2) vs educators working with children must hold a higher (visoka) qualification in preschool education (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 54 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/26",
+      "article": "čl. 42 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7856",
+      "quote": "Odgajatelji koji rade u predškolskoj ustanovi trebaju imati najmanje VI stepen stručne spreme iz oblasti predškolskog odgoja i obrazovanja ili završeno visoko obrazovanje najmanje prvog ciklusa Bolonjskog sistema studiranja s najmanje 180 ECTS bodova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 54 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Stupanjem na snagu ovog zakona, odgajatelji koji rade s djecom u odgojno-obrazovnom procesu moraju imati visoku stručnu spremu u oblasti predškolskog odgoja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 54 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Odgajatelji koji imaju više od 20 godina staža sa višom i srednjom školskom spremom mogu ostati u odgojno-obrazovnom procesu do odlaska u penziju."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 54 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Prijelazni period za zaposlene s neodgovarajućom stručnom spremom regulira se zakonom koji utvrde nadležne obrazovne vlasti."
+    }
+  ],
+  "explanation": "Found in MH-841; the shape of the certified BIH-0263 (Unsko-sanski kanton). Addressee: a preschool institution that employs an educator. ZDK čl. 42 st. 2 accepts 'najmanje VI stepen stručne spreme iz oblasti predškolskog odgoja i obrazovanja'; framework čl. 54 st. 1 requires 'visoku stručnu spremu u oblasti predškolskog odgoja'. Framework st. 2 lets only educators with more than 20 years 'sa višom i srednjom školskom spremom' stay, which shows that viša (VI) does not meet st. 1. Witness: in 2026 a kindergarten in Zenica employs, after a public competition, an educator who completed a two-year pedagogical academy (VI, preschool education) and has five years of service. Doubts: (1) the heading of čl. 54 speaks of a transitional period, but st. 1 is a standing requirement; (2) st. 3 leaves a transition for employees with unsuitable qualifications to the cantonal law, and čl. 42 st. 2 might be read as that, but it is a permanent rule on who may be employed; (3) the second alternative of čl. 42 st. 2 (any first cycle with 180 ECTS) can be read as naming no field; the finding does not rest on it. Text: corpus/canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju (12/26, no amendment). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+  "found_in": "MH-841",
+  "found_at": "2026-12-22"
+}

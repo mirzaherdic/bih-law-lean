@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0267",
+  "title": "Criteria for financing preschool institutions: adopted by the minister (USK Zakon o predškolskom odgoju i obrazovanju čl. 15 st. 3) vs adopted by the Government on the Ministry's proposal within six months (čl. 91 st. 1 tač. b)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 15 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Kriterije za finansiranje predškolskih ustanova na području Unsko-sanskog kantona donosi ministar u skladu sa Pedagoškim standardima i normativima."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 91 st. 1 tač. b",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Vlada će u roku od šest mjeseci od dana stupanja na snagu ovog Zakona, a na prijedlog Ministarstva obrazovanja, nauke, kulture i sporta Unsko-sanskog kantona donijeti: b) Kriterije za finansiranje predškolskih ustanova na području Unsko-sanskog kantona kojima se utvrđuju uvjeti i način finansiranja obaveznog predškolskog odgoja i obrazovanja (član 15. Zakona)."
+    }
+  ],
+  "explanation": "Formalized in MH-156 (BihLaw.Findings.Bih0267.conflict, GenuineConflict). Addressees: the minister and the Government of the Canton. Zakon o predškolskom odgoju i obrazovanju (5/26, original, not amended) čl. 15 st. 3: 'Kriterije za finansiranje predškolskih ustanova na području Unsko-sanskog kantona donosi ministar'. čl. 91 st. 1 tač. b: the Government 'će u roku od šest mjeseci … na prijedlog Ministarstva … donijeti … Kriterije za finansiranje predškolskih ustanova na području Unsko-sanskog kantona … (član 15. Zakona)'. Both are read as competence norms naming the body that adopts the one act. Witness: the criteria the law calls for, due after its entry into force (18 March 2026), are adopted: adopted by the minister they meet čl. 15 st. 3 and not čl. 91; adopted by the Government the reverse. The institutions' income must follow 'Kriterijima iz člana 15.' (fine under čl. 87 st. 1 tač. ee; inspection under čl. 39 st. 2 tač. e), so which act is valid matters. Priority: one act, no posterior; no express clause; the same act (the same scope), so specialis does not decide: unsettled_within_act. Read as lex specialis for the first criteria, čl. 91 would give them to the Government and later amendments to the minister; that reading is not taken, because čl. 91 tač. b names the act by čl. 15 st. 3's full title and cites '(član 15. Zakona)' as its basis (as tač. a cites čl. 15 for the standards that čl. 15 st. 4 gives the Government), so it states who adopts čl. 15's act rather than carving a case out of it, and čl. 91 st. 2 lists the minister's acts of the same six months without the criteria. The model restricts the situation to the criteria the law calls for, for both norms alike. Doubt: čl. 91 tač. b describes the criteria as those 'kojima se utvrđuju uvjeti i način finansiranja obaveznog predškolskog odgoja i obrazovanja'; read as a second, narrower act beside the minister's, both could exist. The module reads the clause as describing the one act it names, for the reasons above. Cross-check (MH-621): certified. The second formalization (BihLaw.Findings.Bih0267CrossCheck.conflict, written before the first module was opened) proves the same genuine conflict: the same norms (čl. 15 st. 3, the minister; čl. 91 st. 1 tač. b, the Government on the Ministry's proposal), both read as competence norms on who adopts the one act; the same witness (the adoption of the criteria čl. 15 provides for, due after the law's entry into force); the same priority argument (one act, the same scope, no clause: unsettled_within_act). Both sessions independently read the relative clause 'kojima se utvrđuju uvjeti i način finansiranja obaveznog predškolskog odgoja i obrazovanja' as describing the one act tač. b names by čl. 15 st. 3's full title and cites '(član 15. Zakona)', and both reject the reading of čl. 91 st. 1 tač. b as lex specialis for the first criteria for the same reasons (čl. 91 cites the articles that give each act its body, tač. a cites čl. 15 for the standards čl. 15 st. 4 gives the Government; čl. 91 st. 2 lists the minister's acts without the criteria). Differences, none of which removes the collision: (1) the second encodes in the conduct what the first leaves out as not touching who adopts ('u skladu sa Pedagoškim standardima i normativima', the six-month time limit, the Ministry's proposal as a flag); the clash rests on the adopter in both. (2) The first restricts the situation to the criteria the law calls for, for both norms; the second states the same restriction and proves the control the first gives in prose: with čl. 91 st. 1 tač. b confined to adoptions within the first six months it would be strictly narrower and settled over čl. 15 st. 3 by specialis (settled_transitional). The finding therefore rests on rejecting that reading, which both modules do for the reasons above; the doubt on the relative clause (a second, narrower act on compulsory preschool education) stays as the first session wrote it.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0267",
+    "theorem": "BihLaw.Findings.Bih0267.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0267CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0267CrossCheck.conflict",
+      "issue": "MH-621"
+    }
+  }
+}

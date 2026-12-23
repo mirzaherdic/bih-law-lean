@@ -15,6 +15,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(ROOT / "scripts"))
+import findings_store  # noqa: E402
 MAX = 5
 
 
@@ -59,16 +61,17 @@ def claim_lines(f: dict) -> list[str]:
 
 
 def body(ids: list[str], findings: dict | None = None) -> str:
-    """The issue body for `ids`; `findings` (id -> finding) defaults to findings/findings.json."""
+    """The issue body for `ids`; `findings` (id -> finding) defaults to all of them."""
     if findings is None:
-        findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
+        findings = {f["id"]: f for f in findings_store.load(ROOT)}
     dirs = corpus_dirs()
     out = ["Second, independent formalization of the findings below (`docs/method/cross-check.md`). "
            "A finding is `certified` only when two formalizations made independently both prove it (the conflict, "
            "or for a dead rule, an impossible duty or a definition defect the defect).", "",
            "**Do not open the first formalization before your own builds**: not `BihLaw/Findings/<Id>.lean`, not "
-           "the finding's `explanation` or `explanation_bs` in `findings/findings.json`, not its entry in "
-           "`FINDINGS.md`, and not the PR or `docs/progress.md` line of the issue that proved it. Work from the "
+           "the finding's `explanation` or `explanation_bs` (its file in `findings/records/`, or "
+           "`findings/findings.json`), not its entry in `FINDINGS.md`, and not the PR or `docs/progress.md` line "
+           "of the issue that proved it. Work from the "
            "claim and the articles' text below (read the whole articles and the definitions and scope articles "
            "they rely on, in `corpus/`).", ""]
     for i in ids:
@@ -109,7 +112,7 @@ def main() -> int:
         return 2
     sys.path.insert(0, str(ROOT / "scripts"))
     from check_findings import PROOF_PREDICATE
-    findings = {f["id"]: f for f in json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))}
+    findings = {f["id"]: f for f in findings_store.load(ROOT)}
     unknown = [i for i in ids if i not in findings]
     unprovable = [i for i in ids if i in findings and findings[i]["kind"] not in PROOF_PREDICATE]
     if unknown or unprovable:

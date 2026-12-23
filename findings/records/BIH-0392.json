@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0392",
+  "title": "Severance of a USK police officer dismissed as surplus with exactly 15 years of service: nine monthly salaries for '10-15 godina' (USK Zakon o policijskim službenicima čl. 92 st. 2) vs twelve for 'najmanje 15 godina' (čl. 92 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 92 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Policijski službenik koji ima 10-15 godina radnog staža ima pravo na otpremninu u iznosu od 9 mjesečnih plaća."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 92 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Otpremnina iz stava (1) ovog člana iznosi 12 mjesečnih plaća za policijske službenike koji imaju najmanje 15 godina radnog staža."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 92 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "U slučaju otpuštanja zbog viška policijskih službenika u skladu sa odredbama ovog Zakona, otpušteni policijski službenik ima pravo na otpremninu koja odgovara iznosu plaće koju je primao u vrijeme kada je proglašen viškom, obračunate za period od šest mjeseci."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+      "article": "čl. 97 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+      "quote": "Ukoliko je neko pravo iz radnog odnosa drugačije uređeno ovim Zakonom, kolektivnim ugovorom ili Zakonom o radu primjenjuje se za policijskog službenika najpovoljnije pravo."
+    }
+  ],
+  "explanation": "Rejected in MH-622 (see rejected_reason); the candidate as recorded: Addressee: the police body (Uprava policije) paying the severance of a police officer it dismisses as surplus (ZPS čl. 68 st. 5). čl. 92 st. 1: every officer so dismissed has a right to severance equal to six months of the salary received when declared surplus; st. 2: an officer 'koji ima 10-15 godina radnog staža' has a right to severance 'u iznosu od 9 mjesečnih plaća'; st. 3: the severance 'iz stava (1)' 'iznosi 12 mjesečnih plaća' for officers 'koji imaju najmanje 15 godina radnog staža'. Witness: an officer with exactly 15 full years of service (15 years and no day more) is declared surplus and dismissed. '10-15' read with both ends included and 'najmanje 15' both cover him: st. 2 fixes nine salaries, st. 3 twelve, and no payment is both. st. 1 against st. 2 and 3 is settled by specialis (their scopes are parts of st. 1's, and st. 3 names the severance 'iz stava (1)'); st. 2 against st. 3 is not: their scopes cross at 15 years only, one act, so neither posterior nor specialis decides (`unsettled_within_act_of_incomparable`). Doubts: (1) '10-15' may be read as from 10 to under 15 years, which removes the overlap; the text does not say, and the article measures service in whole years only where st. 3 says 'najmanje'; (2) čl. 97 st. 2 (added by 8/24) applies 'najpovoljnije pravo' where a right is regulated differently 'ovim Zakonom, kolektivnim ugovorom ili Zakonom o radu': read as also covering two provisions of the ZPS itself, it is an express rule for twelve salaries and settles the pair; read as speaking of the three sources against each other, it does not reach it. Severity low: one boundary year. čl. 92 not changed by 31/18 or 8/24 (both read). Text: 27/24 – prečišćeni tekst.",
+  "found_in": "MH-153",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0392",
+    "theorem": "BihLaw.Findings.Bih0392.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-622): BihLaw.Findings.Bih0392.not_genuine (Settled st. 3 over st. 2 by an express clause: BihLaw.Findings.Bih0392.settled). The collision is real on the inclusive reading of '10-15' (collide: an officer with exactly 15 years, nine salaries against twelve), and without a clause it would be genuine (unsettled_without_clause: one act, conditions that cross). But čl. 97 st. 2 decides it: 'Ukoliko je neko pravo iz radnog odnosa drugačije uređeno ovim Zakonom, kolektivnim ugovorom ili Zakonom o radu primjenjuje se za policijskog službenika najpovoljnije pravo.' Severance is a right from employment, and at 15 years it is regulated differently by this Law itself; the clause names this Law as one of the sources and does not require the difference to lie between two sources, so it applies the more favourable twelve salaries of st. 3 (st. 2 yields to st. 3). On the exclusive reading of '10-15' (under 15 years) the paragraphs never meet. Either way no defect."
+}

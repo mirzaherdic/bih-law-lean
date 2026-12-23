@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1150",
+  "title": "Time limit for recognising a foreign higher education document in Hercegovačko-neretvanski kanton: up to 90 days in especially complex cases (Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava čl. 15 st. 2) vs a decision on a party's request within 60 days at the latest, a special regulation being able only to shorten it (FBiH Zakon o upravnom postupku čl. 216 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/05",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BK7QDA93REW5GYZMCM3PS.pdf",
+      "quote": "U osobito složenim postupcima visokoškolska ustanova dužna je nostrifikaciju, odnosno ekvivalenciju okončati u roku od devedeset (90) dana od dana podnošenja zahtjeva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 216 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "nadležni organ je dužan donijeti rješenje i dostaviti ga stranci najkasnije u roku od 60 dana, ako posebnim propisom nije određen kraći rok"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 3",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužna su postupati i poduzeća (društva), ustanove i druga pravna lica kad u obavljanju javnih ovlasti"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o nostrifikaciji i ekvivalenciji inozemnih obrazovnih isprava",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/05",
+      "article": "čl. 14",
+      "url": "https://www.monkshnk.gov.ba/storage/propisi/01M48BK7QDA93REW5GYZMCM3PS.pdf",
+      "quote": "U postupku nostrifikacije odnosno ekvivalencije primjenjuju se odredbe Zakona o upravnom postupku"
+    }
+  ],
+  "explanation": "Found in MH-860. Addressee: the higher education institution that decides on recognition by a 'rješenje' (čl. 16, 18), exercising a public power, so ZUP čl. 1 st. 3 binds it. The cantonal law gives it 90 days in especially complex cases, that is, allows a decision on the 80th day. ZUP čl. 216 st. 2 requires decision and service within 60 days and yields only to a shorter period; ZUP čl. 2 lets only a special federal law depart from it, and čl. 1 st. 2 has cantonal procedural rules conform to it. Witness: a complex request filed on 1 March and decided on 20 May: in time under čl. 15 st. 2, late under ZUP, so that under ZUP čl. 216 st. 3 the party could already appeal as if refused. Doubts: (1) 'osobito složeni postupci' is an open term the institution decides; (2) čl. 14 applies ZUP 'ako ovim Zakonom nije drugačije određeno', an express reservation of the cantonal law in its own favour, which ZUP čl. 2 does not admit; (3) lex specialis would favour čl. 15, but ZUP itself says which departures it allows. Compare BIH-0917, where ZUP leaves room for another time limit; here it does not. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava (5/05, the Ministry's typed copy, not the gazette page).",
+  "found_in": "MH-860",
+  "found_at": "2026-12-22"
+}

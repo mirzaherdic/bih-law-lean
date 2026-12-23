@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0482",
+  "title": "Pravilnik o primjeni Zakona o porezu na dohodak (FBiH) čl. 65 st. 1 (with čl. 66 st. 1 and čl. 67 st. 4) makes a resident's right to the basic and family personal deductions depend on having obtained a Porezna kartica, where Zakon o porezu na dohodak čl. 24 st. 1 and 2 grant them to every resident without that condition",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "rezidentnim poreznim obveznicima iz člana 2. st. (3) i (4) ovog Zakona, ukupan iznos ostvarenog dohotka umanjuje se za osnovni lični odbitak u visini od 3.600,00 KM za porezni period za koji postoji obaveza plaćanja poreza."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 28 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "Pravo na umanjenje osnovice za obračun mjesečne akontacije poreza na dohodak, u skladu sa članom 24. st. od (1) do (6) ovog Zakona, zaposlenik stiče na osnovu svoje porezne kartice"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 65 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "obveznici poreza na dohodak – rezidenti Federacije, imaju pravo na osnovni lični odbitak i lične odbitke po osnovu izdržavanja članova uže porodice i invalidnosti, vlastite i/ili invalidnosti članova uže porodice koje izdržavaju, ukoliko su od Porezne uprave pribavili svoju Poreznu karticu (Obrazac PK–1002)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 48/21, 77/21, 20/22, 57/22, 5/23, 85/23, 97/23, 36/24, 57/24, 101/24, 11/25, 22/25, 33/25, 43/25, 60/25, 9/26, 12/26, 62/26",
+      "article": "čl. 67 st. 4",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/e575a-pravilnik-o-primjeni-zakona-o-porezu-na-dohodak.pdf",
+      "quote": "Po isteku godine za taj porezni period obveznik može, ukoliko je od Porezne uprave pribavio svoju Poreznu karticu (Obrazac PK– 1002), utvrditi lični odbitak i za isti umanjiti poreznu osnovicu"
+    }
+  ],
+  "explanation": "Proved in MH-567 and cross-checked in MH-576, both on the reading stated here. Situation: a person domiciled in Sarajevo whose only income in 2025 is rent from a flat on a long lease (not to tourists) pays the monthly advance of law čl. 32 st. 1, computed without the personal deduction, files the annual return GPD-1051, and never asked the Tax Administration for a Porezna kartica. Why it collides: law čl. 24 st. 1 reduces a resident's income (čl. 2 st. 3 and 4) by the basic personal deduction of 3.600,00 KM 'za porezni period za koji postoji obaveza plaćanja poreza', with no other condition; the law ties the card only to the employer's monthly advance (čl. 28 st. 1, 'mjesečne akontacije'). Rulebook čl. 65 st. 1 gives residents the right to the basic and family deductions only 'ukoliko su od Porezne uprave pribavili svoju Poreznu karticu', and čl. 67 st. 4 says the same for the taxpayer with rental income only, so the deduction and the refund of the advance paid on it are denied. The rulebook forbids what the law allows (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: law čl. 24 st. 1 is read as a permission to the taxpayer (read as a duty to apply the deduction, it collides all the more); rulebook čl. 65 st. 1 is read a contrario as a prohibition without the card. Doubt: the card could be read as only the form in which the deduction factor is proved, which čl. 48 tač. 1 lets the minister prescribe ('oblik i način izdavanja porezne kartice'); not followed, since for the basic deduction nothing is to be proved beyond residence, and the rulebook's words make the card a condition. Date: law čl. 24 is the text of 7/13; rulebook čl. 65 st. 1 and čl. 67 st. 4 are the 48/21 text (85/23 replaced only čl. 65 st. 5): both govern since 2021. Controls in the module: no collision for a resident with a card (no_collision_with_card) or a non-resident (no_collision_if_nonresident). Cross-check (MH-576): a second module written without reading this one (BihLaw.Findings.Bih0482CrossCheck) proves the same permission conflict on the same reading. Both encode law čl. 24 st. 1 as a permission to a resident of čl. 2 st. 3 or 4 with income in the annual computation to claim the basic personal deduction, with no card condition (the law ties the card only to the monthly advance on employment income, čl. 28 st. 1), and rulebook čl. 65 st. 1, read a contrario, as a duty not to claim it without a Porezna kartica; both rest on unsettled_of_rank_ne, and both witnesses are a resident whose only income is long-term rent (čl. 32 st. 1, not the tourist rent of st. 2) without a card. Differences, none of which removes the collision: the second records whether the person has employment income (false in the witness, so čl. 28 st. 1 does not reach it); the first does not need it. The doubt the first states on law čl. 48 tač. 1 was checked against the text: it lets the minister prescribe 'oblik i način izdavanja porezne kartice', the card's form and issue, not a condition of the right.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0482",
+    "theorem": "BihLaw.Findings.Bih0482.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0482CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0482CrossCheck.conflict",
+      "issue": "MH-576"
+    }
+  }
+}

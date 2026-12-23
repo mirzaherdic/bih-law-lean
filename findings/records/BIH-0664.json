@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0664",
+  "title": "Assistant and senior assistant kept in the title beyond the election period at their request: two and five more years (Tuzlanski kanton Zakon o visokom obrazovanju čl. 74 st. 5-6) vs assistant elected for four years without re-election, senior assistant re-elected only with a third-cycle degree, the contract only for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 1, 4)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "asistent na period od četiri godine bez mogućnosti reizbora; - viši asistent na period od pet godina s mogućnošću ponovnog izbora isključivo ako postigne stepen trećeg ciklusa"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 33 st. 4",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 74 st. 5",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Ako nije stekao uslove za izbor u više zvanje asistentu će se, na njegov zahtjev, period na koji je izabran produžiti za dvije godine."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 74 st. 6",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Ako nije stekao uslove za izbor u više zvanje višem asistentu će se, na njegov zahtjev, period na koji je izabran produžiti za pet godina."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 74 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "asistent na period od četiri godine bez mogućnosti reizbora"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-higher.md, C3). Shape of BIH-0280 (USK 'moguće je'); here the extension is mandatory on request ('će se … produžiti'), so a duty_conflict. Addressee: the institution (the senate on the council's proposal, TK čl. 77 st. 6, which names the 'produženje perioda na koji je izabran asistent, odnosno viši asistent'). Witness: an assistant elected in 2022 for four years who by 2026 has not met the conditions for senior assistant asks for the extension: TK st. 5 extends his period to six years; the framework fixes four years without re-election and ties the contract to that period. Likewise a senior assistant without a doctorate kept ten years in all (TK st. 6), where the framework allows a second period only with a third-cycle degree. Within the TK act st. 5–6 are the special rule to st. 1 tač. a–b (no intra-act pair). Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other. The framework law binds by its own terms (čl. 63: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: as in BIH-0280: an extension of the period is not in form a re-election; the bar is drawn from framework st. 1 (the fixed period) and st. 4 (the contract for that period) together. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

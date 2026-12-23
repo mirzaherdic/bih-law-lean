@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0176",
+  "title": "Salary compensation for an injury at work: employer to day 30, then the Fund up to 12 months (Brčko Zakon o zdravstvenom osiguranju čl. 33 st. 1) vs the employer in full, from its own funds, until recovery (čl. 38 st. 1, čl. 49)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+      "article": "čl. 33 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/08B14%20-24%20Zakon%20o%20izmjenama%20i%20dopunama%20Zakona%20o%20zdravstvenom%20osiguranju.pdf",
+      "quote": "Naknada plate u slučajevima iz člana 32 ovog zakona, osiguraniku pripada i isplaćuje se na teret poslodavca do 30-tog dana privremene spriječenosti za rad, a dalje na teret Fonda zdravstvenog osiguranja , ali ne duže od 12 mjeseci od početka privremene spriječenosti za rad."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+      "article": "čl. 38 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+      "quote": "U slučaju spriječenosti za rad navedene u članu37 stavu 2, tački a) pravna i fizička lica obezbjeđuju ucjelini iz vlastitih izvora sredstva za realizaciju pravaiz člana 37 stava 2, tačke a) ovog zakona."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 14/24",
+      "article": "čl. 49",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20zdravstvenom%20osiguranju%20Brc--ko%20Distrikta%20BiH/precisceni%20tekst%2007B19-20%20Zakon%20o%20zdravstvenom%20osiguranju.pdf",
+      "quote": "Naknadu plate zbog povrede na radu ili profesionalnog oboljenja obračunava i isplaćuje u skladu sa članom 37 stav 2 ovog zakona pravno/fizičko lice kod koga je osiguranik zaposlen, iz svojih sredstava. Naknada se obračunava i isplačuje od momenta povređivanja, odnosno nastanka profesionalnog oboljenja pa nadalje, sve dok osiguranik ne postane radno sposoban, odnosno dok kompetentno tijelo ne utvrdi njegov invaliditet."
+    }
+  ],
+  "explanation": "An employee is unfit for work for 60 days after an injury at work. čl. 33 st. 1 (as amended by 14/24) puts the compensation for every case of čl. 32 (which includes incapacity 'zbog povrede', tač. 1) on the employer to day 30 and on the Fund afterwards, for at most 12 months; čl. 38 st. 1 and čl. 49 put the compensation for an injury at work or occupational disease (100 %, čl. 37 st. 2 tač. a) on the employer, in full and from its own funds, from the injury until recovery or a finding of invalidity. A lead noted in MH-125. Text: the official consolidated text 19/20 with 14/24 applied.",
+  "rejected_reason": "Settled by lex specialis, and the law's own structure confirms it: čl. 38 st. 1 and čl. 49 govern only incapacity from an injury at work or occupational disease, a subset of the čl. 32 cases that čl. 33 st. 1 governs, and they answer the same question (who bears the compensation, for how long) differently and expressly ('ucjelini iz vlastitih izvora', 'iz svojih sredstava', 'sve dok osiguranik ne postane radno sposoban'). The law treats the three regimes separately elsewhere: čl. 47 st. 1 lists the compensation 'iz člana 32, 33 i 38 stav 1' side by side, čl. 38 st. 2 lets employers reinsure this risk, čl. 34 st. 2 continues injury-at-work compensation after employment ends 'izuzetno'. The 14/24 amendment that re-enacted čl. 33 st. 1 (30 instead of 42 days) is a later general rule, which does not derogate the earlier special one (lex posterior generalis non derogat legi priori speciali); the same amendment extended the other special regime, čl. 48 st. 1 (Fund from the first day for čl. 37 st. 2 tač. c and e), showing it kept the special-payer structure. No situation is governed by both once the special rule is applied. Rejected by prose; a certify session may encode it as Settled (specialis: čl. 49 scope ⊂ čl. 33 scope).",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

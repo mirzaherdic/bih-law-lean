@@ -1,0 +1,31 @@
+{
+  "id": "BIH-0672",
+  "title": "Governing board of a public preschool institution: three to five members (Tuzlanski kanton Zakon o predškolskom odgoju i obrazovanju čl. 64 st. 1) vs members chosen on the principle of parity of the founder, the parents' council and the professional staff (čl. 64 st. 2), which a board of four or five cannot meet",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о предшколском одгоју и образовању",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+      "article": "čl. 64 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Управни одбор јавне предшколске установе броји три до пет чланова, које именује оснивач."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о предшколском одгоју и образовању",
+      "gazette": "Službene novine Tuzlanskog kantona 10/20 – prečišćeni tekst, 5/22, 5/25, 18/25",
+      "article": "čl. 64 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2020/SluzbenenoviniTKr10juni2020.pdf",
+      "quote": "Чланови управног одбора бирају се на основу јавног конкурса по принципу паритетне заступљености оснивача, вијећа родитеља и стручног особља предшколске установе."
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-preschool.md, P2). Same shape as BIH-0567 (Posavski, candidate). Addressee: the founder, which appoints the board (st. 1). Witness: a municipality founding a public kindergarten appoints a board of five, as st. 1 allows. Parity of three groups (st. 2, copied from the state Okvirni zakon čl. 36 st. 2) needs a number of members divisible by three; of the sizes st. 1 allows only three meets it. A board of four or five is allowed by st. 1 and breaks st. 2; the founder can honour both only by choosing three. Read as a permission conflict: st. 1 permits four or five members, st. 2 forbids every distribution of four or five among three groups that is not equal. Priority: one paragraph after the other in one article, same act and date; neither is the more special for the witness. Doubts: the reconciling reading (as in BIH-0567) that st. 1 sets an outer range and st. 2 narrows the choice to three, so that st. 1's 'до пет' has no field unless parity is read loosely (equal shares as far as possible); a certify session must choose. Text: the corpus version of the TK act (consolidated base with the amending laws applied by the ingest, corpus/sources/canton-tuzlanski.md); the framework law as in corpus/state/.",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

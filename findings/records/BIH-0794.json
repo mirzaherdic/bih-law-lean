@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0794",
+  "title": "Split of a subject's 100 points between coursework and the final exam: the study programme sets it, with pre-exam obligations at no less than 30 and no more than 70 points (Zapadnohercegovački kanton Zakon o visokom obrazovanju čl. 135 st. 6, also st. 2) vs every subject carries 70 points earned during teaching and 30 on the final exam (čl. 135 st. 7)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 135 st. 6",
+      "quote": "Studijskim programom utvrđuje se odnos bodova stečenih u predispitnim obvezama i na ispitu, s tim da predispitne obveze ne mogu iznositi manje od 30 ni više od 70 bodova."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 135 st. 7",
+      "quote": "Svaki predmet ukupno nosi 100 obrazovnih bodova, koje student kroz aktivnost tijekom nastave ostvaruje 70, a na završnom ispitu 30 obrazovnih bodova"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 135 st. 9",
+      "quote": "na obvezni završni ispit izlazi student koji je tijekom nastave ostvario od 40.0 do 70.0 %"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 135 st. 2",
+      "quote": "Studijskim programom utvrđuje se odnos bodova stečenih u predispitnim obvezama i na ispitu, s tim da pred ispitne obveze ne mogu iznositi manje od 30 ni više od 70 bodova."
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-higher.md). Text: the ŽZH Zakon o visokom obrazovanju as published in 10/09 (6 July 2009), no amending act found (meta.json); the framework law as in corpus/state/ (59/07, 59/09). Addressees: the council that adopts a study programme with the consent of the senate and the Ministry (čl. 127, 138) and the institution grading under it. čl. 135 st. 6 (printed also as st. 2: one rule printed twice, as st. 5 repeats st. 1) lets the study programme set the split of points between pre-exam obligations and the exam, the pre-exam part between 30 and 70 points; st. 7 fixes for every subject 70 points earned through activity during teaching and 30 on the final exam (one point is 1.0 %, st. 8). Witness: a programme adopted in 2026 gives a subject 50 pre-exam points and 50 on the final exam: st. 6 allows it, st. 7 requires 70/30. 70/30 honours both, so it is a permission against a duty (st. 7 empties st. 6's choice). Read with st. 9, which admits to the final exam a student with 40.0 to 70.0 % from teaching, the 70/30 split is the one the article works with; with st. 6's lower range (30–39 pre-exam points) no student could reach the 40.0 % st. 9 asks. Priority: one act, one article, one version, equal scopes, no clause: unsettled. Same shape as the certified BIH-0565 (Posavski) and BIH-0758 (SBK). Doubts: st. 7 may be read as describing a model split; 'predispitne obveze' and 'aktivnost tijekom nastave' are read as the same points (st. 5 supports).",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

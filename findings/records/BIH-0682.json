@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0682",
+  "title": "Governing board of a health institution owned jointly by the Federation and cantons: the Federal Government's final appointment or dismissal of its members needs the prior consent of the competent body of Tuzlanski kanton as a founder (TK Zakon o zdravstvenoj zaštiti čl. 60 st. 7) vs the Federal Government appoints and dismisses them on the federal minister's proposal (FBiH Zakon o zdravstvenoj zaštiti čl. 64 st. 6)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 60 st. 7",
+      "quote": "Иницијативу за именовање и разрјешења управног одбора из ставова (5) и (6) овог члана могу поднијети надлежни органи оснивача, с тим што се коначно именовање односно разрјешење не може извршити без претходне сагласности надлежног органа Кантона као једног од оснивача."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 60 st. 5",
+      "quote": "Предсједника и чланове управног одбора здравствене установе из става (2) овог члана именује и разрјешава Влада Федерације БиХ, на приједлог федералног министра здравства"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 64 st. 6",
+      "quote": "Predsjednika i članove upravnog odbora zdravstvene ustanove iz st. 2. i 3. ovog člana imenuje i razrješava Vlada Federacije BiH, na prijedlog federalnog ministra."
+    }
+  ],
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: a health institution owned jointly by the Federation and Tuzlanski kanton (a university clinical hospital, TK čl. 49 st. 2, FBiH čl. 53 st. 3); the Federal Government, on the federal minister's proposal, dismisses a member of its governing board (or appoints a new one) without the canton's prior consent. The federal law gives the appointment and dismissal of the board of such an institution to the Federal Government on the federal minister's proposal (čl. 64 st. 3 and 6) and sets no other condition. The cantonal law repeats that the Federal Government appoints and dismisses (čl. 60 st. 5) but adds that the canton's representatives and the staff members are appointed only from the members the canton or the institution proposes (st. 5), and that the final appointment or dismissal 'не може извршити без претходне сагласности надлежног органа Кантона' (st. 7); st. 6 adds a temporary board the federal law does not know. What the federal law allows the Federal Government to do on its minister's proposal the cantonal law forbids without the canton's consent. Doubts: (1) both can be honoured if the Federal Government asks for the canton's consent; the conflict is between a permission and a prohibition, and rests on reading the federal article as a complete rule; (2) a cantonal law cannot bind the Federal Government, so the matter may be one of competence (`competence`, candidate only) rather than a conflict the canton's institutions could resolve; (3) whether any jointly owned institution exists in the canton: čl. 221 st. 2-3 keep the UKC Tuzla's status 'до преузимања оснивачких права', which suggests the Federation has not yet joined as founder (the founding law of the UKC is MH-731's to ingest). Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

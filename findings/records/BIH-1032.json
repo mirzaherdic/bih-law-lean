@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1032",
+  "title": "Professional examination of educators and associates in Bosansko-podrinjski kanton Goražde: may be passed after nine months of work (Zakon o predškolskom odgoju i obrazovanju čl. 49 st. 1) vs only after one year (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 31 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 15/09, 7/14",
+      "article": "čl. 49 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-14.pdf",
+      "quote": "obvezni su nakon devet mjeseci, a prije isteka druge godine neposrednog odgojno-obrazovnog rada, položiti stručni ispit"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 31 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "obavezni su nakon jedne godine, a prije isteka druge godine neposrednog odgojno-obrazovnog rada, položiti stručni ispit"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 51",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "kantoni u Federaciji Bosne i Hercegovine i Brčko Distrikt obavezni su donijeti svoje zakone i uskladiti ih s ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-850. The shape and reading of the certified BIH-0288 and BIH-0348. Addressee: educators, expert associates and associates first employed in a preschool institution. The two provisions have the same words except for the start of the period, which 7/14 čl. 4 (replacing čl. 49 st. 1) sets at nine months. Read as the period in which the examination is passed, the cantonal rule allows it in the tenth to twelfth month, the framework law only after the twelfth. Witness: an educator employed for the first time on 1 September 2026 passes in June 2027. Doubts: (1) on the reading that the words only say when the duty falls due, nothing forbids earlier passing and there is no collision; (2) passing between the end of the first and of the second year honours both, so the clash is between what the canton allows and the framework forbids, not between two duties; (3) framework čl. 31 st. 2 leaves the regulation of the examination to the authorities, but st. 1 fixes the time. Binding force: framework čl. 3 binds the cantons' education authorities and the institutions, čl. 51 orders the cantons to align their laws; whether the State could bind them is the question MH-149 left open. Text: corpus/canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju (15/09 with 7/14 applied in MH-759; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini (88/07).",
+  "found_in": "MH-850",
+  "found_at": "2026-12-22"
+}

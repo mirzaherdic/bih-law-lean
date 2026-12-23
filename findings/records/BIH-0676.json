@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0676",
+  "title": "Ground for banning a health institution's work: it 'рекламира … супротно одредбама члана 180. овог закона' (TK Zakon o zdravstvenoj zaštiti čl. 184 st. 1, item и): čl. 180 assigns health inspection and has no rule on advertising; the advertising ban is čl. 166",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 184 st. 1",
+      "quote": "рекламира обављање стручно медицинских поступака и метода здравствене заштите, као и друге здравствене услуге које се пружају у здравственој установи, супротно одредбама члана 180. овог закона"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 180 st. 1",
+      "quote": "Здравствено-инспекцијски надзор над примјеном и извршавањем закона, других прописа и општих аката у дјелатности здравства, као и надзор над стручним радом здравствених установа, здравствених радника, те приватних здравствених радника врши надлежна управа за инспекције."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 166 st. 1",
+      "quote": "Забрањено је оглашавање, односно рекламирање здравствених услуга, стручно-медицинских поступака и метода здравствене заштите"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "рекламира обављање стручно медицинских поступака и метода здравствене заштите, као и друге здравствене услуге које се пружају у здравственој установи, супротно одредбама члана 180. овог закона",
+    "why_unsatisfiable": "čl. 180 (st. 1-4) says who carries out health inspection (the competent inspection administration, the cantonal health inspector, the federal inspector in institutions the Federation founded) and that a professional lapse goes to the chamber; it has no rule an advertisement can contravene, so no advertising by a health institution is 'супротно одредбама члана 180.' and item и) never obliges the inspector to ban; the rules on advertising are in čl. 166 (st. 1 the ban, st. 4 applying it to health institutions)"
+  },
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Čl. 184 st. 1 gives the health inspector the right and duty to ban the work of a health institution on eleven grounds; item и) is advertising medical procedures and other services 'супротно одредбама члана 180. овог закона'. The list is copied from the FBiH Zakon o zdravstvenoj zaštiti čl. 198 st. 1 tač. 9, where 'člana 180.' is the federal advertising article; in the TK act čl. 180 is the article on health-inspection supervision, and the advertising article is čl. 166 (the federal čl. 180 renumbered). Read literally, the ground has no case. Doubts: the intended reference is plain from the federal model; item к) ('из других разлога утврђених законом') might be read to reach advertising, but no law makes unlawful advertising a ground for a ban, so it does not replace item и); a certifying session decides whether the ban ground is read with the article it names. Severity low: the institution's advertising is still an offence under čl. 211 st. 1 tač. 21 (which cites čl. 166). Since čl. 184 st. 3 applies the article to private practice, the same holds there. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

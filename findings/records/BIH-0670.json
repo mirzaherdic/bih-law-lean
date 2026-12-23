@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0670",
+  "title": "Senate of the University of Tuzla elected so as to represent also the University's other employees (Tuzlanski kanton Zakon o Univerzitetu u Tuzli čl. 28 st. 1) vs the senate is made up of representatives of academic staff and students (Zakon o visokom obrazovanju čl. 62 st. 1, as 16/22 worded it)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Tuzli",
+      "gazette": "Službene novine Tuzlanskog kantona 9/08, 8/10, 7/11, 13/24",
+      "article": "čl. 28 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2008/kanton9-08.pdf",
+      "quote": "Senat je najviše izborno akademsko tijelo koje se bira u skladu sa statutom, na način kojim se osigurava zastupljenost svih naučno-nastavnih jedinica Univerziteta i različitih područja nauke i umjetnosti, kao i ostalih zaposlenih na Univerzitetu."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 62 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzenenovineTKbr162022.pdf",
+      "quote": "Senat visokoškolske ustanove je najviši akademski organ odgovoran za akademska pitanja u visokoškolskoj ustanovi, koje čine predstavnici akademskog osoblja i studenata"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 173 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "Danom stupanja na snagu Zakona o visokom obrazovanju („Službene novine Tuzlanskog kantona“ broj: 7/16), prestaju se primjenjivati odredbe Zakona o Univerzitetu u Tuzli („Službene novine Tuzlanskog kantona“, br. 9/08, 8/10 i 7/11) koje su u suprotnosti sa odredbama navedenog zakona."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Tuzlanskog kantona 21/21 – prečišćeni tekst, 22/21 – autentično tumačenje, 5/22, 11/22, 16/22, 5/25, 14/25",
+      "article": "čl. 16 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2021/SluzbenenovineTKBR21-2021.pdf",
+      "quote": "u skladu sa ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-167 (documentation/leads/mh-167-tk-university.md, candidate 1). Addressees: the University of Tuzla, whose statute sets the senate's election, and its governing bodies. Witness: the University's statute provides a senate seat for a representative of the non-academic employees (e.g. of the student centre or the administration), as University law čl. 28 st. 1 requires ('kao i ostalih zaposlenih na Univerzitetu'); ZVO čl. 62 st. 1 makes the senate a body 'koje čine predstavnici akademskog osoblja i studenata'. A senate with that seat breaks the ZVO; one without it breaks the University law. Why the express clause of ZVO čl. 173 st. 2 is not taken as settling it: the clause speaks of the day the ZVO 7/16 entered into force and names the University law as 9/08, 8/10 and 7/11; the composition words of čl. 62 st. 1 were written by 16/22 (16/22 čl. 14 replaced the whole article; its edit list records that the old st. 1 read 'Senat visokoškolske ustanove je najviši akademski organ.', without them; the old article's other paragraphs are not recorded in corpus, so whether the 21/21 text limited the composition elsewhere must be confirmed from 21/21 before certification), so on that day the University-law rule was not contrary to the ZVO and did not cease to apply. Against 16/22, lex posterior points to the ZVO and lex specialis (one university) to the University law: the later general against the earlier special, unsettled in conflicts.md. ZVO čl. 16 st. 2 (the special law regulates the University 'u skladu sa ovim zakonom') is read as a direction to the legislature, not a priority rule. Doubts: (1) a dynamic reading of čl. 173 st. 2 (contrary to the ZVO as amended from time to time), or čl. 16 st. 2 read as a priority clause, would settle the pair for the ZVO: then reject with a Settled theorem (an Exception on the University-law norm sourced to čl. 173 st. 2). (2) 16/22's own transitional and final articles are not in corpus and were not read; they may say what happens to the senates in office. (3) The state Okvirni zakon o visokom obrazovanju čl. 16 has the same composition words as ZVO čl. 62 st. 1 ('koje čine predstavnici akademskog osoblja i studenata'); if this candidate stands, the University-law rule collides with the framework law too (not recorded separately). Text: University law 9/08 with 8/10, 7/11 and 13/24 applied (13/24 changed only čl. 8); ZVO as in corpus. All other University-law collisions with the ZVO concern provisions of 9/08 and 8/10 and are taken as settled by čl. 173 st. 2 (see the leads file).",
+  "found_in": "MH-167",
+  "found_at": "2026-12-20"
+}

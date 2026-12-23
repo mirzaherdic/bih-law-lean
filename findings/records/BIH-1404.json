@@ -1,0 +1,63 @@
+{
+  "id": "BIH-1404",
+  "title": "Head of a body in Tuzlanski kanton to employ the next candidate from the reserve list when an employee (namještenik) fails the three-month probation (TK Zakon o državnoj službi čl. 80 st. 5), although that list is kept for at most three months from the day the employment decision became final, before which no probation can start (čl. 78 st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 80 st. 5",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "руководилац органа државне службе прима у радни однос кандидата са листе из члана 78. став (5) овог закона"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 78 st. 5",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "представљају резервну листу успјешних кандидата и та листа се чува три мјесеца од дана коначности рјешења о пријему намјештеника, а најдуже до истека пробног рада"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 80 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "намјештеник пролази раздобље пробног рада, које обухвата вријеме увођења у посао и вријеме обављања дужности и укупно траје три мјесеца"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 78 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "Примљени кандидат се обавјештава о датуму ступања на посао након што рјешење о пријему у радни однос постане коначно."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о државној служби у Тузланском кантону",
+      "gazette": "Službene novine Tuzlanskog kantona 11/24 – prečišćeni tekst",
+      "article": "čl. 80 st. 4",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2024/SluzbenenovineTKBR.11-2024.pdf",
+      "quote": "ако је оцјена незадовољавајућа доноси рјешење о престанку радног односа том намјештенику"
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the employment decision became final on 1 March, the employee started on 5 March, served the whole three-month probation and was dismissed on 5 June for an unsatisfactory grade",
+    "why_impossible": "čl. 80 st. 5 asks for a candidate from the list of čl. 78 st. 5, but that list is kept at most three months from the day the decision became final (1 June) and the probation starts only after that day and lasts three months, so when it has run its course there is no list to employ from"
+  },
+  "explanation": "Found in MH-979. Addressee: the head of a civil service body. The candidates who met the conditions of the public advertisement but were not employed form the reserve list, kept three months from the day the employment decision became final and at the longest until the probation ends (čl. 78 st. 5). The employee starts work only after the decision is final (čl. 78 st. 3) and is on probation for three months in all (čl. 80 st. 1). If the grade is unsatisfactory, the head ends the employment (st. 4) and 'прима у радни однос' a candidate from that list (st. 5). Situation: the decision becomes final on 1 March, the employee starts on 5 March, serves the whole probation to 5 June, is graded unsatisfactory and dismissed that day or later; the list has been kept only until 1 June. The probation can never end within the life of the list, because it starts later and lasts as long. The duty can be met only if the grade is given and the employment ended before the three months are over, which čl. 80 st. 2 allows ('у току трајања пробног рада' he is followed) but does not require. Doubts: (1) the period of čl. 78 st. 5 may be read as a rule on keeping the document, so that a candidate can still be called after it; against this, 'најдуже' sets an upper limit and st. 5 of čl. 80 refers to that list; (2) the head may be expected to grade earlier. The civil servants' rule is close but not recorded: their list is kept until the probation ends (čl. 42 st. 6), so a decision on its last day still finds it (čl. 43 st. 5). Severity low: the head can advertise the post again.",
+  "found_in": "MH-979",
+  "found_at": "2026-12-23"
+}

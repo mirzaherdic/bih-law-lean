@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0841",
+  "title": "Composition of a university senate: 'predstavnici akademskog osoblja i studenata' (Okvirni zakon o visokom obrazovanju čl. 16 st. 1) vs Kanton Sarajevo lets the heads of teaching bases, which are other institutions, sit in the university senate (Zakon o visokom obrazovanju čl. 60 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 16 st. 1",
+      "quote": "Odgovornost za akademska pitanja u visokoškolskoj ustanovi ima senat kao najviše akademsko tijelo koje čine predstavnici akademskog osoblja i studenata."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 60 st. 4",
+      "quote": "U sastav senata univerziteta mogu ući i rukovodioci nastavnih baza u skladu sa odlukom senata i ugovorom iz člana 86. stav (6) ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 3 tač. c",
+      "quote": "znači lica koja su izabrana u akademska zvanja"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressee: the university senate deciding on its composition (KS čl. 60 st. 4). Teaching bases are other institutions with the staff and premises for teaching and research (KS čl. 86 st. 3). Witness: the director of a hospital that is a teaching base of the Medical Faculty, a physician elected to no academic title, joins the senate of the Univerzitet u Sarajevu by its decision and the base contract. He is neither academic staff (KS čl. 3 tač. c: persons elected to academic titles) nor a student; the framework composes the senate of those two groups. Control: a head of a base who holds an academic title is academic staff. Doubts: (1) as BIH-0323: framework čl. 16 st. 1 may be read as describing the senate, its composition left to the statute (st. 5); (2) whether a head of a base sits as anyone's representative; (3) binding force. Same shape as BIH-0323 (RS institute directors, candidate). Why the framework binds here: Okvirni zakon o visokom obrazovanju čl. 63 st. 1 requires cantonal laws on higher education to be harmonised with it, st. 2 leaving to them only what it does not regulate; the KS act never names the framework law and has no clause applying it. Priority: specialis and posterior do not reach across legal orders; neither text yields expressly. Whether the State could bind cantonal higher-education law is a constitutional question not decided here (as BIH-0326, BIH-0330, BIH-0701).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

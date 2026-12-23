@@ -1,0 +1,84 @@
+{
+  "id": "BIH-0333",
+  "title": "Police entry into a higher education institution in Brčko: without the rector's or director's approval the police have no access, and only crime prevention excuses entry without approval (Okvirni zakon o visokom obrazovanju čl. 23 st. 2, 3) vs the police may also take necessary measures inside to prevent harm from natural disasters or other accidents (Brčko Zakon o visokom obrazovanju čl. 8 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 23 st. 2",
+      "quote": "Bez odobrenja rektora univerziteta, direktora visoke škole ili lica koje su oni ovlastili, policija i drugi organi za gonjenje i sprečavanje krivičnih djela nemaju pristup univerzitetu ili visokoj školi."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 23 st. 3",
+      "quote": "Izuzetno, s ciljem sprečavanja krivičnog djela ili zaustavljanja izvršenja krivičnog djela mogu se preduzeti neophodne mjere"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 8 st. 2",
+      "quote": "Bez odobrenja rektora univerziteta, direktora visoke škole, rukovodioca organizacione jedinice, lica koja su oni ovlastili ili drugih ovlaštenih lica, pripadnici policije i drugih organa za gonjenje i sprečavanje krivičnih djela nemaju pravo ulaska u objekte visokoškolske ustanove."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 8 st. 3",
+      "quote": "Izuzetno, da bi se spriječilo krivično djelo, zaustavilo izvršenje krivičnog djela ili spriječilo nastupanje štetnih posljedica od prirodnih nepogoda ili drugih nesreća, organi iz stava 2 ovog člana i druge nadležne institucije mogu preduzeti neophodne mjere unutar objekta visokoškolske ustanove"
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "constitution",
+      "act": "Statut Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 17/08, 39/09 (prečišćeni tekst Stručne službe Skupštine, 14. 1. 2010.)",
+      "url": "https://skupstinabd.ba/images/dokumenti/ba/statut-brcko-distrikta.pdf",
+      "article": "čl. 1 st. 4",
+      "quote": "Ustav Bosne i Hercegovine, kao i važeći zakoni i odluke institucija Bosne i Hercegovine, direktno su primjenljivi na cijeloj teritoriji Distrikta. Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "article": "čl. 158",
+      "quote": "Na pitanja koja nisu propisana ovim zakonom primjenjuje se Okvirni zakon"
+    }
+  ],
+  "explanation": "Formalized and proved in MH-527 for the disaster case (BihLaw.Findings.Bih0333.conflict, on the hypothesis Determined [necessaryMeasures] witness; genuine: state law against District law, unsettled_of_order_ne; control no_collision_with_approval). Situation: Brčko police officers who would enter a building of a District higher education institution: whether the rector, the director or a person they authorised approved, whether the entry aims to prevent or stop a crime, whether it aims to prevent harm from a natural disaster or another accident. Conduct: the police enter and take measures inside. Framework čl. 23 st. 2 and st. 3 as in BIH-0330. Brčko čl. 8 st. 3 is a permission ('mogu preduzeti neophodne mjere unutar objekta', 'Izuzetno' to st. 2, so it allows entering without approval) for the organs of st. 2, the police among them, to prevent harm from natural disasters or other accidents; 'neophodne mjere' is an open term decided by the police and reviewed by the courts. Witness: police enter a faculty building at night during a flood to carry people out and move equipment; the rector cannot be reached and nobody he authorised is there; no crime is being prevented or stopped. Reading: framework st. 2 bars 'policija' access without approval whatever the purpose, and its only exception is crime prevention; a purposive reading that the inviolability protects only against prosecution (doubt 2 below) removes the collision. Not formalized: the dean or 'drugih ovlaštenih lica' approving (Brčko st. 2), since Brčko st. 2 is itself a prohibition and allows entry with a dean's approval only a contrario; the title was narrowed to the disaster case in MH-527. Brčko čl. 158 applies the framework only to what the Brčko law does not regulate, and čl. 8 st. 3 regulates this, so it is no clause yielding to the framework. Doubt, the State's competence (not decided here): education is not among the matters čl. III st. 1 of the BiH Constitution gives the institutions of BiH; for Brčko District, Statut čl. 1 st. 4 requires District laws to comply with the laws of BiH institutions, so lex superior would name the framework norm to apply, but superior never settles a collision (a District norm against a binding state norm is a defect of the District norm), and Lean proves no Prevails here. The finding takes the framework law as binding and is a defect only if it binds; a cross-check should keep this doubt in explanation. Cross-checked in MH-535 (BihLaw.Findings.Bih0333CrossCheck.conflict, on Determined [necessaryMeasures] witness; GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 23 st. 2 as barring police entry without approval whatever the purpose, with crime prevention (st. 3) its only Exception, and Brčko čl. 8 st. 3 as a permission ('Izuzetno' to st. 2) for the police to enter and take necessary measures inside to prevent harm from a natural disaster or another accident, and both use a flood with the rector unreachable and no crime involved as witness. Differences: (a) the blind second module encoded 'neophodne mjere' as a Bool the witness set to true; after the comparison it was changed to an OpenTerm (decided by the police, under court review), as the first module has and docs/method.md requires, so both theorems now rest on the same determination (open_terms below). (b) The second module adds a licensed institution (čl. 23 st. 1) and the police to the framework norm's scope, and a Brčko institution, the police and no approval to the Brčko norm's scope; the first puts them in the situation type. (c) The second module sets the framework norm's `outranks` from Statut Brčko distrikta čl. 1 st. 4 ('Zakoni i odluke svih vlasti Distrikta moraju biti u skladu s važećim zakonima i odlukama institucija Bosne i Hercegovine') and proves state_prevails (Prevails, by superior): the framework norm is the one to apply, which does not settle the collision (superior does not reconcile); the first module proves no Prevails. Both read Brčko čl. 158 as filling gaps only, not as a yields clause. None of these removes the collision. The competence doubt stands as above. Candidate's analysis (MH-146): Candidate only, not formalized. MH-144 Brčko lead 12. Addressees: the Brčko police, and the persons who may approve their entry. What each provision requires: framework čl. 23 st. 2 lets only the rector, the college director or a person they authorised approve police access; st. 3 excuses entry without approval only to prevent or stop a crime. Brčko čl. 8 st. 2 adds the head of an organisational unit (a dean) and 'drugih ovlaštenih lica' as persons who may approve; st. 3 adds preventing harm from natural disasters or other accidents as a ground for entry without approval. Witness: the dean of a faculty of the Brčko university, not authorised by the rector, approves a police search of the faculty building while the rector objects. Brčko čl. 8 st. 2 makes the dean's approval sufficient; the framework denies access without the rector's or his authorised person's approval. Second witness: police enter a faculty during a flood to remove equipment without approval; Brčko st. 3 permits it, the framework forbids it. Why the framework binds Brčko: framework čl. 63 st. 1 names only RS and cantonal laws, so it does not bind Brčko by its words; but Statut Brčko distrikta čl. 1 st. 4 makes the laws of BiH institutions directly applicable in the District and requires District laws to comply with them, and the Brčko law itself applies the framework to matters it does not regulate (čl. 158). Whether the state was competent to enact the framework norm is a constitutional question not decided here. Priority rules considered: specialis and posterior do not reach across legal orders (state law against entity or District law); neither text has an express clause yielding to the other; the framework's priority rests on čl. 63 st. 1 (or, for Brčko, on the Statute), so a collision is a defect of the lower norm, not a settled case. Doubts a certify session must weigh: (1) the statute may make deans persons authorised by the rector, in which case the first witness disappears; the Brčko law, however, names the dean in his own right. (2) Rescue in a disaster is plausibly outside what framework st. 2 protects against; a session may read st. 2 purposively. (3) The lead called it a possibly permitted elaboration. Low weight. Okvirni zakon as in corpus: the 59/07 text with 59/09 applied by hand (HEA's retyped copy, not checked against the gazette, not consolidated); 59/09 changed only čl. 6 and čl. 61. Brčko law as in corpus: the official consolidated text 21/24 with 4/26 applied by hand (4/26 changed only čl. 12–14, čl. 35 and čl. 35a).",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0333",
+    "theorem": "BihLaw.Findings.Bih0333.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0333CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0333CrossCheck.conflict",
+      "issue": "MH-535"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "neophodne mjere",
+      "article": "Brčko Zakon o visokom obrazovanju čl. 8 st. 3",
+      "decided_by": "the police taking the measures, reviewed by the courts",
+      "why": "the law does not say which measures are necessary"
+    }
+  ]
+}

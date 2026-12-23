@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0084",
+  "title": "Purchases of 6 000 KM or less: competitive request (ZJN čl. 87 st. 2) vs direct agreement (ZJN čl. 87 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 87 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Ugovorni organ provodi postupak konkurentskog zahtjeva za dostavu ponuda u slučaju da je procijenjena vrijednost nabavke robe ili usluge manja od iznosa od 50.000,00 KM, odnosno kada je za nabavku radova procijenjena vrijednost manja od iznosa od 80.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije jednaka ili veća od 50.000,00 KM za robu ili usluge, odnosno 80.000,00 KM za radove."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 87 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Ugovorni organ provodi postupak direktnog sporazuma za nabavku robe, usluga ili radova čija je procijenjena vrijednost jednaka ili manja od iznosa od 6.000,00 KM, pri čemu ni ukupna procijenjena vrijednost istovrsnih nabavki na godišnjem nivou nije veća od 10.000,00 KM."
+    }
+  ],
+  "explanation": "Lead of MH-112: a purchase of goods worth 4 000 KM (10 000 KM a year) meets the conditions of both paragraphs, each of which says the authority 'provodi' its procedure. st. 4 lets the authority use a regular procedure instead, but does not choose between st. 2 and st. 3. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+  "rejected_reason": "Settled by lex specialis: st. 3 covers only purchases of 6 000 KM or less with no more than 10 000 KM a year, strictly inside the range of st. 2, so the direct agreement is the procedure for them; st. 3 would otherwise have no effect.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15"
+}

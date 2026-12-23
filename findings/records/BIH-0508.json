@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0508",
+  "title": "Extension of a tax control: up to six months by consent of the head of the control group (Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 7), with only longer extensions going to the Director (čl. 18 st. 8), vs extension of the control procedure 'odlukom direktora UIO' (Zakon o postupku indirektnog oporezivanja čl. 97 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 68/16, 84/24",
+      "article": "čl. 18 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/05gg8I2EKnc=",
+      "quote": "Rok za vršenje kontrole u okviru šest mjeseci može se produžiti podnošenjem prijedloga od strane ovlaštenog lica šefu nadležne grupe za kontrolu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 68/16, 84/24",
+      "article": "čl. 18 st. 7",
+      "url": "https://www.sluzbenilist.ba/page/akt/05gg8I2EKnc=",
+      "quote": "ukoliko ih šef cijeni opravdanim daje suglasnost na dostavljeni prijedlog."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 97 st. 2",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Postupak kontrole indirektnih poreza može se produžiti zbog objektivnih okolnosti odlukom direktora UIO."
+    }
+  ],
+  "explanation": "Proved in MH-613 on the reading stated here. Found in MH-541. Situation: in March 2026 a UIO inspector carrying out a full VAT control set at 10 working days (Pravilnik o kontroli i ograničenoj provjeri indirektnih poreza čl. 18 st. 2 tač. c) finds the records incomplete and proposes, with reasons, a two-month extension; the head of the Grupa za reviziju i kontrolu finds the reasons justified and consents. The Director has decided nothing and authorised no one. Why it collides: rulebook čl. 18 st. 7: an extension of the 'rok za vršenje kontrole' within six months is granted by the head's consent (only longer ones go to the Director, st. 8). Zakon o postupku indirektnog oporezivanja čl. 97 st. 2: 'Postupak kontrole indirektnih poreza može se produžiti zbog objektivnih okolnosti odlukom direktora UIO', so an extension the Director has not decided is not one the law allows. The rulebook allows what the law does not (permission against duty, kind unchanged). Bylaw of the Governing Board (preamble: čl. 14 of the Zakon o sistemu indirektnog oporezivanja; čl. 1: it details the control procedure of law čl. 92–102) against the law, neither yields: unsettled_of_rank_ne. Readings: (1) The law's 'produžiti' is the same extension as the rulebook's (Reading.sameExtension): the law sets the control no time of its own (čl. 97 st. 1 'bez bilo kakvih odgađanja'; st. 2 takes the control out of the six months of čl. 60), so the only time that can be extended is the one set for the control under the rulebook (čl. 18 st. 5, 9), and the rulebook itself calls st. 7's act 'produženje kontrole' and sends the longer ones to the Director 'na odlučivanje', the law's power split by duration. Read as an internal planning standard only (Reading.internalStandard: čl. 18 is headed 'Sadržaj godišnjeg plana i vremenski standardi', st. 4 counts the time of examining records at the taxpayer), stretching it is no extension of the 'postupak kontrole' and nothing collides (no_collision_on_internalStandard). (2) Delegation: the Director may authorise another official by a personal rješenje (Zakon o upravnom postupku čl. 29 st. 2–3, applied subsidiarily by law čl. 2 st. 1), if that article reaches a decision to extend a control at all; where he has authorised the head so, nothing collides (an Exception of the law's norm; no_collision_if_authorised). The rulebook's general rule, made by the Governing Board and giving the power to every group head by office, is no such rješenje; the rulebook names the Director's delegates elsewhere (čl. 24 st. 4) but not in čl. 18 st. 7. (3) 'ukoliko ih šef cijeni opravdanim' is the head's own discretion within the permission, not a condition someone else determines; 'zbog objektivnih okolnosti' conditions the Director's power and plays no part in who decides. Controls: beyond six months (no_collision_beyond_six_months). Dates: law čl. 97 has the 89/05 text (100/13 changed only čl. 10, 11, 52), rulebook čl. 18 the 68/16 text (84/24 did not touch it); both govern in 2026. Low severity. Cross-check (MH-616): certified. A second module written without reading this one (BihLaw.Findings.Bih0508CrossCheck) proves the same genuine conflict (conflict; unsettled_of_rank_ne; law_prevails by superior). Its witness (a control of indirect taxes extended within six months on the authorised person's reasoned proposal with the group head's consent, no decision of the Director) is this module's witness. Both read the law's 'Postupak kontrole … može se produžiti' as the extension of the rulebook's 'rok za vršenje kontrole' (this module's Reading.sameExtension: the rulebook details the law's control procedure, čl. 1, calls st. 7's act 'produženje kontrole' and sends longer extensions to the Director 'na odlučivanje', st. 8), and both read 'odlukom direktora UIO' as the Director's exclusive power; 'ukoliko ih šef cijeni opravdanim' is the head's own discretion in both. Differences, none of which removes the conflict: (1) Delegation: this module writes the Director's authorisation of another official under ZUP čl. 29 st. 2–3 as an exception of the law's norm (no_collision_if_authorised); the cross-check leaves delegation out, as no word of either provision names it, so its witness is a case without authorisation, which is this module's witness (directorAuthorised = false). This module's treatment is the fuller one; čl. 18 st. 7, a general rule giving the power to every group head by office, is no such rješenje. (2) 'zbog objektivnih okolnosti': part of the law's compliance condition in the cross-check, left out here; the cross-check proves the clash with and without it (clash_any), so the collision is about who decides in both. (3) The six-month limit and the reasoned proposal are facts of the situation here and part of the allowed conduct in the cross-check. The internal-standard reading (no collision) is not taken by either.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0508",
+    "theorem": "BihLaw.Findings.Bih0508.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0508CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0508CrossCheck.conflict",
+      "issue": "MH-616"
+    }
+  }
+}

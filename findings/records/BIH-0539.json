@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0539",
+  "title": "Sanctions of a legal person that ceased its activity, claimed from its manager who took no measures to pay: subsidiary liability 'neće proširiti na sankcije izrečene glavnom dužniku' unless he took part in the offence (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 15 st. 3) vs liability 'proširit će se na sankcije' for such managers (Zakon o postupku indirektnog oporezivanja čl. 23 st. 1 tač. d podtač. 1, with čl. 21 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 15 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Supsidijarna odgovornost se neće proširiti na sankcije izrečene glavnom dužniku, osim ukoliko sankcija nije izrečena zbog učešća supsidijarno odgovornog lica u činjenju prekršaja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 23 st. 1 tač. d",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "odgovornost iz stava (1) ovog člana proširit će se na sankcije za: … stvarne i pravne upravnike pravnih lica koja su prekinula svoje djelatnosti ako upravnik nije preduzeo odgovarajuće mjere za plaćanje neplaćene obaveze ili je sklopio bilo kakve ugovore ili preduzeo mjere koje su prouzrokovale neplaćanje. Odgovornost će se proširiti samo na one neplaćene obaveze u momentu prekida djelatnosti"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 21 st. 5",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Odgovornost se neće proširiti na sankcije, osim ako nije drugačije propisano zakonom."
+    }
+  ],
+  "explanation": "Found in MH-549, while rereading the čl. 15 dead-rule lead of MH-541 against ZPIO čl. 21–23. Situation: a company registered for VAT ceases its activity owing VAT and a fine the UIO imposed on it for an offence; its director took no measures to pay the unpaid obligation, and took no part in the offence. The UIO proceeds against the director as subsidiarily liable (bylaw čl. 15 st. 1: 'supsidijarno odgovorno lice iz člana 23. Zakona o postupku indirektnog oporezivanja'). Why it collides: the law says the general rule that liability does not extend to sanctions holds 'osim ako nije drugačije propisano zakonom' (čl. 21 st. 5), and čl. 23 st. 1 tač. d podtač. 1 provides otherwise: for managers of legal persons that ceased their activity who did not take measures to pay, liability 'proširit će se na sankcije', limited to obligations unpaid at the cessation. The bylaw restates the general rule without the law's exception and replaces it by another ('osim ukoliko sankcija nije izrečena zbog učešća supsidijarno odgovornog lica u činjenju prekršaja'). So claiming the fine from the director is allowed by the law and excluded by the bylaw. The same holds for the persons of podtač. 2 and 3 (receivers and administrators in insolvency, customs brokers) where they did not take part in the offence. Doubts: čl. 23 st. 1 is badly drafted: tač. d is a sentence placed as the fourth point of the list of managers 'koji', so whether podtač. 1–3 name further subsidiarily liable persons or only extend the liability of the managers of tač. a–c to sanctions is open; on either reading the director of the situation is subsidiarily liable for the sanctions under the law. ZPIO čl. 107 st. 2 (sanctions chapter) lists the subsidiarily liable managers without tač. d, and its st. 5 transfers sanctions of liquidated entities to successors only. The law prevails as the higher rank (superior), which decides which norm to apply but does not settle the collision (docs/method.md: a subordinate illegality stays genuine), as for BIH-0510 to BIH-0513 on the same rulebook. Low severity: a narrow class of persons and sanctions only. Proved in Lean (MH-563, BihLaw.Findings.Bih0539.conflict): the law's čl. 23 st. 1 tač. d podtač. 1 is a permission to claim the sanction (scope: on the reading that tač. d extends the liability 'iz stava (1)', liability under tač. a–c; a manager of a legal person that ceased its activity; no measures to pay or measures causing non-payment; a sanction on the principal debtor unpaid at the cessation; insolvency declared under čl. 21 st. 6), the rulebook's čl. 15 st. 3 a prohibition with its 'osim ukoliko' as an Exception (participation in the offence). Reading of tač. d settled as follows: it is a sentence, not a fourth kind of manager; whether podtač. 1–3 extend to sanctions the liability of the managers of tač. a–c or name further subsidiarily liable persons is left open, and the conflict is proved on both (conflict on the narrower first reading, conflict_furtherPersons on the second), with a director liable under tač. a who meets podtač. 1 as the witness. ZPIO čl. 107 st. 2 lists the managers of tač. a–c without tač. d but says nothing of the extent of their liability and excludes no sanction, so it does not remove the law's extension; its st. 4–5 concern heirs and successors. Not settled: unsettled_of_rank_ne (bylaw against law, neither yields); law_prevails proves that lex superior names the law. no_collision_if_took_part is the control: where the fine was imposed for the person's participation, the rulebook's exception holds and nothing collides. Cross-check (MH-574, BihLaw.Findings.Bih0539CrossCheck) proves the same permission conflict: the law's čl. 23 st. 1 tač. d podtač. 1 (with čl. 21 st. 5 and 7) is a permission to claim from the manager a sanction imposed on the legal person, the rulebook's čl. 15 st. 3 a prohibition, and the witness is the same class (a manager subsidiarily liable under čl. 23 st. 1 of a legal person that ceased its activity, who took no measures to pay, a sanction on the legal person unpaid at the cessation, no participation in the offence); unsettled_of_rank_ne decides priority in both. Same conditions on the reading the first module's conflict uses: the cross-check also reads tač. d as extending the liability 'iz stava (1)', so both norms require the person to be subsidiarily liable under čl. 23 st. 1. Differences, none of which removes the conflict: (1) the cross-check writes the 'osim ukoliko' exception in the rulebook norm's scope (it is in the same sentence), the first module as an Exception; with norms of different ranks this changes nothing (no_collision_if_participated proves the same control); (2) the cross-check takes 'nije preduzeo odgovarajuće mjere … ili je sklopio bilo kakve ugovore ili preduzeo mjere koje su prouzrokovale neplaćanje' as one condition, the first module as two joined by 'ili'; (3) where the first module requires the insolvency to be declared (ZPIO čl. 21 st. 6), the cross-check requires the additional liability to be declared by the administrative act of čl. 21 st. 6, which needs that insolvency declared, so its law norm is no wider; (4) the cross-check did not model the second reading of tač. d (podtač. 1–3 as further persons; the first module's conflict_furtherPersons) and did not read ZPIO čl. 107 before comparing; read afterwards, čl. 107 st. 2 lists the managers of tač. a–c and says nothing of sanctions, and st. 4–5 concern heirs and successors, as the first module says.",
+  "found_in": "MH-549",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0539",
+    "theorem": "BihLaw.Findings.Bih0539.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0539CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0539CrossCheck.conflict",
+      "issue": "MH-574"
+    }
+  }
+}

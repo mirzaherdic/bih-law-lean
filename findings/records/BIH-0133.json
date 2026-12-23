@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0133",
+  "title": "Notice of a change in a qualifying holding: within 15 days of learning of it (ZoB čl. 35 st. 5) vs immediately and at the latest within seven days (Odluka o licima u posebnom odnosu FBiH čl. 4 tač. d)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 35 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Banka je dužna da Agenciju obavijesti i o povećanju za više od 10% ili smanjenju ispod kvalificiranog učešća u banci u roku od 15 dana od dana saznanja za povećanje ili smanjenje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Odluka o uslovima i ograničenjima u obavljanju poslova s licima u posebnom odnosu s bankom i obavezi banke o obavještavanju Agencije za bankarstvo Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 89/24",
+      "article": "čl. 4 tač. d",
+      "url": "https://www.fba.ba/upload/docs/2_odluka_o_usl_i_ogr_lica_u_pos_odnosu_i_obav_obavj_bos_05_11_24_mZG.pdf",
+      "quote": "smanjilo ispod visine za koju je dobio prethodnu saglasnost odmah po saznanju, a najkasnije u roku od sedam dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 129 st. 2 tač. d",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "saznanju da je fizičko ili pravno lice steklo kvalificirano učešće ili učešće iz člana 30. ovog zakona"
+    }
+  ],
+  "explanation": "MH-120 lead: a 12 % holder sells down to 8 %; the bank notifies the Agency on day 10. Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text).",
+  "rejected_reason": "Both can be honoured: each is a duty to notify within a time limit, and notifying within seven days satisfies both; the 15 days grant the bank no right to wait, and the law itself requires notice of the same event 'bez odgode' (čl. 129 st. 2 tač. d), which the decision implements.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

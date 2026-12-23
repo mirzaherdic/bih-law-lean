@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1072",
+  "title": "Who adopts the rulebook on assessing secondary-school teachers: the Ministry (Srednjobosanski kanton Zakon o srednjoj školi čl. 90 st. 3) vs the Government of the canton on the Ministry's proposal (Zakon o predškolskom odgoju i obrazovanju čl. 48 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 90 st. 3",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "quote": "Postupak ocjenjivanja rada nastavnika, stručnih saradnika i saradnika u srednjoj školi, ocjene rada, stjecanje zvanja na osnovu ocjenjivanja i vođenja dokumentacije o njihovom radu, bliže se uređuju propisima koje donosi Ministarstvo."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/17, 11/21",
+      "article": "čl. 48 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_10_2017.pdf",
+      "quote": "Pravilnika o ocjenjivanju i napredovanju odgajatelja i stručnih saradnika u predškolskim ustanovama te učitelja, nastavnika / profesora i stručnih saradnika u osnovnim i srednjim školama, koji donosi Vlada Kantona na prijedlog Ministarstva."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 117",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "quote": "o postupku ocjenjivanja rada nastavnika, stručnih saradnika i saradnika, ocjenama, stjecanju zvanja na osnovu ocjenjivanja i vođenju dokumentacije o njihovu radu"
+    }
+  ],
+  "explanation": "Found in MH-855 (documentation/leads/mh-855-sbk-secondary.md). Text: the Bosnian edition of the Zakon o srednjoj školi 11/01 with 17/04 (in force 31 December 2004) applied in MH-766, transcribed from the Ministry's scans (no consolidated text). The amending law 15/12 is missing; corpus meta.json infers that it rewrote čl. 64 only, so a change to the provisions cited here is unlikely but not excluded. The preschool law is 10/17 (in force 16 August 2017) with 11/21. Compare the certified BIH-0268 (USK: minister against Government for one rulebook). Addressees: the Ministry and the Government of the canton. Both provisions concern the regulation on the assessment and advancement of teachers and expert associates in secondary schools; the school law gives it to the Ministry, the preschool law to the Government on the Ministry's proposal. Encoded as the body that adopts the regulation, one regulation having one adopting body. Witness: the regulation on assessing secondary-school teachers is to be adopted anew in 2027. Adopted by the Ministry it breaks čl. 48 st. 1, adopted by the Government it breaks čl. 90 st. 3. Control: a rulebook for preschool staff only, on which the school law says nothing. Priority: both are laws of the canton; the preschool law is later and its rulebook covers preschool, primary and secondary staff, while čl. 90 st. 3 is earlier and concerns secondary schools only, so posterior and specialis point opposite ways; neither act names the other. Doubts: (1) the subject of the preschool law is preschool education (its čl. 1), and čl. 48 st. 1 lays down how preschool employees are assessed, naming the rulebook by its title. If the words on primary and secondary schools only describe an existing act, they give the Government no power over secondary teachers and nothing collides. (2) Which body adopted the rulebook in force was not read; it is not in corpus.",
+  "found_in": "MH-855",
+  "found_at": "2026-12-22"
+}

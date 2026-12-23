@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0426",
+  "title": "Pension Fund to align its general acts 'u roku od 60 dana od dana stupanja na snagu ovog zakona' (RS Zakon o penzijskom i invalidskom osiguranju čl. 179a, inserted by 103/15): read in the act, the 60 days ended on 1 March 2012, before the duty existed (1 January 2016)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 179a",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_izmj_i_dop_zakona_o_PIO.zip",
+      "quote": "Fond će svoje opšte akte uskladiti sa odredbama ovog zakona u roku od 60 dana od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o penzijskom i invalidskom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 134/11, 82/13, 96/13 (odluka Ustavnog suda RS), 103/15, 111/21, 15/22, 132/22, 43/23 (odluka Ustavnog suda RS), 105/24 (odluka Ustavnog suda RS)",
+      "article": "čl. 185",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_PIO_6.zip",
+      "quote": "Ovaj zakon stupa na snagu narednog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Fund on 1 January 2016, when 103/15 (which inserted čl. 179a) enters into force, with general acts not in line with the provisions 103/15 wrote",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 185, the day after its publication in 134/11 on 31 December 2011, i.e. 1 January 2012; the 60 days ended on 1 March 2012, almost four years before 103/15 (published 16 December 2015, in force on 1 January 2016) inserted the duty and the provisions the acts must be aligned with"
+  },
+  "explanation": "Proved in MH-551 and cross-checked in MH-564, both on the reading stated here. 103/15 čl. 21 inserted čl. 179a as an article of the law. Inside the act 'ovaj zakon' is the law of 134/11, in force on 1 January 2012 (čl. 185). BIH-0210 (rejected: no duty conflict between čl. 179 and 179a, since meeting 60 days meets 90) read 'ovog zakona' in čl. 179a 'as 103/15 wrote it', as the amending law, and called the self-reference a drafting point; that is the other reading, on which this candidate falls. Text: corpus/rs/zakon-o-penzijskom-i-invalidskom-osiguranju (134/11 with its amendments applied by hand; no official consolidated text). The doubt, as in BIH-0409 and BIH-0410: the other reading counts the period from the entry into force of the amending act, evidently what the legislature meant, but it needs 'ovog zakona' to name the amending act although the words stand in the amended act, and the amending act has no final provision of its own on the period. The finding rests on the literal reading and says so. Found by the MH-532 lead list (scripts/bulk/reading_leads.py: a time limit counted from 'stupanja na snagu ovog zakona' in text an amending act wrote, checked against the edit list scripts/corpus/amendments/). Lean (BihLaw.Findings.Bih0426): 134/11 in force addDays 1 of 31 December 2011 = 1 January 2012 (čl. 185), so the 60 days end on 1 March 2012 (addDays 60); 103/15 adopted on 4 December 2015 (Broj: 02/1-021-1522/15), published on 16 December 2015 and in force on 1 January 2016 (its čl. 22, read in the Assembly's Cyrillic adopted text: 'а ступа на снагу 1. јануара 2016. године'). 103/15 was read whole: 22 articles (čl. 1 to 20 amend the law, čl. 21 inserts čl. 179a, čl. 22 publication and entry into force), no provision of its own on the period. čl. 179a governs the Fund on any day from 1 January 2016; complying means that general acts departing from no provision 103/15 wrote need nothing, and otherwise that the aligning act is adopted on a calendar day no later than the last day of the 60 days and not before the National Assembly adopted the provisions acted on (4 December 2015). `defect` proves the duty impossible for the Fund on 1 January 2016 with a general act that departs from a provision 103/15 wrote. Control `amendingLaw_meetable`: counted from 103/15's entry into force (to 1 March 2016) the duty can be met. Weighing BIH-0210: its remark that 'ovog zakona' in čl. 179a means the amending law 'as 103/15 wrote it' (and the corpus note on 103/15 čl. 21) is the other reading, and the evident intent; it was a second ground there, not needed for that rejection (aligning within 60 days honours 90 too). The project's certified precedents BIH-0409, BIH-0410 and BIH-0421 take the literal reading for text an amending act wrote into the act, and this finding follows them; the reading is the finding's interpretation axis, and the cross-check is to say whether it agrees. Cross-check (MH-564): a second module written without reading this one (BihLaw.Findings.Bih0426CrossCheck) proves the same impossible duty on the same reading: čl. 179a is an article of the act, so 'stupanja na snagu ovog zakona' is 1 January 2012 (čl. 185, addDays 1 of 31 December 2011) and the 60 days end on 1 March 2012 (addDays 60), while the duty governs from 1 January 2016 (103/15 čl. 22, taken from meta.json here and read in the adopted text there). Same conditions (the Fund, čl. 7 st. 2, with general acts not in line with the provisions 103/15 wrote; no exception; čl. 179 adds no condition), same witness class (the Fund on 1 January 2016; each witness falls under the other's applies), same compliance condition up to its floor. Differences, none of which changes the result: (1) the floor of compliance is the adoption of the amending act by the legislature (4 December 2015) there and its entry into force (1 January 2016) here, for an addressee who has not yet aligned its acts on that day; the first module's earlier floor is the better one, as it needs no assumption about the day of entry into force, and the result is the same. (2) This module puts 'acts not in line' in the scope, the first in the compliance condition ('acts departing from no provision 103/15 wrote need nothing'): the same cases. (3) The cross-check's proof holds for any count of the 60 days that ends before 1 January 2016 (impossible_of_periodEnd). On BIH-0210 and the corpus note on 103/15 čl. 21 (both reading 'ovog zakona' as the amending law): the cross-check agrees that this is the evident intent and the reading on which the finding falls, and that the text as written takes the act's čl. 185; the reading is the finding's interpretation axis. Both modules state that the legislature evidently meant the other reading (counted from the amending act, the duty is meetable: amendingLaw_meetable there, amending_law_reading_meetable here); the defect is the text as written. Certified on that reading, as BIH-0409, BIH-0410 and BIH-0421.",
+  "found_in": "MH-532",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0426",
+    "theorem": "BihLaw.Findings.Bih0426.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0426CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0426CrossCheck.defect",
+      "issue": "MH-564"
+    }
+  }
+}

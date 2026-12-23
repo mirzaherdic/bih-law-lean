@@ -101,6 +101,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 SCHEDULES = ROOT / "scripts/discovery/schedules"
 ANSWERS = ROOT / "scripts/discovery/answers.json"
 RESULTS = ROOT / "documentation/discovery/mh-394-results.json"
@@ -1623,7 +1625,7 @@ def broken_constraints(sch: dict, point: list) -> list[str]:
 
 
 def known_findings(root: Path = ROOT) -> list[dict]:
-    return json.loads((root / "findings/findings.json").read_text(encoding="utf8"))
+    return findings_store.load(root)
 
 
 def citing(sch: dict, pair: list[str], findings: list[dict]) -> list[tuple[dict, bool]]:

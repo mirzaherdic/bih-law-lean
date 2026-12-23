@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0758",
+  "title": "Split of a subject's 100 points between coursework and the final exam: the study programme sets it, with pre-exam obligations at no less than 30 and no more than 70 points (Srednjobosanski kanton Zakon o visokom obrazovanju čl. 132 st. 2) vs every subject carries 70 points earned by activities during teaching and 30 on the final exam (čl. 132 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 132 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "Studijskim programom utvrđuje se odnos bodova stečenih u predispitnim obavezama i na ispitu, s tim da predispitne obaveze ne mogu iznositi manje od 30 ni više od 70 obrazovnih bodova."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 132 st. 3",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "Svaki predmet ukupno nosi 100 obrazovnih bodova: student aktivnostima tokom nastave ostvaruje 70 a na završnom ispitu 30 obrazovnih bodova"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 132 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "Uspješnost studenta prati se kontinuirano tokom nastave i izražava u bodovima i postocima."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Srednjobosanskog kantona 4/13",
+      "article": "čl. 124 st. 3 tač. h",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2013/Slubene%20novine%20SBK%20br.4%20-%202013.pdf",
+      "quote": "način izvođenja studija i način provjere znanja za svaki predmet"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the bodies that adopt a study programme of a higher education institution in the canton (the scientific-teaching or arts-teaching council proposes it and the senate adopts it, čl. 124 st. 3, čl. 135 st. 1), and the teachers who grade under it. What each provision says: čl. 132 st. 2 leaves the split of a subject's points between pre-exam obligations and the exam to the study programme ('Studijskim programom utvrđuje se odnos bodova stečenih u predispitnim obavezama i na ispitu'), within bounds: pre-exam obligations 'ne mogu iznositi manje od 30 ni više od 70 obrazovnih bodova' (both inclusive). st. 3 fixes the split for every subject: 'Svaki predmet ukupno nosi 100 obrazovnih bodova: student aktivnostima tokom nastave ostvaruje 70 a na završnom ispitu 30 obrazovnih bodova'. čl. 124 st. 3 tač. h makes the way knowledge is tested in each subject part of the programme. Reading: the activities during teaching of st. 3 are the pre-exam obligations of st. 2 (both earn points before the exam; st. 1: success is followed 'kontinuirano tokom nastave' and expressed in points), and the final exam of st. 3 is the exam of st. 2 (čl. 127 st. 1: the exam is one); 'Studijskim programom utvrđuje se odnos' reads as the programme's choice within the bounds, a permission. Witness: the senate adopts a programme that gives a subject 40 points for pre-exam obligations and 60 for the final exam: st. 2 allows it (40 lies within 30–70); st. 3 forbids it (70 during teaching and 30 on the final exam). As two duties (st. 2 as bounds only) nothing collides, since 70/30 meets both; but then st. 2's choice could only ever be 70, and the reference to the programme would have no effect. Priority: one act, one version and date; neither is narrower (st. 2 governs every programme's split, st. 3 'Svaki predmet'), and neither says it yields. Doubts: st. 3 may be read as a default for a programme that sets no split, or as the maximum split; its words give no such qualification. Same shape and nearly the same words as BIH-0565 (Županija Posavska čl. 132 st. 7–8, certified). Severity medium as there: every subject of every programme is concerned, though the practical effect is on how points are allotted. Text: corpus/canton-srednjobosanski/zakon-o-visokom-obrazovanju, the original 4/13, never amended (meta.json).",
+  "found_in": "MH-194",
+  "found_at": "2026-12-20"
+}

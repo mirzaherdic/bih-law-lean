@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks findings/findings.json and the Lean sources. Exit 1 with one line per problem.
+"""Checks the findings (findings/records/) and the Lean sources. Exit 1 with one line per problem.
 
 - every finding has the fields docs/method/findings.md requires, with allowed values;
 - ids are unique (BIH-0001, BIH-0002, ...);
@@ -31,6 +31,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(ROOT / "scripts"))
+import findings_store  # noqa: E402
 # kind -> the Lean predicate its theorem proves; only these kinds can be `certified` (docs/method/defects.md)
 PROOF_PREDICATE = {"duty_conflict": "GenuineConflict", "permission_conflict": "GenuineConflict",
                    "dead_rule": "DeadRule", "impossible_duty": "ImpossibleDuty",  # MH-357
@@ -397,7 +399,7 @@ def check_review(label: str, f: dict, problems: list[str]) -> None:
 
 
 def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -> None:
-    """Every rule on one finding of findings/findings.json (ids are checked across findings by main)."""
+    """Every rule on one finding (ids are checked across findings by main)."""
     for key in REQUIRED:
         if key not in f or f[key] in ("", None, []):
             problems.append(f"{label}: missing {key}")
@@ -461,9 +463,10 @@ def check_finding(label: str, f: dict, imports: set[str], problems: list[str]) -
 
 def main() -> int:
     problems: list[str] = []
-    findings = json.loads((ROOT / "findings/findings.json").read_text(encoding="utf8"))
-    if not isinstance(findings, list):
-        print("findings/findings.json must be a JSON array")
+    try:
+        findings = findings_store.load(ROOT)
+    except findings_store.StoreError as e:
+        print(e)
         return 1
     imports = set(re.findall(r"^import\s+(\S+)", (ROOT / "BihLaw/Findings.lean").read_text(encoding="utf8"), re.M))
     seen: set[str] = set()

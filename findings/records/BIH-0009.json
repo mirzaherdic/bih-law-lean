@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0009",
+  "title": "Coercive fines: next measure must be stricter (čl. 266 st. 2) vs later fines 'u istom iznosu' (čl. 266 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 266 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "organ koji sprovodi izvršenje prisiliće izvršenika na ispunjavanje obaveze izricanjem novčanih kazni."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 266 st. 2",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "zaprijećeno prisilno sredstvo će se odmah izvršiti, a ujedno će se odrediti novi rok za izvršenje radnje i zaprijetiti novom, strožom prisilnom mjerom."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 266 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Prisilna novčana kazna koja se na osnovu stava 2 ovog člana izriče prvi put ne može biti veća od 100 KM. Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu."
+    }
+  ],
+  "explanation": "An obligation to allow or tolerate something, or to perform an act no one else can perform for the obligor, is enforced by coercive fines alone (čl. 266 st. 1; direct coercion under čl. 267 only where fines cannot achieve it at all or in time). St. 2: when the obligor lets the deadline pass (or acts against the obligation in it), the threatened measure is carried out at once, a new deadline is set and 'novom, strožom prisilnom mjerom' is threatened, which is carried out in turn if that deadline is missed. St. 3: the first fine may not exceed 100 KM, and 'Svaka kasnija prisilna novčana kazna može biti ponovo izrečena u istom iznosu'. Witness (Lean, BihLaw.Findings.Bih0009.conflict): the first fine of 100 KM has been carried out and the obligor misses the new deadline too. St. 3 allows the next fine in the same amount, 100 KM; st. 2 requires the next measure to be stricter than the fine just carried out, and a fine of the same amount is not (counting direct coercion as stricter as well, the generous reading for st. 2, does not change this). A same-amount later fine breaches st. 2 either way: if it was threatened, the threat was not of a stricter measure; if a higher fine was threatened, carrying out a lower one is not carrying out 'zaprijećeno prisilno sredstvo'. BihLaw.Findings.Bih0009.conflict_everywhere proves that every use of st. 3 breaches st. 2. This is a permission conflict, not a duty conflict: the authority can always honour both by choosing a higher fine (st. 3 only permits). Whether 'u istom iznosu' also caps later fines, which would make st. 2 impossible to follow for fines, was not needed and is not claimed. No override: both sentences are in one article of the same date and neither names the other as an exception. Severity low: a drafting slip in an old clause (probably a reworded ceiling rule), with little effect beyond the choice of amount. Checked against the official consolidated text, Službeni glasnik Brčko distrikta BiH 48/11 (Bosnian edition, PDF in the Assembly's register, https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/12B48-11%20Zakon%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH,%20prec--is--c-en%20tekst.pdf): čl. 266 st. 2 and 3 say the same (st. 2 there reads 'strožijom', the consolidated version 'strožom'); 21/18 and 23/19 did not change čl. 266. Same wording in BIH-0007 (state čl. 274) and BIH-0008 (FBiH čl. 283); a parallel in separate legal orders, not a conflict between them. Cross-check (MH-266): a second formalization written without seeing the first, BihLaw.Findings.Bih0009CrossCheck, proves the conflict too (BihLaw.Findings.Bih0009CrossCheck.conflict, a GenuineConflict between st. 3 sentence 2 as a permission and st. 2 as a duty). Its witness: an obligor who must perform an act only he can perform; a first fine of 100 KM has been imposed and the new time set with it has passed in vain, so the second fine is imposed now; st. 3 allows it at 100 KM again, st. 2 makes it the 'new, stricter' measure. Both read the same conditions: an obligation of čl. 266 st. 1 (to allow or suffer something and acting against it, or an act no one else can perform for the obligor), at least one fine imposed under st. 2, and the new time missed, so the measure threatened with the last fine is carried out now; both join the two moments of st. 2 (threaten a stricter measure, then carry out the threatened one) into one duty on the fine imposed now, and both treat čl. 267 as adding a means (direct coercion), not as an exception to either paragraph. Differences: (1) the first module's conduct is a measure that may also be direct coercion, counted as stricter; the second's is the amount of the fine only (in čl. 266 the coercive means are fines, st. 1). Neither changes the collision, which is about a fine of the same amount. (2) The second proves what the first left open: under the other reading of 'u istom iznosu', 'again up to the same amount' (the cap of the first fine applies to later fines too), st. 3 becomes a duty and the paragraphs still collide once a fine at the cap has been imposed: no later fine is both above it (st. 2) and at most it (st. 3) (BihLaw.Findings.Bih0009CrossCheck.conflict_cap_reading, a duty conflict). So the finding does not depend on how 'u istom iznosu' is read; the literal reading (a permission conflict) stays the one certified. (3) The first module, written before MH-261, proved PermissionConflict only; MH-266 adds BihLaw.Findings.Bih0009.genuine (GenuineConflict, the norms unchanged, unsettled within one act). Neither formalization leaves out a condition that removes the conflict.",
+  "found_in": "MH-61",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0009",
+    "theorem": "BihLaw.Findings.Bih0009.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0009CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0009CrossCheck.conflict",
+      "issue": "MH-266"
+    }
+  }
+}

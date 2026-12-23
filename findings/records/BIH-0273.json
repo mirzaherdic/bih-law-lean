@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0273",
+  "title": "Bookkeeper posts in a secondary school with more than 600 pupils and classes above the optimum: 'u rasponu od 0,33 do 1 izvršioca' (USK Pedagoški standardi i normativi za srednje obrazovanje čl. 30 st. 2) vs 1 post plus 0,03 for every class above the optimum (čl. 30 st. 3–4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+      "article": "čl. 30 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66fe4d3e1b3ca_28.pdf",
+      "quote": "Ovisno o veličini škole, odnosno o broju učenika, broj izvršilaca knjigovođa se utvrđuje u rasponu od 0,33 do 1 izvršioca."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za srednje obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 2/23, 23/23, 28/24",
+      "article": "čl. 30 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66fe4d3e1b3ca_28.pdf",
+      "quote": "Na svako odjeljenje preko optimalnog broja priznaje se 0,03 izvršioca knjigovođe."
+    }
+  ],
+  "explanation": "Rejected in MH-625 (see rejected_reason). Earlier note (MH-149): Addressee: the Ministry and the school, which fix the posts the budget finances. čl. 30 st. 2: the number of bookkeepers 'se utvrđuje u rasponu od 0,33 do 1 izvršioca'; st. 3: a school with more than 600 pupils 'priznaje joj se 1 izvršilac'; st. 4: 'Na svako odjeljenje preko optimalnog broja priznaje se 0,03 izvršioca knjigovođe.' Witness: a secondary school of 650 pupils with two classes above the optimum number (the class sizes of čl. 10): st. 3–4 recognise 1 + 2 × 0,03 = 1,06 posts; st. 2 caps the number at 1. Priority rules considered: one article, no posterior; no express clause; st. 4 is narrower (classes above the optimum) but adds to st. 3 rather than excepting from st. 2, and st. 2 has no exception clause, so specialis is in doubt. Doubts: st. 4 may be read as working inside the range of st. 2 (adding up to 1 at most), which reconciles them; 'optimalni broj' must be read from čl. 10. Text: 2/23 with 23/23 and 28/24 applied (čl. 30 as replaced by 28/24). MH-452 lead. The primary standards (čl. 41) have no such addition.",
+  "found_in": "MH-149",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0273",
+    "theorem": "BihLaw.Findings.Bih0273.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-625): BihLaw.Findings.Bih0273.not_genuine (no collision on the reading taken: BihLaw.Findings.Bih0273.no_collision). St. 2 fixes the range of the number that depends on the size of the school ('Ovisno o veličini škole, odnosno o broju učenika … u rasponu od 0,33 do 1 izvršioca'); st. 3 gives that number by steps whose three values (0,33, 0,66, 1) are exactly the range's ends and middle; st. 4 adds 0,03 per class above the optimum, a different ground, on top of it. The same technique is used next to it: the table of st. 1 gives the secretary 'Sekretar-blagajnik 1', and čl. 31 st. 2 adds 'Na svako odjeljenje preko optimalnog broja priznaje se 0,03 izvršioca sekretara-blagajnik' (st. 3 a further 0,10 for adult education) on top of that 1, so the table's figures are base numbers, not ceilings. Read so, a school of more than 600 pupils with classes above the optimum is recognised 1 + 0,03 per class, which honours both paragraphs. The literal reading (the range caps the total) collides at 650 pupils and two classes above the optimum (collide_if_cap, 1,06 against 1) and would leave st. 4 without effect for every school above 600 pupils; it is not taken."
+}

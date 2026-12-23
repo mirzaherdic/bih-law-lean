@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0740",
+  "status": "candidate",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20",
+  "title": "Full-time student who renewed the same year twice without meeting the conditions for the next: full-time status ends (Okvirni zakon o visokom obrazovanju čl. 41 st. 2) vs Bosansko-podrinjski kanton Goražde lets him continue on request 'у статусу редовног студента који се сам финансира' (Закон о високом образовању čl. 119 st. 2–3, čl. 2 st. 1 tač. у)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 41 st. 2",
+      "quote": "Status redovnog studenta prestaje i kada redovni student dva puta obnovi istu studijsku godinu i ne stekne uslove za upis u višu godinu studija."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 119 st. 3",
+      "quote": "Лице које је изгубило статус редовног студента на јавној високошколској установи из разлога утврђеног у ставу (2) овог члана, може на захтјев наставити започети студиј у статусу редовног студента који се сам финансира."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 119 st. 2",
+      "quote": "Статус редовног студента престаје када редовни студент два пута обнови исту студијску годину и не стекне услове за упис у вишу годину студија."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "article": "čl. 2 st. 1",
+      "quote": "Редован студент је студент који се финансира из Буџета Кантона или се самостално финансира"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-higher.md, C8); the shape of BIH-0669 (Tuzlanski kanton, the same words). čl. 2 st. 1 is cited for its item у) (the act's Cyrillic-lettered items are not read as points by the quote check). Addressees: the public institution deciding on the student's status, and the student. Witness: a full-time student at a public BPK institution renews his second year twice without meeting the conditions for the third; on request he goes on studying as a self-financed full-time student (BPK čl. 119 st. 3, with st. 4–10); under BPK čl. 2 st. 1 tač. у a self-financed student is still 'редован'. Framework čl. 41 st. 2 ends his full-time status in that very case. BPK st. 2 copies the framework sentence and st. 3 gives the status back at once, on request, without enrolment by competition. Binding force: different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (the BPK act names the framework in čl. 11 st. 1 and applies it only to questions it does not regulate, čl. 15: 'На питања која нису уређена овим Законом примјењује се Оквирни закон'). The framework law binds by its own terms (čl. 63 st. 1: 'kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona'); whether the State could bind the cantons in higher education is the question MH-149 left open (if not, no finding), as in the certified BIH-0326 and BIH-0328. Doubts: (1) the framework may only bar the status as it stood (in BPK terms the budget-financed one), not a fresh full-time status on other terms; BPK draws its line at financing (st. 5–10 set the fees), which a certify session may accept, and then rejects. (2) The framework does not say the status can never be regained. Text: the corpus version of the BPK act (Službene novine Bosansko-podrinjskog kantona Goražde 3/26, published 19 February 2026, in force on the eighth day; the Serbian edition in Cyrillic, one version, no amending act found, meta.json); the framework law as in corpus/state/."
+}

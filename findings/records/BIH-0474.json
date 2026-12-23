@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0474",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 30 st. 1 tač. a recognises scholarships only for pupils and students in regular schooling in Bosnia and Herzegovina, while Zakon o porezu na dobit čl. 11 st. 4 recognises scholarships to unrelated pupils and students in regular schooling without a place condition.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 11 st. 4",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Porezno priznatim rashodom smatraju se i date stipendije učenicima i studentima, koji nisu povezana lica sa poreznim obveznikom a na redovnom su školovanju, do iznosa koji ne podliježe oporezivanju prema propisima o porezu na dohodak."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 30 st. 1 tač. a",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "stipendije se daju učenicima i studentima koji su na redovnom školovanju u Bosni i Hercegovini"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dohodak",
+      "gazette": "Službene novine Federacije BiH 10/08, 9/10, 44/11, 7/13, 65/13",
+      "article": "čl. 6 tač. 7",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/d9bf6-zakon-o-porezu-na-dohodak-ispravan-tekst.pdf",
+      "quote": "mjesečne prihode na osnovu stipendija učenika i studenata na redovnom školovanju, a najviše do iznosa od 75% prosječne neto plaće po zaposlenom u Federaciji"
+    }
+  ],
+  "explanation": "Proved in MH-567 and cross-checked in MH-576, both on the reading stated here. Situation: an FBiH company pays a monthly scholarship of 500 KM, within the amount the income tax rules do not tax, to an unrelated student enrolled full time at a university in Zagreb. Why it collides: law čl. 11 st. 4 makes scholarships to unrelated pupils and students 'na redovnom školovanju', up to the untaxed amount, a recognised expense, with no condition on where the schooling is (nor has the income tax exemption it refers to, Zakon o porezu na dohodak čl. 6 tač. 7); rulebook čl. 30 st. 1 recognises them only 'ukoliko su kumulativno ispunjeni' its conditions, and tač. a requires schooling 'u Bosni i Hercegovini'. The rulebook forbids the deduction the law allows (permission against duty); lex specialis and posterior do not reach across ranks (unsettled_of_rank_ne). Readings: rulebook čl. 30 st. 1 is read a contrario as a prohibition ('kumulativno', 'ukoliko'; tač. c's second sentence treats the excess over the conditions as non-recognised). The law's permission is read from 'smatraju se porezno priznatim rashodom' with čl. 8. Doubts: none on the text. Date: no amending rulebook touches čl. 30 (88/16 text, read in MH-567 against the amending acts' instructions), and law čl. 11 is the 15/16 text: both govern since 2016. Controls in the module: no collision for schooling in BiH (no_collision_in_BiH) or for a related recipient (no_collision_if_related). Cross-check (MH-576): a second module written without reading this one (BihLaw.Findings.Bih0474CrossCheck) proves the same permission conflict on the same reading. Both encode law čl. 11 st. 4 as a permission to deduct a scholarship to an unrelated pupil or student in regular schooling within the amount free of income tax (Zakon o porezu na dohodak čl. 6 tač. 7, which has no place condition either), and rulebook čl. 30 st. 1 tač. a, read a contrario from 'kumulativno', as a duty to add back such a scholarship where the schooling is not in BiH; both rest on unsettled_of_rank_ne, and both witnesses are an unrelated full-time student in Zagreb. Differences, none of which removes the collision: the second adds to both norms alike that the payer is a profit taxpayer and that the general conditions of every recognised expense (čl. 7 st. 5) hold; the first leaves them implicit.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0474",
+    "theorem": "BihLaw.Findings.Bih0474.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0474CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0474CrossCheck.conflict",
+      "issue": "MH-576"
+    }
+  }
+}

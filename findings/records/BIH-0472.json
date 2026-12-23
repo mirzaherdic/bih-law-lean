@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0472",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 39 st. 2 lets a taxpayer that withdraws its lawsuit, enforcement motion or bankruptcy claim leave a previously deducted receivable write-off outside the tax base if the write-off still meets Zakon o porezu na dobit čl. 17, while čl. 22 st. 1 of the law puts every such write-off into the tax base when the creditor withdraws.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 22 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Sva otpisana potraživanja iz čl. 16. i 17. ovog zakona koja su bila iskazana kao porezno priznat rashod, a koja se kasnije naplate ili za koja povjerilac povuče tužbu ili prijedlog za izvršenje ili prijavu u stečajnu ili likvidacijsku masu, ulaze u poreznu osnovicu poreznog obveznika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 39 st. 2",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "porezni obveznik će uvećati poreznu osnovicu za te rashode, osim u slučaju da ti rashodi ispunjavaju uslove iz člana 17. Zakona."
+    }
+  ],
+  "explanation": "Proved in MH-604 on the readings stated here. Found in MH-541. Situation: a company in Bihać invoiced 20.000 KM in 2023, took the receivable into its 2023 revenue, and it fell due on 1 June 2023. It sued in October 2023 and impaired the receivable, a recognised expense in its 2023 tax balance under law čl. 17 st. 1 tač. b. In March 2025, the debtor having no assets, it withdraws the lawsuit; the receivable is still unpaid, so tač. a holds (in revenue in a prior period, unpaid more than twelve months after maturity), and no other procedure pends. Why it collides: FBiH Zakon o porezu na dobit čl. 22 st. 1 puts 'Sva otpisana potraživanja' that were recognised into the base when the creditor withdraws the lawsuit, enforcement motion or bankruptcy claim, with no exception; rulebook čl. 39 st. 2 requires the increase 'osim u slučaju da ti rashodi ispunjavaju uslove iz člana 17. Zakona', so here the company need not increase its base. The rulebook allows what the law forbids (permission against duty). Bylaw against its law, neither yields: unsettled_of_rank_ne. Readings (Reading): (1) čl. 22 st. 1 as written (Reading.literal): every recognised write-off enters the base on withdrawal, whatever other ground of čl. 17 remains; read by its purpose, as reversing only a deduction whose ground withdrawal removed (Reading.groundLost), nothing collides (no_collision_on_groundLost); the law names no exception and subjects čl. 22 to nothing; (2) 'uslove iz člana 17.' are tač. a or b at the time of the withdrawal; (3) no new deduction follows the increase in the same period, since čl. 17 recognises an expense booked under the accounting rules and the write-off was booked earlier, so the outcomes differ by the full amount; (4) 'osim u slučaju' lifts the duty, leaving the taxpayer free not to increase (čl. 37 st. 2 says 'neće uvećati' for financial institutions and law čl. 16). Zakon o Poreznoj upravi FBiH čl. 2 st. 1 has no provision on the base or write-offs and does not decide the case. Controls: a withdrawal that leaves no ground of čl. 17 (no_collision_if_no_ground) and no withdrawal (no_collision_without_withdrawal). Dates: čl. 39 is the 88/16 text (no amending rulebook names it); law čl. 17 and 22 are 15/16. The same pattern for financial institutions (rulebook čl. 37 st. 2 against law čl. 22 st. 1 and čl. 16) is not formalized. Low severity. Cross-checked in MH-609 (BihLaw.Findings.Bih0472CrossCheck.conflict, GenuineConflict, unsettled_of_rank_ne), written from the claim and the articles before the first module was opened. Both read law čl. 22 st. 1 ('Sva otpisana potraživanja …') as a duty to put every write-off recognised earlier back into the base when the creditor withdraws, with no exception; both read rulebook čl. 39 st. 2's 'osim u slučaju da ti rashodi ispunjavaju uslove iz člana 17. Zakona' as a permission not to increase the base; both, independently, reject the objection that the addition is offset by a new deduction under čl. 17 (no new expense is booked in the period of the withdrawal); same witness class (a non-financial taxpayer that sued, wrote off and deducted a receivable, then withdraws the lawsuit while the receivable, in revenue in an earlier period, is unpaid more than 12 months after maturity, so tač. a holds). Differences, none of which removes the collision: (a) the first models a purposive reading of čl. 22 st. 1 (only a deduction whose ground was lost) and proves no collision on it; the second takes the text as written without modelling it ('Sva', and the law names no exception); (b) the first separates tač. a and a tač. b that still holds through another procedure, the second has one flag that the write-off still meets čl. 17. Both witnesses date the revenue to 2023 and the withdrawal to 2025; they read 'u prethodnom poreznom periodu' (tač. a) as any earlier period. On the reading 'the immediately preceding period' a witness still exists (revenue in 2024, due in January 2024, sued and written off in 2024, withdrawn after January 2025), so that reading does not remove the collision either.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0472",
+    "theorem": "BihLaw.Findings.Bih0472.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0472CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0472CrossCheck.conflict",
+      "issue": "MH-609"
+    }
+  }
+}

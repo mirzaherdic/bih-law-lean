@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0518",
+  "title": "Senate to align the University statute 'u narednih 90 dana od dana stupanja na snagu ovog zakona' (USK Zakon o Univerzitetu u Bihaću čl. 50a, inserted by 11/16 as čl. 49a): read in the official consolidated text, the 90 days ended on 22 January 2010, six years before the duty existed (16 August 2016)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 50a",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf",
+      "quote": "Senat Univerziteta je u obavezi u narednih 90 dana od dana stupanja na snagu ovog zakona usaglasiti odredbe statuta Univerziteta u Bihaću sa odredbama ovog zakona i isti uputiti Skupštini kantona."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o Univerzitetu u Bihaću",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 24/17 – prečišćeni tekst, 25/17, 19/25",
+      "article": "čl. 50",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a428610502fa_24.pdf",
+      "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u „službenom glasniku Unsko sanskog kantona."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Senate of the University on 16 August 2016, when 11/16 entered into force, with a statute not aligned with the provisions 11/16 changed",
+    "why_impossible": "read as a provision of the consolidated act, 'stupanja na snagu ovog zakona' is the entry into force of the Zakon o Univerzitetu u Bihaću under čl. 50, the eighth day after its publication in Službeni glasnik USK 16/09 (16 October 2009, masthead, read in MH-543), i.e. 24 October 2009; the 90 days ended on 22 January 2010, and the duty exists only from 11/16 (published 8 August 2016, in force on the eighth day by its čl. 12, 16 August 2016), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "The official consolidated text 24/17 (čl. 51 lists 16/09 and the amending laws 4/11, 6/13, 22/13, 2/15, 11/16) does not mark the source of čl. 50a; MH-543 read the five amending laws in the gazette archive (sluzbeniglasnikusk.com). 11/16 (Zakon o izmjenama i dopunama Zakona o Univerzitetu u Bihaću, item 507, 8 August 2016) čl. 9 inserted it into the act: 'Iza člana 49. dodaje se novi član 49. a. koji glasi: „Član 49. a. (Statut) „Senat Univerziteta je u obavezi u narednih 90 dana od dana stupanja na snagu ovog Zakona usaglasiti odredbe Statuta …“'; the Commission numbered it 50a and set it after čl. 50, the number 49a being taken by an article of 2/15. 11/16 čl. 10, under the amending law's own heading 'PRELAZNE I ZAVRŠNE ODREDBE' and with no insertion instruction, is the source of čl. 50b; there 'ovaj Zakon' is 11/16 itself, so čl. 50b st. 2 is not of this shape and is not recorded (MH-543 record). The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. 19/25 čl. 16 later added čl. 52, which counts a fresh 90 days 'od dana stupanja na snagu izmjena i dopuna ovog Zakona': the legislature can name the amending law when it means it, which supports the literal reading of čl. 50a, though not what was meant in 2016. Whether the statute was out of line on 16 August 2016 is not verified (the statute is not in corpus/). Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Lean (BihLaw.Findings.Bih0518, MH-557): 16/09 and 11/16 were read again in the gazette archive (dates and the insertion instruction as above; now in meta.json notes). Dates: 16/09 published 16 October 2009, in force on the eighth day (čl. 50), 24 October 2009, so the 90 days end on 22 January 2010; 11/16 adopted 2 August 2016, published 8 August 2016, in force 16 August 2016 (its čl. 12). The article governs the Senate from 16 August 2016; complying means sending a statute aligned with the provisions 11/16 wrote on a calendar day no later than the last of the 90 days and not before the Assembly adopted 11/16 (a statute that departs from none counts as complying). `defect` proves the duty impossible for the Senate on 16 August 2016 with a statute not in line. Control `amendingLaw_meetable`: counted from 11/16's entry into force (to 14 November 2016) the duty can be met. Cross-check (MH-568): a second formalization written without this module (BihLaw.Findings.Bih0518CrossCheck) proves the same impossible duty on the same reading: čl. 50a is an article of the act (11/16 čl. 9 inserts it after čl. 49; 'sa odredbama ovog zakona' in the same sentence is the act), so the 90 days ran from the act's entry into force under čl. 50, 24 October 2009 (masthead of 16/09: 16 October 2009), and ended on 22 January 2010, while 11/16 entered into force on 16 August 2016 (masthead 8 August 2016, its čl. 12). Same conditions (the Senate; no exception: both read čl. 52 of 19/25 as a later, separate duty that words a period from amendments), same witness class (the Senate on 16 August 2016 with a statute not aligned with the provisions 11/16 changed; each witness falls under the other's applies). Differences, none of which changes the result: (1) the cross-check's compliance names both acts the article asks (aligning the statute and sending it to the Assembly); this module counts the day of both together. (2) Floor of compliance: 11/16's adoption (2 August 2016) here, its entry into force there. (3) A statute that departs from no provision of 11/16 counts as complying here, 'already aligned on 16 August 2016' there. The cross-check notes čl. 51, which says the consolidated acts are those 'u kojima je naznačen dan njihovog stupanja na snagu': it says where each act's day of entry into force is stated, not which day 'ovog zakona' in čl. 50a means. Both show the amending-law reading meetable; the defect is the text as written. Certified on that reading.",
+  "found_in": "MH-543",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0518",
+    "theorem": "BihLaw.Findings.Bih0518.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0518CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0518CrossCheck.defect",
+      "issue": "MH-568"
+    }
+  }
+}

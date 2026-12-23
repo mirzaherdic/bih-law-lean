@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0839",
+  "title": "Integrated studies: only the medical-group first cycle is exempted, valued 'do 360' ECTS, the first two cycles otherwise summing to 300 (Okvirni zakon o visokom obrazovanju čl. 5 st. 1, 3) vs Kanton Sarajevo allows integrated studies of five or six years in any field, 'najmanje 300, odnosno najmanje 360' ECTS (Zakon o visokom obrazovanju čl. 89 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 3",
+      "quote": "Iz odredbi stava 1. ovog člana izuzima se studij medicinske grupe nauka u prvom ciklusu koji se vrednuje do 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 5 st. 1",
+      "quote": "i to tako da u zbiru s prvim ciklusom nosi 300 ECTS bodova"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 89 st. 3",
+      "quote": "Integrisani studij iz člana 88. tačka c) ovog zakona traje traje pet ili šest godina studija, a vrednuje se sa najmanje 300, odnosno najmanje 360 ECTS bodova."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 3 tač. s",
+      "quote": "znači studij koji traje pet ili šest studijskih godina i vodi do stručnog zvanja magistra, odnosno doktora, a vrednuje se sa 300, odnosno 360 ECTS bodova;"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Addressees: the senate and councils adopting study programmes. Witnesses: (a) a six-year integrated programme of 360 ECTS outside the medical group of sciences: KS limits integrated studies to no field; the framework allows 300 for the first two cycles and the 360 exception only to the medical group; (b) a six-year integrated study of medicine valued at 380 ECTS: KS čl. 89 st. 3 allows ('najmanje 360'), the framework caps it at 360. Doubts: (1) the KS definition (čl. 3 tač. s) fixes 300 and 360 exactly, so a programme of 380 may not be an 'integrisani studij' in the act's sense; this weakens witness (b), not (a), which does not rest on 'najmanje'; (2) which fields belong to the 'medicinska grupa nauka' is open; a non-medical six-year programme is allowed by KS whatever exists in fact; (3) binding force. Mirrors BIH-0540 (RS, certified), BIH-0667 (TK) and BIH-0773 (HNK). 'traje traje' is printed so in the gazette (corpus meta). Why the framework binds here: Okvirni zakon o visokom obrazovanju čl. 63 st. 1 requires cantonal laws on higher education to be harmonised with it, st. 2 leaving to them only what it does not regulate; the KS act never names the framework law and has no clause applying it. Priority: specialis and posterior do not reach across legal orders; neither text yields expressly. Whether the State could bind cantonal higher-education law is a constitutional question not decided here (as BIH-0326, BIH-0330, BIH-0701).",
+  "found_in": "MH-221",
+  "found_at": "2026-12-21"
+}

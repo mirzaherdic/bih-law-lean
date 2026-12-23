@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0874",
+  "title": "Teaching plans and programmes: adopted by the senate (Okvirni zakon o visokom obrazovanju čl. 16 st. 2) vs Kanton 10 has the units' scientific-teaching or art-teaching councils adopt the teaching plans and programmes of all cycles, the senate and the Ministry only consenting (Zakon o visokom obrazovanju čl. 141 st. 1, čl. 62 st. 1 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 16 st. 2",
+      "quote": "Senat visokoškolske ustanove odlučuje o svim akademskim pitanjima, a posebno: … donosi nastavne planove i nastavne programe dodiplomskog, postdiplomskog i doktorskog studija;"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 141 st. 1",
+      "quote": "Nastavne planove i nastavne programe svih ciklusa donose znanstveno-nastavna (fakultetska) vijeća, odnosno umjetničko-nastavna vijeća ustrojbenih jedinica na koje suglasnost daje senat i nadležno ministarstvo."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 62 st. 1 tač. e",
+      "quote": "Senat visokoškolske ustanove odlučuje o svim akademskim pitanjima, a posebno: … daje suglasnost na nastavne planove i nastavne programe dodiplomskog, diplomskog i doktorskog studij a;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 16 st. 3",
+      "quote": "Senat visokoškolske ustanove odlučuje o akademskim pitanjima na prijedlog stručnih tijela organizacionih jedinica, kao i drugih tijela visokoškolske ustanove i predstavničkih tijela studenata."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). ('studij a' is the file's slip.) Addressees: the scientific-teaching or art-teaching council of a faculty or academy and the university's senate, for the act that adopts a teaching plan and programme. The framework has the senate adopt them; Kanton 10 čl. 141 st. 1 has the units' councils adopt them for all cycles with the consent of the senate and the Ministry, and čl. 62 st. 1 tač. e, which otherwise copies framework čl. 16 st. 2 item by item, turns the senate's adoption into a consent (the fine of čl. 155 st. 1 tač. c enforces čl. 141). Witness: in 2026 a faculty council adopts the teaching plan and programme of a new second-cycle programme and sends it to the senate for consent: under Kanton 10 the council's act is the plan; under the framework the senate must adopt it. Twin of BIH-0797 (ŽZH, same words); shape of the certified BIH-0332 (RS). Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields to the other; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings (MH-149). Doubts: consent may be read as the senate's decision in substance (framework čl. 16 st. 3); BIH-0332 was certified on the formal adopter. čl. 70 st. 2 tač. a has the council propose its unit's part of an 'integralni nastavni plan i program' whose adopter the act does not name; on that reading the collision shrinks to the units' own plans. The Ministry's consent against framework čl. 22 is not claimed.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

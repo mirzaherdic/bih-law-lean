@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0600",
+  "title": "Director of the Posavski Police Administration who obstructs a disciplinary procedure (čl. 47 tač. h) with serious consequences for security: written warning for that breach (ZP Zakon o unutarnjim poslovima čl. 51 st. 2) vs termination where the breaches caused serious consequences and termination is the only adequate sanction (čl. 51 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 14/21",
+      "article": "čl. 51 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Pismena opomena se izriče za povredu iz članka 47. (1) h) ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 14/21",
+      "article": "čl. 51 st. 3",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Disciplinska sankcija prestanak radnog odnosa izriče se u slučaju kada se ocjeni da su izvršene povrede službene dužnosti izazvale teže posljedice za sigurnost u Županiji i da je prestanak radnog odnosa jedina odgovarajuća disciplinska sankcija za nastale posljedice."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 14/21",
+      "article": "čl. 47 tač. h",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Ravnatelj policije disciplinski odgovara za sljedeće povrede službenih dužnosti: … h) sprječavanje, izbjegavanje, ometanje ili na drugi način odgađanje provođenja disciplinskog postupka protiv policijskog službenika, državnog službenika i namještenika;"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 14/21",
+      "article": "čl. 51 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Za povrede službene dužnosti iz članka 47. ovog Zakona mogu se izreći sljedeće disciplinske sankcije:"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 14/21",
+      "article": "čl. 49 st. 1",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2021/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Neovisni odbor vodi prvostupanjski disciplinski postupak i donosi rješenje o izricanju disciplinske sankcije."
+    }
+  ],
+  "explanation": "Found in MH-162 (Posavski internal affairs candidate search). The Posavski counterpart of BIH-0394 (USK ZUP čl. 59 st. 2–3, certified); the Posavski text is the USK model in Croatian. Addressee: the Independent Board (Neovisni odbor), which conducts the first-instance disciplinary procedure against the police director and imposes the sanction (čl. 49 st. 1; where the Board itself initiated the procedure, the special commission of čl. 49 st. 2, under the same sanctions). Čl. 51 st. 1 lists three sanctions for the breaches of čl. 47 (written warning, fine, termination); st. 2 says the written warning 'se izriče' for the breach of čl. 47 tač. h (obstructing, avoiding, hindering or delaying a disciplinary procedure against a police officer, civil servant or employee); st. 3 says termination 'izriče se' where the breaches caused serious consequences for security in the Županija and termination is the only adequate sanction. Witness: the director delays the disciplinary procedure against a police officer suspected of a severe breach until it is time-barred, and the officer, kept on duty, commits a serious offence; the Board finds that the breach caused serious consequences for security and that termination is the only adequate sanction. St. 2 requires a written warning, st. 3 termination; one sanction is imposed for the breach, so no decision honours both. Priority: one act and date; the conditions cross (st. 2 covers every tač. h breach, with or without consequences; st. 3 every breach with serious consequences, of whatever point), so specialis does not order them; no clause says which prevails. The words 'teže posljedice za sigurnost' and 'jedina odgovarajuća disciplinska sankcija' are open terms the Board decides (as in BIH-0394). Reading: 'članka 47. (1) h)' cites a paragraph čl. 47 does not number; its only list is meant (the act cites its own unnumbered articles so elsewhere too, e.g. 'članka 22.(1)b)', noted in the act's meta.json). Doubt: st. 2 may be read as the drafter's choice of the mildest sanction for tač. h in ordinary cases, with st. 3 as the rule for grave cases; the text gives no such hierarchy. Severity low, as BIH-0394: one office, a rare case.",
+  "open_terms": [
+    {
+      "term": "teže posljedice za sigurnost u Županiji",
+      "article": "čl. 51 st. 3",
+      "decided_by": "the Independent Board (or the special commission of čl. 49 st. 2) imposing the sanction, on appeal the second-instance commission of čl. 50 and the competent court",
+      "why": "the act gives no criteria"
+    },
+    {
+      "term": "jedina odgovarajuća disciplinska sankcija",
+      "article": "čl. 51 st. 3",
+      "decided_by": "the same bodies",
+      "why": "the act gives no criteria"
+    }
+  ],
+  "found_in": "MH-162",
+  "found_at": "2026-12-19"
+}

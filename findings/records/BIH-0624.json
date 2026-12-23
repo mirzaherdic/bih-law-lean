@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0624",
+  "title": "Appeal against 'rješenja iz stava 4.' (FBiH Uredba o šumama 83/09 čl. 6 st. 7): since 26/10 renumbered the paragraphs, st. 4 is the ban on marking and felling where ownership or boundaries are not settled and names no decision; the decision on marking in private forests is st. 5",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 7",
+      "quote": "(7) Protiv rješenja iz stava 4. ovog člana može se izjaviti žalba Federalnom ministarstvu u roku od osam dana od dana prijema istog."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 4",
+      "quote": "(4) Doznaka i sječa stabala ne može se vršiti u šumama za koje imovinsko-pravni odnosi nisu riješeni, granice utvrđene i na terenu vidno i na propisani način obilježene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o šumama",
+      "gazette": "Službene novine Federacije BiH 83/09, 26/10, 33/10, 38/10, 60/11",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Sumarstvo-lovstvo/sumarstvo-uredbe/Uredba-o-sumama.pdf",
+      "article": "čl. 6 st. 5",
+      "quote": "(5) Doznaka stabala za sječu i obim šumsko-uzgojnih radova u privatnim šumama vrši se na osnovu rješenja kantonalne uprave."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Protiv rješenja iz stava 4. ovog člana",
+    "why_unsatisfiable": "Čl. 6 st. 4 (as renumbered by 26/10 čl. 2) only forbids marking and felling in forests whose property relations are unresolved or whose boundaries are not marked; it provides for no decision, so no decision is one 'iz stava 4.' and the appeal of st. 7, read as written, has no object. The decision on marking and silvicultural works in private forests, which st. 6 (then the appeal paragraph) cited as st. 4 in 83/09, is now st. 5."
+  },
+  "explanation": "Found in MH-706 (lead noted in MH-699). In 83/09 čl. 6 st. 4 was the cantonal administration's decision ('na osnovu rješenja kantonalne uprave') and st. 6 gave the appeal against 'rješenja iz stava 4.' to the Federal Ministry. 26/10 čl. 2 inserted a new st. 3 (marking by a forestry technician) and renumbered st. 3-7 as 4-8 ('Dosadašnji st. 3., 4., 5., 6. i 7. postaju st. 4., 5., 6., 7. i 8.') without changing the reference (corpus/fbih/uredba-o-sumama, 83/09 with 26/10, 38/10 and 60/11 applied by hand, no official consolidated text; the 83/09 paragraph was read in the Ministry's PDF of the gazette pages). Now st. 7 appeals against a decision of st. 4, the ban on marking where ownership is unresolved, which names no decision. Read as the drafters meant ('iz stava 5.'), it lives: the owner may appeal the cantonal administration's decision on marking. The amendment regression lint (scripts/lint/amendment.py, run on the act rebuilt before 26/10) reports it as a stale shifted_ref, with the penalty references of čl. 53 tač. 6 and 56 tač. 3 (BIH-0625, BIH-0626). Severity low: the general appeal of the administrative procedure law against a first-instance decision is not removed by this text. The Uredba applied from 31. 12. 2009 until six months after the Constitutional Court's judgment U-28/10 (34/11 of 6. 6. 2011); 26/10 from 2010. Formalized in MH-713 (BihLaw.Findings.Bih0624): the decisions čl. 6 provides for are modelled by the paragraph that names each (st. 2 the cantonal administration's designation of the marker, st. 5 its decision on marking, st. 6 the approval, st. 7 the decision on appeal); st. 4 names none, so the condition 'rješenja iz stava 4.' holds in no situation (DeadRule); read with 'stava 5.' the rule lives (repaired_live). The reading taken: 'X iz stava N. ovog člana' is what paragraph N itself names, as the Uredba uses the formula (čl. 30 st. 3-4, 39 st. 4, 47 st. 2). On the other reading, that a cantonal decision refusing marking because property relations are unresolved is a decision 'iz stava 4.', st. 7 lives for such refusals and the finding fails; the module takes the first, since such a refusal is the decision of st. 5 (with st. 6) applying st. 4, and st. 4 binds in state forests too, where no decision is issued. Cross-checked in MH-718 (BihLaw.Findings.Bih0624CrossCheck.defect : DeadRule), written from the claim and čl. 6 without the first module. Both take the same condition and reading: a decision 'iz stava 4.' is one st. 4 provides for (the first module: as čl. 30 st. 3-4, 39 st. 4 and 47 st. 2 use the formula; the cross-check: as čl. 47 st. 4 and 58 st. 2 do), and st. 4, a ban on marking and felling addressed to whoever marks or fells, provides for none, so st. 7's condition never holds; both read a refusal of marking on st. 4's grounds as a decision under st. 5 (or st. 6) applying st. 4, and both show the rule lives read as 'stava 5.' (repaired_live, st5_reading_live). The cross-check adds that the act itself still cites the decision on marking by its 83/09 number in čl. 56 tač. 2 ('bez prethodno izdatog rješenja i doznake (član 6. stav 4.)'). Differences, none affecting the result: the first module lists the acts the paragraphs of čl. 6 name (st. 2 designation, st. 5 decision, st. 6 approval, st. 7 decision on appeal) and admits only those; the cross-check records each decision's legal basis (st. 4, st. 5, st. 6 or any other provision, čl. 2 st. 3, čl. 38, čl. 47 st. 4, other acts), a decision being issued only under a provision that provides for one, and models the eight days and the Federal Ministry as the permission's content. Certified on the literal reading. Not read by either session: the correction 33/10 (an untitled 'ISPRAVKU' in the act list of 7. 6. 2010, text not free; corpus/sources/fbih.md, MH-699); 38/10 and 60/11 cite the Uredba without it, so it amended no provision, but whether it corrected the printed 26/10 is not known.",
+  "found_in": "MH-706",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0624",
+    "theorem": "BihLaw.Findings.Bih0624.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0624CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0624CrossCheck.defect",
+      "issue": "MH-718"
+    }
+  }
+}

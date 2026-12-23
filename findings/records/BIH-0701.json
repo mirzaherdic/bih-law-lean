@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0701",
+  "title": "Re-election of a rector or college director: elected for four years 'i može biti ponovo izabran' without a limit (Okvirni zakon o visokom obrazovanju čl. 18 st. 5) vs the same person may be appointed for at most two consecutive mandates in the same institution (ZDK Zakon o visokom obrazovanju čl. 58 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 18 st. 5",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Rektor, odnosno direktor bira se na mandat od četiri godine i može biti ponovo izabran."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 58 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "Ista osoba se može imenovati na dva uzastopna mandata u istoj visokoškolskoj ustanovi."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 58 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "Rektora javnog univerziteta i direktora javne visoke škole bira i konačno imenuje senat na osnovu javnog konkursa na mandat od četiri godine, i može biti ponovo izabran."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 63",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    }
+  ],
+  "explanation": "The senate of a public university or college electing its rector or director. The framework law elects the rector or director for four years and lets him be re-elected, naming no number (čl. 18 st. 5; where the framework limits re-election it says so, čl. 33 st. 1). The ZDK law copies those words (čl. 58 st. 1) and adds that the same person may be appointed for two consecutive mandates in the same institution (st. 2), which excludes a third consecutive one. Witness: a rector elected for 2023–2027 and re-elected for 2027–2031 who in 2031 applies for a third consecutive mandate and meets the conditions: the ZDK law bars the senate from electing him, the framework makes him re-electable. Control: the first re-election is allowed by both. Same shape as the certified BIH-0326 (RS 'sa mogućnošću još jednog izbora'). Within the ZDK act st. 2 is the special rule to st. 1. Doubts: the bar is on consecutive mandates only (a rector may return after a break); the other reading of BIH-0326, that the framework leaves the number of mandates to the institution and its law (čl. 22: the right to elect its organs and fix their mandates). Binding force: the framework law binds the cantons by its own words (čl. 63, harmonisation of cantonal laws); whether the State may bind the cantons in education is left open here as in the certified findings of the same shape; if it does not, the pair is a divergence, not a conflict.",
+  "found_in": "MH-176",
+  "found_at": "2026-12-20"
+}

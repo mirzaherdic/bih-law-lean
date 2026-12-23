@@ -35,6 +35,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_findings as cf  # noqa: E402
 
@@ -146,7 +148,7 @@ def load_selection() -> dict:
 
 
 def load_findings() -> dict[str, dict]:
-    return {f["id"]: f for f in json.loads((ROOT / "findings" / "findings.json").read_text(encoding="utf8"))}
+    return {f["id"]: f for f in findings_store.load(ROOT)}
 
 
 def criteria_problems(f: dict) -> list[str]:

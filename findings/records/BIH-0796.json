@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0796",
+  "title": "Institution licensed with too few teachers: it may not issue public documents (Zapadnohercegovački kanton Zakon o visokom obrazovanju čl. 20 st. 4), though licensed to work under čl. 20 st. 5 for up to five years, vs on a student's request it issues a public document on the completed part of the study programme (čl. 39 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 20 st. 4",
+      "quote": "Visokoškolska ustanova koja ne ispunjava uvjete iz stavka (1), (2) i (3) ne može izdavati javne isprave."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 39 st. 2",
+      "quote": "Na zahtjev studenta, visokoškolska ustanova izdaje javnu ispravu o savladanom dijelu studijskog programa, koja sadrži podatke o razini, prirodi i sadržaju studija, kao i postignute rezultate."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 20 st. 5",
+      "quote": "Sveučilištu koje nema u radnom odnosu najmanje dvije trećine potrebnog broja nastavnika, ali ima najmanje jednu trećinu, a visokoj školi koja nema najmanje jednu trećinu potrebnog broja nastavnika, a ima najmanje jednu četvrtinu potrebnog broja nastavnika, može se izdati rješenje o odobrenju obavljanja djelatnosti visokog obrazovanja i dozvola za rad, uz uvjet da u razdoblju od pet godina zapošljava nastavnike do potrebnog broja"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 10/09",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-visokom-obrazovanju.pdf",
+      "article": "čl. 20 st. 2",
+      "quote": "Sveučilište može početi s radom i obavljanjem djelatnosti ako ispunjava kadrovske uvjete i ima u radnom odnosu najmanje dvije trećine od ukupnog broja nastavnika"
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-higher.md). Text: the ŽZH Zakon o visokom obrazovanju as published in 10/09 (6 July 2009), no amending act found (meta.json); the framework law as in corpus/state/ (59/07, 59/09). Addressee: a higher education institution licensed under čl. 20 st. 5 (a university with at least a third but less than two thirds of the teachers it needs, a college with at least a quarter but less than a third), within its five years. Witness: a visoka škola with 30 % of the teachers it needs receives in 2026 the decision and licence under st. 5, is registered and enrols students (čl. 42 st. 4); in 2027 a student who passed the first year asks for a public document on the completed part (čl. 39 st. 2). čl. 39 st. 2 requires the institution to issue it ('izdaje'); čl. 20 st. 4 forbids an institution that does not meet the conditions of st. 1–3 to issue public documents, and st. 5 states in its own words that the institution does not meet st. 2's staffing condition. No conduct honours both. Priority: one act, one version; no clause; st. 5 excepts the decision and licence from st. 2 and says nothing of st. 4; the scopes cross (an institution meeting st. 2 with a request falls only under čl. 39 st. 2, one below st. 2 with no request only under st. 4), so specialis does not decide, as in the certified BIH-0336 (RS). Doubts: st. 4 'ne ispunjava uvjete iz stavka (1), (2) i (3)' could be read as failing all three together, though the natural reading is failing any of their conditions; st. 5 may be read as treating the licensed institution as meeting the conditions for its five years (conditional compliance), though its words state the shortfall.",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

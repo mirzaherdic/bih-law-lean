@@ -1,0 +1,63 @@
+{
+  "id": "BIH-1010",
+  "title": "Increase of 40% for a ZDK police officer's overtime 'u periodu između 22,00 i 07,00 sati' (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 17 st. 1 tač. a): all work between 22 and 07 is night work (čl. 2 tač. g) and 'u prekovremeni rad ne ulazi noćni rad' (čl. 17 st. 4), so no overtime falls in that period",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 17 st. 1 tač. a",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "40% ukoliko je prekovremeni rad bio u periodu između 22,00 i 07,00 sati"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 17 st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "U prekovremeni rad ne ulazi noćni rad."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 2 tač. g",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "„noćni rad“ je rad između 22 sata uvečer i 07 sati ujutro"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 2 tač. h",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "„prekovremeni rad“ je rad duži od punog radnog vremena, utvrđen Zakonom o policijskim službenicima Zeničko-dobojskog kantona"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 17 st. 1 tač. b",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7812",
+      "quote": "noćni rad 35%"
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "prekovremeni rad bio u periodu između 22,00 i 07,00 sati",
+    "why_unsatisfiable": "the clause needs work that is overtime and is done between 22,00 and 07,00; by čl. 2 tač. g all work between 22 and 07 is night work, with no condition that it be regular or scheduled, and by čl. 17 st. 4 night work does not enter into overtime, so work done in that period is never overtime"
+  },
+  "explanation": "Found in MH-843 (documentation/leads/mh-843-zdk-police-pay.md). The ZDK counterpart of the Tuzlanski finding recorded in MH-839, with the same words and different rates. Čl. 17 st. 1 tač. a gives two increases for overtime: 40% between 22,00 and 07,00 and 30% between 07,00 and 22,00. Only the first is claimed to be dead. Čl. 2 defines night work by the clock alone (tač. g) and overtime as work longer than full working time (tač. h); čl. 17 st. 4 then says that night work does not enter into overtime. Read as a definition, st. 4 leaves no overtime between 22 and 07. The effect is on pay: hours worked beyond full working time at night then carry the 35% of night work (tač. b, 30% until 16/25) and not the 40% of overtime. Doubt, which decides the finding: st. 4 can also be read as a rule against counting the same hours twice (hours of regular night duty are not also overtime), and tač. a itself shows that the act thinks of overtime at night; on that reading the clause applies to work beyond full working time done at night and is not dead. The text does not say which reading is meant. The Zakon o policijskim službenicima čl. 90 tač. a has the same 40% without a rule like st. 4; whether it survives the pay law's čl. 36 st. 1 tač. a ('ako su drugačije uređena ovim zakonom') depends on the same reading, and it would not revive the clause claimed here.",
+  "found_in": "MH-843",
+  "found_at": "2026-12-22"
+}

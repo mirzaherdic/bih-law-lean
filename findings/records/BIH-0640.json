@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0640",
+  "title": "Charge per kg in a raw-hide, fur and wool establishment with a monthly intake of exactly 10 tonnes: 0,005 KM 'do 10 t' (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 16 tač. 1) vs 0,003 KM 'od 10 do 50 t' (tač. 2); the bands also share 50 and 100 t",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 16 tač. 1",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu objekata za sakupljanje, konzerviranje, skladištenje i promet sirovom kožom, krznom, vunom i dlakom životinja plaća se naknada u visini: … 1. objekti za sakupljanje,konzerviranje, skladištenje i promet sirovih koža, krzna i vune mjesečnog ulaska do 10 t po kg primljene sirovine 0,005 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 16 tač. 2",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu objekata za sakupljanje, konzerviranje, skladištenje i promet sirovom kožom, krznom, vunom i dlakom životinja plaća se naknada u visini: … 2. objekti za sakupljanje,konzerviranje, skladištenje i promet sirovih koža, krzna i vune mjesečnog ulaska od 10 do 50 t po kg primljene sirovine 0,003 KM"
+    }
+  ],
+  "explanation": "Found in MH-714. Raw collision of the discovery schedule scripts/discovery/schedules/fbih-vet-naknade-16.json (fresh Lean search in MH-714, BihLaw/Discovery/FbihVetNaknade16.lean: overlaps at 10, 50 and 100 tonnes (genuine_c16_1_c16_2, genuine_c16_2_c16_3, genuine_c16_3_c16_4), each with the verdict GenuineConflictAt; no gap), reread against the article. Addressees: the owner or user of the registered establishment, or the person the examination concerns, who must pay the invoice within 15 days (čl. 29 st. 1), and the cantonal veterinary inspector or the authorised veterinarian of the veterinary organisation who computes the charge on Obrazac 1 or 2 (čl. 2, čl. 21 st. 1, čl. 22). čl. 16 charges establishments collecting, preserving, storing and trading raw hides, fur and wool per kg received, by the monthly intake: tač. 1 'do 10 t' 0,005 KM, tač. 2 'od 10 do 50 t' 0,003 KM, tač. 3 'od 50 - 100 t' 0,002 KM, tač. 4 'od 100 t' 0,0015 KM. Witness: a month with an intake of exactly 10 tonnes. Read inclusively, tač. 1 fixes 0,005 KM per kg (50,00 KM) and tač. 2 0,003 KM (30,00 KM). The same holds at 50 t (tač. 2 and 3) and at 100 t (tač. 3 'od 50 - 100 t' and tač. 4 'od 100 t', where both are written with the same number and no 'do' or 'iznad' to separate them). Priority: two points of one list in one article of one act, with one date; neither band contains the other; no clause of the rulebook decides between them, and none is the special rule of the other. Doubt: 'do N' may be read as stopping below N where the next band begins 'od N' (a continuous ladder, the likely intent); the text does not say so, and the method reads 'do' and 'od' inclusively (BIH-0270, BIH-0601). Severity low: one rate against another at the exact end points of the bands. Text: the corpus text of 51/11 (čl. 5-19 are not amended by 55/12, 5/16 or 62/21), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5111.pdf), whose three language texts print the same bands. Formalized in MH-720 (BihLaw.Findings.Bih0640.conflict, GenuineConflict through genuine_of_one_act: one article, bands that cross at 5 and 20 t, no clause). Situation: one month of an establishment collecting, preserving, storing and trading raw hides, fur and wool, its intake in kg ('mjesečnog ulaska'), and whether the examinations were outside working hours (čl. 4 st. 1). Conduct: the rate per kg received, in ten-thousandths of a KM (50 against 30; the list's smallest figure, 0,0015 KM, is 15), since a fening cannot hold half a fening; the čl. 4 st. 1 surcharge of 30% raises both alike (65 against 39) and is encoded as rate·10 = base·13. Not modelled, as they do not change the rate: transport costs (čl. 4 st. 2), the 90% reduction of čl. 21 st. 2 (čl. 5-11 and 13 only). Controls: the overlap is the single intake 10 000 kg (overlap_only_at_10t). Endpoints: the finding rests on reading 'do N' as including N where the next band begins 'od N' (and 'od N' as including N), the ordinary meaning of the words, which the list does not displace with 'manje od', 'iznad' or 'preko' at that end; read 'do N' as stopping below N (a continuous ladder, likely the intent), nothing collides, which the module proves (no_conflict_on_exclusive_reading). Cross-checked in MH-725 (BihLaw.Findings.Bih0640CrossCheck.conflict : GenuineConflict), written from the claim and čl. 2, 4, 16 and 21 without the first module. Same conditions (an establishment collecting, preserving, storing and trading raw hides, fur and wool; the monthly intake in kg, tač. 1 ≤ 10 000, tač. 2 from 10 000 to 50 000), same conduct (the rate per kg in ten-thousandths of a KM, 50 against 30), the same čl. 4 st. 1 surcharge encoded as rate·10 = base·(13 or 10) (65 against 39), the same provisions set aside (čl. 4 st. 2 transport costs; čl. 21 st. 2 does not name čl. 16), the same witness (10 000 kg in working hours) and the same priority argument (one article, bands crossing at 5 and 20 t, genuine_of_one_act). Both read 'od N' and 'do N' as including N. The cross-check adds evidence from the act itself that the first module did not cite (it says only that the text does not say so): čl. 5 st. 1 tač. 5 'do 2000 komada' followed by 'od 2001 …' and čl. 10 tač. 1 'do 1.000 kg' followed by 'od 1.001 kg …' leave no hole only if 'do N' takes N, and the act's 'do uključujući' (čl. 5) says the same in more words; the first module's doubt that a continuous ladder may be intended is weaker for this act than it says. Differences, none removing the conflict: the cross-check also proves the overlaps at 50 t (conflict_50t, tač. 2 against 3) and 100 t (conflict_100t, tač. 3 against 4) and that the clash survives the surcharge (conflict_outside_hours); the first proves that 10 000 kg is the only shared intake (overlap_only_at_10t), the cross-check only that 10 001 kg is under tač. 2 alone. Both prove that on the exclusive reading of 'do' the points never meet (no_conflict_on_exclusive_reading; no_collide_if_exclusive), so the finding stands on the inclusive reading, which both state; certified on it.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0640",
+    "theorem": "BihLaw.Findings.Bih0640.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0640CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0640CrossCheck.conflict",
+      "issue": "MH-725"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0862",
+  "title": "Moving a pupil of compulsory school age to another school: attending the particular school is compulsory, an exemption only as the framework law provides, by the competent ministry on the parents' request in exceptional cases (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 12 st. 1–3) vs Kanton 10 lets the school impose 'premještaj u drugu školu' as a pedagogical-disciplinary measure in any grade, the Ministry deciding an appeal finally and designating a school that must take the pupil (Zakon o osnovnom školstvu čl. 58 st. 2, 5, 6)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Svi učenici u dobi obaveznog pohađanja nastave upisuju se u školu u upisnom području u kojem su nastanjeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Pohađanje određene škole je obavezno, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Na zahtjev roditelja djeteta, nadležno ministarstvo može, u iznimnim slučajevima, dijete izuzeti od obaveze pohađanja određene škole iz ovog člana, ako je to potrebno da bi se zaštitila prava djeteta i ako se nađe da je to najbolje u interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "article": "čl. 58 st. 2",
+      "quote": "Zbog neprimjerenog ponašanja učeniku se mogu izricati pedagoško-stegovne mjere: opomena, ukor, strogi ukor i premještaj u drugu školu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "article": "čl. 58 st. 5",
+      "quote": "Protiv izrečene mjere premještaja u drugu školu nezadovoljna stranka ima pravo žalbe Ministarstvu. Ministarstvo odluku može izmijeniti ili potvrditi. U slučaju kada Ministarstvo potvrdi mjeru premještaja, odredit će školu u koju se učenik premješta, a ta škola mora primiti učenika."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "article": "čl. 58 st. 6",
+      "quote": "Odluka Ministarstva po žalbi je konačna."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-primary.md). Text: the Kanton 10 act as the Assembly adopted it in 12/04 (31 December 2004), read on the scan against the High Representative's 7/04 text, with the Zakon o izmjenama i dopunama 12/08 applied in MH-229 (corpus meta.json; no consolidated text, amendments applied by the ingest session; no later amending act found in the archive to 2025, the 2026 issues not read). Addressees: the public primary school, which imposes the measure under its statute (čl. 58 st. 3; the teachers' council considers disciplinary measures, čl. 87), the Ministry, which decides an appeal and designates the receiving school (čl. 58 st. 5), and that school, which must take the pupil. Witness: a seventh-grader of public school A in Livno, living in A's catchment area (čl. 14 st. 2, čl. 42 st. 2), assaults another pupil and the school imposes 'premještaj u drugu školu'. (a) The parents do not appeal: the measure takes effect with no part for the Ministry. (b) They appeal: the Ministry confirms and designates school B in Tomislavgrad, outside his catchment area, and its decision is final. Kanton 10 allows (in (b) orders) attendance at B and removal from A; the framework makes attendance at A compulsory, with only two departures, a private school or the competent ministry's exemption, which needs the parents' request, an exceptional case and the protection of the child's rights. In (a) no ministry acts; in (b) it acts on the parents' appeal against the move, not on their request for it, and to sanction, not to protect the child. Kanton 10 allows what the framework forbids. Controls: a warning or reprimand; a move on the parents' own request decided under čl. 42 st. 4–5: no collision. Within Kanton 10, čl. 58 is the special rule against the catchment-area rules of čl. 42. Same shape as BIH-0728 (BPK), BIH-0782 (ŽZH) and BIH-0823 (KS); here the measure reaches every grade, the receiving school has no territorial limit, and the Ministry, the framework's competent ministry, takes part only on appeal. Priority: two legal orders, so neither lex specialis nor lex posterior orders them, and neither act defers to the other; the framework binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3), and the Kanton 10 act names it (čl. 4, čl. 21); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubts (as BIH-0728, BIH-0782): framework čl. 12 may be read as a rule on enrolment that leaves school discipline to cantonal law (čl. 50, 55), against which st. 2 speaks of attendance and closes the exemptions with 'kao što je to predviđeno ovim zakonom'; whether a disciplinary transfer is an 'izuzeće' at all; in case (b) a reader may take the competent ministry's final decision as close enough, though the request and purpose conditions of st. 3 still fail; the grounds and procedure are in each school's statute (čl. 58 st. 3), not in corpus.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

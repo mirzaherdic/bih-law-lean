@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0428",
+  "title": "Banking Agency to adopt the bylaws the law provides for 'u roku od šest mjeseci od dana stupanja na snagu ovog zakona' (RS Zakon o bankama čl. 291a st. 1, inserted by 45/25): read in the act, the six months ended on 25 July 2017, eight years before the duty existed (2025)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 291a st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Agencija će donijeti podzakonske propise predviđene ovim zakonom u roku od šest mjeseci od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o bankama Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 4/17, 19/18, 54/19, 63/24, 45/25",
+      "article": "čl. 296",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20bankama%20Republike%20Srpske_la.zip",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavlјivanja u „Službenom glasniku Republike Srpske”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Banking Agency of Republika Srpska when 45/25 (which inserted čl. 291a) enters into force in June 2025, with a bylaw that a provision written by 45/25 provides for not yet adopted",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 296, the eighth day after its publication in 4/17 on 17 January 2017, i.e. 25 January 2017; the six months ended on 25 July 2017, eight years before 45/25 (30 May 2025, in force on the eighth day after publication) inserted čl. 291a and the provisions the new bylaws implement"
+  },
+  "explanation": "Proved in MH-551 and cross-checked in MH-564, both on the reading stated here. 45/25 čl. 44 inserted čl. 291a after the original čl. 291, which still stands with the same first sentence (six months, nine for čl. 221–259, from 'stupanja na snagu ovog zakona'). čl. 291a st. 1 repeats the six months for the bylaws 'predviđene ovim zakonom'; its st. 3 (alignment with the capital adequacy rate 90 days before that rate applies) is counted from another day and is not affected. Inside the act 'ovaj zakon' is 4/17, in force 25 January 2017 (čl. 296). On the literal reading čl. 291a st. 1 adds nothing to čl. 291 st. 1 for the bylaws of 2017 and is impossible for those 45/25 required. Text: corpus/rs/zakon-o-bankama-republike-srpske (4/17 with its amendments applied by hand, MH-318; no official consolidated text). The doubt, as in BIH-0409 and BIH-0410: the other reading counts the period from the entry into force of the amending act, evidently what the legislature meant, but it needs 'ovog zakona' to name the amending act although the words stand in the amended act, and the amending act has no final provision of its own on the period. The finding rests on the literal reading and says so. Found by the MH-532 lead list (scripts/bulk/reading_leads.py: a time limit counted from 'stupanja na snagu ovog zakona' in text an amending act wrote, checked against the edit list scripts/corpus/amendments/). Lean (BihLaw.Findings.Bih0428): 4/17 in force addDays 8 of 17 January 2017 = 25 January 2017 (čl. 296), so the six months end on 25 July 2017 (months counted to the day of the same number); 45/25 adopted on 15 May 2025 (Broj: 02/1-021-650/25) and in force addDays 8 of 30 May 2025 = 7 June 2025 (its čl. 46). 45/25 was read whole in the Assembly's adopted text: 46 articles (čl. 1 to 43 amend or insert provisions of the law, čl. 44 and 45 insert čl. 291a and 292a, čl. 46 entry into force, with čl. 12 to 14 'šest mjeseci od dana stupanja na snagu ovog zakona', a provision of the amending law on three of its own articles that sets no period for the bylaws). St. 1 governs the Agency, for a bylaw the law provides for, on any day from 7 June 2025; complying means that a bylaw already adopted needs nothing, and otherwise that it is adopted on a calendar day no later than the last day of the six months and not before the National Assembly adopted the provision that provides for it (15 May 2025 for the bylaws 45/25 provides for). `defect` proves the duty impossible for the Agency on 7 June 2025 with the act of čl. 230 st. 9 (added by 45/25 čl. 35: 'Agencija donosi akt kojim propisuje način i postupak, te razrađuje uslove otpisa ili konverzije elemenata kapitala i prihvatljivih obaveza iz ovog člana.') not yet adopted. Control `amendingLaw_meetable`: counted from 45/25's entry into force (to 7 December 2025) the duty can be met. čl. 292a st. 1 (banks to align their business 'u roku od devet mjeseci od dana njegovog stupanja na snagu', inserted by 45/25 čl. 45) has the same shape and is not recorded separately; it stands or falls with this finding. Cross-check (MH-564): a second module written without reading this one (BihLaw.Findings.Bih0428CrossCheck) proves the same impossible duty on the same reading: čl. 291a is an article of the act, so 'stupanja na snagu ovog zakona' is 25 January 2017 (čl. 296, addDays 8 of 17 January 2017) and the six months end on 25 July 2017, while the duty governs from 7 June 2025 (addDays 8 of 30 May 2025). Same conditions (the Agency, čl. 2; a bylaw a provision written by 45/25 provides for, čl. 230 st. 9 as the example in both; not yet adopted; no exception: st. 2 presupposes the duty, st. 3 is a separate duty), same witness class (the Agency on 7 June 2025 with the act of čl. 230 st. 9 not adopted; each witness falls under the other's applies), same compliance condition up to its floor. Differences, none of which changes the result: (1) the floor of compliance is the adoption of the amending act by the legislature (15 May 2025) there and its entry into force (7 June 2025) here, for an addressee who has not yet adopted the bylaw on that day; the first module's earlier floor is the better one, as it needs no assumption about the day of entry into force, and the result is the same. (2) The first counts the six months with plusMonths (to the day of the same number); the cross-check writes 25 July 2017 as that day and proves the defect for any end of the period before 7 June 2025 (impossible_of_periodEnd), so it rests on no month-counting rule. (3) This module puts 'not yet adopted' in the scope, the first as the alternative 'a bylaw already adopted needs nothing' of the compliance condition: the same cases. Both note that bylaws of provisions 4/17 wrote are no witness (for them čl. 291 st. 1 had already run out in 2017). Both modules state that the legislature evidently meant the other reading (counted from the amending act, the duty is meetable: amendingLaw_meetable there, amending_law_reading_meetable here); the defect is the text as written. Certified on that reading, as BIH-0409, BIH-0410 and BIH-0421.",
+  "found_in": "MH-532",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0428",
+    "theorem": "BihLaw.Findings.Bih0428.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0428CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0428CrossCheck.defect",
+      "issue": "MH-564"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0096",
+  "title": "Fine on the responsible person of a legal person that acquires bank shares without consent: 2 000–10 000 KM (ZoB čl. 243 st. 1 tač. d, st. 2) vs 1 000–5 000 KM (ZoB čl. 246 st. 1–2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 243 st. 1 tač. d",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "stekne dionice banke na način suprotno odredbi člana 29. st. (1), (2) i (5) ovog zakona;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 243 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Za prekršaje iz stava (1) ovog člana kaznit će se odgovorno lice iz pravnog lica novčanom kaznom od 2.000,00 KM do 10.000,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 246 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Za prekršaj kaznit će se dioničar banke koji je pravno lice ako stekne dionice banke ili postupi suprotno odredbi člana 29. st. (1), (2) i (5) ovog zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o bankama",
+      "gazette": "Službene novine Federacije BiH 27/17, 22/25, 59/26",
+      "article": "čl. 246 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/12b.html",
+      "quote": "Za prekršaj kaznit će se odgovorno lice pravnog lica koji počini prekršaj iz stava (1) ovoga člana novčanom kaznom od 1.000,00 KM do 5.000,00 KM."
+    }
+  ],
+  "explanation": "A company already holding 5 % of a bank's shares buys up to 15 % without the Agency's consent (čl. 29). Both čl. 243 st. 1 tač. d ('drugo pravno lice') and čl. 246 st. 1 ('dioničar banke koji je pravno lice') describe the offence; the fine on the legal person is the same (10 000–50 000 KM), but for its responsible person čl. 243 st. 2 sets 2 000–10 000 KM and čl. 246 st. 2 1 000–5 000 KM. A fine of 8 000 KM is allowed by one and forbidden by the other; the same overlap exists for failure to obey a sale order (čl. 243 st. 1 tač. f, čl. 246 st. 1). The scopes cross (čl. 243 reaches indirect acquirers who are not shareholders; čl. 246 reaches a bank that is a shareholder, which 'drugo pravno lice' seems to exclude), so specialis does not cleanly decide; one act, no posterior. The fines for natural persons agree (čl. 243 st. 3, čl. 246 st. 3). Text: the Zakon o bankama as rebuilt in corpus/ (27/17 with 22/25 and 59/26 applied by scripts/corpus/banking.py; no official consolidated text). Formalized in MH-336 (BihLaw.Findings.Bih0096.conflict): 'drugo pravno lice' in čl. 243 st. 1 is read as a legal person that is not a bank. The chapter fines the bank in čl. 240 and 'druga lica' in čl. 243, and the one chapeau governs tač. a (using the word 'banka' contrary to čl. 4 st. 2) and tač. b (taking deposits from the public contrary to čl. 4 st. 4), which only a non-bank can commit; čl. 240 st. 1 tač. a and n fine the bank for the conduct of čl. 243 st. 1 tač. b and l. So čl. 246 is not strictly narrower than čl. 243 (it also reaches a bank that is a shareholder), and čl. 243 reaches a non-bank acquiring through a company it controls, which is no shareholder: the conditions cross and lex specialis does not decide. On the other reading ('drugo' = other than the bank whose shares are acquired) čl. 246 would be strictly narrower and specialis would settle the collision for the shareholder's responsible person; that reading leaves tač. a and b without sense. A range is read as bounding the court and leaving the amount within it to the court: čl. 243 st. 2 as the permission to fine 2 000–10 000 KM, čl. 246 st. 2 as the duty to stay within 1 000–5 000 KM (witness: 8 000 KM for the director of a trading company that held 12 % and bought up to 25 % without consent). Read as two duties only, the ranges overlap at 2 000–5 000 KM and nothing collides; that is the doubt a cross-check should weigh. Cross-check (MH-337, BihLaw.Findings.Bih0096CrossCheck.conflict, written and committed before this module was opened): same reading of 'drugo pravno lice' (a legal person other than a bank, for the same reasons: tač. a and b and the chapter's order), same reading of a fine range (permission to fine within it, duty to stay within it), same kind of witness (a non-bank already holding 12 % that buys up to 25 % without consent, čl. 29 st. 2). Differences: (1) the cross-check models the whole of both articles: čl. 243 st. 2 for every point of st. 1 (a to m) and čl. 246 st. 2 for both limbs of st. 1 ('stekne dionice banke ili postupi suprotno odredbi člana 29.', so also a sale of a qualified holding without prior notice, čl. 29 st. 5, which is no acquisition) and for orders under čl. 37 st. 1 and 2; this module restricts both to an acquisition contrary to čl. 29. So the cross-check shows the conditions cross with other cases (a non-shareholder using the word 'banka', tač. a, under čl. 243 only; a shareholder's sale without notice under čl. 246 only), and the crossing does not then depend on the reading of 'drugo pravno lice' as this module's does (indirect acquirer vs bank shareholder). On the other reading of 'drugo', čl. 246's acquisition limb would still be narrower than čl. 243 tač. d, so both formalizations rely on rejecting it, for the reason given above. (2) The cross-check proves both directions: 1 000 KM allowed by čl. 246 st. 2 and below čl. 243 st. 2's minimum (`conflict`), 8 000 KM allowed by čl. 243 st. 2 and above čl. 246 st. 2's maximum (`conflict_upper`, this module's witness). (3) Neither models mitigation below the minimum under the general misdemeanour law, which is not in corpus/ and would apply to both articles alike. On the doubt left above (two duties only): both formalizations read 'kaznit će se … od … do …' as also allowing every amount in the range, which is what lets the court choose the amount; read only as duties, the overlap 2 000–5 000 KM would be the lawful range, which is a resolution of the conflict, not a reading of either article. No condition either leaves out removes the conflict. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0096",
+    "theorem": "BihLaw.Findings.Bih0096.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0096CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0096CrossCheck.conflict",
+      "issue": "MH-337"
+    }
+  }
+}

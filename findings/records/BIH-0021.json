@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0021",
+  "title": "Appeals in matters under entity substantive law: the body the substantive law names (čl. 210 st. 4, added by 23/19) vs the Appeal Commission (čl. 11 st. 1, čl. 210 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 210 st. 4",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Izuzetno od stava 1 ovog člana, o žalbi protiv rješenja i drugih pojedinačnih upravnih akata, koje u prvom stepenu donose organi uprave i institucije s javnim ovlašćenjima, rješava onaj organ na koji upućuje materijalni propis, ukoliko se radi o primjeni materijalnih propisa entiteta."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku Brčko distrikta Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 3/00, 5/00, 9/02, 8/04, 25/05, 8/07, 10/07, 19/07, 2/08, 36/09, 48/11 (prečišćeni tekst), 21/18, 23/19",
+      "article": "čl. 11 st. 1",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20upravnom%20postupku%20Brc--ko%20Distrikta%20BiH/Nesluz--bena%20prec--is--c-ena%20verzija%20Zakona%20o%20upravnom%20postupku%20Brc--ko%20distrikta%20BiH%20B.pdf",
+      "quote": "Stranka ima pravo žalbe protiv prvostepenog rješenja Apelacionoj komisiji."
+    }
+  ],
+  "explanation": "The 2019 amendment sends appeals in matters decided under entity substantive law to the body that law names, but left čl. 11 st. 1 (and other articles naming the Appeal Commission, e.g. čl. 214, 219) unchanged.",
+  "rejected_reason": "Proved in Lean (MH-272): BihLaw.Findings.Bih0021.settled (Settled čl. 210 st. 4 over čl. 11 st. 1 by specialis; settled_210 likewise over čl. 210 st. 1, and not_genuine_210 shows that čl. 210 st. 1 carrying st. 4 as its exception, 'Izuzetno od stava 1 ovog člana', is defeated wherever st. 4 applies). The 'Izuzetno' names only čl. 210 st. 1; against čl. 11 st. 1 the collision is settled because st. 4 (first-instance acts of bodies of the administration and institutions with public powers, entity substantive law applied) is strictly narrower, in the same act. That st. 4 is later (23/19) plays no part: provisions of one consolidated act are not ordered by lex posterior. Earlier reason (MH-61): čl. 210 st. 4 is expressly an exception and is special; čl. 210 st. 2 also defers to substantive laws on the right of appeal. The articles left naming the Commission (čl. 11 st. 1, 214, 219) state the general rule that st. 4 carves out.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0021",
+    "theorem": "BihLaw.Findings.Bih0021.settled"
+  },
+  "found_in": "MH-61",
+  "found_at": "2026-12-14"
+}

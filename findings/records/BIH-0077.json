@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0077",
+  "title": "Self-cleaning: a tenderer whose measures are judged adequate 'will not be excluded' (ZJN čl. 45 st. 5 tač. d, st. 7–8, 59/22) vs the tender of one who misrepresented qualification information is rejected (ZJN čl. 68 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 45 st. 5 tač. d",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "ako je kandidat/ponuđač lažno prikazao činjenice pri dostavljanju podataka potrebnih za provjeru kvalifikacionih i/ili kriterija za dodjelu ugovora, ako je prikrio takve informacije ili nije u stanju priložiti popratne dokumente;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 45 st. 8",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Ugovorni organ neće isključiti kandidata/ponuđača iz postupka javne nabavke ako je ocijenjeno da su preduzete mjere primjerene."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 68 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Ugovorni organ odbacuje zahtjev za učešće ili ponudu ako kandidat/ponuđač nije dostavio tražene dokaze ili je dostavio nepotpune dokaze ili je lažno predstavio informacije koje su dokaz ispunjavanja uslova iz čl. 45. do 51. ovog zakona;"
+    }
+  ],
+  "explanation": "A tenderer gave a false reference (qualification evidence under čl. 49) in the procedure, then submitted proof of self-cleaning measures (čl. 45 st. 7: damages paid, cooperation, organisational measures), and the contracting authority judges them adequate. čl. 45 st. 8 (59/22) then forbids excluding it 'iz postupka javne nabavke'; čl. 68 st. 1 (39/14, not amended) requires rejecting the tender of a tenderer that 'lažno predstavio informacije' proving the conditions of čl. 45 to 51. Neither is narrower: st. 8 needs adequate self-cleaning, čl. 68 st. 1 covers qualification evidence only, while st. 5 tač. d also covers award criteria. Doubts: (1) exclusion under čl. 45 st. 5 is a bar for 12 months (st. 6), which may be a sanction distinct from rejecting the current tender, so the two would not collide; (2) self-cleaning measures fit past conduct (Directive 2014/24 art. 57(6)) and may not be meant for a misrepresentation in the very procedure. Open term: 'primjerene' is the authority's assessment. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Formalized in MH-313 (BihLaw.Findings.Bih0077): conduct is whether the tenderer stays in the procedure; st. 8 is read to forbid putting it out of the present procedure, supported by čl. 2 ('prihvatljiva' ponuda: a tenderer 'koji nije bio isključen u skladu s članom 45.'), which ties exclusion under čl. 45 to the fate of the present tender. Read as the 12-month bar only, both are honoured by rejecting the tender with no bar (`no_collision_if_bar_only`): doubt (1) stands. St. 9 (a judicial ban) is an exception of st. 8; 'primjerene' an OpenTerm, so `conflict` takes the authority's determination for the witness and for a colluding tenderer (st. 5 tač. a, the case showing st. 8 is not narrower than čl. 68 st. 1). The witness misrepresents qualification evidence in the present tender but submits every document asked for. Cross-checked in MH-314 (BihLaw.Findings.Bih0077CrossCheck, written before reading this module): the same duties (st. 8 for any st. 5 ground with st. 7 measures judged 'primjerene', st. 9 as an exception; čl. 68 st. 1 for missing or incomplete evidence or misrepresented qualification information), the same open term, the same reading that rejecting the tender is excluding the tenderer 'iz postupka javne nabavke' (the cross-check from čl. 45 st. 1, where exclusion on the mandatory grounds is 'odbaciti zahtjev za učešće ili ponudu'; the first module from čl. 2 'prihvatljiva' ponuda, checked in the corpus). Differences, none removing the conflict: (1) the cross-check puts the open term on the tenderer's act and measures (`Case`), so one determination serves both the witness and the case showing st. 8 is not narrower; that case is the same misrepresentation met in a later procedure within the 12 months (st. 8 governs, čl. 68 st. 1, which speaks of the tender under evaluation, does not), the first module's a colluding tenderer (st. 5 tač. a), which needs a second determination; (2) the cross-check first folded all of st. 5 tač. d into one flag, so its čl. 68 st. 1 also took in misrepresented award-criteria data; after the comparison it was split as in the first module (qualification data vs the rest of tač. d), which changes neither proof; (3) the cross-check reads tač. d as reaching a misrepresentation in the present procedure as well as in an earlier one (st. 5 excludes 'iz učešća u postupku nabavke'), against doubt (2) above, which it does not settle. Certified on the reading that st. 8's 'isključiti' includes putting the tenderer out of the present procedure; doubt (1) and `no_collision_if_bar_only` stay, and the conflict rests on the authority's determination of the open term.",
+  "open_terms": [
+    {
+      "term": "ocijenjeno da su preduzete mjere primjerene",
+      "article": "ZJN čl. 45 st. 8",
+      "decided_by": "the contracting authority, reviewed by the URŽ on appeal",
+      "why": "the law names the kinds of measures (st. 7) but not when they suffice"
+    }
+  ],
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0077",
+    "theorem": "BihLaw.Findings.Bih0077.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0077CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0077CrossCheck.conflict",
+      "issue": "MH-314"
+    }
+  }
+}

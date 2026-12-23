@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0522",
+  "title": "Minister to align the bylaws, and preschool institutions their general acts, 'U roku do 30 dana od dana stupanja na snagu ovog zakona' (RS Zakon o predškolskom vaspitanju i obrazovanju čl. 112a and 114a st. 2, inserted by 59/26): read in the act, the period ended on 26 December 2025, before 59/26 was adopted and six months before the duties existed (4 July 2026)",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "article": "čl. 112a",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "quote": "U roku do 30 dana od dana stupanja na snagu ovog zakona ministar će uskladiti podzakonske akte sa odredbama ovog zakona."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "article": "čl. 116",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "quote": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u „Službenom glasniku Republike Srpske“."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o predškolskom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 100/25, 59/26",
+      "article": "čl. 114a st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/la/lat_zakon_o_predskolskom_vaspitanju_i_obrazovanju.zip",
+      "quote": "U roku do 30 dana od dana stupanja na snagu ovog zakona predškolske ustanove su dužne svoje opšte akte uskladiti sa odredbama ovog zakona."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a bylaw of the minister under the act (for instance the rulebook on the professional examination, čl. 112 st. 1 t. 15) that still states the one-year internship 59/26 cut to six months (čl. 65 st. 3, 66 st. 1, 67 st. 2, 69 st. 1) on 4 July 2026, when čl. 112a enters into force",
+    "why_impossible": "read as a provision of the act, 'stupanja na snagu ovog zakona' is the act's entry into force under čl. 116, the eighth day after its publication in Službeni glasnik Republike Srpske 100/25 on 18 November 2025 (meta.json), i.e. 26 November 2025; the 30 days ended on 26 December 2025, and the duty exists only from 59/26 (adopted 17 June 2026, published 26 June 2026, in force on the eighth day, 4 July 2026; meta.json), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "Edits '59/26 čl. 5' (čl. 112a) and '59/26 čl. 6' (čl. 114a) in scripts/corpus/amendments/rs-zakon-o-predskolskom-vaspitanju-i-obrazovanju.json, inserted into GLAVA XI (transitional and final provisions). The same amending wording and shape as BIH-0443 (Zakon o osnovnom vaspitanju i obrazovanju, 59/26); here the period read in the act ended even before 59/26 was adopted. čl. 114a st. 2 (norm 3) is recorded here, not apart; on the literal reading it also collides with čl. 114 st. 1 (one year for the same alignment), a further sign that the words count from 59/26. meta.json records the reading the corpus took (MH-423): 'ovog zakona' in čl. 112a and 114a means 59/26, kept as published. The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Whether any bylaw or general act was out of line on 4 July 2026 is not verified (the bylaws are not in corpus/); the scope is not empty whenever one was. Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Proved in MH-558 on the literal reading (Lean BihLaw.Findings.Bih0522), as BIH-0443 (the same amending wording in the Zakon o osnovnom vaspitanju i obrazovanju, also 59/26). Lean: 100/25 (18 November 2025, meta.json published) in force on 26 November 2025 (čl. 116) and 59/26 (adopted 17 June 2026, Broj: 02/1-021-796/26; published 26 June 2026; its čl. 7) in force on 4 July 2026 are proved as addDays 8; the 30 days read in the act ran to 26 December 2025, before 59/26 was adopted. čl. 112a governs the minister on any day from 4 July 2026; complying means that a bylaw that departs from no provision 59/26 wrote needs nothing, and otherwise that the aligning bylaw is adopted on a calendar day no later than the last day of the 30 days and not before 59/26 was adopted (17 June 2026). `defect` proves the duty impossible for the minister on 4 July 2026 with a bylaw that departs from a provision 59/26 wrote (čl. 112 st. 2 keeps the bylaws under the earlier law in use until the new ones, so such a bylaw can be in force: a rule on the internship or the professional examination still stating the year 59/26 cut to six months in čl. 65 st. 3, 66 st. 1, 67 st. 2 and 69 st. 1); `defect_114a` proves čl. 114a st. 2 (norm 3) impossible the same way for a preschool institution. Controls `amendingLaw_meetable` and `institutions_amendingLaw_meetable`: counted from 59/26's entry into force (to 3 August 2026) both duties can be met. Cross-check (MH-569, BihLaw.Findings.Bih0522CrossCheck): written from the claim in MH-569 and the articles in corpus/ before this module, the explanation or the FINDINGS.md entry were read, committed building on its own (commit 'MH-569: Blind cross-check modules'), then compared. Both prove `defect : ImpossibleDuty` for čl. 112a and `defect_114a` for čl. 114a st. 2 on the same reading (čl. 112a and 114a are articles of the act; 'ovog zakona' is the act, in force 26 November 2025 under čl. 116; the 30 days, addDays 30, end on 26 December 2025; 59/26, published 26 June 2026, in force 4 July 2026), with the same addressees (the minister; a preschool institution; no other condition and no exception: both read čl. 112 st. 2, čl. 114 st. 1 and čl. 114a st. 1 as separate provisions), the same compliance condition up to its floor and its 'already aligned' case, and the same controls (counted from 59/26, to 3 August 2026, meetable). Differences, none of which changes the result: (1) the witness's state: here a bylaw (general act) that departs from a provision 59/26 wrote (the six months of čl. 65 st. 3, 66 st. 1, 67 st. 2, 69 st. 1); in the cross-check a bylaw (general act) not aligned with the act on 4 July 2026. The class here is contained in the cross-check's, and each witness falls under the other's applies (a bylaw still stating the one-year internship is both). (2) The floor here is the Assembly's adoption of 59/26 (17 June 2026), which for a departure from a 59/26 provision needs no reasoning from the witness's state; the cross-check takes 4 July 2026 from the witness (not aligned on that day, so any alignment comes later), which also covers bylaws out of line with a 100/25 provision. Both fall after 26 December 2025. (3) Day in scope here, in the compliance condition there. The cross-check also notes the reading the corpus took (meta.json, MH-423: 'ovog zakona' in čl. 112a and 114a means 59/26) and, like this module, that čl. 114a st. 1 and čl. 114 st. 1 point to it; on that reading both duties are meetable. Certified on the literal reading, as BIH-0409, BIH-0410, BIH-0421, BIH-0429 and BIH-0443 (the same 59/26 wording).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0522",
+    "theorem": "BihLaw.Findings.Bih0522.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0522CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0522CrossCheck.defect",
+      "issue": "MH-569"
+    }
+  },
+  "found_in": "MH-543",
+  "found_at": "2026-12-17"
+}

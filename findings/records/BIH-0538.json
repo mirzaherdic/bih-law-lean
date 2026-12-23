@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0538",
+  "title": "Subsidiary liability for indirect taxes requires insolvency of the principal debtor and the jointly liable person established 'u skladu sa članom 88. stav (2) ovog Pravilnika' (state Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 15 st. 1 tač. a), but čl. 88 st. 2 only puts cost documents in the case file and establishes no insolvency, so on the literal reading the condition never holds",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 15 st. 1 tač. a",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "supsidijarno odgovorno lice iz člana 23. Zakona o postupku indirektnog oporezivanja obavezno je da plati glavni dug nastao po osnovu indirektnih poreza ukoliko je: … utvrđena nesolventnost glavnog dužnika i pojedinačno i solidarno odgovornog lica u skladu sa članom 88. stav (2) ovog Pravilnika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 88 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Svi troškovi prinudne naplate koji su u vezi sa predmetom, iskazani u obliku potvrde, fakture, specifikacije ili druge isprave sastavni su dio spisa predmeta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o provođenju postupka prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 35/20",
+      "article": "čl. 84 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/9BsmhtZT82Y=",
+      "quote": "Šef grupe za prinudnu naplatu proglašava nesolventnost dužnika i nenaplativost duga."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku prinudne naplate indirektnih poreza",
+      "gazette": "Službeni glasnik BiH 89/05, 62/11",
+      "article": "čl. 20 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=e023cdc1-8f2e-4edc-9c39-006b8af9552c&langTag=bs",
+      "quote": "UIO poslije proglašenja nesolventnosti glavnog dužnika i pojedinačno i solidarno odgovornih lica, ako postoje, izdaje rješenje o proglašenju supsidijarne odgovornosti, koje se uručuje tom licu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o postupku indirektnog oporezivanja",
+      "gazette": "Službeni glasnik BiH 89/05, 100/13",
+      "article": "čl. 21 st. 6",
+      "url": "https://www.uino.gov.ba/portal/wp-content/uploads/PROPISI/1_UIO/3_Zakon_o_postupku_indirektnog_oporeivanja/1_Zakon/B/B-1-Zakon-o-postupku-indirektnog-oporezivanja-Sluzbeni-glasnik-BiH-broj-8905.pdf",
+      "quote": "Da bi se proglasila supsidijarna odgovornost, potrebno je proglasiti nesolventnost (neuspjeh) glavnog dužnika i pojedinačno i solidarno odgovornih lica."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "utvrđena nesolventnost glavnog dužnika i pojedinačno i solidarno odgovornog lica u skladu sa članom 88. stav (2) ovog Pravilnika",
+    "why_unsatisfiable": "the duty of čl. 15 st. 1 arises only if both points hold ('i'), and point a requires insolvency established 'u skladu sa članom 88. stav (2)'; čl. 88 st. 2 is a rule on costs ('Svi troškovi prinudne naplate … sastavni su dio spisa predmeta') that establishes no insolvency and lays down no way of establishing it, which the rulebook does in čl. 83–84 ('Šef grupe za prinudnu naplatu proglašava nesolventnost dužnika'); so read as written no insolvency is ever established under čl. 88 st. 2, point a never holds, and the rule has no case"
+  },
+  "explanation": "Čl. 15 st. 1 of the state rulebook on enforced collection of indirect taxes (35/20, no amendments) obliges a subsidiarily liable person under ZPIO čl. 23 (de facto and legal managers of a legal person) to pay the principal debt if (a) the insolvency of the principal debtor and of the jointly liable person has been established 'u skladu sa članom 88. stav (2) ovog Pravilnika' and (b) a decision on subsidiary liability has been issued. Čl. 88 sits in Poglavlje VII (costs of the procedure); its st. 2 says that the cost documents (receipts, invoices, specifications) form part of the case file. Insolvency is established under Poglavlje VI: čl. 83 st. 1 (who is insolvent) and čl. 84 st. 1–2 (the head of the enforcement group declares insolvency of the principal debtor and of the jointly, severally and subsidiarily liable persons). Neither attachment of the phrase helps: insolvency 'established in accordance with' a cost rule, or a jointly liable person 'in accordance with' it; čl. 88 st. 2 speaks of neither. The finding rests on the literal reading, the one BIH-0532 (Izborni zakon čl. 10.3 st. 2, succession 'u skladu sa članom 9.10') was recorded on: a condition tied to an article that cannot govern the case makes the condition unreachable. The intended reference is evidently čl. 83–84 (or a draft numbering of them); every one of the other 17 references of the rulebook to its own articles (čl. 13 twice, 26, 27, 35, 40, 45, 54, 56, 65, 66, 67, 70, 71, 72, 87, 90) fits its target (checked in MH-549), so the slip is isolated. It is not a mechanical error in the sense of findings/lint.json: čl. 88 st. 2 exists, so scripts/lint/run.py does not and should not report it (docs/method.md, 'Mechanical errors'). The alternative readings under which the rule lives are (1) the reference corrected to čl. 83–84, or (2) 'u skladu sa' read as 'not contrary to', which any declaration under čl. 84 meets; if the certify session holds either, the finding is to be rejected with ¬ DeadRule (not_deadRule_of_scope, a declaration under čl. 84 and a decision under čl. 15 st. 2 as the witness). Practical effect is small: čl. 15 st. 1 itself opens 'U slučajevima predviđenim zakonom', and the laws give the power without the bylaw: ZPNIP čl. 20 st. 1 (the UIO issues the decision on subsidiary liability after declaring the insolvency of the principal debtor and of the jointly liable persons, 'ako postoje') and ZPIO čl. 21 st. 6. Hence severity low. Note also that the rulebook's point a omits the law's 'ako postoje', which the literal reading does not need and this finding does not rest on. Lead reported by the MH-541 ordinary reading (documentation/bulk/mh-509/steps/reading-mh541.jsonl), deferred there and reread in MH-549 against čl. 13–17, 83–88 of the rulebook, ZPIO čl. 18–23, 43 and ZPNIP čl. 17–21. Proved in Lean (MH-563, BihLaw.Findings.Bih0538.defect, on the literal reading): čl. 15 st. 1 is a Norm with every condition of the paragraph (a case provided for by law, a subsidiarily liable person under ZPIO čl. 23, a principal indirect-tax debt, point a, point b, all joined), and the provision under which insolvency was established is constrained by what each provision lays down (čl. 83–84 and the laws do, čl. 88 st. 2 does not); DeadRule follows from the formal conditions alone (deadRule_of_formal). No provision of the rulebook, of the two laws or of the other state indirect-tax acts in corpus/ refers to čl. 88 of the rulebook except čl. 15 st. 1, so there is no route like the one through Izborni zakon čl. 4.20 that made BIH-0532 live; read as ZPIO čl. 88 st. 2 by mistake, the reference names the acts of a limited check, no insolvency either. The module proves both rejecting readings live (live_corrected: the reference read as čl. 83–84; live_notContrary: 'u skladu sa' as 'not contrary to'), so the finding stands or falls with the literal reading, which is the reading the cross-check must weigh. Cross-check (MH-574, BihLaw.Findings.Bih0538CrossCheck) proves the same dead rule on the same reading. It too reads 'utvrđena … u skladu sa članom 88. stav (2)' as insolvency established under that provision, records the provision an insolvency was established under, and lets an insolvency be established only under a provision that provides for one (čl. 84 st. 1 and st. 4 and any other provision do, čl. 88 st. 2 does not); DeadRule follows because the principal debtor's insolvency is never established under čl. 88 st. 2. Same conditions (a case provided for by law, a subsidiarily liable person under ZPIO čl. 23, point a, point b, all joined), same rulebook and laws reread (čl. 83–84, 88; ZPNIP čl. 20 st. 1; ZPIO čl. 21 st. 6), and the same two readings proved live (conformity_reading_live for 'not contrary to', article84_reading_live for the reference read as čl. 84). Differences, none of which removes the defect: (1) the first module has one field for the insolvency of the principal debtor and the jointly liable person together and does not ask whether such a person exists; the cross-check keeps them apart and reads point a generously, requiring the jointly liable person's insolvency only if one exists (ZPNIP čl. 20 st. 1 'ako postoje'), so its proof rests on the principal debtor's insolvency alone; (2) the first module has a separate condition for a principal indirect-tax debt, which the cross-check puts in the situation type (every situation is a claim of such a debt); (3) the first module also weighs attaching 'u skladu sa članom 88. stav (2)' to 'pojedinačno i solidarno odgovornog lica'; the cross-check did not model it. Under that attachment and with the generous 'ako postoje' reading the rule would have cases where there is no jointly liable person, but the attachment is unnatural (the phrase qualifies the participle 'utvrđena', and a person is not liable 'in accordance with' a cost rule) and the claim does not rest on it. Both modules agree that the finding stands or falls with the literal reading; certified on that reading, with the corrected and 'not contrary to' readings proved live in both.",
+  "found_in": "MH-549",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0538",
+    "theorem": "BihLaw.Findings.Bih0538.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0538CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0538CrossCheck.defect",
+      "issue": "MH-574"
+    }
+  }
+}

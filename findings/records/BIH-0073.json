@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0073",
+  "title": "Tender guarantee: exempted from the binding of the tender (ZJN čl. 58 st. 2) vs to be bound into the tender in a sealed folio, otherwise the tender must be rejected (Pravilnik o formi garancije čl. 3 st. 1 and 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 58 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Ponuda mora biti čvrsto uvezana i sve strane ponude numerirane (izuzev dokaza o garanciji iz stava (1) tačka b) ovog člana, te štampane literature, brošura, kataloga i sl.)."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 68 st. 4 tač. b",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "se uz ponudu zahtijeva garancija za ozbiljnost ponude, a ona nije dostavljena uz ponudu;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora",
+      "gazette": "Službeni glasnik BiH 90/14",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/Sgztz5k76kjn45hWfM9kcVHM=",
+      "quote": "Garancija za ozbiljnost ponude dostavlja se u originalu, u zatvorenoj plastičnoj foliji (koja se npr. na vrhu zatvori naljepnicom na kojoj je stavljen pečat ponuđača ili se otvor na foliji zatvori jamstvenikom, a na mjesto vezivanja zalijepi naljepnica i otisne pečat ponuđača) i uvezana u cjelinu čini sastavni dio ponude."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o formi garancije za ozbiljnost ponude i izvršenje ugovora",
+      "gazette": "Službeni glasnik BiH 90/14",
+      "article": "čl. 3 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/Sgztz5k76kjn45hWfM9kcVHM=",
+      "quote": "Ukoliko garancija za ozbiljnost ponude nije dostavljena na propisan način, shodno stavu (1) ovog člana, ugovorni organ je obavezan takvu ponudu odbaciti."
+    }
+  ],
+  "explanation": "A tenderer submits the original bank guarantee for the seriousness of its tender loose in the tender envelope, not bound into the tender. ZJN čl. 58 st. 2 exempts the guarantee from the requirement that the tender be firmly bound, and čl. 68 st. 4 tač. b makes the guarantee a ground for rejection only where it was not submitted with the tender; the Agency's rulebook (90/14) requires it to be bound in as part of the tender and makes rejection mandatory otherwise. The rulebook's basis, ZJN čl. 61 st. 6, covers the 'forme garancije', not grounds for rejecting tenders. Doubts: (1) 'izuzev' in čl. 58 st. 2 may exempt the guarantee only from numbering and punching, which the rulebook's sealed folio respects; (2) čl. 68 st. 4 tač. j ('i u drugim opravdanim slučajevima') lets the authority reject in other justified cases, so the law may not forbid rejection here. The finding is a conflict only if the law's exemption is read as allowing a loose guarantee. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text). Rejected in MH-115 (rejected_reason): no situation in which the two cannot both be honoured.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0073",
+    "theorem": "BihLaw.Findings.Bih0073.no_collision"
+  },
+  "rejected_reason": "Proved in Lean (MH-115): BihLaw.Findings.Bih0073.no_collision (and not_genuine): a tender firmly bound and numbered, with the unpunched original guarantee in a sealed plastic folio bound into it, meets ZJN čl. 58 st. 2 and Pravilnik čl. 3 st. 1–2 at once. Čl. 58 st. 2 imposes a duty (bind the tender, number its pages) and 'izuzev' takes the guarantee out of that duty; it does not give the tenderer a right to keep the guarantee loose against the form the Agency sets under čl. 61 st. 6. The folio keeps the guarantee with the tender without punching or numbering it, which is what the exemption protects (Pravilnik čl. 3 st. 2: a punched guarantee cannot be collected). On the authority's side, the law requires tender documents prepared under the bylaws (čl. 53 st. 1) and the rejection of a tender that does not meet their requirements (čl. 68 st. 4 tač. i); no provision of the law forbids rejecting a tender whose guarantee lacks the prescribed form (čl. 61 st. 5 forbids rejecting a guarantee only because it was not issued in BiH), so the Pravilnik's duty to reject (čl. 3 st. 3) is one the law permits. Only if 'izuzev' were read as a permission to submit the guarantee loose would the texts collide (collides_only_as_permission); that reading would equally entitle tenderers to submit printed literature, brochures and catalogues loose against any tender documentation, which the sentence does not say."
+}

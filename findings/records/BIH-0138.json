@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0138",
+  "title": "Conversion factor for low-risk off-balance-sheet items: 10 % (Odluka o izračunavanju kapitala banaka RS čl. 41 st. 12) vs 0 % (čl. 49 st. 1 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о израчунавању капитала банака",
+      "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+      "article": "čl. 41 st. 12",
+      "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+      "quote": "Банка утврђује вриједност изложености ванбилансних ставки у складу са чланом 49. став 1. ове одлуке, на које примјењује сљедеће факторe конверзије:"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Одлука о израчунавању капитала банака",
+      "gazette": "Službeni glasnik Republike Srpske 6/24, 70/26",
+      "article": "čl. 49 st. 1 tač. 4",
+      "url": "https://abrs.ba/wp-content/uploads/2024/01/OdlIzrKapBanN.pdf",
+      "quote": "0% за ставке са ниским ризиком."
+    }
+  ],
+  "explanation": "MH-120 lead. Text: Odluka o izračunavanju kapitala banaka 6/24 with 70/26 as in corpus/.",
+  "rejected_reason": "No overlap: čl. 41 governs only the exposure measure of the leverage ratio ('у складу са методологијом из ст. 2-12. овог члана', st. 1), čl. 49 the exposure value for credit risk; the reference to čl. 49 st. 1 takes over the base value only. Two different quantities, no situation in which one figure must be both.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16"
+}

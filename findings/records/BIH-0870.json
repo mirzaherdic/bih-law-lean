@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0870",
+  "title": "Employment contract of academic staff: fixed-term, for the period of election (Okvirni zakon o visokom obrazovanju čl. 33 st. 4) vs Kanton 10: fixed-term 'ako ugovorom nije drukčije određeno', so the contract may provide another term or none, at public institutions too (Zakon o visokom obrazovanju čl. 75 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 33 st. 4",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, i to na period na koji je izabran."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 75 st. 2",
+      "quote": "Akademsko osoblje zaključuje ugovor o radu s visokoškolskom ustanovom na određeno vrijeme, ako ugovorom nije drukčije određeno."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 74 st. 1 tač. d",
+      "quote": "docent na razdoblje od pet godina s mogućnošću reizbora;"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Narodne novine Hercegbosanske županije 9/09",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2009/NN_09_2009.pdf",
+      "article": "čl. 85 st. 1",
+      "quote": "Radni odnos u javnoj visokoškolskoj ustanovi zasniva se putem javnog natječaja, odnosno javnog oglasa."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 63 st. 1",
+      "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona u periodu od šest mjeseci nakon njegovog stupanja na snagu."
+    }
+  ],
+  "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). Addressees: a higher education institution under the act, public or private, and the member of its academic staff concluding the employment contract. Kanton 10 copies framework čl. 33 st. 4 but replaces 'i to na period na koji je izabran' with 'ako ugovorom nije drukčije određeno'. Witness: in 2026 a docent elected for five years (čl. 74 st. 1 tač. d) at a public university under the act concludes a contract of indefinite duration, as the contract provides: Kanton 10 allows it, the framework requires a fixed-term contract for the period of election. A one-year contract for the same docent is a second witness on the same words. Control: a full professor, employed indefinitely under both (framework čl. 33 st. 2, Kanton 10 čl. 74 st. 2; BIH-0366). Twin of BIH-0793 (ŽZH, same words), but wider: ŽZH čl. 82 st. 1 tied employment at a public institution to the election periods ('a na razdoblje kako je određeno člankom 70.'), which BIH-0793 used as its control; the Kanton 10 twin, čl. 85 st. 1, stops at 'javnog oglasa', so the witness reaches public institutions, hence severity medium. Priority: two legal orders, so neither lex specialis nor lex posterior orders them (posterior does not cross legal orders), and no clause of either act yields to the other; the framework binds the cantons by čl. 63 st. 1; whether the State may bind the cantons in higher education is left open, as in the earlier canton findings (MH-149). Kanton 10 čl. 91 applies the Zakon o radu only 'ako ovim zakonom nije drukčije uređeno'. Doubts: 'ugovorom' may be a misprint for 'zakonom' or may mean a collective agreement; on the words it lets the parties' contract set the term; binding force.",
+  "found_in": "MH-230",
+  "found_at": "2026-12-21"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0172",
+  "title": "Device for an indication not in the List or above the List's quantity (Pravilnik o medicinskim sredstvima čl. 35, čl. 43 st. 2) vs Fund finances devices 'sadržana u listi' (ZZO čl. 44 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+      "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+      "article": "čl. 35",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_uslovima_i_postupku_-_primjena_od_1.3.2025_compressed.pdf",
+      "quote": "Уколико је осигураном лицу потребно обезбиједити медицинско средство сходно медицинској индикацији која није наведена у Листи или у случају да је осигураном лицу потребно обезбиједити већу количину медицинског средства од количине наведене у Листи, приједлог за набавку медицинског средства, на обрасцу Налога на којем се наводи шифра тог медицинског средства, даје конзилијум"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о условима и поступку за обезбјеђивање медицинских средстава",
+      "gazette": "Službeni glasnik Republike Srpske 14/25, 20/25 (ispravka), 28/26",
+      "article": "čl. 43 st. 2",
+      "url": "https://zdravstvo-srpske.org/wp-content/uploads/2025/12/Pravilnik_o_uslovima_i_postupku_-_primjena_od_1.3.2025_compressed.pdf",
+      "quote": "Одобравање права на већу количину медицинског средства од количине наведене у Листи и одобравање медицинског средства сходно медицинској индикацији која није наведена у Листи, према члану 35. овог правилника, врши се овјером Налога уз претходно доношење рјешења"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obaveznom zdravstvenom osiguranju",
+      "gazette": "Službeni glasnik Republike Srpske 93/22, 132/22, 67/26",
+      "article": "čl. 44 st. 3",
+      "url": "http://zdravstvo-srpske.org/wp-content/uploads/2026/07/Zakon-o-izmjenama-i-dopunama-Zakona-o-obaveznom-zdravstvenom-osiguranju-67-26.pdf",
+      "quote": "sadržana u listi iz stava 9. ovog člana obezbjeđuje i finansira Fond"
+    }
+  ],
+  "explanation": "Lead from MH-126, weighed and rejected. Under čl. 35 and 43 st. 2 the Fund, by a decision on the commission's proposal, may approve a device for an indication the List does not name, or more than the List's quantity, for up to 12 months. ZZO čl. 44 st. 3 has the Fund finance the devices 'sadržana u listi iz stava 9.' and čl. 29a st. 6 leaves devices 'koji nisu obuhvaćeni listom' to a programme outside compulsory insurance. Text: law not an official consolidated text, 93/22 with 132/22 and 67/26 applied (čl. 44 st. 3 as worded by 67/26 čl. 18); bylaw 14/25 with 28/26.",
+  "rejected_reason": "Settled by reading the norms in full, not by an override that can be encoded. The device of čl. 35 is a device on the List: the Nalog states 'шифра тог медицинског средства', so it is 'sadržana u listi' as ZZO čl. 44 st. 3 requires, and čl. 29a st. 6 (devices not covered by the List) does not apply. Only the indication and the quantity depart from the List's entry. Indications, quantities and conditions are 'uslovi' that ZZO čl. 44 st. 9 leaves to this very bylaw, and the law sets no rule on them, so the bylaw departing from its own List does not allow what the law forbids. The approval runs through prior approval by the commission, which ZZO čl. 44 st. 4 provides for. ZZO čl. 27 tač. 2 frames the right by medical indications. No situation is forbidden by the law and allowed by the bylaw.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16"
+}

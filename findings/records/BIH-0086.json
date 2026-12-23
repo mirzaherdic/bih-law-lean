@@ -1,0 +1,32 @@
+{
+  "id": "BIH-0086",
+  "title": "Framework agreement: its provisions cannot be changed after conclusion (ZJN čl. 32 st. 2) vs modifications during its term under čl. 75 st. 5–11 (ZJN čl. 75 st. 12, 59/22)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 32 st. 2",
+      "url": "https://www.sluzbenilist.ba/page/akt/J6bozIhqbMs=",
+      "quote": "Nakon zaključenja okvirnog sporazuma, njegove odredbe ne mogu se mijenjati."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o javnim nabavkama",
+      "gazette": "Službeni glasnik BiH 39/14, 59/22, 50/24",
+      "article": "čl. 75 st. 12",
+      "url": "https://www.sluzbenilist.ba/page/akt/WSYn8ifsOUI=",
+      "quote": "Odredbe st. od (5) do (11) ovog člana na odgovarajući način primjenjuju se i na izmjene okvirnog sporazuma tokom njegovog trajanja."
+    }
+  ],
+  "explanation": "A framework agreement for goods meets an unforeseeable price rise of 12 %: čl. 75 st. 5 and 12 allow a modification up to 30 % during its term; čl. 32 st. 2 (39/14, left unchanged by 59/22) forbids any change after conclusion. čl. 75 st. 5 begins 'Izuzetno od odredbi člana 72. stav (5)' and does not name čl. 32. Text: the Zakon o javnim nabavkama as rebuilt in corpus/ (39/14 with 59/22 and 50/24 applied by scripts/corpus/procurement.py; no official consolidated text).",
+  "rejected_reason": "Settled by lex specialis: čl. 75 st. 12 governs only modifications during the agreement's term meeting the cumulative conditions of st. 5 (unforeseeable circumstances, nature unchanged, at most 30 %), a strictly narrower set than čl. 32 st. 2 (any change), and would otherwise have no effect.",
+  "found_in": "MH-114",
+  "found_at": "2026-12-15"
+}

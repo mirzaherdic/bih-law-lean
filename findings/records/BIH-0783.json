@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0783",
+  "title": "Leaving the catchment-area school: only by the competent ministry, in exceptional cases, where needed to protect the child's rights (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 12 st. 2–3) vs Županija Zapadnohercegovačka lets the municipal/city body for education approve, on the parents' request 'iz opravdanih razloga', a first enrolment in or later transfer to a school outside the catchment area (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 45 st. 4–5)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 2",
+      "quote": "Pohađanje određene škole je obavezno, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 3",
+      "quote": "Na zahtjev roditelja djeteta, nadležno ministarstvo može, u iznimnim slučajevima, dijete izuzeti od obaveze pohađanja određene škole iz ovog člana, ako je to potrebno da bi se zaštitila prava djeteta i ako se nađe da je to najbolje u interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+      "article": "čl. 45 st. 4",
+      "quote": "Iz opravdanih razloga, na zahtjev roditelja/ skrbnika, učeniku se može odobriti prvi upis ili kasniji prelazak u drugu školu koja ne obuhvaća upisno područje na kojem učenik živi."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+      "article": "čl. 45 st. 5",
+      "quote": "Odluku o zahtjevu za prvi upis ili kasniji prelazak u drugu školu koja ne obuhvaća upisno područje na kojem učenik živi donosi nadležno općinsko/gradsko tijelo za pitanja obrazovanja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Svi učenici u dobi obaveznog pohađanja nastave upisuju se u školu u upisnom području u kojem su nastanjeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "Organi vlasti nadležni za organiziranje obrazovnog sistema u Brčko Distriktu BiH, Republici Srpskoj, Federaciji BiH i kantonima, u skladu sa ustavom (u daljem tekstu: nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-212 (documentation/leads/mh-212-zzh-primary.md). Text: the ŽZH act as published in 20/17 (in force 24 November 2017) with the Zakon o izmjenama i dopunama 11/24 applied in MH-211 (corpus meta.json); the cited provisions were not changed by 11/24 unless said. čl. 45 st. 4–5 were not changed by 11/24 (it replaced st. 6). Addressees: the municipal or city body for education, which decides (čl. 45 st. 5), and the parents. Witness: parents in Široki Brijeg ask that their first-grader be enrolled in the school of another catchment area, near the grandparents who look after the child; the municipal body finds the reason justified and approves; the cantonal Ministry takes no part. ŽZH permits the enrolment; the framework makes the catchment-area school compulsory unless the competent ministry exempts the child in exceptional cases to protect the child's rights, and, as the certified BIH-0298 holds for RS, a local body's consent is not that exemption. 'Iz opravdanih razloga' is an open term decided by the municipal body; the collision does not depend on it, since even a reason that meets the framework's test is approved by another body. Controls: enrolment in the area school; an exemption by the Ministry. Priority: two legal orders, so neither lex specialis nor lex posterior orders them, and neither act defers to the other; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the ŽZH act names it as a basis of the schools' work (čl. 4); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubt (as BIH-0298): framework čl. 50 leaves the organisation of schools to cantonal law; but čl. 12 states the rule and names its only exemption and the body that grants it.",
+  "found_in": "MH-212",
+  "found_at": "2026-12-21"
+}

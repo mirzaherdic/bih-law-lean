@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0516",
+  "title": "Decision under čl. 29 of the 30/09 Zakon o visokom obrazovanju 'izdato visokoškolskim ustanovama prije stupanja na snagu ovog zakona' is a licence (Brčko Zakon o visokom obrazovanju čl. 161 st. 3, written by 29/18): read in the consolidated text, 'ovaj zakon' is that same law, in force from 24 October 2009, so no decision meets both conditions",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "article": "čl. 161 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Rješenje iz člana 29 Zakona o visokom obrazovanju („Službeni glasnik Brčko distrikta BiH“, broj 30/09) izdato visokoškolskim ustanovama prije stupanja na snagu ovog zakona predstavlja licencu visokoškolske ustanove."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "article": "čl. 164",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine stupio je na snagu 24. oktobra\n2009. godine, a njegove izmjene i dopune 17. jula 2018. godine, 8. maja 2020. godine i 20. decembra\n2022. godine."
+    },
+    {
+      "jurisdiction": "brcko",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju u Brčko distriktu Bosne i Hercegovine",
+      "gazette": "Službeni glasnik Brčko distrikta BiH 21/24 (prečišćeni tekst), 4/26",
+      "article": "čl. 29 st. 3",
+      "url": "https://skupstinabd.ba/3-zakon/ba/Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu/05B21-24%20Zakon%20o%20visokom%20obrazovanju%20u%20Brc--ko%20distriktu%20BiH%20-%20prec--is--c-eni%20tekst.pdf",
+      "quote": "Na osnovu pozitivne ocjene komisije iz stava 1 ovog člana, Odjeljenje donosi rješenje o ispunjavanju uslova za osnivanje i početak rada i obavljanje djelatnosti visokog obrazovanja."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "Rješenje iz člana 29 Zakona o visokom obrazovanju („Službeni glasnik Brčko distrikta BiH“, broj 30/09) izdato visokoškolskim ustanovama prije stupanja na snagu ovog zakona",
+    "why_unsatisfiable": "read as a provision of the consolidated act, 'ovaj zakon' is the Zakon o visokom obrazovanju u Brčko distriktu BiH, which čl. 164 says entered into force on 24 October 2009; that is the law published in 30/09, so a decision 'iz člana 29' of it can be issued only from 24 October 2009, and no decision is both one under čl. 29 of the 30/09 law and issued before 24 October 2009"
+  },
+  "explanation": "29/18 čl. 19 replaced čl. 161 whole ('Član 161 mijenja se i glasi:', read in MH-543 on the Assembly's print, skupstinabd.ba file '02B29-18'); its st. 3 then read '… predstavlja licencu i prvu akreditaciju visokoškolske ustanove', and 16/20 čl. 1 deleted 'i prvu akreditaciju'. The paragraph was meant for decisions issued under the 30/09 text before 29/18 changed the licensing rules (in force 17 July 2018); written into the act it speaks of the act's own entry into force, and the act is the 30/09 law as amended. The rule's two conditions (a decision under čl. 29 of the 30/09 law, issued before 'ovaj zakon' entered into force) are joined by the participle 'izdato', so both must hold; read so, the rule has no case and the decisions it was written for stay without the status it meant to give. It is the dead-rule twin of the impossible duties of the same shape (BIH-0409, BIH-0515). The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative ('ovaj zakon' is the amending act 29/18) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. BIH-0372 (rejected) read čl. 161 st. 1 and 4 with 'Zakon o visokom obrazovanju' as the 30/09 law; this finding is about st. 3 only. Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Lean (BihLaw.Findings.Bih0516, MH-557): the 29/18 print was read again (čl. 19 'Član 161 mijenja se i glasi:'; its st. 3 as quoted above, with 'i prvu akreditaciju'), and the 30/09 print (its čl. 29, the decision on meeting the conditions for founding and starting work). The situation is a decision; a decision on čl. 29 of the 30/09 law is issued on a day that law is in force (a field of the situation type: an article not in force is no basis for a decision). The rule's three conditions are joined (a decision under čl. 29 of the 30/09 law, issued to a higher-education institution, issued before 'ovaj zakon' entered into force). On the act's reading the last day is before 24 October 2009 (čl. 164), and `defect : DeadRule` follows from the formal conditions alone. Control `amendingLaw_live`: with 'ovaj zakon' read as 29/18 (17 July 2018) the rule has cases (a decision issued on 1 March 2012). Cross-check (MH-568): a second formalization written without this module (BihLaw.Findings.Bih0516CrossCheck) proves the same dead rule on the same reading: 'ovaj zakon' in čl. 161 st. 3 is the Zakon (čl. 1; čl. 161 st. 4 names it with its first gazette, 30/09), in force on 24 October 2009 (čl. 164), and a decision under čl. 29 of the 30/09 law can be issued only from that day. Same conditions, read as joined (the participle 'izdato' qualifies the decision; no 'ili'): a decision under čl. 29 of the 30/09 law, issued to a higher education institution, before the entry into force of 'ovaj zakon'. One difference of form, none of substance: this module puts 'a decision under čl. 29 is issued on a day the 30/09 law is in force' into the situation type (a proof field, basis), the cross-check into the condition itself (underArticle29: the basis and inForce ≤ issued), proving the rule dead with deadRule_of_formal; either way the rule is dead from the formal conditions alone. The norm's deontic part differs (a duty to treat the decision as a licence here, a permission there), which a dead rule does not depend on. Both show the rule live if 'ovaj zakon' is read as 29/18 (17 July 2018); the defect is the text as written. Certified on that reading.",
+  "found_in": "MH-543",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0516",
+    "theorem": "BihLaw.Findings.Bih0516.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0516CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0516CrossCheck.defect",
+      "issue": "MH-568"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0898",
+  "title": "Amendment of a detailed planning document in Kanton 10: may be adopted from three years after the plan's adoption (Kanton 10 Zakon o prostornom uređenju čl. 30 st. 3) vs may be adopted at the earliest five years after the plan's adoption (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 22 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegbosanske županije 12/14",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+      "article": "čl. 30 st. 3",
+      "quote": "Izmjena detaljnog plana prostornog uređenja može se donijeti najranije tri godina nakon donošenja detaljnog plana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 22 st. 4",
+      "quote": "Izmjena detaljnog plana uređenja može se donijeti najranije pet godina nakon donošenja detaljnog plana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 22 st. 5",
+      "quote": "Sredstva potrebna za pripremu, izradu i praćenje provođenja detaljnih planova osiguravaju se iz budžeta Federacije za područja od značaja za Federaciju, iz budžeta kantona kada je obaveza njihovog donošenja utvrđena planskim dokumentom šireg područja kojeg donosi kanton"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegbosanske županije 12/14",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+      "article": "čl. 45 st. 3",
+      "quote": "Najraniji rok za pokretanje inicijative za izmjenu planskog dokumenta je tri godine od dana stupanja na snagu tog planskog dokumenta."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegbosanske županije 12/14",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf",
+      "article": "čl. 36 st. 1",
+      "quote": "Prije pristupanja izradi ili izmjeni dokumenta prostornog uređenja Skupština Županije, odnosno općinsko vijeće donosi odluku o pristupanju izradi ili izmjeni dokumenta prostornog uređenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 116a",
+      "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-236 by reading (comparison of the Kanton 10 Zakon o prostornom uređenju with the FBiH framework law). A new shape: no other canton's act in corpus/ sets a period for the adoption of an amendment (the USK, TK, ZDK, BPK and SBK acts set one for the initiative only, which MH-155 to MH-200 found compatible with FBiH čl. 22 st. 4, since an initiative is not the adoption). Situation: a municipal council in Kanton 10 adopted a regulation plan in 2021; in 2025, four years later, it adopts an amendment of the plan for one block, after a decision to amend it (čl. 36 st. (1)). čl. 30 st. (3) lets an amendment of a detailed plan be adopted 'najranije tri godina nakon donošenja detaljnog plana', and čl. 45 st. (3) lets the initiative start three years after the plan's entry into force; FBiH čl. 22 st. 4 says an amendment of a detailed plan 'može se donijeti najranije pet godina nakon donošenja detaljnog plana'. Between three and five years the cantonal law allows the adoption and the federal law forbids it. The cantonal period is a permission from the third year on (a contrario of 'najranije', read with the council's power to amend its plans, čl. 36 st. (1), čl. 44); written in the norms' terms, the council may adopt the amendment under čl. 30 st. (3) and may not under FBiH čl. 22 st. 4. FBiH čl. 22 reaches cantonal and municipal detailed plans: its st. 2 and 5 speak of the plans whose obligation a cantonal plan or the cantonal law sets and of the municipal budget. Priority: two legal orders, no clause of either yields; the federal framework law may prevail (unsettled_of_order_ne, as BIH-0722, BIH-0767); FBiH čl. 116a obliges the cantons to align. Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), and čl. 22 st. 3, the sentence before st. 4, speaks of the detailed plans the Parliament adopts, so st. 4 may be read as about those only (MH-173 left the question open); (2) whether FBiH st. 4 was in force when the cantonal law was adopted (12/14) was not checked against the amending laws; both govern today. Severity medium: it decides whether a detailed plan may be amended in its fourth and fifth year. Texts: corpus/canton-10/zakon-o-prostornom-uredjenju (Narodne novine Hercegbosanske županije 12/14, in force 2. 8. 2014) and corpus/canton-10/zakon-o-gradjenju (3/16, in force 17. 5. 2016), both as published (no amending act found; MH-235); FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine (2/06 with the amending laws applied, MH-501).",
+  "found_in": "MH-236",
+  "found_at": "2026-12-21"
+}

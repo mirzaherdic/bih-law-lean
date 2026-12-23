@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0248",
+  "title": "Notarial processing of the document for entry: every document must be notarially processed (Zakon o premjeru i katastru RS čl. 104) vs court decisions and decisions of authorities as documents for entry (čl. 105 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 104",
+      "quote": "Pored uslova iz člana 103. ovog zakona, da bi bila podobna za upis, isprava mora biti notarski obrađena."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 105 st. 1",
+      "quote": "Isprava na osnovu koje se vrši upis je odluka suda, sudsko poravnanje, odluka nadležnog organa ili poravnanje zaključeno pred nadležnim organom i notarska isprava."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o premjeru i katastru Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 6/12, 110/16, 22/18 (Odluka Ustavnog suda), 62/18, 95/19 (Odluka Ustavnog suda), 90/23",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_katastru_0.zip",
+      "article": "čl. 54 st. 2",
+      "quote": "U slučaju da se na osnovu odluke suda, odluke drugog državnog organa, nasljeđivanjem ili na osnovu zakona steklo neko pravo bez upisa u katastar nepokretnosti, sticalac može da zahtijeva upis toga prava u katastar nepokretnosti, ako uz zahtjev za upis priloži ispravu podobnu za upis."
+    }
+  ],
+  "explanation": "Lead of mh-137-property.md (6/12 čl. 104 against čl. 105 st. 1). Read literally, čl. 104 makes every document fit for entry only if 'notarski obrađena', and čl. 105 st. 1 names court decisions, court settlements and decisions of authorities as documents on which entries are made. A final court judgment (say, ownership by adverse possession) is not a notarially processed document, so on the literal reading the Uprava would have to refuse an entry čl. 105 st. 1 and čl. 54 st. 2 provide for. Text: 6/12 čl. 104 and 105 unchanged by the amendments; 90/23 changed čl. 103 st. 1 from 'privatne ili javne isprave' to 'isprave'.",
+  "rejected_reason": "Settled by the act's own structure (not proved; rejected by prose). čl. 105 st. 1 names the kinds of document for entry, and among them it lists 'notarska isprava' as one kind next to court and administrative decisions. If čl. 104 required notarial processing of every document, that listing and the entries on court and administrative decisions that čl. 54 st. 2 provides for would have no case. Notarial processing (notarska obrada) applies to legal transactions, not to decisions of courts or authorities, so čl. 104 reaches only documents on legal transactions. čl. 105 st. 1 is the narrower rule for decisions of courts and authorities, and it governs them (specialis within one act). A drafting clarification ('isprava o pravnom poslu') would help, but there is no situation in which an authority cannot comply.",
+  "found_in": "MH-139",
+  "found_at": "2026-12-17"
+}

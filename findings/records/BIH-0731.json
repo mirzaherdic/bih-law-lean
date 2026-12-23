@@ -1,0 +1,36 @@
+{
+  "id": "BIH-0731",
+  "title": "Offence of a school that 'поступи супротно одредби члана 70. став 2.' (Bosansko-podrinjski kanton Goražde Закон о средњем образовању и одгоју čl. 171 st. 1 tač. 17, st. 2): since 5/16 deleted čl. 70 with the whole division on adult vocational education, no conduct can be contrary to it",
+  "kind": "dead_rule",
+  "scope": "amendment",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 171 st. 1 tač. 17",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+      "quote": "Новчаном казном од 1.000 до 4.000 КМ казниће се за прекршај школа, ако: … поступи супротно одредби члана 70. став 2."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о средњем образовању и одгоју",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+      "article": "čl. 171 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+      "quote": "За прекршај из претходног става казниће се и одговорно лице у школи новчаном казном од 300,00 до 1.200,00 КМ."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "поступи супротно одредби члана 70. став 2.",
+    "why_unsatisfiable": "The offence is acting contrary to čl. 70 st. 2. The amending law 5/16 (čl. 6, in force 6 May 2016) deleted division VIII 'СРЕДЊЕ СТРУЧНО ОБРАЗОВАЊЕ И ОБУКА ОДРАСЛИХ' with čl. 70 to 75 ('са члановима 70,71, 72, 73, 74. и 75. се брише'); since then čl. 70 has no text and imposes nothing, so no conduct of a school is contrary to its st. 2 and the item, with the responsible person's fine of st. 2 that rests on it, governs no case. 5/16 left čl. 171 unchanged."
+  },
+  "explanation": "Found in MH-185 (documentation/leads/mh-185-bpk-secondary.md, C3); the cross-reference linter recorded the reference as LINT-00109 in MH-184. Addressees: the misdemeanour court, a secondary school and its responsible person. čl. 171 st. 1 fines a school 1 000–4 000 KM if it 'поступи супротно одредби члана 70. став 2.' (tač. 17), st. 2 its responsible person 300–1 200 KM. In 10/11 čl. 70 opened division VIII on adult vocational education and training; 5/16 čl. 6 deleted the division with čl. 70–75 without renumbering (corpus meta.json 'repealed', footnote quoted there), and did not touch čl. 171. Witness: a school that in 2026 runs an adult retraining course without the board's programme and the Ministry's consent (the matter adult education now falls under, čl. 5 st. 2–6) is not 'contrary to čl. 70 st. 2', which no longer exists; nor is any other conduct. Same pattern as the certified BIH-0545/BIH-0546 (references to a paragraph that reads 'Briše se') and BIH-0625 (an offence 'contrary to' a provision renumbered away). The act still lists čl. 70 among the bylaws to adopt (čl. 181 st. 2), a spent transitional duty, recorded as mechanical. Doubts: the deleted text is not in corpus (the corpus keeps čl. 70 emptied); the defect does not depend on what it said, only on its deletion, which the gazette 5/16 records. A court would hold the item inapplicable, so the practical effect is small (severity low). Text: čl. 171 as printed in 10/11; 5/16 čl. 6 as recorded in meta.json.",
+  "found_in": "MH-185",
+  "found_at": "2026-12-20"
+}

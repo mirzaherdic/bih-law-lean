@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1061",
+  "title": "Changing primary school on the parents' request: attending the catchment-area school is compulsory, an exemption only by the competent ministry in exceptional cases where needed to protect the child's rights (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 12 st. 1–3) vs Srednjobosanski kanton lets a pupil, 'na zahtjev roditelja ili staratelja', move from one primary school to another during schooling, with no condition on the reason and no decision of the Ministry (Zakon o osnovnoj školi čl. 39 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 12 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Svi učenici u dobi obaveznog pohađanja nastave upisuju se u školu u upisnom području u kojem su nastanjeni."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 12 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Pohađanje određene škole je obavezno, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 12 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Na zahtjev roditelja djeteta, nadležno ministarstvo može, u iznimnim slučajevima, dijete izuzeti od obaveze pohađanja određene škole iz ovog člana, ako je to potrebno da bi se zaštitila prava djeteta i ako se nađe da je to najbolje u interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 39 st. 2",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "quote": "U toku školovanja učenik može, na zahtjev roditelja ili staratelja, prelaziti iz jedne u drugu osnovnu školu. Prijelaz se vrši na osnovu pisanog akta - prijevodnice, koja se dostavlja službeno u roku sedam dana."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 10a st. 5",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-izmjenama-i-dopunama-zakona-o-osnovnom-skolstvu.pdf",
+      "quote": "Pohađanje nastave u određenoj školi obavezno je, osim ako učenik ne pohađa privatnu školu ili je izuzet od pohađanja škole kao što je to predviđeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-852 (documentation/leads/mh-852-sbk-primary.md). Text: the Bosnian edition of 11/01 with 17/04 (in force 31 December 2004) applied in MH-765, transcribed from the Ministry's scans (corpus meta.json; no consolidated text); čl. 6–12 and 92–99 are missing from the source, so a rule there that bears on this finding cannot be excluded. Same subject as the certified BIH-0298 (RS) and the candidates BIH-0783 (ŽZH) and BIH-0822 (KS); here no body has to approve and no reason is asked. Addressees: the parents, the school the pupil leaves (it issues the 'prijevodnica') and the school that enrols the pupil. Witness: a fourth-grader of public school A in Vitez, living in A's catchment area, whose parents ask for a move to public school B in another area because it is nearer to their work; the family does not move house. čl. 39 st. 2 allows the move on the request alone; the framework makes attendance at A compulsory unless the competent ministry exempts the child in an exceptional case to protect its rights, and no ministry is asked. Controls: a pupil who changes residence (čl. 39 st. 3) then lives in the new area; a move to a private school; an exemption by the Ministry under čl. 10a st. 6. Priority: two legal orders, so neither lex specialis nor lex posterior orders them, and neither act defers to the other; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the SBK act names it (čl. 4 st. 1, čl. 10a st. 1 and 6); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Within the SBK act: čl. 10a (17/04) copies the framework's rule, while čl. 39 stands as in 2001. čl. 10a st. 5 excepts a pupil exempted 'kao što je to predviđeno ovim zakonom', and in the SBK act 'ovim zakonom' may be read to include čl. 39 st. 2, so no intra-act conflict is claimed; the framework's own 'ovim zakonom' is the framework law. Doubts: (1) čl. 39 st. 2 may be read together with čl. 10a as the procedure for a move that is allowed on other grounds (a change of residence, an exemption), and then nothing collides; its words ask only for the parents' request, and st. 3 treats the change of residence separately; (2) framework čl. 12 may be read as a rule on enrolment only, against which its st. 2 speaks of attendance.",
+  "found_in": "MH-852",
+  "found_at": "2026-12-22"
+}

@@ -28,6 +28,8 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts"))
 
 HOW = ("read the act, then run: python3 scripts/corpus/legal_domains.py suggest {act}  and  "
@@ -300,7 +302,7 @@ def main(argv=None) -> int:
         problems = [p for act in map(act_name, args.acts) for p in reg.act_problems(act)]
         done = f"{len(args.acts)} act(s) have valid domains"
     else:
-        findings = read(ROOT / "findings/findings.json")
+        findings = findings_store.load(ROOT)
         problems = reg.problems(findings)
         done = f"{len(reg.acts())} acts and the acts of {len(findings)} findings have valid domains"
     print("\n".join(problems) if problems else done)

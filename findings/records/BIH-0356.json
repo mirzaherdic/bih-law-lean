@@ -1,0 +1,59 @@
+{
+  "id": "BIH-0356",
+  "title": "Fixed-term employment in a school: never becomes indefinite (RS Zakon o osnovnom vaspitanju i obrazovanju čl. 125 st. 9) vs deemed indefinite when concluded contrary to the law or when the worker stays five working days after expiry (RS Zakon o radu čl. 39 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "rejected",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 125 st. 9",
+      "quote": "Radniku zaposlenom na određeno vrijeme i neverifikovanom nastavniku, radni odnos na određeno vrijeme ne može prerasti u radni odnos na neodređeno vrijeme."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "article": "čl. 39 st. 5",
+      "quote": "Ako je ugovor o radu na određeno vrijeme zaključen suprotno odredbama ovog zakona ili ako radnik ostane da radi kod poslodavca najmanje pet radnih dana po isteku vremena za koje je ugovor zaključen, smatra se da je radni odnos zasnovan na neodređeno vrijeme."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "article": "čl. 1 st. 1",
+      "quote": "Ovim zakonom uređuju se radni odnosi, prava, obaveze i odgovornosti iz radnog odnosa i drugi odnosi po osnovu rada u Republici Srpskoj, ako posebnim zakonima nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službeni glasnik Republike Srpske 1/16, 66/18, 91/21 (odluka Ustavnog suda RS), 119/21, 112/23, 39/24, 28/26 (odluka Ustavnog suda RS), 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/zakon_o_radu_la.zip",
+      "article": "čl. 2 st. 2",
+      "quote": "Odredbe ovog zakona primjenjuju se i na zaposlene u republičkim organima, organima lokalne samouprave i javnim službama ako posebnim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o osnovnom vaspitanju i obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 81/22, 59/26",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/lat%20Zakon%20o%20osnovnom%20vaspitanju%20i%20obrazovanju_la.zip",
+      "article": "čl. 37",
+      "quote": "Na osnivanje, rukovođenje, položaj zaposlenih, nadzor nad zakonitošću rada i na prestanak rada škole primjenjuju se zakoni kojima se uređuju radni odnosi i sistem javnih službi, ako ovim zakonom nije drugačije utvrđeno."
+    }
+  ],
+  "explanation": "Drafted from lead 18 of documentation/leads/mh-144-education.md ('čl. 106–207'). Addressees: the school as employer, a teacher or other worker on a fixed-term contract, and the court deciding whether the employment is indefinite. What each provision requires: the education law, čl. 125 st. 9, says a fixed-term employment of a school worker or an unverified teacher cannot turn into an indefinite one. Zakon o radu čl. 39 st. 5 deems the employment indefinite if the fixed-term contract was concluded contrary to that law (e.g. beyond 24 months, st. 2) or the worker keeps working five working days after it expired. Witness: a teacher replacing a colleague under a fixed-term contract keeps teaching for two weeks after it expires; under čl. 39 st. 5 the employment is deemed indefinite, under čl. 125 st. 9 it cannot be. Priority rules considered: Zakon o radu yields expressly: it governs employment 'ako posebnim zakonima nije drugačije određeno' (čl. 1 st. 1) and applies to public services 'ako posebnim zakonom nije drugačije određeno' (čl. 2 st. 2); a school is a public service, and the education law itself makes the labour law subsidiary (čl. 37, čl. 134 st. 2). Specialis (school workers) and posterior (81/22, in force September 2022, against čl. 39 as published in 1/16) point the same way. Doubt left open, not a conflict: whether the 24-month cap of čl. 39 st. 2 still binds schools; čl. 125 st. 9 removes only the conversion, so a contract beyond the cap may be unlawful without becoming indefinite. The RS Zakon o srednjem obrazovanju i vaspitanju čl. 106 st. 8 has the same wording (another reader's act; same answer). Text: the 81/22 law with 59/26 applied by hand (MH-241), as recorded in meta.json; not an official consolidated text. 59/26 changed only čl. 114 st. 5, čl. 122 st. 2 and 4, čl. 123 st. 7, 10 and 11 and inserted čl. 198a, 201a and 205a, so the provisions cited here are as published in 81/22. Zakon o radu: 1/16 with five amending laws and two Constitutional Court decisions applied by hand (MH-256), as recorded in its meta.json; the amendment record shows no edit to čl. 1, 2, 39 or 175, so they are cited as published in 1/16. Not an official consolidated text.",
+  "rejected_reason": "Settled by an express clause (not proved; rejected by prose). Zakon o radu čl. 1 st. 1 ('ako posebnim zakonima nije drugačije određeno') and čl. 2 st. 2 (public services, 'ako posebnim zakonom nije drugačije određeno') make it yield to a special law that provides otherwise, and čl. 125 st. 9 of the education law does so for school workers; lex specialis and lex posterior agree. The education law confirms the labour law is subsidiary (čl. 37, čl. 134 st. 2).",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

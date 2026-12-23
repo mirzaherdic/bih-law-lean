@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1021",
+  "title": "Composition of the governing board of the BPK Goražde health insurance institute: one member from the Cantonal Hospital and one from the health centres, seven in all (Zakon o Kantonalnom zavodu zdravstvenog osiguranja čl. 14 st. 2) vs four members from the health workers, nine in all (FBiH Zakon o zdravstvenom osiguranju čl. 101 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o Kantonalnom zavodu zdravstvenog osiguranja",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 8/97, 8/99, 5/16",
+      "article": "čl. 14 st. 2",
+      "url": "https://ms.bpkg.gov.ba/media/uploads_ms/2014/03/21.-Zakon-o-ZZO-BPK-Sl.novine-BPK-Gorazde-8-97-8-99-i-5-16.pdf",
+      "quote": "sastoji se od:\n- tri člana iz reda korisnika osiguranja,\n- dva člana iz reda poslodavca,\n- jednog člana iz Kantonalne bolnice Goražde, i\n- jednog člana predstavnika Domova zdravlja sa područja Kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 101 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Upravni odbor se sastoji od devet članova koje imenuje Vlada kantona na prijedlog kantonalnog ministra, i to:\n- tri člana iz reda osiguranika zdravstvenog osiguranja,\n- dva člana iz reda poslodavaca,\n- četiri člana iz reda zdravstvenih radnika."
+    }
+  ],
+  "explanation": "Found in MH-844 (documentation/leads/mh-844-bpk-health-insurance-institute.md). Situation: the cantonal government appoints a governing board of the institute. Why it collides: the federal law composes the board of every cantonal institute of nine members, three from the insured, two from the employers and four from the health workers. The cantonal list has the same three and two, but only two members from the health sector (one from the Cantonal Hospital, one from the health centres), so seven. No board has both two and four such members, or seven and nine in all. The cantonal law of 1997 is older than the federal one; 8/99 brought the number in cantonal čl. 13 st. 2 to the federal nine but not the list (BIH-1020). Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes (čl. 15, 95, 101); the cantonal law has no clause that yields on composition. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Main doubt, shared with BIH-1020: the claim rests on reading the cantonal list as complete. If it is a minimum and two more members may be appointed, both laws are met by a board of nine whose hospital and health centre members, and the two further ones, are health workers. This finding is therefore no stronger than BIH-1020, and is recorded apart because correcting the cantonal act in itself (say, back to seven) would not remove it. Not part of the claim: the federal law has the minister propose the members, the cantonal one is silent on it (the two can be followed together); 'korisnici osiguranja' and 'osiguranici' may differ (family members), but one person can be both. Does the 1997 law still govern? Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. The institute's law is read as not ended by it: federal čl. 15 has every canton's institute founded, and the canton's Assembly amended this law as a law in force in 1999 and in 2016. The certifying session should settle this first. Text: no official consolidated text; 8/97 was transcribed from the gazette pages and 8/99 from a typescript the canton's Ministry posts, not from the gazette page, which was not found (MH-758); 5/16 did not touch čl. 13 and 14. Federal law: 30/97 with its five amending acts applied, not consolidated; čl. 101 is cited as it stands in corpus/.",
+  "found_in": "MH-844",
+  "found_at": "2026-12-22"
+}

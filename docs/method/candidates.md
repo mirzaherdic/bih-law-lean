@@ -71,7 +71,7 @@ Partial coverage is written as several entries of one technique (the schedules s
 - The ordinary reading is never replaced: `semantic` is searched (or deferred), whatever the tools found. Tools
   only add searches; a technique without a tool is still screened by reading. Most legal text cannot be put on a
   grid or a finite type, and a record never claims it can: an entry covers the provisions it names and no more.
-- A tool's raw hit is a lead, not a finding: reread the articles, then add it to `findings.json` as `candidate`
+- A tool's raw hit is a lead, not a finding: reread the articles, then add it (`findings_store.py add`, `findings.md`) as `candidate`
   (with all fields) or drop it with a reason in the note. Candidates go through the usual certify batch and the
   blind cross-check (`cross-check.md`); kinds without a proof predicate (`gap`, `inverted_rule`, `competence`, a joint
   conflict) stay candidates and cannot be certified (`scripts/check_findings.py`).

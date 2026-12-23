@@ -1,0 +1,49 @@
+{
+  "id": "BIH-0288",
+  "title": "Professional exam of educators and associates starting work in a preschool institution: after one year and before the end of the second year of direct work (state Okvirni zakon o predškolskom odgoju i obrazovanju čl. 31 st. 1) vs at the end of an internship of six months to one year (USK Zakon o predškolskom odgoju i obrazovanju čl. 50 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o predškolskom odgoju i obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 88/07",
+      "article": "čl. 31 st. 1",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-pred%C5%A1kolskom-odgoju-i-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Odgajatelji, stručni saradnici i saradnici koji prvi put zasnivaju radni odnos u predškolskoj ustanovi, obavezni su nakon jedne godine, a prije isteka druge godine neposrednog odgojno-obrazovnog rada, položiti stručni ispit."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 50 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Pripravnički staž traje najmanje šest mjeseci, a najviše jednu godinu, a po završetku pripravničkog staža, pripravnik je obavezan položiti stručni ispit."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o predškolskom odgoju i obrazovanju",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 5/26",
+      "article": "čl. 50 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/69affe8d9b663_05.pdf",
+      "quote": "Predškolska ustanova dužna je pripravniku izdati rješenje o pripravničkom stažu sa rokom polaganja stručnog ispita i odrediti mentora koji će ga pripremati za ispit."
+    }
+  ],
+  "explanation": "Proved once in MH-635 (BihLaw.Findings.Bih0288.conflict, GenuineConflict, on Reading.window of framework čl. 31 st. 1), the shape and reading of the certified BIH-0348 (RS). Found in MH-474. Addressees: the preschool institution, which issues the decision on the internship 'sa rokom polaganja stručnog ispita' (USK čl. 50 st. 4), and the intern. State 88/07 čl. 31 st. 1: educators, stručni saradnici and saradnici who first take up employment in a preschool institution 'obavezni su nakon jedne godine, a prije isteka druge godine neposrednog odgojno-obrazovnog rada, položiti stručni ispit'. USK 5/26 čl. 50 st. 1: they have the status of interns; st. 2: 'Pripravnički staž traje najmanje šest mjeseci, a najviše jednu godinu, a po završetku pripravničkog staža, pripravnik je obavezan položiti stručni ispit'; st. 4: the decision fixes the deadline; st. 5: an intern who does not pass within it loses the job. Readings: USK st. 2 with st. 4 allows the examination from the end of the internship to the decision's deadline (the act bounds neither the deadline nor how soon after the internship it falls). Framework čl. 31 st. 1 is read as the period in which the examination is passed (Reading.window, as BIH-0348): 'nakon jedne godine' says something only if passing earlier is outside the duty. On the deadline-only reading every month the witness's decision allows honours both (no_collision_deadlineOnly), and a cross-check that takes it rejects the finding. The intern works directly with the children from the first day (under a mentor), so her months of employment are months of direct educational work. Witness: on 1 September 2026 a public kindergarten in Bihać employs a newly graduated educator, her first preschool employment, with a six-month internship and the eighth month as the deadline; she passes in month seven: lawful under the USK law, not under the framework (twelve months of direct educational work first). Controls: no_collision_with_prior_work (six months of earlier direct work), no_collision_full_year (a twelve-month internship with the deadline at month fourteen): the clash comes from the shorter internships the cantonal law allows. Low severity: an institution can choose an internship and deadline that honour both. Binding force and priority: framework čl. 3 (the cantons' education authorities and the registered institutions 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'), čl. 51 (alignment within six months), čl. 53 st. 2 (private institutions too). Two legal orders, no clause of either act ordering them: unsettled_of_order_ne. No provision in corpus ranks the framework law above cantonal law; whether the State could bind the cantons in preschool education is a constitutional question the module does not decide, and the finding takes the framework law as binding on its own terms (as the certified BIH-0347, BIH-0348 and BIH-0561 do). Text: USK 5/26, original; state 88/07, original. Cross-check (MH-640): certified. The second formalization (BihLaw.Findings.Bih0288CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict: USK čl. 50 st. 2 (with st. 1 and st. 4) as a permission of an internship of six to twelve months with the examination passed at its end; state čl. 31 st. 1 as a duty to pass it after one year and before the end of the second year of direct educational work; the same reading of 'nakon jedne godine' as a floor (the window reading; the second took it independently, since otherwise those words would say nothing), and the same reading that months of employment are months of direct educational work for an educator who works with the children from the start; the same witness class (an educator in a first preschool employment under 5/26, a six-month internship, the examination passed before twelve months of direct work); the same priority argument (unsettled_of_order_ne). Differences, none of which removes the collision: (1) the second reads 'po završetku pripravničkog staža' narrowly (the examination passed at the end of the internship, month 6) and does not model the deadline of the rješenje; the first allows any month from the end of the internship to the deadline (month 7, deadline 8). The second's witness falls under the first's permission and vice versa on the broad reading; the conflict holds on both. (2) The first models months of direct educational work before this employment (priorDirectMonths; six months remove the collision); the second leaves earlier work out (its witness, like the first's, has none). (3) The second puts the internship length in the conduct, the first in the situation (the institution's decision). (4) The second proves the collision for every internship of six to eleven months (collide_of_short_internship). Both take the same readings; the deadline-only reading the first records as the alternative was not taken by either.",
+  "status": "certified",
+  "found_in": "MH-474",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0288",
+    "theorem": "BihLaw.Findings.Bih0288.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0288CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0288CrossCheck.conflict",
+      "issue": "MH-640"
+    }
+  }
+}

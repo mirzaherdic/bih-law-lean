@@ -1,0 +1,67 @@
+{
+  "id": "BIH-0589",
+  "title": "Import of registered medical devices made abroad: allowed without special consent by the Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava (čl. 13 st. 1, with st. 6), forbidden by its čl. 12 tač. b for every device made by a legal person not entered in the Registar proizvođača medicinskih sredstava, which čl. 4 st. 6 opens only to manufacturers seated in BiH",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 13 st. 1",
+      "quote": "Medicinska sredstva za koja je izdato rješenje o upisu u Registar medicinskih sredstava, uvoze se bez posebne saglasnosti Agencije."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 12 tač. b",
+      "quote": "Medicinska sredstva se ne mogu prometovati, niti plasirati na tržište: … b) ako su proizvedena od strane pravne osobe koja nije upisana u Registar proizvođača medicinskih sredstava;"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 4 st. 6",
+      "quote": "Rješenje o upisu u Registar proizvođača medicinskih sredstava izdaje se na period od 5 godina i izdaje se samo za proizvođače sa sjedištem (mjestom proizvodnje) na teritoriji BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 6 st. 1",
+      "quote": "Promet medicinskih sredstva na veliko obuhvata nabavu, skladištenje, prevoz i prodaju medicinskih sredstava, uključujući uvoz i izvoz."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o proizvodnji i prometu na veliko medicinskih sredstava",
+      "gazette": "Službeni glasnik BiH 71/12, ispravka 64/13",
+      "url": "https://www.sluzbenilist.ba/page/akt/ZsE9t4VT7us=",
+      "article": "čl. 13 st. 6",
+      "quote": "Ako uvoz ne obavlja nositelj rješenja o upisu u Registar medicinskih sredstava, uvoznik se obavezuje da od nositelja rješenja o upisu u Registar medicinskih sredstava ili proizvođača medicinskih sredstava pribavi pisanu izjavu o saglasnosti za uvoz registriranog medicinskog sredstva i priloži nadležnoj carinskoj ispostavi."
+    }
+  ],
+  "explanation": "Found in MH-670 (one act). Situation: a wholesaler entered in the Agency's register of wholesalers imports infusion sets made in Germany by a German manufacturer and entered in the Registar medicinskih sredstava on the application of that manufacturer's representative in BiH (as the Pravilnik o medicinskim sredstvima 4/10 čl. 65 st. 5 allows: 'pravna osoba koja zastupa stranog proizvođača i ima sjedište u BiH'), with the representative's written consent (čl. 13 st. 6). Čl. 13 st. 1: registered devices 'uvoze se bez posebne saglasnosti Agencije', and st. 6 regulates exactly the import of a registered device by someone other than the registration holder, with the consent of the holder 'ili proizvođača'. Čl. 12: devices 'se ne mogu prometovati, niti plasirati na tržište … b) ako su proizvedena od strane pravne osobe koja nije upisana u Registar proizvođača medicinskih sredstava', and čl. 6 st. 1 counts import as wholesale trade; čl. 4 st. 6 issues the decision on entry in the manufacturers' register 'samo za proizvođače sa sjedištem (mjestom proizvodnje) na teritoriji BiH', so the German manufacturer cannot be entered and its devices fall under tač. b. The rulebook allows the import and forbids it. Priority: one act of one date, so no lex posterior; no specialis, since neither rule's situations lie inside the other's (čl. 13 st. 1 also covers registered devices of manufacturers entered in the register; čl. 12 tač. b also covers domestic trade, which is not import); no clause orders them. Reading čl. 13 st. 1 only as a release from the Agency's consent, with čl. 12 still applying, removes the import permission and the conflict, but then no device made abroad could lawfully be imported, sold or placed on the market in BiH, and čl. 13 st. 6 (the consent of the 'proizvođača medicinskih sredstava' for an import by others) would lose its cases; the reading taken here is the words of st. 1. Doubts: tač. b was probably written for domestic manufacturers: the manufacturers' register is a register of production in BiH (law čl. 104–106), the law passes a foreign manufacturer's duties to the BiH supplier or importer (čl. 106 st. 4 'U slučaju da se medicinsko sredstvo proizvodi u inozemstvu, dužnost proizvođača preuzima dobavljač/uvoznik medicinskog sredstva u BiH') and counts the importer as 'proizvođač/dobavljač' (čl. 2 tač. jjj); reading 'pravne osobe' in tač. b as that supplier or importer would remove the conflict only if the importer could be entered, which čl. 4 st. 6 (seat and place of production in BiH) excludes. Čl. 12 may have been carried over from the provisions of 4/10 that čl. 18 repealed (čl. 75–84, kept without text in corpus/, not checked). Severity high: on its words the conflict reaches every import of a registered device made abroad. Formalized in MH-678 (BihLaw.Findings.Bih0589.conflict, GenuineConflict). The proof rests on reading čl. 13 st. 1 as a permission to import a registered device (the present passive 'uvoze se' states what is done lawfully, as st. 2 'mogu se uvoziti samo uz saglasnost' does for unregistered devices), not only as a release from the Agency's consent with every bar of čl. 12 still standing; on the second reading st. 1 permits nothing and the conflict falls away, but no device made abroad could then be imported, sold or placed on the market, though the Pravilnik o medicinskim sredstvima 4/10 čl. 65 st. 5 and 8 provide for the registration of devices of foreign manufacturers by their representatives in BiH ('Upisom medicinskih sredstava u Registar podnositelj zahtjeva stječe pravo njihovog plasiranja na tržištu'). Conditions written into the permission to stay on the safe side: the importer is a registered wholesaler (čl. 8 st. 1 tač. a) and the holder or holds the written consent of the holder or manufacturer (st. 6); the device-related bars of čl. 12 tač. c, d, e (quality documentation, labelling, expiry and defects) are kept as exceptions to the permission, so the collision does not rest on reading st. 1 against them. Tač. b reads 'pravne osobe' as the manufacturer of čl. 1 st. 2 ('pravna osoba koja je ovlaštena i odgovorna za proizvodnju … bez obzira da li je medicinsko sredstvo samo proizvelo ili ga je u njegovo ime proizvela treća osoba'). čl. 4 st. 6 is the predicate RegisterLawful; collide_of_foreign proves that every such import of a registered device whose manufacturer is seated abroad collides. Priority: one act; neither scope inside the other (not_moreSpecific_permission: an import of a registered device of a registered BiH maker is under st. 1 only; not_moreSpecific_prohibition: a domestic sale of a device of an unregistered maker is under tač. b only); unsettled_within_act_of_incomparable. Controls: no collision for a device of a registered maker or for an expired device. Cross-check MH-681 (blind; BihLaw.Findings.Bih0589CrossCheck.conflict, GenuineConflict, written and committed before the first module and this explanation were opened): proves the conflict on the same provisions (čl. 13 st. 1 with st. 6 against čl. 12 tač. b, with čl. 6 st. 1 counting import as trade and čl. 4 st. 6 as an invariant: only manufacturers seated in BiH are registered) and by the same priority argument (one act; neither scope inside the other, shown by the same two cases, an import of a registered device of a registered BiH manufacturer and a sale of a device of an unregistered maker; unsettled_within_act_of_incomparable). Both read čl. 13 st. 1 as a permission to import a registered device, and both name the reading that removes the conflict (st. 1 as a release from the Agency's consent only, with čl. 12 standing) and reject it for the same reason: it would leave st. 1, st. 6 (the consent of the 'proizvođač') and čl. 15 tač. d (the exporting state's certificate) without their ordinary field, foreign-made devices, though the Pravilnik o medicinskim sredstvima 4/10 čl. 65 st. 5 lets a foreign manufacturer's BiH representative register them (and st. 8: registration 'stječe pravo njihovog plasiranja na tržištu Bosne i Hercegovine', read by the cross-check after the comparison). Both read 'pravne osobe' in tač. b as the legal person that made the device and note that law čl. 106 st. 4 moves the manufacturer's duties to the importer without making it registrable. Both general theorems agree: every import of a registered device whose manufacturer is seated abroad that st. 1 allows is one tač. b forbids (collide_of_foreign; every_foreign_import_forbidden). Differences: (1) the first module adds the importer's entry in the register of wholesalers (čl. 8 st. 1 tač. a) as a condition of the permission and keeps tač. c, d, e of čl. 12 as its exceptions (safe side); the cross-check has neither (it models tač. b alone, the other grounds of čl. 12 being separate grounds its witness does not meet), and its witness (the BiH representative holding the registration imports the foreign manufacturer's device, 1. 3. 2014) is not said to be a registered wholesaler. The first module's witness (a registered wholesaler importing German infusion sets with the representative's consent) falls under the cross-check's norms; the difference narrows the collision set, it does not remove it. (2) The cross-check writes the start date (19. 9. 2012) and that the product is a medical device; the first leaves both implicit (one act, one date). The doubt both record stands: tač. b was probably written for domestic manufacturers, and the conflict rests on its words. No condition either module leaves out removes the conflict. Certified.",
+  "status": "certified",
+  "found_in": "MH-670",
+  "found_at": "2026-12-19",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0589",
+    "theorem": "BihLaw.Findings.Bih0589.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0589CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0589CrossCheck.conflict",
+      "issue": "MH-681"
+    }
+  }
+}

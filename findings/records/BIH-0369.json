@@ -1,0 +1,41 @@
+{
+  "id": "BIH-0369",
+  "title": "Retired full professors on selection and defence committees: only until the age of 75 (RS Zakon o visokom obrazovanju čl. 104 st. 4) vs a professor emeritus, a retired full professor, may sit on them with no age limit (čl. 105 st. 2 tač. 3 and 4)",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 104 st. 4",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Penzionisani nastavnici u zvanju redovnog profesora iz st. 1. i 2. ovog člana mogu biti članovi komisija za odbranu master rada i doktorske disertacije, te članovi komisija za izbor u zvanje do navršene 75. godine."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 105 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "Profesor emeritus može: … biti član komisije za izbor u zvanja i … biti član komisije za odbranu master odnosno magistarskog rada i doktorske disertacije."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službeni glasnik Republike Srpske 67/20, 107/24",
+      "article": "čl. 105 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20visokom%20obrazovanju%20...lat__la.zip",
+      "quote": "dodijeliti zvanje profesor emeritus penzionisanom redovnom profesoru"
+    }
+  ],
+  "explanation": "Drafted from lead 10 of 'RS Zakon o visokom obrazovanju, čl. 75–152' (mh-144-education.md); rejected by the reader. Addressees: the faculty council or college senate that forms the committees (čl. 61 st. 1 tač. 13 and 16, čl. 92 st. 1), and the retired professor. čl. 104 st. 4 allows retired full professors on master and doctoral defence committees and, since 107/24 (čl. 25), on selection committees too, 'do navršene 75. godine'. Read a contrario, they may not sit after 75. čl. 105 st. 2 tač. 3 and 4 allow a professor emeritus on both kinds of committee, with no age limit. Witness of the overlap: a professor emeritus aged 77 is proposed for a selection committee. 107/24 created the overlap for selection committees by adding them to čl. 104 st. 4. The same pattern: čl. 105 st. 2 tač. 1 lets an emeritus teach in the second and third cycles, while čl. 104 st. 2 allows contractual teaching by a retired full professor only up to the end of the academic year in which he turns 70. Text: the 67/20 act with 107/24 applied by hand as recorded in meta.json (not an official consolidated text); the 67/20 and 107/24 wordings were compared in the adopted texts kept from MH-240. Coordinator's note (MH-146): the earlier 67/20 wordings cited here were read in the National Assembly's adopted texts of 67/20 and 107/24 that the ingest session MH-240 used, which are not in corpus/ (corpus/ holds the act with 107/24 applied and the edit list scripts/corpus/amendments/rs-zakon-o-visokom-obrazovanju.json, which gives the new wordings only). The collision rests on the current text in corpus/ alone; the history is context, not verified against corpus/.",
+  "rejected_reason": "Settled by lex specialis (not proved; rejected by prose). Under čl. 105 st. 1 a professor emeritus is by definition a retired full professor singled out by the senate. So čl. 105 st. 2 governs a strict subset of the persons of čl. 104 st. 4 and prevails for them. čl. 104 st. 4 keeps every other retired full professor. Also, čl. 104 st. 4 is a permission, and the bar after 75 is only an a contrario reading, so the general rule is itself weak. The teaching pair (čl. 105 st. 2 tač. 1 against čl. 104 st. 2) is settled the same way.",
+  "found_in": "MH-146",
+  "found_at": "2026-12-17"
+}

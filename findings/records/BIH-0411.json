@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0411",
+  "title": "Isolation room of the anaesthesia and resuscitation department of the USK Cantonal Hospital: optional ('Odjel anestezije i reanimacije može imati sobu za izolaciju', USK Pravilnik o uvjetima za rad Kantonalne bolnice čl. 43 st. 3) vs required ('mora imati sobu za izolaciju', FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra 5/20 čl. 150 tač. e; every hospital department, čl. 147 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o uvjetima za rad Kantonalne bolnice",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 21/17, 24/20",
+      "url": "https://www.sluzbeniglasnikusk.com/files/5a2500c1e42c7_21.pdf",
+      "article": "čl. 43 st. 3",
+      "quote": "Odjel anestezije i reanimacije može imati sobu za izolaciju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf",
+      "article": "čl. 150 tač. e",
+      "quote": "Opća bolnica se može oformiti i obavljati zdravstvenu djelatnost ako ispunjava opće uvjete za bolnicu iz čl. 136.-148. ovog pravilnika, te dodatne prostore i medicinsko- tehničku opremu kako slijedi: … Odjel anesteziologije, reanimatologije i intenzivnog liječenja mora imati sobu za izolaciju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf",
+      "article": "čl. 147 st. 1",
+      "quote": "Bolnički odjel treba imati sobu za izolaciju pacijenata koji su oboljeli ili se sumnja da boluju od zaraznih bolesti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 100 st. 1",
+      "quote": "Za područje jednog ili više kantona može se organizovati i kantonalna bolnica koja, pored uslova predviđenih za opštu i specijalnu bolnicu, ispunjava posteljne, dijagnostičke i druge uslove utvrđene kantonalnim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama",
+      "gazette": "Službene novine Federacije BiH 5/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/5_20251117_1012_pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-5-20.pdf",
+      "article": "čl. 137 st. 2",
+      "quote": "Uvjeti prostora, kadra i opreme za kantonalnu bolnicu uređuju se kantonalnim propisom na osnovu člana 100. Zakona o zdravstvenoj zaštiti."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o uvjetima za rad Kantonalne bolnice",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 12/17",
+      "url": "https://www.sluzbeniglasnikusk.com/files/599ab34ca13f8_12.pdf",
+      "article": "čl. 6",
+      "quote": "Sanitarno-tehnički i higijenski uvjeti, opći uvjeti za rad bolnice, te uvjeti za opću i specijalnu bolnicu propisani … Pravilnikom o bližim uvjetima prostora, opreme i kadra za osnivanje i obavljanje zdravstvene djelatnosti u zdravstvenim ustanovama (“ Službene novine Federacije BiH”, broj: 26/12, 23/13, 90/13, 15/14, 82/14 i 83/15), primjenuju se i na Kantonalnu bolnicu."
+    }
+  ],
+  "explanation": "Proved in MH-630 (BihLaw.Findings.Bih0411.conflict : GenuineConflict) and cross-checked in MH-632 (BihLaw.Findings.Bih0411CrossCheck.conflict : GenuineConflict), see 'Cross-check (MH-632)' below. Lean: the situation is a hospital department, by the kind of hospital (general, special, cantonal, university-clinical: federal rulebook čl. 136 st. 2) and whether it is the anaesthesia and resuscitation department; the conduct is whether the department has an isolation room. USK Pravilnik čl. 43 st. 3: scope the cantonal hospital's anaesthesia department, a permission on the facultative reading (with or without the room). FBiH Pravilnik 5/20 čl. 150 tač. e: scope the anaesthesia department of a general hospital or of a cantonal hospital (the latter through FBiH Zakon o zdravstvenoj zaštiti čl. 100 st. 1, 'pored uslova predviđenih za opštu i specijalnu bolnicu'), a duty to have the room. Witness: the Cantonal Hospital's anaesthesia and resuscitation department without an isolation room. Priority: two legal orders, neither yielding (unsettled_of_order_ne). Readings taken, each with a control theorem in the module: (1) federal čl. 137 st. 2 is read within the law it names (the cantonal regulation sets the conditions beyond those of a general hospital), as the canton's own law 12/17 čl. 5 st. 1 and čl. 6 also do; read as an express clause by which the federal condition yields to cantonal regulation, the collision is settled (settled_if_yields); (2) 'može imati' is facultative; on the weak reading (a permission to have the room only) there is no collision (weak_no_collision). Earlier note (MH-151, MH-496): Candidate only, not formalized. Addressee: the Cantonal Hospital, which must have an anaesthesia and resuscitation department (USK Pravilnik čl. 3 st. 3 tač. 10). USK Pravilnik čl. 43 copies the federal rulebook's point on that department (5/20 čl. 150 tač. e) sentence by sentence: the department may have a central and polyvalent intensive care unit; the hospital must have an anaesthesia outpatient clinic and six intensive care beds, at least half with respirators; and then 'Odjel anestezije i reanimacije može imati sobu za izolaciju' (st. 3) where the federal text says 'mora imati sobu za izolaciju'. The federal rulebook also requires an isolation room in every hospital department ('Bolnički odjel treba imati sobu za izolaciju', čl. 147 st. 1, one of the general hospital conditions of čl. 136-148 that čl. 150 makes a condition of a general hospital). Witness: the Cantonal Hospital's anaesthesia and resuscitation department has no isolation room. Under the cantonal rulebook that is lawful (the room is optional, as 'može imati' and its contrast with the copied 'mora imati' suggest); under the federal rulebook the department fails a condition, which the minister's commission checks in the verification (5/20 čl. 216-218; USK čl. 92-94). No conduct of the hospital uses the cantonal permission to go without the room and honours the federal duty to have it. Priority: the two rulebooks belong to different legal orders (a federal minister's and a cantonal minister's rulebook), so neither specialis nor posterior orders them and no superior rule between federal and cantonal bylaws is built in (docs/method.md; as for BIH-0389). Whether the federal hospital conditions bind the Cantonal Hospital: the FBiH Zakon o zdravstvenoj zaštiti čl. 100 st. 1 makes a cantonal hospital meet the bed, diagnostic and other conditions of cantonal law 'pored uslova predviđenih za opštu i specijalnu bolnicu', and the federal rulebook čl. 1 st. 2 calls its conditions a minimum; the USK law 12/17 čl. 6 applies the federal rulebook's sanitary and general hospital conditions to the Cantonal Hospital, but cites the rulebook of 26/12 with its amendments to 83/15, which 5/20 čl. 221 repealed (26/12 is not in corpus/ and was not read), and čl. 5 st. 1 lets the cantonal minister set only conditions 'iznad nivoa opće i specijalne bolnice'. Against this, the federal rulebook čl. 137 st. 2 says 'Uvjeti prostora, kadra i opreme za kantonalnu bolnicu uređuju se kantonalnim propisom na osnovu člana 100.'. This finding reads čl. 137 st. 2 with čl. 100 st. 1, which it names: the cantonal regulation sets the cantonal hospital's conditions beyond those of a general hospital, and the general hospital conditions of čl. 136-150 still apply. If čl. 137 st. 2 is read instead as leaving the cantonal hospital's space, staff and equipment wholly to cantonal regulation (an express clause by which the federal norm yields), the federal norm does not reach the Cantonal Hospital and there is no collision with it; the question then moves inside the canton (the law 12/17 čl. 6 and 5 st. 1 against the rulebook), on a federal text (26/12) not in corpus/. Doubts: (1) the reading of čl. 137 st. 2 above; (2) 'može imati' may be read only as a permission to have the room (a weak permission, which a duty to have does not contradict), as in BIH-0386; the deliberate-looking change from the copied 'mora' supports the facultative reading, but a slip cannot be excluded. A stricter cantonal condition would be no conflict (ZZZ čl. 100 st. 1); this one is laxer. The federal rulebook is read in its Bosnian text of 5/20 (transcribed from the gazette pages, MH-524; its quotes were in the Croatian text until then) with the Pravilnik o izmjenama i dopunama 1/26 applied (MH-516; in force 17. 1. 2026, applied from 1. 1. 2027); 1/26 changes none of the federal provisions cited here except čl. 217, whose new text keeps what is cited. Severity low: one room, checked in verification. Cross-check (MH-632): certified. The second formalization (BihLaw.Findings.Bih0411CrossCheck.conflict, written and committed before the first module was opened) proves the same genuine conflict: USK Pravilnik čl. 43 st. 3 ('može imati sobu za izolaciju') read as facultative, a permission for the cantonal hospital's anaesthesia and resuscitation department to work with or without the room; FBiH Pravilnik 5/20 čl. 150 tač. e ('mora imati sobu za izolaciju') as a duty with the scope the anaesthesia department of a general or a cantonal hospital, the latter through ZZZ čl. 100 st. 1 ('pored uslova predviđenih za opštu i specijalnu bolnicu') and USK Zakon 12/17 čl. 5 st. 1 and čl. 6; the same witness (the Cantonal Hospital's anaesthesia and resuscitation department without an isolation room); the same priority argument (two legal orders, neither yielding: unsettled_of_order_ne). Both sessions read the department names as one department and FBiH čl. 137 st. 2 within ZZZ čl. 100, independently and with the same reasons. Differences, none of which removes the collision: (1) the first module models the hospital kind as the four kinds of čl. 136 st. 2, the second as two flags (general, cantonal) plus a flag for a bed department; the duty's scope is the same. (2) The first states the other reading of čl. 137 st. 2 as an express yields (settled_if_yields), the second as an Exception for the cantonal hospital (no_collision_if_137_excludes); both show that reading removes the conflict. (3) The second also proves the conflict against čl. 147 st. 1 ('Bolnički odjel treba imati sobu za izolaciju', conflict_every_department); the first cites čl. 147 only in prose. (4) The first adds the weak-permission control (weak_no_collision). (5) The second gives the federal gazette as 5/20, 1/26 (1/26 does not touch čl. 137, 147, 150). The doubts listed above (čl. 137 st. 2; 'može imati' as a weak permission) stay as written: both formalizations take the same reading, so certification rests on it.",
+  "found_in": "MH-496",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0411",
+    "theorem": "BihLaw.Findings.Bih0411.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0411CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0411CrossCheck.conflict",
+      "issue": "MH-632"
+    }
+  }
+}

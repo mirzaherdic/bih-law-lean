@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1105",
+  "title": "Board of a public primary school: members chosen from staff, founder, local community and parents 'po principu ravnopravne zastupljenosti predstavnika navedenih struktura' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 3) vs Hercegovačko-neretvanski kanton chooses them from the employees, the founder and the parents, with no member for the local community (Zakon o osnovnom odgoju i obrazovanju čl. 104 st. 3, čl. 104a st. 4)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 51 st. 3",
+      "quote": "Članovi školskog odbora biraju se iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, u skladu sa zakonom propisanom procedurom, a po principu ravnopravne zastupljenosti predstavnika navedenih struktura."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 104 st. 3",
+      "quote": "Članovi školskog odbora biraju se iz reda djelatnika osnovne škole, osnivača i roditelja učenika"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 104a st. 4",
+      "quote": "Članovi Školskog odbora su iz reda osnivača, zaposlenika škole i roditelja učenika, sukladno Okvirnom zakonu, Statusu škole i imenuju se aktom osnivača."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 104 st. 1",
+      "quote": "Školski odbor može imati od pet (5) do trinaest (13) članova."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o osnovnom odgoju i obrazovanju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 5/00, 4/04, 5/04, 1/14, 7/16, 7/22",
+      "url": "https://web.archive.org/web/20230604211521id_/http://zavod-skolstvo.ba/wp-content/uploads/2022/02/ZAKON-O-OSNOVNOM-ODGOJU-I-OBRAZOVANJU.pdf",
+      "article": "čl. 17 st. 3",
+      "quote": "Vlada Županije može biti osnivačem redovite osnovne škole"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "article": "čl. 1 st. 16",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-858 (documentation/leads/mh-858-hnk-primary.md). Text: UNOFFICIAL. The corpus holds the Zavod za školstvo Mostar's consolidation to 7/16 (7/22 applied from the Assembly's minutes); no gazette page was read, so the cited provisions must be compared with the gazette before certification. čl. 104 and 104a are not among the provisions where the second consolidation differs. Same subject as BIH-0785 (ŽZH). Addressees: the founder, which appoints the board, and those who elect or propose its members. Both HNK provisions name three groups as those the members come from; the framework names four and asks that each be represented (reading decided in MH-489 for BIH-0259 and others: every group represented, none more than one member ahead). Witness: a public primary school founded by the Government of the canton (čl. 17 st. 3) with a board of nine: under HNK every member is an employee, a founder's member or a parent, and none represents the local community; under the framework the local community must be represented. Control: with the ratio left to the statute (čl. 104 st. 3), the three HNK groups themselves can be equally represented. Priority: two legal orders, so neither lex specialis nor lex posterior orders them; the framework law binds the cantons by its own words (čl. 1 st. 16, čl. 59 st. 3) and the HNK act names it (čl. 5 st. 5, čl. 8 st. 2, čl. 57a); whether the State may bind the cantons in education is left open, as in the earlier canton findings. Doubts: (1) the main one: čl. 104a st. 4 says 'sukladno Okvirnom zakonu', and st. 2 asks that the board reflect the national structure of the local community too; read as sending the composition to the framework law, the local community's member is added and nothing collides. čl. 104 st. 3 has no such words, and čl. 104a st. 4 itself lists the three groups; if the certifying session finds the reference settles it, reject; (2) for a school founded by a municipality the founder's members may be taken to stand for the local community; the witness therefore uses a school of the Government; (3) a parent or employee who lives there is of the local community, but the framework asks for representatives of the groups.",
+  "found_in": "MH-858",
+  "found_at": "2026-12-22"
+}

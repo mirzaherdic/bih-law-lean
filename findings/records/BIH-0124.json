@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0124",
+  "title": "Cash payments: forbidden only above 30 000 KM (AML law čl. 41 st. 1–2) vs fined when 'in the same or a higher amount' (AML law čl. 100 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 41 st. 1",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "ne smije od klijenta ili trećeg lica primiti gotov novac za njihovo plaćanje ako prelazi iznos od 30.000 KM."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti",
+      "gazette": "Službeni glasnik BiH 13/24",
+      "article": "čl. 100 st. 4",
+      "url": "https://www.sluzbenilist.ba/page/akt/2ekHY3XoeXY=",
+      "quote": "Kaznom iz stava (1) ovog člana kaznit će se pravno lice navedeno u članu 41. ovog zakona koje dopusti plaćanje gotovinom u istom ili većem iznosu iz člana 41. st. (1), (2) i (4) ovog zakona."
+    }
+  ],
+  "explanation": "A car-repair company (not an obliged entity) accepts exactly 30 000 KM in cash for a repair. Čl. 41 st. 1–2 forbid receiving cash only where it 'prelazi' 30 000 KM, so the payment is lawful (and st. 3, the duty to take payment on the transaction account, attaches only to st. 1–2 cases); čl. 100 st. 4 fines a legal person that allows cash payment 'u istom ili većem iznosu' (5 000–20 000 KM, st. 1). One act, no exception clause; the offence fixes its own threshold, so the legality principle is at stake. The witness is a single amount, hence low severity. MH-119 lead. Text: the state Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24 as in corpus/. Formalized in MH-330 (BihLaw.Findings.Bih0124): čl. 41 st. 1–2 as a permission to receive a cash payment (or linked payments) not over 30 000 KM, for a person, legal or natural, that is not an obliged entity of čl. 5 and carries on a registered activity of selling goods, real estate or services in BiH; the law's choice of 'prelazi' is deliberate, since where it means 30 000 KM and more it says so (čl. 12 st. 1 tač. b 'u iznosu 30.000 KM ili više', čl. 43 st. 1 'iznosi ili prelazi', čl. 41 st. 5 '30.000 KM ili više'). Čl. 100 st. 4 as a prohibition on a legal person addressed by čl. 41 receiving 30 000 KM or more in cash. The conditions cross (the permission also covers natural persons and smaller sums, the penalty larger sums), one act, no clause on priority (unsettled_within_act_of_incomparable). A court may read the offence through the primary norm it cites ('iz člana 41.'), which would fine only payments over 30 000 KM; that is a reading that corrects the penalty's text. Cross-checked in MH-331 (BihLaw.Findings.Bih0124CrossCheck.conflict, written from the claim and the articles before this module was opened): the same collision (a company that is not an obliged entity takes exactly 30 000 KM in cash for goods it sells; lawful under čl. 41 st. 1–2, fined under čl. 100 st. 4), the same readings of 'prelazi' as a limit (st. 3 attaching only to payments above it) and of 'pravno lice navedeno u članu 41.' as the legal persons of st. 1 (the cross-check notes that vehicle traders of st. 7 are obliged entities, čl. 5 st. 1 tač. t, fined for their limit under čl. 100 st. 3 tač. h; reading them in would only make the conditions cross further). Differences: (1) the cross-check puts the amount in the conduct (allowed: taking cash up to 30 000 KM; duty: not taking 30 000 KM or more) and models only legal persons, so the two norms have the same conditions (unsettled_within_act); this module puts the amount in the conditions and models natural persons too, so the conditions cross (unsettled_within_act_of_incomparable). Both are sound, and they agree on why lex specialis does not settle it: the penalty's hypothesis (a legal person, 30 000 KM or more) is no narrower case of the permission's (any such person, 30 000 KM or less), and 'pravno lice' in čl. 100 sorts offenders (legal persons in st. 1–4, responsible persons in st. 5–7, natural persons of čl. 5 in st. 8) rather than setting a special cash limit for companies; st. 4 takes its measure from 'iznosu iz člana 41.'. The cross-check's module records that, with natural persons modelled and the amount in the conduct, the framework's specialis would mechanically find st. 4 narrower; that is an artefact of the encoding, not a reading of the law. (2) The cross-check covers loans (čl. 41 st. 4), which this module leaves out; the witness is a sale either way. (3) The cross-check has čl. 41 st. 5 (real-estate sale contracts of 30 000 KM or more: bank transfer only) and st. 8 (a cash restriction the Council of Ministers adds) as Exceptions to the permission; this module had none, so its permission wrongly allowed 30 000 KM in cash in a real-estate contract of that value. Fixed here: both added to cashUpToLimit as Exceptions (MH-331); the witness, a car repair, is unaffected. No condition either leaves out removes the conflict. Certified.",
+  "found_in": "MH-121",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0124",
+    "theorem": "BihLaw.Findings.Bih0124.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0124CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0124CrossCheck.conflict",
+      "issue": "MH-331"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-0753",
+  "title": "Municipality of Bosansko-podrinjski kanton that is not part of a city: may decide not to adopt its spatial plan, the parts of the cantonal spatial plan applying instead (BPK Zakon o prostornom uređenju i građenju čl. 27 st. 2) vs adopting a municipal spatial plan, by the municipal council, is mandatory for every such municipality (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 7 tač. 4, čl. 16 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 27 st. 2",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "Također, općine u sastavu Kantona mogu donijeti odluku da, obzirom na veličinu teritorije, neće donositi prostorne planove općina, te da će se Prostorni plan Kantona, tačnije njegovi dijelovi koji pokrivaju područja općina u sastavu Kantona, primjenjivati kao prostorni planovi općina."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 7",
+      "quote": "Obavezno je donošenje sljedećih planskih dokumenata: … 4) za općine (osim za općine koje ulaze u sastav gradova) - Prostorni plan općine,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 16 st. 3",
+      "quote": "Prostorni plan općine je dugoročni plan a donosi ga općinsko vijeće za period utvrđen u zakonu o prostornom uređenju kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 16 st. 4",
+      "quote": "Pribavljanje saglasnosti za Prostorni plan općine, kao i ostala pitanja vezana za donošenje Prostornog plana općine uredit će se kantonalnim zakonom o prostornom uređenju."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 185 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "U slučajevima definisanim članom 24. stav (2) i članom 27. stav (2), općinska vijeća moraju donijeti odgovarajuću odluku o prenošenju nadležnosti za izradu svojih prostornih planova na Kanton u roku od 3 mjeseca od dana stupanja na snagu ovog Zakona."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 24 st. 1 tač. c",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "Obavezna je izrada i donošenje sljedećih razvojnih planova – dokumenata prostornog uređenja: … c) za područja jedinica lokalne samouprave - općina – prostorni plan općine,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "article": "čl. 116a",
+      "quote": "Skupštine kantona dužne su uskladiti kantonalne zakone iz oblasti prostornog uređenja sa odredbama ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-191 (comparison of the BPK planning provisions with the FBiH framework law); no twin in the other cantons' acts (none has the clause). Situation: the council of the Općina Foča-Ustikolina (a municipality of the Canton that is not part of a city; the act names it in čl. 135 st. 1) decides, given the size of its territory, not to adopt a municipal spatial plan, so that the parts of the Prostorni plan Kantona covering it apply as its plan (BPK čl. 27 st. 2: 'općine u sastavu Kantona mogu donijeti odluku da … neće donositi prostorne planove općina'). FBiH čl. 7 makes the adoption of a Prostorni plan općine mandatory 'za općine (osim za općine koje ulaze u sastav gradova)', and čl. 16 st. 3 gives its adoption to the municipal council. Applying the cantonal plan is not the council adopting a municipal plan, and the only exception FBiH čl. 7 names (a municipality that is part of a city) does not cover this case. The canton's law allows what the federal law, by its duty, forbids (to have no municipal plan). Within the BPK act, čl. 27 st. 2 against čl. 24 st. 1 tač. c (the municipal plan mandatory) and čl. 185 st. 1 (municipalities must adopt their plans within two years) is settled by lex specialis: čl. 185 st. 1 itself names 'slučajevima definisanim … članom 27. stav (2)'. Priority across the two orders: the federal framework law governs the shared competence of spatial planning (BPK čl. 1 st. 2) and FBiH čl. 116a obliges the cantons to align their laws, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne, as BIH-0722 and BIH-0725); lex posterior does not apply across orders. FBiH čl. 16 st. 4 leaves to cantonal law the consent and 'ostala pitanja vezana za donošenje' of the municipal plan, not whether it is adopted. Doubts: (1) the FBiH law's subject is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550; but čl. 7 tač. 4 and čl. 16 st. 3 name the municipal plan and the municipal council in words; (2) čl. 185 st. 1 describes the čl. 27 st. 2 decision as a 'prenošenje nadležnosti za izradu svojih prostornih planova na Kanton', a transfer of the making of the plan, which the federal law does not forbid (cf. čl. 24 st. 2, where the plan is still adopted by the municipality); the words of čl. 27 st. 2, 'neće donositi', are non-adoption, and the cantonal plan applies 'kao prostorni planovi općina'. Whether any municipality of the Canton has taken such a decision was not checked. Severity medium: it concerns the planning basis of a whole municipality. Text: corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 7/13 of 15/09 and 4/13, with the amending laws 16/13, 6/15, 7/17, 8/22, 11/24 and 7/26 applied in MH-190; no consolidated text after 7/13 exists, meta.json).",
+  "found_in": "MH-191",
+  "found_at": "2026-12-20"
+}

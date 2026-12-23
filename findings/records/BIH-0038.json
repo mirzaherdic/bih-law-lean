@@ -1,0 +1,45 @@
+{
+  "id": "BIH-0038",
+  "title": "Territorial competence in 'other matters': party's residence (čl. 20 st. 1 tač. 6) vs place where the cause arose whenever tač. 1–5 do not apply (tač. 7, still citing 'tač. 1. do 5.' after 50/10)",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 20 st. 1 tač. 6",
+      "url": "https://web.archive.org/web/20260106203807id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/IzmenaZakonOp%C5%A1tiUpravniPostupak5010.pdf",
+      "quote": "6) у осталим управним стварима-према пребивалишту странке."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 20 st. 1 tač. 7",
+      "url": "https://web.archive.org/web/20260106203807id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/IzmenaZakonOp%C5%A1tiUpravniPostupak5010.pdf",
+      "quote": "7) ако се месна надлежност не може одредити по одредбама тач. 1. до 5. овог члана, одређује се према месту где је настао повод за вођење поступка."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Закон о општем управном поступку",
+      "gazette": "Službeni glasnik Republike Srpske 13/02, 87/07 (ispravka), 50/10, 66/18",
+      "article": "čl. 21 st. 1",
+      "url": "https://web.archive.org/web/20260106220523id_/https://www.vladars.net/sr-SP-Cyrl/Vlada/Ministarstva/mper/PAO/Documents/ZakonOp%C5%A1tiUpravniPostupak1302.pdf",
+      "quote": "Ако су према одредбама чл. 19. и 20. овог закона истовремено месно надлежна два или више органа, надлежан ће бити орган који је први покренуо поступак."
+    }
+  ],
+  "explanation": "50/10 čl. 2 inserted a new tač. 4 in čl. 20 st. 1 and renumbered the old tač. 4–6 to 5–7, but the residual rule (now tač. 7) still applies where competence 'se ne može odrediti po odredbama tač. 1. do 5.', so it now also covers every matter of tač. 6 ('u ostalim upravnim stvarima', the party's residence). In a matter outside tač. 1–5 where the party lives in one municipality and the cause arose in another, tač. 6 designates the first and tač. 7 the second. Text: the corpus's hand consolidation of the RS law (13/02 gazette page with 87/07, 50/10 and 66/18 applied, scripts/corpus/rs_zoup.py), not an official consolidated text; RS numbers no paragraphs, so 'st. N' is the N-th paragraph (corpus/README.md). MH-407: the corpus now records this act in Cyrillic, as the gazette prints it (the 13/02 pages are the Cyrillic edition), under the title 'Закон о општем управном поступку'; the norms' quotes were converted letter for letter and are checked against it by scripts/check_findings.py, while the words quoted in this explanation are the Latin transliteration the corpus held when it was written.",
+  "rejected_reason": "Proved in Lean (MH-276): BihLaw.Findings.Bih0038.not_genuine (no GenuineConflictAt in any situation: read as conferring competence, tač. 6 and tač. 7 are two permissions, which never clash). both_competent shows the overlap is real (a matter outside tač. 1–5, the party living in one area, the cause arising in another). The points are read as conferring competence because the act counts on čl. 20 making two or more bodies competent at once: čl. 21 st. 1 governs the case where 'prema odredbama čl. 19. i 20.' two or more bodies are 'istovremeno mesno nadležna' (the one that first started the procedure is competent; they may agree otherwise), and tač. 4 itself makes two bodies competent ('pored organa opšte nadležnosti, nadležan je i organ …'). On the other reading, each point an exclusive designation, they collide (collide_exclusive), and čl. 21 st. 1, written as the Exception of both, defeats them wherever they would collide (not_genuine_exclusive) and itself governs the case (governed_by_cl21). Earlier reason (MH-66): the overlap is concurrent competence settled by čl. 21 st. 1, not a conflict. The stale reference is a drafting slip; čl. 21's own reference to čl. 19 (taking over matters, not territorial competence) is another.",
+  "found_in": "MH-66",
+  "found_at": "2026-12-14",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0038",
+    "theorem": "BihLaw.Findings.Bih0038.not_genuine"
+  }
+}

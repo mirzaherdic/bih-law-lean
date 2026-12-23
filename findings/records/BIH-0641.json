@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0641",
+  "title": "Monthly charge in a chilling, freezing and storage establishment that dispatches exactly 10 tonnes in the month: 230,00 KM 'Do 10 t' (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 18 tač. 1) vs 300,00 KM 'Od 10 do 25 t' (tač. 2); the bands also share 25 t",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 18 tač. 1",
+      "quote": "Za obavljene veterinarsko-zdravstvene preglede i kontrolu u objektima za hlađenje, zamrzavanje i uskladištenje proizvoda i sirovina životinjskog porijekla u unutrašnjem prometu, prema ukupnoj količini otpremljenih pošiljaka, plaća se mjesečna naknada: … 1. Do 10 t 230,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 18 tač. 2",
+      "quote": "Za obavljene veterinarsko-zdravstvene preglede i kontrolu u objektima za hlađenje, zamrzavanje i uskladištenje proizvoda i sirovina životinjskog porijekla u unutrašnjem prometu, prema ukupnoj količini otpremljenih pošiljaka, plaća se mjesečna naknada: … 2. Od 10 do 25 t 300,00 KM"
+    }
+  ],
+  "explanation": "Found in MH-714. Raw collision of the discovery schedule scripts/discovery/schedules/fbih-vet-naknade-18.json (fresh Lean search in MH-714, BihLaw/Discovery/FbihVetNaknade18.lean: overlaps at 10 and 25 tonnes (genuine_c18_1_c18_2, genuine_c18_2_c18_3), each with the verdict GenuineConflictAt; no gap), reread against the article. Addressees: the owner or user of the registered establishment, or the person the examination concerns, who must pay the invoice within 15 days (čl. 29 st. 1), and the cantonal veterinary inspector or the authorised veterinarian of the veterinary organisation who computes the charge on Obrazac 1 or 2 (čl. 2, čl. 21 st. 1, čl. 22). čl. 18 charges chilling, freezing and storage establishments in internal trade monthly, by the total of consignments dispatched: tač. 1 'Do 10 t' 230,00 KM, tač. 2 'Od 10 do 25 t' 300,00 KM, tač. 3 'Od 25 do 50 t' 350,00 KM, tač. 4 'Preko 50 t' 400,00 KM. Witness: a month with exactly 10 tonnes dispatched. Read inclusively, tač. 1 fixes 230,00 KM and tač. 2 300,00 KM. The same holds at 25 t (300,00 against 350,00 KM). Priority: two points of one list in one article of one act, with one date; neither band contains the other; no clause of the rulebook decides between them, and none is the special rule of the other. Doubt: 'do N' may be read as stopping below N where the next band begins 'od N' (a continuous ladder, the likely intent); the text does not say so, and the method reads 'do' and 'od' inclusively (BIH-0270, BIH-0601). Severity low: one rate against another at the exact end points of the bands. Text: the corpus text of 51/11 (čl. 5-19 are not amended by 55/12, 5/16 or 62/21), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5111.pdf), whose three language texts print the same bands. Formalized in MH-720 (BihLaw.Findings.Bih0641.conflict, GenuineConflict through genuine_of_one_act: one article, bands that cross at 5 and 20 t, no clause). Situation: one month of an establishment for chilling, freezing and storing products and raw materials of animal origin, internal trade (both from the lead-in), the total weight dispatched in kg, and whether the examinations were outside working hours. Conduct: the monthly charge in fening; the čl. 4 st. 1 surcharge of 30% raises both points alike (299,00 against 390,00 KM), encoded as charge·10 = base·13. Not modelled, as they do not change the amount: transport costs (čl. 4 st. 2), the 90% reduction of čl. 21 st. 2 (čl. 5-11 and 13 only). The list's own 'Preko 50 t' (tač. 4) shows it writes 'preko' where it means strictly above. Controls: the overlap is the single total 10 000 kg (overlap_only_at_10t). Endpoints: the finding rests on reading 'do N' as including N where the next band begins 'od N' (and 'od N' as including N), the ordinary meaning of the words, which the list does not displace with 'manje od', 'iznad' or 'preko' at that end; read 'do N' as stopping below N (a continuous ladder, likely the intent), nothing collides, which the module proves (no_conflict_on_exclusive_reading). Cross-checked in MH-725 (BihLaw.Findings.Bih0641CrossCheck.conflict : GenuineConflict), written from the claim and čl. 2, 4, 18, 19 and 21 without the first module. Same conditions (an establishment for chilling, freezing and storing products and raw materials of animal origin, in internal trade, the total weight dispatched in the month in kg, tač. 1 ≤ 10 000, tač. 2 from 10 000 to 25 000), same conduct (the monthly amount in fening, 230,00 against 300,00 KM), the same čl. 4 st. 1 surcharge (299,00 against 390,00 KM), the same provisions set aside (čl. 4 st. 2, čl. 21 st. 2), the same witness (10 t dispatched in working hours) and the same priority argument (one article, bands crossing at 5 and 20 t, genuine_of_one_act). Both read 'od N' and 'do N' as including N. The cross-check adds evidence from the act itself that the first module did not cite (it says only that the text does not say so): čl. 5 st. 1 tač. 5 'do 2000 komada' followed by 'od 2001 …' and čl. 10 tač. 1 'do 1.000 kg' followed by 'od 1.001 kg …' leave no hole only if 'do N' takes N, and the act's 'do uključujući' (čl. 5) says the same in more words; both use čl. 18's own 'Preko 50 t': the first module as the word the list writes where it means strictly above, the cross-check as following 'do 50 t' with no hole only if 'do 50 t' takes 50 t. Differences, none removing the conflict: the cross-check also proves the overlap at 25 t (conflict_25t, tač. 2 against 3), that tač. 3 and 4 do not meet at 50 t (no_collide_50t), that imports fall outside čl. 18 (no_collide_import) and that the clash survives the surcharge; the first proves that 10 000 kg is the only shared quantity (overlap_only_at_10t). Both prove that on the exclusive reading of 'do' the points never meet (no_conflict_on_exclusive_reading; no_collide_if_exclusive), so the finding stands on the inclusive reading, which both state; certified on it.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0641",
+    "theorem": "BihLaw.Findings.Bih0641.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0641CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0641CrossCheck.conflict",
+      "issue": "MH-725"
+    }
+  }
+}

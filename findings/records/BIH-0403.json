@@ -1,0 +1,50 @@
+{
+  "id": "BIH-0403",
+  "title": "Mandate of the USK Independent Board: four years, one consecutive re-election, the old Board in office until the new one is appointed (USK Zakon o unutrašnjim poslovima čl. 32 st. 1, 2, 4) vs re-appointment by the open procedure and short-term appointments of at most three months (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1 st. 1, čl. 4): no collision",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 32 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Članovi Nezavisnog odbora iz stava (1) ovog člana mogu biti ponovno izabrani u Nezavisni odbor samo jednom uzastopno."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 13/16, 16/17, 8/24",
+      "article": "čl. 32 st. 4",
+      "url": "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2016/Sl.gl.13-16.pdf",
+      "quote": "Ukoliko mandat Nezavisnog odbora istekne prije imenovanja novog Nezavisnog odbora, postojeći Nezavisni odbor nastavlja u kontinuitetu vršiti svoje dužnosti sve do imenovanja novog Nezavisnog odbora."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 1 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+      "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Nominacije/imenovanja na kraći period su nominacije ili imenovanja na najviše tri mjeseca koja se ne mogu ponoviti."
+    }
+  ],
+  "explanation": "Compared under MH-500 (the issue's starting point: mandate and re-election in USK ZUP čl. 28–37 and ZPS čl. 125–125b against the federal appointments law). USK ZUP čl. 32: a four-year mandate (st. 1), one consecutive re-election (st. 2), the procedure for the new Board started at the latest six months before the mandate ends (st. 3), and the existing Board in office until the new one is appointed (st. 4). ZPS čl. 125 st. 5–7 says the same of the police board, without a continuation clause. The appointments law since 65/13 (which deleted čl. 14 on dismissal and replaced čl. 4 by the definition of short-term nominations) sets no length of mandate and no limit on re-appointment. Text: USK ZUP 13/16 with 16/17 and 8/24 applied by hand (MH-152); ZPS 27/24 – prečišćeni tekst; the appointments law 34/03 with 65/13 applied by hand (MH-499).",
+  "rejected_reason": "No collision. The federal law requires only that a re-appointment ('ponovno imenovanje', čl. 1 st. 1) go through the open procedure; USK čl. 32 st. 2 lets members be 'ponovno izabrani' once in a row, which presupposes a new selection and is met by one (čl. 32 st. 3 starts it six months ahead). čl. 32 st. 4 keeps the existing Board in office until the new one is appointed: that is no nomination or appointment, so it is not a short-term nomination of čl. 4 (at most three months, not repeatable), which since 65/13 only defines the term and attaches no rule to it. The police board's mandate and re-election (ZPS čl. 125 st. 5–7) read the same way.",
+  "found_in": "MH-500",
+  "found_at": "2026-12-17"
+}

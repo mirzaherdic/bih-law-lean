@@ -1,0 +1,90 @@
+{
+  "id": "BIH-0552",
+  "title": "Deferring school start: only by the competent authorities on the parents' initiative or with their consent (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 4) vs Županija Posavska defers on the proposal of the enrolment commission by decision of the municipal/city education service, without the parents (Zakon o osnovnom školstvu čl. 40 st. 3, 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "certified",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 4",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Nadležne obrazovne vlasti, na inicijativu ili uz saglasnost roditelja i uz konsultacije s drugim stručnim i nadležnim institucijama, mogu dozvoliti jednu godinu ranijeg ili odgođenog početka obaveznog obrazovanja, ukoliko je to u najboljem interesu djeteta."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 16 st. 2",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Obavezno obrazovanje počinje u kalendarskoj godini u kojoj dijete do 1. aprila navršava šest godina života"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 40 st. 3",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "quote": "Ukoliko je dijete školski obveznik, a njegovo postojeće psiho-fizičko stanje mu ne jamči neometano praćenje programa u prvom razredu, komisija iz stavka 2. ovog članka može predložiti odlaganje upisa za godinu dana, ukoliko je to u najboljem interesu djeteta."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 40 st. 4",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf, 2022/Narodne novine ŽP br. 14_ .pdf)",
+      "quote": "Rješenje o odlaganju upisa za godinu dana donosi Općinsko/Gradsko tijelo uprave nadležno za poslove školstva."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Županije Posavske 12/19 – prečišćeni tekst, 18/21, 11/22, 14/22, 7/23, 7/24",
+      "article": "čl. 40 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2019/Narodne novine ŽP broj 12_.pdf)",
+      "quote": "Prije upisa u prvi razred osnovne škole obvezno je utvrđivanje psihofizičkog stanja djeteta. Psihofizičko stanje djeteta utvrđuje se komisijski. Komisiju čine liječnik, psiholog-pedagog i učitelj."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "nadležne obrazovne vlasti) … obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "Proved in MH-600 (BihLaw.Findings.Bih0552.conflict) on the readings stated here, reusing the shape of BIH-0290 (certified, RS); the theorem takes the two open terms of ZP čl. 40 st. 3 as determined. Found in MH-158. Addressees: the municipal/city education service of Županija Posavska, which decides the deferral, and the enrolment commission (a doctor, a psychologist-pedagogue and a teacher, čl. 40 st. 2), which proposes it. ZP čl. 40 st. 3: where the psychophysical state of a 'školski obveznik' does not guarantee it can follow the first-grade programme, the commission 'može predložiti odlaganje upisa za godinu dana, ukoliko je to u najboljem interesu djeteta'; st. 4: the municipal/city service issues the 'Rješenje o odlaganju upisa'. Neither paragraph asks for the parents' request or consent (contrast st. 5, which starts from the parents' 'zamolba' for an earlier enrolment). Encoded as a permission to defer (not to enrol in the year), for a child six by 31 August of the year (st. 1), on the commission's proposal, with the two assessments as open terms. State čl. 16 st. 2 (cut-off reading, as BIH-0289/0290) has the child begin in the calendar year by whose 1 April it is six; st. 4 lets the competent authorities allow a later start 'na inicijativu ili uz saglasnost roditelja', read a contrario (as in BIH-0290): not without it. The exception is encoded as an authority's permission with the parents' initiative or consent. Unlike BIH-0290 (an RS school commission), the deciding body here is an organ of government that may well be a 'nadležna obrazovna vlast' (čl. 1 st. 16); the witness grants that, so the conflict rests on the parents' consent alone. Witness: a child born on 10 January 2020 in Odžak (six by 1 April 2026), whose parents want it enrolled in 2026 and do not consent to a deferral; the commission finds that its psychophysical state does not guarantee it can follow the programme and proposes a deferral in its best interest, and the municipal service defers the enrolment to 2027. ZP čl. 40 st. 3, 4 allow the deferral; state čl. 16 st. 2 with st. 4 has the child begin in 2026, a later start being allowed only on the parents' initiative or with their consent. Controls: with the parents' consent, or for a child already of age the year before, no collision. Binding force and priority: the two norms belong to different legal orders, so neither specialis nor posterior orders them, and no clause of either act defers to the other (`unsettled_of_order_ne`). Education is not a state competence under čl. III st. 1 of the BiH Constitution (powers not expressly given to the institutions of BiH belong to the entities, čl. III st. 3 tač. a), but the framework law binds the cantons by its own terms (čl. 1 st. 16: the competent education authorities of the cantons 'obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom'; čl. 59 st. 3: cantonal laws 'uskladit će se s odredbama ovog zakona'), and the cantonal act itself refers to it (čl. 4 st. 2, čl. 19 st. 1 cite the 'Okvirni zakon'). The module does not decide whether the State could bind the cantons in education: if the framework law binds, the collision is genuine and the cantonal norm unlawful where it collides; if not, it is no finding (as for the certified BIH-0289 to BIH-0292). Doubts: (1) the open terms (listed in open_terms) are decided by the commission and the service; (2) the a contrario reading of st. 4; (3) the cantonal Pravilnik o upisu (čl. 40 st. 6, 'razloge zbog koji se može odgoditi upis') is not in corpus and may ask for the parents' consent, which a bylaw could add without removing the law's permission. Text: 12/19 with 14/22 (terms); state law 18/03 as in corpus. Cross-checked in MH-606 (BihLaw.Findings.Bih0552CrossCheck.conflict, GenuineConflict, unsettled_of_order_ne), written from the claim and the articles before the first module was opened. Both read framework čl. 16 st. 2 as fixing the start year with st. 4 as its only Exception, read 'na inicijativu ili uz saglasnost roditelja' a contrario (no deferral without the parents), read ZP čl. 40 st. 3 with st. 4 as a permission to defer the enrolment of a 'školski obveznik' by a year on the commission's proposal where its psychophysical state does not guarantee it can follow the programme and the deferral is in its best interest, with no parental condition, and use the same witness class: a child six by 1 April of the year (both a child born in January or March), not ready in the commission's assessment, a proposal, the parents neither asking for nor consenting to the deferral; different legal orders, no clause ordering them. Differences, none of which removes the collision: (a) the first treats both assessments of st. 3 (the child's state and the best interest) as OpenTerms; the second treats only the best interest so and the child's state as the commission's recorded finding (a Bool). The first is the more careful encoding, the condition is the same in both, and open_terms already lists both terms. (b) The first writes the st. 4 exception as an authority's allowance with the parents' initiative or consent and grants in the witness that the municipal service is a competent education authority; the second writes it as the parents' initiative or consent alone (wider, as the consultations and the best interest are left out of it); either way the witness has no parental initiative or consent, so the conflict rests on that alone in both. (c) The conduct is 'enrolled in this year' (Bool) in the first, 'deferred' (Bool) in the second.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0552",
+    "theorem": "BihLaw.Findings.Bih0552.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0552CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0552CrossCheck.conflict",
+      "issue": "MH-606"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "njegovo postojeće psiho-fizičko stanje mu ne jamči neometano praćenje programa u prvom razredu",
+      "article": "čl. 40 st. 3",
+      "decided_by": "the enrolment commission of ZP čl. 40 st. 2, then the municipal/city service in its rješenje (st. 4)",
+      "why": "an assessment of the child's psychophysical state; the criteria are left to the Ministry's Pravilnik o upisu (st. 6), not in corpus"
+    },
+    {
+      "term": "ukoliko je to u najboljem interesu djeteta",
+      "article": "čl. 40 st. 3",
+      "decided_by": "the enrolment commission of ZP čl. 40 st. 2, then the municipal/city service (st. 4)",
+      "why": "an assessment of the child's best interest; the act gives no criteria"
+    }
+  ],
+  "found_in": "MH-158",
+  "found_at": "2026-12-18"
+}

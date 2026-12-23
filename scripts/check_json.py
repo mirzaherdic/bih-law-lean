@@ -5,7 +5,7 @@
   python3 scripts/check_json.py FILE …     these files
 
 Reports each broken file as `path:line:column: why`, for example a comma lost or a conflict marker left when two
-branches both added to findings/findings.json. A repeated key of one object is an error too (the parser would drop the
+branches both changed one file. A repeated key of one object is an error too (the parser would drop the
 first value silently), and so are the ids repeated in findings/findings.json and findings/lint.json. Each line of a
 corpus `articles.jsonl` has a string `article` and a list of strings `paragraphs`. Writes nothing.
 """

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0476",
+  "title": "Pravilnik o primjeni Zakona o porezu na dobit (FBiH) čl. 93 st. 8 limits the new-employment incentive to employees with domicile or residence in Bosnia and Herzegovina, a condition Zakon o porezu na dobit čl. 37 st. 1 does not set.",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 15/16, 15/20",
+      "article": "čl. 37 st. 1",
+      "url": "https://ik.imagekit.io/9qcwbg8wl/15-16_i_15-20-zakon-o-porezu-na-dobit-precisceni_07YP9wNd9.pdf",
+      "quote": "Porezni obveznik ima pravo na porezno priznati rashod u visini dvostrukog iznosa bruto-plaće isplaćene novoprimljenim zaposlenima ukoliko ispunjava sljedeće uvjete i to:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o primjeni Zakona o porezu na dobit",
+      "gazette": "Službene novine Federacije BiH 88/16, 11/17, 96/17, 94/19, 87/20, 33/22, 36/24, 84/24, 101/24, 43/25, 75/25, 39/26",
+      "article": "čl. 93 st. 8",
+      "url": "https://pufbih.ba/v1/public/upload/zakoni/03062026%20Pravilnik%20o%20primjeni%20Zakona%20o%20porezu%20na%20dobit%2039-26.pdf",
+      "quote": "Umanjenje utvrđene porezne osnovice iz stava (1) ovog člana po osnovu upošljavanja se odnosi na upošljavanje lica koja imaju prebivalište ili boravište na teriotoriji Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Proved in MH-595 on the readings stated here. Found in MH-541. Situation: on 4 January 2027 a company in Mostar employs full time, on a 24-month contract, a person who lives in Croatia, has neither domicile nor residence in Bosnia and Herzegovina and commutes daily, and who never worked for the company or a person related to it; it pays the salary through 2027. Why it collides: law čl. 37 st. 1 gives the right ('ima pravo') to a recognised expense of twice the gross salary paid to new employees 'ukoliko ispunjava sljedeće uvjete i to: a) … najmanje na period 12 mjeseci sa punim radnim vremenom i b) … nije bio zaposlen kod poreznog obveznika ili povezanog lica u prethodnih pet godina'; both hold. Rulebook čl. 93 st. 8 says the reduction 'se odnosi na upošljavanje lica koja imaju prebivalište ili boravište na teriotoriji Bosne i Hercegovine', so the company may not claim it. The rulebook forbids what the law allows (permission against duty); bylaw against law, no clause yields (unsettled_of_rank_ne). Readings: st. 8 read a contrario (otherwise it says nothing). Every condition of čl. 37 read: st. 1 lists two, st. 2 only takes the right away when they are not respected, and čl. 37 delegates nothing; chapter VII (čl. 36 and 37) has no residence condition, and čl. 2 st. 1 imports no such meaning of 'zaposleni'. The law's delegation, čl. 60 st. 1, lets the rulebook prescribe 'procedure za ostvarivanje prava na porezne poticaje' and 'druga pitanja od značaja za primjenu ovog zakona'; a new condition of the right is neither, and whether the delegation could carry it does not matter for the collision (lex superior names the law). The silence of st. 1 is therefore not relied on alone: the list is closed by its own words. Dates: st. 8 was added by 39/26 čl. 2 (read in MH-595 in the Tax Administration's copy; 'Dosadašnji stavovi (8) i (9) postaju stavovi (9) i (10).'), in force 'narednog dana od dana objavljivanja' (čl. 3), published 22 May 2026 by the consolidation's footnote (which also says it entered into force that day); the witness's tax period, 2027, is wholly after it. Law čl. 37 is the 15/16 text. Doubts: the case is narrow (a new employee with no domicile or residence in BiH: a commuter from abroad, for example a citizen of BiH living in Croatia, or a foreign worker without a residence registration). Controls in the module: no_collision_if_resident, no_collision_short_contract, no_collision_if_employed_before. Cross-check (MH-596): a second module written without reading this one (BihLaw.Findings.Bih0476CrossCheck) proves the same conflict. Same conditions: a profit taxpayer of the Federation, a newly hired employee paid a gross salary, a contract of at least 12 months full time (tač. a), not employed by the taxpayer or a related person in the previous five years (tač. b); the rulebook's prohibition stated only for persons who meet them and lack domicile or residence in BiH. Same readings: čl. 37 st. 1 a permission ('ima pravo'), čl. 93 st. 8 a limit read a contrario (no reduction for anyone else), the delegation of čl. 60 st. 1 a procedure, not a further condition; bylaw against law, unsettled_of_rank_ne. Differences, none of which removes the conflict: (1) the cross-check names the taxpayer and the contract months (12 ≤ months) and full time as separate fields where this module has one field for tač. a, and folds 'salary paid' into 'new employee'; (2) its witness carries no date, and it did not notice that st. 8 was added by 39/26 (in force from May 2026): the conflict holds only for periods st. 8 governs, which this module's witness (tax period 2027) respects; (3) both witnesses are the same case (a person living abroad with neither domicile nor residence in BiH). Certified.",
+  "found_in": "MH-541",
+  "found_at": "2026-12-17",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0476",
+    "theorem": "BihLaw.Findings.Bih0476.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0476CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0476CrossCheck.conflict",
+      "issue": "MH-596"
+    }
+  }
+}

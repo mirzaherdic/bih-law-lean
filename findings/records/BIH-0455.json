@@ -1,0 +1,72 @@
+{
+  "id": "BIH-0455",
+  "title": "Suspensive effect of an appeal against an inspector's decision: 'odgađa izvršenje rješenja' (Zakon o inspekcijama FBiH čl. 136 st. 2) vs 'ne odgađa izvršenje' for the on-the-spot ban, the ban for repeated offences, the seizure of goods and execution for security (čl. 121 st. 7, 122 st. 4, 127 st. 4, 155 st. 4): settled by čl. 136 st. 2's own clause 'ako ovim … zakonom nije drugačije određeno'",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "rejected",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 136 st. 2",
+      "quote": "Žalba na rješenje inspektora o upravnim mjerama odgađa izvršenje rješenja ako ovim ili posebnim federalnim zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 127 st. 4",
+      "quote": "Protiv rješenja o oduzimanju robe ili predmeta prekršaja dozvoljena je posebna žalba koja ne odgađa izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 121 st. 7",
+      "quote": "Žalba na rješenje iz st. 2) i 3) ovog člana ne odgađa izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 122 st. 4",
+      "quote": "Žalba na rješenje iz stava 1) ovog člana ne odgađa izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 155 st. 4",
+      "quote": "Protiv zaključka o izvršenju upravne mjere radi osiguranja može se izjaviti posebna žalba u roku tri dana od dana uručenja, a izjavljena žalba ne odgađa izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 136 st. 3",
+      "quote": "Odredbe st. 1), 2) i 3) ovog člana odnose se i na zaključak inspektora protiv kojeg je dopuštena žalba."
+    }
+  ],
+  "explanation": "Within the Zakon o inspekcijama (MH-539, the issue's lead on suspensive effect). čl. 136 st. 2 says an appeal against an inspector's decision on administrative measures stays its execution 'ako ovim ili posebnim federalnim zakonom nije drugačije određeno' (st. 3 extends it to appealable conclusions; čl. 137 st. 3 says the same for appeals against cantonal inspectors' decisions). Four articles of the act say an appeal does not stay execution: the on-the-spot ban on work and sealing (čl. 121 st. 7; it cites 'rješenje iz st. 2) i 3)', and st. 3 orders nothing, so it is read as the decision of st. 2), the ban for more than two offences (čl. 122 st. 4), the seizure of goods or objects of an offence (čl. 127 st. 4) and the conclusion allowing execution for security (čl. 155 st. 4). Orally ordered measures are executable at once (čl. 124) and čl. 143 st. 1 states executability where an appeal does not stay execution; these follow the same exception. Witness: an appeal against a decision seizing goods, pending: čl. 136 st. 2 read alone forbids execution, čl. 127 st. 4 allows it (collide). Settled: čl. 136 st. 2 itself yields where 'ovim … zakonom' provides otherwise, and each of the four articles is such a provision (express; each is also narrower, so lex specialis agrees); nothing points back (settled for čl. 127 st. 4; settled_121, settled_122, settled_155 for the others, all by settled_of_exempt). The FBiH Zakon o upravnom postupku čl. 228 (no execution during the appeal, 'iznimno … ako je to zakonom predviđeno') gives way in the same words. Text: the ZI as in corpus (73/14 with U-1/15, 19/17, applied: MH-530).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0455",
+    "theorem": "BihLaw.Findings.Bih0455.settled"
+  },
+  "rejected_reason": "Proved in Lean (MH-539): BihLaw.Findings.Bih0455.settled (Settled čl. 127 st. 4 over čl. 136 st. 2 by the express clause 'ako ovim … zakonom nije drugačije određeno'), settled_121, settled_122, settled_155 for čl. 121 st. 7, 122 st. 4 and 155 st. 4 (settled_of_exempt), and not_genuine.",
+  "found_in": "MH-539",
+  "found_at": "2026-12-17"
+}

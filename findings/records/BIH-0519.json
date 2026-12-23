@@ -1,0 +1,54 @@
+{
+  "id": "BIH-0519",
+  "title": "Federal minister to adopt the rulebook on records, archiving and inspection of planning documents (čl. 29 st. 4) 'u roku tri mjeseca od dana stupanja na snagu ovog Zakona' (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 111 st. 5, item added by 4/10 to a 2/06 lead-in): the three months ended on 26 April 2006, almost four years before čl. 29 st. 4 existed",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 111 st. 5",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Federalni ministar donijet će propise iz člana 29. stav 4 čl. 30. stav 2.; čl. 76. stav 2.; čl. 81. stav 5. i čl. 83. stav 5. ovog Zakona u roku tri mjeseca od dana stupanja na snagu ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 29 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Evidencija, arhiviranje i uvid u planske dokumente iz nadležnosti Federacije uredit će se pravilnikom kojeg donosi Ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 118",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Ovaj Zakon stupa na snagu osmog dana od dana objavljivanja u ”Službenim novinama Federacije BiH”."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the Federal minister on 4 February 2010, when 4/10 entered into force, with no rulebook under čl. 29 st. 4",
+    "why_impossible": "4/10 čl. 41 added the words 'člana 29. stav 4' to the list of st. 5 and did not touch its period, which since 2/06 runs 'tri mjeseca od dana stupanja na snagu ovog Zakona'; the act entered into force under čl. 118 on the eighth day after its publication in Službene novine FBiH 2/06 on 18 January 2006 (meta.json), i.e. 26 January 2006, so the three months ended on 26 April 2006; the rulebook's legal basis, čl. 29 st. 4, and with it the duty, exist only from 4/10 (published 27 January 2010, in force on the eighth day by its čl. 46, 4 February 2010), so no conduct after the duty arose meets its time limit"
+  },
+  "explanation": "Edits '4/10 čl. 9' (čl. 29 st. 4 inserted: 'Evidencija, arhiviranje i uvid u planske dokumente iz nadležnosti Federacije uredit će se pravilnikom kojeg donosi Ministar.') and '4/10 čl. 41' (in čl. 111 st. 5 'donijet će propise iz čl. 30.' becomes 'donijet će propise iz člana 29. stav 4 čl. 30.') in scripts/corpus/amendments/fbih-zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.json, from the Government register's page of 4/10 (meta.json). The BIH-0410 shape: one lead-in cannot run from two dates without a word saying so, and 4/10 states no period of its own for the new item (4/10 čl. 46 only fixes its entry into force, as read for BIH-0440). Same act and amending law as BIH-0440 (čl. 116a, a whole article 4/10 inserted). The finding rests on the literal reading, the one BIH-0409 and BIH-0410 were certified on (MH-529, MH-537): words an amending act writes into the act as the act's own text speak of the act, so 'ovaj zakon' is the act and its entry into force is the act's. The alternative (the period counts from the amending act's entry into force) is what the legislature evidently meant; if the certify session holds it, the finding is to be rejected with it, as BIH-0409 would be. Whether the rulebook was adopted after 4 February 2010 is not verified (it is not in corpus/). Found by the MH-533 reading of the retrospective sweep's leads (deferred there) and reread in MH-543 against the article, the act's edit list (scripts/corpus/amendments/) and meta.json. Proved in MH-558 on the literal reading (Lean BihLaw.Findings.Bih0519). The period of čl. 111 st. 5 is the text of 2/06: 4/10 čl. 41 only wrote 'člana 29. stav 4' into its list ('donijet će propise iz čl. 30.' becomes 'donijet će propise iz člana 29. stav 4 čl. 30.'), so the BIH-0410 shape: one sentence names one day, the act's entry into force (čl. 118, eighth day after 2/06 of 18 January 2006: 26 January 2006). Lean: the dates are Temporal Dates; 2/06 in force on 26 January 2006 and 4/10 (27 January 2010, act list of Službene novine FBiH 4/10) on 4 February 2010 are proved as addDays 8; the three months, counted to the day of the same number in the third month (plusMonths of BIH-0409), ran to 26 April 2006. The item governs the federal minister on any day from 4 February 2010; complying means that a minister who already has the rulebook needs nothing, and otherwise that the rulebook is adopted on a calendar day no later than the last day of the three months and not before its legal basis čl. 29 st. 4 can exist: the floor is the publication of 32/08 (4 June 2008), since 4/10 čl. 1 amends the act 'br. 2/06, 72/07 i 32/08', as in BIH-0440 (the Houses' adoption day of 4/10 is not printed on the register's page; any later floor only makes compliance harder). `defect` proves the duty impossible for the federal minister on 4 February 2010 without the rulebook of čl. 29 st. 4. Control `amendingLaw_meetable`: counted from 4/10's entry into force (to 4 May 2010) the duty can be met. The other items of st. 5 (čl. 30 st. 2, 76 st. 2, 81 st. 5, 83 st. 5) are of 2/06 and are not part of the finding. Cross-check (MH-569, BihLaw.Findings.Bih0519CrossCheck): written from the claim in MH-569 and the articles in corpus/ before this module, the explanation or the FINDINGS.md entry were read, committed building on its own (commit 'MH-569: Blind cross-check modules'), then compared. Both prove `defect : ImpossibleDuty` on the same reading (inside the act 'ovog Zakona' is the act, in force 26 January 2006 under čl. 118; the three months end on 26 April 2006; 4/10, published 27 January 2010 by the act list of Službene novine FBiH 4/10, which the cross-check read again with gazette_toc.py, in force 4 February 2010 under its čl. 46), with the same addressee (the federal minister, 'Ministar' of čl. 29 st. 4 being the same person; no other condition, no exception; the other items of st. 5 left out by both), the same witness class (the minister on 4 February 2010 without the rulebook of čl. 29 st. 4; each witness falls under the other's applies), the same compliance condition up to its floor, and the same control (counted from 4/10, to 4 May 2010, meetable). Differences, none of which changes the result: (1) the floor of compliance here is the publication of 32/08 (4 June 2008), the earliest day čl. 29 st. 4 can be taken to exist; the cross-check fixes its situation on 4 February 2010 and takes that day as the floor, from the witness itself (no rulebook on that day, so any adoption comes later). The floor here is the better one, as it needs no reasoning from the witness's state; both fall after 26 April 2006. (2) The cross-check counts the three months as the literal date 26 April 2006 and proves the defect for any count ending before 4 February 2010 and for any count up to a year (`defect_any_count_within_year`); this module computes plusMonths. (3) This module puts the day in the situation and 'from 4 February 2010' in scope; the cross-check puts the day bound in the compliance condition. Certified on the literal reading, as BIH-0409, BIH-0410, BIH-0421 and BIH-0429.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0519",
+    "theorem": "BihLaw.Findings.Bih0519.defect",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0519CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0519CrossCheck.defect",
+      "issue": "MH-569"
+    }
+  },
+  "found_in": "MH-543",
+  "found_at": "2026-12-17"
+}

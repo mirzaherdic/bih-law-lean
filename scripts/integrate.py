@@ -10,14 +10,15 @@
 one whose output it reads has ended; the rest run two at a time. Nothing is searched and no proof is checked: a new
 discovery schedule needs `scripts/discovery/run.py --search` first, and `check_all.py` verifies the result.
 
-**Canonical files are never edited.** Findings, corpus texts, norms, records, schedules, stored answers and hand-written
-Lean are inputs. A run fails when a file outside the declared outputs changed during it, and before writing anything
+**Canonical files are never edited.** Findings (findings/records/), corpus texts, norms, screening records, schedules,
+stored answers and hand-written Lean are inputs. A run fails when a file outside the declared outputs changed during it, and before writing anything
 when an input is not valid JSON, repeats a finding id, holds a conflict marker or is unmerged in git.
 
 `--merge` needs a clean tree. A conflict in a derived file is settled by rebuilding the file. A conflict in any other
 file is left for the session, listed, and the merge stays open (only docs/progress.md, when both sides did nothing but add
 session lines to it, keeps the lines of both): settle each by reading both sides, `git add` them, run
-`integrate.py` again, `git add` its output and commit (or `git merge --abort`).
+`integrate.py` again, `git add` its output and commit (or `git merge --abort`). A side from before MH-958, which changed
+findings/findings.json itself, has those changes merged into the records first (scripts/findings_store.py adopt).
 
 Each rewritten file is reported with the inputs changed since the merge base with origin/main (for a merge: since the
 common ancestor of both sides). "No input changed" means the committed file was already stale or was edited by hand.
@@ -36,6 +37,9 @@ from pathlib import Path
 from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.append(str(ROOT / "scripts"))
+import findings_store  # noqa: E402
+
 AT_ONCE = 2     # generators run together: sessions share their host
 PROGRESS = "docs/progress.md"
 SHOWN = 6       # paths printed per list
@@ -53,7 +57,11 @@ class Generator(NamedTuple):
 HANDWRITTEN_DISCOVERY = tuple(f"BihLaw/Discovery/{m}.lean" for m in ("Core", "FeatureDemo", "PermissionDemo", "ShareDemo"))
 TEXTS = ("corpus/*/articles.jsonl", "corpus/*/meta.json")
 
+FINDINGS = "findings/records/*.json"
+
 GENERATORS = [
+    Generator("findings", "python3 scripts/findings_store.py build", "python3 scripts/findings_store.py build --check",
+              (FINDINGS, "scripts/findings_store.py"), (findings_store.AGGREGATE,)),
     Generator("indexes", "python3 scripts/indexes.py", "python3 scripts/indexes.py --check",
               ("BihLaw/Findings/*.lean", "BihLaw/Maintenance/*.lean", "corpus/sources/*.md", "scripts/indexes.py"),
               ("BihLaw/Findings.lean", "BihLaw/Maintenance.lean", "corpus/sources/README.md")),
@@ -64,19 +72,19 @@ GENERATORS = [
               (*TEXTS, "scripts/corpus/validity*.py", "scripts/lint/gen_lean.py"),
               ("BihLaw/Validity/Generated.lean", "BihLaw/Validity/Generated/*")),
     Generator("discovery", "python3 scripts/discovery/run.py", "python3 scripts/discovery/run.py --check",
-              ("scripts/discovery/schedules/*", "scripts/discovery/answers.json", "findings/findings.json", *TEXTS,
+              ("scripts/discovery/schedules/*", "scripts/discovery/answers.json", FINDINGS, *TEXTS,
                "corpus/*/norms.jsonl", "scripts/discovery/run.py"),
               ("BihLaw/Discovery.lean", "BihLaw/Discovery/*.lean", "documentation/discovery/mh-394-results.json",
                "documentation/discovery/mh-394-candidates.json"),
               HANDWRITTEN_DISCOVERY),
     Generator("report", "python3 scripts/render_report.py", "python3 scripts/render_report.py --check",
-              ("findings/findings.json", "findings/lint.json", "BihLaw/Findings/*CrossCheck.lean", "corpus/INDEX.md",
+              (FINDINGS, "findings/lint.json", "BihLaw/Findings/*CrossCheck.lean", "corpus/INDEX.md",
                "scripts/render_report.py", "scripts/check_findings.py"),
               ("FINDINGS.md",)),
     # An entry's evidence must exist, and may be a discovery module or report.
     Generator("ledger", "python3 scripts/ledger/ledger.py", "python3 scripts/ledger/ledger.py --check",
               ("corpus/*/*.jsonl", "corpus/*/meta.json", "documentation/screening/*.json", "documentation/ledger/seed.json",
-               "findings/findings.json", "scripts/corpus/amendments/*", "BihLaw/Discovery/*", "documentation/discovery/*",
+               FINDINGS, "scripts/corpus/amendments/*", "BihLaw/Discovery/*", "documentation/discovery/*",
                "scripts/ledger/ledger.py", "scripts/screening/check.py", "scripts/corpus/coverage.py"),
               ("documentation/ledger/ledger.jsonl", "documentation/ledger/outstanding.jsonl",
                "documentation/ledger/SUMMARY.md")),
@@ -145,8 +153,8 @@ class Repo:
         return (other and self.merge_base(other)) or "HEAD"
 
 
-def input_problems(repo: Repo) -> list[str]:
-    """Why the inputs cannot be used. Derived files are left out: they are rebuilt."""
+def input_problems(repo: Repo, writing: bool) -> list[str]:
+    """Why the inputs cannot be used. Derived files are left out: they are rebuilt. `writing`: also what would be lost."""
     out = [f"{p}: unmerged; settle the conflict and git add it" for p in repo.unmerged() if not is_output(p)]
     marked = repo.git("grep", "-lzE", "^(<<<<<<< |>>>>>>> )", ok=(0, 1)).stdout.split("\0")
     out += [f"{p}: holds a conflict marker" for p in marked if p and not is_output(p)]
@@ -154,10 +162,14 @@ def input_problems(repo: Repo) -> list[str]:
         return sorted(set(out))
     files = [p for p in repo.paths("ls-files", "-z", "-c", "-o", "--exclude-standard", "--", "*.json", "*.jsonl")
              if not is_output(p) and (repo.root / p).is_file()]
-    if not files:
-        return []
-    r = subprocess.run([sys.executable, "scripts/check_json.py", *files], cwd=repo.root, capture_output=True, text=True)
-    return (r.stdout + r.stderr).strip().splitlines() if r.returncode else []
+    if files:
+        r = subprocess.run([sys.executable, "scripts/check_json.py", *files], cwd=repo.root, capture_output=True, text=True)
+        if r.returncode:
+            return (r.stdout + r.stderr).strip().splitlines()
+    try:
+        return findings_store.input_problems(repo.root, writing)
+    except findings_store.StoreError as e:
+        return str(e).splitlines()
 
 
 class Done(NamedTuple):
@@ -217,7 +229,7 @@ def refuse(problems: list[str]) -> int:
 
 
 def check(repo: Repo) -> int:
-    problems = input_problems(repo)
+    problems = input_problems(repo, writing=False)
     if problems:
         return refuse(problems)
     results = execute(repo, check=True)
@@ -232,7 +244,7 @@ def check(repo: Repo) -> int:
 
 def regenerate(repo: Repo, base: str | None = None) -> tuple[int, list[str]]:
     """(exit status, the files this run changed)."""
-    problems = input_problems(repo)
+    problems = input_problems(repo, writing=True)
     if problems:
         return refuse(problems), []
     base = base or repo.base()
@@ -304,7 +316,11 @@ def merge(repo: Repo, ref: str) -> int:
     if not repo.rev(ref):
         print(f"{ref} is not a commit here (git fetch first?)")
         return 1
-    base = repo.merge_base(ref)
+    head, other, base = repo.rev("HEAD"), repo.rev(ref), repo.merge_base(ref)
+    unbuilt = [p for c in (head, other) for p in findings_store.merge_side_problems(repo.root, c)]
+    if unbuilt:
+        print("not merged:\n" + "\n".join(unbuilt))
+        return 1
     r = repo.git("merge", "--no-commit", ref, ok=(0, 1, 2, 128))
     conflicts = repo.unmerged()
     if r.returncode and not conflicts:
@@ -321,6 +337,15 @@ def merge(repo: Repo, ref: str) -> int:
             repo.git("rm", "-q", "-f", "--", p)
     if derived:
         print(f"conflicts in derived files, settled by rebuilding: {shorten(derived)}")
+    if repo.rev("MERGE_HEAD"):
+        try:
+            taken, _ = findings_store.settle_merge(repo.root, head, other, base)
+        except findings_store.StoreError as e:
+            print(f"the findings of the two sides cannot be merged (the merge is open; git merge --abort):\n{e}")
+            return 1
+        if taken:
+            print(f"findings changed before MH-958 taken over: {shorten(taken)}")
+        conflicts = repo.unmerged()
     canonical = [p for p in conflicts if not is_output(p)]
     if canonical:
         print("conflicts in canonical files, left for you (the merge is open):")

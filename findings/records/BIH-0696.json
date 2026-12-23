@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0696",
+  "title": "Professional exam for engineers who design, audit, build, supervise and maintain buildings in Tuzlanski kanton: every one 'mora imati položen stručni ispit sukladno propisima' and each design binds in proof of the designers' passed exam (TK Zakon o prostornom uređenju i građenju čl. 97, čl. 105 st. 4) vs doctors and masters of science in the field and persons who passed a professional exam elsewhere in BiH are exempt (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 30 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 97",
+      "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+      "quote": "Inženjeri iz oblasti urbanizma, arhitekture, građevinarstva, elektrotehnike, mašinstva i prometa koji obavljaju poslove projektiranja, revizije projekta, građenja, nadzora nad građenjem i održavanju građevine, moraju imati položen stručni ispit sukladno propisima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 30 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Izuzetno od stava 1. ovog člana, od polaganja stručnog ispita oslobađaju se doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 30 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Stručnjaci iz oblasti regionalnog i prostornog planiranja, urbanizma, arhitekture, građevinarstva, mašinstva, elektrotehnike i saobraćaja, hortikulture i pejzažne arhitekture, koji obavljaju stručne poslove planiranja prostora i građenja, moraju imati položen stručni ispit."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 105 st. 4",
+      "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+      "quote": "U svaki projekt mora biti uvezan akt o registraciji pravne osobe koja je izradila projekt, dokaz o položenom stručnom ispitu projektanta voditelja i odgovornih projektanata pojedinih faza projekta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 1 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Ovim Zakonom uređuje se: planiranje korištenja zemljišta na nivou Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) kroz izradu i donošenje planskih dokumenata i njihovo provođenje, vrsta i sadržaj planskih dokumenata, korištenje zemljišta na nivou Federacije"
+    }
+  ],
+  "explanation": "Found in MH-173 (comparison of the TK act with the FBiH framework law); the twin of BIH-0550 (USK) and BIH-0656 (Posavski). Situation: an engineer with a doctorate in civil engineering (or one who passed the professional exam in Republika Srpska) is employed by a design firm in Tuzla and is to be the responsible designer of a building the city permits. FBiH čl. 30 st. 1 requires the professional exam of experts who do professional work in spatial planning and building; st. 3 exempts 'doktori nauka i magistri u oblasti planiranja prostora i građenja i lica koja imaju položen stručni ispit na teritoriji Bosne i Hercegovine': they may do that work without the (federal) exam. TK čl. 97 requires every engineer in urbanism, architecture, civil, electrical, mechanical engineering and transport who designs, audits, builds, supervises or maintains a building to have passed the exam 'sukladno propisima', and names no exemption; čl. 105 st. 4 requires every design to bind in 'dokaz o položenom stručnom ispitu projektanta voditelja i odgovornih projektanata', which an exempt engineer cannot supply, and čl. 92 st. 2–3, 93 st. 2, 5, 94 st. 7, 95 st. 1 and 131 st. 4 ask the same of designers, auditors, site managers, supervisors and commission members. The engineer may work under the federal law and may not under the cantonal one. Two legal orders; neither yields to the other in the text, so a formalization would use unsettled_of_order_ne. Doubts, each of which may remove the overlap: (1) the reach of FBiH čl. 30, the open doubt of BIH-0550: the act's subject is planning 'na nivou Federacije' (čl. 1 st. 1) and its building is that within the Federation's competence (čl. 34 st. 2), while čl. 30 st. 1 speaks of planning and building work generally and čl. 116a binds the cantons to harmonise; (2) 'sukladno propisima' in TK čl. 97 may import the regulations on the exam, the federal law among them, and with it the exemptions; but it qualifies the exam that must have been passed, and čl. 105 st. 4 asks for proof of a passed exam in every case (BIH-0550 found that the federal rulebook 41/18 in force exempts only doctors and masters of science whose thesis is in the field, on request, and no one who passed an exam elsewhere in BiH); (3) FBiH čl. 30 st. 3 'oslobađaju se' may be only an exemption from the federal duty of st. 1, not a permission to work that a cantonal law must respect. Severity low: few engineers are affected and the exam can be taken. Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the amending laws 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23 and 7/26 applied by hand in MH-172; no official consolidated text exists, meta.json). FBiH text: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-173",
+  "found_at": "2026-12-20"
+}

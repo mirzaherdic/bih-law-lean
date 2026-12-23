@@ -1,0 +1,57 @@
+{
+  "id": "BIH-0167",
+  "title": "Autopsy shall be performed when epidemiological reasons require it (FBiH Zakon o zdravstvenoj zaštiti čl. 208 st. 2 tač. 2) vs the director may waive autopsy at the family's request, with that ground missing from the mandatory list (čl. 209 st. 1 and 2)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 208 st. 2 tač. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Obdukcija se provodi: … 2) kada je to potrebno radi zaštite zdravlja ljudi, odnosno kada to zahtijevaju epidemiološki, sanitarni i drugi stručni medicinski razlozi;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 209 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Ako je lice umrlo u zdravstvenoj ustanovi direktor na zahtjev člana uže porodice umrlog lica, i to: bračni ili vanbračni drug, punoljetno dijete, roditelj, punoljetni brat ili sestra umrlog lica, odnosno staratelja umrlog lica može odlučiti da se obdukcija ne provodi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "article": "čl. 209 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "quote": "Izuzetno od stava 1. ovoga člana, obdukcija se mora provesti:"
+    }
+  ],
+  "explanation": "Who: the director of a health institution in the Federation. Witness: a patient dies in hospital of a known infectious disease, more than 24 hours after admission, not during an intervention, not in a clinical trial and not in custody; the epidemiologist considers an autopsy necessary to protect public health; the spouse asks that no autopsy be done. čl. 208 st. 2 tač. 2 states that an autopsy 'se provodi' when public health or epidemiological, sanitary or other medical reasons require it (a duty; st. 3 even assigns its cost). čl. 209 st. 1 lets the director decide, at the request of a close family member, that the autopsy is not performed when the person died in a health institution; čl. 209 st. 2 lists the cases where the autopsy must be done 'Izuzetno od stava 1.': unnatural death or unknown cause, death during an intervention, within 24 hours of admission, in a clinical trial, in custody. Epidemiological reasons (čl. 208 st. 2 tač. 2) are not in that list. Read with expressio unius, čl. 209 allows the waiver in the witness case; čl. 208 forbids omitting the autopsy. Doubts for the certify session: (1) čl. 209 st. 1 is a discretion ('može'), and the director can comply with both by refusing the waiver; whether a permission given by the act (and a closed list of exceptions to it) against a duty of the same act is a PermissionConflict or is reconciled by reading the discretion as bounded by čl. 208 must be decided; (2) which is special: čl. 209 (deaths in institutions, family request) is narrower in place, čl. 208 st. 2 tač. 2 narrower in ground; if the certifier holds čl. 209 st. 2 to be exhaustive and čl. 209 lex specialis, the outcome is settled (in favour of the waiver), and the finding should be rejected with that reason. Cases where the person died of a crime are covered by čl. 209 st. 2 tač. 1 (unnatural death) and do not raise the issue. Text: not an official consolidated text, 46/10 with 75/13 applied (75/13 replaces only čl. 53). Formalized in MH-448 (BihLaw.Findings.Bih0167.conflict, GenuineConflict within the act): čl. 208 st. 2 tač. 2 as a duty to perform the autopsy, its condition an OpenTerm; čl. 209 st. 1 as the director's permission not to perform it, its scope as written (a death in a health institution and a request of a close family member or the guardian), with st. 2's five cases as its Exception. Doubt (2), which is special: the waiver's scope is not confined to deaths where tač. 2 calls for an autopsy. An autopsy of an institutional death may be called for on other grounds (čl. 208 st. 1; st. 2 tač. 3 at another relative's request; st. 4 at the request of organs, companies and other legal persons, the place condition there attaching to the family), so the waiver reaches institutional deaths with no public-health reason, and tač. 2 reaches deaths outside institutions: the scopes cross and specialis settles nothing (unsettled_within_act_of_incomparable). Refuting each direction of MoreSpecific needs a determination of the open term in a second situation (the term holds for a death at home of the same disease; it does not for a hospital death of a non-infectious cause), so the theorem takes three hypotheses on it: the conflict holds if the competent body determines the public-health reason so. Doubt (1), the director's discretion: a permission against a duty is a PermissionConflict by definition; reading the discretion as bounded by čl. 208 is a reconciliation the text does not write (st. 2's 'Izuzetno … mora' lists the bounds and omits this ground), and a cross-check should weigh it. `no_collision_mandatory` shows a death within 24 hours of admission does not collide. Cross-checked in MH-450 (BihLaw.Findings.Bih0167CrossCheck.conflict), written blind from the claim and čl. 205–213: the same reading. Both write čl. 208 st. 2 tač. 2 as a duty to perform the autopsy whose condition is an OpenTerm (the same words; the decided_by wording differs only in detail), and čl. 209 st. 1 as the director's permission to waive it in a death in a health institution at the request of a close family member or the guardian, with the five cases of st. 2 as its Exception ('Izuzetno od stava 1.'); both witnesses are the same case (a hospital death of a known infectious disease three days after admission, the spouse asking for no autopsy), and both prove the conflict by unsettled_within_act_of_incomparable. Differences, none of which changes the result: (1) the cross-check writes the open term over the medical facts of the death (Medical), not over the whole situation, reading the epidemiological need as independent of where the person died and of who asked what; the death at home with the same disease then falls under the term by definition, so its theorem takes two hypotheses (the term holds in the witness's medical facts, and does not hold for an ordinary death) where the first takes three; (2) the 24-hour case is counted in whole hours (at most 24) rather than as a yes/no fact; (3) the requester is an enumeration of the persons čl. 209 st. 1 names rather than one yes/no fact. Doubt (1), the director's discretion, is read the same way in both (a permission against a duty, the bounds being the list of st. 2, which omits this ground); doubt (2), lex specialis, is answered the same way (the scopes cross). Certified, as a conflict that holds if the competent physicians determine the epidemiological reason so.",
+  "found_in": "MH-127",
+  "found_at": "2026-12-16",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0167",
+    "theorem": "BihLaw.Findings.Bih0167.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0167CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0167CrossCheck.conflict",
+      "issue": "MH-450"
+    }
+  },
+  "open_terms": [
+    {
+      "term": "kada je to potrebno radi zaštite zdravlja ljudi, odnosno kada to zahtijevaju epidemiološki, sanitarni i drugi stručni medicinski razlozi",
+      "article": "čl. 208 st. 2 tač. 2",
+      "decided_by": "the doctor establishing the cause of death and the competent epidemiological service, under the sanitary inspection's and the courts' review",
+      "why": "a professional medical judgment; the law gives no criteria for when public health or epidemiological, sanitary or other medical reasons require an autopsy"
+    }
+  ]
+}

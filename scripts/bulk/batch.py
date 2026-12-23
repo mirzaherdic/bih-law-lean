@@ -56,6 +56,8 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
+import findings_store  # noqa: E402
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "scripts/discovery"))
@@ -295,7 +297,7 @@ class Batch:
         D.CORPUS = self.root / "corpus"
         g = D.build([D.read_act(d.resolve()) for d in dirs if (d / "articles.jsonl").exists()])
         by_id = {d["id"]: d for d in g["definitions"]}
-        findings = read_json(self.root / "findings/findings.json", [])
+        findings = findings_store.load(self.root, [])
         per = {a["act"]: {"definitions": 0, "circles": {}, "questions": []} for a in acts}
         for d in g["definitions"]:
             per[d["act"]]["definitions"] += 1

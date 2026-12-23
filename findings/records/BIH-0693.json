@@ -1,0 +1,58 @@
+{
+  "id": "BIH-0693",
+  "title": "Montage object or kiosk of up to 12 m2 placed temporarily and used for more than 90 days: no building permit needed (TK Zakon o prostornom uređenju i građenju čl. 109 st. 1, as 15/13 replaced it) vs placed only on the basis of a building permit for temporary buildings (čl. 122 st. 1), a kiosk being a temporary building by čl. 2 tač. 31",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 109 st. 1",
+      "url": "https://web.archive.org/web/20240809054959/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2013/Sluzbene%20novine%20TK%20br.%2015%20-%202013.pdf",
+      "quote": "Odobrenje za građenje nije potrebno za: … montažne objekte i kioske površine do 12 m2"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 122 st. 1",
+      "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+      "quote": "Građevine za potrebe sajmova i javnih manifestacija, te privremene građevine koje će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na temelju odobrenja za građenje za privremene građevine."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 2 tač. 31",
+      "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+      "quote": "Privremena građevina je građevina montažno-demontažne izvedbe postavljena privremeno na određenoj lokaciji za potrebe gradilišta, za primjenu odgovarajuće tehnologije građenja, za organiziranje sajmova, javnih manifestacija, te za druge potrebe sukladno planu (kiosci, telefonske govornice, ljetne bašte, reklamni panoi i sl.)."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 109 st. 2",
+      "url": "https://web.archive.org/web/20240809054959/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2013/Sluzbene%20novine%20TK%20br.%2015%20-%202013.pdf",
+      "quote": "Radovi iz stava (1) ovog člana mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi i dobivena lokacijska informacija, odnosno urbanistička saglasnost."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju",
+      "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+      "article": "čl. 108 st. 1",
+      "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+      "quote": "Investitor može pristupiti građenju građevine samo na temelju odobrenja za građenje, osim u slučajevima iz članka 109. ovog zakona."
+    }
+  ],
+  "explanation": "Found in MH-173 by the discovery schedule tk-zpug-122 (fresh Lean search; BihLaw/Discovery/TkZpug122.lean, a genuine collision of čl. 109 st. 1 and čl. 122 st. 1 at a temporary object of up to 12 m2 used 91 days) and reread; the twin of BIH-0653 (Posavski). Addressee: the investor who places a kiosk or montage object, and the city/municipal service and the inspector who judge it. čl. 109 st. 1 (third indent, as 15/13 čl. 18 replaced the article): 'Odobrenje za građenje nije potrebno za: … montažne objekte i kioske površine do 12 m2', on the conditions of st. 2 (property relations settled, location information or urban planning consent obtained) and with the technical inspection and completion decision of st. 3. čl. 122 st. 1 (6/11): 'privremene građevine koje će se koristiti duže od 90 dana od njihovog postavljanja, mogu se postavljati samo na temelju odobrenja za građenje za privremene građevine' (a permit that fixes a removal deadline of at most one year, st. 2). The definition makes the overlap closer than in the Posavski act: a 'privremena građevina' is one 'montažno-demontažne izvedbe postavljena privremeno na određenoj lokaciji … za druge potrebe sukladno planu (kiosci, telefonske govornice, ljetne bašte, reklamni panoi i sl.)' (čl. 2 tač. 31), so kiosks are named among temporary buildings. Witness: an investor who meets the conditions of čl. 109 st. 2 places a kiosk of 10 m2 on a plot for a season of six months. Under čl. 109 st. 1 it needs no building permit; under čl. 122 st. 1 it may be placed only with a permit for temporary buildings. The same holds for an advertising panel of up to 12 m2 (čl. 109 st. 1 sixth indent, 'reklamne panoe površine do 12 m2'), also named in čl. 2 tač. 31; it was read by hand and is not on the schedule's grid. Neither provision names the other as its exception: čl. 108 st. 1 excepts the cases of čl. 109 from the general permit duty ('osim u slučajevima iz članka 109.'), but čl. 122 names no exception, and čl. 109 st. 1 does not say it reaches only permanent objects. Priority: one act; čl. 109 st. 1 is 15/13 text and čl. 122 st. 1 is 6/11 text, both governing since 15/13 entered into force (26. 11. 2013), and provisions of one act are not ordered by posterior; the conditions cross (čl. 109 takes small objects of any intended use, čl. 122 temporary buildings of any size used over 90 days), so neither is the more special (the module proves GenuineConflictAt). Doubt: whether 'montažne objekte i kioske' in čl. 109 st. 1 means objects placed for good, so that temporary ones fall to čl. 122 alone; the text gives no such limit, and čl. 2 tač. 31 counts kiosks as temporary. The area words 'površine do 12 m2' are read as qualifying both montage objects and kiosks. Severity medium: kiosks and container objects are commonly used for more than 90 days, and the inspector may treat one placed under čl. 109 as placed without a permit (čl. 156 st. 1 last indent orders removal of temporary buildings of čl. 122 not removed). Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the amending laws 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23 and 7/26 applied by hand in MH-172; no official consolidated text exists, meta.json).",
+  "found_in": "MH-173",
+  "found_at": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0636",
+  "title": "Daily charge for raw milk at the place of production on a day of exactly 10 tonnes: 12,00 KM 'od 10 do 25 t' (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 10 tač. 5 a) vs 10,00 KM 'od 5 do 10 t' (tač. 5 b); the bands also share 5 and 2,5 t",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "certified",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 10 tač. 5",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu namirnica životinjskog porijekla na mjestu proizvodnje plaća se dnevno naknada za: … 5. Sirovo mlijeko a) od 10 do 25 t 12,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o visini naknade i načinu raspodjele sredstava za obavljene veterinarsko-zdravstvene preglede i kontrolu na teritoriji Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 51/11, 55/12, 5/16, 62/21",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-pravilnici/vet-prav5111.pdf",
+      "article": "čl. 10 tač. 5",
+      "quote": "Za veterinarsko-zdravstveni pregled i kontrolu namirnica životinjskog porijekla na mjestu proizvodnje plaća se dnevno naknada za: … 5. Sirovo mlijeko a) od 10 do 25 t 12,00 KM b) od 5 do 10 t 10,00 KM"
+    }
+  ],
+  "explanation": "Formalized in MH-719 (BihLaw.Findings.Bih0636.conflict, GenuineConflict): situation a day of raw milk examined at the place of production, with the day's quantity in kg (so 2,5 t is exact); conduct the day's flat charge in fening; witness exactly 10.000 kg, where tač. 5 a) fixes 12,00 KM and b) 10,00 KM; neither band narrower (20.000 kg in a) only, 7.000 kg in b) only), one act, no priority clause: unsettled_within_act_of_incomparable. The module proves the overlap of a) and b) is only 10.000 kg (overlap_only_at_10000), the same collision at 5 t (also_at_5000) and 2,5 t (also_at_2500), and that no sub-point applies above 25 t (noBandAbove25t, the separate gap). The finding's two norms cite 'čl. 10 tač. 5' as the corpus numbers it; the module's sources name the sub-points a) and b). Reading (MH-719): 'do N' includes N where the next band begins 'od N', and 'od N' includes N; the rulebook supports it, since where its drafter wanted bands that do not touch the next band starts one unit up (čl. 10 tač. 1, eggs: 'do 1.000 kg', 'od 1.001 kg do 1.500 kg', 'od 1.501 kg'; čl. 5 st. 1 tač. 5, poultry: 'do 2000 komada', 'od 2001'), which shows 'do' and 'od' each take their own number; against it, čl. 5 writes 'do uključujući' where it stresses inclusion, and a reader may take a plain 'do N' next to 'od N' to stop just below N, which removes the collision. Found in MH-714 by reading (the threshold grid takes only whole counts, and the list has a band end at 2,5 t, so it was not scheduled: threshold_grid unsupported in documentation/screening/mh-714.json). Addressees: the owner or user of the registered establishment, or the person the examination concerns, who must pay the invoice within 15 days (čl. 29 st. 1), and the cantonal veterinary inspector or the authorised veterinarian of the veterinary organisation who computes the charge on Obrazac 1 or 2 (čl. 2, čl. 21 st. 1, čl. 22). čl. 10 tač. 5 charges raw milk examined at the place of production daily: a) 'od 10 do 25 t' 12,00 KM, b) 'od 5 do 10 t' 10,00 KM, c) 'od 2,5 do 5 t' 7,00 KM, d) 'do 2,5 t' 5,00 KM (listed from the largest band down). Witness: a day with exactly 10 tonnes of raw milk. Read inclusively, a) fixes 12,00 KM and b) 10,00 KM for that day's charge. The same holds at 5 t (b against c) and 2,5 t (c against d); they are not recorded separately. The missing band above 25 t is a separate gap candidate. Priority: two points of one list in one article of one act, with one date; neither band contains the other; no clause of the rulebook decides between them, and none is the special rule of the other. Doubt: 'do N' may be read as stopping below N where the next band begins 'od N' (a continuous ladder, the likely intent); the text does not say so, and the method reads 'do' and 'od' inclusively (BIH-0270, BIH-0601). Severity low: one rate against another at the exact end points of the bands. Text: the corpus text of 51/11 (čl. 5-19 are not amended by 55/12, 5/16 or 62/21), checked in MH-714 against the gazette pages of the Ministry's PDF (vet-prav5111.pdf), whose three language texts print the same bands. Cross-checked in MH-723 (BihLaw.Findings.Bih0636CrossCheck.conflict : GenuineConflict), written from the claim and čl. 1-34 of the rulebook without the first module. Both formalize čl. 10 tač. 5 a) to d) as flat daily charges in fening (1.200, 1.000, 700, 500) on the day's quantity of raw milk in kg, with the same conditions (raw milk examined and controlled at the place of production; the cross-check splits it into 'at the place of production' and 'raw milk', the first module has one Bool), the same witness (exactly 10.000 kg), the same crossing situations (20.000 kg and 7.000 kg), the same priority argument (one act, no priority clause: unsettled_within_act_of_incomparable), and the same further collisions at 5 t (b against c) and 2,5 t (c against d). Both read the amounts as flat, not per tonne (point 5 does not say 'po toni', as point 3 does); the cross-check notes that read per tonne the amounts would still differ at 10 t. Both read 'do N' and 'od N' inclusive; the cross-check adds to the first module's evidence (čl. 10 tač. 1, čl. 5 st. 1 tač. 5) the lists that end a class 'do x' and start the next 'preko x' (čl. 10 tač. 3 'do 3 t' / 'preko 3 t', čl. 11 st. 1 'do 50.000 litara' / 'Preko 50.000', čl. 18 'Od 25 do 50 t' / 'Preko 50 t'), which show that a plain 'do x' includes x in this act. The cross-check also encodes čl. 1 (territory of the Federation) and čl. 3 (an examination prescribed by the acts it names) as conditions of both points, which the first module leaves implicit; and it notes, besides čl. 4 st. 1-2, čl. 21 st. 2 (−90 % in establishments registered for export with HACCP or ISO), which names this article: these apply to both points alike and scale both amounts by one factor, so they cannot remove the clash (adjusted_*_differ). No difference removes the conflict. Certified.",
+  "found_in": "MH-714",
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0636",
+    "theorem": "BihLaw.Findings.Bih0636.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih0636CrossCheck",
+      "theorem": "BihLaw.Findings.Bih0636CrossCheck.conflict",
+      "issue": "MH-723"
+    }
+  }
+}

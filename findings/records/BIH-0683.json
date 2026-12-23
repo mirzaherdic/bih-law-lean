@@ -1,0 +1,40 @@
+{
+  "id": "BIH-0683",
+  "title": "Dismissal of the director when the governing board fails to dismiss within 30 days: by rješenje of the cantonal minister of health for every health institution (TK Zakon o zdravstvenoj zaštiti čl. 65 st. 3) vs by rješenje of the competent minister of health, for an institution the Federation co-founded the federal minister (FBiH Zakon o zdravstvenoj zaštiti čl. 69 st. 3 with čl. 66 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Закон о здравственој заштити Тузланског кантона",
+      "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+      "article": "čl. 65 st. 3",
+      "quote": "Ако управни одбор не разријеши директора из разлога прописаних у ставу (2) овог члана у року од 30 дана од дана сазнања за неки од разлога, рјешење о разрјешењу директора доноси министар здравства кантона."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 69 st. 3",
+      "quote": "Ako upravni odbor ne razriješi direktora iz razloga propisanih u stavu 2. ovoga člana u roku od 30 dana od dana saznanja za neki od razloga, rješenje o razrješenju direktora donosi nadležni ministar zdravstva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 66 st. 3",
+      "quote": "Direktora zdravstvenih ustanova čiji je osnivač odnosno suosnivač Federacija imenuje upravni odbor zdravstvene ustanove, uz prethodnu saglasnost federalnog ministra."
+    }
+  ],
+  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: in a health institution the Federation co-founded with Tuzlanski kanton (TK čl. 49 st. 2, čl. 60 st. 2), a ground for dismissing the director arises (both laws list the same grounds, TK čl. 65 st. 2, FBiH čl. 69 st. 2) and the board does not dismiss him within 30 days. The federal law gives the dismissal to 'nadležni ministar zdravstva'; for an institution the Federation founds or co-founds, the federal law makes the federal minister the minister who consents to the director's appointment (čl. 66 st. 3), so on the ordinary reading he is the competent minister. The cantonal law, copied from čl. 69, replaced 'nadležni' with 'министар здравства кантона' for every institution, and omitted the federal minister's consent of čl. 66 st. 3 (TK čl. 62 st. 3-4 name only the cantonal minister and the mayor). One dismissal cannot be the rješenje of two ministers; neither law defers. As BIH-0460 (cantonal fallback body for the same dismissal, certified). Doubts: 'nadležni' is an open term the federal law does not define, so whether the federal minister is competent for a co-founded institution is a reading (it would go into open_terms if formalized); and whether any co-founded institution exists in the canton (see čl. 221 st. 2-3 and MH-731). For institutions founded by the canton alone the two laws agree. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "found_in": "MH-169",
+  "found_at": "2026-12-20"
+}

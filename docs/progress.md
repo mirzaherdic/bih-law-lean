@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-958 · Findings storage: one canonical file per finding (findings/records/), findings/findings.json generated from them byte for byte as before; findings_store.py adds, updates and reserves ids; merges take over branches from before the split; no finding changed; lint entries: MH-1035
 - 2026-12-23 · MH-992 · Ingested the Zapadnohercegovački kanton Zakon o inspekcijama (4/09 with 12/25 applied; 207 articles, 887 norms); čl. 40 marked ended from 1. 6. 2026 by the pay law 14/26; candidate search filed
 - 2026-12-23 · MH-980 · Ingested and extracted the Tuzlanski kanton Zakon o plaćama i naknadama u organima vlasti (2/25, as published; no amendment to 14/26): 46 articles, 184 norms, all 106 paragraphs and 37 items linked; recipe scripts/corpus/tk_pay.py; candidate search filed
 - 2026-12-23 · MH-987 · Searched the Bosansko-podrinjski kanton (3/18 … 5/24) and Županija Posavska (9/13 … 6/17) civil service laws, each within itself and against the FBiH Constitution, labour, procedure and administration laws; 10 candidates (BIH-1440–1449), certify batches MH-1032, MH-1033; run.py reads 'duljem od'. Next: MH-1032
