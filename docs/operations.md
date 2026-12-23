@@ -24,8 +24,9 @@ A batch session should never run here; if one does, report `not_deployed` with t
 - The findings website, https://mirzaherdic.github.io/bih-law-lean/: every finding of `findings/findings.json`,
   searchable and filterable (jurisdiction, domain, type, status, scope), with provisions, quotes, sources, proof
   links, snapshot date and a legal-review disclaimer. `scripts/site/build.py` builds it; `.github/workflows/pages.yml`
-  deploys it on every push to `main`; `scripts/site/test_site.py` (CI) checks that it prints exactly the findings and
-  that every act has a domain (`scripts/site/domains.py`: add a rule when a new kind of act enters findings.json).
+  deploys it on every push to `main`; `scripts/site/test_site.py` (CI) checks that it prints exactly the findings.
+  The domain is the main one of each cited act's `domains.json` (`corpus/README.md`; checked by
+  `scripts/corpus/legal_domains.py check`, MH-955).
 - `findings/findings.json`: the machine-readable findings.
 - `corpus/INDEX.md`: which acts are ingested, with versions.
 - `docs/progress.md`: what each issue did.

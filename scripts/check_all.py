@@ -53,7 +53,9 @@ def tests(folder: str) -> str:
 STEPS = [
     Step("json", "json", "python3 scripts/check_json.py", "every JSON file parses; finding ids are unique"),
 
-    Step("site", "fast", tests("site"), "findings website: every finding printed once; every act has a domain (MH-656)"),
+    Step("legal domains", "fast", "python3 scripts/corpus/legal_domains.py check",
+         "every act and every act a finding cites has valid domain metadata (MH-955)"),
+    Step("site", "fast", tests("site"), "findings website: every finding printed once (MH-656)"),
     Step("instructions", "fast", tests("telemetry"),
          "source index and records, method split and routing, blind view, telemetry, validation manifest (MH-637)"),
     Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
