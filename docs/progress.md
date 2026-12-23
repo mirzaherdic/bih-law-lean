@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-790 · Hercegovačko-neretvanski kanton spatial planning and construction (batch 1): BIH-0778 rejected (lex specialis, čl. 20 st. 4 over čl. 17 st. 2 and čl. 82 st. 3), BIH-0779 rejected on the act's reading of čl. 77 st. 4 (as BIH-0654), BIH-0777 left a candidate with BIH-0550 (reach of FBiH čl. 30); nothing proved, no cross-check filed
 - 2026-12-23 · MH-782 · Srednjobosanski kanton spatial planning, batch 2: proved BIH-0770 (connecting unpermitted buildings), BIH-0771 (1981–2000 plan) and BIH-0772 (consent in a detailed-plan area, impossible duty; rests on the strict reading of 'urbanistička saglasnost'); BIH-0769 stays a candidate with its twins (BIH-0550).
 - 2026-12-23 · MH-781 · Proved BIH-0766 (roof solar panels above 23 kW for own needs), BIH-0767 (building ban of three years against two) and BIH-0768 (shortened amendment of planning documents), Srednjobosanski kanton spatial planning; they stay candidates until the cross-check
 - 2026-12-23 · MH-776 · Srednjobosanski kanton internal affairs, certify batch 1: BIH-0759 (leave bands sharing five years) and BIH-0761 (firearm against a fleeing vessel) proved; BIH-0760 (severance at 15 years) rejected, čl. 92 st. 2 and 3 ended by the pay law 11/11 on 25 October 2011
