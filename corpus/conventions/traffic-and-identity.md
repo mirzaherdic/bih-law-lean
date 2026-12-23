@@ -49,3 +49,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   certificate`, `court or prosecutor that imposed the ban (organ koji je izrekao mjeru)`, `person authorized for supervision (lice ovlašteno za
   vršenje nadzora)`. Value keys: `width_mm`, `height_mm`, `letter_height_mm`, `page_count`, `period_days`, `period_hours`, `period_months`,
   `score_min`, `score_max`. The fields of a form are one `definition` whose action lists them, with a `covered` record.
+
+- Bylaws on the personal number, subsequent entry and special travel documents (MH-1024, thirteen state acts) add: `Service for
+  Foreigners' Affairs (Služba za poslove sa strancima)` (as the aliens law), `Ministry of Security of BiH`, `applicant`, `refugee`,
+  `stateless person`, `foreigner (stranac)`, `authority or institution applying for the passport (podnosilac zahtjeva)`, `competent authority of the local
+  self-government unit (nadležni organ)` (subsequent entry), `authority that temporarily seized the document`, `authority requesting the
+  seizure`, `proxy (punomoćnik)`; for definitions also the document itself (`travel document (putna isprava)`, `travel certificate for a
+  foreigner (putni list)`, `confirmation of receipt and collection (potvrda)`). Value keys: `months_before_expiry`, `retention_years`,
+  `deadline_days_min` (at least N days before), `return_hours`, `age_from`, `age_under`, `max_validity_days`, `in_force_days`. The data a
+  form holds are one `definition` per part of the form, its action naming each datum and its quote the whole paragraph. An annex the act calls a list is the
+  entry `Lista A` after the articles, cited as a whole (`#lista-A`; diplomatic passports).

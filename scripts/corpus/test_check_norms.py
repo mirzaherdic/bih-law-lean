@@ -239,6 +239,18 @@ class CheckNorms(unittest.TestCase):
         problems = "\n".join(self.run_check([dict(rows[0], id=rows[0]["id"].replace("state/probni-zakon", rel))]))
         self.assertIn("Prilog 1 is no table", problems)
 
+    def test_annex_called_a_list(self):   # MH-1024: "Lista A" of the state Pravilnik o izdavanju diplomatskih pasoša
+        annex = {"article": "Lista A", "heading": "", "paragraphs": ["1. Predsjedavajući Predsjedništva BiH", "2. Članovi"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Lista A", "lista-A", "Predsjedavajući Predsjedništva")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        problems = "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], id=f"{rel}#prilog-A")]))
+        self.assertIn("#lista-A", problems)
+        self.assertIn("Lista B is not an entry", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Lista B")])))
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

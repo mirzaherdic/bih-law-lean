@@ -101,6 +101,27 @@ Acts: `state/pravilnik-o-nacinu-dostavljanja-podataka-i-razmjene-podataka-o-izda
   - passport form: čl. 6 tač. b (page 34) with čl. 8 st. 2 of the law; mobile station čl. 2 cites čl. 15 of the law for entity authorities;
   - biometric data: čl. 5 st. 3 (index finger of low quality) goes beyond čl. 19c st. 2 of the law; čl. 7 st. 2 delays čl. 19c st. 4 of the law.
 
+## Bylaws on the personal number, subsequent entry and special travel documents (MH-1024)
+
+Acts (all `state/`): the rulebooks and instructions on the JMB (39/02 with 2/09, 86/13, 91/13), `uputstvo-o-naknadnom-upisu-…` (30/16),
+`pravilnik-o-izdavanju-diplomatskih-pasosa`, `pravilnik-o-izdavanju-sluzbenih-pasosa-i-viza`, `pravilnik-o-putnoj-ispravi-za-izbjeglice`,
+`pravilnik-o-putnoj-ispravi-za-lice-bez-drzavljanstva`, `pravilnik-o-putnom-listu-za-stranca` and the two on their application forms
+
+- **Text.** The three rulebooks of 39/02 come only from IDDEEA's Croatian copies; 2/09 amends two of them, the one on supervision keeps the
+  ministry's old name. The diplomatic passports text has 28/18 and 36/20 applied; its lists of officials are `Lista A` and `Lista B`.
+- **Leads, not findings.** Stateless persons, čl. 7 st. 1 tač. c: refusal while proceedings run 'osim ako nema saglasnosti' (except if there is
+  *no* consent), the reverse of the Zakon o strancima čl. 44 st. 1 tač. a ('osim ako postoji saglasnost'). Refugees and stateless persons, čl. 5 st. 4
+  tač. d: one parent with custody applies alone 'osim u slučaju da … *nije* uvjetovano saglasnošću oba roditelja', again the reverse of what is meant.
+- Stateless persons, čl. 7 st. 1 tač. f refuses a request filed 'three months before' the stay expires; the refugees' rulebook (čl. 5 st. 1)
+  requires filing at the latest three months before the refugee card expires. The Zakon o strancima čl. 44 has no such ground, nor those of tač. a, e, g
+  and st. 2.
+- Stateless persons, čl. 13 st. 7 cites the delivery 'iz stava (8)'; it is in st. (6). Refugees, čl. 12 st. 1 tač. c cites 'člana 7. stav (1)'; čl. 7
+  numbers no paragraph. Refugees, čl. 13 st. 7: a seizure bans a new document with no end; for stateless persons (čl. 13 st. 8) the ban ends with its reasons.
+- Refugees and stateless persons, čl. 8 st. 1: a refusal is reasoned only if the applicant expressly asks, though čl. 8 st. 2 gives an appeal.
+- Putni list, čl. 4 st. 1 tač. d: who issues it is said only in the Zakon o strancima čl. 43 st. 4 (DKP BiH, with prior consent).
+- Personal number, čl. 3 refers to čl. 14 of the law, which has since been deleted. Official passports, čl. 3 st. 1 cites the travel documents law as
+  '99/99' (9/99).
+
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
 
 Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine`,

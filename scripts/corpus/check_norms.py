@@ -45,8 +45,9 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 # and doubled letters ("čl. 19ee", "čl. 19gg": HNK Zakon o unutrašnjim poslovima, MH-206).
 ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P=dbl)|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
-# Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2".
-ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+))(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
+# Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
+# calls a list: "Lista A" (diplomatic passports, MH-1024).
+ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+)|Lista [A-Z])(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
@@ -180,7 +181,8 @@ def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None,
 
 
 def annex_id(match: re.Match) -> str:
-    base = "prilog-" + match["name"].split(" ", 1)[1]
+    kind, name = match["name"].split(" ", 1)
+    base = f"{kind.lower()}-{name}"
     if match["kind"]:
         base += ("-t" if match["kind"] == "tač." else "-n") + match["key"]
     return base

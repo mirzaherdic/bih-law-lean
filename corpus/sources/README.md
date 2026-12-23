@@ -113,3 +113,4 @@ Every section of the source records in this directory and the files that hold it
 | FBiH laws on associations and foundations and on administrative disputes (MH-996) | `fbih` |
 | FBiH laws on representativeness and labour disputes (MH-1000) | `fbih` |
 | Travel document bylaws of 45/09 to 59/14 (MH-1023) | `state` |
+| Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `state` |

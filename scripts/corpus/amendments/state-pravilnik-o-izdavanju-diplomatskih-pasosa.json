@@ -1,0 +1,71 @@
+[
+ {
+  "op": "replace",
+  "by": "28/18 čl. 1",
+  "article": "čl. 3",
+  "old": "diplomatskom osoblju Bosne i Hercegovine, konzularnom funkcioneru Bosne i Hercegovine i vojno diplomatskom osoblju Bosne i Hercegovine, kao i njihovim bračnim drugovima i djeci, i to:",
+  "new": "diplomatskom osoblju Bosne i Hercegovine, konzularnom funkcioneru Bosne i Hercegovine, vojno diplomatskom osoblju Bosne i Hercegovine i zaposlenim u institucijama Bosne i Hercegovine koji se u svojstvu oficira za vezu upućuju na rad u diplomatsko-konzularna predstavništva Bosne i Hercegovine, kao i njihovim bračnim drugovima i djeci, i to:",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "28/18 čl. 2",
+  "article": "Lista A",
+  "old": "31. Bivši ministri vanjskih poslova BiH*",
+  "new": "31. Bivši ministri vanjskih poslova BiH*\n32. direktor Državne agencije za istrage i zaštitu Bosne i Hercegovine;\n33. generalni revizor i zamjenici generalnog revizora u Kancelariji za reviziju institucija Bosne i Hercegovine;\n34. generalni direktor Regulatorne agencije za komunikacije Bosne i Hercegovine;\n35. direktor Agencije za unapređenje stranih investicija u Bosni i Hercegovini.",
+  "paragraph": 1,
+  "inserts": [
+   "32. direktor Državne agencije za istrage i zaštitu Bosne i Hercegovine;",
+   "33. generalni revizor i zamjenici generalnog revizora u Kancelariji za reviziju institucija Bosne i Hercegovine;",
+   "34. generalni direktor Regulatorne agencije za komunikacije Bosne i Hercegovine;",
+   "35. direktor Agencije za unapređenje stranih investicija u Bosni i Hercegovini."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "28/18 čl. 3",
+  "article": "Lista B",
+  "old": "16. Potpredsjednici Narodne skupštine Republike Srpske",
+  "new": "16. Potpredsjednici Narodne skupštine Republike Srpske\n17. članovi Komisije za evropske integracije Parlamenta Federacije Bosne i Hercegovine;\n18. članovi Odbora za evropske integracije i regionalnu saradnju Narodne skupštine Republike Srpske;\n19. stalne sudije i ad hoc sudije u Međunarodnim sudovima/arbitražama, imenovane od strane institucija Bosne i Hercegovine.",
+  "paragraph": 1,
+  "inserts": [
+   "17. članovi Komisije za evropske integracije Parlamenta Federacije Bosne i Hercegovine;",
+   "18. članovi Odbora za evropske integracije i regionalnu saradnju Narodne skupštine Republike Srpske;",
+   "19. stalne sudije i ad hoc sudije u Međunarodnim sudovima/arbitražama, imenovane od strane institucija Bosne i Hercegovine."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "36/20 čl. 1",
+  "article": "Lista A",
+  "old": "26. Oficiri za vezu Predsjedništva BiH sa Međunarodnim sudom za ratne zločine",
+  "new": "26. Oficiri za vezu Predsjedništva BiH sa Međunarodnim rezidualnim mehanizmom za krivične sudove Ujedinjenih nacija",
+  "paragraph": 1
+ },
+ {
+  "op": "replace",
+  "by": "36/20 čl. 2",
+  "article": "Lista A",
+  "old": "35. direktor Agencije za unapređenje stranih investicija u Bosni i Hercegovini.",
+  "new": "35. direktor Agencije za unapređenje stranih investicija u Bosni i Hercegovini.\n36. Direktor Direkcije za koordinaciju policijskih tijela Bosne i Hercegovine",
+  "paragraph": 1,
+  "inserts": [
+   "36. Direktor Direkcije za koordinaciju policijskih tijela Bosne i Hercegovine"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "36/20 čl. 3",
+  "article": "Lista A",
+  "paragraph": 2,
+  "expect": "Osobe iz tačke 25.",
+  "text": "Osobe iz tačke 25., 29., 30. i 31. ostvaruju pravo na diplomatski pasoš po osnovu ranije obavljane funkcije ukoliko ne obavljaju neku od funkcija utvrđenih listom \"A\" ili \"B\" ovog Pravilnika."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "36/20 čl. 3",
+  "article": "Lista A",
+  "after": 2,
+  "text": "Nosilac diplomatskog pasoša koji je pravo na taj pasoš stekao po osnovu tačke 25., 29., 30. ili 31. liste \"A\", dužan je pasoš vratiti u sjedište Ministarstva u roku od 15 dana od dana izbora ili imenovanja na neku od funkcija utvrđenih listom \"A\" ili \"B\" ovog Pravilnika."
+ }
+]

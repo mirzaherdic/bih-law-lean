@@ -1,0 +1,144 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "2/09 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "expect": "Pravilnikom o obrascima",
+  "text": "Pravilnikom o obrascima, načinu određivanja, izdavanja, poništavanja i zamjene jedinstvenog matičnog broja, evidencijama, i načinu upisivanja jedinstvenog matičnog broja u matične knjige (u daljnjem tekstu: Pravilnik) propisuju se obrasci, način određivanja, dodjele, poništavanja i zamjene jedinstvenog matičnog broja (u daljnjem tekstu: JMB) način podnošenja zahtjeva elektronskim putem između diplomatsko-konzularnog predstavništva BiH i nadležnog organa u BiH i izvještavanje podnosioca zahtijeva o dodijeljenom JMB, evidencije, način upisivanja matičnog broja u matične knjige i druga pitanja."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/09 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "expect": "Poslove navedene",
+  "text": "Poslove navedene u članku 1. Pravilnika obavljaju u okviru svoje nadležnosti u Federaciji BiH kantonalna ministarstva unutarnjih poslova, u Republici Srpskoj Ministarstvo unutarnjih poslova RS-a i u Brčko Distriktu Bosne i Hercegovine nadležni organ koji funkcionalno djeluje kao državna institucija (u daljnjem tekstu: nadležni organ) po mjestu prebivališta državljana Bosne i Hercegovine (u daljnjem tekstu: državljana BiH) odnosno po mjestu boravišta za raseljena lica sukladno članku 3. Zakona o jedinstvenom matičnom broju (u daljnjem tekstu: Zakon)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 2",
+  "article": "čl. 2",
+  "after": 5,
+  "text": "Podnošenje zahtjeva za dodjelu JMB iz stavka 3., 4. i 5. ovog članka može se obaviti elektronskim putem između diplomatsko-konzularnog predstavništva BiH (u daljnjem tekstu: DKP BiH) i nadležnog organa."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 2",
+  "article": "čl. 2",
+  "after": 6,
+  "text": "Podnosilac zahtjeva za određivanje-evidentiranje JMB iz prethodnog stavka obavezan je priložiti izvod iz matične knjige rođenih i dokaz o državljanstvu BiH koji se uz zahtjev naknadno dostavljaju nadležnom organu, a kopije tih dokaza ostaju u spisu predmeta DKP BiH."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 2",
+  "article": "čl. 2",
+  "after": 7,
+  "text": "Obavijest o primljenom zahtjevu za određivanje-evidentiranje JMB kod DKP BiH dostavlja se na obrascu JMB-DKP 1."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 3",
+  "article": "čl. 4",
+  "after": 3,
+  "text": "Nakon određivanja-evidentiranja JMB na osnovu dostavljene obavijesti o primljenom zahtjevu za određivanje-evidentiranje JMB, nadležni organ iz članka 2. ovog Pravilnika elektronskim putem obavještava DKP BiH o određenom-evidentiranom JMB odmah, a najkasnije u roku od 15 dana od dana primitka obavijesti o primljenom zahtjevu za određivanje-evidentiranje JMB u DKP BiH."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 3",
+  "article": "čl. 4",
+  "after": 4,
+  "text": "Nakon određivanja-evidentiranja JMB sukladno članku 2. stavak 2) ovog Pravilnika, nadležni organ dostavlja potvrdu matičnom uredu o određenom JMB na obrascu JMB-2."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 4",
+  "article": "čl. 5",
+  "after": 4,
+  "text": "Određivanje JMB državljaninu BiH koji nema prebivalište na području BiH a nije mu određen JMB po dosadašnjim propisima, JMB će odrediti nadležni organ po mjestu upisa u matičnu knjigu rođenih u BiH, na način i prema postupku propisanom člankom 2. ovog Pravilnika."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/09 čl. 5",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "expect": "U slučaju promjene osobnog imena",
+  "text": "U slučaju ispravke upisanog dana, mjeseca i godine rođenja, promjene spola i potpunog usvojenja, nadležni organ iz članka 2. Pravilnika, rješenjem poništava za to lice postojeći JMB i određuje novi JMB."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/09 čl. 6",
+  "article": "čl. 11",
+  "paragraph": 5,
+  "expect": "Centralnu evidenciju",
+  "text": "Središnju evidenciju JMB vodi i održava elektronskim putem MCP BiH - Agencija za identifikacione dokumente, evidenciju i razmjenu podataka BiH sukladno Zakonu i Zakonu o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH."
+ },
+ {
+  "op": "replace",
+  "by": "2/09 čl. 7",
+  "article": "čl. 13",
+  "old": "Zakonu o centralnoj evidenciji i razmjeni podataka",
+  "new": "Zakonom o Agenciji za identifikacione dokumente, evidenciju i razmjenu podataka BiH",
+  "paragraph": 1
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 8",
+  "article": "čl. 14",
+  "after": 1,
+  "text": "Prijavljivanje ranije dodijeljenog JMB državljanina BiH koji živi u inozemstvu, može se izvršiti elektronskim putem između DKP BiH i nadležnog organa."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 8",
+  "article": "čl. 14",
+  "after": 2,
+  "text": "Podnosilac zahtjeva za evidentiranje JMB na način iz prethodnog stavka, dužan je dostaviti izvod iz matične knjige rođenih i uvjerenje o državljanstvu koji sadrže JMB."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 8",
+  "article": "čl. 14",
+  "after": 3,
+  "text": "Obavijest o primljenom zahtjevu za evidentiranje JMB podnesenom u DKP BiH dostavlja se nadležnom organu na obrascu JMB-DKP 1."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "2/09 čl. 8",
+  "article": "čl. 14",
+  "after": 4,
+  "text": "Nadležni organ elektronskim putem obavještava DKP BiH o evidentiranom JMB na obrascu JMB-DKP 1."
+ },
+ {
+  "op": "insert_article",
+  "by": "2/09 čl. 9",
+  "after": "čl. 14",
+  "article": {
+   "article": "čl. 14a",
+   "paragraphs": [
+    "Podnosilac zahtjeva za određivanje JMB djeci državljana BiH rođenim u inozemstvu, evidentiranje JMB državljana BiH i određivanje JMB za državljane BiH koji ne posjeduju JMB, putem DKP BiH elektronskim putem, ima pravo biti obaviješten o određenom ili evidentiranom JMB u evidenciji JMB.",
+    "Obavještenje iz stavka 1. izdaje se na obrascu JMB-DKP-2."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "2/09 čl. 10",
+  "article": "*",
+  "old": "Ministarstva civilnih poslova i komunikacija",
+  "new": "Ministarstva civilnih poslova",
+  "count": 2,
+  "inserts": []
+ },
+ {
+  "op": "replace",
+  "by": "2/09 čl. 10",
+  "article": "*",
+  "old": "MCPK",
+  "new": "MCP",
+  "count": 7,
+  "inserts": [
+   "MCP"
+  ]
+ }
+]
