@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-921 · Certify Srednjobosanski kanton secondary education (MH-855 batch 2): BIH-1075 (čl. 9a 'Danom stupanja na snagu ovoga zakona', impossible duty) proved; BIH-1074 (average of 2,50) rejected, the list being read from the top, as BIH-1066.
 - 2026-12-23 · MH-916 · Bosansko-podrinjski kanton Goražde adult education law (MH-850 batch 3): BIH-1037 (who examines informally acquired knowledge) and BIH-1039 (who adopts a vocational school's non-formal programme) proved once; BIH-1038 and BIH-1040 rejected with no-collision theorems, as their twins BIH-0986 and BIH-0993
 - 2026-12-23 · MH-915 · Bosansko-podrinjski kanton Goražde preschool law (MH-850 batch 2): BIH-1034 proved once; BIH-1035 and BIH-1036 rejected with Lean theorems, each on a stated reading; cross-check filed
 - 2026-12-23 · MH-910 · Certify BPK Goražde health insurance institute (MH-844 batch): BIH-1020 and BIH-1021 proved once (GenuineConflict), on the reading of 'sastoji se od' as the whole board; federal čl. 128 read as not ending the institute's law; cross-check filed
