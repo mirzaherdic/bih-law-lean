@@ -64172,5 +64172,675 @@
     "explanation": "Found in MH-947. The boundary shape of BIH-0804 and BIH-0711. Addressee: the head of the body, who decides on the severance pay in the decision ending the employment (čl. 79 st. 1). Search: schedule zzh-zds-78, collisions at 5 and at 10 years, no gap. Witness: a servant with exactly five completed years of insurance service, whose employment ends in the revision of čl. 75: row a) gives 1,33 times the salary, row b) 2,00. Priority: rows of one table, the ranges cross at the end point, no clause. Doubts: 'do 5' may be read as below five where the next row begins with the same number, which removes both collisions. Practical weight is small: čl. 77 has the revision end within a year of the law's entry into force (18. 11. 2008), so čl. 78 can matter only for revisions finished late or cases still pending; a certifying session should decide on that first.",
     "found_in": "MH-947",
     "found_at": "2026-12-22"
+  },
+  {
+    "id": "BIH-1330",
+    "title": "School in Kanton Sarajevo that uses a textbook the Ministry has not approved in place of the chosen one: fined 2.000–7.000 KM, its director 1.000–3.000 KM (Zakon o udžbenicima čl. 34 st. 1 tač. a, st. 3) vs 2.000–5.000 KM, its responsible person 500–1.500 KM (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 133 st. 3 tač. b, st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 34 st. 1 tač. a",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "Novčanom kaznom od 2.000 do 7.000. KM kazniće se za prekršaj škola ako: … ne koristi izabrani udžbenik iz člana 5. st. (2) i (4) ovog zakona"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 133 st. 3 tač. b",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "Novčanom kaznom od 2.000 do 5.000 KM kaznit će se za prekršaj škola ili dom učenika ako: … se u školi upotrebljavaju udžbenici koja nije odobrio nadležni organ (član 30. ovog zakona)"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 34 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "Novčanom kaznom od 1.000 do 3.000 KM kazniće se i direktor, odnosno odgovorno lice škole za prekršaje iz st. (1) i (2) ovog člana."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 133 st. 4",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "Za prekršaje iz stava (3) ovog člana zakona kaznit će se i odgovorna osoba u školi ili domu učenika novčanom kaznom od 500 do 1.500 KM."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "U osnovnim i srednjim školama koriste se samo oni udžbenici, radni udžbenici i druga nastavna sredstva koje odobri Ministarstvo, odnosno oni naslovi koji se nalaze na Kantonalnom spisku."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The shape of the certified BIH-0274 and of BIH-1290, rejected as settled in Zapadnohercegovački kanton. Addressee: the misdemeanour court that fines the school or its head. Witness: in the school year 2025/2026 or later a primary school teaches mathematics from a textbook the Ministry never approved and does not use the chosen one. A fine of 6.000 KM for the school is allowed by the textbook law and above the ceiling of the school law; a fine of 800 KM for the director is allowed by the school law and below the floor of the textbook law, and one of 2.000 KM the reverse. Priority: here the two rules point apart, unlike BIH-1290. The school law is later (in force July 2024, the textbook law August 2019, last amended 2021); the textbook law is the special act on textbooks. By conditions neither offence contains the other: čl. 34 st. 1 a also covers not using the chosen textbook at all, čl. 133 st. 3 b also covers an unapproved textbook used beside the chosen one. No clause orders them: čl. 140 of the school law repeals only the former primary and secondary laws. Doubts: (1) čl. 34 st. 1 a punishes an omission and čl. 133 st. 3 b an act, so a court might see two offences; (2) čl. 133 st. 1 lets a fine follow only after a time limit to put things right, which the textbook law does not ask for; (3) the reference to čl. 5 st. 4 suits titles approved before the law, čl. 5 st. 2 carries the offence; (4) the FBiH Zakon o prekršajima was not compared (MH-988). Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1331",
+    "title": "Textbook ranked first by the reviewers in Kanton Sarajevo: the Ministry approves it on the reviewers' opinions and it must be the only one in use (Zakon o udžbenicima čl. 14 st. 1, čl. 15 st. 1) vs a school may use only textbooks approved also on the proposal of the Institute (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 30 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 15 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "uz obavezu da prvorangirani udžbenik isključivo bude u upotrebi"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 30 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "U školi se mogu koristiti samo školski udžbenici i druga nastavna sredstva čiju je upotrebu odobrilo Ministarstvo u skladu sa zakonom i standardima i normativima i na prijedlog Instituta."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 14 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "Na osnovu mišljenja i ocjena stručnog tima recenzenata o rukopisu udžbenika, radnih udžbenika i drugih nastavnih sredstava, Ministarstvo donosi rješenje o upotrebi udžbenika, radnih udžbenika i drugih nastavnih sredstava."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressees: the Ministry that approves and the school that uses the textbook. The textbook law builds approval on the opinions and marks of the reviewers alone and names no proposal of the Institute anywhere (čl. 11–19 read whole); the best-ranked title must then be the one in use. The later school law admits only textbooks approved also on the Institute's proposal. Witness: four reviewers rank a history textbook first, the Ministry approves it and lists it; the Institute made no proposal. Under čl. 15 st. 1 the school must use it and no other; under čl. 30 st. 1 it may not. Priority: the school law is later and general, the textbook law earlier and special (lex posterior generalis against lex prior specialis); no clause orders them. Doubts: (1) both can be honoured if the Ministry obtains the Institute's proposal inside the textbook procedure, which nothing in the textbook law forbids; the witness needs a case where it did not; (2) 'u skladu sa zakonom' may refer the whole procedure to the textbook law, the Institute's proposal then being about standards only; (3) čl. 30 st. 1 may be addressed to the Ministry's internal work, not a condition the school must check. Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1332",
+    "title": "Textbooks for international programmes and religious education in Kanton Sarajevo: exempt from the rule that only textbooks approved by the Ministry are used, the religious ones being approved by the religious community (Zakon o udžbenicima čl. 5 st. 3) vs a school may use only textbooks whose use the Ministry approved, without an exception (Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi čl. 30 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 5 st. 3",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "Izuzetak iz stava (2) ovog člana čine udžbenici potrebni za realiziranje nastave u okviru međunarodnih programa"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 30 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "U školi se mogu koristiti samo školski udžbenici i druga nastavna sredstva čiju je upotrebu odobrilo Ministarstvo"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o udžbenicima u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+        "article": "čl. 5 st. 2",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+        "quote": "U osnovnim i srednjim školama koriste se samo oni udžbenici, radni udžbenici i druga nastavna sredstva koje odobri Ministarstvo, odnosno oni naslovi koji se nalaze na Kantonalnom spisku."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 133 st. 3 tač. b",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "se u školi upotrebljavaju udžbenici koja nije odobrio nadležni organ (član 30. ovog zakona)"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 27/24",
+        "article": "čl. 32 st. 1",
+        "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+        "quote": "U školi koja ispunjava uslove predviđene pozitivno pravnim propisima mogu se realizirati nastavni planovi i programi drugih država, asocijacija država ili međunarodni programi, isključivo uz saglasnost Ministarstva."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressee: a school. Witness: a grammar school that runs an international diploma programme with the Ministry's consent (school law čl. 32) teaches from the programme's foreign textbooks, which nobody submitted to the Ministry. The textbook law exempts them from the approval and the List; the school law forbids any textbook the Ministry has not approved and fines the school. Priority: the school law is later (2024 against 2019) and general, the exemption earlier and special, so the two reconciling rules point apart; no clause orders them. Doubts: (1) 'u skladu sa zakonom' in čl. 30 st. 1 may take over the exemption of the textbook law, and čl. 30 st. 2 shows that the school law knows that law; (2) the consent and agreement of čl. 32 st. 1 and 5 may count as an approval of the programme's textbooks; (3) for religious textbooks the Ministry 'verificira' and lists them, which may be the approval meant, and čl. 11 st. 3 leaves the textbooks of schools founded by a religious community to a contract, so the case rests on international programmes; (4) čl. 133 st. 3 b says 'nadležni organ', which could be the religious body. Čl. 21 st. 3 of the textbook law forbids titles off the List in general words too; there čl. 5 st. 3 of the same act is the special rule. Text: corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo (31/19 with 34/20 and 33/21 applied, not an official consolidated text) and zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo (27/24).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1333",
+    "title": "Assembly of a faculty's students' council in Kanton Sarajevo: made up of elected representatives of the students of every study year (Zakon o studentskom organizovanju čl. 38 st. 1) vs only a student with at least 60 ECTS in the last two study years may stand (čl. 39 st. 2 with čl. 8 st. 1), which a first-year student cannot have in April",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 38 st. 1",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "Skupština je najviši organ studentskog vijeća SPVU-e kojeg čine predstavnici studenata sa svake studijske godine koji su izabrani na tajnim, neposrednim izborima, između kandidata predloženih na izbornoj listi."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 39 st. 2",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "Za članstvo u studentskoj organizaciji ne može se kandidovati student koji ne ispunjava uslove iz čl. 8. i 9. ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 8 st. 1",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "koji su u posljednje dvije studijske godine skupili minimalno šezdeset ECTS kredita"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 9 st. 4",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "Uplatom članarine iz stava (3) ovog člana i ispunjavanjem uslova iz člana 8. stav (1) ovog zakona student stiče aktivno biračko pravo da bude biran u organe i tijela studentske organizacije."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 40 st. 1",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "Izbori za studentske organizacije održavaju se, u pravilu između 15. i 30. aprila u tekućoj akademskoj godini."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "article": "čl. 100 st. 2",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "quote": "ECTS bodovi za svaki pojedinačni predmet se priznaju nakon uspješno položenog predmeta."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressees: the election commission and the students' council of a faculty or academy. The assembly must have elected representatives of each study year; a student who does not meet čl. 8 st. 1 may not stand. Witness: a faculty with first-cycle and master's students holds its election on 20 April. Its first-year students of the first cycle enrolled in October, have finished one semester (30 ECTS under Zakon o visokom obrazovanju čl. 92) and hold credits only for exams passed, so none has 60. If one is admitted, čl. 39 st. 2 is broken; if none is, the first year has no representative and čl. 38 st. 1 is broken. Priority: one act, one date; neither provision is the special case of the other. Doubts: (1) 'predstavnici studenata sa svake studijske godine' may be read as representatives chosen by each year who need not belong to it; then an older student could stand for the first year; (2) čl. 38 st. 1 is written as a description of the organ; (3) the dates of čl. 40 st. 1 hold 'u pravilu', and an election after the summer exams might find first-year students with 60 ECTS, though by then they enter the second year; (4) the second branch of čl. 8 st. 1 (no year repeated twice) helps only students of the old programme; (5) transferred or repeating first-year students could qualify in single cases. Text: corpus/canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo (11/10, transcribed from a scan).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1334",
+    "title": "Standing for a students' representative body in Kanton Sarajevo: every student has the right to take part in elections for student seats (Okvirni zakon o visokom obrazovanju čl. 36 st. 2) vs only one who has paid the membership fee and has 60 ECTS in the last two study years (Zakon o studentskom organizovanju čl. 9 st. 3, 4, čl. 39 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "article": "čl. 36 st. 2",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "quote": "učestvovati na izborima za studentska mjesta u studentskim predstavničkim i drugim tijelima ustanovljenim u skladu sa statutom ustanove"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 39 st. 2",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "Za članstvo u studentskoj organizaciji ne može se kandidovati student koji ne ispunjava uslove iz čl. 8. i 9. ovog Zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 9 st. 4",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "Uplatom članarine iz stava (3) ovog člana i ispunjavanjem uslova iz člana 8. stav (1) ovog zakona student stiče aktivno biračko pravo da bude biran u organe i tijela studentske organizacije."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 9 st. 3",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "obavezan je uplatiti participaciju (članarinu) na račun studentskog parlamenta matičnog univerziteta, fakulteta/akademija Kantona Sarajevo"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 8 st. 1",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "koji su u posljednje dvije studijske godine skupili minimalno šezdeset ECTS kredita"
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressees: a student and the election commission. The state framework law gives students, without a condition, the right to take part in elections for seats in the student representative bodies, a right the institution's statute may only work out further. The cantonal law makes candidacy, and by the words 'aktivno biračko pravo' perhaps voting too, depend on a paid fee and on 60 ECTS. Witness: a second-year student who passed subjects worth 40 ECTS in all and has not paid the fee stands for the students' council; the framework law lets the student take part, čl. 39 st. 2 forbids it. The students' parliament is not a free association only: it elects the students' members of the senate (čl. 27 tač. a), so the exclusion reaches the governance of the institution. Priority: two legal orders. The canton's own later Zakon o visokom obrazovanju čl. 108 st. 3 tač. m repeats the right without a condition. Doubts: (1) 'učestvovati na izborima' may mean voting only, and čl. 39 st. 1 gives every student the vote, 'u skladu sa ovim Zakonom'; (2) 'ustanovljenim u skladu sa statutom ustanove' and 'dodatno razrađena u statutu' may leave the conditions to other rules; (3) reasonable conditions of candidacy may be a working-out of the right, not a denial; (4) a canton's law, not a statute, sets the conditions here. Text: the framework law as in corpus/state (59/07, 59/09); 11/10 transcribed from a scan.",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1335",
+    "title": "Student member of the governing board of a public university in Kanton Sarajevo: chosen by the assembly of the students' parliament (Zakon o studentskom organizovanju čl. 27 tač. a, čl. 29 st. 4 tač. f) vs appointed by the senate, under the state law after a public competition (Zakon o visokom obrazovanju čl. 58 st. 2, 5; Okvirni zakon o visokom obrazovanju čl. 15 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 29 st. 4 tač. f",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "bira studentske predstavnike u Upravni odbor, Senat i druge organe i tijela visokoškolske ustanove"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "article": "čl. 15 st. 2",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "quote": "Senat univerziteta imenuje i razrješava članove upravnog odbora na mandat od četiri godine, u javnoj i transparentnoj proceduri javnog konkursa."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "article": "čl. 58 st. 2",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "quote": "a ostale članove imenuje senat univerziteta od kojih je jedan predstavnik redovnih studenta"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o studentskom organizovanju na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 11/10",
+        "article": "čl. 27 tač. a",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-10/Zakon%20o%20studentskom%20organizovanju%202010..pdf",
+        "quote": "bira studentske predstavnike u Upravni odbor, Senat i druge organe i tijela visokoškolske ustanove"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "article": "čl. 60 st. 5",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "quote": "Predstavnike studenata u senatu biraju, odnosno imenuju predstavnička tijela studenata visokoškolske ustanove"
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). Addressees: the senate and the students' parliament of a public university. Witness: the parliament's assembly elects student A to the board; the public competition the senate must hold ends with student B ranked first. If the senate appoints B, the parliament's election is without effect; if it appoints A, the appointment does not follow the competition. The cantonal higher education law gives the choice to the students' bodies only for the senate (čl. 60 st. 5) and leaves the board's student member to the senate (čl. 58 st. 2, 5), which supports reading the difference as meant. Priority: against the state law, two legal orders. Within the canton the higher education law (2022) is later, the student law (2010) special for student representatives; no clause orders them, and čl. 29 of the higher education law still applies the student law by name for the parliament's financing. Doubts: (1) 'bira' and 'imenuje' may be two steps, the parliament electing and the senate appointing whom it elected; (2) the statute regulates the choice (čl. 58 st. 5) and may build the parliament's election in; (3) whether the state law's competition is meant for the student member at all; the term of the same member is BIH-0832. Text: corpus/state and corpus/canton-sarajevo; 11/10 transcribed from a scan.",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1336",
+    "title": "Election to a scientific title in Kanton Sarajevo: a doctor of science with three published papers may be elected naučni saradnik (Zakon o naučnoistraživačkoj djelatnosti čl. 31 st. 1 tač. d; likewise tač. e–f for the higher titles) vs only a candidate with at least 16 points, 10 of them from listed kinds of work, may be elected (state instruction on minimum conditions for scientific titles čl. 6 and 9)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 31 st. 1 tač. d",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "najmanje tri naučna rada iz oblasti za koju se bira objavljena u priznatim publikacijama; pokazane naučnoistraživačke sposobnosti"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 6 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "ima minimum kvantitativih uslova predviđenih članom 9. ovog Uputstva za odgovarajuću naučnu grupaciju iz člana 5."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 9 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Naučni saradnik | — | X ukupno: od čega iz donje tabele 1 i 2 najmanje: | 16"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 9 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Naučni saradnik | 1 | R10 + R20 + R31 + R32 + R33 + R41 + R42 ≥ | 10"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Rad u naučnom časopisu | R53 | 1 | 1 | 1"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 7",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Odbranjena doktorska disertacija | R71 | 6 | 6 | 6"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkom okviru i principima za izradu pravilnika o minimalnim uvjetima za izbor u naučna zvanja",
+        "gazette": "Službeni glasnik BiH 47/12",
+        "article": "čl. 11",
+        "url": "https://www.sluzbenilist.ba/page/akt/jibHK9Cf85c=",
+        "quote": "Na osnovu ovog Uputstva nadležna ministarstva u Bosni i Hercegovini donijet će ili uskladiti postojeće pravilnike za izbor u odgovarajuće naučno zvanje"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o osnovnim elementima, sadržaju, obliku i načinu rada naučnoistraživačkog informacionog sistema u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 10/18",
+        "article": "čl. 3 st. 5",
+        "url": "https://www.sluzbenilist.ba/page/akt/PaDxdHATDBI=",
+        "quote": "Uvjeti izbora u naučna, akademska te istraživačka i saradnička zvanja u Bosni i Hercegovini su uređeni zakonima i odlukama na nivou entiteta, kantona i Brčko distrikta."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 31 st. 1 tač. e",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "najmanje pet naučnih radova iz oblasti za koju se bira objavljenih u priznatim publikacijama"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 31 st. 1 tač. f",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "najmanje osam naučnih radova iz oblasti za koju se bira objavljenih u priznatim publikacijama"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 30 st. 1",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "u skladu sa kriterijima utvrđenim ovim zakonom, statutom i pravilnikom kojim se utvrđuju općeprihvaćeni standardi u datoj oblasti koji donosi ministar"
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The twin of BIH-1264 (Tuzlanski kanton). Addressees: a candidate for a scientific title and the bodies that elect (senate or institute council, čl. 29 and 30). The cantonal law asks a naučni saradnik for a doctorate, an average mark of 8 and three papers in recognised publications; the state instruction asks for a doctorate and a minimum of points. Witness, natural sciences: a doctor of science with an average of 9 and three single-author papers in a 'naučni časopis' (R53, 1 point each) that the Ministry's list recognises (čl. 37 st. 9) meets čl. 31. The points are 3 + 6 for the dissertation (R71) = 9 of 16, and 0 of the 10 required from table 1. For viši naučni saradnik one national monograph (R42, 5), five such papers (5) and leading a national project (R97, 3) give 13 of 38. Priority: two legal orders; framework čl. 12 st. 2 obliges the cantons to adopt rulebooks in accordance with the instructions. Doubts: (1) the instruction addresses the ministries that draft rulebooks and may bind a candidate only through a cantonal one; (2) čl. 31 calls its conditions 'minimalni', and čl. 29 and 30 add the minister's rulebook, which may bring the points in; the rulebook in the act lists is 22/22, not in the corpus; if it asks for them, both are met by meeting the stricter rule; (3) the list of recognised publications may leave out journals of the lowest class; three papers in leading national journals (R51) still give only 12; (4) a later instruction (10/18 čl. 3 st. 5) leaves the conditions of election to entity, cantonal and Brčko rules; (5) whether the State may bind the cantons in this field is left open. Text: corpus/state (47/12, tables transcribed by hand in MH-886); corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1337",
+    "title": "Entering a new research institute in the register in Kanton Sarajevo: only with proof of at least ten employed researchers, by employment contracts and pension insurance entries (Zakon o naučnoistraživačkoj djelatnosti čl. 19 st. 1 tač. d, f, st. 7) vs statements of intent to enter employment also prove the required number of researchers (state instruction on minimum conditions for research activity čl. 5)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 19 st. 1 tač. d",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "dokaz da ima najmanje deset zaposlenika iz reda naučnoistraživačkog osoblja"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 19 st. 1 tač. f",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "dokaz da su izvršeni izbori u naučna i istraživačka zvanja u skladu sa ovim zakonom i statutom (ugovori o radu; prijava PIO/MIO)"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 19 st. 7",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "Na osnovu rješenja o ispunjenosti uslova za početak rada novoosnovani naučnoistraživački institut kao ustanova upisuje se u Registar"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 5 st. 1 tač. a",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "ugovore o radu naučnih radnika sa naučnom organizacijom ili iskaze namjere o zasnivanju radnog odnosa sa naučnom organizacijom"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 2 st. 2 tač. d",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "dokaze o osiguranom potrebnom broju naučnih radnika u skladu sa članom 5. ovog uputstva."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Uputstvo o metodološkim okvirima i principima za izradu pravilnika o minimalnim uvjetima za obavljanje naučnoistraživačke djelatnosti i bavljenje naučnoistraživačkim radom",
+        "gazette": "Službeni glasnik BiH 17/15",
+        "article": "čl. 6",
+        "url": "https://www.sluzbenilist.ba/page/akt/LGyWRo3X1tw=",
+        "quote": "donijet će ili uskladiti postojeće propise o uvjetima za obavljanje naučne djelatnosti, u skladu sa ovim uputstvom."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o osnovama znanstvenoistraživačke djelatnosti i koordinaciji unutarnje i međunarodne znanstvenoistraživačke suradnje Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 43/09",
+        "article": "čl. 12 st. 2",
+        "url": "https://www.unsa.ba/sites/default/files/dodatak/2022-02/Okvirni%20zakon%20NIR%20BiH.pdf",
+        "quote": "u roku od tri mjeseca od dana njihovog donošenja, donijeti svoje pravilnike o klasificiranju znanstvenih područja, disciplina i grana, pravilnike o minimalnim uvjetima za izbor u znanstvena zvanja i pravilnik o minimalnim uvjetima za obavljanje znanstvenotehnološke djelatnosti i bavljenje znanstvenoistraživačkim radom."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The twin of BIH-1265 (Tuzlanski kanton). Addressees: the founder of a research institute and the Ministry that keeps the Register. Witness: a newly founded institute has its premises, equipment and programme and files signed statements of intent of ten suitable researchers who will leave their present employers once the institute may start work. Under the instruction the required number is proved; under čl. 19 st. 1 d and f the Ministry must find the conditions unmet and refuse the entry. The Kanton Sarajevo text is plainer than the Tuzla one: it names the proofs, contracts and pension insurance entries. Priority: two legal orders; čl. 6 of the instruction and framework čl. 12 st. 2 have the cantons bring their rules into accordance with it. Doubts: (1) the instruction sets minimum conditions, and a canton that asks for contracts may only be stricter; (2) čl. 5 is about evidence and leaves the number to other rules; (3) the instruction governs the application for entry, čl. 19 the check before the start of work, on whose decision the entry follows; (4) the rulebook of čl. 19 st. 8 was not found in the corpus; (5) whether the State may bind the cantons in this field is left open. Text: corpus/state (17/15); corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1338",
+    "title": "Members of the Science Council of Kanton Sarajevo: appointed by the minister (Zakon o naučnoistraživačkoj djelatnosti čl. 12 st. 1, 6) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 12 st. 1",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "Članove Savjeta za nauku imenuje ministar u roku od tri mjeseca od dana stupanja na snagu ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 12 st. 6",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "Predsjednika Savjeta za nauku imenuje i razrješava ministar"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 8 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što su odobreni kriteriji za imenovanje oglas za upražnjenu poziciju se obavezno mora objaviti na najefikasniji mogući način."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 12 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Nakon što komisija za izbor dostavi predlog rang-liste kandidata odgovornom javnom službeniku on će, … osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Ovim zakonom utvrđuje se otvoreni postupak izbora kojime se vrši konačno imenovanje i ponovno imenovanje na pozicije u regularnim organima definiranim u daljem tekstu. … Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 3 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 6 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/44bos.htm",
+        "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+        "article": "čl. 9 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+        "quote": "Prilikom imenovanja komisije za izbor vodi se računa o zakonu ili statutu na osnovu kojeg je osnovan organ. Ako je u tom zakonu ili statutu o osnivanju organa propisan posebni postupak izbora ili sastava komisije za izbor na pozicije u reguliranom organu tada se postupa po odredbama tog zakona ili statuta."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). The twin of BIH-0992 (Zeničko-dobojski kanton). Addressee: the minister. Čl. 12 lets the minister appoint the nine members and the president, says who they are to be (eight scientists, one businessperson) and that they are paid monthly (st. 9), and names no competition, commission or ranking list; the FBiH law, which applies to the cantons (čl. 1), forbids a final appointment without an advertised competition. Witness: the minister appoints nine persons by a decision without a public call. Doubts: (1) čl. 9 st. 3 of the FBiH law lets a special procedure in the law that founds the body prevail; čl. 12 names no procedure at all, only the appointing authority and the composition, so the exception is weaker here than in BIH-0992, where another body proposes; (2) whether an advisory body of the Ministry (čl. 11 st. 1) is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) both can be followed if the minister holds a competition of their own accord, which čl. 12 neither requires nor forbids. Text: corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16); corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1339",
+    "title": "Appeal of a research institute against the education inspectorate's decision in Kanton Sarajevo: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt (Zakon o naučnoistraživačkoj djelatnosti čl. 35 st. 6)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+        "article": "čl. 227 st. 1",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Kantona Sarajevo 26/16",
+        "article": "čl. 35 st. 6",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf",
+        "quote": "Protiv rješenja inspekcije može se izjaviti žalba Ministarstvu u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      }
+    ],
+    "explanation": "Found in MH-949 (documentation/leads/mh-949-ks-education.md). One of the group of BIH-0381 and BIH-0827 (shorter cantonal periods for an appeal). Addressee: the Ministry, which decides the appeal. Witness: the inspectorate orders an institute to undo an election to a title; the decision is delivered on Monday 2 March 2026 and the institute appeals on Friday 13 March. Under čl. 35 st. 6 the period ended on 10 March and the Ministry must dismiss the appeal as late; under the ZUP it runs to 17 March and the Ministry must decide it. The ZUP binds the bodies of cantonal administration by its čl. 1 st. 1. Priority: two legal orders; the ZUP period yields 'ako zakonom nije drugačije određeno'. Whether a cantonal law is such a law is the open question of the whole group: ZUP čl. 2 allows departures only by a special federal law and čl. 1 st. 2 leaves the cantons supplementary rules, while čl. 222 st. 2 leaves the right of appeal against decisions under cantonal laws to cantonal law. If any law is meant, the express clause settles the pair and a certify session rejects it. The FBiH Zakon o inspekcijama sets eight days too (čl. 136 st. 1), but for federal inspectors only, so it is no basis for the cantonal period. The same question arises for čl. 35 st. 7 (the appeal does not suspend the decision); not recorded apart. Text: ZUP from the consolidated text in corpus/fbih; corpus/canton-sarajevo/zakon-o-naucnoistrazivackoj-djelatnosti (26/16).",
+    "found_in": "MH-949",
+    "found_at": "2026-12-23"
   }
 ]
