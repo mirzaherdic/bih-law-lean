@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-748 · Proved BIH-0701, 0703, 0704, 0705 (Zeničko-dobojski kanton higher education law against the state framework law): 0701 and 0703 on stated readings with the other reading proved to remove the collision, 0704 on an open term (whether a co-mentorship is a mentorship); cross-check issue filed
 - 2026-12-23 · MH-1069 · Zapadnohercegovački kanton budget law (30/20 … 8/26) searched within itself and against the 2026 budget execution law and the FBiH budget and debt laws: 9 candidates, BIH-1580 to BIH-1588; two certify batches filed
 - 2026-12-23 · MH-742 · Tuzlanski kanton internal affairs, certify batch 1: BIH-0685 (annual-leave rows share five years) and BIH-0687 (firearm against a fleeing vessel; open terms on necessity and proportionality) proved, still candidates until cross-checked; BIH-0690 (8 vs 15 days to appeal) stays a candidate with the BIH-0381 group, whose precedence question is open.
 - 2026-12-23 · MH-738 · Proved BIH-0675, 0676, 0677 (dead rules by wrong cross-reference), BIH-0678 (suspension vs end of private practice on a revoked licence; rests on two stated readings) and BIH-0679 (cantonal vs federal ministry on a faculty's health unit), Tuzlanski kanton health care law; all stay candidates until the cross-check

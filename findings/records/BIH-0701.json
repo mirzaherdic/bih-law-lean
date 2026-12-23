@@ -41,9 +41,22 @@
       "article": "čl. 63",
       "url": "https://www.hea.gov.ba/Content/Open/105",
       "quote": "Zakoni Republike Srpske i kantonalni zakoni iz oblasti visokog obrazovanja uskladit će se s odredbama ovog zakona"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 157 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "Tekući mandati organa rukovođenja iz stava (1) ovog člana, računaju se kao prvi mandat"
     }
   ],
-  "explanation": "The senate of a public university or college electing its rector or director. The framework law elects the rector or director for four years and lets him be re-elected, naming no number (čl. 18 st. 5; where the framework limits re-election it says so, čl. 33 st. 1). The ZDK law copies those words (čl. 58 st. 1) and adds that the same person may be appointed for two consecutive mandates in the same institution (st. 2), which excludes a third consecutive one. Witness: a rector elected for 2023–2027 and re-elected for 2027–2031 who in 2031 applies for a third consecutive mandate and meets the conditions: the ZDK law bars the senate from electing him, the framework makes him re-electable. Control: the first re-election is allowed by both. Same shape as the certified BIH-0326 (RS 'sa mogućnošću još jednog izbora'). Within the ZDK act st. 2 is the special rule to st. 1. Doubts: the bar is on consecutive mandates only (a rector may return after a break); the other reading of BIH-0326, that the framework leaves the number of mandates to the institution and its law (čl. 22: the right to elect its organs and fix their mandates). Binding force: the framework law binds the cantons by its own words (čl. 63, harmonisation of cantonal laws); whether the State may bind the cantons in education is left open here as in the certified findings of the same shape; if it does not, the pair is a divergence, not a conflict.",
+  "explanation": "Formalized and proved in MH-748 on a stated reading of the framework, the one of the certified BIH-0326 (BihLaw.Findings.Bih0701.conflict for a rector, conflict_director for a college director, both on Reading.possibility; GenuineConflict, unsettled_of_order_ne; on the other reading no_collision_notExcluded proves there is no collision in any situation; controls no_collision_first_reelection, no_collision_after_break). ZDK čl. 58 st. 2 is read as a cap: st. 1 already allows re-election, so st. 2 says something only if it limits it, and čl. 157 st. 2 counts the mandate running when the law entered into force 'kao prvi mandat', which matters only under a cap. ZDK čl. 155 (the framework applies to questions the law does not regulate more closely) is no deferring clause here. Candidate as recorded in MH-176: The senate of a public university or college electing its rector or director. The framework law elects the rector or director for four years and lets him be re-elected, naming no number (čl. 18 st. 5; where the framework limits re-election it says so, čl. 33 st. 1). The ZDK law copies those words (čl. 58 st. 1) and adds that the same person may be appointed for two consecutive mandates in the same institution (st. 2), which excludes a third consecutive one. Witness: a rector elected for 2023–2027 and re-elected for 2027–2031 who in 2031 applies for a third consecutive mandate and meets the conditions: the ZDK law bars the senate from electing him, the framework makes him re-electable. Control: the first re-election is allowed by both. Same shape as the certified BIH-0326 (RS 'sa mogućnošću još jednog izbora'). Within the ZDK act st. 2 is the special rule to st. 1. Doubts: the bar is on consecutive mandates only (a rector may return after a break); the other reading of BIH-0326, that the framework leaves the number of mandates to the institution and its law (čl. 22: the right to elect its organs and fix their mandates). Binding force: the framework law binds the cantons by its own words (čl. 63, harmonisation of cantonal laws); whether the State may bind the cantons in education is left open here as in the certified findings of the same shape; if it does not, the pair is a divergence, not a conflict.",
   "found_in": "MH-176",
-  "found_at": "2026-12-20"
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0701",
+    "theorem": "BihLaw.Findings.Bih0701.conflict"
+  }
 }
