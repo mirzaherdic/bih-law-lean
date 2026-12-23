@@ -345,7 +345,7 @@
      "documentation/leads/mh-936-employees-cantonal.md"
     ],
     "note": "The SBK takeover law 7/11 is not in corpus/ (MH-985).",
-    "issue": "@@SBK@@",
+    "issue": "MH-1007",
     "acts": [
      "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
     ]
@@ -460,7 +460,7 @@
     "evidence": [
      "documentation/leads/mh-936-employees-cantonal.md"
     ],
-    "note": "definitions.py on the civil service laws and the federal laws: no circle, no pair of one term in one scope; the interior laws were run in MH-863.",
+    "note": "definitions.py on the civil service laws and the federal laws: 42 definitions, no pair of one term in one scope, one self-mention read and dropped (TK čl. 2 st. 1: the short name 'organi državne službe' is introduced after an enumeration, so nothing is circular). The interior laws were run in MH-863.",
     "acts": [
      "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu",
      "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
@@ -474,7 +474,9 @@
      "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
      "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
     ],
-    "command": "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu corpus/canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji corpus/canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu corpus/canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji corpus/canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+    ]
    }
   ],
   "gap": [

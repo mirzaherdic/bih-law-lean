@@ -102,7 +102,7 @@ the canton, and certifying them should start with BIH-1340 and BIH-1341 (the two
 | Canton | Provisions | Disposition |
 |---|---|---|
 | HNK | čl. 55–61, 67–70 vs the ZDS applied by decree | **settled by rank, no candidate.** The decree is a bylaw: a law of the Assembly prevails over it (čl. 56 st. 2 on employment without a competition, čl. 58 with ZDS čl. 19, čl. 69 with 58–59, čl. 70 with 21 and 65), and čl. 55 applies the general laws only 'ako zakonom nije drugačije propisano'. If a decree is not a 'zakon kantona' (čl. 74a), the ZDS does not apply there at all; that question is BIH-1392 |
-| SBK | čl. 55–61, 64, 68–71 | deferred: the takeover law 7/11 is not in `corpus/` (MH-985); follow-up issue queued |
+| SBK | čl. 55–61, 64, 68–71 | deferred: the takeover law 7/11 is not in `corpus/` (MH-985); comparison in MH-1007 |
 | USK | čl. 24 st. 6 (an objection does not delay) vs ZDS čl. 28 st. 4 (an appeal does) | not added: st. 6 is limited to decisions 'prema ovom zakonu' and names a 'prigovor'; čl. 73 st. 3 sends the status of staff to the civil service law, whose remedy is an appeal. Two remedies, or the interior law as the special one |
 | USK | čl. 5, 73, 74 | census as in ZDS čl. 4 (BIH-0390, BIH-1389); pointer; pay below |
 | TK | čl. 14, 19, 21, 62, 63, 65 | no collision: who decides (ZDS čl. 31 st. 1 yields to laws), pointer to the ZDS, trainees by its rules |
@@ -123,3 +123,5 @@ the canton, and certifying them should start with BIH-1340 and BIH-1341 (the two
 
 Read in the compared articles: no joined condition that cannot hold, no duty that cannot be met; the acts are in force together (TK from 2017, USK 2017,
 Posavina 2013, Kanton 10 2014, ŽZH 2008, all after ZN). The laws' search within themselves is MH-979 (TK), MH-984 (USK), MH-987 (BPK, Posavina), MH-832 (Kanton 10), MH-947 (ŽZH).
+
+Certify batches: MH-1008, 1009 (TK), MH-1010, 1011 (USK), MH-1012, 1013 (Posavina, HNK decree), MH-1014, 1015 (Kanton 10), MH-1016, 1017 (ŽZH).
