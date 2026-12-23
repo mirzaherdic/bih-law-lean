@@ -360,7 +360,7 @@ file is in exactly one place.
 | Road traffic law (MH-870)… | `conventions/traffic-and-identity.md` |
 | Identity cards and personal names (MH-870)… | `conventions/traffic-and-identity.md` |
 | Travel documents, the unique personal number and registers (MH-890, the… | `conventions/traffic-and-identity.md` |
-| Bylaws on travel documents and registers (MH-972, MH-1023, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state… | `conventions/traffic-and-identity.md` |
+| Bylaws on travel documents and registers (MH-972, MH-1023, MH-1025, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state… | `conventions/traffic-and-identity.md` |
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885) | `conventions/internal-affairs.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees… | `conventions/border-and-residence.md` |
@@ -393,7 +393,7 @@ file is in exactly one place.
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
 | The FBiH decrees on the building site and on technical properties of buildings (MH-912)… | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
-| The FBiH Uputstvo o načinu vođenja matičnih knjiga (MH-972, 51/13 … 6/15) | `notes/fbih.md` |
+| The FBiH Uputstvo o načinu vođenja matičnih knjiga (MH-972, MH-1025, 51/13 … 6/15) | `notes/fbih.md` |
 | The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The FBiH laws on representativeness and on labour disputes (MH-1000) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |

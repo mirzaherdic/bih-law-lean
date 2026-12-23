@@ -667,6 +667,23 @@ Acts: `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga`
   cites 'člana 85. ovog uputstva'. tač. 9 (and tač. 10, 'Pravilnik o inspekciji') should be read with the inspection rulebook's later amendments
   (101/13, 1/21).
 
+## Rulebooks on inspection of registers, the electronic base and entry of citizenship (MH-1025)
+
+Acts: `fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga`, `fbih/pravilnik-o-elektronskoj-bazi-podataka-maticnog-registra`,
+`fbih/pravilnik-o-upisu-drzavljanstva-federacije-bih-u-maticne-knjige`
+
+- **Text.** Inspection: 63/12 with 101/13 and 1/21; unnumbered paragraphs, cited by position; the printed numbers of the paragraphs 1/21 inserts
+  in čl. 3, 5, 6, 7 and 14 equal the positions. Citizenship: 85/16 with 38/22 and 26/25.
+- **The electronic base is the text of 31/22 only.** 103/24 adds to it and was not found: say so in any finding that rests on this act, and do not
+  report something as missing from it.
+- **Leads, not findings.** Citizenship: čl. 54 st. 5 and 8 cite 'stav (3)' and 'stav (4)', the numbers before 26/25 renumbered the paragraphs
+  (the list is now st. 4, the decision st. 5); čl. 3 st. 2 cites 'člana (2)'; čl. 27, 34 and 35 skip letters in their lists; Law čl. 36 st. 1 sets
+  21 days for sending the decision to the Ministry of Civil Affairs, čl. 59 st. 5 names no time limit. Electronic base: čl. 96 obliges
+  municipalities to adapt to the data structure 'od 44. do 73.', which is čl. 55–84 in this act; čl. 49 st. 1 cites 'člana 48. stav (2) ovog
+  člana'; čl. 54 cites the data protection law as 80/11, čl. 52 as 89/11; čl. 85 h) describes the entity table as 'kantona'. Inspection: čl. 22
+  st. 2 cites 'stava 2. ovog člana' for the training in st. 1; čl. 6 st. 2 cites čl. 5 st. 2, which since 1/21 is another paragraph (the old one
+  is st. 4); čl. 9 and 17 cite laws replaced or amended since.
+
 ## Pharmacy rulebooks (MH-873)
 
 Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti`, `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo`

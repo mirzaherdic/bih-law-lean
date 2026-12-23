@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o sadržaju, načinu i postupku vršenja inspekcijskog nadzora u oblasti matičnih knjiga",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 63/12, 101/13, 1/21",
+  "published": {
+    "issue": "63/12",
+    "date": "2012-07-25",
+    "source": "the gazette page's running header ('Сриједа, 25. 7. 2012.')"
+  },
+  "source_urls": [
+    "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20sadrzaju%2C%20nacinu%20i%20postupku%20vrsenja%20inspekcijskog%20nadzora%20u%20oblasti%20maticnih%20knjiga.doc",
+    "https://www.fmup.gov.ba/files/101%2013Pravilnik%20o%20izmjenama%20i%20dopunama%20Pravilnika%20o%20sadr%C5%BEaju%2C%20na%C4%8Dinu%20i%20postupku%20vr%C5%A1enja%20inspekcijskog%20nadzora%20u%20oblasti%20mati%C4%8Dnih%20knjiga.pdf",
+    "https://www.fmup.gov.ba/files/1%2021Pravilnik%20o%20dopunama%20Pravilnika%20o%20sadr%C5%BEaju%2C%20na%C4%8Dinu%20i%20postupku%20provo%C4%91enja%20inspekcijskog%20nadzora%20u%20podru%C4%8Dju%20nati%C4%8Dnih%20knjiga.pdf"
+  ],
+  "fetched_at": "2026-12-23T04:38:21Z",
+  "consolidated": false,
+  "articles": 29,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Issued by the Federal Minister of the Interior under čl. 72 of the Zakon o matičnim knjigama (corpus/fbih/zakon-o-maticnim-knjigama). (MH-1025)",
+    "Source: the Federal Ministry of the Interior's copies of the gazette pages (fmup.gov.ba/files), Bosnian text (the gazette prints three). Published 63/12 (25. 7. 2012), 101/13 (signed 17. 12. 2013) and 1/21 (8. 1. 2021); 63/12 in force on the eighth day, the amendments on the next day after publication.",
+    "Later amendments: none found in the act lists of Službene novine FBiH read for 2012–2026 (gazette_toc.py --gazette fbih); issues whose list was not available are not covered.",
+    "The Word copy of 63/12 has the end of čl. 19, the title of part V and most of čl. 20 after the signature; the ingest script puts them back in the order of the articles.",
+    "The paragraphs of 63/12 are unnumbered and cited by position (st. N). 1/21 inserts paragraphs it numbers into those articles (čl. 3, 5, 6, 7 and 14): their printed numbers equal their positions and are left out here; the new čl. 8a, 10a and 11a keep theirs. The second paragraph 1/21 prints within '(3)' of čl. 5 belongs to st. 3.",
+    "Not ingested: the forms (101/13: the book of inspections; 1/21: Obrazac 1a and 1b, the records of čl. 14 st. 3 and 4). The final provisions of the amending acts are not applied.",
+    "Printed as they are: čl. 22 st. 2 'iz stava 2. ovog člana', čl. 1 'inspekcisjkog', čl. 5 st. 2 'stavom (1) tačka 2) ovog pravilnika', čl. 6 st. 3 'Prilikom vršenja inspekcijski nadzor'.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga.json): 101/13 čl. 1: replace čl. 4; 101/13 čl. 1: replace čl. 4; 101/13 čl. 2: replace_paragraph čl. 23; 101/13 čl. 2: insert_paragraph čl. 23; 1/21 čl. 1: insert_article čl. 1a; 1/21 čl. 2: insert_paragraph čl. 3; 1/21 čl. 3: replace čl. 5; 1/21 čl. 3: insert_paragraph čl. 5; 1/21 čl. 3: insert_paragraph čl. 5; 1/21 čl. 4: insert_paragraph čl. 6; 1/21 čl. 5: insert_paragraph čl. 7; 1/21 čl. 6: insert_article čl. 8a; 1/21 čl. 7: insert_article čl. 10a; 1/21 čl. 7: insert_article čl. 10b; 1/21 čl. 8: insert_article čl. 11a; 1/21 čl. 9: insert_paragraph čl. 14; 1/21 čl. 9: insert_paragraph čl. 14."
+  ]
+}

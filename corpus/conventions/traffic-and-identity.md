@@ -36,6 +36,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   matične knjige)`, `guardianship authority (organ starateljstva)`, `cantonal ministry (kantonalno ministarstvo unutrašnjih poslova)`,
   `inspector (inspektor za matične knjige)`, `spouses (bračni partneri)`, `municipal mayor or city mayor (općinski načelnik,
   gradonačelnik)`, and `this Uputstvo` / `this Pravilnik` for definitions. The FBiH Uputstvo is divided into points: `tač. N` is cited as `čl. N`.
+- The FBiH rulebooks on inspection of registers, the electronic register base and entry of citizenship (MH-1025) add: `federal inspector
+  (federalni inspektor)`, `cantonal inspector (kantonalni inspektor)`; `system administrator (administrator sistema)`, `administrator of the JCR
+  system (administrator sistema JCR-a)`, `federal administrative bodies (federalni organi uprave)`, `bodies that keep a register system` where a
+  passive clause names no one; `party (stranka)`, `Ministry of Civil Affairs (MCP)`, `Department for the Public Register of the Brčko Distrikt
+  Government (…)`. "register system" is the matični registar (the electronic one), "register" a matična knjiga. A list of evidence is one norm
+  with the letters of its items; the field tables of the electronic base (čl. 55–84) are one definition per article that lists the fields in
+  Bosnian. `Law` in a condition is the act's own short name (Zakon).
 
 - State bylaws on travel documents of 2009–2014 (MH-1023) add: `director of the Agency`, `minister (ministar civilnih poslova BiH)`, `official`,
   `proxy (punomoćnik)`, `police authority (policijski organ)`, `municipal registry authority (općinski organ)`, `authority issuing the travel

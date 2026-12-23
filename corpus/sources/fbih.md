@@ -816,19 +816,19 @@ names '<issue> <year><title>.pdf', with spaces and typing errors). Status by the
 | Act | Gazette | Status |
 |---|---|---|
 | Uputstvo o načinu vođenja matičnih knjiga | 51/13, 55/13, 82/13, 6/15 | **Ingested** (213 points, 607 norms), amendments applied by `scripts/corpus/fbih_register_bylaws.py`. It replaced the instruction of 63/12. Forms and the address lists of 6/15 not ingested |
-| Pravilnik on inspection of registers | 63/12, 101/13, 1/21 | in force; PDF on fmup.gov.ba; not ingested |
-| Pravilnik on the registrars' professional exam | 83/14, 101/14, 32/17 | in force, repealed 68/12 (its amendments 101/13 and 34/14 not found); not ingested |
+| Pravilnik on inspection of registers | 63/12, 101/13, 1/21 | **Ingested** (MH-1025; 29 articles, 75 norms), amendments applied by `scripts/corpus/fbih_register_bylaws_2.py`. 63/12 is a Word copy (`files/file/`) with part of čl. 19 and 20 out of order; forms not ingested |
+| Pravilnik on the registrars' professional exam | 83/14, 101/14, 32/17 | in force, repealed 68/12 (its amendments 101/13 and 34/14 not found); PDFs of 83/14 and 32/17 on fmup.gov.ba; under 101/14 the site has only a decision appointing the exam commission, so the **text of the amendment 101/14 was not found** (MH-1025); not ingested |
 | Pravilnik on the registrars' regular training | 68/12, 59/13 | in force; not ingested |
-| Pravilnik on technical protection of registers | 68/12, 59/13 | in force; 59/13 is in the act list, its **text was not found** |
+| Pravilnik on technical protection of registers | 68/12, 59/13 | in force; 59/13 is in the act list, its **text was not found**, looked for again in MH-1025: the ministry's 59/13 file is the amendment of the training rulebook. 68/12 is a Word copy under `files/file/`; not ingested |
 | Forms for reporting births and deaths | 68/12, 83/14 | in force; not ingested |
 | Forms for statistics | 79/12; instruction 104/21 | in force; not ingested |
 | Forms of the registers, extracts and certificates | 86/12, 25/13, 36/13, 45/13, 66/13, 8/15 | in force; not ingested |
-| Citizenship rulebook | 108/12 | in force; not ingested |
-| Entry of citizenship | 85/16, 38/22, 26/25 | in force; not ingested |
-| Electronic base of the register | 31/22, 103/24 | in force, repealed 33/14 and 101/15; not ingested |
+| Citizenship rulebook | 108/12 | **repealed** by 85/16 čl. 85 (28. 10. 2016); not to be ingested |
+| Entry of citizenship | 85/16, 38/22, 26/25 | **Ingested** (MH-1025; 86 articles, 251 norms), amendments applied by `scripts/corpus/fbih_register_bylaws_2.py`; 26/25 from a gazette page the Federal Ministry of Health posts; forms not ingested |
+| Electronic base of the register | 31/22, 103/24 | **Ingested as published in 31/22** (MH-1025; 98 articles, 190 norms) by `scripts/corpus/fbih_register_bylaws_2.py`; repealed 33/14 and 101/15. The **text of 103/24** (Pravilnik o dopunama, 26. 12. 2024) **was not found**: not on fmup.gov.ba, no free copy in a web search; the additions are missing |
 | Decision on the Day of the registry service | 55/15 | in force; no rules for citizens |
 | Examination of deceased persons (pregled umrlih) | 79/13, 9/14 | in force; health law; not ingested |
-| Yearly decisions on the price of registers and extracts | 39/13 … 74/23, 15/24, 82/24, 48/25 (27. 6. 2025, the latest) | prices; none of 2026 seen; not ingested |
+| Yearly decisions on the price of registers and extracts | 39/13 … 74/23, 15/24, 82/24, 48/25 (27. 6. 2025, the latest) | prices; the **text of 48/25 was not found** (MH-1025: not on fmup.gov.ba, no free copy in a web search); none of 2026 in the 26 act lists of 2026 read; not ingested |
 | Decisions on the costs of the exam | 104/13, 93/14, 95/22 | not ingested |
 
 "In force" means: no repealing act seen in the act lists. The state instruction on subsequent entry of data in the registers (Službeni glasnik BiH
