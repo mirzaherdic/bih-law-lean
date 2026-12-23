@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-837 · Kanton 10 spatial planning (batch 1): BIH-0897 (building ban of three years vs two), BIH-0898 (amendment of a detailed plan from three years vs five) and BIH-0899 (shortened amendment procedure) proved; cross-check filed
 - 2026-12-23 · MH-831 · Kanton 10 health care, batch 3: proved BIH-0881 (dead rule), 0884, 0885, 0886; rejected BIH-0887 with a theorem (FBiH Zakon o prekršajima čl. 12 st. 3, čl. 24: a fine for each misdemeanour, then a single one)
 - 2026-12-23 · MH-829 · Kanton 10 health care, certify batch 1: BIH-0875, 0876, 0882, 0883 proved as genuine conflicts (cross-check filed); 0883 on both readings of the federal transitional čl. 247 st. 4.
 - 2026-12-23 · MH-826 · Kanton Sarajevo internal affairs (MH-225 batch 3): BIH-0860 (police board due by 21 December 2018 under conditions written in 2019) proved as an impossible duty; BIH-0859 rejected (čl. 108 st. 7 is lex specialis to the sanction table) and BIH-0861 rejected (39/20 čl. 12 gives nine months), each with a theorem
