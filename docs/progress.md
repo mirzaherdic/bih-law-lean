@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-781 · Proved BIH-0766 (roof solar panels above 23 kW for own needs), BIH-0767 (building ban of three years against two) and BIH-0768 (shortened amendment of planning documents), Srednjobosanski kanton spatial planning; they stay candidates until the cross-check
 - 2026-12-23 · MH-776 · Srednjobosanski kanton internal affairs, certify batch 1: BIH-0759 (leave bands sharing five years) and BIH-0761 (firearm against a fleeing vessel) proved; BIH-0760 (severance at 15 years) rejected, čl. 92 st. 2 and 3 ended by the pay law 11/11 on 25 October 2011
 - 2026-12-23 · MH-774 · Certify, Srednjobosanski kanton higher education (MH-194 batch 1): proved BIH-0756, BIH-0757 (each on a stated reading of the framework law) and BIH-0758; cross-check issue filed
 - 2026-12-23 · MH-771 · Certify, Bosansko-podrinjski kanton Goražde spatial planning (MH-191 batch 1): BIH-0750, 0751 and 0755 proved as GenuineConflict, each with a control for the other reading; none rejected
