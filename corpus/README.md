@@ -357,6 +357,7 @@ file is in exactly one place.
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees… | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
+| Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) uses… | `conventions/internal-affairs.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
@@ -365,6 +366,7 @@ file is in exactly one place.
 | The state Zakon o putnim ispravama BiH (MH-890) | `notes/state.md` |
 | The state Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state.md` |
 | The state border control, Border Police, residence and aliens laws (MH-878) | `notes/state.md` |
+| The state Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
 | The FBiH Zakon o organizaciji organa uprave (MH-513, 35/05) uses these… | `notes/fbih.md` |
 | The FBiH Zakon o inspekcijama (MH-530, 73/14 with the judgment U-1/15,… | `notes/fbih.md` |
