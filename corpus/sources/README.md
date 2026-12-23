@@ -102,3 +102,5 @@ Every section of the source records in this directory and the files that hold it
 | ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-hercegovacko-neretvanski`, `canton-srednjobosanski`, `canton-zenicko-dobojski` |
 | FBiH Zakon o prekršajima (MH-939) | `fbih` |
 | ŽZH: law on the organisation of administration bodies (MH-948) | `canton-zapadnohercegovacki` |
+| Bylaws on registers (MH-972) | `fbih` |
+| Bylaws on travel documents and the unique personal number (MH-972) | `state` |

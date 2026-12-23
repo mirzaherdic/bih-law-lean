@@ -349,6 +349,35 @@ a second scan of 2012–2026 on 2026-12-22 (MH-730's patterns and `--match ZNANS
 - **Bylaws not ingested**, by the act lists: travel documents 45/09 (four), 55/09 (nine), 73/13 with 59/14 and 2/17, 83/13, 86/14 (price),
   95/14, 79/21; personal number 39/02 (three) with 2/09, 86/13, 91/13.
 
+## Bylaws on travel documents and the unique personal number (MH-972)
+
+Sources: act pages of the gazette, `https://www.sluzbenilist.ba/page/akt/<id>` (free HTML for these issues, id in brackets), and IDDEEA's list
+(`https://www.iddeea.gov.ba/bs/podzakonski-akti/`; it leaves out 28/18, 36/20 and 79/21, and the text layer of its PDFs is garbled). The free PDF of
+a whole issue, `https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=86&NivoIzdavanja_FK=1&GodinaIzdanja=2014`, has a good text layer: use it
+to compare. An act page may say 'Ovaj akt nije unešen na bosanskom jeziku' and still carry the Bosnian text. mcp.gov.ba and msb.gov.ba
+did not answer (2026-12-23). Status by the act lists of Službeni glasnik BiH 2009–2026.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Pravilnik o cijeni putnih isprava | 86/14 (`PY6Tj32FaEk=`) | **Ingested** (6 articles, 19 norms); it replaced 56/14 (earlier 80/09) |
+| Uputstvo o postupku, cijeni i nadležnosti organa za izdavanje putnih isprava u roku kraćem od propisanog | 86/14 | **Ingested** (6 articles, 14 norms); earlier 55/09, 103/13 |
+| Data exchange; data protection in the central records; seized and lost documents; technical conditions; electronic check (amended 55/13, 22/15) | 45/09 (five acts) | in force; not ingested. A sixth act of the issue (biometric data), repealed by 83/13, was **not found** |
+| Joint passport; collection of documents; supervision; passport where the entity did not issue; putni list (amended 9/15); notice to the control authorities; seizure and cancellation (amended 103/13); čl. 18 st. 3 (amended 12/14) | 55/09 | in force; not ingested. The act on procuring forms was repealed by 101/11 |
+| Competence and procedure for procuring the forms | 101/11 (`1G1blaBM2ik=`) | in force; earlier 55/09; not ingested |
+| Form, content and protection elements of the passport, diplomatic and official passport | 73/13 (`Q9gztz5k76kjn45hlvWW6uEY=`) with 59/14 (`mE60GDhIxSg=`), 2/17 (`6S718Clo5QU=`) | in force; not ingested; earlier 51/09 |
+| Taking biometric data; application away from the office for officially recorded reasons; when fingerprints cannot be taken; technical conditions for the mobile station (four instructions) | 83/13 (`MIReijigztz5k76kjn45hyF0=`, `oUReveBweac=`, `8Azx1mv3c4s=`, `Ldlg672JjZU=`) | in force; not ingested |
+| Collection by proxy or post | 79/13 | in force; not ingested |
+| Application form | 59/14 (`ohz4nh78h776J068WQohz4nh78h77F4=`) | in force; earlier 58/09; not ingested |
+| Diplomatic passports | 95/14 (`NQO4b25tmLc=`), 28/18 (`Agztz5k76kjn45h4ISGohz4nh78h77Tgztz5k76kjn45h9k=`), 36/20 (`M7JiebeihRA=`) | in force; not ingested |
+| Official passports | 79/21 (`ohz4nh78h77B4y6YSzgztz5k76kjn45hYQ=`) | in force; earlier 42/16, 16/19; not ingested |
+| Travel documents of refugees and stateless persons | 65/16; application forms 41/16, 64/16 | in force; earlier 80/09; not ingested |
+| Exemption from the fee, Milan | 81/18 | single measure; not ingested |
+| Amendments of 2013–2014 to the acts of 55/09 | 103/13 (`D7sG1AbmKG0=`, `JHTExIuUeIo=`), 12/14 (`tSohz4nh78h77BJ5Eq3oI=`) | not ingested |
+| Three rulebooks on the unique personal number | 39/02 (Croatian PDFs, IDDEEA), amended 2/09 (two acts), 86/13 (`wBtIEfECgztz5k76kjn45hsA=`), 91/13 (`TWFgPF7pngztz5k76kjn45hg=`) | in force; not ingested |
+| Instruction on subsequent entry of data in the registers | 30/16 | in force; earlier 27/00, 57/09; not ingested |
+
+"In force" means: no repealing act seen in the act lists.
+
 ## Aliens, border, residence laws (MH-878)
 
 | Jurisdiction | Act | Gazette | Source | Status |

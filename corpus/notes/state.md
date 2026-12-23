@@ -70,6 +70,14 @@ Acts: `state/zakon-o-jedinstvenom-maticnom-broju`
   place of birth 'in which the person is entered in the birth register', while the FBiH register law since 80/14 enters the birth by the
   mother's residence (čl. 13).
 
+## Travel document price and shorter time limit (MH-972)
+
+Acts: `state/pravilnik-o-cijeni-putnih-isprava`, `state/uputstvo-o-postupku-cijeni-i-nadleznosti-organa-za-izdavanje-putnih-isprava-u-roku-kracem-od-propisanog`
+
+- **Text.** Both in 86/14, in force 12. 11. 2014. The Uputstvo does not say what becomes of the earlier instruction with the same title (55/09,
+  103/13); the later act regulates the whole subject.
+- čl. 5 of the Pravilnik keeps the prices of 56/14 (not in `corpus/`) for old forms of official and diplomatic passports while the stock lasts.
+
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
 
 Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine`,

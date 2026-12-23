@@ -1,0 +1,1891 @@
+[
+ {
+  "op": "replace",
+  "by": "55/13 tač. 1",
+  "article": "čl. 54",
+  "paragraph": 4,
+  "old": "odredbama ove tačke",
+  "new": "odredbama ove tačke prema prebivalištu podnosioca zahtjeva, a ako nema prijavljeno prebivalište na području Federacije, u tom slučaju nadležno je kantonalno ministarstvo",
+  "inserts": [
+   "prema prebivalištu podnosioca zahtjeva, a ako nema prijavljeno prebivalište na području Federacije, u tom slučaju nadležno je kantonalno ministarstvo"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "55/13 tač. 2",
+  "article": "čl. 88",
+  "paragraph": 1,
+  "old": "Ako nakon prestanka braka",
+  "new": "Ako nakon prestanka braka, osim prestanka braka smrću bračnog partnera,",
+  "inserts": [
+   "osim prestanka braka smrću bračnog partnera,"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 1",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "(lična karta, pasoš i dr.);",
+  "new": "(lična karta, pasoš i dr.) što se rješava prema tački 54. ovog uputstva;",
+  "inserts": [
+   "što se rješava prema tački 54. ovog uputstva"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 1",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "da se upišu ta slova);",
+  "new": "da se upišu ta slova) što se vrši prema Zakonu o ličnom imenu;",
+  "inserts": [
+   "što se vrši prema Zakonu o ličnom imenu;"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "82/13 tač. 2",
+  "article": "čl. 54",
+  "paragraph": 4,
+  "expect": "Vođenje postupka i donošenja rješenja u ",
+  "text": "Vođenje postupka i donošenje rješenja u postupku identifikacije iz stava 1. ove tačke vrši kantonalno ministarstvo prema prebivalištu podnosioca zahtjeva, a ako nema prijavljeno prebivalište na području Federacije, u tom slučaju nadležno je kantonalno ministarstvo prema općini i gradu koje vodi matičnu knjigu rođenih tog lica."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "82/13 tač. 2",
+  "article": "čl. 54",
+  "after": 4,
+  "expect": "Vođenje postupka i donošenje rješenja u ",
+  "text": "Postupak iz stava 4. ove tačke pokreće se na zahtjev stranke, koji se podnosi na Obrascu broj 1, a koji se nalazi u prilogu ovog uputstva i čini njegov sastavni dio."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "82/13 tač. 3",
+  "article": "čl. 56",
+  "after": 3,
+  "expect": "Kada se u slučajevima iz stava 1. ove ta",
+  "text": "Odredbe st. 1. i 2. ove tačke primjenjuju se i na pogrešne prepise podataka iz matičnih knjiga iz kojih je izvršen prepis."
+ },
+ {
+  "op": "insert_article",
+  "by": "82/13 tač. 4",
+  "after": "čl. 56",
+  "article": {
+   "article": "čl. 56a",
+   "paragraphs": [
+    "Ako se utvrdi da je prezime bračnog partnera koje je uzeto prilikom sklapanja braka pogrešno preneseno u matičnu knjigu rođenih iz odgovarajuće rubrike matične knjige vjenčanih, u tom slučaju, po zahtjevu stranke, ispravka tog prezimena u matičnoj knjizi rođenih vrši se rješenjem koje donosi nadležna služba za matične knjige općine i grada prema podacima iz matične knjige vjenčanih. Ispravka prezimena u matičnoj knjizi rođenih utvrđena u tom rješenju upisuje se u rubriku \"Naknadni upisi i zabilješke\", koja sadrži uzeto prezime, broj i datum tog rješenja.",
+    "Ako se utvrdi da u matičnu knjigu rođenih bračnih partnera nije upisano prezime uzeto prilikom sklapanja braka prema prezimenu upisanom u matičnoj knjizi vjenčanih, u tom slučaju matična služba iz stava 1. ovog člana, po zahtjevu stranke, donosi rješenje koje sadrži prezime upisano u matičnu knjigu vjenčanih bračnih partera. Prezime utvrđeno u tom rješenju upisuje se u matičnu knjigu rođenih bračnih partnera u rubriku \"Naknadni upisi i zabilješke\", koja sadrži uzeto prezime, broj i datum tog rješenja."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 5",
+  "article": "čl. 62",
+  "paragraph": 4,
+  "old": "nadležno kantonalno ministarstvo na način utvrđen u tački 54. ovog uputstva",
+  "new": "kantonalno ministarstvo prema općini i gradu u kojoj je umrlo lice imalo posljednje prebivalište u Federaciji, a ako se ne može utvrditi to prebivalište, onda se nadležnost određuje prema općini i gradu koji vode matičnu knjigu rođenih za umrlo lice, a postupak se vodi i rješenje donosi prema tački 54. ovog uputstva",
+  "inserts": [
+   "kantonalno ministarstvo prema općini i gradu u kojoj je umrlo lice imalo posljednje prebivalište u Federaciji, a ako se ne može utvrditi to prebivalište, onda se nadležnost određuje prema općini i gradu koji vode matičnu knjigu rođenih za umrlo lice, a postupak se vodi i rješenje donosi prema tački 54. ovog uputstva"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "82/13 tač. 6",
+  "after": "čl. 65",
+  "article": {
+   "article": "čl. 65a",
+   "paragraphs": [
+    "Kada općinska i gradska služba za matične knjige, na zahtjev stranke, donese rješenje o promjeni datuma rođenja lica u matičnoj knjizi rođenih, dužna je primjerak tog rješenja, kada postane pravosnažno, po službenoj dužnosti, dostaviti nadležnom kantonalnom ministarstvu radi određivanja novog ili promjene jedinstvenog matičnog broja prema novom datumu rođenja tog lica utvrđeno u rješenju."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "82/13 tač. 7",
+  "article": "čl. 83",
+  "paragraph": 2,
+  "expect": "Ako su roditelji djeteta razvedeni ili j",
+  "text": "Ako se očinstvo ili materinstvo ne može utvrditi prema članu 53. i članu 54. stav 1. Porodičnog zakona, utvrđivanje se vrši priznavanjem očinstva ili materinstva ili sudskom odlukom. Očinstvo i materinstvo priznaje se pred matičarom, organom starateljstva, sudom ili notarom ili u testamentu, a vrši se prema proceduri utvrđenoj odgovarajućim odredbama čl. 56. do 71. Porodičnog zakona, koje se odnose na priznavanje očinstva, odnosno koje se odnose na priznavanje materinstva."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "82/13 tač. 7",
+  "article": "čl. 83",
+  "paragraph": 5,
+  "expect": "Ako priznanje očinstva nije izvršeno u o"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "82/13 tač. 7",
+  "article": "čl. 83",
+  "paragraph": 4,
+  "expect": "U slučaju priznavanja očinstva prema čla"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "82/13 tač. 7",
+  "article": "čl. 83",
+  "paragraph": 3,
+  "expect": "U slučaju kada se raspolaže podacima da "
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 8",
+  "article": "čl. 86",
+  "paragraph": 1,
+  "old": "upisuju se u matičnu knjigu rođenih u rubriku \"Naknadni upisi i zabilješke\", a upis",
+  "new": "upisuju se u matičnu knjigu rođenih u rubriku \"Naknadni upisi i zabilješke\" osim potpunog usvojenja koje se upisuje u rubrike osnovnog upisa, a upis",
+  "inserts": [
+   "osim potpunog usvojenja koje se upisuje u rubrike osnovnog upisa"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 8",
+  "article": "čl. 86",
+  "paragraph": 1,
+  "old": "pribavlja po službenoj dužnosti na način utvrđen u tački 26. ovog uputstva;",
+  "new": "koji je sklopio brak po službenoj dužnosti dostavlja matičaru koji vodi matične knjige rođenih bračnih partnera;",
+  "inserts": [
+   "koji je sklopio brak po službenoj dužnosti dostavlja matičaru koji vodi matične knjige rođenih bračnih partnera;"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "82/13 tač. 9",
+  "after": "čl. 89",
+  "article": {
+   "article": "čl. 89a",
+   "paragraphs": [
+    "Lica koja steknu državljanstvo Federacije prema članu 20. stav 1. Zakona upisuju se u matičnu knjigu rođenih prema toj zakonskoj odredbi.",
+    "Ako u rješenju, odnosno odluci nadležnog organa iz člana 20. stav 2. Zakona nisu sadržani svi podaci koji se upisuju u matičnu knjigu rođenih, u tom slučaju upis tih podataka vrši se na osnovu rješenja o naknadnom upisu koje donosi općinska i gradska služba za matične knjige koja je izvršila upis tog lica u matičnu knjigu rođenih."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 10",
+  "article": "čl. 117",
+  "paragraph": 1,
+  "old": "upisuju se u rubriku",
+  "new": "upisuju se u rubriku Napomena, odnosno rubrika",
+  "inserts": [
+   "Napomena, odnosno rubrika"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 10",
+  "article": "čl. 117",
+  "paragraph": 2,
+  "old": "iz sudske odluke.",
+  "new": "iz sudske odluke što se vrši u okviru osnovnog upisa.",
+  "inserts": [
+   "što se vrši u okviru osnovnog upisa"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 10",
+  "article": "čl. 117",
+  "paragraph": 2,
+  "old": "\"Naknadni upisi i zabilješke\"",
+  "new": "\"Napomena\"",
+  "inserts": [
+   "\"Napomena\""
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "82/13 tač. 11",
+  "article": "čl. 123",
+  "paragraph": 1,
+  "old": "rješenje donosi nadležno kantonalno ministarstvo.",
+  "new": "rješenje donosi nadležno kantonalno ministarstvo iz tačke 62. stav 4. ovog uputstva.",
+  "inserts": [
+   "iz tačke 62. stav 4. ovog uputstva"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "82/13 tač. 12",
+  "article": "čl. 126",
+  "paragraph": 2,
+  "expect": "Upis ličnog imena u matičnu knjigu rođen",
+  "text": "Upis ličnog imena u matičnu knjigu rođenih na osnovu izvoda matične knjige rođenih inozemnog organa vrši se dosljedno kako piše u tom izvodu kako je utvrđeno u članu 56. stav 1. Zakona, a nakon izvršenog upisa, ako stranka traži da se lično ime upiše na jednom od službenih jezika i pisama Federacije, takav zahtjev rješava nadležno kantonalno ministarstvo prema članu 56. stav 2. Zakona i odredbama Zakona o ličnom imenu kojim su regulisana ta pitanja, o čemu se donosi rješenje. Lično ime utvrđeno u tom rješenju upisuje se u matičnu knjigu rođenih tog lica u rubriku \"Naknadni upisi i zabilješke\"."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "82/13 tač. 12",
+  "article": "čl. 126",
+  "paragraph": 3,
+  "expect": "Ako u ispravama inozemnog organa postoje",
+  "text": "Ako se upis u matičnu knjigu vjenčanih ili matičnu knjigu umrlih vrši na osnovu isprave inozemnog organa (izvod, rješenje, odluka i dr.) u kojoj postoje različiti podaci o imenu i prezimenu lica ili njegovih roditelja u odnosu na podatke koji su upisani u matične knjige rođenih tih lica u Federaciji, u tom slučaju, prvo se vrši upis dosljedno prema ispravi inozemnog organa, a nakon toga, na zahtjev stranke, vrši se ispravka (usklađivanje) ličnog imena za to lice ili njegove roditelje. Ispravka se vrši rješenjem kojim se lično ime utvrđuje prema podacima iz matične knjige rođenih lica na koje se zahtjev odnosi. Lično ime utvrđeno rješenjem upisuje se u rubriku \"Naknadni upisi i zabilješke\" matične knjige na koju se ispravka odnosi, koja sadrži utvrđeno lično ime, broj i datum tog rješenja. Zahtjev rješava služba za matične knjige općine i grada koja je izvršila upis podataka u matičnu knjigu vjenčanih ili matičnu knjigu umrlih tog lica na osnovu isprave inozemnog organa."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "82/13 tač. 12",
+  "article": "čl. 126",
+  "after": 3,
+  "expect": "Ako se upis u matičnu knjigu vjenčanih i",
+  "text": "Kada se radi o izvodu iz matične knjige vjenčanih inozemnog organa, a lično ime lica koje je sklopilo brak u inozemstvu upisano je u matičnu knjigu rođenih u Federaciji prema pravilima službenog jezika i pisma Federacije, u tom slučaju matičar će upisati u matičnu knjigu vjenčanih lično ime onako kako je upisano u izvodu inozemnog organa, a u rubrici \"Napomena\" upisati zabilješku: \"Lično ime lica koje je sklopilo brak u njegovoj matičnoj knjizi rođenih glasi_________."
+ },
+ {
+  "op": "insert_article",
+  "by": "82/13 tač. 13",
+  "after": "čl. 197",
+  "article": {
+   "article": "čl. 197a",
+   "paragraphs": [
+    "Zahtjevi podneseni službi iz tačke 5. ovog uputstva ili kantonalnom ministarstvu do dana stupanja na snagu ovog uputstva, a nisu okončani do tog dana, rješavaju se prema odredbama ovog uputstva."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "broj 37/12",
+  "new": "br. 37/12 i 80/14",
+  "inserts": [
+   "br. 37/12 i 80/14"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 2",
+  "article": "čl. 3",
+  "after": 1,
+  "expect": "Upis podataka u matične knjige vrši se u",
+  "text": "Upis državljanstva Bosne i Hercegovine i državljanstva Federacije u matičnu knjigu rođenih, kao i upis državljanstva Federacije u matične knjige državljana (Obrazac broj 2, Obrazac broj 2A i Obrazac broj 2 B) vrši se u skladu s odredbama Pravilnika o postupku sticanja i prestanka državljanstva Federacije Bosne i Hercegovine, promjeni entitetskog državljanstva i naknadnom upisu u matičnu knjigu rođenih (\"Službene novine Federacije BiH\", broj 108/12 - u daljnjem tekstu: Pravilnik o državljanstvu) i člana 20. Zakona, s tim da se u matičnu knjigu rođenih u istu rubriku upisuje državljanstvo BiH i Federacije BiH."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 3",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "old": "drugim slučajevima predviđenim ovim uputstvom).",
+  "new": "drugim slučajevima predviđenim ovim uputstvom), pri čemu se postupa i po odredbi člana 2. stav 3. Zakona.",
+  "inserts": [
+   "pri čemu se postupa i po odredbi člana 2. stav 3. Zakona"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 4",
+  "article": "čl. 5",
+  "paragraph": 3,
+  "old": "osposobljavanja matičara za vođenje matičnih knjiga (\"Službene novine Federacije BiH\", broj 68/12)",
+  "new": "osposobljavanja matičara za vođenje matičnih knjiga (\"Službene novine Federacije BiH\", br: 68/12 i 59/13)",
+  "inserts": [
+   "br: 68/12 i 59/13"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 4",
+  "article": "čl. 5",
+  "paragraph": 3,
+  "old": "broj 68/12",
+  "new": "br: 68/12, 83/14 i 101/14",
+  "inserts": [
+   "br: 68/12, 83/14 i 101/14"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 4",
+  "article": "čl. 5",
+  "paragraph": 4,
+  "old": "određene činjenice ili podaci donošenjem rješenja.",
+  "new": "određene činjenice ili podaci donošenjem rješenja, kao i za provođenje rješenja i drugih akata Federalnog ministarstva unutrašnjih poslova - Federalnog ministarstva unutarnjih poslova (u daljnjem tekstu: Federalno ministarstvo) koji se odnose na upis podataka u matične knjige iz oblasti matičnih knjiga, državljanstva i ličnog imena u okviru osnovnog i naknadnog upisa kako je utvrđeno u članu 72. Zakona.",
+  "inserts": [
+   "kao i za provođenje rješenja i drugih akata Federalnog ministarstva unutrašnjih poslova - Federalnog ministarstva unutarnjih poslova (u daljnjem tekstu: Federalno ministarstvo) koji se odnose na upis podataka u matične knjige iz oblasti matičnih knjiga, državljanstva i ličnog imena u okviru osnovnog i naknadnog upisa kako je utvrđeno u članu 72. Zakona"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 4",
+  "article": "čl. 5",
+  "after": 4,
+  "expect": "Rukovodilac službe iz stava 1. ove tačke",
+  "text": "Odgovornost rukovodioca matične službe općine i grada za obavljanje poslova iz st. 3 i 4. ove tačke odnosi se na odgovornost za prekršaje utvrđene Zakonom i disciplinsku odgovornost prema propisima o disciplinskoj odgovornosti državnih službenika u organima uprave."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 5",
+  "article": "čl. 6",
+  "after": 5,
+  "expect": "Za vršenje poslova iz svoje nadležnosti ",
+  "text": "Odgovornost matičara za obavljanje poslova iz st. 1. do 5. ove tačke, a državnog službenika iz tačke 7. ovog uputstva, odnosi se na prekršajnu odgovornost utvrđenu Zakonom i disciplinsku odgovornost prema propisima o disciplinskoj odgovornosti državnih službenika i namještenika u organima uprave. Tu odgovornost imaju i službena lica u organima starateljstva za obavljanje poslova iz tačke 9. ovog uputstva."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 6",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "br.: 32/01, 63/08 i 103/11);",
+  "new": "br.: 32/01, 63/08 i 103/11) i podzakonskim propisima donesenim na osnovu tog zakona;",
+  "inserts": [
+   "i podzakonskim propisima donesenim na osnovu tog zakona;"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 6",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "- samo određena pitanja koja se odnose na državljanstvo, a koja su prema Zakonu o državljanstvu Bosne i Hercegovine (\"Službeni glasnik BiH\", br.: 4/97, 13/99, 41/02, 6/03, 14/03, 82/05 i 43/09), Zakonu o državljanstvu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br.: 43/01, 29/09 i 65/11) i podzakonskim propisima donesenim na osnovu tih zakona stavljena u nadležnost kantonalnog ministarstva;",
+  "new": "- samo određena pitanja koja se odnose na državljanstvo, a koja su Zakonom o državljanstvu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 43/01, 29/09 i 65/11) i Pravilnikom o državljanstvu stavljena u nadležnost kantonalnog ministarstva;",
+  "inserts": [
+   "- samo određena pitanja koja se odnose na državljanstvo, a koja su Zakonom o državljanstvu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", br. 43/01, 29/09 i 65/11) i Pravilnikom o državljanstvu stavljena u nadležnost kantonalnog ministarstva;"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 6",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "50. stav 2.",
+  "new": "50a.",
+  "inserts": [
+   "50a."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 6",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "broj 63/12",
+  "new": "br. 63/12 i 101/13",
+  "inserts": [
+   "br. 63/12 i 101/13"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 6",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "- pokretanje prekršajnog postupka za pitanja iz svoje nadležnosti (član 76. Zakona).",
+  "new": "- pokretanje prekršajnog postupka za pitanja iz svoje nadležnosti (član 76. Zakona).\n- sva pitanja koja se odnose na utvrđivanje prebivališta i boravišta građana prema Zakonu o prebivalištu i boravištu državljana Bosne i Hercegovine (\"Službeni glasnik BiH\", br. 32/01 i 56/08).",
+  "inserts": [
+   "- sva pitanja koja se odnose na utvrđivanje prebivališta i boravišta građana prema Zakonu o prebivalištu i boravištu državljana Bosne i Hercegovine (\"Službeni glasnik BiH\", br. 32/01 i 56/08)."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 7",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "- dozvolu vršenja inspekcijskog nadzora koji vrše kantonalno ministarstvo i Federalno ministarstvo unutrašnjih poslova i obavezu postupanja prema rješenju inspektora (član 72. st. 2. i 3. Zakona i Pravilnik o sadržaju, načinu i postupku vršenja inspekcijskog nadzora u oblasti matičnih knjiga (\"Službene novine Federacije BiH\", broj 63/12).",
+  "new": "- obavezu postupanja po odredbama člana 72. st. 1. do 3. Zakona;\n- dozvolu vršenja inspekcijskog nadzora koji vrše kantonalno ministarstvo i Federalno ministarstvo i obavezu postupanja prema rješenju inspektora (član 72. st. 4. do 7. Zakona i Pravilnik o sadržaju, načinu i postupku vršenja inspekcijskog nadzora u oblasti matičnih knjiga (\"Službene novine Federacije BiH\", broj 63/12).",
+  "inserts": [
+   "- obavezu postupanja po odredbama člana 72. st. 1. do 3. Zakona.",
+   "st. 4. do 7."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 8",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " unutrašnjih poslova - Federalnog ministarstva unutarnjih poslova (u daljnjem tekstu: Federalno ministarstvo)",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 8",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "- da organizira stručnu obuku za polaganje stručnog ispita za sve matičare u Federaciji (član 10. stav 4. Zakona);\n",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 8",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "Pravilnik o jedinstvenoj strukturi elektronske baze podataka za matični registar i način vođenja i korištenja registra",
+  "new": "Pravilnik o organizaciji i funkcionisanju jedinstvene strukture elektronske baze podataka matičnog registra u oblasti matičnih knjiga (\"Službene novine Federacije BiH\", broj 33/14)",
+  "inserts": [
+   "Pravilnik o organizaciji i funkcionisanju jedinstvene strukture elektronske baze podataka matičnog registra u oblasti matičnih knjiga (\"Službene novine Federacije BiH\", broj 33/14)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 8",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": "član 72. stav 3. Zakona",
+  "new": "član 72. st. 5. do 7. Zakona",
+  "inserts": [
+   "st. 5. do 7."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 9",
+  "article": "čl. 12",
+  "after": 3,
+  "expect": "Primopredaja matičnih knjiga iz stava 2.",
+  "text": "Ako općinsko, odnosno gradsko vijeće nije donijelo odluku o granicama naseljenih mjesta na području općine i grada, pa se zbog toga u matične knjige ne mogu pravilno upisivati nazivi naseljenih mjesta koja pripadaju matičnom području, u tom slučaju rukovodilac matične službe općine i grada je dužan podnijeti zahtjev općinskom načelniku, odnosno gradonačelniku da se donese ta odluka. Kada se donese ta odluka, matična služba općine i grada po službenoj dužnosti ili po zahtjevu stranke donosi rješenje o upisu utvrđenih naseljenih mjesta u matične knjige na koje se odnose ta naseljena mjesta."
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 10",
+  "after": "čl. 13",
+  "article": {
+   "article": "čl. 13a",
+   "paragraphs": [
+    "Obavljanje poslova iz tač. 12. i 13. ovog uputstva organizuju rukovodioci službi za matične knjige općine i grada na koje se odnose izvršene promjene matičnih područja za vođenje matičnih knjiga i oni su odgovorni za pravilno i blagovremeno obavljanje tih poslova."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 11",
+  "article": "čl. 14",
+  "paragraph": 1,
+  "old": "71. do 138.",
+  "new": "71. do 138a.",
+  "inserts": [
+   "138a."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 12",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "osnovnog upisa i naknadnog upisa.",
+  "new": "osnovnog upisa i naknadnog upisa kako je utvrđeno u članu 39a. Zakona.",
+  "inserts": [
+   "kako je utvrđeno u članu 39a. Zakona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 12",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "odataka u rubriku \"Napomena\" i zaključivanje osnovnog upisa.",
+  "new": "odataka u rubriku \"Napomena\" i zaključivanje osnovnog upisa.\nUpis podataka u matičnu knjigu u okviru osnovnog upisa prema stavu 2. ove tačke može se vršiti samo uz obavezno prisustvo ovlaštenog lica (stranke) i počinje popunom odgovarajućeg obrasca prijave za upis iz tačke 16. stav 4. ovog uputstva, koju stranka popunjava prema uputama matičara, a nakon toga se pristupa upisu podataka u rubrike osnovnog upisa koje su predviđene za matičnu knjigu u koju se vrši upis i postupa prema tački 16. ovog uputstva.\nUpis podataka u okviru osnovnog upisa vrši se u roku od osam dana od dana podnošenja (popune) prijave za upis prema stavu 3. ove tačke, kako je utvrđeno u članu 40. Zakona, a postupa se prema tački 22. stav 2. ovog uputstva.\nKad se zaključi osnovni upis, više se u rubrike osnovnog upisa ne mogu upisivati nikakvi podaci niti činjenice, pa ni u slučaju ako je neka rubrika ostala prazna (nije upisan podatak), već se svi novi podaci upisuju u rubriku 'Naknadni upisi i zabilješke' prema odredbi podtačke b) ove tačke, jer spadaju u naknadni upis.",
+  "inserts": [
+   "Upis podataka u matičnu knjigu u okviru osnovnog upisa prema stavu 2. ove tačke može se vršiti samo uz obavezno prisustvo ovlaštenog lica (stranke) i počinje popunom odgovarajućeg obrasca prijave za upis iz tačke 16. stav 4. ovog uputstva, koju stranka popunjava prema uputama matičara, a nakon toga se pristupa upisu podataka u rubrike osnovnog upisa koje su predviđene za matičnu knjigu u koju se vrši upis i postupa prema tački 16. ovog uputstva.",
+   "Upis podataka u okviru osnovnog upisa vrši se u roku od osam dana od dana podnošenja (popune) prijave za upis prema stavu 3. ove tačke, kako je utvrđeno u članu 40. Zakona, a postupa se prema tački 22. stav 2. ovog uputstva.",
+   "Kad se zaključi osnovni upis, više se u rubrike osnovnog upisa ne mogu upisivati nikakvi podaci niti činjenice, pa ni u slučaju ako je neka rubrika ostala prazna (nije upisan podatak), već se svi novi podaci upisuju u rubriku 'Naknadni upisi i zabilješke' prema odredbi podtačke b) ove tačke, jer spadaju u naknadni upis."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 12",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "58. do 65.",
+  "new": "58. do 65a.",
+  "inserts": [
+   "65a."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 13",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "matičnu knjigu, kako je utvrđeno u članu 39. Zakona.",
+  "new": "matičnu knjigu, kako je utvrđeno u članu 39. Zakona, s tim što je za upis rođenja djeteta potrebna i prijava rođenja djeteta, a za upis smrti potrebna je i potvrda o smrti.",
+  "inserts": [
+   "s tim što je za upis rođenja djeteta potrebna i prijava rođenja djeteta, a za upis smrti potrebna je i potvrda o smrti"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 13",
+  "article": "čl. 16",
+  "after": 4,
+  "expect": "Prijava za upis podnosi se na Obrascu br",
+  "text": "Ako je upis podataka u matičnu knjigu izvršen na osnovu zahtjeva koji je matičar primio poštom, pa stranka nije prisutna ili nije imala punomoćnika, u tom slučaju u rubriku 'Napomena', odnosno u rubriku 'Naknadni upisi i zabilješke' upisuje se zabilješka da je činjenica upisana na osnovu zahtjeva stranke koji je primljen poštom i da stranka niti njen punomoćnik nisu bili prisutni upisu. Nakon izvršenog upisa stranku treba pismeno upoznati o činjenicama koje su upisane u matičnu knjigu na osnovu njenog zahtjeva i priloženih dokaza."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 13",
+  "article": "čl. 16",
+  "after": 5,
+  "expect": "Ako je upis podataka u matičnu knjigu iz",
+  "text": "Odredba stava 5. ove tačke odnosi se samo na stranke koje zahtjev za upis u matičnu knjigu dostavljaju iz inozemstva ili Republike Srpske ili Brčko Distrikta BiH."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 14",
+  "article": "čl. 17",
+  "paragraph": 1,
+  "old": "broj 68/12",
+  "new": "br. 68/12 i 83/14",
+  "inserts": [
+   "br. 68/12 i 83/14"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 15",
+  "article": "čl. 18",
+  "paragraph": 2,
+  "old": "na osnovu odredbi Zakona",
+  "new": "na osnovu odredbi Zakona ili ovog uputstva",
+  "inserts": [
+   "ili ovog uputstva"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 15",
+  "article": "čl. 18",
+  "paragraph": 2,
+  "old": "d) druge odredbe Zakona u kojima je utvrđena nadležnost matičara za pojedina pitanja.",
+  "new": "d) vođenje postupka i donošenje rješenja u postupku identifikacije lica mjesna nadležnost kantonalnog ministarstva se određuje prema članu 50a. stav 4. Zakona itd.",
+  "inserts": [
+   "d) vođenje postupka i donošenje rješenja u postupku identifikacije lica mjesna nadležnost kantonalnog ministarstva se određuje prema članu 50a. stav 4. Zakona itd."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 16",
+  "article": "čl. 19",
+  "paragraph": 4,
+  "expect": "Ako tokom upisa činjenica u matičnu knji",
+  "text": "Ako tokom upisa činjenica u matičnu knjigu u okviru osnovnog upisa ne postoje dokazi za određene činjenice, te rubrike ostaju prazne, a u rubrici 'Napomena' upisuju se činjenice koje nisu upisane u odgovarajuće rubrike, s tim da će se te činjenice upisati u okviru naknadnog upisa kada budu utvrđene u rubriku 'Naknadni upisi i zabilješke' kako je utvrđeno u tački 15. potačka a) stav 5. ovog uputstva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 17",
+  "article": "čl. 25",
+  "after": 7,
+  "expect": "Svi ti dokazi koriste se prilikom osnovn",
+  "text": "Kada je Zakonom ili ovim uputstvom ili drugim propisom iz oblasti matičnih knjiga, državljanstva i ličnog imena predviđeno da je za određeno pitanje potrebna izjava stranke, u tom slučaju izjava se mora dati na zapisnik prema Zakonu o upravnom postupku i tako data izjava predstavlja dokaz za donošenje rješenja ili utvrđivanja neke činjenice, radi upisa te činjenice u odgovarajuću matičnu knjigu koja se odnosi na izjavu stranke i samo tako data izjava može se uzeti u obzir, kao dokaz za tu činjenicu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 17",
+  "article": "čl. 25",
+  "after": 8,
+  "expect": "Kada je Zakonom ili ovim uputstvom ili d",
+  "text": "Službena zabilješka sastavljena na način utvrđen ovim uputstvom služi kao dokaz za činjenice sadržane u zabilješci."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 18",
+  "article": "čl. 26",
+  "paragraph": 1,
+  "old": "u koju upisuje:",
+  "new": "u koju upisuje: naziv matične službe, lične podatke stranke na koju se podaci odnose,",
+  "inserts": [
+   "naziv matične službe, lične podatke stranke na koju se podaci odnose,"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 18",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "expect": "Kad se radi o podacima iz matičnih knjig",
+  "text": "Kada se radi o dokazima za činjenice koje su upisane u matične knjige koje vode matičari sa područja drugih općina ili grada, a stranka nije od tih matičnih službi pribavila izvod ili uvjerenje o činjenicama koje treba upisati u matičnu knjigu, u tom slučaju dokaz o tim činjenicama po službenoj dužnosti pribavlja matičar koji treba te činjenice da upiše u matičnu knjigu."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 18",
+  "article": "čl. 26",
+  "paragraph": 3,
+  "expect": "Ovakav postupak primjenjuje se do moment",
+  "text": "Pribavljanje dokaza po službenoj dužnosti prema st. 1. i 2. ove tačke vrši se putem matičnog registra općine i grada za sve matične knjige sa područja iste općine i grada, a za podatke iz matičnih knjiga iz stava 2. ove tačke (druge općine i grada) potrebni dokazi se pribavljaju putem Centralnog matičnog registra iz Federalnog ministarstva za sve podatke koji se nalaze u tom registru. Ovaj registar se koristi na način utvrđen u Pravilniku iz tačke 10. alineja 6. ovog uputstva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 18",
+  "article": "čl. 26",
+  "after": 3,
+  "expect": "Pribavljanje dokaza po službenoj dužnost",
+  "text": "Za podatke i činjenice koje se pribavljaju prema stavu 3. ove tačke matičar ili drugo službeno lice sastavlja službenu zabilješku na način utvrđen u stavu 1. ove tačke i ta zabilješka predstavlja dokaz o tim činjenicama, s tim što se stranka mora upoznati o utvrđenim činjenicama kako bi potvrdila ili osporila njihovu tačnost, što se vrši usmeno ako je stranka prisutna, a pismeno kada stranka nije prisutna."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 18",
+  "article": "čl. 26",
+  "after": 4,
+  "expect": "Za podatke i činjenice koje se pribavlja",
+  "text": "Izuzetno od odredbe stava 1. ove tačke, kada se podnosi prijava za sklapanje braka, stranka je dužna uz zahtjev priložiti izvod iz matične knjige rođenih, kako je utvrđeno u članu 17. Porodičnog zakona Federacije Bosne i Hercegovine."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 19",
+  "article": "čl. 27",
+  "after": 2,
+  "expect": "Nazivi mjesta u stranim državama i naziv",
+  "text": "Ako je u matičnu knjigu naziv naseljenog mjesta upisan sa dva ili više različitih naziva ili je pogrešno upisan naziv naseljenog mjesta, u tom slučaju matična služba općine i grada može po službenoj dužnosti donositi rješenje o ispravci naziva tog mjesta prema nazivu utvrđenom u zakonu iz stava 1. ove tačke, s obzirom na to da se naziv naseljenog mjesta utvrđuje zakonom. To rješenje sadrži naziv naseljenog mjesta koje će se upisati u matičnu knjigu, naziv mjesta koje se poništava (ako je upisano u matičnoj knjizi), ime i prezime lica za koja se vrši promjena naziva naseljenog mjesta i matična knjiga u kojoj se vrši ta ispravka. Na osnovu tog rješenja vrši se upis važaćeg naziva naseljenog mjesta kao i naziv naseljenog mjesta koje se poništava i upisuje se u rubriku 'Naknadni upisi i zabilješke'."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 19",
+  "article": "čl. 27",
+  "after": 3,
+  "expect": "Ako je u matičnu knjigu naziv naseljenog",
+  "text": "Ako je zakonom promijenjen naziv naseljenog mjesta koji je upisan u matičnu knjigu, u tom slučaju matična služba općine i grada može po službenoj dužnosti donijeti jedno rješenje za određivanje važećeg naziva naseljenog mjesta rođenja za sva lica koja pripadaju tom naseljenom mjestu, ako ocijeni da se na taj način može rješiti to pitanje, što je u skladu s odredbom člana 210. Zakona o upravnom postupku. Rješenje mora da sadrži: naziv naseljenog mjesta koje će se upisati u matičnu knjigu, naziv mjesta koje se poništava (ako je upisano u matičnoj knjizi), naziv matične knjige na koju se odnosi, lične podatke svakog lica, što obuhvata: lično ime, ime jednog roditelja, datum rođenja, redni broj upisa u matičnoj knjizi i godina upisa, a u obrazloženju rješenja navesti zakon kojim je izvršena promjena naziva naseljenog mjesta. Na osnovu tog rješenja upis važaćeg naziva naseljenog mjesta se upisuje u rubriku 'Naknadni upisi i zabilješke' posebno za svako lice koje je upisano u rješenje. Taj postupak važi i za slučaj ako je zakonom ukinut naziv naseljenog mjesta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 19",
+  "article": "čl. 27",
+  "after": 4,
+  "expect": "Ako je zakonom promijenjen naziv naselje",
+  "text": "Ispravka naziva naseljenog mjesta prema st. 3. i 4. ove tačke može se vršiti i na zahtjev stranke."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 20",
+  "article": "čl. 28",
+  "paragraph": 1,
+  "old": "podaci iz matičnih knjiga",
+  "new": "podaci iz matičnih knjiga, matičnog registra",
+  "inserts": [
+   "matičnog registra"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 21",
+  "article": "čl. 30",
+  "paragraph": 1,
+  "old": "pisa ili ispravke podataka (tač. 49. do 57.).",
+  "new": "pisa ili ispravke podataka (tač. 49. do 57.). Sravnjivanje podataka o državljanstvu BiH vrši se prema matičnoj knjizi rođenih, odnosno prema knjizi državljana za lica koja su upisana u tu knjigu po ranijim propisima u kojima je upisano državljanstvo BiH tog lica, a za državljanstvo Federacije sravnjivanje se vrši prema matičnim knjigama iz člana 21. Zakona, za lica upisana u te knjige.",
+  "inserts": [
+   "Sravnjivanje podataka o državljanstvu BiH vrši se prema matičnoj knjizi rođenih, odnosno prema knjizi državljana za lica koja su upisana u tu knjigu po ranijim propisima u kojima je upisano državljanstvo BiH tog lica, a za državljanstvo Federacije sravnjivanje se vrši prema matičnim knjigama iz člana 21. Zakona, za lica upisana u te knjige."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 21",
+  "article": "čl. 30",
+  "paragraph": 2,
+  "old": "se kasniji upis sravnjuje sa ranijim upisom).",
+  "new": "se kasniji upis sravnjuje sa ranijim upisom) a za činjenice koje se odnose na sklapanje braka (dan, mjesec, godina sklapanja braka, mjesto sklapanja braka, izjava o prezimenu bračnog partnera, ko je zaključio brak, podaci o svjedocima, punomoćniku, tumaču, prevodiocu i matičaru), a za podatke koji se odnose na smrt lica (dan, mjesec, godina, vrijeme, mjesto smrti i podaci o prijavitelju smrti) sravnjivanje se vrši prema matičnoj knjizi vjenčanih, odnosno matičnoj knjizi umrlih.",
+  "inserts": [
+   "a za činjenice koje se odnose na sklapanje braka (dan, mjesec, godina sklapanja braka, mjesto sklapanja braka, izjava o prezimenu bračnog partnera, ko je zaključio brak, podaci o svjedocima, punomoćniku, tumaču, prevodiocu i matičaru), a za podatke koji se odnose na smrt lica (dan, mjesec, godina, vrijeme, mjesto smrti i podaci o prijavitelju smrti) sravnjivanje se vrši prema matičnoj knjizi vjenčanih, odnosno matičnoj knjizi umrlih"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 21",
+  "article": "čl. 30",
+  "paragraph": 4,
+  "old": "49. do 56.",
+  "new": "49. do 56a.",
+  "inserts": [
+   "56a."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 22",
+  "article": "čl. 31",
+  "paragraph": 2,
+  "expect": "Ako roditelj djeteta ili staratelj za up",
+  "text": "Prilikom upisa rođenja djeteta u matičnu knjigu rođenih matičar je dužan roditelja djeteta, odnosno staratelja za upis djeteta u matičnu knjigu rođenih upoznati o pravu da može upisati nacionalnost djeteta ili neće upisati nacionalnost, kako je utvrđeno u članu 12. stav 2. Zakona."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 22",
+  "article": "čl. 31",
+  "paragraph": 3,
+  "expect": "Ako u prijavi za upis nije popunjena rub",
+  "text": "Ako se nacionalnost upisuje u okviru osnovnog upisa, u tom slučaju se u prijavi za upis rođenja djeteta (Obrazac broj 14) u rubriku predviđenu za nacionalnost upisuje nacionalnost koju odredi roditelj ili staratelj, a ako nije određena nacionalnost, u tu rubriku se upisuju riječi da se nije odredila nacionalnost, s tim što u rubrici 'Napomena' treba upisati zabilješku da roditelji, odnosno staratelj nisu upisali nacionalnost djeteta. Ako se nacionalnost djeteta određuje ili mijenja poslije zaključenog osnovnog upisa, u tom slučaju nacionalnost djeteta se određuje ili mijenja na pismeni zahtjev roditelja ili staratelja, s tim što se izjava o određivanju ili promjeni nacionalnosti uzima na zapisnik, a nakon toga se donosi rješenje o određivanju ili promjeni nacionalnosti koja se upisuje u matičnu knjigu rođenih djeteta u rubriku 'Naknadni upisi i zabilješke'. Izjava treba da sadrži lične podatke roditelja, odnosno staratelja, lično ime djeteta za koje se određuje ili mijenja nacionalnost, nacionalnost koju treba upisati i mjesto i datum davanja izjave na zapisnik."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 22",
+  "article": "čl. 31",
+  "paragraph": 4,
+  "old": "podnošenjem prijave za upis",
+  "new": "prema stavu 3. ove tačke",
+  "inserts": [
+   "prema stavu 3. ove tačke"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 22",
+  "article": "čl. 31",
+  "paragraph": 6,
+  "old": "JMB, adresu stanovanja i datum davanja izjave.",
+  "new": "JMB, adresu stanovanja i datum davanja izjave i nacionalnost koju treba upisati, a stranka se potpisuje punim imenom i prezimenom.",
+  "inserts": [
+   "i nacionalnost koju treba upisati, a stranka se potpisuje punim imenom i prezimenom"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 22",
+  "article": "čl. 31",
+  "after": 6,
+  "expect": "Izjava o nacionalnosti iz stava 5. ove t",
+  "text": "Na osnovu zahtjeva iz stava 5. i izjave iz stava 6. ove tačke, matična služba općine i grada donosi rješenje o utvrđenoj nacionalnosti i na osnovu tog rješenja nacionalnost se upisuje u matičnu knjigu rođenih tog lica u rubriku 'Naknadni upisi i zabilješke', što se vrši na način utvrđen u tački 38. ovog uputstva."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 23",
+  "article": "čl. 32",
+  "paragraph": 1,
+  "old": " i svih drugih javnih isprava i evidencije",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 23",
+  "article": "čl. 32",
+  "paragraph": 3,
+  "old": "akonu iz stava 1. ove tačke nemaju pravo na određivanje JMB.",
+  "new": "akonu iz stava 1. ove tačke nemaju pravo na određivanje JMB. Upis JMB-a iz lične karte u matičnu knjigu vrši se bez donošenja rješenja, a u rubrici 'Naknadni upisi i zabilješke' upisuje se zabilješka da je JMB upisan iz lične karte.",
+  "inserts": [
+   "Upis JMB-a iz lične karte u matičnu knjigu vrši se bez donošenja rješenja, a u rubrici 'Naknadni upisi i zabilješke' upisuje se zabilješka da je JMB upisan iz lične karte."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 23",
+  "article": "čl. 32",
+  "paragraph": 4,
+  "old": "u matičnu knjigu",
+  "new": "u matičnu knjigu ili za isto lice postoje određena dva ili više različitih JMB-a",
+  "inserts": [
+   "ili za isto lice postoje određena dva ili više različitih JMB-a"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 24",
+  "article": "čl. 35",
+  "paragraph": 1,
+  "old": "knjige koje su predviđene za potpis tih lica.",
+  "new": "knjige koje su predviđene za potpis tih lica s tim da potpis mora biti čitak sa punim imenom i prezimenom tog lica.",
+  "inserts": [
+   "s tim da potpis mora biti čitak sa punim imenom i prezimenom tog lica"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 25",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "koje spadaju u osnovni upis",
+  "new": "koje spadaju u osnovni upis koje su poznate (utvrđene) u vrijeme izvršenja osnovnog upisa",
+  "inserts": [
+   "koje su poznate (utvrđene) u vrijeme izvršenja osnovnog upisa"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 25",
+  "article": "čl. 36",
+  "after": 2,
+  "expect": "Iza podvučene linije upisuju se sljedeći",
+  "text": "Osnovni upis u matičnoj knjizi rođenih ne može se zaključiti dok se, pored upisa podataka o djetetu iz Prijave rođenja djeteta, ne upiše lično ime djeteta (ime i prezime) u tu matičnu knjigu. Treba nastojati da se i JMB odredi i upiše u okviru osnovnog upisa, pri čemu je matičar dužan preduzeti sve potrebne mjere i radnje, a ukoliko se to ne može izvršiti u propisanom roku, u tom slučaju JMB se upisuje u okviru naknadnog upisa u rubriku 'Naknadni upisi i zabilješke'."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 26",
+  "article": "čl. 40",
+  "paragraph": 4,
+  "old": "donose se",
+  "new": "odnose se",
+  "inserts": [
+   "odnose"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 27",
+  "after": "čl. 40",
+  "article": {
+   "article": "čl. 40a",
+   "paragraphs": [
+    "Izjava stranke kojom se odriče prava na žalbu protiv prvostepenog rješenja ili zaključka organa iz člana 71. stav 1. Zakona, koja se daje prema stavu 3. tog člana, treba da sadrži: ime i prezime stranke, adresu prebivališta ili boravišta, JMB, naziv organa koji je donio rješenje ili zaključak i broj i datum tog akta, kao i datum prijema tog akta, izjavu da se odriče prava na žalbu, datum podnošenja izjave i potpis sa punim imenom i prezimenom. Izjavu tog sadržaja stranka može dati na zapisnik kod organa koji je donio prvostepeno rješenje ili zaključak ili u posebnom pismenom podnesku, koji se dostavlja prvostepenom organu.",
+    "Prvostepeno rješenje ili zaključak na koje je podnesena izjava o odricanju prava na žalbu, prema stavu 1. ove tačke, postaje pravosnažno na dan kada je organ koji je donio to rješenje ili zaključak primio izjavu o odricanju prava na žalbu datu na zapisnik ili u pismenom podnesku. Taj organ je dužan na zapisnik o davanju izjave o odricanju prava na žalbu, odnosno na posebnom podnesku stranke upisati datum pravosnažnosti rješenja ili zaključka i ovjeriti svojim potpisom (puno ime i prezime), s tim da se ta klauzula pravosnažnosti treba upisati i na prvoj stranici rješenja, odnosno zaključka u gornjem desnom uglu.",
+    "Ako stranka odustaje od već podnesene žalbe prema članu 71. stav 4. Zakona, u tom slučaju mora podnijeti pismeni zahtjev za odustanak od žalbe. Taj zahtjev treba da sadrži podatke predviđene u stavu (1) ove tačke, a podnosi se prvostepenom organu koji je donio rješenje ili zaključak protiv kojeg se podnosi zahtjev za odustanak od žalbe. Pravosnažnost tog rješenjа ili zaključka utvrđuje se prema stavu 2. ove tačke. Ako je zahtjev za odustanak od žalbe podnesen poslije dostavljanja spisa predmeta Federalnom ministarstvu na rješavanje, u tom slučaju prvostepeni organ je dužan odmah po prijemu tog zahtjeva pismenim aktom obavijestiti Federalno ministarstvo o odustanku stranke od žalbe i zatražiti vraćanje spisa predmeta. To ministarstvo će donijeti zaključak o obustavi postupka i cijeli spis predmeta vratiti prvostepenom organu na daljnji postupak."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 28",
+  "article": "čl. 41",
+  "paragraph": 2,
+  "old": "matičnu knjigu rođenih i matičnu knjigu državljana.",
+  "new": "matičnu knjigu rođenih i matičnu knjigu državljana s obzirom na to da se u ovim slučajevima radi o dva posebna postupka koja se vode i rješavaju prema dvije vrste posebnih propisa (upis u matične knjige po propisima o matičnim knjigama, a državljanstvo po propisima o državljanstvu BiH i državljanstvu FBiH).",
+  "inserts": [
+   "s obzirom na to da se u ovim slučajevima radi o dva posebna postupka koja se vode i rješavaju prema dvije vrste posebnih propisa (upis u matične knjige po propisima o matičnim knjigama, a državljanstvo po propisima o državljanstvu BiH i državljanstvu FBiH)"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 28",
+  "article": "čl. 41",
+  "after": 2,
+  "expect": "Spis za upis posebno se formira za upise",
+  "text": "Jedan spis upisa formira se u slučaju kada se radi o naknadnom upisu u matičnu knjigu rođenih uz konstataciju činjenice državljanstva BiH po Uputstvu o naknadnom upisu u MKR koji su stekli državljanstvo RBiH u skladu sa Zakonom o državljanstvu Republike BiH (\"Službeni glasnik BiH\", br. 27/00 i 57/09) i za upis u matičnu knjigu rođenih uz konstataciju državljanstva BiH i FBiH na osnovu rješenja o sticanju državljanstva BiH i FBiH koja donosi Federalno ministarstvo. Taj spis sadrži dopis i rješenje Federalnog ministarstva. Ovo se odnosi i na slučaj upisa državljanstva Federacije u matičnu knjigu državljana iz člana 21. Zakona na osnovu rješenja kantonalnog ministarstva o promjeni entitetskog državljanstva."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 29",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "expect": "Upisi podataka i činjenica koji su izvrš",
+  "text": "Poništenje upisa izvršenog u matičnu knjigu u okviru osnovnog i naknadnog upisa može se vršiti na zahtjev stranke samo ako se utvrdi da je zahtjev stranke opravdan, što se utvrđuje u provedenom upravnom postupku."
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 30",
+  "after": "čl. 44",
+  "article": {
+   "article": "čl. 44a",
+   "paragraphs": [
+    "Ako inspektor utvrdi da su u matičnu knjigu pogrešno ili bez zakonskog osnova ili od strane nenadležnog organa upisane određene pojedinačne činjenice ili podaci, što se odnosi i na nezakonito upisanu činjenicu državljanstva u matičnu knjigu rođenih, inspektor će postupiti na sljedeći način:\na) Svojim rješenjem će poništiti upisanu činjenicu ili podatak kada utvrdi da se činjenica ili podatak ne treba ponovo upisivati u matičnu knjigu putem ispravke ili naknadnog upisa, jer je prestala njihova važnost (npr. prestalo državljanstvo i sl.). To rješenje se dostavlja matičnoj službi općine i grada koja će poništenu činjenicu ili podatak upisati u odgovarajuću matičnu knjigu na koju se odnosi u rubriku 'Naknadni upisi i zabilješke', a rješenje inspektora odložiti u spis upisa, s tim da se primjerak rješenja inspektora treba dostaviti i stranci na koju se odnosi, ako je poznata njena adresa.\nb) Ako je utvrđeno da je određena činjenica ili podatak upisan nepravilno ili bez zakonskog osnova, a koju treba upisati u matičnu knjigu u skladu sa važećim propisima, inspektor će svojim rješenjem utvrditi postojanje nepravilnosti u odnosu na tu činjenicu ili podatak i naložiti matičnoj službi općine i grada da provede postupak ispravke ili naknadnog upisa radi otklanjanja utvrđene nepravilnosti i rješenje dostaviti toj matičnoj službi. Matična služba općine i grada je dužna postupiti po rješenju inspektora, provesti postupak ispravke ako se radi o slučajevima iz člana 47. Zakona, odnosno postupak naknadnog upisa ako se radi o slučajevima iz člana 42. Zakona, i donijeti odgovarajuće rješenje. Tim rješenjem treba poništiti činjenicu ili podatak koji je nepravilno ili bez zakonskog osnova upisan u matičnu knjigu koje su navedene u rješenju inspektora, a onda u istom rješenju utvrditi činjenicu ili podatak koji treba upisati u matičnu knjigu lica na koje se upis odnosi.\nUpis tih činjenica i podataka u matičnu knjigu treba izvršiti u rubriku 'Naknadni upisi i zabilješke', na način da se prvo upiše zabilješka za činjenicu ili podatak koji su poništeni, a onda zabilješku za činjenicu ili podatak koji su pravilno utvrđeni u donesenom rješenju.",
+    "U postupku iz stava 1. potačka b) ove tačke mora se osigurati učešće stranke, a ako to nije moguće, u tom slučaju stranci treba obavezno dostaviti primjerak rješenja inspektora i rješenje koje je donijela matična služba, a u rubrici 'Naknadni upisi i zabilješke' treba upisati zabilješku da je rješenje doneseno bez učešća stranke i razlog njenog odsustva."
+   ]
+  }
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "6/15 tač. 31",
+  "article": "čl. 45",
+  "paragraph": 2,
+  "expect": "Pogrešno započeti i prekinuti naknadni u"
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 31",
+  "after": "čl. 45",
+  "inserts": [
+   "označava se kao tačka 45a"
+  ],
+  "article": {
+   "article": "čl. 45a",
+   "paragraphs": [
+    "Pogrešno započeti i prekinuti naknadni upis u rubrici \"Naknadni upisi i zabilješke\" matičar sam poništava tako što tekst koji se poništava precrta kosom linijom, a ispod tog teksta upiše zabilješku: \"Ovaj pogrešno započeti naknadni upis poništavam\", datum upisa i potpis matičara."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 32",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "old": "50. do 56.",
+  "new": "50. do 56a.",
+  "inserts": [
+   "56a."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 32",
+  "article": "čl. 49",
+  "paragraph": 1,
+  "old": "50. stav 1.",
+  "new": "50.",
+  "inserts": [
+   "50."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 33",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "expect": "Ispravka podataka u matičnim knjigama iz",
+  "text": "Ispravka podataka u matičnim knjigama prema tački 49. ovog uputstva je onda kada se utvrdi da u matičnim knjigama postoji neki od slučajeva utvrđenih u članu 47. stav 1. Zakona, pa je potrebno utvditi koji je podatak pravilan i koji treba biti važeći i upisan u matičnu knjigu, a da se ostali podaci koji nisu pravilni ponište (npr. datum rođenja ili mjesto rođenja ili lično ime i sl.)."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 33",
+  "article": "čl. 50",
+  "paragraph": 3,
+  "old": "Ovaj postupak vodi i rješenje donosi služba za upravu iz tačke 5. ovog uputstva koja vodi matičnu knjigu u kojoj se traži ispravka, a za pitanja iz tačke 8. ovog uputstva koja su u nadležnosti kantonalnog ministarstva odlučuje to ministartsvo.",
+  "new": "Ispravka podataka iz stava 1. ove tačke vrši se na osnovu rješenja ili sudske odluke koji budu doneseni prema članu 47. stav 2. Zakona, a matična služba općine i grada utvrđivanje činjenica vrši u skladu s odredbama stava 2. ove tačke i odredbama člana 47. stav 3. Zakona.",
+  "inserts": [
+   "Ispravka podataka iz stava 1. ove tačke vrši se na osnovu rješenja ili sudske odluke koji budu doneseni prema članu 47. stav 2. Zakona, a matična služba općine i grada utvrđivanje činjenica vrši u skladu s odredbama stava 2. ove tačke i odredbama člana 47. stav 3. Zakona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 34",
+  "article": "čl. 51",
+  "paragraph": 1,
+  "old": " i identifikacionim dokumentima",
+  "new": ""
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 34",
+  "article": "čl. 51",
+  "after": 1,
+  "expect": "Kada stranka traži da se lično ime upisa",
+  "text": "Ako se zahtjev stranke odnosi na usklađivanje ličnog imena u identifikacionim dokumentima sa ličnim imenom iz matične knjige rođenih, usklađivanje se vrši tako što je stranka dužna kod nadležnog organa izvaditi novi identifikacioni dokument (lična karta, pasoš i dr.) koji će sadržavati lično ime upisano u matičnoj knjizi rođenih tog lica."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 35",
+  "article": "čl. 52",
+  "after": 1,
+  "expect": "Kada se zahtjev stranke odnosi na isprav",
+  "text": "Odredba stava 1. ove tačke primjenjuje se i u slučaju kada je lično ime (ime ili prezime) upisano u matičnu knjigu rođenih tako da neka slova nisu razumljiva ili kvake za pojedina slova nisu jasne (kao što je a ili e ili č ili ć ili druga slova), pa nije jasno kako glasi pravo ime ili prezime tog lica. U tom slučaju se na zahtjev stranke utvrđuje pravo ime ili prezime. Stranka u svom zahtjevu treba da navede ime ili prezime koje treba biti važeće i priložiti dokaze koji potvrđuju to ime ili prezime (lična karta, pasoš, diploma i druge javne isprave). Zahtjev se podnosi nadležnom kantonalnom ministarstvu koji postupa prema odredbi tačke 54. ovog uputstva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 35",
+  "article": "čl. 52",
+  "after": 2,
+  "expect": "Odredba stava 1. ove tačke primjenjuje s",
+  "text": "Kada doneseno rješenje postane pravosnažno, ono se dostavlja matičaru koji vodi matičnu knjigu rođenih tog lica i utvrđeno ime ili prezime upisuje u rubriku 'Naknadni upisi i zabilješke', kao i u druge matične knjige tog lica u kojima ime ili prezime nije istovjetno imenu ili prezimenu utvrđeno u donesenom rješenju."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 36",
+  "article": "čl. 54",
+  "expect": "Utvrđivanje identiteta određenog lica pr",
+  "paragraphs": [
+   "Odredbe člana 50. st. 3. i 4. Zakona o izmjenama i dopunama Zakona o matičnim knjigama (\"Službene novine Federacije BiH\", broj 80/14) primjenjuju se u okviru odredbi člana 50a. tog zakona i odredaba ove tačke kao jedinstvena cjelina, jer se odnose na isto pitanje.",
+   "Za utvrđivanje činjenica iz odredbe člana 50a. stav 1. Zakona vodi se jedinstveni upravni postupak i donosi jedno rješenje, s tim što se mora prvo utvrditi identitet lica, a nakon toga se utvrđuje lično ime tog lica koje će biti važeće i koje će biti upisano u matičnu knjigu rođenih, a ostala lična imena moraju biti poništena.",
+   "Utvrđivanje činjenica iz stava 2. ove tačke vrši se na pismeni zahtjev stranke koji se rješava na način utvrđen u odredbi člana 50a. stav 2. Zakona. Stranka je dužna u svom zahtjevu navesti lično ime koje treba biti važeće i lična imena koja treba poništiti kao nevažeća i navesti konkretne razloge za te podatke. Zahtjev se podnosi kantonalnom ministarstvu koji se utvrđuje prema članu 50a. stav 4. Zakona.",
+   "Nakon provedenog upravnog postupka i utvrđenog činjeničnog stanja donosi se rješenje koje u dispozitivu treba da sadrži sljedeće podatke: lične podatke o identitetu lica, lično ime koje je važeće i koje će se upisati u matičnu knjigu rođenih, lična imena koja se poništavaju kao nevažeća i obavezu za matičara da utvrđeno lično ime upiše u matičnu knjigu rođenih i sve ostale matične knjige tog lica u kojima nije istovjetno ličnom imenu koje je utvrđeno u tom rješenju.",
+   "Odredba člana 50a. stava 1. Zakona primjenjuje se i na umrlo lice kako je utvrđeno u stavu 3. te zakonske odredbe. Zahtjev za utvrđivanje identiteta umrlog lica i ličnog imena tog lica mogu podnijeti srodnici umrlog lica iz člana 64. stav 1. Zakona i lica iz odredbe tačke 151. ovog uputstva. U zahtjevu se mora navesti lično ime umrlog lica koje treba biti važeće i lična imena koja su nevažeća i koja treba poništiti, kao i razloge za utvrđivanje identitata i ličnog imana umrlog lica, a posebno se moraju navesti nasljednopravni ili drugi na zakonu zasnovani pravni interesi srodnika koja su vezana za lično ime umrlog lica i priložiti ili predložiti odgovarajuće dokaze kojima se mogu utvrditi te činjenice. U obzir se uzimaju nasljednja prava koja se ostvaruju putem sudskog postupka ili upravnog postupka kod nadležnih organa uprave ili drugih organa, kao što su prava iz PIO/MIO, radnog odnosa i druga prava o kojima odlučuju ti organi i pravna lica. Taj zahtjev se podnosi kantonalnom ministarstvu čija se mjesna nadležnost za umrlo lice određuje prema članu 50a. stav 4. Zakona.",
+   "Zahtjev iz stava 5. ove tačke rješava se i rješenje donosi na način utvrđen u st. 2. do 5. ove tačke.",
+   "U postupku rješavanja zahtjeva iz st. 3. i 5. ove tačke koriste se odgovarajući dokazi iz tačke 25. ovog uputstva i drugi dokazi koji mogu potvrditi činjenicu koja se utvrđuje.",
+   "Kada doneseno rješenje kantonalnog ministarstva iz st. 4. i 6. ove tačke postane pravosnažno, onda matičar utvrđeno važeće lično ime, kao i poništena lična imena upisuje u matičnu knjigu rođenih i druge matične knjige tog lica u rubriku 'Naknadni upisi i zabilješke'.",
+   "U rješavanju zahtjeva iz ove tačke ne primjenjuje se Zakon o ličnom imenu."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 37",
+  "article": "čl. 55",
+  "after": 1,
+  "expect": "Ako se utvrdi da je određeni podatak upi",
+  "text": "Odredba stava 1. ove tačke primjenjuje se i u slučaju pogrešnog prepisa JMB-a na osnovu uvjerenja ili drugog akta kojim je kantonalno ministarstvo odredilo JMB stranke, pri čemu se ispravka pogrešno upisanog broja u matičnoj knjizi rođenih vrši neposredno na osnovu tog uvjerenja, odnosno drugog akta, bez donošenja posebnog rješenja."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 38",
+  "article": "čl. 60",
+  "paragraph": 5,
+  "old": "st. 2. i 3.",
+  "new": "st. 4. i 5.",
+  "inserts": [
+   "st. 4. i 5."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 39",
+  "article": "čl. 61",
+  "paragraph": 1,
+  "old": "nadležnosti tih organa",
+  "new": "nadležnosti tih organa koje u skladu sa članom 48. Zakona neposredno matičaru dostave organi uprave ili drugi organi (sud) koji su donijeli te akte",
+  "inserts": [
+   "koje u skladu sa članom 48. Zakona neposredno matičaru dostave organi uprave ili drugi organi (sud) koji su donijeli te akte"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 39",
+  "article": "čl. 61",
+  "paragraph": 1,
+  "old": "tih akata, bez",
+  "new": "tih akata, po službenoj dužnosti, bez podnošenja zahtjeva stranke i bez",
+  "inserts": [
+   "po službenoj dužnosti, bez podnošenja zahtjeva stranke i"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 39",
+  "article": "čl. 61",
+  "after": 1,
+  "expect": "Naknadni upis činjenica u matične knjige",
+  "text": "Matičar je dužan upoznati stranku o podacima koji su upisani u odgovarajuću matičnu knjigu na osnovu akata iz stava 1. ove tačke. Upoznavanje se može izvršiti neposredno pozivom stranci da dođe u matičnu službu ili pismeno, a ako nije poznata adresa stranke, upoznavanje te stranke treba izvršiti kada ona bude dostupna matičnoj službi, a u rubrici 'Naknadni upisi i zabilješke' upisuje se zabilješka o načinu izvršenog upoznavanja stranke."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 39",
+  "article": "čl. 61",
+  "after": 2,
+  "expect": "Matičar je dužan upoznati stranku o poda",
+  "text": "Odredba stava 2. ove tačke primjenjuje se i za upoznavanje stranke o naknadnom upisu promjene određene činjenice u matičnu knjigu koja se izvrši prema članu 42. stav 6. Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 40",
+  "article": "čl. 62",
+  "paragraph": 1,
+  "old": "stav 3.",
+  "new": "stav 5.",
+  "inserts": [
+   "stav 5."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 41",
+  "article": "čl. 67",
+  "paragraph": 1,
+  "old": "upisano u matične knjige",
+  "new": "upisano u istu matičnu knjigu",
+  "inserts": [
+   "istu matičnu knjigu"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 42",
+  "article": "čl. 70",
+  "after": 2,
+  "expect": "Pri uklanjanju duplog upisa iz stava 1. ",
+  "text": "U rješenju iz stava 2. ove tačke može se izvršiti ažuriranje podataka, podacima iz upisa koji se poništava, a koji nedostaju u upisu koji ostaje važeći."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 43",
+  "article": "čl. 72",
+  "paragraph": 1,
+  "old": "broj 68/12",
+  "new": "br. 68/12 i 83/14",
+  "inserts": [
+   "br. 68/12 i 83/14"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 43",
+  "article": "čl. 72",
+  "paragraph": 2,
+  "expect": "Podaci koji nisu upisani u prijavi iz st",
+  "text": "Upis rođenja djeteta u matičnu knjigu rođenih vrši se na osnovu Prijave rođenja djeteta (Obrazac broj 1 ili Obrazac broj 2) i Prijave za upis rođenja djeteta u matičnu knjigu (Obrazac broj 14) koje se popunjavaju na način utvrđen u tački 16. stav 4. i tački 17. ovog uputstva. Upis podataka u matičnu knjigu rođenih vrši matičar matičnog područja čija se nadležnost utvrđuje prema članu 13., a za nađeno dijete prema članu 18. stav 1. Zakona. Pod saobraćajnim sredstvom u kojem se dijete rodilo podrazumijeva se svako prijevozno sredstvo (automobil, avion, voz, brod i drugo prijevozno sredstvo) koje služi za prijevoz ljudi kopnom, morem, jezerom, rijekom i zrakom. Tačnost ličnih podataka majke djeteta i njeno prebivalište, koje je upisala zdravstvena ustanova u prijavu rođenja djeteta, matičar treba da utvrdi u postupku upisa podataka u prijavu za upis rođenja djeteta u matičnu knjigu rođenih na osnovu akta nadležnog organa o prebivalištu, a lično ime majke na osnovu podataka iz njene matične knjige rođenih i, prema potrebi, drugih dokaza iz tačke 25. ovog uputstva."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 43",
+  "article": "čl. 72",
+  "after": 2,
+  "expect": "Upis rođenja djeteta u matičnu knjigu ro",
+  "text": "Podatke koji se odnose na lične podatke roditelja djeteta stranka upisuje u prijavu za upis (Obrazac broj 14) na osnovu ličnih dokumenata te podataka iz matičnih knjiga i drugih dokaza koji se odnose na te podatke, što se vrši uz učešće i upute matičara, s tim da se upisuje i lično ime djeteta ako su roditelji do tog momenta odredili lično ime djeteta, a nacionalnost djeteta se upisuje prema tački 31. ovog uputstva."
+ },
+ {
+  "op": "repeal",
+  "by": "6/15 tač. 44",
+  "article": "čl. 74",
+  "expect": [
+   "Određivanje skraćenog imena ili prezimen"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "paragraph": 1,
+  "expect": "Matičar upisuje ime djeteta u matičnu kn",
+  "text": "Određivanje ličnog imena djeteta radi upisa u matičnu knjigu rođenih vrši se prema članu 16. Zakona i odredbama st. 2. i 3. ove tačke i mora biti određeno i upisano u okviru osnovnog upisa u matičnu knjigu rođenih kako je utvrđeno u tački 36. stav 3. ovog uputstva."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "old": "podaci kojima matičar raspolaže.",
+  "new": "podaci kojima matičar raspolaže a uz taj akt se ne prilažu nikakvi dokazi.",
+  "inserts": [
+   "a uz taj akt se ne prilažu nikakvi dokazi."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "old": "koje se odnose na organ starateljstva",
+  "new": "koje se odnose na organ starateljstva po službenoj dužnosti",
+  "inserts": [
+   "po službenoj dužnosti"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "paragraph": 2,
+  "old": "postupak radi određivanja ličnog imena tom djetetu.",
+  "new": "postupak radi određivanja ličnog imena tom djetetu, kako je utvrđeno u članu 16. stav 3. Zakona.",
+  "inserts": [
+   "kako je utvrđeno u članu 16. stav 3. Zakona"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "paragraph": 3,
+  "old": "činjeničnog stanja",
+  "new": "činjeničnog stanja i podataka koji su navedeni u aktu matičara iz stava 2. ove tačke, izjava roditelja i drugih izvedenih dokaza",
+  "inserts": [
+   "i podataka koji su navedeni u aktu matičara iz stava 2. ove tačke, izjava roditelja i drugih izvedenih dokaza"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "paragraph": 3,
+  "old": " Kada to rješenje postane pravosnažno, dostavlja se nadležnom matičaru radi upisa ličnog imena djeteta u matičnu knjigu rođenih.",
+  "new": ""
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 45",
+  "article": "čl. 75",
+  "after": 3,
+  "expect": "U tom postupku organ starateljstva obave",
+  "text": "Doneseno rješenje organ starateljstva dostavlja roditeljima djeteta ako su učestvovali u postupku, a kada to rješenje postane pravosnažno, dostavlja se matičaru koji je podnio zahtjev (obavještenje) za određivanje ličnog imena djeteta koji je dužan izvršiti upis utvrđenog ličnog imena djeteta u matičnu knjigu rođenih u rubrike predviđene za osnovni upis, a u rubrici 'Napomena' upisati zabilješku o rješenju organa starateljstva kojim je određeno lično ime djeteta.",
+  "renumber": [
+   [
+    4,
+    5
+   ],
+   [
+    5,
+    6
+   ]
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 46",
+  "article": "čl. 78",
+  "after": 1,
+  "expect": "Rođenje mrtvog djeteta upisuje se u mati",
+  "text": "Za dijete iz stava 1. ove tačke, kao i novorođeno dijete koje umre dok se nalazi u zdravstvenoj ustanovi (porodilištu), upis u matičnu knjigu rođenih i matičnu knjigu umrlih tog djeteta vrši matična služba općine i grada prema mjestu u kojem je dijete rođeno."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 47",
+  "article": "čl. 81",
+  "paragraph": 1,
+  "old": "postupak promjene",
+  "new": "postupak određivanja",
+  "inserts": [
+   "određivanja"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 47",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "old": "Upis promjene ličnog",
+  "new": "Upis ličnog"
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 47",
+  "article": "čl. 81",
+  "paragraph": 2,
+  "old": "akta nadležnog",
+  "new": "rješenja nadležnog",
+  "count": 2,
+  "inserts": [
+   "rješenja"
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "6/15 tač. 47",
+  "article": "čl. 81",
+  "paragraph": 3,
+  "expect": "U slučaju iz stava 1. ove tačke, ako je "
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 48",
+  "article": "čl. 83",
+  "paragraph": 2,
+  "old": "utvrđivanje se vrši priznavanjem očinstva ili materinstva ili sudskom odlukom",
+  "new": "priznanje materinstva i očinstva iz člana 12. stav 1. tačka 3) Zakona vrši se priznanjem roditelja putem priznanja očinstva ili materinstva ili sudskom odlukom",
+  "inserts": [
+   "priznanje materinstva i očinstva iz člana 12. stav 1. tačka 3) Zakona vrši se priznanjem roditelja putem priznanja očinstva ili materinstva ili sudskom odlukom"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 48",
+  "article": "čl. 83",
+  "after": 2,
+  "expect": "Ako se očinstvo ili materinstvo ne može ",
+  "text": "Priznanje očinstva i materinstva koje je izvršeno pred organom starateljstva, sudom ili notarom ili u testamentu, u skladu s odredbama čl. 56. do 71. Porodičnog zakona, upisuje se u matičnu knjigu rođenih djeteta na osnovu akata tih organa kojima je utvrđeno priznanje očinstva ili materinstva. Ako je matičar te akte primio prije zaključivanja osnovnog upisa lično ime oca, odnosno majke djeteta upisuje se u odgovarajuće rubrike osnovnog upisa, a u rubrici 'Napomena' navodi se naziv organa koji je utvrdio priznanje očinstva ili materinstva, naziv, broj i datum tog akta, a ako je matičar te akte primio poslije zaključenog osnovnog upisa, upis priznanja očinstva i materinstva vrši se u rubriku 'Naknadni upisi i zabilješke'."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 48",
+  "article": "čl. 83",
+  "after": 3,
+  "expect": "Priznanje očinstva i materinstva koje je",
+  "text": "Ako se priznanje očinstva i materinstva vrši pred nadležnim matičarom u skladu s odgovarajućim odredbama čl. 56. do 71. Porodičnog zakona, koje se odnose na priznanje pred matičarom, u tom slučaju nakon provedenog postupka i utvrđenih činjenica predviđenih u tim zakonskim odredbama za priznavanje materinstva (zapisnik o priznanju materinstva i dokazi iz člana 60. Porodičnog zakona), a za priznanje očinstva (zapisnik o priznavanju očinstva i odgovarajući dokazi iz čl. 62. do 65. Porodičnog zakona), matična služba općine i grada na osnovu zapisnika o priznanju i ostalih dokaza upisuje priznanje očinstva i materinstva u matičnu knjigu rođenih djeteta, bez donošenja posebnog rješenja, ako je priznanje izvršeno prije zaključivanja osnovnog upisa, a u rubrici 'Napomena' upisuje se zapisnik o priznanju očinstva ili materinstva i broj i datum zapisnika na osnovu kojeg je izvršen upis u matičnu knjigu rođenih."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 48",
+  "article": "čl. 83",
+  "after": 4,
+  "expect": "Ako se priznanje očinstva i materinstva ",
+  "text": "Ako je priznanje očinstva ili materinstva pred matičarom izvršeno poslije zaključenog osnovnog upisa u matičnoj knjizi rođenih djetata, u tom slučaju nakon sastavljanja zapisnika o priznanju materinstva ili očinstva i pribavljanja drugih dokaza iz stava 4. ove tačke, matična služba općine i grada na zahtjev stranke donosi rješenje o naknadnom upisu priznanja očinstva i materinstva u matičnu knjigu rođenih koje se upisuje u rubriku 'Naknadni upisi i zabilješke' i navode podaci o rješenju, što je u skladu s odredbom člana 39a. stav 2. i člana 42. Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 49",
+  "article": "čl. 86",
+  "paragraph": 1,
+  "old": "a) činjenica \"priznavanje materinstva i očinstva\" upisuje se na osnovu rješenja koje donosi općinska i gradska služba za matične knjige. Rješenje se donosi na osnovu akata koji se donose u skladu sa čl. 56. do 71. Porodičnog zakona, a to su sljedeći akti:\n- izjava o priznanju data na zapisnik pred matičarem,\n- zapisnik o priznanju koje je dato pred organom starateljstva ili sudom ili notarom,\n- priznanje upisano u testamentu (dokaz testament);",
+  "new": "a) činjenica 'priznavanje materinstva i očinstva' upisuje se u matičnu knjigu rođenih na način utvrđen u tački 83. st.: 3., 4. i 5. ovog uputstva;",
+  "inserts": [
+   "a) činjenica 'priznavanje materinstva i očinstva' upisuje se u matičnu knjigu rođenih na način utvrđen u tački 83. st.: 3., 4. i 5. ovog uputstva"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 49",
+  "article": "čl. 86",
+  "paragraph": 1,
+  "old": "g) na osnovu pravosnažnog rješenja Federalnog ministarstva i rješenja Ministarstva civilnih poslova Bosne i Hercegovine, u matičnu knjigu rođenih upisuje se činjenica o prestanku državljanstva Bosne i Hercegovine i državljanstva Federacije.",
+  "new": "g) na osnovu pravosnažnog rješenja Federalnog ministarstva i rješenja Ministarstva civilnih poslova Bosne i Hercegovine, u matičnu knjigu rođenih upisuje se činjenica o prestanku državljanstva Bosne i Hercegovine i državljanstva Federacije;\nh) na osnovu rješenja nadležne matične službe općine i grada koje se donosi na zahtjev roditelja i izjave roditelja djeteta date na zapisnik kod matičara za određivanje novog ličnog imena djeteta nakon priznavanja očinstva ili utvrđivanja ili osporavanja očinstva ili materinstva, koje se vrši prema članu 10. Zakona o ličnom imenu, vrši se upis novog ličnog imena djeteta u matičnu knjigu rođenih koje je određeno tim rješenjem.",
+  "inserts": [
+   "h) na osnovu rješenja nadležne matične službe općine i grada koje se donosi na zahtjev roditelja i izjave roditelja djeteta date na zapisnik kod matičara za određivanje novog ličnog imena djeteta nakon priznavanja očinstva ili utvrđivanja ili osporavanja očinstva ili materinstva, koje se vrši prema članu 10. Zakona o ličnom imenu, vrši se upis novog ličnog imena djeteta u matičnu knjigu rođenih koje je određeno tim rješenjem."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 50",
+  "article": "čl. 88",
+  "expect": "Ako nakon prestanka braka, osim prestank",
+  "paragraphs": [
+   "Ako nakon prestanka braka bračni partner uzima prezime koje je imao prije sklapanja braka, u tom slučaju upis ranijeg prezimena u matičnu knjigu rođenih tog lica vrši se u postupku naknadnog upisa prema članu 42. Zakona, a u skladu s uvjetima koji su za ta pitanja utvrđeni u Zakonu o ličnom imenu, kako je predviđeno u članu 25. stav 4. Zakona.",
+   "Upis ranijeg prezimena u matičnu knjigu rođenih, prema stavu 1. ove tačke, vrši se na osnovu rješenja koje se donosi u postupku naknadnog upisa prema članu 42. Zakona koje se donosi po zahtjevu stranke. Dokaz za uzimanje ranijeg prezimena predstavlja izjava stranke o uzimanju ranijeg prezimena koju daje na zapisnik kod matičara prema Zakonu o upravnom postupku, a onda se donosi odgovarajuće rješenje. Taj zahtjev stranka može podnijeti u roku od šest mjeseci od dana prestanka braka, a po isteku tog roka, uzimanje ranijeg prezimena može se vršiti u postupku promjene prezimena koje na zahtjev stranke rješava i rješenje donosi nadležno kantonalno ministarstvo u skladu s odredbama Zakona o ličnom imenu.",
+   "Na osnovu pravosnažnog rješenja matične službe i rješenja kantonalnog ministarstva iz stava 2. ove tačke upis ranijeg prezimena u matičnu knjigu rođenih vrši se u rubriku 'Naknadni upisi i zabilješke'."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 51",
+  "article": "čl. 89a",
+  "paragraph": 2,
+  "old": "ige koja je izvršila upis tog lica u matičnu knjigu rođenih.",
+  "new": "ige koja je izvršila upis tog lica u matičnu knjigu rođenih. To rješenje se donosi nakon što se utvrde podaci i činjenice koje nedostaju u rješenju, odnosno odluci kojom je odlučeno o sticanju državljanstva, a vrši se dokazima iz tačke 25. ovog uputstva.",
+  "inserts": [
+   "To rješenje se donosi nakon što se utvrde podaci i činjenice koje nedostaju u rješenju, odnosno odluci kojom je odlučeno o sticanju državljanstva, a vrši se dokazima iz tačke 25. ovog uputstva."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 52",
+  "article": "čl. 90",
+  "paragraph": 1,
+  "old": "čije je rođenje upisano",
+  "new": "čije je državljanstvo upisano",
+  "inserts": [
+   "državljanstvo"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 53",
+  "article": "čl. 95",
+  "paragraph": 1,
+  "old": "skladu sa Zakonom o državljanstvu Federacije.",
+  "new": "skladu sa Zakonom o državljanstvu Federacije što se odnosi na lica utvrđena u članu 44. stav 1. Pravilnika o državljanstvu, s tim što se državljanstvo Federacije za lica iz člana 6. tog pravilnika upisuje u matičnu knjigu državljana (Obrazac broj 2).",
+  "inserts": [
+   "što se odnosi na lica utvrđena u članu 44. stav 1. Pravilnika o državljanstvu, s tim što se državljanstvo Federacije za lica iz člana 6. tog pravilnika upisuje u matičnu knjigu državljana (Obrazac broj 2)"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 53",
+  "article": "čl. 95",
+  "paragraph": 2,
+  "expect": "Upis državljanstva Federacije u tu knjig",
+  "text": "Upis državljanstva Federacije u matičnu knjigu državljana (Obrazac broj 2B) vrši se na osnovu pravosnažnog rješenja Federalnog ministarstva, a upis državljanstva Federacije za lica iz člana 6. Pravilnika o državljanstvu (Obrazac broj 2) vrši se na osnovu pravosnažnog rješenja organa određenog tim pravilnikom."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 54",
+  "article": "čl. 99",
+  "paragraph": 1,
+  "expect": "Podatke o prestanku državljanstva Federa",
+  "text": "Podatke o prestanku državljanstva Federacije, zbog sticanja državljanstva Republike Srpske na osnovu rješenja nadležnog organa Republike Srpske o promjeni entitetskog državljanstva, matičar upisuje u rubriku 'Naknadni upisi i zabilješke' matične knjige rođenih tog lica, a ako je činjenica državljanstva Federacije tog lica upisana u matičnu knjigu državljana iz člana 21. Zakona, u tom slučaju promjena entitetskog državljanstva upisuje se u matičnu knjigu državljana u koju je upisano to lice u rubriku 'Naknadni upisi i zabilješke' radi evidentiranja državljanstva Republike Srpske i prestanka državljanstva Federacije."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 55",
+  "article": "čl. 100",
+  "after": 1,
+  "expect": "Podaci o sklapanju braka utvrđeni u član",
+  "text": "Upis podataka o sklapanju braka u matičnu knjigu vjenčanih vrši se na osnovu istovremenog korištenja Prijave (zahtjeva) za upis vjenčanja u matičnu knjigu vjenčanih (Obrazac broj 14B) i Prijave za sklapanje braka predviđene Porodičnim zakonom i sa potrebnom dokumentacijom. Upis podataka u Prijavu za upis vjenčanja u matičnu knjigu vjenčanih vrši se prije dana određenog za sklapanje braka, koju popunjavaju budući bračni partneri u prisustvu matičara. Upis podataka u matičnu knjigu vjenčanih se vrši na dan sklapanja braka."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 55",
+  "article": "čl. 100",
+  "after": 2,
+  "expect": "Upis podataka o sklapanju braka u matičn",
+  "text": "Matičar koji sklapa brak vrši i upis podataka u matičnu knjigu vjenčanih i ima punu odgovornost za zakonito sklapanje braka i tačnost podataka upisanih u matičnu knjigu vjenčanih."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 55",
+  "article": "čl. 100",
+  "after": 3,
+  "expect": "Matičar koji sklapa brak vrši i upis pod",
+  "text": "Kada se bračni partneri, svjedoci i druga lica potpišu u matičnu knjigu vjenčanih, matičar je dužan odmah bračnim partnerima izdati izvod iz matične knjige vjenčanih (Obrazac broj 7) i Vjenčani list (Obrazac broj 12)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 55",
+  "article": "čl. 100",
+  "after": 4,
+  "expect": "Kada se bračni partneri, svjedoci i drug",
+  "text": "Sve radnje iz ove tačke obavlja isti matičar ovlašten za sklapanje braka."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 55",
+  "article": "čl. 100",
+  "after": 5,
+  "expect": "Sve radnje iz ove tačke obavlja isti mat",
+  "text": "Matičar koji je izvršio upis sklapanja braka u matičnu knjigu vjenčanih dužan je odmah, a najkasnije u roku od tri dana od dana upisa sklapanja braka, upisati činjenicu sklapanja braka i u matičnu knjigu rođenih bračnih partnera, ako vodi te matične knjige, a ako ne vodi te matične knjige, u tom slučaju taj matičar treba obavezno pismeno obavijestiti matičara koji vodi te matične knjige, koji je dužan sklapanje braka upisati u matičnu knjigu rođenih u rubriku 'Naknadni upisi i zabilješke'."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 55",
+  "article": "čl. 100",
+  "after": 6,
+  "expect": "Matičar koji je izvršio upis sklapanja b",
+  "text": "Ako lice poslije prestanka zaključenog braka sklapa novi brak, u tom slučaju matičar je dužan upoznati bračne partnere o načinu regulisanja njihovog prezimena iz prethodnog braka i tako spriječiti da se u matičnu knjigu vjenčanih upisuje prezime koje se više neće koristiti u pravnom saobraćaju ili da se upiše pogrešno prezime."
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 56",
+  "article": "čl. 103",
+  "expect": "Izjava bračnih partnera prilikom sklapan",
+  "paragraphs": [
+   "Prilikom upisa sklapanja braka u matičnu knjigu vjenčanih, kada se radi o rubrici 'Izjava bračnih partnera o njihovom prezimenu nakon sklapanja braka', upisuje se prezime koje su bračni partneri sporazumom odredili u postupku sklapanja braka prema odredbi člana 31. Porodičnog zakona i koje su upisali u Prijavi (zahtjevu) za upis vjenčanja u matičnu knjigu vjenčanih (Obrazac broj 14B) u rubriku 'Izjava bračnih partnera o njihovom prezimenu'."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 57",
+  "article": "čl. 111",
+  "paragraph": 1,
+  "old": "izvoda iz matične knjige umrlih",
+  "new": "izvoda iz matične knjige umrlih koji sadrži podatke o umrlom licu",
+  "inserts": [
+   "koji sadrži podatke o umrlom licu"
+  ]
+ },
+ {
+  "op": "set_title",
+  "by": "6/15 tač. 58",
+  "article": "čl. 112",
+  "field": "section",
+  "text": "3. Matična knjiga vjenčanih / d) Utvrđivanje postojanja braka",
+  "inserts": [
+   "d) Utvrđivanje postojanja braka"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 59",
+  "article": "čl. 112",
+  "paragraph": 1,
+  "old": "traži da se utvrdi",
+  "new": "traži da matična služba općine i grada utvrdi",
+  "inserts": [
+   "matična služba općine i grada"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 59",
+  "article": "čl. 112",
+  "paragraph": 1,
+  "old": "rođenih,",
+  "new": "rođenih niti u druge matične knjige,",
+  "inserts": [
+   "niti u druge matične knjige"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 59",
+  "article": "čl. 112",
+  "after": 1,
+  "expect": "Ako stranka traži da matična služba opći",
+  "text": "Po zahtjevu stranke iz stava 1. ove tačke, matična služba općine i grada donosi rješenje kojim zahtjev stranke može biti odbijen ili uvažen, što zavisi od podataka o braku koji su upisani u matične knjige iz stava 1. ove tačke."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 60",
+  "article": "čl. 113",
+  "paragraph": 1,
+  "old": "tač. 114.",
+  "new": "tač. 113a.",
+  "inserts": [
+   "113a."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 61",
+  "after": "čl. 113",
+  "article": {
+   "article": "čl. 113a",
+   "paragraphs": [
+    "Upis smrti lica u matičnu knjigu umrlih vrši se na osnovu zahtjeva lica iz člana 28. stav 1. Zakona koje prijavi smrt lica i to lice učestvuje kao stranka u postupku upisa.",
+    "Mjesna nadležnost matične službe općine i grada za upis smrti umrlog lica u matičnu knjigu umrlih utvrđuje se prema članu 27. Zakona i to:\na) određivanje nadležnosti za lica iz člana 27. stav 2. Zakona vrši se na sljedeći način:\n- za umrlo lice koje je imalo prijavljeno posljednje prebivalište - upis smrti tog lica u matičnu knjigu umrlih vrši matična služba općine i grada u mjestu u kojem je prijavljeno posljednje prebivalište umrlog lica;\n- ako umrlo lice nema prijavljeno prebivalište, u tom slučaju za upis smrti tog lica u matičnu knjigu umrlih nadležna je matična služba općine i grada u kojoj je bilo posljednje poznato boravište umrlog lica, što podrazumijeva prijavljeno boravište kod nadležnog kantonalnog ministarstva i boravište koje nije prijavljeno pa se ono utvrđuje odgovarajućim dokazima iz tačke 25. ovog uputstva, jer to boravište predstavlja faktičko privremeno mjesto njegovog življenja s obzirom na to da po zakonu nije obavezna prijava boravišta i primjenjuje se onda kada boravište nije prijavljeno kod nadležnog organa;\n- ako umrlo lice nema prijavljeno ni prebivalište niti se zna boravište, u tom slučaju za upis smrti tog lica u matičnu knjigu umrlih nadležna je matična služba općine i grada u mjestu sahrane tog lica u Federaciji;\nb) ako se radi o nađenom tijelu umrlog lica, a nije poznato gdje je smrt nastupila - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada gdje je tijelo umrlog lica nađeno (član 27. stav 3. Zakona);\nc) ako je činjenica smrti nastupila u saobraćajnom sredstvu u toku prijevoza ili je smrt nastupila zbog saobraćajne nezgode, u tom slučaju smrt tog lica upisuje se u matičnu knjigu umrlih općine ili grada koja se vodi za mjesto gdje se umrli sahranjuje (član 27. stav 4. Zakona);\nd) ako se lice koje je umrlo u Federaciji sahranjuje u inozemstvu ili u Republici Srpskoj ili u Brčko Distriktu BiH - činjenica smrti tog lica upisuje se u matičnu knjigu umrlih općine ili grada u kojoj je smrt nastupila (član 27. stav 5. Zakona).",
+    "Dokaz o posljednjem prijavljenom prebivalištu ili posljednjem prijavljenom boravištu umrlog lica predstavlja potvrda CIPS-a, a ukoliko stranka nije priložila tu potvrdu, u tom slučaju dokaz o prebivalištu ili boravištu po službenoj dužnosti pribavlja matičar od nadležnog kantonalnog ministarstva, a posljednje poznato boravište se utvrđuje dokazima iz tačke 25. ovog uputstva.",
+    "Upis smrti se vrši prema tački 114. ovog uputstva.",
+    "Kada matičar primi akt o smrti lica od organa i pravnih subjekata iz člana 28. st. 2. do 4. Zakona, u tom slučaju dužan je odmah po prijemu tog akta utvrditi mjesnu nadležnost prema st. 2. i 3. ove tačke, a onda nadležni matičar treba preduzeti odgovarajuće aktivnosti da se pronađu srodnici umrlog lica iz stava 1. tog člana Zakona ili druga lica iz te odredbe, radi njihovog učešća u postupku upisa smrti tog lica u matičnu knjigu umrlih, ukoliko se ti srodnici ili druga lica već nisu angažovali na upisu, a nakon toga se postupa prema stavu 1. ove tačke.",
+    "Ukoliko se ne mogu pronaći ni srodnici ni druga lica iz stava 1. člana 28. Zakona, u tom slučaju upis smrti umrlog lica u matičnu knjigu umrlih matičar vrši po službenoj dužnosti, a u rubrici 'Napomena' treba upisati zabilješku o načinu izvršenog upisa."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 62",
+  "article": "čl. 114",
+  "paragraph": 1,
+  "old": "članu 29. stav 1. Zakona",
+  "new": "članu 29. stav 1. Zakona i podataka iz prijave za upis u matičnu knjigu umrlih (Obrazac broj 14A) koju matičaru podnosi lice iz člana 28. stav 1. Zakona",
+  "inserts": [
+   "i podataka iz prijave za upis u matičnu knjigu umrlih (Obrazac broj 14A) koju matičaru podnosi lice iz člana 28. stav 1. Zakona"
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 62",
+  "article": "čl. 114",
+  "after": 1,
+  "expect": "Podaci o smrti lica utvrđeni u tački 1) ",
+  "text": "Matičar je dužan prije upisa podataka u matičnu knjigu umrlih utvrditi da li su svi podaci upisani u potvrdi o smrti koji se upisuju u matičnu knjigu umrlih tačni, pa ako se utvrdi da su upisani netačni podaci, u tom slučaju se moraju utvrditi tačni podaci, a nakon toga izvršiti upis podataka u matičnu knjigu umrlih. Ispravka podataka ne može se vršiti u odnosu na podatke o mjestu, vremenu i uzroku smrti, koji su upisani u potvrdi o smrti."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 63",
+  "article": "čl. 115",
+  "paragraph": 2,
+  "old": "upis podataka u odgovarajuće rubrike matične knjige umrlih izvršit će se",
+  "new": "upis ličnog imena tog lica izvršit će se u rubriku 'Naknadni upis i zabilješke'",
+  "inserts": [
+   "upis ličnog imena tog lica izvršit će se u rubriku 'Naknadni upis i zabilješke'"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 63",
+  "article": "čl. 115",
+  "paragraph": 2,
+  "old": "identiteta",
+  "new": "ličnog imena",
+  "inserts": [
+   "ličnog imena"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 64",
+  "article": "čl. 116",
+  "paragraph": 1,
+  "old": "upis činjenica u matičnu knjigu",
+  "new": "upis činjenica u matičnu knjigu umrlih",
+  "inserts": [
+   "umrlih"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 65",
+  "article": "čl. 123",
+  "paragraph": 1,
+  "old": "50. stav 2.",
+  "new": "50a.",
+  "inserts": [
+   "50a."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 65",
+  "article": "čl. 123",
+  "paragraph": 1,
+  "old": "koje je vezano za lično ime umrlog lica.",
+  "new": "koje je vezano za lično ime umrlog lica ili drugom na zakonu zasnovanom pravnom interesu kako je utvrđeno u članu 50a. stav 3. Zakona.",
+  "inserts": [
+   "ili drugom na zakonu zasnovanom pravnom interesu kako je utvrđeno u članu 50a. stav 3. Zakona"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 66",
+  "article": "čl. 125",
+  "paragraph": 1,
+  "old": " nakon što nadležna matična služba općine i grada primi izvod inozemnog organa, a onda postupa",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 66",
+  "article": "čl. 125",
+  "paragraph": 1,
+  "old": "126. do 138.",
+  "new": "125a. do 138a.",
+  "inserts": [
+   "125a.",
+   "138a."
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 67",
+  "after": "čl. 125",
+  "article": {
+   "article": "čl. 125a",
+   "paragraphs": [
+    "Upis činjenice rođenja, sklapanja braka ili smrti, na osnovu izvoda iz tačke 125. ovog uputstva, u matične knjige u Federaciji vrši se na pismeni zahtjev stranke i izvoda iz matične knjige inozemnog organa koji je stranka dužna priložiti uz zahtjev, kako je utvrđeno u članu 55. stav 1. Zakona.",
+    "Zahtjevi iz stava 1. ove tačke podnose se na obrascima br.: 2, 3. 4. i 5., koji se nalaze u prilogu ovog uputstva i čine njegov sastavni dio.",
+    "Odredbe st. 1. i 2. ove tačke ne primjenjuju se na upis činjenice rođenja, sklapanja braka ili smrti ili konstatacije za te činjenice na osnovu izvoda iz matične knjige koje dostavlja nadležni organ druge države, prema međunarodnom ugovoru koji je zaključila Bosna i Hercegovina sa drugom državom o pravnoj pomoći u građanskim stvarima koji sadrži i obavezu međusobnog dostavljanja izvoda iz matičnih knjiga, već se u tim slučajevima upis podataka u matičnu knjigu vrši prema tački 134. stav 5. ovog uputstva."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 68",
+  "article": "čl. 126",
+  "paragraph": 1,
+  "expect": "Izvodi iz tačke 125. ovog uputstva moraj",
+  "text": "Izvodi iz tačke 125. ovog uputstva moraju biti prevedeni od sudskog tumača na jedan od službenih jezika i pisama Federacije ako nisu izdati na obrascima propisanim Bečkom konvencijom iz tačke 135. stav 1. podtačka a) ovog uputstva i obrascima koji su utvrđeni u Pariskoj konvenciji o izdavanju izvjesnih izvoda iz matičnih knjiga namijenjenih inozemstvu od 27. septembra 1956. godine u Parizu (\"Službeni list SFRJ - Međunarodni ugovori i drugi sporazumi\", broj 9/67), koja važi za države koje nisu potpisale navedenu Bečku konvenciju."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "6/15 tač. 68",
+  "article": "čl. 126",
+  "paragraph": 2,
+  "expect": "Upis ličnog imena u matičnu knjigu rođen",
+  "text": "Ako se utvrdi da u izvodu matične knjige rođenih, matične knjige vjenčanih i matične knjige umrlih inozemnog organa koji je izdat na nacionalnom obrascu nema podataka o roditeljima djeteta ili o bračnom partneru ili o bračnom stanju ili drugih podataka (npr. datum rođenja, država i mjesto rođenja) koji se upisuju u matičnu knjigu, u tom slučaju prije upisa podataka u matičnu knjigu moraju se utvrditi ti podaci, što se vrši na pismeni zahtjev stranke kako je utvrđeno u članu 55. stav 2. Zakona. Stranka je dužna u zahtjevu navesti podatke koje treba utvrditi i priložiti odgovarajuće dokaze kojima se mogu ti podaci utvrditi. U tom postupku koriste se dokazi iz tačke 25. ovog uputstva i drugi dokazi koje pribavi stranka, s tim da se može tražiti da stranka pribavi internacionalni izvod iz matične knjige inozemnog organa, što se vrši na način predviđen u tački 136. stav 4. ovog uputstva, ako taj izvod sadrži podatke za činjenice koje treba utvrditi."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 68",
+  "article": "čl. 126",
+  "after": 2,
+  "expect": "Ako se utvrdi da u izvodu matične knjige",
+  "text": "Nakon provedenog postupka i utvrđenog činjeničnog stanja matična služba općine i grada donosi rješenje koje sadrži podatke koje treba upisati u matičnu knjigu. Rješenje donosi matična služba općine i grada koja je, prema članu 54. Zakona, nadležna za upis tih podataka u matičnu knjigu. Ako se rješenje donese prije zaključenja osnovnog upisa, upis podataka se vrši u rubrike osnovnog upisa, a u rubrici 'Napomena' navodi se rješenje na osnovu kojeg su podaci upisani, a ako se rješenje donose poslije zaključenja osnovnog upisa, podaci se upisuju u rubriku 'Naknadni upisi i zabilješke'.",
+  "renumber": [
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    5
+   ]
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 69",
+  "article": "čl. 134",
+  "expect": "Kada se podaci o roditeljima, bračnom pa",
+  "paragraphs": [
+   "Zahtjev za upis rođenja, sklapanje braka ili smrti u matične knjige u Federaciji, državljani Bosne i Hercegovine i Federacije koji se nalaze u inozemstvu mogu podnijeti putem diplomatsko-konzularnog predstavništva Bosne i Hercegovine u inozemstvu (u daljnjem tekstu: DKP BiH) ili neposredno nadležnoj matičnoj službi općine i grada u Federaciji.",
+   "Zahtjev se podnosi na obrascu utvrđenom u tački 125a. stav 2. ovog uputstva i prilaže izvod iz matične knjige inozemnog organa i drugi potrebni dokazi.",
+   "Radi pravilnog i efikasnog upisa rođenja ili sklapanja braka ili smrti u odgovarajuću matičnu knjigu u Federaciji u slučajevima kada se stranka nalazi u inozemstvu, potrebno je da odredi punomoćnika u Federaciji koji bi neposredno učestvovao u postupku upisa navedenih činjenica u matičnu knjigu i pribavljao dokaze potrebne za upis za koje se utvrdi da nedostaju. Punomoć treba biti potpisana punim imenom i prezimenom stranke i upisan JMB ili broj pasoša ili lične karte i potrebno je da bude ovjerena na način utvrđen u tački 135. stav 2. ovog uputstva.",
+   "Radi pravilnog i lakšeg podnošenja zahtjeva za upis činjenica iz stava 1. ove tačke u matične knjige i rješavanje tih zahtjeva, stranke mogu da koriste adrese i brojeve telefona matičnih službi općine i grada u Federaciji, kao i adrese i brojeve telefona DKP-a BiH u inozemstvu koji se nalaze u prilogu ovog uputstva (Prilog broj 1 i Prilog broj 2). Time su stvorene mogućnosti da stranke neposredno telefonom ili pismeno kod nadležnog organa zatraže i dobiju potrebne informacije u vezi s procedurom upisa i dokumentacije potrebne za upis činjenice rođenja, sklapanja braka ili smrti u matične knjige u Federaciji.",
+   "Kada postoji međunarodni ugovor zaključen između Bosne i Hercegovine i druge države o pravnoj pomoći u građanskim stvarima kojim je utvrđena i obaveza međusobnog izdavanja i dostavljanja izvoda iz matičnih knjiga, u tim slučajevima matičar je dužan nakon izvršenog upisa činjenice u matičnu knjigu izvod iz matične knjige dostaviti inozemnom organu na način regulisan u tom ugovoru. Kada matična služba općine i grada primi izvod iz matične knjige inozemnog organa koji se odnosi na činjenicu rođenja, sklapanje braka ili smrti koji je dostavljen na način predviđen tim ugovorom putem Ministarstva vanjskih poslova Bosne i Hercegovine, dužna je, u skladu sa članom 54. Zakona, utvrditi da li je nadležna za upis podataka u matičnu knjigu, a onda po službenoj dužnosti treba izvršiti upis podataka u odgovarajuću matičnu knjigu za lice za koje se izvod inozemnog organa odnosi. Ako je taj upis izvršen u okviru osnovnog upisa, u rubrici 'Napomena' treba upisati naziv inozemnog organa na osnovu čijeg je akta upis izvršen i konstataciju načina upoznavanja stranke o izvršenom upisu, a ako je upis izvršen u okviru naknadnog upisa, te podatke treba upisati u rubriku 'Naknadni upisi i zabilješke'. Nakon izvršenog upisa u matičnu knjigu, matičar je dužan upoznati stranku o izvršenom upisu, što se vrši na način predviđen u odredbi tačke 61. stav 2. ovog uputstva.",
+   "Kada se radi o upisu činjenica za strane državljane u matičnu knjigu prema članu 45. stav 1. Zakona, u tim slučajevima matičar je dužan nakon izvršenog upisa određene činjenice u matičnu knjigu izvod iz matične knjige po službenoj dužnosti dostaviti nadležnom inozemnom organu u skladu sa bilateralnim ugovorom o pravnoj pomoći u građanskim stvarima koji je zaključila Bosna i Hercegovina. Izvod se dostavlja putem Ministarstva vanjskih poslova Bosne i Hercegovine kako je utvrđeno u članu 45. stav 2. Zakona."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 70",
+  "article": "čl. 135",
+  "expect": "U odnosu na izvode iz matičnih knjiga in",
+  "paragraphs": [
+   "Prije upisa podataka u matičnu knjigu na osnovu izvoda inozemnog organa iz tačke 125. ovog uputstva, matičar je dužan utvrditi da li je taj izvod legalizovan na propisan način, što se vrši prema sljedećim propisima i to:\na) ako je izvod iz matične knjige inozemnog oragana izdala država koja je potpisinica Konvencije o izdavanju izvoda iz matičnih knjiga na više jezika - sačinjena u Beču 8. septembra 1976. godine (\"Službeni list SFRJ - Međunarodni ugovori\", broj 8/91) na obrascima utvrđenim u toj konvenciji i obrascima A, B i C Pariske konvencije iz tačke 126. stav 1. ovog uputstva, nije potrebna dodatna ovjera tih izvoda, već se uzimaju kao pravno valjani i primjenjuju se za upis podataka u matične knjige u Federaciji;\nb) ako je izvod iz matične knjige inozemnog organa izdala država koja je potpisnica Konvencije o ukidanju potrebne legalizacije stranih isprava - Hag, 5. oktobar 1961. godine (\"Službeni list SFRJ - Dodatak\", broj 10/62 i \"Službeni list SFRJ - Međunarodni ugovori\", broj 10/62), legalizacija tog izvoda se vrši potvrdom - Apostille utvrđenom u prilogu te konvencije, koju daje nadležni organ države koja je izdala izvod iz matične knjige i druga ovjera nije potrebna ako to pitanje nije drugačije regulisano međunarodnim ugovorom zaključenim između Bosne i Hercegovine i države koja je izdala taj izvod iz matične knjige, a u tom slučaju se primjenjuje taj ugovor;\nc) ako je izvod iz matične knjige inozemnog organa izdala država koja nije potpisnica Haške konvencije i sa kojom Bosna i Hercegovina nije zaključila međunarodni ugovor o priznavanju važnosti javnih isprava - izvod iz matične knjige važi ako sadrži sve elemente propisane odgovarajućim međunarodnim konvencijama i pod uvjetom reciprociteta, čije postojanje utvrđuje Ministarstvo pravde BiH nakon pribavljanja mišljenja Ministarstva vanjskih poslova Bosne i Hercegovine kako je utvrđeno u članu 9. stav 2. Zakona o važenju javnih isprava u Bosni i Hercegovini (\"Službeni glasnik BiH\", broj 23/04);\nd) ako je izvod iz matične knjige inozemnog organa izdala država sa kojom je Bosna i Hercegovina zaključila međunarodni ugovor o priznanju javnih isprava - legalizacija tog izvoda vrši se prema uvjetima koji su utvrđeni u tom ugovoru, kako je utvrđeno u članu 9. stav 1. Zakona o važenju javnih isprava u Bosni i Hercegovini.",
+   "Punomoć koju stranka izdaje u inozemstvu radi korištenja u postupku upisa podataka u matične knjige iz tačke 125. ovog uputstva u Federaciji može biti legalizovana putem ovjere u DKP-ima BiH u inozemstvu ili kod notara u inozemstvu, a ako ne postoji mogućnost da se ovjera izvrši kod tih organa, onda ovjeru punomoći treba izvršiti na jedan od načina predviđenih u podtački b) ili c) ili d) stava 1. ove tačke koji je moguć u državi u kojoj stranka živi. Stranka može tu punomoć dostaviti zajedno sa zahtjevom za upis podataka u matičnu knjigu ili neposredno punomoćniku."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 71",
+  "article": "čl. 136",
+  "expect": "Upis ličnog imena djeteta u matičnu knji",
+  "paragraphs": [
+   "Upis ličnog imena djeteta u matičnu knjigu rođenih na osnovu izvoda iz matične knjige rođenih inozemnog organa vrši se dosljedno kako piše u tom izvodu, kako je utvrđeno u članu 56. stav 1. Zakona.",
+   "Kad se izvrši upis imena i prezimena djeteta u matičnu knjigu rođenih prema stavu 1. ove tačke, onda stranka stiče pravo da podnese zahtjev i traži da se u ime ili prezime upišu odgovarajuća slova koja postoje u službenom jeziku i pismu Federacije, a ta slova nisu sadržana u izvodu iz matične knjige rođenih inozemnog organa. U tom slučaju se može vršiti promjena samo u odnosu na slova koja postoje u našem jeziku, a nisu sadržana u ličnom imenu koje je upisano u izvodu matične knjige rođenih inozemnog organa, pa se postupa prema članu 56. stav 2. Zakona.",
+   "Zahtjev se podnosi nadležnom kantonalnom ministarstvu koji se rješava prema Zakonu o ličnom imenu. Kada to rješenje postane pravosnažno, dostavlja se nadležnom matičaru koji je dužan utvrđeno lično ime upisati u matičnu knjigu rođenih u kojoj je upisano to lice, što se vrši u rubriku 'Naknadni upisi i zabilješke'.",
+   "Ako u izvodu matične knjige rođenih inozemnog organa koji je izdat na nacionalnom obrascu nije upisano mjesto i država rođenja djeteta ili drugi podaci, u tom slučaju za utvrđivanje tih činjenica treba tražiti da stranka dostavi izvod iz matične knjige rođenih inozemnog organa na internacionalnom obrascu koji je utvrđen u Bečkoj konvenciji, ako je ta država potpisnica te konvencije, a ako nije potpisnica te konvencije, onda treba izvod iz matične knjige rođenih izdat na obrascu A Pariske konvencije, ako je država potpisnica te konvencije, ukoliko ti izvodi sadrže podatke koji su potrebni za upis u matičnu knjigu rođenih."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 72",
+  "article": "čl. 137",
+  "paragraph": 2,
+  "old": "dobije odgovor, postupa prema datom odgovoru.",
+  "new": "dobije odgovor, postupa prema datom odgovoru, a ukoliko jedan ili oba roditelja ne žele dati saglasnost ili ne žele ili neće da daju nikakvu izjavu, u tom slučaju matičar treba da sastavi službenu zabilješku u kojoj će navesti ime i prezime roditelja i sadržaj date izjave, odnosno konstataciju da ne žele ili neće da daju nikakve izjave. Ako nije data saglasnost, upis ličnog imena se vrši prema stavu 1. ove tačke.",
+  "inserts": [
+   "a ukoliko jedan ili oba roditelja ne žele dati saglasnost ili ne žele ili neće da daju nikakvu izjavu, u tom slučaju matičar treba da sastavi službenu zabilješku u kojoj će navesti ime i prezime roditelja i sadržaj date izjave, odnosno konstataciju da ne žele ili neće da daju nikakve izjave. Ako nije data saglasnost, upis ličnog imena se vrši prema stavu 1. ove tačke"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 73",
+  "article": "čl. 138",
+  "paragraph": 1,
+  "old": "drugih inozemnih organa",
+  "new": "odluke drugog inozemnog organa koje su u državi u kojoj su donesene izjednačene sa sudskom odlukom",
+  "inserts": [
+   "odluke drugog inozemnog organa koje su u državi u kojoj su donesene izjednačene sa sudskom odlukom"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 73",
+  "article": "čl. 138",
+  "paragraph": 1,
+  "old": " ili Federacije za ta pitanja, kako je utvrđeno u Ustavu Federacije BiH",
+  "new": ""
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 73",
+  "article": "čl. 138",
+  "after": 1,
+  "expect": "Odluke inozemnih sudova u bračnim pitanj",
+  "text": "Upis podataka iz stava 1. ove tačke u matične knjige vrši se nakon što rješenje nadležnog suda u Federaciji, odnosno Bosni i Hercegovini o priznanju odluke inozemnog suda postane pravosnažno.",
+  "renumber": [
+   [
+    2,
+    3
+   ]
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 74",
+  "after": "čl. 138",
+  "article": {
+   "article": "čl. 138a",
+   "paragraphs": [
+    "Ako je licu rođenom u Bosni i Hercegovini prestalo državljanstvo BiH i FBiH, a bilo je upisano u matičnu knjigu u Federaciji, može se na njegov pismeni zahtjev izvršiti ispravka ili konstatacija određene činjenice ili podatka u matičnoj knjizi na osnovu isprave inozemnog organa, koja treba biti legalizovana prema tački 135. ovog uputstva. Upis ispravke, odnosno konstatacije u matičnu knjigu vrši se u rubriku 'Naknadni upisi i zabilješke' na osnovu rješenja koja donosi matična služba općine i grada koja vodi matičnu knjigu tog lica na koju se odnosi zahtjev za ispravku, odnosno konstataciju određenog podatka."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 75",
+  "article": "čl. 144",
+  "paragraph": 1,
+  "old": "145. do 149.",
+  "new": "145. do 149a.",
+  "inserts": [
+   "149a"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 76",
+  "article": "čl. 148",
+  "paragraph": 1,
+  "old": "broj 68/12",
+  "new": "br. 68/12 i 59/13",
+  "inserts": [
+   "br. 68/12 i 59/13"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 77",
+  "after": "čl. 149",
+  "article": {
+   "article": "čl. 149a",
+   "paragraphs": [
+    "Kada budući bračni partneri, u skladu sa Porodičnim zakonom, pismeno zatraže da se svečani čin sklapanja braka izvrši van prostorija općine i grada koje su namijenjene za sklapanje braka, iznošenje matične knjige vjenčanih iz službenih prostorija općine ili grada može se vršiti samo na osnovu odobrenja koje, na prijedlog matičara, donosi rukovodilac matične službe općine i grada. Odobrenje se izdaje u obliku rješenja koje sadrži lične podatke budućih bračnih partnera, mjesto i vrijeme sklapanja braka i razlog davanja odobrenja. Ako se istoga dana zakazuju dva ili više vjenčanja van službenih prostorija općine i grada, u tom slučaju se jednim rješenjem može dati traženo odobrenje za sva ta vjenčanja.",
+    "Odobrenje se može izdati kada postoje opravdani ili drugi razlozi. U opravdane razloge spadaju slučajevi kada se jedan budući bračni partner nalazi na liječenju u bolnici ili je nepokretan kod kuće ili je smješten u domu ili se nalazi na izdržavanju kazne zatvora ili drugi opravdani slučaj, u tim slučajevima se sklapanje braka vrši bez naplate naknade.",
+    "Ako se sklapanje braka vrši van službenih prostorija općine i grada prema članu 22. stav 3. Porodičnog zakona, a to znači kada ne postoje opravdani razlozi koje predlože budući bračni partneri a odobri rukovodilac matične službe općine i grada, na prijedlog matičara, u tom slučaju bračni partneri su dužni platiti naknadu čiju visinu utvrđuje nadležni organ općine i grada, što se vrši u skladu s odredbom člana 22. Porodičnog zakona.",
+    "Matičar koji vrši sklapanje braka može matičnu knjigu vjenčanih iznijeti iz službenih prostorija općine i grada na dan predviđen za sklapanje braka i u roku od dva sata po završetku sklapanja braka matičnu knjigu vjenčanih vratiti u prostorije općine i grada u kojima se čuva. U tom periodu matična knjiga se mora nositi u posebnoj tašni.",
+    "U periodu iz stava 4. ove tačke matičar je dužan preduzeti mjere da matična knjiga vjenčanih ne dođe u posjed neovlaštenih lica, da se ne ošteti ili izgubi i s tim ciljem ima obavezu preduzimati mjere zaštite utvrđene Zakonom o zaštiti ličnih podataka (\"Službeni glasnik BiH\", br. 49/06, 76/11 i 89/11).",
+    "Matična služba općine i grada je dužna voditi evidenciju o iznošenju matične knjige vjenčanih van službenih prostorija u uvjetima iz stava 1. ove tačke. Evidencija se vodi u vidu knjige koja sadrži: lične podatke bračnih partnera, dan, vrijeme i mjesto sklapanja braka, broj i datum rješenja o odobravanju iznošenja matične knjige vjenčanih van prostorija općine i grada i ime i prezime matičara i njegov puni potpis koji je nosio matičnu knjigu vjenčanih, odnosno sklopio brak."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 78",
+  "article": "čl. 151",
+  "after": 2,
+  "expect": "Pod užom i širom porodicom iz člana 64. ",
+  "text": "Utvrđivanje identiteta lica iz st. 1. i 2. ove tačke, koje traži izvod ili uvjerenje iz matičnih knjiga, vrši se na način utvrđen u tački 33. ovog uputstva. Ako izvod traži punomoćnik stranke, u tom slučaju matičar je dužan utvrditi da li je punomoć izdata prema odredbama Zakona o upravnom postupku koje se odnose na punomoć i otklanjanje eventualnih nedostataka izvršiti na način utvrđen u tim zakonskim odredbama. Potpis stranke na punomoći mora biti izvršen punim imenom i prezimenom i upisan JMB."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 78",
+  "article": "čl. 151",
+  "after": 3,
+  "expect": "Utvrđivanje identiteta lica iz st. 1. i ",
+  "text": "Prema članu 68. Zakona, zahtjev za izdavanje izvoda i uvjerenja o činjenicama iz matičnih knjiga, pored lica iz stava 1. ove tačke, mogu podnijeti i organi uprave i drugi državni organi (sud, tužilaštvo i drugi državni organi Bosne i Hercegovine, odnosno Federacije) kada su po zakonu ovlašteni za rješavanje određenih službenih pitanja u kojima su potrebni podaci iz matičnih knjiga. Zahtjev se podnosi matičnoj službi općine ili grada u mjestu sjedišta organa uprave i drugog državnog organa, bez obzira na to koja matična služba općine i grada na teritoriji Federacije vodi matičnu knjigu lica za koje se traži izvod ili uvjerenje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 78",
+  "article": "čl. 151",
+  "after": 4,
+  "expect": "Prema članu 68. Zakona, zahtjev za izdav",
+  "text": "Ako matična služba općine ili grada iz stava 4. ove tačke utvrdi da ne vodi matičnu knjigu za lice za koje se traži izvod ili uvjerenje, u tom slučaju ta matična služba izvod ili uvjerenje izdaje putem Centralnog matičnog registra u Federalnom ministarstvu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 78",
+  "article": "čl. 151",
+  "after": 5,
+  "expect": "Ako matična služba općine ili grada iz s",
+  "text": "Odredba st. 3. i 4. ove tačke primjenjuje se i za izdavanje izvoda i uvjerenja iz matičnih knjiga na zahtjeve inozemnih državnih organa koji diplomatskim putem traže izvod ili uvjerenje za određeno lice, s tim što se u ovom slučaju izvod ili uvjerenje može izdati samo ako je to pitanje regulisano međunarodnim ugovorom između Bosne i Hercegovine i države čiji organ traži izvod ili uvjerenje. Dostava tog izvoda ili uvjerenja inozemnom organu vrši se putem Ministarstva vanjskih poslova Bosne i Hercegovine."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 79",
+  "article": "čl. 152",
+  "paragraph": 2,
+  "old": "oni podaci iz matične knjige koje stranka traži.",
+  "new": "oni podaci iz matične knjige koje stranka traži što se vrši na Obrascu uvjerenja broj 15.",
+  "inserts": [
+   "što se vrši na Obrascu uvjerenja broj 15"
+  ]
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 80",
+  "after": "čl. 155",
+  "article": {
+   "article": "čl. 155a",
+   "paragraphs": [
+    "Matična služba općine i grada može izdavati izvode iz matičnih knjiga iz tačke 155. ovog uputstva samo na obrascima izvoda koji se nabavljaju putem Federalnog ministarstva na način utvrđen u čl. 19. do 22. Pravilnika o obrascima matičnih knjiga i drugim aktima iz matičnih knjiga (\"Službene novine Federacije BiH\", br. 86/12, 25/13, 36/13 i 45/13), a ne na fotokopiranim obrascima ili obrascima koji su izrađeni na drugi način, jer papir tih obrazaca ne sadrži elemente zaštite iz člana 13. tog pravilnika."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "6/15 tač. 81",
+  "after": "čl. 156",
+  "article": {
+   "article": "čl. 156a",
+   "paragraphs": [
+    "Kada se izdaje izvod iz matične knjige rođenih za lice koje je promijenilo spol i lično ime po osnovu člana 44. Zakona, u tom slučaju se u okviru podataka koji se odnose na rubrike osnovnog upisa (rubrike za lično ime i spol) upisuju samo posljednji važeći podaci koji se odnose na izvršenu promjenu ličnog imena i spola, a u rubriku 'Naknadni upisi i zabilješke' ne može se upisivati zabilješka koja se odnosi na izvršenu promjenu ličnog imena i spola za to lice."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 82",
+  "article": "čl. 163",
+  "paragraph": 2,
+  "old": "ta rubrika ostaje prazna i upisuje se kosa crtica",
+  "new": "upisuju se prezimena koja su zadržali bračni partneri, a koja su upisana u matičnu knjigu vjenčanih u rubriku \"Izjava bračnih partnera o njihovom prezimenu nakon sklapanja braka\"",
+  "inserts": [
+   "upisuju se prezimena koja su zadržali bračni partneri, a koja su upisana u matičnu knjigu vjenčanih u rubriku \"Izjava bračnih partnera o njihovom prezimenu nakon sklapanja braka\""
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 83",
+  "article": "čl. 169",
+  "paragraph": 1,
+  "old": "utvrđeni u članu 68. st.: 2., 3. i 4. Zakona.",
+  "new": "utvrđeni u članu 68. st.: 2., 3. i 4. Zakona i Pravilnika iz tačke 10. alineja 6. i tačke 151. ovog uputstva.",
+  "inserts": [
+   "i Pravilnika iz tačke 10. alineja 6. i tačke 151. ovog uputstva"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 84",
+  "article": "čl. 176",
+  "paragraph": 1,
+  "old": "Korištenje podataka iz matičnih knjiga i Registra za namjene iz člana 68. stav 5. Zakona može se vršiti samo na pismeni zahtjev fizičkog lica, odnosno organa uprave i drugih institucija, koji treba sadržavati podatke koji se traže za korištenje i razloge, odnosno namjenu za koju se ti podaci traže.",
+  "new": "Korištenje podataka iz matičnih knjiga i matičnog registra za namjene iz člana 68. stav 5. Zakona može se vršiti samo na pismeni zahtjev državnog organa ili naučne ili druge institucije, koji su zakonom ovlašteni da se neposredno bave statističkim, naučnim ili istraživačkim poslovima pa su im za te namjene potrebni određeni podaci iz matičnih knjiga i matičnog registra.",
+  "inserts": [
+   "Korištenje podataka iz matičnih knjiga i matičnog registra za namjene iz člana 68. stav 5. Zakona može se vršiti samo na pismeni zahtjev državnog organa ili naučne ili druge institucije, koji su zakonom ovlašteni da se neposredno bave statističkim, naučnim ili istraživačkim poslovima pa su im za te namjene potrebni određeni podaci iz matičnih knjiga i matičnog registra."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 84",
+  "article": "čl. 176",
+  "after": 1,
+  "expect": "Korištenje podataka iz matičnih knjiga i",
+  "text": "U zahtjevu iz stava 1. ove tačke navode se nazivi matičnih knjiga i kalendarske godine na koje se odnose, podaci koji su potrebni, namjena podataka i vrijeme korištenja tih podataka, kao i zakonski osnov po kojem je podnosilac zahtjeva ovlašten da se bavi statističkim, naučnim ili istraživačkim poslovima."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 84",
+  "article": "čl. 176",
+  "after": 3,
+  "expect": "Podneseni zahtjev rješava se u upravnom ",
+  "text": "Matična služba općine i grada dužna je voditi posebnu evidenciju o ličnim podacima iz matičnih knjiga koji su dati na korištenje rješenjem iz stava 3. ove tačke."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "6/15 tač. 84",
+  "article": "čl. 176",
+  "after": 4,
+  "expect": "Matična služba općine i grada dužna je v",
+  "text": "Evidencija se vodi u vidu knjige horizontalnog formata A4, koja sadrži sljedeće podatke: naziv državnog organa ili druge institucije kojima je odobreno korištenje podataka iz matičnih knjiga i registra i njihova adresa, broj i datum rješenja kojim je odobreno korištenje podataka, naziv matične knjige i kalendarske godine za koje je dato odobrenje, namjena i rok korištenja datih podataka, što je u skladu sa Zakonom o zaštiti ličnih podataka kako je utvrđeno u članu 69. Zakona."
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 85",
+  "article": "čl. 193",
+  "paragraph": 1,
+  "old": "184",
+  "new": "192",
+  "inserts": [
+   "192"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "6/15 tač. 86",
+  "article": "čl. 194",
+  "paragraph": 2,
+  "old": "Naknadni upisi i zabilješke",
+  "new": "Napomena",
+  "inserts": [
+   "Napomena"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "6/15 tač. 87",
+  "article": "čl. 197a",
+  "expect": "Zahtjevi podneseni službi iz tačke 5. ov",
+  "paragraphs": [
+   "Zahtjevi stranaka podneseni za upis u matične knjige, ispravke ili naknade upise do dana stupanja na snagu ovog uputstva, a nisu pravosnažno okončani, završit će se prema odredbama ovog uputstva."
+  ]
+ }
+]

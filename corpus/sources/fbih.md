@@ -788,8 +788,34 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   (Croatian `18hrv.html`, `41h.htm`, not used); copies, not gazette pages. **Ingested** (92 articles, 337 norms), 80/14 applied.
 - **Amendments**: no other in the act lists 2011–2026 (`gazette_toc.py --gazette fbih`; issues 2012/072, 2018/090, 2019/059, 061,
   2022/004, 005 not conclusive). No consolidated text found.
-- **Bylaws not ingested**, by the act lists: inspection rulebook and instruction on keeping registers (63/12), 68/12, 79/12, 86/12, 108/12 and
-  later amendments; yearly decisions on the price of registers and extracts.
+- **Bylaws**: see "Bylaws on registers (MH-972)" below.
+
+## Bylaws on registers (MH-972)
+
+The Federal Ministry of the Interior publishes PDFs of the gazette pages under `https://www.fmup.gov.ba/files/` (text layer, three languages; file
+names '<issue> <year><title>.pdf', with spaces and typing errors). Status by the act lists of Službene novine FBiH 2012–2026 (`gazette_toc.py
+--gazette fbih`, 2026-12-23); issues whose page lists no act are not covered.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uputstvo o načinu vođenja matičnih knjiga | 51/13, 55/13, 82/13, 6/15 | **Ingested** (213 points, 607 norms), amendments applied by `scripts/corpus/fbih_register_bylaws.py`. It replaced the instruction of 63/12. Forms and the address lists of 6/15 not ingested |
+| Pravilnik on inspection of registers | 63/12, 101/13, 1/21 | in force; PDF on fmup.gov.ba; not ingested |
+| Pravilnik on the registrars' professional exam | 83/14, 101/14, 32/17 | in force, repealed 68/12 (its amendments 101/13 and 34/14 not found); not ingested |
+| Pravilnik on the registrars' regular training | 68/12, 59/13 | in force; not ingested |
+| Pravilnik on technical protection of registers | 68/12, 59/13 | in force; 59/13 is in the act list, its **text was not found** |
+| Forms for reporting births and deaths | 68/12, 83/14 | in force; not ingested |
+| Forms for statistics | 79/12; instruction 104/21 | in force; not ingested |
+| Forms of the registers, extracts and certificates | 86/12, 25/13, 36/13, 45/13, 66/13, 8/15 | in force; not ingested |
+| Citizenship rulebook | 108/12 | in force; not ingested |
+| Entry of citizenship | 85/16, 38/22, 26/25 | in force; not ingested |
+| Electronic base of the register | 31/22, 103/24 | in force, repealed 33/14 and 101/15; not ingested |
+| Decision on the Day of the registry service | 55/15 | in force; no rules for citizens |
+| Examination of deceased persons (pregled umrlih) | 79/13, 9/14 | in force; health law; not ingested |
+| Yearly decisions on the price of registers and extracts | 39/13 … 74/23, 15/24, 82/24, 48/25 (27. 6. 2025, the latest) | prices; none of 2026 seen; not ingested |
+| Decisions on the costs of the exam | 104/13, 93/14, 95/22 | not ingested |
+
+"In force" means: no repealing act seen in the act lists. The state instruction on subsequent entry of data in the registers (Službeni glasnik BiH
+30/16; earlier 27/00, 57/09) is in `state.md`.
 
 ## FBiH Zakon o prekršajima (MH-939)
 

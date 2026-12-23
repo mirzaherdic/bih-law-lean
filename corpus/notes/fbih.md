@@ -641,6 +641,19 @@ Acts: `fbih/zakon-o-maticnim-knjigama`
   (čl. 50 st. 4; čl. 50a st. 3). čl. 42 st. 3 and 4 say the same. čl. 74 st. 1 item 1 fines any breach of čl. 2 st. 3 and item 10 a correction
   without a decision, though čl. 47 st. 2 item 2 allows one without a decision. čl. 74 no longer fines čl. 6 st. 2 (80/14 dropped the item).
 
+## Uputstvo o načinu vođenja matičnih knjiga (MH-972)
+
+Acts: `fbih/uputstvo-o-nacinu-vodjenja-maticnih-knjiga`
+
+- **Text.** 51/13 with 55/13, 82/13 and 6/15 applied here (189 edits). Points are cited as `čl. N`, unnumbered paragraphs by position; tač. 15 is
+  one paragraph with items a) and b), and its own 'stav 2.' and 'stav 3.' count inside item a). `meta.json` lists the readings of the amendments.
+- Much of the act restates the law ('utvrđeno je u članu … Zakona'); a norm is extracted where the point itself says who does what.
+- 80/14 changed the law before 6/15 adapted the instruction; the text here is the one after both.
+- **Leads, not findings.** tač. 26 st. 3 and 169 cite 'tačka 10. alineja 6' for the rulebook on the electronic base, which is alineja 5 since 6/15,
+  and that rulebook (33/14) is repealed by 31/22. tač. 69 st. 3 cites tač. 68 st. 2 for the cancellation, which is in st. 3. tač. 25 st. 6
+  cites 'člana 85. ovog uputstva'. tač. 9 (and tač. 10, 'Pravilnik o inspekciji') should be read with the inspection rulebook's later amendments
+  (101/13, 1/21).
+
 ## Pharmacy rulebooks (MH-873)
 
 Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti`, `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo`

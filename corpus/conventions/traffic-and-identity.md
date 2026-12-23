@@ -31,3 +31,9 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   protective measure), `min_stay_months`, `max_stay_months`, `register_number` (the two digits of a registration area in the JMB).
   The list of data entered in a register is one `definition` per item, its action naming each datum.
 
+- Bylaws on travel documents and registers (MH-972, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state Pravilnik o cijeni
+  putnih isprava and Uputstvo on the shorter time limit) add: `registrar (matičar)`, `head of the registry service (rukovodilac službe za
+  matične knjige)`, `guardianship authority (organ starateljstva)`, `cantonal ministry (kantonalno ministarstvo unutrašnjih poslova)`,
+  `inspector (inspektor za matične knjige)`, `spouses (bračni partneri)`, `municipal mayor or city mayor (općinski načelnik,
+  gradonačelnik)`, and `this Uputstvo` / `this Pravilnik` for definitions. The FBiH Uputstvo is divided into points: `tač. N` is cited as `čl. N`.
+
