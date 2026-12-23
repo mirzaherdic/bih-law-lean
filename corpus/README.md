@@ -355,6 +355,7 @@ file is in exactly one place.
 | Travel documents, the unique personal number and registers (MH-890, the… | `conventions/traffic-and-identity.md` |
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna… | `conventions/internal-affairs.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
+| Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees… | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
 | Classified information (MH-899, the state Zakon o zaštiti tajnih podataka) uses… | `conventions/internal-affairs.md` |
 | Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
