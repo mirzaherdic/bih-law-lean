@@ -310,6 +310,7 @@ file is in exactly one place.
 | The textbook law of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-865: Zakon o udžbenicima… | `conventions/education.md` |
 | Cantonal education laws of Kanton Sarajevo (MH-220: Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi… | `conventions/education.md` |
 | Cantonal preschool and adult education laws of Kanton Sarajevo (MH-808: Zakon o predškolskom odgoju i… | `conventions/education.md` |
+| Textbook, scientific research and student organisation laws of Kanton Sarajevo (MH-874: Zakon o udžbenicima… | `conventions/education.md` |
 | Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o… | `conventions/education.md` |
 | The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827;… | `conventions/education.md` |
 | The Ministry of Civil Affairs' instructions on scientific research (MH-886: Službeni glasnik BiH 47/12 (two), 17/15… | `conventions/education.md` |
