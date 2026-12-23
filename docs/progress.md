@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1184 · 99/21 (FBiH rulebook on specialisations of health workers) looked for a third time, still not available: uip-zzh.com answers 503, then 429; no capture in the Internet Archive, not on the Ministry's page. No corpus text, norm or finding changed; next search MH-1186
 - 2026-12-23 · MH-888 · Certify batch, Tuzlanski kanton health insurance institute and UKC founder law: BIH-0970 and BIH-0972 proved (GenuineConflict), BIH-0977 proved (ImpossibleDuty, literal reading), BIH-0971 rejected in Lean (the minister's consent is an added condition); cross-check issue filed
 - 2026-12-23 · MH-891 · Kanton Sarajevo civil service law: proved BIH-0933 (eight days for the appeal against the competition results vs the period for decisions, ZUP čl. 220 st. 2) and BIH-0934 (appeal period from the making of a promotion decision vs from delivery); rejected BIH-0935 (transfer one post up and promotion are two instruments; settled by lex specialis otherwise)
 - 2026-12-23 · MH-889 · Certify the UKC Tuzla founder-law candidates of MH-836: BIH-0975 proved (expert council, sexes); BIH-0973, BIH-0974 rejected with theorems (FBiH čl. 234 st. 3-4: no common day, or no limit stated); BIH-0976 stays a candidate (FBiH čl. 233 st. 1, 234 st. 3)

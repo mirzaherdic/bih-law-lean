@@ -1153,6 +1153,9 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
 - **Where listed**: the Ministry's page `https://fmoh.gov.ba/stranica/13/specijalizacija`; its list of regulations of 20. 7. 2023 cites 75/20 and 99/21.
 - **First page of 75/20**: drawn in overlapping tiles that cut letters at their edges; the recipe reads it letter by letter.
 - **Not ingested**: Prilozi 1–9 (plans and programmes, the training booklets and forms), on the same page.
+- **99/21, third search (MH-1184), on 2026-12-23 from 18:38 to 18:46 UTC:** uip-zzh.com answered 503 once more, then 429 (too many requests; again 429 after
+  seven minutes, when the requests stopped). The Internet Archive's availability service knows no capture of the file; its index was offline. The Ministry's
+  page `/stranica/13/specijalizacija` links 75/20, 53/26 and 84/26, not 99/21. Two web searches found no other copy. Next search: MH-1186.
 - **Amendment check**: act lists of Službene novine FBiH 2009–2026 (`gazette_toc.py --gazette fbih`, matches SPECIJALIZ, SPECIJALIST): no other
   amendment. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 - **Earlier regulations since the law of 2010, not ingested**: 6/11 with 11/11, 17/11 (plan and programme), 22/11, 26/11, 82/11, 41/12, 79/12, 55/13, 52/14, 54/14 (Prilog 1), 84/14;
