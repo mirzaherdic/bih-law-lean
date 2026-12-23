@@ -1,0 +1,183 @@
+{
+ "issue": "MH-1037",
+ "kind": "sweep",
+ "title": "Find candidates: the Zapadnohercegovački kanton laws on the rights of elected officials (8/07 … 26/22) and on executing the 2026 budget (28/25, 14/26), within themselves and against the canton's pay and staff laws and FBiH and state acts",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "cb4748ac79d52ce61e5fd80081d635e5bbbb5c3ed9baccf266dbfeabc32903c9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu",
+   "fingerprint": "aa144f2995c3086e61fba3ca86cdce04a381b1db5f2cc73b52af7c8d9f126c14",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPID čl. 1–30 (all)",
+     "ZIP čl. 1–65 (all)",
+     "pay law čl. 13, 29, 30"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "Every article of both acts read, with the budget users' pay law whole and the provisions of the other acts the leads file names. Leads of MH-993 and pairs dropped are there. The canton's Zakon o proračunima (MH-1038) and the FBiH debt law are not in the corpus; no pair with them was compared.",
+    "findings": [
+     "BIH-1535",
+     "BIH-1537"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPID čl. 1–30 (all)",
+     "ZIP čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "The categories (kind of official, budget section, body that adopts an act) each lead to one rule; no two provisions sort the same case by yes/no features. The two overlaps on who adopts a programme (ZIP čl. 38 st. 2, 39 st. 2 vs 42) were compared by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZIP čl. 29 st. 8"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "Two bands at 1.000,00 KM. A schedule was tried and refused by run.py: the second band writes its limit as 'navedeni iznos' in the same paragraph, and both rules carry one citation. By hand: 'ne prelazi' and 'prelazi' meet without overlap or hole."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZPID čl. 14 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "Hours of an official journey (8 to 12, 12-24). No schedule was run: the provision ended on 1. 6. 2026. By hand, exactly 12 hours falls in both bands; not a candidate because it no longer governs."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPID čl. 1–13, 15–30",
+     "ZIP čl. 1–28, 29 st. 1–7, 9, 10, 30–65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "The numbers are single limits, ceilings or outcomes (days, 3 %, 45 days, 55.000 and 50.000 KM for two different persons); no two provisions sort cases by one measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPID čl. 1–30 (all)",
+     "ZIP čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "Every joined condition and in-text reference read. ZIP čl. 29 st. 9 and ZPID čl. 3b, 23 cite wrong numbers (mechanical); their conditions can be met.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZPID čl. 1–30 (all)",
+     "ZIP čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "Every time limit read with what starts it. ZIP čl. 12 st. 1 cannot be met for the first quarter of 2026; ZPID čl. 25 st. 1 and ZIP čl. 12 st. 2, 29 st. 5 can.",
+    "findings": [
+     "BIH-1536"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPID čl. 3",
+     "ZIP čl. 2 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "definitions.py: no definition in either act by its rules (7 in the pay law), no circle, no pair. By hand: ZPID čl. 3 and pay law čl. 2 define the same persons, each for its own act; ZIP čl. 2 is a register.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPID čl. 1, 2, 3a, 3b",
+     "ZIP čl. 1, 12, 29, 42, 63"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "The express domains read against their outcomes. What the ZPID leaves open goes to the civil service rules (čl. 2), what the ZIP leaves open to the Zakon o proračunima (čl. 63 st. 2; not in the corpus, so what it covers was not checked). The deputy president's adviser: no gap, see the leads."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZPID čl. 4–23",
+     "ZIP čl. 29 st. 2, 10, 65",
+     "pay law čl. 57–60"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "ZPID čl. 4–23 ended on 1. 6. 2026, the day the pay law applies, so they never meet its rules (carry-over: čl. 58). ZIP: in force 23. 12. 2025, 14/26 on 18. 6. 2026, fiscal year 2026 only. The norms of BIH-1535 and BIH-1537 are in force together since 18. 6. 2026."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZPID čl. 1–30 (all)",
+     "ZIP čl. 1–65 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1037-zzh-officials-budget.md"
+    ],
+    "note": "No quota, share or composition rule on parts of one whole."
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "BIH-1536",
+  "title": "Quarterly financial plan of a Zapadnohercegovački kanton budget user for the first quarter of 2026: due 15 days before the quarter begins, 17 December 2025 (ŽZH budget execution law for 2026 čl. 12 st. 1), under a law in force only from 23 December 2025 (čl. 65)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 12 st. 1",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "Proračunski korisnici su dužni Ministarstvu financija dostavljati tromjesečne financijske planove za izvršenje Proračuna 15 dana prije početka tromjesečja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 65",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "Ovaj Zakon stupa na snagu narednog dana od dana objavljivanja u ''Narodnim novinama Županije Zapadnohercegovačke'', a primjenjivat će se na fiskalnu 2026. godinu."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a budget user on 23 December 2025, when the law entered into force, that has not delivered its plan for the quarter beginning on 1 January 2026",
+    "why_impossible": "the plan for the execution of the 2026 budget in its first quarter is due 15 days before 1 January 2026, on 17 December 2025; the law was adopted and published on 22 December 2025 and in force on 23 December 2025 (čl. 65), so nothing done after the duty arose meets the time limit"
+  },
+  "explanation": "Found in MH-1037. The shape of BIH-1303. The law governs one fiscal year, 2026 (čl. 65), and the duty covers each of its four quarters. 28/25 is dated 22. 12. 2025 and the law was adopted that same day (meta.json of the act, MH-993), so on the day the duty arose the limit for the first quarter had passed by six days; the other three quarters can be met. The monthly plan for January (čl. 12 st. 2, by 25 December) could still be met, in two days. Čl. 12 st. 3 gives a way out for a missing monthly plan only (the Ministry sets it), not for a quarterly one. Doubts: (1) the canton's Zakon o proračunima (30/20, 41/23, 12/25, 8/26; not in the corpus, MH-1038) or the budget execution law for 2025 (not read) may already have set the same time limit, so that users were bound before 17 December; the duty would then be possible under that act; (2) the law can be read as reaching only the quarters whose limit falls after its entry into force. The effect ended with the first quarter of 2026, but a law of the same wording adopted in the last days of a year repeats it.",
+  "found_in": "MH-1037",
+  "found_at": "2026-12-23"
+}

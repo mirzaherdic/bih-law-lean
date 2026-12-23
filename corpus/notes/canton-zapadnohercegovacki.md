@@ -271,3 +271,4 @@ Acts: `canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja
   figures čl. 5 of the budget users' pay law leaves to it. The Government still sets the meal allowance and the regres (st. (10)).
 - **One fiscal year.** The budget execution law applies to 2026 only (čl. 65); a law for 2027 will replace the base.
 - **Not in the articles**: 18/11 čl. 9 (ends the earlier rules on advisers), in `meta.json`.
+- **Searched in MH-1037** (BIH-1535 to 1537; `documentation/leads/mh-1037-zzh-officials-budget.md`, with the pairs dropped).
