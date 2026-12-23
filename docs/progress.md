@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-917 · Certify batch, ZDK health insurance institute: BIH-1050, 1051, 1053 proved once (cross-check filed), BIH-1052 rejected ('mogu se koristiti' opens a source of money, no discretion); FBiH ZZO čl. 128 does not end the institute's founding law.
 - 2026-12-23 · MH-914 · Certify Bosansko-podrinjski kanton Goražde preschool law (MH-850 batch 1): BIH-1030, 1031, 1032, 1033 proved once (director's degree, board parity, examination after nine months, 15 years' service); framework čl. 54 st. 3 read as a period with an end; cross-check filed
 - 2026-12-23 · MH-911 · FBiH accessibility decree (48/09, 99/14) screened within itself and against the FBiH planning law, the misdemeanours law and the ten cantonal building or planning laws: 11 candidates (BIH-1633 to 1643), nine of them cantonal periods for existing buildings against the decree's two years; all MH-847 leads answered
 - 2026-12-23 · MH-905 · Proved BIH-0983, BIH-0984, BIH-0985 (Zeničko-dobojski kanton preschool law 12/26 against the state framework preschool law 88/07: carers in educational work, associates and carers in specialised programmes, parents' council only from three groups); cross-check filed

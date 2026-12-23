@@ -20,21 +20,34 @@
       "rank": "law",
       "act": "Zakon o zdravstvenom osiguranju",
       "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
-      "article": "čl. 77 st. 1",
+      "article": "čl. 103 st. 1 alineja 8",
       "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
-      "quote": "Ukoliko zakonodavno tijelo kantona, saglasno članu 8. ovog zakona uvede prošireno zdravstveno osiguranje, odlukom će odrediti vidove zdravstvene zaštite, odnosno prava i pogodnosti koja se osiguravaju proširenim zdravstvenim osiguranjem, visinu doprinosa za prošireno zdravstveno osiguranje, uvjete i način pristupanja proširenom obaveznom zdravstvenom osiguranju, kao i način poslovanja proširenog zdravstvenog osiguranja."
+      "quote": "provodi prošireno zdravstveno osiguranje ako je utvrđeno odlukom zakonodavnog tijela kantona"
     },
     {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o zdravstvenom osiguranju",
       "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
-      "article": "čl. 103 st. 1 alineja 8",
+      "article": "čl. 8",
       "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
-      "quote": "provodi prošireno zdravstveno osiguranje ako je utvrđeno odlukom zakonodavnog tijela kantona"
+      "quote": "zakonodavno tijelo kantona može uvesti prošireno zdravstveno osiguranje"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 77 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Ukoliko zakonodavno tijelo kantona, saglasno članu 8. ovog zakona uvede prošireno zdravstveno osiguranje, odlukom će odrediti vidove zdravstvene zaštite, odnosno prava i pogodnosti koja se osiguravaju proširenim zdravstvenim osiguranjem, visinu doprinosa za prošireno zdravstveno osiguranje, uvjete i način pristupanja proširenom obaveznom zdravstvenom osiguranju, kao i način poslovanja proširenog zdravstvenog osiguranja."
     }
   ],
-  "explanation": "Found in MH-853 (documentation/leads/mh-853-zdk-health-insurance-institute.md). Situation: extended health insurance is to be set up in the canton and the institute's governing board is to carry it out. Why it collides: the cantonal law has the board carry out the extended insurance that an act of the Government determines; the federal law has the canton's legislature introduce it and determine by its own decision the kinds of care, the contribution, the conditions of joining and the way it is run, and has the board carry it out if it is determined so. The kinds of care and the contribution are fixed either by the Government's act or by the Assembly's decision. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes and their organs; the cantonal law has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). The Tuzlanski kanton law has the federal rule ('ako je uvedeno odlukom Skupštine Kantona', its čl. 17). Severity low: no extended insurance introduced in the canton is recorded in corpus/. Main doubt: the cantonal provision is a duty of the board and names the Government's act only in passing; if the Assembly introduces the insurance and the Government's act works out details under that decision, both can be followed. The claim rests on reading 'utvrđeno aktom Vlade' as naming the body that determines it, against the federal list of what the legislature itself determines. If the question is seen as one of the Government's competence only, the kind would be `competence`. Does the 1997 law still govern? Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. The institute's founding law is read as not ended by it: federal čl. 15 has every canton's institute founded, the canton's Assembly amended this law as a law in force on 20 February and 7 August 1998, and gazette acts up to 2026 cite it (corpus notes, MH-746). The certifying session should settle this first. Text: 11/97 with 2/98 and 11/98 applied, transcribed by hand from scans (no official consolidated text); federal law 30/97 with its five amending acts applied.",
+  "explanation": "Found in MH-853 (documentation/leads/mh-853-zdk-health-insurance-institute.md). Situation: the cantonal Government adopts an act determining an extended health insurance, the Assembly has taken no decision on it, and the institute's governing board is to carry it out. Why it collides: the cantonal law has the board carry out the extended insurance that an act of the Government determines, with no other condition; the federal law has the board carry it out 'ako je utvrđeno odlukom zakonodavnog tijela kantona', and has that legislature introduce it (čl. 8) and fix by its own decision the kinds of care, the contribution, the conditions of joining and the way it is run (čl. 77 st. 1). Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes and their organs; the cantonal law has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). The Tuzlanski kanton law has the federal rule ('ako je uvedeno odlukom Skupštine Kantona', its čl. 17). Severity low: no extended insurance introduced in the canton is recorded in corpus/. Reading, on which the proof rests (MH-917): the federal 'ako' limits the board's task to insurance the legislature determined. The words have no other function in the alineja; čl. 77 st. 1 leaves nothing for another body to determine; and the last alineja of čl. 103 st. 1 (other tasks given by law) cannot supply the task without emptying the condition. If the alineja only said when the board must act and nothing about other schemes, there would be no collision (no_collision_taskOnly). There is none either where the Assembly has decided and the Government's act works out details under that decision (no_collision_assembly). Doubt left for the cross-check: alineja 9 may be read as presupposing an act the Government had power to adopt, so that an act without the Assembly's decision is outside it; its words name only the Government's act. Does the 1997 law still govern? Yes (MH-917, as MH-910 for the Bosansko-podrinjski institute). Federal čl. 128 ended, on 2 January 1998, the application of the regulations 'koji su uređivali oblast zdravstvene zaštite i zdravstvenog osiguranja na teritoriji Federacije'. It does not reach the law that founds the institute: the same federal act has a cantonal institute founded (čl. 15), gives the institutes staff and assets (čl. 120, 121) and has them adopt their statutes within 60 days (čl. 123), so it presupposes the acts that found them; the canton's Assembly amended this law as a law in force on 20 February and 7 August 1998, and gazette acts up to 2026 cite it (corpus notes, MH-746). Text: 11/97 with 2/98 and 11/98 applied, transcribed by hand from scans (no official consolidated text); federal law 30/97 with its five amending acts applied. Proved once in MH-917 (BihLaw.Findings.Bih1053.conflict, GenuineConflict, unsettled_of_order_ne), on the reading above; not yet cross-checked.",
   "found_in": "MH-853",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1053",
+    "theorem": "BihLaw.Findings.Bih1053.conflict"
+  }
 }
