@@ -122,6 +122,14 @@ PAY_NOTES = [
     "are not contrary to the Constitution. U-34/19 (26 February 2020, čl. 23 st. 1, first indent) and U-25/17 (24 January "
     "2023, its other indents) found no breach of local self-government, because čl. 23 st. 1 does not bind municipalities and "
     "cities: they set their own supplements (čl. 62 st. 2). The Court's pages searched are listed in corpus/sources/fbih.md.",
+    "Constitutional Court of BiH, U-12/23 (28 September 2023, Službeni glasnik BiH 74/23 of 27 October 2023; "
+    "MH-238): in čl. 20, pay grade IV, the entry 'stručni sudski savjetnici u Vrhovnom sudu Federacije' is "
+    "not in conformity with čl. II/4 of the Constitution of BiH; the Parliament of FBiH had six months to "
+    "give them the yearly correction of the basic pay, and on 27 March 2025 the Court found that it had not "
+    "carried out the decision (the Court's overview of rulings on FBiH acts, ustavnisud.ba, read 2026-12-23)."
+    " The decision orders a change and annuls no words, so the text and its norms "
+    "stay. The Court cites this law as '45/10, 111/12, 20/17, 22/19 i 94/20'; 22/19 is the judgment "
+    "U-31/18, and 94/20 is not an amending act in the act lists.",
     "Amendment check: the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py, 22 December 2026) "
     "show no other amending act; six issues list no act and stay unchecked (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).",
     "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th "

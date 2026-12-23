@@ -373,8 +373,8 @@ def renumbering_map(before: list[dict], after: list[dict], arts: set[str]) -> di
 def map_citation(article: str, shifts: dict, before: list[dict], after: list[dict]) -> tuple[str, str | None]:
     """(the citation in the text now, a note) for a finding's citation recorded on the text before."""
     p = parts(article)
-    if not p or len(p) < 2:
-        return article, None
+    if not p or len(p) < 2 or not article.strip().startswith(f"{p[0]} st. ") or not p[1].isdigit():
+        return article, None   # no paragraph cited: "čl. 2 tač. c" (MH-238)
     art, n = p[0], int(p[1])
     if (art, n) not in shifts:
         return article, None

@@ -13,6 +13,11 @@ year). An issue whose page lists no act is checked in its free PDF; where that P
 is missing (always, for RS), the script prints the issue as UNCHECKED. `--match .` lists every act, which a round
 can dump once (`--cache DIR`) and match offline against every title in `INDEX.md`.
 
+**Constitutional courts.** The FBiH act lists print the judgments of the Constitutional Courts without the law's name
+('PRESUDU', 'RJEŠENJE'), so matching titles misses them (MH-238: U-22/16, four laws). Each round also reads the
+Constitutional Court of BiH's overviews of rulings on general acts (ustavnisud.ba) and the FBiH court's judgments since
+the last round (ustavnisudfbih.ba, `open_page_nw.php?l=hr&pid=N`; when it does not answer, the Internet Archive's copy).
+
 ## Each round, after the amendments are applied (MH-510)
 
 Every round runs these steps on the acts it re-ingested; they come with the round, not as separate issues per act:
@@ -33,6 +38,57 @@ Every round runs these steps on the acts it re-ingested; they come with the roun
 4. End with `--strict` passing, and summarise the report in this file's entry for the round.
 
 Bills and drafts are not amendments: they stay in `scripts/lint/drafts/` and out of this procedure.
+
+## Round 1 after the cantons (MH-238, 2026-12-23)
+
+All acts in `INDEX.md` (531 in the ledger). The complete free act lists were dumped with `gazette_toc.py --match .` and
+every title matched offline: **Službeni glasnik BiH** to 90/26, its **international treaties** to 10/26, **Službene
+novine FBiH** to 99/26, **Službene novine Kantona Sarajevo** to 50/26, **Službeni glasnik RS** to 123/26. The matcher
+finds 578 of the 615 amending acts the corpus already names (94%); the 37 it misses are mostly court decisions and
+titles worded otherwise. The other cantons and Brčko have no such lists: their newest issues or registers were looked
+at (below). Dates, changed provisions and ledger work: `documentation/maintenance/mh-238.md`.
+
+**Found by title: nothing new.** Every amending act the lists show is already named in the corpus.
+
+**Found through the courts, applied.** The Constitutional Court of FBiH's judgment **U-22/16** of 6 March 2019 (Službene
+novine FBiH 32/19 of 15 May 2019) found the notarial form that four laws require not in conformity with the FBiH
+Constitution. It let them apply for at most six months more so that the Parliament could align them (point 7); no
+aligning law was published up to 99/26, so under čl. IV.C.12 b) of the FBiH Constitution they are no longer applied. The
+lists print the judgment as 'PRESUDU', without the laws, which is why the ingest sessions missed it.
+
+| Act | Removed | Norms |
+|---|---|---|
+| fbih · Zakon o stvarnim pravima | čl. 53 st. 2 and words of st. 3; 82 st. 2; 147 st. 5; words of 190 st. 1 and 278 st. 2; 305 st. 2 | 1378 (5 removed, 2 rewritten) |
+| fbih · Zakon o nasljeđivanju | words of čl. 128, 130 st. 1, 131 st. 3, 136 st. 3; 136 st. 2; 147 st. 1; 167 st. 3; 176 st. 2; first sentence of 237 st. 6 | 799 (7 removed, 3 rewritten) |
+| fbih · Zakon o zemljišnim knjigama | čl. 41 st. 2 | 307 (1 removed) |
+| fbih · Zakon o registraciji poslovnih subjekata | words of čl. 29 tač. 2 and 3 and of 36 st. 1 | not extracted |
+
+A removed paragraph leaves its printed number empty, so citations stay right: BIH-0219 (certified) cites čl. 41 st. 3 of
+the land register law, which keeps its number and words, and needs no change, although the delta counts it as st. 2.
+The day the change takes effect is `unknown` in `validity`: the judgment sets six months, and no rule of `validity.py`
+counts months.
+
+**Read, text unchanged, note added to `meta.json`.** Constitutional Court of BiH: U-12/23 (74/23; FBiH pay law 45/10
+čl. 20) and U-7/24 (68/24; Kanton Sarajevo pay law) order a change not made yet; U-14/12 (38/15; state election law): its
+provisions were rewritten by 67/22 except čl. 12.3, still printed. FBiH pension law: 93/19, 94/20 and 42/23 are known
+by number only. The delta lists these four acts and the Brčko Statute as 'meta.json changed but not the text'; their fingerprints are the
+same, so their ledger entries are not stale and were not redone. Other rulings read (RS U-21/23, U-29/22, U-11/17,
+U-4/20, U-5/12; Zeničko-dobojski kanton U-8/26, U-39/25, U-9/22, U-10/21; Tuzlanski kanton U-22/18) concern text not
+ingested, older laws, or changes already in the corpus.
+
+**Adopted, not found in the gazette.** Brčko Statute, Amendment I (čl. 41 st. 2, budget period 60 to 30 days), second
+reading on 16 December 2026: MH-1153.
+
+Not checked, for the next round:
+
+- **Judgments of the Constitutional Court of FBiH** on other ingested acts: MH-1152.
+- Issues whose page lists no act and whose PDF is not free. BiH: 33, 67, 69, 73, 89/23; 1, 30, 45, 76/24; 19, 27, 55, 61,
+  80/25; 1, 5/26, and those of the earlier rounds. RS: 74, 104/24. Treaties: 9/02, 6/03, 1, 3, 4/13, 9/22.
+- Amending acts known and still without a free text: RS 103/25 (two price lists) and the correction 55/09 of the
+  inheritance law; FBiH 103/24 and 33/10; state 32/07; Srednjobosanski kanton 15/12; Zapadnohercegovački kanton 27/23.
+- Cantonal gazettes, newest issue seen: Tuzla 14/26, Zenica-Doboj 29/26, Central Bosnia 14/26, Una-Sana 28/26, Posavina
+  15/26, Kanton 10 10/25, Goražde 15/26. Zapadnohercegovački and Hercegovačko-neretvanski kanton could not be checked in
+  full, nor the Brčko rulebooks and instructions, which the Assembly's register of laws does not hold.
 
 ## Round 2 (MH-116, 2026-12-15)
 

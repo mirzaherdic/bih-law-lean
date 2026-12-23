@@ -2,16 +2,18 @@
   "title": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
   "jurisdiction": "fbih",
   "rank": "law",
-  "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+  "gazette": "Službene novine Federacije BiH 19/03, 54/04, 32/19 (presuda Ustavnog suda FBiH), 61/22",
   "source_urls": [
     "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11bos.htm",
     "https://fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/37bos.htm",
     "https://fbihvlada.gov.ba/bs/33-zakon-o-dopuni-zakona-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
     "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/11hrv.htm",
     "https://fbihvlada.gov.ba/bosanski/zakoni/2004/zakoni/37hrv.htm",
+    "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2019/Zakon%20o%20izmjenama%20zakona%20o%20zemljisnim%20knjigama%20FBiH_bos.pdf",
+    "https://fbihvlada.gov.ba/uploads/documents/prijedlog-zakona-zemljisne-knjige-h_1769781463.pdf",
     "https://fbihvlada.gov.ba/bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2022-godini"
   ],
-  "fetched_at": "2026-12-16T18:30:36Z",
+  "fetched_at": "2026-12-23T15:30:05Z",
   "consolidated": false,
   "articles": 95,
   "notes": [
@@ -21,14 +23,55 @@
     "Readings: 54/04 čl. 1 replaces 'godinu dana' 'in the second line' of čl. 84 st. 1, the only place the words stand there ('u roku od godinu dana' becomes 'u roku od dvije godine'). 54/04 čl. 2 replaces the full stop at the end of the first sentence of čl. 93 with a comma and adds its words, so the sentence ends '… ovog Zakona.' (capital 'Z' as printed). 61/22 čl. 1 adds st. (3) to čl. 88, taken as quoted, with the full stop inside the closing quotation mark.",
     "The act lists of Službene novine FBiH 2002–2026 on sluzbenilist.ba (gazette_toc.py --match 'STVARNIM PRAVIMA' --match NASLJE --match 'ZEMLJISNIM KNJIGAMA', read 2026-12-16, MH-135) list 58/02, 19/03, 54/04 and 61/22 and no other act amending this law. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
     "Kept as published: words split at a line end with a hyphen and a space ('zemljišno- knjižni', 'zem- ljišta', 're- ferent', 'utvrđiva- njem'), as the register prints them: whether each is one word or a compound with a hyphen was not decided here.",
+    "Constitutional Court of FBiH, Presuda U-22/16 of 6 March 2019 (Službene novine Federacije BiH 32/19, 15 May 2019; MH-238): čl. 41 st. 2 (the consent to an entry must be certified by a notary, unless the contract itself needs a notarial deed) is not in conformity with the FBiH Constitution. The judgment cites the law as '58/02, 19/03 and 54/04'. The Court left the provisions applicable for at most six months from publication so that the Parliament could align them; no aligning law was published (act lists to 99/26), so under čl. IV.C.12 b) of the FBiH Constitution they are no longer applied, and scripts/corpus/amendments/ removes them. The operative part is read on the Court's page of the judgment (ustavnisudfbih.ba, pid=592; the Internet Archive's copy, 2026-12-23, as the site did not answer) and is in amending_acts.jsonl; the Government's bills to carry it out (2019 and January 2026) quote the same provisions, and are not law. A deleted paragraph leaves its number empty.",
     "Extracted line 'ravo na izvode zemljišnoknjižnih uložaka' replaced by 'Pravo na izvode zemljišnoknjižnih uložaka' (1×).",
     "Article titles printed on the line of the first paragraph taken onto a line of their own: 'Član 69.'.",
     "Lines that the source breaks inside a paragraph and that start no list item joined to the line above with a space (1×): čl. 3 ' se zahtjev temelji.' + 'To mogu biti:'.",
-    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 54/04 čl. 1: replace čl. 84; 54/04 čl. 2: replace čl. 93; 61/22 čl. 1: insert_paragraph čl. 88."
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 54/04 čl. 1: replace čl. 84; 54/04 čl. 2: replace čl. 93; 61/22 čl. 1: insert_paragraph čl. 88; 32/19 (Ustavni sud FBiH U-22/16): delete_paragraph čl. 41."
   ],
   "published": {
     "issue": "19/03",
     "date": "2003-05-13",
     "source": "act list of Službene novine FBiH 19/03 on sluzbenilist.ba (gazette_toc.py, MH-135)"
+  },
+  "validity": {
+    "in_force": {
+      "date": "2003-05-21",
+      "evidence": "reckoned",
+      "rule": "published_plus_8",
+      "article": "čl. 95",
+      "words": "Ovaj zakon stupa na snagu osmog dana od dana objavljivanja u “Službenim novinama Federacije BiH“"
+    },
+    "applies_from": {
+      "unknown": "the act counts the start of application in months from its entry into force (six months, which leads to 21 November 2003); validity.py has no rule that counts months, so the day is not recorded as reckoned",
+      "decided_by": "a month-counting rule in scripts/corpus/validity.py, or an official statement of the day"
+    },
+    "ends": {
+      "unrepealed": "the act lists of Službene novine FBiH 2002–2026 (gazette_toc.py --gazette fbih, to 99/26 of 18 December 2026, read 2026-12-23, MH-238; 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 list no act and were not conclusive) list no act repealing this law"
+    },
+    "provisions": [
+      {
+        "provisions": [
+          "čl. 41 st. 2"
+        ],
+        "by": "32/19",
+        "published": {
+          "issue": "32/19",
+          "date": "2019-05-15",
+          "source": "act list of Službene novine FBiH 32/19 on sluzbenilist.ba (gazette_toc.py, read 2026-12-23, MH-238), which gives the issue's day; the Government's bills name the judgment's issue and day"
+        },
+        "in_force": {
+          "unknown": "a judgment names no entry into force; the provisions it found unconstitutional could be applied for at most six months from publication",
+          "decided_by": "a later ruling or act that dates the effect: the judgment itself (read 2026-12-23) sets only the six months (point 7)"
+        },
+        "applies_from": {
+          "unknown": "the text without the provisions governs from the end of the Court's transitional period, at most six months from 15 May 2019 (15 November 2019); validity.py has no rule that counts months",
+          "decided_by": "a rule of validity.py that counts months, applied to point 7 of the judgment (six months from publication)"
+        },
+        "note": "The Constitutional Court of FBiH, U-22/16: words or paragraphs removed; a paragraph listed here that the text no longer has was removed as a whole."
+      }
+    ],
+    "note": "The dates of 54/04 and 61/22 are described in `notes`, not here.",
+    "issue": "MH-238"
   }
 }

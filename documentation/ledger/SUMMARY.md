@@ -12,16 +12,16 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 181 | 121 | 0 | 0 | 0 | 194 | 337 |
-| finite_case | 6 | 28 | 223 | 133 | 1 | 10 | 117 | 13 | 390 |
-| threshold_grid | 6 | 28 | 241 | 91 | 38 | 59 | 63 | 5 | 366 |
+| semantic | 7 | 28 | 178 | 124 | 0 | 0 | 0 | 194 | 337 |
+| finite_case | 7 | 28 | 222 | 133 | 1 | 10 | 117 | 13 | 390 |
+| threshold_grid | 9 | 28 | 238 | 91 | 38 | 59 | 63 | 5 | 366 |
 | dead_rule | 10 | 28 | 92 | 268 | 0 | 0 | 0 | 133 | 398 |
 | impossible_duty | 10 | 28 | 92 | 272 | 0 | 0 | 0 | 129 | 402 |
 | definition_defect | 7 | 0 | 113 | 35 | 0 | 0 | 5 | 371 | 155 |
 | gap | 10 | 28 | 96 | 288 | 0 | 0 | 0 | 109 | 422 |
 | temporal_scope | 9 | 28 | 94 | 302 | 0 | 0 | 4 | 94 | 433 |
-| joint_compliance | 6 | 28 | 242 | 125 | 0 | 34 | 96 | 0 | 401 |
-| amendment_regression | 2 | 0 | 165 | 0 | 0 | 109 | 229 | 26 | 167 |
+| joint_compliance | 9 | 28 | 239 | 125 | 0 | 34 | 96 | 0 | 401 |
+| amendment_regression | 2 | 0 | 165 | 0 | 0 | 109 | 228 | 27 | 167 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -39,7 +39,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | other | 29 | 24 | 863 | 251 | 5 | 44 | 189 | 245 | 1167 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
-| property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
+| property | 7 | 0 | 88 | 152 | 0 | 19 | 13 | 51 | 247 |
 | spatial-planning | 0 | 0 | 28 | 64 | 6 | 11 | 16 | 35 | 92 |
 | taxes | 0 | 96 | 61 | 154 | 0 | 16 | 12 | 61 | 311 |
 
@@ -58,7 +58,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 13 | 25 | 122 |
 | canton-zapadnohercegovacki | 24 | 0 | 19 | 56 | 2 | 23 | 58 | 118 | 99 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 8 | 25 | 64 | 49 |
-| fbih | 23 | 96 | 526 | 326 | 1 | 32 | 81 | 135 | 971 |
+| fbih | 30 | 96 | 516 | 329 | 1 | 32 | 80 | 136 | 971 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
 
@@ -296,7 +296,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | `fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-mirnom-rjesavanju-radnih-sporova` | partial | pending | partial | pending | pending | partial | pending | partial | pending | not_applicable |
 | `fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine` | stale | not_applicable | not_applicable | stale | stale | partial | stale | stale | not_applicable | pending |
-| `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine` | partial | partial | stale | partial | partial | searched | partial | partial | stale | searched |
 | `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -310,14 +310,14 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | `fbih/zakon-o-radu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` | partial | pending | pending | pending | pending | partial | pending | partial | pending | not_applicable |
 | `fbih/zakon-o-strajku` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
-| `fbih/zakon-o-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `fbih/zakon-o-stvarnim-pravima` | partial | stale | stale | partial | partial | searched | partial | partial | stale | searched |
 | `fbih/zakon-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | not_applicable | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-upravnom-postupku` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | unsupported |
 | `fbih/zakon-o-zastiti-na-radu` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-zdravstvenoj-zastiti` | pending | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | partial | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
-| `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
+| `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | partial | partial | stale | partial | partial | searched | partial | partial | stale | searched |
 | `rs/odluka-o-izracunavanju-kapitala-banaka` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/odluka-o-nacinu-provodjenja-nadzora-banaka-i-preduzimanju-mjera-nadzora` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/odluka-o-poslovanju-banaka-sa-licima-u-posebnom-odnosu-sa-bankom` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
@@ -544,6 +544,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 - `documentation/screening/mh-232.json (MH-232)`
 - `documentation/screening/mh-234.json (MH-234)`
 - `documentation/screening/mh-236.json (MH-236)`
+- `documentation/screening/mh-238.json (MH-238)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`

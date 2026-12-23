@@ -645,7 +645,7 @@ def build_act(act: dict, offline: bool) -> None:
     notes = list(act["notes"]) + notes + fix_articles(act, articles)
     if act.get("fix"):   # repairs only this act's source needs; returns notes on them
         notes += act["fix"](act, articles)
-    if act["amendments"]:
+    if act["amendments"] or act.get("court_edits"):   # court_edits: only a judgment removed text (MH-238)
         log = labour_bylaws.apply_amendments(act, articles, offline, reader(act))
         notes.append(f"Amendments applied (amend.py, edits in scripts/corpus/amendments/{act['jurisdiction']}-"
                      f"{act['slug']}.json; every inserted text was found in the amending act's page): " + "; ".join(log) + ".")

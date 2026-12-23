@@ -62,6 +62,13 @@ FBIH_NOTES = [
     "the other hits are the insurer's notices and decisions under it and two special laws on pensions under the state "
     "Zakon o službi u Oružanim snagama BiH (25/22, 81/23), which do not amend it. Issues 2018/090, 2019/059, 2019/061, "
     "2022/004 and 2022/005 list no act and their PDFs were not conclusive (not covered).",
+    "Judgments (MH-238), none applied to the text. Constitutional Court of FBiH: 93/19 (odluka)"
+    " and 94/20 (rješenje), and 42/23 (odluka), are cited for this law by the Constitutional Court of BiH; "
+    "the Court's site did not answer (2026-12-23), so their operative parts were not read and whether they touch a provision that still stands is not known. Constitutional "
+    "Court of BiH, U-5/24 (30 May 2024, Službeni glasnik BiH 43/24 of 21 June 2024) removed from čl. 147 st. "
+    "1 the words 'sa prebivalištem u Federaciji ili Distriktu Brčko Bosne i Hercegovine' (the Court's "
+    "overview of rulings on FBiH acts, ustavnisud.ba, read 2026-12-23); 6/26 čl. 12 has since replaced čl. "
+    "147 st. 1 without them.",
     "Readings of 90/21: čl. 1 replaces '0,5', '0,041666' and '0,001388' in čl. 44 st. 5 by '1', '0,083332' and "
     "'0,002777', so the text reads '… iznose 1 bodova, …' (as the edit gives). čl. 2 replaces čl. 144 ('mijenja se i "
     "glasi') by the quoted sentence, which says 'iz člana 40. Zakona' (90/21 čl. 1 abbreviates this law as 'Zakon'): kept "

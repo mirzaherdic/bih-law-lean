@@ -1,0 +1,558 @@
+{
+ "issue": "MH-238",
+ "kind": "sweep",
+ "title": "Maintenance: amendments to ingested acts (after the cantons)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-stvarnim-pravima",
+   "fingerprint": "d4a850faa504e33f916c547692d4531b5683cb65cfde2f9218ed0ecef3b649a6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "a6cc5f9ec0034a7f81c061f94a252e24b2ad3b1429f5041a199958c641e37a25",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
+   "fingerprint": "37c7a068e35469fa30cb53f3c53c188a36168404d92104f1bacfe995df9fd8c5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "provisions": [
+     "čl. 53 st. 2–3, 82 st. 2, 147 st. 5, 190 st. 1, 278 st. 2, 305 st. 2 (as the judgment U-22/16 left them), with the act's other provisions on notaries"
+    ],
+    "note": "Read: the provisions the judgment changed and every other provision of the act that names a notary. The removed words were form requirements; what is left asks nothing the act elsewhere forbids. The notary's duty to advise (inheritance law čl. 128, 138 st. 2, 147 st. 2) and the notarial forms the judgment did not name stay and apply where a notary is used. The rest of the act was not read in this round.",
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 128, 130 st. 1, 131 st. 3, 136 st. 2–3, 147 st. 1, 167 st. 3, 176 st. 2, 237 st. 6 (as the judgment U-22/16 left them), with the act's other provisions on notaries"
+    ],
+    "note": "Read: the provisions the judgment changed and every other provision of the act that names a notary. The removed words were form requirements; what is left asks nothing the act elsewhere forbids. The notary's duty to advise (inheritance law čl. 128, 138 st. 2, 147 st. 2) and the notarial forms the judgment did not name stay and apply where a notary is used. The rest of the act was not read in this round.",
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-538"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 41 st. 2 (as the judgment U-22/16 left them), with the act's other provisions on notaries"
+    ],
+    "note": "Read: the provisions the judgment changed and every other provision of the act that names a notary. The removed words were form requirements; what is left asks nothing the act elsewhere forbids. The notary's duty to advise (inheritance law čl. 128, 138 st. 2, 147 st. 2) and the notarial forms the judgment did not name stay and apply where a notary is used. The rest of the act was not read in this round.",
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-538"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 196 st. 1",
+     "čl. 213 st. 4",
+     "čl. 220 st. 1"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-538's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/category-screen.jsonl",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/category_screen.py documentation/bulk/mh-509"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 14 st. 2"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-538's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/category-screen.jsonl",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/category_screen.py documentation/bulk/mh-509"
+    ]
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-239",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched before the round and not in it: the judgment U-22/16 only removes form requirements, so it adds no case list, amount, time limit or duty to search. The act's own provisions stay open in the ledger; MH-239 files the next backlog from it.",
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-239",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched before the round and not in it: the judgment U-22/16 only removes form requirements, so it adds no case list, amount, time limit or duty to search. The act's own provisions stay open in the ledger; MH-239 files the next backlog from it.",
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "no leads"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "provisions": [
+     "čl. 3 st. 1, 15 st. 1, 258 st. 1"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "no leads"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 269 st. 3, 271 st. 1–3, 272, 261, 277"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "provisions": [
+     "čl. 349 st. 4, 352 st. 3, 353 st. 5, 354, 355 st. 1, 357 st. 1, 361 st. 1–2, 363 st. 2, 367 st. 3, 370 st. 3, 371 st. 2, 374; edit list (100/13 čl. 1–3)"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 81 st. 2, 84 st. 1–5, 92 st. 1–2, 93, 95, 11 st. 2; edit list (54/04 čl. 1–2, 61/22 čl. 1); meta.json readings"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every definition of each act (15)"
+    ],
+    "note": "Rechecked for the text after the judgment U-22/16: definitions.py run on the text before and after gives the same 15 definitions, dependencies and classes (only the version line differs); no removed word or paragraph defines a term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/zakon-o-stvarnim-pravima corpus/fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-533"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "no leads; čl. 1 st. 2, 269, 276 read"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "provisions": [
+     "čl. 1 (domain)"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "no leads; čl. 1 read"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 75 st. 2, 76 st. 2, 77 st. 2, 163 st. 1, 234 st. 3, 236 st. 3, 269–277"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "provisions": [
+     "čl. 35 st. 3, 338–374"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "čl. 40 st. 2, 84–95"
+    ],
+    "note": "Untouched by the round (documentation/maintenance/mh-238.md): the judgment U-22/16 (32/19) changed none of these provisions, so MH-533's result is restated for the new text; not searched again.",
+    "evidence": [
+     "documentation/bulk/mh-509/steps/reading-mh533.jsonl",
+     "scripts/bulk/reading_screen.py",
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509",
+     "MH-533",
+     "MH-538"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_screen.py --text <the act>"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-239",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima",
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the whole act"
+    ],
+    "note": "Not searched before the round and not in it: the judgment U-22/16 only removes form requirements, so it adds no case list, amount, time limit or duty to search. The act's own provisions stay open in the ledger; MH-239 files the next backlog from it.",
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-stvarnim-pravima"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 53 st. 2–3, 82 st. 2, 147 st. 5, 190 st. 1, 278 st. 2, 305 st. 2 (32/19)"
+    ],
+    "note": "The delta run rebuilds the text before the judgment and compares: it introduces no lint defect; the provisions that cite a changed one were read.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-238 --md documentation/maintenance/mh-238.md --json documentation/maintenance/mh-238.json --lean BihLaw/Maintenance/Mh238.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 128, 130 st. 1, 131 st. 3, 136 st. 2–3, 147 st. 1, 167 st. 3, 176 st. 2, 237 st. 6 (32/19)"
+    ],
+    "note": "The delta run rebuilds the text before the judgment and compares: it introduces no lint defect; the provisions that cite a changed one were read.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-238 --md documentation/maintenance/mh-238.md --json documentation/maintenance/mh-238.json --lean BihLaw/Maintenance/Mh238.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"
+    ],
+    "whole_act": true,
+    "provisions": [
+     "every edit of the act's amend.py edit list",
+     "čl. 41 st. 2 (32/19)"
+    ],
+    "note": "The delta run rebuilds the text before the judgment and compares: it introduces no lint defect; the provisions that cite a changed one were read. The one new line is a review aid, čl. 41 st. 6 citing 'stavu 4.': it is right, because the removed paragraph leaves its number empty.",
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-238 --md documentation/maintenance/mh-238.md --json documentation/maintenance/mh-238.json --lean BihLaw/Maintenance/Mh238.lean"
+    ],
+    "evidence": [
+     "documentation/maintenance/mh-238.md"
+    ],
+    "replaces": [
+     "MH-509"
+    ]
+   }
+  ]
+ }
+}

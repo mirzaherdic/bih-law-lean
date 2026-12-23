@@ -78,6 +78,12 @@ class Fixture(unittest.TestCase):
         self.assertEqual(f["windows"], "overlap")
         self.assertEqual(f["pairs"][0]["from"], "2026-03-01")
 
+    def test_citation_of_a_point_without_a_paragraph(self):
+        """'čl. 2 tač. c' and 'čl. 2 tač. 1' name no paragraph: no paragraph shift applies (MH-238)."""
+        for cited in ("čl. 2 tač. c", "čl. 2 tač. 1"):
+            self.assertEqual(delta.map_citation(cited, {("čl. 2", 1): 2}, [], []), (cited, None))
+        self.assertEqual(delta.map_citation("čl. 2 st. 1", {("čl. 2", 1): 2}, [], [])[0], "čl. 2 st. 2")
+
     def test_deleted_provision(self):
         f = finding(self.report, "FIX-0002")
         self.assertIn("čl. 4 st. 2 deleted by 2/26", f["citations"][1]["affected_by"])

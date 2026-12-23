@@ -49,6 +49,18 @@ BRCKO_CADASTRE = "Zakon o premjeru i katastru nekretnina u Brc--ko distriktu BiH
 BRCKO_DISTRICT_PROPERTY = "Zakon o upisu stvarnih prava"
 FBIH_REGISTER = "https://fbihvlada.gov.ba/bosanski/zakoni/"
 
+COURT = "Constitutional Court of FBiH, Presuda U-22/16 of 6 March 2019 (Službene novine Federacije BiH 32/19, 15 May 2019; MH-238): "
+COURT_SOURCE = (
+    " The Court left the provisions applicable for at most six months from publication so that the Parliament could align "
+    "them; no aligning law was published (act lists to 99/26), so under čl. IV.C.12 b) of the FBiH Constitution they are no "
+    "longer applied, and scripts/corpus/amendments/ removes them. The operative part is read on the Court's "
+    "page of the judgment (ustavnisudfbih.ba, pid=592; the Internet Archive's copy, 2026-12-23, as the site did not answer) "
+    "and is in amending_acts.jsonl; the Government's bills to carry it out (2019 and January 2026) quote the same "
+    "provisions, and are not law. A deleted paragraph leaves its number empty."
+)
+BILLS = "https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2019/"
+BILLS_2026 = "https://fbihvlada.gov.ba/uploads/documents/"
+
 BRCKO_PROPERTY_NOTES = [
     "Law of the Assembly of Brčko District, Službeni glasnik Brčko distrikta BiH 11/01 (in force 14 October "
     "2001), amended by 8/03, 40/04, 19/07, 26/21 and 44/22 (čl. 211 of the consolidated text gives the dates each "
@@ -106,13 +118,15 @@ FBIH_PROPERTY_NOTES = [
     "371 st. 1, and 'dana stupanja na snagu' becomes 'dana početka primjene' in čl. 372.",
     "The act lists of Službene novine FBiH 2002–2026 on sluzbenilist.ba (gazette_toc.py --match 'STVARNIM "
     "PRAVIMA' --match NASLJE --match 'ZEMLJISNIM KNJIGAMA', read 2026-12-16, MH-135) list 66/13 and 100/13 and no "
-    "other act amending this law (the other hits are a 2016 working body to analyse the law, 48/16). A decision "
-    "of the Constitutional Court whose listed title does not name the law would not be found this way; none was "
-    "searched for. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, "
+    "other act amending this law (the other hits are a 2016 working body to analyse the law, 48/16). The lists print the "
+    "Constitutional Court's judgments without the law's name; U-22/16 (last note) was found by MH-238. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, "
     "2018/090, 2019/059, 061, 2022/004, 005.",
     "Kept as published: 'na može se steći' (čl. 61 st. 1, for 'ne'); 'Glava I.' with a full stop (Dio treći); čl. "
     "41 and čl. 272 have no title; čl. 346 st. 3 '… zemljištu Federacije Bosne i Hercegovine. (\"Službene novine "
     "…\" br.25/03).'.",
+    COURT + "čl. 53 st. 2 and, in st. 3, the words 'u kojem slučaju ta isprava mora biti notarski obrađena'; čl. 82 "
+    "st. 2; čl. 147 st. 5; čl. 190 st. 1 in the words 'u formi notarski obrađene isprave'; čl. 278 st. 2 in the words 'mora biti u "
+    "obliku notarski obrađene isprave i'; and čl. 305 st. 2 are not in conformity with the FBiH Constitution." + COURT_SOURCE,
 ]
 FBIH_INHERITANCE_NOTES = [
     "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 80/14 (1 October 2014, from "
@@ -123,7 +137,7 @@ FBIH_INHERITANCE_NOTES = [
     "inheritance matters and notaries as court commissioners.",
     "Text: the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/43.htm, "
     "Bosnian; scripts/corpus/fbih_register.py), its copy of the law as published, not a gazette page. The "
-    "register also has a Croatian version (43h.htm), not used. Not consolidated: no amending act (below).",
+    "register also has a Croatian version (43h.htm), not used. No amending act (below); one judgment of the Constitutional Court applied (last note).",
     "The act lists of Službene novine FBiH 2002–2026 on sluzbenilist.ba (gazette_toc.py --match 'STVARNIM "
     "PRAVIMA' --match NASLJE --match 'ZEMLJISNIM KNJIGAMA', read 2026-12-16, MH-135) list the law (80/14) and no "
     "act amending it; the other hits are the Pravilnik o načinu vođenja registra testamenata i drugih "
@@ -134,6 +148,11 @@ FBIH_INHERITANCE_NOTES = [
     "170, 269–277); 'Nasjedno' (čl. 5 st. 4), 'nasjednik' (čl. 48 st. 4); čl. 37 prints its title on two lines, "
     "joined with a space ('Povreda nužnog dijela Pokloni i raspolaganja …'); čl. 91 prints the certificate form "
     "of the international will (Convention of 26 October 1973) with blank lines, kept line by line.",
+    COURT + "čl. 128 in the words 'u formi notarski obrađene isprave'; čl. 130 st. 1 in the words 'koji mora biti u formi "
+    "notarski obrađene isprave'; čl. 131 st. 3 in the words 'učinjen u formi notarski obrađene isprave i'; čl. 136 st. 2 and, in "
+    "st. 3, the words 'u istoj formi'; čl. 147 st. 1; čl. 167 st. 3; čl. 176 st. 2; and čl. 237 st. 6 in its first sentence are "
+    "not in conformity with the FBiH Constitution. After the removal čl. 128 reads 'Ugovor o nasljeđivanju se zaključuje.', and "
+    "čl. 124, 234 and 270 still mention the notarial form, which the judgment did not name." + COURT_SOURCE,
 ]
 FBIH_LAND_REGISTER_NOTES = [
     "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 19/03 (13 May 2003, from the "
@@ -164,6 +183,8 @@ FBIH_LAND_REGISTER_NOTES = [
     "Kept as published: words split at a line end with a hyphen and a space ('zemljišno- knjižni', 'zem- ljišta', "
     "'re- ferent', 'utvrđiva- njem'), as the register prints them: whether each is one word or a compound with a "
     "hyphen was not decided here.",
+    COURT + "čl. 41 st. 2 (the consent to an entry must be certified by a notary, unless the contract itself needs a "
+    "notarial deed) is not in conformity with the FBiH Constitution. The judgment cites the law as '58/02, 19/03 and 54/04'." + COURT_SOURCE,
 ]
 # Zakon o premjeru i katastru nekretnina u Brčko distriktu BiH 2/12, čl. 90, as printed (register file '000 02-12 …').
 LAND_REGISTER_REPEAL = ("Početkom primjene ovog zakona stavljaju se van snage članovi od 161 do 224 Zakona o registru zemljišta i "
@@ -639,7 +660,7 @@ ACTS = {
         "jurisdiction": "fbih",
         "slug": "zakon-o-stvarnim-pravima",
         "title": "Zakon o stvarnim pravima",
-        "gazette": "Službene novine Federacije BiH 66/13, 100/13",
+        "gazette": "Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)",
         "url": FBIH_REGISTER + "2013/zakoni/26bos.html",
         "published": {"issue": "66/13", "date": "2013-08-28",
                       "source": "act list of Službene novine FBiH 66/13 on sluzbenilist.ba (gazette_toc.py, MH-135)"},
@@ -654,14 +675,16 @@ ACTS = {
         "amendments": [
             {"act": "100/13", "file": "100-13.html", "url": FBIH_REGISTER + "2013/zakoni/40bos.html"},
         ],
-        "also": [FBIH_REGISTER + "2013/zakoni/26hrv.html", FBIH_REGISTER + "2013/zakoni/40hrv.html"],
+        "also": [FBIH_REGISTER + "2013/zakoni/26hrv.html", FBIH_REGISTER + "2013/zakoni/40hrv.html",
+                 BILLS + "Zakon%20o%20izmjenama%20zakona%20o%20stvarnim%20pravima_bos.pdf",
+                 BILLS_2026 + "prijedlog-zakona-o-stvarnim-pravima-h_1769775791.pdf"],
         "notes": FBIH_PROPERTY_NOTES,
     },
     "fbih-inheritance": {
         "jurisdiction": "fbih",
         "slug": "zakon-o-nasljedjivanju-u-federaciji-bosne-i-hercegovine",
         "title": "Zakon o nasljeđivanju u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 80/14",
+        "gazette": "Službene novine Federacije BiH 80/14, 32/19 (presuda Ustavnog suda FBiH)",
         "url": FBIH_REGISTER + "2014/zakoni/43.htm",
         "published": {"issue": "80/14", "date": "2014-10-01",
                       "source": "act list of Službene novine FBiH 80/14 on sluzbenilist.ba (gazette_toc.py, MH-135)"},
@@ -672,14 +695,16 @@ ACTS = {
         "fix": fbih_inheritance,
         "keep_lines": ["čl. 91"],
         "amendments": [],
-        "also": [FBIH_REGISTER + "2014/zakoni/43h.htm"],
+        "court_edits": True,
+        "also": [FBIH_REGISTER + "2014/zakoni/43h.htm",
+                 BILLS + "Zakon%20o%20izmjenama%20zakona%20o%20nasljedjivanju_bos.pdf"],
         "notes": FBIH_INHERITANCE_NOTES,
     },
     "fbih-land-register": {
         "jurisdiction": "fbih",
         "slug": "zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine",
         "title": "Zakon o zemljišnim knjigama Federacije Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 19/03, 54/04, 61/22",
+        "gazette": "Službene novine Federacije BiH 19/03, 54/04, 32/19 (presuda Ustavnog suda FBiH), 61/22",
         "url": FBIH_REGISTER + "2003/zakoni/11bos.htm",
         "published": {"issue": "19/03", "date": "2003-05-13",
                       "source": "act list of Službene novine FBiH 19/03 on sluzbenilist.ba (gazette_toc.py, MH-135)"},
@@ -697,6 +722,8 @@ ACTS = {
              "url": "https://fbihvlada.gov.ba/bs/33-zakon-o-dopuni-zakona-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine"},
         ],
         "also": [FBIH_REGISTER + "2003/zakoni/11hrv.htm", FBIH_REGISTER + "2004/zakoni/37hrv.htm",
+                 BILLS + "Zakon%20o%20izmjenama%20zakona%20o%20zemljisnim%20knjigama%20FBiH_bos.pdf",
+                 BILLS_2026 + "prijedlog-zakona-zemljisne-knjige-h_1769781463.pdf",
                  "https://fbihvlada.gov.ba/bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2022-godini"],
         "notes": FBIH_LAND_REGISTER_NOTES,
     },

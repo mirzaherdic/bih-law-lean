@@ -1127,3 +1127,13 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
   added (`--cacert`). The acts are under `/oblastrada-zastite-na-radu-i-zaposljavanja`, `/oblast-mirovinskog-i-invalidskog-osiguranja` and
   `/oblast-socijalne-zastite`, one page per law with its bylaws; the data embedded in a page gives each file's `fileId`, served at
   `https://api.fmrsp.gov.ba/files/<fileId>`.
+
+## Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238)
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| fbih | Presuda Ustavnog suda FBiH U-22/16 (6. 3. 2019): notarial-form provisions of the Zakon o stvarnim pravima, Zakon o nasljeđivanju, Zakon o zemljišnim knjigama and Zakon o registraciji poslovnih subjekata (and čl. 258 st. 2 of the Obiteljski zakon, not in the corpus) not in conformity with the FBiH Constitution; applicable for at most six months more | 32/19 (15. 5. 2019) | ustavnisudfbih.ba, `hr/open_page_nw.php?l=hr&pid=592`; the site often does not answer, read in the Internet Archive's copy | **Applied**: the provisions are removed; operative part in each act's `amending_acts.jsonl` |
+| fbih | Government bills to carry out U-22/16 (2019; January 2026) | — | parlamentfbih.gov.ba, `Materijali u proceduri_2019/`; fbihvlada.gov.ba, `uploads/documents/` (addresses in the acts' `meta.json`) | Not a source of text: bills, not adopted; they quote the judgment's provisions |
+
+The older rows of these four laws, above, list the gazette numbers before the judgment. The act lists print a judgment of
+this court as 'PRESUDU' without the law's name; the judgments not matched yet: MH-1152.

@@ -197,6 +197,10 @@ ACTS = [
             "orders amending the Statute found on ohr.int amend the 2000 Statute (after four and five years of "
             "implementation), before the 2008 revision. Not checked against the Brčko gazette (bdcentral.net is "
             "unreachable from the runner).",
+            "MH-238 (23 December 2026): the Assembly adopted Amandman I na Statut in second reading on 16 "
+            "December 2026 (43rd session; skupstinabd.ba, news item 5970): it shortens the period for "
+            "adopting the budget in čl. 41 st. 2 from 60 to 30 days. Its text and its publication in the "
+            "gazette were not found, so it is not applied and the text here is the one before it.",
             "The Assembly's note on the consolidation before the preamble is not part of the Statute and is left "
             "out. Section '6. Budžet Distrikta' is printed on the same line as the heading of čl. 41 and is split "
             "off.",

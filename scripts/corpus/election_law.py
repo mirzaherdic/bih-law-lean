@@ -542,6 +542,13 @@ NOTES = [
     "punctuation marks; so no provision is marked as repealed in this text, and none was dropped here. The CEC lists "
     "the Constitutional Court decisions on the law it applies (izbori.ba, 'Odluke i rješenja Ustavnog suda BiH': "
     "U-9/09, U-4/11, U-23/14, AP-4273/22 and others); none concerns voters' registration or residence.",
+    "Constitutional Court of BiH, U-14/12 (26 March 2015, Službeni glasnik BiH 38/15 of 12 May 2015; MH-238):"
+    " čl. 9.13, 9.14, 9.16 and 12.3 were annulled and ceased to be in force on the day after publication (the"
+    " Court's overview of rulings on acts of BiH, ustavnisud.ba, read 2026-12-23). The High Representative's "
+    "decision 67/22 wrote čl. 9.13, 9.14 and 9.16 anew; the overview names no act that wrote čl. 12.3 "
+    "(election of the President and Vice-Presidents of Republika Srpska) anew, yet the technical consolidated"
+    " text prints it unmarked. It is kept as that text prints it, with no norm extracted: a reader must not "
+    "take čl. 12.3 as law in force without checking this.",
     "Amendment check (2026-12-14, gazette_toc.py --gazette bih 2024-2026, patterns 'IZBORN', 'VISOK'): the HR's "
     "decision enacting the 2024 amendments and its correction are both in Službeni glasnik BiH 24/24 (5. 4. 2024; the "
     "correction's title cites the decision's own number 17/24); no later act amending the law appears in the act "

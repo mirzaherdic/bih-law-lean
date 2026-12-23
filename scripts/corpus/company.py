@@ -51,6 +51,7 @@ from fetch_act import (ROOT, check_sequence, count_articles, download, lines_of,
                        split_articles)
 from tax import BRCKO_LETTERHEAD, brcko_page, brcko_url, split_lines  # noqa: E402
 import fbih_register  # noqa: E402
+from property import BILLS, BILLS_2026, COURT, COURT_SOURCE  # noqa: E402
 import rs_education  # noqa: E402
 
 BRCKO_ENTERPRISES = "Zakon o preduzec-ima Brc--ko Distrikta BiH"
@@ -115,11 +116,13 @@ ACTS = {
         "amendment_urls": [FBIH_REGISTER + "2005/zakoni/37bos.htm", FBIH_REGISTER + "2009/zakoni/29bos.htm",
                            FBIH_REGISTER + "2014/zakoni/26.htm",
                            FBIH_PARLIAMENT + "Usvojeni%20materijali_2021/"
-                           "Zak_o%20izmj_%20i%20dop_%20Zak_%20o%20reg_%20poslovnih_sub_%20bos.pdf"],
+                           "Zak_o%20izmj_%20i%20dop_%20Zak_%20o%20reg_%20poslovnih_sub_%20bos.pdf",
+                           BILLS + "Zakon%20o%20izmjenama%20zakona%20o%20registraciji%20poslovnih%20subjekata_bos.pdf",
+                           BILLS_2026 + "prijedlog-zakona-regposlsubjekata-h_1769781062.pdf"],
         "jurisdiction": "fbih",
         "slug": "zakon-o-registraciji-poslovnih-subjekata-u-federaciji-bosne-i-hercegovine",
         "title": "Zakon o registraciji poslovnih subjekata u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 85/21",
+        "gazette": "Službene novine Federacije BiH 27/05, 68/05, 43/09, 63/14, 32/19 (presuda Ustavnog suda FBiH), 85/21",
         "consolidated": False,
         "start": "I - OPĆE ODREDBE",
         "layout": {"title_below": True},
@@ -168,6 +171,9 @@ ACTS = {
             "The act lists of Službene novine FBiH 2005–2026 (gazette_toc.py; issues 2012/072, 2018/090, 2019/059, "
             "2019/061, 2022/004–005 and 2025/071 list no act and stay unchecked) show these four amending acts and no "
             "other (checked 2026-12-15).",
+            COURT + "čl. 29 tač. 2 in the words 'notarski obrađen', tač. 3 in the words 'notarski utvrđen', and čl. 36 st. 1 in "
+            "the words 'notarski obrađene' are not in conformity with the FBiH Constitution. The other provisions that ask for a "
+            "notarial deed stand: the judgment did not name them." + COURT_SOURCE,
         ],
     },
     "brcko-registration": {

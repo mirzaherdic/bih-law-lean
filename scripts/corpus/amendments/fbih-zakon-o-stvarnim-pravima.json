@@ -1,5 +1,12 @@
 [
   {"op": "replace", "by": "100/13 čl. 1", "article": "čl. 370", "paragraph": 1, "old": "Danom stupanja na snagu", "new": "Početkom primjene", "inserts": ["Početkom primjene"]},
   {"op": "replace", "by": "100/13 čl. 2", "article": "čl. 371", "paragraph": 1, "old": "Stupanjem na snagu", "new": "Početkom primjene", "inserts": ["Početkom primjene"]},
-  {"op": "replace", "by": "100/13 čl. 3", "article": "čl. 372", "old": "dana stupanja na snagu", "new": "dana početka primjene", "inserts": ["dana početka primjene"]}
+  {"op": "replace", "by": "100/13 čl. 3", "article": "čl. 372", "old": "dana stupanja na snagu", "new": "dana početka primjene", "inserts": ["dana početka primjene"]},
+  {"op": "replace", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 53", "paragraph": 3, "old": ", u kojem slučaju ta isprava mora biti notarski obrađena", "new": ""},
+  {"op": "delete_paragraph", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 53", "paragraph": 2, "expect": "(2) Pravni posao iz stava 1."},
+  {"op": "delete_paragraph", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 82", "paragraph": 2, "expect": "(2) Za valjanost izjave o diobi"},
+  {"op": "delete_paragraph", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 147", "paragraph": 5, "expect": "(5) Ugovor o davanju u zalog nekretnine"},
+  {"op": "replace", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 190", "paragraph": 1, "old": " u formi notarski obrađene isprave", "new": ""},
+  {"op": "replace", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 278", "paragraph": 2, "old": "mora biti u obliku notarski obrađene isprave i ", "new": ""},
+  {"op": "delete_paragraph", "by": "32/19 (Ustavni sud FBiH U-22/16)", "article": "čl. 305", "paragraph": 2, "expect": "(2) Pravni posao iz stava 1 ovog člana"}
 ]

@@ -38,6 +38,7 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053) | `canton-sarajevo` |
 | Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974) | `canton-10` |
+| Judgment U-22/16 of the Constitutional Court of FBiH: real rights, inheritance, land registers, registration (MH-238) | `fbih` |
 | Concession bylaws (MH-307) | `state`, `fbih`, `rs`, `brcko`, `several` |
 | Concession bylaws (MH-308) | `fbih`, `rs`, `brcko` |
 | Concession fee rulebooks of the other ministries (MH-309) | `rs` |

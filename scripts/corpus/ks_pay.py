@@ -194,6 +194,14 @@ NOTES = {
         "published it in Službene novine Kantona Sarajevo 5/19 of 31. 1. 2019 (Broj 01-02-1655/19), with the amending laws "
         "40/22 (adopted 4. 10. 2022, Broj 01-02-40905/22) and 6/25 (adopted 11. 2. 2025, Broj 01-02-4987/25) applied by "
         "scripts/corpus/amend.py (MH-881), each inserted text checked against the amending law's text.",
+        "Constitutional Court of BiH, U-7/24 (19 September 2024, Službeni glasnik BiH 68/24 of 18 October 2024; "
+        "MH-238): the provision it cites as 'član 18. stav 2. alineja 3.' of this law (5/19 and 40/22) is, for "
+        "the judicial associates of the Cantonal Court in Sarajevo assigned to court departments and doing the "
+        "most complex work, not in conformity with čl. II/4 of the Constitution of BiH; the Assembly had six "
+        "months to change the law, and on 2 July 2026, after 6/25, the Court found that it had not carried out "
+        "the decision (the Court's overview of rulings on FBiH and cantonal acts, ustavnisud.ba, read "
+        "2026-12-23). The decision orders a change and annuls no words, so the text stays. Čl. 18 st. (2) as "
+        "printed has no indents, so which row of the table is meant was not decided here.",
         "Sources: gazette pages posted by the canton's Ministry of Finance (5/19, 40/22) and Ministry of Internal Affairs "
         "(6/25). 5/19: old YU font (latin-yu), decoded. 40/22: scan with no text layer, transcribed from the gazette page "
         "(p. 6 of the issue) and read against the Ministry of Internal Affairs' print of the same act from sluzbenilist.ba; "
