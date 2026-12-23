@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-801 · Zapadnohercegovački kanton higher education (batch 4): BIH-0794, 0796, 0797 proved; BIH-0795 rejected (settled by lex specialis)
 - 2026-12-23 · MH-799 · Zapadnohercegovački kanton secondary education (MH-212 batch 2): BIH-0787 (board without a local-community member, narrowed to non-vocational schools), BIH-0788 (private founders, on the closed reading of čl. 21) and BIH-0789 (religious education) proved in Lean, awaiting cross-check; BIH-0786 already rejected in MH-862.
 - 2026-12-23 · MH-783 · Certify Hercegovačko-neretvanski kanton higher education (batch 1): BIH-0773, 0774, 0775 proved (GenuineConflict); BIH-0776 proved as an impossible duty on the literal reading of čl. 49 st. 3, with the other reading proved free of the defect; cross-check issue filed
 - 2026-12-23 · MH-800 · Zapadnohercegovački kanton higher education (batch 3): proved BIH-0790 (rector re-elected once only), BIH-0791 (scientific institute a legal person), BIH-0792 (university in the arts), BIH-0793 (contract term 'ako ugovorom nije drukčije određeno'), each against the framework law on a stated reading; cross-check issue filed

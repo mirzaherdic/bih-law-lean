@@ -949,6 +949,10 @@ import BihLaw.Findings.Bih0790
 import BihLaw.Findings.Bih0791
 import BihLaw.Findings.Bih0792
 import BihLaw.Findings.Bih0793
+import BihLaw.Findings.Bih0794
+import BihLaw.Findings.Bih0795
+import BihLaw.Findings.Bih0796
+import BihLaw.Findings.Bih0797
 import BihLaw.Findings.Bih1290
 
 /-!
