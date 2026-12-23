@@ -1,0 +1,257 @@
+{
+ "issue": "MH-892",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo internal affairs, part 3: the KS pay law and the kept police pay provisions within themselves, against the staff laws and the FBiH pay law 45/10; the interior law's tasks on documents, vehicles, residence, registers and names against the state and FBiH laws",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+   "fingerprint": "45c6f7d4a98b4626e16f8663b1f234ae627d383af2f7da0f5412b236a851a51d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+   "fingerprint": "2f1f9d17b80d9b6ca182e7486393874d31b8075e5024be439aba35c9ed801063",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo",
+   "fingerprint": "b70b4ad0228acde6c5c5e05ded4360a6f831213301fdc64326cbf7de17e43558",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS pay law čl. 1–50 (all)",
+     "Police law 25/06 čl. 84–96 (all that is kept)",
+     "FBiH 45/10 čl. 1–70",
+     "FBiH Zakon o namještenicima čl. 39–47, 54, 67, 77",
+     "ZDS čl. 25, 45, 54, 61",
+     "ZPS čl. 76–78, 92–97, 111, 118, 133"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Both read whole and compared with the staff laws and 45/10. BIH-1280 (0,6 % vs 0,5 %), BIH-1281 and BIH-1282 (coefficients above the federal ones for the same posts), BIH-1283 (exactly 15 years). Zakon o namještenicima čl. 43 no longer applies (45/10 čl. 69). Dropped pairs are in the leads file.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ],
+    "findings": [
+     "BIH-1280",
+     "BIH-1281",
+     "BIH-1282",
+     "BIH-1283"
+    ],
+    "related": [
+     "BIH-0711",
+     "BIH-0392"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP-KS čl. 72 against the pay laws",
+     "ZUP-KS čl. 8 tač. k–r, 18 st. 1 tač. a–f, h against the competence, appeal and supervision provisions of the state laws on identity cards, travel documents, the unique number, traffic and residence and the FBiH laws on registers and names"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Čl. 72: pay law čl. 22 st. 1 tač. d refers to the special law. Documents: each task is one these laws give a cantonal interior ministry or leave to the entities; no competence candidate. No FBiH provision naming the body for travel documents was found in corpus/.",
+    "acts": [
+     "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Police law 25/06 čl. 84–96 and ZPS čl. 76, 92, 95, 111 against the FBiH Zakon o plaćama i naknadama policijskih službenika (45/10)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Not in corpus/ (MH-896 ingests it).",
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ],
+    "issue": "MH-983"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS pay law čl. 1–50 (all)",
+     "Police law 25/06 čl. 84–96 (all that is kept)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Posts and ranks map to one coefficient each, kinds of work to one increase each; the overlap of special and general rows (čl. 18 grades III and IV) was read by hand.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS pay law čl. 34 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md",
+     "scripts/discovery/schedules/ks-zpnov-34.json",
+     "BihLaw/Discovery/KsZpnov34.lean"
+    ],
+    "note": "Allowance on surplus by completed years of service: fresh Lean search, no overlap and no gap.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-zpnov-34"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS pay law čl. 5, 6, 8, 10–12, 14, 20, 22, 24–27, 30–33, 36, 40, 41",
+     "Police law 25/06 čl. 86–88, 90–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Computed amounts (shares of the basic or average salary), and the dash range '10-15 godina' (čl. 92 st. 2), whose endpoints run.py does not read. Read by hand; čl. 92 gave BIH-1283.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS pay law čl. 1–50 (all)",
+     "Police law 25/06 čl. 84–96 (all that is kept)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Every joined condition and reference read. 25/06 čl. 91, 93, 94 cite articles of the old law that are repealed and not in corpus/; what the references mean now is not settled, so nothing is recorded.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS pay law čl. 1–50 (all)",
+     "Police law 25/06 čl. 84–96 (all that is kept)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Time limits (pay law čl. 42, 46, 47) and penal items (čl. 45) read; each duty can be met.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "definitions.py (with the ZDS): 20 definitions, one harmless circle ('radno mjesto' names itself), no pair of one term. By hand: basic pay in pay law čl. 6 st. 1–2, 22 st. 2, 40 st. 2.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06 corpus/canton-sarajevo/zakon-o-unutrasnjim-poslovima-kantona-sarajevo corpus/canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS pay law čl. 1, 5, 6, 23, 34, 39",
+     "Police law 25/06 čl. 84, 85, 92, 94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "Domain of pay law čl. 1. No agreement on the base: čl. 5 st. 3 lets the Government set it. Čl. 34 between ten and eleven years: Zakon o radu čl. 111 applies.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS pay law čl. 46–50 with 40/22 and 6/25",
+     "ZPS čl. 133 st. 2",
+     "FBiH 45/10 čl. 69"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "45/10 čl. 69 ended Zakon o namještenicima čl. 40–47 before ZUP-KS čl. 72 was enacted. The norms of every candidate govern together today.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS pay law čl. 1–50 (all)",
+     "Police law 25/06 čl. 84–96 (all that is kept)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-892-ks-pay-and-documents.md"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "acts": [
+     "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ]
+   }
+  ]
+ }
+}
