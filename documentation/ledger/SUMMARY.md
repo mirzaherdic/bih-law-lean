@@ -12,15 +12,15 @@ Acts: 435 (406 with extracted norms). Techniques: 10. Pairs: 4350.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 29 | 123 | 93 | 0 | 0 | 0 | 183 | 252 |
+| semantic | 7 | 29 | 123 | 92 | 0 | 0 | 0 | 184 | 251 |
 | finite_case | 7 | 29 | 163 | 133 | 0 | 7 | 86 | 10 | 332 |
 | threshold_grid | 7 | 29 | 182 | 88 | 29 | 46 | 51 | 3 | 306 |
-| dead_rule | 9 | 29 | 29 | 263 | 0 | 0 | 0 | 105 | 330 |
-| impossible_duty | 9 | 29 | 29 | 266 | 0 | 0 | 0 | 102 | 333 |
-| definition_defect | 7 | 0 | 53 | 29 | 0 | 0 | 1 | 345 | 89 |
-| gap | 9 | 29 | 32 | 267 | 0 | 0 | 0 | 98 | 337 |
-| temporal_scope | 8 | 29 | 34 | 278 | 0 | 0 | 0 | 86 | 349 |
-| joint_compliance | 7 | 29 | 179 | 131 | 0 | 28 | 61 | 0 | 346 |
+| dead_rule | 9 | 29 | 29 | 260 | 0 | 0 | 0 | 108 | 327 |
+| impossible_duty | 9 | 29 | 29 | 263 | 0 | 0 | 0 | 105 | 330 |
+| definition_defect | 7 | 0 | 53 | 26 | 0 | 0 | 1 | 348 | 86 |
+| gap | 9 | 29 | 32 | 264 | 0 | 0 | 0 | 101 | 334 |
+| temporal_scope | 8 | 29 | 32 | 277 | 0 | 0 | 0 | 89 | 346 |
+| joint_compliance | 7 | 29 | 178 | 131 | 0 | 28 | 62 | 0 | 345 |
 | amendment_regression | 2 | 0 | 127 | 0 | 0 | 108 | 172 | 26 | 129 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 435 (406 with extracted norms). Techniques: 10. Pairs: 4350.
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
 | internal-affairs | 15 | 0 | 17 | 129 | 13 | 12 | 55 | 29 | 161 |
 | labour | 2 | 24 | 64 | 73 | 0 | 8 | 8 | 21 | 163 |
-| other | 28 | 32 | 279 | 168 | 1 | 24 | 69 | 149 | 507 |
+| other | 28 | 32 | 276 | 154 | 1 | 24 | 70 | 165 | 490 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -56,7 +56,7 @@ Acts: 435 (406 with extracted norms). Techniques: 10. Pairs: 4350.
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
 | canton-tuzlanski | 0 | 0 | 25 | 31 | 3 | 7 | 27 | 77 | 56 |
 | canton-unsko-sanski | 0 | 0 | 18 | 111 | 0 | 7 | 13 | 21 | 129 |
-| canton-zapadnohercegovacki | 15 | 0 | 22 | 50 | 2 | 16 | 26 | 69 | 87 |
+| canton-zapadnohercegovacki | 15 | 0 | 19 | 36 | 2 | 16 | 27 | 85 | 70 |
 | canton-zenicko-dobojski | 0 | 0 | 19 | 33 | 4 | 8 | 22 | 64 | 52 |
 | fbih | 27 | 96 | 197 | 302 | 1 | 30 | 45 | 132 | 622 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
@@ -186,14 +186,14 @@ Acts: 435 (406 with extracted norms). Techniques: 10. Pairs: 4350.
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
-| `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | partial | partial | partial | partial | partial | partial | partial | pending | partial | pending |
+| `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | searched | partial | partial | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-gradjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
-| `canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | partial | partial | partial | partial | partial | partial | partial | pending | partial | unsupported |
+| `canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | partial | partial | partial | searched | searched | searched | searched | searched | partial | unsupported |
 | `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
-| `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke` | partial | partial | partial | partial | partial | partial | partial | partial | pending | not_applicable |
+| `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke` | partial | partial | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
@@ -561,5 +561,6 @@ Acts: 435 (406 with extracted norms). Techniques: 10. Pairs: 4350.
 - `documentation/screening/mh-892.json (MH-892)`
 - `documentation/screening/mh-896.json (MH-896)`
 - `documentation/screening/mh-940.json (MH-940)`
+- `documentation/screening/mh-947.json (MH-947)`
 
-Findings named by `searched` entries (new or related): 734.
+Findings named by `searched` entries (new or related): 743.
