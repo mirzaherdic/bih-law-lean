@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1041 · Zapadnohercegovački kanton protection and rescue law 23/20: second search recorded, not ingested; the Assembly posts the draft and the bill, but the law was adopted with two amendments whose text is not posted; only its last gazette page (p. 594) is readable
 - 2026-12-23 · MH-1024 · Ingested and extracted thirteen state bylaws: the personal number (39/02 with 2/09, 86/13, 91/13), subsequent entry in registers (30/16), diplomatic (95/14, 28/18, 36/20) and official passports (79/21), travel documents of refugees and stateless persons, putni list (65/16) and their application forms (41/16, 64/16); 489 norms
 - 2026-12-23 · MH-1036 · Zapadnohercegovački kanton, Zakon o inspekcijama (4/09, 12/25): searched within itself and against the FBiH laws on inspections, procedure and misdemeanours and the canton's related laws; 12 candidates (BIH-1502–1513); every lead of the issue has a result in documentation/leads/mh-1036-zzh-inspections.md; schedule zzh-insp-152 (no overlap).
 - 2026-12-23 · MH-1003 · Search the Kanton 10 labour law's čl. 122–136 and 150–156 against the FBiH laws 103/21 and 49/21: 7 candidates (BIH-1528–1534); the older FBiH laws are read as not ending the cantonal articles (čl. 171), doubt recorded; union shares agree (20 %, 15 %); certify batches filed

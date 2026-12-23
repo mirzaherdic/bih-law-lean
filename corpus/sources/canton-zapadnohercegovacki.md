@@ -526,7 +526,7 @@ laws, and the mastheads in the files confirm them. The Assembly's agendas and pr
 (skupstina-zzh.ba, ids 6985–8091; 7019, 7023 and 7077 gave no answer) name no later amending law of either. The gazette's own
 lists need a login and were not read.
 
-**Not found: Zakon o zaštiti i spašavanju ljudi i materijalnih dobara od prirodnih i drugih nesreća (23/20).** No official free copy was found on
+**Not found: Zakon o zaštiti i spašavanju ljudi i materijalnih dobara od prirodnih i drugih nesreća (23/20).** (Searched again in MH-1041, below.) No official free copy was found on
 2026-12-23: it is not on the Ministry of Justice and Administration's list, nor on the inspection administration's lists
 (`https://uip-zzh.com/zakoni-detaljno?id=1` to `8`), nor in the Assembly's public session lists (they begin on 20. 5. 2024), nor by three web searches.
 The site of the canton's civil protection administration (`civilnazastita-zzh.gov.ba`), the likely place, answers automated requests with 403
@@ -567,3 +567,33 @@ virtual-time screenshot stays blank). Pages 1 to 6 and 8 of the rights law were 
 
 **Met on the way, not ingested**: the canton's Zakon o proračunima (30/20, 41/23, 12/25, 8/26), which the budget execution law refers to
 in ten places; listed on `https://uip-zzh.com/zakoni-detaljno?id=6`.
+
+## ŽZH: protection and rescue law 23/20, second search (MH-1041)
+
+Zakon o zaštiti i spašavanju ljudi i materijalnih dobara od prirodnih i drugih nesreća (Narodne novine ŽZH 23/20 of 18. 9. 2020, item 371;
+Assembly, 18th session, 18. 9. 2020, Broj: 01-02-1-XVIII-867/20). Searched on 2026-12-23. **Not ingested: no official copy of the whole law as
+adopted was found on a site the runner may read.** Found instead:
+
+| Source | SHA-256 | What it is |
+|---|---|---|
+| `https://www.skupstina-zzh.ba/Documents/2020/2615/Nacrt%20Zakona%20o%20zastiti%20spasavanja%20ljudi%20i%20mat.%20dobara%20od%20nesreca.pdf` | `6ca612d5dddbd7c8a21caceb9818cf76a07818035c78f91d9c09dce1179c5bcc` | the draft (nacrt) of February 2020, 191 articles, text layer |
+| `https://www.skupstina-zzh.ba/Documents/2020/2663/Prijedlog%20Zakona%20o%20zastiti%20i%20spasavanju%20ljudi%20i%20mat.%20dobara%20od%20prorod.%20i%20drugih%20nesreca.pdf` | `fbeb5532cf7fc0530e26c1088284a3142df4f85fdd9ab74a6d22ce2a1087c2a1` | the Government's bill (prijedlog) put to the 18th session, 192 articles with its explanation, text layer |
+| `https://www.skupstina-zzh.ba/Documents/2020/2678/Zapisnik18.pdf` | `01617a073f3a946bc08aa773070609948b43816f53bc32c277b6347353792a2e` | minutes of the 18th session (the same text on `Opsirnije.aspx?id=2684`) |
+| `https://mzrss-zzh.com/propisi/sektor-zdravstva/zakoni-zzh/Zakon%20o%20zdravstvenoj%20za%C5%A1titi%20ZZH%2023-20.pdf` | `1b833d87c3a47d50cf106fd8c05b8d236bf6057c396d02878a7e876f229b293a` | p. 594 of 23/20: the law's last page, from within čl. 189 st. (3) to čl. 192, and the signature (known from MH-213) |
+| `https://uip-zzh.com/files/zakoni/23/23-20a.pdf` | `5d83cdc6d0435b12fffe35f759ba5eba229e082ec20bb22825daf95bbfbe495d` | the same pp. 594–595 (inspection administration) |
+
+**Why the bill is not used.** The minutes (item 3) and the press release (`Opsirnije.aspx?id=2665`) say the bill was adopted with two amendments, both
+accepted by the Government. No. 1 changes čl. 185 (the fines of legal persons); its wording is not given. Of no. 2 they say only that the
+members had it before them: neither its article nor its content. So any article before the last page may differ from the bill, and which one is
+not known. (The bill used for 27/23 is another case: no amendment was voted on there, MH-867.) From the start of p. 594 to the end of čl. 192 the bill and the
+gazette agree word for word. The bill may be read to know what the law is about, never cited or extracted as the law.
+
+**Where the law seems to be.** A web search lists `http://www.civilnazastita-zzh.gov.ba/images/PDF/zakoni/Zakon_o_zastiti_i_spasavanju_ljudi_i_materijalnih_dobara.pdf`
+on the site of the canton's civil protection administration, which answers automated requests with 403 (MH-994). It was not requested, there or through an archive or cache;
+that it is the 23/20 text is not confirmed. A person can open it in a browser.
+
+**Searched without result:** the Assembly's posts (`Opsirnije.aspx?id=2400` to `2790`; the amendments are not posted; the session's sound recording,
+`Documents/2020/2664/18. sjednica Skupstine.mp3`, was not listened to); the Government's documents page; the Federal civil protection administration (its pages of laws, bylaws, documents and
+municipal services, and its media library); the civil protection and document pages of Široki Brijeg and Ljubuški, the civil protection pages of Posušje and Grude, and the media
+libraries of the last three; the inspection administration's lists (ids 1 to 8); the media libraries of the ministries of internal affairs, finance and economy and of the health
+insurance institute; four web searches. The gazette's archive needs a login; none was tried.
