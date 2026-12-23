@@ -894,6 +894,9 @@ Act: `fbih/zakon-o-strajku`
 - **Leads, not findings.**
   - The Zakon o državnoj službi čl. 18 and the Zakon o namještenicima čl. 5 give a right to strike 'u skladu sa zakonom', the case
     čl. 1 st. 2 leaves to a special law. A police collective agreement that applies this law meets the same clause.
+    (KS police agreement 13/26: read in MH-1080, no candidate, `documentation/leads/mh-1080-ks-police-agreement-strike-safety.md`.)
+  - čl. 5 st. 8 has the union publish the agreement on minimum service by the day of notice, but st. 1 has the employer propose it: what if
+    the employer proposes nothing (MH-1080, for MH-1089)?
   - čl. 6 st. 1 and 3 rest on the conciliation and arbitration of the Zakon o radu 43/99, repealed by 26/16 čl. 183; those of 26/16 (čl. 150–155)
     were ended by 49/21 čl. 32.
   - čl. 6 st. 2 lets conciliation last five days from the request. 49/21 gives five days only to answer a proposal (čl. 11 st. 6) and 15 days from

@@ -1,0 +1,217 @@
+{
+ "issue": "MH-1080",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo collective agreement for the police (13/26), strike and safety at work, against the FBiH strike, labour and safety at work laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+   "fingerprint": "3b4fa28b0f59d952386cba9fac768edcd8b39bce10e991b046a95f1006ce1ab0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-strajku",
+   "fingerprint": "26011b9eb2878987e1c418156834090f434410af9b6948edd3bf48cf660b3dcb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-zastiti-na-radu",
+   "fingerprint": "83775102ec4025210729562c1af3bdeb40153ee2b95a87b176b7e65607dfa3fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "Read paragraph by paragraph, with čl. 53, 54, 68 and 73 st. 4, against the strike, labour, safety and police laws. No candidate; every pair is dropped with its reason in the leads file. The strike law leaves the police to a special law (čl. 1 st. 2), so it applies only through čl. 55 st. 2; the solidarity strike (čl. 63) meets a ban only a contrario. Same provisions as the deferral of MH-1071, which this closes."
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH Zakon o štrajku čl. 1–16",
+     "FBiH Zakon o radu čl. 19, 59–67, 81, 156, 157",
+     "FBiH Zakon o zaštiti na radu čl. 1–8, 20, 22, 40, 43–46, 69, 70, 74, 82",
+     "KS police law 38/18 čl. 41–47, 93–96, 102, 103"
+    ],
+    "acts": [
+     "fbih/zakon-o-strajku",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-zastiti-na-radu",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "Read only as the counterpart of the agreement's articles. The laws within themselves and against other acts: MH-1089 (strike) and MH-1088 (safety at work)."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "The kinds of strike (warning, solidarity, other) carry only ceilings in minutes (čl. 61 st. 2, 63 st. 1), and the finite-case tool compares fixed values: written so, two compatible ceilings would collide falsely. No schedule was written, no tool searched them; read by hand for the semantic entry."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "Two ceilings in minutes, each for its own kind of strike (čl. 61 st. 2, 63 st. 1); bound outcomes of a schedule are taken only in KM. The notice period is a reference to the law (čl. 57 st. 1). No tool searched them; read by hand against čl. 2 st. 3 and 4 of the strike law."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "Conditions reread: each can hold. Čl. 59 st. 1 needs demands found justified in the agreement ending the strike, which the parties can conclude; čl. 56 and čl. 73 st. 4 leave each other room."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "Čl. 57 st. 4 reread with čl. 5 of the strike law: the agreement on minimum service must be published on the day of notice, but the union chooses that day and can wait for the agreement or the arbitration. The doubt where the employer makes no proposal concerns čl. 5 of the law and is noted for MH-1089."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "definitions.py: 41 definitions in five acts; two circles of the safety law (čl. 3 st. 1 tač. o, čl. 9 st. 1) only repeat the term in its explanation; 'poslodavac' and 'radnik' are defined in the labour and the safety law, each for its own act. The articles searched define only the warning strike (čl. 61 st. 2), once.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo corpus/fbih/zakon-o-strajku corpus/fbih/zakon-o-zastiti-na-radu corpus/fbih/zakon-o-radu corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "The strike of the police has rules in the agreement, the Zakon o radu čl. 156–157 and, by čl. 55 st. 2, the strike law; pay when the demands were not justified falls to čl. 9 of that law through the same reference. The special law of its čl. 1 st. 2 was not found: a law not adopted, not a gap. Safety at work refers to the law as a whole."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "The agreement (applied from 1. 1. 2026, čl. 81) is later than the strike law (2000), the labour law (2016) and the safety law (2020), and all govern together. Čl. 51 st. 1 ends when special safety regulations for the police are made, as čl. 6 st. 1 of the law does. The conciliation the Zakon o radu čl. 156 st. 3 names is no longer applied since 49/21 (čl. 32); its other branch, a procedure the parties agreed, remains."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1080-ks-police-agreement-strike-safety.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

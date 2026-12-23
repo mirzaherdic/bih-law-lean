@@ -12,7 +12,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 185 | 118 | 0 | 0 | 0 | 193 | 338 |
+| semantic | 7 | 28 | 183 | 120 | 0 | 0 | 0 | 193 | 338 |
 | finite_case | 6 | 28 | 224 | 133 | 1 | 10 | 116 | 13 | 391 |
 | threshold_grid | 6 | 28 | 242 | 91 | 38 | 58 | 63 | 5 | 367 |
 | dead_rule | 10 | 28 | 93 | 268 | 0 | 0 | 0 | 132 | 399 |
@@ -36,7 +36,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | health | 17 | 8 | 84 | 154 | 3 | 19 | 59 | 146 | 263 |
 | internal-affairs | 15 | 0 | 28 | 133 | 14 | 13 | 58 | 29 | 176 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
-| other | 29 | 24 | 875 | 246 | 5 | 43 | 187 | 241 | 1174 |
+| other | 29 | 24 | 873 | 248 | 5 | 43 | 187 | 241 | 1174 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -58,7 +58,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 13 | 25 | 122 |
 | canton-zapadnohercegovacki | 24 | 0 | 28 | 54 | 2 | 22 | 56 | 114 | 106 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 8 | 25 | 64 | 49 |
-| fbih | 23 | 96 | 529 | 323 | 1 | 32 | 81 | 135 | 971 |
+| fbih | 23 | 96 | 527 | 325 | 1 | 32 | 81 | 135 | 971 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
 
@@ -307,10 +307,12 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | `fbih/zakon-o-racunovodstvu-i-reviziji-u-federaciji-bosne-i-hercegovine` | searched | partial | unsupported | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `fbih/zakon-o-radu` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` | partial | pending | pending | pending | pending | partial | pending | partial | pending | not_applicable |
+| `fbih/zakon-o-strajku` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-stvarnim-pravima` | pending | pending | pending | partial | partial | searched | partial | partial | pending | searched |
 | `fbih/zakon-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/zakon-o-unutrasnjim-poslovima-federacije-bosne-i-hercegovine` | partial | partial | not_applicable | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-upravnom-postupku` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | unsupported |
+| `fbih/zakon-o-zastiti-na-radu` | partial | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-zdravstvenoj-zastiti` | pending | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/zakon-o-zdravstvenom-osiguranju` | partial | pending | pending | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-zemljisnim-knjigama-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | pending | searched |
@@ -505,6 +507,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 - `documentation/screening/mh-1071.json (MH-1071)`
 - `documentation/screening/mh-1073.json (MH-1073)`
 - `documentation/screening/mh-1075.json (MH-1075)`
+- `documentation/screening/mh-1080.json (MH-1080)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
