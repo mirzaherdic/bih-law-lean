@@ -586,8 +586,25 @@ login and were not read.
 DevTools protocol (new headless mode, `file.pdf#page=N&zoom=250&toolbar=0&navpanes=0`, a screenshot after about 5 s; a
 virtual-time screenshot stays blank). Pages 1 to 6 and 8 of the rights law were read so; page 7 (5/17) did not open and rests on the text layer.
 
-**Met on the way, not ingested**: the canton's Zakon o proračunima (30/20, 41/23, 12/25, 8/26), which the budget execution law refers to
-in ten places; listed on `https://uip-zzh.com/zakoni-detaljno?id=6`.
+**Met on the way**: the canton's Zakon o proračunima (30/20, 41/23, 12/25, 8/26), which the budget execution law refers to in ten
+places; ingested by MH-1038 (next section).
+
+## ŽZH: budget law (MH-1038)
+
+Recipe: `scripts/corpus/zzh_budgets.py` (`zakon-o-proracunima-u-zupaniji-zapadnohercegovackoj`), notes in `zzh_budgets_notes.py`. Read on 2026-12-23; the act has no official consolidated text. All four files are gazette pages with a text layer, posted by the inspection administration.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf` | `27b10b76c9a77e35d6d8efe4f7117e1940cce00702b4046e662401f20072e480` | 30/20 pp. 808–823 (item 561) |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-41-23.pdf` | `31c2ebfb2ee1dfc614299dc2688c8a48b8bcb683c5940082e5dafed14f5e8a54` | 41/23 pp. 1407–1414 (item 900) |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-12-25.pdf` | `f25fadcd4ada074f17b1f7e77591d43c589b42690baa85d57d8af13fc463fc5e` | 12/25 p. 694 (item 448) |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf` | `fc4c900205db43e0a0e09dafa3fea90ac7a42c1c31df35fee11286b187c7277a` | 8/26 pp. 562–563 (item 396) |
+
+**Amendment check.** `https://uip-zzh.com/zakoni-detaljno?id=6` gives 30/20, 41/23, 12/25 and 8/26; the amending law of the 2026 budget
+execution law (14/26, June 2026) cites the same four. The Ministry of Justice and Administration's list does not have the law; the
+Ministry of Finance's site has only an undated archival text and the 2009 amendment of the earlier law. The Assembly's pages
+(`skupstina-zzh.ba/Opsirnije.aspx?id=N`, ids 7060–7099 and 8080–8109) showed no later amendment; about nine of them did not open. The
+gazette's own lists need a login and were not read.
 
 ## ŽZH: protection and rescue law 23/20, second search (MH-1041)
 

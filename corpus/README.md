@@ -343,11 +343,12 @@ file is in exactly one place.
 | Zapadnohercegovački kanton police salaries law (MH-797) | `conventions/internal-affairs.md` |
 | FBiH police officers, SBK police salaries (MH-977) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton civil service laws and budget users' pay law (MH-869) | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06, 6/20)… | `conventions/internal-affairs.md` |
+| Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994)… | `conventions/internal-affairs.md` |
 | FBiH law on the Federal Attorney's Office; ŽZH constitution, appointments law and two rulebooks (MH-1066)… | `conventions/internal-affairs.md` |
-| Zapadnohercegovački kanton inspections law (MH-992, 4/09, 12/25) | `conventions/internal-affairs.md` |
+| Zapadnohercegovački kanton inspections law (MH-992) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton elected officials' rights and 2026 budget laws (MH-993)… | `conventions/internal-affairs.md` |
+| Zapadnohercegovački kanton budget law (MH-1038) | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo civil service law (MH-822, 31/16 with 45/19, 6/25) | `conventions/internal-affairs.md` |
 | Bosansko-podrinjski kanton Goražde and Županija Posavska civil service laws (MH-934) | `conventions/internal-affairs.md` |
@@ -419,13 +420,13 @@ file is in exactly one place.
 | The USK Pedagoški standardi i normativi za srednje obrazovanje (MH-452… | `notes/canton-unsko-sanski.md` |
 | The USK Zakon o državnoj službi u Unsko-sanskom kantonu (MH-933; 14/17, 15/20, 27/25; 16/17 not applied)… | `notes/canton-unsko-sanski.md` |
 | The ZDK health care laws (MH-177; the Zakon o uvjetima koje treba ispunjava… | `notes/canton-zenicko-dobojski.md` |
-| The ZDK preschool, adult education and research laws (MH-744; 12/26, 5/14 with 13/18, 11/17 with 16/22… | `notes/canton-zenicko-dobojski.md` |
+| The ZDK preschool, adult education and research laws (MH-744)… | `notes/canton-zenicko-dobojski.md` |
 | The ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici (MH-745; the official consolidated text 1/18 with… | `notes/canton-zenicko-dobojski.md` |
-| The ZDK health insurance institute's founding law (MH-746; 11/97 with 2/98, 11/98… | `notes/canton-zenicko-dobojski.md` |
+| The ZDK health insurance institute's founding law (MH-746)… | `notes/canton-zenicko-dobojski.md` |
 | The ŽZH health care laws (MH-213; the Zakon o zdravstvenoj zaštiti, Narodne… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH spatial planning and construction laws (MH-217)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH preschool, adult education, recognition and education inspection laws (MH-795)… | `notes/canton-zapadnohercegovacki.md` |
-| The ŽZH textbook law (MH-865; 3/09 with 11/24 applied… | `notes/canton-zapadnohercegovacki.md` |
+| The ŽZH textbook law (MH-865)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH civil service laws and the budget users' pay law (MH-869)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH Zakon o organizaciji tijela uprave (MH-948; 9/06 with 6/20 applied)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH laws on the attorney's office and the legal aid institute (MH-994)… | `notes/canton-zapadnohercegovacki.md` |
@@ -433,16 +434,17 @@ file is in exactly one place.
 | The FBiH law on the Federal Attorney's Office (MH-1066)… | `notes/fbih.md` |
 | The ŽZH Zakon o inspekcijama (MH-992; 4/09 with 12/25 applied)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH elected officials' rights and 2026 budget laws (MH-993)… | `notes/canton-zapadnohercegovacki.md` |
-| The BPK preschool and adult education laws (MH-759; 15/09 with 7/14, 5/15 with 12/19 and 7/26… | `notes/canton-bosansko-podrinjski.md` |
+| The ŽZH Zakon o proračunima (MH-1038) | `notes/canton-zapadnohercegovacki.md` |
+| The BPK preschool and adult education laws (MH-759)… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o prostornom uređenju i građenju (MH-190)… | `notes/canton-bosansko-podrinjski.md` |
-| The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16… | `notes/canton-bosansko-podrinjski.md` |
+| The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758)… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o državnoj službi (MH-934; 3/18 with 6/20, 5/24, Cyrillic and Latin)… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o plaćama i naknadama u organima vlasti (MH-986; 12/21 with 13/23, 5/24)… | `notes/canton-bosansko-podrinjski.md` |
-| The SBK preschool, adult education and recognition laws (MH-767; 10/17 with 11/21, 5/17 with 10/21, 8/26… | `notes/canton-srednjobosanski.md` |
+| The SBK preschool, adult education and recognition laws (MH-767)… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04, from scans that lack two pages: čl. 6–12 and 92–99 missing… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o srednjoj školi (MH-766)… | `notes/canton-srednjobosanski.md` |
-| The SBK Zakon o unutarnjim poslovima (MH-773; Croatian edition, 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05… | `notes/canton-srednjobosanski.md` |
-| The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199; 11/14 and 10/14, each with its amending law 1/25… | `notes/canton-srednjobosanski.md` |
+| The SBK Zakon o unutarnjim poslovima (MH-773)… | `notes/canton-srednjobosanski.md` |
+| The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199)… | `notes/canton-srednjobosanski.md` |
 | The HNK Zakon o policijskim službenicima (MH-784)… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778)… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o gradnji (MH-208)… | `notes/canton-hercegovacko-neretvanski.md` |

@@ -114,6 +114,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH laws on representativeness and labour disputes (MH-1000) | `fbih` |
 | Travel document bylaws of 45/09 to 59/14 (MH-1023) | `state` |
 | Bylaws on the personal number, subsequent entry and special travel documents (MH-1024) | `state` |
+| ŽZH: budget law (MH-1038) | `canton-zapadnohercegovacki` |
 | ŽZH: protection and rescue law 23/20, second search (MH-1041) | `canton-zapadnohercegovacki` |
 | Županija Posavska: law on the attorney's office (MH-1059) | `canton-posavski` |
 | FBiH law on the Federal Attorney's Office (MH-1066) | `fbih` |

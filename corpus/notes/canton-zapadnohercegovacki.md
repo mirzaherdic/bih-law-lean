@@ -295,3 +295,22 @@ Acts: `canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja
 - **One fiscal year.** The budget execution law applies to 2026 only (čl. 65); a law for 2027 will replace the base.
 - **Not in the articles**: 18/11 čl. 9 (ends the earlier rules on advisers), in `meta.json`.
 - **Searched in MH-1037** (BIH-1535 to 1537; `documentation/leads/mh-1037-zzh-officials-budget.md`, with the pairs dropped).
+
+## Zakon o proračunima (MH-1038)
+
+Act: `canton-zapadnohercegovacki/zakon-o-proracunima-u-zupaniji-zapadnohercegovackoj`
+
+- **References from the 2026 budget execution law hold.** Its references to čl. 35 (temporary financing), 36 (stop of expenses, 45 days), 57
+  st. (1) (reallocation), 59 (reports on execution) and 100, 101 (fines) meet articles on those subjects in the text with 41/23, 12/25 and 8/26.
+- **Čl. 24 has two st. (2) and two st. (3).** 41/23 inserted (2) to (4) without renumbering. `čl. 24 st. 2` and `st. 3` mean the inserted ones;
+  norms on the first text's (2) and (3) sit on `čl. 24` and say so.
+- **Definitions.** Čl. 2 (replaced by 41/23) runs a) to z) and aa) to ooo); an item with a label of two or three letters has no `tač.`
+  form and sits on `čl. 2`, its label in `action`.
+- **Rules that do not apply yet, or not to all.** Programme budgeting: from the budget cycle for 2028 (čl. 103a, 12/25). Multi-year capital
+  investments: from the cycle for 2023 (čl. 103b). Neither to cities and municipalities. The norms carry both as conditions.
+- **Time limits that no longer fit.** Čl. 30 st. (3): the draft and the programme go to the federal ministry by 1 June and 5 October, before
+  the ends of the periods for making them in st. (1) d) and h) (15 June, 25 October).
+- **References that miss as printed.** Čl. 22 st. (1) (čl. 20 st. (3) f)), čl. 36 st. (4) ('stavka (2)', means st. (1)), čl. 101 c) (no article; means
+  čl. 55 st. (1)).
+- **Priority over other laws.** Čl. 102 gives this law priority where another law differs.
+- **Not in the articles**: 41/23 čl. 34, 35 (rulebook of čl. 24, the decree that applies until it is made), in `meta.json`.

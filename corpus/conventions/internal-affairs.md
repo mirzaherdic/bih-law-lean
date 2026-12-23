@@ -320,6 +320,17 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   unit. Further value keys: `coefficient`, `net_salaries`, `point`, `point_employees`, `service_percent_per_year`, `service_percent_max`,
   `amount_km_over`, `deadline_day_of_month`, `period_days_max`, `times_per_year`.
 
+- Zapadnohercegovački kanton budget law (30/20 … 8/26; MH-1038; Croatian) uses the addressees of the MH-993 budget law, with `cantonal
+  Assembly (Skupština Županije)`, `extrabudgetary fund`, `extrabudgetary users`, `competent ministries`, `municipal and city finance
+  services`, `budget inspector`, `head of a budget user`, `responsible person of a budget user or extrabudgetary fund, …` (the fines of
+  čl. 100, 101) and the thing itself (`budget`, `appropriations`, `temporary financing`, `budget accounting`) for rules that name no
+  actor (condition 'the text names no actor'). Each definition of čl. 2 is a norm with the term as addressee; items aa) to ooo) sit on
+  `čl. 2`, '(item aa) …' in `action`. Sub-items 1), 2), … are in the norm of their letter (condition 'sub-items 1) to 8)'). Text of the
+  amending laws carries 'as replaced by' / 'as amended by' / 'as inserted by' with law and article. Čl. 103a and 103b are conditions of
+  the norms they delay. A date in each year is `deadline_annual`. Further value keys: `deadline_from`, `period_years`, `period_months`,
+  `percent_max`, `fiscal_year_from`, `duration_days_max`, `duration_months_max`, `duration_years_min`, `years_covered`,
+  `damage_percent_min`.
+
 - Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25;
   Bosnian; one law for civil servants and employees) uses the MH-822 (KS) addressees, with `civil servant (<post>)` for the post an
   article singles out, `employee (namještenik)`, `Ministry of Justice and Administration of the canton (Ministarstvo pravosuđa)`,
