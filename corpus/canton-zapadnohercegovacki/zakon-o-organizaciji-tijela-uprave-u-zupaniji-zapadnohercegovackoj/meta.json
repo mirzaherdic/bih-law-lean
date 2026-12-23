@@ -1,0 +1,32 @@
+{
+  "title": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+  "source_urls": [
+    "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+    "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-001.pdf",
+    "https://mfzzh.gov.ba/wp-content/uploads/2026/10/zakon-organizacija-tijela-uprave-zzh-2006.pdf",
+    "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf"
+  ],
+  "fetched_at": "2026-12-23T00:03:51Z",
+  "consolidated": false,
+  "paragraphs_by_position": true,
+  "articles": 143,
+  "notes": [
+    "Original text: 9/06 of 29. 9. 2006 (item 136, from p. 110; adopted at the Assembly's 23rd session, 22. 9. 2006, Broj: 01-XXIII-227/06); in force on the eighth day after publication (čl. 141: 7. 10. 2006). Amended by 6/20 of 11. 3. 2020 (item 149, pp. 218-220; 15th session, 11. 3. 2020, Broj: 01-02-1-XV-263/20; eighth day, 19. 3. 2020). No official consolidated text was found: 6/20 is applied here (scripts/corpus/amend.py; every inserted word is in the amending law).",
+    "Source of the words: a retyped copy of 9/06 (inspection administration, uip-zzh.com) and two recognised scans of the gazette pages (Ministry of Justice and Administration, mpiuzzh.gov.ba; Ministry of Finance, mfzzh.gov.ba). The retyped copy was set to the gazette's words where both scans agree against it (FIXES in scripts/corpus/zzh_administration.py): it misreads letters and leaves out the start of čl. 80 st. 2 ('Troškovi koji nastanu …') and the end of čl. 83 item 3). The words were compared in the text layers; the page images were not rendered.",
+    "The law of 2006 numbers no paragraph and cites them by position ('stavka 1. ovoga članka'); paragraphs start where the scanned page indents a line. čl. 79 has a third one at the column's edge, which čl. 80 cites as 'stavka 3. članka 79.'. The paragraphs 6/20 wrote are numbered '(1)', '(2)', …, so an amended article can mix both (čl. 45, 46, 55, 67, 103, 106).",
+    "How 6/20 was read: čl. 8 st. (1) replaces the fifth indent of čl. 59 st. 1 with an item printed '5.'; čl. 9 replaces 'Zakona o državnoj službi' in čl. 60, where the text has 'Zakonu', in all three places in that case; čl. 26 replaces 'rukovodni državni službenici' in every case form and in the title before čl. 59. čl. 21 and 22 put 'Županijska upravna inspekcija' for the inspector and leave the predicate 'obvezan' (čl. 129, 130 st. 2).",
+    "Provisions of 6/20 that change no text, kept out of the articles: čl. 27: 'Gradovi i općine dužni su svoje propise o upravi uskladiti s odredbama ovoga Zakona u roku od šest mjeseci od dana stupanja na snagu ovoga Zakona.'; čl. 28: '(1) Ministar pravosuđa i uprave Županije donijeti će pravilnik iz članka 131. stavak (4) u roku od šest mjeseci od dana stupanja na snagu ovoga Zakona. (2) Danom stupanja na snagu pravilnika iz stavka (1) ovog članka prestaje vrijediti Uredba o uredskom poslovanju tijela uprave i službi za upravu u Županiji Zapadnohercegovačkoj (…, broj: 11/09 i 1/20).'; čl. 29, its own entry into force.",
+    "Ended: čl. 125 st. (4) and (5) (the inspector's pay supplement of up to 30%). The Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke (14/26, in corpus/), čl. 57 st. (1) b): 'Danom primjene ovoga Zakona prestaju važiti: … odredbe članka 125. stavka (4) i (5) Zakona o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj', applied from 1. 6. 2026 (its čl. 60). The text stays here and the norms carry the condition.",
+    "References as printed, not corrected: čl. 42 st. 2 'članka 43.'; čl. 72 st. 1 sends to čl. 70 st. 1 for the evidence an official must obtain ex officio, which is in čl. 73 st. 1; čl. 77 st. 3 cites čl. 78 for cooperation; čl. 126 to 130 speak of the inspector and of the inspection side by side; čl. 135 item 7) cites čl. 94 st. 1 (the media) for the data a legal person must give, which čl. 93 st. 2 regulates; čl. 136 item 10) cites čl. 91 for the ombudsmen's access, which is in čl. 90.",
+    "Printed as published: čl. 5 st. 2 'nadležna su da obavljaju'; čl. 48 item 1) ends with a semicolon and item 2) with a full stop; čl. 55 'zato ovlasti'; čl. 67 'uvijeti' and '(2)Vrsta'; čl. 90 st. 3 'ombudsmenu'; čl. 106 'inspektore,podzakonskim'; čl. 131 'organizacije,gradske' and 'člankai postupak'; čl. 139 'Gradovi i općine i dužni' and 'šest mjeseca'.",
+    "Amendment check (2026-12-22, MH-948): the Ministry of Justice and Administration and the inspection administration list the law with 9/06 and 6/20, and the pay law of 10. 6. 2026 (14/26 čl. 57 st. (1) b)) cites the same two issues. The gazette's own lists need a login and were not read."
+  ],
+  "published": {
+    "issue": "9/06",
+    "date": "2006-09-29",
+    "source": "the masthead of the gazette page ('STRANICA 110 - BROJ 9 … PETAK, 29. RUJNA 2006.')"
+  }
+}
