@@ -355,6 +355,7 @@ file is in exactly one place.
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna… | `conventions/internal-affairs.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
+| Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The state Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -378,6 +379,7 @@ file is in exactly one place.
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
 | The FBiH decrees on the building site and on technical properties of buildings (MH-912; 25a/22 … 59/25, 29/07 … 99/14) | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
+| The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
 | The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M… | `notes/rs.md` |
 | The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 č… | `notes/rs.md` |

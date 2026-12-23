@@ -790,3 +790,23 @@ Službene novine FBiH 40/10 (14. 7. 2010), `corpus/fbih/zakon-o-apotekarskoj-dje
   2022/004, 005 not conclusive). No consolidated text found.
 - **Bylaws not ingested**, by the act lists: inspection rulebook and instruction on keeping registers (63/12), 68/12, 79/12, 86/12, 108/12 and
   later amendments; yearly decisions on the price of registers and extracts.
+
+## FBiH Zakon o prekršajima (MH-939)
+
+`corpus/fbih/zakon-o-prekrsajima`, built by `scripts/corpus/fbih_misdemeanours.py`. Probed on 2026-12-22.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o prekršajima | 63/14 (6. 8. 2014) | the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm` (Croatian `27h.htm`: the same numbers in every article) |
+| izmjene i dopuna (čl. 18, 56, 75, 97) | 19/25 (14. 3. 2025) | the new register, `https://fbihvlada.gov.ba/bs/10-zakon-o-izmjenama-i-dopuni-zakona-o-prekrsajima` |
+
+- **Compared, not used**: the gazette pages 2–3 of 19/25 posted by the FBiH employers' association (`pravnapomoc.upfbih.ba/udocs/…`, not official):
+  the same words. No gazette page of 63/14 was read. `propisi.ks.gov.ba/…/zakon-o-prekrsajima-fbih_6314_0.pdf`, which search engines list,
+  returns an HTML page.
+- **Court decisions** (Constitutional Court of BiH): U-12/21 (Službeni glasnik BiH 23/22), U-16/21 (41/22) and U-18/22 (68/22), on ustavnisud.ba
+  (`/uploads/odluke/_bs/U-16-21-1327575.pdf`, …) and as act pages on sluzbenilist.ba, free. The Constitutional Court of the Federation's
+  site was not searched for decisions on this law.
+- **Amendment check**: act lists of Službene novine FBiH 2006–2026 (`gazette_toc.py --match PREKRŠAJ`), no other amending law; issues
+  2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive. No official consolidated text found.
+- **Earlier law**: 31/06, 37/10, repealed by čl. 113; not ingested (`…/2006/zakoni/24bos.pdf`).
+- **Bylaws seen in the act lists, not ingested**: 50/07 and 44/08 (misdemeanour records), 105/14 (form of the request to open proceedings).
