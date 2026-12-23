@@ -96,8 +96,5 @@ Every section of the source records in this directory and the files that hold it
 | Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
 | Aliens, border, residence laws (MH-878) | `state` |
-<<<<<<< HEAD
 | Classified information (MH-899) | `state` |
-=======
 | ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-zenicko-dobojski`, `canton-srednjobosanski`, `canton-hercegovacko-neretvanski` |
->>>>>>> origin/main
