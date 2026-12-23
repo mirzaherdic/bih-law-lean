@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1632",
+  "title": "Offence of the ZDK police commissioner who 'ne donese pravilnik o plaćama i naknadama (član 30.)' (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 33 tač. e, as amended by 4/22): čl. 30 has the Government adopt the act on the Ministry's proposal and asks nothing of the commissioner",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 33 tač. e",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7635",
+      "quote": "Novčanom kaznom u iznosu od 500,00 KM do 2.000,00 KM bit će kažnjen za prekršaj policijski komesar ako: … ako ne donese pravilnik o plaćama i naknadama (član 30.)"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/17, 4/22, 4/24, 16/25",
+      "article": "čl. 30",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7443",
+      "quote": "Vlada Kantona će na prijedlog Ministarstva donijeti uredbu o uslovima, kriterijima i načinu ostvarivanja naknada i drugih materijalnih prava utvrđenih ovim zakonom u roku od 60 dana od dana stupanja na snagu ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o unutrašnjim poslovima Zeničko-dobojskog kantona",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 13/18, 6/19, 22/19, 21/20, 10/21, 8/23",
+      "article": "čl. 20 st. 2 tač. c",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7475",
+      "quote": "predlaže donošenje propisa iz nadležnosti Ministarstva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 2 st. 2",
+      "quote": "Odgovornost za prekršaj pretpostavlja izvršenu ili propuštenu protivpravnu skrivljenu radnju koja je propisom nadležnog organa određena kao prekršaj."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 13",
+      "quote": "Prekršaj je izvršen u vrijeme kada je počinilac radio ili bio dužan raditi, bez obzira na to kada je posljedica nastupila."
+    }
+  ],
+  "defect": {
+    "rule_norm": 1,
+    "condition": "ako ne donese pravilnik o plaćama i naknadama (član 30.)",
+    "why_unsatisfiable": "read with the article it cites, as the other items of čl. 33 are, the item fines the commissioner for not adopting an act čl. 30 requires him to adopt; čl. 30 requires the Government to adopt it and the Ministry to propose it, and requires nothing of the commissioner, so no omission of his is a breach of čl. 30 and the item has no case; an omission is an offence only where the person had a duty to act (FBiH Zakon o prekršajima čl. 2 st. 2, čl. 13)"
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih1632",
+    "theorem": "BihLaw.Findings.Bih1632.defect"
+  },
+  "explanation": "Found in MH-908 while deciding BIH-1012, which claimed the same item as an impossible duty and is rejected: a penal item sanctions the duty of the article it cites and states none itself. Čl. 33 fines the police commissioner 500 to 2.000 KM if he does not adopt the rulebook on pay and allowances '(član 30.)'. Čl. 30 has the Government adopt that act, as a decree, on the proposal of the Ministry, within 60 days of the law's entry into force. The Ministry's proposals are the minister's (Zakon o unutrašnjim poslovima čl. 20 st. 2 tač. c); the commissioner heads the Police Administration, and no provision of the pay law empowers him to adopt a bylaw. Origin: 13/17 named the minister, who under čl. 30 proposes and does not adopt, so the item had no case then either (dead_since_2017); 4/22 čl. 3 put the commissioner in his place throughout čl. 33. The reading the finding rests on: an item that fines an omission needs a breach of the duty in the article it cites. For it: every item of čl. 33 names the article that holds the duty, and the project reads penal items so (BIH-0578, BIH-0625, BIH-0675). Not taken: that it is enough that the commissioner did not adopt the act, whether or not he had to; then the item has cases (live_on_words_alone) and fines him for another body's omission. The FBiH Zakon o prekršajima (63/14, 19/25), which covers offences set by cantonal laws (čl. 12 st. 1), supports the first reading: liability needs an unlawful act or omission (čl. 2 st. 2), there is no offence where unlawfulness is excluded even if all its elements are present (čl. 2 st. 3), and an omission is committed when the offender 'bio dužan raditi' (čl. 13), so not adopting an act one has no duty to adopt is no offence. 'Pravilnik' (čl. 33) and 'uredba' (čl. 30) are taken for the same act, in the item's favour. An item fining the minister who does not propose the act would be live (repaired_live). Severity low: the Government's omission is fined by nobody either way, and the other items of čl. 33 are unaffected.",
+  "found_in": "MH-908",
+  "found_at": "2026-12-23"
+}

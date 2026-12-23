@@ -628,6 +628,7 @@ Acts: 534 (506 with extracted norms). Techniques: 10. Pairs: 5340.
 - `documentation/screening/mh-895.json (MH-895)`
 - `documentation/screening/mh-896.json (MH-896)`
 - `documentation/screening/mh-900.json (MH-900)`
+- `documentation/screening/mh-908.json (MH-908)`
 - `documentation/screening/mh-909.json (MH-909)`
 - `documentation/screening/mh-936.json (MH-936)`
 - `documentation/screening/mh-940.json (MH-940)`
@@ -640,4 +641,4 @@ Acts: 534 (506 with extracted norms). Techniques: 10. Pairs: 5340.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 1003.
+Findings named by `searched` entries (new or related): 1004.

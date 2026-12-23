@@ -51,6 +51,9 @@ as well. A reading of both texts; not applied to the corpus.
 
 Certify batch: MH-908 (BIH-1011, a gap, stays a candidate).
 
+Decided in MH-908: BIH-1010 stays a candidate (čl. 17 st. 4 allows two readings, as BIH-0950); BIH-1012 rejected (a penal item
+sanctions the duty of the article it cites and states none), its item recorded as the dead rule BIH-1632, proved; BIH-1013 proved.
+
 ## Read and dropped
 
 | Lead | Reason |

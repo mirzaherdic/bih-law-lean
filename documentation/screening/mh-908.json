@@ -1,0 +1,134 @@
+{
+ "issue": "MH-908",
+ "kind": "sweep",
+ "title": "Certify batch of the ZDK police pay law: only čl. 33 tač. e, reread with čl. 30 while deciding BIH-1012; the whole law was searched in MH-843",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+   "fingerprint": "11321fe6a52e80482f696cf183f3c12451081be6d9c6d5588d8752f58988efc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "The two provisions read against each other and with the FBiH Zakon o prekršajima čl. 2, 12, 13: the item refers to čl. 30 and orders no other conduct, so there is no pair of duties that collide. The rest of the law: the record of MH-843."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "One person fined and one body addressed; no features that sort cases. The rest of the law: the record of MH-843."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "The 60 days of čl. 30 and the fine range of čl. 33 have no second threshold in these provisions to put on a grid; not searched. The rest of the law: the record of MH-843."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "The item fines the commissioner for not adopting an act čl. 30 has the Government adopt; an omission is an offence only where there was a duty to act. The rest of the law: the record of MH-843.",
+    "findings": [
+     "BIH-1632"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "Čl. 30: the Government could adopt the decree within 60 days. Čl. 33 tač. e states no duty (BIH-1012, rejected). The rest of the law: the record of MH-843."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "Neither provision defines a term, and the run lists no definition from them; its one circle ('policijski službenik', čl. 2) was answered in MH-843: harmless. The rest of the law: the record of MH-843.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "Read for a case without an outcome: neither provision states a domain the act governs, so nothing is claimed as a gap. The rest of the law: the record of MH-843."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "Čl. 30 is of 13/17 and its period ran from the law's own entry into force; 4/22 changed only the person čl. 33 names. Both are in force. The rest of the law: the record of MH-843."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Pay law čl. 30, 33 tač. e"
+    ],
+    "evidence": [
+     "documentation/leads/mh-843-zdk-police-pay.md"
+    ],
+    "note": "No duties on parts of one whole. The rest of the law: the record of MH-843."
+   }
+  ]
+ }
+}

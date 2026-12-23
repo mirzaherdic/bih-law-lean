@@ -3,7 +3,7 @@
   "title": "ZDK police commissioner fined for not adopting the 'pravilnik o plaćama i naknadama (član 30.)' (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 33 tač. e, as amended by 4/22), an act that čl. 30 has the Government adopt, as a decree, on the Ministry's proposal",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -30,7 +30,12 @@
     "situation": "The period of čl. 30 has passed and no act on pay and allowances under čl. 30 has been adopted. The police commissioner is within the scope of čl. 33 tač. e.",
     "why_impossible": "Čl. 33 tač. e asks the commissioner to adopt the act of čl. 30. Čl. 30 gives its adoption to the Government on the Ministry's proposal, so nothing the commissioner does is an adoption of that act: whatever he signs, he has not adopted it."
   },
-  "explanation": "Found in MH-843 (documentation/leads/mh-843-zdk-police-pay.md). Čl. 33 tač. e punishes the police commissioner if he does not adopt the rulebook on pay and allowances, and names čl. 30 as the source of the duty. Čl. 30 gives the only act on pay and allowances to the Government, on the proposal of the Ministry, as a decree. The commissioner heads the Police Administration, is not a member of the body that adopts it and does not even propose it; no other provision of the pay law empowers him to adopt a bylaw. Until 4/22 čl. 33 named the minister, whose Ministry proposes the decree; 4/22 čl. 3 put the commissioner in the minister's place throughout čl. 33. Doubts: a penal item states a duty only by implication, and a reader may say that it cannot create one čl. 30 does not contain, so that it is a wrong reference without effect; it may also be read as fining a failure to take part in preparing the decree, though the words are 'ne donese'; once the Government has adopted the decree the item may be thought spent (whether it did was not checked). Tač. b of the same article (the supplement of čl. 10, which the minister sets) is not recorded: the commissioner's salary decision (čl. 12 st. 2–3) carries the supplement, so he can comply.",
+  "explanation": "Found in MH-843 (documentation/leads/mh-843-zdk-police-pay.md). Čl. 33 tač. e punishes the police commissioner if he does not adopt the rulebook on pay and allowances, and names čl. 30 as the source of the duty. Čl. 30 gives the only act on pay and allowances to the Government, on the proposal of the Ministry, as a decree. The commissioner heads the Police Administration, is not a member of the body that adopts it and does not even propose it; no other provision of the pay law empowers him to adopt a bylaw. Until 4/22 čl. 33 named the minister, whose Ministry proposes the decree; 4/22 čl. 3 put the commissioner in the minister's place throughout čl. 33. Doubts: a penal item states a duty only by implication, and a reader may say that it cannot create one čl. 30 does not contain, so that it is a wrong reference without effect; it may also be read as fining a failure to take part in preparing the decree, though the words are 'ne donese'; once the Government has adopted the decree the item may be thought spent (whether it did was not checked). Tač. b of the same article (the supplement of čl. 10, which the minister sets) is not recorded: the commissioner's salary decision (čl. 12 st. 2–3) carries the supplement, so he can comply. Decided in MH-908: rejected as an impossible duty (rejected_reason); recorded as the dead rule BIH-1632.",
   "found_in": "MH-843",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1012",
+    "theorem": "BihLaw.Findings.Bih1012.not_defect"
+  },
+  "rejected_reason": "A penal item sanctions a duty, it does not state one. Items a to d of čl. 33 each cite the article where the duty stands (čl. 7 st. 1, 10, 12 st. 2, 14 to 29), and tač. e does the same: '(član 30.)'. The duty is čl. 30's; it binds the Government, which could meet it (BihLaw.Findings.Bih1012.art30_meetable). The FBiH Zakon o prekršajima says the same of omissions in general: the offence is committed when the offender 'bio dužan raditi' (čl. 13), so the duty comes first. Tač. e is a rule on a fine and asks nothing of the commissioner, so it is no impossible duty: BihLaw.Findings.Bih1012.not_defect (¬ ImpossibleDuty). The rejection rests on this reading; were tač. e itself a duty of the commissioner to adopt the act, no conduct would meet it (impossible_if_a_duty). The defect of the item, that it fines the commissioner for breaching an article that asks nothing of him, is recorded as a dead rule, BIH-1632."
 }
