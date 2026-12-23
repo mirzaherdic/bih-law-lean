@@ -125,8 +125,9 @@ Acts: `canton-10/zakon-o-radu`
   not everywhere: compare the text, not the number. It uses the labour addressees (`corpus/conventions/labour.md`) with its Croatian
   terms. Its lists are printed 'a.' and '1.', so they have no `tač.` form: items are further norms on the paragraph, or are listed in
   one norm with a review record. The 70 items of čl. 168 st. (1) are one norm each ('(item N.)'), items 36 and 65 two.
-- Norms of čl. 122–136 and 150–155 carry the condition of čl. 171 (they end when a special regulation is adopted). Whether the FBiH laws 103/21
-  and 49/21, older than this law, are such regulations is not decided here.
+- Norms of čl. 122–136 and 150–155 carry the condition of čl. 171 (they end when a special regulation is adopted). The FBiH laws 103/21
+  and 49/21 are older than this law, so read as written they do not end the articles (MH-1003, with the doubt:
+  `documentation/leads/mh-1003-kanton-10-labour-part-2.md`).
 - Value keys besides the labour ones: `break_minutes_min`, `rest_hours_min`, `insured_years`, `insured_years_min`, `workers_min`,
   `workers_more_than`, `leave_days_more_than`, `notice_months_max_worker`, `notice_months_max_employer`, `duration_years`, `duration_max_years`,
   `duration_months_min`.

@@ -1,0 +1,169 @@
+{
+ "issue": "MH-1003",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton 10 Zakon o radu (10/22), čl. 122–136 and 150–156, against the FBiH laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-radu",
+   "fingerprint": "9b49464921c0ce6360b165380d05eb337002c646fb9b9cb769334cead1088493",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "Compared paragraph by paragraph with the FBiH laws 103/21 and 49/21, both read whole, with čl. 1, 5, 116, 171 and 175. Pairs dropped, with reasons, are in the leads file. The FBiH laws within themselves: MH-1042.",
+    "findings": [
+     "BIH-1528",
+     "BIH-1529",
+     "BIH-1530",
+     "BIH-1531",
+     "BIH-1532",
+     "BIH-1533",
+     "BIH-1534"
+    ],
+    "related": [
+     "BIH-1321"
+    ],
+    "replaces": [
+     "MH-973"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "One union or several, an agreement or none, part of a larger association: the outcomes compared stand in two acts of two legal orders, which one schedule does not take. No tool searched them; read by hand for the semantic entry."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 124",
+     "čl. 126–130",
+     "čl. 132–134",
+     "čl. 152"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "Shares of employees, months of registration and time limits against those of another act: a schedule takes one act of one legal order, and a percentage of members is no counted unit. No tool searched them; read by hand for the semantic entry."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "Conditions reread: each can hold. If the older FBiH laws counted under čl. 171 the articles would have ended before applying; that is a question of time (temporal_scope), not of conditions that exclude each other."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "Time limits and the bar of čl. 156 st. 3 reread: a strike can wait until conciliation ends (at most 30 days, 49/21 čl. 6 st. 2), also where no permanent council was formed."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "definitions.py over the cantonal law and the two FBiH laws: six definitions, no circle, no pair of one term. By hand: 'reprezentativan' is defined by conditions in čl. 123–128, for different levels.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-radu corpus/fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca corpus/fbih/zakon-o-mirnom-rjesavanju-radnih-sporova"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "No conditions for a union of the whole canton across branches (čl. 130 names the canton only): the FBiH law 103/21 čl. 8 gives them, so there is an outcome. The conciliation council of čl. 151 'može' be formed; 49/21 čl. 33 applies until it is."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "Čl. 171 ends the articles when a special regulation is adopted. The FBiH laws are older (in force 30. 12. 2021 and 1. 7. 2021; the cantonal law 21. 9. 2022); read as written the clause needs a later adoption, so both govern together since 21. 9. 2022. The other reading is kept as a doubt in each candidate it would end.",
+    "findings": [
+     "BIH-1528",
+     "BIH-1529",
+     "BIH-1530",
+     "BIH-1531",
+     "BIH-1532",
+     "BIH-1533",
+     "BIH-1534"
+    ],
+    "replaces": [
+     "MH-973"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 128 st. 2",
+     "čl. 152 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1003-kanton-10-labour-part-2.md"
+    ],
+    "note": "One share and one composition rule, without a Collective or Shares module; no tool searched them. Read: nothing to combine, and a canton's council is left to the canton (49/21 čl. 10)."
+   }
+  ]
+ }
+}

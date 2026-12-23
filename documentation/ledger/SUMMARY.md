@@ -480,6 +480,7 @@ Acts: 482 (454 with extracted norms). Techniques: 10. Pairs: 4820.
 - `documentation/ledger/seed.json (MH-366)`
 - `documentation/ledger/seed.json (MH-370)`
 - `documentation/ledger/seed.json (MH-394)`
+- `documentation/screening/mh-1003.json (MH-1003)`
 - `documentation/screening/mh-1004.json (MH-1004)`
 - `documentation/screening/mh-1007.json (MH-1007)`
 - `documentation/screening/mh-1020.json (MH-1020)`
@@ -604,4 +605,4 @@ Acts: 482 (454 with extracted norms). Techniques: 10. Pairs: 4820.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 897.
+Findings named by `searched` entries (new or related): 892.
