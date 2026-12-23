@@ -3,7 +3,7 @@
   "title": "Members of the Council for Adult Education of Bosansko-podrinjski kanton Goražde: appointed by the Government on the Ministry's proposal (Zakon o obrazovanju odraslih čl. 63 st. 1–2) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -81,5 +81,10 @@
   ],
   "explanation": "Found in MH-850. The shape of BIH-0716, BIH-0747 and their siblings (police boards) and of a candidate MH-841 found for the Zeničko-dobojski kanton council. Addressee: the Government of the canton and the Ministry. Listed bodies and organisations put forward candidates (čl. 63 st. 2), the Ministry proposes and the Government appoints; the FBiH law asks for an advertised competition, a selection commission and the appointment of the first on its list. Witness: the Government appoints a president and five members from the names the trade union, the employers and the schools put forward, without an advertisement. Doubts: (1) FBiH čl. 9 st. 3 lets a special selection procedure in the law that founds the body prevail; whether čl. 63 st. 1–2 is one is the main question, as in BIH-0716; (2) whether an advisory council (čl. 61: 'стручно и савјетодавно тијело') is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) čl. 60 st. 2 lets the canton form the council as part of the existing social and economic council, where the members would come from that body. Text: corpus/canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih (5/15 with 12/19 and 7/26 applied in MH-759; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
   "found_in": "MH-850",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1040",
+    "theorem": "BihLaw.Findings.Bih1040.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-916): BihLaw.Findings.Bih1040.not_genuine (no_collision), decided as its twin BIH-0993 and the police boards (BIH-0716, BIH-0747). Čl. 63 says who puts candidates forward (st. 2), that the Ministry proposes and that the Government appoints (st. 1); it does not say how the proposers or the Ministry find the candidates, does not exclude a competition and sets no time for the proposal. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked 'u skladu s postojećim zakonima, pravilima i propisima' (čl. 8 st. 1, 12 st. 3), forbids no proposal in between, and leaves the appointing body as it is (čl. 18 st. 1). Both are honoured by advertising the seats with the representation of čl. 63 st. 1 among the criteria (appointments law čl. 7 st. 2), ranking the applicants, having the bodies of st. 2 and the Ministry propose the first-ranked, and the Government appoint them. The candidate's witness treats the proposal as a fact nobody can change (collide_if_proposal_fixed shows the collision that follows); a proposal of somebody else is a question of compliance. The rejection does not use čl. 9 st. 3 ('posebni postupak izbora') or čl. 2 st. 1 tač. 1.5 (whether an advisory body is a 'regulirani organ'); both stay open as in BIH-0399, and either would only remove the collision in another way."
 }

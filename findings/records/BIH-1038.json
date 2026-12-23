@@ -3,7 +3,7 @@
   "title": "Sixteen-year-old in Bosansko-podrinjski kanton Goražde who finished primary school and is no longer a pupil: an adult who enrols acquires the status of participant (Zakon o obrazovanju odraslih čl. 42 st. 1 with čl. 4 tač. b) vs a participant may only be a person over 15 without primary school or a person over 18 (čl. 42 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-850. The shape of a candidate MH-841 found in the Zeničko-dobojski kanton law, whose text is the same. Addressee: the organiser of adult education and the person who enrols. Čl. 4 counts as adults, beside the two age groups, 'друга лица која се образују, а да при том немају статус ученика или студента'; čl. 42 st. 1 gives every adult who enrols the status of participant, st. 2 admits only the two age groups. Witness: a person of 16 with finished primary school, not enrolled in a secondary school, signs up for a computer course. The exception 7/26 inserted (čl. 4 st. 2) covers only those of 15 to 18 without primary education and leaves the witness where he was. Doubts: (1) čl. 42 st. 2 can be read as the special rule that narrows the definition for the status, so that the third group covers only persons in other forms of learning; (2) 'друга лица' may mean persons like the first two groups, but then it adds nobody; (3) čl. 4 tač. ц) gives as the starting point of adulthood the range from 15 to 18 years, which settles neither reading. Text: corpus/canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih (5/15 with 12/19 and 7/26 applied in MH-759; not an official consolidated text, meta.json).",
   "found_in": "MH-850",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1038",
+    "theorem": "BihLaw.Findings.Bih1038.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-916): BihLaw.Findings.Bih1038.not_genuine (no_collision), decided and encoded as its twin BIH-0986 (Zeničko-dobojski kanton), with 'друга лица' of čl. 4 tač. b read at its widest. Čl. 42 st. 1 states what enrolment does: the status comes with it. St. 2 states who may be a participant. St. 1 gives nobody a right to be enrolled and obliges no organiser to enrol; čl. 44 st. 2 and 6 leave the conditions to the programme and the organiser, and čl. 12 st. 2 lets adults learn under a programme only 'у складу са овим Законом'. The organiser that does not enrol the sixteen-year-old honours both paragraphs. The candidate's witness took the enrolment as made (collide_if_enrolled shows the collision that follows), but that enrolment is the breach of st. 2. Reading st. 1 as a permission to enrol every adult would also collide (collide_if_permission); its words do not say so. Čl. 4 st. 2 (7/26) opens only primary education, to those who have not finished it. Unlike the Zeničko-dobojski law, this one has no second statement of the enrolment rule and no fine for breaching čl. 42; the proof needs neither."
 }
