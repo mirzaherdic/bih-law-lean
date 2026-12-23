@@ -937,3 +937,30 @@ Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-c
 - **Amendment check**: act lists of Službene novine FBiH 2020–2026 (`gazette_toc.py --match "ZA[SŠ]TIT[IEU] NA RADU"`): the proclamation,
   the rulebooks 23/21 (two), 34/21, 83/21 (two), 78/23 (two amendments), 42/25 and decisions on the examination commissions; no amending law.
   2022/004, 005 not conclusive.
+
+## FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097)
+
+Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik o listi profesionalnih bolesti in the table of pension bylaws above.
+
+- **29/25 found.** The Federal Ministry of Labour and Social Policy lists it on `https://fmrsp.gov.ba/zakon-o-zastiti-na-radu`, file
+  `https://api.fmrsp.gov.ba/files/d4940a49-8f22-4127-8997-1d61fe1c2193` (SHA-256 `27968d5ff709755dbc813a2a215a4852f73851ba56611bacb2e88f93083516c2`): a scan
+  without a text layer of Službene novine FBiH 29/25 (18. 4. 2025), pp. 36–37, act no. 736. Read by eye: the Bosnian text of čl. 1 (the new čl. 11
+  st. 3 of the rulebook 9/23) has the same words as the Akta.ba page used by MH-1092; čl. 2: in force on the day after publication.
+- **91/26 not found** (18. 11. 2026, act no. 1900). Only čl. 1 and 2 can be read, in Croatian, on the last page of the Chamber of Notaries' extract
+  (`notaribih.ba/content/9bac01f0-f1a4-498c-b344-2e53d7420c7d`). Looked at without result: the Ministry's pages on pension law
+  (`/zakon-o-penzijskom-i-invalidskom-osguranju--podzakonski-akti`: the law, its amendments of 2021 and 2022, one other rulebook) and on safety at
+  work, and its news (to 15. 12. 2026); the search of the Pension Institute (fzmiopio.ba), the Public Health Institute (zzjzfbih.ba) and the
+  Inspection Administration (fuzip.gov.ba); UPFBiH's two lists of regulations (still 45/19); the Wayback Machine for fmrsp.gov.ba; web searches.
+  Paragraf's archive of the gazette gives the title only. Cantonal sites were covered by the web searches alone.
+- **45/19 with 92/20 not ingested (decision).** 91/26 has the same title and legal basis (čl. 51 of the pension law, one regulation on the list) and
+  the same čl. 1 and 2, so it probably ends 45/19; its final article was not read. The norms of a list probably no longer in force would give
+  findings on a dead text. If a case needs the earlier list: 45/19 (28. 6. 2019) is at UPFBiH (`Pravilnik20o20listi20profesionalnih20bolesti20452019.pdf`,
+  text layer, SHA-256 `2b206e5d8f2d8df725d6913be5da012acde3b1b6ce0eea2f85178f58c5613646`), 92/20 (item 41.a, COVID-19) at
+  `akta.ba/legislativa/pravilnik-o-dopuni-pravilnika-o-listi-profesionalnih-bolesti/128479`.
+- **Look again** on the Ministry's pension page above: it adds acts late (29/25 of April 2025 was posted on 27. 6. 2025).
+- **How to open fmrsp.gov.ba** (`corpus/SOURCES.md` still says it does not answer). The server leaves out its intermediate certificate, so a client
+  reports 'unable to get local issuer certificate'. Verification stays on: download the intermediate that the certificate names
+  (`http://crt.sectigo.com/SectigoPublicServerAuthenticationCADVR36.crt`), check it with `openssl verify`, and give curl the system roots with it
+  added (`--cacert`). The acts are under `/oblastrada-zastite-na-radu-i-zaposljavanja`, `/oblast-mirovinskog-i-invalidskog-osiguranja` and
+  `/oblast-socijalne-zastite`, one page per law with its bylaws; the data embedded in a page gives each file's `fileId`, served at
+  `https://api.fmrsp.gov.ba/files/<fileId>`.
