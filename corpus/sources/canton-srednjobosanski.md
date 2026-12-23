@@ -378,21 +378,20 @@ Quirks:
 
 ## ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935)
 
-Lead of MH-863. **Srednjobosanski kanton's law was not found; nothing ingested.** Searched on 2026-12-22.
+Lead of MH-863. Srednjobosanski kanton's law was not found on 2026-12-22 (MH-935); **found and ingested on 2026-12-23 (MH-985)**.
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine | Službene novine SBK 7/11 | **Text not found** |
+| Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine | Službene novine SBK 7/11 (item 186, p. 746; 1. 7. 2011; Assembly, 1. 7. 2011, Broj: 01-02-314/11) | **Ingested** (MH-985), as published (Bosnian edition); 3 articles, 3 norms |
 | Nacrt zakona o državnoj službi u Kantonu Središnja Bosna | a draft (the Ministry's news, archived 4. 7. 2022; a 28-page scan on `sufbih.ba`, `/wp-content/uploads/2024/02/SBK-Nacrt_Zakona_o_drzavnoj_sluzbi.pdf`) | Not read: a draft. The text of 225 issue files (2013 to 13/26) shows it only in the work programmes (8/14 to 4/26, the last a bill planned for the first quarter of 2026), never adopted: look for it in each maintenance round |
 
-- **Known only from citations.** The Ministry of Justice's page lists the FBiH law 'koji se primjenjuje kao kantonalni zakon na osnovu
-  Zakona o preuzimanju …' (7/11); acts in 9/19 say it applies 'na osnovu člana 1.' of that law, as do 2/14, 8/18 and 2/26 without the
-  article. The Civil Service Agency's page (`ekonkurs.adsfbih.gov.ba/BS/Home/Stranica/1056`) names its čl. 1 as the legal basis today.
-  The canton's acts mostly cite the federal law as '29/03 … 8/06', without 4/12 (2/14 adds it): 7/11 is older than 4/12, so whether 4/12 (with
-  its čl. 74a) applies in this canton depends on words not read.
-- **Looked for without result:** the Government's gazette list (starts in 2013; `/media/documents/sluzbene/2011/` and two guessed file names:
-  404); the Wayback Machine's URLs of `sbk-ksb.gov.ba` with '2011', 'sluzb', 'preuzim' (issues from 2016 on; the federal
-  laws only under `/images/Ured_za_EU/`); the media lists of the municipal sites of Busovača, Novi Travnik, Jajce and Donji Vakuf (empty; those of the
-  other municipalities did not answer at the addresses tried); the union's page (links the draft only); three web searches.
-- **To request:** Službene novine Srednjobosanskog kantona 7/11, the law with its Ukaz, from the Government's gazette office (Ured za zakonodavstvo),
-  the Assembly in Travnik or a library; with 11/01 pp. 466 and 482 (MH-851) and 15/12 (MH-854).
+- **Where it was (MH-985).** The Civil Service Agency's page 'Propisi' (`www.adsfbih.gov.ba/Content/Read/propisi`) lists regulations through a
+  script: `POST /Content/GetRegulations` with `Page=1&StartDate=null&EndDate=null&Cantons=6` answers with one document, this law
+  (`/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e`): a two-page scan without a text layer, the issue's first page (Ukaz, item 185)
+  and p. 746. Recipe: `scripts/corpus/canton_civil_service_adoption.py sbk`.
+- **What it settles.** It names 29/03 … 8/06 and 77/06 (the judgment U-16/06), not 4/12, and is silent on later amendments (`corpus/notes/canton-srednjobosanski.md`).
+- **Also cited in** the Ministry of Justice's page and acts of 2/14, 8/18, 9/19 and 2/26; most acts cite the federal law as '29/03 … 8/06', 2/14 adds 4/12.
+- **Not checked:** the issues 8/11 to the end of 2012 (the Government's gazette list starts in 2013) for an amending act. The Wayback Machine's lists of
+  the municipal sites read before the law was found (Travnik, Vitez, Kiseljak, Kreševo, Dobretići; Fojnica in part) show no file of it; several other hosts did not answer.
+- **Still to request** from the Government's gazette office (Ured za zakonodavstvo), the Assembly in Travnik or a library: 11/01 pp. 466 and 482 (MH-851)
+  and 15/12 (MH-854).

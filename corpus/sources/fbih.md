@@ -679,8 +679,8 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 
 - **Court decisions** (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=…`): U-16/06 (77/06), U-27/09 (34/10), U-13/16 (9/17),
   U-31/18 (22/19). The 9/17 gazette pages were read from the Wayback Machine's copy of a Kanton Sarajevo PDF (the live address answers 404).
-- **Not found**: an official consolidated text. The Agency (adsfbih.gov.ba) lists its regulations through a form that
-  returned nothing to a script.
+- **Not found**: an official consolidated text. The Agency (adsfbih.gov.ba) lists its regulations through a form;
+  the request that answers a script is in `corpus/sources/canton-srednjobosanski.md` (MH-985).
 - **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py`), no other amending act; six issues list no act
   (72/12, 90/18, 59/19, 61/19, 4/22, 5/22).
 - **Bylaws seen in the act lists, not ingested**: 69/05 and 29/06 (supplementary and auxiliary tasks), 75/05 and 46/15 (employees'

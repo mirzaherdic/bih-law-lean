@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-985 · Found and ingested the Srednjobosanski kanton Zakon o preuzimanju Zakona o državnoj službi u FBiH (7/11, item 186) from the Civil Service Agency's site, transcribed from a scan; 3 articles, 3 norms. It names the federal law to 8/06 and 77/06, not 4/12
 - 2026-12-23 · MH-984 · Searched the Unsko-sanski kanton Zakon o državnoj službi (14/17, 15/20, 27/25; all 99 articles) within itself and against the Constitutions, the FBiH labour, procedure, administration, appointments and pension laws, the state law on classified data and the USK laws: 7 candidates (BIH-1420–1426); schedule usk-zds-52 (no overlap, no gap); certify batches MH-1029, MH-1030
 - 2026-12-23 · MH-977 · Corpus: ingested and extracted the FBiH Zakon o policijskim službenicima (27/05 with 70/08, 44/11, 13/18; 145 articles, 789 norms) and the Srednjobosanski kanton police pay law (11/11 with 5/14, 6/19 and 8/26, the amendments found in the gazette issues; 36 articles, 131 norms), both with full coverage; 4 lint entries (stale references of the FBiH law, LINT-00166 to 00169). Filed MH-1019 and MH-1020 (candidate searches).
 - 2026-12-23 · MH-880 · Hercegovačko-neretvanski kanton internal affairs candidate search, part 3 (tasks of the interior law čl. 2, 3, 12, 23 against the state and FBiH laws that govern them): BIH-1430 (driving exams) and BIH-1431 (police control of crossing the border, competence, candidate only); the other tasks agree; record mh-880

@@ -172,8 +172,15 @@ Act: `canton-srednjobosanski/zakon-o-unutarnjim-poslovima`
 
 ## Civil service: the law taking over the FBiH law (MH-935)
 
-The Zakon o preuzimanju Zakona o državnoj službi u FBiH (7/11) is **not in the corpus** (text not found; `corpus/sources/canton-srednjobosanski.md`).
-Do not rest a finding on its words; that the federal law applies in the canton is known only from other acts' citations.
+Act: `canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` (7/11, in force 2. 7. 2011; ingested in MH-985).
+
+- It makes the FBiH Zakon o državnoj službi cantonal law (čl. 1), in the cantonal and the municipal bodies (čl. 2), until the canton has its own civil
+  service law: name both acts in a finding.
+- **Which wording.** It names 29/03, 23/04, 39/04, 54/04, 67/05, 8/06 and 77/06 (a Constitutional Court judgment), not 4/12, and is silent on later
+  amendments. The corpus text of the federal law has 4/12 applied. Before comparing, undo the edits named '4/12 čl. …' in
+  `scripts/corpus/amendments/fbih-zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine.json` (čl. 1, 2, 6, 7, 9, 11, 25, 31, 38–46, 52, 66a, 72, 74, 74a):
+  a finding on one of these must state the doubt; the other articles read the same either way.
+- It does not mention employees (namještenici).
 
 ## Zakon o plaćama i naknadama policijskih službenika (MH-977)
 

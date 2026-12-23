@@ -448,4 +448,4 @@ file is in exactly one place.
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881; 5/19 … 6/25; 25/06, 4/08 čl. 84–96)… | `notes/canton-sarajevo.md` |
 | The ZDK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935; 3/12)… | `notes/canton-zenicko-dobojski.md` |
 | The HNK Uredba o primjeni Zakona o državnoj službi u FBiH (MH-935; 1/12, 1/14)… | `notes/canton-hercegovacko-neretvanski.md` |
-| The SBK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935; 7/11, not found)… | `notes/canton-srednjobosanski.md` |
+| The SBK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935, MH-985; 7/11)… | `notes/canton-srednjobosanski.md` |

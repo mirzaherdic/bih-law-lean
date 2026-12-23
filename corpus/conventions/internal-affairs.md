@@ -312,7 +312,7 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `unpaid_leave_days`, `deadline_working_days`, `first_part_days_min`.
 
 - Acts applying the FBiH civil service law (MH-935, the Zeničko-dobojski Zakon o preuzimanju 3/12 and the Hercegovačko-neretvanski Uredba o
-  primjeni 1/12, 1/14; Bosnian) use the MH-822 (KS) addressees below. That another act applies, or some of its articles do not, is a
+  primjeni 1/12, 1/14; MH-985, the Srednjobosanski Zakon o preuzimanju 7/11; Bosnian) use the MH-822 (KS) addressees below. That another act applies, or some of its articles do not, is a
   `definition` norm with that act or article as addressee; each article the decree leaves out has a norm of its own.
 
 - Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) uses:

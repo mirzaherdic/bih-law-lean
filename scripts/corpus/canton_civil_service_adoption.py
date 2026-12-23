@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Ingests the cantonal acts that apply the FBiH Zakon o državnoj službi (MH-935).
+"""Ingests the cantonal acts that apply the FBiH Zakon o državnoj službi (MH-935, MH-985).
 
-  python3 scripts/corpus/canton_civil_service_adoption.py [--offline] [zdk|hnk ...]
+  python3 scripts/corpus/canton_civil_service_adoption.py [--offline] [zdk|hnk|sbk ...]
 
   * zdk: Zakon o preuzimanju Zakona o državnoj službi u FBiH, Službene novine ZDK 3/12 (item 92), as published. The
     text is written out in the transcription and compared, spaces and hyphens aside, with the issue's text layer.
@@ -10,8 +10,11 @@
     recipe refuses a file whose SHA-256 is not that of the page transcribed, and checks that every word the edit inserts
     stands in the transcription of 1/14.
 
-Srednjobosanski kanton's law (7/11) was not found: corpus/sources/canton-srednjobosanski.md. --offline uses the files in
-the acts' raw/ folders.
+  * sbk: Zakon o preuzimanju Zakona o državnoj službi u FBiH, Službene novine SBK 7/11 (item 186), as published. A scan of
+    the gazette pages with no text layer on the Civil Service Agency's site, transcribed by eye (rendered by g4.py), tied to
+    the file's SHA-256 (MH-985).
+
+--offline uses the files in the acts' raw/ folders.
 """
 import argparse
 import datetime as dt
@@ -113,6 +116,42 @@ ACTS = {
             "(ekonkurs.adsfbih.gov.ba, read 2026-12-22) cite the decree as '1/12 i 1/14'. Not checked: the gazette issues themselves.",
         ],
     },
+    "sbk": {
+        "jurisdiction": "canton-srednjobosanski",
+        "slug": f"zakon-o-preuzimanju-{FBIH}",
+        "title": "Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine",
+        "rank": "law",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/11",
+        "text": "canton-srednjobosanski-zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-7-11.txt",
+        "text_layer": False,
+        "files": [("7-11.pdf", "https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e",
+                   "2fc7ed26a5b6af2e23372549e63425d65c63bb0c0bc4b26486eb288dffdb5267")],
+        "published": {"issue": "7/11", "date": "2011-07-01",
+                      "source": "the issue's masthead: 'Broj 7 … 1. srpnja/jula 2011. TRAVNIK … Godište XV.'"},
+        "notes": [
+            "The law as the Assembly of Srednjobosanski kanton adopted it (4th session, 1. 7. 2011; Broj: 01-02-314/11) and published it "
+            "the same day in 7/11 (item 186, p. 746, Bosnian edition; proclaimed by the Ukaz, item 185, Broj: 01-02-313/11); in force on "
+            "the day after publication (čl. 3): 2. 7. 2011.",
+            "What it does: it takes over the FBiH Zakon o državnoj službi as cantonal law, naming the issues 29/03, 23/04, 39/04, 54/04, "
+            "67/05, 8/06 and 77/06. 77/06 is no amending law: it published the judgment U-16/06 of the Constitutional Court of FBiH on "
+            "the exception for divided municipalities in čl. 2 st. 2 (notes of the federal law).",
+            "4/12 is not named and is younger than this law, which does not say whether later amendments of the federal law are taken over. "
+            "On its words the law taken over is the text before 4/12: with čl. 38 to 46 (pay; 45/10 čl. 69 had ended the application of the "
+            "federal provisions on pay), čl. 31 st. 2, čl. 52 st. 2 and 3 and the words on the cantons, cities and municipalities, "
+            "without čl. 66a and 74a and with the older čl. 25 st. 1. The text in fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine has 4/12 "
+            "applied; its earlier wording is in the edits named '4/12 čl. …' in scripts/corpus/amendments/. A reading, not settled by any "
+            "text found: some acts of the canton cite the federal law with 4/12 (2/14), most without it.",
+            "Čl. 2: the law applies in the cantonal and the municipal civil service bodies until a cantonal law on the civil service is "
+            "adopted. None was found: a draft was published in 2022 and the bill stands in the Government's work programmes to 4/26 (MH-935).",
+            "Source: a scan (Epson Scan 2, 13. 3. 2019, of a fax of 6. 7. 2011) of the issue's first page and p. 746, posted by the Civil "
+            "Service Agency of FBiH (adsfbih.gov.ba, 'Propisi', filter 'Srednjobosanski kanton'); one CCITT image per page, no text layer. "
+            "Rendered by g4.py and transcribed by eye. The Croatian edition printed beside it was read too: the same content, the same "
+            "issue numbers. Ukaz and signature left out.",
+            "Amendment check: the text of 225 issue files of 2013 to 13/26 was searched on 2026-12-22 (MH-935): no act amending or replacing "
+            "this law. Acts of 9/19 and 2/26 and the Agency's page of 2026-12-23 cite it as 7/11 alone. Not checked: the issues "
+            "8/11 to the end of 2012, which the Government's site does not have, and scanned pages.",
+        ],
+    },
 }
 
 
@@ -184,7 +223,7 @@ def build(key: str, offline: bool) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("acts", nargs="*", metavar="zdk|hnk")
+    parser.add_argument("acts", nargs="*", metavar="zdk|hnk|sbk")
     parser.add_argument("--offline", action="store_true")
     args = parser.parse_args()
     for key in args.acts or ACTS:
