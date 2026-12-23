@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-728 · Certify Posavski kanton spatial planning (batch 1): BIH-0651, 0652, 0653, 0657 proved as genuine conflicts (await cross-check); BIH-0654 rejected on the act's reading of čl. 175 st. 5
 - 2026-12-23 · MH-1087 · Ingested seven FBiH rulebooks under the Zakon o zaštiti na radu (23/21, 34/21, 83/21 with 78/23, 42/25): 139 articles, 388 norms; LINT-00179 and LINT-00180; annexes of 42/25 and the examination programmes left out
 - 2026-12-23 · MH-1078 · Ingested and extracted the FBiH Zakon o zaštiti na radu (79/20): 93 articles, 425 norms; no amending law in the act lists 2020–2026; no linter entries.
 - 2026-12-23 · MH-1038 · Ingested the Zapadnohercegovački kanton Zakon o proračunima (30/20 with 41/23, 12/25, 8/26 applied; 107 articles, 382 norms); the 2026 budget execution law's references to it checked and hold; no later amendment found; FBiH budget law and the candidate search queued
