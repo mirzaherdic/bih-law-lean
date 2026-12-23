@@ -281,6 +281,17 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   per item; the dash lists (čl. 31, 59, 120) one per indent. Misdemeanours (čl. 135, 136) are `prohibition` norms. Provisions 6/20
   wrote carry 'as inserted / replaced / amended by 6/20 čl. N (in force 19. 3. 2020)', not where it only changed 'rukovodni' to 'rukovodeći'.
 
+- Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994, 13/07 with 17/11, 21/17, 20/19; 5/08
+  with 4/09, 20/13, 10/17, 26/24; Croatian) use `attorney's office (pravobraniteljstvo)`, `cantonal attorney's office (Županijsko
+  pravobraniteljstvo)`, `city or municipal attorney's office (…)`, `attorney (pravobranitelj)`, `deputy attorney (zamjenik
+  pravobranitelja)`, `body represented (tijela iz članka 12. i 13.)`; `Cantonal Legal Aid Institute (Županijski zavod za pravnu pomoć)`,
+  `director of the Institute (ravnatelj Zavoda)`, `defence counsel of the Institute (branitelj Zavoda)`, `applicant for legal aid
+  (podnositelj zahtjeva)`; the offices of the canton as in MH-948. Lists printed '1.' or with dashes have a norm for the lead-in and one
+  per item on the paragraph's id (`.2`, `.3`), with '(item N)' in the action; lists a) to f) have `tač.` ids. Ended pay
+  provisions carry 'ended from 1. 6. 2026 …' and a ref to the pay law. Value keys: `ects_min`, `experience_years_min`, `term_years`,
+  `coefficient`, `compensation_percent`, `increase_percent_per_year` / `_max`, `severance_salaries`, `amount_max_km`,
+  `kinship_degree_collateral_max`, `affinity_degree_max`.
+
 - Zapadnohercegovački kanton inspections law (MH-992, 4/09 with 12/25; Croatian) uses the act's terms: `cantonal inspector
   (županijski inspektor)`, `chief cantonal inspector (glavni županijski inspektor)`, `Cantonal Administration (Županijska uprava za
   inspekcijske poslove)`, `director of the Cantonal Administration (ravnatelj Županijske uprave)`, `supervised person (subjekt

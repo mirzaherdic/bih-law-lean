@@ -343,6 +343,7 @@ file is in exactly one place.
 | FBiH police officers, SBK police salaries (MH-977) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton civil service laws and budget users' pay law (MH-869) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06, 6/20)… | `conventions/internal-affairs.md` |
+| Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton inspections law (MH-992, 4/09, 12/25) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton elected officials' rights and 2026 budget laws (MH-993)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
@@ -358,7 +359,7 @@ file is in exactly one place.
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) uses these… | `conventions/traffic-and-identity.md` |
 | Identity cards and personal names (MH-870, the state Zakon o ličnoj karti and the FBiH Zakon o ličnom… | `conventions/traffic-and-identity.md` |
 | Travel documents, the unique personal number and registers (MH-890, the… | `conventions/traffic-and-identity.md` |
-| Bylaws on travel documents and registers (MH-972, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state… | `conventions/traffic-and-identity.md` |
+| Bylaws on travel documents and registers (MH-972, MH-1023, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state… | `conventions/traffic-and-identity.md` |
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885) | `conventions/internal-affairs.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees… | `conventions/border-and-residence.md` |
@@ -371,7 +372,7 @@ file is in exactly one place.
 | The state Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state.md` |
 | The state Zakon o putnim ispravama BiH (MH-890) | `notes/state.md` |
 | The state Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state.md` |
-| The state Pravilnik o cijeni putnih isprava and the instruction on the shorter time limit (MH-972, 86/14) | `notes/state.md` |
+| State bylaws on travel documents (MH-972, 86/14; MH-1023, 45/09 … 59/14) | `notes/state.md` |
 | The state border control, Border Police, residence and aliens laws (MH-878) | `notes/state.md` |
 | The state Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
@@ -422,8 +423,9 @@ file is in exactly one place.
 | The ŽZH spatial planning and construction laws (MH-217; the Zakon o građenju and the Zakon o prostornom uređenju 7/24… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH preschool, adult education, recognition and education inspection laws (MH-795)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH textbook law (MH-865; 3/09 with 11/24 applied… | `notes/canton-zapadnohercegovacki.md` |
-| The ŽZH civil service laws and the budget users' pay law (MH-869; 16/08 … 8/13, 6/21, 14/26)… | `notes/canton-zapadnohercegovacki.md` |
+| The ŽZH civil service laws and the budget users' pay law (MH-869)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH Zakon o organizaciji tijela uprave (MH-948; 9/06 with 6/20 applied)… | `notes/canton-zapadnohercegovacki.md` |
+| The ŽZH laws on the attorney's office and the legal aid institute (MH-994)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH Zakon o inspekcijama (MH-992; 4/09 with 12/25 applied)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH elected officials' rights and 2026 budget laws (MH-993)… | `notes/canton-zapadnohercegovacki.md` |
 | The BPK preschool and adult education laws (MH-759; 15/09 with 7/14, 5/15 with 12/19 and 7/26… | `notes/canton-bosansko-podrinjski.md` |
@@ -437,7 +439,7 @@ file is in exactly one place.
 | The SBK Zakon o unutarnjim poslovima (MH-773; Croatian edition, 3/97 with 8/02, 10/02, 17/02, 2/03, 4/05… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199; 11/14 and 10/14, each with its amending law 1/25… | `notes/canton-srednjobosanski.md` |
 | The HNK Zakon o policijskim službenicima (MH-784; Croatian edition, 9/07 with 9/12 … 12/25: leads read at ingest… | `notes/canton-hercegovacko-neretvanski.md` |
-| The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778; the unofficial consolidation to 7/16 with 7/22 from the Assembly's minutes… | `notes/canton-hercegovacko-neretvanski.md` |
+| The HNK Zakon o osnovnom odgoju i obrazovanju (MH-778)… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o gradnji (MH-208; Narodne novine HNŽ 4/13, the Croatian edition, with the Zakon o dopuni 16/25… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK preschool, education inspection, recognition and adult education laws (MH-780)… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK Zakon o prostornom uređenju (MH-786; Narodne novine HNŽ 4/04, transcribed from a scan, with 4/14 and 16/25… | `notes/canton-hercegovacko-neretvanski.md` |

@@ -37,3 +37,8 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   `inspector (inspektor za matične knjige)`, `spouses (bračni partneri)`, `municipal mayor or city mayor (općinski načelnik,
   gradonačelnik)`, and `this Uputstvo` / `this Pravilnik` for definitions. The FBiH Uputstvo is divided into points: `tač. N` is cited as `čl. N`.
 
+- State bylaws on travel documents of 2009–2014 (MH-1023) add: `director of the Agency`, `minister (ministar civilnih poslova BiH)`, `official`,
+  `proxy (punomoćnik)`, `police authority (policijski organ)`, `municipal registry authority (općinski organ)`, `authority issuing the travel
+  certificate`, `court or prosecutor that imposed the ban (organ koji je izrekao mjeru)`, `person authorized for supervision (lice ovlašteno za
+  vršenje nadzora)`. Value keys: `width_mm`, `height_mm`, `letter_height_mm`, `page_count`, `period_days`, `period_hours`, `period_months`,
+  `score_min`, `score_max`. The fields of a form are one `definition` whose action lists them, with a `covered` record.

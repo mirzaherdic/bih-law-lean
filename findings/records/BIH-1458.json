@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1458",
+  "title": "Fines for the same breaches of the rules on administration in Zapadnohercegovački kanton: a legal person 3,000–20,000 KM and its responsible person 300–2,000 KM (FBiH Zakon o organizaciji organa uprave čl. 149, 150) vs 2,000–20,000 KM and 200–2,000 KM (Zakon o organizaciji tijela uprave čl. 135, 136)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 149 st. 1",
+      "quote": "Novčanom kaznom u iznosu od 3.000 KM do 20.000 KM kaznit će se za prekršaj pravno lice sa javnim ovlaštenjima, kao i druga pravna lica ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 149 st. 2",
+      "quote": "Za prekršaj iz stava 1. ovog člana kaznit će se novčanom kaznom u iznosu od 300 KM do 2.000 KM i odgovorno lice u pravnom licu iz stava 1. ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 150 st. 1",
+      "quote": "Novčanom kaznom u iznosu od 300 KM do 2.000 KM kaznit će se za prekršaj odgovorno lice u organu uprave i upravnoj organizaciji ako:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+      "article": "čl. 135 st. 1",
+      "quote": "Novčanom kaznom od 2.000 do 20.000 KM kaznit će se za prekršaj pravna osoba s javnim ovlastima, kao i druga pravna osoba:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+      "article": "čl. 135 st. 2",
+      "quote": "Za prekršaj iz stavka 1. ovoga članka kaznit će se novačnom kaznom od 200 do 2.000 KM i odgovorna osoba u pravnoj osobi iz stavka 1. ovoga članka."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+      "article": "čl. 136 st. 1",
+      "quote": "Novčanom kaznom od 200 do 2.000 KM kaznit će se za prekršaj odgovorna osoba u tijelu uprave i upravnoj organizaciji:"
+    }
+  ],
+  "explanation": "Found in MH-995. Addressee: the court or authority that sets the fine. Witness: a legal person in the canton obstructs a cantonal inspector (35/05 čl. 149 st. 1 tač. 8; cantonal čl. 135 st. 1 tač. 8). A fine of 2,500 KM is within the cantonal range and below the federal minimum; for a responsible person 250 KM likewise. The lists of breaches in the two laws match point by point, but for the federal law's additional point on requests of a federal body. Main doubt: each law may punish only the breach of its own provisions, so a case under the cantonal law never meets the federal minimum; then the ranges stand side by side. But the conduct is the same and the federal law also binds legal persons and bodies in the canton (čl. 1), so one act breaks both laws and may be punished once. The comparison of the canton's fines with the limits of the FBiH Zakon o prekršajima is another question (MH-988). Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-995",
+  "found_at": "2026-12-23"
+}

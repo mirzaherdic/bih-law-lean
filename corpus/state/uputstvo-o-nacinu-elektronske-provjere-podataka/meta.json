@@ -1,0 +1,28 @@
+{
+  "title": "Uputstvo o načinu elektronske provjere podataka",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 45/09, 55/13, 22/15",
+  "source_urls": [
+    "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/PODZAKONSKI%20AKTI/Putne%20isprave/22/Uputstvo_o_nacinu_elektronske_provjere_podataka_45-09_bos.pdf",
+    "https://www.sluzbenilist.ba/page/akt/rrttPogztz5k76kjn45hxG6w=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=55&NivoIzdavanja_FK=1&GodinaIzdanja=2013",
+    "https://www.sluzbenilist.ba/page/akt/2qWQJyFHg2M=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=22&NivoIzdavanja_FK=1&GodinaIzdanja=2015"
+  ],
+  "fetched_at": "2026-12-23T04:20:09Z",
+  "consolidated": false,
+  "articles": 10,
+  "published": {
+    "issue": "45/09",
+    "date": "2009-06-09",
+    "source": "the act list of the issue on sluzbenilist.ba ('broj 45/09 [9.6.2009.]')"
+  },
+  "notes": [
+    "Issued by the Agency for Identification Documents, Registers and Data Exchange of BiH (IDDEEA) under čl. 19 st. 1 of the Zakon o putnim ispravama Bosne i Hercegovine (corpus/state/zakon-o-putnim-ispravama-bosne-i-hercegovine); signed 21. 5. 2009, Broj 15/01-02-2-1964/09. In force on the eighth day after publication (čl. 9), 17. 6. 2009. (MH-1023)",
+    "55/13 inserted čl. 3a (in force 23. 7. 2013), which covers identity cards too; its čl. 2 applies it to applications received after its entry into force. 22/15 (in force 24. 3. 2015) replaced čl. 3 st. 2 and 3 and deleted st. 2 and 3 of čl. 3a, so the former st. 4 is st. 2. What is left of čl. 3a gives the data checked a validity of 60 days (st. 1), without the deleted rule that the check is not repeated within that time. The form 'Obrazac broj 1' (čl. 8) is left out.",
+    "Source: IDDEEA's PDF copy of the Bosnian text (iddeea.gov.ba, 'Podzakonski akti'), made in 2009, not a gazette page. The act list of the issue on sluzbenilist.ba names the act, but the issue has no act pages and its PDF needs a subscription, so the copy could not be compared with the gazette. The amending acts were read on their act pages and compared with the PDFs of their issues in the same way.",
+    "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py --gazette bih, patterns for travel documents, passports, 'elektronske provjere', biometric data and the mobile station; 2026-12-23) list no other act that amends or repeals this one; issues whose page lists no act and whose PDF was not conclusive are not covered.",
+    "Amendments applied (edits in scripts/corpus/amendments/state-uputstvo-o-nacinu-elektronske-provjere-podataka.json): 55/13 čl. 1: insert_article čl. 3a; 22/15 čl. 1: replace_paragraph čl. 3; 22/15 čl. 1: replace_paragraph čl. 3; 22/15 čl. 2: delete_paragraph čl. 3a; 22/15 čl. 2: delete_paragraph čl. 3a; 22/15 čl. 2: replace čl. 3a."
+  ]
+}

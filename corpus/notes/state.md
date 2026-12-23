@@ -78,6 +78,29 @@ Acts: `state/pravilnik-o-cijeni-putnih-isprava`, `state/uputstvo-o-postupku-cije
   103/13); the later act regulates the whole subject.
 - čl. 5 of the Pravilnik keeps the prices of 56/14 (not in `corpus/`) for old forms of official and diplomatic passports while the stock lasts.
 
+## Travel document bylaws of 2009–2014 (MH-1023)
+
+Acts: `state/pravilnik-o-nacinu-dostavljanja-podataka-i-razmjene-podataka-o-izdatim-putnim-ispravama-izmedju-centralnog-registra-i-nadleznih-organa`, `state/pravilnik-o-nacinu-zastite-podataka-o-izdatim-putnim-ispravama-u-centralnoj-evidenciji`, `state/uputstvo-o-tehnickim-uslovima-za-zastitu-podataka-kod-nadleznih-organa-za-izdavanje-putnih-isprava`, `state/uputstvo-o-nacinu-dostavljanja-podataka-u-centralnu-evidenciju-o-oduzetim-izgubljenim-unistenim-ili-ukradenim-putnim-ispravama-bih`, `state/uputstvo-o-nacinu-elektronske-provjere-podataka`, `state/pravilnik-o-postupku-izdavanja-pasosa-drzavljaninu-kojemu-pasos-nije-izdao-entitet`, `state/pravilnik-o-nacinu-preuzimanja-putnih-isprava`, `state/pravilnik-o-izgledu-i-sadrzaju-putnog-lista`, `state/pravilnik-o-vrsenju-nadzora-nad-provodjenjem-zakona-o-putnim-ispravama-bosne-i-hercegovine`, `state/pravilnik-o-izgledu-zajednickog-pasosa-bosne-i-hercegovine`, `state/uputstvo-o-nacinu-obavjestavanja-organa-nadleznih-za-kontrolu-putnih-isprava`, `state/uputstvo-o-nacinu-utvrdjivanja-ispunjavanja-uvjeta-za-izdavanje-putne-isprave-iz-clana-18-stav-3-zakona-o-putnim-ispravama-bih`, `state/uputstvo-o-nacinu-oduzimanja-i-ponistavanja-putnih-isprava`, `state/pravilnik-o-nadleznosti-i-nacinu-nabavke-obrazaca-putnih-isprava`, `state/pravilnik-o-obliku-sadrzaju-i-minimalnim-zastitnim-elementima-pasosa-diplomatskog-i-sluzbenog-pasosa`, `state/uputstvo-o-preuzimanju-putne-isprave-putem-punomocnika-i-putem-poste`, `state/uputstvo-o-tehnickim-uslovima-i-procedurama-za-upotrebu-mobilne-stanice-na-udaljenim-lokacijama`, `state/uputstvo-o-nacinu-uzimanja-biometrijskih-podataka-u-postupku-izdavanja-putnih-isprava`, `state/uputstvo-o-nacinu-podnosenja-zahtjeva-za-izdavanje-uvjerenja-o-cinjenicama-iz-sluzbene-evidencije-o-putnim-ispravama-elektronskim-putem`, `state/uputstvo-o-postupanju-u-slucajevima-kada-se-privremeno-ne-mogu-uzeti-otisci-prstiju-u-postupku-izdavanja-putnih-isprava`, `state/pravilnik-o-izgledu-i-sadrzaju-obrasca-zahtjeva-za-izdavanje-putne-isprave`
+
+- **Text.** The thirteen acts of 45/09 and 55/09 rest on IDDEEA's copies, not on gazette pages; the later acts were compared with the
+  gazette's PDF. Forms are left out. Printing slips are kept; `meta.json` lists them.
+- **Amendment that misses its words.** 12/14 deletes the text after 'maloljetnom licu' in čl. 4 of the instruction on čl. 18 st. 3, which says
+  'maloljetnoj osobi'; read as those words, so only the second sentence falls.
+- **Lists** printed '1.' (mobile station čl. 2, 4) and 'a.' (lost documents čl. 4 st. 2) have no `tač.` form.
+- **Leads, not findings** (read at extraction, not searched):
+  - collection: 55/09 čl. 3 st. 1 allows a proxy only for applications taken by the mobile station and čl. 2 st. 1 otherwise requires collection in
+    person, while 79/13 čl. 2 and 3 let every applicant choose a proxy or the post; 55/09 čl. 3 st. 3 accepts any certified power of attorney,
+    79/13 čl. 3 st. 2 only a notary's or a consular office's;
+  - instruction on čl. 18 st. 3: čl. 6 awaits an opinion of the social service 'in the cases of čl. 4', which čl. 4 no longer asks for since 12/14; čl. 5
+    lets the authority decide without the consent of a parent who refuses it, a case čl. 18 st. 3 of the law does not list;
+  - seizure: čl. 4 st. 5 (any seizure bans a new document) against the law's čl. 23; čl. 6 st. 2 (physical destruction) with st. 3 (return to the holder);
+  - lost documents: čl. 2 st. 1 has the holder report to the police, the law's čl. 19a st. 1 to the authority issuing travel documents; čl. 4 st. 4
+    has a found document destroyed;
+  - passport not issued by an entity: čl. 4 names the Žalbeno vijeće, the law's čl. 22 the Council of Ministers;
+  - putni list: 9/15 and the law's čl. 12 st. 2 and 4 (two ministries prescribe the same form);
+  - passport form: čl. 6 tač. b (page 34) with čl. 8 st. 2 of the law; mobile station čl. 2 cites čl. 15 of the law for entity authorities;
+  - biometric data: čl. 5 st. 3 (index finger of low quality) goes beyond čl. 19c st. 2 of the law; čl. 7 st. 2 delays čl. 19c st. 4 of the law.
+
 ## Zakon o graničnoj kontroli, Zakon o Graničnoj policiji, Zakon o prebivalištu i boravištu, Zakon o strancima (MH-878)
 
 Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosne-i-hercegovine`,

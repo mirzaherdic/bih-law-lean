@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1455",
+  "title": "Office work (uredsko poslovanje) of cantonal and municipal bodies in Zapadnohercegovački kanton: prescribed by the Federal Minister of Justice (FBiH Zakon o organizaciji organa uprave čl. 153 st. 1, 145 st. 3) vs by the cantonal minister, under cantonal regulations (Zakon o organizaciji tijela uprave čl. 131 st. 3, 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 153 st. 1",
+      "quote": "Federalni ministar pravde propisat će sadržaj i način vođenja kancelarijskog poslovanja u federalnim, kantonalnim, općinskim i gradskim organima uprave i upravnim organizacijama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 145 st. 3",
+      "quote": "Kancelarijsko poslovanje iz stava 2. ovog člana vodi se na način utvrđen u propisu koji se donosi na osnovu člana 153. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 131 st. 3",
+      "quote": "Uredsko poslovanje iz stavka 2. ovoga članka, vodi se sukladno županijskim propisima"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 131 st. 4",
+      "quote": "Ministar pravosuđa i uprave Županije propisati će sadržaj i način vođenja uredskog poslovanja u tijelima uprave"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 154",
+      "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
+    }
+  ],
+  "explanation": "Found in MH-995. Addressee: a cantonal or municipal body that keeps its files, fined under both laws if it does not keep them as prescribed (35/05 čl. 150 st. 1 tač. 15; cantonal čl. 136 st. 1 tač. 14). Witness: a municipal service registers a case; the federal law makes it follow the federal minister's regulation, the cantonal law the cantonal regulation. Applicability: the federal čl. 153 st. 1 names cantonal, municipal and city bodies itself, and čl. 145 has no reservation for a canton's law; 35/05 told the cantons to align their administration regulations with it (čl. 154). Main doubt: the canton may regulate the organisation of its own bodies under the Constitution of the Federation, and on that ground the federal minister's power over them could fall; no judgment saying so was read. The two regulations themselves were not read, so a clash of content is not claimed; where they agree, both can be followed. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-995",
+  "found_at": "2026-12-23"
+}

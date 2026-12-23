@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **643** · Rejected: **230**
+Certified: **352** (cross-checked: **352**) · Candidates: **652** · Rejected: **230**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -12455,6 +12455,85 @@ Found in MH-987. The civil service counterpart of BIH-0390 (Unsko-sanski kanton 
 - **Canton Posavski**, Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj, čl. 1 st. 2 (Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
   > podrazumjevaju se županijska i općinska tijela uprave
 
+### BIH-1450 · Competence of city and municipal administration bodies in Zapadnohercegovački kanton: set by decisions of the city or municipal council (Zakon o organizaciji tijela uprave čl. 5 st. 1) vs their scope of work set by the mayor's decision (čl. 45 st. 3, 46 st. 4, as amended by 6/20)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Found in MH-995. Addressee: the council and the mayor who set what a municipal service is competent for. Witness: a municipality gives its service for urban planning a new task; under čl. 5 st. 1 the council's decision settles the competence, under čl. 46 st. 4 the mayor's decision settles the scope of work, and the two may name different services. The law 6/20 moved the founding and the scope of these bodies to the mayor and left čl. 5 st. 1 as it was in 2006. Main doubt: 'nadležnost' in čl. 5 may mean the substantive tasks of local self-government and 'djelokrug' in čl. 45 and 46 only their division among the services; then both decisions can stand side by side. Priority, if they clash: čl. 45 st. 3 and 46 st. 4 are later (2020) and speak of the organising decision, so posterior points to the mayor.
+
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 5 st. 1 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > nadležnost gradskih i općinskih tijela uprave utvrđuje se odlukama gradskog, odnosno općinskog vijeća kojima se uređuju poslovi lokalne samouprave grada, odnosno općine.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 45 st. 3 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Gradska tijela uprave i gradske upravne organizacije osniva i njihov djelokrug utvrđuje gradonačelnik odlukom o organizaciji i djelokrugu gradskih tijela uprave i upravnih organizacija.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 46 st. 4 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Općinska tijela uprave i općinske upravne organizacije osniva i njihov djelokrug utvrđuje općinski načelnik odlukom o organizaciji i djelokrugu općinskih tijela uprave i upravnih organizacija.
+
+### BIH-1451 · Founding and scope of city and municipal administration bodies: by a decision of the council (FBiH Zakon o organizaciji organa uprave čl. 49 st. 4, 50 st. 3) vs by a decision of the mayor (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 45 st. 3, 46 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the council and the mayor of a municipality or city in the canton. Witness: a municipality in the canton founds a new service for administration; the federal law needs the council's decision, the cantonal law the mayor's. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Its čl. 49 st. 4 lets the canton's law add to the matter ('i odgovarajućim zakonom kantona') but itself names the council. Main doubt: another federal law on local self-government may give the organisation of the services to the mayor (6/20 may follow it); that law is not in the corpus and was not read. If it is later and covers the matter, čl. 49 st. 4 and 50 st. 3 would yield to it and the cantonal text would agree with federal law. The split of competence over local self-government (Constitution of the Federation) is a second doubt. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 49 st. 4 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Općinski organi uprave i općinske upravne organizacije osnivaju se i ukidaju i njihov djelokrug utvrđuje odlukom općinskog vijeća o organizaciji i djelokrugu općinskih organa uprave i upravnih organizacija u skladu sa ovim Zakonom i odgovarajućim zakonom kantona.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 50 st. 3 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Gradski organi uprave i gradske upravne organizacije osnivaju se i njihov djelokrug utvrđuje odlukom gradskog vijeća
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 45 st. 3 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Gradska tijela uprave i gradske upravne organizacije osniva i njihov djelokrug utvrđuje gradonačelnik odlukom o organizaciji i djelokrugu gradskih tijela uprave i upravnih organizacija.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 46 st. 4 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Općinska tijela uprave i općinske upravne organizacije osniva i njihov djelokrug utvrđuje općinski načelnik odlukom o organizaciji i djelokrugu općinskih tijela uprave i upravnih organizacija.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 154 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona
+
+### BIH-1452 · Administrative organisations in municipalities: only in municipalities with at least 50,000 inhabitants (FBiH Zakon o organizaciji organa uprave čl. 34 st. 2) vs exceptionally in any city or municipality, 'prvenstveno u većim općinama' (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 33 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the municipality that founds an administrative organisation. Witness: a municipality of 20,000 inhabitants with a real need and suitable tasks founds a municipal agency: the cantonal law allows it, the federal law allows it only from 50,000 inhabitants. The cantonal provision copies the federal one and replaces the threshold by 'prvenstveno' (first of all) in the larger municipalities, so smaller ones are not shut out. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Doubts: the words 'općini i gradu - općinama sa najmanje 50.000 stanovnika' may bind the threshold to municipalities only and leave cities out, which does not touch the witness; the federal čl. 49 st. 3 allows municipal organisations without repeating the threshold, but refers to the criteria of čl. 35 and does not lift it. No population figure for the canton's municipalities was read. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 34 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > izuzetno, mogu se osnivati i u općini i gradu - općinama sa najmanje 50.000 stanovnika, ako za njihovim osnivanjem ima stvarne potrebe
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 33 st. 2 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > iznimno mogu se osnivati i u gradu i općini, i to prvenstveno u većim općinama, ako za njihovim osnivanjem ima stvarne potrebe i ako postoje poslovi koji spadaju u nadležnost upravnih organizacija.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 46 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > U općini se mogu, samo izuzetno, osnivati općinski zavodi, općinska ravnateljstva i općinske agencije, kao općinske upravne organizacije
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 154 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona
+
+### BIH-1455 · Office work (uredsko poslovanje) of cantonal and municipal bodies in Zapadnohercegovački kanton: prescribed by the Federal Minister of Justice (FBiH Zakon o organizaciji organa uprave čl. 153 st. 1, 145 st. 3) vs by the cantonal minister, under cantonal regulations (Zakon o organizaciji tijela uprave čl. 131 st. 3, 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: a cantonal or municipal body that keeps its files, fined under both laws if it does not keep them as prescribed (35/05 čl. 150 st. 1 tač. 15; cantonal čl. 136 st. 1 tač. 14). Witness: a municipal service registers a case; the federal law makes it follow the federal minister's regulation, the cantonal law the cantonal regulation. Applicability: the federal čl. 153 st. 1 names cantonal, municipal and city bodies itself, and čl. 145 has no reservation for a canton's law; 35/05 told the cantons to align their administration regulations with it (čl. 154). Main doubt: the canton may regulate the organisation of its own bodies under the Constitution of the Federation, and on that ground the federal minister's power over them could fall; no judgment saying so was read. The two regulations themselves were not read, so a clash of content is not claimed; where they agree, both can be followed. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 153 st. 1 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Federalni ministar pravde propisat će sadržaj i način vođenja kancelarijskog poslovanja u federalnim, kantonalnim, općinskim i gradskim organima uprave i upravnim organizacijama
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 145 st. 3 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Kancelarijsko poslovanje iz stava 2. ovog člana vodi se na način utvrđen u propisu koji se donosi na osnovu člana 153. ovog Zakona
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 131 st. 3 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Uredsko poslovanje iz stavka 2. ovoga članka, vodi se sukladno županijskim propisima
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 131 st. 4 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Ministar pravosuđa i uprave Županije propisati će sadržaj i način vođenja uredskog poslovanja u tijelima uprave
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 154 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona
+
+### BIH-1456 · Appeal against a decision of the Zapadnohercegovački kanton administrative inspection that applies a federal law: to the cantonal minister of justice and administration (Zakon o organizaciji tijela uprave čl. 128 st. 1) vs to the competent federal inspector (FBiH Zakon o organizaciji organa uprave čl. 144 st. 2 with čl. 126 st. 2 tač. 2; Zakon o upravnom postupku čl. 224 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the body that decides the appeal, and the head of the inspected body who must send it there within eight days. Witness: the cantonal administrative inspection finds that a municipal service breaks the FBiH Zakon o upravnom postupku and orders it, by a decision, to correct this. The mayor appeals: the cantonal law sends the appeal to the cantonal minister whatever law was applied, the federal law to a federal inspector because a federal law was applied. Within the cantonal law čl. 128 is special to čl. 114 st. 2 tač. 1, which would send it to the federal inspector too, so there is no second clash. Applicability: the canton's Zakon o inspekcijama (4/09, 12/25) does not list the administrative inspection among those it organises (čl. 50), so its čl. 152 on appeals does not settle this. The federal čl. 144 organises the cantonal administrative inspection itself, also for matters regulated by federal regulations (st. 1 tač. 1, 3). Main doubt: čl. 144 st. 2 applies čl. 117 to 143, so also čl. 141 (appeal against the federal administrative inspector to the Federal Minister of Justice); read by analogy it would send the cantonal inspection's cases to the cantonal minister, as the cantonal law does. Against that, čl. 141 names only the federal inspector, and čl. 126 st. 2 tač. 2 names the cantonal one. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 128 st. 1 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Protiv rješenja Županijske upravne inspekcije donesenog na temelju stavka 1. članka 114. ovoga Zakona, rukovoditelj tijela uprave, odnosno upravne organizacije, kao i gradonačelnik i općinski načelnik i pravna osoba s javnim ovlastima, mogu u roku od osam dana od dana prijama rješenja izjaviti žalbu ministru pravosuđa i uprave Županije.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 126 st. 1 tač. 5 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > pravilnosti primjene pravila postupka koja su uređena Zakonom o upravnom postupku;
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 126 st. 2 tač. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > ako je rješenje donio kantonalni inspektor, a odnosi se na primjenu federalnog zakona žalba se izjavljuje nadležnom federalnom inspektoru
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 144 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > U vršenju inspekcijskog nadzora iz stava 1. ovog člana kantonalna upravna inspekcija postupa u skladu sa odredbama čl. od 117. do 143. ovog Zakona.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 224 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti.
+
 ### BIH-1480 · Taking over a civil servant from another cantonal body into the SBK Ministry of Internal Affairs: no employment without a public advertisement (SBK Zakon o unutarnjim poslovima čl. 56) vs take-over by agreement of the two bodies (FBiH Zakon o državnoj službi čl. 22b, taken over by SBK 7/11)
 
 Severity: medium · Kind: permission conflict · Scope: law vs law
@@ -17053,6 +17132,72 @@ Found in MH-987. The Posavina counterpart of BIH-1404 (Tuzlanski kanton), in the
 - **Canton Posavski**, Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj, čl. 68 st. 4 (Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
   > a ako je ocjena nezadovoljavajuća donosi se rješenje o prestanku radnog odnosa tom namješteniku
 
+### BIH-1453 · Inspector's identity card in Zapadnohercegovački kanton: form and content prescribed by the Federal Minister of Justice (FBiH Zakon o organizaciji organa uprave čl. 120 st. 2) vs by the cantonal minister of justice and administration (Zakon o organizaciji tijela uprave čl. 108 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the head of the cantonal body who issues the card and the inspector who shows it. Witness: a municipal inspector, or an inspector of the cantonal administrative inspection, is appointed and gets one card; two ministers prescribe its form and content. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Its chapter XII names cantonal inspectors and the cantonal administrative inspection (čl. 126 st. 2 tač. 2, 144). Limit: čl. 117 yields where the law organising the inspections regulates the point otherwise. The canton's Zakon o inspekcijama (4/09, 12/25) does so for the inspections in the Županijska uprava za inspekcijske poslove (čl. 49 st. 2: a rulebook of the cantonal minister of justice), so for them the pair is settled; it does not organise the municipal inspectors or the administrative inspection. Main doubt: whether the cantonal law on administration, which organises the administrative inspection (čl. 124), is itself such a law; its own čl. 105 makes the same reservation for others. Related: BIH-0453 (rejected: the same federal provision yields to the later federal Zakon o inspekcijama for federal inspectors). The regulations themselves were not read, so a clash of content is not claimed. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 120 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Federalni ministar pravde propisuje oblik i sadržaj iskaznice, a iskaznicu inspektoru izdaje rukovodilac organa uprave u čijoj je nadležnosti pojedina inspekcija.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 108 st. 2 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > Ministar pravosuđa i uprave Županije propisuje oblik i sadržaj iskaznice, a iskaznicu inspektoru izdaje rukovoditelj tijela uprave u čijoj je nadležnosti pojedina inspekcija.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 117 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 154 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona
+
+### BIH-1454 · Inspectors' record of inspections in Zapadnohercegovački kanton: content and keeping prescribed by the federal ministers (FBiH Zakon o organizaciji organa uprave čl. 131 st. 2) vs by the cantonal ministers (Zakon o organizaciji tijela uprave čl. 119 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the inspector who must keep the record, and the ministers who prescribe it. Witness: a municipal inspector enters one inspection in the record; a federal minister and a cantonal minister are each to prescribe what the entry holds. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). The duty of čl. 131 st. 1 binds every inspector. Main doubts: 'svaki u oblasti iz svoje nadležnosti' may confine the federal ministers to the matters of federal inspections and leave the cantonal record free; and čl. 117 yields to the law organising the inspections: the canton's Zakon o inspekcijama (4/09, 12/25) čl. 30 st. 3 gives the record to a rulebook of the director of the Županijska uprava, so for the inspections in that body the pair is settled and only the others (municipal inspectors, the administrative inspection) remain. The regulations themselves were not read, so a clash of content is not claimed; an inspector could keep a record that meets both. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 131 st. 1 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > O svim izvršenim inspekcijskim pregledima i preduzetim upravnim mjerama iz čl. 125. i 130. ovog Zakona inspektor je dužan voditi evidenciju.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 131 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Federalni ministri, svaki u oblasti iz svoje nadležnosti, propisuju sadržaj i način vođenja evidencije iz stava 1. ovog člana.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 119 st. 2 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > Županijski ministri, svaki u oblasti iz svoje nadležnosti, propisuju sadržaj i način vođenja evidencije iz stavka 1. ovoga članka.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 117 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Odredbe čl. od 118. do 134. ovog Zakona primjenjuju se na inspekcije koje su organizirane u organima uprave
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 154 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona
+
+### BIH-1458 · Fines for the same breaches of the rules on administration in Zapadnohercegovački kanton: a legal person 3,000–20,000 KM and its responsible person 300–2,000 KM (FBiH Zakon o organizaciji organa uprave čl. 149, 150) vs 2,000–20,000 KM and 200–2,000 KM (Zakon o organizaciji tijela uprave čl. 135, 136)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the court or authority that sets the fine. Witness: a legal person in the canton obstructs a cantonal inspector (35/05 čl. 149 st. 1 tač. 8; cantonal čl. 135 st. 1 tač. 8). A fine of 2,500 KM is within the cantonal range and below the federal minimum; for a responsible person 250 KM likewise. The lists of breaches in the two laws match point by point, but for the federal law's additional point on requests of a federal body. Main doubt: each law may punish only the breach of its own provisions, so a case under the cantonal law never meets the federal minimum; then the ranges stand side by side. But the conduct is the same and the federal law also binds legal persons and bodies in the canton (čl. 1), so one act breaks both laws and may be punished once. The comparison of the canton's fines with the limits of the FBiH Zakon o prekršajima is another question (MH-988). Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 149 st. 1 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Novčanom kaznom u iznosu od 3.000 KM do 20.000 KM kaznit će se za prekršaj pravno lice sa javnim ovlaštenjima, kao i druga pravna lica ako:
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 149 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Za prekršaj iz stava 1. ovog člana kaznit će se novčanom kaznom u iznosu od 300 KM do 2.000 KM i odgovorno lice u pravnom licu iz stava 1. ovog člana.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 150 st. 1 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Novčanom kaznom u iznosu od 300 KM do 2.000 KM kaznit će se za prekršaj odgovorno lice u organu uprave i upravnoj organizaciji ako:
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 135 st. 1 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > Novčanom kaznom od 2.000 do 20.000 KM kaznit će se za prekršaj pravna osoba s javnim ovlastima, kao i druga pravna osoba:
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 135 st. 2 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > Za prekršaj iz stavka 1. ovoga članka kaznit će se novačnom kaznom od 200 do 2.000 KM i odgovorna osoba u pravnoj osobi iz stavka 1. ovoga članka.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 136 st. 1 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > Novčanom kaznom od 200 do 2.000 KM kaznit će se za prekršaj odgovorna osoba u tijelu uprave i upravnoj organizaciji:
+
+### BIH-1459 · Who leads a cantonal ministry after the minister resigns in Zapadnohercegovački kanton: the resigned minister stays in office until the resignation is accepted (FBiH Zakon o organizaciji organa uprave čl. 59 st. 3) vs a managing civil servant authorised by the Government until a new minister is appointed (Zakon o organizaciji tijela uprave čl. 55 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-995. Addressee: the minister who has resigned and the civil servant the Government authorises. Witness: a cantonal minister hands in a resignation on 1 March and the prime minister accepts it on 20 March. In between the federal law keeps the minister in office; the cantonal law, which says nothing of acceptance, gives the leadership to an authorised civil servant 'do imenovanja novog ministra'. A regulation signed on 10 March has two possible signatories. Applicability: the federal čl. 59 st. 2 names the cantonal minister itself. Main doubt: čl. 55 st. 3 does not say when the authorisation begins; read to begin only when the office is vacant, that is from the acceptance, the two provisions follow each other and nothing clashes. Priority: two legal orders, so specialis and posterior do not order the norms.
+
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 59 st. 3 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > Ministar koji je podnio ostavku ostaje na dužnosti do dana kada organ iz stava 2. ovog člana prihvati ostavku.
+- **Federation of BiH**, Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine, čl. 59 st. 2 (Službene novine Federacije BiH 35/05) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf)
+  > kantonalni ministar ostavku podnosi premijeru vlade kantona.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 55 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf)
+  > Županijski ministar podnosi ostavku Predsjedniku Vlade Županije.
+- **Canton Zapadnohercegovački**, Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj, čl. 55 st. 3 (Narodne novine Županije Zapadnohercegovačke 9/06, 6/20) [source](https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf)
+  > Do imenovanja novog ministra, kao i u slučaju smrti ministra ili duže spriječenosti ministra u obavljanju dužnosti, rukovođenje ministarstvom, s pravima i obvezama utvrđenim u odredbama članka 52. i 53. ovoga Zakona, vrši rukovodeći državni službenik tog ministarstva kojeg rješenjem zato ovlasti Vlada Županije.
+
 ### BIH-1486 · Rules of the disciplinary procedure against civil servants of the SBK Ministry of Internal Affairs: set by the minister's rulebook (SBK Zakon o unutarnjim poslovima čl. 68) vs by the bylaws of the Government of the Federation (FBiH Zakon o državnoj službi čl. 55 st. 4, taken over by SBK 7/11)
 
 Severity: low · Kind: duty conflict · Scope: law vs law
@@ -17305,7 +17450,7 @@ Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Ad
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **112** · reference to a deleted provision: **24** · repeated word: **36**
+Total: broken reference to another act: **1** · broken internal reference: **116** · reference to a deleted provision: **24** · repeated word: **36**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -17624,6 +17769,14 @@ broken internal reference: 4
 - LINT-00172 (probable, broken internal reference) čl. 3b: “članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona” → čl. 3 st. 2 tač. 2. canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 2 lettered points (a, b). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00172`
 - LINT-00173 (probable, broken internal reference) čl. 23: “članka 3. stavka (1) točka 1. i članka 3. stavak (2) ovog Zakona” → čl. 3 st. 1 tač. 1. canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00173`
 
+### corpus/canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj
+
+broken internal reference: 3
+
+- LINT-00174 (probable, broken internal reference) čl. 44: “članku 32. stavak 1. točka 1., 2. i 3. ovog Zakona” → čl. 32 st. 1 tač. 1. canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 32 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravobraniteljstvuUZupanijiZa.lint_00174`
+- LINT-00175 (probable, broken internal reference) čl. 44: “članku 32. stavak 1. točka 1., 2. i 3. ovog Zakona” → čl. 32 st. 1 tač. 2. canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 32 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravobraniteljstvuUZupanijiZa.lint_00175`
+- LINT-00176 (probable, broken internal reference) čl. 44: “članku 32. stavak 1. točka 1., 2. i 3. ovog Zakona” → čl. 32 st. 1 tač. 3. canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 32 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 3; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravobraniteljstvuUZupanijiZa.lint_00176`
+
 ### corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji
 
 broken internal reference: 1
@@ -17635,6 +17788,12 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00117 (certain, repeated word) čl. 23: “na na”. 'na na' in čl. 23, the same word twice in a row. Checked: the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item 5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215). Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc
+
+broken internal reference: 1
+
+- LINT-00177 (probable, broken internal reference) čl. 9: “članka 7. stavka 1. točka 4. ovog Zakona” → čl. 7 st. 1 tač. 4. canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc čl. 7 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 6 lettered points (a, b, c, d, e, f). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOZupanijskomZavoduZaPravnuPomo.lint_00177`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih
 

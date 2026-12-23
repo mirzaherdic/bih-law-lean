@@ -1,0 +1,59 @@
+[
+ {
+  "op": "replace",
+  "by": "59/14 čl. 2",
+  "article": "čl. 6",
+  "field": "heading",
+  "old": "32",
+  "new": "34"
+ },
+ {
+  "op": "replace",
+  "by": "59/14 čl. 2",
+  "article": "čl. 6",
+  "old": "32",
+  "new": "34",
+  "count": 2
+ },
+ {
+  "op": "set_title",
+  "by": "2/17 čl. 1",
+  "article": "čl. 2",
+  "field": "heading",
+  "text": "(Oblik i broj strana pasoša)"
+ },
+ {
+  "op": "replace_article",
+  "by": "2/17 čl. 1",
+  "article": "čl. 2",
+  "expect": "Pasoš, diplomatski i službeni pasoš je knjižica",
+  "paragraphs": [
+   "Pasoš, diplomatski i službeni pasoš je knjižica pravougaonog oblika dimenzija 88x125 mm koja sadrži 34 strane. Strane od 3 do 34 sadrže perforirani serijski broj."
+  ],
+  "inserts": [
+   "Pasoš, diplomatski i službeni pasoš je knjižica pravougaonog oblika dimenzija 88x125 mm koja sadrži 34 strane. Strane od 3 do 34 sadrže perforirani serijski broj"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "2/17 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 1,
+  "old": "Tanka polikarbonatna savitljiva identifikaciona",
+  "new": "identifikaciona",
+  "inserts": [
+   "Tanka polikarbonatna savitljiva"
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "2/17 čl. 2",
+  "article": "čl. 3",
+  "paragraph": 2,
+  "expect": "(2) U tijelo druge",
+  "text": "(2) Identifikaciona druga strana sadrži i mjesto predviđeno za fotografiju, serijski broj i prostor za potrebe automatskog očitavanja podataka.",
+  "inserts": [
+   "Identifikaciona druga strana sadrži i mjesto predviđeno za fotografiju, serijski broj i prostor za potrebe automatskog očitavanja podataka"
+  ]
+ }
+]
