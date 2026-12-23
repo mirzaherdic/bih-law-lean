@@ -18560,6 +18560,184 @@
       "known": []
     },
     {
+      "id": "zzh-zds-65",
+      "title": "ŽZH Zakon o državnim službenicima čl. 65 st. 3 a) and 65a st. 3: pay of a suspended civil servant, by the ground of the suspension",
+      "module": "BihLaw.Discovery.ZzhZds65",
+      "rules": 2,
+      "features": [
+        {
+          "field": "kazneni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 65 st. 3 tač. a"
+        },
+        {
+          "field": "stegovni",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 65a st. 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 65 st. 3 tač. a",
+          "status": "unsupported",
+          "why": "a later payment that depends on the end of the criminal proceedings; it does not change what is paid during the suspension"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 65 st. 3 tač. a",
+                "čl. 65a st. 3"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "kazneni": true,
+                  "stegovni": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "kazneni": true,
+                  "stegovni": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "kazneni": false,
+                  "stegovni": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zzh-zds-78",
+      "title": "ŽZH Zakon o državnim službenicima čl. 78 st. 2: coefficient of the severance pay in the revision, by years of insurance service",
+      "module": "BihLaw.Discovery.ZzhZds78",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 52 st. 2",
+          "status": "unsupported",
+          "why": "a computed amount (one more month for each further year); read by hand: six salaries up to six years, twelve at twelve years and above, no clash and no hole"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 78 st. 2 tač. a",
+                "čl. 78 st. 2 tač. b"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  6
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 78 st. 2 tač. b",
+                "čl. 78 st. 2 tač. c"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  10
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  5
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {},
+                "point": [
+                  11
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zzh-zg-44",
       "title": "ŽZH Zakon o građenju čl. 44 st. 1 tač. i with st. 2 and čl. 55 st. 1–2: whether a montage object may be built on a final location permit without a building permit or only on a building permit for temporary buildings, by whether it is up to 20 m2 and whether it is a temporary montage object",
       "module": "BihLaw.Discovery.ZzhZg44",
@@ -18655,6 +18833,29 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "zzh-zpkp-37",
+      "title": "ŽZH Zakon o plaćama i naknadama korisnika Proračuna čl. 37: compensation on redundancy, by completed years of service",
+      "module": "BihLaw.Discovery.ZzhZpkp37",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],
