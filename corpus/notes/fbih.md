@@ -553,7 +553,7 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
 
 - **Scope.** Federal level: elected officials, executive office-holders, advisers, civil servants, employees, the federal attorney, court
   police and prison guards. Cantons, cities and municipalities are bound through čl. 57–63 (and čl. 5 st. 3 and 32 st. 2, which name
-  them), upheld in U-30/11. Police officers and judges have laws of their own, not in `corpus/`; čl. 46 st. 1 still names the
+  them), upheld in U-30/11. Police officers (MH-896, below) and judges (not in `corpus/`) have laws of their own; čl. 46 st. 1 still names the
   'policijski službenik'.
 - **U-31/18 (22/19).** 'sekretari Ustavnog suda' (čl. 20, grade II) and 'savjetnik u Ustavnom sudu Federacije' (grade IV) are not in conformity
   with the Constitution but stand in the text; each has a norm of its own with that condition.
@@ -575,6 +575,28 @@ Acts: `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-her
   the basic salary, on which čl. 23 st. 2 calculates them, and calls them part of the 'plaća'; čl. 54 st. 1 'do 15' and st. 2 'najmanje 15'
   years of service both take exactly 15; čl. 40 leaves the service between 10 and 11 years open; čl. 16 severance is not said to
   be net, čl. 39 is; čl. 12, 30 and 31 against the Uredba 29/25 and čl. 17, 34 against the Uredba 44/16.
+
+## Zakon o plaćama i naknadama policijskih službenika (MH-896)
+
+Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine`
+
+- **Scope.** The police officers of the Federation's interior bodies (čl. 2 tač. 1). The cantons are bound through čl. 31–35 only: their own
+  rule must contain the principles of čl. 4 and be aligned with čl. 3 st. 2, 6, 7 and 9 (čl. 31 st. 1; **not čl. 8**, the base), tie the
+  coefficients to the rank held (čl. 31 st. 2), keep the basic salary at or below 90% of the federal salary for the same post (čl. 33 st. 1)
+  and, without the union's agreement, the coefficients at or above 80% of the federal ones (čl. 33 st. 2). Supplements and allowances of the
+  law extend to cantonal officers, but the cantonal government sets their amount (čl. 34): do not report a different amount in a canton
+  as a conflict. U-36/11 upheld čl. 31–35 as a frame of principles.
+- **The base (čl. 8)** is an amount: the lowest agreed net hourly wage times the month's working hours. 'Obračun plaće iz člana 8.' in the
+  Tuzlanski law (čl. 6) means this base.
+- Citation: paragraphs by position; čl. 2, 38 (items 1, 2) and 40 have `tač.`; dash items, the unlabelled items of čl. 38 and the rows of čl. 9
+  are further norms on the article. Addressees and value keys: the police salaries laws (`corpus/conventions/internal-affairs.md`, MH-737,
+  MH-750), with `percent_max_of_federal_salary`, `percent_min_of_federal_coefficient`, `percent_of_average_salary`, `reference_months`.
+- **Leads read at extraction, not searched** (the follow-up issue is named in `documentation/screening/mh-896.json`): čl. 6 st. 1 puts the years
+  of service into the basic salary and čl. 7 st. 3 raises the salary that contains it by them again; čl. 4 'ista plaća za isti čin' against
+  both; čl. 10 st. 1 a right of every officer against st. 3; čl. 8 st. 3 gives no base after 90 days (as BIH-0962, BIH-1011); čl. 31 st. 1 with
+  čl. 6 st. 3 (floor) against čl. 33 st. 1 (cap), see BIH-1270; čl. 31 (cantonal rule) against čl. 34 (cantonal government); čl. 19 st. 3 cites
+  st. 1 where the family is paid under st. 2; čl. 18 st. 1 against st. 2 for more than 15 years of service not all as a police officer; čl. 35 counts
+  90 days from adoption, not from entry into force.
 
 ## Zakon o apotekarskoj djelatnosti (MH-802)
 
@@ -634,6 +656,21 @@ Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriter
   pharmacy, čl. 45–48 to the verification of branches and depots; the norms on those articles name this as a condition.
 - References kept as printed with a condition: čl. 41 st. 3 and 4, čl. 42 st. 3, čl. 43 st. 3 (items of 'stav 1.', the list is in st. 2), čl. 46
   st. 1 ('članom 46.', the procedure is in čl. 45).
+## Uredba o uređenju gradilišta … and Uredba o tehničkim svojstvima … građevina (MH-912)
+
+Acts: `fbih/uredba-o-uredjenju-gradilista-obaveznoj-dokumentaciji-na-gradilistu-i-sudionicima-u-gradjenju`,
+`fbih/uredba-o-tehnickim-svojstvima-koje-gradjevine-moraju-zadovoljavati-u-pogledu-sigurnosti-te-nacinu-koristenja-i-odrzavanja-gradjevina`
+
+- 25a/22 with 42/22, 93/22, 33/24 and 59/25; 29/07 with 51/08 and 99/14 (`meta.json` notes: readings of the amendments, differences from the
+  Ministry's consolidations). The four forms of 25a/22 (Obrazac 1–4) are page images nobody has read here; norms that name them carry a condition.
+- Paragraphs of the site decree are cited by the printed "(1)", those of the technical decree by position. Items "1)" inside a lettered item
+  (čl. 49, 63, 65) have no citation of their own; the norm on the letter names them.
+- Norms (MH-912, full): 356 and 45. A list that says one thing is one norm (`covered` in `coverage.jsonl`), a list of duties, enclosures, grounds or
+  offences one norm per item. Values: `ects_min`, `experience_min_years`, `count_…_min`, `document_age_days_max`, `period_years`,
+  `deadline_days` with `deadline_from`, `fine_min_km` / `fine_max_km`. A rule changed since 25a/22 names the amending act in a condition.
+- Addressees: the participants of čl. 39 (investor, designer, auditor, supervisory body, contractor) are kept apart from the `legal person applying
+  for designer / contractor`. The technical decree names no actor for the building requirements: `those who design and build a building`.
+- Leads for the candidate search: `documentation/leads/mh-912-building-decrees.md`.
 
 ## Zakon o prekršajima (MH-939)
 

@@ -271,6 +271,20 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `extension_months_max`, `first_part_days_min`, `ban_years`, `priority_years`, `fine_months_min` / `_max`, `prison_years_min`,
   `newspapers_min`, `deputies_total`.
 
+- Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25;
+  Bosnian; one law for civil servants and employees) uses the MH-822 (KS) addressees, with `civil servant (<post>)` for the post an
+  article singles out, `employee (namještenik)`, `Ministry of Justice and Administration of the canton (Ministarstvo pravosuđa)`,
+  `minister of justice of the canton (ministar pravosuđa)`, `selection commission (komisija za konkurs)`, `commission for the public
+  announcement (komisija za provođenje javnog oglasa)` (čl. 74), `human resources unit (jedinica za upravljanje ljudskim
+  potencijalima)`, `volunteer (volonter)` and `this Law (Zakon)` for scope and application rules. Every list has `tač.` norms after a
+  norm for the lead-in; the numbered sub-items of čl. 11 st. (1) and čl. 59 st. (1) are in the norm of their letter; the items 'lj)'
+  and 'nj)' (čl. 52, čl. 56 st. (3)) have no `tač.` form and sit on the article or paragraph, '(tač. lj)' in `action`. Breaches of
+  duty (čl. 56) and misdemeanours (čl. 94) are `prohibition` norms. Provisions the amending laws wrote carry 'inserted by' /
+  'replaced by' / 'renumbered from' with 15/20 (in force 17. 6. 2020) or 27/25 (in force 16. 12. 2025). Further value keys:
+  `allowance_percent_max`, `ban_years` / `_min` / `_max`, `interval_months_max`, `interval_years_min`, `notice_days`,
+  `years_to_retirement_max`, `negative_marks_consecutive`, `prison_months_above` / `_max`, `birth_year_after`,
+  `duration_months_secondary` / `_higher_school`, `penalties_light`.
+
 - Tuzlanski kanton civil service law (MH-932, the Zakon o državnoj službi u Tuzlanskom kantonu, consolidated text 11/24;
   Serbian edition, Cyrillic) uses the MH-822 (KS) addressees below, terms transliterated: `civil servant (državni službenik)` with
   the post or group (`(chief inspector, glavni inspektor)`, `(declared surplus)`, `(suspended)`, `(direct superior, …)`), `employee
@@ -286,6 +300,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   Further value keys: `service_years_min`, `service_months_min_higher_school`, `period_months_higher_school`, `salary_cut_percent_max`,
   `ban_years_max`, `members_union`, `priority_years`, `days_per_month_above`, `count_per_month_max` / `_above`,
   `unpaid_leave_days`, `deadline_working_days`, `first_part_days_min`.
+
+- Acts applying the FBiH civil service law (MH-935, the Zeničko-dobojski Zakon o preuzimanju 3/12 and the Hercegovačko-neretvanski Uredba o
+  primjeni 1/12, 1/14; Bosnian) use the MH-822 (KS) addressees below. That another act applies, or some of its articles do not, is a
+  `definition` norm with that act or article as addressee; each article the decree leaves out has a norm of its own.
 
 - Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25; Bosnian) uses:
   `civil servant (državni službenik)` with the post the article singles out (`(chief inspector, glavni inspektor)`, …) or the

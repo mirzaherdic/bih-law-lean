@@ -169,3 +169,8 @@ Act: `canton-srednjobosanski/zakon-o-unutarnjim-poslovima`
 - čl. 32 st. 2 says 24 hours since 17/02 (72 before); čl. 35 lost its sentence on extension by the investigating judge.
 - Provisions tied to the UN Mission and the IPTF (čl. 19c st. 2 and 4, 19d st. 2, 19e st. 1, 19h st. 2, 19k) mostly apply only during its
   mandate, as they say themselves; the corpus holds no text on when it ended.
+
+## Civil service: the law taking over the FBiH law (MH-935)
+
+The Zakon o preuzimanju Zakona o državnoj službi u FBiH (7/11) is **not in the corpus** (text not found; `corpus/sources/canton-srednjobosanski.md`).
+Do not rest a finding on its words; that the federal law applies in the canton is known only from other acts' citations.

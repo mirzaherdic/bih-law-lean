@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the FBiH civil service law, the law on employees (namještenici) in civil service bodies (MH-792) and the law
-on pay and allowances in the bodies of government (MH-864).
+"""Ingests the FBiH civil service law, the law on employees (namještenici) in civil service bodies (MH-792), the law
+on pay and allowances in the bodies of government (MH-864) and the law on pay and allowances of police officers (MH-896).
 
   python3 scripts/corpus/fbih_civil_service.py [--offline] [--only KEY]
 
@@ -12,6 +12,7 @@ on pay and allowances in the bodies of government (MH-864).
                  applied (the Parliament's PDF of the law as adopted; the register has no page of it).
   pay            Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine (45/10), with 111/12 and
                  20/17 applied. Its pay tables (čl. 9, 20, 21, 47, 48) are written one row per line, cells joined by " | ".
+  police-pay     Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine (45/10), never amended.
 
 Texts: the Government of FBiH's old register of laws (fbih_register.py), Bosnian pages. The build is procurement.py's
 (build_act); the edits are in scripts/corpus/amendments/fbih-<slug>.json. Python 3 standard library only.
@@ -221,6 +222,97 @@ def fix_pay(act: dict, articles: list[dict]) -> list[str]:
             + "; the two items of čl. 2 tač. 2) keep their lines."]
 
 
+POLICE_PAY_NOTES = [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 45/10 (29 July 2010), in force on the "
+    "day after publication (čl. 41). It governs the pay and allowances of the police officers of the Federation's interior "
+    "bodies, and (čl. 31 to 35) sets the frame for the cantons' own rules on the pay of cantonal police officers.",
+    "Text: the Government of FBiH's old register of laws, Bosnian page (fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/"
+    "39bos.html), its copy of the law as published, not a gazette page. The numbers of every article agree with the "
+    "register's Croatian page (39hrv.html).",
+    "Constitutional Court of FBiH: U-36/11 (17 April 2012) found that the words 'te primjena ovog zakona u kantonima' in čl. 1 "
+    "and čl. 31 to 35 are not contrary to the Constitution: the law gives the cantons a frame of principles only, and čl. 34 "
+    "leaves the amount of the supplements and allowances to the cantonal government.",
+    "Amendment check: the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py, 22 December 2026) "
+    "show no amending act and no act that repeals the law; six issues list no act and stay unchecked (72/12, 90/18, 59/19, 61/19, "
+    "4/22, 5/22). A working group for amendments (12/22, 17/22) led to no act in the lists; the Government's consents to the "
+    "agreements on the base (33/22, 101/22, 8/24, 7/25, 8/26) show the law applied in 2026.",
+    "Paragraphs are not numbered; the act cites them by position ('stava 1. ovog člana'), so 'st. P' is the P-th "
+    "paragraph. The pay table of čl. 9 is one row per line, the cells joined by ' | '. The section titles of part IV are "
+    "numbered on the page only in part ('3.', '4.', '6.', '9.', '10.'); each stands over the articles that follow it.",
+    "čl. 24: the Bosnian page runs its two paragraphs together; they are split before 'Pravo na regres iz stava 1. ovog "
+    "člana', as the Croatian page prints them and as the words need.",
+    "Kept as published: 'transparetnost' (čl. 4), 'netoiznosu' (čl. 5), 'sližbenika' (čl. 10 st. 1), 'kantonalnihministarstava' "
+    "(čl. 32), a decimal point in the coefficients (čl. 9), the first two items of čl. 38 numbered and the other three not; "
+    "čl. 19 st. 3 cites the funeral costs 'iz stava 1.' and st. 5 the allowance 'iz stava 2.'.",
+]
+
+POLICE_PAY_SECTIONS = {
+    "14": "Naknada zbog bolesti ili invalidnosti",
+    "16": "Naknada za prekovremeni rad, rad u neradne dane, noćni rad i rad u dane državnih praznika",
+    "17": "3. Naknada za privremeni interni premještaj",
+    "18": "4. Otpremnina u slučaju otpusta zbog viška policijskih službenika",
+    "19": "Naknada za troškove sahrane i za slučaj smrti",
+    "21": "6. Pravo na osiguranje od posljedica nesretnog slučaja",
+    "22": "Troškovi javnog prijevoza na posao i sa posla",
+    "23": "Naknada za obrok (bonovi za ručak)",
+    "24": "9. Regres",
+    "25": "10. Otpremnina",
+    "26": "Naknada za službeni put",
+    "27": "Naknada za odvojeni život od porodice i smještaj u mjestu rada",
+    "28": "Druge naknade",
+}
+POLICE_PAY_PARTS = {
+    "1": "I - OSNOVNE ODREDBE", "5": "II - PLAĆE I DODACI", "12": "III - OBRAČUN I ISPLATA PLAĆE", "13": "IV – NAKNADE",
+    "29": "V - DONOŠENJE RJEŠENJA I PRAVILNIKA O PLAĆAMA", "31": "VI - PRIMJENA ZAKONA U KANTONIMA",
+    "36": "VII - NADZOR NAD PRIMJENOM OVOG ZAKONA", "37": "VIII - KAZNENE ODREDBE", "39": "IX - PRIJELAZNE I ZAVRŠNE ODREDBE",
+}
+
+
+ITEM_BREAK = " ¶ "
+
+
+def read_police_pay(act: dict, offline: bool) -> tuple[list[str], list[str]]:
+    """The page's lines without the division and section titles (fix_police_pay sets them), the table of čl. 9 one row per
+    line, čl. 24 in its two paragraphs, the unlabelled items of čl. 38 marked."""
+    lines = procurement.reader(act)(labour_bylaws.source(act, offline))
+    for titles in (POLICE_PAY_SECTIONS, POLICE_PAY_PARTS):   # a section title stands right above its article
+        for number, title in titles.items():
+            i = lines.index(f"Član {number}.")
+            if number == "1":
+                continue   # act["start"]
+            if lines[i - 1] != title:
+                raise SystemExit(f"{act['slug']}: {title!r} is not above čl. {number}: {lines[i - 1]!r}")
+            del lines[i - 1]
+    i, j = lines.index("PLATNI RAZRED"), lines.index("Član 10.")
+    cells = lines[i:j]
+    if len(cells) != 36:
+        raise SystemExit(f"{act['slug']}: the table of čl. 9 has {len(cells)} cells, not 12 rows of 3")
+    lines[i:j] = [" | ".join(cells[k:k + 3]) for k in range(0, 36, 3)]
+    second = " Pravo na regres iz stava 1. ovog člana"
+    k = next(k for k, line in enumerate(lines) if second in line)
+    lines[k:k + 1] = [part.strip() for part in lines[k].replace(second, "\n" + second).split("\n")]
+    for item in ("ne donese rješenje o plaći", "odredi naknade suprotno", "ne donese pravilnik"):   # unlabelled items of čl. 38
+        k = next(k for k, line in enumerate(lines) if line.startswith(item) and k > lines.index("Član 38."))
+        lines[k - 1:k + 1] = [lines[k - 1] + ITEM_BREAK + lines[k]]   # keeps unwrap() from joining them by a space
+    return lines, []
+
+
+def fix_police_pay(act: dict, articles: list[dict]) -> list[str]:
+    """Sets the titles taken out by read_police_pay; keeps the table and the lists without labels in one paragraph."""
+    part = section = None
+    for a in articles:
+        number = a["article"].removeprefix("čl. ")
+        if number in POLICE_PAY_PARTS:
+            part, section = POLICE_PAY_PARTS[number], None
+        section = POLICE_PAY_SECTIONS.get(number, section)
+        body = a["paragraphs"]
+        if number in ("2", "4", "9", "37", "38", "40"):   # one sentence and its list or table
+            body = ["\n".join(body).replace(ITEM_BREAK, "\n")]
+        a.clear()
+        a.update({"article": f"čl. {number}", "part": part, **({"section": section} if section else {}), "paragraphs": body})
+    return []
+
+
 ACTS = {
     "civil-service": {
         "jurisdiction": "fbih",
@@ -306,6 +398,25 @@ ACTS = {
             "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=796",
         ],
         "notes": PAY_NOTES,
+    },
+    "police-pay": {
+        "jurisdiction": "fbih",
+        "slug": "zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+        "title": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10",
+        "url": REGISTER + "2010/zakoni/39bos.html",
+        "published": {"issue": "45/10", "date": "2010-07-29",
+                      "source": "act list of Službene novine FBiH 45/10 on sluzbenilist.ba (gazette_toc.py, MH-896)"},
+        "reader": "fbih_register",
+        "read": read_police_pay,
+        "fix": fix_police_pay,
+        "start": "I - OSNOVNE ODREDBE",
+        "end_line": "PREDSJEDAVAJUĆI",
+        "layout": {"line_paragraphs": True},
+        "dash_space": True,
+        "amendments": [],
+        "also": [REGISTER + "2010/zakoni/39hrv.html", "https://www.ustavnisudfbih.ba/bs/open_page_nw.php?l=bs&pid=240"],
+        "notes": POLICE_PAY_NOTES,
     },
 }
 

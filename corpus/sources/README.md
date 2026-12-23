@@ -59,6 +59,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH Zakon o doprinosima (MH-665) | `fbih` |
 | Repeal of 4/10 čl. 29–33 and 75–84 by 71/12 (MH-668) | `state` |
 | Unsko-sanski kanton: Pravilnik o radu školskih odbora, for BIH-0275 (MH-676) | `canton-unsko-sanski` |
+| Unsko-sanski kanton: civil service law (MH-933) | `canton-unsko-sanski` |
 | FBiH Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda (MH-688) | `fbih` |
 | FBiH Zakon o pripadnosti javnih prihoda (MH-695) | `fbih` |
 | FBiH Zakon o šumama and Uredba o šumama (MH-699) | `fbih` |
@@ -86,7 +87,7 @@ Every section of the source records in this directory and the files that hold it
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service, employees and pay laws (MH-792, MH-864) | `fbih` |
+| FBiH civil service and pay laws (MH-792, MH-864, MH-896) | `fbih` |
 | FBiH planning decrees (MH-751, MH-848) | `fbih` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
@@ -95,4 +96,5 @@ Every section of the source records in this directory and the files that hold it
 | Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
 | Aliens, border, residence laws (MH-878) | `state` |
+| ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-zenicko-dobojski`, `canton-srednjobosanski`, `canton-hercegovacko-neretvanski` |
 | FBiH Zakon o prekršajima (MH-939) | `fbih` |
