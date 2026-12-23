@@ -328,7 +328,7 @@ Against the state framework laws:
 - 18/03 čl. 30 (domestic and foreign founders) = čl. 9 st. 2. 18/03 čl. 31 st. 1–2 vs čl. 14 st. 3–4: consistent.
 - 18/03 čl. 41 st. 1 (autonomy in hiring 'u skladu s važećim propisima') vs čl. 62 (competition with the Ministry's
   consent): defers to the regulations.
-- 18/03 čl. 17 st. 2 vs čl. 48 (adults pay): 'u skladu sa zakonom' (MH-176). 18/03 čl. 7 st. 2 vs čl. 7 st. 1: no
+- 18/03 čl. 17 st. 2 vs čl. 48 (adults pay; čl. 46–49 repealed by 1/17 čl. 41, applied in MH-882): 'u skladu sa zakonom' (MH-176). 18/03 čl. 7 st. 2 vs čl. 7 st. 1: no
   exclusion of the other script.
 - 63/08 čl. 8 st. 2 (the competent minister adopts the VET plan) vs čl. 12 st. 3 (the Ministry): one act through the
   minister. 63/08 čl. 8 st. 1, čl. 9 st. 2–3 (school-designed part ≤ 30 %, approved by the minister) vs čl. 13 (common,
@@ -449,7 +449,8 @@ Against the state framework laws:
 - Renumbering by 12/08 (references kept at 12/04 numbers, as the notes and the norms' conditions say): čl. 47
   'članka 46. stavka 3.' (now čl. 45 st. 3; literally čl. 46 st. 3 is the paragraph 12/08 inserted on one-year
   programmes); čl. 115 st. 1 'članku 61.' (now čl. 60) and st. 3 'članku 64.' (now čl. 63). Note: `corpus/notes/
-  canton-10.md` says 'čl. 46 cites …' and 'čl. 114 …': in current numbering these references stand in čl. 47 and čl. 115.
+  canton-10.md` said 'čl. 46 cites …' and 'čl. 114 …' (corrected in MH-882): in current numbering these references stand in čl. 47
+  (repealed by 1/17) and čl. 115.
 - Paragraph shift by 12/08's insertion of čl. 99 st. 3: čl. 99 st. 6 'uvjet iz stavka 4.' and 'roka iz stavka 4.' (st. 5
   meant; before 12/08 the ped.-psych. paragraph was st. 4).
 - čl. 101 st. 4 'roka iz stavka 2.' (st. 3 meant; original slip).

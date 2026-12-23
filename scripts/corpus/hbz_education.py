@@ -29,7 +29,8 @@ them, with changes, in 12/04, the text in force. The recipe
      must still occur, so a changed reading or source stops the run;
   3. splits the text (fetch_act.split_articles, line_paragraphs: the laws number no paragraph and cite them by
      position) and applies the edit list scripts/corpus/amendments/canton-10-<slug>.json of the 12/08 amending
-     law, each inserted text checked against that law's text layer;
+     law, each inserted text checked against that law's text layer, then the repeal by the Zakon o obrazovanju
+     odraslih 1/17 čl. 41 (MH-882: REPEAL_WORDS, checked against that act in corpus/, and recorded in meta.json 'repealed');
   4. reads the higher education law from 9/09 (pdf_text), joins the lines its text layer breaks at column ends
      (VO_JOINS, VO_DIVIDED), and splits it.
 
@@ -109,6 +110,14 @@ ACTS = {
         "amendments": [],
     },
 }
+
+# The repeal of the adult education articles (MH-882): the repealing act, its article and its words on the two laws.
+REPEAL_ACT = "zakon-o-obrazovanju-odraslih"
+REPEAL_BY = "1/17 čl. 41"
+REPEAL_WORDS = (
+    "Stupanjem na snagu ovoga Zakona stavlja se izvan snage članak 75. i članak 76. Zakona o osnovnom školstvu "
+    "(„Narodne novine Hercegbosanske županije”, broj:12/04. i 12/08.), članak 46., članak 47., članak 48. i članak 49. "
+    "Zakona o srednjem školstvu („Narodne novine Hercegbosanske županije”, broj: 12/04. i 12/08.)")
 
 FOLD = str.maketrans("čćđČĆĐ", "ccdCCD")
 HEADER_LINES = ("HERCEGBOSANSKE ŽUPANIJE", "HERCEGBOSANSKEŽUPANIJE")
@@ -333,7 +342,7 @@ def check_inserted(edits: list[dict], texts: dict) -> None:
     """Every text an edit inserts is in the amending act it names (whitespace and quotation marks aside); an edit
     marked 'unquoted' writes what the amending act states in other words (a renumbering, a case form)."""
     for e in edits:
-        if e.get("unquoted") or e["op"] in ("delete_article", "renumber_article", "delete_paragraph"):
+        if e.get("unquoted") or e["op"] in ("delete_article", "renumber_article", "delete_paragraph", "repeal"):
             continue
         source = bare(texts[e["by"].split(" čl.")[0]])
         pieces = [added(e["old"], e["new"]) if e["op"] == "replace" else None, e.get("text")] \
@@ -342,6 +351,25 @@ def check_inserted(edits: list[dict], texts: dict) -> None:
             for chunk in (piece or "").split("\n"):
                 if bare(chunk) and bare(chunk) not in source:
                     raise SystemExit(f"{e['by']}: inserted text not in the amending law: {chunk[:80]!r}")
+
+
+def repealed(edits: list[dict]) -> dict:
+    """meta.json 'repealed' for the articles the 'repeal' edits empty; the words must stand in the repealing act."""
+    path = ROOT / "corpus" / JURISDICTION / REPEAL_ACT / "articles.jsonl"
+    acts = [json.loads(line) for line in path.read_text(encoding="utf8").splitlines()]
+    article = REPEAL_BY.split(" ", 1)[1]
+    if REPEAL_WORDS not in next(a for a in acts if a["article"] == article)["paragraphs"][0]:
+        raise SystemExit(f"{REPEAL_BY}: the words recorded in meta.json 'repealed' are not in {path}")
+    out = {}
+    for e in (e for e in edits if e["op"] == "repeal"):
+        if e["by"] != REPEAL_BY:
+            raise SystemExit(f"repeal by {e['by']}: no words recorded")
+        first, last = (int(e[k].split()[1]) for k in ("article", "through"))
+        for n in range(first, last + 1):
+            out[f"čl. {n}"] = {"by": f"{REPEAL_BY} (Zakon o obrazovanju odraslih, {GAZETTE} 1/17 of 31. 1. 2017, in force on "
+                                     "the eighth day after publication, its čl. 43: 8. 2. 2017)",
+                               "footnote": REPEAL_WORDS, "kind": "act"}
+    return out
 
 
 # --- writing -------------------------------------------------------------------------------------------------------
@@ -382,6 +410,10 @@ NOTES = {
         "riječi …' and 'mijenja se i glasi' without always quoting the new text: each edit writes what the article "
         "states, and where 12/08 quotes no paragraph number for a new sentence the edit says so in its 'note'. 12/08 "
         "čl. 19 is its own final article (not applied to the text).",
+        "Čl. 75 and 76 (part VI, primary schooling of adults) were repealed by the Zakon o obrazovanju odraslih, 1/17 "
+        "čl. 41, from 8. 2. 2017 and are kept without text ('repealed'; MH-882). 1/17 čl. 42 lets participants who had "
+        "started under the earlier rules finish under them. Čl. 1 st. 3 still counts 'školovanje odraslih osoba' as part of "
+        "primary schooling.",
     ],
     "zakon-o-srednjem-skolstvu": [
         "Printed as published in 12/04 (read on the scan; article numbers as amended by 12/08): 'upoznajući i. "
@@ -396,6 +428,19 @@ NOTES = {
         "12/04 (čl. 21 'Bliži propis o sadržaju i načinu polaganja prijamnog ispita i mature', čl. 45 the repeated "
         "paragraph), so they are applied before the renumbering, and the numbers inside the text (e.g. 'članku 64.' in "
         "the transitional provisions) are kept as printed. 12/08 čl. 32 is its own final article.",
+        "Repeal by the Zakon o obrazovanju odraslih, 1/17 čl. 41, from 8. 2. 2017 (MH-882): it names 'članak 46., članak 47., "
+        "članak 48. i članak 49.' of this law, cited with 12/04 and 12/08, and is applied as printed to the numbers in force "
+        "since 12/08: čl. 46 to 49 are kept without text ('repealed'). The numbers do not fit the purpose: in 12/04 the "
+        "part on adult education (III) was čl. 46–49, but 12/08 čl. 3 made it čl. 45–48. Read literally, čl. 45 (what adult "
+        "secondary education covers; the Ministry prescribes its conditions) stays in force and čl. 49, the first article of "
+        "part IV, on the school's statute, ends. Read by its purpose (the numbers of 12/04), čl. 45–48 end and čl. 49 "
+        "stays. No correction of 1/17 was found in the issues to 2025; which reading holds is for a court or the "
+        "legislator, so no finding should rest on čl. 45 being in force or on čl. 49 being repealed without saying so.",
+        "Čl. 49 before the repeal: 'Temeljni akt srednje škole je statut.' / 'Statut donosi školski odbor, uz prethodnu "
+        "suglasnost Ministarstva.' / 'Statutom se uređuju: unutarnje ustrojstvo, način obavljanja djelatnosti, upravljanje "
+        "školom, prava i dužnosti učenika i nastavnika, te ostala pitanja važna za rad škole u skladu s ovim Zakonom.' "
+        "Čl. 9, 60, 62, 65, 66, 74, 82 and 93 still refer to the statute. 1/17 čl. 42 lets participants who had started under "
+        "the earlier rules finish under them.",
     ],
     "zakon-o-visokom-obrazovanju": [
         "The text layer breaks some lines at column ends: a line continuing the one above (a lowercase start, '(3) "
@@ -410,7 +455,7 @@ NOTES = {
 }
 
 
-def write(slug: str, articles: list[dict], log: list[str], extra: list[str]) -> None:
+def write(slug: str, articles: list[dict], log: list[str], extra: list[str], ended: dict) -> None:
     act = ACTS[slug]
     folder = ROOT / "corpus" / JURISDICTION / slug
     numbers = [act["issue"]] + [a["issue"] for a in act["amendments"]]
@@ -444,6 +489,8 @@ def write(slug: str, articles: list[dict], log: list[str], extra: list[str]) -> 
     }
     if act["kind"] == "school":
         meta["paragraphs_by_position"] = True
+    if ended:
+        meta["repealed"] = ended
     folder.mkdir(parents=True, exist_ok=True)
     with (folder / "articles.jsonl").open("w", encoding="utf8") as f:
         for a in articles:
@@ -498,13 +545,15 @@ def build(slug: str, offline: bool, dump: bool = False, diffs: bool = False) -> 
     check_sequence(articles)
     fix_titles(slug, articles)
     log: list[str] = []
+    ended: dict = {}
     if act["amendments"]:
         texts = {a["issue"]: amending_text(fetch(a["file"], offline, slug), a) for a in act["amendments"]}
         edits = json.loads((HERE / "amendments" / f"{JURISDICTION}-{slug}.json").read_text(encoding="utf8"))
         check_inserted(edits, texts)
         log = amend.apply(articles, edits)
         check_sequence(articles)
-    write(slug, articles, log, extra)
+        ended = repealed(edits)
+    write(slug, articles, log, extra, ended)
 
 
 def main() -> int:

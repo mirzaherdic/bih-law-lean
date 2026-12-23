@@ -14,7 +14,7 @@ Acts: `canton-10/zakon-o-osnovnom-skolstvu`, `canton-10/zakon-o-srednjem-skolstv
   changes (12/04). The corpus text is the 12/04 text, built from 7/04 with every difference read on the 12/04 scan
   (`scripts/corpus/hbz_education.py`, `scripts/corpus/hbz_readings/`); 7/04 is not an act of its own here. Both laws
   number no paragraph and cite them by position. The secondary law's 12/08 deleted čl. 15 and renumbered čl. 16–119 as
-  15–118 without changing the numbers its text cites (čl. 46 cites 'članka 46. stavka 3.', čl. 114 'članku 61.' and
+  15–118 without changing the numbers its text cites (čl. 47, repealed since, cited 'članka 46. stavka 3.', čl. 115 cites 'članku 61.' and
   'članku 64.' in the 12/04 sense: read with the provision they seem to mean, as the norms' conditions say). The higher
   education law 9/09 comes from the gazette's own file, a text layer with no page image: its conversion slips are kept,
   and the heading 'Članak 8.', missing from the layer, is restored. Its text follows the same template as the ŽZH Zakon o
@@ -30,10 +30,14 @@ Acts: `canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju`, `canton-10/zakon-o-
 - The Kanton 10 preschool, adult education, recognition, education inspection and research laws (MH-827; 8/09, 1/17, 11/06
   with 5/09, 9/14 with 10/26, 5/99) come from the gazette pages the Ministry posts (`scripts/corpus/hbz_education_other.py`).
   The preschool, recognition and research laws number no or few paragraphs and are cited by position.
-- **1/17 čl. 41 repeals adult education articles of the two school laws**, which `canton-10/zakon-o-osnovnom-skolstvu` (čl.
-  75, 76) and `canton-10/zakon-o-srednjem-skolstvu` still carry as in force. For the secondary law it names čl. 46–49,
-  but 12/08 had renumbered the section on adult education to čl. 45–48; čl. 49 is now the school's statute. Read literally
-  the repeal leaves čl. 45 and takes the statute article. Do not rely on those articles before this is resolved.
+- **1/17 čl. 41 repeals adult education articles of the two school laws** from 8. 2. 2017 (applied in MH-882; `meta.json`
+  `repealed`, the articles kept without text): čl. 75 and 76 of `canton-10/zakon-o-osnovnom-skolstvu` and čl. 46–49 of
+  `canton-10/zakon-o-srednjem-skolstvu`. **The numbers for the secondary law are wrong for their purpose**: 12/08 had
+  renumbered the part on adult education from čl. 46–49 to čl. 45–48, and čl. 49 is the school's statute. The corpus applies the
+  words as printed and does not correct them: čl. 45 stays (its norms carry a condition saying so) and čl. 49 is empty (its text is
+  in the `meta.json` notes). By its purpose the repeal would end čl. 45–48 and leave čl. 49. A finding that needs čl. 45 in force
+  or čl. 49 repealed must name that reading as its doubt. 1/17 čl. 42 st. 4 lets participants who had started before finish under the
+  earlier rules.
 - 10/26 changed the inspection law from 26. 8. 2026: its norms carry a condition naming it. The former čl. 10 st. (11) ran on
   without a full stop into sentences on starting proceedings; the replacement is read as covering the whole paragraph.
 - The research law dates from 1999; its 'Ministarstvo' is the Ministarstvo društvenih djelatnosti.

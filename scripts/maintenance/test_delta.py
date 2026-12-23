@@ -166,6 +166,26 @@ class Controls(unittest.TestCase):
         self.assertTrue(any(x["kind"] == "record" and "add meta.json `validity`" in x["what"]
                             for x in act(report)["actions"]))
 
+    def test_repealed_article(self):
+        """A whole article repealed (meta.json 'repealed'): the act before is linted with its text (MH-882)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            after = self.copy_after(Path(tmp))
+            folder = after / "corpus" / ACT
+            articles = [json.loads(x) for x in (folder / "articles.jsonl").read_text(encoding="utf8").splitlines()]
+            next(x for x in articles if x["article"] == "čl. 5")["paragraphs"] = []
+            (folder / "articles.jsonl").write_text(
+                "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in articles), encoding="utf8")
+            meta = json.loads((folder / "meta.json").read_text(encoding="utf8"))
+            meta["repealed"] = {"čl. 5": {"by": "4/26 čl. 1", "footnote": "Stavlja se van snage član 5.", "kind": "act"}}
+            (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf8")
+            path = after / "scripts/corpus/amendments/fixture-zakon-o-probnom-registru.json"
+            edits = json.loads(path.read_text(encoding="utf8"))
+            edits.append({"op": "repeal", "by": "4/26 čl. 1", "article": "čl. 5", "expect": ["Izuzetno od člana 4."]})
+            path.write_text(json.dumps(edits, ensure_ascii=False), encoding="utf8")
+            d = act(build(after))
+        self.assertEqual(d["mode"], "validated")
+        self.assertIn(("čl. 5", "repealed"), [(u["provision"], u["effect"]) for u in d["affected"]])
+
     def test_text_changed_beside_the_edits_is_unsupported(self):
         with tempfile.TemporaryDirectory() as tmp:
             after = self.copy_after(Path(tmp))

@@ -1,0 +1,359 @@
+{
+ "issue": "MH-882",
+ "kind": "retrospective",
+ "title": "Kanton 10 school laws after the repeal by the Zakon o obrazovanju odraslih 1/17 čl. 41 (primary čl. 75–76, secondary čl. 46–49): MH-230's analysis restated for the new text",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-osnovnom-skolstvu",
+   "fingerprint": "0c1f492a07f9fa2051a2861f0f9ed100fb666ecf760f86f10ff7682b3c602c2e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-srednjem-skolstvu",
+   "fingerprint": "7e6a1671441713c6aadf8c0a8b42672e832423dccdd20834e7cd13c37a87dfc5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "related": [
+     "BIH-0862",
+     "BIH-0863",
+     "BIH-0864",
+     "BIH-0865",
+     "BIH-0866",
+     "BIH-1248"
+    ],
+    "provisions": [
+     "Zakon o osnovnom školstvu čl. 1–100 (all entries but the repealed čl. 75–76)",
+     "Zakon o srednjem školstvu čl. 1–118 (all entries but the repealed čl. 46–49, 12/08 numbering)",
+     "against the state Okvirni zakon o osnovnom i srednjem obrazovanju (18/03) čl. 1–61 and Okvirni zakon o srednjem stručnom obrazovanju i obuci (63/08) čl. 1–25; FBiH Zakon o upravnom postupku čl. 1, 2, 222, 227, 236"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49). Reread in MH-882: secondary čl. 45, the only adult education article left, against the adult education law čl. 10 (the later law prevails), and the provisions on the school's statute (secondary čl. 9 st. 5, 60, 62, 65, 66, 74, 82, 93) without čl. 49. No finding of MH-230 or MH-883 cites a repealed article. The rest was not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-ss-83 k10-os-50"
+    ],
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu"
+    ],
+    "provisions": [
+     "Zakon o osnovnom školstvu čl. 50 st. 1, čl. 51 st. 1 with čl. 34 st. 2 (class or subject teaching × subjects graded 'nedovoljan (1)')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-os-50.json",
+     "BihLaw/Discovery/K10Os50.lean",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again. The command is MH-230's.",
+    "replaces": [
+     "MH-230"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "the other closed lists of the two acts: pedagogical measures with imposing and appeal bodies, who heads the school, who decides a move between schools, board seats (primary čl. 42, 58, 81–85; secondary čl. 15, 22, 59–63, 84, 90, 93–94)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-ss-83 k10-os-50"
+    ],
+    "acts": [
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "Zakon o srednjem školstvu čl. 83 st. 1, 4 ('iz najviše dva predmeta' / 'iz tri ili više predmeta' graded 'nedovoljan')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-ss-83.json",
+     "BihLaw/Discovery/K10Ss83.lean",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again. The command is MH-230's.",
+    "replaces": [
+     "MH-230"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-ss-83 k10-os-50"
+    ],
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu"
+    ],
+    "provisions": [
+     "Zakon o osnovnom školstvu čl. 50 st. 1, čl. 51 st. 1 ('iz najviše jednog nastavnog predmeta' / 'iz najviše dva nastavna predmeta')"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-os-50.json",
+     "BihLaw/Discovery/K10Os50.lean",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again. The command is MH-230's.",
+    "replaces": [
+     "MH-230"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "primary čl. 47 st. 2 and secondary čl. 85 st. 3 (general success by a computed mean)",
+     "primary čl. 9 st. 3 / čl. 43 (transport: 'najmanje 4 kilometra' / 'veću od 4 kilometra')",
+     "terms and interim periods: primary čl. 81 st. 4, 82, 83 st. 2, 85 st. 3; secondary čl. 61 st. 3, 63 st. 1–2, 66 st. 2; employment periods primary čl. 68 st. 3, 69 st. 2–3, 71 st. 6",
+     "primary čl. 41 st. 1 with framework čl. 16 st. 2 (start age; two legal orders)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "the other provisions with ages, counts, periods, dates, amounts and percentages of the two acts (leads files, section 5): triage's groups (primary čl. 5, 27, 37, 81; secondary čl. 18, 25, 64, 76), pupil load and teaching days (primary čl. 37–39), programme durations (secondary čl. 16, 22, 31), repeats (secondary čl. 84 st. 2–6, čl. 94 st. 2), fine ranges (primary čl. 95, secondary čl. 112)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-10/zakon-o-osnovnom-skolstvu corpus/canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "conjunctions and cross-references of every article; in particular primary čl. 12 st. 2, 30 st. 2, 50 st. 1, 51 st. 5, 56, 74 st. 5, 81 st. 1, 82, 85 st. 2; secondary čl. 9 st. 2, 86 st. 1, 88 st. 1, 89, 90 st. 4, 99 st. 6, 101 st. 4, 115"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49). Reread in MH-882: secondary čl. 47, whose reference to čl. 46 st. 3 was left at the 12/04 number, is gone; no remaining provision cites a repealed article (lint before and after: no new error). The rest was not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-10/zakon-o-osnovnom-skolstvu corpus/canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "primary event deadlines and transitional periods (čl. 18 st. 6, 23 st. 2–3, 39 st. 5, 41 st. 2–3, 42 st. 7, 44, 47 with 45 st. 1, 51 st. 3, 5, 54 st. 1, 69 st. 3, 81 st. 2, 82, 96–98)",
+     "secondary (čl. 36 st. 2–3, 40 st. 3, 50 st. 2–4, 60 st. 5, 61 st. 3, 63 st. 1–2, 79 st. 4, 83 st. 2, 90 st. 6, 93 st. 4, 6, 99 st. 5, 101 st. 3, 104 st. 6, 106 st. 1, 115–116)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49). Reread in MH-882: the provisions that leave matters to the school's statute; a statute can still be adopted. The rest was not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-osnovnom-skolstvu",
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "definitions.py: primary D001 'Dijete' (čl. 5 st. 4), D002 (čl. 37 st. 3); secondary none (6 aliases)",
+     "by hand: primary čl. 1, 5, 12 st. 1, 34 st. 2, 36, 37 st. 2, 39 st. 1, 46, 47, 67, 78, 86–88, 92; secondary čl. 1, 5, 7, 9 st. 1, 10, 12, 14"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49). definitions.py run again in MH-882: the same two definitions in the primary law, none in the secondary law. The rest was not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-10/zakon-o-osnovnom-skolstvu corpus/canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "primary čl. 1 st. 1, 3 (express domain, items a–e) with čl. 42, 45, 48–51, 58, 82–85",
+     "secondary čl. 1 (express domain, items 1–6) with čl. 61–63, 66, 83–85, 90–94"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49). Reread in MH-882: without secondary čl. 49 no provision of the law says who adopts the school's statute. No gap is claimed: the Zakon o ustanovama, to which čl. 9 st. 5 refers, is not in the corpus, and it exists only on the literal reading of a misnumbered repeal (evidence file). The rest was not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "primary čl. 96–100 and the 12/08 edits",
+     "secondary čl. 113–118 and the 12/08 edits"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49). Reread in MH-882: the repeal takes effect on 8. 2. 2017 (1/17 čl. 43); 1/17 čl. 42 st. 4 lets participants who had started finish under the earlier rules. No remaining pair depends on that date. The rest was not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "school boards primary čl. 84 st. 1–4, 9 and secondary čl. 60 st. 1–4, 9 with framework čl. 51 st. 3–4; commissions primary čl. 41 st. 2, 51 st. 4, 85 st. 2, secondary čl. 61 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-230-k10-primary.md",
+     "documentation/leads/mh-230-k10-secondary.md",
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "MH-230's result restated for the text after 1/17 čl. 41, which only removes articles (primary čl. 75–76, secondary čl. 46–49) and none of these provisions; not searched again.",
+    "replaces": [
+     "MH-230"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu"
+    ],
+    "provisions": [
+     "the edits of 1/17 čl. 41: primary čl. 75–76, secondary čl. 46–49"
+    ],
+    "command": [
+     "python3 scripts/maintenance/delta.py --issue MH-882 --since 898b12d7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-827-kanton-10-education.md"
+    ],
+    "note": "Both edits validated against the text before; lint before and after: no new, persisting or resolved error; no finding cites a repealed article. The edits of 12/08 were not compared here."
+   }
+  ]
+ }
+}

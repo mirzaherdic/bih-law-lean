@@ -32,7 +32,7 @@ NOTES = {
         "Čl. 41 ends čl. 75 and 76 of the Zakon o osnovnom školstvu and čl. 46–49 of the Zakon o srednjem školstvu "
         "(12/04, 12/08). 12/08 had renumbered čl. 16–119 of the secondary law as 15–118, so its adult education section "
         "is čl. 45–48 and čl. 49 is the school's statute: read literally the repeal leaves čl. 45 and takes the statute "
-        "article. The two school laws in corpus/canton-10/ do not yet apply it.",
+        "article. The two school laws in corpus/canton-10/ apply it as printed (MH-882).",
     ],
     NOS: [
         "No consolidated text: the base is 11/06 (Narodne novine Hercegbosanske županije of 16. 10. 2006, item 239, "

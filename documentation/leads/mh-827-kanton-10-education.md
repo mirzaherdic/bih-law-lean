@@ -11,6 +11,19 @@ conflicts**: each needs the reading of scope, definitions and transitional artic
 - Misnumbered repeal: čl. 41 ends čl. 46 to 49 of the Zakon o srednjem školstvu (12/04, 12/08), but since the renumbering by
   12/08 the adult education section is čl. 45 to 48 and čl. 49 is the school's statute.
 
+  **Weighed in MH-882: no finding.** The repeal is applied as printed (`corpus/notes/canton-10.md`). Its effects, by kind
+  (`docs/method/defects.md`, `conflicts.md`):
+  - *Conflict.* What is left of the part, čl. 45, governs programmes the adult education law governs too (st. 3: the provider
+    adopts them with the Ministry's consent; adult education law čl. 10 st. 5–6: with its prior consent). Where they differ, the
+    adult education law is later and governs the same matter, so it prevails (as MH-883 read).
+  - *Gap.* With čl. 49 gone, the secondary law no longer says who adopts the school's statute or what it holds, while čl. 60 st. 5
+    and 10, 62, 65, 66 st. 4, 74 st. 4, 82 st. 4 and 93 st. 8 still leave matters to it. Čl. 9 st. 5 has the founding act set the time
+    limit for adopting it, and čl. 9 applies the Zakon o ustanovama to the founding act. That law is not in the corpus; it may say
+    who adopts an institution's statute, so no gap can be claimed. The gap also exists only on the literal reading.
+  - *Dead rule, impossible duty, definition defect.* None: a statute can still be adopted, and čl. 45 has no condition that cannot hold.
+  - *Mechanical error.* The linter has no category for it: čl. 46 to 49 exist, so the citation resolves.
+  To take up again if the Zakon o ustanovama is ingested, or if a correction of 1/17 is found (none in the issues to 2025).
+
 ## Preschool law (2009)
 
 - Time limit for the same programme of educational work: 90 days (čl. 78 st. 1 f)) and 60 days (čl. 79), both for the Ministry.

@@ -14,8 +14,8 @@ Searched and read on 2026-12-21.
 
 | Act | Gazette | Status |
 |---|---|---|
-| Zakon o osnovnom školstvu | Narodne novine Hercegbosanske županije 12/04 of 31. 12. 2004 (from p. 326; Assembly, 30. 11. 2004, Broj: 01-02-146.5/04; in force on publication, čl. 100), Zakon o izmjenama i dopunama Zakona o osnovnom školstvu 12/08 of 16. 12. 2008 (item 325, from p. 444, Broj: 01-02-78.2/08; in force on publication) | **Ingested**, 12/08 applied (31 edits); 100 articles, 411 norms |
-| Zakon o srednjem školstvu | 12/04 (from p. 342; same session and number), Zakon o izmjenama i dopunama zakona o srednjem školstvu 12/08 (item 326, from p. 445, Broj: 01-02-78.3/08) | **Ingested**, 12/08 applied (38 edits, then čl. 15 deleted and čl. 16–119 renumbered 15–118); 118 articles, 466 norms |
+| Zakon o osnovnom školstvu | Narodne novine Hercegbosanske županije 12/04 of 31. 12. 2004 (from p. 326; Assembly, 30. 11. 2004, Broj: 01-02-146.5/04; in force on publication, čl. 100), Zakon o izmjenama i dopunama Zakona o osnovnom školstvu 12/08 of 16. 12. 2008 (item 325, from p. 444, Broj: 01-02-78.2/08; in force on publication); čl. 75 and 76 repealed by 1/17 čl. 41 (MH-882) | **Ingested**, 12/08 applied (31 edits) and the repeal; 100 articles, two of them without text, 406 norms |
+| Zakon o srednjem školstvu | 12/04 (from p. 342; same session and number), Zakon o izmjenama i dopunama zakona o srednjem školstvu 12/08 (item 326, from p. 445, Broj: 01-02-78.3/08); čl. 46–49 repealed by 1/17 čl. 41 (MH-882) | **Ingested**, 12/08 applied (38 edits, then čl. 15 deleted and čl. 16–119 renumbered 15–118) and the repeal; 118 articles, four of them without text, 457 norms |
 | Zakon o visokom obrazovanju | 9/09 of 20. 11. 2009 (item 211, from p. 331; Assembly session of 10. 11. 2009, Broj: 01-02-44.2/09 of 13. 11. 2009; in force on the eighth day after publication, čl. 169) | **Ingested**, as published (no amending act found); 169 articles, 827 norms |
 | The same school laws as enacted by the High Representative | 7/04 of 25. 7. 2004 (items 90–93: Odluke Visokog predstavnika 292/04 and 293/04 with the laws) | Not ingested as acts: enacted 'na privremenom temelju, sve dok ga Skupština Kantona 10 ne usvoji u istom obliku'; the Assembly's 12/04 text replaced them. Used as the text layer the 12/04 scan was read against |
 | Zakon o predškolskom odgoju i obrazovanju (8/09), Zakon o nostrifikaciji i ekvivalenciji obrazovnih isprava (11/06, 5/09), Zakon o prosvjetnoj inspekciji (9/14, amended 2026), Zakon o znanstveno istraživačkoj djelatnosti (5/99), Zakon o obrazovanju odraslih (1/17) | on the Ministry's page | Outside "primary, secondary and higher education" (the issue's scope); ingested in MH-827 (section below) |
@@ -89,7 +89,9 @@ second page, that page was not read. The archive's `7/09` file holds issue 8/09,
 a subscription. Later acts cite the preschool law wrongly as '6/09' (6/15, 8/17, 3/22, 1/24, 3/24) and '9/09' (4/18).
 
 **Effect on the school laws.** 1/17 čl. 41 repeals čl. 75 and 76 of the Zakon o osnovnom školstvu and čl. 46–49 of the Zakon
-o srednjem školstvu; the MH-229 texts do not apply it yet (`corpus/notes/canton-10.md`).
+o srednjem školstvu from 8. 2. 2017. Applied in MH-882 by `scripts/corpus/hbz_education.py` (a `repeal` edit in each act's edit list,
+the words checked against `corpus/canton-10/zakon-o-obrazovanju-odraslih`), as printed; the numbers for the secondary law do not
+fit its renumbering by 12/08 (`corpus/notes/canton-10.md`).
 
 ### Kanton 10: health care laws (MH-231)
 

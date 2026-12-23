@@ -397,7 +397,8 @@ are the tool outputs' leads.
   više od tri mjeseca') vs framework čl. 4: a condition on a right, no fee and no bar (unlike BIH-0352, 0824).
 - **čl. 76 st. 1** (adults pay for adult primary education) vs framework čl. 16 st. 5 ('Besplatno osnovno obrazovanje
   osigurava se svoj djeci'): 'odrasli' are not children (čl. 5 st. 4: under 18). Whether a 16-year-old who has not finished
-  school counts as 'odrasli' is unsaid; not proposed.
+  school counts as 'odrasli' is unsaid; not proposed. (Čl. 75 and 76 were repealed by 1/17 čl. 41, applied in MH-882; the rule
+  now stands in the adult education law čl. 33: BIH-1249.)
 - **čl. 79 st. 2** (the board's competition for hiring 'uz prethodno pribavljenu suglasnost resornog ministarstva') vs
   framework čl. 41 st. 1 (hiring autonomy 'u skladu s važećim propisima'): the framework defers.
 - **čl. 84 st. 3** ('Sastav Školskog odbora mora odražavati nacionalni sastav zajednice u kojoj škola djeluje') vs

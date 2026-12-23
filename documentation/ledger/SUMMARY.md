@@ -21,7 +21,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | gap | 10 | 28 | 95 | 288 | 0 | 0 | 0 | 111 | 421 |
 | temporal_scope | 9 | 28 | 93 | 303 | 0 | 0 | 4 | 95 | 433 |
 | joint_compliance | 9 | 28 | 238 | 124 | 0 | 34 | 99 | 0 | 399 |
-| amendment_regression | 2 | 0 | 166 | 0 | 0 | 109 | 228 | 27 | 168 |
+| amendment_regression | 2 | 0 | 164 | 2 | 0 | 109 | 228 | 27 | 168 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
 
@@ -31,7 +31,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 9 | 0 | 1 | 1 | 2 | 7 | 49 |
 | constitutions | 0 | 24 | 26 | 35 | 0 | 6 | 7 | 12 | 85 |
-| education | 10 | 0 | 131 | 271 | 11 | 53 | 111 | 373 | 412 |
+| education | 10 | 0 | 129 | 273 | 11 | 53 | 111 | 373 | 412 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 94 | 154 | 3 | 19 | 59 | 146 | 273 |
 | internal-affairs | 15 | 0 | 28 | 134 | 14 | 15 | 56 | 28 | 177 |
@@ -48,7 +48,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-10 | 5 | 0 | 8 | 43 | 5 | 10 | 38 | 71 | 56 |
+| canton-10 | 5 | 0 | 6 | 45 | 5 | 10 | 38 | 71 | 56 |
 | canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 6 | 7 | 23 | 34 | 40 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 7 | 31 | 2 | 11 | 23 | 46 | 38 |
 | canton-posavski | 0 | 0 | 12 | 18 | 3 | 4 | 40 | 103 | 30 |
@@ -89,7 +89,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | `canton-10/zakon-o-gradjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-10/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | not_applicable |
-| `canton-10/zakon-o-osnovnom-skolstvu` | searched | searched | limited | searched | searched | searched | searched | searched | partial | pending |
+| `canton-10/zakon-o-osnovnom-skolstvu` | searched | searched | limited | searched | searched | searched | searched | searched | partial | partial |
 | `canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije` | partial | not_applicable | limited | searched | partial | partial | searched | partial | not_applicable | pending |
 | `canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10` | partial | not_applicable | limited | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10` | partial | not_applicable | limited | partial | partial | searched | partial | partial | unsupported | not_applicable |
@@ -97,7 +97,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | `canton-10/zakon-o-prostornom-uredjenju` | searched | partial | unsupported | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-prosvjetnoj-inspekciji` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-10/zakon-o-radu` | partial | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
-| `canton-10/zakon-o-srednjem-skolstvu` | searched | not_applicable | limited | searched | searched | searched | searched | searched | partial | pending |
+| `canton-10/zakon-o-srednjem-skolstvu` | searched | not_applicable | limited | searched | searched | searched | searched | searched | partial | partial |
 | `canton-10/zakon-o-unutarnjim-poslovima-kantona-10` | partial | not_applicable | not_applicable | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-10/zakon-o-zdravstvenoj-zastiti` | searched | unsupported | unsupported | partial | partial | partial | partial | partial | partial | pending |
@@ -621,6 +621,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 - `documentation/screening/mh-875.json (MH-875)`
 - `documentation/screening/mh-879.json (MH-879)`
 - `documentation/screening/mh-880.json (MH-880)`
+- `documentation/screening/mh-882.json (MH-882)`
 - `documentation/screening/mh-883.json (MH-883)`
 - `documentation/screening/mh-886.json (MH-886)`
 - `documentation/screening/mh-892.json (MH-892)`

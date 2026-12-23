@@ -274,5 +274,16 @@
   "paragraph": 2,
   "unquoted": true,
   "note": "'umjesto riječi \"razredni starješina\" mijenja se riječju \"razrednik\"'"
+ },
+ {
+  "op": "repeal",
+  "by": "1/17 čl. 41",
+  "article": "čl. 75",
+  "through": "čl. 76",
+  "expect": [
+   "Odrasli mogu steći osnovno školovanje pohađanjem",
+   "Troškove osnovnog školovanja odraslih snosi neposredno"
+  ],
+  "note": "Zakon o obrazovanju odraslih, čl. 41: 'stavlja se izvan snage članak 75. i članak 76. Zakona o osnovnom školstvu'. The articles are kept without text (meta.json 'repealed')."
  }
 ]

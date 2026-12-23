@@ -508,7 +508,9 @@ def act_delta(rel: str, before: Tree, after: Tree, corpus: list, findings: list[
     out["affected"] = units
     # pre/post lint
     if edits:
-        hits_b = amendment.lint_snapshot(rel, a["meta"], b["articles"], None, corpus)
+        # 'repealed' as it was: an article the amendment repeals still has its text in the act before (MH-882)
+        meta_b = {**a["meta"], "repealed": b["meta"].get("repealed", {})}
+        hits_b = amendment.lint_snapshot(rel, meta_b, b["articles"], None, corpus)
         hits_a = amendment.lint_snapshot(rel, a["meta"], a["articles"], edits, corpus)
         dates = lint_dates(rel, a["meta"], am["new_acts"])
         _, data = amendment.report(rel, [], edits, (b["articles"], a["articles"]), hits_b, hits_a, None,

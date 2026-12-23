@@ -63,7 +63,7 @@
 
 | Provisions | Reason |
 |---|---|
-| čl. 41 (ends SEC čl. 46–49; MH-827) | Misnumbered repeal: SEC čl. 45 is left standing and čl. 49, on the statute, is hit. Mechanical, not a conflict; applying the repeal is MH-882; SEC čl. 45 st. 3 against ADU čl. 10 st. 5 is settled by the later law |
+| čl. 41 (ends SEC čl. 46–49; MH-827) | Misnumbered repeal: SEC čl. 45 is left standing and čl. 49, on the statute, is hit. Mechanical, not a conflict; the repeal was applied as printed in MH-882; SEC čl. 45 st. 3 against ADU čl. 10 st. 5 is settled by the later law |
 | čl. 23 (duration) | FWO čl. 20 leaves it to the cantons |
 | čl. 27 st. 2 vs OBR čl. 44 | The employer may pay under both; the canton's crafts law is not in the corpus |
 | čl. 25 st. 2, 30–31 vs ZR | ZR yields to special laws or leaves room |
