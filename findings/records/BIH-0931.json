@@ -3,7 +3,7 @@
   "title": "Investor in Hercegovačko-neretvanski kanton who learns of building land from the call for its auction: a principled urban planning consent must be obtained before the land is put up for auction (Zakon o prostornom uređenju čl. 51 st. 3), which has already happened",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
   },
   "explanation": "Found in MH-789 (reading of the HNK Zakon o prostornom uređenju for duties a person in their scope cannot meet). Situation: a municipality puts a parcel up for auction; a builder learns of it from the call, bids and wins, and wants to build. Under čl. 51 st. 3 the investor obtains the principled urban planning consent before the land is put up for auction, and st. 4 has the investor who became owner through the auction ask for a supplement of that consent. The builder was not an investor for this land before the call and could not have asked for the consent in time; when the duty reaches the builder, its moment has passed. Other laws put the step on someone who can take it: ŽZH Zakon o prostornom uređenju čl. 49 (ex officio) and SBK Zakon o prostornom uređenju čl. 64 st. 4 (the owner). Doubts: (1) 'prije dodjeljivanja ili stavljanja na licitaciju' has two alternatives, and the consent might be obtained before the award, after the call; but for an auction the text names the putting up for auction and keeps the award for direct agreement; (2) the evident sense may be that the seller, or any prospective investor, obtains the consent and the winner takes it over; the text says 'investitor' and st. 4 addresses the same investor; (3) an investor who asks before the auction for land the canton or municipality plans to sell can comply, so the duty is impossible only in this class of cases. Severity low. Text: corpus/canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju (4/04, in force 16. 6. 2004, with the amending laws 4/14 and 16/25 applied in MH-787; not an official consolidated text, meta.json).",
   "found_in": "MH-789",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0931",
+    "theorem": "BihLaw.Findings.Bih0931.meetable"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-893): BihLaw.Findings.Bih0931.meetable (¬ ImpossibleDuty). Čl. 51 st. 3 sets a step before the auction, and before it any prospective investor can ask for the consent for any parcel: čl. 52 st. 1 asks for data on the parcel, the building and a preliminary design, not for title or a call, and st. 3 itself has the consent obtained by someone who does not own the land yet. A builder who learns of the auction only from the call lacks knowledge, not a lawful way to comply; a duty that is hard to meet in fact is not an impossible one (docs/method/defects.md). The candidate needs the further condition that only what the builder does after the call counts (impossible_if_only_after_call), which the text does not write; and even then a consent obtained earlier by the seller or another prospective investor would do if the winner takes it over (meetable_if_taken_over), which st. 4 leaves open ('Investitor, koji je postao vlasnik zemljišta … zatražit će dopunu rješenja … iz stavka 3.'). The rule is poorly drafted beside ŽZH Zakon o prostornom uređenju čl. 49 st. 1 (the service issues the principled permit ex officio) and SBK Zakon o prostornom uređenju čl. 64 st. 4 (the owner obtains it), but that is a difference between cantons, not a defect of this kind."
 }
