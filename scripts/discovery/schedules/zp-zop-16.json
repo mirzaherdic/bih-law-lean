@@ -1,0 +1,104 @@
+{
+  "act_dir": "canton-posavski/zakon-o-pravobraniteljstvu",
+  "act": "Zakon o pravobraniteljstvu",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+  "version": "4/21 with 11/25 applied (corpus/, MH-1059; not an official consolidated text)",
+  "id": "zp-zop-16",
+  "module": "ZpZop16",
+  "title": "ŽP Zakon o pravobraniteljstvu čl. 16 st. 2–3: whether the attorney's opinion must be obtained before a contract, by the kind of subject and its value",
+  "situation": {
+    "name": "Contract",
+    "doc": "One contract of the kinds čl. 16 st. 2 lists, before its conclusion, by the value of its subject and whether the subject is a movable or a property right (st. 3)."
+  },
+  "measures": [
+    {
+      "field": "value",
+      "name": "vrijednost predmeta ugovora",
+      "unit": "fening",
+      "evidence": {
+        "article": "čl. 16 st. 3",
+        "quote": "čija vrijednost ne prelazi iznos od 5.000,00 KM"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "movable",
+      "kind": "bool",
+      "name": "the subject is a movable or a property right (čl. 16 st. 3)",
+      "evidence": {
+        "article": "čl. 16 st. 3",
+        "quote": "pokretna stvar ili imovinsko pravo"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Opinion",
+    "doc": "whether the opinion must be obtained",
+    "values": [
+      {
+        "ctor": "required",
+        "label": "dužna su pribaviti mišljenje"
+      },
+      {
+        "ctor": "optional",
+        "label": "nije obvezno pribavljanje mišljenja"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every contract of the kinds st. 2 lists, whatever its subject and value",
+    "evidence": {
+      "article": "čl. 16 st. 2",
+      "quote": "Tijela iz članka 10. ovog Zakona dužna su pribaviti mišljenje pravobraniteljstva prije zaključenja ugovora"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 16 st. 2",
+      "norm": "canton-posavski/zakon-o-pravobraniteljstvu#cl-16-2",
+      "given": [],
+      "when": [],
+      "out": "required",
+      "evidence": "Tijela iz članka 10. ovog Zakona dužna su pribaviti mišljenje pravobraniteljstva prije zaključenja ugovora o kupoprodaji, zamjeni, zakupu, prijenosu na privremeno ili trajno korištenje stvari uz naknadu ili bez naknade, ugovora o koncesiji, ugovora o građenju i udruživanju sredstava za građenje, ugovora o statusnim i ugovornim oblicima povezivanja poduzeća, kao i drugih ugovora kojima se pribavljaju stvari ili raspolaže stvarima, odnosno materijalnim pravima."
+    },
+    {
+      "cite": "čl. 16 st. 3",
+      "norm": "canton-posavski/zakon-o-pravobraniteljstvu#cl-16-3",
+      "given": [
+        [
+          "movable",
+          true,
+          "pokretna stvar ili imovinsko pravo"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "value",
+          500000
+        ]
+      ],
+      "out": "optional",
+      "evidence": "Kada je predmet ugovora iz stavka (2) ovog članka pokretna stvar ili imovinsko pravo čija vrijednost ne prelazi iznos od 5.000,00 KM, nije obvezno pribavljanje mišljenja pravobraniteljstva."
+    }
+  ],
+  "readings": [
+    "'ne prelazi iznos od 5.000,00 KM' is at most 5.000 KM (le), counted in fening.",
+    "St. 2 orders the opinion for every contract it lists; st. 3 says for some 'ugovora iz stavka (2)' that it is not obligatory. The two outcomes exclude each other, so their overlap is a raw collision; st. 3 is the narrower rule and names st. 2."
+  ],
+  "outside": [
+    {
+      "article": "čl. 16 st. 4",
+      "quote": "najkasnije u roku 15 dana od dana prijema zahtjeva i potrebne dokumentacije, a u posebno složenim slučajevima u roku od 30 dana",
+      "status": "unsupported",
+      "why": "time limits of another duty (the office gives the opinion); 'posebno složeni slučajevi' is an open term"
+    }
+  ],
+  "known": []
+}

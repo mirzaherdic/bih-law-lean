@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1550",
+  "title": "Seniority increase of an attorney's salary in Županija Posavska: for each completed year of work (Zakon o pravobraniteljstvu čl. 32 st. 2) vs 0,50 % for each started year of pension insurance service (Zakon o plaćama i naknadama u tijelima vlasti čl. 7 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu",
+      "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 32 st. 2",
+      "quote": "tako utvrđen iznos uvećava se za svaku navršenu godinu radnog staža u postotku, kao i za državne službenike u županijskim tijelima"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 7 st. 2",
+      "quote": "županijskog pravobranitelja i zamjenika županijskog pravobranitelja, općinskih pravobranitelja i zamjenika općinskih pravobranitelja i državnih službenika i namještenika povećava se za 0,50 % za svaku započetu godinu mirovinskog staža"
+    }
+  ],
+  "explanation": "Found in MH-1073. Addressee: the authority that works out the salary of the cantonal or a municipal attorney or a deputy (pay law čl. 9 st. 8: the minister of justice and administration). The attorney's office law raises the salary for each completed year of 'radni staž', by the percentage that holds for civil servants; the pay law, which names the same attorneys, raises it by 0,50 % for each started year of 'mirovinski staž'. Both stop at 20 %. Witness: the cantonal attorney with ten years and six months of work, all of it insured: 10 x 0,50 = 5,0 % under the first, 11 x 0,50 = 5,5 % under the second; one salary cannot carry both. The two agree only on the day a year is completed and once the cap is reached. Priority: one legal order, two laws. The pay law is later (9/23, applied from 1. 8. 2023, against 4/21) and wider in persons; the attorney's office law is earlier and special, and 11/25 left čl. 32 st. 2 as it was when it sent the coefficient to the pay law (čl. 33 st. 2). The pay law's list of repealed provisions (čl. 49) does not name čl. 32. Doubts: (1) the pay law names the attorneys one by one, so for them it may be just as special, and then the later law prevails and settles the pair; (2) 'kao i za državne službenike' may take over the whole rule for civil servants, the started year included, against the words 'svaku navršenu godinu'; (3) the federal pay law has the started year (45/10 čl. 6 st. 1, 61), which speaks for the pay law's rule but does not name attorneys in čl. 6. Severity low: nearly every attorney, but at most half a percent of the salary where only the count of years differs. Text of the attorney's office law: 4/21 with 11/25 applied in the corpus (no official consolidated text).",
+  "status": "candidate",
+  "found_in": "MH-1073",
+  "found_at": "2026-12-23"
+}

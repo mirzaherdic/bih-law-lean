@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **716** · Rejected: **230**
+Certified: **352** (cross-checked: **352**) · Candidates: **720** · Rejected: **230**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -18252,6 +18252,66 @@ Found in MH-1053, comparing the collective agreement of 13/26 (applied 1. 1. 202
   > primjenjivat će se u vremenskom periodu od 01.01.2026. godine do 31.12.2027. godine
 - **Federation of BiH**, Zakon o radu, čl. 140 st. 3 (Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24) [source](https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf)
   > primjenjivaće se najduže 90 dana nakon isteka roka na koji je zaključen
+
+### BIH-1550 · Seniority increase of an attorney's salary in Županija Posavska: for each completed year of work (Zakon o pravobraniteljstvu čl. 32 st. 2) vs 0,50 % for each started year of pension insurance service (Zakon o plaćama i naknadama u tijelima vlasti čl. 7 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+Found in MH-1073. Addressee: the authority that works out the salary of the cantonal or a municipal attorney or a deputy (pay law čl. 9 st. 8: the minister of justice and administration). The attorney's office law raises the salary for each completed year of 'radni staž', by the percentage that holds for civil servants; the pay law, which names the same attorneys, raises it by 0,50 % for each started year of 'mirovinski staž'. Both stop at 20 %. Witness: the cantonal attorney with ten years and six months of work, all of it insured: 10 x 0,50 = 5,0 % under the first, 11 x 0,50 = 5,5 % under the second; one salary cannot carry both. The two agree only on the day a year is completed and once the cap is reached. Priority: one legal order, two laws. The pay law is later (9/23, applied from 1. 8. 2023, against 4/21) and wider in persons; the attorney's office law is earlier and special, and 11/25 left čl. 32 st. 2 as it was when it sent the coefficient to the pay law (čl. 33 st. 2). The pay law's list of repealed provisions (čl. 49) does not name čl. 32. Doubts: (1) the pay law names the attorneys one by one, so for them it may be just as special, and then the later law prevails and settles the pair; (2) 'kao i za državne službenike' may take over the whole rule for civil servants, the started year included, against the words 'svaku navršenu godinu'; (3) the federal pay law has the started year (45/10 čl. 6 st. 1, 61), which speaks for the pay law's rule but does not name attorneys in čl. 6. Severity low: nearly every attorney, but at most half a percent of the salary where only the count of years differs. Text of the attorney's office law: 4/21 with 11/25 applied in the corpus (no official consolidated text).
+
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 32 st. 2 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > tako utvrđen iznos uvećava se za svaku navršenu godinu radnog staža u postotku, kao i za državne službenike u županijskim tijelima
+- **Canton Posavski**, Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske, čl. 7 st. 2 (Narodne novine Županije Posavske 9/23, 2/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > županijskog pravobranitelja i zamjenika županijskog pravobranitelja, općinskih pravobranitelja i zamjenika općinskih pravobranitelja i državnih službenika i namještenika povećava se za 0,50 % za svaku započetu godinu mirovinskog staža
+
+### BIH-1551 · Joint attorney's office of Odžak and a neighbour in Županija Posavska: two councils may found one by joint decision (Zakon o pravobraniteljstvu čl. 7 st. 3) vs the law's own list, which gives Odžak an office of its own and joins Domaljevac-Šamac to Orašje (čl. 9)
+
+Severity: low · Kind: permission conflict · Scope: intra act
+
+Found in MH-1073. Addressee: the councils of Odžak, Orašje and Domaljevac-Šamac, the only local units čl. 9 names. Čl. 7 st. 3 lets any two municipal councils, or a municipal and the city council, found a joint office. Čl. 9 fixes the offices of the canton: one for Odžak alone, one for Orašje together with Domaljevac-Šamac. Witness: the councils of Odžak and Domaljevac-Šamac decide to found a joint office: allowed by čl. 7 st. 3, but an office for that area is not among those that 'are' the offices of the canton. They are the only 'two municipal councils' of the canton once Orašje is a city, so on čl. 9 the first alternative of čl. 7 st. 3 can never be used, and the second (a municipal and the city council) only in the one pair čl. 9 already joins. The same list leaves the council of Domaljevac-Šamac no office of its own, although čl. 7 st. 2 and 3 have an office founded for a municipality by its council. Priority: one act; both provisions got their present words from 11/25 (čl. 5 and 6), so neither is later. Doubts: (1) čl. 9 may only describe the offices that exist, and follow the councils' decisions; its 'su' is no express prohibition; (2) čl. 9 may be read as the special rule, by name, that settles the general one; then čl. 7 st. 3 is left almost without use; (3) that the canton has only these three local units is read from čl. 9 itself; the canton's constitution is not in the corpus. Severity low: a question of organisation that arises only if the councils want another arrangement. Text of the attorney's office law: 4/21 with 11/25 applied in the corpus (no official consolidated text).
+
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 7 st. 3 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > a dva općinska vijeća, ili općinsko i gradsko vijeće, mogu zajedničkom odlukom osnovati zajedničko pravobraniteljstvo
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 9 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Općinsko, odnosno gradsko pravobraniteljstvo na području Županije su: 1. Općinsko pravobraniteljstvo Odžak za područje općine Odžak i 2. Gradsko pravobraniteljstvo Orašje za područje grada Orašja i općine Domaljevac-Šamac.
+
+### BIH-1552 · Salary coefficient of the city attorney of Orašje and the deputy: sent to the cantonal pay law (ŽP Zakon o pravobraniteljstvu čl. 33 st. 2), whose table names only the cantonal and the municipal attorneys (Zakon o plaćama i naknadama u tijelima vlasti čl. 11)
+
+Severity: low · Kind: gap · Scope: law vs law · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-1073. 11/25 turned the office of Orašje into a city one (čl. 6, 9) and put the city attorney beside the municipal one throughout the law, and in the same law sent the coefficients of all attorneys to the cantonal pay law (čl. 33 st. 2). The pay law of 2023, last changed by 2/25, knows the cantonal attorney (14,50), the municipal attorney (14,00) and their deputies (12,50; 12,00). No row is for a city attorney. Doubts: (1) 'općinski pravobranitelj' may be read as covering the attorney of a local unit whatever its name, the office being the same one that was municipal until 2025; then the coefficient is 14,00 and 12,00 and there is no gap. The legislator, however, found it necessary to write 'gradski/općinski' everywhere in the attorney's office law. (2) The corpus holds the pay law with 2/25; its later issues were checked as its meta.json says. (3) Whether the canton may set the coefficient at all is BIH-1549. The other pay provisions for municipal attorneys (čl. 9 st. 8, 13–18, 20) leave the city attorney out in the same way; recorded once, here. Severity low: one attorney and a deputy, and the reading in doubt (1) is near at hand. Text of the attorney's office law: 4/21 with 11/25 applied in the corpus (no official consolidated text).
+
+- Intended domain: the coefficient for the salary of every attorney and deputy under the law, which čl. 33 st. 2 says is regulated by the cantonal pay law
+- declared in: Zakon o pravobraniteljstvu, čl. 33 st. 2
+- Situation with no applicable outcome: the city attorney of Orašje, or the deputy, since 11/25 made the office a city one (in force 13. 9. 2025)
+- Provisions read: ŽP Zakon o pravobraniteljstvu čl. 1–42, the amending law 11/25 čl. 1–9 included: no rule that the pay law's words for municipal attorneys cover the city one; ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 1–50 with 2/25: 'općinski pravobranitelj' throughout (čl. 1, 2, 3, 5, 7, 9, 9a, 11, 13–18, 20), no city attorney and no residual row in čl. 11; FBiH 45/10 čl. 9, 60: sets a coefficient for the federal attorney only and leaves the others to cantonal laws and council decisions; ŽP Zakon o državnim službenicima i namještenicima čl. 6 st. 2: sends the status of municipal attorneys to other laws
+- Why not silence or a discretion: the pay law fixes every coefficient itself in a table and gives nobody the power to set one; since 11/25 čl. 33 st. 2 no longer leaves it to a decision
+
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 33 st. 2 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Koeficijent za utvrđivanje plaće pravobranitelja i njegovog zamjenika reguliran je županijskim propisom o plaćama i naknadama u tijelima vlasti.
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 9 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > 2. Gradsko pravobraniteljstvo Orašje za područje grada Orašja i općine Domaljevac-Šamac.
+- **Canton Posavski**, Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske, čl. 11 (Narodne novine Županije Posavske 9/23, 2/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > IV | Županijski pravobranitelj | 14,50 V | Općinski pravobranitelj | 14,00 VI | Savjetnik Zamjenik županijskog pravobranitelja | 12,50 VII | Zamjenik općinskog pravobranitelja | 12,00
+
+### BIH-1553 · Commission that assesses the working ability of the city attorney of Orašje: named by the Assembly 'or the municipal council' (ŽP Zakon o pravobraniteljstvu čl. 25 st. 2), with no body for a city attorney since 11/25
+
+Severity: low · Kind: gap · Scope: intra act · No Lean proof predicate for this kind yet: candidate only
+
+Found in MH-1073 (lead of MH-1059). 11/25 čl. 1 lists the paragraphs in which the city joins the municipality and leaves out čl. 25 st. 2, so the commission for the city attorney is named by no body the law mentions. Doubts: (1) the council that dismisses (čl. 27 st. 4) may be taken to name the commission too, or 'općinsko vijeće' read as the council of any local unit: a slip of the amending law more than a hole; (2) čl. 25 st. 1 lets the procedure start on the opinion of an authorised health institution, so a dismissal may not have to wait for the commission; (3) which council acts for an office that also covers Domaljevac-Šamac is not said either. The same slip stands in čl. 3 st. 1 (cantonal and municipal bodies report threats to the property of the canton and the municipalities) and čl. 19 st. 3 (publication in the gazette of the municipality); there čl. 11 st. 1 and the city's own rules on publication give an outcome. Severity low. Text of the attorney's office law: 4/21 with 11/25 applied in the corpus (no official consolidated text).
+
+- Intended domain: the conditions for the dismissal of the cantonal and the city or municipal attorney
+- declared in: Zakon o pravobraniteljstvu, čl. 1 st. 1
+- Situation with no applicable outcome: the city attorney of Orašje, or the deputy, is to be dismissed for a permanent loss of working ability (čl. 25 st. 1, fourth indent), and the commission of čl. 25 st. 2 has to be named
+- Provisions read: ŽP Zakon o pravobraniteljstvu čl. 1–42; čl. 19, 26, 27 and 29 name the city council or the mayor for the city attorney, čl. 25 st. 2 does not; the amending law 11/25 čl. 1–9: its list of changed paragraphs leaves out čl. 25 st. 2, and it has no general clause; ŽP Zakon o državnim službenicima i namještenicima čl. 6 st. 2: not applicable to attorneys; FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1–20: čl. 14 on dismissal is deleted; FBiH Zakon o organizaciji organa uprave čl. 147: no rule on such a commission
+- Why not silence or a discretion: st. 2 says who names the commission and leaves nobody a choice; the power of the city council to dismiss (čl. 27 st. 4) is another decision, taken after the assessment
+
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 1 st. 1 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > uvjeti za izbor i razrješenje županijskog i gradskog/općinskog pravobranitelja u Županiji Posavskoj
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 25 st. 2 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Ocjenu radne sposobnosti za obavljanje poslova pravobranitelja ili njegovog zamjenika daje stručno povjerenstvo koje imenuje Skupština odnosno općinsko vijeće.
+- **Canton Posavski**, Zakon o pravobraniteljstvu, čl. 27 st. 4 (Narodne novine Županije Posavske 4/21, 11/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Pravobranitelja odnosno njegovog zamjenika smjenjuje Skupština odnosno gradsko/općinsko vijeće.
 
 ## Rejected candidates
 

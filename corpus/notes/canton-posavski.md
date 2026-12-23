@@ -98,4 +98,6 @@ Acts: `canton-posavski/zakon-o-pravobraniteljstvu`
 - **Municipal or cantonal bodies?** The councils found the offices, appoint and dismiss the attorneys (čl. 7, 19, 27); the canton pays them (čl. 36) and its pay
   law sets the coefficients (čl. 33 st. (2)). Against FBiH 45/10: BIH-1548, BIH-1549 (`documentation/leads/mh-1059-zp-attorney.md`, with the leads for
   MH-1073).
+- **Searched in MH-1073** (`documentation/leads/mh-1073-zp-attorney.md`): BIH-1550 (čl. 32 st. (2) against the pay law), BIH-1551 (čl. 7 st. (3) against
+  čl. 9), and two gaps left by 11/25 for the city attorney of Orašje, BIH-1552 (coefficient) and BIH-1553 (čl. 25 st. (2)).
 - **Items.** Čl. 6 and 9 number their items '1.', čl. 24 and 25 use dashes: norms sit on the article or paragraph (`.2`, `.3`).

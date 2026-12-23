@@ -18785,6 +18785,76 @@
       "known": []
     },
     {
+      "id": "zp-zop-16",
+      "title": "ŽP Zakon o pravobraniteljstvu čl. 16 st. 2–3: whether the attorney's opinion must be obtained before a contract, by the kind of subject and its value",
+      "module": "BihLaw.Discovery.ZpZop16",
+      "rules": 2,
+      "features": [
+        {
+          "field": "movable",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 16 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 16 st. 4",
+          "status": "unsupported",
+          "why": "time limits of another duty (the office gives the opinion); 'posebno složeni slučajevi' is an open term"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 16 st. 2",
+                "čl. 16 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "movable": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 16 st. 3",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "movable": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zp-zpntv-32",
       "title": "ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 32: sick pay of a civil servant or employee, by the days of sick leave and by injury at work",
       "module": "BihLaw.Discovery.ZpZpntv32",

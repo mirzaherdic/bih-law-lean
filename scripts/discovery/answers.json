@@ -195874,6 +195874,103 @@
       ]
     }
   },
+  "zp-zop-16": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                0
+              ],
+              "čl. 16 st. 2",
+              "čl. 16 st. 3"
+            ],
+            [
+              [
+                0
+              ],
+              "čl. 16 st. 3",
+              "čl. 16 st. 2"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c16_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c16_3": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c16_2 c16_3": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                500001
+              ]
+            ]
+          }
+        ],
+        "c16_3 c16_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "none"
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "zzh-insp-152": {
     "text": {
       "overlaps": [

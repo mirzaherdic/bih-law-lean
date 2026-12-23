@@ -1,0 +1,53 @@
+{
+  "id": "BIH-1553",
+  "title": "Commission that assesses the working ability of the city attorney of Orašje: named by the Assembly 'or the municipal council' (ŽP Zakon o pravobraniteljstvu čl. 25 st. 2), with no body for a city attorney since 11/25",
+  "kind": "gap",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu",
+      "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 1 st. 1",
+      "quote": "uvjeti za izbor i razrješenje županijskog i gradskog/općinskog pravobranitelja u Županiji Posavskoj"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu",
+      "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 25 st. 2",
+      "quote": "Ocjenu radne sposobnosti za obavljanje poslova pravobranitelja ili njegovog zamjenika daje stručno povjerenstvo koje imenuje Skupština odnosno općinsko vijeće."
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu",
+      "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "article": "čl. 27 st. 4",
+      "quote": "Pravobranitelja odnosno njegovog zamjenika smjenjuje Skupština odnosno gradsko/općinsko vijeće."
+    }
+  ],
+  "defect": {
+    "domain": "the conditions for the dismissal of the cantonal and the city or municipal attorney",
+    "domain_norm": 1,
+    "situation": "the city attorney of Orašje, or the deputy, is to be dismissed for a permanent loss of working ability (čl. 25 st. 1, fourth indent), and the commission of čl. 25 st. 2 has to be named",
+    "searched": [
+      "ŽP Zakon o pravobraniteljstvu čl. 1–42; čl. 19, 26, 27 and 29 name the city council or the mayor for the city attorney, čl. 25 st. 2 does not",
+      "the amending law 11/25 čl. 1–9: its list of changed paragraphs leaves out čl. 25 st. 2, and it has no general clause",
+      "ŽP Zakon o državnim službenicima i namještenicima čl. 6 st. 2: not applicable to attorneys",
+      "FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1–20: čl. 14 on dismissal is deleted",
+      "FBiH Zakon o organizaciji organa uprave čl. 147: no rule on such a commission"
+    ],
+    "not_discretion": "st. 2 says who names the commission and leaves nobody a choice; the power of the city council to dismiss (čl. 27 st. 4) is another decision, taken after the assessment"
+  },
+  "explanation": "Found in MH-1073 (lead of MH-1059). 11/25 čl. 1 lists the paragraphs in which the city joins the municipality and leaves out čl. 25 st. 2, so the commission for the city attorney is named by no body the law mentions. Doubts: (1) the council that dismisses (čl. 27 st. 4) may be taken to name the commission too, or 'općinsko vijeće' read as the council of any local unit: a slip of the amending law more than a hole; (2) čl. 25 st. 1 lets the procedure start on the opinion of an authorised health institution, so a dismissal may not have to wait for the commission; (3) which council acts for an office that also covers Domaljevac-Šamac is not said either. The same slip stands in čl. 3 st. 1 (cantonal and municipal bodies report threats to the property of the canton and the municipalities) and čl. 19 st. 3 (publication in the gazette of the municipality); there čl. 11 st. 1 and the city's own rules on publication give an outcome. Severity low. Text of the attorney's office law: 4/21 with 11/25 applied in the corpus (no official consolidated text).",
+  "status": "candidate",
+  "found_in": "MH-1073",
+  "found_at": "2026-12-23"
+}

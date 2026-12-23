@@ -11043,6 +11043,60 @@
       }
     },
     {
+      "schedule": "zp-zop-16",
+      "pair": [
+        "čl. 16 st. 2",
+        "čl. 16 st. 3"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "movable": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.ZpZop16",
+        "theorem": "BihLaw.Discovery.ZpZop16.settled_c16_2_c16_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽP Zakon o pravobraniteljstvu čl. 16 st. 2–3: čl. 16 st. 2 and čl. 16 st. 3 both apply at vrijednost predmeta ugovora = 0 fening (movable = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o pravobraniteljstvu",
+            "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+            "article": "čl. 16 st. 2",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Tijela iz članka 10. ovog Zakona dužna su pribaviti mišljenje pravobraniteljstva prije zaključenja ugovora o kupoprodaji, zamjeni, zakupu, prijenosu na privremeno ili trajno korištenje stvari uz naknadu ili bez naknade, ugovora o koncesiji, ugovora o građenju i udruživanju sredstava za građenje, ugovora o statusnim i ugovornim oblicima povezivanja poduzeća, kao i drugih ugovora kojima se pribavljaju stvari ili raspolaže stvarima, odnosno materijalnim pravima."
+          },
+          {
+            "jurisdiction": "canton:Posavski",
+            "rank": "law",
+            "act": "Zakon o pravobraniteljstvu",
+            "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+            "article": "čl. 16 st. 3",
+            "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+            "quote": "Kada je predmet ugovora iz stavka (2) ovog članka pokretna stvar ili imovinsko pravo čija vrijednost ne prelazi iznos od 5.000,00 KM, nije obvezno pribavljanje mišljenja pravobraniteljstva."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zp-zop-16: at vrijednost predmeta ugovora = 0 fening (movable = true) both čl. 16 st. 2 and čl. 16 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 16 st. 3 is strictly narrower): not a candidate. Readings taken as input: 'ne prelazi iznos od 5.000,00 KM' is at most 5.000 KM (le), counted in fening. St. 2 orders the opinion for every contract it lists; st. 3 says for some 'ugovora iz stavka (2)' that it is not obligatory. The two outcomes exclude each other, so their overlap is a raw collision; st. 3 is the narrower rule and names st. 2. Not modelled: čl. 16 st. 4 (time limits of another duty (the office gives the opinion); 'posebno složeni slučajevi' is an open term).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zp-zps-108",
       "pair": [
         "čl. 108 st. 2 tač. a",
