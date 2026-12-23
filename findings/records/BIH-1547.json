@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1547",
+  "title": "Kanton Sarajevo police collective agreement after its period expires: in force at most three more months (KS Kolektivni ugovor 13/26 čl. 74 st. 2), so to 31 March 2028, vs applied at most 90 days (FBiH Zakon o radu čl. 140 st. 3), so to 30 March 2028",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "article": "čl. 74 st. 2",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "quote": "Nakon isteka vremenskog perioda na koji je zaključen ovaj Kolektivni ugovor, ukoliko se ugovorne strane ne dogovore blagovremeno o zaključenju novog Kolektivnog ugovora, postojeći Kolektivni ugovor ostaje na snazi do zaključivanja novog Kolektivnog ugovora, a najduže tri mjeseca."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "article": "čl. 81",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "quote": "primjenjivat će se u vremenskom periodu od 01.01.2026. godine do 31.12.2027. godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 140 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "primjenjivaće se najduže 90 dana nakon isteka roka na koji je zaključen"
+    }
+  ],
+  "status": "candidate",
+  "found_in": "MH-1053",
+  "found_at": "2026-12-23",
+  "explanation": "Found in MH-1053, comparing the collective agreement of 13/26 (applied 1. 1. 2026 to 31. 12. 2027) with the police pay provisions. Addressee: the Government of Kanton Sarajevo as employer, on the last day. The agreement applies to 31 December 2027 (čl. 81); if no new one is agreed in time, čl. 74 st. 2 keeps it in force for at most three months, to 31 March 2028. By the Zakon o radu an agreement ceases when its period ends and is applied for at most 90 days after that: 31 days of January, 29 of February (2028 is a leap year) and 30 of March, so to 30 March 2028. Witness: no new agreement by 31 March 2028: that day's work is paid by the agreement under čl. 74 st. 2, and the law no longer allows it to be applied. Priority: the agreement must accord with the law (Zakon o radu čl. 141 st. 1), so the law's 90 days prevail and the case is settled in practice. Doubts: (1) 'ostaje na snazi' and 'primjenjivaće se' are two things: the law ends the validity at once and prolongs only the application, so the texts differ by more than the day, or, read loosely, mean the same; (2) three months are as long as 90 days or shorter only for some end dates (they are 90 days after 31 December in a common year); with the dates of this agreement it is 91; (3) the case can only arise in 2028, and the parties may prolong the agreement in time (čl. 140 st. 4). The agreement was read from the gazette pages the police union posts (meta.json)."
+}

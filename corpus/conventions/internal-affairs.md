@@ -406,6 +406,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   čl. 133 st. (2) …'. Further value keys: `salary_bases_max` (multiples of the base of čl. 5), `reduction_percent`,
   `reference_months` (the months averaged), `salary_percent`, `period_months_max`, `allowance_percent_min`.
 
+- Kanton Sarajevo collective agreement for the police (MH-1053, 13/26, applied 1. 1. 2026 to 31. 12. 2027; Bosnian): a collective
+  agreement has rank `bylaw`, as the schema has none for it. The value keys of the police pay laws (MH-737, MH-750) and of the labour
+  laws. Addressees: `employer (poslodavac; Vlada Kantona)` where the text says 'poslodavac' or names nobody and the duty is the
+  employer's, `Ministry or Police Administration (Ministarstvo, odnosno Uprava policije)`, `worker (uposlenik)` and `police officer
+  (policijski službenik)` as each article says (čl. 8 b and d make the second a part of the first), `Police Union (Sindikat
+  policije)`, `parties to the agreement (ugovorne strane)`, `union activist (sindikalni aktivista)`. A right is a `permission` of its
+  holder. The table of čl. 29 is one `definition` per row (`pay_grade`, `coefficient`) after a norm for the lead-in. Further value keys:
+  `counted_months` (čl. 11 st. (3): 12 months counted as 16), `percent_max_of_average_net_salary`, `hours_per_shift`,
+  `break_minutes`, `members_above`, `members_max`, `applies_until`, `months_max`.
 - Tuzlanski kanton pay law of the authorities (MH-980, the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona 2/25;
   Croatian) uses the MH-881 (KS) addressees and value keys above, terms in the act's words. The group of Chapter II (čl. 7, 11 to 19) is
   `elected official (izabrani dužnosnik, poslanik) performing the duty professionally; executive office-holder (nositelj izvršne

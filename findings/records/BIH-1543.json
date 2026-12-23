@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1543",
+  "title": "Seniority increase of a Kanton Sarajevo police officer's salary: 0,6% for each started year of insurance, at most 24% (KS Kolektivni ugovor 13/26 čl. 27 st. 3) vs 0,6% for each full year of service, at most 20% (KS Zakon o policijskim službenicima 25/06 čl. 86 tač. b, kept by čl. 133 st. 2 of the law of 2018)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "article": "čl. 27 st. 3",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "quote": "Plata iz stava (2) ovog člana se povećava za 0,6% (minuli rad) za svaku započetu godinu staža osiguranja, s tim da ukupno povećanje ne može biti veće od 24%."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo (25/06)",
+      "gazette": "Službene novine Kantona Sarajevo 25/06, 4/08",
+      "article": "čl. 86 st. 1 tač. b",
+      "url": "https://web.archive.org/web/20180219191207id_/http://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/408.pdf",
+      "quote": "plaća se uvećava za 0,6% za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20%."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "article": "čl. 133 st. 2",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "quote": "odredbe Poglavlja VI - PRIMANJA POLICIJSKIH SLUŽBENIKA, od člana 84. do člana 96. Zakona o policijskim službenicima Kantona Sarajevo (\"Službene novine Kantona Sarajevo\", br. 25/06 i 4/08), će se nastaviti primjenjivati do donošenja Zakona o platama i naknadama policijskih službenika Kantona Sarajevo"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "article": "čl. 93",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "quote": "Zakon o radu Federacije Bosne i Hercegovine, ostali zakoni, podzakonski akti i kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike, ukoliko nije drugačije određeno ovim zakonom."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "article": "čl. 3 st. 3",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "quote": "Ako je neko pravo iz radnog odnosa različito uređeno odredbama važećeg Zakona o radu ili drugim propisima koji definišu radnopravne odnose, ovim ili drugim kolektivnim ugovorom, ugovorom o radu ili drugim pojedinačnim aktima, za uposlenike se primjenjuje najpovoljnije pravo."
+    }
+  ],
+  "status": "candidate",
+  "found_in": "MH-1053",
+  "found_at": "2026-12-23",
+  "explanation": "Found in MH-1053, comparing the collective agreement of 13/26 (applied 1. 1. 2026 to 31. 12. 2027) with the police pay provisions. Addressee: the police body, whose commissioner sets the salary by decision (agreement čl. 27 st. 4–5). The rate is the same, 0,6%; the year counted and the ceiling are not. The law raises the salary for each full year of service and says the whole increase 'ne može biti veće od 20%'; the agreement raises it for each started year of insurance, at most 24%. Witness: 39 full years and the 40th begun, all in the service: 24% against 20%; also an officer with 10 full years and the 11th begun: 6,6% against 6%. One salary is paid. The agreement before it (4/24, not in corpus/, read in MH-1028) had the law's ceiling of 20%. Priority: the agreement is a contract of the Government as employer, 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1), so it stands below the law; and the police law of 2018 applies collective agreements only 'ukoliko nije drugačije određeno ovim zakonom' (čl. 93), while its čl. 133 st. 2 keeps the old pay chapter applied. So the law should prevail, and the agreement's rule stays in the gazette as one that cannot be applied. Doubts: (1) the agreement's čl. 3 st. 3 applies the most favourable right where 'drugim propisima' on employment regulate it differently, which would give the officer the agreement's amount; but the clause stands in the lower act, and the police laws have none (FBiH Zakon o radu čl. 19 allows better rights than its own, and says nothing of the police law); (2) the law's 20% may be read as a limit on what the law itself gives, not on what an employer may agree; (3) the two years are of different kinds ('staž osiguranja', 'radni staž'); the witness has them equal. The agreement was read from the gazette pages the police union posts (meta.json); 25/06 from the Ministry's Word copy of the gazette text."
+}

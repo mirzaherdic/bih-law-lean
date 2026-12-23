@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1542",
+  "title": "Seniority increase of a Kanton Sarajevo police officer's salary under the collective agreement of 2026: 0,6% for each started year of insurance, at most 24% (KS Kolektivni ugovor 13/26 čl. 27 st. 3) vs the federal 0,5% for each full year of service, at most 20%, with which the cantonal rule must be aligned (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1, 7 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "article": "čl. 27 st. 3",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "quote": "Plata iz stava (2) ovog člana se povećava za 0,6% (minuli rad) za svaku započetu godinu staža osiguranja, s tim da ukupno povećanje ne može biti veće od 24%."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 31 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 7 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %."
+    }
+  ],
+  "status": "candidate",
+  "found_in": "MH-1053",
+  "found_at": "2026-12-23",
+  "explanation": "Found in MH-1053, comparing the collective agreement of 13/26 (applied 1. 1. 2026 to 31. 12. 2027) with the police pay provisions. The agreement's twin of BIH-1410. Addressee: Kanton Sarajevo, which sets the seniority increase of its police officers and pays it. Federal čl. 31 st. 1 orders the cantonal rule to be aligned with čl. 7, whose st. 3 gives 0,5% for each full year of service and says the whole increase 'ne može biti veće od 20 %'. The agreement gives 0,6% for each started year of insurance, up to 24%. Witness: an officer in the 40th year (39 full years, all in the service): 24% against 19,5%. From the 34th started year (0,6 × 34 = 20,4) the agreement passes the federal limit itself, which no reading of the 0,5% as a minimum explains; below it the two differ from the first started year on. Both apply today: the federal law is unamended since 2010 and the agreement runs to the end of 2027. Priority: neither text mentions the other; the federal law says it binds the cantons' rules. Doubts: (1) čl. 31 st. 1 speaks of a 'kantonalni propis'; an agreement between the Government and a union may not be one, and then the canton's rule is still 25/06 čl. 86 tač. b (BIH-1410), and the agreement is a contract beside it; (2) 'usklađen' may ask only for the same elements (U-36/11, as the act's corpus notes report it: a frame of principles), but a ceiling written as 'ne može biti veće' is harder to read so; (3) the agreement's čl. 3 st. 3 applies the most favourable right where 'drugim propisima' on employment regulate it differently, which would give the officer the agreement's amount; but the clause stands in the lower act, and the police laws have none (FBiH Zakon o radu čl. 19 allows better rights than its own, and says nothing of the police law); (4) insurance years ('staž osiguranja') and years of service ('radni staž') are two measures; the witness has them equal. The agreement was read from the gazette pages the police union posts (meta.json); 25/06 from the Ministry's Word copy of the gazette text."
+}

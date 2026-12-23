@@ -32,3 +32,12 @@ sources in `corpus/sources/canton-sarajevo.md`.
   - Police čl. 92: st. 2 (9 salaries, '10-15' years) and st. 3 (12 salaries, 'najmanje 15') both cover exactly 15 years.
   - Police čl. 90 (overtime 40% / 30%) and the pay law's čl. 20 (50%) differ; the pay law does not mention the police.
   - Police čl. 91 and 93, 94 refer to čl. 64 and čl. 38 st. 3 of the old law, which 38/18 did not keep.
+
+- The KS collective agreement for the police (MH-1053; 13/26, `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo`),
+  what a reader of the text must know. The comparison with the pay laws is in `documentation/leads/mh-1053-ks-police-agreement.md`:
+  - It is the Government's contract as employer. čl. 3 st. (3) applies to the worker 'najpovoljnije pravo' where the Zakon o radu, other
+    employment regulations or the agreement regulate a right differently; the clause stands in the agreement, not in the police laws.
+  - čl. 81: in force on the day of signing (25. 3. 2026), applied from 1. 1. 2026 to 31. 12. 2027; čl. 74 st. (2) prolongs it at most three months.
+  - čl. 27 st. (3) counts each started year ('započetu godinu') of insurance service, the laws each full year of service.
+  - čl. 53 and 54 send conciliation and arbitration to the Zakon o radu; its articles on them ceased with 49/21.
+  - čl. 68 st. (1) prints 'ovog ovog' (linter entry LINT-00178, read in the text layer of the gazette page).

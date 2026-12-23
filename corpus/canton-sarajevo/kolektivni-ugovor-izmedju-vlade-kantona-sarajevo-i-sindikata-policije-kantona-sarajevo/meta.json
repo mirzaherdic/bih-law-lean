@@ -1,0 +1,26 @@
+{
+  "title": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 13/26",
+  "source_urls": [
+    "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/13_26-Pravilnik-o-internim-kontrolama.pdf"
+  ],
+  "fetched_at": "2026-12-23T05:47:12Z",
+  "consolidated": false,
+  "articles": 83,
+  "notes": [
+    "Collective agreement, not a law or a bylaw: recorded with rank 'bylaw' because the schema has no rank for it. It is concluded under čl. 137 and 138 of the FBiH Zakon o radu by the Government of the Canton, as employer, and the police union, and must be in accordance with 'zakonom i drugim propisima' (Zakon o radu čl. 141 st. 1), so it stands below a law. Its own čl. 3 st. (3) applies the most favourable right where a right is regulated differently by the Zakon o radu, other regulations on employment or the agreement.",
+    "Source: the pages 27–38 of Službene novine Kantona Sarajevo 13/26 of 2. 4. 2026 (text layer, running heads of the gazette) as the Sindikat policije Kantona Sarajevo, a party to the agreement, posts them on its site; not an official site, but a copy of the gazette's own pages. Čl. 76–82 were compared word for word with page 38 of the issue on the site of the canton's Ministry for labour, social policy, displaced persons and refugees (mrsri.ks.gov.ba): no difference. The other pages were not found on an official site. The act list on sluzbenilist.ba has the agreement and the Government's decision consenting to its text in 13/26.",
+    "Signed on 25. 3. 2026 (Broj SPKS-61/26 and 02/01-30-10073-1/26), in force from that day, applied from 1. 1. 2026 to 31. 12. 2027 (čl. 81) and, without a new agreement, at most three months longer (čl. 74 st. (2)). It replaced the agreement 4/24 (čl. 82), which replaced 6/22 with 20/22; those are not in corpus/.",
+    "Amendment check (2026-12-23): the act lists of Službene novine KS 2026 to 50/26 (scripts/corpus/gazette_toc.py --gazette ks --match POLICIJ) name no amendment.",
+    "Kept as printed: čl. 37a between čl. 37 and 38; 'ovog ovog' (čl. 68 st. (1)), 'prekovremni' (čl. 15 st. (4)), 'incijativu' (čl. 73, 76), 'šrajka' and 'najksanije' (čl. 57) and 'Kolektivim' (čl. 70). The rows of the table of čl. 29 are written one per line, cells joined by ' | '. 'prebivališta-boravišta' (čl. 42), printed over two lines, keeps its hyphen.",
+    "References that no longer have their object: čl. 53 and 54 send conciliation and arbitration to the Zakon o radu, whose articles on them ceased with the Zakon o mirnom rješavanju radnih sporova 49/21 (corpus/notes/canton-sarajevo.md)."
+  ],
+  "published": {
+    "issue": "13/26",
+    "date": "2026-04-02",
+    "source": "the running head of the pages ('Četvrtak, 2. 4. 2026.') and the act list on sluzbenilist.ba (2.4.2026)"
+  }
+}

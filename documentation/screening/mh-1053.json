@@ -1,0 +1,348 @@
+{
+ "issue": "MH-1053",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo collective agreement for the police (13/26): its pay part against the kept police pay provisions (25/06 čl. 84–96; 38/18 čl. 92–95, 133), the FBiH police pay law (45/10) and the FBiH Zakon o radu",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+   "fingerprint": "3b4fa28b0f59d952386cba9fac768edcd8b39bce10e991b046a95f1006ce1ab0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+   "fingerprint": "2f1f9d17b80d9b6ca182e7486393874d31b8075e5024be439aba35c9ed801063",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS police agreement 13/26 čl. 3, 22–49, 74 st. 2, 81",
+     "KS police law 25/06 čl. 84–96",
+     "KS police law 38/18 čl. 92–95, 133",
+     "FBiH police pay law čl. 1–35",
+     "FBiH Zakon o radu čl. 19, 137–141"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Pay articles read one by one against the laws. The agreement gives more than a number or limit the law fixes in four places, departs from the federal seniority rule in one, and outlives its period by a day more than the Zakon o radu allows. Reasons for the dropped pairs in the leads file.",
+    "findings": [
+     "BIH-1542",
+     "BIH-1543",
+     "BIH-1544",
+     "BIH-1545",
+     "BIH-1546",
+     "BIH-1547"
+    ],
+    "related": [
+     "BIH-1283",
+     "BIH-1410",
+     "BIH-1411"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police law 25/06 čl. 85 st. 4, 95 against FBiH police pay law čl. 9, 33, by the coefficients of the agreement čl. 29"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "The decree 10/09 was not found again. The agreement's ten coefficients equal the federal ones, so the 80% of čl. 33 st. 2 is met; the 90% cap of čl. 33 st. 1 depends on the agreed bases (BIH-1270, BIH-1311).",
+    "replaces": [
+     "MH-983"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50–73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Extracted and read; the search of the parts other than pay against the police, labour, dispute and representativeness laws is the follow-up.",
+    "issue": "MH-1071"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 29, 30",
+     "FBiH police pay law čl. 9"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "No schedule was written: ten fixed values, and assignments by unit whose lists are open. Read by hand only: ten ranks, one coefficient each, equal to the federal ones; čl. 30 gives two amounts that exclude each other (st. 2) and tač. b covers every officer not under a, so no officer is left out or counted twice."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50–73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Shifts and long shifts of čl. 8, 12 and 13, union offices of čl. 68.",
+    "issue": "MH-1071"
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 36"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-kup-36.json",
+     "BihLaw/Discovery/KsKup36.lean",
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Severance by years of insurance: fresh Lean search, no overlap and no gap; exactly 15 years falls under tač. a.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only ks-kup-36"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 26 st. 3–4, 27 st. 3, 30, 37, 42 st. 1",
+     "KS police law 25/06 čl. 86, 87, 90",
+     "FBiH police pay law čl. 6, 7, 33"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Computed amounts: a percentage times years with a ceiling, shares of a product or of the average salary. No tool takes them; read by hand, collisions under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 3, 22–49, 74 st. 2, 81",
+     "KS police law 25/06 čl. 84–96",
+     "KS police law 38/18 čl. 92–95, 133",
+     "FBiH police pay law čl. 1–35"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Read whether the agreement empties a rule of the laws or of itself: none. The kept čl. 87, 88 and 90 stay applicable law; which amount is paid is the question of the candidates."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50–73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Čl. 53 and 54 refer to articles of the Zakon o radu that ceased with 49/21.",
+    "issue": "MH-1071"
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 3, 22–49, 74 st. 2, 81"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "No duty in the pay part that cannot be performed. čl. 81 applies the agreement from 1. 1. 2026, before its signing on 25. 3. 2026: differences are paid afterwards."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50–73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Deadlines of čl. 53, 54, 57, 73 and 76.",
+    "issue": "MH-1071"
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 8, 25 st. 2, 39, 77",
+     "KS police law 38/18 čl. 2a",
+     "FBiH police pay law čl. 2, 20"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "definitions.py: 25 definitions in four acts, no pair of one term in one legal order. čl. 8 e and f mention each other's neighbours (post, rank, pay grade), no circle. čl. 39 lists the same relatives as federal čl. 20, without its condition that parents share the household: the canton's own allowance.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06 corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 22–49, 74 st. 2"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "čl. 24 st. 2 covers a missing agreement on the base; čl. 74 st. 2 the time after expiry, and after it the laws apply. No case without a rule in the pay part."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50–73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "Procedure of conciliation and arbitration after 49/21.",
+    "issue": "MH-1071"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 81, 82",
+     "KS police law 38/18 čl. 133 st. 2"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-radu"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "The agreement and the kept chapter both apply in 2026 and 2027; no police pay law in the act lists to 50/26. The end of the agreement against the Zakon o radu is BIH-1547, listed under semantic."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police agreement 13/26 čl. 3, 22–49, 74 st. 2, 81"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1053-ks-police-agreement.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

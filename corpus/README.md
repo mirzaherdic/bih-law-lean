@@ -354,7 +354,7 @@ file is in exactly one place.
 | Unsko-sanski kanton civil service law (MH-933, 14/17 with 15/20, 27/25) | `conventions/internal-affairs.md` |
 | Tuzlanski kanton civil service law (MH-932, 11/24 – prečišćeni tekst) | `conventions/internal-affairs.md` |
 | Acts applying the FBiH civil service law (MH-935, ZDK 3/12, HNK 1/12) | `conventions/internal-affairs.md` |
-| Kanton Sarajevo pay laws (MH-881, 5/19 with 40/22, 6/25; the police law's kept čl. 84–96) | `conventions/internal-affairs.md` |
+| Kanton Sarajevo pay laws (MH-881, 5/19 with 40/22, 6/25; the police law's kept čl. 84–96; MH-1053) | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233)… | `conventions/internal-affairs.md` |
 | Kanton 10 / Hercegbosanska županija police salaries law (MH-828) | `conventions/internal-affairs.md` |
 | Road traffic law (MH-870)… | `conventions/traffic-and-identity.md` |

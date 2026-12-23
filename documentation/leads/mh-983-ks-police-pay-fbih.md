@@ -80,4 +80,4 @@ regulates the same matters: 6/22 with 20/22, 4/24, and now 13/26 (applied 1. 1. 
 | čl. 30 (40–50%), 31 (up to five times a year) | 25/06 čl. 87 (up to 30% and 10%), 88 (twice a year) |
 | čl. 3 st. 3–4: the most favourable right applies; the Government's general acts may not give less | the rank of agreement, law and decree among themselves, to be read first |
 
-These are leads from an agreement that has ended. MH-1053 looks for 13/26, ingests it and makes the comparison.
+These are leads from an agreement that has ended. MH-1053 found 13/26, ingested it and made the comparison: `documentation/leads/mh-1053-ks-police-agreement.md`.

@@ -1,0 +1,84 @@
+{
+  "act_dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+  "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 13/26",
+  "version": "13/26 as published",
+  "id": "ks-kup-36",
+  "module": "KsKup36",
+  "title": "KS collective agreement for the police čl. 36: severance of a police officer whose employment ends as surplus, by years of insurance",
+  "situation": {
+    "name": "KsSurplusSeverance",
+    "doc": "The severance of one police officer whose employment ends as surplus (čl. 36, čl. 20 st. 1 a and b), by completed years of insurance."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "staž osiguranja",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 36 tač. a",
+        "quote": "ukoliko ima do 15 godina staža osiguranja, ima pravo na otpremninu koja odgovara iznosu plate koju je primao kada je proglašen prekobrojnim, uvećanu pet puta i"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SeveranceSalaries",
+    "doc": "the number of monthly salaries of severance čl. 19 gives",
+    "values": [
+      {
+        "ctor": "m5",
+        "label": "pet"
+      },
+      {
+        "ctor": "m10",
+        "label": "10"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer whose employment ends as surplus under čl. 20 st. 1 a) and b): the lead-in of čl. 36",
+    "evidence": {
+      "article": "čl. 36",
+      "quote": "U slučaju prekobrojnosti iz člana 20. stav (1) tačke a) i b) Kolektivnog ugovora, policijski službenik kojem prestaje radni odnos po ovom osnovu ima pravo na naknadu:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 36 tač. a",
+      "norm": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo#cl-36-ta",
+      "when": [
+        [
+          "le",
+          "service",
+          15
+        ]
+      ],
+      "out": "m5",
+      "evidence": "ukoliko ima do 15 godina staža osiguranja, ima pravo na otpremninu koja odgovara iznosu plate koju je primao kada je proglašen prekobrojnim, uvećanu pet puta i"
+    },
+    {
+      "cite": "čl. 36 tač. b",
+      "norm": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo#cl-36-tb",
+      "when": [
+        [
+          "gt",
+          "service",
+          15
+        ]
+      ],
+      "out": "m10",
+      "evidence": "ukoliko ima preko 15 godina staža osiguranja, ima pravo na otpremninu koja odgovara iznosu plate koju je primao kada je proglašen prekobrojnim uvećanu 10 puta"
+    }
+  ],
+  "readings": [
+    "'do 15 godina' is at most 15 (le); 'preko 15 godina' is above 15 (gt): at exactly 15 years only tač. a applies.",
+    "The law's bands (25/06 čl. 92: 6, 9, 12 salaries by 'radni staž') are another act and another measure; the comparison is in documentation/leads/mh-1053-ks-police-agreement.md."
+  ],
+  "outside": [],
+  "known": []
+}

@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md`, which held the index until MH-768, had room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -344,7 +344,28 @@ Sindikat policije: 6/22 with 20/22, then 4/24 (1. 2. 2024), then 13/26 (2. 4. 20
 | Agreement | Where | Read |
 |---|---|---|
 | 4/24, ended by 13/26 čl. 82 | `mup.ks.gov.ba/sites/default/files/2024-02/kolektivni%20ugovor%20%20Vlada%20i%20sindikat%20policije.pdf`, gazette pages with a text layer | čl. 3, 22–49, 76–81 read; not ingested |
-| 13/26, applied 1. 1. 2026 to 31. 12. 2027 (čl. 81) | Its last page only (čl. 76–82), in `mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/13_26-Pravilnik-o-internim-kontrolama.pdf` | čl. 76–82; the pay articles not found |
+| 13/26, applied 1. 1. 2026 to 31. 12. 2027 (čl. 81) | Its last page only (čl. 76–82), in `mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/13_26-Pravilnik-o-internim-kontrolama.pdf` | čl. 76–82; the rest was found in MH-1053 (next section) |
 
-Agreement 4/24 čl. 29 has the federal law's coefficients (2,70 to 6,95) and čl. 26 st. 3–4 a floor of 70% of the average net salary. Finding 13/26 and ingesting
-it, and comparing it with the laws, is MH-1053. What it means for the findings: `documentation/leads/mh-983-ks-police-pay-fbih.md`, 'MH-1028'.
+Agreement 4/24 čl. 29 has the federal law's coefficients (2,70 to 6,95) and čl. 26 st. 3–4 a floor of 70% of the average net salary. 13/26 was found, ingested
+and compared with the laws in MH-1053 (next section). What it means for the findings: `documentation/leads/mh-983-ks-police-pay-fbih.md`, 'MH-1028'.
+
+### Kanton Sarajevo: collective agreement for the police (MH-1053)
+
+Searched on 2026-12-23. Recipe: `scripts/corpus/ks_police_agreement.py` (SHA-256 of both files checked).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo (signed 25. 3. 2026) | 13/26 of 2. 4. 2026, pp. 27–38 | **Ingested**; 83 articles (čl. 1–82 with 37a), 276 norms |
+| The agreement it replaced, 4/24, and 6/22 with 20/22 | act lists | Ended (13/26 čl. 82); not ingested |
+| Uredba o plaćama i naknadama plaća policijskih službenika, 10/09 | act list | Searched again by title and number on the web and in the union's and the Ministry's lists: **not found** |
+
+**The copy.** The union, a party to the agreement, posts the gazette's own pages with their text layer:
+`https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf`, linked from its page
+`https://sindikatpolicijeks.co.ba/?p=2796`. It is not an official site. Page 38 (čl. 76–82) is also on the site of the canton's Ministry for labour,
+in the file of another act of the issue (`mrsri.ks.gov.ba`, MH-1028): compared word for word, no difference. Pages 27–37 have no second copy.
+
+**Amendments.** The act lists of 2026 to 50/26 (`gazette_toc.py --gazette ks --match POLICIJ`) name the agreement and the Government's decision consenting
+to it, both in 13/26, and nothing later.
+
+**A police pay law** is still only planned: the Assembly's site has a draft (nacrt) in its programme for June 2025 (`skupstina.ks.gov.ba/node/1084739`), and the act
+lists to 50/26 name no such law, so 38/18 čl. 133 st. 2 still keeps 25/06 čl. 84–96.
