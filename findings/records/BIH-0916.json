@@ -3,7 +3,7 @@
   "title": "Special service (time in the defence of BiH) of an HNK police officer counted, in single duration, into insurance service with his written consent (HNK Zakon o policijskim službenicima čl. 104b, inserted by 7/19) vs special service 'ne čini staž osiguranja' and counts only into pension service (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 37, 38 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Found in MH-791 (Hercegovačko-neretvanski kanton internal affairs, part 2) by reading; the HNK counterpart of BIH-0808 (ŽZH), BIH-0763 (SBK), BIH-0745 (BPK), BIH-0714 (ZDK) and BIH-0605 (Posavski); read BIH-0605's explanation for the priority question, which is the same here. Text: the act has no official consolidation; corpus/ holds 9/07 with its six amending laws to 12/25 applied from the Ministry's gazette scans (Croatian edition, transcribed by hand; meta.json). Čl. 104b was inserted and čl. 122 st. 1 tač. c) replaced by 7/19 (in force 5. 11. 2019), after the FBiH pension law (ZPIO) 13/18. Addressee: the federal pension insurer and the police body, which count an officer's insurance service (staž osiguranja) for the right to an old-age pension (ZPIO čl. 40) and for the end of employment at 40 years of it (čl. 122 st. 1 tač. c). Čl. 104b: the special service of the ZPIO (18. 9. 1991 – 23. 12. 1995, čl. 36 st. 1) is counted 'u jednokratnom trajanju' (read as single duration; the other cantons print 'jednostrukom') into the insurance service of an officer of čl. 104a st. 1, with his written consent. ZPIO čl. 37: special service 'ne čini staž osiguranja'; čl. 38 st. 1: it counts into pension service (penzijski staž) with the person's written consent. Witness: an officer aged 58 with 37 years of insurance service and three years of special service who has consented: under čl. 104b he has 40 years of insurance service, under ZPIO čl. 37 he has 37; the insurer either grants or refuses the pension that needs 40. Priority: different legal orders; lex superior points to the federal law and leaves the conflict genuine (BIH-0605). Doubt: 'staž osiguranja' in čl. 104b may have been meant as pension service, which ZPIO čl. 38 st. 1 allows; the words say insurance service. Severity medium: a pension and the end of employment.",
   "found_in": "MH-791",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0916",
+    "theorem": "BihLaw.Findings.Bih0916.settled"
+  },
+  "rejected_reason": "Settled, proved in Lean (MH-877): BihLaw.Findings.Bih0916.settled (and not_genuine), decided as BIH-0689 (Tuzlanski), BIH-0714 (Zeničko-dobojski), BIH-0745 (Bosansko-podrinjski), BIH-0763 (Srednjobosanski) and BIH-0808 (Zapadnohercegovački). What čl. 104b counts: insurance service, as it says. The pension law already counts the time of the defence twice in pension service (čl. 36 st. 1), so counting it once there would only take from the officer and nobody would consent to it; and the HNK law keeps 'staž osiguranja' and 'mirovinski staž' apart in čl. 122 st. 1 tač. c, written by the same amending law (7/19 čl. 2). 'U jednokratnom trajanju' is read as single duration, as the 'jednostrukom' of the federal and the other cantonal laws. The federal legislature wrote the same sentence for its own officers in the same gazette issue as the pension law (FBiH Zakon o policijskim službenicima čl. 104b, inserted by 13/18). So the norms collide (collide), but the pension law refers a police officer's pension rights to his special law: čl. 2 tač. k defines him as 'lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja', read as an express clause giving way to that law for the reasons given in BIH-0915. Čl. 37 has no words against it: 'bez obzira na to' concerns only the entry in the insurer's records. The rejection rests on this reading: genuine_without_clause proves the pair would be genuine if čl. 2 tač. k gave way to nothing."
 }
