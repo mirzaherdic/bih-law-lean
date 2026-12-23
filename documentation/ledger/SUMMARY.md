@@ -12,15 +12,15 @@ Acts: 479 (451 with extracted norms). Techniques: 10. Pairs: 4790.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 151 | 106 | 0 | 0 | 0 | 187 | 292 |
-| finite_case | 6 | 28 | 192 | 131 | 0 | 9 | 103 | 10 | 357 |
-| threshold_grid | 6 | 28 | 211 | 86 | 33 | 54 | 57 | 4 | 331 |
-| dead_rule | 10 | 28 | 57 | 266 | 0 | 0 | 0 | 118 | 361 |
-| impossible_duty | 10 | 28 | 57 | 270 | 0 | 0 | 0 | 114 | 365 |
-| definition_defect | 7 | 0 | 80 | 34 | 0 | 0 | 1 | 357 | 121 |
-| gap | 10 | 28 | 61 | 274 | 0 | 0 | 0 | 106 | 373 |
-| temporal_scope | 9 | 28 | 61 | 289 | 0 | 0 | 0 | 92 | 387 |
-| joint_compliance | 6 | 28 | 207 | 129 | 0 | 34 | 75 | 0 | 370 |
+| semantic | 7 | 28 | 150 | 107 | 0 | 0 | 0 | 187 | 292 |
+| finite_case | 6 | 28 | 191 | 131 | 0 | 9 | 104 | 10 | 356 |
+| threshold_grid | 6 | 28 | 210 | 86 | 34 | 54 | 57 | 4 | 330 |
+| dead_rule | 10 | 28 | 56 | 267 | 0 | 0 | 0 | 118 | 361 |
+| impossible_duty | 10 | 28 | 56 | 271 | 0 | 0 | 0 | 114 | 365 |
+| definition_defect | 7 | 0 | 79 | 35 | 0 | 0 | 1 | 357 | 121 |
+| gap | 10 | 28 | 60 | 275 | 0 | 0 | 0 | 106 | 373 |
+| temporal_scope | 9 | 28 | 60 | 290 | 0 | 0 | 0 | 92 | 387 |
+| joint_compliance | 6 | 28 | 206 | 129 | 0 | 34 | 76 | 0 | 369 |
 | amendment_regression | 2 | 0 | 145 | 0 | 0 | 109 | 197 | 26 | 147 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,7 +34,7 @@ Acts: 479 (451 with extracted norms). Techniques: 10. Pairs: 4790.
 | education | 10 | 0 | 137 | 280 | 8 | 53 | 102 | 370 | 427 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
-| internal-affairs | 15 | 0 | 37 | 127 | 13 | 12 | 57 | 29 | 179 |
+| internal-affairs | 15 | 0 | 28 | 133 | 14 | 12 | 59 | 29 | 176 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
 | other | 29 | 24 | 530 | 200 | 5 | 39 | 124 | 189 | 783 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -53,7 +53,7 @@ Acts: 479 (451 with extracted norms). Techniques: 10. Pairs: 4790.
 | canton-hercegovacko-neretvanski | 0 | 0 | 7 | 31 | 2 | 12 | 21 | 47 | 38 |
 | canton-posavski | 0 | 0 | 20 | 14 | 3 | 4 | 35 | 94 | 34 |
 | canton-sarajevo | 0 | 0 | 9 | 36 | 5 | 12 | 20 | 48 | 45 |
-| canton-srednjobosanski | 0 | 0 | 18 | 28 | 4 | 8 | 17 | 45 | 46 |
+| canton-srednjobosanski | 0 | 0 | 9 | 34 | 5 | 8 | 19 | 45 | 43 |
 | canton-tuzlanski | 0 | 0 | 25 | 34 | 3 | 9 | 29 | 80 | 59 |
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 13 | 25 | 122 |
 | canton-zapadnohercegovacki | 24 | 0 | 60 | 29 | 2 | 18 | 33 | 84 | 113 |
@@ -156,6 +156,7 @@ Acts: 479 (451 with extracted norms). Techniques: 10. Pairs: 4790.
 | `canton-srednjobosanski/zakon-o-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-osnovnoj-skoli` | searched | searched | limited | searched | searched | searched | searched | partial | partial | pending |
+| `canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-srednjobosanski/zakon-o-policijskim-sluzbenicima-kantona-sredisnja-bosna` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | not_applicable |
@@ -475,6 +476,7 @@ Acts: 479 (451 with extracted norms). Techniques: 10. Pairs: 4790.
 - `documentation/ledger/seed.json (MH-394)`
 - `documentation/screening/mh-1004.json (MH-1004)`
 - `documentation/screening/mh-1007.json (MH-1007)`
+- `documentation/screening/mh-1020.json (MH-1020)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
@@ -593,4 +595,4 @@ Acts: 479 (451 with extracted norms). Techniques: 10. Pairs: 4790.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 875.
+Findings named by `searched` entries (new or related): 876.

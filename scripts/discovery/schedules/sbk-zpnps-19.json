@@ -1,0 +1,99 @@
+{
+  "act_dir": "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona",
+  "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "law",
+  "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+  "version": "11/11 with 5/14, 6/19 and 8/26 applied (čl. 19 as published in 11/11)",
+  "id": "sbk-zpnps-19",
+  "module": "SbkZpnps19",
+  "title": "SBK Zakon o plaćama i naknadama policijskih službenika čl. 19: severance of a police officer dismissed as surplus, by pensionable service and by pensionable service as a police officer",
+  "situation": {
+    "name": "SbkSurplusSeverance",
+    "doc": "The severance of one police officer dismissed as surplus (čl. 19 st. 1), by the officer's whole pensionable service and the part of it completed as a police officer, in completed years."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "penzijski staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 19 st. 1",
+        "quote": "U slučaju otpuštanja zbog viška policijskih službenika, u skladu sa zakonom, otpušteni policijski službenik koji ima do 15 godina penzijskoga staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kada je proglašen viškom, obračunate za period od pet mjeseci."
+      }
+    },
+    {
+      "field": "police",
+      "name": "penzijski staž u svojstvu policijskog službenika",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 19 st. 2",
+        "quote": "Otpremnina iz stava (1) ovoga člana iznosi 10 mjesečnih plaća za policijskoga službenika koji ima preko 15 godina penzijskoga staža u svojstvu policijskoga službenika."
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SeveranceSalaries",
+    "doc": "the number of monthly salaries of severance čl. 19 gives",
+    "values": [
+      {
+        "ctor": "m5",
+        "label": "pet"
+      },
+      {
+        "ctor": "m10",
+        "label": "10"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every police officer dismissed as surplus: st. 1 opens with that case and čl. 13 gives the right to the allowances of čl. 14 to 28",
+    "evidence": {
+      "article": "čl. 19 st. 1",
+      "quote": "U slučaju otpuštanja zbog viška policijskih službenika, u skladu sa zakonom, otpušteni policijski službenik koji ima do 15 godina penzijskoga staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kada je proglašen viškom, obračunate za period od pet mjeseci."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 19 st. 1",
+      "norm": "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona#cl-19-1",
+      "when": [
+        [
+          "le",
+          "service",
+          15
+        ]
+      ],
+      "out": "m5",
+      "evidence": "U slučaju otpuštanja zbog viška policijskih službenika, u skladu sa zakonom, otpušteni policijski službenik koji ima do 15 godina penzijskoga staža ima pravo na otpremninu koja odgovara iznosu plaće koju je primio u vrijeme kada je proglašen viškom, obračunate za period od pet mjeseci."
+    },
+    {
+      "cite": "čl. 19 st. 2",
+      "norm": "canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona#cl-19-2",
+      "when": [
+        [
+          "gt",
+          "service",
+          15
+        ],
+        [
+          "gt",
+          "police",
+          15
+        ]
+      ],
+      "out": "m10",
+      "evidence": "Otpremnina iz stava (1) ovoga člana iznosi 10 mjesečnih plaća za policijskoga službenika koji ima preko 15 godina penzijskoga staža u svojstvu policijskoga službenika."
+    }
+  ],
+  "readings": [
+    "'do 15 godina' is at most 15 (le); 'preko 15 godina' is above 15 (gt): at exactly 15 years only st. 1 applies.",
+    "st. 1 counts 'penzijski staž' without qualification, st. 2 'penzijski staž u svojstvu policijskoga službenika': two measures. Service completed as a police officer is part of the whole pensionable service, so an officer with more than 15 years of the second has more than 15 of the first; the grid takes no constraint between measures, so the rule of st. 2 states both. For every possible officer this is the condition of st. 2 itself; it only leaves out points no officer can be at.",
+    "The gap points (more than 15 years of pensionable service, at most 15 of them as a police officer) are outcomes čl. 19 does not give. The act is not alone: ZPS čl. 97 applies the FBiH Zakon o radu where the ZPS does not provide otherwise, and its čl. 111 gives severance after two years of uninterrupted work; so the raw gap is a lead, not a finding (documentation/leads/mh-1020-sbk-police-pay.md)."
+  ],
+  "outside": [],
+  "known": []
+}

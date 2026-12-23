@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1020 · Searched the Srednjobosanski kanton police pay law (11/11 … 8/26) within itself, against the FBiH police pay law and the canton's police and interior laws; 1 candidate (BIH-1490), note on BIH-0760, schedule sbk-zpnps-19
 - 2026-12-23 · MH-1004 · Searched the Kanton 10 decree on admission to public-sector employment (4/23) within itself and against the cantonal and FBiH labour laws, the FBiH decree and the canton's own admission rules; 4 candidates (BIH-1470–1473), certify batch MH-1046; schedule k10-uredba-4 (run.py reads 'ne može biti duže od' as a ceiling)
 - 2026-12-23 · MH-1000 · Ingested and extracted the FBiH Zakon o reprezentativnosti sindikata i udruženja poslodavaca (103/21; 36 articles, 133 norms) and Zakon o mirnom rješavanju radnih sporova (49/21; 34 articles, 157 norms); no amendments found 2021–2026; meta.json says how each ends čl. 122–136 and 150–155 of the Zakon o radu and what it leaves to the cantons
 - 2026-12-23 · MH-1023 · Ingested and extracted 21 state bylaws on travel documents: 45/09 (five), 55/09 (eight, with 9/15, 103/13, 12/14), 101/11, 73/13 (with 59/14, 2/17), 79/13, 83/13 (four), 59/14; 312 norms, full coverage; 45/09 and 55/09 from IDDEEA's copies; leads in corpus/notes/state.md
