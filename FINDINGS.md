@@ -15152,7 +15152,7 @@ Found in MH-892 by reading; the Kanton Sarajevo counterpart of BIH-0711 (ZDK) an
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **34**
+Total: broken reference to another act: **1** · broken internal reference: **103** · reference to a deleted provision: **23** · repeated word: **35**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -15358,6 +15358,18 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00151 (probable, repeated word) čl. 38: “pred pred”. 'pred pred' in čl. 38 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonODrzavnojSluzbiUKantonuSarajevo.lint_00151`
+
+### corpus/canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo
+
+broken internal reference: 1
+
+- LINT-00161 (certain, broken internal reference) čl. 45: “člana 43. st. (1) i (4) ovog Zakona” → čl. 43 st. 4. canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo čl. 43 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.lint_00161`
+
+### corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo
+
+repeated word: 1
+
+- LINT-00162 (certain, repeated word) čl. 12: “od od”. 'od od' in čl. 12 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by one; MH-874). Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOUdzbenicimaUKantonuSarajevo.lint_00162`
 
 ### corpus/canton-sarajevo/zakon-o-visokom-obrazovanju
 

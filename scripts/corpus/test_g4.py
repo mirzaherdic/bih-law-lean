@@ -36,6 +36,14 @@ class Decode(unittest.TestCase):
         rows = g4.decode(pack(bits), 8, 2)
         self.assertEqual(rows[1], [5, 7, 8])
 
+    def test_one_dimensional(self):
+        # /K 0: an end-of-line code, then 2 white, 3 black, 3 white; then, with no such code, a row that starts black
+        # (a white run of 0) and one all white
+        bits = "000000000001" + "0111" + "10" + "1000" + "00110101" + "000101" + "10011"
+        rows = g4.decode_1d(pack(bits), 8, 3)
+        self.assertEqual(rows, [[2, 5, 8], [0, 8], [8]])
+        self.assertEqual([sum(r) for r in g4.pixels(rows, 8)], [3, 8, 0])
+
     def test_bad_code(self):
         with self.assertRaises(ValueError):
             g4.decode(b"\x00\x00\x00", 8, 1)
