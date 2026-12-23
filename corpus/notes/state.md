@@ -85,3 +85,12 @@ Acts: `state/zakon-o-granicnoj-kontroli`, `state/zakon-o-granicnoj-policiji-bosn
   st. 1 tač. o, 82 st. 4 tač. a; Border Police čl. 9 st. 3, 16 st. 2, 22 st. 3; residence čl. 4 st. 2, 7a st. 2, 8 st. 10.
 - **Transitional provisions of amending laws**: Border Police čl. 22a and 23a are 59/09's own; residence čl. 8a counts from 58/15.
 - **Lists '1.'** in the Border Police law (čl. 6, 7, 10) and the residence law (čl. 3, 6, 30, 31, 32) have no `tač.` form.
+- **Aliens law, norms (MH-966).** Items 'aa)', 'bb)' of čl. 6 have norms on the article whose action starts '(tač. aa) …'; the records
+  of čl. 128 st. 1 (a to z, aa to ii) are one norm that lists them all.
+- **Aliens law, references that do not fit** (quoted as printed, explained in `conditions`): čl. 34 st. 7 (st. 5 for st. 6), 50 st. 2 ('ovog
+  zakona' for 'ovog člana'), 74 st. 4 (čl. 72 'stav (1) ovog člana'), 103 st. 4 (st. 3 names no foreigner), 125 (čl. 62 to 79 as Sections C and
+  D; čl. 79 is in Section E), 129 st. 2 (čl. 128 st. 3 for st. 4), 137 st. 1 (the ruling of čl. 115 st. 4 as the Ministry's; it is the Service's).
+- **Aliens law, leads for a candidate search** (read at extraction, not searched): Visa D bylaw with the Service's and the Ministry's consent
+  (čl. 40 st. 4) or opinion (čl. 143 st. 2); identity certificate bylaw after the opinion of the Service (čl. 104 st. 1) or also of the
+  Ministry of Civil Affairs (čl. 142 st. 1 tač. b); čl. 103 st. 2 lets the Border Police inspect the book of foreigners, čl. 134 st. 1 tač. c
+  fines refusal only toward the Service and the police; čl. 5 st. 1 (administrative dispute against final acts) and čl. 110 st. 7.

@@ -16,6 +16,16 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   Value keys: `fine_min_km`, `fine_max_km`, `deadline_hours`, `max_distance_km`, `max_distance_m`, `min_distance_m`,
   `period_days_max`, `period_months_max`, `period_hours_max`, `extension_hours_max`, `extension_count_max`, `period_years`.
   Reference mistakes of the text stand in `conditions`; `refs` give the printed target and, where it is clear, the one meant.
+- Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees (`conventions/asylum.md`) and: `foreigner in the misdemeanour
+  (stranac)`, `diplomatic or consular mission of BiH (…, DKP BiH)`, `visa applicant`, `authority that annulled or revoked the visa`,
+  `authority competent for employment of foreigners`, `employer (poslodavac)`, `carrier (prijevoznik)`, `holder of a blue card`,
+  `legal and natural persons providing accommodation`, `persons bound to pay the costs in the foreigner's place`. `privremeni boravak` is 'temporary
+  residence', `boravište` 'temporary place of residence', `nadzor` 'supervision', `protjerivanje` 'expulsion'. Conditions a foreigner must meet for a
+  status are `definition` ('condition of …'), documents to submit `obligation`, grounds on which a body refuses or cancels
+  `obligation` of that body (`permission` where the text says 'može'), fined conduct `prohibition`. Value keys besides those above:
+  `reference_period_days`, `reference_period_months`, `reference_period_years` (90 days *in any 180*), `total_period_…_max`,
+  `extension_…_max`, `document_age_months_max`, `earliest_days_before`, `deadline_days_before`, `deadline_date_yearly` ('12-31'),
+  `imprisonment_years_min`, `fine_per_day_km`, `fine_total_max_km`, `fingerprints`.
 - Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses: `citizen of BiH (državljanin)`, `competent authority for
   residence (nadležni organ: …)`, `Agency (Agencija za identifikaciona dokumenta, evidenciju i razmjenu podataka BiH)`, `Ministry of
   Civil Affairs (…, MCP)`, `social welfare authority`, `diplomatic or consular mission of BiH`, `returnee (povratnik)`, `displaced
