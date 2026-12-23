@@ -49,7 +49,7 @@ DOMAINS = [
     ("Company law and accounting", [r"privredn\w* drustv", r"gospodarsk\w* drustv", r"racunovodstv",
                                      r"revizij", r"registracij\w* poslovnih subjekata", r"\bobrtu\b"]),
     ("Labour", [r"\bradu\b", r"radn\w* odnos", r"radnoj knjizic", r"prisustvu radnika", r"kolektivn",
-                r"porodiljsk", r"premjestaj", r"zaposlenik", r"zaposljavanj"]),
+                r"porodiljsk", r"premjestaj", r"zaposlenik", r"zaposljavanj", r"\bplacama\b"]),
     ("Police and internal affairs", [r"unutrasnj\w* poslov", r"unutarnj\w* poslov", r"policij"]),
     ("Administrative procedure", [r"upravn\w* postup"]),
     ("Civil and non-contentious procedure", [r"parnic", r"izvrsn\w* postup"]),

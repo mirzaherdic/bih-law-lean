@@ -1,0 +1,106 @@
+{
+  "act_dir": "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo",
+  "act": "Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 5/19, 40/22, 6/25",
+  "version": "5/19 with 40/22 and 6/25 applied (corpus/, MH-881)",
+  "id": "ks-zpnov-34",
+  "module": "KsZpnov34",
+  "title": "KS Zakon o plaćama i naknadama u organima vlasti čl. 34: allowance of a civil servant or employee whose employment ends because of surplus, by years of service",
+  "situation": {
+    "name": "SurplusAllowance",
+    "doc": "The allowance of one civil servant or employee whose employment ends because of surplus (čl. 34 st. 1), by completed years of service."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "radni staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 34 st. 1 tač. a",
+        "quote": "za radni staž do 10 godina naknada iznosi tri neto plaće državnog službenika odnosno namještenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SurplusSalaries",
+    "doc": "the number of net salaries čl. 34 gives",
+    "values": [
+      {
+        "ctor": "m3",
+        "label": "tri"
+      },
+      {
+        "ctor": "m6",
+        "label": "šest"
+      },
+      {
+        "ctor": "m10",
+        "label": "deset"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every civil servant or employee whose employment ends because of surplus: the lead-in gives each of them the allowance",
+    "evidence": {
+      "article": "čl. 34 st. 1",
+      "quote": "U slučaju prestanka radnog odnosa državnog službenika odnosno namještenika zbog prekobrojnosti, taj državni službenik odnosno namještenik ima pravo na naknadu u iznosu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 34 st. 1 tač. a",
+      "norm": "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo#cl-34-1-ta",
+      "when": [
+        [
+          "le",
+          "service",
+          10
+        ]
+      ],
+      "out": "m3",
+      "evidence": "za radni staž do 10 godina naknada iznosi tri neto plaće državnog službenika odnosno namještenika"
+    },
+    {
+      "cite": "čl. 34 st. 1 tač. b",
+      "norm": "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo#cl-34-1-tb",
+      "when": [
+        [
+          "ge",
+          "service",
+          11
+        ],
+        [
+          "le",
+          "service",
+          30
+        ]
+      ],
+      "out": "m6",
+      "evidence": "za radni staž od 11 do 30 godina naknada iznosi šest neto plaća državnog službenika odnosno namještenika"
+    },
+    {
+      "cite": "čl. 34 st. 1 tač. c",
+      "norm": "canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo#cl-34-1-tc",
+      "when": [
+        [
+          "gt",
+          "service",
+          30
+        ]
+      ],
+      "out": "m10",
+      "evidence": "za radni staž preko 30 godina naknada iznosi deset neto plaća državnog službenika odnosno namještenika"
+    }
+  ],
+  "readings": [
+    "'do 10 godina' is at most 10 (le), 'od 11 do 30' is 11 to 30 inclusive, 'preko 30' is above 30 (gt).",
+    "The measure is service in completed years, so no value lies between 10 and 11. On a finer count (10 years and some months) the words leave a stretch open; there FBiH Zakon o radu čl. 111 applies (KS Zakon o državnoj službi čl. 48, FBiH Zakon o namještenicima čl. 2), so it is not recorded as a gap (documentation/leads/mh-892-ks-pay-and-documents.md)."
+  ],
+  "outside": [],
+  "known": []
+}
