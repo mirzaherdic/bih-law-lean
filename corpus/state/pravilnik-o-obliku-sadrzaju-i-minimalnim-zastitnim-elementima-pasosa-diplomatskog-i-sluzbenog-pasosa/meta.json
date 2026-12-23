@@ -1,0 +1,29 @@
+{
+  "title": "Pravilnik o obliku, sadržaju i minimalnim zaštitnim elementima pasoša, diplomatskog i službenog pasoša",
+  "jurisdiction": "state",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik BiH 73/13, 59/14, 2/17",
+  "source_urls": [
+    "https://www.sluzbenilist.ba/page/akt/Q9gztz5k76kjn45hlvWW6uEY=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=73&NivoIzdavanja_FK=1&GodinaIzdanja=2013",
+    "https://www.sluzbenilist.ba/page/akt/mE60GDhIxSg=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=59&NivoIzdavanja_FK=1&GodinaIzdanja=2014",
+    "https://www.sluzbenilist.ba/page/akt/6S718Clo5QU=",
+    "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=2&NivoIzdavanja_FK=1&GodinaIzdanja=2017"
+  ],
+  "fetched_at": "2026-12-23T04:21:11Z",
+  "consolidated": false,
+  "articles": 11,
+  "published": {
+    "issue": "73/13",
+    "date": "2013-09-23",
+    "source": "the act list of the issue on sluzbenilist.ba ('broj 73/13 [23.9.2013.]')"
+  },
+  "notes": [
+    "Issued by the Ministry of Civil Affairs of BiH under čl. 8a st. 2 of the Zakon o putnim ispravama Bosne i Hercegovine (corpus/state/zakon-o-putnim-ispravama-bosne-i-hercegovine); signed 11. 9. 2013, Broj 06-30-4-108/13. In force on the eighth day after publication (čl. 11), 1. 10. 2013. (MH-1023)",
+    "It replaced the rulebook of 51/09 (čl. 10). 59/14 (in force 6. 8. 2014) replaced čl. 2 and changed '32' to '34' in čl. 6, also in its title; 2/17 (in force 18. 1. 2017) replaced čl. 2 again, with its title, struck the first words of čl. 3 st. 1 (which so begins with a small letter) and replaced čl. 3 st. 2. Only the later wording of čl. 2 is applied. 2/17 does not number the new paragraph; '(2)' is written here. čl. 8 st. 1 still places the machine-readable zone on the second page.",
+    "Source: the act page of sluzbenilist.ba (free HTML), which says 'Ovaj akt nije unešen na bosanskom jeziku' but carries the Bosnian edition. Every line was compared, whitespace, quotation marks and dashes removed, with the free PDF of the whole issue: identical. The amending acts were read on their act pages and compared with the PDFs of their issues in the same way.",
+    "Amendments: the act lists of Službeni glasnik BiH 2009–2026 (gazette_toc.py --gazette bih, patterns for travel documents, passports, 'elektronske provjere', biometric data and the mobile station; 2026-12-23) list no other act that amends or repeals this one; issues whose page lists no act and whose PDF was not conclusive are not covered.",
+    "Amendments applied (edits in scripts/corpus/amendments/state-pravilnik-o-obliku-sadrzaju-i-minimalnim-zastitnim-elementima-pasosa-diplomatskog-i-sluzbenog-pasosa.json): 59/14 čl. 2: replace čl. 6; 59/14 čl. 2: replace čl. 6; 2/17 čl. 1: set_title čl. 2; 2/17 čl. 1: replace_article čl. 2; 2/17 čl. 2: replace čl. 3; 2/17 čl. 2: replace_paragraph čl. 3."
+  ]
+}

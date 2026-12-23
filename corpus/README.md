@@ -359,7 +359,7 @@ file is in exactly one place.
 | Road traffic law (MH-870, the state Zakon o osnovama sigurnosti saobraćaja na putevima) uses these… | `conventions/traffic-and-identity.md` |
 | Identity cards and personal names (MH-870, the state Zakon o ličnoj karti and the FBiH Zakon o ličnom… | `conventions/traffic-and-identity.md` |
 | Travel documents, the unique personal number and registers (MH-890, the… | `conventions/traffic-and-identity.md` |
-| Bylaws on travel documents and registers (MH-972, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state… | `conventions/traffic-and-identity.md` |
+| Bylaws on travel documents and registers (MH-972, MH-1023, the FBiH Uputstvo o načinu vođenja matičnih knjiga and the state… | `conventions/traffic-and-identity.md` |
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885) | `conventions/internal-affairs.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees… | `conventions/border-and-residence.md` |
@@ -372,7 +372,7 @@ file is in exactly one place.
 | The state Zakon o ličnoj karti državljana BiH (MH-870) | `notes/state.md` |
 | The state Zakon o putnim ispravama BiH (MH-890) | `notes/state.md` |
 | The state Zakon o jedinstvenom matičnom broju (MH-890) | `notes/state.md` |
-| The state Pravilnik o cijeni putnih isprava and the instruction on the shorter time limit (MH-972, 86/14) | `notes/state.md` |
+| State bylaws on travel documents (MH-972, 86/14; MH-1023, 45/09 … 59/14) | `notes/state.md` |
 | The state border control, Border Police, residence and aliens laws (MH-878) | `notes/state.md` |
 | The state Zakon o zaštiti tajnih podataka (MH-899) | `notes/state.md` |
 | The FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra za osniv… | `notes/fbih.md` |
