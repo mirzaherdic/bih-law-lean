@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **518** · Rejected: **229**
+Certified: **352** (cross-checked: **352**) · Candidates: **518** · Rejected: **230**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -15146,12 +15146,13 @@ Found in MH-892 by reading; the Kanton Sarajevo counterpart of BIH-0711 (ZDK) an
 - BIH-0786 Pupils of vocational and art schools who achieved excellent success throughout secondary education are exempt from the final exam (Zapadnohercegovački kanton Zakon o odgoju i obrazovanju u srednjoj školi čl. 73 st. 3–4) vs secondary vocational education and training ends by taking the final exam/matura (Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 11 st. 2): Proved in Lean (MH-862): BihLaw.Findings.Bih0786.not_genuine. The ŽZH Zakon o srednjem strukovnom obrazovanju i obuci (Narodne novine ŽZH 2/25), applied from the school year 2025/2026 (čl. 58), covers the same schools as 63/08 (technical, vocational and art schools, čl. 3 st. 1 tač. b) and repeats 63/08 čl. 11 st. 2: 'Srednje strukovno obrazovanje i obuka završava se polaganjem završnog ispita' (čl. 32 st. 1). Its čl. 54 st. 2 gives it precedence over the secondary school law in those schools: 'U slučaju sukoba odredbi ovoga Zakona i odredbi Zakona koji uređuje djelatnost srednjoškolskog odgoja i obrazovanja u Županiji … primijenit će se odredbe ovoga Zakona.' If the common words require the exam, čl. 32 displaces the exemption of čl. 73 st. 4 in vocational schools (cantonal_pair_settled) and cantonal law agrees with 63/08; if they do not, 63/08 does not exclude the exemption. Neither reading leaves a conflict. The exemption stays for gymnasium pupils, whom 63/08 does not govern. The rejection rests on the 2025 law (collides_without_2025_law) and says nothing about pupils who finished before 1 September 2025, when the vocational law 22/13 (not in corpus) applied.
 - BIH-1054 Consent to the Statute of the ZDK health insurance institute: the Government's (Zakon o osnivanju … Kantonalni zavod za zdravstveno osiguranje čl. 15 st. 1 alineja 2) vs the Assembly's (čl. 23 st. 3, as amended by 11/98): No collision (not proved; rejected by prose). The two provisions ask for the consent of two bodies, and a board that obtains both honours both: čl. 15 does not say that the Government's consent is enough, čl. 23 st. 3 does not say that only the Assembly consents. If either body refuses, the board can comply with both provisions by not adopting the Statute. That the Assembly's consent was meant to take the Government's place can be read only from the history of 11/98, not from the text; the words left in čl. 15 are a drafting remnant (as in the rejected BIH-0397). Unlike the appointment of the director (BIH-1050), where one act has one author, consents add up. The federal law asks for the consent of the canton's legislature (FBiH Zakon o zdravstvenom osiguranju čl. 96 st. 2, čl. 103 st. 1 alineja 2) and does not forbid a further one, so there is no conflict with it either.
 - BIH-1076 Free schooling: secondary education in public institutions is free (Srednjobosanski kanton Zakon o srednjoj školi čl. 55 st. 6) vs a secondary school may earn funds from pupils' participation in costs (čl. 120): Settled by lex specialis within the act (not proved; rejected by prose). Čl. 120 covers every secondary school, public or private; čl. 55 st. 6 covers only public institutions, so its scope lies strictly inside that of čl. 120 and it prevails there. Čl. 120 keeps its effect for schools that are not public institutions, and čl. 117 item 4 also for pupils' homes. Čl. 120 itself speaks of sources 'u skladu sa zakonom'. The framework law's rule defers to statute. A session that reads čl. 120 as the special rule on funds for public schools too, so that the two are not ordered, may reopen it.
+- BIH-1290 School in Zapadnohercegovački kanton that uses a textbook the minister has not approved: fined 5.000–10.000 KM (Zakon o udžbenicima čl. 27 st. 1) vs 1.000–10.000 KM (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 102 st. 2 tač. e; Zakon o odgoju i obrazovanju u srednjoj školi čl. 111 st. 2 tač. d): Proved in Lean (MH-940): BihLaw.Findings.Bih1290.settled (Settled primary law čl. 102 st. 2 tač. e, and secondary law čl. 111 st. 2 tač. d, over textbook law čl. 27 st. 1 by lex posterior, with lex specialis pointing the same way, specialis_primary, specialis_secondary; nothing points to the textbook law) and not_genuine.
 
 ## Mechanical errors
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **102** · reference to a deleted provision: **23** · repeated word: **35**
+Total: broken reference to another act: **1** · broken internal reference: **103** · reference to a deleted provision: **23** · repeated word: **36**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -15331,7 +15332,7 @@ broken internal reference: 1
 
 repeated word: 1
 
-- LINT-00161 (probable, repeated word) čl. 52: “postupak postupak”. 'postupak postupak' in čl. 52, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonODrzavnimSluzbenicimaINamjestenicimaUTije.lint_00161`
+- LINT-00163 (probable, repeated word) čl. 52: “postupak postupak”. 'postupak postupak' in čl. 52, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonPosavskiZakonODrzavnimSluzbenicimaINamjestenicimaUTije.lint_00163`
 
 ### corpus/canton-posavski/zakon-o-obrazovanju-odraslih
 
@@ -15363,6 +15364,18 @@ repeated word: 1
 repeated word: 1
 
 - LINT-00151 (probable, repeated word) čl. 38: “pred pred”. 'pred pred' in čl. 38 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonODrzavnojSluzbiUKantonuSarajevo.lint_00151`
+
+### corpus/canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo
+
+broken internal reference: 1
+
+- LINT-00161 (certain, broken internal reference) čl. 45: “člana 43. st. (1) i (4) ovog Zakona” → čl. 43 st. 4. canton-sarajevo/zakon-o-studentskom-organizovanju-na-podrucju-kantona-sarajevo čl. 43 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOStudentskomOrganizovanjuNaPodrucjuKanton.lint_00161`
+
+### corpus/canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo
+
+repeated word: 1
+
+- LINT-00162 (certain, repeated word) čl. 12: “od od”. 'od od' in čl. 12 st. 6, the same word twice in a row. Checked: the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by one; MH-874). Lean: `BihLaw.Lint.Generated.CantonSarajevoZakonOUdzbenicimaUKantonuSarajevo.lint_00162`
 
 ### corpus/canton-sarajevo/zakon-o-visokom-obrazovanju
 

@@ -9,8 +9,8 @@ namespace BihLaw.Lint.Generated.CantonPosavskiZakonODrzavnimSluzbenicimaINamjest
 
 open BihLaw.Lint BihLaw.Lint.Generated
 
-/-- LINT-00161 (repeated_word, probable): čl. 52: 'postupak postupak'. 'postupak postupak' in čl. 52, the same word twice in a row. Not checked against the gazette page. -/
-theorem lint_00161 : RepeatedWord
+/-- LINT-00163 (repeated_word, probable): čl. 52: 'postupak postupak'. 'postupak postupak' in čl. 52, the same word twice in a row. Not checked against the gazette page. -/
+theorem lint_00163 : RepeatedWord
     { act := "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj", article := "čl. 52",
       quote := "postupak postupak",
       paragraph := "(1) Stegovni postupak protiv državnog službenika pokreće rukovoditelj tijela državne službe, a protiv rukovoditelja samostalne uprave i samostalne upravne organizacije i rukovoditelja stručne i druge službe koju osniva Vlada stegovni postupak postupak pokreće tijelo koje je imenovalo odnosno postavilo rukovoditelje tih tijela.",

@@ -79,6 +79,10 @@ GAZETTE_CHECKED = {
         "the gazette page of Narodne novine Hercegovačko-neretvanske županije 4/04 (page 28, left column) prints 'kretanja u "
         "području prostornog prostornog / uređenja' (the Ministry of Construction and Spatial Planning's scan, "
         "mgpu-hnk.gov.ba, read in MH-786)",
+    ("canton-sarajevo/zakon-o-udzbenicima-u-kantonu-sarajevo", "čl. 12", "od od"):
+        "the gazette page of Službene novine Kantona Sarajevo 31/19 prints 'ne može biti kraće od od šest mjeseci' (the "
+        "pages posted by the Ministry for Upbringing and Education, mo.ks.gov.ba, whose glyphs type3_text.py reads one by "
+        "one; MH-874)",
 }
 
 # Repetitions that are two cells of one table row, read on the act's own table (act, article, the repeated words):
