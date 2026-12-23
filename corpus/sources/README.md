@@ -87,7 +87,7 @@ Every section of the source records in this directory and the files that hold it
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
 | ZDK: preschool, adult education and research laws (MH-744) | `canton-zenicko-dobojski` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service, employees and pay laws (MH-792, MH-864) | `fbih` |
+| FBiH civil service and pay laws (MH-792, MH-864, MH-896) | `fbih` |
 | FBiH planning decrees (MH-751, MH-848) | `fbih` |
 | ZDK: University of Zenica law (MH-745) | `canton-zenicko-dobojski` |
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
@@ -96,3 +96,4 @@ Every section of the source records in this directory and the files that hold it
 | Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
 | Aliens, border, residence laws (MH-878) | `state` |
+| ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-zenicko-dobojski`, `canton-srednjobosanski`, `canton-hercegovacko-neretvanski` |
