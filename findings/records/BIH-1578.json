@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1578",
+  "title": "Membership of the federal attorney or a deputy in a municipal election commission: the state Izborni zakon lets an attorney be a member (čl. 2.12 st. 4) vs no other service or job (Zakon o Federalnom pravobranilaštvu čl. 26 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 2.12 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Član općinske izborne komisije može biti predsjednik ili sudija redovnog suda, pravobranilac, sekretar općinskog vijeća"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu",
+      "gazette": "Službene novine Federacije BiH 2/95, 12/98, 18/00, 61/06",
+      "article": "čl. 26 st. 3",
+      "url": "https://pravobranilastvofbih.gov.ba/wp-content/uploads/2025/07/2-95-pravobranilastvo.pdf",
+      "quote": "Federalni pravobranilac i njegov zamjenik ne mogu obavljati drugu službu ili posao."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The federal counterpart of BIH-1539; read its explanation. Addressee: the federal attorney or a deputy, and the municipal council that appoints the commission (čl. 2.12 st. 5). Witness: a deputy federal attorney living in a municipality applies for its election commission. The membership is work with a standing monthly payment (čl. 2.12 st. 9). Priority: two legal orders and neither law mentions the other. Doubts: (1) the state provision lists who is eligible and may leave each profession's rules on incompatibility untouched; (2) membership in an election body may be a public duty and not a service or job. Unlike the cantonal law, the federal one has no rulebook that lists the incompatible jobs. Text of the attorney law: 2/95 with 12/98, 18/00 and 61/06 applied in the corpus.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

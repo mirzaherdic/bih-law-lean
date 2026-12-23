@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1576",
+  "title": "Legal advice and drafting of the claim before proceedings begin, for users of free legal aid in Zapadnohercegovački kanton: services start when proceedings are initiated (Pravilnik 14/08 čl. 9) vs the institute gives its users legal advice and draws up claims, requests and other submissions (Zakon o Županijskom zavodu za pravnu pomoć čl. 7 st. 1 tač. a, b, 8 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima pružanja pravne pomoći",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/08, 1/25",
+      "article": "čl. 9",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf",
+      "quote": "Zavod će osobama lošeg imovnog stanja kao i osobama iz članka 1. točka a), b), c), d) i e) ovog Pravilnika, pružati usluge počevši od pokretanja postupka pa do pravomoćnosti odluke nadležnog tijela"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "Temeljni poslovi Zavoda su: a) davanje pravnih savjeta; b) sastavljanje različitih podnesaka (tužbe, molbe, zahtjevi, predstavke, prigovori, prizivi i dr.);"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 8 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "Zavod pruža usluge osobama lošeg imovnog stanja"
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the institute. A claim is drawn up before the proceedings it opens, and advice is often sought to decide whether to open them. The law lists both among the institute's basic tasks for its users; the rulebook has it provide services from the initiation of proceedings. Witness: a poor person asks for a claim for maintenance to be drawn up; no proceedings are pending. Priority: the law is higher and the rulebook may only regulate the manner and conditions more closely (čl. 8 st. 3). Doubts: (1) 'počevši od pokretanja postupka' may include the drafting that initiates it; (2) the rulebook states from when services are given in a proceeding, without forbidding advice outside one; (3) lex superior.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

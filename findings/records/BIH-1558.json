@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1558",
+  "title": "Language of the attorney's offices in Zapadnohercegovački kanton: Croatian (Zakon o pravobraniteljstvu čl. 6) vs Croatian and Bosnian are the canton's official languages (Ustav Županije Zapadnohercegovačke čl. 10 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 13/07, 17/11, 21/17, 20/19",
+      "article": "čl. 6",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf",
+      "quote": "U pravobraniteljstvu je u uporabi hrvatski jezik i pismo latinica."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 10 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Službeni jezici Županije su hrvatski i bošnjački jezik. Službeno pismo je latinica."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). BIH-1538 compares the same čl. 6 with the federal Constitution; this pair stays inside the canton's own law and concerns Bosnian only (the script agrees). Addressee: the cantonal, city and municipal attorney's offices. Witness: a deputy attorney writes an opinion in Bosnian: in an official language of the canton, but not in the one čl. 6 has in use. Priority: the Constitution is of higher rank within the same legal order, so lex superior can settle which norm applies; certification must decide whether that removes the collision (docs/method/conflicts.md). Doubts: (1) čl. 6 says 'je u uporabi', not 'isključivo', and may only name the working language; (2) the constitutional provision may be met by the canton's authorities as a whole, without each office using both. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

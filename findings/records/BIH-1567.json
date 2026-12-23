@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1567",
+  "title": "Election of city councillors by the municipal councils in Zapadnohercegovački kanton: by the majority of votes in each municipal council (Ustav Županije Zapadnohercegovačke čl. 62 st. 2) vs seats allotted to lists by proportional representation (Izborni zakon BiH čl. 13.10 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 62 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Vijećnike u gradsko vijeće biraju vijećnici općinskog vijeća svake općine koja čini grad, većinom glasova vijećnika u općinskom vijeću."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.10 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "Mandati za gradsko vijeće, odnosno skupštinu grada dodjeljuju se kandidatskim listama po sistemu proporcionalne zastupljenosti političkih stranaka, koalicija, listi nezavisnih kandidata ili grupa članova, kao što je utvrđeno u članu 13.5 ovog zakona."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: a municipal council that elects councillors of a city made up of several municipalities. Under the cantonal provision each councillor is elected by the majority; under the state law the seats go to lists in proportion to their votes. Witness: a council of 25 in which one party has 15 members elects five city councillors: by majority all five can come from that party, by proportion about two belong to the others. Priority: different legal orders. Doubts: (1) the canton's present cities may each be one municipality, whose council is elected directly, so that the rule may have no case today (no text in the corpus was read on this); (2) 'većinom glasova' may be met by a vote that confirms the proportional result. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

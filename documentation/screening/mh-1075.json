@@ -1,0 +1,248 @@
+{
+ "issue": "MH-1075",
+ "kind": "sweep",
+ "title": "Find candidates: the Zapadnohercegovački kanton constitution, appointments law and rulebooks on incompatible work and legal aid, and the FBiH law on the attorney's office, within themselves, against each other and against the canton's, FBiH and state laws in the corpus",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke",
+   "fingerprint": "18071c17b40eb645ee2f5caf7deca3a6af7745ab22bdd4aabf03ed599fb089ce",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "8b328a92ac3a2861cc3a073cb15d95bf0309a037b3c7c54c8fdc82bc371eded6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/pravilnik-o-sluzbama-odnosno-poslovima-koji-nisu-spojivi-sa-sluzbom-pravobranitelja-i-zamjenika-pravobranitelja",
+   "fingerprint": "5b570df8caaffbfdae25fc2ccf6aa1cee0fa615ea895bbf8cfdc32ab6677785d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci",
+   "fingerprint": "26b5160d87a23eb6356d75a1716e110997adcbcd7f0e324120b13361a3ca33c7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu",
+   "fingerprint": "73c46b49484a0b1a7f0219aaec2ee82fc2a39ae68f22bcb371344909fa132c29",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Every article of the five acts read and compared within each act, between them and with the provisions listed in the leads file. The leads of MH-1066 and the pairs dropped are there.",
+    "findings": [
+     "BIH-1557",
+     "BIH-1558",
+     "BIH-1559",
+     "BIH-1560",
+     "BIH-1561",
+     "BIH-1562",
+     "BIH-1563",
+     "BIH-1564",
+     "BIH-1565",
+     "BIH-1566",
+     "BIH-1567",
+     "BIH-1568",
+     "BIH-1569",
+     "BIH-1570",
+     "BIH-1571",
+     "BIH-1572",
+     "BIH-1573",
+     "BIH-1574",
+     "BIH-1575",
+     "BIH-1576",
+     "BIH-1577",
+     "BIH-1578",
+     "BIH-1579"
+    ],
+    "related": [
+     "BIH-0027",
+     "BIH-0029",
+     "BIH-0810",
+     "BIH-1538",
+     "BIH-1539"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Ustav ŽZH čl. 51, 55 st. 2",
+     "ZFP čl. 26 st. 4",
+     "P14 čl. 9"
+    ],
+    "issue": "MH-1067",
+    "note": "Against the criminal and civil procedure laws, which are not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "The categories (level of government, court, office) each name one competent body or outcome; no two provisions sort the same cases by several features."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "The numbers are single conditions or outcomes. The short appointments of ZIM čl. 4 and the FBiH law čl. 4 are one limit in each of two laws, compared by hand (see semantic); the number of deputies of čl. 19 is one constant."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Ustav ŽZH čl. 53 st. 2, 78, 81 and 83 are transitional and spent, not contradictory; the references of ZFP čl. 32 to the dashes of čl. 28 are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "Every time limit read with what starts it (first sitting, advertisement, ruling on reassignment, bylaws): each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "definitions.py: 1 definition, 15 aliases, no circle, no pair of one term in one scope. By hand: ZIM čl. 2 defines its terms once each.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke corpus/canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/pravilnik-o-sluzbama-odnosno-poslovima-koji-nisu-spojivi-sa-sluzbom-pravobranitelja-i-zamjenika-pravobranitelja corpus/canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci corpus/fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav ŽZH čl. 18–29a, 45–55",
+     "ZIM čl. 2, 4, 9, 12",
+     "P18 čl. 1–7",
+     "P14 čl. 1, 2, 6, 7a",
+     "ZFP čl. 8–12, 21–33"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "The express domains read against their outcomes: vacant offices, ranked candidates that cannot be appointed, incompatible work, users of legal aid, bodies represented. City attorneys, whom P18 does not name, are covered by ZOP čl. 36."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ustav ŽZH čl. 77–86",
+     "ZIM čl. 17–19",
+     "P14, P18 final provisions",
+     "ZFP čl. 42–49"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "The norms of every candidate are in force together today. Where one is later than the other (Ustav ŽZH čl. 74 against 53, 54; the FBiH pay and appointments laws against the ZFP), the explanation of the finding says so."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Ustav ŽZH čl. 1–86 (all)",
+     "ZIM čl. 1–19 (all)",
+     "P18 (all)",
+     "P14 (all)",
+     "ZFP (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1075-zzh-constitution-appointments.md"
+    ],
+    "note": "The composition rules (Ustav ŽZH čl. 85a, 85b) give no numbers and no second rule on the same whole; the clash of the census is a pair of norms."
+   }
+  ]
+ }
+}

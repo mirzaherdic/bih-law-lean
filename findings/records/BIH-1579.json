@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1579",
+  "title": "Who sets the pay coefficients of the federal attorney and the deputies: the Government of the Federation by decision (Zakon o Federalnom pravobranilaštvu čl. 41 st. 2) vs the FBiH pay law itself, 7,60 and 7,00 (Zakon o plaćama i naknadama u organima vlasti Federacije BiH čl. 9 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu",
+      "gazette": "Službene novine Federacije BiH 2/95, 12/98, 18/00, 61/06",
+      "article": "čl. 41 st. 2",
+      "url": "https://pravobranilastvofbih.gov.ba/wp-content/uploads/2025/07/2-95-pravobranilastvo.pdf",
+      "quote": "Vlada Federacije odlukom utvrđuje koeficijente za plaće federalnog pravobranioca i njegovih zamjenika"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 9 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "IX | Federalni pravobranilac | 7,60 X | Zamjenici federalnog pravobranioca | 7,00"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Ovim zakonom uređuju se plaće i naknade izabranih dužnosnika, … pravobranioca, službenika sudske policije"
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the Federation, which under the attorney law fixes the coefficients by its own decision, and whoever calculates the pay. Witness: the Government decides on 8,00 for the federal attorney; the pay law says 7,60. Priority: one legal order. The pay law of 2010 is later than čl. 41 (last amended by 61/06) and governs the attorney's pay expressly (čl. 1, 9), so lex posterior points to it; the attorney law is the special law on this office. The pay law's čl. 69 lists the laws whose pay provisions it ends (officials, civil servants, employees, court police) and does not name the attorney law, which is why the pair is recorded. Doubts: (1) lex posterior, with both laws special on the point, probably settles it: decide this first; (2) a Government decision that repeats 7,60 and 7,00 follows both.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

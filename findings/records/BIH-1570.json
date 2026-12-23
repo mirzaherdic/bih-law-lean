@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1570",
+  "title": "Whether the FBiH appointments law applies in Zapadnohercegovački kanton: it stops applying there (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 18) vs it applies at all levels of government, cantons, municipalities and cities included (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 1 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 18",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "Danom stupanja na snagu ovog Zakona u Županiji Zapadnohercegovačkoj prestaje se primjenjivati Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 1 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1341 (employees law). Addressee: every body of the canton, its cities and municipalities that appoints to a regulated body. The cantonal law orders that the federal law no longer be applied there; that law names those bodies as its field and has no exit for a canton. Witness: the Government of the canton appoints the board of a public institution: one rule tells it to leave the federal law aside, the other to apply it. The choice matters where the two laws differ: the federal one asks for an advertisement in Službene novine FBiH (čl. 8 st. 1) and limits short appointments to three months (čl. 4). It is also the root question for every finding that measures this canton's appointments by the federal law (BIH-0810, BIH-1571, BIH-1572). Priority: different legal orders, so specialis and posterior do not order the norms. Doubts: (1) whether the Federation could bind the cantons in this matter; nothing read here decides it; (2) following the cantonal law may satisfy the federal one in most cases, as it is an adaptation of it; the pair concerns the order not to apply it. Čl. 18 cites 12/03 and 34/03; 65/13 is an amendment of the same law.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

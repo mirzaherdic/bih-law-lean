@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1566",
+  "title": "Number of deputies of the Assembly of Zapadnohercegovački kanton: 23 (Ustav Županije Zapadnohercegovačke čl. 19) vs 25 to 30 in a canton with 75,000 to 200,000 registered voters (Izborni zakon BiH čl. 13.3 tač. 2)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 19",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Skupština se sastoji od 23 zastupnika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.3 tač. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "između dvadeset pet (25) i trideset (30) članova, za kantone sa brojem registriranih birača između sedamdeset pet hiljada (75.000) i dvjesta hiljada (200.000)"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "article": "čl. 13.3 tač. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "quote": "između dvadeset (20) i dvadeset pet (25) članova, za kantone sa brojem registriranih birača manjim od sedamdeset pet hiljada (75.000)"
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the authorities that call and carry out the election of the Assembly. The cantonal Constitution fixes 23 deputies whatever the number of voters; the state law asks for 25 to 30 once a canton has 75,000 registered voters. Witness: an election year in which the Central Voters Register shows 80,000 voters for the canton: 23 seats meet čl. 19 and break čl. 13.3 tač. 2. Below 75,000 the two agree (20 to 25). Main doubt: the number of registered voters of the canton is not in the corpus; if it stays below 75,000 no case arises, so this is the first thing to check at certification. Priority: different legal orders. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

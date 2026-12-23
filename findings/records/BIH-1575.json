@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1575",
+  "title": "Proof for free legal aid in Zapadnohercegovački kanton: the applicant submits proof of residence, extracts from the registers of births and marriages and certificates of the tax and social services (Pravilnik 14/08, 1/25 čl. 7a st. 2, 3, čl. 6 st. 1) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima pružanja pravne pomoći",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/08, 1/25",
+      "article": "čl. 7a st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf",
+      "quote": "Dokumentacija potrebna za ostvarivanje prava na besplatnu pravnu pomoć: a) Dokaz o prebivalištu na području Županije Zapadnohercegovačke za podnositelja zahtjeva, … c) Dokaz o srodstvu, ukoliko se zahtjev odnosi na člana obitelji (Izvadak iz matične knjige rođenih, Izvadak iz matične knjige vjenčanih),"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima pružanja pravne pomoći",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/08, 1/25",
+      "article": "čl. 7a st. 3",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf",
+      "quote": "Dokumentacija iz stavka (2) ovog članka predaje se u originalu ili u ovjerenoj preslici."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu i uvjetima pružanja pravne pomoći",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 14/08, 1/25",
+      "article": "čl. 6 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf",
+      "quote": "Loše imovno stanje dokazuje se: - potvrdom centra za socijalni rad ili potvrdom nadležne gradske odnosno općinske službe socijalne skrbi, - uvjerenjem porezne uprave,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Same family as BIH-1191. Addressee: the legal aid institute, which decides on the application by a ruling (čl. 7a st. 4; Zakon o Županijskom zavodu za pravnu pomoć čl. 8a), and the applicant. Residence, birth and marriage are facts in records kept by administrative bodies. The rulebook has the applicant bring the extracts, in the original or a certified copy; ZUP forbids the body to require them and has it obtain the data itself. Witness: the widow of a veteran from Posušje applies and is asked for an extract from the register of marriages kept by the municipality. Priority: the ZUP binds cantonal bodies and institutions with public powers (čl. 1) and lets only a special federal law depart from it (čl. 2). Doubts: (1) the list can be read as naming what the file must hold, which the institute can complete itself; (2) an applicant who already holds the extract obtains nothing new.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

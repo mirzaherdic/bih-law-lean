@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1571",
+  "title": "Appointment to a regulated body in Zapadnohercegovački kanton for between three and six months, or repeatedly for a short time: outside the open procedure (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4) vs only appointments of at most three months, not renewable, are short ones (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "Ovaj zakon se ne primjenjuje na imenovanja kraća od šest mjeseci"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Nominacije/imenovanja na kraći period su nominacije ili imenovanja na najviše tri mjeseca koja se ne mogu ponoviti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 3 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 1 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Ovaj zakon primjenjuje se na svim nivoima vlasti u Federaciji Bosne i Hercegovine (u daljem tekstu: Federacija), uključujući kantone, općine i gradove."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). The shape of BIH-1400 (TK). Addressee: the Government, the Assembly, mayors and councils of the canton as responsible public officials. The cantonal law takes appointments shorter than six months out of its open procedure, without a limit on repeating them; the federal law excepts only those of at most three months that cannot be repeated. Witness: the Government appoints a member of a board for five months without an advertisement. Priority: different legal orders. Doubts: (1) čl. 18 of the cantonal law ends the application of the federal law in the canton; that is BIH-1570, the root of this pair, to be settled first; (2) a short appointment may be held to be no 'konačno imenovanje' at all; (3) the cantonal exception releases from the cantonal law and does not itself permit the appointment.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

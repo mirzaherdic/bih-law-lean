@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1572",
+  "title": "Acting director of the Zapadnohercegovački kanton legal aid institute: appointed by the Government until a director is appointed, with no time limit (Zakon o Županijskom zavodu za pravnu pomoć čl. 10 st. 4) vs appointments outside the open procedure last at most three months and cannot be repeated (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 4, 3 st. 1, 6 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Odgovorni javni službenik ima konačnu odgovornost da osigura da se sva imenovanja izvrše u skladu sa odredbama ovog zakona, kao i da osigura da se nijedno konačno imenovanje u regulirane organe ne izvrši ukoliko nisu primijenjene odredbe ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 10 st. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "Do postavljenja ravnatelja, Vlada može imenovati vršitelja dužnosti ravnatelja, koji će obavljati funkciju ravnatelja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Nominacije/imenovanja na kraći period su nominacije ili imenovanja na najviše tri mjeseca koja se ne mogu ponoviti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 12/03, 34/03, 65/13",
+      "article": "čl. 3 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/21bos.html",
+      "quote": "Konačno imenovanje se ne može provesti ukoliko nisu ispoštovani principi utvrđeni ovim članom."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "Ovaj zakon se ne primjenjuje na imenovanja kraća od šest mjeseci"
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the canton. The legal aid law lets it appoint an acting director until the post is filled, for however long, and says nothing of a competition; the director proper is appointed after a competition under the canton's appointments law (čl. 10 st. 2). Witness: the acting director is appointed without a competition and serves for eight months. That is beyond the three months of the federal law and also beyond the six months the canton's own appointments law exempts. Priority: against the cantonal appointments law čl. 10 st. 4 is special and probably prevails, so the pair rests on the federal law (different legal orders). Doubts: (1) čl. 18 of the cantonal appointments law (BIH-1570, the root of this pair); (2) whether an acting appointment is a 'konačno imenovanje'; (3) whether the institute is a 'regulirani organ', which čl. 10 st. 2 supports by applying the appointments law to its director.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

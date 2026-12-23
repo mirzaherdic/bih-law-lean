@@ -252,7 +252,7 @@ Acts: `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke`, `canton-z
   (čl. 3); any other work only if it could affect independence, harm reputation or is otherwise incompatible (čl. 4). Teaching, writing and
   similar work are free after a notice to the minister (čl. 5–7). It does not name election commissions, and not city attorneys.
 - **Rulebook on legal aid.** No čl. 3 in the gazette. 1/25 added the veterans' categories to čl. 1.
-- **Leads, not findings.** Constitution čl. 10 against FBiH Constitution čl. I.6, and against čl. 6 of the attorney law (Croatian only). Constitution čl. 26
+- **Leads, not findings** (each disposed of in `documentation/leads/mh-1075-zzh-constitution-appointments.md`). Constitution čl. 10 against FBiH Constitution čl. I.6, and against čl. 6 of the attorney law (Croatian only). Constitution čl. 26
   g) (consent of the Federation's Parliament) against čl. 17 st. 3 (also the Parliamentary Assembly's). Čl. 21 (closed lists, one vote for
   a party) and 66a against the Izborni zakon; čl. 53 (dismissal by consensus of judges) against čl. 74. Appointments law čl. 18 against čl. 1 st. 2 of the FBiH law; čl. 5
   (party office) against the FBiH one. Rulebook čl. 4 (qualified) against čl. 36 of the law (every other job). Rulebook on legal aid čl. 4 (counsel decides on the

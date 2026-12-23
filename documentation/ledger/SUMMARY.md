@@ -12,15 +12,15 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 169 | 111 | 0 | 0 | 0 | 193 | 315 |
-| finite_case | 6 | 28 | 210 | 133 | 0 | 10 | 111 | 10 | 377 |
-| threshold_grid | 6 | 28 | 229 | 90 | 34 | 58 | 58 | 5 | 353 |
-| dead_rule | 10 | 28 | 75 | 268 | 0 | 0 | 0 | 127 | 381 |
-| impossible_duty | 10 | 28 | 75 | 272 | 0 | 0 | 0 | 123 | 385 |
-| definition_defect | 7 | 0 | 98 | 36 | 0 | 0 | 1 | 366 | 141 |
-| gap | 10 | 28 | 79 | 282 | 0 | 0 | 0 | 109 | 399 |
-| temporal_scope | 9 | 28 | 79 | 297 | 0 | 0 | 0 | 95 | 413 |
-| joint_compliance | 6 | 28 | 225 | 129 | 0 | 34 | 86 | 0 | 388 |
+| semantic | 7 | 28 | 164 | 116 | 0 | 0 | 0 | 193 | 315 |
+| finite_case | 6 | 28 | 205 | 133 | 0 | 10 | 116 | 10 | 372 |
+| threshold_grid | 6 | 28 | 224 | 90 | 34 | 58 | 63 | 5 | 348 |
+| dead_rule | 10 | 28 | 70 | 268 | 0 | 0 | 0 | 132 | 376 |
+| impossible_duty | 10 | 28 | 70 | 272 | 0 | 0 | 0 | 128 | 380 |
+| definition_defect | 7 | 0 | 93 | 36 | 0 | 0 | 1 | 371 | 136 |
+| gap | 10 | 28 | 74 | 287 | 0 | 0 | 0 | 109 | 399 |
+| temporal_scope | 9 | 28 | 74 | 302 | 0 | 0 | 0 | 95 | 413 |
+| joint_compliance | 6 | 28 | 220 | 129 | 0 | 34 | 91 | 0 | 383 |
 | amendment_regression | 2 | 0 | 160 | 0 | 0 | 109 | 211 | 26 | 162 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -30,13 +30,13 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 | administrative-procedure | 0 | 8 | 18 | 31 | 0 | 6 | 1 | 6 | 57 |
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
-| constitutions | 0 | 24 | 35 | 32 | 0 | 6 | 4 | 9 | 91 |
+| constitutions | 0 | 24 | 26 | 35 | 0 | 6 | 7 | 12 | 85 |
 | education | 10 | 0 | 137 | 280 | 8 | 53 | 102 | 370 | 427 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
 | internal-affairs | 15 | 0 | 28 | 133 | 14 | 13 | 58 | 29 | 176 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
-| other | 29 | 24 | 706 | 227 | 5 | 43 | 157 | 229 | 986 |
+| other | 29 | 24 | 670 | 239 | 5 | 43 | 169 | 241 | 962 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -56,9 +56,9 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 | canton-srednjobosanski | 0 | 0 | 9 | 34 | 5 | 8 | 19 | 45 | 43 |
 | canton-tuzlanski | 0 | 0 | 16 | 35 | 3 | 9 | 31 | 86 | 51 |
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 13 | 25 | 122 |
-| canton-zapadnohercegovacki | 24 | 0 | 54 | 42 | 2 | 22 | 44 | 102 | 120 |
+| canton-zapadnohercegovacki | 24 | 0 | 18 | 54 | 2 | 22 | 56 | 114 | 96 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 8 | 25 | 64 | 49 |
-| fbih | 23 | 96 | 343 | 313 | 1 | 32 | 60 | 132 | 775 |
+| fbih | 23 | 96 | 334 | 316 | 1 | 32 | 63 | 135 | 769 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
 
@@ -204,11 +204,15 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 | `canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona` | partial | not_applicable | not_applicable | partial | partial | searched | partial | partial | not_applicable | unsupported |
 | `canton-unsko-sanski/zakon-o-uvjetima-za-rad-kantonalne-bolnice` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
+| `canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
+| `canton-zapadnohercegovacki/pravilnik-o-sluzbama-odnosno-poslovima-koji-nisu-spojivi-sa-sluzbom-pravobranitelja-i-zamjenika-pravobranitelja` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | not_applicable |
+| `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-gradjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke` | searched | partial | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-ljekarnickoj-djelatnosti` | searched | partial | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
+| `canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj` | partial | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `canton-zapadnohercegovacki/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | partial | pending |
@@ -282,6 +286,7 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 | `fbih/zakon-o-bankama` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `fbih/zakon-o-doprinosima` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
+| `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu` | partial | not_applicable | not_applicable | searched | searched | searched | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-igrama-na-srecu` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine` | stale | stale | stale | stale | stale | stale | stale | stale | stale | pending |
 | `fbih/zakon-o-koncesijama` | searched | pending | pending | partial | partial | searched | partial | partial | partial | searched |
@@ -496,6 +501,7 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 - `documentation/screening/mh-1053.json (MH-1053)`
 - `documentation/screening/mh-1059.json (MH-1059)`
 - `documentation/screening/mh-1073.json (MH-1073)`
+- `documentation/screening/mh-1075.json (MH-1075)`
 - `documentation/screening/mh-155.json (MH-155)`
 - `documentation/screening/mh-158.json (MH-158)`
 - `documentation/screening/mh-160.json (MH-160)`
@@ -614,4 +620,4 @@ Acts: 508 (480 with extracted norms). Techniques: 10. Pairs: 5080.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 927.
+Findings named by `searched` entries (new or related): 952.

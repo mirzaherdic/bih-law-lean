@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1574",
+  "title": "Attorneys and deputies in Zapadnohercegovački kanton teaching at a university or taking part in drafting regulations: allowed without special leave (Pravilnik 18/12 čl. 5, 6) vs no other service or job (Zakon o pravobraniteljstvu čl. 36 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 13/07, 17/11, 21/17, 20/19",
+      "article": "čl. 36",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf",
+      "quote": "Pravobranitelj, odnosno njegov zamjenik, ne može obavljati drugu službu ili posao."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o službama odnosno poslovima koji nisu spojivi sa službom pravobranitelja i zamjenika pravobranitelja",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 18/12",
+      "article": "čl. 6",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik013_18_12.pdf",
+      "quote": "Županijski pravobranitelj i njegov zamjenik te Općinski pravobranitelji i njihovi zamjenici mogu bez posebnog dopuštenja sudjelovati u nastavnom procesu kao predavači ili ispitivači u visokoškolskom sustavu obrazovanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o službama odnosno poslovima koji nisu spojivi sa službom pravobranitelja i zamjenika pravobranitelja",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 18/12",
+      "article": "čl. 5",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik013_18_12.pdf",
+      "quote": "mogu bez posebnog dopuštenja pisati stručne ili znanstvene radove, sudjelovati u radu stručnih ili znanstvenih skupova, sudjelovati u izradi nacrta propisa, te sudjelovati u drugim sličnim aktivnostima"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "bylaw",
+      "act": "Pravilnik o službama odnosno poslovima koji nisu spojivi sa službom pravobranitelja i zamjenika pravobranitelja",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 18/12",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik013_18_12.pdf",
+      "quote": "dužni su prethodno u pisanom obliku izvijestiti Ministra pravosuđa i uprave ŽZH o svakom poslu iz članka 5. i 6. ovog Pravilnika kojeg se žele primiti"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 13/07, 17/11, 21/17, 20/19",
+      "article": "čl. 36",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf",
+      "quote": "Posebnim pravilnikom utvrdit će se koja služba odnosno posao nije spojiv sa službom pravobranitelja, odnosno njegovog zamjenika, sukladno odredbi stavka 5. ovog članka"
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the cantonal and municipal attorneys and their deputies. The law forbids any other service or job; the rulebook allows teaching and examining in higher education, and calls the activities of its čl. 5 and 6 'posao' itself (čl. 7 st. 1). Witness: a deputy cantonal attorney takes a paid lecturing post at a faculty, after notifying the minister. Priority: the law is higher than the rulebook; lex superior names the norm to apply, but certification must weigh st. 6. Main doubt: st. 6 has the rulebook determine which service or job is not compatible, 'sukladno odredbi stavka 5.'; read together the two may mean that only the listed jobs are forbidden. Against it: the sixth paragraph orders a list of what is incompatible and gives no power to allow. The rulebook's čl. 4 forbids other jobs only if they could affect independence or reputation, which narrows the law in the same way.",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

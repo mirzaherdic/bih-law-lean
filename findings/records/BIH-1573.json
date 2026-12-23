@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1573",
+  "title": "Who is put forward as attorney or deputy in Zapadnohercegovački kanton: the Government or the mayor chooses from an alphabetical list of the candidates (Zakon o pravobraniteljstvu čl. 25 st. 4, 23) vs the first candidate of the commission's ranked list is appointed (ŽZH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 12 st. 1, 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 13/07, 17/11, 21/17, 20/19",
+      "article": "čl. 25 st. 4",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf",
+      "quote": "Prijave kandidata sa dokazima i podacima obrađuje nadležno tijelo iz članka 24. ovog Zakona, te utvrđuje listu kandidata abecednim redom, koju zajedno s mišljenjem o stručnim sposobnostima kandidata dostavlja ovlaštenom predlagatelju iz članka 23. ovog Zakona na daljnju proceduru."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "povjerenstvo za izbor će putem pisane preporuke predložiti rang-listu s najboljim kandidatima odgovornom javnom službeniku na dalje razmatranje"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o ministarskim, vladinim i drugim imenovanjima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 21/12, 17/20",
+      "article": "čl. 12 st. 3",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf",
+      "quote": "osigurati da se izvrši konačno imenovanje kandidata koji je prvi na rang-listi u skladu s postojećim zakonima, pravilima i propisima"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 13/07, 17/11, 21/17, 20/19",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf",
+      "quote": "Županijskog pravobranitelja i njegovog zamjenika imenuje većinom glasova Skupština Županije na prijedlog Vlade Županije Zapadnohercegovačke"
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the body that processes the applications and the proposer. The attorney law has the applications listed alphabetically with an opinion and leaves the choice to the proposer; the appointments law has a commission rank the candidates and the first one appointed. Witness: three candidates apply for deputy cantonal attorney; the opinion rates the second best and the Government proposes the third. Priority: within one legal order the attorney law is special for this office, and čl. 9 st. 3 of the appointments law gives way to a special selection procedure in the founding law: this is the main doubt and may settle the pair. Against it: čl. 9 st. 3 speaks of the selection commission, and čl. 17 st. 1 keeps other laws only where they are not contrary to this one. Further doubts: whether an attorney's office is a 'regulirano tijelo' (čl. 2). The federal appointments law says the same (čl. 12 st. 3).",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}

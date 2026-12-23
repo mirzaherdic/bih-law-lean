@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1562",
+  "title": "Who regulates the retirement age, conditions of service and immunity of judges in Zapadnohercegovački kanton: the canton's Constitution (age 70, immunity) and a special cantonal law (Ustav Županije Zapadnohercegovačke čl. 53 st. 1, 3, 55 st. 2) vs a law of the Federation (Ustav Federacije BiH čl. V.11 tač. 3, VI.7 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 53 st. 3",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Uvjeti službe utvrdit će se posebnim zakonom Županije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. V.11 tač. 3",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Navršenje starosne dobi propisane za obavezan odlazak u penziju za sudije kantonalnih sudova utvrđuje se zakonom Federacije. Uslovi obavljanja funkcije, uključujući i imunitet, za sudije kantonalnih sudova utvrđuju se zakonom Federacije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "constitution",
+      "act": "Ustav Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 1/94, 13/97, 16/02, 22/02, 52/02, 60/02, 63/03, 9/04, 20/04, 33/04, 71/05, 72/05, 88/08 (Amendments I–CIX; the later 32/07, 79/22, 80/22 and 31/23 do not change the provision cited)",
+      "article": "čl. VI.7 tač. 4",
+      "url": "https://predstavnickidom-pfbih.gov.ba/files/Ustav%20FBiH/Ustav%20FBIH%20sa%20amandmanima%20Visokog%20predstavnika%20u%20BIH%20-%20B.pdf",
+      "quote": "Uslovi obavljanja funkcije, uključujući i imunitet, utvrđuju se zakonom Federacije."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 53 st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Suci Županijskog i općinskih sudova bit će u službi do dobi od 70 godina"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "constitution",
+      "act": "Ustav Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+      "article": "čl. 55 st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+      "quote": "Suci Županijskog i općinskih sudova neće biti krivično gonjeni niti odgovorni u građanskom postupku za bilo koju radnju učinjenu u obavljanju svoje dužnosti."
+    }
+  ],
+  "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Assembly of the canton, told by čl. 53 st. 3 to lay down the conditions of judicial service in a cantonal law, while the federal Constitution has them laid down by a law of the Federation. Witness: the Assembly adopts a law on the conditions of service of the canton's judges: ordered by st. 3, outside its power under čl. V.11 and VI.7. The retirement age and the immunity, which the federal Constitution also leaves to federal law, are fixed in čl. 53 st. 1 and 55 st. 2; if the federal law sets another age, those collide too (that law is not in the corpus). Priority: the federal Constitution is higher. The kind follows the duty to regulate; the pair can also be recorded as a clash of competence. Doubts: (1) a cantonal law could repeat or carry out the federal one, so that both are followed; (2) for the municipal judges' retirement age čl. VI.7 says only 'zakonom'. Text of the cantonal Constitution: the text of 1996 with its 52 amendments applied in the corpus (no official consolidated text).",
+  "found_in": "MH-1075",
+  "found_at": "2026-12-23"
+}
