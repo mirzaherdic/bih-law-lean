@@ -1,0 +1,354 @@
+{
+ "issue": "MH-1071",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo collective agreement for the police (13/26), parts other than pay, against the police, labour, labour dispute and representativeness laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+   "fingerprint": "3b4fa28b0f59d952386cba9fac768edcd8b39bce10e991b046a95f1006ce1ab0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-radu",
+   "fingerprint": "cac7481aa6fed3738ff5f75a117eec4782c8c02009ff6e5b47bd43398a44d021",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+   "fingerprint": "31c81b6ea7b8022bce20a7cee4dc0079af69b4684b0dfc3e5286f6f3eed185cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca",
+   "fingerprint": "6e9bc2a473fe90a763630f49afa91db9f69cd05e1130a40b9f7da5e05830addf",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50, 53, 54, 64–70, 72, 73, 75–80, 82",
+     "KS police law 38/18 čl. 77, 92–100, 107",
+     "FBiH Zakon o radu čl. 14–19, 36–54, 96–116, 131, 137–147",
+     "FBiH law 49/21 čl. 1–34",
+     "FBiH law 103/21 čl. 1–36"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Read paragraph by paragraph against the four laws, with the KS interior law čl. 16, 71 and the pension law čl. 49. Dropped pairs with reasons in the leads file; the bodies of čl. 53–54 differ from 49/21, but ZR čl. 141 st. 2 leaves their composition to the agreement and 49/21 čl. 1 yields to it. The FBiH police law governs the Federal police only (čl. 1, 2).",
+    "findings": [
+     "BIH-1554",
+     "BIH-1555",
+     "BIH-1556"
+    ],
+    "replaces": [
+     "MH-1053"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Strike and safety at work rest on the FBiH Zakon o štrajku (MH-1077) and Zakon o zaštiti na radu (MH-1078), not in corpus/. Extracted, not searched.",
+    "issue": "MH-1080",
+    "replaces": [
+     "MH-1053"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 12 st. 1–2"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-kup-12.json",
+     "BihLaw/Discovery/KsKup12.lean",
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Daily working time by whether the work is in long shifts: fresh Lean search, no overlap and no gap with the express exception of st. 2.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only ks-kup-12 ks-kup-68"
+    ],
+    "replaces": [
+     "MH-1053"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 13 st. 1–2, 20, 66, 68 st. 2 tač. a, b, e"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Rights to a break and bans with an exception, against permissions of another act, and offices one person may hold together: no schedule was written, no tool searched them; read by hand for the semantic entry."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 68 st. 2 tač. c–d"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/ks-kup-68.json",
+     "BihLaw/Discovery/KsKup68.lean",
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Hours of release of a union representative by the size of the organisation: fresh Lean search, no overlap and no gap; exactly 100 members falls under tač. d.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only ks-kup-12 ks-kup-68"
+    ],
+    "replaces": [
+     "MH-1053"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police agreement 13/26 čl. 13 st. 4–7, 14, 15 st. 2, 20 st. 4–5, 53, 54, 69, 73, 76",
+     "KS police law 38/18 čl. 77, 94, 97",
+     "FBiH Zakon o radu čl. 44–50",
+     "FBiH law 49/21 čl. 11–20"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Single time limits and minimum rights, each against one of another act or legal order: a schedule takes one act. No tool searched them; read by hand for the semantic entry."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50, 53, 54, 64–70, 72, 73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Conditions reread: each can hold. The reference of čl. 53 and 54 to the Zakon o radu has lost its object (49/21 čl. 32), which is a wrong reference, not conditions that exclude each other.",
+    "replaces": [
+     "MH-1053"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Strike and safety at work, with their laws.",
+    "issue": "MH-1080",
+    "replaces": [
+     "MH-1053"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50, 53, 54, 64–70, 72, 73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Time limits of čl. 15, 53, 54, 69, 73 and 76 reread: each can be met; čl. 53 st. 6 lets the parties agree another period.",
+    "replaces": [
+     "MH-1053"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Čl. 57 (notice and minimum service) with the strike law.",
+    "issue": "MH-1080",
+    "replaces": [
+     "MH-1053"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 8, 68 st. 1, 77",
+     "KS police law 38/18 čl. 2, 2a",
+     "FBiH Zakon o radu čl. 5, 6",
+     "FBiH law 49/21 čl. 2",
+     "FBiH law 103/21 čl. 5 st. 2"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "definitions.py: 28 definitions in five acts, no circle, no pair of one term in one legal order ('poslodavac' is defined once per order). By hand: the hours of čl. 8 tač. k and l against their rests of 24 hours come out right for the long shifts and on average for the shifts, the break counted outside working time.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo corpus/fbih/zakon-o-radu corpus/fbih/zakon-o-mirnom-rjesavanju-radnih-sporova corpus/fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50, 53, 54, 64–70, 72, 73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "čl. 3 st. 2 sends what is not regulated to the general collective agreement, and the laws apply beside it; a dispute not settled goes to arbitration or the court (čl. 54, 75 st. 2). No case of the expressly named matter without a rule.",
+    "replaces": [
+     "MH-1053"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police agreement 13/26 čl. 51, 52, 55–63, 71"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "Strike and safety at work, with their laws.",
+    "issue": "MH-1080",
+    "replaces": [
+     "MH-1053"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police agreement 13/26 čl. 78, 82",
+     "FBiH law 49/21 čl. 32, 33",
+     "FBiH law 103/21 čl. 34, 35"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+     "fbih/zakon-o-radu",
+     "fbih/zakon-o-mirnom-rjesavanju-radnih-sporova",
+     "fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "The agreement (from 1. 1. 2026) is later than both laws, so čl. 150–155 and 122–136 of the Zakon o radu were already not applied when it was signed; the comparison is with the laws of 2021. čl. 78 keeps decisions that agree with čl. 42; čl. 82 ends 4/24."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police agreement 13/26 čl. 1–21, 50, 53, 54, 64–70, 72, 73, 75–80, 82"
+    ],
+    "acts": [
+     "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1071-ks-police-agreement-2.md"
+    ],
+    "note": "No several duties on parts of one whole: the councils of čl. 54 and 76 have one composition rule each."
+   }
+  ]
+ }
+}

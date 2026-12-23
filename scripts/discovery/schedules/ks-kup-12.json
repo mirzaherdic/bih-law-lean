@@ -1,0 +1,96 @@
+{
+  "act_dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+  "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 13/26",
+  "version": "13/26 as published",
+  "id": "ks-kup-12",
+  "module": "KsKup12",
+  "title": "KS collective agreement for the police čl. 12 st. 1–2: daily working time, by whether the work is organised in long shifts (turnusi)",
+  "situation": {
+    "name": "KsDailyWorkingTime",
+    "doc": "The daily working time of one employee of the Ministry or the police of Kanton Sarajevo, by whether his work is organised in long shifts (čl. 8 tač. l). The other working time the Ministry or the police may set under st. 5 is left out."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "turnus",
+      "kind": "bool",
+      "name": "the work is organised in long shifts (turnusi)",
+      "evidence": {
+        "article": "čl. 12 st. 2",
+        "quote": "uposlenike čiji je rad organizovan u turnusima"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "DailyHours",
+    "doc": "the daily working time",
+    "values": [
+      {
+        "ctor": "h8",
+        "label": "osam sati"
+      },
+      {
+        "ctor": "h12",
+        "label": "12 sati"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every employee: st. 1 speaks of the daily working time of employees without a restriction",
+    "evidence": {
+      "article": "čl. 12 st. 1",
+      "quote": "Dnevno radno vrijeme uposlenika je osam sati."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 12 st. 1",
+      "norm": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo#cl-12-1",
+      "given": [],
+      "when": [],
+      "out": "h8",
+      "evidence": "Dnevno radno vrijeme uposlenika je osam sati.",
+      "unless": [
+        {
+          "field": "turnus",
+          "is": true,
+          "cite": "čl. 12 st. 2",
+          "words": "Izuzetno od stava (1) ovog člana, dnevno radno vrijeme za uposlenike čiji je rad organizovan u turnusima",
+          "reading": "st. 2 says itself that it is an exception to st. 1 ('Izuzetno od stava (1)'), for employees who work in long shifts"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 12 st. 2",
+      "norm": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo#cl-12-2",
+      "given": [
+        [
+          "turnus",
+          true,
+          "uposlenike čiji je rad organizovan u turnusima"
+        ]
+      ],
+      "when": [],
+      "out": "h12",
+      "evidence": "Izuzetno od stava (1) ovog člana, dnevno radno vrijeme za uposlenike čiji je rad organizovan u turnusima je 12 sati."
+    }
+  ],
+  "readings": [
+    "The exception of st. 2 is express; the noexc variant shows the collision it removes."
+  ],
+  "outside": [
+    {
+      "article": "čl. 12 st. 5",
+      "quote": "mogu odrediti drugo radno vrijeme u skladu sa zakonom",
+      "status": "unsupported",
+      "why": "an open power to set another working time; it fixes no value"
+    }
+  ],
+  "known": []
+}

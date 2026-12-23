@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1555",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "found_in": "MH-1071",
+  "found_at": "2026-12-23",
+  "title": "Kanton Sarajevo police officer with less than five years to an old-age pension, or with category II disability from service: may not be declared surplus (KS Kolektivni ugovor 13/26 čl. 20 st. 5–6) vs may be declared surplus when the work is reduced or the police reorganised and no internal transfer is possible (KS Zakon o policijskim službenicima čl. 77 st. 1–2)",
+  "kind": "permission_conflict",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 20 st. 5",
+      "quote": "Prekobrojnim se ne može proglasiti policijski službenik kojem je do ostvarivanja prava na starosnu penziju ostalo manje od pet godina rada, osim u slučaju kada je konačnom odlukom nadležnog organa utvrđeno postojanje sigurnosne smetnje"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 20 st. 6",
+      "quote": "Prekobrojnim se ne može proglasiti policijski službenik kojem je za vrijeme rada od strane nadležnog organa utvrđena bolest, profesionalno oboljenje i povreda na radu, zbog čega je utvrđena invalidnost II kategorije"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "article": "čl. 77 st. 2",
+      "quote": "Policijski komesar može rješenjem proglasiti policijskog službenika prekobrojnim u slučajevima iz stava (1) ovog člana samo onda kada taj policijski službenik ne može biti interno premješten prema članu 73. ovog zakona."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "article": "čl. 77 st. 1 tač. b",
+      "quote": "reorganizacije policijskog organa"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "article": "čl. 93",
+      "quote": "kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike, ukoliko nije drugačije određeno ovim zakonom"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 3 st. 3",
+      "quote": "za uposlenike se primjenjuje najpovoljnije pravo"
+    }
+  ],
+  "explanation": "Found in MH-1071. Addressee: the police commissioner. The law lets the commissioner declare an officer surplus in three cases (less work, reorganisation, a final finding of a security obstacle) under one condition, that the officer cannot be transferred internally; it exempts nobody. The agreement repeats these rules (čl. 20 st. 1–4) and adds two groups who may not be declared surplus, except for the security obstacle. Witness: after a reorganisation the post of an officer four years short of the old-age pension is abolished and no post of the same rank is vacant: the law permits the decision, the agreement forbids it. The same holds for an officer with category II disability. Priority: the agreement stands below the law (FBiH Zakon o radu čl. 141 st. 1) and applies only where the police law does not provide otherwise (čl. 93), so the commissioner's power would stand. Doubts: (1) 'može' gives a power, not a duty; the employer may bind itself by contract not to use it (the agreement binds the Uprava policije, čl. 2 st. 1 tač. c), and then nothing is infringed by complying with the agreement; (2) čl. 77 is silent on protected groups, and silence may be read as leaving the matter to labour rules, which čl. 93 lets in; (3) čl. 3 st. 3 of the agreement gives the officer the most favourable right, but stands in the lower act, and FBiH Zakon o radu čl. 19 allows better rights than its own only; (4) the procedure for surplus officers is left to a decree of the cantonal Government (čl. 77 st. 5), not in corpus/, which may name the same groups. The agreement was read from the gazette pages the police union posts (meta.json)."
+}

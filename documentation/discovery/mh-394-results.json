@@ -7593,9 +7593,131 @@
       "known": []
     },
     {
+      "id": "ks-kup-12",
+      "title": "KS collective agreement for the police čl. 12 st. 1–2: daily working time, by whether the work is organised in long shifts (turnusi)",
+      "module": "BihLaw.Discovery.KsKup12",
+      "rules": 2,
+      "features": [
+        {
+          "field": "turnus",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 12 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 12 st. 1",
+          "exception": "čl. 12 st. 2",
+          "when": {
+            "turnus": true
+          },
+          "reading": "st. 2 says itself that it is an exception to st. 1 ('Izuzetno od stava (1)'), for employees who work in long shifts"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 12 st. 5",
+          "status": "unsupported",
+          "why": "an open power to set another working time; it fixes no value"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 12 st. 1",
+                "čl. 12 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "turnus": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 12 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "turnus": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 12 st. 1",
+            "čl. 12 st. 2"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "turnus": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "ks-kup-36",
       "title": "KS collective agreement for the police čl. 36: severance of a police officer whose employment ends as surplus, by years of insurance",
       "module": "BihLaw.Discovery.KsKup36",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "ks-kup-68",
+      "title": "KS collective agreement for the police čl. 68 st. 2 tač. c–d: monthly hours a union representative is released from work, by the size of the union organisation",
+      "module": "BihLaw.Discovery.KsKup68",
       "rules": 2,
       "features": [],
       "assignments": 1,

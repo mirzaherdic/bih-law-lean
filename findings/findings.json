@@ -75157,6 +75157,180 @@
     "found_at": "2026-12-23"
   },
   {
+    "id": "BIH-1554",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "found_in": "MH-1071",
+    "found_at": "2026-12-23",
+    "title": "Order for overtime of a Kanton Sarajevo police officer: written or oral, with a written report (KS Kolektivni ugovor 13/26 čl. 8 tač. i) vs issued in the form of a decision naming the officer, the tasks, the period and the duration (KS Zakon o policijskim službenicima čl. 96 st. 1)",
+    "kind": "permission_conflict",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 13/26",
+        "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+        "article": "čl. 8 tač. i",
+        "quote": "\"prekovremeni rad\" je rad koji policijski službenik izvrši van redovnog radnog vremena na osnovu pismene ili usmene naredbe policijskog komesara ili ovlaštenog rukovodioca kojeg ovlasti policijski komesar o čemu sačinjava pisani izvještaj"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "article": "čl. 96 st. 1",
+        "quote": "izdat će se naredba policijskim službenicima za prekovremeni rad u formi rješenja"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "article": "čl. 94 st. 3",
+        "quote": "a prekovremeni rad nije uveden u skladu sa članom 96. ovog zakona, istom pripada pravo na slobodne sate"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 13/26",
+        "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+        "article": "čl. 15 st. 4",
+        "quote": "Kada je prekovremni rad policijskog službenika uveden na osnovu rješenja o uvođenju prekovremnog rada radi izvršavanja neodložnih poslova i zadataka, naknada se ostvaruje isključivo u skladu sa članom 37. Kolektivnog ugovora."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "article": "čl. 93",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike, ukoliko nije drugačije određeno ovim zakonom"
+      }
+    ],
+    "explanation": "Found in MH-1071. Addressee: the police commissioner or the head he authorises, who orders the overtime. The agreement counts as overtime the work an officer does outside regular hours on a written or an oral order, and so lets the order be oral. The law prescribes that the order is issued in the form of a decision with the officers' data, the tasks, the period and the duration of the overtime. Witness: the head orders an officer by word of mouth to stay three hours after the shift to finish an urgent task; no decision is issued. By čl. 8 tač. i that is overtime on a valid order; by čl. 96 st. 1 the order had to be a decision. The form has an effect: by the law hours not introduced under čl. 96 give a right to free hours only (čl. 94 st. 3), while the definition brings them under the agreement's paid overtime (čl. 37, +50%). Priority: the agreement must accord with the law (FBiH Zakon o radu čl. 141 st. 1) and applies to police officers only where the police law does not provide otherwise (čl. 93), so the law prevails; the agreement's rule stays in the text as subordinate illegality. Doubts: (1) čl. 8 tač. i is a definition: it says which work counts as overtime once done, and may be read as protecting the officer who obeyed an oral order, not as allowing the head to give one; (2) the agreement's own čl. 15 st. 4 speaks of overtime introduced by a decision, for which alone pay is due under čl. 37, so read together an oral order may lead to free days as in the law (čl. 15 st. 2); (3) an oral order in an emergency may be confirmed later by a decision, which the law neither allows nor excludes; (4) the most-favourable clause of čl. 3 st. 3 concerns rights, not the form of an order. The agreement was read from the gazette pages the police union posts (meta.json)."
+  },
+  {
+    "id": "BIH-1555",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "found_in": "MH-1071",
+    "found_at": "2026-12-23",
+    "title": "Kanton Sarajevo police officer with less than five years to an old-age pension, or with category II disability from service: may not be declared surplus (KS Kolektivni ugovor 13/26 čl. 20 st. 5–6) vs may be declared surplus when the work is reduced or the police reorganised and no internal transfer is possible (KS Zakon o policijskim službenicima čl. 77 st. 1–2)",
+    "kind": "permission_conflict",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 13/26",
+        "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+        "article": "čl. 20 st. 5",
+        "quote": "Prekobrojnim se ne može proglasiti policijski službenik kojem je do ostvarivanja prava na starosnu penziju ostalo manje od pet godina rada, osim u slučaju kada je konačnom odlukom nadležnog organa utvrđeno postojanje sigurnosne smetnje"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 13/26",
+        "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+        "article": "čl. 20 st. 6",
+        "quote": "Prekobrojnim se ne može proglasiti policijski službenik kojem je za vrijeme rada od strane nadležnog organa utvrđena bolest, profesionalno oboljenje i povreda na radu, zbog čega je utvrđena invalidnost II kategorije"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "article": "čl. 77 st. 2",
+        "quote": "Policijski komesar može rješenjem proglasiti policijskog službenika prekobrojnim u slučajevima iz stava (1) ovog člana samo onda kada taj policijski službenik ne može biti interno premješten prema članu 73. ovog zakona."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "article": "čl. 77 st. 1 tač. b",
+        "quote": "reorganizacije policijskog organa"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+        "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+        "article": "čl. 93",
+        "quote": "kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike, ukoliko nije drugačije određeno ovim zakonom"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 13/26",
+        "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+        "article": "čl. 3 st. 3",
+        "quote": "za uposlenike se primjenjuje najpovoljnije pravo"
+      }
+    ],
+    "explanation": "Found in MH-1071. Addressee: the police commissioner. The law lets the commissioner declare an officer surplus in three cases (less work, reorganisation, a final finding of a security obstacle) under one condition, that the officer cannot be transferred internally; it exempts nobody. The agreement repeats these rules (čl. 20 st. 1–4) and adds two groups who may not be declared surplus, except for the security obstacle. Witness: after a reorganisation the post of an officer four years short of the old-age pension is abolished and no post of the same rank is vacant: the law permits the decision, the agreement forbids it. The same holds for an officer with category II disability. Priority: the agreement stands below the law (FBiH Zakon o radu čl. 141 st. 1) and applies only where the police law does not provide otherwise (čl. 93), so the commissioner's power would stand. Doubts: (1) 'može' gives a power, not a duty; the employer may bind itself by contract not to use it (the agreement binds the Uprava policije, čl. 2 st. 1 tač. c), and then nothing is infringed by complying with the agreement; (2) čl. 77 is silent on protected groups, and silence may be read as leaving the matter to labour rules, which čl. 93 lets in; (3) čl. 3 st. 3 of the agreement gives the officer the most favourable right, but stands in the lower act, and FBiH Zakon o radu čl. 19 allows better rights than its own only; (4) the procedure for surplus officers is left to a decree of the cantonal Government (čl. 77 st. 5), not in corpus/, which may name the same groups. The agreement was read from the gazette pages the police union posts (meta.json)."
+  },
+  {
+    "id": "BIH-1556",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "found_in": "MH-1071",
+    "found_at": "2026-12-23",
+    "title": "Costs of the arbitration council in a collective dispute under the Kanton Sarajevo police agreement: all borne by the employer (KS Kolektivni ugovor 13/26 čl. 54 st. 7) vs each side bears its own, and the Federal Ministry those of an arbitrator from the List (FBiH Zakon o mirnom rješavanju radnih sporova čl. 5)",
+    "kind": "duty_conflict",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 13/26",
+        "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+        "article": "čl. 54 st. 7",
+        "quote": "Troškovi za rad Arbitražnog vijeća padaju na teret poslodavca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o mirnom rješavanju radnih sporova",
+        "gazette": "Službene novine Federacije BiH 49/21",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+        "article": "čl. 5",
+        "quote": "Svaka strana u individualnom, odnosno kolektivnom sporu snosi svoje troškove nastale u postupku mirenja, odnosno arbitraže osim troškova miritelja, odnosno arbitra sa Liste"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o mirnom rješavanju radnih sporova",
+        "gazette": "Službene novine Federacije BiH 49/21",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+        "article": "čl. 6 st. 1",
+        "quote": "ako strane nisu dogovorile način mirnog rješavanja spora, provodi se postupak mirenja u skladu sa ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "article": "čl. 141 st. 2",
+        "quote": "sastav i način postupanja tijela ovlaštenih za mirno rješavanje kolektivnih radnih sporova"
+      }
+    ],
+    "explanation": "Found in MH-1071. Addressee: the two sides of a collective dispute, the Government of Kanton Sarajevo (employer) and the police union, that agreed on arbitration. Witness: the union names its arbitrator (agreement čl. 54 st. 2), who is not on the federal List and is owed a fee. By the agreement the employer pays it, as a cost of the council's work; by the federal law the union bears it as its own cost. For an arbitrator from the List the federal law puts the cost on the Federal Ministry, the agreement again on the employer. Priority: the federal law is the higher act (Zakon o radu čl. 141 st. 1), so its division would prevail. Doubts: (1) the federal rule on costs may be one the parties can change by contract: čl. 6 st. 1 puts the parties' own way of settling the dispute first, though it speaks of conciliation, and čl. 3 rests the whole procedure on their will; (2) Zakon o radu čl. 141 st. 2 leaves the composition and the working of these bodies to the collective agreement, which settles the other differences between čl. 53–54 and the federal law (its čl. 1 st. 1 yields to another law), but names no costs; (3) 'troškovi za rad Arbitražnog vijeća' may mean only the council's common costs, and 'svoje troškove' only a side's own expenses (representation, evidence), in which case the two rules meet only at the fees; (4) for a canton's council the federal law applies until the canton regulates it (čl. 33), and no cantonal regulation was found in corpus/. The agreement was read from the gazette pages the police union posts (meta.json)."
+  },
+  {
     "id": "BIH-1557",
     "title": "Official languages and script of Zapadnohercegovački kanton: Croatian and Bosnian, Latin script (Ustav Županije Zapadnohercegovačke čl. 10 st. 1) vs Bosnian, Croatian and Serbian, Latin and Cyrillic (Ustav Federacije BiH čl. I.6 st. 1)",
     "kind": "duty_conflict",

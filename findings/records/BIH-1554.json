@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1554",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "found_in": "MH-1071",
+  "found_at": "2026-12-23",
+  "title": "Order for overtime of a Kanton Sarajevo police officer: written or oral, with a written report (KS Kolektivni ugovor 13/26 čl. 8 tač. i) vs issued in the form of a decision naming the officer, the tasks, the period and the duration (KS Zakon o policijskim službenicima čl. 96 st. 1)",
+  "kind": "permission_conflict",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 8 tač. i",
+      "quote": "\"prekovremeni rad\" je rad koji policijski službenik izvrši van redovnog radnog vremena na osnovu pismene ili usmene naredbe policijskog komesara ili ovlaštenog rukovodioca kojeg ovlasti policijski komesar o čemu sačinjava pisani izvještaj"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "article": "čl. 96 st. 1",
+      "quote": "izdat će se naredba policijskim službenicima za prekovremeni rad u formi rješenja"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "article": "čl. 94 st. 3",
+      "quote": "a prekovremeni rad nije uveden u skladu sa članom 96. ovog zakona, istom pripada pravo na slobodne sate"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 15 st. 4",
+      "quote": "Kada je prekovremni rad policijskog službenika uveden na osnovu rješenja o uvođenju prekovremnog rada radi izvršavanja neodložnih poslova i zadataka, naknada se ostvaruje isključivo u skladu sa članom 37. Kolektivnog ugovora."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 38/18, 26/19, 39/20, 18/26",
+      "url": "https://mup.ks.gov.ba/sites/default/files/2023-05/zakon_o_policijskim_sluzbenicima.pdf",
+      "article": "čl. 93",
+      "quote": "kolektivni ugovori kojima se uređuju prava i obaveze iz radnih odnosa primjenjuju se na policijske službenike, ukoliko nije drugačije određeno ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-1071. Addressee: the police commissioner or the head he authorises, who orders the overtime. The agreement counts as overtime the work an officer does outside regular hours on a written or an oral order, and so lets the order be oral. The law prescribes that the order is issued in the form of a decision with the officers' data, the tasks, the period and the duration of the overtime. Witness: the head orders an officer by word of mouth to stay three hours after the shift to finish an urgent task; no decision is issued. By čl. 8 tač. i that is overtime on a valid order; by čl. 96 st. 1 the order had to be a decision. The form has an effect: by the law hours not introduced under čl. 96 give a right to free hours only (čl. 94 st. 3), while the definition brings them under the agreement's paid overtime (čl. 37, +50%). Priority: the agreement must accord with the law (FBiH Zakon o radu čl. 141 st. 1) and applies to police officers only where the police law does not provide otherwise (čl. 93), so the law prevails; the agreement's rule stays in the text as subordinate illegality. Doubts: (1) čl. 8 tač. i is a definition: it says which work counts as overtime once done, and may be read as protecting the officer who obeyed an oral order, not as allowing the head to give one; (2) the agreement's own čl. 15 st. 4 speaks of overtime introduced by a decision, for which alone pay is due under čl. 37, so read together an oral order may lead to free days as in the law (čl. 15 st. 2); (3) an oral order in an emergency may be confirmed later by a decision, which the law neither allows nor excludes; (4) the most-favourable clause of čl. 3 st. 3 concerns rights, not the form of an order. The agreement was read from the gazette pages the police union posts (meta.json)."
+}

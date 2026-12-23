@@ -1,0 +1,84 @@
+{
+  "act_dir": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo",
+  "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "canton_name": "Sarajevo",
+  "rank": "bylaw",
+  "gazette": "Službene novine Kantona Sarajevo 13/26",
+  "version": "13/26 as published",
+  "id": "ks-kup-68",
+  "module": "KsKup68",
+  "title": "KS collective agreement for the police čl. 68 st. 2 tač. c–d: monthly hours a union representative is released from work, by the size of the union organisation",
+  "situation": {
+    "name": "KsRepresentativeRelease",
+    "doc": "One union representative (sindikalni povjerenik, čl. 68 st. 1 tač. g) of the police union of Kanton Sarajevo whose release from work is asked for, by the number of members of his union organisation."
+  },
+  "measures": [
+    {
+      "field": "members",
+      "name": "broj članova sindikalne organizacije",
+      "unit": "član",
+      "evidence": {
+        "article": "čl. 68 st. 2 tač. c",
+        "quote": "do 30 radnih sati tokom jednog mjeseca - sindikalnog povjerenika u sindikalnoj organizaciji koja broji preko 100 članova"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "ReleaseHours",
+    "doc": "the ceiling of the monthly release from work",
+    "values": [
+      {
+        "ctor": "h30",
+        "label": "do 30 radnih sati"
+      },
+      {
+        "ctor": "h20",
+        "label": "do 20 radnih sati"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every union representative: čl. 68 st. 1 tač. g names them, st. 2 tač. c and d divide them by the size of the organisation",
+    "evidence": {
+      "article": "čl. 68 st. 1 tač. g",
+      "quote": "sindikalni povjerenici"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 68 st. 2 tač. c",
+      "norm": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo#cl-68-2-tc",
+      "when": [
+        [
+          "gt",
+          "members",
+          100
+        ]
+      ],
+      "out": "h30",
+      "evidence": "do 30 radnih sati tokom jednog mjeseca - sindikalnog povjerenika u sindikalnoj organizaciji koja broji preko 100 članova"
+    },
+    {
+      "cite": "čl. 68 st. 2 tač. d",
+      "norm": "canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo#cl-68-2-td",
+      "when": [
+        [
+          "le",
+          "members",
+          100
+        ]
+      ],
+      "out": "h20",
+      "evidence": "do 20 radnih sati tokom jednog mjeseca - sindikalnog povjerenika u sindikalnoj organizaciji koja broji do 100 članova"
+    }
+  ],
+  "readings": [
+    "'preko 100' is above 100 (gt), 'do 100' at most 100 (le): an organisation of exactly 100 members falls under tač. d.",
+    "The outcomes are the two ceilings of the hours as printed; they are compared as different values, although a release of 20 hours or fewer keeps both."
+  ],
+  "outside": [],
+  "known": []
+}

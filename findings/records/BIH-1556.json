@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1556",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "found_in": "MH-1071",
+  "found_at": "2026-12-23",
+  "title": "Costs of the arbitration council in a collective dispute under the Kanton Sarajevo police agreement: all borne by the employer (KS Kolektivni ugovor 13/26 čl. 54 st. 7) vs each side bears its own, and the Federal Ministry those of an arbitrator from the List (FBiH Zakon o mirnom rješavanju radnih sporova čl. 5)",
+  "kind": "duty_conflict",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor između Vlade Kantona Sarajevo i Sindikata policije Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 13/26",
+      "url": "https://sindikatpolicijeks.co.ba/v3/wp-content/uploads/2026/05/Kolektivni-ugovor-policija-2026.pdf",
+      "article": "čl. 54 st. 7",
+      "quote": "Troškovi za rad Arbitražnog vijeća padaju na teret poslodavca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službene novine Federacije BiH 49/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+      "article": "čl. 5",
+      "quote": "Svaka strana u individualnom, odnosno kolektivnom sporu snosi svoje troškove nastale u postupku mirenja, odnosno arbitraže osim troškova miritelja, odnosno arbitra sa Liste"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o mirnom rješavanju radnih sporova",
+      "gazette": "Službene novine Federacije BiH 49/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
+      "article": "čl. 6 st. 1",
+      "quote": "ako strane nisu dogovorile način mirnog rješavanja spora, provodi se postupak mirenja u skladu sa ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "article": "čl. 141 st. 2",
+      "quote": "sastav i način postupanja tijela ovlaštenih za mirno rješavanje kolektivnih radnih sporova"
+    }
+  ],
+  "explanation": "Found in MH-1071. Addressee: the two sides of a collective dispute, the Government of Kanton Sarajevo (employer) and the police union, that agreed on arbitration. Witness: the union names its arbitrator (agreement čl. 54 st. 2), who is not on the federal List and is owed a fee. By the agreement the employer pays it, as a cost of the council's work; by the federal law the union bears it as its own cost. For an arbitrator from the List the federal law puts the cost on the Federal Ministry, the agreement again on the employer. Priority: the federal law is the higher act (Zakon o radu čl. 141 st. 1), so its division would prevail. Doubts: (1) the federal rule on costs may be one the parties can change by contract: čl. 6 st. 1 puts the parties' own way of settling the dispute first, though it speaks of conciliation, and čl. 3 rests the whole procedure on their will; (2) Zakon o radu čl. 141 st. 2 leaves the composition and the working of these bodies to the collective agreement, which settles the other differences between čl. 53–54 and the federal law (its čl. 1 st. 1 yields to another law), but names no costs; (3) 'troškovi za rad Arbitražnog vijeća' may mean only the council's common costs, and 'svoje troškove' only a side's own expenses (representation, evidence), in which case the two rules meet only at the fees; (4) for a canton's council the federal law applies until the canton regulates it (čl. 33), and no cantonal regulation was found in corpus/. The agreement was read from the gazette pages the police union posts (meta.json)."
+}
