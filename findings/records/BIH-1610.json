@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1610",
+  "title": "Objection to a spatial plan in Bosansko-podrinjski kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers better solutions (BPK Zakon o prostornom uređenju i građenju čl. 42 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 10 st. 4",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+      "article": "čl. 42 st. 4",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+      "quote": "Nosilac izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra boljim rješenjima, ugrađuje u nacrt dokumenta prostornog uređenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 10 st. 3",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana."
+    }
+  ],
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change better solutions. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers better solutions, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 26 st. 2 of the cantonal act has plans made on the basis of the federal decree; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').",
+  "found_in": "MH-849",
+  "found_at": "2026-12-23"
+}

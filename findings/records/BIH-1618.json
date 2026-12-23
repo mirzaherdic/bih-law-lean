@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1618",
+  "title": "Methodology for making planning documents in Zapadnohercegovački kanton: a decree adopted by the cantonal Government (ŽZH Zakon o prostornom uređenju čl. 31, čl. 87 st. 1 tač. a) vs a single regulation for the whole Federation adopted by the FBiH Government (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 8 st. 2–3)",
+  "kind": "competence",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "article": "čl. 31",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+      "quote": "Obveza izrade, sadržaj, postupak i način donošenja dokumenata prostornog uređenja određuje se ovim Zakonom i Uredbom o jedinstvenoj metodologiji za izradu dokumenata prostornog uređenja koju će donijeti Vlada Županije."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+      "article": "čl. 87 st. 1",
+      "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+      "quote": "Uredbu o jedinstvenoj metodologiji za izradu dokumenata prostornog uređenja iz članka 31. ovog Zakona"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 8 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Način pripreme, izrada i sadržaj planskih dokumenata u Federaciji uređuje se propisom o jedinstvenoj metodologiji za izradu planskih dokumenata."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 8 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Propis iz stava 2. ovog člana donosi Vlada na prijedlog Federalnog ministarstva prostornog uređenja"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Ovom uredbom utvrđuje se postupak pripreme, izrade i sadržaj planskih dokumenata na svim nivoima prostornog planiranja u Federaciji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Kind `competence`: a candidate only, not provable in the framework. Situation: a maker of a municipal spatial plan in the canton must know whose decree fixes the content of the plan. The federal law gives the preparation, making and content of planning documents in the Federation to one regulation of the FBiH Government, which has adopted it for all levels (čl. 1 of the decree); the cantonal law gives the content of the same documents to a decree of the cantonal Government. Several other cantonal acts refer to the federal decree instead (ZDK čl. 27 st. 2, ZP čl. 28 st. 2, K10 čl. 35). Doubts: (1) FBiH law čl. 29 st. 2 leaves the procedure of adopting cantonal plans to the canton; (2) a cantonal decree can repeat or supplement the federal one; (3) spatial planning is a shared competence and the federal law regulates planning 'na nivou Federacije'. Whether the cantonal Government has adopted the decree was not checked.",
+  "found_in": "MH-849",
+  "found_at": "2026-12-23"
+}

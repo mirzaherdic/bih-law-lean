@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1604",
+  "title": "Building ban for the area of a regulation plan: must be part of the decision on implementing the adopted plan where the starting decision set it (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 66 st. 3) vs a ban applies only until the plan is adopted, at most two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 66 st. 3",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Odluka o provođenju Regulacionog plana obavezno sadrži i odluku o zabrani gradnje na odnosnom području, ukoliko je to utvrđeno odlukom o pristupanju izradi Regulacionog plana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 23 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Odluka o zabrani građenja primjenjuje se do donošenja planskog dokumenta a najduže u trajanju od dvije godine."
+    }
+  ],
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a council sets a building ban when it starts a regulation plan, and later adopts the plan with its implementing decision. The decree makes the ban a mandatory part of the implementing decision, which sets the conditions for building under the adopted plan (čl. 66 st. 1); under the law the ban stops applying when the plan is adopted. Priority: the law is the higher rule and may prevail; the decree's text stays wrong. Doubts: (1) čl. 66 st. 3 may only want the earlier decision kept with the plan's papers, as čl. 68 lists it in the documentation; but čl. 66 speaks of the content of the implementing decision; (2) a ban included may be worded so that it has already ended; (3) the draft implementing decision is made while the ban still runs.",
+  "found_in": "MH-849",
+  "found_at": "2026-12-23"
+}

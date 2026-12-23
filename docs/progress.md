@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-849 · FBiH decree on the methodology of planning documents searched within itself, against the FBiH spatial planning law and the plan provisions of the ten cantonal laws; 18 candidates (BIH-1601 to 1618).
 - 2026-12-23 · MH-846 · Proved BIH-0903 to BIH-0907 as impossible duties on the literal reading of 'sudski registar' (a craftsman contractor must keep a court-register decision on site in ZDK, KS, ŽZH, TK and HNK; no such decision can exist for a craftsman); shared structure in Bih0903; the duty is meetable on the looser readings; cross-check MH-1167 filed.
 - 2026-12-23 · MH-834 · Rejected BIH-0892, 0895 and 0896 (Kanton 10 internal affairs), each with a Settled theorem: the pension law refers a police officer's pension to his special law (as BIH-0688 …), and čl. 114 st. 6 and 7 of the police law are special rules against its table of sanctions (as BIH-0858, 0859; for both readings of the printed 'i)').
 - 2026-12-23 · MH-830 · Proved BIH-0877, 0878, 0879, 0880 (Kanton 10 health care); alternative readings and controls proved; cross-check filed

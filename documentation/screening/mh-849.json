@@ -1,0 +1,519 @@
+{
+ "issue": "MH-849",
+ "kind": "sweep",
+ "title": "FBiH decree on the single methodology for planning documents: within itself, against the FBiH spatial planning law and the ten cantonal laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+   "fingerprint": "693b8d24af5ce1c3c6e5ddee3da7ea993967e80e19a58c60a2f56a2a0d011b3b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+   "fingerprint": "8d9ef59bd920cf1218c0f8f989dec7fdbc13b38f71142b92b10f3cfbbfbda071",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-prostornom-uredjenju",
+   "fingerprint": "8fca3c575a8653381afa236363401a98d814ace1fb2699b82874bfd866af2fa9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "ddbf626c521cc5fca8522c386a660b3309c21c7b47fc7124a739b30f21fb2d2d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "18d60aad270a0f954fc8e7568d91c0be4947b74f3f1ec0b91bd29cd4749a4105",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+   "fingerprint": "786b5f51dd7d4288a39cd6de0086cee376f713ecddcb1bdd9cbbcef4f834bad4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "provisions": [
+     "decree čl. 1–81, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Every article read and compared with the others.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1602"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–34, 47, 111–116a, 118",
+     "decree čl. 1–81, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Decree against the law it implements, on the planning provisions of the law; the rest of the law was not read here.",
+    "findings": [
+     "BIH-1601",
+     "BIH-1604",
+     "BIH-1605"
+    ]
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "provisions on the basis and basic concept, programme of measures and report, map scales, holder and maker, zoning plan, plan periods, building ban, pre-draft to proposal, and the methodology decree; e.g. K10 čl. 18, 35–40; BPK čl. 22–26, 33, 42, 46, 53, 54; HNK čl. 10, 11, 24–28, 41–46; ZP čl. 25, 28, 39, 44, 55, 56; KS čl. 22, 36; SBK čl. 18, 37, 40; TK čl. 25, 28, 36–40, 45; USK čl. 27, 38, 46–51; ŽZH čl. 12, 27, 28, 31, 37, 40–43, 87; ZDK čl. 27, 29, 36, 41–48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Decree against the cantonal plan provisions (content, period, procedure). Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue.",
+    "findings": [
+     "BIH-1606",
+     "BIH-1607",
+     "BIH-1608",
+     "BIH-1609",
+     "BIH-1610",
+     "BIH-1611",
+     "BIH-1612",
+     "BIH-1613",
+     "BIH-1614",
+     "BIH-1615",
+     "BIH-1616",
+     "BIH-1617",
+     "BIH-1618"
+    ],
+    "related": [
+     "BIH-0722",
+     "BIH-0725",
+     "BIH-0767",
+     "BIH-0768",
+     "BIH-0813",
+     "BIH-0849",
+     "BIH-0897",
+     "BIH-0899",
+     "BIH-1589",
+     "BIH-1590"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Triage leads read (čl. 6, 27) and the scales by kind of plan (čl. 73 st. 3): lists of contents, and one set of scales per kind of plan that no second norm maps otherwise. No schedule was written; this is reading, not a tool search."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "provisions on the basis and basic concept, programme of measures and report, map scales, holder and maker, zoning plan, plan periods, building ban, pre-draft to proposal, and the methodology decree; e.g. K10 čl. 18, 35–40; BPK čl. 22–26, 33, 42, 46, 53, 54; HNK čl. 10, 11, 24–28, 41–46; ZP čl. 25, 28, 39, 44, 55, 56; KS čl. 22, 36; SBK čl. 18, 37, 40; TK čl. 25, 28, 36–40, 45; USK čl. 27, 38, 46–51; ŽZH čl. 12, 27, 28, 31, 37, 40–43, 87; ZDK čl. 27, 29, 36, 41–48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Outcomes by kind of plan stand in acts of different legal orders, or in a law and a decree; a schedule takes one act and one legal order. No tool searched them; read by hand (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "triage.py finds no eligible group: the two and four years (čl. 16, 23, 52) are outcome values, not thresholds that sort cases. No amounts or percentages.",
+    "command": [
+     "python3 scripts/bulk/triage.py fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "decree čl. 23, 56c; law čl. 11, 22, 23; BPK čl. 23, 54; HNK čl. 11; TK čl. 25; USK čl. 27"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Periods are compared across acts and legal orders, and the decree ties one of them to an open measure (full realisation of the planned uses). No tool searched them; read by hand (semantic)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "provisions": [
+     "decree čl. 1–81, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Read for conditions that can never hold. The wrong references (čl. 7, 24, 27, 73) leave a rule with a wrong address, not with a condition that cannot be met.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–34, 47, 111–116a, 118",
+     "provisions on the basis and basic concept, programme of measures and report, map scales, holder and maker, zoning plan, plan periods, building ban, pre-draft to proposal, and the methodology decree; e.g. K10 čl. 18, 35–40; BPK čl. 22–26, 33, 42, 46, 53, 54; HNK čl. 10, 11, 24–28, 41–46; ZP čl. 25, 28, 39, 44, 55, 56; KS čl. 22, 36; SBK čl. 18, 37, 40; TK čl. 25, 28, 36–40, 45; USK čl. 27, 38, 46–51; ŽZH čl. 12, 27, 28, 31, 37, 40–43, 87; ZDK čl. 27, 29, 36, 41–48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Only the compared provisions; no condition in them that can never hold. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "provisions": [
+     "decree čl. 1–81, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Each duty read for a situation in which it cannot be met.",
+    "whole_act": true,
+    "findings": [
+     "BIH-1603"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–34, 47, 111–116a, 118",
+     "provisions on the basis and basic concept, programme of measures and report, map scales, holder and maker, zoning plan, plan periods, building ban, pre-draft to proposal, and the methodology decree; e.g. K10 čl. 18, 35–40; BPK čl. 22–26, 33, 42, 46, 53, 54; HNK čl. 10, 11, 24–28, 41–46; ZP čl. 25, 28, 39, 44, 55, 56; KS čl. 22, 36; SBK čl. 18, 37, 40; TK čl. 25, 28, 36–40, 45; USK čl. 27, 38, 46–51; ŽZH čl. 12, 27, 28, 31, 37, 40–43, 87; ZDK čl. 27, 29, 36, 41–48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Only the compared provisions; none sets a duty that a situation in its scope makes impossible. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the definitions listed by definitions.py: decree 3, law 4; no circle, no term defined twice"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "The run shows no pair and no circle to answer. The descriptions of each kind of plan (decree čl. 56–56c, 69) were read against each other and against the law čl. 7, 22: no two that no meaning satisfies.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "No cantonal definition was compared: the search took plan content, periods and procedure. The definitions of each cantonal act belong to its own earlier record."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "provisions": [
+     "decree čl. 1–81, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Read for a kind of plan or a phase the decree names and leaves without a rule: each kind of čl. 56 and each phase of čl. 11 and 57 has its provisions.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–34, 47, 111–116a, 118",
+     "provisions on the basis and basic concept, programme of measures and report, map scales, holder and maker, zoning plan, plan periods, building ban, pre-draft to proposal, and the methodology decree; e.g. K10 čl. 18, 35–40; BPK čl. 22–26, 33, 42, 46, 53, 54; HNK čl. 10, 11, 24–28, 41–46; ZP čl. 25, 28, 39, 44, 55, 56; KS čl. 22, 36; SBK čl. 18, 37, 40; TK čl. 25, 28, 36–40, 45; USK čl. 27, 38, 46–51; ŽZH čl. 12, 27, 28, 31, 37, 40–43, 87; ZDK čl. 27, 29, 36, 41–48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "Only the compared provisions. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "decree čl. 80, 81",
+     "decree amendments 50/07, 84/10",
+     "law čl. 111–116a, 118; law amendment 4/10 čl. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "The law čl. 112 keeps the decree in force, so both apply together. Čl. 80 st. 2 leaves only plans in progress in 2004 under the old instructions. The candidates on periods are the result of the order of the amendments, not of norms applying at different times."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "provisions on the basis and basic concept, programme of measures and report, map scales, holder and maker, zoning plan, plan periods, building ban, pre-draft to proposal, and the methodology decree; e.g. K10 čl. 18, 35–40; BPK čl. 22–26, 33, 42, 46, 53, 54; HNK čl. 10, 11, 24–28, 41–46; ZP čl. 25, 28, 39, 44, 55, 56; KS čl. 22, 36; SBK čl. 18, 37, 40; TK čl. 25, 28, 36–40, 45; USK čl. 27, 38, 46–51; ŽZH čl. 12, 27, 28, 31, 37, 40–43, 87; ZDK čl. 27, 29, 36, 41–48"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "The compared cantonal provisions stand in the current text of each act and apply together with the decree. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-849-planning-methodology-decree.md"
+    ],
+    "note": "No quota, share or composition rule in the compared provisions."
+   }
+  ]
+ }
+}

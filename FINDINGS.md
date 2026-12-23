@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **721** · Rejected: **272**
+Certified: **352** (cross-checked: **352**) · Candidates: **739** · Rejected: **272**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -13709,6 +13709,34 @@ Found in MH-811 (reading of the unknown-investor clause of the Zeničko-dobojski
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona.
 
+### BIH-1601 · Report on the state of space after the FBiH Spatial Plan is adopted: made after two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 11 st. 2) vs made after four years, "in accordance with" that same article (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. The law said four years until 4/10 (čl. 4) made it two. The decree said two years, was changed to four by 50/07 (čl. 8), and 84/10 changed only čl. 23 st. 4, so st. 5 still says four while it claims to follow čl. 11 of the law. Situation: two years have passed since the FBiH Spatial Plan was adopted and the body in charge must decide whether the report is now due. By the law it is; by čl. 23 st. 5 it is due only after four. Priority: the law is the higher rule, so it may prevail; that names the norm to apply and does not remove the wrong text. Doubts: (1) both can be honoured by a report at two years and another at four, if st. 5 is read as adding a report; (2) 'po isteku dvije godine' may be read as any time after two years, which includes four; (3) čl. 23 st. 3 of the decree itself has the report made every two years, which agrees with the law.
+
+- **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 11 st. 2 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
+  > O stanju prostora na teritoriju Federacije i kantona radi se, po isteku dvije godine od donošenja Prostornog plana Federacije, Izvještaj o stanju u prostoru
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 23 st. 5 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > U skladu sa članom 11. Zakona o prostornom planiranju i korištenju zemljišta, nakon četiri godine radi se Izvještaj o stanju u prostoru.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 23 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > obaveza izrade: izvještaja o stanju u prostoru iz člana 11. Zakona o prostornom planiranju i korištenju zemljišta na nivou Federacije BiH i novih programa mjera za provođenje plana svake dvije godine
+
+### BIH-1602 · First stage of realising a spatial plan, for which the programme of measures is adopted: a period of four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 16 st. 8) vs a two-year period (čl. 23 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. 50/07 changed two years to four in both provisions (čl. 7 for čl. 16 st. 8, čl. 8 for čl. 23 st. 4); 84/10 (čl. 2) put čl. 23 st. 4 back to two years and left čl. 16 st. 8. Situation: the maker of a municipal spatial plan draws up the basic concept for the first stage and then the programme of measures for that stage. The concept must cover four years 'za koji se donosi program mjera'; the programme for the first stage must cover two. One programme cannot be made for both periods. The urban plan has the same split: čl. 47 st. 1 applies čl. 16 to its spatial basis, čl. 52 st. 3 sets the first stage at two years. Doubts: (1) the projection of the concept (čl. 16) and the programme (čl. 23) are two documents, and a four-year projection can be followed by two two-year programmes, although both provisions speak of the programme for the first stage; (2) for the urban plan čl. 47 st. 1 speaks of the way the basis is made, not clearly of its periods.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 16 st. 8 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Projiciranje osnovne koncepcije prostornog razvoja daje se za čitav planski period, a posebno za prvu etapu - period od četiri godine, za koji se donosi program mjera.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 23 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Program mjera i aktivnosti za provođenje Prostornog plana radi se za prvu etapu realizacije, odnosno za dvogodišnji period.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 47 st. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Prostorna osnova se priprema i izrađuje na način utvrđen u čl. 12. do 17. ove uredbe.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 52 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > dinamika realizacije Urbnanističkog plana, sa posebno razrađenom prvom etapom realizacije u dvogodišnjem periodu
+
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
 Severity: low · Kind: competence · Scope: entity vs state
@@ -18451,6 +18479,218 @@ Found in MH-1069. The canton's minister of finance alone approves a payment of 4
   > Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera.
 - **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 66 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
   > Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova.
+
+### BIH-1603 · Programme and plan of activities for a planning document: made by the holder of preparation before the decision to start the document is adopted (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 5), but the holder is appointed only by that decision (čl. 3)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). The person who owes the duty comes into being with the decision before which the duty must be done. Situation: a municipality has no regulation naming a standing holder of preparation, so its council will name one in the decision to start a regulation plan, a case the USK Zakon o prostornom uređenju i građenju čl. 47 st. 4 provides for ('utvrđuje se općinskim propisom, odnosno odlukom o pristupanju izradi planskog dokumenta'). Until then there is no holder who could make the programme. Doubts: (1) where a statute fixes the holder in advance (FBiH law čl. 24 st. 2: the Ministry; most cantonal laws for cantonal plans), the known holder can act earlier; (2) 'nosioc pripreme' in čl. 5 can be read as the body that will be appointed.
+
+- Duty: Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 5
+- Situation in its scope: a municipal council will name the holder of preparation only in its decision to start the regulation plan, because no regulation names one in advance
+- Why it cannot be met: the programme must be made by the holder before the decision, and before the decision nobody is the holder
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 5 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Prije donošenja Odluke o pristupanju izradi planskih dokumenata nosioc pripreme radi Program i plan aktivnosti za pripremu i izradu planskog dokumenta.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme planskog dokumenta (u daljem tekstu: nosioc pripreme) imenuje se odlukom o pristupanju izradi ili izmjeni planskog dokumenta
+
+### BIH-1604 · Building ban for the area of a regulation plan: must be part of the decision on implementing the adopted plan where the starting decision set it (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 66 st. 3) vs a ban applies only until the plan is adopted, at most two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 4)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a council sets a building ban when it starts a regulation plan, and later adopts the plan with its implementing decision. The decree makes the ban a mandatory part of the implementing decision, which sets the conditions for building under the adopted plan (čl. 66 st. 1); under the law the ban stops applying when the plan is adopted. Priority: the law is the higher rule and may prevail; the decree's text stays wrong. Doubts: (1) čl. 66 st. 3 may only want the earlier decision kept with the plan's papers, as čl. 68 lists it in the documentation; but čl. 66 speaks of the content of the implementing decision; (2) a ban included may be worded so that it has already ended; (3) the draft implementing decision is made while the ban still runs.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 66 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Odluka o provođenju Regulacionog plana obavezno sadrži i odluku o zabrani gradnje na odnosnom području, ukoliko je to utvrđeno odlukom o pristupanju izradi Regulacionog plana.
+- **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 23 st. 4 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
+  > Odluka o zabrani građenja primjenjuje se do donošenja planskog dokumenta a najduže u trajanju od dvije godine.
+
+### BIH-1605 · Period of a zoning plan adopted by the FBiH Parliament: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 10 years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 22 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 22 st. 3 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) Čl. 22 st. 3 covers only detailed plans the Parliament adopts. Priority: the law is the higher rule and may prevail.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Zoning plan je detaljni planski dokument sa periodom za koji se donosi vezanim za ukupnu realizaciju planiranih namjena.
+- **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 22 st. 3 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
+  > Detaljni planski dokumenti, koje donosi Parlament, su provedbeni planski dokumenti i donose se na period do 10 godina
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 2 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Period iz stava 1. ovog člana ne može biti duži od perioda za koji je donesen plan šireg područja, a na osnovu kojeg se donosi zoning plan.
+
+### BIH-1606 · Period of a zoning plan in Bosansko-podrinjski kanton: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 5 years (BPK Zakon o prostornom uređenju i građenju čl. 23 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need ten years to be realised. By čl. 56c its period is tied to that realisation, so ten years, which st. 2 allows; by čl. 23 st. 3 it may be made for at most five. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of five honours both; (2) the realisation can be planned in stages. (3) The cantonal law ranks above a decree inside the canton's own order, and the federal decree binds plans at all levels by its own words (čl. 1); which of the two prevails is not settled by the texts. The ZDK and KS acts repeat the decree's rule for zoning plans, so there the difference does not arise.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Zoning plan je detaljni planski dokument sa periodom za koji se donosi vezanim za ukupnu realizaciju planiranih namjena.
+- **Canton Bosansko-podrinjski**, Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde, čl. 23 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf)
+  > Rade se za kraći vremenski period, do 5 godina.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 2 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Period iz stava 1. ovog člana ne može biti duži od perioda za koji je donesen plan šireg područja, a na osnovu kojeg se donosi zoning plan.
+
+### BIH-1607 · Period of a zoning plan in Tuzlanski kanton: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs five to ten years (TK Zakon o prostornom uređenju i građenju čl. 25 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 25 st. 3 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) The cantonal law ranks above a decree inside the canton's own order, and the federal decree binds plans at all levels by its own words (čl. 1); which of the two prevails is not settled by the texts. The ZDK and KS acts repeat the decree's rule for zoning plans, so there the difference does not arise.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Zoning plan je detaljni planski dokument sa periodom za koji se donosi vezanim za ukupnu realizaciju planiranih namjena.
+- **Canton Tuzlanski**, Zakon o prostornom uređenju i građenju, čl. 25 st. 3 (Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26) [source](https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf)
+  > Rade se za vremenski period od pet do deset godina.
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 2 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Period iz stava 1. ovog člana ne može biti duži od perioda za koji je donesen plan šireg područja, a na osnovu kojeg se donosi zoning plan.
+
+### BIH-1608 · Period of a zoning plan in Unsko-sanski kanton: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 10 years (USK Zakon o prostornom uređenju i građenju čl. 27 st. 7)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 27 st. 7 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) The cantonal law ranks above a decree inside the canton's own order, and the federal decree binds plans at all levels by its own words (čl. 1); which of the two prevails is not settled by the texts. The ZDK and KS acts repeat the decree's rule for zoning plans, so there the difference does not arise.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Zoning plan je detaljni planski dokument sa periodom za koji se donosi vezanim za ukupnu realizaciju planiranih namjena.
+- **Canton Unsko-sanski**, Zakon o prostornom uređenju i građenju, čl. 27 st. 7 (Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26) [source](https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf)
+  > a rade sa za vremenski period do 10 godina
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 56c st. 2 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Period iz stava 1. ovog člana ne može biti duži od perioda za koji je donesen plan šireg područja, a na osnovu kojeg se donosi zoning plan.
+
+### BIH-1609 · Objection to a spatial plan in Kanton 10 that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers justified (K10 Zakon o prostornom uređenju čl. 40 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 35 of the cantonal act has the maker follow the federal decree; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton 10**, Zakon o prostornom uređenju, čl. 40 st. 4 (Narodne novine Hercegbosanske županije 12/14) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_12_2014.pdf)
+  > Nositelj izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra opravdanim, ugrađuje u nacrt planskog dokumenta
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1610 · Objection to a spatial plan in Bosansko-podrinjski kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers better solutions (BPK Zakon o prostornom uređenju i građenju čl. 42 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change better solutions. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers better solutions, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 26 st. 2 of the cantonal act has plans made on the basis of the federal decree; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton Bosansko-podrinjski**, Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde, čl. 42 st. 4 (Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf)
+  > Nosilac izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra boljim rješenjima, ugrađuje u nacrt dokumenta prostornog uređenja
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1611 · Objection to a spatial plan in Posavski kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers better solutions (ZP Zakon o prostornom uređenju i građenju čl. 44 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change better solutions. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers better solutions, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 28 st. 2 and čl. 39 st. 2 of the cantonal act refer to the federal decree for the making of plans; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton Posavski**, Zakon o prostornom uređenju i građenju Županije Posavske, čl. 44 st. 4 (Narodne novine Županije Posavske 6/16, 10/19, 9/24) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Nositelj izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra boljim rješenjima, ugrađuje u nacrt planskog dokumenta
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1612 · Objection to a spatial plan in Srednjobosanski kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers justified (SBK Zakon o prostornom uređenju čl. 40 st. 5)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 41 st. 12 of the cantonal act names the decree when a detailed plan is checked; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton Srednjobosanski**, Zakon o prostornom uređenju, čl. 40 st. 5 (Službene novine Srednjobosanskog kantona 11/14, 1/25) [source](https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf)
+  > Nosilac izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra opravdanim, ugrađuje u nacrt planskoga dokumenta
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1613 · Objection to a spatial plan in Tuzlanski kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers justified (TK Zakon o prostornom uređenju i građenju čl. 45 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 28 st. 2 and čl. 40 st. 2 of the cantonal act refer to the decree for the making of plans; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton Tuzlanski**, Zakon o prostornom uređenju i građenju, čl. 45 st. 4 (Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26) [source](https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf)
+  > Nosilac izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra opravdanim, ugrađuje u nacrt planskog dokumenta
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1614 · Objection to a spatial plan in Zeničko-dobojski kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers justified (ZDK Zakon o prostornom uređenju i građenju čl. 46 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 27 st. 2 and čl. 41 st. 2 of the cantonal act refer to the federal decree for the making of plans; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton Zeničko-dobojski**, Zakon o prostornom uređenju i građenju, čl. 46 st. 4 (Službene novine Zeničko-dobojskog kantona 17/23, 12/26) [source](https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715)
+  > Nosilac izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra opravdanim, ugrađuje u nacrt planskog dokumenta
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1615 · Objection to a spatial plan in Zapadnohercegovački kanton that the holder of preparation accepted but the maker finds wrong: must go into the draft (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 10 st. 3–4) vs the maker puts in only changes it considers justified (ŽZH Zakon o prostornom uređenju čl. 40 st. 4)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: on the pre-draft of a municipal spatial plan the holder of preparation accepts a remark about the course of a road and sends its position to the maker, who does not consider the change justified. By the decree the maker must enter all accepted remarks; by the cantonal act the maker enters those it considers justified, so it may leave this one out. Doubts: (1) the cantonal rule may govern only remarks on the pre-draft and the decree the position taken on the draft and the proposal, though čl. 10 st. 4 names the draft; (2) čl. 31 of the cantonal act refers to a methodology decree of the cantonal Government, not to the federal one; (3) the maker can honour both by entering the remark. Limited to spatial plans, which is all čl. 10 covers. The quote of čl. 10 st. 4 keeps the misprints of the source ('prihavćene', 'testualni').
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 4 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc izrade plana dužan je unijeti sve prihavćene primjedbe i sugestije u testualni i grafički dio nacrta, odnosno prijedloga Prostornog plana.
+- **Canton Zapadnohercegovački**, Zakon o prostornom uređenju, čl. 40 st. 4 (Narodne novine Županije Zapadnohercegovačke 7/24, 23/25) [source](https://uip-zzh.com/files/zakoni/202410/7-24a.pdf)
+  > Nositelj izrade razmatra primjedbe, mišljenja i sugestije na prednacrt, a one izmjene koje smatra opravdanim, ugrađuje u nacrt dokumenta prostornog uređenja
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 10 st. 3 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Nosioc pripreme plana zauzima stav u pogledu dostavljenih primjedbi i sugestija, kao i mišljenja Savjeta plana, daje obrazloženje i razloge za neprihvatanje pojedinih primjedbi i sugestija i dostavlja ga nosiocu izrade plana.
+
+### BIH-1616 · Programme of measures for improving the state of space, adopted on the report, in Hercegovačko-neretvanski kanton: for four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) vs for two years (HNK Zakon o prostornom uređenju čl. 11 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Both programmes have the same name, the same basis (the report on the state of space) and the same content (the need for new or amended planning documents). Situation: the cantonal Assembly has the report before it and must fix the period of the programme: four years by the decree, two years by the cantonal act. Doubts: (1) čl. 23 st. 5 implements čl. 11 of the FBiH law, and čl. 12 of that law speaks only of the Federation's programme adopted by the Parliament, so the decree may not reach a cantonal programme, although its čl. 1 covers planning at all levels; (2) a four-year programme and a shorter one could both be adopted.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 23 st. 5 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Na osnovu Izvještaja donosi se četvorogodišnji Program mjera za unapređenje stanja u prostoru
+- **Canton Hercegovačko-neretvanski**, Zakon o prostornom uređenju, čl. 11 st. 1 (Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25) [source](https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf)
+  > Na osnovi Izvješća Skupština donosi dvogodišnji program mjera za unapređenje stanja u prostoru
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Ovom uredbom utvrđuje se postupak pripreme, izrade i sadržaj planskih dokumenata na svim nivoima prostornog planiranja u Federaciji Bosne i Hercegovine
+
+### BIH-1617 · Programme of measures for improving the state of space, adopted on the report, in Bosansko-podrinjski kanton: for four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) vs for one year (BPK Zakon o prostornom uređenju i građenju čl. 54 st. 1)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Both programmes have the same name, the same basis (the report on the state of space) and the same content (the need for new or amended planning documents). Situation: the cantonal Assembly has the report before it and must fix the period of the programme: four years by the decree, one year by the cantonal act. Doubts: (1) čl. 23 st. 5 implements čl. 11 of the FBiH law, and čl. 12 of that law speaks only of the Federation's programme adopted by the Parliament, so the decree may not reach a cantonal programme, although its čl. 1 covers planning at all levels; (2) a four-year programme and a shorter one could both be adopted.
+
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 23 st. 5 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Na osnovu Izvještaja donosi se četvorogodišnji Program mjera za unapređenje stanja u prostoru
+- **Canton Bosansko-podrinjski**, Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde, čl. 54 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf)
+  > na osnovu izvještaja donosi godišnji program mjera i aktivnosti za unapređenje stanja u prostoru
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Ovom uredbom utvrđuje se postupak pripreme, izrade i sadržaj planskih dokumenata na svim nivoima prostornog planiranja u Federaciji Bosne i Hercegovine
+
+### BIH-1618 · Methodology for making planning documents in Zapadnohercegovački kanton: a decree adopted by the cantonal Government (ŽZH Zakon o prostornom uređenju čl. 31, čl. 87 st. 1 tač. a) vs a single regulation for the whole Federation adopted by the FBiH Government (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 8 st. 2–3)
+
+Severity: low · Kind: competence · Scope: cross jurisdiction
+
+Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Kind `competence`: a candidate only, not provable in the framework. Situation: a maker of a municipal spatial plan in the canton must know whose decree fixes the content of the plan. The federal law gives the preparation, making and content of planning documents in the Federation to one regulation of the FBiH Government, which has adopted it for all levels (čl. 1 of the decree); the cantonal law gives the content of the same documents to a decree of the cantonal Government. Several other cantonal acts refer to the federal decree instead (ZDK čl. 27 st. 2, ZP čl. 28 st. 2, K10 čl. 35). Doubts: (1) FBiH law čl. 29 st. 2 leaves the procedure of adopting cantonal plans to the canton; (2) a cantonal decree can repeat or supplement the federal one; (3) spatial planning is a shared competence and the federal law regulates planning 'na nivou Federacije'. Whether the cantonal Government has adopted the decree was not checked.
+
+- **Canton Zapadnohercegovački**, Zakon o prostornom uređenju, čl. 31 (Narodne novine Županije Zapadnohercegovačke 7/24, 23/25) [source](https://uip-zzh.com/files/zakoni/202410/7-24a.pdf)
+  > Obveza izrade, sadržaj, postupak i način donošenja dokumenata prostornog uređenja određuje se ovim Zakonom i Uredbom o jedinstvenoj metodologiji za izradu dokumenata prostornog uređenja koju će donijeti Vlada Županije.
+- **Canton Zapadnohercegovački**, Zakon o prostornom uređenju, čl. 87 st. 1 (Narodne novine Županije Zapadnohercegovačke 7/24, 23/25) [source](https://uip-zzh.com/files/zakoni/202410/7-24a.pdf)
+  > Uredbu o jedinstvenoj metodologiji za izradu dokumenata prostornog uređenja iz članka 31. ovog Zakona
+- **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 8 st. 2 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
+  > Način pripreme, izrada i sadržaj planskih dokumenata u Federaciji uređuje se propisom o jedinstvenoj metodologiji za izradu planskih dokumenata.
+- **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 8 st. 3 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
+  > Propis iz stava 2. ovog člana donosi Vlada na prijedlog Federalnog ministarstva prostornog uređenja
+- **Federation of BiH**, Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata, čl. 1 (Službene novine Federacije BiH 63/04, 50/07, 84/10) [source](https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf)
+  > Ovom uredbom utvrđuje se postupak pripreme, izrade i sadržaj planskih dokumenata na svim nivoima prostornog planiranja u Federaciji Bosne i Hercegovine
 
 ## Rejected candidates
 

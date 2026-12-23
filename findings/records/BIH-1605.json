@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1605",
+  "title": "Period of a zoning plan adopted by the FBiH Parliament: tied to the full realisation of the planned uses, limited only by the period of the wider plan (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 56c st. 1–2) vs at most 10 years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 22 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 56c st. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Zoning plan je detaljni planski dokument sa periodom za koji se donosi vezanim za ukupnu realizaciju planiranih namjena."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 22 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "Detaljni planski dokumenti, koje donosi Parlament, su provedbeni planski dokumenti i donose se na period do 10 godina"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 56c st. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Period iz stava 1. ovog člana ne može biti duži od perioda za koji je donesen plan šireg područja, a na osnovu kojeg se donosi zoning plan."
+    }
+  ],
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situation: a zoning plan is made under a wider plan with a period of twenty years, and the planned uses need fifteen years to be realised. By čl. 56c its period is tied to that realisation, so fifteen years, which st. 2 allows; by čl. 22 st. 3 it may be made for at most ten. Doubts: (1) 'vezan za' may mean only that the period takes account of the realisation, not that it equals it, and then a period of ten honours both; (2) the realisation can be planned in stages. (3) Čl. 22 st. 3 covers only detailed plans the Parliament adopts. Priority: the law is the higher rule and may prevail.",
+  "found_in": "MH-849",
+  "found_at": "2026-12-23"
+}

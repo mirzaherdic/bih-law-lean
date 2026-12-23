@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1601",
+  "title": "Report on the state of space after the FBiH Spatial Plan is adopted: made after two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 11 st. 2) vs made after four years, \"in accordance with\" that same article (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+      "article": "čl. 11 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+      "quote": "O stanju prostora na teritoriju Federacije i kantona radi se, po isteku dvije godine od donošenja Prostornog plana Federacije, Izvještaj o stanju u prostoru"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 23 st. 5",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "U skladu sa članom 11. Zakona o prostornom planiranju i korištenju zemljišta, nakon četiri godine radi se Izvještaj o stanju u prostoru."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 23 st. 3",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "obaveza izrade: izvještaja o stanju u prostoru iz člana 11. Zakona o prostornom planiranju i korištenju zemljišta na nivou Federacije BiH i novih programa mjera za provođenje plana svake dvije godine"
+    }
+  ],
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Amendment-born. The law said four years until 4/10 (čl. 4) made it two. The decree said two years, was changed to four by 50/07 (čl. 8), and 84/10 changed only čl. 23 st. 4, so st. 5 still says four while it claims to follow čl. 11 of the law. Situation: two years have passed since the FBiH Spatial Plan was adopted and the body in charge must decide whether the report is now due. By the law it is; by čl. 23 st. 5 it is due only after four. Priority: the law is the higher rule, so it may prevail; that names the norm to apply and does not remove the wrong text. Doubts: (1) both can be honoured by a report at two years and another at four, if st. 5 is read as adding a report; (2) 'po isteku dvije godine' may be read as any time after two years, which includes four; (3) čl. 23 st. 3 of the decree itself has the report made every two years, which agrees with the law.",
+  "found_in": "MH-849",
+  "found_at": "2026-12-23"
+}

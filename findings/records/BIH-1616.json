@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1616",
+  "title": "Programme of measures for improving the state of space, adopted on the report, in Hercegovačko-neretvanski kanton: for four years (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) vs for two years (HNK Zakon o prostornom uređenju čl. 11 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 23 st. 5",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Na osnovu Izvještaja donosi se četvorogodišnji Program mjera za unapređenje stanja u prostoru"
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o prostornom uređenju",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 4/04, 4/14, 16/25",
+      "article": "čl. 11 st. 1",
+      "url": "https://www.mgpu-hnk.gov.ba/wp-content/uploads/2026/04/2004-broj-4-Narodne-novine-19-38.pdf",
+      "quote": "Na osnovi Izvješća Skupština donosi dvogodišnji program mjera za unapređenje stanja u prostoru"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata",
+      "gazette": "Službene novine Federacije BiH 63/04, 50/07, 84/10",
+      "article": "čl. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2023/07/Uredba-o-jedinstvenoj-metodologiji-za-izradu-dokumenata-prostornog-ure%C4%91enja-SNFBiH-br-63-04-50-07-84-10.pdf",
+      "quote": "Ovom uredbom utvrđuje se postupak pripreme, izrade i sadržaj planskih dokumenata na svim nivoima prostornog planiranja u Federaciji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Both programmes have the same name, the same basis (the report on the state of space) and the same content (the need for new or amended planning documents). Situation: the cantonal Assembly has the report before it and must fix the period of the programme: four years by the decree, two years by the cantonal act. Doubts: (1) čl. 23 st. 5 implements čl. 11 of the FBiH law, and čl. 12 of that law speaks only of the Federation's programme adopted by the Parliament, so the decree may not reach a cantonal programme, although its čl. 1 covers planning at all levels; (2) a four-year programme and a shorter one could both be adopted.",
+  "found_in": "MH-849",
+  "found_at": "2026-12-23"
+}
