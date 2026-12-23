@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-838 · Kanton 10 spatial planning, certify batch 2: BIH-0901 (location permit request without the cadastral extract vs ZUP čl. 158 st. 4) and BIH-0902 (own-house engineer who builds: self-supervision vs another supervisor) proved; BIH-0900 (exam exemption) stays a candidate with its twins
 - 2026-12-23 · MH-833 · Certify Kanton 10 internal affairs (batch 1): BIH-0890 (leave rows sharing an end) and BIH-0891 (firearm against a fleeing vessel) proved; BIH-0894 rejected (proposals and open competition can be honoured together); BIH-0893 left with the BIH-0381/0396 group
 - 2026-12-23 · MH-837 · Kanton 10 spatial planning (batch 1): BIH-0897 (building ban of three years vs two), BIH-0898 (amendment of a detailed plan from three years vs five) and BIH-0899 (shortened amendment procedure) proved; cross-check filed
 - 2026-12-23 · MH-831 · Kanton 10 health care, batch 3: proved BIH-0881 (dead rule), 0884, 0885, 0886; rejected BIH-0887 with a theorem (FBiH Zakon o prekršajima čl. 12 st. 3, čl. 24: a fine for each misdemeanour, then a single one)
