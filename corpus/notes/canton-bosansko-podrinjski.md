@@ -140,3 +140,20 @@ Acts: `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osigur
   `corpus/`) requires the minister's consent to the financial plan (čl. 19), which 8/99 deleted from čl. 15 st. 1 indent 6.
 - The base text rests on hand transcriptions, 8/99's from a typescript that is not the gazette page, and one word of čl. 6
   st. 2 indent 7 is lost: a finding that turns on a word 8/99 wrote says so.
+
+## Zakon o državnoj službi (MH-934)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde`
+
+- **Amendments.** The issue named only 3/18; 6/20 (in force 11. 6. 2020) deleted the internal notice (čl. 33) and 5/24 (in force
+  29. 5. 2024, applied from 1. 1. 2025) made the secretaries of the Government, the Assembly and the councils ordinary civil service
+  posts, added the Director of the anti-corruption office as a civil servant's post (čl. 10 st. (1) item a), čl. 10a) and rewrote čl. 27.
+- **Script.** The text is Cyrillic but for the words 5/24 wrote; a search has to try both scripts.
+- **Constitutionality.** U-14/20 (7/21) upheld čl. 9 st. (2), 22, 23, 27, 75 and the provisions tied to them: a candidate about the managing posts taken
+  out of the civil service has to start from that judgment.
+- **Leads, none settled here.** Čl. 42 and 43 ('б) до и)') now include the secretary; čl. 29 and 73 cite the deleted čl. 33 inside a range;
+  čl. 43 promotes through an internal notice of the authority although 6/20 deleted čl. 33's internal notice of the Agency; čl. 41 st. (7)
+  cites čl. 65 for the personal file (čl. 66); čl. 73's fine cites čl. 28 st. (6) for the finality of st. (7); čl. 61 and 62 let a suspended civil servant keep the full pay (the ŽP
+  law: 85 %); čl. 55 st. (3) item а) calls lateness 'at most twice a month' a light breach and names none for more; čl. 27 st. (6) and (7) are two
+  procedures for ending the same appointments, one under the disciplinary bylaw.
+- The law covers civil servants only; employees (namještenici) are under the FBiH Zakon o namještenicima (bylaws of the canton cite both).
