@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-909 · Compared the Zeničko-dobojski kanton police pay law with the two FBiH pay laws of 45/10: the police pay law binds the canton through čl. 31–35, the law for the authorities does not name police officers in its scope; 2 candidates (BIH-1310 seniority 0,6% vs 0,5%; BIH-1311 floor vs 90% cap), BIH-1011 updated and still a candidate. Filed MH-991 (certify)
 - 2026-12-22 · MH-896 · Ingested the FBiH Zakon o plaćama i naknadama policijskih službenika (45/10, never amended; 41 articles, 128 norms, full coverage) and compared its frame for the cantons (čl. 31–35, upheld in U-36/11) with the Tuzlanski kanton police pay law: the 90% of TK čl. 6 is taken of the federal base of čl. 8; two candidates (BIH-1270, 1271). Filed MH-975 (search of the federal law), MH-976 (certify), MH-977 (FBiH police officials law, SBK police pay law).
 - 2026-12-22 · MH-935 · Ingested the acts applying the FBiH Zakon o državnoj službi in Zeničko-dobojski (3/12, 7 norms) and Hercegovačko-neretvanski kanton (decree 1/12 with 1/14, 9 norms, from scans of the gazette pages); Srednjobosanski 7/11 not found, follow-up filed
 - 2026-12-22 · MH-871 · Compared the Zapadnohercegovački kanton Zakon o unutarnjim poslovima with the canton's civil service and budget pay laws, the state laws on identity cards and traffic and the FBiH law on personal names: 4 candidates (BIH-1260–1263; 1261 competence, candidate only); čl. 31 (supplement of up to 30%) ended by the pay law from 1. 6. 2026, note on BIH-0812

@@ -1,0 +1,248 @@
+{
+ "issue": "MH-909",
+ "kind": "sweep",
+ "title": "Find candidates: Zeničko-dobojski kanton internal affairs, part 2: the police pay law (13/17, 4/22, 4/24, 16/25) against the FBiH police pay law (45/10) and the FBiH pay law for the authorities (45/10, 111/12, 20/17)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+   "fingerprint": "11321fe6a52e80482f696cf183f3c12451081be6d9c6d5588d8752f58988efc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+   "fingerprint": "59303c285bf7a8a41adadbb2dade2191f5dc54a2301e91e1b7fcb108ad9e906f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK pay law čl. 1–38 against FBiH police pay law čl. 1–4, 6–29, 31–35",
+     "ZDK pay law čl. 4, 7, 8 against FBiH authorities pay law čl. 1–6, 46, 57–63"
+    ],
+    "findings": [
+     "BIH-1310",
+     "BIH-1311"
+    ],
+    "replaces": [
+     "MH-843"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Scope first: the police pay law binds the canton through čl. 31–35; the authorities law does not cover police officers by čl. 1, 2 and 4. Two pairs collide: seniority of 0,6% against 0,5%, and the floor of 70% against the cap of 90%. Amounts of supplements and allowances are the canton's (čl. 34). Dropped leads, with reasons, are in the leads file."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (within itself and against other laws)"
+    ],
+    "issue": "MH-975",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "note": "Only its relation to the ZDK pay law was searched here, under every technique."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH authorities pay law čl. 1–70 (within itself and against other acts)"
+    ],
+    "issue": "MH-941",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "note": "Only its relation to the ZDK pay law was searched here, under every technique."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK pay law čl. 9, 10, 17, 20",
+     "FBiH police pay law čl. 9, 10, 16, 19"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "note": "Between the laws the categories map to one value each: rank to coefficient (ten ranks compared, all equal). Supplements by unit and increases by kind of work are amounts čl. 34 leaves to the canton."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDK pay law čl. 6 st. 3–4, 7 st. 3, 8",
+     "FBiH police pay law čl. 6 st. 3–4, 7 st. 3, 33 st. 1–2"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "note": "Computed amounts against each other: a percentage times years of service with a ceiling, a share of the average salary against a share of the federal salary. No tool takes them. Read by hand; the collisions are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK pay law čl. 2–4, 6–11, 35",
+     "FBiH police pay law čl. 1–4, 6–11, 31–35",
+     "FBiH authorities pay law čl. 1–6, 57–63",
+     "ZDK pay law čl. 18"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Read whether one law empties a rule of another: none. Čl. 18 (a post 70 km away) can still apply beside ZPS čl. 64 st. 2 (up to 60 km from the post or the residence)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK pay law čl. 2–4, 6–11, 35",
+     "FBiH police pay law čl. 1–4, 6–11, 31–35",
+     "FBiH authorities pay law čl. 1–6, 57–63"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Floor and cap together cannot be met in some situations; recorded once, as the conflict BIH-1311. The 90 days of FBiH police pay law čl. 35 (2010) are spent."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK pay law čl. 2, 5 st. 2, 21",
+     "FBiH police pay law čl. 2, 20",
+     "FBiH authorities pay law čl. 2, 17 st. 2"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine corpus/fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "definitions.py: 25 definitions; the four terms defined in both federal laws each hold for their own act (controls). The circles are names mentioned inside the lists of čl. 2 and in 'radno mjesto' and 'policijski službenik' themselves; none changes a meaning."
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDK pay law čl. 8 st. 3",
+     "FBiH police pay law čl. 8, 31",
+     "FBiH authorities pay law čl. 1, 2, 4, 5 st. 3, 59"
+    ],
+    "related": [
+     "BIH-1011"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "The base after 90 days without agreement (BIH-1011, updated): the police pay law gives none; the authorities law has a rule for the case but does not name police officers in its scope. The finding stays a candidate with that doubt."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDK pay law čl. 7 st. 3, 36, 38",
+     "FBiH police pay law čl. 35, 39–41",
+     "FBiH authorities pay law čl. 5, 6, 59, 63, 69, 70"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "All three laws are in force together. The 0,6% applies from 1. 1. 2024; the federal police pay law has not been amended. None replaces another."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDK pay law čl. 2–4, 6–11, 35",
+     "FBiH police pay law čl. 1–4, 6–11, 31–35",
+     "FBiH authorities pay law čl. 1–6, 57–63"
+    ],
+    "evidence": [
+     "documentation/leads/mh-909-zdk-police-pay-fbih.md"
+    ],
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
