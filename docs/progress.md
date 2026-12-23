@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-906 · Certify, ZDK adult education law (MH-841 batch 3): BIH-0988 proved on a stated reading; BIH-0986, 0987, 0993 rejected with Lean theorems
 - 2026-12-23 · MH-903 · Zeničko-dobojski kanton University of Zenica law: BIH-1005 proved once (impossible duty, 30 days that ended in 2005); BIH-1001, 1002, 1003 rejected (ZVO čl. 155 and 156 st. 1, research law čl. 25 st. 4) and BIH-1004 rejected (framework law čl. 65), each with a Lean theorem
 - 2026-12-23 · MH-904 · Zeničko-dobojski kanton preschool law (12/26) against the state framework law: BIH-0980, BIH-0981, BIH-0982 proved once (0980 through the express permission of čl. 52 st. 4 as well, since čl. 42 st. 2 is worded as a minimum; 0982 on two open terms); cross-check issue filed
 - 2026-12-23 · MH-902 · Certify: Tuzlanski kanton spatial planning, the legalisation law: BIH-0944, 0945, 0946, 0947 proved (GenuineConflict); the eleven laws the consolidated text covers read in the gazette for BIH-0945 (which one wrote each cut-off: the act's meta.json)

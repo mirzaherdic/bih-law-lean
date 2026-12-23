@@ -3,7 +3,7 @@
   "title": "Secondary pupil in Zeničko-dobojski kanton who also attends adult education: may at the same time obtain a second education as a participant in adult education (Zakon o srednjoj školi čl. 88 st. 1) vs a participant in adult education may not have the status of pupil (Zakon o obrazovanju odraslih čl. 23 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-841. Addressee: the pupil and the school that runs the adult programme. The secondary school law lets a pupil at the same time obtain another education 'kao polaznik obrazovanja odraslih'; the adult education law makes the absence of a pupil's status a condition of being such a participant and fines the institution that enrols against čl. 23 (čl. 50 st. 1 tač. a). Witness: a pupil of 18 in the fourth year of a technical school in Zenica enrols in adult education for a second occupation. Doubts: (1) settlement: the secondary school law is later (9/17 against 5/14) and čl. 88 is the narrower rule, which would let it prevail; adult education law čl. 53 st. 1 gives its own rules precedence over 'sve druge propise' in adult education, though perhaps only over earlier ones (its heading speaks of the end of earlier provisions); the two orders of precedence point in opposite directions, so certification must decide it; (2) the closing words 'a da pri tom nema status učenika' may qualify only the group over 18, which the witness is in. Text: corpus/canton-zenicko-dobojski/zakon-o-srednjoj-skoli (9/17, no amendment). Text: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 with 13/18 applied in MH-744; not an official consolidated text, meta.json).",
   "found_in": "MH-841",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0987",
+    "theorem": "BihLaw.Findings.Bih0987.settled"
+  },
+  "rejected_reason": "Settled by lex posterior and lex specialis, proved in Lean (MH-906): BihLaw.Findings.Bih0987.settled (and not_genuine). The two provisions collide for every secondary pupil (collide), but the secondary school law is later (9/17, in force 15. 8. 2017, against 5/14, in force 8. 11. 2014; 13/18 did not touch čl. 23) and čl. 88 st. 1 is narrower: pupils only, outside the gymnasium and religious schools, and made for exactly this combination. Adult education law čl. 53 st. 1 ('prednost u primjeni u odnosu na sve druge propise') does not point the other way: its title is 'Prestanak primjene ranijih propisa', it takes effect 'Početkom primjene ovog Zakona' and its st. 2 deals with learners who began under the earlier regulations, so it displaces the regulations the law found, not laws the same Assembly adopts later. The secondary school law cites the adult education law (čl. 28 st. 1, 52 st. 2, 59 st. 1, 65 st. 1, 72 st. 4) and wrote čl. 88 all the same. The rejection rests on that reading: if čl. 53 st. 1 reached later laws, the orders of precedence would point in opposite directions and the conflict would be genuine (genuine_if_clause_reaches_later_laws)."
 }
