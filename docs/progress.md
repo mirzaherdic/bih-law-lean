@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1077 · Ingested and extracted the FBiH Zakon o štrajku (14/00; 16 articles, 47 norms, all 39 paragraphs linked) from the inspectorate's copy, compared with the Government's register page; no amending act in the act lists 1996–2026; leads in corpus/notes/fbih.md; candidate search filed
 - 2026-12-23 · MH-1097 · Found the gazette page of FBiH 29/25 on the Federal Ministry of Labour's site (its wording confirms the text used by MH-1092); 91/26 (list of occupational diseases) not found again, 45/19 with 92/20 not ingested as probably replaced; how to open fmrsp.gov.ba recorded
 - 2026-12-23 · MH-732 · Discovery tools read Cyrillic (scripts/cyrillic.py; triage.py, run.py), quotes still checked in the act's own letters; Tuzlanski kanton health law searched with two schedules (tk-zzz-161, tk-zzz-193): BIH-0678 found again, no new candidate; record mh-732
 - 2026-12-23 · MH-729 · Posavski kanton spatial planning, batch 2: BIH-0655 (who chooses the maker of a plan the investor finances) proved, the reach of FBiH čl. 26 settled by čl. 22 st. 5, 24 st. 4 and the methodology decree; BIH-0656 (professional exam) left a candidate with BIH-0550, narrowed to doctors and masters; cross-check filed

@@ -905,6 +905,20 @@ Built by `scripts/corpus/fbih_associations_disputes.py`. Probed on 2026-12-23.
   proclamations, decisions on single trade unions and the Lists of conciliators and arbitrators (76/21, 75/25); 2022/004, 005 not
   conclusive.
 
+## FBiH law on strike (MH-1077)
+
+`corpus/fbih/zakon-o-strajku`, built by `scripts/corpus/fbih_strike.py`. Probed on 2026-12-23.
+
+| Act | Gazette | Text used | Compared with (`--compare`) |
+|---|---|---|---|
+| Zakon o štrajku | 14/00 (24. 4. 2000) | the Federal Administration for Inspection Affairs' copy, `https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_strajku_sl_novine_fbih_br_14_00-2.pdf` (`…_14_00.pdf`: the same words) | the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2000/zakoni/14%20b%20o%20strajku.htm` (Croatian `14%20h%20o%20strajku.htm`, not used): no diacritics and paragraphs run together; 'pravo za štrajk' for 'pravo na štrajk' (čl. 5 st. 3) and that page's slips; it shows 'sindikat' where the copy used misprints 'sidnikat' (čl. 13, corrected) |
+
+- **Gazette page**: not read (subscription).
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --match ŠTRAJK`): no act amending or repealing it, only a trade
+  union's strike rules (54/01, 57/03); issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005
+  not conclusive.
+- **Brčko District** has a strike law of its own (3/06, seen only as a search result on a commercial site); not in `corpus/`, not read.
+
 ## FBiH law on the Federal Attorney's Office (MH-1066)
 
 Recipe: `scripts/corpus/attorney_appointments.py --act fbih-attorney`. Searched on 2026-12-23. The law is on the site of the Federal

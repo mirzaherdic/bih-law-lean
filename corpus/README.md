@@ -400,6 +400,7 @@ file is in exactly one place.
 | The FBiH Uputstvo o načinu vođenja matičnih knjiga (MH-972, MH-1025, MH-1055, 51/13 … 6/15) | `notes/fbih.md` |
 | The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The FBiH laws on representativeness and on labour disputes (MH-1000) | `notes/fbih.md` |
+| FBiH strike law (MH-1077) | `notes/fbih.md` |
 | The FBiH Zakon o zaštiti na radu (MH-1078) | `notes/fbih.md` |
 | The FBiH rulebooks on safety at work (MH-1087) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |

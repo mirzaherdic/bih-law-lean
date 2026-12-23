@@ -807,6 +807,29 @@ Acts: `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca`, `fbih
   (čl. 15 st. 3). 49/21 čl. 28 gives leave for conciliation only, though it names the arbitrator too. 103/21 čl. 23 lets a review be
   asked only after 30 days, with no end date.
 
+## Zakon o štrajku (MH-1077)
+
+Act: `fbih/zakon-o-strajku`
+
+- **Text.** 14/00, in force 2. 5. 2000, no amendment found. The inspectorate's copy, not a gazette page; paragraphs are not numbered and are
+  cited by position. The items "1.", "2.", … of čl. 13 and 14 are further norms on the article or paragraph, each with its fine.
+- **Conventions.** The labour addressees, with `strike organiser (organizator štrajka)`, `arbitration (arbitraža)` for the body of čl. 5 and
+  `municipal court`. 'Isključenje sa rada / iz procesa rada' is the employer's lockout. Value key: `hours_max` (the length of a
+  warning strike).
+- **Who it leaves out.** čl. 1 st. 2 leaves the strike in the Army, of members of the ministries of internal affairs and of administration
+  bodies to a special law. No act with 'štrajk' in its title other than this law and a trade union's rules (54/01, 57/03) is in the act lists.
+- **Leads, not findings.**
+  - The Zakon o državnoj službi čl. 18 and the Zakon o namještenicima čl. 5 give a right to strike 'u skladu sa zakonom', the case
+    čl. 1 st. 2 leaves to a special law. A police collective agreement that applies this law meets the same clause.
+  - čl. 6 st. 1 and 3 rest on the conciliation and arbitration of the Zakon o radu 43/99, repealed by 26/16 čl. 183; those of 26/16 (čl. 150–155)
+    were ended by 49/21 čl. 32.
+  - čl. 6 st. 2 lets conciliation last five days from the request. 49/21 gives five days only to answer a proposal (čl. 11 st. 6) and 15 days from
+    the hearing to reach an agreement (čl. 17 st. 5).
+  - The arbitration of čl. 5 (five days, chair appointed by the court) and the arbitration council of 49/21 (čl. 18, 20: 30 days, chair
+    appointed by the minister) are different bodies; they may meet where the jobs in a strike are disputed.
+  - The Zakon o zdravstvenoj zaštiti čl. 190 bans strikes in emergency care, transfusion and public health institutes; čl. 5 st. 2 counts health
+    care among the activities that agree on a minimum, and čl. 5 st. 3 forbids that agreement to restrict the right.
+
 ## Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066)
 
 Acts: `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu`
