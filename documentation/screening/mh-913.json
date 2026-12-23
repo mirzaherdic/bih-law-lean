@@ -1,0 +1,485 @@
+{
+ "issue": "MH-913",
+ "kind": "sweep",
+ "title": "FBiH decree on the unified information system of spatial planning (33/07, 84/10): within itself, against the FBiH spatial planning law and the ten cantonal laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+   "fingerprint": "6ceda19f79b86cfd5495b71770825bb0c8335e3a17fbb4caae37aac1e4648c8f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+   "fingerprint": "8d9ef59bd920cf1218c0f8f989dec7fdbc13b38f71142b92b10f3cfbbfbda071",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-prostornom-uredjenju",
+   "fingerprint": "8fca3c575a8653381afa236363401a98d814ace1fb2699b82874bfd866af2fa9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "ddbf626c521cc5fca8522c386a660b3309c21c7b47fc7124a739b30f21fb2d2d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+   "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "18d60aad270a0f954fc8e7568d91c0be4947b74f3f1ec0b91bd29cd4749a4105",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+   "fingerprint": "786b5f51dd7d4288a39cd6de0086cee376f713ecddcb1bdd9cbbcef4f834bad4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ],
+    "provisions": [
+     "decree čl. 1–22 and Prilog 1, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Every article and row of Prilog 1 read and compared with the others; the pairs weighed are in the lead file. Prilog 2 (blank forms) is not in the corpus: čl. 11 st. 2, 18 and 20 were not checked against its content.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "decree čl. 1–22 and Prilog 1, every article",
+     "FBiH law čl. 1–12, 27–34, 111–113, 115–118"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Decree against the law it implements: holders (čl. 5, 6 vs law čl. 31), content (čl. 4 vs čl. 32), reports and dates (čl. 7 vs čl. 33). The rest of the law was not read here."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "information system, records, reports and data supply: K10 čl. 18, 19, 97–99; BPK čl. 22, 50–54; HNK čl. 1, 10, 11, 70–72; ZP čl. 1, 52–56; KS čl. 29, 30, 138–141; SBK čl. 18, 95–97; TK čl. 30, 31, 51–53; USK čl. 52–54; ŽZH čl. 33, 34, 63–66, 87–90; ZDK čl. 29, 30, 52–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Decree and law against the cantonal provisions on the information system and reports. The later municipal reporting dates of HNK čl. 72 (20 January) and ZP čl. 54 (31 January) are no conflict: a report by 15 January meets both. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue.",
+    "findings": [
+     "BIH-1644"
+    ],
+    "related": [
+     "BIH-1618"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Prilog 1 gives each thematic area one entry of holders, and no second norm maps an area to another holder; triage.py lists no finite-case lead. Reading, not a tool search."
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "decree čl. 6, 7; law čl. 31, 33; information system, records, reports and data supply: K10 čl. 18, 19, 97–99; BPK čl. 22, 50–54; HNK čl. 1, 10, 11, 70–72; ZP čl. 1, 52–56; KS čl. 29, 30, 138–141; SBK čl. 18, 95–97; TK čl. 30, 31, 51–53; USK čl. 52–54; ŽZH čl. 33, 34, 63–66, 87–90; ZDK čl. 29, 30, 52–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Holders and recipients by level stand in a law, its decree and acts of other legal orders; a schedule takes one act and one legal order. No tool searched them; read by hand (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "triage.py finds no eligible group: the dates of čl. 7 and 20 and the three copies of čl. 13 are values of duties, not thresholds that sort cases. No amounts or percentages.",
+    "command": [
+     "python3 scripts/bulk/triage.py fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "decree čl. 7; law čl. 33; K10 čl. 99; BPK čl. 52; HNK čl. 72; ZP čl. 54; KS čl. 140; SBK čl. 97; TK čl. 53; USK čl. 54; ŽZH čl. 66; ZDK čl. 54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "The reporting dates are compared across acts and legal orders; a schedule takes one act. No tool searched them; read by hand (semantic)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ],
+    "provisions": [
+     "decree čl. 1–22 and Prilog 1, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Read for conditions that can never hold. The wrong reference of čl. 1 st. 3 empties no rule; whether the bodies of Prilog 1 rows 8 and 14 exist in a canton is a fact.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–12, 27–34, 111–113, 115–118",
+     "information system, records, reports and data supply: K10 čl. 18, 19, 97–99; BPK čl. 22, 50–54; HNK čl. 1, 10, 11, 70–72; ZP čl. 1, 52–56; KS čl. 29, 30, 138–141; SBK čl. 18, 95–97; TK čl. 30, 31, 51–53; USK čl. 52–54; ŽZH čl. 33, 34, 63–66, 87–90; ZDK čl. 29, 30, 52–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Only the compared provisions; no condition in them that can never hold. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ],
+    "provisions": [
+     "decree čl. 1–22 and Prilog 1, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Each duty read for a situation in which it cannot be met. Čl. 20: the date (31. 12. 2013) has passed, but the duty could be met before it. Prilog 2 (blank forms) is not in the corpus: čl. 11 st. 2, 18 and 20 were not checked against its content.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–12, 27–34, 111–113, 115–118",
+     "information system, records, reports and data supply: K10 čl. 18, 19, 97–99; BPK čl. 22, 50–54; HNK čl. 1, 10, 11, 70–72; ZP čl. 1, 52–56; KS čl. 29, 30, 138–141; SBK čl. 18, 95–97; TK čl. 30, 31, 51–53; USK čl. 52–54; ŽZH čl. 33, 34, 63–66, 87–90; ZDK čl. 29, 30, 52–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Only the compared provisions. ZP: municipal and cantonal reports due by the same day (31 January) can both be made. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "the definitions listed by definitions.py: decree 1, law 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "The run shows no circle and no term defined twice, so no question to answer. The descriptions of the system (decree čl. 3, 4; law čl. 31 st. 2, 32) were read together: what it covers and which data it holds, compatible.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "No cantonal definition was compared: the search took the information system, records and reports. The definitions of each cantonal act belong to its own earlier record."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije"
+    ],
+    "provisions": [
+     "decree čl. 1–22 and Prilog 1, every article"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Read for a case of the domain of čl. 1 with no outcome. Building land (čl. 4 tač. 15) has no row of its own in Prilog 1, but row 15 takes other data and čl. 6 with 11 st. 1 gives all data to the system holders. The decree does not say that cities report. Prilog 2 (blank forms) is not in the corpus: čl. 11 st. 2, 18 and 20 were not checked against its content.",
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "FBiH law čl. 1–12, 27–34, 111–113, 115–118",
+     "information system, records, reports and data supply: K10 čl. 18, 19, 97–99; BPK čl. 22, 50–54; HNK čl. 1, 10, 11, 70–72; ZP čl. 1, 52–56; KS čl. 29, 30, 138–141; SBK čl. 18, 95–97; TK čl. 30, 31, 51–53; USK čl. 52–54; ŽZH čl. 33, 34, 63–66, 87–90; ZDK čl. 29, 30, 52–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "Only the compared provisions. Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "decree čl. 15, 20, 22; amendment 84/10; law čl. 111–113, 115–118"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "The decree rests on law čl. 31 st. 3 and both apply together. Čl. 15 is transitional until the vector base exists; čl. 20 is a past date in the current text."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "information system, records, reports and data supply: K10 čl. 18, 19, 97–99; BPK čl. 22, 50–54; HNK čl. 1, 10, 11, 70–72; ZP čl. 1, 52–56; KS čl. 29, 30, 138–141; SBK čl. 18, 95–97; TK čl. 30, 31, 51–53; USK čl. 52–54; ŽZH čl. 33, 34, 63–66, 87–90; ZDK čl. 29, 30, 52–54"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "The compared provisions stand in the current text of each act and apply together with the decree; ŽZH čl. 87 st. 4 applies the federal bylaws until the cantonal decree is adopted (a doubt noted in BIH-1644). Of the cantonal acts only the provisions named were read here, found by a search by topic; each act was screened whole within itself by its own earlier issue."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-metodologiji-prikupljanja-i-obradi-podataka-te-jedinstvenim-obrascima-na-kojima-se-vode-evidencije",
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+     "canton-10/zakon-o-prostornom-uredjenju",
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-hercegovacko-neretvanski/zakon-o-prostornom-uredjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "evidence": [
+     "documentation/leads/mh-913-information-system-decree.md"
+    ],
+    "note": "No quota, share or composition rule in the compared provisions."
+   }
+  ]
+ }
+}

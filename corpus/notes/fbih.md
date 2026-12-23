@@ -494,7 +494,7 @@ Acts: `fbih/uredba-o-sadrzaju-i-nosiocima-jedinstvenog-informacionog-sistema-met
   (Federalno ministarstvo prostornog uređenja)`, `cantonal ministry of spatial planning (…)`, `municipal service for spatial planning
   (općinska služba)`. Passive duties whose bearer the decree does not name (čl. 12 st. 1 and 3, 13, 14) are given to both kinds of holder; the
   studies of čl. 19 st. 2 to the executive bodies of st. 3. Values: `deadline_date`, `count_backup_copies`.
-- Leads for the candidate search (read, not screened): čl. 7 repeats čl. 33 st. 1 and 4 of the Zakon o prostornom planiranju and binds
+- Leads read at ingest, screened in MH-913 (`documentation/leads/mh-913-information-system-decree.md`, BIH-1644): čl. 7 repeats čl. 33 st. 1 and 4 of the Zakon o prostornom planiranju and binds
   municipal services and cantonal ministries (compare the reporting dates and periods of the cantonal laws, and what 'sadržaj' ZDK čl. 53,
   BPK čl. 51 and SBK čl. 96 give the system); the holders of čl. 6 against čl. 31 st. 1 of the Zakon; the deadline of čl. 20 (31. 12. 2013)
   has passed; čl. 1 st. 3 cites 'član 3. stav 8.' of the Zakon, whose čl. 3 has one paragraph with items, the information system being

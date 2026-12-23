@@ -82297,5 +82297,54 @@
     "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: the investor and designer of a two-storey public building. The storeys are 3 m apart. By čl. 12 st. 2 a lift is mandatory for a difference of at least one storey inside. By čl. 13 st. 1 a vertical lifting platform is an accessibility element for any difference over 120 cm, inside too, when it is not solved by a lift; no upper limit is set. Čl. 9 lists the elements as ones that 'mogu se koristiti'. An investor who installs a platform and no lift acts within čl. 13 and against čl. 12. Čl. 14 shows the difference: the inclined platform is allowed only where the matter 'ne može' be solved by a lift, an exception for impossibility, while čl. 13 says only 'ne rješava', which leaves the choice open. Doubts: (1) čl. 13 may be read as secondary to čl. 12: where a lift is mandatory, the difference is by law solved by a lift and the platform is left the range from 120 cm to one storey and the outdoor space; then nothing collides; (2) the subject of čl. 12 st. 2 is left out and taken from st. 1 ('Lift'); (3) čl. 7 st. 2 speaks of choosing the most favourable solution, which can be read as confirming the choice.",
     "found_in": "MH-911",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1644",
+    "title": "Content, holders and methodology of the unified spatial-planning information system in Zapadnohercegovački kanton: a special decree of the cantonal Government (ŽZH Zakon o prostornom uređenju čl. 63 st. 3, čl. 87 st. 1 tač. c) vs a regulation of the FBiH Government (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 31 st. 3), adopted for all levels of planning in the Federation",
+    "kind": "competence",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 63 st. 3",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "quote": "Sadržaj, nositelji jedinstvenog informacijskog sustava, metodologija prikupljanja i obrade podataka propisuju se posebnom Uredbom Vlade Županije."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 87 st. 1 tač. c",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "quote": "Uredbu koja propisuje sadržaj, nositelje jedinstvenog informacijskog sustava, metodologiju prikupljanja i obrade podataka iz članka 63. ovog Zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24",
+        "article": "čl. 31 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm",
+        "quote": "Vlada na prijedlog Ministarstva propisuje sadržaj i nosioce informacionog sistema, metodologiju prikupljanja i obrade podataka, te jedinstvene obrasce na kojima se vodi evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije",
+        "gazette": "Službene novine Federacije BiH 33/07, 84/10",
+        "article": "čl. 1 st. 1",
+        "url": "https://fmpu.gov.ba/legislativa/uredbe/",
+        "quote": "Ovom Uredbom propisuje se sadržaj i nosioci jedinstvenog informacionog sistema (GIS - Geografski informacioni sistem), metodologija prikupljanja i obrade podataka, te jedinstveni obrasci na kojima se vodi evidencija na svim nivoima prostornog planiranja na području Federacije Bosne i Hercegovine"
+      }
+    ],
+    "explanation": "Found in MH-913 (documentation/leads/mh-913-information-system-decree.md). Kind `competence`: a candidate only, not provable in the framework. Situation: a municipal service in the canton that keeps spatial data must know whose decree fixes what it collects, who holds the system and how data are processed. The federal law gives these matters to the FBiH Government, whose decree covers all levels of planning in the Federation and names the cantonal ministries and municipal bodies as holders (čl. 6); the cantonal law gives the same matters, in almost the same words, to a special decree of the cantonal Government. Seven other cantonal laws order work under the federal rules instead (K10 čl. 97, BPK čl. 50, SBK čl. 95, TK čl. 51, USK čl. 52, ZDK čl. 52, ZP čl. 52, each st. 3), and HNK čl. 70 st. 3 lets its Government regulate only where the federal law does not provide otherwise. Doubts: (1) the cantonal decree may concern only the canton's own system (čl. 63 st. 1), beside the federal one; (2) it can repeat or supplement the federal decree; (3) under čl. 87 st. 4 the federal bylaws apply until it is adopted, where not contrary to the cantonal law, and whether it has been adopted was not checked; (4) spatial planning is a shared competence and the federal law regulates planning 'na nivou Federacije'. BIH-1618 is the same shape for the methodology of planning documents.",
+    "found_in": "MH-913",
+    "found_at": "2026-12-23"
   }
 ]

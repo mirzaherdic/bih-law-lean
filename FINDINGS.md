@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **742** · Rejected: **298**
+Certified: **352** (cross-checked: **352**) · Candidates: **743** · Rejected: **298**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -18838,6 +18838,21 @@ Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is aff
   > Vertikalno podizna platforma se koristi kao uvjet pristupačnosti za potrebe savladavanja visinske razlike veće od 120 cm u unutrašnjem ili vanjskom prostoru, kada se isto ne rješava pristupačnim liftom ili drugim uvjetima pristupačnosti propisanim ovom Uredbom.
 - **Federation of BiH**, Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima, čl. 14 st. 1 (Službene novine Federacije BiH 48/09, 99/14) [source](https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf)
   > Koso podizna sklopiva platforma koristi se kao uvjet pristupačnosti za potrebe savladavanja visinske razlike veće od 120 cm u unutrašnjem ili vanjskom prostoru, kada se isto ne može riješiti liftom ili drugim uvjetom pristupačnosti propisanim ovom Uredbom.
+
+### BIH-1644 · Content, holders and methodology of the unified spatial-planning information system in Zapadnohercegovački kanton: a special decree of the cantonal Government (ŽZH Zakon o prostornom uređenju čl. 63 st. 3, čl. 87 st. 1 tač. c) vs a regulation of the FBiH Government (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 31 st. 3), adopted for all levels of planning in the Federation
+
+Severity: low · Kind: competence · Scope: cross jurisdiction
+
+Found in MH-913 (documentation/leads/mh-913-information-system-decree.md). Kind `competence`: a candidate only, not provable in the framework. Situation: a municipal service in the canton that keeps spatial data must know whose decree fixes what it collects, who holds the system and how data are processed. The federal law gives these matters to the FBiH Government, whose decree covers all levels of planning in the Federation and names the cantonal ministries and municipal bodies as holders (čl. 6); the cantonal law gives the same matters, in almost the same words, to a special decree of the cantonal Government. Seven other cantonal laws order work under the federal rules instead (K10 čl. 97, BPK čl. 50, SBK čl. 95, TK čl. 51, USK čl. 52, ZDK čl. 52, ZP čl. 52, each st. 3), and HNK čl. 70 st. 3 lets its Government regulate only where the federal law does not provide otherwise. Doubts: (1) the cantonal decree may concern only the canton's own system (čl. 63 st. 1), beside the federal one; (2) it can repeat or supplement the federal decree; (3) under čl. 87 st. 4 the federal bylaws apply until it is adopted, where not contrary to the cantonal law, and whether it has been adopted was not checked; (4) spatial planning is a shared competence and the federal law regulates planning 'na nivou Federacije'. BIH-1618 is the same shape for the methodology of planning documents.
+
+- **Canton Zapadnohercegovački**, Zakon o prostornom uređenju, čl. 63 st. 3 (Narodne novine Županije Zapadnohercegovačke 7/24, 23/25) [source](https://uip-zzh.com/files/zakoni/202410/7-24a.pdf)
+  > Sadržaj, nositelji jedinstvenog informacijskog sustava, metodologija prikupljanja i obrade podataka propisuju se posebnom Uredbom Vlade Županije.
+- **Canton Zapadnohercegovački**, Zakon o prostornom uređenju, čl. 87 st. 1 tač. c (Narodne novine Županije Zapadnohercegovačke 7/24, 23/25) [source](https://uip-zzh.com/files/zakoni/202410/7-24a.pdf)
+  > Uredbu koja propisuje sadržaj, nositelje jedinstvenog informacijskog sustava, metodologiju prikupljanja i obrade podataka iz članka 63. ovog Zakona.
+- **Federation of BiH**, Zakon o prostornom planiranju i korištenju zemljišta na nivou Federacije Bosne i Hercegovine, čl. 31 st. 3 (Službene novine Federacije BiH 2/06, 72/07, 32/08, 4/10, 13/10, 45/10, 85/21, 92/21, 72/24) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/5bos.htm)
+  > Vlada na prijedlog Ministarstva propisuje sadržaj i nosioce informacionog sistema, metodologiju prikupljanja i obrade podataka, te jedinstvene obrasce na kojima se vodi evidencija.
+- **Federation of BiH**, Uredba o sadržaju i nosiocima jedinstvenog informacionog sistema, metodologiji prikupljanja i obradi podataka, te jedinstvenim obrascima na kojima se vode evidencije, čl. 1 st. 1 (Službene novine Federacije BiH 33/07, 84/10) [source](https://fmpu.gov.ba/legislativa/uredbe/)
+  > Ovom Uredbom propisuje se sadržaj i nosioci jedinstvenog informacionog sistema (GIS - Geografski informacioni sistem), metodologija prikupljanja i obrade podataka, te jedinstveni obrasci na kojima se vodi evidencija na svim nivoima prostornog planiranja na području Federacije Bosne i Hercegovine
 
 ## Rejected candidates
 
