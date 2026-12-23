@@ -364,7 +364,7 @@ def merge(repo: Repo, ref: str) -> int:
     if changed:
         repo.git("add", "-A", "--", *changed)
     repo.git("commit", "--no-edit", "-q")
-    print(f"merged {ref}; verify with python3 scripts/check_all.py before pushing")
+    print(f"merged {ref}; verify with python3 scripts/check_all.py --changed, then push through the preflight")
     return 0
 
 

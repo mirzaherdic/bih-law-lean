@@ -1,0 +1,40 @@
+name: Nightly clean build
+# The whole validation on main from scratch, without the build cache ci.yml reuses (MH-1154): a safety net for a result
+# that only an old cache made pass. A failure opens a GitHub issue (label nightly-build), or comments on the open one.
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+jobs:
+  clean-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Full validation from scratch
+        run: python3 scripts/check_all.py
+      - name: Report a failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          text="The nightly clean build of \`$GITHUB_SHA\` failed: $RUN"
+          n=$(gh issue list --label nightly-build --state open --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body "$text"
+          else
+            gh label create nightly-build --color b60205 --description "The nightly clean build failed (MH-1154)" || true
+            gh issue create --label nightly-build --title "Nightly clean build failed" --body "$text"
+          fi

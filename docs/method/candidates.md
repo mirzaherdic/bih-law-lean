@@ -21,7 +21,7 @@ do it), never "no defect" for what was not searched. Reread each tool hit agains
 
 MH-509, MH-525 and any issue that takes its acts from `documentation/ledger/outstanding.jsonl`. Use a batch
 (`documentation/bulk/README.md`): write or reuse `documentation/bulk/<id>/batch.json`, run
-`python3 scripts/bulk/batch.py run documentation/bulk/<id>` (after `lake build`), write schedules for the eligible
+`python3 scripts/bulk/batch.py run documentation/bulk/<id>` (after `lake build BihLaw.Discovery.Core`), write schedules for the eligible
 groups of its `REPORT.md` and run it again (only new schedules go to Lean), reread every lead of `candidates.json`
 into a `REVIEW.md`, then do the techniques without a tool by reading and write the record (`batch.py record` prints a
 draft). The batch writes no finding; never one issue per act.

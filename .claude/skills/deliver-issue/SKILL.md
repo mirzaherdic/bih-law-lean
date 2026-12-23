@@ -59,22 +59,22 @@ the import and source indexes), and commit what changed with your work; never ed
 python3 scripts/check_all.py --regenerate
 ```
 
-Then verify, and fix until all pass:
+Then build the Lean modules you changed, and fix until they pass:
 
 ```bash
-python3 scripts/check_all.py
+python3 scripts/check_all.py --changed
 ```
 
-This is the whole of CI (`.github/workflows/ci.yml` runs the same list, `python3 scripts/check_all.py --list`), cheapest
-stages first: JSON, then the other fast checks, the tooling tests, and `lake build` (through `$BIH_BURST_ROOT/bin/lake`
-when set) with the proof audit. It only reads: a stale generated file fails. One line per passing step, the whole output
-of a failing one; a failed stage stops the later ones.
+It builds each module changed since `origin/main` with what it imports, and nothing else. Without a changed module it does nothing.
 
-- **Full validation** (the command above) is required in every issue before its first push, and again after any later
-  change under `BihLaw/`, `vendor/`, `scripts/`, `findings/` or `corpus/`, or to the Lean toolchain or lakefile, also one
-  that came in by merging `main` with conflicts.
+- **Never run the full validation or a full build here** (`python3 scripts/check_all.py` without an option, `--stage lean`,
+  `--stage tests`, `lake build` without a module name): the host's CPU is shared by all sessions. GitHub Actions runs all of
+  it on every PR (`.github/workflows/ci.yml`), and the merge queue merges only a commit on which it passed. To build one
+  module while working: `lake build BihLaw.Findings.Bih0123`.
 - **Preflight** (`--preflight`, the fast stages without Lean) runs before **every** push, as part of the push command
-  (step 5). While working, use it for quick feedback.
+  (step 5). It only reads: a stale generated file fails.
+- **Tooling issues** also run the test suites of the scripts they changed (`python3 -m unittest discover -s scripts/<folder>`).
+- When CI fails, read the failed step (`gh run view <run> --log-failed`), fix it, repeat this step and push again.
 
 `scripts/screening/check.py` checks the records are complete and their evidence exists; it does not search
 again, so a green check never stands in for running the tools.

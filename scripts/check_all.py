@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""The repository's validation: one list of steps (`STEPS`), run by delivery sessions and by GitHub Actions (MH-954).
+"""The repository's validation: one list of steps (`STEPS`). GitHub Actions runs all of it on every PR; delivery sessions
+run the fast stages and build only the Lean modules they changed (MH-954, MH-1154).
 
   python3 scripts/check_all.py --regenerate   rewrite the generated files (scripts/integrate.py; refused in CI)
   python3 scripts/check_all.py --preflight    the fast stages, no Lean build: before every push, and first in CI
-  python3 scripts/check_all.py                every stage: the whole of CI
+  python3 scripts/check_all.py --changed      build only the Lean modules changed since origin/main: sessions, before pushing
+  python3 scripts/check_all.py                every stage: the whole of CI (not on the runner host: CI runs it)
   python3 scripts/check_all.py --stage tests  one stage (json, fast, tests, lean); CI runs `tests` and `lean` so
   python3 scripts/check_all.py --no-build     every stage, when `lake build` has just passed
   python3 scripts/check_all.py --list         print the steps
@@ -22,6 +24,7 @@ from PATH (~/.elan/bin added). Logs go to $TMPDIR/check_all/. Exit status: 0 whe
 """
 import argparse
 import os
+import re
 import shlex
 import subprocess
 import sys
@@ -108,6 +111,58 @@ STEPS = [
     Step("discovery tests", "lean", tests("discovery"), "discovery; tampered answers must not compile"),
 ]
 
+# Source folders of the Lean libraries in lakefile.lean, longest first: a path below one is a module of that library.
+LEAN_ROOTS = (("vendor/lexifina/", "Logic"), ("vendor/", "LexifinaCompat"), ("", "BihLaw"))
+
+
+def lean_module(path: str) -> str | None:
+    """The module a repository path is, or None (test fixtures, lakefile.lean)."""
+    for folder, lib in LEAN_ROOTS:
+        rest = path[len(folder):]
+        if path.startswith(folder) and rest.endswith(".lean") and rest[:-5].split("/")[0] == lib:
+            return rest[:-5].replace("/", ".")
+    return None
+
+
+def only_imports(text: str) -> bool:
+    """An index module (BihLaw/Findings.lean): building it would build everything it imports."""
+    code = re.sub(r"--.*", "", re.sub(r"/-.*?-/", "", text, flags=re.S))
+    lines = [line for line in code.splitlines() if line.strip()]
+    return bool(lines) and all(line.startswith("import ") for line in lines)
+
+
+def changed_modules(root: Path = ROOT, base: str = "origin/main") -> tuple[list[str], list[str]]:
+    """Lean modules changed since the branch left `base`, committed or not: (to build, index modules left to CI)."""
+    def git(*args: str) -> str:
+        return subprocess.run(["git", "-c", "core.quotePath=false", *args], cwd=root, check=True,
+                              capture_output=True, text=True).stdout
+    fork = git("merge-base", "HEAD", base).strip()
+    paths = set(git("diff", "--name-only", "--diff-filter=d", fork).splitlines())
+    paths |= set(git("ls-files", "--others", "--exclude-standard").splitlines())
+    build, index = [], []
+    for path in sorted(paths):
+        if module := lean_module(path):
+            (index if only_imports((root / path).read_text(encoding="utf8")) else build).append(module)
+    return build, index
+
+
+def verify_changed(logs: Path) -> int:
+    try:
+        build, index = changed_modules()
+    except subprocess.CalledProcessError as e:
+        print(f"cannot tell which modules changed: {e.stderr.strip()}")
+        return 1
+    if index:
+        print(f"left to CI (index modules, they import everything): {', '.join(index)}")
+    if not build:
+        print("no Lean module to build; CI runs the full build")
+        return 0
+    res, out = execute("changed modules", "lake build " + " ".join(map(shlex.quote, build)), False, logs)
+    report(res, f"lake build ({len(build)} changed modules)", out, logs)
+    print("CI builds the rest, with every module that imports these" if res.code == 0 else "1 failed: changed modules")
+    return 1 if res.code else 0
+
+
 # What `--regenerate` runs: no search and no Lean (a new or changed discovery schedule needs `scripts/discovery/run.py
 # --search` first, a bulk batch its `batch.py run`). The list, with each generator's inputs, is in scripts/integrate.py.
 REGENERATE = [(g.name, g.write) for g in integrate.GENERATORS]
@@ -119,8 +174,8 @@ def in_actions() -> bool:
 
 def shell_command(cmd: str) -> str:
     burst = os.environ.get("BIH_BURST_ROOT")
-    if cmd == "lake build" and burst and Path(burst, "bin/lake").exists():
-        return shlex.quote(str(Path(burst, "bin/lake"))) + " build"
+    if cmd.startswith("lake build") and burst and Path(burst, "bin/lake").exists():
+        return shlex.quote(str(Path(burst, "bin/lake"))) + cmd[len("lake"):]
     return cmd
 
 
@@ -235,6 +290,7 @@ def main(argv=None) -> int:
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--regenerate", action="store_true", help="rewrite the generated files, verify nothing")
     mode.add_argument("--preflight", action="store_true", help="only the fast stages (no Lean build)")
+    mode.add_argument("--changed", action="store_true", help="build only the Lean modules changed since origin/main")
     mode.add_argument("--stage", choices=STAGES, help="only this stage")
     mode.add_argument("--list", action="store_true", help="print the steps")
     mode.add_argument("--ci", action="store_true", help="every stage (the default; kept for older instructions)")
@@ -251,6 +307,8 @@ def main(argv=None) -> int:
         return regenerate()
     if args.preflight:
         return verify(PREFLIGHT, logs, title="Preflight")
+    if args.changed:
+        return verify_changed(logs)
     if args.stage:
         return verify((args.stage,), logs, not args.no_build, f"Stage {args.stage}")
     return verify(STAGES, logs, not args.no_build, "Full validation")

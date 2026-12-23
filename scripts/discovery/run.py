@@ -3,7 +3,7 @@
 
     python3 scripts/discovery/run.py --check     # validate evidence, regenerate the Lean modules and
                                                  # the reports from the stored answers, fail on a diff
-    python3 scripts/discovery/run.py --search    # also ask Lean for the answers again (needs `lake build`)
+    python3 scripts/discovery/run.py --search    # also ask Lean for the answers again (needs `lake build BihLaw.Discovery.Core`)
     python3 scripts/discovery/run.py --search --time   # and measure the search and each module
     python3 scripts/discovery/run.py --search --only zjn-87 --resume   # MH-508: search a selection, skipping
                                                  # schedules whose input key (answer-inputs.json) is unchanged
@@ -2118,7 +2118,7 @@ def orphans(files: dict[Path, str]) -> list[Path]:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--search", action="store_true", help="ask Lean for the answers again (needs lake build)")
+    ap.add_argument("--search", action="store_true", help="ask Lean for the answers again (needs lake build BihLaw.Discovery.Core)")
     ap.add_argument("--time", action="store_true", help="with --search: measure the probes and the modules")
     ap.add_argument("--check", action="store_true", help="fail if a generated file differs from the stored one")
     ap.add_argument("--only", nargs="+", metavar="ID", help="with --search: search only these schedules (MH-508)")

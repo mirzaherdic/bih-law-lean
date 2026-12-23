@@ -1,7 +1,9 @@
 # Validation: one list for sessions and CI (MH-954)
 
 `scripts/check_all.py` holds the only list of checks (`STEPS`; print it with `--list`). GitHub Actions
-(`.github/workflows/ci.yml`) and the deliver skill both run it. Add or change a check there.
+(`.github/workflows/ci.yml`) runs all of it on every PR. Delivery sessions run the fast stages and build only the Lean
+modules they changed (MH-1154): the full build and the slow tests ran twice, once on the runner host at its CPU limit.
+Nothing merges without the whole of CI (`documentation/merge-queue.md`). Add or change a check there.
 
 | Command | What it does | When |
 |---|---|---|
@@ -10,7 +12,8 @@
 | `python3 scripts/integrate.py --merge origin/main` | merges, rebuilds the generated files, commits the merge | when the branch is behind or conflicts with main |
 | `python3 scripts/check_all.py --preflight` | stages `json` and `fast`, no Lean | before every push (part of the push command), first in CI |
 | `python3 scripts/merge_queue.py land <PR>` | merges the PR as the exact commit CI passed (`documentation/merge-queue.md`) | when the PR is open |
-| `python3 scripts/check_all.py` | all stages: the whole of CI | before an issue's first push, and after later changes the deliver skill lists |
+| `python3 scripts/check_all.py --changed` | builds the Lean modules changed since `origin/main`; index modules are left to CI | in every issue, before pushing |
+| `python3 scripts/check_all.py` | all stages: the whole of CI | nightly on GitHub from scratch (`.github/workflows/nightly.yml`); not on the runner host |
 | `python3 scripts/check_all.py --stage tests` (or `lean`) | one stage | CI, or repeating one stage |
 
 | Stage | Holds |

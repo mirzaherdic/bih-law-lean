@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1154 · Full Lean build and slow tests moved from delivery sessions to GitHub Actions: sessions build only the modules they changed (scripts/check_all.py --changed) and run the preflight; CI still runs everything on every PR; new nightly clean build without cache (.github/workflows/nightly.yml)
 - 2026-12-23 · MH-820 · Kanton Sarajevo spatial planning, certify batch 1: BIH-0847 and BIH-0848 (one urban planning consent, two competent bodies, čl. 48; open term 'od značaja za Kanton') and BIH-0849 (shortened amendment of a detailed plan vs FBiH čl. 23 st. 5; twin of BIH-0722, BIH-0768) proved as GenuineConflict; cross-check issue filed
 - 2026-12-23 · MH-817 · Proved BIH-0838, 0839, 0840, 0841 (Kanton Sarajevo higher education against the framework law: ECTS of the third cycle and semester, integrated studies, police entry, senate); cross-check filed
 - 2026-12-23 · MH-816 · Kanton Sarajevo higher education (MH-221 batch 5): BIH-0834, BIH-0835, BIH-0836, BIH-0837 proved (GenuineConflict) against the framework law; cross-check filed

@@ -245,7 +245,7 @@ class Batch:
         if chosen and search:
             if not any((self.root / ".lake/build/lib" / sub / "BihLaw/Discovery/Core.olean").exists()
                        for sub in ("", "lean")):
-                raise SystemExit("discovery needs the built library: run lake build first")
+                raise SystemExit("discovery needs its Lean library: run lake build BihLaw.Discovery.Core first")
             cmd = [sys.executable, str(self.root / "scripts/discovery/run.py"), "--search",
                    *(["--resume"] if resume else []), "--only", *sorted(keys)]
             proc = subprocess.run(cmd, cwd=self.root, capture_output=True, text=True)

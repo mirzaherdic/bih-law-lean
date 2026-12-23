@@ -66,7 +66,7 @@ build logs.
   internal-affairs conventions: `wc -c`), or several modules together: the Read tool, one file per call, not `cat`.
 - `python3 scripts/show.py findings --act <act dir>` / `--status candidate`: ids and titles only;
   `show.py finding BIH-0123 BIH-0124 --fields status,lean`: several findings at once.
-- `python3 scripts/check_all.py`: all of CI, one line per passing step and the full output of a failing one
+- `python3 scripts/check_all.py --changed`: builds only the Lean modules you changed. Without an option: all of CI (GitHub runs it on every PR; not on the runner host), one line per passing step and the full output of a failing one
   (`--preflight`: the fast checks only; `--regenerate`: rewrite the generated files, `scripts/integrate.py`; its `--merge origin/main` also brings in main).
 - `python3 scripts/progress.py add MH-123 "…"`: adds the session's line to `docs/progress.md` without opening it.
 - Read a module section with `sed -n '/^## Title/,/^## /p' docs/method/<module>.md` when only it applies.

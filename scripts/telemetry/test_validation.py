@@ -1,4 +1,4 @@
-"""Delivery sessions and GitHub Actions run the same checks, cheap ones first (MH-954).
+"""GitHub Actions runs every check, cheap ones first; delivery sessions a part of them (MH-954, MH-1154).
 
   python3 -m unittest discover -s scripts/telemetry
 
@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -23,6 +24,7 @@ import check_json  # noqa: E402
 
 CI = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf8")
 SKILL = (ROOT / ".claude/skills/deliver-issue/SKILL.md").read_text(encoding="utf8")
+NIGHTLY = (ROOT / ".github/workflows/nightly.yml").read_text(encoding="utf8")
 CREATE_PR = (ROOT / ".claude/skills/create-pr/SKILL.md").read_text(encoding="utf8")
 
 # Every check command of .github/workflows/ci.yml before MH-954 (bb9cec5f).
@@ -110,10 +112,56 @@ class Workflow(unittest.TestCase):
         self.assertIn("run: git diff --exit-code", CI)
 
 
+    def test_the_nightly_build_runs_everything_without_a_cache(self):
+        self.assertIn("run: python3 scripts/check_all.py\n", NIGHTLY)
+        for word in ("actions/cache", "continue-on-error", "--no-build", "self-hosted"):
+            self.assertNotIn(word, NIGHTLY)
+
+
+class Changed(unittest.TestCase):
+    def test_paths_to_modules(self):
+        for path, module in (("BihLaw/Findings/Bih0001.lean", "BihLaw.Findings.Bih0001"), ("BihLaw.lean", "BihLaw"),
+                             ("vendor/lexifina/Logic/A.lean", "Logic.A"), ("vendor/LexifinaCompat.lean", "LexifinaCompat"),
+                             ("scripts/audit/fixtures/Bad.lean", None), ("lakefile.lean", None), ("BihLaw/x.md", None)):
+            self.assertEqual(check_all.lean_module(path), module, path)
+
+    def test_changed_modules_committed_or_not_without_index_and_deleted_ones(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+
+            def git(*args):
+                subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *args], cwd=root, check=True,
+                               capture_output=True)
+
+            def write(name, text):
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_text(text, encoding="utf8")
+
+            git("init", "-q", "-b", "main")
+            for name in ("Same", "Gone", "Edited"):
+                write(f"BihLaw/{name}.lean", "def a := 1\n")
+            write("BihLaw/Findings.lean", "import BihLaw.Same\n")
+            git("add", "-A")
+            git("commit", "-qm", "base")
+            git("checkout", "-qb", "work")
+            write("BihLaw/New.lean", "import BihLaw.Same\ntheorem t : True := trivial\n")
+            write("BihLaw/Findings.lean", "/-! Index.\nTwo lines. -/\nimport BihLaw.Same\nimport BihLaw.New\n")
+            git("rm", "-q", "BihLaw/Gone.lean")
+            git("add", "-A")
+            git("commit", "-qm", "work")
+            write("BihLaw/Edited.lean", "def a := 2\n")
+            write("BihLaw/Untracked.lean", "def b := 2\n")
+            self.assertEqual(check_all.changed_modules(root, "main"),
+                             (["BihLaw.Edited", "BihLaw.New", "BihLaw.Untracked"], ["BihLaw.Findings"]))
+            with self.assertRaises(subprocess.CalledProcessError):   # never "nothing changed" without a base
+                check_all.changed_modules(root, "origin/main")
+
+
 class Skills(unittest.TestCase):
-    def test_sessions_regenerate_validate_in_full_and_push_through_the_preflight(self):
+    def test_sessions_regenerate_build_what_they_changed_and_push_through_the_preflight(self):
         self.assertIn("python3 scripts/check_all.py --regenerate\n", SKILL)
-        self.assertIn("python3 scripts/check_all.py\n", SKILL)
+        self.assertIn("python3 scripts/check_all.py --changed\n", SKILL)
+        self.assertNotIn("python3 scripts/check_all.py\n", SKILL)   # the full validation is CI's (MH-1154)
         push = "python3 scripts/check_all.py --preflight && git push"
         self.assertIn(push, SKILL)
         self.assertIn(push, CREATE_PR)
