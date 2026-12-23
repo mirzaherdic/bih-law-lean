@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1081 · Ingested and extracted the FBiH Zakon o dugu, zaduživanju i garancijama (45/25, 94 articles, 484 norms), compared word by word with the gazette pages the Ministry of Finance posts; notes on what the budget law čl. 43, 67–70 takes from it; filed its candidate search and its bylaws
 - 2026-12-23 · MH-1093 · Added Prilozi 1–3 of the FBiH rulebook on protective equipment (42/25) and the two safety examination programmes of 83/21 as replaced by 78/23, transcribed from the Ministry's gazette scans: 5 entries, 94 norms; fmrsp.gov.ba answers once its missing intermediate certificate is supplied
 - 2026-12-23 · MH-764 · Bosansko-podrinjski kanton Goražde education laws (primary, secondary, higher; Cyrillic): 12 threshold and finite-case schedules searched, closing the tool searches MH-185 deferred; one conflict found again (BIH-0732), no new candidate; run.py reads exact counts and bands printed with a dash
 - 2026-12-23 · MH-735 · Certify Tuzlanski kanton education, batch 3: BIH-0668 (arts university) and BIH-0669 (full-time status after two failed renewals) proved on stated readings of the framework law; BIH-0666 rejected (lex specialis), BIH-0670 rejected (16/22 čl. 22 st. 3, read in the gazette and recorded in the notes); cross-check filed

@@ -122,6 +122,7 @@ Every section of the source records in this directory and the files that hold it
 | FBiH budget law (MH-1068) | `fbih` |
 | FBiH law on strike (MH-1077) | `fbih` |
 | FBiH law on safety at work (MH-1078) | `fbih` |
+| FBiH debt law (MH-1081) | `fbih` |
 | FBiH rulebooks under the law on safety at work (MH-1087) | `fbih` |
 | FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092) | `fbih` |
 | FBiH rulebooks on safety at work: annexes and examination programmes (MH-1093) | `fbih` |

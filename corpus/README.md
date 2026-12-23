@@ -294,6 +294,7 @@ file is in exactly one place.
 | Rulebooks on safety at work (MH-1087) | `conventions/labour.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for t… | `conventions/tax.md` |
 | Budget law (MH-1068) | `conventions/public-finance.md` |
+| Debt law (MH-1081) | `conventions/public-finance.md` |
 | Public procurement and concession laws (MH-112) use these addressees w… | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) use the procurement addressees and… | `conventions/public-procurement.md` |
 | Banking and AML laws (MH-119) use these addressees where they fit: `ba… | `conventions/banking.md` |
@@ -395,6 +396,7 @@ file is in exactly one place.
 | The FBiH Zakon o plaćama i naknadama u organima vlasti (MH-864)… | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama policijskih službenika (MH-896)… | `notes/fbih.md` |
 | FBiH budget law (MH-1068) | `notes/fbih.md` |
+| FBiH debt law (MH-1081) | `notes/fbih.md` |
 | FBiH Zakon o policijskim službenicima (MH-977) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |

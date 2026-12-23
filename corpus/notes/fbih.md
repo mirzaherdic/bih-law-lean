@@ -754,6 +754,30 @@ Acts: `fbih/zakon-o-prekrsajima`
 - čl. 3 st. 3, 18, 33 and 104 cite the criminal codes, the state traffic law and the enforcement law by gazettes to 2013; later amendments of
   those acts were not read here.
 
+## Zakon o dugu, zaduživanju i garancijama u Federaciji BiH (MH-1081)
+
+Acts: `fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine`
+
+- **Text.** 45/25, no amendment found; in force on the eighth day after 18. 6. 2025. It ended the law of the same title 86/07, 24/09, 44/10, 30/16 (čl. 93);
+  procedures under way continue under the new law (čl. 90 st. 3).
+- **Reach.** It binds cantons, cities and municipalities: directly where it names them (čl. 8–20, 23, 26, 33, 39–41, 64–68, 71, 75, 76, 80, 81) and 'na odgovarajući
+  način' for the rest (čl. 5, 13, 21, 28, 30, 34, 37, 38, 49, 54, 58, 62, 63). It prevails over health care laws for the borrowing ban (čl. 14 st. 3) and
+  its čl. 32 and 33 over the law on the belonging of public revenues (čl. 34 st. 1).
+- **Extra-budgetary terms.** 'Vanbudžetski fond' (čl. 2 item 42, may not borrow, čl. 14) and 'vanbudžetski korisnik' (item 43, may borrow with consent, čl. 13, 15–17)
+  are different persons.
+- **What the budget law** (Zakon o budžetima u Federaciji BiH, 102/13 … 6/26, MH-1068) **takes from it.** Its čl. 43 st. 3 sends the procedures of borrowing and
+  approval here (čl. 11, 15–22, 25, 26). Its čl. 67 st. 1 and 2 send purposes, manner, conditions and extent here (čl. 8, 9, 12, 13, 18, 23, 41, 73–80); st. 3 to 5 repeat
+  čl. 3 and 5. Its čl. 68 repeats čl. 12 st. 1 and čl. 13 st. 2 and 3. Its čl. 69 takes the purposes of short-term debt from here (čl. 9 st. 2, čl. 18 st. 1 a) and repeats
+  the 15 % limit and the repayment within the year of čl. 10. Its čl. 70 repeats the Ministry's competence of čl. 81 st. 1 and adds a right to ask creditors for data
+  that this law does not have. The reference by title reads as this law since 6/26 is later than 45/25; čl. 43 st. 3 is older and named the earlier law of the same title.
+- **Leads, not findings.** Consent to borrowing by a city's extra-budgetary users is the council's in čl. 17 st. 1 and the mayor's in čl. 15 st. 4 c) and čl. 81 st. 3; čl. 17
+  st. 1 b) asks it for every public enterprise of a city, čl. 81 st. 3 only for those with losses in two years. The Federation's external borrowing is decided by the
+  Parliament (čl. 25 st. 7), a bond issue abroad by the Government (st. 10). čl. 2 items 13 and 24 leave out debt repaid in exactly one year. čl. 77 frees borrowing allocated
+  to a canton too, but names čl. 73 and 76, not čl. 75, and čl. 73 st. 3, a deadline and no limit. čl. 89 st. 13 fines public enterprises for data 'u skladu sa propisom iz
+  člana 70', while čl. 70 covers the data of čl. 65 and 66, not of čl. 68; it also names only a ministry, though a city's enterprise reports to the city service
+  (čl. 68 st. 3). čl. 89 st. 5 fines acting against čl. 31 st. 4, which only lets the Ministry approve a rescheduling. čl. 75 st. 1 and 76 st. 1 set
+  an upper limit, st. 5 of each lets debt grow past it with the Parliament's approval. Wrong references of čl. 26 st. 6, 39 st. 3 and 53 st. 2: `meta.json`.
+
 ## Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068)
 
 Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`
@@ -770,7 +794,7 @@ Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`
   item 10 fines the missing 'konsolidovani' periodic report of čl. 92, a word 91/15 took out of čl. 92. čl. 35 st. 2 now gives the decision on temporary
   financing to the Government (7/25). čl. 53 st. 3 and 4, čl. 57 st. 1, čl. 58 st. 4 and čl. 103 item 3 speak of the operative budget, čl. 2 item 38 defines only the operative plan.
   čl. 60 st. 1 lets the Government use the reserve whenever it so decides (6/26), beside the closed purposes before it. čl. 67 st. 2 and čl. 68
-  (6/26) refer to the debt law 45/25, not yet in the corpus (MH-1081); so does čl. 43 st. 3.
+  (6/26) refer to the debt law 45/25 (MH-1081, its own section above); so does čl. 43 st. 3.
 
 ## Zakon o udruženjima i fondacijama (MH-996)
 

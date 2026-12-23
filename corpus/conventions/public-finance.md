@@ -15,3 +15,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   item; penal items are `prohibition` norms with `fine_min_km` / `fine_max_km`. Value keys besides these: `deadline_date` ('31 October', of the
   current year), `deadline_days_before`, `duration_days_max`, `duration_months_max`, `years_ahead`, `interval_months`, `fiscal_year`,
   `budget_year`, `percent_max`, `damage_percent_min`, `amount_min_km_federation`, `amount_min_km_canton`.
+- Debt law (MH-1081, the FBiH Zakon o dugu, zaduživanju i garancijama u Federaciji BiH 45/25; Bosnian) uses the budget law's addressees (`Ministry of Finance (Federalno
+  ministarstvo finansija)`, `minister of finance (…)`, `Government (…)`, `Parliament (…)`, `cantonal ministry of finance (…)`, `municipal and city finance services (…)`,
+  `extra-budgetary users (…)`, `extra-budgetary funds (…)`, `cantons, cities, municipalities`) and besides them `Federation, canton, city and municipality`,
+  `city and municipality (grad i općina)`, `mayor of a city or municipality (gradonačelnik, načelnik)`, `city or municipal council (…)`, `public enterprises (javna
+  preduzeća)`, `public health institution (…)`, `applicant for a guarantee (tražilac garancije)`, `issuer of a guarantee (izdavalac garancije)`, `creditor (povjerilac)`,
+  `Guarantee Fund (Garancijski fond)`, `Ministry of Finance and Treasury of Bosnia and Herzegovina (…)`. A ban 'bez saglasnosti ne mogu' is a `prohibition` with
+  the consent in `action`. Limits are `prohibition` norms with `percent_max`, the base (BDP, average regular revenues) in `action` and `years_averaged` for an average over
+  years; the threshold from which a duty runs is `percent_gdp_from` (`percent_from` for average revenues), `percent_gdp_over` where it must be passed.
+  Other value keys: `delay_days_over`, `duration_years_over`, `duration_years_under`, `duration_years_max`, `grace_years_max`, `years_consecutive`, `times_per_year`.
+  'Na odgovarajući način primjenjuju kantoni, gradovi i općine' is an `obligation` of theirs to apply the articles named.

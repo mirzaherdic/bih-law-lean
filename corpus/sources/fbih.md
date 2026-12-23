@@ -870,6 +870,24 @@ Probed on 2026-12-23; the URLs are in each act's `meta.json`.
 - **Earlier law**: 31/06, 37/10, repealed by čl. 113; not ingested (`…/2006/zakoni/24bos.pdf`).
 - **Bylaws seen in the act lists, not ingested**: 50/07 and 44/08 (misdemeanour records), 105/14 (form of the request to open proceedings).
 
+## FBiH debt law (MH-1081)
+
+`corpus/fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_debt.py`. Probed on 2026-12-23.
+
+| Act | Gazette | Text used | Compared with (`--compare`) |
+|---|---|---|---|
+| Zakon o dugu, zaduživanju i garancijama u Federaciji BiH | 45/25 (18. 6. 2025) | the Government's register, `https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih` | the Federal Ministry of Finance's PDF, `https://fmf.gov.ba/Content/Open/102672` (page `/Content/Read/zakoni`): gazette pages with a text layer, the whole Bosnian text; no word differs but two broken at a line end |
+
+- **Page layout**: a chapter and its first section stand on one line ('POGLAVLJE II. … Odjeljak A. …'). The same path under `/hr/` answers with a page
+  without the law's text.
+- **Ministry of Finance** (`/Content/Read/zakoni`) also posts the explanation of the bill, the report on the public debate and the deputies' amendments
+  of this law (`/Content/Open/102674`–`102679`); not read.
+- **Amendment check**: act lists of Službene novine FBiH 2025 and 2026 (`gazette_toc.py --gazette fbih`, 100 and 99 issues): no amendment, no correction.
+- **Earlier law**: 86/07, 24/09, 44/10, 30/16, ended by čl. 93 from the entry into force of 45/25; not ingested.
+- **Bylaws seen in the act lists, not ingested**: the rulebooks on prior consents (74/25), records and reports on debt and guarantees (92/25),
+  reporting and publishing (97/25), the yearly review of guarantees (97/25), issuing guarantees (98/25) and collecting claims under guarantees
+  (98/25), and the Government's decision on the Guarantee Fund (3/26).
+
 ## FBiH budget law (MH-1068)
 
 `corpus/fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_budgets.py`; edits in
@@ -900,7 +918,7 @@ Probed on 2026-12-23; the URLs are in each act's `meta.json`.
   Archive was offline.
 - **Amendment check**: act lists of Službene novine FBiH 2013–2026 (`gazette_toc.py --gazette fbih`) and the Government's yearly registers: no other
   amending law, none replacing it. Issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
-- **Seen, not ingested**: the new Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, 45/25 (18. 6. 2025),
+- **Seen**: the new Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, 45/25 (18. 6. 2025; ingested in MH-1081),
   `https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih`; the earlier budget law 19/06 … 25/12, repealed.
 
 ## FBiH laws on associations and foundations and on administrative disputes (MH-996)
