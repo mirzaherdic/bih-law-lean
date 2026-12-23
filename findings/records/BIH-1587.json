@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1587",
+  "title": "What the Zapadnohercegovački kanton budget reserve may pay for in 2026: any case the Government decides (ŽZH budget law čl. 58 st. 1, as replaced by 8/26) vs urgent and unforeseen expenditure that arises during the year (ŽZH 2026 budget execution law čl. 15 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 58 st. 1",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+      "quote": "Sredstva tekuće zalihe, planirana u proračunu, koriste se za nepredviđene namjene, za koje u proračunu nisu planirana sredstva ili za namjene za koje se tijekom godine pokaže da za njih nisu utvrđena dovoljna sredstva, jer ih pri planiranju proračuna nije bilo moguće predvidjeti te u drugim slučajevima kada o tome odluči Vlada."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 15 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "Iz tekuće zalihe podmiruju se hitni i nepredviđeni izdaci koji se pojave u tijeku proračunske godine."
+    }
+  ],
+  "explanation": "Found in MH-1069. The Government wants to pay from the reserve an expense that was foreseeable or is not urgent. ZP čl. 58 st. 1 allows it ('u drugim slučajevima kada o tome odluči Vlada'); ZIP čl. 15 st. 2 says the reserve covers expenses that are urgent and unforeseen. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026); the budget law's rule is the later (8/26, in force 17. 4. 2026, against 28/25, in force 23. 12. 2025), and 14/26 amended ZIP čl. 15 afterwards without touching st. 2. So a later general rule meets an earlier special one. The FBiH budget law čl. 60 st. 1 (6/26) has the wide wording too. Doubts: (1) st. 2 does not say 'only' and may merely name the usual use; (2) čl. 15 st. 1 lets the Government decide on the use of the reserve, which can be read as including other cases.",
+  "found_in": "MH-1069",
+  "found_at": "2026-12-23"
+}

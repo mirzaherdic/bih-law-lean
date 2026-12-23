@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1582",
+  "title": "Carrying unused appropriations into the next year in Zapadnohercegovački kanton: allowed for any capital project of special importance for economic development or better performance (ŽZH 2026 budget execution law čl. 58 st. 2) vs usable only until 31 January, with carry-over for special-fund projects and multi-year investments alone (ŽZH budget law čl. 56 st. 1–3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 58 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "Aproprijacije se mogu prenositi u narednu fiskalnu godinu za financiranje kapitalnih projekata iz posebnih fondova, kao i za financiranje kapitalnih projekata od posebnog značaja za razvoj gospodarstva ili poboljšanja uspješnosti."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 56 st. 1",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "quote": "Odobrene aproprijacije za fiskalnu godinu mogu se koristiti do 31. siječnja naredne godine."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 56 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "quote": "Aproprijacije se mogu prenositi u narednu fiskalnu godinu za financiranje kapitalnih projekata iz posebnih fondova."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 56 st. 3",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-41-23.pdf",
+      "quote": "Aproprijacije se mogu prenositi u sljedeću fiskalnu godinu za financiranje višegodišnjih kapitalnih ulaganja iz usvojenih programa javnih investicija, a koji su iskazani u tabeli pregleda višegodišnjih kapitalnih ulaganja."
+    }
+  ],
+  "explanation": "Found in MH-1069. A budget user has an unspent 2026 appropriation for a capital project of special importance for economic development that is neither financed from a special fund nor a multi-year capital investment (it costs less than 500.000 KM or lasts under three years, ZP čl. 2 lll). ZIP čl. 58 st. 2 allows the carry-over into 2027. Under ZP čl. 56 the appropriation can be used only until 31 January 2027, and the two exceptions of st. 2 and 3 do not cover it. The FBiH budget law čl. 58 st. 1 to 3, applied to the cantons 'shodno' by its čl. 66, has the same two exceptions. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026), and later than čl. 56 in its present form (41/23). Doubts: (1) čl. 56 st. 1 does not say 'only'; that the listed carry-overs are the only ones is read from the limit of 31 January; (2) lex posterior specialis may settle the pair for ZIP, if čl. 102 is not read as keeping the budget law on top.",
+  "found_in": "MH-1069",
+  "found_at": "2026-12-23"
+}

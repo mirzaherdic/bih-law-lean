@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1586",
+  "title": "Fine for the responsible person of an extra-budgetary user in Zapadnohercegovački kanton that borrows without the prior consent: 5.000–20.000 KM (ŽZH budget law čl. 101 tač. d) vs 1.500–3.000 KM (FBiH debt law čl. 89 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 101 tač. d",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "quote": "Novčanom kaznom u iznosu od 5.000 KM do 20.000 KM bit će kažnjena za prekršaj odgovorna osoba proračunskog korisnika, odgovorna osoba izvanproračunskog fonda, nositelj izvršne vlasti Županije, grada ili općine, mjerodavan za proračun ili druga odgovorna osoba, ako: … postupak zaduženja provedu suprotno članku 65.- 68. ovoga Zakona;"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 65 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+      "quote": "Izvanproračunski korisnici mogu se zadužiti pod uvjetima propisanim odredbama Zakona kojim se regulira dug, zaduživanje i jamstva u Federaciji Bosne i Hercegovine, u skladu s propisima koji uređuju njihovo poslovanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 89 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Za prekršaj iz stava (1) ovog člana novčanom kaznom u iznosu od 1.500 KM do 3.000 KM kaznit će se i odgovorno lice vanbudžetskog korisnika, javnog preduzeća i pravnog lica iz stava (1) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 89 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "ako zaključi ugovor o kreditu, zajmu i finansijskom lizingu bez prethodne pisane saglasnosti Federalnog ministarstva finansija, ministarstva finansija kantona i gradskog odnosno općinskog vijeća iz člana 15., 16. i 17. Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 16 st. 1",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "U skladu sa odredbama ovog Zakona bez prethodne pisane saglasnosti ministarstva finansija kantona ne mogu se zaduživati:\na) kantonalni i vanbudžetski korisnici,"
+    }
+  ],
+  "explanation": "Found in MH-1069. The director of a company that is an extra-budgetary user of the canton signs a loan contract without the written consent of the canton's Ministry of Finance (FBiH debt law čl. 16 st. 1 a). That breaches the conditions of the debt law, to which ZP čl. 65 st. 2 (inserted by 8/26) ties such borrowing, so ZP čl. 101 d) prescribes 5.000 to 20.000 KM and the debt law čl. 89 st. 2 prescribes 1.500 to 3.000 KM. No amount lies in both ranges. Neither law sends to the other's fine. ZP čl. 102 gives the budget law priority over laws that differ, but it is a cantonal law and 45/25 is federal, special for borrowing and has its cantonal legislation aligned with it (čl. 91 st. 1). The FBiH budget law čl. 103 item 4 has the same range as the canton's for borrowing contrary to its čl. 67 to 70, and čl. 105 claims priority; that federal pair belongs to MH-1082 and MH-1090. Doubts: (1) čl. 101 names the responsible persons of budget users and of extra-budgetary funds, and an extra-budgetary user's only as 'druga odgovorna osoba'; (2) 'postupak zaduženja' can be read as the procedure of the canton, cities and municipalities only.",
+  "found_in": "MH-1069",
+  "found_at": "2026-12-23"
+}

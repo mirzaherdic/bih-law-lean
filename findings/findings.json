@@ -74686,7 +74686,7 @@
       "situation": "a budget user on 23 December 2025, when the law entered into force, that has not delivered its plan for the quarter beginning on 1 January 2026",
       "why_impossible": "the plan for the execution of the 2026 budget in its first quarter is due 15 days before 1 January 2026, on 17 December 2025; the law was adopted and published on 22 December 2025 and in force on 23 December 2025 (čl. 65), so nothing done after the duty arose meets the time limit"
     },
-    "explanation": "Found in MH-1037. The shape of BIH-1303. The law governs one fiscal year, 2026 (čl. 65), and the duty covers each of its four quarters. 28/25 is dated 22. 12. 2025 and the law was adopted that same day (meta.json of the act, MH-993), so on the day the duty arose the limit for the first quarter had passed by six days; the other three quarters can be met. The monthly plan for January (čl. 12 st. 2, by 25 December) could still be met, in two days. Čl. 12 st. 3 gives a way out for a missing monthly plan only (the Ministry sets it), not for a quarterly one. Doubts: (1) the canton's Zakon o proračunima (30/20, 41/23, 12/25, 8/26; not in the corpus, MH-1038) or the budget execution law for 2025 (not read) may already have set the same time limit, so that users were bound before 17 December; the duty would then be possible under that act; (2) the law can be read as reaching only the quarters whose limit falls after its entry into force. The effect ended with the first quarter of 2026, but a law of the same wording adopted in the last days of a year repeats it.",
+    "explanation": "Found in MH-1037. The shape of BIH-1303. The law governs one fiscal year, 2026 (čl. 65), and the duty covers each of its four quarters. 28/25 is dated 22. 12. 2025 and the law was adopted that same day (meta.json of the act, MH-993), so on the day the duty arose the limit for the first quarter had passed by six days; the other three quarters can be met. The monthly plan for January (čl. 12 st. 2, by 25 December) could still be met, in two days. Čl. 12 st. 3 gives a way out for a missing monthly plan only (the Ministry sets it), not for a quarterly one. Doubts: (1) the budget execution law for 2025 (not read) may already have set the same time limit (the canton's Zakon o proračunima does not: its čl. 51 st. 2 sends to the Ministry's instruction, MH-1069), so that users were bound before 17 December; the duty would then be possible under that act; (2) the law can be read as reaching only the quarters whose limit falls after its entry into force. The effect ended with the first quarter of 2026, but a law of the same wording adopted in the last days of a year repeats it.",
     "found_in": "MH-1037",
     "found_at": "2026-12-23"
   },
@@ -76712,6 +76712,421 @@
     ],
     "explanation": "Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Addressee: the Government of the Federation, which under the attorney law fixes the coefficients by its own decision, and whoever calculates the pay. Witness: the Government decides on 8,00 for the federal attorney; the pay law says 7,60. Priority: one legal order. The pay law of 2010 is later than čl. 41 (last amended by 61/06) and governs the attorney's pay expressly (čl. 1, 9), so lex posterior points to it; the attorney law is the special law on this office. The pay law's čl. 69 lists the laws whose pay provisions it ends (officials, civil servants, employees, court police) and does not name the attorney law, which is why the pair is recorded. Doubts: (1) lex posterior, with both laws special on the point, probably settles it: decide this first; (2) a Government decision that repeats 7,60 and 7,00 follows both.",
     "found_in": "MH-1075",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1580",
+    "title": "Public investment programme of Zapadnohercegovački kanton: the Government must send the adopted programme to the Federal Ministry of Finance by 5 October (ŽZH budget law čl. 30 st. 3), but the Ministry of Finance may deliver the proposal to it until 10 October and the Government adopts it until 25 October (čl. 30 st. 1 tač. g, h)",
+    "kind": "impossible_duty",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 30 st. 3",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Vlada dostavlja Nacrt Programa javnih investicija do 01. lipnja Federalnom ministarstvu financija, a Program javnih investicija do 05. listopada tekuće godine."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 30 st. 1 tač. g",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-41-23.pdf",
+        "quote": "do 10. listopada Ministarstvo financija dostavlja Vladi Prijedlog programa javnih investicija"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 30 st. 1 tač. h",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-41-23.pdf",
+        "quote": "do 25. listopada - Vlada donosi Program javnih investicija."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 29 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Vlada, na prijedlog Ministarstva financija, donosi Program javnih investicija Županije Zapadnohercegovačke"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a year in which the canton's Ministry of Finance delivers the proposal of the programme to the Government on 10 October, the last day čl. 30 st. 1 g allows",
+      "why_impossible": "the Government can adopt the programme only on the Ministry's proposal (čl. 29 st. 1), which reaches it on 10 October; the adopted programme was due at the Federal Ministry of Finance five days earlier"
+    },
+    "explanation": "Found in MH-1069. The Government adopts the programme only on the proposal of the canton's Ministry of Finance (čl. 29 st. 1). The calendar lets the Ministry deliver that proposal until 10 October (st. 1 g), so when it uses its time the Government cannot have an adopted programme to send by 5 October. 41/23 čl. 23 replaced the calendar of st. (1) and left st. (3) unchanged. The FBiH budget law has the same pair for the canton: čl. 30 st. 3 asks for the cantonal programme, once the cantonal government has adopted it, by 5 October; its own calendar in st. 1 (10 and 25 October) is that of the federal programme. The draft (1 June) is not part of this finding: the Ministry must deliver it by 30 May (st. 1 c), and the Government, which may adopt it until 15 June, can do so by 1 June. Doubts: (1) in a year when the Ministry delivers the proposal early the duty can be met, so the defect exists only in the situation described; (2) the calendar can be read as outer limits that must be shortened so far as st. (3) requires, which would make the Ministry's 10 October unusable.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1581",
+    "title": "Budget revision in Zapadnohercegovački kanton: the Government must propose it at least 15 days before the temporary suspension of expenditure ends (ŽZH budget law čl. 37 st. 1), but a suspension may last any time up to 45 days, so also 15 days or less (čl. 36 st. 1)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 37 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Ako se za vrijeme provođenja mjera privremene obustave izvršavanja proračuna proračun ne može uravnotežiti, Vlada mora predložiti Skupštini izmjene i dopune proračuna, najkasnije u roku od 15 dana prije isteka roka za privremenu obustavu izvršavanja proračuna."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 36 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Vlada može, na prijedlog Ministarstva financija, donijeti odluku o obustavljanju izvršavanja pojedinih rashoda i/ili izdataka u trajanju do 45 dana."
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "the Government suspends expenditure for ten days and during those days it turns out that the budget cannot be balanced",
+      "why_impossible": "the proposal is due no later than 15 days before the suspension ends, which is five days before a suspension of ten days began; no proposal made after the duty arose can meet it"
+    },
+    "explanation": "Found in MH-1069. The duty arises when, while the suspension runs, the budget cannot be balanced. Its time limit is counted back from the end of the suspension. Čl. 36 st. 1 sets only a maximum ('do 45 dana'). Where the Government suspends expenditure for ten days, the limit is five days before the suspension began, so it had passed before the duty could arise. The same happens in a suspension of 45 days when the imbalance shows only in its last 15 days. Doubts: (1) the Government chooses the length and can avoid the situation; (2) 'najkasnije u roku od 15 dana prije isteka' can be read as 'within the last 15 days before the end', as the FBiH budget law čl. 37 st. 2 words it ('u roku 15 dana prije isteka roka'), and then the duty can be met; (3) čl. 37 st. 3 lets the Government extend the suspension, but only once the revision procedure is under way.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1582",
+    "title": "Carrying unused appropriations into the next year in Zapadnohercegovački kanton: allowed for any capital project of special importance for economic development or better performance (ŽZH 2026 budget execution law čl. 58 st. 2) vs usable only until 31 January, with carry-over for special-fund projects and multi-year investments alone (ŽZH budget law čl. 56 st. 1–3)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 58 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "Aproprijacije se mogu prenositi u narednu fiskalnu godinu za financiranje kapitalnih projekata iz posebnih fondova, kao i za financiranje kapitalnih projekata od posebnog značaja za razvoj gospodarstva ili poboljšanja uspješnosti."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 56 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Odobrene aproprijacije za fiskalnu godinu mogu se koristiti do 31. siječnja naredne godine."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 56 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Aproprijacije se mogu prenositi u narednu fiskalnu godinu za financiranje kapitalnih projekata iz posebnih fondova."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 56 st. 3",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-41-23.pdf",
+        "quote": "Aproprijacije se mogu prenositi u sljedeću fiskalnu godinu za financiranje višegodišnjih kapitalnih ulaganja iz usvojenih programa javnih investicija, a koji su iskazani u tabeli pregleda višegodišnjih kapitalnih ulaganja."
+      }
+    ],
+    "explanation": "Found in MH-1069. A budget user has an unspent 2026 appropriation for a capital project of special importance for economic development that is neither financed from a special fund nor a multi-year capital investment (it costs less than 500.000 KM or lasts under three years, ZP čl. 2 lll). ZIP čl. 58 st. 2 allows the carry-over into 2027. Under ZP čl. 56 the appropriation can be used only until 31 January 2027, and the two exceptions of st. 2 and 3 do not cover it. The FBiH budget law čl. 58 st. 1 to 3, applied to the cantons 'shodno' by its čl. 66, has the same two exceptions. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026), and later than čl. 56 in its present form (41/23). Doubts: (1) čl. 56 st. 1 does not say 'only'; that the listed carry-overs are the only ones is read from the limit of 31 January; (2) lex posterior specialis may settle the pair for ZIP, if čl. 102 is not read as keeping the budget law on top.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1583",
+    "title": "Order of payments from the Zapadnohercegovački kanton budget in exceptional circumstances: the Government may set a different list of priorities, debt included (ŽZH 2026 budget execution law čl. 14 st. 3) vs debt payments always come before all other expenditure (ŽZH budget law čl. 50 st. 2; FBiH debt law čl. 30 st. 3, 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 14 st. 3",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "U izuzetnim okolnostima Vlada može operativnim planovima i odlukama o plaćanjima utvrditi drugačiju listu prioriteta."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 14 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "Proračun će se izvršavati prema sljedećim prioritetima:\na) plaćanje obveza po kreditima i dr.,"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 50 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+        "quote": "Plaćanje obveza temeljem duga prioritetna je obveza Županije, grada, općine i izvanproračunskog korisnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "article": "čl. 30 st. 3",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "quote": "Dospjele obaveze za servisiranje duga Federacije u izvršavanju budžeta imaju prioritet plaćanja u odnosu na sve druge rashode i izdatke, i mogu se izvršavati u iznosima iznad planiranih."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "article": "čl. 30 st. 4",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "quote": "Odredbe st. (1), (2) i (3) ovog člana na odgovarajući način primjenjuju kantoni, gradovi i općine."
+      }
+    ],
+    "explanation": "Found in MH-1069. The list the Government may change begins with payments on loans (ZIP čl. 14 st. 2 a). St. 3 excepts no item, so in exceptional circumstances the Government may put salaries or social payments before debt that has fallen due. ZP čl. 50 st. 2 and čl. 65 st. 4 make debt a priority obligation without exception, and ZP čl. 50 st. 3 leaves only the 'other' priorities to the execution law. The FBiH debt law gives due debt service precedence over all other expenditure in the execution of the budget and applies this to the cantons (čl. 30 st. 3, 4; also čl. 5 st. 2, 3), with a fine for the cantonal minister who does not repay in line with čl. 5 (čl. 89 st. 15). Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026), but ZP čl. 50 st. 2 was last amended later (8/26, in force 17. 4. 2026), and a clause of a cantonal law cannot set aside the federal debt law. Doubts: st. 3 can be read together with ZP čl. 50 st. 3 as reaching only the priorities after debt; the text does not say so.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1584",
+    "title": "Aid and donations that the Zapadnohercegovački kanton budget did not plan: spent by the Ministry of Finance at the user's request alone (ŽZH 2026 budget execution law čl. 26 st. 1) vs only by decisions of the Government on the user's proposal (ŽZH budget law čl. 47 st. 2; FBiH budget law čl. 49 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 26 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "U slučaju ostvarenja namjenskih donacija i transfera koji nisu planirani u Proračunu, realizaciju transfera u cjelokupnom iznosu će izvršiti Ministarstvo financija, u skladu sa utvrđenom namjenom i definiranim korisnikom od strane uplatitelja sredstava, povećanjem rashoda u Proračunu za tu namjenu, a po zahtjevu korisnika i priloženom potrebnom dokumentacijom."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 47 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-41-23.pdf",
+        "quote": "Uplaćene i / ili prenesene pomoći, donacije, vlastiti prihodi, namjenski prihodi, transferi za posebne namjene između korisnika javnih sredstava, kao i kreditna sredstva koja su doznačena na JRR mogu se izvršavati do visine uplaćenih, odnosno prenesenih sredstava, po odlukama Vlade, a na prijedlog proračunskog korisnika."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "article": "čl. 49 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "quote": "Uplaćene i/ili prenesene pomoći, donacije, vlastiti prihodi, namjenski prihodi, transferi za posebne namjene između korisnika javnih sredstava, kao i kreditna sredstva koja su doznačena na Jedinstveni račun trezora mogu se izvršavati do visine uplaćenih, odnosno prenesenih sredstava, po odlukama Vlade, a na prijedlog budžetskog korisnika."
+      }
+    ],
+    "explanation": "Found in MH-1069. A donor pays an earmarked donation for a budget user into the Single Treasury Account; the budget did not plan it. Under ZIP čl. 26 st. 1 the Ministry of Finance, once it has the user's request and documents, shall execute it in full. Under ZP čl. 47 st. 2 donations paid in are spent by decisions of the Government. Where the Government has not decided, the Ministry must pay under the first rule and may not under the second. ZIP itself separates the cases: st. 4 keeps the Government's decision for aid and donations that were planned too low, and st. 1 does not mention it for those not planned; čl. 43 st. 1 has the competent ministry direct unplanned donations. The FBiH rule applies to the cantons 'shodno' (čl. 66 of the FBiH budget law), and its čl. 105 gives it priority over other laws. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026). Doubt: st. 1 can be read as describing only who carries out the payment, with the Government's decision still needed; then both can be followed.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1585",
+    "title": "Decision on the amount of the canton's internal borrowing: the Assembly decides on the Government's proposal (ŽZH 2026 budget execution law čl. 51 st. 2) vs the cantonal government adopts the special decision that sets the amount and purpose (FBiH debt law čl. 19 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 51 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "O visini zaduživanja Županije i jamstava Županije odlučuje Skupština na prijedlog Vlade, u skladu s iznosima i namjenama utvrđenih godišnjim Proračunom i Zakonom o izvršavanju Proračuna."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "article": "čl. 19 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "quote": "U skladu sa odredbama propisa iz člana 12. st. (1), (2) i (4) Zakona Vlada Federacije, vlada kantona, gradsko odnosno općinsko vijeće donose posebnu odluku o zaduženju kojom se utvrđuje visina i svrha zaduženja, forma i uslovi zaduženja, rok dospijeća, ovlaštenja za davanje instrumenata osiguranja, te drugi relevantni elementi."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 65 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+        "quote": "Županija, grad i općina mogu se zadužiti i izdati jamstva u svrhe, na način, pod uvjetima i u opsegu propisanim odredbama Zakona kojim se regulira dug, zaduživanje i jamstva u Federaciji Bosne i Hercegovine."
+      }
+    ],
+    "explanation": "Found in MH-1069. The canton takes a domestic loan in 2026 within the 2.000.000 KM of ZIP čl. 50. Under the FBiH debt law the yearly limit in the budget and the execution law is a general authorisation (čl. 19 st. 1) and the cantonal government then adopts the decision that sets the amount of the loan. Under ZIP čl. 51 st. 2 the Assembly decides on the amount, in line with the amounts already set by the budget and the execution law, so by an act apart from them. Borrowing not made in the way the debt law prescribes is not a valid obligation (its čl. 7 st. 1), and the canton's own budget law sends the way of borrowing to the debt law (ZP čl. 65 st. 1, as replaced by 8/26). Not covered: guarantees, which the debt law leaves to the legislature (čl. 45 st. 11 with čl. 49), and external borrowing, which the Assembly decides (čl. 26 st. 3). Doubts: (1) the Assembly's decision can be read as the approval of the yearly amount only, with the Government's decision on each loan after it; (2) ZIP čl. 51 st. 1 itself refers to the conditions of 45/25; (3) ZIP čl. 63 st. 1 claims priority, but a cantonal law cannot displace the federal one it refers to.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1586",
+    "title": "Fine for the responsible person of an extra-budgetary user in Zapadnohercegovački kanton that borrows without the prior consent: 5.000–20.000 KM (ŽZH budget law čl. 101 tač. d) vs 1.500–3.000 KM (FBiH debt law čl. 89 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 101 tač. d",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Novčanom kaznom u iznosu od 5.000 KM do 20.000 KM bit će kažnjena za prekršaj odgovorna osoba proračunskog korisnika, odgovorna osoba izvanproračunskog fonda, nositelj izvršne vlasti Županije, grada ili općine, mjerodavan za proračun ili druga odgovorna osoba, ako: … postupak zaduženja provedu suprotno članku 65.- 68. ovoga Zakona;"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 65 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+        "quote": "Izvanproračunski korisnici mogu se zadužiti pod uvjetima propisanim odredbama Zakona kojim se regulira dug, zaduživanje i jamstva u Federaciji Bosne i Hercegovine, u skladu s propisima koji uređuju njihovo poslovanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "article": "čl. 89 st. 2",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "quote": "Za prekršaj iz stava (1) ovog člana novčanom kaznom u iznosu od 1.500 KM do 3.000 KM kaznit će se i odgovorno lice vanbudžetskog korisnika, javnog preduzeća i pravnog lica iz stava (1) ovog člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "article": "čl. 89 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "quote": "ako zaključi ugovor o kreditu, zajmu i finansijskom lizingu bez prethodne pisane saglasnosti Federalnog ministarstva finansija, ministarstva finansija kantona i gradskog odnosno općinskog vijeća iz člana 15., 16. i 17. Zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/25",
+        "article": "čl. 16 st. 1",
+        "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+        "quote": "U skladu sa odredbama ovog Zakona bez prethodne pisane saglasnosti ministarstva finansija kantona ne mogu se zaduživati:\na) kantonalni i vanbudžetski korisnici,"
+      }
+    ],
+    "explanation": "Found in MH-1069. The director of a company that is an extra-budgetary user of the canton signs a loan contract without the written consent of the canton's Ministry of Finance (FBiH debt law čl. 16 st. 1 a). That breaches the conditions of the debt law, to which ZP čl. 65 st. 2 (inserted by 8/26) ties such borrowing, so ZP čl. 101 d) prescribes 5.000 to 20.000 KM and the debt law čl. 89 st. 2 prescribes 1.500 to 3.000 KM. No amount lies in both ranges. Neither law sends to the other's fine. ZP čl. 102 gives the budget law priority over laws that differ, but it is a cantonal law and 45/25 is federal, special for borrowing and has its cantonal legislation aligned with it (čl. 91 st. 1). The FBiH budget law čl. 103 item 4 has the same range as the canton's for borrowing contrary to its čl. 67 to 70, and čl. 105 claims priority; that federal pair belongs to MH-1082 and MH-1090. Doubts: (1) čl. 101 names the responsible persons of budget users and of extra-budgetary funds, and an extra-budgetary user's only as 'druga odgovorna osoba'; (2) 'postupak zaduženja' can be read as the procedure of the canton, cities and municipalities only.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1587",
+    "title": "What the Zapadnohercegovački kanton budget reserve may pay for in 2026: any case the Government decides (ŽZH budget law čl. 58 st. 1, as replaced by 8/26) vs urgent and unforeseen expenditure that arises during the year (ŽZH 2026 budget execution law čl. 15 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 58 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+        "quote": "Sredstva tekuće zalihe, planirana u proračunu, koriste se za nepredviđene namjene, za koje u proračunu nisu planirana sredstva ili za namjene za koje se tijekom godine pokaže da za njih nisu utvrđena dovoljna sredstva, jer ih pri planiranju proračuna nije bilo moguće predvidjeti te u drugim slučajevima kada o tome odluči Vlada."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 15 st. 2",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "Iz tekuće zalihe podmiruju se hitni i nepredviđeni izdaci koji se pojave u tijeku proračunske godine."
+      }
+    ],
+    "explanation": "Found in MH-1069. The Government wants to pay from the reserve an expense that was foreseeable or is not urgent. ZP čl. 58 st. 1 allows it ('u drugim slučajevima kada o tome odluči Vlada'); ZIP čl. 15 st. 2 says the reserve covers expenses that are urgent and unforeseen. Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026); the budget law's rule is the later (8/26, in force 17. 4. 2026, against 28/25, in force 23. 12. 2025), and 14/26 amended ZIP čl. 15 afterwards without touching st. 2. So a later general rule meets an earlier special one. The FBiH budget law čl. 60 st. 1 (6/26) has the wide wording too. Doubts: (1) st. 2 does not say 'only' and may merely name the usual use; (2) čl. 15 st. 1 lets the Government decide on the use of the reserve, which can be read as including other cases.",
+    "found_in": "MH-1069",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1588",
+    "title": "Who may approve spending from the budget reserve of Zapadnohercegovački kanton: also the minister of finance, up to 50.000 KM a quarter (ŽZH budget law čl. 59 st. 1; ŽZH 2026 budget execution law čl. 15 st. 6) vs the Government, the prime minister and the deputy prime ministers (FBiH budget law čl. 61 st. 1, applied to the cantons by čl. 66)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_law",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+        "article": "čl. 15 st. 6",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+        "quote": "Ministar financija može raspolagati sredstvima tekuće zalihe Proračuna do iznosa od 50.000 KM tromjesečno."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+        "article": "čl. 59 st. 1",
+        "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+        "quote": "Korištenje sredstava tekuće zalihe iz članka 58. ovoga Zakona odobrava, do određenih iznosa sukladno Zakonu o izvršavanju proračuna, Vlada na prijedlog Ministarstva financija, predsjednik Vlade i ministar financija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "article": "čl. 61 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "quote": "Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+        "article": "čl. 66",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+        "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+      }
+    ],
+    "explanation": "Found in MH-1069. The canton's minister of finance alone approves a payment of 40.000 KM from the reserve. Both cantonal laws allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; the minister of finance is not in it, and čl. 105 of the FBiH law gives it priority over laws that differ. The canton has deputy prime ministers (dopredsjednici Vlade, Constitution of the canton čl. 38 st. 2), so the federal list has a counterpart there and the minister does not simply stand in for a missing office. Doubts: (1) čl. 66 applies the rule 'shodno', which may leave the cantons room to choose the office holders; (2) the list does not say 'only'; (3) it leaves the amounts to the execution law, which may be read as leaving more; (4) a minister of finance who is also a deputy prime minister is in the federal list.",
+    "found_in": "MH-1069",
     "found_at": "2026-12-23"
   }
 ]

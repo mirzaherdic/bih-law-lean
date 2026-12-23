@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1588",
+  "title": "Who may approve spending from the budget reserve of Zapadnohercegovački kanton: also the minister of finance, up to 50.000 KM a quarter (ŽZH budget law čl. 59 st. 1; ŽZH 2026 budget execution law čl. 15 st. 6) vs the Government, the prime minister and the deputy prime ministers (FBiH budget law čl. 61 st. 1, applied to the cantons by čl. 66)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 15 st. 6",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "Ministar financija može raspolagati sredstvima tekuće zalihe Proračuna do iznosa od 50.000 KM tromjesečno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 59 st. 1",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1421_zakon-o-proracunima-30-20.pdf",
+      "quote": "Korištenje sredstava tekuće zalihe iz članka 58. ovoga Zakona odobrava, do određenih iznosa sukladno Zakonu o izvršavanju proračuna, Vlada na prijedlog Ministarstva financija, predsjednik Vlade i ministar financija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 61 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o budžetima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26",
+      "article": "čl. 66",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html",
+      "quote": "Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova."
+    }
+  ],
+  "explanation": "Found in MH-1069. The canton's minister of finance alone approves a payment of 40.000 KM from the reserve. Both cantonal laws allow it. The FBiH list of those who approve such use has the Government, the prime minister and the deputy prime ministers; the minister of finance is not in it, and čl. 105 of the FBiH law gives it priority over laws that differ. The canton has deputy prime ministers (dopredsjednici Vlade, Constitution of the canton čl. 38 st. 2), so the federal list has a counterpart there and the minister does not simply stand in for a missing office. Doubts: (1) čl. 66 applies the rule 'shodno', which may leave the cantons room to choose the office holders; (2) the list does not say 'only'; (3) it leaves the amounts to the execution law, which may be read as leaving more; (4) a minister of finance who is also a deputy prime minister is in the federal list.",
+  "found_in": "MH-1069",
+  "found_at": "2026-12-23"
+}

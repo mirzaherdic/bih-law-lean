@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1583",
+  "title": "Order of payments from the Zapadnohercegovački kanton budget in exceptional circumstances: the Government may set a different list of priorities, debt included (ŽZH 2026 budget execution law čl. 14 st. 3) vs debt payments always come before all other expenditure (ŽZH budget law čl. 50 st. 2; FBiH debt law čl. 30 st. 3, 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 14 st. 3",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "U izuzetnim okolnostima Vlada može operativnim planovima i odlukama o plaćanjima utvrditi drugačiju listu prioriteta."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 14 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "Proračun će se izvršavati prema sljedećim prioritetima:\na) plaćanje obveza po kreditima i dr.,"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 50 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+      "quote": "Plaćanje obveza temeljem duga prioritetna je obveza Županije, grada, općine i izvanproračunskog korisnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 30 st. 3",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Dospjele obaveze za servisiranje duga Federacije u izvršavanju budžeta imaju prioritet plaćanja u odnosu na sve druge rashode i izdatke, i mogu se izvršavati u iznosima iznad planiranih."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 30 st. 4",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "Odredbe st. (1), (2) i (3) ovog člana na odgovarajući način primjenjuju kantoni, gradovi i općine."
+    }
+  ],
+  "explanation": "Found in MH-1069. The list the Government may change begins with payments on loans (ZIP čl. 14 st. 2 a). St. 3 excepts no item, so in exceptional circumstances the Government may put salaries or social payments before debt that has fallen due. ZP čl. 50 st. 2 and čl. 65 st. 4 make debt a priority obligation without exception, and ZP čl. 50 st. 3 leaves only the 'other' priorities to the execution law. The FBiH debt law gives due debt service precedence over all other expenditure in the execution of the budget and applies this to the cantons (čl. 30 st. 3, 4; also čl. 5 st. 2, 3), with a fine for the cantonal minister who does not repay in line with čl. 5 (čl. 89 st. 15). Priority is not clear: the budget law gives itself priority over any other law that differs (ZP čl. 102), the budget execution law gives itself priority over any other law on the execution of the budget (ZIP čl. 63 st. 1). Each clause names the other law's rule as the one that yields. The execution law is the more special (one fiscal year, 2026), but ZP čl. 50 st. 2 was last amended later (8/26, in force 17. 4. 2026), and a clause of a cantonal law cannot set aside the federal debt law. Doubts: st. 3 can be read together with ZP čl. 50 st. 3 as reaching only the priorities after debt; the text does not say so.",
+  "found_in": "MH-1069",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1585",
+  "title": "Decision on the amount of the canton's internal borrowing: the Assembly decides on the Government's proposal (ŽZH 2026 budget execution law čl. 51 st. 2) vs the cantonal government adopts the special decision that sets the amount and purpose (FBiH debt law čl. 19 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o izvršavanju Proračuna Županije Zapadnohercegovačke za 2026. godinu",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 28/25, 14/26",
+      "article": "čl. 51 st. 2",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf",
+      "quote": "O visini zaduživanja Županije i jamstava Županije odlučuje Skupština na prijedlog Vlade, u skladu s iznosima i namjenama utvrđenih godišnjim Proračunom i Zakonom o izvršavanju Proračuna."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/25",
+      "article": "čl. 19 st. 2",
+      "url": "https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih",
+      "quote": "U skladu sa odredbama propisa iz člana 12. st. (1), (2) i (4) Zakona Vlada Federacije, vlada kantona, gradsko odnosno općinsko vijeće donose posebnu odluku o zaduženju kojom se utvrđuje visina i svrha zaduženja, forma i uslovi zaduženja, rok dospijeća, ovlaštenja za davanje instrumenata osiguranja, te drugi relevantni elementi."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o proračunima u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 30/20, 41/23, 12/25, 8/26",
+      "article": "čl. 65 st. 1",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1422_zakon-o-proracunima-8-26.pdf",
+      "quote": "Županija, grad i općina mogu se zadužiti i izdati jamstva u svrhe, na način, pod uvjetima i u opsegu propisanim odredbama Zakona kojim se regulira dug, zaduživanje i jamstva u Federaciji Bosne i Hercegovine."
+    }
+  ],
+  "explanation": "Found in MH-1069. The canton takes a domestic loan in 2026 within the 2.000.000 KM of ZIP čl. 50. Under the FBiH debt law the yearly limit in the budget and the execution law is a general authorisation (čl. 19 st. 1) and the cantonal government then adopts the decision that sets the amount of the loan. Under ZIP čl. 51 st. 2 the Assembly decides on the amount, in line with the amounts already set by the budget and the execution law, so by an act apart from them. Borrowing not made in the way the debt law prescribes is not a valid obligation (its čl. 7 st. 1), and the canton's own budget law sends the way of borrowing to the debt law (ZP čl. 65 st. 1, as replaced by 8/26). Not covered: guarantees, which the debt law leaves to the legislature (čl. 45 st. 11 with čl. 49), and external borrowing, which the Assembly decides (čl. 26 st. 3). Doubts: (1) the Assembly's decision can be read as the approval of the yearly amount only, with the Government's decision on each loan after it; (2) ZIP čl. 51 st. 1 itself refers to the conditions of 45/25; (3) ZIP čl. 63 st. 1 claims priority, but a cantonal law cannot displace the federal one it refers to.",
+  "found_in": "MH-1069",
+  "found_at": "2026-12-23"
+}

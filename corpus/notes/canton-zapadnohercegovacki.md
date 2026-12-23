@@ -314,3 +314,4 @@ Act: `canton-zapadnohercegovacki/zakon-o-proracunima-u-zupaniji-zapadnohercegova
   čl. 55 st. (1)).
 - **Priority over other laws.** Čl. 102 gives this law priority where another law differs.
 - **Not in the articles**: 41/23 čl. 34, 35 (rulebook of čl. 24, the decree that applies until it is made), in `meta.json`.
+- **Searched in MH-1069**: BIH-1580 to BIH-1588, `documentation/leads/mh-1069-zzh-budget.md`.
