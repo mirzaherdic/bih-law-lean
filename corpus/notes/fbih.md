@@ -754,6 +754,24 @@ Acts: `fbih/zakon-o-prekrsajima`
 - čl. 3 st. 3, 18, 33 and 104 cite the criminal codes, the state traffic law and the enforcement law by gazettes to 2013; later amendments of
   those acts were not read here.
 
+## Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068)
+
+Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`
+
+- **Text.** 102/13 with twelve later issues to 6/26, consolidated by hand; the Croatian edition says Zakon o proračunima. Paragraphs are unnumbered and
+  cited by position (`paragraphs_by_position`). The conditions of a norm name the last law that replaced its unit and any later amendment. 9/14 and
+  99/19 were not read as published (`meta.json`).
+- **Reach.** The law binds the cantons, cities, municipalities and extra-budgetary funds: directly where it names them (čl. 7, 16 st. 4, 29 st. 6, 30
+  st. 3, 33, 34, 52 st. 2, 67, 92–95, 102, 103) and 'shodno' for the rest (čl. 28, 38, 45, 66, 71, 88, 101). A cantonal budget law is read against it. Programme budgeting
+  applies to the cantons from the 2028 budget only and never to cities and municipalities (čl. 106a); the rules on multi-year capital
+  investments never to cities and municipalities (čl. 106b).
+- **Expired.** čl. 35a, 35b and 105a–105g (temporary financing and budget of the City of Mostar) concern 2014–2020 only.
+- **Leads, not findings.** čl. 41 item 4 cites the 'fiskalna pravila iz člana 42', but the fiscal rule is in čl. 43 (as čl. 33 says). čl. 102
+  item 10 fines the missing 'konsolidovani' periodic report of čl. 92, a word 91/15 took out of čl. 92. čl. 35 st. 2 now gives the decision on temporary
+  financing to the Government (7/25). čl. 53 st. 3 and 4, čl. 57 st. 1, čl. 58 st. 4 and čl. 103 item 3 speak of the operative budget, čl. 2 item 38 defines only the operative plan.
+  čl. 60 st. 1 lets the Government use the reserve whenever it so decides (6/26), beside the closed purposes before it. čl. 67 st. 2 and čl. 68
+  (6/26) refer to the debt law 45/25, not yet in the corpus (MH-1081); so does čl. 43 st. 3.
+
 ## Zakon o udruženjima i fondacijama (MH-996)
 
 Acts: `fbih/zakon-o-udruzenjima-i-fondacijama`

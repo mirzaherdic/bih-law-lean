@@ -119,6 +119,7 @@ Every section of the source records in this directory and the files that hold it
 | Županija Posavska: law on the attorney's office (MH-1059) | `canton-posavski` |
 | FBiH law on the Federal Attorney's Office (MH-1066) | `fbih` |
 | ŽZH: constitution, appointments law and two rulebooks (MH-1066) | `canton-zapadnohercegovacki` |
+| FBiH budget law (MH-1068) | `fbih` |
 | FBiH law on strike (MH-1077) | `fbih` |
 | FBiH law on safety at work (MH-1078) | `fbih` |
 | FBiH rulebooks under the law on safety at work (MH-1087) | `fbih` |

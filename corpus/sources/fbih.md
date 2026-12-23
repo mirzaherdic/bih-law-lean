@@ -870,6 +870,39 @@ Probed on 2026-12-23; the URLs are in each act's `meta.json`.
 - **Earlier law**: 31/06, 37/10, repealed by čl. 113; not ingested (`…/2006/zakoni/24bos.pdf`).
 - **Bylaws seen in the act lists, not ingested**: 50/07 and 44/08 (misdemeanour records), 105/14 (form of the request to open proceedings).
 
+## FBiH budget law (MH-1068)
+
+`corpus/fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`, built by `scripts/corpus/fbih_budgets.py`; edits in
+`scripts/corpus/amendments/fbih-zakon-o-budzetima-u-federaciji-bosne-i-hercegovine.json`. Probed on 2026-12-23.
+
+| Issue | Published | In force | Text used (`https://fbihvlada.gov.ba/…`) |
+|---|---|---|---|
+| 102/13 | 25. 12. 2013 | eighth day; applied from 1. 1. 2014 | `bosanski/zakoni/2013/zakoni/42bos.html` (Croatian `42hrv.html`) |
+| 9/14 (correction of the Bosnian text) | 5. 2. 2014 | – | not in the register, not read; as marked in the Ministry of Finance's consolidation |
+| 13/14 | 19. 2. 2014 | 20. 2. 2014 | `bosanski/zakoni/2014/zakoni/5.html` |
+| 8/15 | 2. 2. 2015 | 3. 2. 2015 | `bosanski/zakoni/2015/zakoni/1.html` |
+| 91/15 | 27. 11. 2015 | 28. 11. 2015 | `bosanski/zakoni/2015/zakoni/19.html` |
+| 102/15 | 31. 12. 2015 | 1. 1. 2016 | `bosanski/zakoni/2015/zakoni/29.html` |
+| 104/16 | 30. 12. 2016 | 31. 12. 2016 | `bosanski/zakoni/2016/zakoni/28.html` |
+| 5/18 | 24. 1. 2018 | 25. 1. 2018 | `bosanski/zakoni/2018/zakoni/3.html` |
+| 11/19 | 20. 2. 2019 | 21. 2. 2019 | `bosanski/zakoni/2019/Zakoni/3.htm` |
+| 99/19 | 31. 12. 2019 | 1. 1. 2020 | the register's link is dead (404); wording from the Ministry's consolidation, confirmed by the OHR's English translation (`ohr.int/ohr-dept/legal/laws-of-bih/pdf/New2021/FBH_99-19.pdf`) |
+| 25a/22 (25/22 in the act list) | 31. 3. 2022 | 1. 4. 2022 | `bs/17-zakon-o-izmjenama-i-dopunama-zakona-o-budzetima-u-federaciji-bosne-i-hercegovine` |
+| 7/25 | 31. 1. 2025 | 8. 2. 2025 | `bs/4-zakon-o-izmjenama-i-dopuni-zakona-o-budzetima-u-federaciji-bosne-i-hercegovine` |
+| 6/26 | 24. 1. 2026 | 25. 1. 2026 | `bs/3-zakon-o-izmjenama-i-dopunama-zakona-o-budzetima-u-federaciji-bosne-i-hercegovine` |
+
+- **Compared**: with the Federal Ministry of Finance's unofficial consolidation to 6/26, `https://fmf.gov.ba/Content/Open/102739` (`--compare`): only
+  misprints and spellings differ. No official consolidated text found; no gazette page read (subscription).
+- **Federal Ministry of Finance** (fmf.gov.ba, read without an account): posts its own unofficial consolidations of finance laws as PDFs with a text
+  layer, this one also in Croatian (`/Content/Open/102740`) and Serbian (102738), page `/Content/Read/zakon-o-buzetima`. The final articles of
+  the amending laws follow the last article. Useful for issues the Government's register lacks.
+- **To settle**: the Bosnian text of 99/19 and 9/14 as published. `parlamentfbih.gov.ba` broke the TLS connection on 2026-12-23 and the Internet
+  Archive was offline.
+- **Amendment check**: act lists of Službene novine FBiH 2013–2026 (`gazette_toc.py --gazette fbih`) and the Government's yearly registers: no other
+  amending law, none replacing it. Issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Seen, not ingested**: the new Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine, 45/25 (18. 6. 2025),
+  `https://fbihvlada.gov.ba/bs/20-zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bih`; the earlier budget law 19/06 … 25/12, repealed.
+
 ## FBiH laws on associations and foundations and on administrative disputes (MH-996)
 
 Built by `scripts/corpus/fbih_associations_disputes.py`. Probed on 2026-12-23.
