@@ -1,0 +1,239 @@
+{
+ "issue": "MH-1179",
+ "kind": "sweep",
+ "title": "Ingest the Hercegovačko-neretvanski kanton decree on police pay and compare it with the police officials law and the FBiH police pay law",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+   "fingerprint": "acfb1096040e8095277e3dc506c8d089999527b4b094926e3dc5d61a475694c3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "cbcd8d11cf764b9af54b7c8b786baa58f923e56138a77e07ff0c07970cf0ff9b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "The decree read whole against both laws. Three pairs collide: seniority against each law, and the fixed basic salary against the federal cap of 90%. The lead on the missing floor of police law čl. 86 tač. 1 is decided: not added, the decree's lowest product is 96,6% of the average. Reasons in the leads file.",
+    "findings": [
+     "BIH-1621",
+     "BIH-1622",
+     "BIH-1623"
+    ],
+    "related": [
+     "BIH-1619",
+     "BIH-1620",
+     "BIH-1411"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "HNK police law čl. 85 st. 4, 86 tač. 1, 95 (the Government's decree with base, coefficients and floor) against FBiH police pay law čl. 6 st. 3–4, 9, 33"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "The part MH-1175 deferred, searched with the decree. No floor in police law čl. 86 tač. 1: not added, since the decree's lowest product is 96,6% of the average. Coefficients below 80% of the federal ones (čl. 33 st. 2): not added, the union's agreement is reported. The cap of čl. 33 st. 1: BIH-1623.",
+    "findings": [
+     "BIH-1623"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK pay decree čl. 3",
+     "FBiH police pay law čl. 9"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "The only category is the rank. The decree has one row for each of the eleven ranks, so no case has two values within it; the federal table is another scale with another base, and no rule asks for equal numbers."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "HNK pay decree čl. 2 st. 2–4, 3",
+     "HNK police law čl. 86",
+     "FBiH police pay law čl. 6 st. 3–4, 7 st. 3, 33"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "Computed amounts against each other: percentages times years with a ceiling, a product of a share of one measure against a share of a product of another, a share of the average salary. No tool takes them. Read and calculated by hand (table in the leads file); the collisions are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "The floor of decree čl. 2 st. 3 has no effect at the present numbers, but its conditions can hold: no dead rule. No rule of one act empties one of another."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "Each duty of the decree can be met alone: a calculation from published figures (čl. 2, 3, 5), allowances by reference (čl. 4 st. 1), a bylaw the Government can adopt (čl. 4 st. 2)."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "definitions.py on the three acts: 9 definitions, none in the decree, no pair of one term in one legal order. The one circle (federal čl. 2) is names mentioned in each other, harmless as read in MH-1175.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike corpus/canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "The decree's subject (čl. 1: base, pay grades, coefficients) has an outcome for every rank of police law čl. 69 st. 3. The allowances' separate bylaw (čl. 4 st. 2) was not found; st. 1 gives the rule meanwhile."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "All in force together: decree čl. 1, 2, 4 and 6 since 18. 12. 2008, čl. 3 and 5 since 19. 2. 2025; police law čl. 86 since 2007, its words 'staž osiguranja' since 14. 8. 2025; the federal law since 30. 7. 2010. No transitional clause orders them."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK pay decree čl. 1–6",
+     "HNK police law čl. 84–100, 104, 131, 132 against it",
+     "FBiH police pay law čl. 1–35 against it"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike",
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1179-hnk-police-pay-decree.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -401,11 +401,12 @@ Lead of MH-863. Recipe: `scripts/corpus/canton_civil_service_adoption.py`; trans
 - The union's page also links civil service and pay laws of other cantons (mostly retyped); not used.
 - **No later cantonal law found:** the Assembly's lists 2012–2024 and its 68 posts of 2025–2026 name none.
 
-## HNK: the decree on police pay (MH-1175)
+## HNK: the decree on police pay (MH-1175, MH-1179)
 
 Searched on 2026-12-23. The bylaw of čl. 95 of the police officials law is on the Ministry's page `https://mup.hnzk.ba/bs/legislative`, table 'Uredbe'
 (`https://mup.hnzk.ba/api/table/org_cmnfsvlee00ec012soqo06q84_639113349734582657?domain=https%3A%2F%2Fmup.hnzk.ba&searchTerm=&page=1&pageSize=100`), listed as 'Uredba o utvrđivanju
-osnovice plaća, platnih razreda i koeficijenata za policijske službenike MUP-a HNK … 13/08, 1/09, 6/23, 7/23, 5/25'. **Found, read on the scans, not ingested: MH-1179.** Files under
+osnovice plaća, platnih razreda i koeficijenata za policijske službenike MUP-a HNK … 13/08, 1/09, 6/23, 7/23, 5/25'. **Found in MH-1175, ingested in MH-1179** (6 articles, 21 norms; recipe `scripts/corpus/hnk_police_pay.py`, transcriptions
+`scripts/corpus/transcribed/canton-hercegovacko-neretvanski-uredba-o-*plac*`). Files under
 `https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`, one page image per gazette page:
 
 | File | Holds | SHA-256 |
@@ -414,7 +415,18 @@ osnovice plaća, platnih razreda i koeficijenata za policijske službenike MUP-a
 | `20260409_12_19-asset-639113339543723461.pdf` | 6/23 of 6. 6. 2023, item 274, p. 161 (new čl. 3 with eleven pay grades, čl. 5); Croatian | `be6f3874…cd004c07d42` |
 | `20260409_12_19-asset-639113339543720658.pdf` | 7/23 of 7. 7. 2023, item 373, p. 11 (new čl. 5); Croatian | `8b8131cd…fe3599e65` |
 | `20260409_12_19-asset-639113339543717067.pdf` | 5/25 of 13. 3. 2025, item 164, p. 1 (new čl. 3 and 5); Croatian | `640b748d…a70b02df3` |
-| `20260409_12_24-asset-639113342572914159.pdf` ('…-HNK.pdf') | the Bosnian file, by its name; not read | `6e9bcb86…7a238a0f8` |
+| `20260409_12_24-asset-639113342572914159.pdf` ('…-HNK.pdf') | 13/08 p. 10 and 1/09 p. 67 in the Bosnian edition; read beside the Croatian one: the same rules and numbers | `6e9bcb86…7a238a0f8` |
 
 Čl. 4 st. 2 of 13/08 announces a separate bylaw on allowances. It is in none of the Ministry's tables ('Uredbe', 'Pravilnici', both read whole), nor is the minister's bylaw of čl. 99 st. 5
-of the police law. One web search found no collective agreement of the canton's police.
+of the police law. Looked for again in MH-1179 (the tables 'Zakoni', 'Uredbe', 'Pravilnici' and a web search): not found.
+
+**Collective agreements of the canton's police** (MH-1179, searched on 2026-12-23; not ingested: MH-1183). The police union's site, not official, `https://www.sindikatpolicijehnzk.ba/category/dokumenti/`:
+
+| Agreement | Where | State |
+|---|---|---|
+| signed 20. 2. 2025, two years | `/kolektivni-ugovor-2025-hr/`, `/kolektivni-ugovor-2025-bos/` | the PDF links are dead (404); no copy in the site's media list or the Wayback Machine |
+| 1. 4. 2023, two years | `/wp-content/uploads/2023/04/KU2023.pdf`, 23 pages, text layer, SHA-256 `cf2145e0…f0341b6` | read for the comparison, not ingested; its period has ended |
+| 2021 | `/wp-content/uploads/2021/04/KU21.pdf`; also the Wayback Machine, 9. 7. 2022 | opened, not compared |
+| 2018 | `/wp-content/uploads/2018/12/KU_SP_Final.pdf` | not opened |
+
+The civil servants' union reports the Government's agreement with both unions on the coefficients of 5/25, and a rise of the base by 5% from 1 October (`https://nsdsnhnzk.com/postignu-dogovor-o-novim-koeficijentima`, 17. 3. 2025); no act on the base was found.

@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1621",
+  "title": "Seniority increase of an HNK police officer's salary: 0,6% for each full year of pension service (HNK Uredba on police pay 13/08 čl. 2 st. 4) vs 0,5% for each full year of insurance service (HNK Zakon o policijskim službenicima čl. 86 tač. 2, the law the decree implements)",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "bylaw",
+      "act": "Uredba o utvrđivanju osnovice plaća, platnih razreda i koeficijenata činova za policijske službenike Ministarstva unutarnjih poslova Hercegovačko-neretvanske županije",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 13/08, 1/09, 6/23, 7/23, 5/25",
+      "article": "čl. 2 st. 4",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_12_19-asset-639113339543728016.pdf",
+      "quote": "Osnovna plaća policijskih službenika uvećava se za 0,6% za svaku punu godinu mirovinskog staža, s tim da ukupno povećanje po ovom temelju ne može biti veće od 20%."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "law",
+      "act": "Zakon o policijskim službenicima Hercegovačko-neretvanske županije",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 9/07, 9/12, 7/19, 5/22, 12/22, 5/23, 12/25",
+      "article": "čl. 86 st. 1 tač. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_28-asset-639113308870518399.pdf",
+      "quote": "plaća se uvećava za 0,5% za svaku punu godinu staža osiguranja, s tim da ukupno povećanje ne može biti veće od 20%."
+    }
+  ],
+  "status": "candidate",
+  "found_in": "MH-1179",
+  "found_at": "2026-12-23",
+  "kind": "duty_conflict",
+  "explanation": "Found in MH-1179, comparing the Government's pay decree with the law it was adopted under (čl. 95). Addressee: the Ministry, which calculates and pays the salary of the canton's police officers. The law raises the salary by 0,5% for each full year of 'staž osiguranja', at most 20%; the decree raises the basic salary by 0,6% for each full year of 'mirovinski staž', at most 20%. The law had 0,5% from the start (9/07), before the decree of 18. 12. 2008; 12/25 changed only the years counted ('staž osiguranja' for 'radno iskustvo', in force 14. 8. 2025), and no amending decree touched čl. 2. Witness: an officer with exactly 10 full years of insurance service, no special service (so 10 years of pension service too) and no supplements: 6% by the decree, 5% by the law, of the same basic salary; one salary is paid. With equal years the two differ from the first full year to the 39th and agree from 40 years up, where both reach 20%. 'Mirovinski staž' is wider: it is insurance service and special service together (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 2 tač. d, 22), so the decree's years are never fewer. Priority: the law is the higher act and čl. 95 empowers the Government to set the rank coefficients and the allowances of section 4 (čl. 89 to 94), not to change the seniority rate; lex superior names the law, but both texts stay in the gazette and the decree is the one that says how pay is calculated. Doubts: (1) the law's 0,5% may be read as what the law guarantees, which the Government as employer may exceed; the text fixes the rate and limits only the total. (2) The increase of the law is on 'plaća', that of the decree on 'osnovna plaća'; the witness has no supplements, so the two bases are the same. (3) A collective agreement may give more than the law only where the police law does not provide otherwise (čl. 97). The agreements between the canton's Government and the police union: that of 2023 (applied 1. 4. 2023, for two years; read on the union's site, not in corpus/) has 0,6% for each started year of 'staž osiguranja', at most 20% (čl. 28 st. 3), and gives the officer the most favourable right (čl. 3 st. 3); the text of the one signed on 20. 2. 2025 could not be opened. Text: the decree has no official consolidation; corpus/ holds 13/08 with 1/09, 6/23, 7/23 and 5/25 applied, transcribed from the scans of the gazette pages on the Ministry's site; the police law the same way (meta.json)."
+}

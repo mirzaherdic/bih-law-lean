@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1622",
+  "title": "Seniority increase of an HNK police officer's salary under the Government's decree: 0,6% for each full year of pension service (HNK Uredba on police pay 13/08 čl. 2 st. 4) vs the federal 0,5% for each full year of service, with which the cantonal rule must be aligned (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1, 7 st. 3)",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "bylaw",
+      "act": "Uredba o utvrđivanju osnovice plaća, platnih razreda i koeficijenata činova za policijske službenike Ministarstva unutarnjih poslova Hercegovačko-neretvanske županije",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 13/08, 1/09, 6/23, 7/23, 5/25",
+      "article": "čl. 2 st. 4",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_12_19-asset-639113339543728016.pdf",
+      "quote": "Osnovna plaća policijskih službenika uvećava se za 0,6% za svaku punu godinu mirovinskog staža, s tim da ukupno povećanje po ovom temelju ne može biti veće od 20%."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 31 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 7 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %."
+    }
+  ],
+  "status": "candidate",
+  "found_in": "MH-1179",
+  "found_at": "2026-12-23",
+  "kind": "duty_conflict",
+  "explanation": "Found in MH-1179; twin of BIH-1310 (ZDK) and BIH-1410 (KS), where the same rate stands in a law. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets by its rule, and pays, the seniority increase. Federal čl. 31 st. 1 orders the 'kantonalni propis' on police pay, which a decree is, to be aligned with čl. 7, whose st. 3 raises the salary by 0,5% for each full year of 'radni staž', at most 20%. The decree has 0,6% for each full year of 'mirovinski staž', at most 20%. Witness: an officer with 10 full years of ordinary full-time employment, all insured and of effective duration, no other service and no supplements: 6% against 5% of the same amount; one salary is paid. With equal years the two agree only from 40 years up. BIH-1619 compares the canton's law with the same federal rule (same rate, other years); this finding is about the rate in the decree. Priority: the decree is of 2008 and older than the federal law (July 2010), which gave the cantons 90 days to adopt their rules (čl. 35); its amendments of 2023 and 2025 left čl. 2 as it was. It is also the lower act, a cantonal bylaw. Doubts: (1) 'usklađen' may ask only for the same elements (an increase per full year, with a ceiling) and leave the rate to the canton; U-36/11 speaks of a frame of principles. (2) The 0,5% may be read as a minimum. (3) If the later federal law is read as replacing the older cantonal rule, the pair is settled; the federal law orders the canton to adopt a rule and does not itself end one. The agreements between the canton's Government and the police union: that of 2023 (applied 1. 4. 2023, for two years; read on the union's site, not in corpus/) has 0,6% for each started year of 'staž osiguranja', at most 20% (čl. 28 st. 3), and gives the officer the most favourable right (čl. 3 st. 3); the text of the one signed on 20. 2. 2025 could not be opened. Text: the decree has no official consolidation; corpus/ holds 13/08 with 1/09, 6/23, 7/23 and 5/25 applied, transcribed from the scans of the gazette pages on the Ministry's site (meta.json)."
+}

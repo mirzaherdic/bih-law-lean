@@ -131,6 +131,6 @@ Every section of the source records in this directory and the files that hold it
 | FBiH rulebooks on safety at work: annexes and examination programmes (MH-1093) | `fbih` |
 | FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097) | `fbih` |
 | FBiH rulebook on specialisations of health workers (MH-1159) | `fbih` |
-| HNK: the decree on police pay (MH-1175) | `canton-hercegovacko-neretvanski` |
+| HNK: the decree on police pay (MH-1175, MH-1179) | `canton-hercegovacko-neretvanski` |
 | Decree with the force of law on institutions, the 'Zakon o ustanovama' (MH-1185) | `fbih` |
 | FBiH building land law (MH-1195) | `fbih` |

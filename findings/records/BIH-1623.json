@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1623",
+  "title": "Basic salary of an HNK police officer when the federal base is below about 46% of the average net salary: exactly 60% of the average times the rank coefficient (HNK Uredba on police pay 13/08 čl. 2 st. 1–2, 3) vs at most 90% of the federal salary for the same post (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 33 st. 1)",
+  "scope": "cross_jurisdiction",
+  "severity": "medium",
+  "status": "candidate",
+  "found_in": "MH-1179",
+  "found_at": "2026-12-23",
+  "kind": "duty_conflict",
+  "norms": [
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "bylaw",
+      "act": "Uredba o utvrđivanju osnovice plaća, platnih razreda i koeficijenata činova za policijske službenike Ministarstva unutarnjih poslova Hercegovačko-neretvanske županije",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 13/08, 1/09, 6/23, 7/23, 5/25",
+      "article": "čl. 2 st. 1",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_12_19-asset-639113339543728016.pdf",
+      "quote": "Osnovna plaća policijskog službenika utvrđuje se množenjem koeficijenta čina platnog razreda u koji je razvrstan čin konkretnog policijskog službenika."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "bylaw",
+      "act": "Uredba o utvrđivanju osnovice plaća, platnih razreda i koeficijenata činova za policijske službenike Ministarstva unutarnjih poslova Hercegovačko-neretvanske županije",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 13/08, 1/09, 6/23, 7/23, 5/25",
+      "article": "čl. 2 st. 2",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_12_19-asset-639113339543728016.pdf",
+      "quote": "Osnovica za obračun plaće policijskog službenika iznosi 60% prosječne neto plaće isplaćene po uposleniku u Federaciji Bosne i Hercegovine u prethodna tri mjeseca po posljednjem objavljenom podatku Federalnog zavoda za statistiku."
+    },
+    {
+      "jurisdiction": "canton:Hercegovačko-neretvanski",
+      "rank": "bylaw",
+      "act": "Uredba o utvrđivanju osnovice plaća, platnih razreda i koeficijenata činova za policijske službenike Ministarstva unutarnjih poslova Hercegovačko-neretvanske županije",
+      "gazette": "Narodne novine Hercegovačko-neretvanske županije 13/08, 1/09, 6/23, 7/23, 5/25",
+      "article": "čl. 3",
+      "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_12_19-asset-639113339543717067.pdf",
+      "quote": "Policijski službenici su kategorizirani u jedanaest (11) platnih razreda, tako što se svakom činu propisuje koeficijent u pojedinom platnom razredu … IV. platni razred | Samostalni inspektor | 3,41"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 33 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "osnovna plaća za ista ili slična radna mjesta u kantonu ne može prijeći 90% od plaće za takva radna mjesta na federalnom nivou."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10",
+      "article": "čl. 6 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+      "quote": "Osnovnu plaću policijskog službenika određuje osnovica iz člana 8. ovog zakona pomnožena sa koeficijentom platnog razreda iz člana 9. ovog zakona"
+    }
+  ],
+  "explanation": "Found in MH-1179. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, found them not contrary to the Constitution, as a frame of principles). Addressee: the canton, which sets and pays the basic salary. The decree fixes it: the base is 60% of the average net salary in the Federation (A), whatever the federal base is, times the coefficient of the rank (5/25: 1,61 to 5,46). Federal čl. 33 st. 1 forbids a cantonal basic salary above 90% of the salary for the same or a similar post at the federal level, where the base (B) is agreed with the union (čl. 8) and the coefficients are 2,70 to 8,20 (čl. 9). The two scales are not tied to each other, so whenever B is low against A the decree orders more than the cap allows: for samostalni inspektor when 0,6 x 3,41 A > 0,9 x 4,90 B, that is B below about 46,4% of A; for policajac below about 39,8%; for every rank below about 36,1%. Witness: A = 1.000 KM for both rules, B = 400 KM, a post for the rank samostalni inspektor at both levels, no years of service, no supplements: the decree gives 600 x 3,41 = 2.046 KM; the federal salary is 400 x 4,90 = 1.960 KM and the cap 1.764 KM. The case does not need the 70% floor, unlike BIH-1270, 1311, 1433 and 1490. Priority: the federal law is later than čl. 2 (2008) and earlier than the coefficients (5/25); the decree is a bylaw of the canton; no clause decides. Doubts: (1) čl. 33 st. 1 may be read as an instruction to the canton when it sets its coefficients, not as a limit on each salary paid; the text says 'osnovna plaća … ne može prijeći'. (2) It sets the canton's 'osnovna plaća' against the federal 'plaća', which under čl. 7 st. 2 also holds the supplement of čl. 10 (up to 30%, set by the police director) and overtime; read so, the cap rises: in the witness the clash remains while the federal supplements are below about 16% of the basic salary. (3) Whether B was in fact below the threshold in any year depends on the agreed federal base and the published average, which were not looked up in an official source; the finding is about what the two texts order when it is. (4) The base in use may not be the decree's: the police union's agreement of 2023 (not in corpus/, čl. 25) speaks of one base for all users of the canton's budget, set by the Government in agreement with the union, and čl. 2 st. 2 was never amended. Text: the decree has no official consolidation; corpus/ holds 13/08 with 1/09, 6/23, 7/23 and 5/25 applied, transcribed from the scans of the gazette pages on the Ministry's site (meta.json)."
+}

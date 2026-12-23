@@ -251,3 +251,14 @@ Act: `canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi
 - Three things of the federal law do not apply: čl. 37 (trainees), čl. 22c (advisers) and 4/12 čl. 9, which deleted čl. 38–46 (pay). Whether čl. 38–46
   therefore still apply here is a reading; čl. 1 st. 2 keeps the 'postojeći propisi' on pay.
 - 1/14 adds its words with no comma before 'člana 22c.': kept so. Read from scans on a union's site (gazette pages); say so in a finding.
+
+## The decree on police pay (MH-1179)
+
+Act: `canton-hercegovacko-neretvanski/uredba-o-utvrdjivanju-osnovice-placa-platnih-razreda-i-koeficijenata-cinova-za-policijske-sluzbenike` (13/08, in force 18. 12. 2008, with 1/09, 6/23, 7/23, 5/25; Croatian).
+
+- The bylaw of čl. 95 of the police officials law. Čl. 1, 2, 4 and 6 are of 2008; čl. 3 (table) and 5 are those of 5/25 (in force 19. 2. 2025, applied from the pay for February 2025).
+- Čl. 5 cites 'članka 1. ove Uredbe' for the coefficients: čl. 1 of the amending decree 5/25. Read čl. 3.
+- Paragraphs are printed '1.' and cited `st. 1`. Norms use the MH-785 addressees and the MH-737 value keys; passive duties are the Ministry's, with 'the text names no actor'. The
+  table is one norm per row. Further value keys: `base_percent_of_average_net_salary` (the base as a share of the average net salary) and `reference_months` (the months averaged).
+- The Bosnian edition of 13/08 and 1/09 has 'penzijski staž' for 'mirovinski staž' and the same numbers.
+- The canton's collective agreements with the police union (2023, 2025) are not in `corpus/`: MH-1183.

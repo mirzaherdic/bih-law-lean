@@ -55,7 +55,7 @@ is of 2007, older than the frame; only čl. 85 st. 3 (12/22) and čl. 86 tač. 2
 ## The canton's pay decree was found
 
 The Ministry's table 'Uredbe' lists the **Uredba o utvrđivanju osnovice plaća, platnih razreda i koeficijenata činova za policijske službenike MUP-a HNŽ**, Narodne novine
-HNŽ 13/08, 1/09, 6/23, 7/23, 5/25 (`corpus/sources/canton-hercegovacko-neretvanski.md`, "HNK: the decree on police pay (MH-1175)"). It was read on the scans; it is not in
+HNŽ 13/08, 1/09, 6/23, 7/23, 5/25 (`corpus/sources/canton-hercegovacko-neretvanski.md`, "HNK: the decree on police pay (MH-1175, MH-1179)"). It was read on the scans; it is not in
 `corpus/`, so no finding cites it. MH-1179 ingests and compares it. What it says, as leads: seniority 0,6% for each full year of 'mirovinski staž' (čl. 2 st. 4), against
 ZPS čl. 86 tač. 2; the base 60% of the average net salary; the lowest net pay 70% of it; coefficients 1,61 to 5,46 (5/25), the federal ones being 2,70 to 8,20.
 No collective agreement of the canton's police was found.
