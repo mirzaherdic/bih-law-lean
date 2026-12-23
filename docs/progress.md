@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-884 · Rejected BIH-0921, 0922 and 0923 (Zapadnohercegovački kanton pharmacies) with a no-collision theorem each: the inspector's qualifications and the pharmacy's conditions add up (ŽZH inspections law čl. 33 st. 3; federal rulebook 44/12 čl. 3–6), and the two ministers make two rulebooks; the readings not taken are proved to collide
 - 2026-12-23 · MH-1176 · 99/21 (FBiH rulebook on specialisations of health workers) looked for again, still not available: uip-zzh.com answers 503, no capture in the Internet Archive; its title is 'o dopunama' (additions). No corpus text, norm or finding changed; next search MH-1184
 - 2026-12-23 · MH-882 · Kanton 10: the repeal by the adult education law 1/17 čl. 41 applied to the Zakon o osnovnom školstvu (čl. 75–76) and the Zakon o srednjem školstvu (čl. 46–49), as printed: its numbers for the secondary law are those before 12/08, so čl. 45 stays and čl. 49 on the statute ends, said in the notes. 14 norms removed, 7 given a condition; no finding cited them; the misnumbering is no finding (leads file of MH-827). delta.py lints an act before a whole-article repeal.
 - 2026-12-23 · MH-861 · Proved BIH-0908 (SBK Zakon o unutarnjim poslovima čl. 64 vs the federal pension law), conditional on the open term 'interes službe'; the finding's three doubts settled with control theorems; MH-1169 cross-checks it
