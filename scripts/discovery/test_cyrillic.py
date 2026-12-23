@@ -104,6 +104,13 @@ class Families(unittest.TestCase):
         q = read("има више од 25 наставних часова")
         self.assertEqual([(v, R.endpoint_at(q, p, "sat")) for v, p in R.counted_amounts(q, "sat")], [(25, "gt")])
 
+    def test_band_with_do_and_no_od(self):
+        # MH-1225: the lower end is read only when a second count of the same unit follows 'do'
+        ends = lambda q: [(v, R.endpoint_at(q, p, "bod")) for v, p in R.counted_amounts(q, "bod")]
+        self.assertEqual(ends("ako ima 26 do 30 bodova"), [(26, "ge"), (30, "le")])
+        self.assertEqual(ends("ako ima 21 bod do 25 bodova"), [(21, "ge"), (25, "le")])
+        self.assertEqual(ends("ako ima 21 bod do kraja godine"), [(21, None)])
+
     def test_before_and_after_a_period_runs_out(self):
         q = "i prije isteka roka od 24 sata, odnosno poslije isteka roka od 48 sati"
         self.assertEqual([R.endpoint_at(q, pos, "sat") for _, pos in R.counted_amounts(q, "sat")], ["lt", "gt"])

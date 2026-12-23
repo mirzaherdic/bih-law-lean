@@ -83059,5 +83059,259 @@
     "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds an exception down to 140 cm; the federal one has none. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. Doubts: (1) a stop of 200 cm honours both; the clash is between a permission and a prohibition; (2) the condition of the exception is printed 'if there is room' ('ukoliko postoje prostorne mogućnosti'), which makes no sense for a narrower stop and is probably a slip for 'if there is no room'; under either reading there are stops to which it applies; (3) the federal decree is later and may be read as replacing the exception, but nothing says so.",
     "found_in": "MH-1211",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1658",
+    "title": "Who decides a primary-school teacher's objection to the grade for his or her work in Srednjobosanski kanton: the school's governing board (Zakon o osnovnoj školi čl. 73) vs the assessment commission and then, finally, the minister (Pravilnik o ocjenjivanju 7/21 čl. 23)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 73",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+        "quote": "odlučuje, na prijedlog nastavničkog vijeća i direktora osnovne škole, o prigovorima nastavnika i stručnih saradnika izjavljenim na ocjenu o radu"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 23 st. 4",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "na osnovu zapisnika i mišljenja inspekcije, donosi konačnu odluku"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 23 st. 3",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Ako nastavnik i stručni saradnik nije zadovoljan odgovorom na prigovor iz stava (2) ovoga člana, može podnijeti prigovor Ministarstvu."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 23 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Komisija iz člana 15. ovoga pravilnika obavezna je odgovoriti na podneseni prigovor iz stava (1) ovoga člana u roku od 15 dana od dana prijema prigovora."
+      }
+    ],
+    "explanation": "Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text of the rulebook: Bosnian edition of 7/21 (in force 10 June 2021) with 4/22, 6/23 and 2/25 applied, none of which changed the articles cited; the Croatian edition says the same. The primary school law is 11/01 with 17/04; its čl. 6–12 and 92–99 are missing from the source, so a rule there is not excluded. Addressees: the bodies that decide on an objection of a teacher or professional associate against the grade for his or her work. The law lists deciding these objections among the tasks of the governing board, on the proposal of the teachers' council and the director. The rulebook sends the objection to the commission of čl. 15 (which proposed the grade and has the director as a member), then to the Ministry, where the minister takes the final decision; it does not mention the governing board. Encoded as the body whose decision settles the objection: one objection has one final decision. Witness: a primary-school teacher graded 'zadovoljava' objects, is not satisfied with the commission's answer and objects again. If the minister decides finally, čl. 23 st. 4 is kept and the board does not decide; if the board decides, the minister's decision is not the final one. Control: a parent's objection to a teacher's work, on which the rulebook says nothing. Priority: the law ranks above the bylaw, and the law leaves the details of assessment to the Ministry's regulation without letting it move this decision to another body; lex superior names the law but does not remove the clash. Doubts: (1) čl. 23 could be read as a separate remedy beside the board's; the word 'konačnu' speaks against it. (2) čl. 23 st. 2 makes the commission 'answer', not decide; the pair rests on st. 4.",
+    "found_in": "MH-1225",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1659",
+    "title": "Who decides a secondary-school teacher's objection to the grade for his or her work in Srednjobosanski kanton: the school's governing board (Zakon o srednjoj školi čl. 100) vs the assessment commission and then, finally, the minister (Pravilnik o ocjenjivanju 7/21 čl. 23)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 100",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+        "quote": "odlučuje, na prijedlog nastavničkog vijeća ili direktora, o prigovoru nastavnika, stručnog saradnika i saradnika, izjavljenom na ocjenu o radu"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 23 st. 4",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "na osnovu zapisnika i mišljenja inspekcije, donosi konačnu odluku"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 23 st. 3",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Ako nastavnik i stručni saradnik nije zadovoljan odgovorom na prigovor iz stava (2) ovoga člana, može podnijeti prigovor Ministarstvu."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 23 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Komisija iz člana 15. ovoga pravilnika obavezna je odgovoriti na podneseni prigovor iz stava (1) ovoga člana u roku od 15 dana od dana prijema prigovora."
+      }
+    ],
+    "explanation": "Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text of the rulebook: Bosnian edition of 7/21 (in force 10 June 2021) with 4/22, 6/23 and 2/25 applied, none of which changed the articles cited; the Croatian edition says the same. The secondary school law is 11/01 with 17/04 (in force 31 December 2004); the amending law 15/12 is missing (meta.json infers that it rewrote čl. 64 only), so a change to the provisions cited is unlikely but not excluded. Addressees: the bodies that decide on an objection of a teacher or professional associate against the grade for his or her work. The law lists deciding these objections among the tasks of the governing board, on the proposal of the teachers' council or the director. The rulebook sends the objection to the commission of čl. 15 (which proposed the grade and has the director as a member), then to the Ministry, where the minister takes the final decision; it does not mention the governing board. Encoded as the body whose decision settles the objection: one objection has one final decision. Witness: a secondary-school teacher graded 'zadovoljava' objects, is not satisfied with the commission's answer and objects again. If the minister decides finally, čl. 23 st. 4 is kept and the board does not decide; if the board decides, the minister's decision is not the final one. Control: a parent's objection to a teacher's work, on which the rulebook says nothing. Priority: the law ranks above the bylaw, and the law leaves the details of assessment to the Ministry's regulation without letting it move this decision to another body; lex superior names the law but does not remove the clash. Doubts: (1) čl. 23 could be read as a separate remedy beside the board's; the word 'konačnu' speaks against it. (2) čl. 23 st. 2 makes the commission 'answer', not decide; the pair rests on st. 4.",
+    "found_in": "MH-1225",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1660",
+    "title": "Who gives the grade for a secondary-school teacher's work in Srednjobosanski kanton: the teachers' council, on the report of the expert supervision (Zakon o srednjoj školi čl. 98 st. 2) vs the director by decision, on the commission's proposal (Pravilnik o ocjenjivanju 7/21 čl. 16 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 98 st. 2",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+        "quote": "Na osnovu izvještaja o stručnom nadzoru, nastavničko vijeće srednje škole donosi ocjenu rada i napredovanja nastavnika, stručnog saradnika i saradnika."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 16 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Ocjenu rada nastavnika i stručnih saradnika u odgojno-obrazovnim ustanovama, prema elementima iz članova 11. i 12. ovoga pravilnika, donosi rješenjem direktor odgojno-obrazovne ustanove na prijedlog komisije."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 16 st. 3",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "uzimajući u obzir nalaz, izvještaj ili ocjenu savjetnika za stručno-pedagoški nadzor"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 108",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+        "quote": "analizira rad nastavnika, stručnih saradnika i saradnika i predlaže ocjenu o njihovom radu i unapređivanju"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 103",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+        "quote": "odlučuje o raspoređivanju nastavnika i radnika srednje škole na određene poslove i zadatke i vrši njihovo ocjenjivanje u skladu s rezultatima njihovoga rada"
+      }
+    ],
+    "explanation": "Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text of the rulebook: Bosnian edition of 7/21 (in force 10 June 2021) with 4/22, 6/23 and 2/25 applied, none of which changed the articles cited; the Croatian edition says the same. The secondary school law is 11/01 with 17/04 (in force 31 December 2004); the amending law 15/12 is missing (meta.json infers that it rewrote čl. 64 only), so a change to the provisions cited is unlikely but not excluded. Addressees: the teachers' council and the director of a secondary school. Both provisions use 'donosi ocjenu rada' of the same persons. The grade of the rulebook also rests on the supervision: the supervisor's report is one of its elements (čl. 11 st. 1 f, 12 st. 1 f) and is taken into account (čl. 10 st. 2, 16 st. 3). Encoded as the body that gives the grade, one grade having one giver. Witness: a secondary-school teacher is assessed for two school years after expert supervision. If the director gives the grade by decision, čl. 98 st. 2 is broken; if the teachers' council gives it, čl. 16 st. 2 is. Control: a primary-school teacher (the primary school law čl. 70 only says that the report influences the grade). Priority: the law ranks above the bylaw. Doubts: (1) the law itself is not of one voice: čl. 108 has the council propose the grade and čl. 103 has the director assess the staff, which fits čl. 16 of the rulebook. MH-855 read čl. 98 st. 2 as the special rule for the grade given after supervision; then the pair stands for that grade. If instead čl. 98 st. 2 is read down to a proposal, nothing collides. (2) The rulebook has the council accept the commission's proposal before the director decides (čl. 16 st. 1), so the council takes part, but does not give the grade.",
+    "found_in": "MH-1225",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1661",
+    "title": "A permanently employed teacher who worked less than six months in a teaching year in Srednjobosanski kanton: not assessed for the two-year period (Pravilnik o ocjenjivanju 7/21 čl. 4 st. 2) vs teachers and professional associates are assessed once in two years (Zakon o osnovnoj školi čl. 64 st. 1; Zakon o srednjoj školi čl. 90 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o osnovnoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 64 st. 1",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+        "quote": "nastavnici i stručni saradnici ocjenjuju se jedanput u dvije godine"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 4 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Rad nastavnika i stručnog saradnika koji je radio u odgojno-obrazovnim ustanovama manje od šest mjeseci u toku nastavne godine ne ocjenjuje se u smislu stava (1) člana 3. ovoga pravilnika."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o srednjoj školi",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+        "article": "čl. 90 st. 1",
+        "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+        "quote": "nastavnici, stručni saradnici i saradnici ocjenjuju se jedanput u dvije godine"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 3 st. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "u periodu od dvije godine"
+      }
+    ],
+    "explanation": "Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text of the rulebook: Bosnian edition of 7/21 (in force 10 June 2021) with 4/22, 6/23 and 2/25 applied, none of which changed the articles cited; the Croatian edition says the same. The primary school law is 11/01 with 17/04; its čl. 6–12 and 92–99 are missing from the source, so a rule there is not excluded. The secondary school law is 11/01 with 17/04 (in force 31 December 2004); the amending law 15/12 is missing (meta.json infers that it rewrote čl. 64 only), so a change to the provisions cited is unlikely but not excluded. Addressee: the school that assesses. Both laws have every teacher and professional associate assessed once in two years and state no exception; the rulebook forbids the two-year assessment of one who worked less than six months in a teaching year. Encoded as whether the two-year grade is given. Witness: a teacher with a permanent contract and the professional examination is on maternity leave for most of one teaching year and teaches the whole of the other. Given the grade, the school breaks čl. 4 st. 2; not given, two years pass without the assessment the law orders. Control: a teacher who worked both years. Priority: the law ranks above the bylaw. Doubts: (1) the laws leave the closer rules on assessment to the Ministry (čl. 64 st. 3; čl. 90 st. 3), and a rule on too short a period of work can be read as such a detail. (2) The law does not say when the two years begin, so an assessment only put off may still satisfy it. (3) The purpose clause ('za samostalno i uspješno izvršavanje poslova') presupposes work to assess. Not claimed: teachers without the professional examination and staff engaged up to six months (čl. 4 st. 1), whom that clause or the length of their contract may leave outside the duty.",
+    "found_in": "MH-1225",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1662",
+    "title": "Rules for assessing preschool staff in Srednjobosanski kanton: the existing bylaws apply until new ones are adopted (Zakon o predškolskom odgoju i obrazovanju čl. 79 st. 2, čl. 48 st. 1) vs the rulebook on assessment 9/13, which covered them, ceases to have effect with a rulebook for primary and secondary schools only (Pravilnik o ocjenjivanju 7/21 čl. 40, 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/17, 11/21",
+        "article": "čl. 79 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_10_2017.pdf",
+        "quote": "Postojeći podzakonski akti primjenjivat će se do donošenja novih, u dijelu koji nije u suprotnosti s ovim zakonom."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 40",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "Stupanjem na snagu ovoga pravilnika prestaje važiti Pravilnik o ocjenjivanju („Službene novine Srednjobosanskog kantona“, broj 9/13)."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o predškolskom odgoju i obrazovanju",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/17, 11/21",
+        "article": "čl. 48 st. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2017/Sluzbene_novine_SBK_10_2017.pdf",
+        "quote": "Rad zaposlenika ocjenjuje se na osnovu Pravilnika o ocjenjivanju i napredovanju odgajatelja i stručnih saradnika u predškolskim ustanovama te učitelja, nastavnika / profesora i stručnih saradnika u osnovnim i srednjim školama"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+        "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+        "article": "čl. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+        "quote": "u osnovnim i srednjim školama (u daljnjem tekstu: odgojno-obrazovne ustanove)"
+      }
+    ],
+    "explanation": "Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text of the rulebook: Bosnian edition of 7/21 (in force 10 June 2021) with 4/22, 6/23 and 2/25 applied, none of which changed the articles cited. The Croatian edition of čl. 40 gives the repealed rulebook its full title, the one the preschool law čl. 48 st. 1 prints. The preschool law is 10/17 (in force 16 August 2017) with 11/21. Addressee: a preschool institution that assesses an educator. The law keeps the existing bylaws in application until new ones are adopted and has the work of preschool staff assessed on the rulebook it names. The rulebook of 2021 ends that rulebook as a whole and covers primary and secondary schools only (čl. 1), so for preschool staff nothing took its place. Encoded as whether the rulebook 9/13 is applied to the assessment. Witness: an educator is assessed in 2026. Applied, čl. 40 is broken; not applied, čl. 79 st. 2 is. Control: a primary-school teacher, for whom the new rulebook is in place. Priority: the law ranks above the bylaw. Doubts: (1) čl. 79 st. 2 may only carry old bylaws over the change of law, without barring their later repeal; or the rulebook of 2021 may be the 'new one' that ends their application. (2) No other act on assessing preschool staff after 2021 was found in corpus, but the canton's gazette was not searched for one here; if there is one, nothing collides. (3) The rulebook 9/13 is not in corpus. Its scope (čl. 1: educators in preschool institutions too), its legal basis (the earlier preschool law 11/01 čl. 32 with the two school laws) and its adoption by the minister were read in the Ministry's archived Croatian copy (corpus/sources/canton-srednjobosanski.md, MH-1222), not in the gazette.",
+    "found_in": "MH-1225",
+    "found_at": "2026-12-23"
   }
 ]

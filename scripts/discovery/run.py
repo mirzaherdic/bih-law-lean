@@ -91,6 +91,8 @@ read as a bare 'od' (ge).
 MH-764: a count with no endpoint word ('ima jednu nedovoljnu ocjenu') is the atom `["eq", m, 1, {"exact": "ima"}]`, the
 words just before the count; a band printed with a dash alone ('nosi 85-94 bodova') is `ge` and `le`.
 
+MH-1225: so is a band written with 'do' and no 'od' ('ima 26 do 30 bodova', 'ima 21 bod do 25 bodova').
+
 MH-732: Cyrillic text. The word patterns are Latin, so `validate` reads the act and the schedule in Latin letters
 (`scripts/cyrillic.py`) before matching thresholds, units, endpoints and stances. The quotes themselves stay as
 published: `check_verbatim` compares them with the act's own letters. Citations are always Latin; a list item
@@ -571,6 +573,9 @@ def endpoint_at(text: str, pos: int, unit: str) -> str | None:
             got = "ge"  # MH-764: the lower end of a band printed with a dash alone ('nosi 85-94 bodova')
         elif m and re.search(rf"(?<![\w.,])(?:{NUMBER_DIGITS})\s*[-–]\s*$", text[:pos]):
             got = "le"  # … and its upper end
+        elif re.match(rf"{NUMBER_DIGITS}(?:\s+(?:{COUNTED_UNITS[unit]}))?\s+do\s+{NUMBER_DIGITS}\s+{_QUAL}(?:{COUNTED_UNITS[unit]})\b",
+                      text[pos:], re.I):
+            got = "ge"  # MH-1225: the lower end of a band without 'od' ('ima 26 do 30 bodova', '21 bod do 25 bodova')
     return got
 
 

@@ -1,0 +1,196 @@
+{
+ "issue": "MH-1225",
+ "kind": "sweep",
+ "title": "Srednjobosanski kanton: find candidates in the rulebook on assessing teachers (7/21 with 4/22, 6/23, 2/25), within itself and against the canton's primary, secondary and preschool school laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu",
+   "fingerprint": "b2d0c66832ab732468b57eacc063e8792fbce74f93f957225a214cfd197641a9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik o ocjenjivanju čl. 1–41 (all)",
+     "Zakon o osnovnoj školi čl. 64, 73",
+     "Zakon o srednjoj školi čl. 90, 98, 100, 103, 108",
+     "Zakon o predškolskom odgoju i obrazovanju čl. 48, 79"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "Every article of the rulebook read, scope and transitional articles first, and compared within the act, with the provisions of the three school laws on staff, supervision, management and expert bodies, and with the FBiH provisions on bylaws, publication and labour remedies listed in the leads file (section 1). Every MH-1222 lead is dispositioned there. The Croatian edition was read for the rulebook articles the findings rest on. The canton's constitution and the forms are not in corpus.",
+    "findings": [
+     "BIH-1658",
+     "BIH-1659",
+     "BIH-1660",
+     "BIH-1661",
+     "BIH-1662"
+    ],
+    "related": [
+     "BIH-1072"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 29 tač. c, 31 tač. c, 33 tač. c",
+     "čl. 8, 13, 20, 26"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "Triage's finite leads are cumulative conditions of one permission each (a title); the lists of bodies, grades and commissions give no category two outcomes. The bodies that decide (čl. 16, 23, 28) were compared by reading, under semantic.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 14"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/sbk-poc-14.json"
+    ],
+    "note": "The five grades by points, over the domain 0 to 30 (six elements of 0 to 5, čl. 11 st. 2, 12 st. 2): no overlap and no hole for whole points.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --resume --only sbk-poc-14"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 4 st. 1, 2, 4",
+     "čl. 6 st. 1, 2",
+     "čl. 17",
+     "čl. 23",
+     "čl. 26 st. 3",
+     "čl. 27 st. 2",
+     "čl. 29–34",
+     "čl. 36"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "Single conditions with nothing to compare on a grid: čl. 4 st. 1 a) counts the length of a fixed-term contract in a school year, st. 2 the work done in a teaching year; čl. 6, 29, 31 and 33 are permissions for different statuses and titles, and two permissions never collide; the rest are outcomes or periods of different steps.",
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik o ocjenjivanju čl. 1–41 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "Read for conditions that can never hold together. Čl. 24 joins 'po službenoj dužnosti' with 'na traženje', which can both be met; čl. 33 e) asks for six years in a title given for four, which can be acquired again.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik o ocjenjivanju čl. 1–41 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "Čl. 15 st. 2 (five members, six named in the Bosnian text) can be met by reading the person assessed as present, as the Croatian text has it. The periods of čl. 37 (three months; the 2022/2023 school year) ended after the publication of 29 July 2021 and could be met. The periods of čl. 23, 26 and 27 can be met.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik o ocjenjivanju čl. 1–41 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "No definitions, six short names; no circle and no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Pravilnik o ocjenjivanju čl. 1–41 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "The express domain (čl. 1) is the monitoring, assessment, advancement and status of teachers and professional associates in primary and secondary schools. Exactly six months of work (čl. 4 st. 1 a, st. 2) has an outcome under each contract type; the points of čl. 14 leave no hole. Preschool staff and 'saradnici' are outside the domain.",
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "Pravilnik o ocjenjivanju čl. 1–41 (all)",
+     "Zakon o predškolskom odgoju i obrazovanju čl. 79 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "The rulebook applies since 10 June 2021, the articles amended since 23 March 2022, 17 April 2023 and 7 January 2025; all the laws compared were in force before, so every pair governs together. Čl. 37 and 38 are transitional. Čl. 40 ends the rulebook 9/13, which the preschool law's čl. 79 st. 2 keeps in application (BIH-1662). Entry into force before publication (čl. 41) contradicts no rule in corpus that binds a ministry's rulebook.",
+    "findings": [
+     "BIH-1662"
+    ],
+    "command": [
+     "python3 scripts/bulk/reading_leads.py --text corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 15 st. 2",
+     "čl. 26 tač. a–d",
+     "čl. 8 st. 2, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1225-sbk-teacher-assessment.md"
+    ],
+    "note": "Composition rules read; no Collective/Shares module written, so the tool did not search them. They name one member per group, with no shares, and by reading nothing excludes a common solution."
+   }
+  ]
+ }
+}

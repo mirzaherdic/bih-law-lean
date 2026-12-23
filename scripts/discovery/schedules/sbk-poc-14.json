@@ -1,0 +1,180 @@
+{
+  "act_dir": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu",
+  "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+  "jurisdiction": "canton-srednjobosanski",
+  "canton_name": "Srednjobosanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+  "version": "7/21 with 4/22, 6/23 and 2/25 applied (Bosnian edition)",
+  "id": "sbk-poc-14",
+  "module": "SbkPoc14",
+  "title": "SBK rulebook on assessing teachers čl. 14: the descriptive grade of a teacher or professional associate, by points",
+  "situation": {
+    "name": "Assessment",
+    "doc": "The points a teacher or professional associate has under čl. 11 or 12, in whole points from 0 to 30."
+  },
+  "measures": [
+    {
+      "field": "points",
+      "name": "bodovi",
+      "unit": "bod",
+      "evidence": {
+        "article": "čl. 14 tač. a",
+        "quote": "ako ima 26 do 30 bodova"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Grade",
+    "doc": "the descriptive grade",
+    "values": [
+      {
+        "ctor": "izvrstan",
+        "label": "izvrstan"
+      },
+      {
+        "ctor": "vrloUspjesan",
+        "label": "vrlo uspješan"
+      },
+      {
+        "ctor": "uspjesan",
+        "label": "uspješan"
+      },
+      {
+        "ctor": "zadovoljava",
+        "label": "zadovoljava"
+      },
+      {
+        "ctor": "neZadovoljava",
+        "label": "ne zadovoljava"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "le",
+        "points",
+        30
+      ]
+    ],
+    "doc": "every number of points the six elements of čl. 11 or 12 can give, each valued 0 to 5",
+    "evidence": {
+      "article": "čl. 11 st. 2",
+      "quote": "vrednuje se od 0 do 5"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 14 tač. a",
+      "norm": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu#cl-14-ta",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          26
+        ],
+        [
+          "le",
+          "points",
+          30
+        ]
+      ],
+      "out": "izvrstan",
+      "evidence": "a) izvrstan (ako ima 26 do 30 bodova);"
+    },
+    {
+      "cite": "čl. 14 tač. b",
+      "norm": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu#cl-14-tb",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          21
+        ],
+        [
+          "le",
+          "points",
+          25
+        ]
+      ],
+      "out": "vrloUspjesan",
+      "evidence": "b) vrlo uspješan (ako ima 21 bod do 25 bodova);"
+    },
+    {
+      "cite": "čl. 14 tač. c",
+      "norm": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu#cl-14-tc",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          16
+        ],
+        [
+          "le",
+          "points",
+          20
+        ]
+      ],
+      "out": "uspjesan",
+      "evidence": "c) uspješan (ako ima 16 do 20 bodova);"
+    },
+    {
+      "cite": "čl. 14 tač. d",
+      "norm": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu#cl-14-td",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          12
+        ],
+        [
+          "le",
+          "points",
+          15
+        ]
+      ],
+      "out": "zadovoljava",
+      "evidence": "d) zadovoljava (ako ima 12 do 15 bodova);"
+    },
+    {
+      "cite": "čl. 14 tač. e",
+      "norm": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu#cl-14-te",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          0
+        ],
+        [
+          "le",
+          "points",
+          11
+        ]
+      ],
+      "out": "neZadovoljava",
+      "evidence": "e) ne zadovoljava (ako ima 0 do 11 bodova)."
+    }
+  ],
+  "readings": [
+    "Whole points: every band ends one point below the next, which leaves nothing between them only if points are whole. The articles do not mention half points; the forms, which are not in articles.jsonl, round each element's mean (meta.json).",
+    "'26 do 30 bodova' includes both numbers.",
+    "The highest total, 30, is six elements (čl. 11 st. 1 a–f, čl. 12 st. 1 a–f) of at most 5 points each. Obrazac 1 – SS prints 0 to 6 for five of them, against čl. 12 st. 2 as amended by 4/22; the domain follows the article."
+  ],
+  "outside": [
+    {
+      "article": "čl. 12 st. 2",
+      "quote": "vrednuje se od 0 do 5",
+      "status": "unsupported",
+      "why": "the points of one element, not the total; the domain rests on it"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

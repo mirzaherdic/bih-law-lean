@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1661",
+  "title": "A permanently employed teacher who worked less than six months in a teaching year in Srednjobosanski kanton: not assessed for the two-year period (Pravilnik o ocjenjivanju 7/21 čl. 4 st. 2) vs teachers and professional associates are assessed once in two years (Zakon o osnovnoj školi čl. 64 st. 1; Zakon o srednjoj školi čl. 90 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o osnovnoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 64 st. 1",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-osnovnom-skolstvu.pdf",
+      "quote": "nastavnici i stručni saradnici ocjenjuju se jedanput u dvije godine"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+      "article": "čl. 4 st. 2",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+      "quote": "Rad nastavnika i stručnog saradnika koji je radio u odgojno-obrazovnim ustanovama manje od šest mjeseci u toku nastavne godine ne ocjenjuje se u smislu stava (1) člana 3. ovoga pravilnika."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o srednjoj školi",
+      "gazette": "Službene novine Srednjobosanskog kantona 11/01, 17/04",
+      "article": "čl. 90 st. 1",
+      "url": "https://mozks-ksb.ba/wp-content/uploads/2019/11/Zakon-o-srednjoj-skoli.pdf",
+      "quote": "nastavnici, stručni saradnici i saradnici ocjenjuju se jedanput u dvije godine"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "bylaw",
+      "act": "Pravilnik o ocjenjivanju, napredovanju i stjecanju statusa učitelja, nastavnika, profesora i stručnih saradnika u osnovnim i srednjim školama u Srednjobosanskom kantonu",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/21, 4/22, 6/23, 2/25",
+      "article": "čl. 3 st. 1",
+      "url": "https://www.sbk-ksb.gov.ba/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf",
+      "quote": "u periodu od dvije godine"
+    }
+  ],
+  "explanation": "Found in MH-1225 (documentation/leads/mh-1225-sbk-teacher-assessment.md). Text of the rulebook: Bosnian edition of 7/21 (in force 10 June 2021) with 4/22, 6/23 and 2/25 applied, none of which changed the articles cited; the Croatian edition says the same. The primary school law is 11/01 with 17/04; its čl. 6–12 and 92–99 are missing from the source, so a rule there is not excluded. The secondary school law is 11/01 with 17/04 (in force 31 December 2004); the amending law 15/12 is missing (meta.json infers that it rewrote čl. 64 only), so a change to the provisions cited is unlikely but not excluded. Addressee: the school that assesses. Both laws have every teacher and professional associate assessed once in two years and state no exception; the rulebook forbids the two-year assessment of one who worked less than six months in a teaching year. Encoded as whether the two-year grade is given. Witness: a teacher with a permanent contract and the professional examination is on maternity leave for most of one teaching year and teaches the whole of the other. Given the grade, the school breaks čl. 4 st. 2; not given, two years pass without the assessment the law orders. Control: a teacher who worked both years. Priority: the law ranks above the bylaw. Doubts: (1) the laws leave the closer rules on assessment to the Ministry (čl. 64 st. 3; čl. 90 st. 3), and a rule on too short a period of work can be read as such a detail. (2) The law does not say when the two years begin, so an assessment only put off may still satisfy it. (3) The purpose clause ('za samostalno i uspješno izvršavanje poslova') presupposes work to assess. Not claimed: teachers without the professional examination and staff engaged up to six months (čl. 4 st. 1), whom that clause or the length of their contract may leave outside the duty.",
+  "found_in": "MH-1225",
+  "found_at": "2026-12-23"
+}

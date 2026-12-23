@@ -15005,6 +15005,35 @@
       "known": []
     },
     {
+      "id": "sbk-poc-14",
+      "title": "SBK rulebook on assessing teachers čl. 14: the descriptive grade of a teacher or professional associate, by points",
+      "module": "BihLaw.Discovery.SbkPoc14",
+      "rules": 5,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 12 st. 2",
+          "status": "unsupported",
+          "why": "the points of one element, not the total; the domain rests on it"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "sbk-zg-59",
       "title": "SBK Zakon o građenju čl. 59 st. 2–4: whether a building for which no use permit was issued may be entered in the land register, by the day it was built and whether it has a building permit",
       "module": "BihLaw.Discovery.SbkZg59",
