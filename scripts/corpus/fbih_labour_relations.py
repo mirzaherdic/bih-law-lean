@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Ingests the two FBiH laws that ended parts of the Zakon o radu (MH-1000): on the representativeness of trade unions and
-employers' associations (Službene novine FBiH 103/21) and on the peaceful settlement of labour disputes (49/21).
+"""Ingests FBiH labour laws adopted as one act each: the two that ended parts of the Zakon o radu (MH-1000), on the
+representativeness of trade unions and employers' associations (Službene novine FBiH 103/21) and on the peaceful settlement
+of labour disputes (49/21), and the Zakon o zaštiti na radu (79/20, MH-1078).
 
-  python3 scripts/corpus/fbih_labour_relations.py [--offline] [--compare SLUG FILE]
+  python3 scripts/corpus/fbih_labour_relations.py [--offline] [--only SLUG] [--compare SLUG FILE]
 
-Both texts are the Parliament of FBiH's PDFs of the laws as adopted, not gazette pages; no amending act was found, so
+The texts are the Parliament of FBiH's PDFs of the laws as adopted, not gazette pages; no amending act was found, so
 amend.py has nothing to apply. The build is procurement.py's (build_act). --compare prints every difference in words and
 punctuation (quotation marks and dash lengths ignored) between the text in raw/ and another copy of the law: a PDF, or a
 page of the Government of FBiH's register. Python 3 standard library, plus the vendored pypdf.
@@ -24,6 +25,19 @@ ADOPTED = "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_
 GOVERNMENT = "https://fbihvlada.gov.ba/"
 REGISTER = GOVERNMENT + "bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2021-godini"
 INSPECTORATE = "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_reprezentativnosti_sindikata_i_udruzenja_poslodavaca_sl_novine_fbih_br_103_21"
+def split_articles_paragraphs(act: dict, articles: list[dict]) -> list[str]:
+    """Separates the unnumbered paragraphs the splitter joined ('paragraph_starts': article and first words of the second)."""
+    notes = []
+    for name, start in act["paragraph_starts"]:
+        article = next(a for a in articles if a["article"] == name)
+        first, second = article["paragraphs"][0].split("\n", 1)
+        if len(article["paragraphs"]) != 1 or not second.startswith(start):
+            raise SystemExit(f"{act['slug']}: {name}: no second paragraph {start!r}")
+        article["paragraphs"] = [first, second]
+        notes.append(f"{name}: its two unnumbered paragraphs are kept as two entries.")
+    return notes
+
+
 CHECK = (
     "Amendments: the act lists of Službene novine FBiH 2021-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read "
     "2026-12-23, MH-1000) list the Ukaz proclaiming this law and no act amending or repealing it; issues whose page lists no "
@@ -98,6 +112,51 @@ ACTS = {
             "'čl. od 150. do 155.' (čl. 32).",
         ],
     },
+    "zakon-o-zastiti-na-radu": {
+        "title": "Zakon o zaštiti na radu",
+        "gazette": "Službene novine Federacije BiH 79/20",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/"
+               "Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf",
+        "published": {"issue": "79/20", "date": "2020-10-30",
+                      "source": "act list of Službene novine FBiH 79/20 on sluzbenilist.ba (gazette_toc.py, MH-1078)"},
+        "join": [
+            "h) da sarađuje sa poslodavcem i/ili radnikom za zaštitu na radu u provođenju",
+            "DIO ŠESTI - EVIDENCIJE, IZVJEŠTAVANJE I OBAVJEŠTAVANJE O",
+            "(3) Privredno društvo ili ustanova kojem je izdata dozvola iz stava (1) ovog člana, dužno je federalnom ministru na "
+            "kraju svake kalendarske godine, najkasnije do",
+            "16. ako postupi protivno odredbi člana 70. i dozvoli rad osobama iz st. (1), (2) i",
+            "19. ako ne postupi po rješenju inspektora rada u skladu sa članom 78. st. (1) i",
+        ],
+        "dashes": "\uf02d",   # the PDF's list bullets, a private-use character; the Government's page prints '-'
+        "paragraph_starts": [("čl. 59", "Ukoliko takvo mjesto ne postoji")],
+        "fix": split_articles_paragraphs,
+        "hyphens": [("tehničkotehnološke", "tehničko-tehnološke"), ("tehničkotehnoloških", "tehničko-tehnoloških"),
+                    ("stambenokomunalnim", "stambeno-komunalnim"), ("staklastaklarama", "stakla-staklarama"),
+                    ("zdravstveno- tehničkim", "zdravstveno-tehničkim")],
+        "also": [GOVERNMENT + "bosanski/zakoni/2020/Zakoni/17.htm",
+                 GOVERNMENT + "bs/hronoloski-registar-zakona-objavljenih-u-sluzbenim-novinama-federacije-bih-u-2020-godini"],
+        "notes": [
+            "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 79/20 (30. 10. 2020), in force on the "
+            "eighth day after publication (čl. 93), that is 7. 11. 2020.",
+            "Text: the Parliament of FBiH's PDF of the law as adopted (parlamentfbih.gov.ba, 'Usvojeni materijali_2020', Bosnian), "
+            "not a gazette page; the signatures after čl. 93 are left out. Compared word by word (--compare) with the Government of "
+            "FBiH's 2020 register copy (17.htm): the same words, except for that page's slips ('random' for 'radnom' in čl. 3, "
+            "'standard' for 'standarda' in čl. 19, 'stave' for 'stava' in čl. 33 and 91, 'minister', 'inspector'), hyphens in compound "
+            "words, 'broj:' in čl. 92 (there 'broj'), and čl. 93, where it prints 'Federacije BiH' for 'Federacije Bosne i "
+            "Hercegovine'. The gazette page needs a subscription and was not read.",
+            "Amendments: the act lists of Službene novine FBiH 2020-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read "
+            "2026-12-23, MH-1078) list the Ukaz proclaiming this law and no act amending or repealing it; issues whose page lists no "
+            "act and whose PDF was not conclusive are not covered: 2022/004, 005. Other entries under this law are rulebooks "
+            "(23/21 two, 34/21, 83/21 two, 78/23 two, 42/25) and decisions on the examination commissions.",
+            "What it ends: the Zakon o zaštiti na radu of SR BiH (Službeni list SR BiH 22/90, čl. 92). Six SR BiH rulebooks apply until "
+            "the bylaws of čl. 89 are made (čl. 90) and 29 older Yugoslav and SR BiH rulebooks until new ones are, where they do "
+            "not conflict with this law (čl. 91). None of them is in the corpus.",
+            "Kept as published: čl. 59 has two paragraphs without numbers; 'tač. a), b), d), f), i h)' "
+            "in čl. 5 st. 2; no full stop at the end of čl. 74 st. 1; commas closing the last items of čl. 84 st. 1 and čl. 86 "
+            "st. 1; 'obvezan' (čl. 25), 'izveštaje' (čl. 55), 'u daljem tekstu' (čl. 74 st. 2), 'bezbjedonosno-tehničkim' (čl. 85), "
+            "'Federalni ministar' in the middle of a sentence (čl. 34 st. 5).",
+        ],
+    },
 }
 
 
@@ -118,15 +177,25 @@ def compare(act: dict, path: Path) -> None:
 def read(act: dict, offline: bool) -> tuple[list[str], list[str]]:
     """The PDF's lines, each line of 'join' (a sentence the extraction breaks) put together with the next."""
     lines = labour_bylaws.text_lines(act, labour_bylaws.source(act, offline))
+    notes = []
+    if act.get("dashes"):
+        lines = [re.sub(rf"^{act['dashes']}\s*", "- ", line) for line in lines]
+        notes.append("List bullets the PDF draws with a private-use character are written '- ', as on the Government's page.")
+    for old, new in act.get("hyphens", []):
+        if not any(old in line for line in lines):
+            raise SystemExit(f"{act['slug']}: {old!r} not found")
+        lines = [line.replace(old, new) for line in lines]
+        notes.append(f"Hyphen at a line end of the PDF restored: {new!r}, as on the Government's page.")
     for first in act["join"]:
         i = lines.index(first)
         lines[i:i + 2] = [first + " " + lines[i + 1]]
-    return lines, [f"Line broken in the PDF joined to the next: {first[-30:]!r}." for first in act["join"]]
+    return lines, notes + [f"Line broken in the PDF joined to the next: {first[-30:]!r}." for first in act["join"]]
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="split the originals in raw/ instead of downloading")
+    parser.add_argument("--only", choices=sorted(ACTS), help="build one act")
     parser.add_argument("--compare", nargs=2, metavar=("SLUG", "FILE"), help="compare one act with another copy")
     args = parser.parse_args()
     for slug, act in ACTS.items():
@@ -134,8 +203,9 @@ def main() -> int:
     if args.compare:
         compare(ACTS[args.compare[0]], Path(args.compare[1]))
         return 0
-    for act in ACTS.values():
-        procurement.build_act(act, args.offline)
+    for slug, act in ACTS.items():
+        if args.only in (None, slug):
+            procurement.build_act(act, args.offline)
     return 0
 
 

@@ -923,3 +923,17 @@ Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-c
   only 61/06. The Government's registers of 1998, 2000 and 2002–2018 list 12/98, 18/00 and 61/06.
 - **Not found.** No official consolidated text. A draft of a new law (Nacrt, 2017) is known only from a search result: the Parliament's site did not
   answer, and no act list has such a law.
+
+## FBiH law on safety at work (MH-1078)
+
+`corpus/fbih/zakon-o-zastiti-na-radu`, built by `scripts/corpus/fbih_labour_relations.py --only zakon-o-zastiti-na-radu`. Probed on 2026-12-23.
+
+- **Text used**: 79/20 (30. 10. 2020), the Parliament's PDF of the law as adopted (text layer),
+  `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20na%20radu%20%20-%20bosanski%20jezik.pdf`.
+  Its list bullets are private-use characters and five compound words lose the hyphen at a line end; both are repaired by the recipe.
+- **Compared with** (`--compare`) the Government's 2020 register copy, `https://fbihvlada.gov.ba/bosanski/zakoni/2020/Zakoni/17.htm`
+  (Croatian `17h.htm`, not used): the same words but for that page's slips, 'broj' in čl. 92 and 'Federacije BiH' in čl. 93.
+- **Gazette pages**: not read (subscription).
+- **Amendment check**: act lists of Službene novine FBiH 2020–2026 (`gazette_toc.py --match "ZA[SŠ]TIT[IEU] NA RADU"`): the proclamation,
+  the rulebooks 23/21 (two), 34/21, 83/21 (two), 78/23 (two amendments), 42/25 and decisions on the examination commissions; no amending law.
+  2022/004, 005 not conclusive.

@@ -288,6 +288,7 @@ file is in exactly one place.
 | Labour laws (MH-69): addressees `employer` (poslodavac), `worker` (the… | `conventions/labour.md` |
 | Labour bylaws (MH-70) use the labour addressees and add `selection com… | `conventions/labour.md` |
 | Representativeness and peaceful settlement of labour disputes (MH-1000) | `conventions/labour.md` |
+| Safety and health at work (MH-1078) | `conventions/labour.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for t… | `conventions/tax.md` |
 | Public procurement and concession laws (MH-112) use these addressees w… | `conventions/public-procurement.md` |
 | Public procurement bylaws (MH-113) use the procurement addressees and… | `conventions/public-procurement.md` |
@@ -398,6 +399,7 @@ file is in exactly one place.
 | The FBiH Uputstvo o načinu vođenja matičnih knjiga (MH-972, MH-1025, MH-1055, 51/13 … 6/15) | `notes/fbih.md` |
 | The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The FBiH laws on representativeness and on labour disputes (MH-1000) | `notes/fbih.md` |
+| The FBiH Zakon o zaštiti na radu (MH-1078) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
 | The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M… | `notes/rs.md` |
 | The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 č… | `notes/rs.md` |

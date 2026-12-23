@@ -38,3 +38,13 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `percent_min` (share of employees), `count_min` (activities or cantons), `months_min` (registration before the request), `cantons_min`,
   `deadline_days_max`, `service_years_min`, `ects_min`, `period_years`, `kinship_degree_max`, `affinity_degree_max`. A sentence that excludes
   an appeal and opens an administrative dispute gives a prohibition and a permission.
+
+- Safety and health at work (MH-1078, the FBiH law 79/20) uses the labour addressees and adds `worker for safety at work (radnik za
+  zaštitu na radu)`, `workers' safety representative (povjerenik za zaštitu na radu)`, `authorised organisation (ovlaštena organizacija za
+  zaštitu na radu)`, `authorised health institution (ovlaštena zdravstvena ustanova)`, `minister (federal, responsible for labour)`,
+  `Council for Safety at Work (Vijeće za zaštitu na radu)`, `cantonal administration for inspection affairs` and `Federal Administration
+  for Inspection Affairs`; a duty of a special employer follows the word: `employer (using dangerous substances)`. A fined conduct is a
+  `prohibition` whose `action` starts with 'not' where the text fines an omission; the fines of the natural person and of the
+  responsible person are norms of their own. Points printed '1.' sit on the paragraph (`.2`, `.3`, …). Value keys: `workers_min`,
+  `workers_max` (the employer's workers), `times_per_year_min`, `hours_per_week_max`, `period_days_min`, `incapacity_days_min`,
+  `validity_years`, `deadline_date`, `span_m_min`.

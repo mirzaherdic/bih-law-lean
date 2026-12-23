@@ -819,3 +819,22 @@ Acts: `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu`
   law; čl. 26 st. 3 against Izborni zakon čl. 2.12 st. 4, as in BIH-1539. Čl. 21 (appointment by the Prime Minister) against the appointments law and the Constitution. Čl. 8 st. 1
   (bodies without legal personality) against čl. 10 st. 2 and 15 ('pravna lica iz člana 8.'). Čl. 32 cites items 3 and 4 of čl. 28,
   printed as dashes. Čl. 16a (binding instructions to cantonal offices) against the cantons' laws and FBiH Constitution čl. III.
+
+## Zakon o zaštiti na radu (79/20) (MH-1078)
+
+Act: `fbih/zakon-o-zastiti-na-radu`
+
+- **Text.** As adopted by the Parliament, no amendment found; in force 7. 11. 2020 (eighth day after publication). Čl. 59 has two
+  paragraphs without numbers (cited `st. 1`, `st. 2`).
+- **Police.** Applies to police officers and members of the armed forces until special regulations on safety at work are made for them
+  (čl. 6 st. 1), and not where it conflicts with the regulations on their service (čl. 6 st. 2). Their health is established by an
+  examination the employer organises (čl. 24 st. 4). For MH-1080 (Kanton Sarajevo police collective agreement 13/26).
+- **Old rulebooks.** Six SR BiH rulebooks apply until the bylaws of čl. 89 (čl. 90), 29 older ones until new ones (čl. 91); none is in
+  the corpus. Bylaws made under this law: 23/21 (two), 34/21, 83/21 (two, amended by 78/23), 42/25, not ingested.
+- **Inspection.** Cantonal, except the activities and works of čl. 75, which are federal; appeals from the cantonal inspector go to the
+  federal inspector (čl. 82 st. 1).
+- **Leads, not findings.** Work with increased risk is 'utvrđeni aktom o procjeni rizika' in čl. 3 st. 1 tač. m, but identified by the
+  internal act in čl. 57 st. 2 (čl. 23 st. 1 and 2 link the two acts). Čl. 64 st. 3 asks for the documentation 'na kraju svake kalendarske
+  godine, najkasnije do 15. januara'. Čl. 24 st. 2 asks for a medical certificate before any employment, čl. 57 st. 1 for a prior
+  examination only for work with increased risk. Čl. 71 st. 2 has working time shortened in the listed cases, čl. 72 st. 2 leaves the
+  decision to the ministry. Čl. 84 st. 2 fines no employer who is a natural person, unlike čl. 83, 85 and 86.
