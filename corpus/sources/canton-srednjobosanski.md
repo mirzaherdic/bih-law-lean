@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Srednjobosanski kanton / Kanton Središnja Bosna (`canton-srednjobosanski`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it.
 
-## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773)
+## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977)
 
 ### SBK: health care laws (MH-195)
 
@@ -241,7 +241,8 @@ Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corp
 |---|---|---|
 | Zakon o policijskim službenicima Kantona Središnja Bosna / Srednjobosanskog kantona (Sabor/Skupština, Broj: 01-02-434/06, 16. 10. 2006) | Službene novine 12/06, 1/08 (Broj: 01-02-48/08, 22. 1. 2008), 12/09 (Broj 01-02-479/09, 1. 12. 2009), 9/18 (Zakon o dopunama, XXXI session 3. 7. 2018, item 417), 7/24 (Zakon o izmjenama i dopunama, XII session 4. 6. 2024, item 775) | **Ingested** (Croatian edition): the Ministry's text of 12/06 with 1/08 and 12/09, with 9/18 and 7/24 applied (78 edits); 875 norms |
 | Zakon o unutarnjim poslovima Županije Središnja Bosna / Zakon o unutrašnjim poslovima Srednjobosanskog kantona (Sabor, 30. 12. 1996) | 3/97 (14. 3. 1997, pp. 117–134), amended 8/02 (12. 6. 2002, pp. 366–370), 10/02 (16. 8. 2002, pp. 484–488), 17/02 (23. 12. 2002, pp. 826–830), 2/03 (10. 3. 2003, pp. 58–61; Assembly, 19. 2. 2003), 4/05 (5. 5. 2005); cited in 2024–2026 with '4/04' or '4/05' and sometimes without 8/02 and 17/02 | **Ingested in MH-773** (below, 'SBK: interior law'); in MH-197 not: the Ministry posts it only as a scan of these gazette pages (39 pages, both editions side by side, an OCR text layer too poor to use: 'Z{JPANIJE SR'EDISNJA', '0' for 'o'); needs a transcription from renderings, filed as its own issue |
-| Zakon o plaćama i naknadama policijskih službenika, Zakon o nabavci, držanju i nošenju oružja i municije (and its amending law), Zakon o mirnom okupljanju 10/24, Zakon o javnim priredbama, Zakon o prekršajima protiv javnog reda i mira, Zakon o sprječavanju nasilja … na sportskim priredbama | various (the Ministry's 'Zakoni' page) | Not ingested: pay, weapons, assembly, public events and public order, outside 'internal affairs and police officials' (as for the other cantons) |
+| Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona | 11/11, amended 5/14, 6/19, 8/26 | **Ingested in MH-977** (below, 'SBK: police pay law') |
+| Zakon o nabavci, držanju i nošenju oružja i municije (and its amending law), Zakon o mirnom okupljanju 10/24, Zakon o javnim priredbama, Zakon o prekršajima protiv javnog reda i mira, Zakon o sprječavanju nasilja … na sportskim priredbama | various (the Ministry's 'Zakoni' page) | Not ingested: weapons, assembly, public events and public order, outside 'internal affairs and police officials' (as for the other cantons) |
 | The Government's and the minister's bylaws (rulebooks on testing, training, health checks, records, internal transfer; decrees on allowances; on the Ministry's page) | various | Not ingested (bylaws) |
 
 Files:
@@ -299,6 +300,26 @@ edit list `scripts/corpus/amendments/canton-srednjobosanski-zakon-o-unutarnjim-p
 - **OHR**: `https://www.ohr.int/odluka-kojom-se-donosi-zakon-o-izmjenama-i-dopunama-zakona-u-unutrasnjim-poslovima-srednjebosanskog-kantona/`
   has the Bosnian text of the Decision of 6. 12. 2002; it matches 17/02 article by article in other words, so it was read beside it and
   not compared by letters.
+
+### SBK: police pay law (MH-977)
+
+Recipe: `scripts/corpus/sbk_police_pay.py`; transcription
+`scripts/corpus/transcribed/canton-srednjobosanski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-11-11.txt` and the texts of the
+amending laws `…-zakon-o-izmjenama-zakona-o-placama-i-naknadama-policijskih-sluzbenika-5-14.txt`, `…-6-19.txt`, `…-8-26.txt`; edit list
+`scripts/corpus/amendments/canton-srednjobosanski-zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona.json` (32 edits);
+readings `scripts/corpus/sbk_readings/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona.json` (27). Read on 2026-12-23.
+
+| Issue | Text used | What it holds |
+|---|---|---|
+| 11/11 (24. 10. 2011, item 472, pp. 1118–1126) | `https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-placama-i-naknadama-policijskih-sluzbenika.pdf`, pages 3–11 (scan with an OCR layer; SHA-256 `be034f9b…841b`) | The law, 36 articles |
+| 5/14 (9. 4. 2014, item 128, pp. 936–938) | `https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_5_2014.pdf`, PDF pages 43–44; also in the scan, pages 12–14 | čl. 16, 20, 23 replaced, čl. 21 deleted |
+| 6/19 (16. 5. 2019, item 328, pp. 1777–1778) | `…/media/documents/sluzbene/2019/Slubene%20novine%20SBK%20br.6.pdf`, PDF pages 167–168 | čl. 4 c) added; čl. 6, 8, 23 replaced; čl. 16, 20, 24, 25 amended |
+| 8/26 (27. 7. 2026, item 614, pp. 2490–2491) | `https://www.sbk-ksb.gov.ba/images/NOVINE/NOVINE%208-26.pdf`, PDF pages 122–123 | čl. 15, 17 supplemented; čl. 16, 20 replaced; čl. 24, 26, 27 amended |
+
+- **The Ministry's file does not show 6/19 and 8/26**: they were found through the citations of the law in the later issues.
+- **Amendment check**: 12/26 and 13/26 cite '11/11, 5/14, 6/19 i 8/26'; 14/26 (18. 12. 2026, the newest issue) has no act on the law.
+- **Seen, not ingested**: the Government's decrees on the allowances (1/19, 9/19, 5/22, 6/25, 10/25, 12/26, 13/26), the canton's
+  collective agreement (7/25) and the laws on the execution of the budget, which set the base and the point of čl. 8 (1/26, 9/26).
 
 ### SBK: spatial planning and construction (MH-199)
 

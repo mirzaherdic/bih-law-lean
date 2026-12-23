@@ -174,3 +174,16 @@ Act: `canton-srednjobosanski/zakon-o-unutarnjim-poslovima`
 
 The Zakon o preuzimanju Zakona o državnoj službi u FBiH (7/11) is **not in the corpus** (text not found; `corpus/sources/canton-srednjobosanski.md`).
 Do not rest a finding on its words; that the federal law applies in the canton is known only from other acts' citations.
+
+## Zakon o plaćama i naknadama policijskih službenika (MH-977)
+
+Acts: `canton-srednjobosanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-srednjobosanskog-kantona`
+
+- **čl. 20 since 8/26** numbers its paragraphs (1), (2), (1), (2), (3), in both editions, while its text cites 'stav (3)' for the third. Norms of the
+  first two are cited 'čl. 20 st. 1 / 2'; those of the last three on 'čl. 20', with the place named in a condition.
+- **čl. 24 st. (3)**: 8/26 deletes a bracket it quotes in other words than the law had; applied as the change named.
+- **Pay provisions of the Zakon o policijskim službenicima** ended where this law regulates them differently (čl. 35 a)): weigh it before comparing.
+- The base and the point (čl. 8) are in the yearly law on the execution of the budget, the amounts of čl. 16, 20, 23, 27 and 28 in Government decrees;
+  none is in `corpus/`.
+- **Leads read at extraction, not searched** (MH-1020): the floor of 70% (čl. 6 st. (3)) against the federal cap (45/10 čl. 33 st. 1); čl. 4 c)
+  (payment only up to the budget's funds) against that floor; čl. 13 and 33 d) cite a range with the deleted čl. 21; čl. 17 st. (3)–(5); čl. 26.

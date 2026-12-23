@@ -397,6 +397,17 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   force 31. 1. 2024)'. Further value keys: `service_years_below`, `severance_months_per_year`, `disability_percent_min`,
   `half_per_diem_hours_min` / `_max`, `reduction_percent`.
 
+- The FBiH police officers law (MH-977, the Zakon o policijskim službenicima Federacije BiH 27/05 with 70/08, 44/11, 13/18) uses the
+  addressees and value keys of the cantonal police laws for the same rules (MH-179, MH-197). Items '1.' have no `tač.` form: the norm is on the
+  paragraph with '(item n)' in `action`; items 'a)' have `tač.` norms; the tables (čl. 101 st. 2, 112 st. 3) are one norm per row. Provisions the
+  amending laws wrote carry 'as amended / inserted / replaced by 70/08 (…)' and 'renumbered from … by 70/08'.
+
+- Srednjobosanski kanton police salaries law (MH-977, the Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona,
+  11/11 with 5/14, 6/19, 8/26; Bosnian) uses the MH-750 (ZDK) words and value keys for the same rules and the MH-197 bodies: `minister
+  (ministar unutrašnjih poslova)` (who decides on pay), `ministry (Ministarstvo unutrašnjih poslova Srednjobosanskog kantona)` (the payer),
+  `government (Vlada Kantona)`. The table of čl. 9 is one norm per row. The second (1), (2) and the (3) of čl. 20 are cited on the
+  article. Further value keys: `average_salaries`, `child_age_years_max`, `working_time_fraction`, `increase_percent_min` / `_max`.
+
 - Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima
   9/07 with 9/12, 7/19, 5/22, 12/22, 5/23, 12/25; Croatian edition) uses the MH-152 addressees with the act's terms: `ministry
   (Ministarstvo unutarnjih poslova Hercegovačko-neretvanske županije)`, `minister (ministar unutarnjih poslova)`, `police body

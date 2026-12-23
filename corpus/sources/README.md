@@ -33,7 +33,7 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: spatial planning and construction (MH-172) | `canton-tuzlanski` |
 | ZDK: education, health care, internal affairs, spatial planning and construction (MH-175, MH-177, MH-179, MH-181) | `canton-zenicko-dobojski` |
 | BPK Goražde: education, health, internal affairs, spatial planning (MH-184, MH-186, MH-188, MH-190, MH-758, MH-759) | `canton-bosansko-podrinjski` |
-| SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773) | `canton-srednjobosanski` |
+| SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977) | `canton-srednjobosanski` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881) | `canton-sarajevo` |
@@ -88,7 +88,7 @@ Every section of the source records in this directory and the files that hold it
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
 | FBiH planning decrees (MH-751, MH-848) | `fbih` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service and pay laws (MH-792, MH-864, MH-896) | `fbih` |
+| FBiH civil service and pay laws (MH-792, MH-864, MH-896, MH-977) | `fbih` |
 | FBiH pharmacy law (MH-802) | `fbih` |
 | Road traffic, identity cards, names (MH-870) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |

@@ -339,6 +339,7 @@ file is in exactly one place.
 | Hercegovačko-neretvanski kanton / Hercegovačko-neretvanska županija police officials law (MH-785, the Zakon o policijskim službenicima 9/07… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka internal affairs laws (MH-215, the Zakon o unutarnjim poslovima 12/03… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka police salaries law (MH-797, the Zakon o plaćama i naknadama… | `conventions/internal-affairs.md` |
+| FBiH police officers, SBK police salaries (MH-977) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton / Županija Zapadnohercegovačka civil service laws and budget users' pay law (MH-869, 16/08, 6/21, 14/26)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06, 6/20)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
@@ -380,6 +381,7 @@ file is in exactly one place.
 | The FBiH Zakon o državnoj službi (cantons only through a cantonal law, čl. 74a) and Zakon o namještenicima (MH-792) | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama u organima vlasti (MH-864, 45/10 with 111/12, 20/17) | `notes/fbih.md` |
 | The FBiH Zakon o plaćama i naknadama policijskih službenika (MH-896, 45/10; binds the cantons through čl. 31–35) | `notes/fbih.md` |
+| FBiH Zakon o policijskim službenicima (MH-977) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |

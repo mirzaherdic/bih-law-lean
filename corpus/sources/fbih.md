@@ -657,7 +657,7 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
 
-## FBiH civil service and pay laws (MH-792, MH-864, MH-896)
+## FBiH civil service and pay laws (MH-792, MH-864, MH-896, MH-977)
 
 ### FBiH civil service and employees laws (MH-792)
 
@@ -734,8 +734,25 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
   amendments (12/22, 17/22) led to no act.
 - **Seen in the act lists, not ingested**: the Government's decisions on the base and its consents to the agreements on it (14/12, 54/12,
   97/13, 33/22, 101/22, 8/24, 7/25, 8/26); their texts need a subscription.
-- **Not in `corpus/`**: the FBiH Zakon o policijskim službenicima (27/05, 70/08, 44/11, 13/18), whose pay provisions čl. 40 partly ended and to
-  which čl. 2, 16 and 17 refer; the Srednjobosanski kanton police pay law (11/11), which U-36/11 names.
+- **Related acts, ingested in MH-977**: the FBiH Zakon o policijskim službenicima (27/05, 70/08, 44/11, 13/18), whose pay provisions čl. 40
+  partly ended and to which čl. 2, 16 and 17 refer (next section); the Srednjobosanski kanton police pay law (11/11), which U-36/11 names
+  (`corpus/sources/canton-srednjobosanski.md`).
+
+### FBiH law on police officers (MH-977)
+
+`corpus/fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine`, built by `scripts/corpus/fbih_police_officers.py` with the edit list
+`scripts/corpus/amendments/fbih-zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine.json` (94 edits). Probed on 2026-12-23.
+
+| Act | Gazette | Text used (`https://fbihvlada.gov.ba/bosanski/zakoni/`) |
+|---|---|---|
+| Zakon o policijskim službenicima FBiH | 27/05 (4. 5. 2005) | `2005/zakoni/17bos.pdf` (text layer; Croatian `17hrv.pdf` read where the Bosnian left a doubt) |
+| Zakon o izmjenama i dopunama | 70/08 (5. 11. 2008) | `2008/zakoni/29bos.htm` |
+| Zakon o izmjenama i dopunama | 44/11 (20. 7. 2011) | `2011/zakoni/12bos.html` |
+| Zakon o izmjenama i dopunama | 13/18 (21. 2. 2018) | `2018/zakoni/6.htm` |
+
+- **Amendment check**: act lists of Službene novine FBiH 2005–2026 (`gazette_toc.py`), only these four and the pay law 45/10; six issues list
+  no act (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). Decisions of the Constitutional Court on this law were not searched.
+- The register's texts are the Government's copies, not gazette pages; slips are kept and listed in `meta.json`.
 
 ## FBiH pharmacy law (MH-802)
 
