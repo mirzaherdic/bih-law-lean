@@ -431,6 +431,7 @@ file is in exactly one place.
 | The Kanton 10 police pay law and civil servants law (MH-828; 8/22 with 1/24, and 1/14 with 5/16, 1/22… | `notes/canton-10.md` |
 | The Kanton 10 budget users' pay law (MH-885; 8/22 with the correction 9/22 and 1/24… | `notes/canton-10.md` |
 | The Kanton 10 labour law (MH-898; 10/22, as published… | `notes/canton-10.md` |
+| The Kanton 10 decree on admission to public-sector employment (MH-974; 4/23… | `notes/canton-10.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 … 6/25, `canton-sarajevo/zakon-o-drzavnoj-sluzbi…`… | `notes/canton-sarajevo.md` |
 | The TK Zakon o državnoj službi u Tuzlanskom kantonu (MH-932; 11/24 – prečišćeni tekst, `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu`)… | `notes/canton-tuzlanski.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881; 5/19 … 6/25; 25/06, 4/08 čl. 84–96)… | `notes/canton-sarajevo.md` |

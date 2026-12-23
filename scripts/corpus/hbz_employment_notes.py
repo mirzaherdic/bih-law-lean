@@ -1,4 +1,4 @@
-"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828, MH-885, MH-898), read on the issues' pages."""
+"""The meta.json notes of scripts/corpus/hbz_employment.py (MH-828, MH-885, MH-898, MH-974), read on the issues' pages."""
 
 CHECK = (
     "Amendment check (MH-828, 2026-12-22): the text layers of every free issue from {first} to 10/25 were searched for an "
@@ -109,5 +109,26 @@ NOTES = {
         "subscription and were not read; the list of regulations of the Ministry of Labour, with entries to August 2026, names the "
         "law as '10/22' alone (2026-12-22). Decisions "
         "of the Constitutional Court of the Federation were not searched.",
+    ],
+    "uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji": [
+        "Original text: Narodne novine Hercegbosanske županije 4/23 of 19. 4. 2023 (item 119, pp. 304-308; Government session of 29. 3. 2023, "
+        "'Broj: 01-02-103-1/23'); in force on the day after publication (čl. 22: 20. 4. 2023). As published: no amending act was found. Adopted "
+        "under čl. 20 st. (5) of the cantonal Zakon o radu 10/22 (`canton-10/zakon-o-radu`), whose 90 days ended on 20. 12. 2022. The Ministry "
+        "of Labour's copy of the act (the same five pages and the application form) has the same letters and digits in every article.",
+        "The application form (čl. 7 st. (1): 'obrazac koji je sastavni dio ove Uredbe') is not printed with the Decree in 4/23 but, as a page image, "
+        "in 5/23 of 30. 5. 2023 (item 216, p. 463, 'PRIJAVNI OBRAZAC sastavni dio UREDBE', under the Ministry of Labour, Health, Social Welfare and "
+        "Displaced Persons). It is not ingested: it asks for names, sex, date and place of birth, address, telephone, e-mail, the post and the employer, "
+        "education and the unique personal number (JMBG), and a signed statement 'pod punom moralnom, materijalnom i kaznenom odgovornosti' that the "
+        "answers are true.",
+        "Printed as in the gazette (not corrected): 'čiji jev osnivač' (čl. 1 st. (1)), 'i si.' for 'i sl.' (čl. 1 st. (2), 15 st. (2)), '(2 Rok' with no "
+        "closing bracket (čl. 6: the paragraph is cited on the article), 'za upošljavanje' (čl. 4 st. (3)), 'prijem' for 'prijema' (čl. 5 d)), "
+        "'ne vođenju' (čl. 6 st. (1) k)), 'o dana' for 'od dana' and 'iz stavka (1) ove uredbe' for 'ovog članka' (čl. 13 st. (2)), 'poslove-putem' "
+        "(čl. 18, a dash set without spaces at a line end); čl. 21 numbers its only paragraph '(1)'.",
+        "Amendment check (MH-974, 2026-12-23): all 52 files (issues and notices) after 4/23, the notices of 4/23 included, to 10/25 in the archive "
+        "were downloaded and their text layers searched for the Decree's title, for decrees of the Government and for corrections: only the form "
+        "in 5/23 concerns it. The contents pages of every issue are in the text layer, also where most other pages are scans; the scanned pages "
+        "were not read. The issues of 2026 need a subscription and were not read; the list of regulations of the Ministry of Labour, with "
+        "entries to August 2026, names the Decree as '4/23' alone (2026-12-23). The judgments of the Constitutional Court of the Federation printed in those issues concern other acts; "
+        "its other decisions were not searched.",
     ],
 }

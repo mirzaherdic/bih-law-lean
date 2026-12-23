@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-974 · Ingested and extracted the Kanton 10 decree on admission to public-sector employment (4/23 as published, no amending act to 10/25; 22 articles, 95 norms, coverage complete, no lint errors); its form was printed in 5/23; candidate search filed (MH-1004)
 - 2026-12-23 · MH-955 · Legal domains are recorded metadata: vocabulary `corpus/legal-domains.json` (25 domains), `domains.json` for every act (435), `corpus/external-acts.json` for cited acts not ingested; `scripts/corpus/legal_domains.py` (check, suggest, set) in the preflight, `fetch_act.py` and `lint/run.py`; the website reads it. Only site change: BIH-0634 to 0650 (veterinary charges) move from Health care to the new Agriculture and veterinary affairs
 - 2026-12-23 · MH-947 · Searched the Zapadnohercegovački kanton civil servants, employees and budget users' pay laws: 9 candidates (BIH-1300 to 1308), 3 discovery schedules; FBiH Zakon o radu yields by its čl. 1; FBiH employees and pay laws left to MH-936 and MH-941
 - 2026-12-23 · MH-948 · Ingested the Zapadnohercegovački kanton Zakon o organizaciji tijela uprave (9/06 with 6/20 applied; 143 articles, 496 norms); čl. 125 st. (4) and (5) marked ended from 1. 6. 2026; the inspections, officials' rights and 2026 budget execution laws found on official sites and filed
