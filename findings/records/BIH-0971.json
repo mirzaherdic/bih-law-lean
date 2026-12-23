@@ -3,7 +3,7 @@
   "title": "Reserve of the cantonal health insurance institute lent out as a commercial loan: no use other than liquidity and losses 'bez saglasnosti ministra zdravstva' (TK Zakon o Zavodu zdravstvenog osiguranja čl. 13 st. 2) vs the reserve 'mogu biti korišćena za komercijalne pozajmice' (FBiH Zakon o zdravstvenom osiguranju čl. 107)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Found in MH-836 (documentation/leads/mh-836-tk-health-institutions.md). Situation: the institute's board decides to place part of the reserve as a commercial loan; the cantonal minister of health has not consented. Why it collides: the two sentences are the same up to their last clause. Where the federal one allows commercial loans, the cantonal one forbids every use other than liquidity and losses without the minister's consent, and a commercial loan is such another use. So the federal law allows what the cantonal law forbids. Federal čl. 106 st. 2 gives the supervision of the use of the reserve to the institute's own board and names no consent. Which law binds: the federal law regulates compulsory health insurance in the whole Federation and names the cantonal institutes; the cantonal law founds the institute 'u skladu' with it (čl. 3 st. 1, čl. 9 st. 1) but has no clause that yields on this point. Two legal orders, neither text yields to the other: lex posterior and lex specialis do not order norms of two legal orders, and no constitutional priority clause is encoded (as in the certified BIH-0458). Doubts: the cantonal rule may be read as an additional safeguard within what federal law leaves open (the federal 'mogu' would then only say that the use is not excluded), in which case both are met by asking for consent; the claim rests on reading čl. 107 as a complete permission. With the minister's consent there is no collision. Text: 14/99 with 15/13, 7/15 and 14/16 applied by scripts/corpus/amend.py (no official consolidated text); federal law 30/97 with its five amending acts applied.",
   "found_in": "MH-836",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "rejected_reason": "No conflict, proved in Lean (MH-888): BihLaw.Findings.Bih0971.compatible. The minister's consent is an added condition that both texts allow. FBiH čl. 107 says what the reserve is for (liquidity, losses, and it may be used for commercial loans); it does not say who decides on a loan or that no one else need agree, and čl. 106 st. 2 gives the institute's board the supervision of the use, not the sole decision. TK čl. 13 st. 2 keeps the purpose open: with the minister's consent the reserve may be lent, so an institute that asks for it and lends only when it has it honours both (loan_with_consent). A text silent on a consent grants no freedom from it, as in BIH-0101 and BIH-0397 and for the consent to contracts (čl. 14 st. 1, dropped in MH-836). Only if čl. 107 were a complete permission to lend, whatever other rules require, would the cantonal ban collide with it (literal_genuine, kept for the reader); the words carry no such exclusion, and that federal law writes a minister's consent elsewhere (čl. 82 st. 2) shows only that it requires none here.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0971",
+    "theorem": "BihLaw.Findings.Bih0971.compatible"
+  }
 }
