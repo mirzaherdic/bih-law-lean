@@ -3,7 +3,7 @@
   "title": "Chair of a faculty's teaching council: associates and students may not be appointed (ZDK Zakon o visokom obrazovanju čl. 70 st. 6) vs elected from among the council's members, only the dean and vice-deans excluded (ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 21b st. 4)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressees: the teaching council of a faculty of the University of Zenica electing its chair. Under University law čl. 21b st. 4 the chair is elected from among the members, and the only members excluded are the dean and the vice-deans; associates' representatives and students' representatives are members (st. 2), so either may be elected. ZVO čl. 70 st. 6 also elects the chair from among the members but bars associates and students too. Witness: the council elects a senior assistant, a member as an associates' representative. The University law allows it, the ZVO forbids it. Control: electing a professor who is neither dean nor vice-dean is lawful under both, so the council can always comply; the clash is between a permission and a prohibition. Priority: both are laws of the same Assembly. The University-law articles 21a–21i were inserted by 6/09 (published 27 April 2009, its čl. 15, read in the gazette in MH-842) and are the special law for one university; the ZVO (12/22, published 7 July 2022) is the later general law on every institution in the canton. Lex posterior points to the ZVO, lex specialis to the University law, and neither act has a clause saying which prevails: the later general against the earlier special, unsettled in docs/method/conflicts.md. The law 12/26 aligned several University-law articles with the ZVO but left this one. Doubt for certification: ZVO čl. 156 st. 1 obliges existing institutions to align 'svoju organizaciju, rad, opće akte' with the ZVO within six months; that is a duty on the institution, not a priority rule between the two laws, but if it is read as one (or ZVO čl. 155, which applies other regulations to matters the ZVO does not regulate, a contrario), the pair is settled for the ZVO and is to be rejected. Other doubt: the permission is read from 'iz reda članova' with its two named exceptions; if čl. 21b st. 4 is read as silent on associates and students, the ZVO only adds a condition and nothing collides.",
   "found_in": "MH-842",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "rejected_reason": "Proved in Lean (MH-903): BihLaw.Findings.Bih1002.not_genuine. The later law itself says that it governs here. ZVO čl. 155 leaves to other regulations of the field only 'pitanja koja nisu bliže uređena ovim zakonom', and the ZVO regulates this question in detail; its čl. 156 st. 1 obliges the existing institutions, the University of Zenica among them, to align 'svoju organizaciju, rad, opće akte' with it. The University law's sentence is word for word that of the higher education law of 2009 (6/09, item 79, st. 4 of its article on the council), printed in the same issue as the amending law that inserted čl. 21b (item 80); ZVO čl. 158 st. 2 ended that law and čl. 70 st. 6 added associates and students to the excluded. The clauses do not name the University law, so this is a reading of them; without it the pair would be a genuine conflict (genuine_without_clause: lex specialis for the University law, lex posterior for the ZVO). A second ground, not needed: čl. 21b st. 4 does not say that an associate or a student may chair; read as silent on them it adds up with the ZVO, and a teacher elected as chair honours both (compatible_if_silent).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1002",
+    "theorem": "BihLaw.Findings.Bih1002.not_genuine"
+  }
 }

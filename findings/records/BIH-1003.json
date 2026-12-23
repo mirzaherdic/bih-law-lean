@@ -3,7 +3,7 @@
   "title": "Scientific council of the University of Zenica's institute: employees elected to a scientific title or as research adviser (ZDK Zakon o visokom obrazovanju čl. 72 st. 3) vs employees with the degree of doctor or master of science, whatever their title (ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 21e st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressees: the Institut 'Kemal Kapetanović', an organisational unit of the University of Zenica (University law čl. 6 st. 1), when its scientific council is constituted. The council elects the director and proposes elections to titles (ZVO čl. 72 st. 4, University law čl. 21e st. 6), so who sits in it matters. Both laws seat the heads of the institute's sub-units; for the other employees the ZVO goes by the title they were elected to, the University law by their scientific degree. Witness: an employee who is a magistar nauka, was elected viši istraživač saradnik (a research title, not a scientific one: ZDK Zakon o naučnoistraživačkoj djelatnosti čl. 33 st. 1–2) and heads no sub-unit. The University law makes the employee a member; the ZVO does not. The reverse case exists too: a research adviser with a second-cycle degree (čl. 34 st. 1 tač. c of the same law) who has no scientific degree of magistar nauka is a member only under the ZVO. The research law does not decide it: its čl. 25 st. 4 leaves the organs of institutes within a university to the ZVO, which speaks of the ZVO, not of the University law; it is a further argument for the ZVO, to be weighed at certification. Priority: both are laws of the same Assembly. The University-law articles 21a–21i were inserted by 6/09 (published 27 April 2009, its čl. 15, read in the gazette in MH-842) and are the special law for one university; the ZVO (12/22, published 7 July 2022) is the later general law on every institution in the canton. Lex posterior points to the ZVO, lex specialis to the University law, and neither act has a clause saying which prevails: the later general against the earlier special, unsettled in docs/method/conflicts.md. The law 12/26 aligned several University-law articles with the ZVO but left this one. Doubt for certification: ZVO čl. 156 st. 1 obliges existing institutions to align 'svoju organizaciju, rad, opće akte' with the ZVO within six months; that is a duty on the institution, not a priority rule between the two laws, but if it is read as one (or ZVO čl. 155, which applies other regulations to matters the ZVO does not regulate, a contrario), the pair is settled for the ZVO and is to be rejected. Other doubts: (1) 'doktora i magistra nauka' is read as either degree. (2) If a second-cycle degree counts as 'naučni stepen magistra', the reverse case falls away; the first witness stays.",
   "found_in": "MH-842",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "rejected_reason": "Proved in Lean (MH-903): BihLaw.Findings.Bih1003.not_genuine. The canton's Zakon o naučnoistraživačkoj djelatnosti (11/17, 16/22) čl. 25 st. 4 says which law regulates these organs: 'Organi naučnoistraživačkih instituta kao organizacionih jedinica u okviru visokoškolske ustanove na području Kantona propisani su Zakonom o visokom obrazovanju.' The Institut 'Kemal Kapetanović' is such a unit (University law čl. 6 st. 1) and the scientific council is its organ (ZVO čl. 72 st. 1); that law (2017) is later than čl. 21e (2009). The ZVO's own clauses give the same result (not_genuine_by_zvo): čl. 155 leaves to other regulations only questions it does not regulate in detail, and čl. 156 st. 1 has the existing institutions align their organisation. The University law's sentence is word for word čl. 68 st. 3 of the higher education law of 2009 (6/09, item 79), which ZVO čl. 158 st. 2 ended and čl. 72 st. 3 replaced. Without any of these clauses the pair would be a genuine conflict (genuine_without_clause).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1003",
+    "theorem": "BihLaw.Findings.Bih1003.not_genuine"
+  }
 }

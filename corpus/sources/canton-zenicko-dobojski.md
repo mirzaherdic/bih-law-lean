@@ -289,7 +289,8 @@ Originals read in MH-842 to date čl. 21b, 21e and 28 (not ingested): 6/05 fileI
 `a0dccbe83b514f4c3d0598a3c17d1c248fdc02262c06b9679de117cf4bdf61ca`; item 112, pp. 271–274, a scan read by eye; masthead
 27. 05. 2005.) and 6/09 fileId 7171 (`bb6d60986a702f8fd31334419e22bcea04e72191be4efd0fc9e71e7630c55393`; item 80, pp. 575–580,
 text layer; masthead 27.04.2009.). 10/11 (7249), 16/11 (7261), 15/12 (7295) and 6/16 (7393): the amending laws change only
-čl. 6 and 12. 11/06 (a scan, 7074) and 13/13 (7333) were not read.
+čl. 6 and 12. 11/06 (a scan, 7074) was not read. 13/13 (item 432, read in
+MH-903) changes čl. 19 st. 2, 21d st. 4 and 21g st. 4.
 
 Quirks:
 

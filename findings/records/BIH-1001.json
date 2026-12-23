@@ -3,7 +3,7 @@
   "title": "Teaching council of the Medical Faculty in Zenica: made up also of the unit's teaching base, 'nastavna baza organizacione jedinice' (ZDK Zakon o visokom obrazovanju čl. 70 st. 1) vs teachers and associates' representatives 'koji su u radnom odnosu u organizacionoj jedinici' and students only (ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 21b st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Addressees: the Medical Faculty of the University of Zenica and the University, when the faculty's teaching council (naučno-nastavno vijeće) is constituted. ZVO čl. 70 st. 1 lists who makes up the council: all the unit's teachers, one representative of the associates of each home chair, the unit's teaching base, and elected students. University law čl. 21b st. 2 makes it up of teachers and representatives of associates who are employed in the unit and take part in its teaching, and representatives of students. Witness: the Medical Faculty, whose teaching base the University law itself names (čl. 6a: the Kantonalna bolnica Zenica and six other institutions). A council with a seat for the hospital, held by a doctor employed there and not at the faculty, meets the ZVO and has a member the University law does not admit; without that seat it breaks the ZVO. Priority: both are laws of the same Assembly. The University-law articles 21a–21i were inserted by 6/09 (published 27 April 2009, its čl. 15, read in the gazette in MH-842) and are the special law for one university; the ZVO (12/22, published 7 July 2022) is the later general law on every institution in the canton. Lex posterior points to the ZVO, lex specialis to the University law, and neither act has a clause saying which prevails: the later general against the earlier special, unsettled in docs/method/conflicts.md. The law 12/26 aligned several University-law articles with the ZVO but left this one. Doubt for certification: ZVO čl. 156 st. 1 obliges existing institutions to align 'svoju organizaciju, rad, opće akte' with the ZVO within six months; that is a duty on the institution, not a priority rule between the two laws, but if it is read as one (or ZVO čl. 155, which applies other regulations to matters the ZVO does not regulate, a contrario), the pair is settled for the ZVO and is to be rejected. Other doubts: (1) 'nastavna baza' is not defined in the ZVO: read here as the institutions that form the base, represented in the council; if it means only faculty-employed teachers who work in the base, both rules can be met. (2) Čl. 21b st. 2 is read as a closed list ('Vijeće čine …'); the Statute, which it cites only for the students, is not in corpus. (3) Smaller difference, not relied on: the ZVO seats all employed teachers, the University law only those taking part in the unit's teaching.",
   "found_in": "MH-842",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "rejected_reason": "Proved in Lean (MH-903): BihLaw.Findings.Bih1001.not_genuine. The later law itself says that it governs here. ZVO čl. 155 leaves to other regulations of the field only 'pitanja koja nisu bliže uređena ovim zakonom', and the ZVO regulates this question in detail; its čl. 156 st. 1 obliges the existing institutions, the University of Zenica among them, to align 'svoju organizaciju, rad, opće akte' with it. An institution told to bring its organisation into line with the ZVO is not left under an older rule on the same organ. The history agrees: čl. 21b was inserted by 6/09 (item 80), printed in the same issue as the higher education law of 2009 (item 79), whose article on the council it follows; ZVO čl. 158 st. 2 ended that law and čl. 70 rewrote the composition. The clauses do not name the University law, so this is a reading of them; without it the pair would be a genuine conflict (genuine_without_clause: lex specialis for the University law, lex posterior for the ZVO).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1001",
+    "theorem": "BihLaw.Findings.Bih1001.not_genuine"
+  }
 }

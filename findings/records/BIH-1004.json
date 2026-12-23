@@ -3,7 +3,7 @@
   "title": "Legal personality of a unit within a university: the Islamski pedagoški fakultet, a member of the University of Zenica equal to its other organisational units, keeps its own (ZDK Zakon o Javnoj ustanovi Univerzitet u Zenici čl. 11a st. 2–3) vs the units of an institution have none independent of it (Okvirni zakon o visokom obrazovanju čl. 20 st. 1–2)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Addressees: the Islamski pedagoški fakultet and the University of Zenica. University law čl. 11a (inserted by 13/21) makes the faculty an equal academic member of the University with special status, equal in academic matters to the 'other' organisational units, and lets it keep its legal personality and act towards third parties itself. Framework čl. 20 st. 2 says the units of an institution (st. 1: faculties among them) have no legal personality independent of it from one year after the framework law's entry into force. Witness: the faculty concludes a contract with a supplier in 2026 as a legal person of its own: the University law allows it, the framework law denies a university's faculty that capacity. Same shape as BIH-0566 (institutes). Within cantonal law the pair is settled and not claimed: čl. 11a is the special rule to čl. 6 st. 2, and ZVO čl. 65 st. 6 lets the founding act regulate units with special status. Doubts, each of which would reject the finding: (1) framework čl. 65 exempts theological faculties, which may be in a university under a special contract. Neither law says whether the Islamski pedagoški fakultet is one; it is a member whose founder is not the canton's Assembly (čl. 11 st. 4) and whose relations are set by contract (čl. 11 st. 5, čl. 11a st. 4), which speaks for the exemption. This is the main doubt. (2) A 'članica' with special status may be an associated institution rather than a unit; 'ostalim organizacionim jedinicama' speaks for a unit. (3) 'nezavisno od ustanove' may bar only a personality outside the institution. (4) Whether the framework law binds the cantons beyond its own words (čl. 63) is left open, as in the other findings of this shape.",
   "found_in": "MH-842",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "rejected_reason": "Proved in Lean (MH-903): BihLaw.Findings.Bih1004.not_genuine, on the reading of framework čl. 65 that covers this faculty. Čl. 65 takes theological faculties out of the framework law and lets them be 'u sastavu univerziteta što se regulira posebnim ugovorom'. The University law puts the Islamski pedagoški fakultet in that position: a member 'čiji osnivač nije Skupština Kantona' (čl. 11 st. 4), placed in the University by contract (čl. 11 st. 5), not in the list of units (čl. 6 st. 1), equated with them only in academic rights and duties (čl. 11a st. 2). The faculty's site (ipf.unze.ba, read 23 December 2026) names the Islamic Community as founder and Islamic religious education as a department. What stays open: no text in corpus/ calls the faculty theological, and it also teaches social pedagogy, preschool and inclusive education; if čl. 65 covered only faculties that teach nothing but theology, the pair would be a genuine conflict (genuine_if_theology_only), provided also that a member with its own founder is a 'jedinica' of čl. 20 st. 1. With both conditions in doubt, and the special contract of čl. 65 matching, the conflict is not claimed.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1004",
+    "theorem": "BihLaw.Findings.Bih1004.not_genuine"
+  }
 }
