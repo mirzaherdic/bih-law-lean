@@ -657,7 +657,7 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Bylaws**: the act lists 2021–2026 (`gazette_toc.py --match OBRT`) show 42/22 (list of crafts), 53/22 (application form; minimal
   conditions), 52/23 (membership fee), 104/24 (elections in the chambers). Not ingested; no act there amends the law.
 
-## FBiH civil service, employees and pay laws (MH-792, MH-864)
+## FBiH civil service and pay laws (MH-792, MH-864, MH-896)
 
 ### FBiH civil service and employees laws (MH-792)
 
@@ -713,9 +713,29 @@ Službene novine FBiH 75/21 (22. 9. 2021), `corpus/fbih/zakon-o-obrtu-i-srodnim-
 - **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py`), no other amending act; six issues list no act
   (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). The Pravilnik o primjeni Zakona o porezu na dohodak cites the law as '45/10, 111/12, 20/17 i
   22/19', which agrees. Working groups for a new law or amendments (7/12, 75/15, 82/16, 12/22, 17/22) led to no act in the lists.
-- **Not ingested**: the Zakon o plaćama i naknadama policijskih službenika FBiH (45/10, same issue), whose čl. 31–35 bind the cantons
-  (U-36/11, pid 240: not contrary to the Constitution); the Zakon o plaćama i drugim naknadama sudija i tužilaca u FBiH (72/05 and
+- **Not ingested**: the Zakon o plaćama i drugim naknadama sudija i tužilaca u FBiH (72/05 and
   amendments); the Zakon o sudskoj policiji (19/96, 37/04); the Zakon o pravima izabranih dužnosnika (59/06, 84/08, 9/10).
+
+### FBiH law on pay and allowances of police officers (MH-896)
+
+`corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine`, built by
+`scripts/corpus/fbih_civil_service.py` (key `police-pay`). Probed on 2026-12-22.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o plaćama i naknadama policijskih službenika FBiH | 45/10 (29. 7. 2010) | `https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html` (Croatian `39hrv.html`: the same numbers in every article) |
+
+- **Gazette number** confirmed in the act list of 45/10 and in the register of 2010: the same issue as the law on the bodies of government.
+- **Court decision**: U-36/11 (ustavnisudfbih.ba, `open_page_nw.php?l=bs&pid=240`, 17 April 2012): the words of čl. 1 on the cantons and čl. 31–35
+  are not contrary to the Constitution. Read in the copy MH-864 fetched the same day; the site did not answer in this session. Of the
+  Court's pages MH-864 read (its list above), only pid 232 and 240 name this law.
+- **Amendment check**: act lists of Službene novine FBiH 2010–2026 (`gazette_toc.py`, read for MH-864 on the same day and searched again
+  here for the police), no amending or repealing act; six issues list no act (72/12, 90/18, 59/19, 61/19, 4/22, 5/22). A working group for
+  amendments (12/22, 17/22) led to no act.
+- **Seen in the act lists, not ingested**: the Government's decisions on the base and its consents to the agreements on it (14/12, 54/12,
+  97/13, 33/22, 101/22, 8/24, 7/25, 8/26); their texts need a subscription.
+- **Not in `corpus/`**: the FBiH Zakon o policijskim službenicima (27/05, 70/08, 44/11, 13/18), whose pay provisions čl. 40 partly ended and to
+  which čl. 2, 16 and 17 refer; the Srednjobosanski kanton police pay law (11/11), which U-36/11 names.
 
 ## FBiH pharmacy law (MH-802)
 
