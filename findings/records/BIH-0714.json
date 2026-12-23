@@ -3,7 +3,7 @@
   "title": "Special service of the 1991–1995 defence in single duration: counted in the insurance service of a ZDK police officer with his written consent (ZDK Zakon o policijskim službenicima čl. 123b, inserted by 2/18) vs special service is not insurance service and counts only in pension service (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 37, 38 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Found in MH-180 (Zeničko-dobojski kanton internal affairs candidate search); the ZDK counterpart of BIH-0605 (Posavski) and BIH-0689 (Tuzlanski), on the same federal provisions. Addressee: the Federal Institute for Pension and Invalidity Insurance, which determines whether a ZDK police officer has the insurance service a right requires. The federal law counts the time of the defence of BiH (18 September 1991 to 23 December 1995) in pension service as special service in double duration (čl. 36 st. 1), with the person's written consent (čl. 38 st. 1), and says special service 'ne čini staž osiguranja' (čl. 37). ZPS čl. 123b (inserted by 2/18 čl. 2) says the special service of the Zakon o penzijskom i invalidskom osiguranju 'u jednostrukom trajanju uračunava se u staž osiguranja' of the police officer of čl. 123a st. 1, with his written consent. Witness: an officer aged 55 with 36 years of insurance service and four years in the defence of BiH consents and applies for an old-age pension under federal čl. 40 ('kada navrši 40 godina staža osiguranja bez obzira na godine života'). Under ZPS čl. 123b his insurance service is 40 years and he qualifies; under federal čl. 37 it is 36 and he does not. The Institute decides one way, so no decision honours both. Priority: different legal orders; no clause of the federal law lets a cantonal law count special service as insurance service (čl. 34 allows only the posts with increased duration); the collision is decided, if at all, by lex superior and stays genuine. Doubt: čl. 123b may be meant as a narrowing of the federal rule (single instead of double duration) with 'staž osiguranja' written for 'penzijski staž'; the certify session must first settle what it counts. The same question touches ZPS čl. 122 st. 2 tač. b (2/18: employment ends by law at 40 years of insurance service), where the police body counts the service. Severity medium: the right to an old-age pension and the end of employment.",
   "found_in": "MH-180",
-  "found_at": "2026-12-20"
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0714",
+    "theorem": "BihLaw.Findings.Bih0714.settled"
+  },
+  "rejected_reason": "Settled, proved in Lean (MH-753): BihLaw.Findings.Bih0714.settled (and not_genuine), decided as BIH-0689 (Tuzlanski). What čl. 123b counts: insurance service, as it says. The pension law already counts the time of the defence twice in pension service (čl. 36 st. 1), so counting it once there would only take from the officer and nobody would consent to it; and 2/18 itself keeps 'staž osiguranja' and 'penzijski staž' apart (ZPS čl. 122 st. 2 tač. b). The federal legislature wrote the same sentence for its own officers in the same gazette issue as the pension law (FBiH Zakon o policijskim službenicima čl. 104b, inserted by 13/18). So the norms collide (collide), but the pension law refers a police officer's pension rights to his special law: čl. 2 tač. k, 'lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja', read as an express clause giving way to that law for the reasons given in BIH-0713. Čl. 37 has no words against it: 'bez obzira na to' concerns only the entry in the insurer's records. The rejection rests on this reading: genuine_without_clause proves the pair would be genuine if čl. 2 tač. k gave way to nothing."
 }
