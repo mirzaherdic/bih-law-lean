@@ -217,6 +217,24 @@ Acts: `canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-
   (list in `meta.json`). Čl. 60 st. 2 cites items 2 to 5 of čl. 59 st. 1, which prints four dashes and a '5.'.
 - **Not in the articles.** 6/20 čl. 27 and 28 (six months for the cities' and municipalities' regulations and for the minister's rulebook on office work) are in the notes.
 
+## Laws on the attorney's office and the legal aid institute (MH-994)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj`, `canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc`
+
+- **Citing.** Both laws number no paragraph: `st. P` is the P-th. In the attorney law's čl. 16, 21, 24, 30, 36 and 47 an amending law wrote
+  numbered paragraphs among unnumbered ones: only those have a `st.` form, norms on the others sit on the article.
+- **Ended provisions.** 14/26 čl. 57 st. (1) d) ends the attorney law's pay provisions only for the cantonal attorney and deputy (read as čl. 39–41, 43, 44,
+  44a, 45 without st. (4)); for the city and municipal ones they stay in force. Point e) ends the pay provisions of the legal aid law
+  (read as čl. 20). The text stays and the norms carry the condition. That severance pay (čl. 44a) is covered is a reading.
+- **City beside municipality.** 21/17 čl. 11 and 20/19 čl. 10 both add the city to the whole text, in different words; applied as one change (`meta.json`).
+- **Deputies have no term** since 17/11 (čl. 21 st. (3)), nor has the defence counsel since 10/17 (čl. 13 st. (2)); čl. 30 st. 2 of the attorney law still ends
+  the service 'before the end of the term' for deputies too.
+- **References that miss as printed.** Attorney law čl. 44 st. (3) a) cites items 1 to 3 of čl. 32 st. 1, which prints dashes; legal aid law čl. 9 st. 1 cites
+  item 4 of čl. 7 st. 1, now d). The norms say so.
+- **Leads, not searched.** Čl. 16 of the legal aid law asks 180 ECTS credits of the expert associate, čl. 14 asks 240 of the counsel; čl. 9 lets the counsel act in every
+  criminal case of mandatory defence while čl. 8 limits the users; čl. 36 st. (7) of the attorney law gives an immunity to compare with FBiH and state law.
+- **Not in the articles.** The transitional provisions of the amending laws are in the notes of `meta.json`.
+
 ## Zakon o inspekcijama (MH-992)
 
 Acts: `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke`

@@ -17305,7 +17305,7 @@ Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Ad
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **112** · reference to a deleted provision: **24** · repeated word: **36**
+Total: broken reference to another act: **1** · broken internal reference: **116** · reference to a deleted provision: **24** · repeated word: **36**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -17624,6 +17624,14 @@ broken internal reference: 4
 - LINT-00172 (probable, broken internal reference) čl. 3b: “članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona” → čl. 3 st. 2 tač. 2. canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 2 lettered points (a, b). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00172`
 - LINT-00173 (probable, broken internal reference) čl. 23: “članka 3. stavka (1) točka 1. i članka 3. stavak (2) ovog Zakona” → čl. 3 st. 1 tač. 1. canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00173`
 
+### corpus/canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj
+
+broken internal reference: 3
+
+- LINT-00174 (probable, broken internal reference) čl. 44: “članku 32. stavak 1. točka 1., 2. i 3. ovog Zakona” → čl. 32 st. 1 tač. 1. canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 32 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravobraniteljstvuUZupanijiZa.lint_00174`
+- LINT-00175 (probable, broken internal reference) čl. 44: “članku 32. stavak 1. točka 1., 2. i 3. ovog Zakona” → čl. 32 st. 1 tač. 2. canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 32 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravobraniteljstvuUZupanijiZa.lint_00175`
+- LINT-00176 (probable, broken internal reference) čl. 44: “članku 32. stavak 1. točka 1., 2. i 3. ovog Zakona” → čl. 32 st. 1 tač. 3. canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj čl. 32 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 3; its list has 4 indents (1, 2, 3, 4). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravobraniteljstvuUZupanijiZa.lint_00176`
+
 ### corpus/canton-zapadnohercegovacki/zakon-o-prosvjetnoj-inspekciji
 
 broken internal reference: 1
@@ -17635,6 +17643,12 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00117 (certain, repeated word) čl. 23: “na na”. 'na na' in čl. 23, the same word twice in a row. Checked: the gazette page of Narodne novine Županije Zapadnohercegovačke 12/03 (page 256, left column, old čl. 26 item 5) prints 'razrješava službenike Uprave policije / na na i sa odgovarajućih radna radnih mjesta' (the Ministry of Internal Affairs' scan, mupzzh.gov.ba, rendered with g4.py --place; read in MH-215). Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOUnutarnjimPoslovima.lint_00117`
+
+### corpus/canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc
+
+broken internal reference: 1
+
+- LINT-00177 (probable, broken internal reference) čl. 9: “članka 7. stavka 1. točka 4. ovog Zakona” → čl. 7 st. 1 tač. 4. canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc čl. 7 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 4; its list has 6 lettered points (a, b, c, d, e, f). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOZupanijskomZavoduZaPravnuPomo.lint_00177`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih
 

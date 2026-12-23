@@ -479,8 +479,8 @@ gazette's own lists need a login and were not read.
 **Not ingested, met on the way** (named by the pay law, čl. 57; the first, the officials' rights and
 the inspections law were looked for in MH-948, below): Zakon o organizaciji tijela uprave (9/06, 6/20; ingested), Zakon o pravima
 izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika (8/07, 18/11, 5/17, 26/22), Zakon o pravobraniteljstvu (13/07, 17/11,
-21/17, 20/19), Zakon o županijskom Zavodu za pravnu pomoć (5/08, 4/09, 20/13, 10/17, 26/24), Zakon o inspekcijama (4/09, 12/25; ingested, MH-992), Zakon o
-zaštiti i spašavanju (23/20); and the budget execution law, whose amendment (14/26 p. 831) sets the base of the salary. The officials' rights
+21/17, 20/19; ingested in MH-994), Zakon o županijskom Zavodu za pravnu pomoć (5/08, 4/09, 20/13, 10/17, 26/24; ingested in MH-994), Zakon o inspekcijama (4/09, 12/25; ingested, MH-992), Zakon o
+zaštiti i spašavanju (23/20; not found in MH-994, below); and the budget execution law, whose amendment (14/26 p. 831) sets the base of the salary. The officials' rights
 law and the budget execution law are ingested since (MH-993, below).
 
 ## ŽZH: law on the organisation of administration bodies (MH-948)
@@ -510,6 +510,27 @@ dictionaries, which `jbig2.py` does not read): the words rest on three text laye
 | Zakon o pravima izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika (8/07, 18/11, 5/17, 26/22), 9 pages, recognised scan | `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-007-1.pdf` | `c57bcc25e4dc0c839bfc33903f448cd001fe75a32e0bd26b556243a6f13460d7` |
 | Zakon o izvršavanju proračuna ŽZH za 2026. godinu (28/25), 12 pages | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf` | `ad98fb82e58d61f5f3769e63666b9331b25cdb462e5b408c242974bbafaeac0f` |
 | its amending law 14/26, 2 pages | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1046_zakon-o-izvrsenju-proracuna-26-14-26.pdf` | `2e8187f86be0cdac30030c98db4701fb6810979062d79104dac6fcf6d0158293` |
+
+## ŽZH: laws on the attorney's office and the legal aid institute (MH-994)
+
+Recipe: `scripts/corpus/zzh_attorney_legal_aid.py` (`zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj`,
+`zakon-o-zupanijskom-zavodu-za-pravnu-pomoc`). Searched on 2026-12-23.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf` | `eb611e6a8e6ea623aae2e041177102d41cbf6dd48bf0ab76f434b599b9780ab4` | attorney's office: 13/07, 17/11, 21/17, 20/19, 13 gazette pages, scan with recognised text (Ministry of Justice and Administration) |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf` | `2f424314887cf820a8f3d5ca3663960ff4353867a5ffd6783ffc7a1e2d246b24` | legal aid institute: 5/08, 4/09, 20/13, 10/17, 26/24, 11 gazette pages with a text layer (same Ministry) |
+
+**Amendment check.** The Ministry's list (`https://www.mpiuzzh.gov.ba/Zakoni.aspx`) and 14/26 čl. 57 st. (1) d) and e) give the same issues for both
+laws, and the mastheads in the files confirm them. The Assembly's agendas and press releases from December 2024 to December 2026
+(skupstina-zzh.ba, ids 6985–8091; 7019, 7023 and 7077 gave no answer) name no later amending law of either. The gazette's own
+lists need a login and were not read.
+
+**Not found: Zakon o zaštiti i spašavanju ljudi i materijalnih dobara od prirodnih i drugih nesreća (23/20).** No official free copy was found on
+2026-12-23: it is not on the Ministry of Justice and Administration's list, nor on the inspection administration's lists
+(`https://uip-zzh.com/zakoni-detaljno?id=1` to `8`), nor in the Assembly's public session lists (they begin on 20. 5. 2024), nor by three web searches.
+The site of the canton's civil protection administration (`civilnazastita-zzh.gov.ba`), the likely place, answers automated requests with 403
+and was not read. The Assembly's protection and rescue programme 2022–2028 cites the law as 23/20, as does 14/26 čl. 57 st. (1) i).
 
 ## ŽZH: inspections law (MH-992)
 
