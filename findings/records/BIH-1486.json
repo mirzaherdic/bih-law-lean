@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1486",
+  "title": "Rules of the disciplinary procedure against civil servants of the SBK Ministry of Internal Affairs: set by the minister's rulebook (SBK Zakon o unutarnjim poslovima čl. 68) vs by the bylaws of the Government of the Federation (FBiH Zakon o državnoj službi čl. 55 st. 4, taken over by SBK 7/11)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 3/97, 8/02, 10/02, 17/02, 2/03, 4/05",
+      "article": "čl. 68",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf",
+      "quote": "Postupak za određivanje stegovne i materijalne odgovornosti službenika Ministarstva odredit će se Pravilnikom o stegovnoj i materijalnoj odgovornosti, koji donosi ministar."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+      "article": "čl. 55 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/34bos.htm",
+      "quote": "Vlada Federacije donosi podzakonske akte kojima će se pobliže urediti povrede službene dužnosti i regulirati pravila disciplinskog postupka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+      "article": "čl. 56 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/34bos.htm",
+      "quote": "Disciplinski postupak protiv državnog službenika vodi Disciplinska komisija i izriče disciplinske mjere."
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/11",
+      "article": "čl. 1",
+      "url": "https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e",
+      "quote": "Preuzima se u Srednjobosanskom kantonu, kao kantonalni zakon, Zakon o državnoj službi u Federaciji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Addressee: whoever conducts the disciplinary procedure and must know which rules govern it. The interior law has the procedure set by the minister's rulebook, for the 'službenici' of the Ministry; the ZDS has its rules set by bylaws of the Government of the Federation. Witness: proceedings are started against an administrative civil servant of the Ministry; the deadline for the defence is in the minister's rulebook under one law and in the Government's decree under the other. Applicability: the canton made the FBiH Zakon o državnoj službi ('ZDS') its own law by 7/11 čl. 1, in the cantonal civil service bodies (čl. 2), so both rules are laws of the canton's Assembly. Police officers are outside the ZDS (čl. 5 st. 6); the situation is a civil servant of the Ministry who is not a police officer. Priority: same order and rank. The ZDS is the later law (in force in the canton as its own law from 2. 7. 2011; the interior law was last amended by 4/05). The interior law is the narrower one (one Ministry). The two rules point in opposite directions. The clauses do too: interior law čl. 55 applies the general staff laws only 'ako zakonom nije drugačije propisano', and ZDS čl. 47 applies other laws on employment only 'osim ako ovim zakonom nije drugačije utvrđeno'. Doubt common to the batch: a court could take čl. 55 as an express choice of the interior law, or ZDS čl. 47 and 76 st. 2 (contrary regulations are to be brought into line) as an express choice of the ZDS; either would settle the pair. Doubts: (1) both acts can be met if the rulebook only repeats or completes the federal bylaw; then the pair is a double competence without a clash (MH-863 dropped čl. 68 for employees for that reason, although the employees law, čl. 57, sends them to the same federal rules; a session that settles this pair settles that one). Čl. 68 has the rulebook determine the procedure, not complete it; (2) 'službenici' in čl. 68, a text of 17/02, may mean police officers only, whom the police officials law now governs; (3) once taken over as a cantonal law, the ZDS might be read with the canton's Government in the place of the Government of the Federation; 7/11 does not say so, and the clash with the minister would stay. Neither the rulebook nor the federal bylaw was read. Material liability is left out: the ZDS regulates it itself (čl. 60). Text: the interior law is transcribed from the Ministry's scan (Croatian edition) with its amendments applied in this project. 7/11 names the federal law up to 8/06 and 77/06, not 4/12; 4/12 did not touch the ZDS articles cited, so the doubt on the version taken over does not matter here.",
+  "found_in": "MH-1007",
+  "found_at": "2026-12-23"
+}

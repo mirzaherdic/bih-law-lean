@@ -1,0 +1,222 @@
+{
+ "issue": "MH-1007",
+ "kind": "sweep",
+ "title": "Find candidates: the Srednjobosanski kanton interior law's staff provisions against the civil service law it applies (part 3 of MH-863)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "66fdacd117a63920a29e37165958c87d862268d07cb8a0a579f9d5fe948b3a82",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "ed3ab3fcfc32c64dd1070cad5885465bae507be993da6cfacf19f3ea95823b4d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1e2ca061ccf7ff320f6326f78d5ed7964b5bffae877b0e985aa78a56e156ed41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 16, 17, 19b, 26, 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 1–6, 9, 17–37, 47–60, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "Every pair the issue names, and the rest of čl. 55–71, read side by side for civil servants who are not police officers. Same order and rank; later general law against earlier special law, with crossing priority clauses. Dropped pairs, with reasons, in the leads file.",
+    "findings": [
+     "BIH-1480",
+     "BIH-1481",
+     "BIH-1482",
+     "BIH-1483",
+     "BIH-1484",
+     "BIH-1485",
+     "BIH-1486",
+     "BIH-1487"
+    ],
+    "related": [
+     "BIH-0908",
+     "BIH-1164",
+     "BIH-1167",
+     "BIH-1262"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+     "canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "SBK čl. 55–61, 64, 68–71 as to civil servants"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "The provisions MH-936 deferred to this issue; the same reading and candidates as the entry above.",
+    "findings": [
+     "BIH-1480",
+     "BIH-1481",
+     "BIH-1482",
+     "BIH-1483",
+     "BIH-1484",
+     "BIH-1485",
+     "BIH-1486",
+     "BIH-1487"
+    ],
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "The compared articles set duties, permissions and grounds one by one; none sorts cases by a list of features with different fixed outcomes."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 64",
+     "FBiH Zakon o državnoj službi čl. 51 tač. b"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "20 and 10 years of service against 40 years or the statutory age: the outcome turns on an open term ('interes službe') and on ages set in the pension law. No schedule; read by hand (BIH-1485)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–63, 65–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–50, 52–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "The other numbers are single periods and terms of one provision, with no counterpart in the other act on the same measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "Joined conditions read; none excludes itself."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "Duties and periods read; each can be met on its own."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the three acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "Four definitions, all in the FBiH Zakon o državnoj službi, no circle and no two definitions of one term; the tool asked no question.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-unutarnjim-poslovima corpus/canton-srednjobosanski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "No situation of an express domain left without an outcome in the compared articles; the takeover law's silence on later amendments is a question of version, stated in the leads file."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "The interior law (last amended in 2005) and the takeover law (in force 2. 7. 2011) are in force together; neither ends provisions of the other. The version taken over is the text before 4/12: the amended čl. 25, 31 and 52 were read in both wordings and no candidate depends on the difference."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "SBK Zakon o unutarnjim poslovima čl. 55–71",
+     "SBK Zakon o preuzimanju 7/11 čl. 1–3",
+     "FBiH Zakon o državnoj službi čl. 17–37, 47–60, 65"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1007-sbk-interior-civil-service.md"
+    ],
+    "note": "No shares or quotas on parts of one whole."
+   }
+  ]
+ }
+}

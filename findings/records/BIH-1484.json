@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1484",
+  "title": "Enforcing the dismissal of a civil servant of the SBK Ministry of Internal Affairs while the remedy against it is pending: the objection does not delay it (SBK Zakon o unutarnjim poslovima čl. 71) vs the appeal delays it (FBiH Zakon o državnoj službi čl. 52 st. 2, taken over by SBK 7/11)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o unutarnjim poslovima Kantona Središnja Bosna",
+      "gazette": "Službene novine Kantona Središnja Bosna 3/97, 8/02, 10/02, 17/02, 2/03, 4/05",
+      "article": "čl. 71",
+      "url": "https://www.mupsbk-ksb.gov.ba/wp-content/uploads/2026/11/Zakon-o-unutrasnjim-poslovima-SBK.pdf",
+      "quote": "Prigovor koji se podnosi na rješenje kojim se odlučuje o pravima i dužnostima djelatnika ne odlaže izvršenje rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+      "article": "čl. 52 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/34bos.htm",
+      "quote": "može, u roku od 15 dana od prijema odluke o razrješenju, podnijeti žalbu Odboru za žalbe. Žalba odlaže izvršenje odluke o razrješenju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 29/03, 23/04, 39/04, 54/04, 67/05, 8/06, 4/12",
+      "article": "čl. 21 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/34bos.htm",
+      "quote": "Protiv rješenja iz stava 2. ovog člana, državni službenik ima pravo u roku od 15 dana od dana prijema rješenja izjaviti žalbu Odboru državne službe za žalbe"
+    },
+    {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Srednjobosanskog kantona 7/11",
+      "article": "čl. 1",
+      "url": "https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e",
+      "quote": "Preuzima se u Srednjobosanskom kantonu, kao kantonalni zakon, Zakon o državnoj službi u Federaciji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Addressee: the minister, who carries out the decision. Witness: a civil servant of the Ministry is dismissed after two negative ratings and challenges the decision on the tenth day. By čl. 71 the Ministry may carry it out at once; by ZDS čl. 52 st. 2 it may not until the Appeals Board decides. Applicability: the canton made the FBiH Zakon o državnoj službi ('ZDS') its own law by 7/11 čl. 1, in the cantonal civil service bodies (čl. 2), so both rules are laws of the canton's Assembly. Police officers are outside the ZDS (čl. 5 st. 6); the situation is a civil servant of the Ministry who is not a police officer. Priority: same order and rank. The ZDS is the later law (in force in the canton as its own law from 2. 7. 2011; the interior law was last amended by 4/05). The interior law is the narrower one (one Ministry). The two rules point in opposite directions. The clauses do too: interior law čl. 55 applies the general staff laws only 'ako zakonom nije drugačije propisano', and ZDS čl. 47 applies other laws on employment only 'osim ako ovim zakonom nije drugačije utvrđeno'. Doubt common to the batch: a court could take čl. 55 as an express choice of the interior law, or ZDS čl. 47 and 76 st. 2 (contrary regulations are to be brought into line) as an express choice of the ZDS; either would settle the pair. Main doubt, as in BIH-1163 and BIH-1167: čl. 71 names a 'prigovor', the ZDS a 'žalba' to the Appeals Board. If the objection is a separate remedy, both rules can stand; the finding rests on reading čl. 71 as the rule on the remedy against a decision on the rights and duties of staff, whatever its name. No other provision of the interior law gives an objection or says who decides it. Only dismissals are recorded: for other decisions the ZDS gives the appeal (čl. 21 st. 4, 65 st. 7) without saying whether it delays them, so the answer would come from the FBiH Zakon o upravnom postupku, not from the ZDS. Text: the interior law is transcribed from the Ministry's scan (Croatian edition) with its amendments applied in this project. 7/11 names the federal law up to 8/06 and 77/06, not 4/12; in the text before 4/12 the paragraph on the appeal was čl. 52 st. 4 (4/12 deleted st. 2 and 3, on municipal and city bodies, and renumbered it); its words are the same.",
+  "found_in": "MH-1007",
+  "found_at": "2026-12-23"
+}
