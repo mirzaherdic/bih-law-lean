@@ -354,6 +354,13 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `period_months_grades_1_5` / `_6_7` / `_8_9`, `groups_min`, `count_members` (`_min`, `_max`), `count_from_parents`,
   `census_year`, `school_year`, `budget_year`, `residence_years_min`, `count_min_newspapers`, `acquired_until`. Leads:
   `documentation/leads/mh-767-sbk-education.md`.
+- The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) uses the MH-193 and MH-767
+  bodies and: `teacher or professional associate (nastavnik i stručni saradnik)`, also `… with the title <title>`; `school (assessment
+  commission; komisija)`, `appointments commission (komisija za imenovanja)`, `special commission (posebna komisija)`, `cantonal expert group
+  (kantonalni stručni aktiv)`. Elements, grades and point lists are `definition` norms on the thing defined (`teacher (assessment
+  element; …)`, `grade (ocjena rada)`, `professional work outside teaching (vannastavni stručni rad)`). Value keys: `points`, `points_min`, `points_max`,
+  `points_per_period_min`, `categories_min`, `activities_count`, `elements_count`, `service_years` (`_min`), `title_years_min`, `grade_min` (the
+  grade's word), `grade_rank` (1 the best), `count_consecutive`, `period_months_above` / `_below`, `lessons_per_year_min`, `count_per_year_min`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
   law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary

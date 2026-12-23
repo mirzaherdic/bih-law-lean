@@ -317,7 +317,7 @@ file is in exactly one place.
 | Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184: Z… | `conventions/education.md` |
 | Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759) | `conventions/education.md` |
 | Cantonal education laws of Srednjobosanski kanton (MH-193: Zakon o visok… | `conventions/education.md` |
-| Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767) | `conventions/education.md` |
+| Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767); its teacher assessment rulebook (MH-1222) | `conventions/education.md` |
 | Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon… | `conventions/education.md` |
 | HNK secondary school law (MH-779) | `conventions/education.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211) | `conventions/education.md` |
@@ -458,8 +458,7 @@ file is in exactly one place.
 | The BPK Zakon o državnoj službi (MH-934; 3/18 with 6/20, 5/24, Cyrillic and Latin)… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o plaćama i naknadama u organima vlasti (MH-986) | `notes/canton-bosansko-podrinjski.md` |
 | The SBK preschool, adult education and recognition laws (MH-767)… | `notes/canton-srednjobosanski.md` |
-| The SBK Zakon o osnovnoj školi (MH-765) | `notes/canton-srednjobosanski.md` |
-| The SBK Zakon o srednjoj školi (MH-766)… | `notes/canton-srednjobosanski.md` |
+| The SBK Zakon o osnovnoj školi (MH-765), Zakon o srednjoj školi (MH-766), teacher assessment rulebook (MH-1222)… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o unutarnjim poslovima (MH-773)… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o prostornom uređenju and Zakon o građenju (MH-199)… | `notes/canton-srednjobosanski.md` |
 | The HNK Zakon o policijskim službenicima (MH-784)… | `notes/canton-hercegovacko-neretvanski.md` |

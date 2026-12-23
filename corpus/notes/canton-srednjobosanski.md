@@ -151,6 +151,20 @@ Act: `canton-srednjobosanski/zakon-o-srednjoj-skoli`
 - Adult education: 5/17 čl. 48 ended the provisions 'koje se odnose na obrazovanje odraslih osoba' on 2017-04-22 without naming them; only
   čl. 22 item 2 carries that condition, as a reading. The rules on part-time pupils (vanredni učenici) carry none.
 
+## Rulebook on assessing and advancing teachers (MH-1222)
+
+Act: `canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu`
+
+- Bosnian edition, 7/21 with 4/22, 6/23 and 2/25 applied. Each rulebook entered into force on the day of its adoption (10. 6. 2021, 23. 3. 2022,
+  17. 4. 2023, 7. 1. 2025), before it was published; norms of amended provisions carry that day.
+- **Two things are acquired**: a title (*zvanje*: mentor, savjetnik, viši savjetnik; čl. 5, 29–34, by grades and points, for four years) and a status
+  (*status*: mentor, savjetnik; čl. 6, by years of work and a grade). Do not compare a rule on one with a rule on the other.
+- **Read the Croatian edition before resting a finding on čl. 15 st. 2, 31, 36 st. 2 or 40**: the editions differ there (`meta.json` notes).
+- Sub-items '1)' of čl. 11, 12 and 17 have no `tač.` form of their own: one norm per lettered item, its `action` naming them all.
+- The first paragraph of čl. 26 is unnumbered: its items are cited `čl. 26 tač. a`, the paragraphs of 6/23 `čl. 26 st. 2` and `st. 3`.
+- The forms are not in `articles.jsonl`; `meta.json` says where they depart from the articles (Obrazac 1 – SS still offers 0 to 6 points).
+- The repealed rulebook 9/13 covered preschool staff too and was adopted by the minister (`corpus/sources/canton-srednjobosanski.md`); 7/21 does not cover them.
+
 ## Zakon o unutarnjim poslovima (MH-773)
 
 Act: `canton-srednjobosanski/zakon-o-unutarnjim-poslovima`

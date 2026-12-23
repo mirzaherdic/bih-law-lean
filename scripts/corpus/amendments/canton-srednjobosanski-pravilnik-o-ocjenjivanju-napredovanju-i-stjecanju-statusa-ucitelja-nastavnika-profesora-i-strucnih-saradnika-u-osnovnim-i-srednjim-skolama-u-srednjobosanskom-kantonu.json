@@ -1,0 +1,30 @@
+[
+  {"op": "replace_article", "by": "4/22 čl. 1", "article": "čl. 6", "expect": "(1) Status mentor stječe",
+   "paragraphs": [
+     "(1) Status mentor stječe nastavnik i stručni saradnik nakon 15 godina odgojno-obrazovnog rada te provedene procedure ocjenjivanja i vrednovanja u skladu s ovim pravilnikom i pod uvjetom da ima, minimalno, ocjenu uspješan.",
+     "(2) Status savjetnik stječe nastavnik i stručni saradnik nakon 25 godina odgojno-obrazovnog rada te provedene procedure ocjenjivanja i vrednovanja u skladu s ovim pravilnikom i pod uvjetom da ima, minimalno, ocjenu uspješan."]},
+  {"op": "replace_paragraph", "by": "4/22 čl. 2", "article": "čl. 11", "paragraph": 2, "expect": "(2) Svaki element naveden u stavu (1)",
+   "text": "(2) Svaki element naveden u stavu (1) ovoga člana vrednuje se od 0 do 5."},
+  {"op": "replace_paragraph", "by": "4/22 čl. 3", "article": "čl. 12", "paragraph": 2, "expect": "(2) Svaki od navedenih elemenata",
+   "text": "(2) Svaki element naveden u stavu (1) ovoga člana vrednuje se od 0 do 5."},
+  {"op": "replace_paragraph", "by": "4/22 čl. 4", "article": "čl. 13", "paragraph": 1, "expect": "(1) Elementi vrednovanja nastavnika",
+   "text": "(1) Elementi vrednovanja nastavnika i stručnih saradnika u skladu s članovima 11. i 12. ovoga pravilnika ocjenjuju se opisnim ocjenama, kako slijedi:\na) izvrstan;\nb) vrlo uspješan;\nc) uspješan;\nd) zadovoljava;\ne) ne zadovoljava."},
+  {"op": "replace", "by": "4/22 čl. 5", "article": "čl. 29",
+   "old": "dva puta uzastopno postigao ocjenu „ističe se“", "new": "dva puta uzastopno postigao ocjenu ‘izvrstan’"},
+  {"op": "replace", "by": "4/22 čl. 6", "article": "čl. 31",
+   "old": "postigao dva puta uzastopno ocjenu „ističe se“", "new": "dva puta uzastopno postigao ocjenu ‘izvrstan’"},
+  {"op": "replace", "by": "4/22 čl. 7", "article": "čl. 33",
+   "old": "dva puta uzastopno postigao ocjenu „ističe se“", "new": "dva puta uzastopno postigao ocjenu ‘izvrstan’"},
+  {"op": "replace_paragraph", "by": "4/22 čl. 8", "article": "čl. 38", "paragraph": 2, "expect": "(2) Nastavnici i stručni saradnici",
+   "text": "(2) Nastavnici i stručni saradnici u odgojno-obrazovnim ustanovama u radnom odnosu na neodređeno radno vrijeme koji su nakon stupanja na snagu ovoga pravilnika ocijenjeni ocjenom, minimalno, ‘uspješan’, prema odredbama ovoga pravilnika, mogu stjecati status mentor ili savjetnik na prijedlog odgojno-obrazovne ustanove i prema odredbama članova 24., 25., 26. i 28. ovoga pravilnika."},
+  {"op": "insert_paragraph", "by": "6/23 čl. 1", "article": "čl. 26", "after": 1,
+   "text": "(2) U svrhu osiguranja kvalitetnog, objektivnog i ujednačenog rada komisija iz stava (1) ovoga člana, ministar može osnovati i posebnu komisiju koja će ostvariti uvid i obaviti kontrolu svega što su uradile i predložile komisije."},
+  {"op": "insert_paragraph", "by": "6/23 čl. 1", "article": "čl. 26", "after": 2,
+   "text": "(3) Rok za obavljanje poslova komisije iz stava (2) ovoga člana je 30 dana od dana osnivanja."},
+  {"op": "replace_article", "by": "6/23 čl. 2", "article": "čl. 27", "expect": "Na osnovu dostavljene dokumentacije",
+   "paragraphs": [
+     "(1) Na osnovu dostavljene dokumentacije iz člana 25. ovoga pravilnika, komisija za imenovanja iz člana 26. ovoga pravilnika utvrđuje, u skladu s odredbama ovoga pravilnika, kompletnost i pravovaljanost dostavljene dokumentacije za napredovanja u zvanja te predlaže ministru da se prijedlog, direktora odgojno-obrazovne ustanove, za napredovanje u zvanje usvoji ili odbije.",
+     "(2) Prijedlog direktora odgojno-obrazovne ustanove za stjecanje statusa mentora ili statusa savjetnika Ministarstvo je dužno riješiti, na osnovu dostavljene dokumentacije iz člana 25. ovoga pravilnika, u periodu od 30 dana od dana zaprimanja dokumentacije."]},
+  {"op": "insert_paragraph", "by": "2/25 čl. 1", "article": "čl. 6", "after": 2,
+   "text": "(3) Nastavnik koji je u periodu ocjenjivanja vršio dužnost direktora ili pomoćnika direktora škole i nije ocijenjen u skladu s odredbama ovog Pravilnika, ima pravo sticanja statusa u skladu sa stavovima (1) i (2) ovog člana.\nOsnova za sticanje statusa, u ovom slučaju, su samo godine radnog iskustva u obrazovanju. Pravo na sticanje statusa ostvaruje nastavnik i stručni saradnik nakon prestanka obavljanja funkcije direktora, odnosno pomoćnika direktora odgojno-obrazovne ustanove."}
+]

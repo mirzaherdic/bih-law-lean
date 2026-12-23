@@ -231,6 +231,29 @@ Quirks: the title block of 5/17 is drawn inside čl. 2 on the first Bosnian page
 no space; the title of čl. 26 of 10/17 closes with two parentheses; 8/26 prints 'Član 2' without a full stop and '(Član 13.)'
 in parentheses. No word is divided at a line end; the line-end hyphens join compounds.
 
+### SBK: rulebook on assessing and advancing teachers (MH-1222)
+
+Recipe: `scripts/corpus/sbk_teacher_assessment.py` (notes in `sbk_teacher_assessment_notes.json`); edit list
+`scripts/corpus/amendments/canton-srednjobosanski-pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu.json`
+(12 edits). Read on 2026-12-23.
+
+| Issue | File on the Government's site | Bosnian text (PDF pages) |
+|---|---|---|
+| 7/21 (29. 7. 2021, item 441) | `/media/documents/7-21%20sbk%20slubene%20novine%20sbk.pdf` | 320–326 (the forms after it) |
+| 4/22 (10. 5. 2022, item 429) | `/media/documents/sluzbene/2022/Slubene%20novine%20SBK%20br.%2004-2022.pdf` | 238–239 |
+| 6/23 (22. 5. 2023, item 566) | `/media/documents/sluzbene/2023/Slubene%20novine%20SBK%20br.%2006-2023.pdf` | 147 |
+| 2/25 (31. 1. 2025, item 226) | `/media/documents/novine%202-25.pdf` | 404 |
+
+- **'3/25' is a wrong citation** (collective agreement for secondary education, 8/26): 3/25 has no act on the rulebook, the 2025 register
+  lists it in issue 2. The issue 2/25 cites itself '7/21, 4/22 i 6/23'.
+- **The repealed rulebook 9/13**: the issue is not posted (the 2013 list has 1, 2, 4 and 5; guessed addresses: 404), but the Ministry's
+  copy is in the Wayback Machine (capture 20180413172002 of
+  `http://www.mozks-ksb.ba/Dokumenti/OpciDokumenti/Pravilnik%20o%20ocjenjivanju%20i%20napredovanju%20odgojitelja%20i%20strucnih%20suradnika.pdf`,
+  33 pages with a text layer, SHA-256 `3716bbcf…75359a23`; a Croatian text, 31 articles and forms O1 to O6, not a gazette page). It is the
+  Pravilnik o ocjenjivanju i napredovanju odgojitelja i stručnih suradnika u predškolskim ustanovama te učitelja, nastavnika/profesora i
+  stručnih suradnika u osnovnim i srednjim školama, adopted by the **minister** on 12. 4. 2013 (Broj: 03-38-485/13). Not ingested: repealed.
+- The Ministry posts Croatian copies of 7/21 and 6/23 (DOCX) and of 4/22 (`mozks-ksb.ba/wp-content/uploads/2025/12/`); not used.
+
 ### SBK: internal affairs laws (MH-197)
 
 Roadmap phase 5, Srednjobosanski kanton, internal affairs. Recipe: `scripts/corpus/sbk_internal_affairs.py`; edit list
