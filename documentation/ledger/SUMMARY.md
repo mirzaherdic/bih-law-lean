@@ -13,7 +13,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 7 | 28 | 178 | 123 | 0 | 0 | 0 | 196 | 336 |
-| finite_case | 7 | 28 | 220 | 134 | 1 | 11 | 117 | 14 | 389 |
+| finite_case | 7 | 28 | 220 | 134 | 1 | 15 | 113 | 14 | 389 |
 | threshold_grid | 9 | 28 | 236 | 92 | 39 | 60 | 63 | 5 | 365 |
 | dead_rule | 10 | 28 | 91 | 268 | 0 | 0 | 0 | 135 | 397 |
 | impossible_duty | 10 | 28 | 91 | 272 | 0 | 0 | 0 | 131 | 401 |
@@ -34,7 +34,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | education | 10 | 0 | 131 | 271 | 11 | 53 | 111 | 373 | 412 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 94 | 154 | 3 | 19 | 59 | 146 | 273 |
-| internal-affairs | 15 | 0 | 28 | 133 | 14 | 13 | 58 | 29 | 176 |
+| internal-affairs | 15 | 0 | 28 | 133 | 14 | 17 | 54 | 29 | 176 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
 | other | 29 | 24 | 855 | 252 | 5 | 46 | 190 | 249 | 1160 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -49,15 +49,15 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-10 | 5 | 0 | 8 | 43 | 5 | 10 | 38 | 71 | 56 |
-| canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 6 | 6 | 24 | 34 | 40 |
+| canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 6 | 7 | 23 | 34 | 40 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 7 | 30 | 2 | 12 | 22 | 47 | 37 |
 | canton-posavski | 0 | 0 | 12 | 18 | 3 | 4 | 40 | 103 | 30 |
 | canton-sarajevo | 0 | 0 | 9 | 44 | 5 | 12 | 23 | 47 | 53 |
 | canton-srednjobosanski | 0 | 0 | 9 | 34 | 5 | 8 | 20 | 44 | 43 |
-| canton-tuzlanski | 0 | 0 | 14 | 34 | 5 | 9 | 35 | 83 | 48 |
+| canton-tuzlanski | 0 | 0 | 14 | 34 | 5 | 10 | 34 | 83 | 48 |
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 14 | 24 | 122 |
-| canton-zapadnohercegovacki | 24 | 0 | 19 | 56 | 2 | 23 | 59 | 117 | 99 |
-| canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 8 | 26 | 63 | 49 |
+| canton-zapadnohercegovacki | 24 | 0 | 19 | 56 | 2 | 24 | 58 | 117 | 99 |
+| canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 9 | 25 | 63 | 49 |
 | fbih | 30 | 96 | 507 | 331 | 2 | 35 | 82 | 147 | 964 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
@@ -107,7 +107,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | pending |
-| `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | unsupported | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
@@ -175,7 +175,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | `canton-tuzlanski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-tuzlanskog-kantona` | partial | not_applicable | limited | searched | searched | partial | partial | partial | not_applicable | pending |
 | `canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog-kantona` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | not_applicable |
-| `canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona` | partial | unsupported | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-tuzlanski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | searched | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-preuzimanju-dijela-osnivackih-prava-i-obaveza-nad-centrom-za-rehabilitaciju-ovisnika-o-psihoaktivnim-supstancama-smoluca` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-tuzlanski/zakon-o-preuzimanju-prava-osnivaca-nad-javnom-zdravstvenom-ustanovom-klinicki-centar-tuzla` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
@@ -220,7 +220,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | `canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-zapadnohercegovackoj` | searched | unsupported | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
 | `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` | stale | stale | stale | stale | stale | stale | stale | stale | stale | not_applicable |
-| `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke` | partial | unsupported | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj` | searched | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj` | partial | not_applicable | unsupported | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-zapadnohercegovacki/zakon-o-predskolskom-odgoju-i-naobrazbi` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
@@ -241,7 +241,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 | `canton-zenicko-dobojski/zakon-o-osnivanju-javne-ustanove-kantonalni-zavod-za-zdravstveno-osiguranje` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-zenicko-dobojski/zakon-o-osnovnoj-skoli` | searched | searched | limited | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zenicko-dobojskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
+| `canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona` | partial | unsupported | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-zenicko-dobojski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | not_applicable | partial | partial | not_applicable | pending |
@@ -618,6 +618,7 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 - `documentation/screening/mh-866.json (MH-866)`
 - `documentation/screening/mh-871.json (MH-871)`
 - `documentation/screening/mh-875.json (MH-875)`
+- `documentation/screening/mh-879.json (MH-879)`
 - `documentation/screening/mh-880.json (MH-880)`
 - `documentation/screening/mh-883.json (MH-883)`
 - `documentation/screening/mh-886.json (MH-886)`
@@ -636,4 +637,4 @@ Acts: 532 (504 with extracted norms). Techniques: 10. Pairs: 5320.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 994.
+Findings named by `searched` entries (new or related): 995.

@@ -1,0 +1,234 @@
+{
+ "issue": "MH-879",
+ "kind": "sweep",
+ "title": "Mandatory termination at 60 points against the table of sanctions in the police officials laws of Unsko-sanski, Tuzlanski, Zapadnohercegovački, Zeničko-dobojski and Bosansko-podrinjski kanton",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona",
+   "fingerprint": "7d505f2aeb9a5a8031580c8c4739aac89734a510ac5cb4314d6dc5c620d8afa1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+   "fingerprint": "fbfdb943244fb86374cd45c62932951a754d0dbebb5ea6b3b6b9219aa9b2ea49",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+   "fingerprint": "6419b2ffea2c850e50c8523633fc578107c1e587e067a564219430c1132e2728",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+   "fingerprint": "96468a565e10ed4fcc0089dc739a24ccdc818942aae3bda14efdd1e469c998b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "a139613a6a154e133bdb69d0713ccc73fa23e87eecddf4bc7e0458854a92cce8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. USK, TK, ŽZH, ZDK: termination at 60 collected points (st. 9) and the table (st. 3 with the factor 0,2 of st. 6) prescribe different sanctions for a new breach of 5 points after 55 (total 16, a row capped at a fine), but st. 9 is the special rule within the article: lex specialis, as proved for the same rule in BIH-0859 and BIH-0896 (rejected). BPK: the table fixes only the amount of a fine, čl. 125 rules termination, and nothing requires a fine: no collision. No candidate added. The other mandatory cases (st. 8, 10) are in the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. The groups of breaches are categories, but each only gives a number of points that enters a computed total, so no category maps to a sanction the search could compare. Read by hand (semantic): the groups of st. 8 all carry 25 or 30 points."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. The rows sort a computed total (the points of the breach plus 0,2 times the past points), and the 60 points are a sum of two measures; the grid takes neither, and a sanction is a percentage for a number of months. Not searched by the tool; read by hand (semantic, gap)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. Read: the 60-point rule and every row can apply (BPK čl. 125 st. 2 counts sanctions already imposed, which can reach 60 within five years)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. Read: the commission can impose termination or a sanction within a row in every case the provisions reach; the totals without a row are a gap (USK), not a duty that cannot be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. definitions.py on the five acts: 24 definitions, no circle; the headings it lists for čl. 107 / 115 ('Teže povrede službene dužnosti') introduce lists of breaches, one per act.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona corpus/canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona corpus/canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke corpus/canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona corpus/canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "USK ZPS čl. 107 st. 2, 112 st. 3, 6, 7"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. USK: a total with a fraction (9,2) has no row, since st. 6 multiplies the points of 'svaku povredu', minor ones included.",
+    "findings": [
+     "BIH-1624"
+    ],
+    "related": [
+     "BIH-0602",
+     "BIH-0686",
+     "BIH-0811",
+     "BIH-0920"
+    ],
+    "acts": [
+     "canton-unsko-sanski/zakon-o-policijskim-sluzbenicima-unsko-sanskog-kantona"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. TK and ŽZH: the same gap is recorded (BIH-0686, BIH-0811). ZDK: st. 6 multiplies only the points of severe breaches, multiples of five, so every total is whole. BPK: no factor; totals are whole.",
+    "acts": [
+     "canton-tuzlanski/zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona",
+     "canton-zapadnohercegovacki/zakon-o-policijskim-sluzbenicima-zupanije-zapadnohercegovacke",
+     "canton-zenicko-dobojski/zakon-o-policijskim-sluzbenicima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. Read: the compared paragraphs stand in one act, in one article or two neighbouring ones, and govern together; no transitional clause separates them."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "USK ZPS čl. 107, 112",
+     "TK ZPS čl. 115, 120",
+     "ŽZH ZPS čl. 107, 112",
+     "ZDK ZPS čl. 107, 112",
+     "BPK ZPS čl. 119, 124, 125"
+    ],
+    "evidence": [
+     "documentation/leads/mh-879-police-60-points.md"
+    ],
+    "note": "A follow-up on these provisions only; the rest of the acts was searched in MH-153, MH-171, MH-180, MH-189 and MH-216. Several paragraphs bear on one decision (the row of the table, the suspension of promotion added from 20 points, termination), but they are no shares of one whole, which is all the tool decides. Not searched by it; read by hand as pairs (semantic)."
+   }
+  ]
+ }
+}

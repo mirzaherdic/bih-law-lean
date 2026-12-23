@@ -84,7 +84,7 @@ provisions above.
 | ZPS čl. 102 st. 1 (at most five days a year) vs its items | no collision | the items are ceilings ('do …'); st. 2 and 3 are separate |
 | ZPS čl. 108 st. 4–6, 111, 113 st. 2, 116, 117, 124 st. 5 (time limits of the disciplinary procedure) | no collision | limits on nested stretches that can all be met (as BIH-0398); čl. 116 st. 3 and 117 st. 5 suspend them during a criminal procedure |
 | ZPS čl. 106 tač. d, 107 st. 1 tač. d, s, 122 st. 2 tač. j (absence) | no collision | concurrence by čl. 112 st. 5 and the minor-breach count; the end of employment by law (tač. j) and a disciplinary breach can both follow |
-| ZPS čl. 112 st. 3 rows vs st. 8–10 (mandatory termination) | no collision | the mandatory cases of st. 8–9 lie in rows whose maximum is termination; st. 10 is not by points and agrees with čl. 122 st. 2 tač. g |
+| ZPS čl. 112 st. 3 rows vs st. 8–10 (mandatory termination) | no collision | the mandatory cases of st. 8 lie in the row whose maximum is termination. Corrected in MH-879: those of st. 9 need not (5 + 0,2 × 55 = 16, a row capped at a fine); that pair is settled for st. 9 as the special rule (as BIH-0859, 0896), `documentation/leads/mh-879-police-60-points.md`; st. 10 is not by points and agrees with čl. 122 st. 2 tač. g |
 | ZPS čl. 87 st. 3–4 ('do 30%' and the larger supplement '10%') | no collision | st. 4 is 'Uz dodatak iz stava (3)': in addition |
 | ZPS čl. 101 st. 1 ceiling of 36 days vs the increases of st. 2 | settled | the increases are the narrower rules (BIH-0065, zp-zps-108) |
 | ZPS čl. 104 (12 months count as 16) vs FBiH ZPIO | no collision | ZPIO čl. 34 lets cantonal laws set posts with increased duration |

@@ -80240,5 +80240,75 @@
     "explanation": "Found in MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Kind `competence`: a candidate only, not provable in the framework. Situation: a maker of a municipal spatial plan in the canton must know whose decree fixes the content of the plan. The federal law gives the preparation, making and content of planning documents in the Federation to one regulation of the FBiH Government, which has adopted it for all levels (čl. 1 of the decree); the cantonal law gives the content of the same documents to a decree of the cantonal Government. Several other cantonal acts refer to the federal decree instead (ZDK čl. 27 st. 2, ZP čl. 28 st. 2, K10 čl. 35). Doubts: (1) FBiH law čl. 29 st. 2 leaves the procedure of adopting cantonal plans to the canton; (2) a cantonal decree can repeat or supplement the federal one; (3) spatial planning is a shared competence and the federal law regulates planning 'na nivou Federacije'. Whether the cantonal Government has adopted the decree was not checked.",
     "found_in": "MH-849",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1624",
+    "title": "Fine for a severe breach of duty of a USK police officer whose points, with a fifth of the points of the past five years added, fall between two rows of the table (e.g. 9,2): the table gives sanctions for 'Od 5 do 9' and 'Od 10 do 14' points only (USK Zakon o policijskim službenicima čl. 112 st. 3, 6, 7)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "article": "čl. 112 st. 3",
+        "quote": "Novčana kazna za teže povrede službene dužnosti, te prestanak radnog odnosa izriču se prema sljedećoj tabeli:"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "article": "čl. 112 st. 6",
+        "quote": "Prilikom odlučivanja o disciplinskoj sankciji bodovi pripisani za svaku povredu u proteklih pet godina se zbrajaju, množe se faktorom 0,2 i pribrajaju bodovima pripisanim za povredu službene dužnosti po kojoj se postupa."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "article": "čl. 112 st. 7",
+        "quote": "Svakoj lakšoj povredi službene dužnosti pripisuje se jedan bod koji se dodjeljuje za period od dvije godine od dana izricanja disciplinske sankcije i primjenjuje za buduće povrede službene dužnosti u tom roku."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "article": "čl. 107 st. 2",
+        "quote": "Teže povrede službene dužnosti iz stava (1) ovog člana stepenuju se bodovima na sljedeći način:"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o policijskim službenicima Unsko-sanskog kantona",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 27/24 – prečišćeni tekst",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66f2b262cba9d_27.pdf",
+        "article": "čl. 112 st. 2",
+        "quote": "Za teže povrede službene dužnosti propisane u članu 107. ovog Zakona mogu se izreći disciplinske sankcije: … a) novčana kazna;"
+      }
+    ],
+    "defect": {
+      "domain": "fines and termination for severe breaches of duty, which 'izriču se prema sljedećoj tabeli' by points: rows 'Od 5 do 9', 'Od 10 do 14', 'Od 15 do 19', 'Od 20 do 24' and 'Od 25 ili više', each with a minimum and a maximum sanction",
+      "domain_norm": 1,
+      "situation": "A police officer commits a severe breach of čl. 107 st. 1 tač. a (5 points, čl. 107 st. 2). In the past five years he was sanctioned for a breach of tač. l (20 points) and, within the last two years, for a minor breach (1 point, čl. 112 st. 7). Under čl. 112 st. 6 the past points (21) are multiplied by 0,2 and added: 5 + 4,2 = 9,2 points. The disciplinary commission decides to impose a fine (st. 2 tač. a). The table has no row for 9,2 points (it ends a row at 9 and begins the next at 10), so it gives neither a minimum nor a maximum fine. The same holds between 14 and 15, 19 and 20, 24 and 25 points; fractions arise only from minor points (severe breaches carry multiples of five).",
+      "searched": [
+        "ZPS čl. 105–118 (disciplinary liability: breaches and points čl. 106, 107; sanctions čl. 112 st. 1–11; procedure, appeal, suspension, limitation and erasure čl. 108–111, 113–118)",
+        "čl. 112 st. 4, 5, 8, 9 and 10 (further sanctions by points or grounds: none gives the amount of a fine)",
+        "the Zakon o unutrašnjim poslovima Unsko-sanskog kantona čl. 54–59 (the director's own breaches and sanctions; nothing on police officers' fines)",
+        "the minister's bylaw on the disciplinary procedure (čl. 105 st. 4) is not in corpus/ and was not read"
+      ],
+      "not_discretion": "The table fixes the range of the sanction by points ('izriču se prema sljedećoj tabeli') and the law gives no rounding rule; the commission's choice is within a row, not of the row. Its power to impose another sanction of st. 2 (suspension of promotion, termination) is no outcome for the fine it has chosen, and no residual rule gives the amount of a fine."
+    },
+    "explanation": "Found in MH-879 while reading the sanction tables of five cantonal police laws; the USK counterpart of BIH-0602 (Posavski), BIH-0686 (Tuzlanski), BIH-0811 (ŽZH) and BIH-0920 (HNK), on the same model text; the USK search (MH-153) did not record it. Read in čl. 112 of the official consolidated text 27/24: st. 3 sorts the fines (and termination) for severe breaches by points in whole-number rows; st. 6 adds a fifth of the points of the past five years, 'za svaku povredu', to the points of the breach; st. 7 gives every minor breach one point valid for two years. A total with a fraction between two rows (9,2 to 9,8; 14,2 to 14,8; 19,2 to 19,8; 24,2 to 24,8) has no row. The total is a computed value, so the grid does not take it (threshold_grid entry of the MH-879 record). Doubt: the commission may round the total to whole points, or the bylaw of čl. 105 st. 4 (not ingested) may say how; a reader may also take the rows as 'from 5 to below 10'. On the text as written, no fine range applies. Severity low: an officer with past minor points near a row boundary.",
+    "found_in": "MH-879",
+    "found_at": "2026-12-23"
   }
 ]
