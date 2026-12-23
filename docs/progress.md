@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1216 · Ingested the BPK Goražde decree on architectural barriers (14/01, 138 norms) from the Ministry's copy and compared it with the FBiH decree 48/09. Not treated as in application: the canton's law čl. 86 and 192 apply the federal decree. No candidate; six would-be counterparts of BIH-1652 to 1657 are in the lead file.
 - 2026-12-23 · MH-926 · HNK primary school law: BIH-1101 (compulsory to eighteen / ends at fifteen) rejected, settled by lex specialis in Lean; BIH-1104 (who sets enrolment areas) stays a candidate, gazette pages 5/04 item 424, 4/04 item 383 and 5/00 čl. 22 missing
 - 2026-12-23 · MH-924 · Srednjobosanski kanton adult education law, batch 3: BIH-1087 proved once (impossible duty, literal reading); BIH-1086, 1088, 1089 rejected with Lean proofs of no collision
 - 2026-12-23 · MH-1225 · Srednjobosanski kanton rulebook on assessing teachers (7/21) searched against the canton's school laws: 5 candidates (BIH-1658 to 1662); schedule sbk-poc-14 (no defect); bands 'N do M' read by run.py

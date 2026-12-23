@@ -166,11 +166,7 @@ Conventions (MH-56), checked by `python3 scripts/corpus/check_norms.py` (also ru
   and the notes name the amending acts whose edits all fall outside them. `scripts/lint` does not report a reference to an
   article left out (`run.left_out`), but still one to a number the act does not have. Built by `rs_education.build`
   with `"chapters"`.
-- Draft text (MH-867): where a provision could be read only in the bill, and the bill cites an article that the act as published
-  does not have (ŽZH Zakon o plaćama i naknadama policijskih službenika 14/26), `meta.json` carries `draft_refs`:
-  `[{"article": the citing article, "quote": the citation, "note": why}]`. `scripts/lint` counts that one citation as
-  unresolved instead of reporting it as the law's mistake (`run.draft_ref`). Never for a text read in the gazette; remove it when
-  the page is read.
+- Draft text (a citation read only in the bill; `meta.json` `draft_refs`, MH-867): `notes/canton-zapadnohercegovacki.md`, MH-797.
 
 The conventions for kinds of act (the addressees and value keys of a domain's laws and bylaws: labour, taxes, public
 procurement, banking and AML, health, pensions, education, property, asylum, internal affairs) are in
@@ -457,6 +453,7 @@ file is in exactly one place.
 | The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758)… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o državnoj službi (MH-934; 3/18 with 6/20, 5/24, Cyrillic and Latin)… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o plaćama i naknadama u organima vlasti (MH-986) | `notes/canton-bosansko-podrinjski.md` |
+| The BPK decree on architectural barriers (MH-1216; 14/01, not treated as in application) | `notes/canton-bosansko-podrinjski.md` |
 | The SBK preschool, adult education and recognition laws (MH-767)… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o osnovnoj školi (MH-765), Zakon o srednjoj školi (MH-766), teacher assessment rulebook (MH-1222)… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o unutarnjim poslovima (MH-773)… | `notes/canton-srednjobosanski.md` |

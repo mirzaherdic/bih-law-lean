@@ -1,0 +1,271 @@
+{
+  "issue": "MH-1216",
+  "kind": "sweep",
+  "title": "BPK Goražde decree on architectural barriers (14/01) within itself and against the FBiH decree 48/09, 99/14",
+  "date": "2026-12-23",
+  "acts": [
+    {
+      "dir": "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+      "fingerprint": "2b24eda3f30624d38adf5bf1c3a9940b49b1ca7044a06bf4e57c1936899c80b0",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+      "fingerprint": "fa982000d6d7e44c41a3741a9ba4f19fd09decc51c3450e06a6dff5f5aecb420",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+      "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Every point read against the others and against the Kanton Sarajevo text it repeats.",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "The measures differ in six places (the counterparts of BIH-1652 to 1657), but the canton's law takes the conditions from the federal decree, so the BPK decree is not treated as in application and the pairs are no candidates. Of the FBiH decree and the law only the provisions named were read here; MH-911 and MH-190 cover them.",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex",
+          "FBiH decree čl. 1, 2, 4–6, 10–13, 16–20, 28, 41, 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Lists of kinds of building and measures in acts of two legal orders; a schedule takes one act. Read by hand (semantic).",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex",
+          "FBiH decree čl. 1, 2, 4–6, 10–13, 16–20, 28, 41, 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Lengths in centimetres are no unit of a schedule, shares are computed from totals, and the acts are of two legal orders. Read by hand (semantic).",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex",
+          "FBiH decree čl. 1, 2, 4–6, 10–13, 16–20, 28, 41, 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Read for conditions that can never hold: none. The odd condition of tač. 2.1 can hold.",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Only the compared provisions; none has a condition that can never hold. Of the FBiH decree and the law only the provisions named were read here; MH-911 and MH-190 cover them.",
+        "provisions": [
+          "FBiH decree čl. 1, 2, 4–6, 10–13, 16–20, 28, 41, 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Each duty read for a situation in which it cannot be met: tač. 3.1.3 and 3.1.6 give other solutions where a ramp or slope is not possible.",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Only the compared provisions; none sets a duty that cannot be met. Of the FBiH decree and the law only the provisions named were read here; MH-911 and MH-190 cover them.",
+        "provisions": [
+          "FBiH decree čl. 1, 2, 4–6, 10–13, 16–20, 28, 41, 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "definitions.py was run; the definitions of the annex were also read by hand: no circle, no term defined twice.",
+        "provisions": [
+          "BPK decree Prilog tač. 1.3.1, 1.4.2, 1.6–1.9"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ]
+      },
+      {
+        "state": "not_applicable",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "No definition of these acts was compared; their own earlier records cover them."
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Read for a kind of building or area the decree names and leaves without a rule. It sets no period for existing buildings; the canton's law does (čl. 86 st. 3).",
+        "provisions": [
+          "BPK decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Only the compared provisions. Of the FBiH decree and the law only the provisions named were read here; MH-911 and MH-190 cover them.",
+        "provisions": [
+          "FBiH decree čl. 1, 2, 4–6, 10–13, 16–20, 28, 41, 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Published 1. 9. 2001 under the law 17/00, since replaced. The law of 2009 (čl. 86 st. 2, 192 st. 2) applies the federal decree 10/04 and its successor. No express repeal was found: the end is inferred and has no date. Of the FBiH decree and the law only the provisions named were read here; MH-911 and MH-190 cover them.",
+        "provisions": [
+          "BPK decree čl. 3",
+          "FBiH decree čl. 65, 67, 68",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1216-bpk-accessibility.md"
+        ],
+        "note": "Minimum shares of different things, computed from totals, in acts of two legal orders. Not searched by a tool; read by hand, the higher minimum meets both.",
+        "provisions": [
+          "BPK decree Prilog tač. 2.4–2.6, 5.6",
+          "FBiH decree čl. 27",
+          "BPK Zakon o prostornom uređenju i građenju čl. 86, 192, 193"
+        ]
+      }
+    ]
+  }
+}

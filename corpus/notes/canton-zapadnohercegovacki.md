@@ -58,6 +58,14 @@ The ŽZH Zakon o unutarnjim poslovima (MH-215; 12/03 with 1/04, 16/08, 14/16, 15
 
 `canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-policijskih-sluzbenika-zupanije-zapadnohercegovacke` (Narodne novine ŽZH 14/26, 10. 6. 2026). **The text is the Government's bill** but for the first and last pages: the Assembly adopted it with three amendments whose words were not found; čl. 1, the start of čl. 2 (p. 846), the last line of čl. 36 and čl. 37 (p. 852, MH-867) were read in the gazette. Do not certify a finding on the rest before pp. 847–851 are read. The law applies from 1. 6. 2026 (čl. 37), before its entry into force on 18. 6. 2026; the bill's čl. 35 (application from 12. 12. 2026, earlier by agreement) is not in the law, which has 37 articles for the bill's 38, so the bill's čl. 36–38 are čl. 35–37 here (that nothing else moved is assumed). Čl. 35 e) still cites 'članka 35. stavka (2)', the article left out: bill's wording, not a mistake of the law. The gazette pages of 27/23 (police officials law) were searched again and not found; the minutes of the session record no amendment to that bill.
 
+The rule for every such act, moved here from `corpus/README.md` in MH-1216:
+
+- Draft text (MH-867): where a provision could be read only in the bill, and the bill cites an article that the act as published
+  does not have (ŽZH Zakon o plaćama i naknadama policijskih službenika 14/26), `meta.json` carries `draft_refs`:
+  `[{"article": the citing article, "quote": the citation, "note": why}]`. `scripts/lint` counts that one citation as
+  unresolved instead of reporting it as the law's mistake (`run.draft_ref`). Never for a text read in the gazette; remove it when
+  the page is read.
+
 ## Spatial planning and construction laws (MH-217)
 
 Acts: `canton-zapadnohercegovacki/zakon-o-gradjenju`, `canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju`

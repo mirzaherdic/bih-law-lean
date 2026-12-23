@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Ingests the accessibility decrees of Kanton 10 (2/17) and Kanton Sarajevo (5/00) (MH-1211).
+"""Ingests the accessibility decrees of Kanton 10 (2/17), Kanton Sarajevo (5/00) (MH-1211) and BPK Goražde (14/01) (MH-1216).
 
-  python3 scripts/corpus/accessibility_cantons.py [--offline] [--compare] [canton-10 | canton-sarajevo]
+  python3 scripts/corpus/accessibility_cantons.py [--offline] [--compare] [canton-10 | canton-sarajevo | canton-bosansko-podrinjski]
 
 Kanton 10: Uredba o osiguranju uvjeta i načina nesmetanog pristupa … te uvjetima i načinu jednostavne prilagodbe građevina,
 Narodne novine Hercegbosanske županije 2/17 (item 49). Text: the PDF the cantonal Ministry of Construction links (a file made
@@ -12,6 +12,10 @@ Kanton Sarajevo: Uredba o urbanističko-tehničkim uvjetima … za otklanjanje i
 barijera …, Službene novine Kantona Sarajevo 5/00. The cantonal inspection's and Ministry's file is a scan without a text layer;
 the text is transcribed by hand (transcribed/canton-sarajevo-uredba-barijere-5-00.txt). --compare prints the differences from
 the Goražde decree of 2001, which repeats it almost word for word and has a text layer.
+
+Bosansko-podrinjski kanton Goražde: the decree of 1. 8. 2001, Službene novine BPK Goražde 14/01. Text: the Ministry's Word-made PDF
+(a text layer, the drawings as images); the gazette archive has only the first and the contents page of 14/01. --compare prints
+the differences from the Kanton Sarajevo decree.
 
 --offline reads the files in raw/. Python 3 standard library only (and pypdf, vendored).
 """
@@ -33,6 +37,7 @@ from fetch_act import ROOT, USER_AGENT, check_sequence, count_articles  # noqa: 
 
 HBZ = "https://www.vladahbz.com/sadrzaj/dokumenti/"
 HBZ_MINISTRY = HBZ + "ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/"
+BPK_DECREE = "https://mu.bpkg.gov.ba/media/uploads_mu/2012/01/UREDBA-O-URB-TEHN-USLOVIMA-INVALIDITET.pdf"
 KS_TEXT = "canton-sarajevo-uredba-barijere-5-00.txt"
 
 # The Ministry's text where the gazette prints otherwise: (Ministry, gazette).
@@ -92,7 +97,7 @@ ACTS = {
         "published": {"issue": "5/00", "date": "2000-04-11",
                       "source": "the head of the issue on the scan ('Broj 5, Utorak, 11. aprila 2000. godine')"},
         "files": {"5-00.pdf": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf"},
-        "witness": {"bpk-2001.pdf": "https://mu.bpkg.gov.ba/media/uploads_mu/2012/01/UREDBA-O-URB-TEHN-USLOVIMA-INVALIDITET.pdf"},
+        "witness": {"bpk-2001.pdf": BPK_DECREE},
         "sha256": {"5-00.pdf": "5808585853ae2b54d7f374450ad4afe9091fa31a5cee7dd982d0e449b0447ea3"},
         "pages": ["https://kuip.ks.gov.ba/sites/kuip.ks.gov.ba/files/2024-06/uredba_o_urbanis_teh_uvjetima_05-00.pdf"],
         "evidence": "published in 5/00 of 11. 4. 2000, pp. 217-233",
@@ -117,6 +122,44 @@ ACTS = {
             "'URBANISTI.KO-TEHNI', read 2026-12-23, MH-1211) show no act amending or repealing the decree. Some issues list no acts and were not "
             "checked: 6/00, 25/01, 9 and 21/03, 12/05, 15/06, 9/07, 18/08, 14, 15 and 17/09, 31/10, 14/13, 26 to 53/14, 5, 27, 36 to 43, 45, 46 and 49/15, "
             "28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21, so the lists are not proof that nothing is missing. The inspection authority and the Ministry post the decree as in force.",
+        ],
+    },
+    "canton-bosansko-podrinjski": {
+        "slug": "uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+        "title": "Uredba o urbanističko-tehničkim uslovima, prostornim standardima i normativima za otklanjanje i sprečavanje "
+                 "stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 14/01",
+        "published": {"issue": "14/01", "date": "2001-09-01",
+                      "source": "the head of the issue and its contents page, items 142 and 143 (sl-nov-bpk-2001.pdf, pp. 27-28)"},
+        "files": {"bpk-2001.pdf": BPK_DECREE},
+        "sha256": {"bpk-2001.pdf": "5a978a9f86e0da5052e105fb00919098317b3f74e67cb95113c11904eda98f2c"},
+        "pages": ["https://mu.bpkg.gov.ba/preuzmanja/71/zakoni-i-propisi",
+                  "https://www.bpkg.gov.ba/ocms/../media/images/2011/07/sl-nov-bpk-2001.pdf"],
+        "evidence": "published in 14/01 of 1. 9. 2001, items 142 and 143",
+        "articles": 3,
+        "notes": [
+            "NOT TREATED AS IN APPLICATION (MH-1216): file no finding on this decree without new evidence. It was made under čl. 86 st. 2 of the Zakon o prostornom uređenju "
+            "17/00, which is no longer in force: the laws 8/04 followed it and were themselves repealed by the Zakon o prostornom uređenju i građenju 15/09 (čl. 193). "
+            "That law (in corpus/ as 7/13 with its amendments) says in čl. 86 st. (2) that the conditions for access are those of the FEDERAL decree 10/04, "
+            "and in čl. 192 st. (2) that a federal bylaw taken over so applies as a cantonal one also when replaced: today 48/09, 99/14. The Government's "
+            "programmes of work (2/16, 5/17) and a planning decision (4/22) name the federal decree, never this one. No act that expressly repeals the "
+            "decree was found, and the Ministry still lists it among its regulations, so its end is an inference from the law and has no date here. "
+            "The transitional articles of the laws 8/04 could not be read.",
+            "Decree of the Government of Bosansko-podrinjski kanton Goražde (Vlada), Broj 03-23-1638/2001 of 1. 8. 2001, published in 14/01 of 1. 9. 2001, items 142 and 143, "
+            "from p. 150; in force on the day of publication (čl. 3).",
+            "As published in 14/01 of 1. 9. 2001, items 142 and 143. Source: a PDF the cantonal Ministry of Urbanism posts under 'Zakoni i propisi' (21 pages, made from Word in "
+            "2025, SHA-256 5a978a9f86e0…; text layer), NOT the gazette pages: the free archive has only the first and the contents page of 14/01, so a "
+            "difference from the Kanton Sarajevo decree 5/00, whose text it repeats, can be the decree's or the copyist's. Compared with it word by word "
+            "(accessibility_cantons.py --compare canton-bosansko-podrinjski).",
+            "Differences in substance from the Kanton Sarajevo text: point 4.2.2 has openings of '15 cm' (there 15 mm; probably a slip); 4.1.3 'na najnižem dijelu' (there "
+            "'najužem'); 1.3.1 'Na drugim rampama' (there 'dugim'); 2.8.1 lacks the width of the opening (there 100 cm); 2.1 names only the bus; 2.4.2, 5.2 and 5.4 "
+            "leave out health resorts and homes for the elderly, airports, and concert halls. Kept as printed, with 'površinskom ogradom' (3.1.1), 'kovnika' (3.3.4), "
+            "'pješačim' (3.3.2), 'mjsto' (2.3.1), 'povšine' (5.3.1), 'atobuske' (5.5.1), 'konozolni' (6.5).",
+            "Annex: the entry 'Prilog', one paragraph per numbered point, cited as 'Prilog tač. 1.3.1'. The drawings (pp. 9-21) are images without captions in the text and "
+            "were not read. In 6.4.2 the degree sign, a raised 0 in the source ('900', '1800' in the text layer), is written '90°' and '180°'.",
+            "Amendments: the front and contents pages of the issues of 2001 to 2004 and the text layers of the issues of 2005 to 2026 in the Government's archive "
+            "were searched for 'barijer' on 2026-12-23 (MH-1216): no act amending or repealing the decree. Not covered: the files of 2001 to 2004 are scans with "
+            "poor OCR that hold only some pages, and the text layer of 2, 3, 5, 6, 7 and 13/05 and 10/06 is unreadable.",
         ],
     },
 }
@@ -194,7 +237,7 @@ def split_ks(text: str) -> list[dict]:
     """The Kanton Sarajevo decree's entries: three articles and the annex, one paragraph per numbered point."""
     lines = [x for x in text.splitlines() if x and not x.startswith(("#", "=== "))]
     articles = [{"article": "preambula", "paragraphs": [lines[0]]}]
-    annex = lines.index("1. Elementi za urbanističko i arhitektonsko planiranje, projektovanje, izgradnju i izvođenje drugih zahvata u prostoru")
+    annex = next(i for i, line in enumerate(lines) if line.startswith("1. Elementi za urbanističko i arhitektonsko planiranje"))
     for line in lines[lines.index("Član 1."):annex - 2]:
         if m := re.fullmatch(r"Član (\d+)\.", line):
             articles.append({"article": f"čl. {m[1]}", "paragraphs": []})
@@ -210,11 +253,25 @@ def split_ks(text: str) -> list[dict]:
     return articles
 
 
+def bpk_text(raw: bytes) -> str:
+    """The Goražde decree's lines in the form split_ks reads: the title over the articles left out, the annex's on one line."""
+    lines = pdf_text.pdf_lines(raw)
+    lines = [" ".join(line.split()) for line in lines if line.strip()]
+    annex = next(i for i, line in enumerate(lines) if line.startswith("1.Elementi"))
+    sign = next(i for i, line in enumerate(lines) if line.startswith("Broj: 03-23-1638/2001"))
+    title = " ".join(lines[sign + 1:annex])   # lines[sign] is the signature, which split_ks leaves out
+    lines = [*lines[:sign + 1], title, lines[annex].replace("1.Elementi", "1. Elementi"), *lines[annex + 1:]]
+    text = "\n".join(lines)
+    text = replaced(text, "arhitektonskourbanističkih", "arhitektonsko-urbanističkih")   # a compound split at a line end
+    return replaced(replaced(text, "za 900 120/120", "za 90° 120/120"), "za 1800 130/130", "za 180° 130/130")
+
+
 def build(canton: str, offline: bool) -> None:
     act = ACTS[canton]
     folder = ROOT / "corpus" / canton / act["slug"]
     raw = {name: raw_file(folder, name, url, offline, act["sha256"].get(name, "")) for name, url in act["files"].items()}
     articles = (split_hbz(pdf_string(raw["uredba-1.pdf"])) if canton == "canton-10"
+                else split_ks(bpk_text(raw["bpk-2001.pdf"])) if canton == "canton-bosansko-podrinjski"
                 else split_ks((HERE / "transcribed" / KS_TEXT).read_text(encoding="utf8")))
     problems = check_sequence(articles)
     if problems or count_articles(articles) != act["articles"]:
@@ -255,6 +312,9 @@ def compare(canton: str, offline: bool) -> None:
         other = re.sub(r"\n[^\n]*Broj 2\b[^\n]*2017[^\n]*", "", other)
         other = re.sub(r"Članak \d+\.\s*\n|\n[IVX]+\. [A-ZČĆŠŽĐ –-]+(?=\n)", "\n", other)
         ours = ours[:ours.index("SLIKOVNI PRIKAZ OZNAKA")]
+    elif canton == "canton-bosansko-podrinjski":
+        other = "\n".join(p for a in split_ks((HERE / "transcribed" / KS_TEXT).read_text(encoding="utf8"))
+                          for p in ([a["heading"]] if a.get("heading") else []) + a["paragraphs"] if not p.startswith("Slika br."))
     else:
         (name, url), = act["witness"].items()
         other = pdf_string(raw_file(folder, name, url, offline))
@@ -269,7 +329,7 @@ def compare(canton: str, offline: bool) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("canton", nargs="*", help="canton-10, canton-sarajevo (default: both)")
+    parser.add_argument("canton", nargs="*", help="canton-10, canton-sarajevo, canton-bosansko-podrinjski (default: all)")
     parser.add_argument("--offline", action="store_true", help="read the files in raw/ instead of downloading")
     parser.add_argument("--compare", action="store_true", help="print the differences from the second witness (after a build)")
     args = parser.parse_args()

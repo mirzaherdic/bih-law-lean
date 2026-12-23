@@ -383,7 +383,7 @@ read on 2026-12-23. The Zakon o prostornom uređenju 24/17 keeps the decree in a
 (`mkipgo.ks.gov.ba/…/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf`) and the inspection authority
 (`kuip.ks.gov.ba/…/2024-06/uredba_o_urbanis_teh_uvjetima_05-00.pdf`). Transcribed by hand; second witness: the decree of Bosansko-podrinjski
 kanton Goražde of 1. 8. 2001 (Broj 03-23-1638/2001; `https://mu.bpkg.gov.ba/media/uploads_mu/2012/01/UREDBA-O-URB-TEHN-USLOVIMA-INVALIDITET.pdf`),
-which repeats it almost word for word (108 word differences, each looked up on the scan). The Goražde decree itself is not ingested.
+which repeats it almost word for word (108 word differences, each looked up on the scan). The Goražde decree was ingested in MH-1216.
 
 **Amendment check.** The act lists of Službene novine KS 1999–2026 (`gazette_toc.py`) name no amending or repealing act; the issues whose lists
 could not be read are named in `meta.json`.

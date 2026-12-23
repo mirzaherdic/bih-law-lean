@@ -321,3 +321,31 @@ The special law the civil service law refers to (MH-934). Recipe: `scripts/corpu
 Amendment check (2026-12-23): the archive's list of issues is unchanged since 2026-12-22 (to 15/26). The text of the 72 files from 12/21 to
 15/26, transliterated, was searched for amending laws, corrections, consolidated texts, interpretations, repeals and judgments: 13/23 and
 5/24 only. Not checked: issues after 15/26.
+
+## BPK Goražde: decree on architectural barriers (MH-1216)
+
+Recipe: `scripts/corpus/accessibility_cantons.py`. Searched and read on 2026-12-23.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o urbanističko-tehničkim uslovima, prostornim standardima i normativima za otklanjanje i sprečavanje stvaranja arhitektonsko-urbanističkih barijera … (Government, 1. 8. 2001, Broj 03-23-1638/2001) | 14/01 of 1. 9. 2001, items 142 (decree) and 143 (its annex), from p. 150 | **Ingested**, 3 articles and the annex, 138 norms; not treated as in application |
+| Zakon o prostornom uređenju 17/00 (basis: čl. 86 st. 2); Zakon o prostornom uređenju and Zakon o građenju 8/04 | 17/00; 8/04, items 394–397 | Not found: the archive has front and contents pages only |
+
+**Where the text is.** The Ministry of Urbanism lists it under 'Zakoni i propisi' (`mu.bpkg.gov.ba/preuzmanja/71/zakoni-i-propisi`):
+`mu.bpkg.gov.ba/media/uploads_mu/2012/01/UREDBA-O-URB-TEHN-USLOVIMA-INVALIDITET.pdf` (made from Word in July 2025, 21 pages, text layer, drawings as images).
+The gazette was found in the archive's volume for 2001 (`bpkg.gov.ba/ocms/../media/images/2011/07/sl-nov-bpk-2001.pdf`, scan with OCR): p. 27 is the front page of 14/01, p. 28
+its contents page. The volumes for 1997 to 2004 hold only such pages, not whole issues.
+
+**Whether it applies.** No, as read here; an inference, as no act says so:
+
+- Its basis, the law 17/00, is gone; the laws 8/04 were repealed by 15/09 čl. 193.
+- The law in force (15/09, consolidated in 7/13) says in čl. 86 st. (2) that the conditions for access 'definisani su' by the federal decree 10/04, and in čl. 192 st. (2)
+  that federal bylaws so taken over apply as cantonal ones also when replaced. The federal decree 48/09 čl. 67 replaced 10/04.
+- Čl. 192 st. (1) keeps the 'postojeći provedbeni propisi' until new ones are made, but beside the federal ones already taken over ('pored već preuzetih').
+- The Government says so: programmes of work for 2016 (2/16) and 2017 (5/17), 'Federalnom uredbom definisani su prostorni standardi'; a planning
+  decision of 2022 (4/22, čl. 13) applies 48/09 and 99/14, though under a title close to this decree's.
+- Against: the Ministry still lists the decree, and čl. 86 st. (1) names buildings, not streets and stops, which the decree also covers.
+
+**Amendment check.** The text layers of all 331 files in the archive (1997 to 15/26) were searched for 'barijer' and the Cyrillic form, also divided at a line end. No act amends, repeals or
+applies the decree. Not covered: the 1997–2004 volumes hold only some pages, with poor OCR, and the text
+layer of 2, 3, 5, 6, 7 and 13/05 and 10/06 is unreadable (no usable character codes). An act in any of these could be missed.

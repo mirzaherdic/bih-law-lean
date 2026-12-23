@@ -136,3 +136,4 @@ Every section of the source records in this directory and the files that hold it
 | FBiH building land law (MH-1195) | `fbih` |
 | HNK: accessibility regulation, not found (MH-1211) | `canton-hercegovacko-neretvanski` |
 | ŽZH: accessibility regulation, not found (MH-1211) | `canton-zapadnohercegovacki` |
+| BPK Goražde: decree on architectural barriers (MH-1216) | `canton-bosansko-podrinjski` |

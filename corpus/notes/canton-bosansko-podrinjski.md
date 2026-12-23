@@ -178,3 +178,13 @@ Acts: `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-
   employment within five years of the pension only 'bez njegove krivice'; čl. 44 st. (3), 48 and 49 all give 30 days from entry into force, so the
   decisions were due as soon as the bylaws they rest on; čl. 47 has no fine for a late payment (čl. 44 st. (1), 30 days); severance on
   redundancy (čl. 36) against FBiH čl. 40 and the civil service law.
+
+## Decree on architectural barriers (MH-1216)
+
+Acts: `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica`
+
+- The BPK decree on architectural barriers (MH-1216; 14/01, as published) is **not treated as in application**: file no finding on it without new
+  evidence. The canton's law (čl. 86 st. (2), 192 st. (2)) takes the conditions for access from the federal decree, today 48/09, 99/14.
+- It repeats the Kanton Sarajevo decree 5/00: three articles, rules in the annex, cited `Prilog tač. 1.3.1`. The norms follow the KS norms, with the
+  quotes from this text; where a measure or word differs, `action` says what is printed here. The text is the Ministry's copy, not the gazette page.
+- Comparison and what would reopen it: `documentation/leads/mh-1216-bpk-accessibility.md`.
