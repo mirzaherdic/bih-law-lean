@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-811 · Unknown-investor notice-board clause of the cantons' spatial planning laws against FBiH ZUP čl. 92, 227 st. 2: 6 candidates, BIH-1591 (BPK), 1592 (Posavina), 1593 (SBK), 1594 (TK), 1595 (USK), 1596 (ZDK); HNK is BIH-0928, Kanton 10 has no such clause.
 - 2026-12-23 · MH-810 · Proved BIH-0817 (location permit for a Ministry building in several municipalities) and BIH-0818 (appeal period of an unknown investor, ŽZH spatial planning law against the FBiH ZUP); rejected BIH-0816 (settled by lex specialis); cross-check filed
 - 2026-12-23 · MH-809 · Certify Zapadnohercegovački kanton spatial planning (batch 1): BIH-0813 (building ban without a time limit vs two years) and BIH-0815 (temporary montage objects up to 20 m2) proved; BIH-0814 (professional exam) left a candidate as its twins, the effect of FBiH čl. 30 st. 3 being open
 - 2026-12-23 · MH-806 · Zapadnohercegovački kanton internal affairs, batch 2: BIH-0807 (pension coefficient) and BIH-0808 (special service) rejected with Settled theorems (FBiH ZPIO čl. 2 tač. k gives way to the officer's special law, as BIH-0688/0689, 0713/0714, 0744/0745); BIH-0809 (eight-day appeal vs FBiH ZUP) stays a candidate with the BIH-0381/0396 group; nothing proved, so no cross-check issue

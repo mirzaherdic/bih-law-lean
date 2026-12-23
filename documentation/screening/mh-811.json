@@ -1,0 +1,413 @@
+{
+ "issue": "MH-811",
+ "kind": "sweep",
+ "title": "Find candidates: the unknown-investor notice-board clause of the Bosansko-podrinjski, Posavski, Srednjobosanski, Tuzlanski, Unsko-sanski and Zeničko-dobojski spatial planning laws against FBiH Zakon o upravnom postupku čl. 92 and čl. 227 st. 2 (twins of BIH-0818); Sarajevo done in MH-227 (BIH-0851), Hercegovačko-neretvanski in MH-789 (BIH-0928)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "18d60aad270a0f954fc8e7568d91c0be4947b74f3f1ec0b91bd29cd4749a4105",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163 against ZUP čl. 1, 2, 54, 85, 92, 222, 227, 267"
+    ],
+    "findings": [
+     "BIH-1591"
+    ],
+    "related": [
+     "BIH-0818",
+     "BIH-0851",
+     "BIH-0928"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"oglasn|nepoznat\" corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: the period for appeal against a decision posted for an unknown investor runs from the day of posting, not from delivery deemed made 15 days later. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "ZP čl. 173, 175 against ZUP čl. 1, 2, 54, 85, 92, 222, 227, 267"
+    ],
+    "findings": [
+     "BIH-1592"
+    ],
+    "related": [
+     "BIH-0818",
+     "BIH-0851",
+     "BIH-0928"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"oglasn|nepoznat\" corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "note": "One shape checked: the period for appeal against a decision posted for an unknown investor runs from the day of posting, not from delivery deemed made 15 days later. The clause cites the acts of st. 1 while the decision is in st. 2; read as a slip, a doubt in the finding. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju"
+    ],
+    "provisions": [
+     "SBK čl. 102, 103, 105, 106 against ZUP čl. 1, 2, 54, 85, 92, 222, 227, 267"
+    ],
+    "findings": [
+     "BIH-1593"
+    ],
+    "related": [
+     "BIH-0818",
+     "BIH-0851",
+     "BIH-0928"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"oglasn|nepoznat\" corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju"
+    ],
+    "note": "One shape checked: the period for appeal against a decision posted for an unknown investor runs from the day of posting, not from delivery deemed made 15 days later. The period runs from the posting on the board 'odnosno na građevini'; a doubt in the finding. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "TK čl. 159, 161 against ZUP čl. 1, 2, 54, 85, 92, 222, 227, 267"
+    ],
+    "findings": [
+     "BIH-1594"
+    ],
+    "related": [
+     "BIH-0818",
+     "BIH-0851",
+     "BIH-0928"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"oglasn|nepoznat\" corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: the period for appeal against a decision posted for an unknown investor runs from the day of posting, not from delivery deemed made 15 days later. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "USK čl. 159, 162 against ZUP čl. 1, 2, 54, 85, 92, 222, 227, 267"
+    ],
+    "findings": [
+     "BIH-1595"
+    ],
+    "related": [
+     "BIH-0818",
+     "BIH-0851",
+     "BIH-0928"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"oglasn|nepoznat\" corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: the period for appeal against a decision posted for an unknown investor runs from the day of posting, not from delivery deemed made 15 days later. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "ZDK čl. 164, 166 against ZUP čl. 1, 2, 54, 85, 92, 222, 227, 267"
+    ],
+    "findings": [
+     "BIH-1596"
+    ],
+    "related": [
+     "BIH-0818",
+     "BIH-0851",
+     "BIH-0928"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"oglasn|nepoznat\" corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: the period for appeal against a decision posted for an unknown investor runs from the day of posting, not from delivery deemed made 15 days later. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "note": "The split (investor known, unknown, of unknown residence) is within the canton's act, but the outcomes compared stand in two acts of two legal orders, which one schedule does not take. No tool searched them; compared by reading (semantic). Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "note": "The end of each period is a date plus a number of days, a computed value the grid does not take, and it is compared across two acts. No tool searched them; compared by reading (semantic). Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "note": "Read for conditions that cannot hold together: an investor can be unknown while the building is found unlawful, and each clause has a decision to post. The reference of ZP čl. 173 st. 3 to st. 1 is a wrong reference, not a rule whose conditions exclude each other. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "note": "The inspector can post the decision on the board and on the building; no duty in these provisions is impossible to perform. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "None of the acts defines delivery, posting or an unknown investor. The runs list 'investitor' twice in one scope for BPK, ZP and USK (the definitions article and the article on the investor); the clauses do not turn on it, and the pairs belong to the records mh-191, mh-164 and mh-155 (USK: BIH-0419, rejected). Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "note": "Each act gives an outcome for the unknown investor (the clause itself), and ZUP applies to the rest of the inspection procedure (BPK čl. 163 st. 1, ZP čl. 175 st. 1, SBK čl. 102 st. 3, TK čl. 161 st. 1, USK čl. 162 st. 1, ZDK čl. 166 st. 1). Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 160, 163",
+     "ZP čl. 173, 175",
+     "SBK čl. 102, 103, 105, 106",
+     "TK čl. 159, 161",
+     "USK čl. 159, 162",
+     "ZDK čl. 164, 166"
+    ],
+    "evidence": [
+     "documentation/leads/mh-811-unknown-investor.md"
+    ],
+    "note": "The clauses are in the current texts of the six acts, and ZUP čl. 92 and čl. 227 are in the current text with 61/22, so both sides govern together. All six cantonal acts are later than ZUP (2/98). Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "No quota, share or composition rule in the provisions on an unknown investor and on appeals. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191 and mh-200."
+   }
+  ]
+ }
+}

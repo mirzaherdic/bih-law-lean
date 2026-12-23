@@ -78161,5 +78161,578 @@
     "explanation": "Found in MH-757 (comparison of the shortened procedures of the USK act with the FBiH framework law); the twin of BIH-0722 (ZDK), BIH-0768 (SBK), BIH-0849 (KS) and BIH-0899 (Kanton 10). MH-155 had not named the provision. Situation: a municipal council in Unsko-sanski kanton amends its regulation plan for one block without essentially changing the plan's fundamental concept. USK čl. 46 st. 5 repeats FBiH čl. 23 st. 5 nearly word for word, and čl. 51 st. 3 repeats FBiH čl. 29 st. 3 (the public debate after the draft is adopted), but čl. 46 st. 6 allows, 'Izuzetno', a shortened procedure where the amendment does not essentially change the fundamental concept, and st. 7 has the holder of preparation submit the proposal of the amendment (a written explanation with maps) directly to the Assembly or the municipal council (for a narrower plan after the Ministry's consent), so without the draft and the debate that follows its adoption. FBiH čl. 23 st. 5 says, without exception, that an amendment is made by the procedure and in the way provided for making and adopting that document; čl. 29 st. 3 puts every planning document on public debate after its draft is adopted. Chapter III of the FBiH law names cantonal and municipal bodies (čl. 23 st. 1), and čl. 116a obliges the cantons to harmonise their laws. The council may, under the cantonal law, adopt the amendment by the shortened procedure; under the federal law it may not. Within the act, čl. 46 st. 6 against st. 5 is settled by its own 'Izuzetno'. Priority across the legal orders: none in the text; the federal framework law may prevail in the shared competence, which names the norm to apply but does not settle the conflict (unsettled_of_order_ne, as in BIH-0722). Doubts: (1) the subject of the FBiH law is planning 'na nivou Federacije' (čl. 1 st. 1), the doubt of BIH-0550 and BIH-0722; against it, čl. 23 names cantonal and municipal bodies, and the FBiH Uredba o jedinstvenoj metodologiji, which governs planning documents 'na svim nivoima prostornog planiranja' (čl. 1), repeats in čl. 9 st. 1, citing čl. 23 st. 5, that an amendment follows the same procedure as the document; (2) FBiH čl. 29 st. 2 leaves the adoption procedure of cantonal plans to the canton's own regulation; it does not name municipal plans (the situation here), and čl. 29 st. 3 requires the debate of every document; (3) the act does not say in words what the shortened procedure leaves out; čl. 51 st. 1–2 apply the procedure of cantonal laws or municipal decisions, and čl. 51 st. 3 has no exception of its own, so it could be read as applying whenever a draft is adopted; but st. 6 excepts the whole procedure of st. 5, and st. 7 has the proposal submitted without a draft. Severity medium: it decides whether the public is heard on an amendment of a plan. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (the official consolidated text 8/25 with the amending law 8/26 applied in MH-154, which changed only čl. 71, 91 and 107, meta.json). FBiH texts: corpus/fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine and corpus/fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata.",
     "found_in": "MH-757",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1591",
+    "title": "Inspector's decision against an unknown investor posted on the notice board in Bosansko-podrinjski kanton: the appeal period runs from the day of posting (Zakon o prostornom uređenju i građenju čl. 160 st. 1–2) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 160 st. 2",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "Rok izvršenja mjera sadržanih u dokumentima iz stava 1. ovog člana, kao i rok za žalbu počinje teći od dana njihovog objavljivanja na oglasnoj tabli nadležnog organa za inspekcijske poslove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 160 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "Ako je investitor koji gradi protiv propisa i zakona nepoznat ili je nepoznato njegovo boravište, inspektor će odgovarajuće rješenje i zaključak o dozvoli izvršenja oglasiti na oglasnoj tabli i izvještaj o tome staviti na građevinu koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 163 st. 3",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "Na rješenje iz stava 2. ovog člana može se izjaviti žalba u roku od 15 dana od prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 163 st. 1",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "U postupku inspekcijskog nadzora primjenjuju se odredbe Zakona o upravnom postupku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-811 (reading of the unknown-investor clause of the Bosansko-podrinjski kanton Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH), BIH-0851 (KS) and BIH-0928 (HNK). Situation: the cantonal urban-planning and building inspector finds unlawful building by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 160 st. 1); the investor comes forward and appeals to the minister (čl. 163 st. 5) on day 20. Under čl. 160 st. 2 the appeal period (15 days, čl. 163 st. 3) runs from the day of posting and ended on day 15, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is made by posting on its notice board and is deemed made 15 days after the posting (the body may set only a longer term), and under čl. 227 st. 2 the appeal period runs from delivery; on day 20 the period (from day 15 to day 30) is still running, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. The clause also starts the time for executing the measure on the day of posting; ZUP čl. 267 st. 4 starts a time limit set in the decision when the decision becomes executory, where an appeal does not suspend it by delivery (st. 2 tač. 3). That second effect is noted only: the conflict rests on the appeal period. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); čl. 163 st. 1 itself sends inspection procedure to that law, without a reservation. The same rule in the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 96) speaks only of the federal inspectors, and the FBiH Zakon o inspekcijama has no rule on delivery to an unknown person (its čl. 63 concerns the inspection, čl. 135 the post). The length of the period is the same in both acts (ZUP čl. 227 st. 1 also gives 15 days); only its start differs. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 st. 2 leaves the right of appeal against first-instance decisions made under cantonal laws to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85 st. 2) rather than posting, so the situation taken is the unknown investor. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju (15/09, in force 6. 1. 2010, official consolidated text 7/13 with 16/13, 6/15, 7/17, 8/22, 11/24 and 7/26 applied in the corpus; not an official consolidated text as it stands, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-811",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1592",
+    "title": "Inspector's decision against an unknown investor posted on the notice board in Županija Posavska: the appeal period runs from the day of posting (Zakon o prostornom uređenju i građenju čl. 173 st. 2–3) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 173 st. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Rok izvršenja mjera sadržanih u aktima iz stavka (1) kao i rok za žalbu počinje teći od dana njihovog objavljivanja na oglasnoj ploči nadležnog inspekcijskog organa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 173 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Ukoliko se investitor ne odazove na pismeni poziv, inspektor može donijeti rješenje i bez saslušanja investitora. Inspektor će odgovarajuće rješenje i zaključak o dozvoli izvršenja oglasiti na oglasnoj ploči nadležnog inspekcijskog organa, a isto postaviti i na građevinu koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 173 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Ako inspektor utvrdi da se građenje vrši suprotno donesenom planskom dokumentu, protivno odredbama Zakona, pri čemu je investitor nepoznat ili je nepoznato njegovo boravište, inspektor može radi saslušanja investitora ostaviti pismeni poziv za saslušanje na građevini koja se gradi."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 175 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "Na rješenje županijskog ili gradskog/općinskog inspektora može se izjaviti žalba u roku od 15 dana od prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 175 st. 1",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "quote": "U postupku inspekcijskog nadzora primjenjuju se odredbe Zakona o upravnom postupku («Službene novine Federacije BiH», broj 2/98 i 48/99), ako odredbama ovog Zakona nije drugačije utvrđeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-811 (reading of the unknown-investor clause of the Županija Posavska Zakon o prostornom uređenju i građenju Županije Posavske against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH), BIH-0851 (KS) and BIH-0928 (HNK). Situation: a municipal or cantonal inspector finds unlawful building by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 173 st. 2); the investor comes forward and appeals to the cantonal inspector or the Ministry (čl. 175 st. 4) on day 20. Under čl. 173 st. 3 the appeal period (15 days, čl. 175 st. 2) runs from the day of posting and ended on day 15, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is made by posting on its notice board and is deemed made 15 days after the posting (the body may set only a longer term), and under čl. 227 st. 2 the appeal period runs from delivery; on day 20 the period (from day 15 to day 30) is still running, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. The clause also starts the time for executing the measure on the day of posting; ZUP čl. 267 st. 4 starts a time limit set in the decision when the decision becomes executory, where an appeal does not suspend it by delivery (st. 2 tač. 3). That second effect is noted only: the conflict rests on the appeal period. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); čl. 175 st. 1 ('ako odredbama … nije drugačije utvrđeno') cannot widen that. The same rule in the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 96) speaks only of the federal inspectors, and the FBiH Zakon o inspekcijama has no rule on delivery to an unknown person (its čl. 63 concerns the inspection, čl. 135 the post). The length of the period is the same in both acts (ZUP čl. 227 st. 1 also gives 15 days); only its start differs. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 st. 2 leaves the right of appeal against first-instance decisions made under cantonal laws to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85 st. 2) rather than posting, so the situation taken is the unknown investor. (3) čl. 173 st. 3 speaks of 'aktima iz stavka (1)', while the decision and the conclusion permitting execution are in st. 2 and st. 1 has only the summons to a hearing. A summons holds no measures to execute and no appeal lies against it, so the reference is read as a slip for the acts of st. 2 (in the other cantons' laws the decision stands in the paragraph the clause cites); on the literal reading the clause would have no object. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske (6/16, in force 26. 7. 2016, with 10/19 and 9/24 applied in the corpus; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-811",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1593",
+    "title": "Inspector's decision against an unknown investor posted on the notice board in Srednjobosanski kanton: the appeal period runs from the day of posting (Zakon o prostornom uređenju čl. 106 st. 1–2) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "article": "čl. 106 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "quote": "Obaveza izvršenja pismena iz stava (1) ovoga člana, kao i rok za žalbu počinje teći od dana njihova objavljivanja na oglasnoj ploči, odnosno na građevini koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "article": "čl. 106 st. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "quote": "Ako je investitor koji obavlja građenje protivno propisima nepoznat, ili ako je nepoznata boravišta, inspektor će odgovarajuće rješenje i zaključak o dopuštenju izvršenja oglasiti na oglasnoj ploči i staviti na građevinu koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "article": "čl. 103 st. 1",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "quote": "Na rješenje iz stava (4) člana 102. ovoga zakona može se izjaviti žalba u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "article": "čl. 102 st. 3",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "quote": "U postupku inspekcijskoga nadzora primjenjuju se propisi o upravnom postupku ako odredbama ovoga zakona nije drugačije utvrđeno"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-811 (reading of the unknown-investor clause of the Srednjobosanski kanton Zakon o prostornom uređenju against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH), BIH-0851 (KS) and BIH-0928 (HNK). Situation: a municipal urban-planning inspector finds unlawful building by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 106 st. 1); the investor comes forward and appeals to the cantonal urban-planning inspector (čl. 103 st. 3) on day 12. Under čl. 106 st. 2 the appeal period (eight days, čl. 103 st. 1) runs from the day of posting and ended on day 8, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is made by posting on its notice board and is deemed made 15 days after the posting (the body may set only a longer term), and under čl. 227 st. 2 the appeal period runs from delivery; on day 12 the decision is not yet delivered, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. The clause also starts the time for executing the measure on the day of posting; ZUP čl. 267 st. 4 starts a time limit set in the decision when the decision becomes executory, where an appeal does not suspend it by delivery (st. 2 tač. 3). That second effect is noted only: the conflict rests on the appeal period. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); čl. 102 st. 3 ('ako odredbama … nije drugačije utvrđeno') cannot widen that. The same rule in the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 96) speaks only of the federal inspectors, and the FBiH Zakon o inspekcijama has no rule on delivery to an unknown person (its čl. 63 concerns the inspection, čl. 135 the post). ZUP čl. 227 st. 1 lets a law set another length of the period, which covers the eight days, but čl. 227 st. 2 and čl. 92 have no such reservation. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 st. 2 leaves the right of appeal against first-instance decisions made under cantonal laws to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85 st. 2) rather than posting, so the situation taken is the unknown investor. (3) here the period runs from the posting on the board 'odnosno na građevini koja se gradi'; whichever of the two days is taken, it is the day of a posting and not the day 15 days after the posting on the board, so the conflict does not depend on it when both are done on the same day. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju (11/14, in force on the eighth day after its publication in September 2014, with 1/25 applied in the corpus; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-811",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1594",
+    "title": "Inspector's decision against an unknown investor posted on the notice board in Tuzlanski kanton: the appeal period runs from the day of posting (Zakon o prostornom uređenju i građenju čl. 159 st. 1–2) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 159 st. 2",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Rok izvršenja mjera sadržanih u aktima iz stavka (1) ovog članka kao i rok za žalbu počinje teći od dana njihovog objavljivanja na oglasnoj ploči nadležne inspekcije."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 159 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Ako inspektor utvrdi da se građenje vrši suprotno planskom dokumentu, protivno odredbama zakona, pri čemu je investitor nepoznat ili je nepoznato njegovo boravište, može donijeti rješenje i bez saslušanja investitora. Inspektor će odgovarajuće rješenje i zaključak o dozvoli izvršenja oglasiti na oglasnoj ploči nadležne inspekcije, a isto postaviti na građevinu koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 161 st. 2",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "Na rješenje kantonalnog i općinskog/gradskog inspektora iz stavka (1) ovog članka može se izjaviti žalba u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 161 st. 1",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "U postupku inspekcijskog nadzora primjenjuju se odredbe Zakona o upravnom postupku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-811 (reading of the unknown-investor clause of the Tuzlanski kanton Zakon o prostornom uređenju i građenju against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH), BIH-0851 (KS) and BIH-0928 (HNK). Situation: a municipal inspector finds unlawful building by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 159 st. 1); the investor comes forward and appeals to the Ministry (čl. 161 st. 3) on day 12. Under čl. 159 st. 2 the appeal period (eight days, čl. 161 st. 2) runs from the day of posting and ended on day 8, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is made by posting on its notice board and is deemed made 15 days after the posting (the body may set only a longer term), and under čl. 227 st. 2 the appeal period runs from delivery; on day 12 the decision is not yet delivered, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. The clause also starts the time for executing the measure on the day of posting; ZUP čl. 267 st. 4 starts a time limit set in the decision when the decision becomes executory, where an appeal does not suspend it by delivery (st. 2 tač. 3). That second effect is noted only: the conflict rests on the appeal period. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); čl. 161 st. 1 itself sends inspection procedure to that law, without a reservation. The same rule in the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 96) speaks only of the federal inspectors, and the FBiH Zakon o inspekcijama has no rule on delivery to an unknown person (its čl. 63 concerns the inspection, čl. 135 the post). ZUP čl. 227 st. 1 lets a law set another length of the period, which covers the eight days, but čl. 227 st. 2 and čl. 92 have no such reservation. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 st. 2 leaves the right of appeal against first-instance decisions made under cantonal laws to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85 st. 2) rather than posting, so the situation taken is the unknown investor. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11, in force on the eighth day after its publication on 30. 4. 2011, with the amending laws up to 7/26 applied in the corpus; čl. 161 st. 2 as 20/23 čl. 2 left it; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-811",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1595",
+    "title": "Inspector's decision against an unknown investor posted on the notice board in Unsko-sanski kanton: the appeal period runs from the day of posting (Zakon o prostornom uređenju i građenju čl. 159 st. 1–2) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 159 st. 2",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "Rok izvršenja mjera sadržanih u dokumentima iz stava (1) ovog člana, kao i rok za žalbu počinje teći od dana njihovog objavljivanja na oglasnoj ploči nadležnog organa za inspekcijske poslove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 159 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "Ako je investitor koji gradi protiv propisa i zakona nepoznat ili je nepoznato njegovo boravište, inspektor će odgovarajuće rješenje i zaključak o dozvoli izvršenja oglasiti na oglasnoj ploči i izvještaj o tome staviti na građevinu koja se gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 162 st. 3",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "Na rješenje kantonalnog i općinskog inspektora iz stava (2) ovog člana može se izjaviti žalba u roku od 8 dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 162 st. 1",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "U postupku inspekcijskog nadzora primjenjuju se odredbe Zakona o upravnom postupku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-811 (reading of the unknown-investor clause of the Unsko-sanski kanton Zakon o prostornom uređenju i građenju against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH), BIH-0851 (KS) and BIH-0928 (HNK). Situation: a municipal urban-planning and building inspector finds unlawful building by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 159 st. 1); the investor comes forward and appeals to the Kantonalna uprava za inspekcijske poslove (čl. 162 st. 5) on day 12. Under čl. 159 st. 2 the appeal period (eight days, čl. 162 st. 3) runs from the day of posting and ended on day 8, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is made by posting on its notice board and is deemed made 15 days after the posting (the body may set only a longer term), and under čl. 227 st. 2 the appeal period runs from delivery; on day 12 the decision is not yet delivered, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. The clause also starts the time for executing the measure on the day of posting; ZUP čl. 267 st. 4 starts a time limit set in the decision when the decision becomes executory, where an appeal does not suspend it by delivery (st. 2 tač. 3). That second effect is noted only: the conflict rests on the appeal period. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); čl. 162 st. 1 itself sends inspection procedure to that law, without a reservation. The same rule in the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 96) speaks only of the federal inspectors, and the FBiH Zakon o inspekcijama has no rule on delivery to an unknown person (its čl. 63 concerns the inspection, čl. 135 the post). ZUP čl. 227 st. 1 lets a law set another length of the period, which covers the eight days, but čl. 227 st. 2 and čl. 92 have no such reservation. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 st. 2 leaves the right of appeal against first-instance decisions made under cantonal laws to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85 st. 2) rather than posting, so the situation taken is the unknown investor. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (official consolidated text 8/25 with 8/26 applied in the corpus; the law is in force since 5. 7. 2011; not an official consolidated text as it stands, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-811",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1596",
+    "title": "Inspector's decision against an unknown investor posted on the notice board in Zeničko-dobojski kanton: the appeal period runs from the day of posting (Zakon o prostornom uređenju i građenju čl. 164 st. 1–2) vs delivery by posting is deemed made 15 days after the posting, and the appeal period runs from delivery (FBiH Zakon o upravnom postupku čl. 92, čl. 227 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 164 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Rok izvršenja mjera sadržanih u aktima iz stava (1) ovog člana kao i rok za žalbu počinje teći od dana njihovog objavljivanja na oglasnoj ploči nadležnog inspekcijskog organa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Rok za žalbu za svaku osobu i za svaki organ kojima se rješenje dostavlja računa se od dana dostavljanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 164 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Ako inspektor utvrdi da se građenje vrši suprotno planskom dokumentu, protivno odredbama zakona, pri čemu je investitor nepoznat ili je nepoznato njegovo boravište, može donijeti rješenje i bez saslušanja investitora. Inspektor će odgovarajuće rješenje i zaključak o dozvoli izvršenja oglasiti na oglasnoj ploči nadležne inspekcije, a isto postaviti na građevini koja se gradi ili objektu kontrole."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 92",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Ako se radi o osobi ili više osoba koje organu nisu poznate ili koje se ne mogu odrediti, dostavljanje pismena će se izvršiti javnim priopćenjem na oglasnoj tabli organa koji je pismeno izdao. Smatra se da je dostavljanje pismena izvršeno poslije isteka 15 dana od dana isticanja priopćenja na oglasnoj tabli, ako organ koji je pismeno izdao ne odredi duži rok."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 166 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "Na rješenje gradskog/općinskog inspektora, može se izjaviti žalba Ministarstvu, putem nadležne gradske/općinske inspekcije, u roku od 15 dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 166 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "U postupku inspekcijskog nadzora primjenjuje se zakon kojim se reguliše upravni postupak."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine (u daljnjem tekstu: Federacija) i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi (u daljnjem tekstu: organi) kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-811 (reading of the unknown-investor clause of the Zeničko-dobojski kanton Zakon o prostornom uređenju i građenju against the FBiH Zakon o upravnom postupku, ZUP); the twin of BIH-0818 (ŽZH), BIH-0851 (KS) and BIH-0928 (HNK). Situation: a municipal inspector finds unlawful building by an investor nobody knows and posts the decision on the notice board on day 0 (čl. 164 st. 1); the investor comes forward and appeals to the Ministry (čl. 166 st. 2) on day 20. Under čl. 164 st. 2 the appeal period (15 days, čl. 166 st. 2) runs from the day of posting and ended on day 15, so the appeal is late and is to be rejected. Under ZUP čl. 92 delivery to persons unknown to the body is made by posting on its notice board and is deemed made 15 days after the posting (the body may set only a longer term), and under čl. 227 st. 2 the appeal period runs from delivery; on day 20 the period (from day 15 to day 30) is still running, so the appeal is timely and is to be decided. The body deciding on timeliness cannot honour both. The clause also starts the time for executing the measure on the day of posting; ZUP čl. 267 st. 4 starts a time limit set in the decision when the decision becomes executory, where an appeal does not suspend it by delivery (st. 2 tač. 3). That second effect is noted only: the conflict rests on the appeal period. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantons may add only rules 'sukladna ovom zakonu' (čl. 1 st. 2), and a question of procedure may be regulated otherwise only 'posebnim federalnim zakonom' (čl. 2); čl. 166 st. 1 itself sends inspection procedure to that law, without a reservation. The same rule in the FBiH Zakon o prostornom planiranju i korištenju zemljišta (čl. 96) speaks only of the federal inspectors, and the FBiH Zakon o inspekcijama has no rule on delivery to an unknown person (its čl. 63 concerns the inspection, čl. 135 the post). The length of the period is the same in both acts (ZUP čl. 227 st. 1 also gives 15 days); only its start differs. The higher norm names the norm to apply but does not settle the conflict (unsettled_of_order_ne). Doubts, as in BIH-0818: (1) ZUP čl. 222 st. 2 leaves the right of appeal against first-instance decisions made under cantonal laws to the cantonal law; whether that reaches the start of the period is a reading; (2) for a known investor whose residence is unknown ZUP provides a temporary representative (čl. 85 st. 2) rather than posting, so the situation taken is the unknown investor. Severity medium: it decides whether an appeal is heard, in a narrow class of cases. Text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23, in force 25. 11. 2023, with 12/26 applied in the corpus; not an official consolidated text, meta.json). ZUP text: corpus/fbih/zakon-o-upravnom-postupku.",
+    "found_in": "MH-811",
+    "found_at": "2026-12-23"
   }
 ]
