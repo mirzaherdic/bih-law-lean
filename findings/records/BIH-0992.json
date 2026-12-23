@@ -3,7 +3,7 @@
   "title": "Members of the Science Council of Zeničko-dobojski kanton: appointed by the Government on the Ministry's proposal (Zakon o naučnoistraživačkoj djelatnosti čl. 14 st. 1) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -72,5 +72,10 @@
   ],
   "explanation": "Found in MH-841; the shape of BIH-0716 and its siblings (police boards). Addressee: the Government of the canton. Čl. 14 st. 1 has it appoint the members on the Ministry's proposal; the FBiH law, which applies to the cantons (čl. 1 st. 2), forbids a final appointment without an advertised competition and has the first on the ranking list appointed. Witness: the Ministry proposes seven members without a public call and the Government appoints them. Doubts: (1) čl. 9 st. 3 (as amended by 65/13) lets a special selection procedure in the law that founds the body prevail; the cantonal article prescribes who proposes, not a selection commission or procedure, so whether it is such a procedure is the main question for certification, as in BIH-0716; (2) whether an advisory council is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5: a body in which the authorities have a legal interest and to which they lawfully appoint, outside the civil service law); čl. 13 st. 1 makes the Council a permanent advisory expert body of the Ministry, not a legal person; (3) both can be followed if the Ministry's proposal is the result of a competition; the cantonal text neither requires nor forbids one, and the same act refers to the FBiH law by name for the institute's board (čl. 27 st. 2) but no longer here, 16/22 having removed the reference from čl. 14 st. 1. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
   "found_in": "MH-841",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0992",
+    "theorem": "BihLaw.Findings.Bih0992.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-907): BihLaw.Findings.Bih0992.not_genuine (no_collision), decided as BIH-0716 (the police board of the same canton) and its siblings (BIH-0691, 0747, 0765, 0810, 0894, 0918). Čl. 14 st. 1 says that the Ministry proposes and the Government appoints; it does not say how the Ministry finds its candidates, does not exclude a competition and sets no time by which it must have proposed. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked 'u skladu s postojećim zakonima, pravilima i propisima' (čl. 8 st. 1, 12 st. 3), does not forbid a proposal in between, and leaves the appointing body as it is (čl. 18 st. 1). Both are honoured by advertising the seven seats with the conditions of čl. 14 st. 3 and 7 as criteria (appointments law čl. 7 st. 2), having the applicants ranked, having the Ministry propose the first-ranked, and the Government appointing them. That 16/22 deleted the reference to the appointments law from čl. 14 st. 1 leaves the article silent on the competition; it does not dispense with it. The norms collide only with the proposals taken as fixed without a first-ranked applicant (collide_if_proposals_fixed), and no provision fixes them. The rejection does not decide whether an advisory council is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5) or whether čl. 9 st. 3 ('posebni postupak izbora') covers such a proposal, open since BIH-0399: if the federal law does not reach the Council or gives way, nothing collides either."
 }

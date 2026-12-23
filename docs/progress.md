@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-907 · Certify Zeničko-dobojski kanton research law (MH-841 batch 4): BIH-0989 proved (board of a public institute, čl. 27 st. 1 vs st. 2), cross-check filed; BIH-0990, 0991, 0992 rejected with theorems (election then appointment; proofs due with the request of čl. 21 st. 4; as BIH-0716)
 - 2026-12-23 · MH-908 · Zeničko-dobojski kanton police pay law: BIH-1013 proved (who sets the police commissioner's salary), BIH-1012 rejected as an impossible duty and its penal item recorded and proved as the dead rule BIH-1632, BIH-1010 stays a candidate (two readings of čl. 17 st. 4, as BIH-0950); cross-check filed
 - 2026-12-23 · MH-906 · Certify, ZDK adult education law (MH-841 batch 3): BIH-0988 proved on a stated reading; BIH-0986, 0987, 0993 rejected with Lean theorems
 - 2026-12-23 · MH-903 · Zeničko-dobojski kanton University of Zenica law: BIH-1005 proved once (impossible duty, 30 days that ended in 2005); BIH-1001, 1002, 1003 rejected (ZVO čl. 155 and 156 st. 1, research law čl. 25 st. 4) and BIH-1004 rejected (framework law čl. 65), each with a Lean theorem

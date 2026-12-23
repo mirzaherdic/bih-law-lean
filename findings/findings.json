@@ -57602,16 +57602,20 @@
         "quote": "Upravni odbor naučnoistraživačkog instituta kao javne ustanove imenuje Vlada Kantona a čine ga tri člana iz reda osnivača koji se biraju u skladu sa Zakonom o ministarskim, vladinim i drugim imenovanjima Federacije Bosne i Hercegovine („Službene novine Federacije BiH“, broj 12/03, 34/03 i 65/13) i dva člana, koje predlaže naučno vijeće, iz reda istraživača zaposlenih u institutu."
       }
     ],
-    "explanation": "Found in MH-841. Addressee: the Government of the canton, which appoints the board. Both paragraphs say who makes up ('čine ga') the five-member board of a public institute: st. 1 representatives of the academic and non-academic staff, st. 2 three members from the founder's ranks and two researchers. Under st. 2 the seats are used up by three members of the founder and two researchers, so no seat is left for the non-academic staff, and the three founder's members represent no staff. Witness: the Government appoints the first board of a new public institute: two researchers proposed by the scientific council and three officials of the canton; st. 2 is met, st. 1 is not. Doubts: (1) a founder's member might happen to be an employee of the institute, one of them non-academic; but st. 2 has them 'iz reda osnivača' and chosen by the open competition, not as staff representatives; (2) st. 1 may be a general phrase that st. 2 works out; the texts still name different groups. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
+    "explanation": "Proved in MH-907 (BihLaw.Findings.Bih0989.conflict, unsettled_within_act). Found in MH-841. Addressee: the Government of the canton, which appoints the board of a public research institute. Both paragraphs are about the board 'naučnoistraživačkog instituta kao javne ustanove' and both say who makes it up ('čine ga'): by st. 1 five members who are representatives of the academic and non-academic staff, by st. 2 three members of the founder's ranks, chosen under the FBiH appointments law, and two researchers employed in the institute, proposed by the scientific council. Witness: an institute founded by the Assembly of the canton, in which no person of the founder's ranks works; three of the five seats then go to persons who are not of the staff, though st. 1 has all five represent it. No clause orders the paragraphs and neither has narrower conditions, so st. 2 is no special rule. Readings: (1) st. 1 is read as written, of the whole board; it has no words that leave room for other members. Taken as a general phrase that st. 2 fills in, nothing would collide, but then st. 1 would say something untrue of three seats of five. (2) The act does not say that a person of the founder's ranks cannot also be of the staff; where three such persons exist, one of them non-academic, one board meets both (meetable_if_overlap), so the collision is claimed only where the two groups do not overlap (collide_without_overlap). St. 1 also has the non-academic staff represented, which st. 2 gives no seat (its two are researchers). Private institutes (st. 3) and units of higher education institutions (čl. 25 st. 4) are outside both. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
     "found_in": "MH-841",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0989",
+      "theorem": "BihLaw.Findings.Bih0989.conflict"
+    }
   },
   {
     "id": "BIH-0990",
     "title": "Who chooses the first governing board of a new public research institute in Zeničko-dobojski kanton: the founding commission (komisija matičara) announces the competition and elects the members (Zakon o naučnoistraživačkoj djelatnosti čl. 22 st. 3 tač. d) vs the Government appoints them (čl. 27 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -57640,18 +57644,32 @@
         "article": "čl. 22 st. 3",
         "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
         "quote": "Nakon što Skupština Kantona ili Ministarstvo donese odluku kojom se daje saglasnost za osnivanje naučnoistraživačkog instituta kao ustanove, osnivač imenuje komisiju matičara"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "article": "čl. 29 st. 2",
+        "quote": "Direktora instituta nakon provedene procedure javnog konkursa, bira naučno vijeće naučno-istraživačkog instituta, i u formi obrazloženog prijedloga, uz prethodnu saglasnost osnivača, dostavlja Upravnom odboru na konačno imenovanje."
       }
     ],
     "explanation": "Found in MH-841. Addressee: the founding commission and the Government. After the Assembly (public institute) or the Ministry (private) consents, the founder appoints the commission, which among other tasks announces the competition for and elects the members of the board; the opening words of čl. 22 st. 3 name the Assembly, so public institutes are covered. Čl. 27 st. 2 has the Government appoint the board of a public institute, three members by the FBiH appointments law and two proposed by the scientific council. Witness: a commission for a new public institute elects five members by competition; the Government, bound by čl. 27 st. 2, appoints its own five. Doubts: (1) čl. 22 can be read as the special rule for the first board, čl. 27 for later ones; nothing in the act says so, and čl. 27 st. 2 names no exception; (2) 'vrši izbor' may be a selection followed by the Government's appointment; but the commission's competition is not that of the FBiH appointments law, and the two researchers are proposed by the scientific council. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
     "found_in": "MH-841",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0990",
+      "theorem": "BihLaw.Findings.Bih0990.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-907): BihLaw.Findings.Bih0990.not_genuine (no_collision). Čl. 22 is not the special rule: it covers the first board only, but of private institutes too, while čl. 27 st. 2 covers every board of public institutes; the conditions cross and no clause orders them (neither_narrower, unsettled). But the two give different steps to different bodies. The commission 'objavljuje konkurs i vrši izbor' (čl. 22 st. 3 tač. d); the Government 'imenuje' members who 'se biraju' under the FBiH appointments law (čl. 27 st. 2). The act keeps 'izbor' and 'imenovanje' apart for the director too: the scientific council 'bira' after a competition and passes the proposal 'na konačno imenovanje' (čl. 29 st. 2). The appointments law defines the final appointment as the confirming act after the selection (čl. 2 st. 1 tač. 1.3) and lets the law on which the body is founded prescribe its own selection procedure or commission (čl. 9 st. 3); BIH-0269 was decided on the same words. So the commission advertises the seats and elects the best applicants, the scientific council proposes the two researchers elected, and the Government appoints the five. The council and the employed researchers exist after the statute, the elections to titles and the founding (čl. 22 st. 3 tač. a, b, st. 4); no provision has the Government appoint before that. If the council proposes others than those elected, the bodies have not coordinated; the texts do not require it (collide_if_proposal_fixed shows the collision with its proposal taken as fixed). The norms would also collide if 'vrši izbor' made the commission the appointing body (collide_if_election_appoints), which the act's own use of the words is against."
   },
   {
     "id": "BIH-0991",
     "title": "Study for founding a research institute in Zeničko-dobojski kanton: it must contain proof that the conditions for the institute's work are met (Zakon o naučnoistraživačkoj djelatnosti čl. 21 st. 3), though the staff elected to scientific titles, one of these conditions, can be elected only by a commission appointed after the study is approved (čl. 22 st. 3 tač. b, čl. 23 st. 1 tač. d–e)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -57707,6 +57725,24 @@
         "article": "čl. 20 st. 4",
         "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
         "quote": "Osnivač naučnoistraživačkog instituta kao ustanove Ministarstvu podnosi zahtjev za osnivanje, uz koji obavezno prilaže elaborat o opravdanosti osnivanja."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "article": "čl. 21 st. 4",
+        "quote": "Elaborat se podnosi Ministarstvu sa zahtjevom za donošenje rješenja o ispunjenosti uslova za početak rada."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o naučnoistraživačkoj djelatnosti",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 11/17, 16/22",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7439",
+        "article": "čl. 20 st. 5",
+        "quote": "Elaborat o opravdanosti osnivanja naučnoistraživačkog instituta obavezno sadrži: podatke o osnivaču, sjedište i naziv, strateške ciljeve, opis i preciznu razradu djelatnosti, strateški program naučnih istraživanja, plan organizacijskog razvoja, kadrovsku i infrastrukturnu opremljenost i izvore finansiranja i finansijski plan."
       }
     ],
     "defect": {
@@ -57716,14 +57752,19 @@
     },
     "explanation": "Found in MH-841. Addressee: the founder of a research institute and the expert commission that prepares the study. The study goes in with the request for founding (čl. 20 st. 4) and must contain proof that the conditions for founding and for work are met (čl. 21 st. 3). The conditions for starting work include ten employed researchers, part of them elected to titles, and proof that the elections were carried out under the act and the statute (čl. 23 st. 1 tač. d–e). The body that adopts the statute and elects to titles is the founding commission, appointed only after the consent given on that request (čl. 22 st. 3), and the institute is founded after its report (st. 4). Doubts: (1) čl. 21 st. 3 can be read as proof of a plan and means (čl. 20 st. 5 lists 'kadrovsku i infrastrukturnu opremljenost' and a plan), the conditions being checked later under čl. 23; the text says 'ispunjeni', and čl. 21 st. 4 sends the study with the request for the decision on meeting the conditions for the start of work; (2) staff already elected to titles elsewhere might be engaged, but tač. e asks for elections under the institute's own statute, which does not exist yet. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json).",
     "found_in": "MH-841",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0991",
+      "theorem": "BihLaw.Findings.Bih0991.meetable"
+    },
+    "rejected_reason": "The duty can be met, proved in Lean (MH-907): BihLaw.Findings.Bih0991.meetable (¬ ImpossibleDuty). The study must prove met conditions, not a plan ('dokaze da su ispunjeni'; the plans are asked for separately, čl. 20 st. 5). But the candidate took the proofs to be due with the request for founding, and the act does not say so. The study is submitted twice: with the request for founding (čl. 20 st. 4), for which čl. 20 st. 5 lists the compulsory contents without any proof of met conditions, and with the request for the decision 'o ispunjenosti uslova za početak rada' (čl. 21 st. 4), the paragraph right after the one that asks for the proofs. That is the decision of čl. 23 st. 6, asked for after the consent, the statute and the elections to titles (čl. 22 st. 3, čl. 23 st. 1 tač. a, c, e), when the proofs exist. The rejection rests on this reading of when the proofs are due: with the request for founding the duty would be impossible (impossible_if_due_at_founding)."
   },
   {
     "id": "BIH-0992",
     "title": "Members of the Science Council of Zeničko-dobojski kanton: appointed by the Government on the Ministry's proposal (Zakon o naučnoistraživačkoj djelatnosti čl. 14 st. 1) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -57792,7 +57833,12 @@
     ],
     "explanation": "Found in MH-841; the shape of BIH-0716 and its siblings (police boards). Addressee: the Government of the canton. Čl. 14 st. 1 has it appoint the members on the Ministry's proposal; the FBiH law, which applies to the cantons (čl. 1 st. 2), forbids a final appointment without an advertised competition and has the first on the ranking list appointed. Witness: the Ministry proposes seven members without a public call and the Government appoints them. Doubts: (1) čl. 9 st. 3 (as amended by 65/13) lets a special selection procedure in the law that founds the body prevail; the cantonal article prescribes who proposes, not a selection commission or procedure, so whether it is such a procedure is the main question for certification, as in BIH-0716; (2) whether an advisory council is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5: a body in which the authorities have a legal interest and to which they lawfully appoint, outside the civil service law); čl. 13 st. 1 makes the Council a permanent advisory expert body of the Ministry, not a legal person; (3) both can be followed if the Ministry's proposal is the result of a competition; the cantonal text neither requires nor forbids one, and the same act refers to the FBiH law by name for the institute's board (čl. 27 st. 2) but no longer here, 16/22 having removed the reference from čl. 14 st. 1. Text: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 with 16/22 applied in MH-744; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
     "found_in": "MH-841",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih0992",
+      "theorem": "BihLaw.Findings.Bih0992.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-907): BihLaw.Findings.Bih0992.not_genuine (no_collision), decided as BIH-0716 (the police board of the same canton) and its siblings (BIH-0691, 0747, 0765, 0810, 0894, 0918). Čl. 14 st. 1 says that the Ministry proposes and the Government appoints; it does not say how the Ministry finds its candidates, does not exclude a competition and sets no time by which it must have proposed. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked 'u skladu s postojećim zakonima, pravilima i propisima' (čl. 8 st. 1, 12 st. 3), does not forbid a proposal in between, and leaves the appointing body as it is (čl. 18 st. 1). Both are honoured by advertising the seven seats with the conditions of čl. 14 st. 3 and 7 as criteria (appointments law čl. 7 st. 2), having the applicants ranked, having the Ministry propose the first-ranked, and the Government appointing them. That 16/22 deleted the reference to the appointments law from čl. 14 st. 1 leaves the article silent on the competition; it does not dispense with it. The norms collide only with the proposals taken as fixed without a first-ranked applicant (collide_if_proposals_fixed), and no provision fixes them. The rejection does not decide whether an advisory council is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5) or whether čl. 9 st. 3 ('posebni postupak izbora') covers such a proposal, open since BIH-0399: if the federal law does not reach the Council or gives way, nothing collides either."
   },
   {
     "id": "BIH-0993",
