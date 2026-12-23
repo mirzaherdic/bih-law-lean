@@ -145,8 +145,9 @@ def annex_units(paragraphs: list[str]) -> list[tuple[str, int]] | None:
     """The rows and notes of an annex printed as a table (paragraphs of cells joined by " | "), as (key, paragraph
     index) in order: "tač. G.R" for row "R." under the last title "G." (rows before any title "tač. R"), "napomena G"
     for another paragraph printed over the table's width; a key printed again gets "@2", "@3", … . Header rows
-    (whose first cell is not a row number) and titles are no units. None if the annex is no table."""
-    if not any(" | " in p for p in paragraphs):
+    (whose first cell is not a row number) and titles are no units. None if the annex is no table, or if none of its
+    paragraphs is a numbered row: text with tables inside its paragraphs is cited by the annex's name (MH-1091)."""
+    if not any(" | " in p and ANNEX_ROW.fullmatch(p.split(" | ", 1)[0].strip()) for p in paragraphs):
         return None
     units, seen, group = [], {}, None
     for i, p in enumerate(paragraphs):

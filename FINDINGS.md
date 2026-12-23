@@ -18838,7 +18838,7 @@ Found in MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md).
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **117** · reference to a deleted provision: **24** · repeated word: **39**
+Total: broken reference to another act: **1** · broken internal reference: **118** · reference to a deleted provision: **24** · repeated word: **39**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -19237,6 +19237,12 @@ repeated word: 1
 broken internal reference: 1
 
 - LINT-00029 (certain, broken internal reference) čl. 15: “člana 16. stav (2) tačka a) ovog pravilnika” → čl. 16 st. 2. fbih/pravilnik-o-poreznim-prijavama čl. 16 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.FbihPravilnikOPoreznimPrijavama.lint_00029`
+
+### corpus/fbih/pravilnik-o-postupku-izdavanja-garancija
+
+broken internal reference: 1
+
+- LINT-00182 (certain, broken internal reference) čl. 10: “članom 4. stav (3) ovog pravilnika” → čl. 4 st. 3. fbih/pravilnik-o-postupku-izdavanja-garancija čl. 4 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.FbihPravilnikOPostupkuIzdavanjaGarancija.lint_00182`
 
 ### corpus/fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika
 

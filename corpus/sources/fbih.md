@@ -884,9 +884,28 @@ Probed on 2026-12-23; the URLs are in each act's `meta.json`.
   of this law (`/Content/Open/102674`–`102679`); not read.
 - **Amendment check**: act lists of Službene novine FBiH 2025 and 2026 (`gazette_toc.py --gazette fbih`, 100 and 99 issues): no amendment, no correction.
 - **Earlier law**: 86/07, 24/09, 44/10, 30/16, ended by čl. 93 from the entry into force of 45/25; not ingested.
-- **Bylaws seen in the act lists, not ingested**: the rulebooks on prior consents (74/25), records and reports on debt and guarantees (92/25),
-  reporting and publishing (97/25), the yearly review of guarantees (97/25), issuing guarantees (98/25) and collecting claims under guarantees
-  (98/25), and the Government's decision on the Guarantee Fund (3/26).
+- **Bylaws**: ingested in MH-1091, next section.
+
+## FBiH bylaws of the debt law (MH-1091)
+
+Built by `scripts/corpus/fbih_debt_bylaws.py`; files of the Federal Ministry of Finance, `https://fmf.gov.ba/Content/Open/<number>`, listed on
+`/Content/Read/zakoni`. Probed on 2026-12-23.
+
+| `corpus/fbih/…` | Issue | Under (45/25) | File | Text |
+|---|---|---|---|---|
+| `pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-izdavanje-garancija` | 74/25 (26. 9. 2025) | čl. 15 st. 5 | 102665 | gazette pages, text layer |
+| `pravilnik-o-evidencijama-i-izvjestavanju-o-dugu-i-garancijama` | 92/25 (3. 12. 2025) | čl. 70 | 102717 | gazette pages drawn as outlines, transcribed |
+| `pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama` | 97/25 (19. 12. 2025) | čl. 72 | 102734 | gazette pages drawn as outlines, transcribed |
+| `pravilnik-o-godisnjem-pregledu-garancija` | 97/25 | čl. 56 st. 3 | 102753 | gazette pages, Croatian text only |
+| `pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga` | 98/25 (24. 12. 2025) | čl. 25 st. 12 | 102736 | the Ministry's Word file, no gazette page |
+| `pravilnik-o-postupku-izdavanja-garancija` | 98/25 | čl. 44 | 102882 | gazette pages, text layer |
+| `pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija` | 98/25 | čl. 59 st. 5 | 102754 | gazette pages, text layer |
+| `odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom` | 3/26 (16. 1. 2026) | čl. 51 st. 1 | 102755 | gazette pages, text layer |
+
+- **Not ingested**: the forms (S-1, S-2; E1–E3, I1–I6; NI, JDF, UDF, POF, UDK, POK, UDGO, POGO; POG; Prilozi 1–4 of the external debt rulebook;
+  Prilog 1 of the guarantee rulebook; RNPR, GIRN).
+- **Amendment check**: act lists of Službene novine FBiH 2025 and 2026 (`gazette_toc.py --gazette fbih`, 100 and 99 issues): no amendment, no correction.
+- **Ended by them**, not ingested: the rulebooks of 14/08 on consents, records and guarantees (the last amended in 45/18), the Guarantee Fund decision 96/18.
 
 ## FBiH budget law (MH-1068)
 

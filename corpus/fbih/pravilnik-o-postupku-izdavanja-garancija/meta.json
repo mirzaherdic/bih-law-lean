@@ -1,0 +1,23 @@
+{
+  "title": "Pravilnik o postupku izdavanja garancija",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 98/25",
+  "published": {
+    "issue": "98/25",
+    "date": "2025-12-24",
+    "source": "the act list of Službene novine FBiH (sluzbenilist.ba)"
+  },
+  "source_urls": [
+    "https://fmf.gov.ba/Content/Open/102882"
+  ],
+  "fetched_at": "2026-12-23T10:26:25Z",
+  "consolidated": false,
+  "articles": 15,
+  "notes": [
+    "Issued under čl. 44 of the Zakon o dugu, zaduživanju i garancijama u Federaciji Bosne i Hercegovine (45/25, MH-1081); Službene novine Federacije BiH 98/25 (24. 12. 2025), in force on the day after publication. It ended the rulebook 14/08, 45/18 on the documents, premium and commission of guarantees (čl. 14), not ingested.",
+    "Text: the gazette pages the Federal Ministry of Finance posts (fmf.gov.ba/Content/Read/zakoni), their own text layer, Bosnian. Prilog 2 (the methodology of the risk premium, with its own čl. 1–4) is ingested as one entry; its tables are written one row per line and hold the same characters as the text layer. Prilog 1 (the application form, page images) is not ingested.",
+    "Kept as published: čl. 10 st. 10 cites 'članom 4. stav (3)', and čl. 4 has two paragraphs; čl. 4 st. 1 has a second sentence on a line of its own. In Prilog 2: čl. 2 st. 3 cites itself for the premium set in st. 2; čl. 3 has three unnumbered paragraphs, then (1) to (5), and its st. 3 cites the classification of 'stava (4)', which is the limit in time; the row Loša (1,8 ≤ Z < 2,7) covers the row Granična (2,4 ≤ Z < 2,7), and the matrix has no row for Granična; that matrix is headed 'Broj zadovoljenih limita' over classes of creditworthiness.",
+    "The act lists of Službene novine FBiH 2025 and 2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, 100 and 99 issues, matches DUGU, ZADUŽIV, GARANCIJ, GARANT, JAMSTV, VANJSKOG DUGA, SAGLASNOSTI ZA and ISPRAV, read 2026-12-23, MH-1091) list no amendment and no correction."
+  ]
+}

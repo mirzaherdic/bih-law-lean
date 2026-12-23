@@ -25,3 +25,7 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   years; the threshold from which a duty runs is `percent_gdp_from` (`percent_from` for average revenues), `percent_gdp_over` where it must be passed.
   Other value keys: `delay_days_over`, `duration_years_over`, `duration_years_under`, `duration_years_max`, `grace_years_max`, `years_consecutive`, `times_per_year`.
   'Na odgovarajući način primjenjuju kantoni, gradovi i općine' is an `obligation` of theirs to apply the articles named.
+  - Its bylaws (MH-1091) add `bodies obliged to report (obveznici izvještavanja)`, `competent body of the issuer (nadležni organ izdavaoca garancije)` and
+    `applicant for external debt (…)`. Items that are conditions or criteria are `definition` norms of the condition; a ground of refusal is a `permission` with the ground in
+    `conditions`. Dash items have no `tač.`: one norm each on the paragraph. An annex of text with tables inside its paragraphs is cited by its name alone (`Prilog 2`),
+    a norm per paragraph and table row; premium matrices use `percent_term_under_5_years`, `percent_term_5_to_10_years`, … . 'Active on 15 July' is `reference_date`.

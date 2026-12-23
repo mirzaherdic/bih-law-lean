@@ -778,6 +778,37 @@ Acts: `fbih/zakon-o-dugu-zaduzivanju-i-garancijama-u-federaciji-bosne-i-hercegov
   (čl. 68 st. 3). čl. 89 st. 5 fines acting against čl. 31 st. 4, which only lets the Ministry approve a rescheduling. čl. 75 st. 1 and 76 st. 1 set
   an upper limit, st. 5 of each lets debt grow past it with the Parliament's approval. Wrong references of čl. 26 st. 6, 39 st. 3 and 53 st. 2: `meta.json`.
 
+## Bylaws of the debt law 45/25 (MH-1091)
+
+Acts: `fbih/pravilnik-o-postupku-davanja-prethodne-saglasnosti-za-zaduzivanje-i-izdavanje-garancija`, `fbih/pravilnik-o-evidencijama-i-izvjestavanju-o-dugu-i-garancijama`, `fbih/pravilnik-o-izvjestavanju-i-objavljivanju-informacija-o-dugu-i-garancijama`, `fbih/pravilnik-o-godisnjem-pregledu-garancija`, `fbih/pravilnik-o-sadrzaju-zahtjeva-i-postupku-stvaranja-vanjskog-duga`, `fbih/pravilnik-o-postupku-izdavanja-garancija`, `fbih/pravilnik-o-postupku-naplate-potrazivanja-po-osnovu-izdatih-garancija`, `fbih/odluka-o-uspostavljanju-i-upravljanju-garancijskim-fondom`
+
+- **Reach.** Seven rulebooks of the federal minister of finance and the Government's decision on the Guarantee Fund. The rulebooks bind cantons, cities and
+  municipalities too; the fund decision (3/26) is about the Federation's fund only, and the others need their own under čl. 54 of the law.
+- **Where they depart from the law** (articles of 45/25 in brackets; leads for a candidate search, not findings).
+  - Consents 74/25: nothing on the consent a canton or mayor needs before it consents to borrowing by its own users (čl. 15 st. 4 b), c)); čl. 5 adds a ban
+    on consent for arrears of indirect debt that the law does not have; no time limit for the Ministry's decision.
+  - Records 92/25: čl. 7 also covers public enterprises, though čl. 70 sends only the data of čl. 65 and 66 to the rulebook, and leaves out the line ministry to
+    which federal and cantonal enterprises report as well (čl. 68). čl. 1 and 10 also regulate publication, which čl. 72 gives to the other rulebook.
+  - Reports 97/25: the Federation's yearly report goes to the Government by 30 April (čl. 6 st. 2), but 92/25 čl. 10 st. 2 has it published by 31 March; quarterly
+    reports are published within 45 days there, the aggregated data within 60 here (čl. 7 st. 4).
+  - Review 97/25: only guarantees active on 15 July (čl. 4), where the law reviews all issued guarantees from which an obligation can arise (čl. 56 st. 1). Reserves
+    of 10 to 100 % by risk (čl. 10), while čl. 50 st. 5 has all potential obligations of the year planned in the budget; čl. 8 st. 2 repeats that.
+  - External debt 98/25: users and enterprises of cantons, cities and municipalities cannot be direct debtors of the Federation (čl. 5 st. 4); čl. 25 st. 8 of the
+    law allocates external debt to extra-budgetary users and public enterprises without that limit.
+  - Guarantees 98/25: a guarantee may not last longer than the repayment of the loan (čl. 4 st. 1), the law allows up to 60 days more (čl. 42 st. 2). The commission
+    is returned if no guarantee is issued (čl. 9 st. 7), though it is non-refundable (čl. 52 st. 3; čl. 9 st. 1). The fee of 5,000 KM binds every issuer (čl. 8), while the law leaves the amount to
+    the Government's act (čl. 52 st. 2), applied accordingly by the others (čl. 54). The fee goes to the budget's deposit account (čl. 8 st. 2); the law and 3/26 point VI
+    say the Single Treasury Account (čl. 52 st. 7). The creditor proves its attempt to collect by correspondence (čl. 13 st. 2 b)); the law wants all other
+    securities activated first (čl. 57 st. 1). The 15 days for payment run from the proper and complete request (čl. 13 st. 3), in the law from its submission (čl. 57 st. 2).
+  - Claims 98/25: phase III of čl. 7 'obustava transfera' is not named among the measures of čl. 60 st. 1 (nearest: 'zapljenu javnih sredstava', 'ostale metode');
+    the engagement of external subjects and the Government's decision then (čl. 60 st. 2, 3) are not mentioned.
+  - Fund 3/26: neither the pace of filling the Fund ('dinamika punjenja', čl. 51 st. 1) nor the percentage of the commission is set; 0,4 % stands only in
+    98/25 čl. 9 st. 2.
+- **Other leads.** 98/25 čl. 10 st. 9 has the premium paid by 31 January, 3/26 point VIII st. 2 'svaku narednu godinu dana'. 3/26 point IX wants at least 25 % of the Fund in term
+  deposits (st. 3) and at most 25 % with one bank (st. 4). Review čl. 9 st. 2 and čl. 10 st. 2 want reserves 30 days ahead, čl. 10 st. 3 less for low risk.
+  Claims čl. 5 st. 3 counts 30 days from the delivery of the reminder and st. 4 60 days from the due date; čl. 6 counts both from the payment. The overlapping
+  Z-score rows, the missing matrix row and the wrong references of 98/25 are in its `meta.json`.
+
 ## Zakon o budžetima u Federaciji Bosne i Hercegovine (MH-1068)
 
 Acts: `fbih/zakon-o-budzetima-u-federaciji-bosne-i-hercegovine`

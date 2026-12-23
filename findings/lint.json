@@ -2933,5 +2933,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihPravilnikORasporedjivanjuNaPosloveSaPovecanimRizikomILje.lint_00181",
   "found_in": "MH-1092"
+ },
+ {
+  "id": "LINT-00182",
+  "category": "broken_internal_ref",
+  "act": "fbih/pravilnik-o-postupku-izdavanja-garancija",
+  "article": "čl. 10",
+  "quote": "članom 4. stav (3) ovog pravilnika",
+  "target": "čl. 4 st. 3",
+  "target_act": "fbih/pravilnik-o-postupku-izdavanja-garancija",
+  "target_article": "čl. 4",
+  "target_paragraph": 3,
+  "evidence": "fbih/pravilnik-o-postupku-izdavanja-garancija čl. 4 has 2 paragraph(s) (numbered 1 to 2).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikOPostupkuIzdavanjaGarancija.lint_00182",
+  "found_in": "MH-1091"
  }
 ]

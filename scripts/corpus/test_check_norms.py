@@ -261,6 +261,15 @@ class CheckNorms(unittest.TestCase):
         self.assertEqual(self.run_check(lines), [])
         self.assertIn("#program", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog-1")])))
 
+    def test_annex_with_tables_inside_its_paragraphs(self):   # MH-1091: "Prilog 2" of the FBiH rulebook on issuing guarantees
+        annex = {"article": "Prilog 2", "heading": "", "paragraphs": ["I. Predmet", "(1) Limiti:\nIndikator | Limit\n1. | Ukupni dug | < 40%"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Prilog 2", "prilog-2", "1. | Ukupni dug | < 40%")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])   # no row is a paragraph, so the title needs no norm
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []
