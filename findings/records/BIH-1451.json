@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1451",
+  "title": "Founding and scope of city and municipal administration bodies: by a decision of the council (FBiH Zakon o organizaciji organa uprave čl. 49 st. 4, 50 st. 3) vs by a decision of the mayor (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 45 st. 3, 46 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 49 st. 4",
+      "quote": "Općinski organi uprave i općinske upravne organizacije osnivaju se i ukidaju i njihov djelokrug utvrđuje odlukom općinskog vijeća o organizaciji i djelokrugu općinskih organa uprave i upravnih organizacija u skladu sa ovim Zakonom i odgovarajućim zakonom kantona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 50 st. 3",
+      "quote": "Gradski organi uprave i gradske upravne organizacije osnivaju se i njihov djelokrug utvrđuje odlukom gradskog vijeća"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 45 st. 3",
+      "quote": "Gradska tijela uprave i gradske upravne organizacije osniva i njihov djelokrug utvrđuje gradonačelnik odlukom o organizaciji i djelokrugu gradskih tijela uprave i upravnih organizacija."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 46 st. 4",
+      "quote": "Općinska tijela uprave i općinske upravne organizacije osniva i njihov djelokrug utvrđuje općinski načelnik odlukom o organizaciji i djelokrugu općinskih tijela uprave i upravnih organizacija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 154",
+      "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
+    }
+  ],
+  "explanation": "Found in MH-995. Addressee: the council and the mayor of a municipality or city in the canton. Witness: a municipality in the canton founds a new service for administration; the federal law needs the council's decision, the cantonal law the mayor's. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Its čl. 49 st. 4 lets the canton's law add to the matter ('i odgovarajućim zakonom kantona') but itself names the council. Main doubt: another federal law on local self-government may give the organisation of the services to the mayor (6/20 may follow it); that law is not in the corpus and was not read. If it is later and covers the matter, čl. 49 st. 4 and 50 st. 3 would yield to it and the cantonal text would agree with federal law. The split of competence over local self-government (Constitution of the Federation) is a second doubt. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-995",
+  "found_at": "2026-12-23"
+}

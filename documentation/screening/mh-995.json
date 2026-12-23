@@ -1,0 +1,173 @@
+{
+ "issue": "MH-995",
+ "kind": "sweep",
+ "title": "Find candidates: the Zapadnohercegovački kanton Zakon o organizaciji tijela uprave (9/06, 6/20) within itself and against the canton's civil service, employees, pay and education inspection laws and the FBiH laws on administration, inspections, procedure and misdemeanours",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "8dd3dd68f1d6dc50fde9cbbe611c6bf01202c25f5e5da0328fcf6b8c9d90267f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOTU čl. 1–141 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "Every article read and compared within the act and with the acts named in the leads file, FBiH 35/05 whole. The leads of MH-948 and the pairs dropped are there.",
+    "findings": [
+     "BIH-1450",
+     "BIH-1451",
+     "BIH-1452",
+     "BIH-1453",
+     "BIH-1454",
+     "BIH-1455",
+     "BIH-1456",
+     "BIH-1458",
+     "BIH-1459"
+    ],
+    "related": [
+     "BIH-0451",
+     "BIH-0453",
+     "BIH-1188"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOTU čl. 114 st. 2",
+     "ZOTU čl. 128 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "Appeal routes by issuer and level of the regulation. A schedule was tried and refused: the issuer stands only in the first clause of each point and governs the later ones, and run.py takes a feature's words from the cited clause only. Compared by hand; the one overlap (administrative inspection applying a federal law) is settled for the special čl. 128."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOTU čl. 1–113, 115–127, 129–141"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "The other categories (level of government, kind of body) each name one competent body; no second provision of the act sorts the same case, except the pair of BIH-1450, found by reading."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOTU čl. 33 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "The threshold of 50,000 inhabitants stands in the federal 35/05 čl. 34 st. 2, against an open 'prvenstveno u većim općinama' here: no amount on the cantonal side. Read by hand, BIH-1452."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOTU čl. 74, 75, 114, 125, 128, 135, 136"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "The act's numbers are outcomes (days for an appeal, ranges of fines, a pay addition) or single conditions; no two provisions sort cases by one measure. The ranges of fines against 35/05 were compared by reading (BIH-1458)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOTU čl. 1–141 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "Every joined condition and in-text reference read. The wrong references are mechanical; the alternatives of čl. 72 st. 1 are joined by 'ili'.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOTU čl. 1–141 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "Every time limit read with what starts it (čl. 74, 75, 114, 128, 137–139): each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "definitions.py: 0 definitions, 7 aliases, no circle, no pair of one term in one scope. By hand: the aliases only shorten names.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOTU čl. 1, 13b, 55, 105, 114, 124, 128"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "The express domains read against their outcomes. Čl. 114 st. 2 names no body for decisions under state law; the FBiH Zakon o inspekcijama čl. 137 st. 2 does. Vacancy of the minister's office is covered by čl. 55 st. 3."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOTU čl. 137–141",
+     "6/20 (in force 19. 3. 2020)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "9/06 in force 7. 10. 2006, 6/20 on 19. 3. 2020; the norms of every candidate are in force together today. Čl. 125 st. 4 and 5 were ended by the pay law 14/26 čl. 57 st. 1 b, so they do not meet its čl. 26."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOTU čl. 1–141 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-995-zzh-administration.md"
+    ],
+    "note": "No quota, share or composition rule on parts of one whole."
+   }
+  ]
+ }
+}

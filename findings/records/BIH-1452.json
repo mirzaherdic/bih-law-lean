@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1452",
+  "title": "Administrative organisations in municipalities: only in municipalities with at least 50,000 inhabitants (FBiH Zakon o organizaciji organa uprave čl. 34 st. 2) vs exceptionally in any city or municipality, 'prvenstveno u većim općinama' (Zapadnohercegovački kanton Zakon o organizaciji tijela uprave čl. 33 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 34 st. 2",
+      "quote": "izuzetno, mogu se osnivati i u općini i gradu - općinama sa najmanje 50.000 stanovnika, ako za njihovim osnivanjem ima stvarne potrebe"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+      "article": "čl. 33 st. 2",
+      "quote": "iznimno mogu se osnivati i u gradu i općini, i to prvenstveno u većim općinama, ako za njihovim osnivanjem ima stvarne potrebe i ako postoje poslovi koji spadaju u nadležnost upravnih organizacija."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+      "article": "čl. 46",
+      "quote": "U općini se mogu, samo izuzetno, osnivati općinski zavodi, općinska ravnateljstva i općinske agencije, kao općinske upravne organizacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 154",
+      "quote": "Kanton, općina i grad dužni su svoje propise o upravi uskladiti sa odredbama ovog Zakona"
+    }
+  ],
+  "explanation": "Found in MH-995. Addressee: the municipality that founds an administrative organisation. Witness: a municipality of 20,000 inhabitants with a real need and suitable tasks founds a municipal agency: the cantonal law allows it, the federal law allows it only from 50,000 inhabitants. The cantonal provision copies the federal one and replaces the threshold by 'prvenstveno' (first of all) in the larger municipalities, so smaller ones are not shut out. Applicability: 35/05 governs the organs of administration at every level in the Federation (čl. 1) and told the cantons to bring their own administration regulations into line with it within three months (čl. 154). Doubts: the words 'općini i gradu - općinama sa najmanje 50.000 stanovnika' may bind the threshold to municipalities only and leave cities out, which does not touch the witness; the federal čl. 49 st. 3 allows municipal organisations without repeating the threshold, but refers to the criteria of čl. 35 and does not lift it. No population figure for the canton's municipalities was read. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-995",
+  "found_at": "2026-12-23"
+}

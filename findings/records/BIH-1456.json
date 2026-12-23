@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1456",
+  "title": "Appeal against a decision of the Zapadnohercegovački kanton administrative inspection that applies a federal law: to the cantonal minister of justice and administration (Zakon o organizaciji tijela uprave čl. 128 st. 1) vs to the competent federal inspector (FBiH Zakon o organizaciji organa uprave čl. 144 st. 2 with čl. 126 st. 2 tač. 2; Zakon o upravnom postupku čl. 224 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 128 st. 1",
+      "quote": "Protiv rješenja Županijske upravne inspekcije donesenog na temelju stavka 1. članka 114. ovoga Zakona, rukovoditelj tijela uprave, odnosno upravne organizacije, kao i gradonačelnik i općinski načelnik i pravna osoba s javnim ovlastima, mogu u roku od osam dana od dana prijama rješenja izjaviti žalbu ministru pravosuđa i uprave Županije."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 126 st. 1 tač. 5",
+      "quote": "pravilnosti primjene pravila postupka koja su uređena Zakonom o upravnom postupku;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 126 st. 2 tač. 2",
+      "quote": "ako je rješenje donio kantonalni inspektor, a odnosi se na primjenu federalnog zakona žalba se izjavljuje nadležnom federalnom inspektoru"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 144 st. 2",
+      "quote": "U vršenju inspekcijskog nadzora iz stava 1. ovog člana kantonalna upravna inspekcija postupa u skladu sa odredbama čl. od 117. do 143. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 224 st. 4",
+      "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti."
+    }
+  ],
+  "explanation": "Found in MH-995. Addressee: the body that decides the appeal, and the head of the inspected body who must send it there within eight days. Witness: the cantonal administrative inspection finds that a municipal service breaks the FBiH Zakon o upravnom postupku and orders it, by a decision, to correct this. The mayor appeals: the cantonal law sends the appeal to the cantonal minister whatever law was applied, the federal law to a federal inspector because a federal law was applied. Within the cantonal law čl. 128 is special to čl. 114 st. 2 tač. 1, which would send it to the federal inspector too, so there is no second clash. Applicability: the canton's Zakon o inspekcijama (4/09, 12/25) does not list the administrative inspection among those it organises (čl. 50), so its čl. 152 on appeals does not settle this. The federal čl. 144 organises the cantonal administrative inspection itself, also for matters regulated by federal regulations (st. 1 tač. 1, 3). Main doubt: čl. 144 st. 2 applies čl. 117 to 143, so also čl. 141 (appeal against the federal administrative inspector to the Federal Minister of Justice); read by analogy it would send the cantonal inspection's cases to the cantonal minister, as the cantonal law does. Against that, čl. 141 names only the federal inspector, and čl. 126 st. 2 tač. 2 names the cantonal one. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-995",
+  "found_at": "2026-12-23"
+}

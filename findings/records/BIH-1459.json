@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1459",
+  "title": "Who leads a cantonal ministry after the minister resigns in Zapadnohercegovački kanton: the resigned minister stays in office until the resignation is accepted (FBiH Zakon o organizaciji organa uprave čl. 59 st. 3) vs a managing civil servant authorised by the Government until a new minister is appointed (Zakon o organizaciji tijela uprave čl. 55 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 59 st. 3",
+      "quote": "Ministar koji je podnio ostavku ostaje na dužnosti do dana kada organ iz stava 2. ovog člana prihvati ostavku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o organizaciji organa uprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/05",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/26bos.pdf",
+      "article": "čl. 59 st. 2",
+      "quote": "kantonalni ministar ostavku podnosi premijeru vlade kantona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/files/zakoni/dodatni/9-06.pdf",
+      "article": "čl. 55",
+      "quote": "Županijski ministar podnosi ostavku Predsjedniku Vlade Županije."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o organizaciji tijela uprave u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 9/06, 6/20",
+      "url": "https://uip-zzh.com/Datoteke/Legislativa/6_20260513_1456_zakon-o-organizaciji-6-20.pdf",
+      "article": "čl. 55 st. 3",
+      "quote": "Do imenovanja novog ministra, kao i u slučaju smrti ministra ili duže spriječenosti ministra u obavljanju dužnosti, rukovođenje ministarstvom, s pravima i obvezama utvrđenim u odredbama članka 52. i 53. ovoga Zakona, vrši rukovodeći državni službenik tog ministarstva kojeg rješenjem zato ovlasti Vlada Županije."
+    }
+  ],
+  "explanation": "Found in MH-995. Addressee: the minister who has resigned and the civil servant the Government authorises. Witness: a cantonal minister hands in a resignation on 1 March and the prime minister accepts it on 20 March. In between the federal law keeps the minister in office; the cantonal law, which says nothing of acceptance, gives the leadership to an authorised civil servant 'do imenovanja novog ministra'. A regulation signed on 10 March has two possible signatories. Applicability: the federal čl. 59 st. 2 names the cantonal minister itself. Main doubt: čl. 55 st. 3 does not say when the authorisation begins; read to begin only when the office is vacant, that is from the acceptance, the two provisions follow each other and nothing clashes. Priority: two legal orders, so specialis and posterior do not order the norms.",
+  "found_in": "MH-995",
+  "found_at": "2026-12-23"
+}

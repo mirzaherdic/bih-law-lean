@@ -216,6 +216,8 @@ Acts: `canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-
 - **References that miss as printed** (the norms on čl. 135 tač. 7 and čl. 136 st. 1 tač. 10 say so and carry both): čl. 42 st. 2, čl. 72 st. 1, čl. 77 st. 3, čl. 135 st. 1 tač. 7, čl. 136 st. 1 tač. 10
   (list in `meta.json`). Čl. 60 st. 2 cites items 2 to 5 of čl. 59 st. 1, which prints four dashes and a '5.'.
 - **Not in the articles.** 6/20 čl. 27 and 28 (six months for the cities' and municipalities' regulations and for the minister's rulebook on office work) are in the notes.
+- **Searched in MH-995** (BIH-1450 to 1456, 1458, 1459; `documentation/leads/mh-995-zzh-administration.md`, with the pairs dropped). Most are changes the canton made
+  to its copy of FBiH 35/05, whose čl. 154 told the cantons to align with it.
 
 ## Laws on the attorney's office and the legal aid institute (MH-994)
 
