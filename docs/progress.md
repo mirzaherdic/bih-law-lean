@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-894 · Certify HNK spatial planning (MH-789 batch 2): BIH-0928, 0929, 0930, 0932 proved once; the first professional-exam twin formalized; ingest of the FBiH building-land law filed (MH-1195)
 - 2026-12-23 · MH-893 · Hercegovačko-neretvanski kanton spatial planning, batch 1: BIH-0925, 0926, 0927 proved (GenuineConflict; cross-check filed); BIH-0931 rejected (the duty can be met, ¬ ImpossibleDuty)
 - 2026-12-23 · MH-1184 · 99/21 (FBiH rulebook on specialisations of health workers) looked for a third time, still not available: uip-zzh.com answers 503, then 429; no capture in the Internet Archive, not on the Ministry's page. No corpus text, norm or finding changed; next search MH-1186
 - 2026-12-23 · MH-888 · Certify batch, Tuzlanski kanton health insurance institute and UKC founder law: BIH-0970 and BIH-0972 proved (GenuineConflict), BIH-0977 proved (ImpossibleDuty, literal reading), BIH-0971 rejected in Lean (the minister's consent is an added condition); cross-check issue filed

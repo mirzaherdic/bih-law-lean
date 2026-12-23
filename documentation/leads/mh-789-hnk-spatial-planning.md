@@ -108,3 +108,10 @@ Consent, land, inspection (ZPU čl. 48–90):
 | Party must supply a public document kept in official records (BIH-0852, 0901) | **Yes** (ZG): BIH-0932 | ZG čl. 33, 37; ZPU čl. 52 asks none |
 | Construction-law shapes (BIH-0548, 0653, 0657, 0694, 0720, 0754, 0770, 0778) | see MH-209 | ZG |
 | Dead references to deleted paragraphs (BIH-0545, 0546) | No | čl. 45 st. 3 is cited nowhere |
+
+## Certification (MH-894)
+
+BIH-0928, 0929, 0930 and 0932 are proved once. For BIH-0930 the federal revenue law čl. 25 (which ends the application of rules on
+the allocation of public revenue) and the federal rulebook čl. 5.11 (the fees are paid into the local budgets) were read in
+addition. The federal Zakon o građevinskom zemljištu is not in `corpus/`; its text was looked at on the Government's register
+only, where no clause on whether the fees are public revenue was found. MH-1195 ingests it and checks this.
