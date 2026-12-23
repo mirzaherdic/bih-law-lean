@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-738 · Proved BIH-0675, 0676, 0677 (dead rules by wrong cross-reference), BIH-0678 (suspension vs end of private practice on a revoked licence; rests on two stated readings) and BIH-0679 (cantonal vs federal ministry on a faculty's health unit), Tuzlanski kanton health care law; all stay candidates until the cross-check
 - 2026-12-23 · MH-1080 · Searched the Kanton Sarajevo police collective agreement (13/26), strike and safety at work (čl. 51, 52, 55–63, 71), against the FBiH strike, labour and safety at work laws and the KS police law: no candidate, every pair dropped with its reason; closes the deferrals of MH-1071
 - 2026-12-23 · MH-1091 · FBiH bylaws of the debt law 45/25 ingested: seven rulebooks (74/25, 92/25, two of 97/25, three of 98/25) and the Guarantee Fund decision (3/26); 612 norms; where they depart from the law noted; one wrong reference (LINT-00182)
 - 2026-12-23 · MH-739 · Tuzlanski kanton health care (MH-169 batch 2): BIH-0680, 0681, 0683 proved (0683 on the open term 'nadležni ministar zdravstva'); BIH-0682 changed to kind competence (candidate only); cross-check filed
