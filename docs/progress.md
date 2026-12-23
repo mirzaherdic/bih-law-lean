@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-757 · Find candidates: shortened amendment of planning documents against FBiH čl. 23 st. 5: 2 candidates (BIH-1589 TK čl. 49 st. 2–3, BIH-1590 USK čl. 46 st. 6–7); Posavski has none (čl. 51 st. 5), emergency plans (TK čl. 48, ZP čl. 49) compatible; Sarajevo is BIH-0849 (MH-227); record mh-757.json
 - 2026-12-23 · MH-755 · Certify ZDK spatial planning (batch 1): BIH-0720 proved (fence above 1,0 m up to 1,6 m, čl. 114), BIH-0723 and BIH-0724 rejected with Settled theorems (lex specialis within the act)
 - 2026-12-23 · MH-756 · Zeničko-dobojski kanton spatial planning (batch 2): BIH-0722 and BIH-0725 proved (GenuineConflict; reach of the FBiH law settled from the methodology decree), BIH-0721 left a candidate with BIH-0550 (reach of FBiH čl. 30); cross-check filed
 - 2026-12-23 · MH-752 · Zeničko-dobojski kanton internal affairs, certify batch 1: BIH-0710 (leave bands), BIH-0712 (firearm against a vessel) and BIH-0717 (police commissioner's sanction) proved, to be cross-checked; BIH-0711 (severance) rejected, the paragraphs ceased with the pay law 13/17; BIH-0718 (cash-fund rulebook) rejected, the duty could be met before 6/19 deferred it

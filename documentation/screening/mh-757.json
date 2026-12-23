@@ -1,0 +1,293 @@
+{
+ "issue": "MH-757",
+ "kind": "sweep",
+ "title": "Find candidates: shortened and urgent procedures for planning documents in the Tuzlanski, Unsko-sanski and Posavski spatial planning laws against FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 5 and čl. 29 st. 2–3 (twins of BIH-0722); Kanton Sarajevo done in MH-227 (BIH-0849)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine",
+   "fingerprint": "8d9ef59bd920cf1218c0f8f989dec7fdbc13b38f71142b92b10f3cfbbfbda071",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata",
+   "fingerprint": "693b8d24af5ce1c3c6e5ddee3da7ea993967e80e19a58c60a2f56a2a0d011b3b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "TK čl. 10, 25, 36, 38–50 (shortened procedures: čl. 48, 49 st. 2–3) against FBiH čl. 23, 29"
+    ],
+    "findings": [
+     "BIH-1589"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"skraćen|hitn|žurn\" corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: a planning document amended or adopted by a shortened or urgent procedure. Amendment (čl. 49 st. 2–3): BIH-1589. Emergency plans (čl. 48): no candidate, the decision defines the procedure and can keep the debate."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "USK čl. 46–51 (shortened procedure: čl. 46 st. 6–7) against FBiH čl. 23, 29"
+    ],
+    "findings": [
+     "BIH-1590"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"skraćen|hitn|žurn\" corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "Same shape. Amendment (čl. 46 st. 6–7): BIH-1590. No shortened adoption of a new plan."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "ZP čl. 40, 45–51 (shortened procedure: čl. 49) against FBiH čl. 23, 29"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"skraćen|hitn|žurn\" corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "note": "No twin: čl. 51 st. 4–5 amend a plan by the procedure for making it, with no exception. Čl. 49 allows a shortened procedure only for a detailed plan in an emergency, and its st. 2 leaves the steps to the decision, which must hold provisions on the public debate (čl. 40 st. 2; FBiH čl. 23 st. 2 tač. 7), so both can be honoured."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "fbih/zakon-o-prostornom-planiranju-i-koristenju-zemljista-na-nivou-federacije-bosne-i-hercegovine"
+    ],
+    "provisions": [
+     "FBiH Zakon o prostornom planiranju čl. 1, 22–29, 116a, against the shortened procedures of the TK, USK and ZP laws only"
+    ],
+    "findings": [
+     "BIH-1589",
+     "BIH-1590"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "Read as the federal side of the comparison."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata"
+    ],
+    "provisions": [
+     "Uredba o jedinstvenoj metodologiji čl. 1, 7–9, against the shortened procedures of the TK, USK and ZP laws only"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "Čl. 9 st. 1 repeats FBiH čl. 23 st. 5 and čl. 1 covers planning at every level; cited in BIH-1589 and BIH-1590, not recorded as separate conflicts. MH-849 searches the decree."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "TK čl. 49 st. 1–2",
+     "USK čl. 46 st. 5–6",
+     "ZP čl. 49 st. 1, čl. 51 st. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "The case split is whether the amendment 'bitno' changes the basic concept, an open term, or whether an area is endangered; no schedule takes it. The two outcomes were compared by reading (semantic)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "TK čl. 49 st. 1–2",
+     "USK čl. 46 st. 5–6",
+     "ZP čl. 49 st. 1, čl. 51 st. 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "No amount, period or share in these provisions; the permission and its exception turn on an open term ('bitno ne mijenja'), which the grid does not take."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "TK čl. 10, 25, 36, 38–50",
+     "USK čl. 46–51",
+     "ZP čl. 40, 45–51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "Conditions of the shortened procedures can hold: an amendment can leave the basic concept essentially unchanged, and the cross-references (TK čl. 49 st. 2–3, USK čl. 46 st. 6–7, ZP čl. 49 st. 2) reach a paragraph that applies. Only these provisions; the rest of each act is in the records mh-155, mh-164 and mh-173."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "TK čl. 10, 25, 36, 38–50",
+     "USK čl. 46–51",
+     "ZP čl. 40, 45–51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "The holder can obtain the Ministry's prior consent (TK čl. 49 st. 3, USK čl. 46 st. 7) before it submits the proposal; no time limit makes it impossible. Only these provisions; the rest of each act is in the records mh-155, mh-164 and mh-173."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "the terms 'skraćeni postupak' and 'osnovni (temeljni) koncept'"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "note": "None of the three acts defines either term, so no definitions of them can fail; the other circles the runs list are reviewed in the records mh-155, mh-164 and mh-173."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "TK čl. 10, 25, 36, 38–50",
+     "USK čl. 46–51",
+     "ZP čl. 40, 45–51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "The steps of the shortened procedure are thinly set, but there is an outcome: the holder submits the proposal and the Assembly or council decides (TK čl. 49 st. 3–4, USK čl. 46 st. 7–8); for emergency plans the decision sets the procedure (TK čl. 48 st. 2, ZP čl. 49 st. 2), a discretion and not a gap. Only these provisions; the rest of each act is in the records mh-155, mh-164 and mh-173."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "TK čl. 10, 25, 36, 38–50",
+     "USK čl. 46–51",
+     "ZP čl. 40, 45–51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-757-shortened-amendment.md"
+    ],
+    "note": "The compared provisions are in force together: the federal čl. 23 st. 5 and čl. 29 were not changed by the amending laws up to 72/24, and the cantonal provisions are in the current texts (TK with 7/26, USK with 8/26, ZP with 9/24). Only these provisions; the rest of each act is in the records mh-155, mh-164 and mh-173."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "note": "No quota, share or composition rule in the provisions on amending and adopting planning documents; for the rest of the three acts the records mh-155, mh-164 and mh-173 reached the same result."
+   }
+  ]
+ }
+}

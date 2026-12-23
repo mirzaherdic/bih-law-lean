@@ -12,7 +12,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 182 | 120 | 0 | 0 | 0 | 194 | 337 |
+| semantic | 7 | 28 | 181 | 121 | 0 | 0 | 0 | 194 | 337 |
 | finite_case | 6 | 28 | 223 | 133 | 1 | 10 | 117 | 13 | 390 |
 | threshold_grid | 6 | 28 | 241 | 91 | 38 | 59 | 63 | 5 | 366 |
 | dead_rule | 10 | 28 | 92 | 268 | 0 | 0 | 0 | 133 | 398 |
@@ -36,7 +36,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | health | 17 | 8 | 84 | 154 | 3 | 19 | 59 | 146 | 263 |
 | internal-affairs | 15 | 0 | 28 | 133 | 14 | 13 | 58 | 29 | 176 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
-| other | 29 | 24 | 864 | 250 | 5 | 44 | 189 | 245 | 1167 |
+| other | 29 | 24 | 863 | 251 | 5 | 44 | 189 | 245 | 1167 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 72 | 136 | 0 | 7 | 20 | 45 | 208 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -58,7 +58,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 13 | 25 | 122 |
 | canton-zapadnohercegovacki | 24 | 0 | 19 | 56 | 2 | 23 | 58 | 118 | 99 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 8 | 25 | 64 | 49 |
-| fbih | 23 | 96 | 527 | 325 | 1 | 32 | 81 | 135 | 971 |
+| fbih | 23 | 96 | 526 | 326 | 1 | 32 | 81 | 135 | 971 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 526 | 310 | 0 | 28 | 84 | 135 | 893 |
 
@@ -279,6 +279,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 | `fbih/pravilnik-o-transfernim-cijenama` | searched | partial | pending | partial | partial | searched | partial | partial | partial | searched |
 | `fbih/pravilnik-o-visini-i-nacinu-raspodjele-naknada-za-svjedodzbu-o-zdravstvenom-stanju-zivotinja` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `fbih/pravilnik-o-visini-naknade-i-nacinu-raspodjele-sredstava-za-obavljene-veterinarsko-zdravstvene-preglede-i-kontrolu-na-teritoriji-federacije-bosne-i-hercegovine` | searched | searched | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `fbih/uredba-o-jedinstvenoj-metodologiji-za-izradu-planskih-dokumenata` | partial | pending | pending | pending | pending | pending | pending | pending | pending | pending |
 | `fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `fbih/uredba-o-sumama` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `fbih/ustav-federacije-bosne-i-hercegovine` | pending | partial | pending | partial | partial | searched | partial | partial | partial | unsupported |
@@ -583,6 +584,7 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 - `documentation/screening/mh-714.json (MH-714)`
 - `documentation/screening/mh-732.json (MH-732)`
 - `documentation/screening/mh-754.json (MH-754)`
+- `documentation/screening/mh-757.json (MH-757)`
 - `documentation/screening/mh-764.json (MH-764)`
 - `documentation/screening/mh-775.json (MH-775)`
 - `documentation/screening/mh-789.json (MH-789)`
@@ -630,4 +632,4 @@ Acts: 531 (503 with extracted norms). Techniques: 10. Pairs: 5310.
 - `documentation/screening/mh-987.json (MH-987)`
 - `documentation/screening/mh-995.json (MH-995)`
 
-Findings named by `searched` entries (new or related): 964.
+Findings named by `searched` entries (new or related): 966.
