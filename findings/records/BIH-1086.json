@@ -3,7 +3,7 @@
   "title": "Programmes of formal adult education in Srednjobosanski kanton: adopted by the Ministry with the Government's consent (Zakon o obrazovanju odraslih osoba čl. 14 st. 6) vs the 'programmes of st. (3)', since 10/21 the paragraph on formal programmes, adopted by the education provider (čl. 14 st. 8)",
   "kind": "duty_conflict",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-857. Addressees: the Ministry and the provider. In 5/17 the paragraph now numbered (8) meant the non-formal programmes, then st. (3). 10/21 inserted new st. (3) and (4), both on formal education, renumbered the rest and left the reference (meta.json notes). Read as it stands, st. (8) gives the provider the adoption of the programmes st. (3) speaks of, the formal programmes of st. (2), which st. (6) gives to the Ministry. Witness: the programme for a first occupation is adopted. Priority: both sentences are 5/17 text in one article, the same programmes, no clause on priority. Doubts: (1) the reference is an evident leftover: a reader who corrects it to st. (5) finds no conflict, and if the certify session holds that reading the finding is to be rejected; it is recorded because st. (3) exists and does speak of programmes, so the literal text yields a rule and not a dead reference, as it did in the certified dead rules BIH-0431 and BIH-0432; (2) st. (7) lets a provider propose a formal programme for approval, which shows that the Ministry decides. On the literal reading nothing says who adopts non-formal programmes. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json).",
   "found_in": "MH-857",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1086",
+    "theorem": "BihLaw.Findings.Bih1086.not_genuine"
+  },
+  "rejected_reason": "The reference in čl. 14 st. 8 ('Programe iz stava (3)') is read as corrected, to the non-formal programmes, now st. 5; so read, st. 6 and st. 8 share no programme, proved in Lean (MH-924): BihLaw.Findings.Bih1086.not_genuine (no_collision). The article itself excludes the printed number. St. 3 names no programmes of its own but speaks of those 'iz stava (2)', which the neighbouring st. 6 and 7 cite directly; st. 7 lets a provider only propose a formal programme for the Ministry's approval, which would have no use if st. 8 let the provider adopt it; on the printed number nobody would adopt non-formal programmes, which st. 9 presupposes; and 10/21 čl. 2 only renumbered the paragraph (in 5/17 the non-formal programmes were st. 3). The number is a leftover to be corrected, not a conflict, as the slips in BIH-0062 and BIH-0206. BIH-0060, certified on a literal wrong reference, differs: two paragraphs could have been meant there and the text did not say which. On the printed number the paragraphs would collide (literal_conflict), kept as a control."
 }

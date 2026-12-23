@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-924 · Srednjobosanski kanton adult education law, batch 3: BIH-1087 proved once (impossible duty, literal reading); BIH-1086, 1088, 1089 rejected with Lean proofs of no collision
 - 2026-12-23 · MH-1225 · Srednjobosanski kanton rulebook on assessing teachers (7/21) searched against the canton's school laws: 5 candidates (BIH-1658 to 1662); schedule sbk-poc-14 (no defect); bands 'N do M' read by run.py
 - 2026-12-23 · MH-1222 · Srednjobosanski kanton rulebook on assessing teachers ingested and extracted (7/21 with 4/22, 6/23, 2/25; 41 articles, 154 norms); the repealed 9/13 found in the Wayback Machine (adopted by the minister), not ingested; candidate search filed
 - 2026-12-23 · MH-925 · Hercegovačko-neretvanski kanton primary education: BIH-1102 (disciplinary transfer) and BIH-1103 (change of school) proved on named readings; BIH-1100 (starting age: čl. 51 st. 3 limits st. 1) and BIH-1105 (school board: 'sukladno Okvirnom zakonu') rejected with theorems. Gazette pages still not found.

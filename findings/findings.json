@@ -60655,7 +60655,7 @@
     "title": "Programmes of formal adult education in Srednjobosanski kanton: adopted by the Ministry with the Government's consent (Zakon o obrazovanju odraslih osoba čl. 14 st. 6) vs the 'programmes of st. (3)', since 10/21 the paragraph on formal programmes, adopted by the education provider (čl. 14 st. 8)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -60697,7 +60697,12 @@
     ],
     "explanation": "Found in MH-857. Addressees: the Ministry and the provider. In 5/17 the paragraph now numbered (8) meant the non-formal programmes, then st. (3). 10/21 inserted new st. (3) and (4), both on formal education, renumbered the rest and left the reference (meta.json notes). Read as it stands, st. (8) gives the provider the adoption of the programmes st. (3) speaks of, the formal programmes of st. (2), which st. (6) gives to the Ministry. Witness: the programme for a first occupation is adopted. Priority: both sentences are 5/17 text in one article, the same programmes, no clause on priority. Doubts: (1) the reference is an evident leftover: a reader who corrects it to st. (5) finds no conflict, and if the certify session holds that reading the finding is to be rejected; it is recorded because st. (3) exists and does speak of programmes, so the literal text yields a rule and not a dead reference, as it did in the certified dead rules BIH-0431 and BIH-0432; (2) st. (7) lets a provider propose a formal programme for approval, which shows that the Ministry decides. On the literal reading nothing says who adopts non-formal programmes. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json).",
     "found_in": "MH-857",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1086",
+      "theorem": "BihLaw.Findings.Bih1086.not_genuine"
+    },
+    "rejected_reason": "The reference in čl. 14 st. 8 ('Programe iz stava (3)') is read as corrected, to the non-formal programmes, now st. 5; so read, st. 6 and st. 8 share no programme, proved in Lean (MH-924): BihLaw.Findings.Bih1086.not_genuine (no_collision). The article itself excludes the printed number. St. 3 names no programmes of its own but speaks of those 'iz stava (2)', which the neighbouring st. 6 and 7 cite directly; st. 7 lets a provider only propose a formal programme for the Ministry's approval, which would have no use if st. 8 let the provider adopt it; on the printed number nobody would adopt non-formal programmes, which st. 9 presupposes; and 10/21 čl. 2 only renumbered the paragraph (in 5/17 the non-formal programmes were st. 3). The number is a leftover to be corrected, not a conflict, as the slips in BIH-0062 and BIH-0206. BIH-0060, certified on a literal wrong reference, differs: two paragraphs could have been meant there and the text did not say which. On the printed number the paragraphs would collide (literal_conflict), kept as a control."
   },
   {
     "id": "BIH-1087",
@@ -60731,16 +60736,20 @@
       "situation": "a provider of adult education first registered in the canton in 2020 whose general acts are not aligned with the law on 20 October 2021, when 10/21 entered into force",
       "why_impossible": "read as a provision of the act, 'stupanja na snagu ovoga zakona' is 22 April 2017 (čl. 49; 5/17 published on 14 April 2017), so the year ended on 22 April 2018; the duty exists only from 20 October 2021, so a provider not aligned on that day cannot align within the period"
     },
-    "explanation": "Found in MH-857. The shape of the certified BIH-0409, BIH-0421, BIH-0525 and their siblings: an amending law writes into the act a period counted from 'this law's' entry into force. 5/17 was published on 14 April 2017 and entered into force on 22 April 2017; 10/21 was adopted on 15 September 2021, published on 12 October 2021 and entered into force on 20 October 2021 (meta.json). 10/21 has no transitional article of its own: its articles edit čl. 8, 14, 18 and insert čl. 47a, and čl. 5 is its entry into force. The finding rests on the literal reading those findings were certified on (words an amending act writes into the act speak of the act). Doubt: the evident intent is one year from 10/21, to 20 October 2022, and the norm in norms.jsonl is recorded with that reading; if the certify session holds it, the finding is to be rejected, as BIH-0409 would be. Čl. 47 st. 2 (5/17) already gave institutions one year from the act's entry into force; čl. 47a reaches every registered provider. Low severity: a transitional duty with no sanction. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json).",
+    "explanation": "Found in MH-857. The shape of the certified BIH-0409, BIH-0421, BIH-0525 and their siblings: an amending law writes into the act a period counted from 'this law's' entry into force. 5/17 was published on 14 April 2017 and entered into force on 22 April 2017; 10/21 was adopted on 15 September 2021, published on 12 October 2021 and entered into force on 20 October 2021 (meta.json). 10/21 has no transitional article of its own: its articles edit čl. 8, 14, 18 and insert čl. 47a, and čl. 5 is its entry into force. The finding rests on the literal reading those findings were certified on (words an amending act writes into the act speak of the act). Doubt: the evident intent is one year from 10/21, to 20 October 2022, and the norm in norms.jsonl is recorded with that reading; if the certify session holds it, the finding is to be rejected, as BIH-0409 would be. Čl. 47 st. 2 (5/17) already gave institutions one year from the act's entry into force; čl. 47a reaches every registered provider. Low severity: a transitional duty with no sanction. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json). Proved in MH-924 (BihLaw.Findings.Bih1087.defect : ImpossibleDuty) on the literal reading, the one the siblings were certified on. The dates are Temporal Dates: 5/17 in force addDays 8 of 14 April 2017, the year ending on 22 April 2018; 10/21 in force addDays 8 of 12 October 2021. The paragraph governs a provider registered in the canton on any day from 20 October 2021. Complying means that general acts departing from no provision 10/21 wrote need nothing, and otherwise that they are aligned on a calendar day no later than the last day of the year and not before the Assembly adopted those provisions (15 September 2021); then the provider applies for the Register, for which the text is read as setting no period. The witness is a provider registered in 2020 whose general acts have formal programmes announced 15 days before delivery starts, where the new čl. 14 st. 4 asks for 30; whether such a provider existed is not verified. Control amendingLaw_meetable: counted from 10/21's entry into force (to 20 October 2022) the duty can be met. Čl. 47 is read as carving nothing out of čl. 47a st. 1. BIH-1086, a leftover reference in the same amended act, was read as corrected because other paragraphs of its article contradict the printed number; no other provision contradicts the words of čl. 47a st. 1.",
     "found_in": "MH-857",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1087",
+      "theorem": "BihLaw.Findings.Bih1087.defect"
+    }
   },
   {
     "id": "BIH-1088",
     "title": "Sixteen-year-old without finished primary school who has lived in Srednjobosanski kanton for less than a year: the canton must fund primary education for adults only for those resident at least a year, and funds may come from the participants (Zakon o obrazovanju odraslih osoba čl. 41 st. 1 tač. a, čl. 40 st. 2) vs primary education is provided free of charge to every child, a child being anyone under 18 (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 5–6)",
     "kind": "permission_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -60800,14 +60809,19 @@
     ],
     "explanation": "Found in MH-857. The shape of BIH-0988 (Zeničko-dobojski kanton). Addressees: the canton as educational authority and the provider that runs primary education for adults. A person over 15 without primary school may be a participant (čl. 19 st. 3). The budget must cover the programme only for persons resident in the canton for a year before the public call; the contract sets the participant's tuition (čl. 21 tač. c) and čl. 40 st. 2 allows funds from participants; čl. 43 st. 1 tač. h fines charging only for costs that public funds cover. Witness: a person of 16 who left school in the seventh grade moves from Zenica to Travnik in June 2026 and enrols in September in primary education for adults, for which the provider charges tuition. Doubts: (1) framework čl. 20 leaves adult education to the cantons, but 'u skladu s principima i standardima' of the framework; (2) čl. 41 st. 1 tač. a is a minimum and does not forbid funding others, and čl. 40 st. 2 only allows participants' funds and adds 'u skladu sa zakonom', which could take in the framework law: the clash is between that permission and the state duty; (3) a regular primary school might still admit the child free of charge. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini (18/03).",
     "found_in": "MH-857",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1088",
+      "theorem": "BihLaw.Findings.Bih1088.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-924): BihLaw.Findings.Bih1088.not_genuine (no_collision). The claim needs a cantonal norm that allows a child to be charged, and there is none. Čl. 40 st. 2 lists the sources of finance of adult education as a whole and lets funds be secured from them 'u skladu sa zakonom'; the words close the sentence and are read with 'mogu biti osigurana', so participants' funds are allowed only as far as the law allows them, and the framework law, which binds the canton and the provider (čl. 1), does not allow them for the primary education of a child (čl. 16 st. 5-6). Čl. 41 st. 1 tač. a is a minimum the budget must hold and does not forbid funding others; čl. 21 tač. c asks the contract to state the tuition, not that there be one. A provider that charges the child breaches the framework law without a cantonal permission: a question of compliance. Only with the closing words tied to 'drugih izvora' alone would the two collide (collide_if_unbounded); that reading was not taken. The twin BIH-0988 (proved once, not yet cross-checked) rests on another text: Zeničko-dobojski čl. 46 lets the costs public funds do not cover be paid by the participants and has no such clause."
   },
   {
     "id": "BIH-1089",
     "title": "Members of the Council for Adult Education of Srednjobosanski kanton: appointed by the Government on the minister's proposal, the minister fixing the final list of candidates (Zakon o obrazovanju odraslih osoba čl. 35 st. 1, 3) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -60885,7 +60899,12 @@
     ],
     "explanation": "Found in MH-857. The shape of BIH-0993 and BIH-1040 and of the police-board findings (BIH-0716 and its siblings). Addressees: the Government of the canton and the minister. Listed bodies and organisations propose candidates (čl. 35 st. 2), the minister fixes the final list (st. 3) and the Government appoints; the FBiH law asks for an advertised competition, a selection commission and the appointment of the first on its list. Witness: the minister puts eleven names from the proposals on the list and the Government appoints them without an advertisement. Doubts: (1) FBiH čl. 9 st. 3 lets a special selection procedure in the law that founds the body prevail; whether čl. 35 st. 2–3 is one is the main question, as in BIH-0716; (2) whether an advisory council (čl. 36: 'stručno i savjetodavno tijelo') is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) the president is by law a representative of the Ministry, so the claim concerns the ten members. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
     "found_in": "MH-857",
-    "found_at": "2026-12-22"
+    "found_at": "2026-12-22",
+    "lean": {
+      "module": "BihLaw.Findings.Bih1089",
+      "theorem": "BihLaw.Findings.Bih1089.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-924): BihLaw.Findings.Bih1089.not_genuine (no_collision), decided as the twin BIH-0993 and the police boards (BIH-0691, BIH-0716). Čl. 35 says who proposes candidates (st. 2), that the minister fixes the final list (st. 3) and that the Government appoints (st. 1); it does not say how the proposers or the minister find the candidates, does not exclude a competition and sets no time by which the list must be fixed. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked 'u skladu s postojećim zakonima, pravilima i propisima' (čl. 8 st. 1, 12 st. 3), forbids no proposal or list in between, and leaves the appointing body as it is (čl. 18 st. 1). Both are honoured by advertising the ten members' seats by the group each represents (čl. 7 st. 2), ranking the applicants, having the bodies of st. 2 propose the first-ranked, the minister list them and the Government appoint them. The balance of sexes and peoples in st. 1 has no measure and is weighed in the criteria. A list fixed with somebody else on it is a question of compliance (collide_if_list_fixed shows the collision that follows if it is taken as unchangeable). Čl. 9 st. 3 ('posebni postupak izbora') and whether an advisory body is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5) are not used and stay open as in BIH-0399; either would only remove the collision in another way."
   },
   {
     "id": "BIH-1090",

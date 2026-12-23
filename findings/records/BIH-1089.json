@@ -3,7 +3,7 @@
   "title": "Members of the Council for Adult Education of Srednjobosanski kanton: appointed by the Government on the minister's proposal, the minister fixing the final list of candidates (Zakon o obrazovanju odraslih osoba čl. 35 st. 1, 3) vs no final appointment to a regulated body without the advertised open competition, and the first-ranked candidate appointed (FBiH Zakon o ministarskim, vladinim i drugim imenovanjima čl. 3 st. 1, 6 st. 1, 8 st. 1, 12 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -81,5 +81,10 @@
   ],
   "explanation": "Found in MH-857. The shape of BIH-0993 and BIH-1040 and of the police-board findings (BIH-0716 and its siblings). Addressees: the Government of the canton and the minister. Listed bodies and organisations propose candidates (čl. 35 st. 2), the minister fixes the final list (st. 3) and the Government appoints; the FBiH law asks for an advertised competition, a selection commission and the appointment of the first on its list. Witness: the minister puts eleven names from the proposals on the list and the Government appoints them without an advertisement. Doubts: (1) FBiH čl. 9 st. 3 lets a special selection procedure in the law that founds the body prevail; whether čl. 35 st. 2–3 is one is the main question, as in BIH-0716; (2) whether an advisory council (čl. 36: 'stručno i savjetodavno tijelo') is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5); (3) the president is by law a representative of the Ministry, so the claim concerns the ten members. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json). FBiH text: corpus/fbih/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-federacije-bosne-i-hercegovine.",
   "found_in": "MH-857",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1089",
+    "theorem": "BihLaw.Findings.Bih1089.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-924): BihLaw.Findings.Bih1089.not_genuine (no_collision), decided as the twin BIH-0993 and the police boards (BIH-0691, BIH-0716). Čl. 35 says who proposes candidates (st. 2), that the minister fixes the final list (st. 3) and that the Government appoints (st. 1); it does not say how the proposers or the minister find the candidates, does not exclude a competition and sets no time by which the list must be fixed. The appointments law requires the advertisement, the ranking and the appointment of the first-ranked 'u skladu s postojećim zakonima, pravilima i propisima' (čl. 8 st. 1, 12 st. 3), forbids no proposal or list in between, and leaves the appointing body as it is (čl. 18 st. 1). Both are honoured by advertising the ten members' seats by the group each represents (čl. 7 st. 2), ranking the applicants, having the bodies of st. 2 propose the first-ranked, the minister list them and the Government appoint them. The balance of sexes and peoples in st. 1 has no measure and is weighed in the criteria. A list fixed with somebody else on it is a question of compliance (collide_if_list_fixed shows the collision that follows if it is taken as unchangeable). Čl. 9 st. 3 ('posebni postupak izbora') and whether an advisory body is a 'regulirani organ' (čl. 2 st. 1 tač. 1.5) are not used and stay open as in BIH-0399; either would only remove the collision in another way."
 }

@@ -3,7 +3,7 @@
   "title": "Sixteen-year-old without finished primary school who has lived in Srednjobosanski kanton for less than a year: the canton must fund primary education for adults only for those resident at least a year, and funds may come from the participants (Zakon o obrazovanju odraslih osoba čl. 41 st. 1 tač. a, čl. 40 st. 2) vs primary education is provided free of charge to every child, a child being anyone under 18 (state Okvirni zakon o osnovnom i srednjem obrazovanju čl. 16 st. 5–6)",
   "kind": "permission_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Found in MH-857. The shape of BIH-0988 (Zeničko-dobojski kanton). Addressees: the canton as educational authority and the provider that runs primary education for adults. A person over 15 without primary school may be a participant (čl. 19 st. 3). The budget must cover the programme only for persons resident in the canton for a year before the public call; the contract sets the participant's tuition (čl. 21 tač. c) and čl. 40 st. 2 allows funds from participants; čl. 43 st. 1 tač. h fines charging only for costs that public funds cover. Witness: a person of 16 who left school in the seventh grade moves from Zenica to Travnik in June 2026 and enrols in September in primary education for adults, for which the provider charges tuition. Doubts: (1) framework čl. 20 leaves adult education to the cantons, but 'u skladu s principima i standardima' of the framework; (2) čl. 41 st. 1 tač. a is a minimum and does not forbid funding others, and čl. 40 st. 2 only allows participants' funds and adds 'u skladu sa zakonom', which could take in the framework law: the clash is between that permission and the state duty; (3) a regular primary school might still admit the child free of charge. Text: corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba (5/17 with 10/21 applied in MH-767; not an official consolidated text, meta.json). State text: corpus/state/okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-bosni-i-hercegovini (18/03).",
   "found_in": "MH-857",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1088",
+    "theorem": "BihLaw.Findings.Bih1088.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-924): BihLaw.Findings.Bih1088.not_genuine (no_collision). The claim needs a cantonal norm that allows a child to be charged, and there is none. Čl. 40 st. 2 lists the sources of finance of adult education as a whole and lets funds be secured from them 'u skladu sa zakonom'; the words close the sentence and are read with 'mogu biti osigurana', so participants' funds are allowed only as far as the law allows them, and the framework law, which binds the canton and the provider (čl. 1), does not allow them for the primary education of a child (čl. 16 st. 5-6). Čl. 41 st. 1 tač. a is a minimum the budget must hold and does not forbid funding others; čl. 21 tač. c asks the contract to state the tuition, not that there be one. A provider that charges the child breaches the framework law without a cantonal permission: a question of compliance. Only with the closing words tied to 'drugih izvora' alone would the two collide (collide_if_unbounded); that reading was not taken. The twin BIH-0988 (proved once, not yet cross-checked) rests on another text: Zeničko-dobojski čl. 46 lets the costs public funds do not cover be paid by the participants and has no such clause."
 }
