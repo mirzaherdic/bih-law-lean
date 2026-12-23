@@ -74,7 +74,7 @@ Certify batch: MH-908 (BIH-1011, a gap, stays a candidate).
 | ZUP čl. 22 st. 1 e vs pay law čl. 10 st. 3 | special rule for the supplement |
 | ZUP čl. 60 st. 3–4 (supplement up to 30%) | civil servants and employees |
 | čl. 15 (maternity pay under the Canton's regulations), čl. 33 (fines of 500 to 2.000 KM) | the cantonal regulation and the FBiH Zakon o prekršajima are not in corpus/; not compared |
-| the FBiH pay laws of 45/10 | not in corpus/ (MH-864, MH-896); deferred to MH-909 |
+| the FBiH pay laws of 45/10 | compared in MH-909 (`mh-909-zdk-police-pay-fbih.md`) |
 
 ## Single-provision techniques (pay law)
 

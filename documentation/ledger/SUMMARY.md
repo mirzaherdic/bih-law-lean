@@ -12,15 +12,15 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 7 | 28 | 124 | 95 | 0 | 0 | 0 | 184 | 254 |
-| finite_case | 7 | 28 | 164 | 133 | 0 | 7 | 89 | 10 | 332 |
-| threshold_grid | 7 | 28 | 183 | 88 | 29 | 49 | 51 | 3 | 306 |
-| dead_rule | 9 | 28 | 30 | 260 | 0 | 0 | 0 | 111 | 327 |
-| impossible_duty | 9 | 28 | 30 | 263 | 0 | 0 | 0 | 108 | 330 |
-| definition_defect | 7 | 0 | 53 | 26 | 0 | 0 | 1 | 351 | 86 |
-| gap | 9 | 28 | 33 | 264 | 0 | 0 | 0 | 104 | 334 |
-| temporal_scope | 8 | 28 | 33 | 277 | 0 | 0 | 0 | 92 | 346 |
-| joint_compliance | 7 | 28 | 179 | 131 | 0 | 31 | 62 | 0 | 345 |
+| semantic | 7 | 28 | 122 | 97 | 0 | 0 | 0 | 184 | 254 |
+| finite_case | 7 | 28 | 163 | 133 | 0 | 7 | 90 | 10 | 331 |
+| threshold_grid | 7 | 28 | 182 | 89 | 29 | 49 | 51 | 3 | 306 |
+| dead_rule | 9 | 28 | 28 | 261 | 0 | 0 | 0 | 112 | 326 |
+| impossible_duty | 9 | 28 | 28 | 264 | 0 | 0 | 0 | 109 | 329 |
+| definition_defect | 7 | 0 | 51 | 27 | 0 | 0 | 1 | 352 | 85 |
+| gap | 9 | 28 | 31 | 265 | 0 | 0 | 0 | 105 | 333 |
+| temporal_scope | 8 | 28 | 31 | 279 | 0 | 0 | 0 | 92 | 346 |
+| joint_compliance | 7 | 28 | 177 | 131 | 0 | 31 | 64 | 0 | 343 |
 | amendment_regression | 2 | 0 | 130 | 0 | 0 | 108 | 172 | 26 | 132 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,9 +34,9 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 | education | 10 | 0 | 137 | 280 | 8 | 53 | 102 | 370 | 427 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
-| internal-affairs | 15 | 0 | 17 | 129 | 13 | 12 | 55 | 29 | 161 |
-| labour | 2 | 24 | 64 | 73 | 0 | 8 | 8 | 21 | 163 |
-| other | 28 | 24 | 296 | 156 | 1 | 28 | 72 | 175 | 504 |
+| internal-affairs | 15 | 0 | 17 | 127 | 13 | 12 | 57 | 29 | 159 |
+| labour | 2 | 24 | 55 | 78 | 0 | 8 | 8 | 25 | 159 |
+| other | 28 | 24 | 289 | 162 | 1 | 28 | 73 | 175 | 503 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
 | procurement | 0 | 0 | 63 | 136 | 0 | 7 | 19 | 45 | 199 |
 | property | 0 | 0 | 98 | 149 | 0 | 19 | 14 | 50 | 247 |
@@ -48,7 +48,7 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
-| canton-10 | 9 | 0 | 26 | 32 | 4 | 10 | 30 | 59 | 67 |
+| canton-10 | 9 | 0 | 17 | 37 | 4 | 10 | 30 | 63 | 63 |
 | canton-bosansko-podrinjski | 0 | 0 | 23 | 36 | 2 | 5 | 11 | 23 | 59 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 16 | 25 | 2 | 12 | 18 | 47 | 41 |
 | canton-posavski | 0 | 0 | 19 | 11 | 2 | 3 | 34 | 91 | 30 |
@@ -58,7 +58,7 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 | canton-unsko-sanski | 0 | 0 | 18 | 111 | 0 | 7 | 13 | 21 | 129 |
 | canton-zapadnohercegovacki | 15 | 0 | 19 | 36 | 2 | 16 | 27 | 85 | 70 |
 | canton-zenicko-dobojski | 0 | 0 | 19 | 33 | 4 | 8 | 22 | 64 | 52 |
-| fbih | 27 | 96 | 207 | 302 | 1 | 30 | 45 | 132 | 632 |
+| fbih | 27 | 96 | 200 | 306 | 1 | 30 | 48 | 132 | 629 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
 | state | 9 | 48 | 189 | 306 | 0 | 27 | 56 | 135 | 552 |
 
@@ -94,6 +94,7 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 | `canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-10/zakon-o-prostornom-uredjenju` | searched | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-prosvjetnoj-inspekciji` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-10/zakon-o-radu` | partial | partial | partial | searched | searched | searched | searched | partial | partial | not_applicable |
 | `canton-10/zakon-o-srednjem-skolstvu` | searched | not_applicable | limited | searched | searched | searched | searched | searched | partial | pending |
 | `canton-10/zakon-o-unutarnjim-poslovima-kantona-10` | partial | not_applicable | not_applicable | partial | partial | searched | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
@@ -269,7 +270,8 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 | `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine` | pending | pending | pending | pending | pending | pending | pending | pending | pending | not_applicable |
 | `fbih/zakon-o-organizaciji-organa-uprave-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | partial | partial | searched | partial | partial | unsupported | not_applicable |
 | `fbih/zakon-o-penzijskom-i-invalidskom-osiguranju` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
-| `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine` | partial | partial | partial | partial | partial | partial | partial | partial | partial | not_applicable |
+| `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
+| `fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine` | partial | pending | pending | partial | partial | partial | partial | partial | not_applicable | pending |
 | `fbih/zakon-o-poreznoj-upravi-federacije-bosne-i-hercegovine` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-porezu-na-dohodak` | searched | partial | partial | searched | partial | searched | searched | partial | not_applicable | pending |
 | `fbih/zakon-o-pripadnosti-javnih-prihoda-u-federaciji-bosne-i-hercegovine` | partial | partial | partial | searched | searched | searched | searched | partial | partial | pending |
@@ -563,8 +565,10 @@ Acts: 438 (410 with extracted norms). Techniques: 10. Pairs: 4380.
 - `documentation/screening/mh-886.json (MH-886)`
 - `documentation/screening/mh-892.json (MH-892)`
 - `documentation/screening/mh-896.json (MH-896)`
+- `documentation/screening/mh-909.json (MH-909)`
 - `documentation/screening/mh-940.json (MH-940)`
 - `documentation/screening/mh-947.json (MH-947)`
 - `documentation/screening/mh-949.json (MH-949)`
+- `documentation/screening/mh-973.json (MH-973)`
 
-Findings named by `searched` entries (new or related): 753.
+Findings named by `searched` entries (new or related): 768.
