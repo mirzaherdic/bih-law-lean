@@ -80,7 +80,7 @@ Acts: `canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-po
   (45/10 čl. 9, 20, 21; at most 10,00) as numbers. The base is set by the Government with the union (čl. 8), not by the budget law.
 - **Amendment.** 2/25 (in force 1. 3. 2025) added who decides on the officials' rights (čl. 9 st. (6)–(8), 9a), rewrote čl. 17, 21, 28 st. (1) and
   38, and gave trainees the meal and transport allowances. A finding on the time before has to use 9/23's wording.
-- **Leads, none settled here.** Against FBiH 45/10 (whose čl. 60 and 63 bind the cantons): the floor of the basic salary is 60 % (čl. 6; FBiH čl. 6: 70 %);
+- **Leads, searched in MH-1031** (`documentation/leads/mh-1031-bpk-zp-pay.md`)**.** Against FBiH 45/10 (whose čl. 60 and 63 bind the cantons): the floor of the basic salary is 60 % (čl. 6; FBiH čl. 6: 70 %);
   coefficients above čl. 9's although čl. 60 forbids it (see the formula). Within the law: čl. 14 st. (1) and 27 st. (1) lost 'po danu', so 1 %
   of the average salary 'za dane nazočnosti' no longer says per day; čl. 13 st. (3) gives officials the full salary for an injury at work or
   maternity leave, čl. 32 st. (3) civil servants only for the injury (čl. 33 for maternity); čl. 12 gives officials without employment a

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1031 · Searched the pay laws of the authorities of Bosansko-podrinjski kanton (12/21 … 5/24) and Županija Posavska (9/23, 2/25) within themselves and against FBiH 45/10, the labour and health insurance laws and the civil service laws; 14 candidates (BIH-1514–1527), certify batches MH-1057, MH-1058; no gap in ŽP čl. 57; schedules zp-zpntv-32, -39; filed MH-1059 (law on the attorney's office). Next: MH-1057
 - 2026-12-23 · MH-1025 · Ingest and extract the FBiH rulebooks on inspection of registers (63/12, 101/13, 1/21), the electronic register base (31/22; 103/24 not found) and entry of citizenship (85/16, 38/22, 26/25); 516 norms; the rest is MH-1055, candidates MH-1056
 - 2026-12-23 · MH-1028 · Looked for the Kanton Sarajevo Government's decree on police pay (10/09): not found on the canton's sites, in the Wayback Machine or by web search; what was tried is in the sources file. Collective agreements with the police union regulate the same matters (4/24 with coefficients; 13/26 replaced it, pay articles not found); notes added to BIH-1283, 1410, 1411; follow-up MH-1053
 - 2026-12-23 · MH-1020 · Searched the Srednjobosanski kanton police pay law (11/11 … 8/26) within itself, against the FBiH police pay law and the canton's police and interior laws; 1 candidate (BIH-1490), note on BIH-0760, schedule sbk-zpnps-19

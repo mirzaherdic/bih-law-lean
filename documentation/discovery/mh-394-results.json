@@ -18739,6 +18739,149 @@
       "known": []
     },
     {
+      "id": "zp-zpntv-32",
+      "title": "ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 32: sick pay of a civil servant or employee, by the days of sick leave and by injury at work",
+      "module": "BihLaw.Discovery.ZpZpntv32",
+      "rules": 3,
+      "features": [
+        {
+          "field": "injury",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 32 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 32 st. 2",
+          "exception": "čl. 32 st. 3",
+          "when": {
+            "injury": true
+          },
+          "reading": "st. 3 gives the full amount where an injury at work caused the absence, to the same persons ('Osobe iz stavka (1)'); it is read as the special rule for that cause, so the 80% of st. 2 covers the other causes"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 32 st. 2",
+          "status": "unsupported",
+          "why": "the end after 12 months is counted in months, another unit than days; the situations are limited to the first 12 months, and the limit was compared by hand with the health insurance law"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 32 st. 2",
+                "čl. 32 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "injury": true
+                },
+                "point": [
+                  43
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "injury": false
+                },
+                "point": [
+                  43
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "injury": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": [
+                {
+                  "id": "BIH-1526",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "cross_jurisdiction"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 32 st. 2",
+            "čl. 32 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "injury": true
+            },
+            "point": [
+              43
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "zp-zpntv-39",
+      "title": "ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 39: allowance of a civil servant or employee whose employment ends because of surplus, by years of service",
+      "module": "BihLaw.Discovery.ZpZpntv39",
+      "rules": 3,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zp-zps-108",
       "title": "Županija Posavska Zakon o policijskim službenicima (17/25) čl. 108 st. 2 tač. a–f: the increase of a police officer's annual leave by years of insurance service of effective duration",
       "module": "BihLaw.Discovery.ZpZps108",

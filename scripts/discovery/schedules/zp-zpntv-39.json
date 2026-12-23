@@ -1,0 +1,106 @@
+{
+  "act_dir": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske",
+  "act": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+  "version": "9/23 with 2/25 applied (corpus/, MH-986)",
+  "id": "zp-zpntv-39",
+  "module": "ZpZpntv39",
+  "title": "ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 39: allowance of a civil servant or employee whose employment ends because of surplus, by years of service",
+  "situation": {
+    "name": "SurplusAllowance",
+    "doc": "The allowance of one civil servant or employee whose employment ends because of surplus (čl. 39), by completed years of service."
+  },
+  "measures": [
+    {
+      "field": "service",
+      "name": "radni staž",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 39 tač. a",
+        "quote": "za radni staž do 10 godina naknada iznosi tri posljednje neto plaće državnog službenika odnosno namještenika"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SurplusSalaries",
+    "doc": "the number of last net salaries čl. 39 gives",
+    "values": [
+      {
+        "ctor": "m3",
+        "label": "tri"
+      },
+      {
+        "ctor": "m6",
+        "label": "šest"
+      },
+      {
+        "ctor": "m10",
+        "label": "10 posljednjih"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every civil servant or employee whose employment ends because of surplus: the lead-in gives each of them the allowance",
+    "evidence": {
+      "article": "čl. 39",
+      "quote": "U slučaju prestanka radnog odnosa državnog službenika odnosno namještenika zbog prekobrojnosti, taj državni službenik odnosno namještenik ima pravo na naknadu"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 39 tač. a",
+      "norm": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske#cl-39-ta",
+      "when": [
+        [
+          "le",
+          "service",
+          10
+        ]
+      ],
+      "out": "m3",
+      "evidence": "za radni staž do 10 godina naknada iznosi tri posljednje neto plaće državnog službenika odnosno namještenika"
+    },
+    {
+      "cite": "čl. 39 tač. b",
+      "norm": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske#cl-39-tb",
+      "when": [
+        [
+          "ge",
+          "service",
+          11
+        ],
+        [
+          "le",
+          "service",
+          30
+        ]
+      ],
+      "out": "m6",
+      "evidence": "za radni staž od 11 do 30 godina naknada iznosi šest posljednjih neto plaća državnog službenika odnosno namještenika"
+    },
+    {
+      "cite": "čl. 39 tač. c",
+      "norm": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske#cl-39-tc",
+      "when": [
+        [
+          "gt",
+          "service",
+          30
+        ]
+      ],
+      "out": "m10",
+      "evidence": "za radni staž preko 30 godina naknada iznosi 10 posljednjih neto plaća državnog službenika odnosno namještenika"
+    }
+  ],
+  "readings": [
+    "'do 10 godina' is at most 10 (le), 'od 11 do 30' is 11 to 30 inclusive, 'preko 30' is above 30 (gt).",
+    "The measure is service in completed years, so no value lies between 10 and 11. On a finer count (10 years and some months) the words leave a stretch open; the reading in completed years closes it, so it is not recorded as a gap (documentation/leads/mh-1031-bpk-zp-pay.md)."
+  ],
+  "outside": [],
+  "known": []
+}

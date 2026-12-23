@@ -1,0 +1,209 @@
+{
+ "issue": "MH-1031",
+ "kind": "sweep",
+ "title": "Find candidates: the pay laws of the authorities of Bosansko-podrinjski kanton (12/21 … 5/24) and Županija Posavska (9/23, 2/25) within themselves, against the civil service laws, the FBiH pay law 45/10 and the FBiH labour and health insurance laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "61ea920fb85da0c3004f0aa2a43578a4e8bc927162b719f3dc7ee7c244b8ca42",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske",
+   "fingerprint": "aa9fbd05a7a3839c307a27b6ed871397b573c1277070cfe939fec2d2f130f4f7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK pay law čl. 1–52 (all)",
+     "ŽP pay law čl. 1–50, 9a (all)",
+     "FBiH 45/10 čl. 1–70",
+     "BPK Zakon o državnoj službi čl. 1, 2, 9–12, 22, 23, 32, 37, 44, 48, 51–54, 75a",
+     "ŽP Zakon o državnim službenicima i namještenicima čl. 1, 7, 41, 44, 56, 57, 72",
+     "FBiH Zakon o radu čl. 1, 53, 75–81, 98–101, 111",
+     "FBiH Zakon o zdravstvenom osiguranju čl. 1, 19, 42–62"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "Read whole and compared with the acts named. Eight candidates rest on 45/10 čl. 60 and 61 and one on its čl. 32 st. 2; they depend on MH-982 (U-25/17). Three are on sick pay against the health insurance law, one is within the ŽP law. The FBiH allowance decrees cover federal bodies only. Dropped pairs are in the leads file; the municipal attorneys' pay is left to MH-1059, which ingests the law it depends on.",
+    "findings": [
+     "BIH-1514",
+     "BIH-1515",
+     "BIH-1516",
+     "BIH-1517",
+     "BIH-1518",
+     "BIH-1519",
+     "BIH-1520",
+     "BIH-1522",
+     "BIH-1523",
+     "BIH-1524",
+     "BIH-1525",
+     "BIH-1526",
+     "BIH-1527"
+    ],
+    "related": [
+     "BIH-1280",
+     "BIH-1281",
+     "BIH-1282",
+     "BIH-1305"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK pay law čl. 1–52 (all)",
+     "ŽP pay law čl. 1–50, 9a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "Each post maps to one coefficient and each kind of work to one increase; the overlaps of special and general rows were read by hand.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP pay law čl. 32, 39"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md",
+     "scripts/discovery/schedules/zp-zpntv-32.json",
+     "scripts/discovery/schedules/zp-zpntv-39.json",
+     "BihLaw/Discovery/ZpZpntv32.lean",
+     "BihLaw/Discovery/ZpZpntv39.lean"
+    ],
+    "note": "Sick pay by days and cause within the first 12 months, and the allowance on redundancy by completed years of service: fresh Lean search, no overlap and no gap; the collision of čl. 32 st. 2 and 3 without the exception reading is lex specialis.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zp-zpntv-39 zp-zpntv-32"
+    ],
+    "acts": [
+     "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK pay law čl. 5, 6, 8, 12–14, 16, 22, 23, 25–27, 31–36, 42, 43",
+     "ŽP pay law čl. 6–8, 10, 13–15, 17, 19, 23, 25–28, 30, 36–38, 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "Computed amounts (shares of the basic or the average salary, a month more for each year of service) and 'za prvih 42 dana', which run.py does not read as an endpoint. Read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay law čl. 1–52 (all)",
+     "ŽP pay law čl. 1–50, 9a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "Every joined condition and reference read; none that can never hold.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay law čl. 1–52 (all)",
+     "ŽP pay law čl. 1–50, 9a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "The periods of BPK čl. 44 st. 3, 48, 49 and ŽP čl. 45 could be met. The floor of the base (BPK čl. 5 st. 3, ŽP čl. 8 st. 3) against the federal ceiling repeats a clash inside 45/10, left to MH-941.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay law čl. 2, 17 st. 2, 33 st. 3, 5, 34 st. 2",
+     "ŽP pay law čl. 2, 18 st. 2, 37 st. 2"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "definitions.py on the two pay laws and the two civil service laws: 26 definitions, one harmless circle (ŽP čl. 2), one self-mention (BPK čl. 2 f), harmless), no pair of one term.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske corpus/canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde corpus/canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK pay law čl. 1–52 (all)",
+     "ŽP pay law čl. 1–50, 9a (all)",
+     "BPK Zakon o državnoj službi čl. 75a",
+     "ŽP Zakon o državnim službenicima i namještenicima čl. 56, 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "No coefficient for the appointed secretaries of the BPK Assembly and Government. Pay during a disciplinary suspension in ŽP (left by MH-987) is no gap: čl. 7 st. 1 gives the pay of the post.",
+    "findings": [
+     "BIH-1521"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK pay law čl. 48–52",
+     "ŽP pay law čl. 45, 49, 50"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "One consolidated version of each law, with the dates of the amendments read; the norms of every candidate govern together today.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK pay law čl. 1–52 (all)",
+     "ŽP pay law čl. 1–50, 9a (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1031-bpk-zp-pay.md"
+    ],
+    "note": "No several duties on parts of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}

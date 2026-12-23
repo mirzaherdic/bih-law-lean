@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1519",
+  "title": "Coefficient of an assistant head of an administrative organisation in Bosansko-podrinjski kanton: 5,70 (BPK Zakon o plaćama i naknadama u organima vlasti čl. 20 st. 1, grade II) vs the same coefficient as the federal law for the same post, 5,20 (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 3, 20)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 20 st. 1",
+      "url": "https://bpkg.gov.ba/media/images/2024/05/novine-05-24.pdf",
+      "quote": "II | Pomoćnik rukovodioca organa državne službe | 5,70"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 2 tač. e",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "„Organ državne službe“, u smislu ovog Zakona, predstavljaju kantonalna ministarstva, kantonalne uprave i kantonalne upravne organizacije"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 60 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html",
+      "quote": "Prilikom utvrđivanja koeficijenata kantoni, općine i gradovi će propisati iste koeficijente za ista radna mjesta u okviru istih platnih razreda za državne službenike i namještenike u skladu sa odredbama čl. 20. i 21. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "pomoćnik rukovodilaca federalne upravne organizacije,"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "stručni savjetnici u Federalnom tužilaštvu, interni revizori. | 5,20"
+    }
+  ],
+  "explanation": "Found in MH-1031. The counterpart of BIH-1282 (Kanton Sarajevo). Addressee: Bosansko-podrinjski kanton setting coefficients in its pay law. Federal čl. 60 st. 3 (as replaced by 111/12) orders the cantons to prescribe the same coefficients for the same posts, in line with čl. 20 and 21. Čl. 20 separates the assistant head of a 'federalni organ uprave' (grade III, 5,70) from the assistant head of a 'federalna upravna organizacija' (grade IV, 5,20). The cantonal table has one row, the assistant head of an 'organ državne službe', 5,70, and čl. 2 e) counts the administrative organisations among these bodies. Witness: an assistant head of a cantonal administrative organisation; one coefficient applies, 5,70 or 5,20. Priority: two laws of different legal orders on one matter. The federal law says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH upheld that part of čl. 1 (U-30/11, as the corpus notes report it). The cantonal law is later but does not mention this rule. Doubts: (1) the cantonal and the federal post may not be 'isto radno mjesto'. (2) Federal čl. 20 may use 'organ uprave' in a wide sense that includes administrative organisations, and then lists the post twice. (3) U-25/17 is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of cantonal and local bodies only through the principles of čl. 3; if that limits this provision for a canton, the federal norm is no strict duty and the candidate falls. MH-982 settles this for BIH-1280 to 1282; the certifying session follows its result. Severity low: few posts, half a point.",
+  "found_in": "MH-1031",
+  "found_at": "2026-12-23"
+}

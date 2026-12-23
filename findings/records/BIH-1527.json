@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1527",
+  "title": "Length of sick pay of a Županija Posavska civil servant or employee: at most 12 months (ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 32 st. 2) vs as long as the inability to work lasts, to 14 months at least (FBiH Zakon o zdravstvenom osiguranju čl. 43 st. 1, 60 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+      "article": "čl. 32 st. 2",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "Naknada plaće za bolovanje preko 42 dana iz stavka (1) ovog članka isplaćuje se u iznosu od 80% plaće koju je državni službenik i namještenik ostvario prije odsutnosti s posla zbog bolovanja, a najduže 12 mjeseci."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 43 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Naknada plaće u slučajevima iz člana 42. ovog zakona pripada osiguraniku od prvog dana privremene spriječenosti za rad i dok ta spriječenost traje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 60 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Osiguranik ima pravo na naknadu plaće na teret sredstava kantonalnog zavoda osiguranja odnosno na teret sredstava pravnog ili fizičkog lica u slučaju iz člana 58. ovog zakona, do navršenih 14 mjeseci neprekidnog trajanja privremene spriječenosti za rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 56 st. 3",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Pravna i fizička lica iz stava 1. ovog člana obračunavaju i isplaćuju osiguraniku naknadu plaće i istekom 42 odnosno sedam dana bolovanja na teret sredstava kantonalnog zavoda osiguranja."
+    }
+  ],
+  "explanation": "Found in MH-1031. Addressee: the body that works out and pays the sick pay (health insurance law čl. 56 st. 3). The cantonal law pays the compensation for illness over 42 days 'a najduže 12 mjeseci'. The federal law gives it as long as the inability to work lasts (čl. 43 st. 1), up to 14 months without interruption from the fund (čl. 60 st. 2), and beyond that until the pension body decides (st. 3). Witness: an employee ill without interruption, whose working ability has not been decided, in the 13th month: nothing against the compensation. The officials' rules have the same limit (čl. 13 st. 2; Bosansko-podrinjski kanton pay law čl. 12 st. 2, also for its officials). Priority: two laws of different legal orders; the cantonal law is later and narrower in persons but does not mention the federal rule. Doubts: (1) the limit may cover only what the pay law itself gives, after which the insured person goes on under the federal law; the text does not say who pays, and this reading would settle the pair. (2) It is open whether the 12 months count from the start of the illness or from the 43rd day; the last days of the 14th month fit both readings. Severity low: rare, and likely bridged in practice by the health fund.",
+  "found_in": "MH-1031",
+  "found_at": "2026-12-23"
+}

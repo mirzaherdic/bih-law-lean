@@ -1,0 +1,131 @@
+{
+  "act_dir": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske",
+  "act": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+  "version": "9/23 with 2/25 applied (corpus/, MH-986)",
+  "id": "zp-zpntv-32",
+  "module": "ZpZpntv32",
+  "title": "ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 32: sick pay of a civil servant or employee, by the days of sick leave and by injury at work",
+  "situation": {
+    "name": "SickPay",
+    "doc": "One day of sick leave of a civil servant or employee within its first 12 months (čl. 32), by the number of days the leave has lasted and whether an injury at work caused it."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "dani bolovanja",
+      "unit": "dan",
+      "evidence": {
+        "article": "čl. 32 st. 2",
+        "quote": "bolovanje preko 42 dana"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "injury",
+      "kind": "bool",
+      "name": "an injury at work caused the absence (čl. 32 st. 3)",
+      "evidence": {
+        "article": "čl. 32 st. 3",
+        "quote": "ako je do odsutnosti s posla došlo iz razloga povrede na radu"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "SickPayLevel",
+    "doc": "the share of the previous pay čl. 32 gives",
+    "values": [
+      {
+        "ctor": "full",
+        "label": "u punom iznosu",
+        "spellings": [
+          "u punom iznosu",
+          "u visini njegove neto plaće"
+        ]
+      },
+      {
+        "ctor": "p80",
+        "label": "80%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every day of sick leave in the first 12 months: st. 1 gives the allowance for sick leave, st. 2 for leave over 42 days",
+    "evidence": {
+      "article": "čl. 32 st. 1",
+      "quote": "Državni službenik i namještenik ima pravo na naknadu plaće za vrijeme privremene spriječenosti za rad (bolovanje)"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 32 st. 1",
+      "norm": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske#cl-32-1",
+      "given": [],
+      "when": [
+        [
+          "le",
+          "days",
+          42
+        ]
+      ],
+      "out": "full",
+      "evidence": "Državni službenik i namještenik ima pravo na naknadu plaće za vrijeme privremene spriječenosti za rad (bolovanje) do 42 kalendarska dana u visini njegove neto plaće isplaćene za prethodni mjesec."
+    },
+    {
+      "cite": "čl. 32 st. 2",
+      "norm": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske#cl-32-2",
+      "given": [],
+      "when": [
+        [
+          "gt",
+          "days",
+          42
+        ]
+      ],
+      "out": "p80",
+      "evidence": "Naknada plaće za bolovanje preko 42 dana iz stavka (1) ovog članka isplaćuje se u iznosu od 80% plaće koju je državni službenik i namještenik ostvario prije odsutnosti s posla zbog bolovanja, a najduže 12 mjeseci.",
+      "unless": [
+        {
+          "field": "injury",
+          "is": true,
+          "cite": "čl. 32 st. 3",
+          "words": "ako je do odsutnosti s posla došlo iz razloga povrede na radu",
+          "reading": "st. 3 gives the full amount where an injury at work caused the absence, to the same persons ('Osobe iz stavka (1)'); it is read as the special rule for that cause, so the 80% of st. 2 covers the other causes"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 32 st. 3",
+      "norm": "canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske#cl-32-3",
+      "given": [
+        [
+          "injury",
+          true,
+          "ako je do odsutnosti s posla došlo iz razloga povrede na radu"
+        ]
+      ],
+      "when": [],
+      "out": "full",
+      "evidence": "Osobe iz stavka (1) ovog članka imaju pravo na naknadu plaće u punom iznosu koju su ostvarili za prethodni mjesec ako je do odsutnosti s posla došlo iz razloga povrede na radu."
+    }
+  ],
+  "readings": [
+    "'do 42 kalendarska dana' is at most 42 (le), 'preko 42 dana' above 42 (gt); st. 2 takes up the leave of st. 1, so its days are calendar days too.",
+    "'Full' is the net pay of the previous month in st. 1 and st. 3; the previous pay of st. 2 is read as the same base."
+  ],
+  "outside": [
+    {
+      "article": "čl. 32 st. 2",
+      "quote": "a najduže 12 mjeseci",
+      "status": "unsupported",
+      "why": "the end after 12 months is counted in months, another unit than days; the situations are limited to the first 12 months, and the limit was compared by hand with the health insurance law"
+    }
+  ],
+  "known": []
+}

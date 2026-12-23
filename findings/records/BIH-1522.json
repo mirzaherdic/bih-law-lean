@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1522",
+  "title": "Coefficients of the elected officials, ministers and advisers of Županija Posavska: up to 21,00 (ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 11) vs no coefficient higher than those of the federal table, at most 10,00 (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 2, 9)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+      "article": "čl. 11",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "I | Predsjednik Skupštine Predsjednik Vlade | 21,00"
+    },
+    {
+      "jurisdiction": "canton:Posavski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+      "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+      "article": "čl. 11",
+      "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+      "quote": "III | Ministar | 18,00"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 60 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/40bos.html",
+      "quote": "propisaće se koeficijenti za izabrane dužnosnike, nosioce izvršnih funkcija i savjetnike u kantonalnim, gradskim i općinskim organima vlasti, s tim da se ne mogu utvrditi veći koeficijenti od koeficijenata utvrđenih u članu 9. ovog Zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 9 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "I | Predsjednik Federacije | 10,00"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 9 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "IV | Ministri u Vladi Federacije | 9"
+    }
+  ],
+  "explanation": "Found in MH-1031. Addressee: Županija Posavska setting the coefficients of its officials in its pay law. Federal čl. 60 st. 2 (as replaced by 111/12) forbids coefficients above those of čl. 9, whose highest is 10,00 and a minister's 9. The cantonal čl. 11 gives the presidents of the Assembly and the Government 21,00, a minister 18,00, an adviser 12,50 and a member employed in the Assembly 10,50: every row is above the highest federal number. Witness: the coefficient of a cantonal minister, 18,00 against at most 9. Priority: two laws of different legal orders on one matter. The federal law says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH upheld that part of čl. 1 (U-30/11, as the corpus notes report it). The cantonal law is later but does not mention this rule. Doubts: (1) the formulas differ. The federal salary is base x point x coefficient (čl. 6 st. 1), the cantonal one base x coefficient (čl. 6 st. 1) with no point, so the two numbers do not measure the same thing, and a lower base could give a salary below the federal one. The text of čl. 60 st. 2 limits the number, not the salary, and čl. 61 orders the cantons to apply the elements of čl. 6, the point among them; but a reader may take the ceiling as meant for coefficients of the federal formula only. (2) U-25/17 is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of cantonal and local bodies only through the principles of čl. 3; if that limits this provision for a canton, the federal norm is no strict duty and the candidate falls. MH-982 settles this for BIH-1280 to 1282; the certifying session follows its result. Severity medium: all officials of the canton, but the effect on pay cannot be read from the coefficients alone.",
+  "found_in": "MH-1031",
+  "found_at": "2026-12-23"
+}

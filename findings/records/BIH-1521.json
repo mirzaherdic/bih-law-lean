@@ -1,0 +1,71 @@
+{
+  "id": "BIH-1521",
+  "title": "Coefficient of the secretaries of the Assembly and the Government of Bosansko-podrinjski kanton who serve out their terms: named as appointed persons with a right to a salary (BPK Zakon o plaćama i naknadama u organima vlasti čl. 2 tač. d, 7 st. 1), left out of the table of coefficients since 5/24 (čl. 11)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "Ovim se Zakonom uređuju plaće i naknade izabranih zvaničnika, nosilaca izvršnih funkcija i savjetnika u organima zakonodavne i izvršne vlasti u Bosansko-podrinjskom kantonu Goražde (u daljem tekstu: Kanton), imenovanih lica"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 2 tač. d",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "„Imenovana lica“, u smislu ovog Zakona, su: … sekretar Skupštine; … sekretar Vlade;"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 7 st. 1",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "Izabrani zvaničnici koji dužnost obavljaju profesionalno, nosioci izvršnih funkcija i savjetnici, imenovana lica, pravobranilac i zamjenik pravobranioca Kantona imaju pravo na plaću."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 11 st. 1",
+      "url": "https://bpkg.gov.ba/media/images/2024/05/novine-05-24.pdf",
+      "quote": "I | Rukovodilac samostalne uprave i samostalne upravne organizacije Rukovodilac stručne i druge službe koju obrazuje Vlada | 5,70 … II | Rukovodilac uprave i upravne organizacije koja se nalazi u sastavu organa državne službe | 5,20"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о државној служби у Босанско-подрињском кантону Горажде",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/18, 6/20, 5/24",
+      "article": "čl. 75a st. 1",
+      "url": "https://bpkg.gov.ba/media/images/2024/05/novine-05-24.pdf",
+      "quote": "Sekretar Vlade, Skupštine, gradskih i općinskih vijeća koji su zatečeni na radnim mjestima nakon stupanja na snagu ovog Zakona ostaju na radnim mjestima do isteka perioda na koji su imenovani."
+    }
+  ],
+  "explanation": "Found in MH-1031. 5/24 čl. 1 took the secretary of the Assembly and the secretary of the Government out of the table of čl. 11, and the amendment of the civil service law in the same issue made these posts ones for civil servants. But it left those already appointed in place until their terms end (Zakon o državnoj službi čl. 75a st. 1), and the pay law still names both among the appointed persons (čl. 2 d)) who have a right to a salary (čl. 7 st. 1). The basic salary is base x point x the coefficient of a pay grade (čl. 6 st. 1), and since 1. 1. 2025 no table gives an appointed secretary one. Doubts: (1) čl. 20 st. 1, grade I, 'Sekretar organa državne službe' (6,20) may be meant for them: čl. 2 e) counts the expert services of the executive and legislative bodies among the civil service bodies. But čl. 20 is for civil servants, and the Government and the Assembly themselves are not in čl. 2 e). (2) The decisions made before 2025 may simply go on, though 5/24 has no such rule for pay. (3) The gap ends with the terms of those in office; the corpus does not show when.",
+  "found_in": "MH-1031",
+  "found_at": "2026-12-23",
+  "defect": {
+    "domain": "the salaries of the appointed persons, among whom the act names the secretary of the Assembly and the secretary of the Government",
+    "domain_norm": 1,
+    "situation": "the secretary of the Government or of the Assembly, appointed before 5/24, who stays in the post until the end of the term (Zakon o državnoj službi čl. 75a st. 1), after 1. 1. 2025",
+    "searched": [
+      "BPK pay law čl. 1–52, the tables of čl. 9, 10, 11, 20 and 21 in particular; čl. 41 refers only to allowances",
+      "5/24 čl. 1–3, as the corpus notes give them",
+      "BPK Zakon o državnoj službi čl. 9–12, 22, 48, 75, 75a",
+      "FBiH 45/10 čl. 20 (grade I) and 60: orders the canton to prescribe the coefficients, gives none for a cantonal post",
+      "FBiH Zakon o radu čl. 75: leaves pay to collective agreements, rulebooks and contracts"
+    ],
+    "not_discretion": "the law sets every coefficient itself in a table and gives nobody the power to set one; čl. 41 fills gaps of Chapter II only for allowances; the row for the secretary of a civil service body is for civil servants, which these persons are not until they are admitted under čl. 75a st. 2"
+  }
+}

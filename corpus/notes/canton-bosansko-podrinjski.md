@@ -170,7 +170,7 @@ Acts: `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-
   amendment of the same issue): the secretaries of the Government and the Assembly left the table of appointed persons, the director of
   the anti-corruption office entered the civil servants' grade I. A finding on pay in 2024 has to use the earlier text of čl. 11 and 20.
 - **Bylaws** under čl. 39 and the Odluka o uvjetima i načinu ostvarivanja prava (2/22, 1/24, 6/24 …) are not in the corpus.
-- **Leads, none settled here.** Against FBiH 45/10 (whose čl. 60 and 63 bind the cantons): the floor of the basic salary is 50 % of the average net
+- **Leads, searched in MH-1031** (`documentation/leads/mh-1031-bpk-zp-pay.md`)**.** Against FBiH 45/10 (whose čl. 60 and 63 bind the cantons): the floor of the basic salary is 50 % of the average net
   salary (čl. 6 st. (3); FBiH čl. 6: 70 %), seniority 0,6 % a year of *insurance* (st. (2); FBiH 0,5 % a year of pensionable service). Within the
   law: čl. 2 d) 1), 2) still calls the two secretaries appointed persons, but čl. 11 has no grade for them since 5/24; čl. 13 st. (2) stops
   the officials' meal allowance on sick and annual leave, čl. 25 st. (2) the civil servants' also on paid and unpaid leave; severance on

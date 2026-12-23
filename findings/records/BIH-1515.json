@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1515",
+  "title": "Lowest basic salary in the Bosansko-podrinjski kanton authorities: raised only to 50 % of the average net salary in FBiH (BPK Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 4) vs the element of the federal pay law the cantons 'će … primijeniti', raised to 70 % (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 61, 6 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 6 st. 4",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "U slučaju da množenjem utvrđene osnovice za obračun plaće i pripadajućeg koeficijenta platnog razreda osnovna plaća iznosi manje od 50% prosječne plaće iz stava (3) ovog člana, zaposleniku će se isplatiti plaća u navedenom postotku."
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+      "article": "čl. 6 st. 3",
+      "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+      "quote": "Osnovna plaća ne može biti manja od 50% prosječne neto plaće isplaćene u Federaciji Bosne i Hercegovine prema posljednjem objavljenom statističkom podatku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 61",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/35bos.html",
+      "quote": "Kantoni, općine i gradovi u Federaciji će u svojim propisima o plaćama i naknadama primijeniti elemente za utvrđivanje plaće propisane u članu 6. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o plaćama i naknadama u organima vlasti Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 45/10, 111/12, 20/17",
+      "article": "čl. 6 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2017/zakoni/6.html",
+      "quote": "U slučaju da množenjem utvrđene osnovice boda za obračun plaće i pripadajućeg koeficijenta platnog razreda osnovna plaća iznosi manje od 70% prosječne plaće, zaposleniku će se isplatiti plaća u navedenom postotku."
+    }
+  ],
+  "explanation": "Found in MH-1031. Addressee: Bosansko-podrinjski kanton setting the lowest basic salary in its pay law, and the head who sets each salary by it (čl. 44 st. 2). Federal čl. 61 orders the cantons to apply the elements of čl. 6, whose st. 2 and 3 (as replaced by 20/17) keep the basic salary at 70 % of the average net salary in FBiH and order that percentage to be paid where the product is lower. The cantonal law has the same two rules with 50 %. Witness: a full-time employee whose base x point x coefficient is 45 % of the average: čl. 6 st. 4 sets the salary at 50 %, the federal rule at 70 %. The conflict is read in st. 4, which fixes the amount; st. 3 alone is a lower floor, and paying 70 % would honour it. Between 50 and 70 % the cantonal law pays the product (st. 1) and the federal rule 70 %. Priority: two laws of different legal orders on one matter. The federal law says it binds the cantons' pay laws (čl. 1, 57–63), and the Constitutional Court of FBiH upheld that part of čl. 1 (U-30/11, as the corpus notes report it). The cantonal law is later but does not mention this rule. Doubts: (1) 'elementi' may mean only the kinds of components (a floor exists), leaving its height to the canton. (2) U-25/17 is reported in the corpus notes as saying that the law reaches pay grades, coefficients and allowances of cantonal and local bodies only through the principles of čl. 3; if that limits this provision for a canton, the federal norm is no strict duty and the candidate falls. MH-982 settles this for BIH-1280 to 1282; the certifying session follows its result. (3) Whether any product falls below 50 % depends on the base and point of each year's budget execution law, which is not in the corpus. Severity medium: it touches the lowest grades, but by up to 20 points of the average salary.",
+  "found_in": "MH-1031",
+  "found_at": "2026-12-23"
+}
