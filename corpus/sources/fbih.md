@@ -1144,6 +1144,12 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
   (Uprava za inspekcijske poslove of Zapadnohercegovački kanton; `…/5_20251105_0940_pravilnik-o-specijslizacijama-75-20.pdf` is its copy of 75/20), but on
   2026-12-23 from 16:46 to 17:44 UTC the site answered 503, 'Održavanje u tijeku', and the Internet Archive was offline. Not found on the
   Ministry's site, mz.ks.gov.ba, propisi.ks.gov.ba, ljkzedo.ba, ssdmis-zdk.ba, stomatoloskakomora.ba, dpfbih.ba or by web searches. Look again there first.
+- **Looked again on 2026-12-23 (MH-1176), from 17:55 to 18:31 UTC:** the site still answered 503 (`retry-after: 3600`). The Internet Archive was up part of the time:
+  no capture of the file (404), and its index lists one other file under `uip-zzh.com/Datoteke/Legislativa/` (the rulebook 5/20). Not on the Ministry's
+  pages `/stranica/13`, `/14` and `/15`; four likely file names there (404); not on mz.ks.gov.ba/node/7690 (only the rulebook 7/03).
+  The act list of the issue (`https://sluzbenilist.ba/page/i/L5qQ4Qohz4nh78h772jTk=`) gives the title 'Pravilnik o **dopunama** Pravilnika o
+  specijalizacijama …': additions, no changes, by its title. A search engine shows excerpts of the file (a čl. 45a on the subspecialisation in
+  psychotherapy); they are not the text and nothing here rests on them. Next search: MH-1184.
 - **Where listed**: the Ministry's page `https://fmoh.gov.ba/stranica/13/specijalizacija`; its list of regulations of 20. 7. 2023 cites 75/20 and 99/21.
 - **First page of 75/20**: drawn in overlapping tiles that cut letters at their edges; the recipe reads it letter by letter.
 - **Not ingested**: Prilozi 1–9 (plans and programmes, the training booklets and forms), on the same page.
