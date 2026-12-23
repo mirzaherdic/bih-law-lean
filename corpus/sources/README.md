@@ -121,3 +121,4 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: constitution, appointments law and two rulebooks (MH-1066) | `canton-zapadnohercegovacki` |
 | FBiH law on safety at work (MH-1078) | `fbih` |
 | FBiH rulebooks under the law on safety at work (MH-1087) | `fbih` |
+| FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097) | `fbih` |
