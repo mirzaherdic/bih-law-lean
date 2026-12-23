@@ -97,4 +97,5 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: civil service law (MH-932) | `canton-tuzlanski` |
 | Unsko-sanski kanton: civil service law (MH-933) | `canton-unsko-sanski` |
 | ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935) | `canton-hercegovacko-neretvanski`, `canton-srednjobosanski`, `canton-zenicko-dobojski` |
+| FBiH Zakon o prekršajima (MH-939) | `fbih` |
 | ŽZH: law on the organisation of administration bodies (MH-948) | `canton-zapadnohercegovacki` |
