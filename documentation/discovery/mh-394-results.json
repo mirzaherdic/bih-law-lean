@@ -4549,6 +4549,153 @@
       "known": []
     },
     {
+      "id": "fbih-zo-35",
+      "title": "FBiH Zakon o obrtu čl. 35 st. 1–3 and čl. 37 tač. g: a temporary suspension by its length and reason",
+      "module": "BihLaw.Discovery.FbihZo35",
+      "rules": 4,
+      "features": [
+        {
+          "field": "reason",
+          "kind": "enum",
+          "values": [
+            "other",
+            "illness",
+            "maternity"
+          ],
+          "article": "čl. 35 st. 1"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 35 st. 7",
+          "status": "unsupported",
+          "why": "a time limit counted back from the end of the suspension (a computed date): read as an impossible duty instead"
+        },
+        {
+          "article": "čl. 35 st. 1",
+          "status": "unsupported",
+          "why": "a time limit counted from the suspension (a computed date)"
+        },
+        {
+          "article": "čl. 37 tač. l",
+          "status": "unsupported",
+          "why": "another measure (months without income), for a craftsman who has not suspended the craft"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-zo-7",
+      "title": "FBiH Zakon o obrtu čl. 7 st. 2 and čl. 23 st. 1: whose work a craftsman may use without an employment contract, by occupation",
+      "module": "BihLaw.Discovery.FbihZo7",
+      "rules": 2,
+      "features": [
+        {
+          "field": "occupation",
+          "kind": "enum",
+          "values": [
+            "osnovno",
+            "dopunsko",
+            "dodatno"
+          ],
+          "article": "čl. 5 st. 1"
+        },
+        {
+          "field": "helper",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 23 st. 1"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 7 st. 2",
+          "status": "unsupported",
+          "why": "the weekly limit stands alone; no other provision states a limit on the same measure to compare it with"
+        },
+        {
+          "article": "čl. 8",
+          "status": "unsupported",
+          "why": "who runs the craft, another question"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 7 st. 2",
+                "čl. 23 st. 1"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "occupation": "dopunsko",
+                  "helper": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "occupation": "dopunsko",
+                  "helper": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "occupation": "osnovno",
+                  "helper": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1597",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-zod-8",
       "title": "FBiH Zakon o doprinosima čl. 8 st. 2 tač. a–g: the coefficient of the entrepreneur's contribution base, by the kind of self-employed activity, how its income is determined for income tax, and whether it is a low-accumulation traditional craft or taxi service",
       "module": "BihLaw.Discovery.FbihZod8",

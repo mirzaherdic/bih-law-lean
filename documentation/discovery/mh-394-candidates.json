@@ -2832,6 +2832,66 @@
       }
     },
     {
+      "schedule": "fbih-zo-7",
+      "pair": [
+        "čl. 7 st. 2",
+        "čl. 23 st. 1"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "occupation": "dopunsko",
+          "helper": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.FbihZo7",
+        "theorem": "BihLaw.Discovery.FbihZo7.genuine_c7_2_c23_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1597",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "FBiH Zakon o obrtu čl. 7 st. 2 and čl. 23 st. 1: čl. 7 st. 2 and čl. 23 st. 1 both apply at  (occupation = dopunsko, helper = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 75/21",
+            "article": "čl. 7 st. 2",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+            "quote": "može obavljati obrt kao dopunsko zanimanje, isključivo samostalnim radom i to najduže 20 sati sedmično"
+          },
+          {
+            "jurisdiction": "fbih",
+            "rank": "law",
+            "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+            "gazette": "Službene novine Federacije BiH 75/21",
+            "article": "čl. 23 st. 1",
+            "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+            "quote": "Članovi zajedničkog domaćinstva mogu u obavljanju obrta pomagati obrtniku bez zasnivanja radnog odnosa na način da rade u njegovom prisustvu."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on fbih-zo-7: at  (occupation = dopunsko, helper = true) both čl. 7 st. 2 and čl. 23 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The craftsman of čl. 7 st. 2 is in employment; the pensioner of st. 3, freed from the time limit only, is left out for both rules alike. 'Isključivo samostalnim radom' is read as the person's own work without that of others: čl. 78 st. 1 tač. a restates it as 'isključivo svojim radom', and čl. 39 st. 2 sets 'samostalno' beside 'uz pomoć članova zajedničkog domaćinstva' as two ways of working. Čl. 23 st. 1 is a permission; the grid's fixed outcomes compare it as the conduct it allows (the household member works along). That a household member is there to help is written as a condition of st. 1. Were it left out, čl. 7 st. 2 would be the narrower rule; whether it is one in law is the doubt to write in the finding. Čl. 8 says who runs the craft (the manager), not whose help it may use, so it gives no rule here. Not modelled: čl. 7 st. 2 (the weekly limit stands alone; no other provision states a limit on the same measure to compare it with); čl. 8 (who runs the craft, another question).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "fbih-zor-38",
       "pair": [
         "čl. 38 st. 3",

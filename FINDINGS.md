@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **739** · Rejected: **272**
+Certified: **352** (cross-checked: **352**) · Candidates: **743** · Rejected: **272**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -13709,6 +13709,49 @@ Found in MH-811 (reading of the unknown-investor clause of the Zeničko-dobojski
 - **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
   > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona.
 
+### BIH-1597 · Help of household members in a craft performed as a supplementary occupation: only the craftsman's own work (FBiH Zakon o obrtu čl. 7 st. 2, fined under čl. 78 st. 1 tač. a) vs members of the common household may help without employment (čl. 23 st. 1)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a person employed elsewhere who runs a craft as a supplementary occupation. Witness: an employed joiner works in their own workshop fifteen hours a week, and their spouse, a member of the common household, helps in their presence without an employment contract. Čl. 23 st. 1 allows this to every craftsman, whatever the occupation in which the craft is performed. Čl. 7 st. 2 lets the craft be performed as a supplementary occupation 'isključivo samostalnim radom'; čl. 78 st. 1 tač. a fines the craftsman who does not perform it 'isključivo svojim radom' (1.000 to 3.000 KM), and čl. 37 tač. a makes it a ground for ending the craft. The act itself sets own work apart from household help: home crafts are performed 'samostalno ili uz pomoć članova zajedničkog domaćinstva' (čl. 39 st. 2). Neither article names the other. Doubts for the certify session: (1) čl. 7 st. 2 may be the special rule, for one class of craftsmen, against čl. 23 st. 1 for all (lex specialis); against that, čl. 23 st. 1 is itself special as to who helps and how, so the conditions cross when the household member's presence is a condition of st. 1; (2) 'samostalnim radom' might be read as work without employees only, which household help is not. Grid search: scripts/discovery/schedules/fbih-zo-7.json. Text: 75/21 as published by the Tax Administration of FBiH; the gazette page was not read.
+
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 7 st. 2 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > može obavljati obrt kao dopunsko zanimanje, isključivo samostalnim radom i to najduže 20 sati sedmično.
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 23 st. 1 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > Članovi zajedničkog domaćinstva mogu u obavljanju obrta pomagati obrtniku bez zasnivanja radnog odnosa na način da rade u njegovom prisustvu.
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 78 st. 1 tač. a (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > ne obavlja obrt ili srodnu djelatnost kao dopunsko zanimanje isključivo svojim radom (član 7.);
+
+### BIH-1598 · Craftsman who retires while the family misses the 30-day time limit for a transfer: the craft ends by operation of law (FBiH Zakon o obrtu čl. 33 with čl. 32 st. 1) vs a pensioner may perform a craft as a supplementary occupation (čl. 7 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Who: a craftsman who becomes entitled to a pension. Witness: a hairdresser's pension decision becomes final; their child means to take the craft over but files no request within 30 days; the hairdresser, who meets the general conditions, wants to go on with the same craft as a supplementary occupation. Čl. 33 treats retirement like death and loss of legal capacity: when the request for transfer is not made in time, 'obrt prestaje po sili zakona'. Čl. 7 st. 3 allows a pensioner to perform a craft as a supplementary occupation (and čl. 8 as an additional one, through a manager). After a death or loss of capacity nobody is left who could carry on; after retirement the craftsman still can. Čl. 37, which lists the grounds for ending a craft by operation of law, names death (tač. c) and loss of capacity (tač. d), not retirement. No clause orders the articles. Doubts for the certify session: (1) čl. 33 begins 'Ako lica koja vrše prenos', so it may apply only where a transfer is under way; with nobody wanting one it may not apply, which is why the witness has a child who means to take over; (2) čl. 7 st. 3 may be read as a right to perform a craft in general, met by founding a new craft after the old one ends, rather than to continue the existing one; on that reading there is no conflict. Text: 75/21 as published by the Tax Administration of FBiH; the gazette page was not read.
+
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 33 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > Ako lica koja vrše prenos obrta uslijed smrti, gubitka poslovne sposobnosti ili ostvarivanja prava na penziju obrtnika u propisanom roku ne podnesu zahtjev za prenos obrta, gube pravo na prenos i nastavak vođenja obrta, a obrt prestaje po sili zakona.
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 7 st. 3 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > Fizičko lice koje ispunjava opšte uslove i koje je ostvarilo pravo na penziju, može obavljati obrt kao dopunsko zanimanje
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 32 st. 1 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > dužni su podnijeti zahtjev nadležnom organu u roku od 30 dana od dana pravomoćnosti sudske odluke o oduzimanju poslovne sposobnosti ili 30 dana od konačnosti rješenja kojim se ostvaruje pravo na penziju.
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 31 st. 1 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > U slučaju djelimičnog ili potpunog gubitka poslovne sposobnosti ili ostvarivanjem prava na penziju obrtnika, obrt se može prenijeti na njegovog supružnika ili na djecu
+
+### BIH-1600 · Ban on performing a craft for a repeated offence: the measure 'izreći će se', three to six months (FBiH Zakon o obrtu čl. 79 st. 2) vs the court may impose it, and only if it finds a danger of new offences, for three months to a year (FBiH Zakon o prekršajima čl. 32 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+Who: the misdemeanour court deciding on a craftsman's repeated offence, and the craftsman. Witness: a craftsman is found responsible a second time for not reporting a change of seat (čl. 79 st. 1 tač. e); the seat has since been reported and the court finds no danger of new offences. Čl. 79 st. 2 of the crafts law orders the ban for every repeated offence ('izreći će se'), for three to six months. Čl. 32 st. 3 of the Zakon o prekršajima leaves the ban to the court ('Sud može') and makes it depend on the court's finding that letting the person go on could lead to new offences; without that finding the court may, indeed must, leave it out. Where the ban is imposed, the upper limits differ too (six months, one year). Priority: the crafts law (2021) is later than čl. 32 of the Zakon o prekršajima (63/14) and is special to craftsmen, but čl. 113 st. 2 of the Zakon o prekršajima says that it applies where other laws of the Federation are contrary to it. The rules point opposite ways. Doubts for the certify session: (1) čl. 28 st. 1 lets laws prescribe protective measures, and čl. 113 st. 2 of an earlier law may be held not to bind the later legislator, which would settle the pair for the crafts law; (2) the 2025 amendment (19/25) left čl. 32 and 113 as they were, so it should not make the Zakon o prekršajima the later act for this norm; (3) whether 'ponovljeni' needs the same offence is not defined. Text: 75/21 as published by the Tax Administration of FBiH and 63/14 with 19/25 from the Government's register; the gazette pages were not read.
+
+Rests on a human determination: 'ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti' (čl. 32 st. 3), decided by the misdemeanour court: the law leaves the forecast to the court in each case
+
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 79 st. 2 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > Za ponovljene prekršaje iz stava (1) ovog člana obrtniku, odnosno licu koje obavlja srodnu djelatnost izreći će se zaštitna mjera zabrane obavljanja obrta, odnosno srodne djelatnosti u trajanju od tri do šest mjeseci.
+- **Federation of BiH**, Zakon o prekršajima, čl. 32 st. 3 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Sud može okrivljenom fizičkom licu zabraniti vršenje poziva, djelatnosti ili dužnosti ako je počinilo prekršaj vršeći takav poziv, djelatnost ili dužnost i ako sud utvrdi da bi dopuštanje okrivljenom da i dalje vrši takav poziv, djelatnost ili dužnost moglo rezultirati počinjenjem prekršaja u budućnosti. Zabrana kažnjenoj osobi da obavlja određene poslove može se izreći u trajanju od tri mjeseca do jedne godine, računajući od pravomoćnosti rješenja.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
 ### BIH-1601 · Report on the state of space after the FBiH Spatial Plan is adopted: made after two years (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 11 st. 2) vs made after four years, "in accordance with" that same article (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5)
 
 Severity: medium · Kind: duty conflict · Scope: law vs bylaw
@@ -18479,6 +18522,23 @@ Found in MH-1069. The canton's minister of finance alone approves a payment of 4
   > Korištenje sredstava tekuće rezerve iz člana 60. ovog zakona odobrava do određenih iznosa u skladu sa zakonom o izvršavanju budžeta Vlada na prijedlog Ministarstva finansija, premijer i zamjenici premijera.
 - **Federation of BiH**, Zakon o budžetima u Federaciji Bosne i Hercegovine, čl. 66 (Službene novine Federacije BiH 102/13, 9/14 (ispravka), 13/14, 8/15, 91/15, 102/15, 104/16, 5/18, 11/19, 99/19, 25a/22, 7/25, 6/26) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/42bos.html)
   > Odredbe čl. od 46. do 65. ovog zakona shodno se primjenjuju kod izvršavanja budžeta kantona, gradova i općina i vanbudžetskih fondova.
+
+### BIH-1599 · Craftsman whose unplanned suspension of the craft lasts less than eight days cannot give the notice of resumption at least eight days before the suspension ends (FBiH Zakon o obrtu čl. 35 st. 7, fined under čl. 79 st. 1 tač. l)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+Who: a craftsman who suspends the craft for a short time without having planned it. Čl. 35 st. 1 allows a suspension 'do jedne godine', with no shortest length, and lets the craftsman report it up to seven days after it starts. St. 7 then requires written notice of resumption 'najkasnije u roku od osam dana prije isteka trajanja privremene obustave'. For every suspension shorter than eight days that day lies before the suspension began. Čl. 79 st. 1 tač. l fines late notice with 2.000 to 4.000 KM. No provision excepts short suspensions. Doubts for the certify session: (1) a craftsman who plans a short suspension can announce it and its end in advance, so the duty is impossible only for an unplanned one: the formal version must say so in the situation; (2) the duty might be read as attaching only to suspensions long enough for the time limit, or as met by one notice giving both dates, but the text says neither. Text: 75/21 as published by the Tax Administration of FBiH; the gazette page was not read.
+
+- Duty: Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 35 st. 7
+- Situation in its scope: A craftsman falls ill on Monday, suspends the craft that day for five days and notifies the authority the same day, within the seven days of čl. 35 st. 1.
+- Why it cannot be met: The notice of resumption is due at the latest eight days before the suspension ends, which is three days before it began. On the day the suspension begins, and on every later day, that time limit has passed; before the illness there was no suspension whose resumption could be notified.
+
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 35 st. 7 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > O ponovnom početku obavljanja obrta obrtnik je dužan pisanim putem obavijestiti nadležni organ najkasnije u roku od osam dana prije isteka trajanja privremene obustave obrta.
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 35 st. 1 (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > Obrtnik može privremeno obustaviti obavljanje obrta u trajanju do jedne godine o čemu pisanim putem obavještava nadležni organ najkasnije u roku od sedam dana od dana obustave.
+- **Federation of BiH**, Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine, čl. 79 st. 1 tač. l (Službene novine Federacije BiH 75/21) [source](https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf)
+  > ne obavijesti nadležni organ, u propisanom roku, o ponovnom početku obavljanja obrta ili srodne djelatnosti (član 35. stav (7)).
 
 ### BIH-1603 · Programme and plan of activities for a planning document: made by the holder of preparation before the decision to start the document is adopted (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 5), but the holder is appointed only by that decision (čl. 3)
 

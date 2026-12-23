@@ -1,0 +1,231 @@
+{
+  "act_dir": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 75/21",
+  "version": "75/21 as published (no amendment)",
+  "id": "fbih-zo-35",
+  "module": "FbihZo35",
+  "title": "FBiH Zakon o obrtu čl. 35 st. 1–3 and čl. 37 tač. g: a temporary suspension by its length and reason",
+  "situation": {
+    "name": "Suspension",
+    "doc": "A temporary suspension of a craft, by its length and the reason for it."
+  },
+  "measures": [
+    {
+      "field": "duration",
+      "name": "trajanje privremene obustave",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 35 st. 1",
+        "quote": "u trajanju do jedne godine"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "reason",
+      "kind": "enum",
+      "type": "Reason",
+      "name": "razlog obustave",
+      "evidence": {
+        "article": "čl. 35 st. 1",
+        "quote": "Obrtnik može privremeno obustaviti obavljanje obrta"
+      },
+      "values": [
+        {
+          "ctor": "other",
+          "label": "Obrtnik može privremeno obustaviti",
+          "evidence": {
+            "article": "čl. 35 st. 1",
+            "quote": "Obrtnik može privremeno obustaviti obavljanje obrta"
+          }
+        },
+        {
+          "ctor": "illness",
+          "label": "slučaju bolesti ili nastupa više sile",
+          "evidence": {
+            "article": "čl. 35 st. 2",
+            "quote": "u slučaju bolesti ili nastupa više sile"
+          }
+        },
+        {
+          "ctor": "maternity",
+          "label": "porodiljski dopust",
+          "evidence": {
+            "article": "čl. 35 st. 3",
+            "quote": "kada koristi porodiljski dopust do navršene treće godine života djeteta"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Effect",
+    "doc": "what the act attaches to the suspension",
+    "values": [
+      {
+        "ctor": "allowed",
+        "label": "može privremeno obustaviti obavljanje obrta"
+      },
+      {
+        "ctor": "ended",
+        "label": "prestanak obavljanja obrta po sili zakona"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every temporary suspension, of any length and reason",
+    "evidence": {
+      "article": "čl. 35 st. 1",
+      "quote": "Obrtnik može privremeno obustaviti obavljanje obrta"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 35 st. 1",
+      "norm": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine#cl-35-1",
+      "given": [],
+      "when": [
+        [
+          "le",
+          "duration",
+          1
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Obrtnik može privremeno obustaviti obavljanje obrta u trajanju do jedne godine"
+    },
+    {
+      "cite": "čl. 35 st. 2",
+      "norm": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine#cl-35-2",
+      "given": [
+        [
+          "reason",
+          "illness",
+          "u slučaju bolesti ili nastupa više sile"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "duration",
+          1
+        ],
+        [
+          "le",
+          "duration",
+          3
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Izuzetno, obrtnik može privremeno obustaviti obavljanje obrta u trajanju dužem od jedne godine, a najduže do tri godine u slučaju bolesti ili nastupa više sile."
+    },
+    {
+      "cite": "čl. 35 st. 3",
+      "norm": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine#cl-35-3",
+      "given": [
+        [
+          "reason",
+          "maternity",
+          "kada koristi porodiljski dopust"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "duration",
+          3
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Izuzetno, obrtnik može privremeno obustaviti obavljanje obrta u trajanju do tri godine kada koristi porodiljski dopust do navršene treće godine života djeteta."
+    },
+    {
+      "cite": "čl. 37 tač. g",
+      "norm": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine#cl-37-tg",
+      "given": [
+        [
+          "reason",
+          "other",
+          "suprotno odredbi člana 35. stav (1) ovog zakona"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "duration",
+          1
+        ]
+      ],
+      "out": "ended",
+      "evidence": "ako obrtnik suprotno odredbi člana 35. stav (1) ovog zakona obustavi obavljanje obrta u trajanju dužem od jedne godine",
+      "or": [
+        {
+          "given": [
+            [
+              "reason",
+              "illness",
+              "suprotno odredbama člana 35. stavovi (2) i (3)"
+            ]
+          ],
+          "when": [
+            [
+              "gt",
+              "duration",
+              3
+            ]
+          ],
+          "evidence": "suprotno odredbama člana 35. stavovi (2) i (3), obustavi obavljanje obrta u trajanju dužem od tri godine"
+        },
+        {
+          "given": [
+            [
+              "reason",
+              "maternity",
+              "suprotno odredbama člana 35. stavovi (2) i (3)"
+            ]
+          ],
+          "when": [
+            [
+              "gt",
+              "duration",
+              3
+            ]
+          ],
+          "evidence": "suprotno odredbama člana 35. stavovi (2) i (3), obustavi obavljanje obrta u trajanju dužem od tri godine"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Durations are whole years. Both thresholds are whole years, so a suspension of a year and a day sorts with two years ('dužem od jedne godine'), and nothing is lost between the grid's values.",
+    "'Do jedne godine' and 'do tri godine' include the full year, as čl. 37 tač. g ends the craft only beyond it ('dužem od').",
+    "Čl. 37 tač. g is read with the paragraph it cites for each length: over one year where st. 1 is the ground, over three where st. 2 or 3 is."
+  ],
+  "outside": [
+    {
+      "article": "čl. 35 st. 7",
+      "quote": "najkasnije u roku od osam dana prije isteka trajanja privremene obustave obrta",
+      "status": "unsupported",
+      "why": "a time limit counted back from the end of the suspension (a computed date): read as an impossible duty instead"
+    },
+    {
+      "article": "čl. 35 st. 1",
+      "quote": "najkasnije u roku od sedam dana od dana obustave",
+      "status": "unsupported",
+      "why": "a time limit counted from the suspension (a computed date)"
+    },
+    {
+      "article": "čl. 37 tač. l",
+      "quote": "duže od šest mjeseci ne ostvaruje prihod niti rashod od obrta",
+      "status": "unsupported",
+      "why": "another measure (months without income), for a craftsman who has not suspended the craft"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

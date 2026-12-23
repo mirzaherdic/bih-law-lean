@@ -520,6 +520,9 @@ Acts: `fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovi
   Bosansko-podrinjski čl. 128 says 'po pravilu'; Županija Posavska čl. 139 st. 2 frees 'objekte manjeg značaja i mala gradilišta' from
   some documents, to be fixed by a decree of its Ministry that is not in `corpus/`, so whether a craftsman's site still owes
   the court decision is open; the Srednjobosanski and Kanton 10 acts do not ask for the document.
+- Searched for candidates in MH-845 (`documentation/screening/mh-845.json`, with the leads dropped and why). Whose work a craftsman may use
+  depends on the occupation (čl. 7, 8, 23, 39 st. 2: 'samostalno' is set beside 'uz pomoć članova zajedničkog domaćinstva'). The Zakon o
+  prekršajima claims priority over other laws (čl. 113 st. 2) although the crafts law is later: BIH-1600.
 
 ## Zakon o državnoj službi and Zakon o namještenicima (MH-792)
 

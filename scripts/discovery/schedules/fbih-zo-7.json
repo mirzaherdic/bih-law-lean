@@ -1,0 +1,131 @@
+{
+  "act_dir": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine",
+  "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 75/21",
+  "version": "75/21 as published (no amendment)",
+  "id": "fbih-zo-7",
+  "module": "FbihZo7",
+  "title": "FBiH Zakon o obrtu čl. 7 st. 2 and čl. 23 st. 1: whose work a craftsman may use without an employment contract, by occupation",
+  "situation": {
+    "name": "CraftWork",
+    "doc": "A craftsman at work, by the occupation in which the craft is performed and whether a member of the common household is there to help."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "occupation",
+      "kind": "enum",
+      "type": "Occupation",
+      "name": "zanimanje",
+      "evidence": {
+        "article": "čl. 5 st. 1",
+        "quote": "može obavljati obrt u osnovnom, dopunskom i dodatnom zanimanju"
+      },
+      "values": [
+        {
+          "ctor": "osnovno",
+          "label": "osnovno zanimanje",
+          "evidence": {
+            "article": "čl. 7 st. 1",
+            "quote": "može obavljati obrt kao osnovno zanimanje"
+          }
+        },
+        {
+          "ctor": "dopunsko",
+          "label": "dopunsko zanimanje",
+          "evidence": {
+            "article": "čl. 7 st. 2",
+            "quote": "može obavljati obrt kao dopunsko zanimanje"
+          }
+        },
+        {
+          "ctor": "dodatno",
+          "label": "dodatno zanimanje",
+          "evidence": {
+            "article": "čl. 8",
+            "quote": "može obavljati obrt kao dodatno zanimanje"
+          }
+        }
+      ]
+    },
+    {
+      "field": "helper",
+      "kind": "bool",
+      "name": "a member of the common household (čl. 23 st. 2) helps in the craftsman's presence",
+      "evidence": {
+        "article": "čl. 23 st. 1",
+        "quote": "Članovi zajedničkog domaćinstva mogu u obavljanju obrta pomagati obrtniku"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Work",
+    "doc": "whose work the craft is performed with",
+    "values": [
+      {
+        "ctor": "own",
+        "label": "isključivo samostalnim radom"
+      },
+      {
+        "ctor": "help",
+        "label": "pomagati obrtniku bez zasnivanja radnog odnosa"
+      }
+    ]
+  },
+  "no_domain_why": "the act states no domain of cases in which the craftsman's own work or a household member's help must be answered; a craftsman without a helper asks no such question",
+  "rules": [
+    {
+      "cite": "čl. 7 st. 2",
+      "norm": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine#cl-7-2",
+      "given": [
+        [
+          "occupation",
+          "dopunsko",
+          "kao dopunsko zanimanje"
+        ]
+      ],
+      "when": [],
+      "out": "own",
+      "evidence": "može obavljati obrt kao dopunsko zanimanje, isključivo samostalnim radom i to najduže 20 sati sedmično"
+    },
+    {
+      "cite": "čl. 23 st. 1",
+      "norm": "fbih/zakon-o-obrtu-i-srodnim-djelatnostima-u-federaciji-bosne-i-hercegovine#cl-23-1",
+      "given": [
+        [
+          "helper",
+          true,
+          "Članovi zajedničkog domaćinstva"
+        ]
+      ],
+      "when": [],
+      "out": "help",
+      "evidence": "Članovi zajedničkog domaćinstva mogu u obavljanju obrta pomagati obrtniku bez zasnivanja radnog odnosa na način da rade u njegovom prisustvu."
+    }
+  ],
+  "readings": [
+    "The craftsman of čl. 7 st. 2 is in employment; the pensioner of st. 3, freed from the time limit only, is left out for both rules alike.",
+    "'Isključivo samostalnim radom' is read as the person's own work without that of others: čl. 78 st. 1 tač. a restates it as 'isključivo svojim radom', and čl. 39 st. 2 sets 'samostalno' beside 'uz pomoć članova zajedničkog domaćinstva' as two ways of working.",
+    "Čl. 23 st. 1 is a permission; the grid's fixed outcomes compare it as the conduct it allows (the household member works along). That a household member is there to help is written as a condition of st. 1. Were it left out, čl. 7 st. 2 would be the narrower rule; whether it is one in law is the doubt to write in the finding.",
+    "Čl. 8 says who runs the craft (the manager), not whose help it may use, so it gives no rule here."
+  ],
+  "outside": [
+    {
+      "article": "čl. 7 st. 2",
+      "quote": "najduže 20 sati sedmično",
+      "status": "unsupported",
+      "why": "the weekly limit stands alone; no other provision states a limit on the same measure to compare it with"
+    },
+    {
+      "article": "čl. 8",
+      "quote": "isključivo putem voditelja obrta",
+      "status": "unsupported",
+      "why": "who runs the craft, another question"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1597",
+  "status": "candidate",
+  "found_in": "MH-845",
+  "found_at": "2026-12-23",
+  "title": "Help of household members in a craft performed as a supplementary occupation: only the craftsman's own work (FBiH Zakon o obrtu čl. 7 st. 2, fined under čl. 78 st. 1 tač. a) vs members of the common household may help without employment (čl. 23 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 7 st. 2",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "može obavljati obrt kao dopunsko zanimanje, isključivo samostalnim radom i to najduže 20 sati sedmično."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 23 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "Članovi zajedničkog domaćinstva mogu u obavljanju obrta pomagati obrtniku bez zasnivanja radnog odnosa na način da rade u njegovom prisustvu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 78 st. 1 tač. a",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "ne obavlja obrt ili srodnu djelatnost kao dopunsko zanimanje isključivo svojim radom (član 7.);"
+    }
+  ],
+  "explanation": "Who: a person employed elsewhere who runs a craft as a supplementary occupation. Witness: an employed joiner works in their own workshop fifteen hours a week, and their spouse, a member of the common household, helps in their presence without an employment contract. Čl. 23 st. 1 allows this to every craftsman, whatever the occupation in which the craft is performed. Čl. 7 st. 2 lets the craft be performed as a supplementary occupation 'isključivo samostalnim radom'; čl. 78 st. 1 tač. a fines the craftsman who does not perform it 'isključivo svojim radom' (1.000 to 3.000 KM), and čl. 37 tač. a makes it a ground for ending the craft. The act itself sets own work apart from household help: home crafts are performed 'samostalno ili uz pomoć članova zajedničkog domaćinstva' (čl. 39 st. 2). Neither article names the other. Doubts for the certify session: (1) čl. 7 st. 2 may be the special rule, for one class of craftsmen, against čl. 23 st. 1 for all (lex specialis); against that, čl. 23 st. 1 is itself special as to who helps and how, so the conditions cross when the household member's presence is a condition of st. 1; (2) 'samostalnim radom' might be read as work without employees only, which household help is not. Grid search: scripts/discovery/schedules/fbih-zo-7.json. Text: 75/21 as published by the Tax Administration of FBiH; the gazette page was not read."
+}

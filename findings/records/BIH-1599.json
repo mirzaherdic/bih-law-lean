@@ -1,0 +1,45 @@
+{
+  "id": "BIH-1599",
+  "status": "candidate",
+  "found_in": "MH-845",
+  "found_at": "2026-12-23",
+  "title": "Craftsman whose unplanned suspension of the craft lasts less than eight days cannot give the notice of resumption at least eight days before the suspension ends (FBiH Zakon o obrtu čl. 35 st. 7, fined under čl. 79 st. 1 tač. l)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 35 st. 7",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "O ponovnom početku obavljanja obrta obrtnik je dužan pisanim putem obavijestiti nadležni organ najkasnije u roku od osam dana prije isteka trajanja privremene obustave obrta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 35 st. 1",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "Obrtnik može privremeno obustaviti obavljanje obrta u trajanju do jedne godine o čemu pisanim putem obavještava nadležni organ najkasnije u roku od sedam dana od dana obustave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obrtu i srodnim djelatnostima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 79 st. 1 tač. l",
+      "url": "https://www.pufbih.ba/v1/public/upload/zakoni/7f411-zakon-o-obrtu-i-srodnim-djelatnostima-u-fbih-75-21-novi.pdf",
+      "quote": "ne obavijesti nadležni organ, u propisanom roku, o ponovnom početku obavljanja obrta ili srodne djelatnosti (član 35. stav (7))."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A craftsman falls ill on Monday, suspends the craft that day for five days and notifies the authority the same day, within the seven days of čl. 35 st. 1.",
+    "why_impossible": "The notice of resumption is due at the latest eight days before the suspension ends, which is three days before it began. On the day the suspension begins, and on every later day, that time limit has passed; before the illness there was no suspension whose resumption could be notified."
+  },
+  "explanation": "Who: a craftsman who suspends the craft for a short time without having planned it. Čl. 35 st. 1 allows a suspension 'do jedne godine', with no shortest length, and lets the craftsman report it up to seven days after it starts. St. 7 then requires written notice of resumption 'najkasnije u roku od osam dana prije isteka trajanja privremene obustave'. For every suspension shorter than eight days that day lies before the suspension began. Čl. 79 st. 1 tač. l fines late notice with 2.000 to 4.000 KM. No provision excepts short suspensions. Doubts for the certify session: (1) a craftsman who plans a short suspension can announce it and its end in advance, so the duty is impossible only for an unplanned one: the formal version must say so in the situation; (2) the duty might be read as attaching only to suspensions long enough for the time limit, or as met by one notice giving both dates, but the text says neither. Text: 75/21 as published by the Tax Administration of FBiH; the gazette page was not read."
+}
