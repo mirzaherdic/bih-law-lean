@@ -1,0 +1,163 @@
+{
+ "issue": "MH-940",
+ "kind": "sweep",
+ "title": "Zapadnohercegovački kanton: find candidates in the textbook law, within the act and against the canton's school and education inspection laws, the state framework law and federal law",
+ "date": "2026-12-22",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "8148e89eba95bf6c595639a1964c2513692f7bae72494c863776867f481fb133",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o udžbenicima i drugim nastavnim sredstvima čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "findings": [
+     "BIH-1290"
+    ],
+    "note": "Read whole within the act, and against the articles of the canton's primary, secondary and education inspection laws, the state framework law on primary and secondary education, the BiH and FBiH Constitutions and the FBiH administrative procedure law that meet it. BIH-1290 is rejected, settled in Lean; every lead of MH-865 has its result in the leads file."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 27–28 against the FBiH Zakon o prekršajima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "issue": "MH-939",
+    "note": "The FBiH Zakon o prekršajima is not in the corpus. MH-939 ingests it and files the candidate search on fines."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "whole_act": true,
+    "provisions": [
+     "čl. 6, 18 st. 1 tač. c, 24 st. 2 (the triage leads), and the other lists of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Triage leads read (čl. 6, 18 st. 1 tač. c, 24 st. 2): a workbook-textbook, and contents of a decision and of the catalogue. No list maps kinds of cases to outcomes that another norm of the act maps otherwise, so no schedule was written; this is reading, not a tool search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 27 st. 1–2 against the school laws' fines"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Fine ranges with a floor, compared across acts: a schedule takes one act and bounds with a ceiling. Read by hand: BIH-1290 (semantic)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other provisions with amounts, counts, periods, shares and dates"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Triage finds four groups (čl. 6, 9, 14, 23), none eligible: each is one provision with nothing in the act to compare on its axis. The dates of čl. 9, 22, 24, 25 and the periods of čl. 16, 17 are limits of different duties or rule and exception, read by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o udžbenicima i drugim nastavnim sredstvima čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Triage gives no lead; every article read for conditions that cannot hold together. Čl. 7 st. 4 (condition of 'stavka dva') can be met by an adaptation with an author who is a citizen; čl. 27 st. 1 applies to a textbook in use without the decision of čl. 15 st. 1."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o udžbenicima i drugim nastavnim sredstvima čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Duties read with their time limits and preconditions. Čl. 29 st. 1 counts six months from 2009, but the same duty stood in 3/09 and could be met then; čl. 9 st. 6 is about textbooks approved by April; the commission of čl. 14 can be formed from teachers in schools."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o udžbenicima i drugim nastavnim sredstvima čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj"
+    ],
+    "note": "The run gives no definition, five aliases, no circle and no same-term pair. The descriptions of textbook, handbook and publisher (čl. 2, 10 st. 1) read by hand: one meaning each."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o udžbenicima i drugim nastavnim sredstvima čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Read for cases of the domain of čl. 1 left without an outcome. The price is the publisher's (čl. 22 tač. a); without a Council čl. 8 st. 7 applies; a refusal without an appeal goes to an administrative dispute (ZUP čl. 222 st. 6). Bylaws not adopted are non-implementation, not a gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "whole_act": true,
+    "provisions": [
+     "Zakon o udžbenicima i drugim nastavnim sredstvima čl. 1–33 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Čl. 29–33 and the final provisions of 11/24 (meta.json) read. The act has one set of dates; the periods of čl. 29–31 have ended. The compared acts all apply today; the dates of the school laws (2017) and of this law (2009) decide BIH-1290 as priority, not as scope."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "whole_act": true,
+    "provisions": [
+     "čl. 8 st. 3, 14 st. 2 and 5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-940-zzh-textbooks.md"
+    ],
+    "note": "Composition rules read; no Shares module was written, so the tool did not search them. The Council has five to eleven members with no shares; a commission of three (one expert, two teachers) meets čl. 14 st. 2."
+   }
+  ]
+ }
+}

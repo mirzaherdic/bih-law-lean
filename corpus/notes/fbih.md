@@ -681,7 +681,7 @@ Acts: `fbih/zakon-o-prekrsajima`
   čl. 94 and čl. 105 were upheld, čl. 105 in U-12/21), and changed čl. 18 st. 2 and čl. 97 (three years for reopening, six months before).
 - **Fines.** čl. 22 sets the limits for every regulation in the Federation, cantonal laws included (čl. 12 st. 1 and 2); čl. 113 st. 2 gives this law
   precedence. The fines the leads files left uncompared: `documentation/leads/mh-939-cantonal-fines.md`.
-- **Leads, not findings.** čl. 55 st. 1 tač. 5 and čl. 58 st. 3 cite čl. 56 st. 3 and st. 2 tač. 3, gone since 19/25 (LINT-00161, LINT-00162), so čl.
+- **Leads, not findings.** čl. 55 st. 1 tač. 5 and čl. 58 st. 3 cite čl. 56 st. 3 and st. 2 tač. 3, gone since 19/25 (LINT-00163, LINT-00164), so čl.
   58 st. 3 (notice to the owner of a vehicle) has nothing left to apply to. čl. 67 st. 1 cites čl. 55 st. 5 for the date of the hearing, which is
   st. 6 (čl. 66 cites it rightly). čl. 23 st. 2 halves a fine paid within the time limit 'određenom na osnovu člana 57', but čl. 57 sets no time limit;
   the order does (čl. 55 st. 1 tač. 12). čl. 36 fines both the punished person and the injured party. čl. 95 st. 3 'rejects' a proposal the court has
