@@ -1,0 +1,516 @@
+{
+ "issue": "MH-895",
+ "kind": "sweep",
+ "title": "Find candidates: cadastral documents demanded from the applicant in the planning and building laws of seven cantons against FBiH Zakon o upravnom postupku čl. 158 st. 4 and čl. 14 (twins of BIH-0852, BIH-0901, BIH-0932)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "a23c1330739f592f0c4a577cb09d038c7a8e3c010b80f6cf50531a3731dd619b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+   "fingerprint": "4230e204577f7c77e39d37d0de23918948fcad0e023d8014ac71b3fe38af71fb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+   "fingerprint": "18d60aad270a0f954fc8e7568d91c0be4947b74f3f1ec0b91bd29cd4749a4105",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-gradjenju",
+   "fingerprint": "03028e96ea4d089f34128ecc9b28a89ddbb0b6b618b981d338416e852fb26148",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "65e34ebd4e67667479cbee3cb56cab71422887480053a84c19d090a3d538e5cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "481904246d4cb6b167c451a4d6f65d43fe2a8519427b27f5e11254aae7751159",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+   "fingerprint": "2c0fdc4729fe82491c228df88e75fd53edfa584f79f7a237ce64f6b66cbf5456",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+   "fingerprint": "786b5f51dd7d4288a39cd6de0086cee376f713ecddcb1bdd9cbbcef4f834bad4",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-gradjenju",
+   "fingerprint": "6c6da9d2c0f30373992c53f6d397872775031cb278a803e8e0b5604b78e69492",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1625"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the removal permit (čl. 143 st. 3, 144 st. 3–4). čl. 144 st. 1 ('po službenoj dužnosti') is a doubt in the finding. Only these provisions; the rest is in mh-191.json."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "provisions": [
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1626"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the removal permit (čl. 153 st. 3, 154 st. 3–4). No clause has the service obtain the plan. Only these provisions; the rest is in mh-164.json."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1627"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju corpus/canton-srednjobosanski/zakon-o-gradjenju"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the urban planning consent (čl. 65 st. 1 tač. c, st. 3–4). The building permit takes a surveyor's base instead (Zakon o građenju čl. 35 st. 2 tač. f). Only these provisions; the rest is in mh-200.json."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1628"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932",
+     "BIH-0947"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the removal permit (čl. 141 st. 3, 142 st. 3–4). The legalisation law's twin is BIH-0947. Only these provisions; the rest is in mh-173.json."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1629"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the reconstruction permit (čl. 142 st. 2, st. 3 tač. c, 110 st. 4–5). The removal and building permit lists have no cadastral extract. Only these provisions; the rest is in mh-155.json."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "provisions": [
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1630"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the removal permit (čl. 146 st. 3 tač. a, 147 st. 3–4). The ex officio clause of čl. 75 st. 2, 118 st. 3, 134 st. 3 and 142 st. 3 is missing there. Only these provisions; the rest is in mh-182.json."
+   },
+   {
+    "state": "found",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76 against ZUP čl. 1, 2, 14, 66, 67, 158, 169"
+    ],
+    "findings": [
+     "BIH-1631"
+    ],
+    "related": [
+     "BIH-0852",
+     "BIH-0901",
+     "BIH-0932"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "command": [
+     "python3 scripts/show.py search \"katast|posjedovn|geodetsk|gruntov|zemljišnoknj\" corpus/canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju corpus/canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "note": "One shape checked: a cadastral document the applicant must supply, with a call and a dismissal without it. Clash in the location permit (čl. 51 st. 2 tač. a, 52). The weakest: čl. 54 st. 4 may make čl. 52 give way to the ZUP. Only these provisions; the rest is in mh-218.json."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "The cases (which permit, document enclosed or not) are finite, but the duties compared stand in two acts of two legal orders, which one schedule does not take. No tool searched them; compared by reading (semantic). Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "No amount or threshold decides whether the document may be required; the only figures are the days for the notice and for completing the request, and the ZUP sets no figure against them. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "Read for conditions that cannot hold together: a request can lack the document in every procedure. ZDK čl. 134 st. 3 excepts from st. 1 where the list is in st. 2, a wrong reference, not a dead rule. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "The applicant can obtain the document from the cadastral body before filing (ZUP čl. 169), and the body can call for it or obtain it; no single duty is impossible. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "No act defines the cadastral plan, its extract or copy. The runs list 'investitor' twice in one scope (BPK, ZP, USK), and for USK also 'nadzorni organ' and 'uređenje građevinskog zemljišta', and circles on 'pripremni radovi', 'građenje' and 'naseljeno mjesto'; the provisions read here do not turn on them, and they belong to the earlier records. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-srednjobosanski/zakon-o-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "Where a list names the document and the act has no rule for a request without it (location information in six cantons, for example), ZUP čl. 67 on incomplete submissions gives the outcome. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "The provisions are in the current texts of the acts and ZUP čl. 14 and čl. 158 st. 4 in the current text with 61/22, so both sides govern together. ZDK (17/23) and ŽZH (7/24) are later than 61/22; a later cantonal law does not end the federal rule. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske",
+     "canton-srednjobosanski/zakon-o-prostornom-uredjenju",
+     "canton-srednjobosanski/zakon-o-gradjenju",
+     "canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju",
+     "canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju",
+     "canton-zapadnohercegovacki/zakon-o-gradjenju"
+    ],
+    "provisions": [
+     "BPK čl. 62, 66, 67, 69, 72, 113, 115, 121, 130, 143, 144",
+     "ZP čl. 68, 69, 74, 125–127, 132, 141, 153, 154",
+     "SBK Zakon o prostornom uređenju čl. 62–70, 79, 80, 82; Zakon o građenju čl. 35, 37, 40, 51, 52, 62, 63",
+     "TK čl. 61, 65, 66, 68, 70, 113–115, 120, 129, 141, 142",
+     "USK čl. 62d, 64–66, 71–74, 109, 110, 118, 130, 134, 142–144",
+     "ZDK čl. 65, 69, 70, 72, 73, 75, 118, 120, 125, 134, 142, 146, 147",
+     "ŽZH Zakon o prostornom uređenju čl. 50–54, 56, 57; Zakon o građenju čl. 48–50, 53, 64, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-895-cadastral-documents.md"
+    ],
+    "note": "No quota, share or composition rule in these provisions. Only these provisions; the rest of each act is in the records mh-155, mh-164, mh-173, mh-182, mh-191, mh-200 and mh-218."
+   }
+  ]
+ }
+}

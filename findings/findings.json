@@ -80685,5 +80685,663 @@
     "explanation": "Found in MH-879 while reading the sanction tables of five cantonal police laws; the USK counterpart of BIH-0602 (Posavski), BIH-0686 (Tuzlanski), BIH-0811 (ŽZH) and BIH-0920 (HNK), on the same model text; the USK search (MH-153) did not record it. Read in čl. 112 of the official consolidated text 27/24: st. 3 sorts the fines (and termination) for severe breaches by points in whole-number rows; st. 6 adds a fifth of the points of the past five years, 'za svaku povredu', to the points of the breach; st. 7 gives every minor breach one point valid for two years. A total with a fraction between two rows (9,2 to 9,8; 14,2 to 14,8; 19,2 to 19,8; 24,2 to 24,8) has no row. The total is a computed value, so the grid does not take it (threshold_grid entry of the MH-879 record). Doubt: the commission may round the total to whole points, or the bylaw of čl. 105 st. 4 (not ingested) may say how; a reader may also take the rows as 'from 5 to below 10'. On the text as written, no fine range applies. Severity low: an officer with past minor points near a row boundary.",
     "found_in": "MH-879",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1625",
+    "title": "Request for a removal permit in Bosansko-podrinjski kanton Goražde without a photocopy of the up-to-date cadastral plan: the body must call on the owner to supply it and dismiss the request without it (Zakon o prostornom uređenju i građenju čl. 143 st. 3, čl. 144 st. 3–4) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "article": "čl. 144 st. 3",
+        "quote": "Kada nadležni organ utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za uklanjanje, dužan je o tome pismeno izvijestiti podnosioca zahtjeva, najkasnije u roku od 10 dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "article": "čl. 144 st. 4",
+        "quote": "Ukoliko podnosilac zahtjeva u ostavljenom roku, a najkasnije u roku od 15 dana od dana prijema pismene obavijesti, ne ispuni sve uvjete ili pismeno ne obavijesti nadležni organ o nemogućnosti ispunjavanja potrebnih uvjeta u zadatom roku, nadležni organ će zaključkom odbaciti zahtjev."
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "article": "čl. 143 st. 3",
+        "quote": "fotokopiju ažurnog katastarskog plana sa podacima o korisnicima predmetne i susjednih parcela;"
+      },
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "article": "čl. 144 st. 1",
+        "quote": "U postupku izdavanja odobrenja za uklanjanje građevine primjenjuje se Zakon o upravnom postupku, a sve faze rada obavlja službeno lice nadležnog organa po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an owner in Goražde asks for a permit to remove an old house and does not enclose the photocopy of the up-to-date cadastral plan with the data on the users of the parcel and its neighbours (čl. 143 st. (3), first indent). Under čl. 144 st. (3) the body must tell the owner in writing within 10 days and call on them to complete the request; under st. (4), if this is not done within 15 days, it dismisses the request by conclusion. The same document is listed for the location information (čl. 66 st. (3)) and the urban planning consent (čl. 72 st. (1)), where the act has no call or dismissal of its own. ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) čl. 144 st. (1) says that 'sve faze rada' are done by the official 'po službenoj dužnosti'. This is read as saying who conducts the procedure, since st. (3)–(4) of the same article still call on the owner for the prescribed documents; read as a duty to obtain them, it would remove the clash; (3) st. (1) also applies the ZUP to the procedure; it is read as applying it beside st. (3)–(4), not as making them give way; (4) a 'fotokopija' the owner makes of a plan already held is not a document obtained from the cadastre, though it must be up to date and show the users. Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju (consolidated text 7/13 with the later amending laws applied; not an official consolidated text as it stands, meta.json).",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1626",
+    "title": "Request for a removal permit in Županija Posavska without a copy of the up-to-date cadastral plan: the municipal service must call on the owner to supply it and dismiss the request without it (Zakon o prostornom uređenju i građenju čl. 153 st. 3, čl. 154 st. 3–4) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "article": "čl. 154 st. 3",
+        "quote": "Kada nadležna gradska/općinska služba utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za uklanjanje, dužan je o tome pismeno izvijestiti podnositelja zahtjeva, najkasnije u roku od 8 dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "article": "čl. 154 st. 4",
+        "quote": "Ukoliko podnositelj zahtjeva u ostavljenom roku, a najkasnije u roku od 15 dana od dana prijema pismene obavijesti ne ispuni sve uvjete ili pismeno ne obavijesti nadležnu gradsku/općinsku službu o nemogućnosti ispunjavanja potrebnih uvjeta u zadanom roku, nadležna gradska/općinska služba će zaključkom odbaciti zahtjev."
+      },
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx (2010-2019/2016/Narodne novine ŽP broj 6_.pdf; 2024/Narodne novine ŽP br. 9.pdf)",
+        "article": "čl. 153 st. 3",
+        "quote": "preslik ažurnog katastarskog plana sa podacima o korisnicima predmetne i susjednih parcela,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an owner in Orašje asks the service for a permit to remove an old house and does not enclose the copy of the up-to-date cadastral plan with the data on the users of the parcel and its neighbours (čl. 153 st. (3), first indent). Under čl. 154 st. (3) the service must tell the owner in writing within 8 days and call on them to complete the request; under st. (4), if this is not done within 15 days, it dismisses the request by conclusion. The same document is listed for the location information (čl. 68 st. (3) tač. a)) and the urban planning consent (čl. 74 tač. a)), where the act has no call or dismissal of its own. No clause has the service obtain it. ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) čl. 154 st. (1) applies the ZUP to the procedure; it is read as applying it beside st. (3)–(4), not as making them give way; (3) a 'preslik' the owner makes of a plan already held is not a document obtained from the cadastre, though it must be up to date and show the users. Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-posavski/zakon-o-prostornom-uredjenju-i-gradjenju-zupanije-posavske (6/16 with 10/19 and 9/24 applied; not an official consolidated text, meta.json).",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1627",
+    "title": "Request for an urban planning consent in Srednjobosanski kanton without an extract from the cadastral plan: the body must tell the applicant to complete the request and dismiss it after 30 days (Zakon o prostornom uređenju čl. 65 st. 1 tač. c, st. 3–4) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "article": "čl. 65 st. 3",
+        "quote": "obavezni su, u roku od 15 dana nakon prijema zahtjeva iz stava (1) ovoga člana, izvijestiti podnosioca zahtjeva o osnovanosti zahtjeva i potrebi njegove dopune."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "article": "čl. 65 st. 4",
+        "quote": "Ako podnosilac zahtjeva ne dopuni zahtjev u roku od 30 dana, rješenjem će se odbaciti zahtjev za izdavanje urbanističke saglasnosti."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "article": "čl. 65 st. 1 tač. c",
+        "quote": "izvod iz katastarskog plana, s brojevima parcele ili podacima o postojećoj građevini;"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "article": "čl. 69 st. 3",
+        "quote": "Saglasnosti i uvjete za građenje iz tačke c) stava (1) ovoga člana, na zahtjev investitora, pribavlja nadležni organ po službenoj dužnosti, u roku predviđenom za izdavanje urbanističke saglasnosti."
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/14, 1/25",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_11_2014.pdf",
+        "article": "čl. 70 st. 1",
+        "quote": "U postupku izdavanje urbanističke saglasnosti primjenjuje se Zakon o upravnom postupku ako ovim zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an investor in Travnik asks the municipal service for an urban planning consent for a house and does not enclose the extract from the cadastral plan, which the request must contain (čl. 65 st. (1) tač. c)). Under st. (3) the body must tell the applicant within 15 days that the request has to be completed; under st. (4), if it is not completed within 30 days, it is dismissed by a decision. The body obtains ex officio only the consents and conditions of čl. 69 st. (1) tač. c) (čl. 69 st. (3)), not the extract, and the act gives way to the ZUP only where it has no rule of its own (čl. 70 st. (1)). The same extract is listed for the location information (čl. 80 st. (2) tač. a)), without a call or dismissal; the Zakon o građenju lists 'izvod iz katastra – katastarska čestica' for a reconstruction (čl. 62 st. (3) tač. c), with čl. 37 st. (4)–(5)) and a copy of the plan for the use permit (čl. 51 st. (2) tač. b)); these are not recorded separately. ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) tač. c) may be read as offering 'podacima o postojećoj građevini' in place of the extract; it is read as saying what the extract shows, parcel numbers or the existing building, and for a new house there is no existing building in any case; (3) an extract from the plan may be read as a drawing rather than a certificate (against this, ZUP čl. 169 st. 3). Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-srednjobosanski/zakon-o-prostornom-uredjenju (11/14 with 1/25 applied; not an official consolidated text, meta.json) and corpus/canton-srednjobosanski/zakon-o-gradjenju.",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1628",
+    "title": "Request for a removal permit in Tuzlanski kanton without a copy of the cadastral plan: the body must call on the owner to supply it and dismiss the request without it (Zakon o prostornom uređenju i građenju čl. 141 st. 3, čl. 142 st. 3–4) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "article": "čl. 142 st. 3",
+        "quote": "Kada nadležni organ utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za uklanjanje, dužan je o tome pismeno izvijestiti podnosioca zahtjeva, najkasnije u roku od 10 dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "article": "čl. 142 st. 4",
+        "quote": "Ukoliko podnosilac zahtjeva u ostavljenom roku, a najkasnije u roku od 15 dana od dana prijema pismene obavijesti ne ispuni sve uvjete ili pismeno ne obavijesti Ministarstvo, odnosno nadležnu općinsku/gradsku službu o nemogućnosti ispunjavanja potrebnih uvjeta u zadanom roku, Ministarstvo, odnosno nadležna općinska/gradska služba će zaključkom odbaciti zahtjev."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "article": "čl. 141 st. 3",
+        "quote": "kopiju katastarskog plana sa podacima o korisnicima predmetne i susjednih parcela,"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an owner in Tuzla asks for a permit to remove an old house and does not enclose the copy of the cadastral plan with the data on the users of the parcel and its neighbours (čl. 141 st. (3), first indent). Under čl. 142 st. (3) the body must tell the owner in writing within 10 days and call on them to complete the request; under st. (4), if this is not done within 15 days, it dismisses the request by conclusion. The same document is listed for the location information (čl. 65 st. (3)) and the urban planning consent (čl. 70), where the act has no call or dismissal of its own; what the body obtains ex officio there is opinions and consents (čl. 66 st. (3), čl. 68 st. (5)). The canton's legalisation law has the same shape, recorded as BIH-0947 (another act and procedure). ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) čl. 142 st. (1) applies the ZUP to the procedure; it is read as applying it beside st. (3)–(4), not as making them give way; (3) a copy of the plan may be read as a drawing rather than a certificate (against this, ZUP čl. 169 st. 3). Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-tuzlanski/zakon-o-prostornom-uredjenju-i-gradjenju (6/11 with the later amending laws applied; not an official consolidated text, meta.json).",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1629",
+    "title": "Request for a permit to reconstruct a building in Unsko-sanski kanton without the cadastral extract (possession sheet): the body must call on the investor to supply it and refuse the request without it (Zakon o prostornom uređenju i građenju čl. 142 st. 2, st. 3 tač. c, čl. 110 st. 4–5) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 110 st. 4",
+        "quote": "Kada organ uprave nadležan za poslove građenja utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za građenje, dužan je o tome pisano obavijestiti investitora u roku od 8 dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 110 st. 5",
+        "quote": "Ukoliko investitor u ostavljenom roku, a najkasnije u roku od 15 dana od dana prijema pisane obavijesti ne otkloni nedostatke ili pisano ne obavijesti organ uprave nadležan za poslove građenja o nemogućnosti ispunjavanja potrebnih uslova u zadanom roku, nadležni organ rješenjem će odbiti zahtjev za izdavanje odobrenja za građenje."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 142 st. 3 tač. c",
+        "quote": "izvod iz katastarskog plana - posjedovni list,"
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 142 st. 2",
+        "quote": "U postupku izdavanja odobrenja za rekonstrukciju postojeće građevine primjenjuju se odredbe ovog Zakona koje regulišu postupak izdavanja odobrenja za građenje."
+      },
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "article": "čl. 110 st. 1",
+        "quote": "U postupku izdavanja odobrenja za građenje primjenjuju se odredbe Zakona o upravnom postupku, ako ovim Zakonom nije drugačije utvrđeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an owner in Bihać asks for a permit to reconstruct a house and does not enclose the 'izvod iz katastarskog plana - posjedovni list' (čl. 142 st. (3) tač. c)). The rules on the building permit procedure apply (čl. 142 st. (2)): the body must tell the investor in writing within 8 days that prescribed documents are missing and call on them to complete the request (čl. 110 st. (4)); if this is not done within 15 days, it refuses the request (st. (5)). The act gives way to the ZUP only where it has no rule of its own (čl. 110 st. (1)). A cadastral extract is also listed for the location information (čl. 64 st. (2) tač. a)) and the urban planning consent (čl. 71 st. (2) tač. a)), without a call or refusal. The building permit list (čl. 109 st. (2)) and the removal permit list (čl. 144 st. (3)) have no cadastral extract, so the shape of BIH-0852 itself does not occur here. ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) čl. 62d st. (2) says a regulation on the electronic procedure will settle how data are obtained ex officio; it refers to a federal regulation not in corpus/ and does not itself oblige the body to obtain the extract. The possession sheet is a certificate of recorded facts, so the doubt of the other twins, that a copy of the plan is only a drawing, is weaker here. Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-unsko-sanski/zakon-o-prostornom-uredjenju-i-gradjenju (official consolidated text 8/25 with 8/26 applied, meta.json).",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1630",
+    "title": "Request for a removal permit in Zeničko-dobojski kanton without a copy of the cadastral plan: the body must call on the owner to supply it and dismiss the request without it (Zakon o prostornom uređenju i građenju čl. 146 st. 3 tač. a, čl. 147 st. 3–4) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 147 st. 3",
+        "quote": "Kada nadležni organ utvrdi da nisu dostavljeni propisani dokumenti uz zahtjev za izdavanje odobrenja za uklanjanje, dužan je o tome pismeno obavijestiti podnosioca zahtjeva, najkasnije u roku od deset dana od dana podnošenja zahtjeva, te ga pozvati da zahtjev dopuni."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 147 st. 4",
+        "quote": "Ukoliko podnosilac zahtjeva u ostavljenom roku ne postupi po zahtjevu iz stava (3) ovog člana ili ne obavijesti Ministarstvo, odnosno nadležnu gradsku/općinsku službu o nemogućnosti ispunjavanja potrebnih uslova u ostavljenom roku, Ministarstvo, odnosno nadležna gradska/općinska služba će zaključkom odbaciti zahtjev."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 146 st. 3 tač. a",
+        "quote": "kopiju katastarskog plana sa podacima o korisnicima predmetne i susjednih parcela,"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "article": "čl. 75 st. 2",
+        "quote": "Izuzetno od stava (1) ovog člana, umjesto dokumentacije koju izdaje ili o kojoj evidenciju vodi nadležan organ za vođenje postupka, zahtjev treba sadržavati dovoljno podataka na osnovu kojih je moguće potrebnu dokumentaciju pribaviti po službenoj dužnosti u papirnoj i/ili elektronskoj formi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an owner in Zenica asks for a permit to remove an old house and does not enclose the copy of the cadastral plan with the data on the users of the parcel and its neighbours (čl. 146 st. (3) tač. a)). Under čl. 147 st. (3) the body must tell the owner in writing within ten days and call on them to complete the request; under st. (4), if this is not done in the time set, it dismisses the request by conclusion. For the urban planning consent (čl. 75 st. (2)), the building permit (čl. 118 st. (3)), the use permit (čl. 134 st. (3)) and the use permit on a change of use (čl. 142 st. (3)) the act lets the request give data from which the body obtains ex officio the documents it issues or keeps records of; čl. 146–147 have no such clause, nor has the location information (čl. 70 st. (3) tač. a)), which has no call or dismissal. So the clash is recorded for the removal permit only. ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) čl. 147 st. (1) applies the procedural law; it is read as applying it beside st. (3)–(4), not as making them give way; (3) the exception of čl. 75 st. (2) might be applied by analogy to the removal permit, but the act repeats it procedure by procedure and leaves it out here; (4) a copy of the plan may be read as a drawing rather than a certificate (against this, ZUP čl. 169 st. 3). The act (17/23) is later than the ZUP amendment 61/22; a later cantonal law does not displace the federal one. Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-zenicko-dobojski/zakon-o-prostornom-uredjenju-i-gradjenju (17/23 with 12/26 applied; not an official consolidated text, meta.json).",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1631",
+    "title": "Request for a location permit in Zapadnohercegovački kanton without a copy of the cadastral plan or another official act with the parcel data: the body must tell the applicant to complete the request, which otherwise counts as withdrawn (Zakon o prostornom uređenju čl. 51 st. 2 tač. a, čl. 52) vs a party may not be required to obtain public documents on facts of which administrative bodies keep official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "article": "čl. 52 st. 1",
+        "quote": "Nadležno tijelo uprave iz članka 50. ovog Zakona dužno je u roku od 15 dana od dana podnošenja zahtjeva obavijestiti podnositelja zahtjeva o potrebi dopune zahtjeva, odnosno pribavljanju drugih priloga i akata, kada je to potrebno za provođenje postupka izdavanja lokacijske dozvole."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 158 st. 4",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "article": "čl. 52 st. 2",
+        "quote": "Ukoliko podnositelj zahtjeva ne upotpuni zahtjev u ostavljenom roku a najkasnije u roku 30 dana, smatrat će se da je odustao od zahtjeva."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "article": "čl. 51 st. 2 tač. a",
+        "quote": "kopija katastarskog plana, ili drugi akt nadležnog tijela koji sadrži podatke o predmetnoj parceli ili obuhvatu zahvata u prostoru, kao i podatke o susjednim parcelama, izuzev za građevine prometa"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24a.pdf",
+        "article": "čl. 54 st. 4",
+        "quote": "Tijela uprave koja vode postupak izdavanja lokacijske dozvole dužna su u tijeku postupka izdavanja iste postupati u skladu sa odredbama Zakona o upravnom postupku."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 14",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 169 st. 3",
+        "quote": "Uvjerenja i druge isprave o činjenicama o kojima se vodi službena evidencija moraju se izdavati sukladno podacima službene evidencije. Takva uvjerenja, odnosno druge isprave imaju značaj javne isprave."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 1 st. 2",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "article": "čl. 2",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom, ako je to nužno za drugačije postupanje u tim pitanjima, s tim da ne mogu biti suprotna načelima ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and BIH-0932 (Hercegovačko-neretvanski kanton). Situation: an investor in Široki Brijeg asks the service for a location permit for a house (not a transport structure, which tač. a) excepts) and encloses neither the copy of the cadastral plan nor another act of a competent body with the data on the parcel and its neighbours (čl. 51 st. (2) tač. a)). Under čl. 52 st. (1) the body must tell the applicant within 15 days that the request has to be completed; under st. (2), if it is not completed within 30 days at the latest, the applicant is taken to have withdrawn it. The alternative in tač. a) is itself an act of a competent body, not a surveyor's base, so it does not remove the clash. The Zakon o građenju lists the same documents for the building permit (čl. 48 st. (2) tač. b), with čl. 50 st. (4)–(5): refusal) and an extract with the situation drawn on it for the principled permit (čl. 53 st. (3) tač. c)); these are not recorded separately. ZUP side: a party may not be required to obtain certificates and other public documents on facts of which administrative bodies keep official records; such data are obtained ex officio (čl. 158 st. 4, also čl. 14), and documents issued from an official record have the force of public documents whatever their name (čl. 169 st. 1, 3). The body cannot both call for the document and refrain from requiring it. Priority: ZUP binds cantonal bodies and municipal services (čl. 1 st. 1); cantonal rules of procedure must be 'sukladna ovom zakonu' (čl. 1 st. 2) and only a special federal law may depart (čl. 2). The FBiH Zakon o prostornom planiranju čl. 55 tač. 2 also lists a cadastral extract, but for building permits of the federal Ministry (čl. 40, 54), so it is no such law here. The higher norm names the norm to apply without settling the collision (unsettled_of_order_ne, as in BihLaw.Findings.Bih0852). Doubts: (1) the cadastre law, which says which body keeps the cadastral plan and what it records, is not in corpus/; that the cadastre is an official record rests on its nature; (2) čl. 54 st. (4) has the bodies act 'u skladu sa odredbama Zakona o upravnom postupku'. If this makes čl. 52 give way, the pair is settled for the ZUP and the finding falls; here it is read as applying the ZUP beside the act's own rules, as Kanton 10 čl. 69 st. 1 is in BIH-0901, but the wording is stronger; (3) čl. 52 st. (1) asks for completion 'kada je to potrebno za provođenje postupka'; a body could say the copy is not needed because it obtains the data itself, though tač. a) prescribes it. Both doubts are weightier than in the other twins. The act (7/24) is later than the ZUP amendment 61/22; a later cantonal law does not displace the federal one. Severity low: an applicant can usually obtain the document. ZUP text: corpus/fbih/zakon-o-upravnom-postupku. Canton's text: corpus/canton-zapadnohercegovacki/zakon-o-prostornom-uredjenju and zakon-o-gradjenju (both 7/24 with 23/25 applied; not official consolidated texts, meta.json).",
+    "found_in": "MH-895",
+    "found_at": "2026-12-23"
   }
 ]

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-895 · Cadastral extract or plan copy demanded from the applicant in the planning and building laws of seven cantons (BPK, ZP, SBK, TK, USK, ZDK, ŽZH) against FBiH ZUP čl. 158 st. 4: the clash is in all seven, one candidate each (BIH-1625 to 1631); screening record mh-895, certify batch filed
 - 2026-12-23 · MH-1177 · Annexes of the FBiH rulebook on specialisations (75/20 with 53/26, 84/26): 142 branches with their duration as Prilog 1 to 3, 144 norms; teaching programmes left out
 - 2026-12-23 · MH-1185 · Ingested the RBiH decree on institutions, cited as the Zakon o ustanovama (Službeni list RBiH 6/92, 8/93; 13/94 not found): 66 articles, 186 norms, full coverage. Posavina and ŽZH have a law of their own of that name; leads sorted in documentation/leads/mh-1185-institutions.md, follow-ups filed.
 - 2026-12-23 · MH-901 · Kanton 10 internal affairs, part 2: proved BIH-0961 (special police supplement: fixed 30 % vs set by the minister by the post's criteria, an effect of 1/24) and BIH-0964 (end of employment at 65 on the 'pravomoćno' decision vs without waiting for the appeal); rejected BIH-0960 (basic salary by rank and seniority increase are compatible); BIH-0963 stays a candidate with the group of BIH-0381
