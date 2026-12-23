@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-23 · MH-974 · Ingested and extracted the Kanton 10 decree on admission to public-sector employment (4/23 as published, no amending act to 10/25; 22 articles, 95 norms, coverage complete, no lint errors); its form was printed in 5/23; candidate search filed (MH-1004)
+- 2026-12-22 · MH-899 · Ingested the state Zakon o zaštiti tajnih podataka (54/05, 12/09; the Assembly's unofficial consolidation, compared with both acts) and extracted its norms: 102 articles, 460 norms, every paragraph and item read; no lint entry; candidate search filed
 - 2026-12-23 · MH-973 · Search the Kanton 10 labour law (10/22) within itself and against the FBiH Zakon o radu: 10 candidates (BIH-1320–1329), čl. 122–136 and 150–156 deferred to MH-1003 after the ingest MH-1000; certify batches MH-1001, MH-1002
 - 2026-12-23 · MH-909 · Compared the Zeničko-dobojski kanton police pay law with the two FBiH pay laws of 45/10: the police pay law binds the canton through čl. 31–35, the law for the authorities does not name police officers in its scope; 2 candidates (BIH-1310 seniority 0,6% vs 0,5%; BIH-1311 floor vs 90% cap), BIH-1011 updated and still a candidate. Filed MH-991 (certify)
 - 2026-12-23 · MH-966 · Norms of the state Zakon o strancima (88/15, 34/21, 63/23) extracted: 1100 norms on all 148 articles, no unread or ambiguous unit; conventions for the aliens law, leads for MH-967
