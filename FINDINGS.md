@@ -19103,7 +19103,7 @@ Found in MH-895; a twin of BIH-0852 (Kanton Sarajevo), BIH-0901 (Kanton 10) and 
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **1** · broken internal reference: **118** · reference to a deleted provision: **24** · repeated word: **40**
+Total: broken reference to another act: **1** · broken internal reference: **119** · reference to a deleted provision: **25** · repeated word: **40**
 
 ### corpus/brcko/zakon-o-obrazovanju-odraslih-u-brcko-distriktu-bosne-i-hercegovine
 
@@ -19569,6 +19569,13 @@ broken internal reference: 2 · reference to a deleted provision: 2 · repeated 
 - LINT-00147 (probable, broken internal reference) čl. 52: “st. 1., 2., i 3. ovog člana” → čl. 52 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 52 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00147`
 - LINT-00148 (probable, broken internal reference) čl. 65: “članu 23. stav 3. i članu 25. ovog zakona” → čl. 23 st. 3. fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine čl. 23 has 2 paragraph(s) (numbered 1 to 2). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00148`
 - LINT-00149 (probable, repeated word) čl. 74: “sankcija sankcija”. 'sankcija sankcija' in čl. 74, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine.lint_00149`
+
+### corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine
+
+broken internal reference: 1 · reference to a deleted provision: 1
+
+- LINT-00184 (probable, broken internal reference) čl. 76: “član 3. tačka 2. ovog zakona” → čl. 3 st. 1 tač. 2. fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine čl. 3 st. 1 (čl. 3 has a single paragraph) prints no numbered points at any level, as lines or in its text, so it has no point 2. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine.lint_00184`
+- LINT-00185 (probable, reference to a deleted provision) čl. 83: “člana 73. stav 4. ovog zakona” → čl. 73. fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine čl. 73 is printed with its heading and no text; the source's footnote on it reads 'Utvrđuje se da odredbe člana 63. stav 1. u dijelu koji glasi: "i naknada za korištenje gradskog građevinskog zemljišta", člana 63. stav 2. u dijelu koji glasi: "i naknade za korištenje gradskog građevinskog zemljišta", člana 63. stav 3. u dijelu koji glasi: "i naknade za korištenje gradskog građevinskog zemljišta (rente)", čl. 73., 74. i 75. Zakona o građevinskom zemljištu Federacije Bosne i Hercegovine ("Službene novine Federacije BiH", broj 67/05) nisu u skladu sa Ustavom Federacije Bosne i Hercegovine.' (repealed by 94/18 (Ustavni sud FBiH U-64/17); meta.json 'repealed', read in https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine.lint_00185`
 
 ### corpus/fbih/zakon-o-policijskim-sluzbenicima-federacije-bosne-i-hercegovine
 

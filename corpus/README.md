@@ -331,6 +331,7 @@ file is in exactly one place.
 | Education bylaws (MH-145: the thirteen RS bylaws under the Zakon o sre… | `conventions/education.md` |
 | Property and inheritance laws (MH-137) use these addressees where they… | `conventions/property.md` |
 | Property and inheritance bylaws (MH-138: the 16 bylaws in `corpus/`, B… | `conventions/property.md` |
+| Building land law (MH-1195) | `conventions/property.md` |
 | Asylum law (MH-415, state Zakon o azilu) uses these addressees: `Minis… | `conventions/asylum.md` |
 | Cantonal internal affairs laws (MH-152, the USK Zakon o unutrašnjim po… | `conventions/internal-affairs.md` |
 | Županija Posavska internal affairs laws (MH-161, the Zakon o unutarnji… | `conventions/internal-affairs.md` |
@@ -397,6 +398,7 @@ file is in exactly one place.
 | The FBiH Zakon o plaćama i naknadama policijskih službenika (MH-896)… | `notes/fbih.md` |
 | FBiH budget law (MH-1068) | `notes/fbih.md` |
 | FBiH debt law (MH-1081) | `notes/fbih.md` |
+| FBiH building land law (MH-1195) | `notes/fbih.md` |
 | FBiH Zakon o policijskim službenicima (MH-977) | `notes/fbih.md` |
 | The FBiH Zakon o porezu na dohodak čl. 27 st. 7 cites st. (5) as 7/13… | `notes/fbih.md` |
 | The replaced decisions named in the final articles (e.g. FBiH 44/19, 3… | `notes/fbih.md` |

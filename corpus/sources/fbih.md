@@ -1198,3 +1198,25 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
 
 The older rows of these four laws, above, list the gazette numbers before the judgment. The act lists print a judgment of
 this court as 'PRESUDU' without the law's name; the judgments not matched yet: MH-1152.
+
+## FBiH building land law (MH-1195)
+
+`corpus/fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`, built by `scripts/corpus/fbih_building_land.py`. Probed on 2026-12-23.
+
+| Text | Where | Use |
+|---|---|---|
+| 67/05 (30. 11. 2005), the Parliament's law, 97 articles | the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm` (Croatian `34hrv.htm`, not compared) | **the text** |
+| 67/05, a copy headed 'Službene novine Federacije BiH, broj 67/05' | Kanton Sarajevo, `https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf` | compared (`--compare`): only 'daljem'/'daljnjem' differs, 6 places |
+| Consolidated text '25/2003, 16/2004 - ispravka, 67/2005 i 94/2018 - odluka Ustavnog Suda' | Općina Centar Sarajevo, `https://centar.ba/upload/modules/documents/2024/8916f360fea85d52a3bfdb66fbd76b61.pdf` | compared with the text after the judgment: the same provisions removed, the same words |
+| Judgment U-64/17 of 23. 10. 2018, 94/18 (23. 11. 2018) | a legal forum's full copy, `https://www.bih-pravo.org/presuda-ustavnog-suda-fbih-broj-u-64-17-od-23-10-2018-t2394.html` | **applied**; not an official page; operative part in `amending_acts.jsonl` |
+| 25/03 (12. 6. 2003), the High Representative's Decision 147/03 | `https://www.ohr.int/decisions/plipdec/doc/fed-construction-land-law-15-may-03-bos.doc` | compared, not ingested: 67/05 replaces it whole and changes words ('regulacioni plan' to 'prostorni plan', čl. 96 st. 1) |
+
+- **Not read**: the judgment on an official page (ustavnisudfbih.ba does not answer; the Internet Archive has many of the Court's pages,
+  `bs/open_page_nw.php?l=bs&pid=N`, U-48/17 is pid 545, but refused further requests, 429; MH-1152 looks for the Court's judgments); the gazette pages of 67/05 and 94/18; the correction 16/04
+  (27. 3. 2004, of the translation of Decision 147/03; its text is not on ohr.int's search, and 67/05 came after it).
+- **Amendment check**: act lists of Službene novine FBiH 2003–2026 (`gazette_toc.py --gazette fbih`, matches GRAĐEVINSK… ZEMLJ, ZEMLJIŠT, PRESUD): 25/03, 16/04 and 67/05
+  only, no amending law and no new law. Judgments are listed without the law's name. Issues
+  2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 were not conclusive (no act listed).
+- **Bills, not adopted**: a draft of 2019 (`https://parlamentfbih.gov.ba/v2/userfiles/file/Materijali%20u%20proceduri_2019/zakon%20o%20gradjevinskom%20zemljistu%20-%20nacrt%20-%20bos.pdf`; its
+  explanation says U-64/17 found the fee for use, the 'trajna renta', contrary to the Constitution) and a proposal of 2021
+  (`…/Materijali%20u%20proceduri_2021/Prijedlog-zakona-grad-zemljiste-Federacije-BiH-bos.pdf`).

@@ -1031,3 +1031,16 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
 - **Leads, not findings.** Čl. 25 st. 2 lets the minister approve a part of the training abroad, while st. 1 and 3 a) and čl. 32 st. 2 d) speak of the whole.
   Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
   Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).
+
+## Zakon o građevinskom zemljištu FBiH (MH-1195)
+
+Acts: `fbih/zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine`
+
+- **Text.** 67/05 is the Parliament's law, the whole text again after the High Representative's 25/03; its čl. 97 keeps the old day of entry into force, 16. 5. 2003.
+  Paragraphs are unnumbered (`st. P` by position, `paragraphs_by_position`). Items '1.', 'i.)' and dashes have no `tač.` form: one norm per item on the
+  paragraph (`.2`, `.3`, …), the item named in `action`.
+- **Judgment U-64/17 (94/18).** Čl. 73, 74 and 75 have no text and no norm; the words on the fee for use are taken out of čl. 63 st. 1–3, and the
+  norms say so in a condition. What the judgment did not name stands: čl. 1, čl. 83 and čl. 92 still speak of a fee for use. The rent of čl. 64–68 is
+  another thing: part of the fee for allotted land, not challenged. A finding on facts before the judgment needs the wording of 67/05 (the
+  Government's register, `corpus/sources/fbih.md`).
+- **The Law has no rule on whose revenue the fees are**: čl. 63 st. 3 fixes their use only. Leads: `documentation/leads/mh-1195-building-land.md`.

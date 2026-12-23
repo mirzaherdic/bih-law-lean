@@ -66,6 +66,7 @@ import BihLaw.Lint.Generated.FbihUstavFederacijeBosneIHercegovine
 import BihLaw.Lint.Generated.FbihZakonOBankama
 import BihLaw.Lint.Generated.FbihZakonODoprinosima
 import BihLaw.Lint.Generated.FbihZakonODrzavnojSluzbiUFederacijiBosneIHercegovine
+import BihLaw.Lint.Generated.FbihZakonOGradjevinskomZemljistuFederacijeBosneIHercegovine
 import BihLaw.Lint.Generated.FbihZakonOPolicijskimSluzbenicimaFederacijeBosneIHercegovine
 import BihLaw.Lint.Generated.FbihZakonOPrekrsajima
 import BihLaw.Lint.Generated.FbihZakonOSumama

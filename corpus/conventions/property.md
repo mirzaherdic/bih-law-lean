@@ -92,3 +92,12 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   into force where it was reckoned). Entry into force has `applies_from` reckoned from the `published` day in `meta.json`
   (+ 8 days for 'осмог дана од дана објављивања'); the three Brčko acts, whose gazette day is not known, have none. Leads
   noticed while reading: `documentation/leads/mh-138-property-bylaws.md`.
+
+- Building land law (MH-1195, the FBiH Zakon o građevinskom zemljištu 67/05, 94/18; Bosnian) uses `municipal council (općinsko vijeće)`, `municipality (općina)`,
+  `municipal property-law authority (općinski organ uprave nadležan za imovinsko-pravne poslove)`, `former owner (raniji vlasnik)`, `former co-owner (raniji
+  suvlasnik)`, `holder of the temporary right of use (nosilac privremenog prava korištenja zemljišta)`, `holder of the right of use for building (nosilac prava
+  korištenja zemljišta radi građenja)`, `companies and other legal persons (…)`, `natural or legal person allotted the land (…)`, `user of the allotted land (…)`,
+  `applicant for revision (…)`, `public attorney (javni pravobranilac)`, `tender body (…)`, `authority issuing the urban planning consent`, `authority issuing the
+  building permit`. The three fees are kept apart: `fee for the allotted land` (naknada za dodijeljeno zemljište, with the `rent`, renta), `fee for the
+  development` (naknada za uređenje), `fee for the use` (naknada za korištenje). 'Samo na …', 'samo pod uslovima …' is a `prohibition` of the rest. Value keys
+  besides those above: `reference_date` (an ISO date a right or state is measured on), `zone`, `interval_months`, `period_days_min`.

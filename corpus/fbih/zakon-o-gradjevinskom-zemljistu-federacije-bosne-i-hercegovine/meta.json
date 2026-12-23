@@ -1,0 +1,46 @@
+{
+  "title": "Zakon o građevinskom zemljištu Federacije Bosne i Hercegovine",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 67/05, 94/18 (presuda Ustavnog suda FBiH)",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/34hrv.htm",
+    "https://pb.ks.gov.ba/sites/pb.ks.gov.ba/files/2025-03/zakon-o-gradevinskom-zemljistu-fbih-67-05.pdf",
+    "https://centar.ba/upload/modules/documents/2024/8916f360fea85d52a3bfdb66fbd76b61.pdf"
+  ],
+  "fetched_at": "2026-12-23T20:04:27Z",
+  "consolidated": false,
+  "articles": 97,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 67/05 (30. 11. 2005). It is the whole law again, first imposed by the High Representative's Decision 147/03 of 16. 5. 2003 (25/03, 12. 6. 2003; correction of the translation 16/04, 27. 3. 2004), and keeps that text's day of entry into force: čl. 97 says 16. 5. 2003. The Decision's text on ohr.int differs from 67/05 in words (regulacioni plan for prostorni plan throughout; čl. 96 st. 1); 67/05 is the text here.",
+    "Judgment of the Constitutional Court of FBiH U-64/17 of 23. 10. 2018 (94/18) applied: the fee for the use of town building land (naknada za korištenje gradskog građevinskog zemljišta, renta) is taken out of čl. 63 st. 1, 2 and 3, and čl. 73, 74 and 75 are emptied (meta.json 'repealed'). The judgment's gazette page and the Court's own site (ustavnisudfbih.ba, connection timeout) were not read: its operative part was read in a full copy on a legal forum (bih-pravo.org), and the result agrees word for word with the consolidated text of the Municipality of Centar Sarajevo, which prints čl. 73-75 as '(prestalo da važi)'. The act list of 94/18 (23. 11. 2018) on sluzbenilist.ba names one judgment of that court, as 'PRESUDU' without the law's name.",
+    "Left by the judgment, kept as they stand: čl. 1 (naknade za korištenje ovog zemljišta), čl. 83 (the council may introduce the fees of čl. 63 for the use of other building land, by a ruling under čl. 73 st. 4, now without text) and čl. 92. The rent (renta) of čl. 64 st. 1 item 2 and čl. 65-68 is part of the fee for allotted land and was not challenged.",
+    "Text: the Bosnian page of the Government of FBiH's old register of laws. Compared (--compare, MH-1195) word by word with the copy of 67/05 the Kanton Sarajevo attorney's office posts (pb.ks.gov.ba): the only different word is 'daljem'/'daljnjem' (6 places). Two typing slips of the register's page are corrected after that copy: a stray mark before the second item of čl. 20 st. 2 and '7. 500,00 KM' (čl. 85).",
+    "Kept as published: 'grđevinskih' (čl. 34), 'gređevinskom' (čl. 96), 'ekproprijaciji' (čl. 64), 'privremenenu' (čl. 85), the mixed 'korišćenje'/'korištenje'; čl. 12 calls its numbered items 'alineja'; čl. 76 st. 1 cites 'član 3. tačka 2.' for other building land, which čl. 2 st. 2 defines; čl. 59 cites čl. 48 for joint-building contracts, which čl. 47 governs; čl. 68 st. 1 cites 'stava 1. prethodnog člana' for the price that čl. 66 fixes.",
+    "The act lists of Službene novine FBiH 2003-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-23, MH-1195) list no amending law and no new law on building land; issues 2012/072, 2018/090, 2019/059, 2019/061, 2022/004 and 2022/005 were not conclusive. Bills of 2019 and 2021 were not adopted (corpus/sources/fbih.md).",
+    "The act numbers no paragraph and cites them by position ('stav 2. ovog člana'): each entry of 'paragraphs' is one paragraph.",
+    "Lines the register's page breaks inside a sentence joined (3×): 'ispod objekta i zemljište' / 'koje služi za redovnu upo'; 'jište na kojem je do sada' / 'postojalo trajno pravo ko'; 'te zemljište iz člana 96.' / 'ovoga zakona.'.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-gradjevinskom-zemljistu-federacije-bosne-i-hercegovine.json; every inserted text was found in the amending act's page): 94/18 (Ustavni sud FBiH U-64/17): replace čl. 63; 94/18 (Ustavni sud FBiH U-64/17): replace čl. 63; 94/18 (Ustavni sud FBiH U-64/17): replace čl. 63; 94/18 (Ustavni sud FBiH U-64/17): repeal čl. 73."
+  ],
+  "published": {
+    "issue": "67/05",
+    "date": "2005-11-30",
+    "source": "act list of Službene novine FBiH 67/05 on sluzbenilist.ba (gazette_toc.py, MH-1195)"
+  },
+  "repealed": {
+    "čl. 73": {
+      "by": "94/18 (Ustavni sud FBiH U-64/17)",
+      "footnote": "Utvrđuje se da odredbe člana 63. stav 1. u dijelu koji glasi: \"i naknada za korištenje gradskog građevinskog zemljišta\", člana 63. stav 2. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta\", člana 63. stav 3. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta (rente)\", čl. 73., 74. i 75. Zakona o građevinskom zemljištu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 67/05) nisu u skladu sa Ustavom Federacije Bosne i Hercegovine."
+    },
+    "čl. 74": {
+      "by": "94/18 (Ustavni sud FBiH U-64/17)",
+      "footnote": "Utvrđuje se da odredbe člana 63. stav 1. u dijelu koji glasi: \"i naknada za korištenje gradskog građevinskog zemljišta\", člana 63. stav 2. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta\", člana 63. stav 3. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta (rente)\", čl. 73., 74. i 75. Zakona o građevinskom zemljištu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 67/05) nisu u skladu sa Ustavom Federacije Bosne i Hercegovine."
+    },
+    "čl. 75": {
+      "by": "94/18 (Ustavni sud FBiH U-64/17)",
+      "footnote": "Utvrđuje se da odredbe člana 63. stav 1. u dijelu koji glasi: \"i naknada za korištenje gradskog građevinskog zemljišta\", člana 63. stav 2. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta\", člana 63. stav 3. u dijelu koji glasi: \"i naknade za korištenje gradskog građevinskog zemljišta (rente)\", čl. 73., 74. i 75. Zakona o građevinskom zemljištu Federacije Bosne i Hercegovine (\"Službene novine Federacije BiH\", broj 67/05) nisu u skladu sa Ustavom Federacije Bosne i Hercegovine."
+    }
+  },
+  "paragraphs_by_position": true
+}
