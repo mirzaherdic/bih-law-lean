@@ -960,6 +960,11 @@ def main() -> int:
                          "resolved by an anchor rule (rules), subsection-qualified ids (sections) or "
                          "every checked point/indent reference")
     args = ap.parse_args()
+    if args.issue and args.acts:   # an ingest or a change of these acts: each has its legal domains (MH-955)
+        sys.path.insert(0, str(ROOT / "scripts" / "corpus"))
+        import legal_domains
+        if legal_domains.main(["check", *args.acts]):
+            return 1
     acts = load_acts()
     linter = Linter(acts)
     chosen = [a for a in acts if not args.acts or a.rel in [x.strip("/").removeprefix("corpus/") for x in args.acts]]

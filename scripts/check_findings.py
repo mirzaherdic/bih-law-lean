@@ -270,10 +270,16 @@ class Corpus:
             data = json.loads(meta.read_text(encoding="utf8"))
             self.acts.setdefault((meta.parent.parent.name, data.get("title", "")), []).append((meta.parent, data))
 
+    @staticmethod
+    def folder(jurisdiction: str) -> str:
+        """The folder of corpus/ a norm's jurisdiction names (MH-176: Zeničko → zenicko)."""
+        name = re.sub(r"\s+", "-", str(jurisdiction).replace(":", "-").strip()).lower()
+        return name.translate(str.maketrans("čćšžđ", "ccszd"))
+
     def act(self, norm: dict) -> tuple[Path | None, str | None]:
         """The act a norm cites: same jurisdiction ("canton:Sarajevo" is corpus/canton-sarajevo) and title; where
         two share both, also the same gazette. Else None and why."""
-        where = re.sub(r"\s+", "-", str(norm.get("jurisdiction", "")).replace(":", "-").strip()).lower().translate(str.maketrans("čćšžđ", "ccszd"))  # MH-176: Zeničko → zenicko
+        where = self.folder(norm.get("jurisdiction", ""))
         found = self.acts.get((where, norm.get("act", "")), [])
         if len(found) > 1:
             found = [a for a in found if a[1].get("gazette") == norm.get("gazette")]

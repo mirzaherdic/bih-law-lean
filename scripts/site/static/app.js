@@ -14,7 +14,7 @@
   var total = cards.length;
   var statusRank = { certified: 0, candidate: 1, rejected: 2 };
 
-  // Serbian Cyrillic to Bosnian Latin, diacritics dropped, lower case (as scripts/site/domains.py fold)
+  // Serbian Cyrillic to Bosnian Latin, diacritics dropped, lower case (as scripts/corpus/legal_domains.py fold)
   var CYR = "абвгдђежзијклљмнњопрстћуфхцчџш";
   var LAT = ["a", "b", "v", "g", "d", "dj", "e", "z", "z", "i", "j", "k", "l", "lj", "m", "n", "nj", "o", "p",
              "r", "s", "t", "c", "u", "f", "h", "c", "c", "dz", "s"];
