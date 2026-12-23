@@ -125,7 +125,7 @@ The issues are read from the Government's Proton Drive share with `scripts/corpu
 | Zakon o izmjenama i dopunama (Broj 01-02-26/14) | 2/14 (15. 4. 2014) | '2010-2019/2014/Narodne Novine NN Broj 2-14.pdf' | **Applied** (čl. 25a, 26, 27) |
 | Zakon o izmjenama i dopunama (Broj 01-02-64/17) | 6/17 (18. 7. 2017) | '2010-2019/2017/Narodne novine ŽP broj 6_.pdf' | **Applied** (čl. 21, 31, 45, 50, 53, 56, 74, 80a) |
 | Zakon o državnim službenicima and Zakon o namještenicima (both 7/10, 5/11) | 7/10, 5/11 | the share | Not ingested: repealed by čl. 85, except their pay provisions, which 9/23 čl. 49 ended |
-| Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske | 9/23 (14. 7. 2023; applied from 1. 8. 2023), 2/25 | '2023/Narodne novine ŽP br. 9_.pdf' (text layer; fonts draw č, ž, đ wrong) | Not ingested: follow-up filed |
+| Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske | 9/23 (14. 7. 2023; applied from 1. 8. 2023), 2/25 | '2023/Narodne novine ŽP br. 9_.pdf' (text layer; fonts draw č, ž, đ wrong) | **Ingested** by MH-986 (section below) |
 
 Amendment check (2026-12-22): the text of every issue of Narodne novine Županije Posavske from 9/13 to 15/26 in the
 Government's share (the letters the fonts draw wrong mapped back) was searched for every amending law, correction,
@@ -133,3 +133,18 @@ consolidated text or judgment on the law and for the gazette numbers later acts 
 registers of 2015 and 2018 to 2025 list none. Found: 11/13, 2/14 and 6/17, applied here. Later acts cite it as '9/13,
 11/13, 2/14, 6/17' to 12/26. The Government's work programmes (2/24, 2/25) plan a further amending law; none was
 published by 15/26. Not checked: issues after 15/26.
+
+## Županija Posavska: pay law of the authorities (MH-986)
+
+The special law of čl. 44 and 85 of the civil servants law (MH-934). Recipe: `scripts/corpus/canton_pay.py` (the layout functions of
+`zp_education.py`); edit list `scripts/corpus/amendments/canton-posavski-zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske.json`
+(16 edits). The issues are in the Government's Proton Drive share; names and SHA-256 in the act's `meta.json`.
+
+| Act | Gazette | Source (folder in the share) | Status |
+|---|---|---|---|
+| Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske (Assembly, 13. 7. 2023, Broj 01-02-67/23) | 9/23 (14. 7. 2023), pp. 436–446 | '2023/Narodne novine ŽP br. 9_.pdf' (text layer; fonts draw č, ž, đ wrong) | **Ingested** (MH-986) |
+| Zakon o izmjenama i dopunama (12. 2. 2025, Broj 01-02-8/25) | 2/25 (21. 2. 2025), pp. 51–54 | '2025/Narodne novine ŽP br. 2.pdf' (text layer) | **Applied** (čl. 9, 9a, 14, 17, 21, 25, 27, 28, 35, 38) |
+| Zakon o novčanim primanjima zastupnika (1/13, 8/15) and the coefficient decisions 8/07 … 17/21, 2/05 … 3/15 | various | the share | Not ingested: ended by čl. 49 |
+
+Amendment check (2026-12-23): the share lists issues to 15/26. The text of the 76 files of 2023 to 15/26 (registers included) was searched
+for amending laws, corrections, consolidated texts, interpretations, repeals and judgments: 2/25 only. Not checked: issues after 15/26.

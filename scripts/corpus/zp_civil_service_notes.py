@@ -28,6 +28,6 @@ NOTES = [
     "radnog mjesto'. The issues' fonts draw some of č, ž, đ as other letters; the recipe maps them back.",
     "Čl. 85 repealed the laws on civil servants and on employees (7/10, 5/11), except their provisions on pay and allowances, until a "
     "special law under čl. 44. That law is the Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske 9/23 (14. 7. 2023; in force "
-    "eight days after publication, applied from 1. 8. 2023; amended by 2/25), whose čl. 49 ended those provisions. Read in the issue "
-    "for this point only; it is not in the corpus yet.",
+    "eight days after publication, applied from 1. 8. 2023; amended by 2/25), whose čl. 49 ended those provisions; "
+    "ingested by MH-986.",
 ]

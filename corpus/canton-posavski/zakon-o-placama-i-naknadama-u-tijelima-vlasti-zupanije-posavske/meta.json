@@ -1,0 +1,39 @@
+{
+  "title": "Zakon o plaćama i naknadama u tijelima vlasti Županije Posavske",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 9/23, 2/25",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-23T02:24:49Z",
+  "consolidated": false,
+  "articles": 51,
+  "published": {
+    "issue": "9/23",
+    "date": "2023-07-14",
+    "source": "the issue's masthead ('14. 7. 2023. Broj 9')"
+  },
+  "source_files": {
+    "9/23": {
+      "folder": "2023",
+      "name": "Narodne novine ŽP br. 9_.pdf",
+      "sha256": "7166f32a8a5860fe5545b357a88fa3f1a110f7c80f07d55ceecdc4bfa0f719fe"
+    },
+    "2/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 2.pdf",
+      "sha256": "efd8e84b21601a4508b5f03fb90a3d9bb1ee880dd988d036668552f7012c1c9f"
+    }
+  },
+  "notes": [
+    "Not an official consolidated text: 9/23 (adopted 13. 7. 2023, Broj 01-02-67/23; in force eight days after publication, 22. 7. 2023, applied from 1. 8. 2023, čl. 50) with the amending law 2/25 (21. 2. 2025; adopted 12. 2. 2025, Broj 01-02-8/25; in force 1. 3. 2025) applied by scripts/corpus/canton_pay.py.",
+    "Amendment check (2026-12-23): the text of every issue of Narodne novine Županije Posavske of 2023 to 15/26 in the Government's share (76 files with the registers; the letters the fonts draw wrong mapped back) was searched for amending laws, corrections, consolidated texts, authentic interpretations, repeals and judgments on the law. Found: 2/25, applied here. Later acts cite it as '9/23' until 2/25 and as '9/23, 2/25' to 12/26. Not checked: issues after 15/26.",
+    "Tables (čl. 11, 21, 22): one line per grade, 'grade | post | coefficient'; the posts of one grade keep the issue's dashes. In 2/25 the posts of grade II of čl. 21 run over the end of a page, so its last posts are printed after the coefficient; they are joined here.",
+    "2/25 čl. 3 and 7 delete 'po danu' from čl. 14 st. (1) and 27 st. (1) and 'rad na terenu,' from st. (2) of each (the comma goes with the words). 2/25 čl. 8 prints the new čl. 28 st. (1) without its number, which the amending article names. Čl. 9a, inserted by 2/25, has no title.",
+    "References as printed: čl. 47 cites čl. 45 for the powers of supervision (čl. 46); čl. 48 a) cites čl. 6 for the salary of the post (čl. 7 st. (1)) and e) čl. 22 for the decision on the salary (čl. 24 st. (2)); čl. 36 st. (4) bars a second payment for the 'same injury' but names only the compensation of st. (2), and the one for an injury is in st. (1).",
+    "Words as printed: 'prijevoza.Visinu' (čl. 35), 'isplaćujese' (čl. 37 st. (4)), 'ocjenjen', 'donosi rukovoditelja' (čl. 43); no full stop at the end of čl. 27 st. (2) and of most list items.",
+    "Edits applied (16): 2/25 čl. 1: insert_paragraph čl. 9; 2/25 čl. 1: insert_paragraph čl. 9; 2/25 čl. 1: insert_paragraph čl. 9; 2/25 čl. 2: insert_article čl. 9a; 2/25 čl. 3 st. (1): replace čl. 14; 2/25 čl. 3 st. (2): replace čl. 14; 2/25 čl. 4: replace_article čl. 17; 2/25 čl. 5: replace_article čl. 21; 2/25 čl. 6: replace čl. 25; 2/25 čl. 6: replace čl. 25; 2/25 čl. 7 st. (1): replace čl. 27; 2/25 čl. 7 st. (2): replace čl. 27; 2/25 čl. 7 st. (3): replace čl. 27; 2/25 čl. 8: replace_paragraph čl. 28; 2/25 čl. 9: replace čl. 35; 2/25 čl. 10: replace_article čl. 38."
+  ]
+}

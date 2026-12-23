@@ -1,0 +1,41 @@
+{
+  "title": "Zakon o plaćama i naknadama u organima vlasti Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 12/21, 13/23, 5/24",
+  "source_urls": [
+    "https://www.bpkg.gov.ba/media/images/2011/07/novine-12-21_compressed.pdf",
+    "https://bpkg.gov.ba/media/images/2023/11/Broj-13.pdf",
+    "https://bpkg.gov.ba/media/images/2024/05/novine-05-24.pdf"
+  ],
+  "fetched_at": "2026-12-23T02:24:47Z",
+  "consolidated": false,
+  "articles": 52,
+  "published": {
+    "issue": "12/21",
+    "date": "2021-12-31",
+    "source": "the issue's masthead ('Godina XXIV–Broj 12, 31. decembar/prosinac 2021.')"
+  },
+  "source_files": {
+    "12/21": {
+      "sha256": "c8d13ee4816700e9e19819a47ca8c037aa24068d52e2bfa505cea3d66a0885d6"
+    },
+    "13/23": {
+      "sha256": "a3b3479b51485f19c1c54c0707a0c22ae07d07e691b3c0c8f8c16eb00974b4d5"
+    },
+    "5/24": {
+      "sha256": "19453b735bdc1e5d19153d13b202e489331254edf49eccfc0b8a82b68dcf8bf9"
+    }
+  },
+  "notes": [
+    "Not an official consolidated text: 12/21 (item 960; adopted 28. 12. 2021, Broj 01-02-932/21; in force on the day after publication, 1. 1. 2022, and applied from that day, čl. 52) with the amending laws 13/23 (item 1067; adopted 18. 10. 2023, Broj 01-02-693/23; in force 5. 11. 2023) and 5/24 (item 536; adopted 17. 5. 2024, Broj 01-02-295/24; in force 29. 5. 2024, applied from 1. 1. 2025) applied by scripts/corpus/canton_pay.py.",
+    "5/24 čl. 3, a provision of its own, gives the heads of the civil service bodies 60 days to align their rulebooks on internal organisation and on salaries. It is not part of this text.",
+    "Amendment check (2026-12-23): the text of every issue of Službene novine BPK Goražde from 12/21 to 15/26 in the Government's archive (72 files), transliterated to Latin, was searched for amending laws, corrections, consolidated texts, authentic interpretations, repeals and judgments on the law. Found: 13/23 and 5/24, applied here. Later acts cite it as '12/21, 13/23' (2/24) and '12/21, 13/23, 05/24' (13/25); one act of 4/26 cites 12/21 alone. Not checked: issues after 15/26.",
+    "Tables (čl. 9, 10, 11, 20, 21): one line per grade, 'grade | post | coefficient'; two posts of one grade follow each other without a separator, as in the issue's cell. Čl. 9 prints the last coefficient '4.60', with a point.",
+    "13/23 čl. 2 deletes 'službenog puta' from čl. 13 st. (2) and puts 'i' before 'godišnjeg odmora'; the comma after the deleted words went with them. 13/23 čl. 4 and 5 only correct a word ('dopune' to 'do pune', 'na-knadama' to 'naknadama').",
+    "5/24 čl. 1 took the secretaries of the Assembly and the Government out of the table of čl. 11, and the civil service law made them civil servants (its čl. 10 st. (1) b), in the wording of 5/24); čl. 2 d) 1) and 2) still list them as appointed persons.",
+    "Words and references as printed: čl. 2 c) has its letter twice; čl. 22 st. (3) 'stava 1.'; 'podrazumjevaju', 'ostavaruje' (čl. 33), 'mjesčnu', 'Otpremina', 'plata' (čl. 36), 'Rukovodici' (čl. 44), 'zahtjeva' (čl. 23); čl. 47 a) cites čl. 6 for the salary of the post (čl. 19).",
+    "Hyphens at line ends: the gazette divides words almost anywhere; 328 divided words were joined, a hyphen kept as a compound's in: Bosansko-podrinjskog.",
+    "Edits applied (7): 13/23 čl. 1: replace čl. 9; 13/23 čl. 2: replace čl. 13; 13/23 čl. 3: replace čl. 25; 13/23 čl. 4: replace čl. 27; 13/23 čl. 5: replace čl. 49; 5/24 čl. 1: replace_article čl. 11; 5/24 čl. 2: replace čl. 20."
+  ]
+}

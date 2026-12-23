@@ -354,6 +354,18 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `second_part_until`, `request_until`, `duration_months_secondary` / `_post_secondary`, `absence_days_per_month` / `_max`,
   `ban_years`, `priority_years`, `period_months_max`, `leave_working_days_min` / `_max`.
 
+- Bosansko-podrinjski kanton Goražde and Županija Posavska pay laws of the authorities (MH-986, 12/21 with 13/23, 5/24, Bosnian; 9/23 with
+  2/25, Croatian) use the words and value keys of the KS, ŽZH and Kanton 10 pay laws (MH-881, MH-869, MH-885) for the same rules. The officials are
+  one group each: BPK `elected official (…); holder of an executive function (…); adviser (…); appointed person (…); cantonal attorney and
+  deputy attorney (…)`, ŽP `elected officials with rights from employment, holders of executive functions, advisers, cantonal and municipal
+  attorneys and their deputies (…)`; both `civil servant or employee (državni službenik i namještenik)`. Bodies: `Assembly's Commission for Budget, Finance and
+  Administrative Affairs (Komisija …)` (BPK), `Assembly's Committee for Elections and Appointments (Povjerenstvo …)` (ŽP). A table is a
+  norm for the lead-in and one `definition` per row (`pay_grade`, `coefficient`); penal items are prohibitions with `fine_min_km` / `fine_max_km`;
+  a sentence that gives the decision to two bodies (ŽP čl. 9 st. (6), (7), 9a) is one `competence` each. 'No payment for days of absence' is a prohibition on
+  the `payer of the allowance (the text names no actor)`. Provisions the amending laws wrote carry 'inserted by / as replaced by / as amended by
+  <issue> (in force …)'; 5/24 also 'applied from 1. 1. 2025'. Further value keys: `ticket_percent`, `certificate_age_months_max`,
+  `service_before`, `ceases_on`.
+
 - Kanton Sarajevo pay laws (MH-881, the Zakon o plaćama i naknadama u organima vlasti Kantona Sarajevo 5/19 with 40/22, 6/25, and
   čl. 84–96 of the old police law 25/06, 4/08; Bosnian) use the MH-822 addressees and the value keys of the police pay laws
   (MH-737, MH-750). Further addressees: `elected official (izabrani dužnosnik); executive office-holder (nosilac izvršne funkcije);

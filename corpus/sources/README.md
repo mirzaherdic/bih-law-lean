@@ -104,3 +104,5 @@ Every section of the source records in this directory and the files that hold it
 | ŽZH: law on the organisation of administration bodies (MH-948) | `canton-zapadnohercegovacki` |
 | Bylaws on registers (MH-972) | `fbih` |
 | Bylaws on travel documents and the unique personal number (MH-972) | `state` |
+| BPK Goražde: pay law of the authorities (MH-986) | `canton-bosansko-podrinjski` |
+| Županija Posavska: pay law of the authorities (MH-986) | `canton-posavski` |

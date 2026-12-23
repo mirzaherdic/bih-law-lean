@@ -1,0 +1,9 @@
+[
+  {"op": "replace", "by": "13/23 čl. 1", "article": "čl. 9", "paragraph": 1, "old": "Predsjednici klubova parlamentarnih", "new": "Predsjednici klubova naroda i parlamentarnih"},
+  {"op": "replace", "by": "13/23 čl. 2", "article": "čl. 13", "paragraph": 2, "old": "po osnovu službenog puta, bolovanja, godišnjeg", "new": "po osnovu bolovanja i godišnjeg", "note": "'riječi: „službenog puta“ se brišu': with the comma after them; the comma after 'bolovanja' becomes 'i'", "added": "„i“"},
+  {"op": "replace", "by": "13/23 čl. 3", "article": "čl. 25", "paragraph": 2, "old": "službenog puta, ", "new": "", "note": "the words with their comma"},
+  {"op": "replace", "by": "13/23 čl. 4", "article": "čl. 27", "paragraph": 2, "old": "dopune", "new": "do pune"},
+  {"op": "replace", "by": "13/23 čl. 5", "article": "čl. 49", "paragraph": 1, "old": "na-knadama", "new": "naknadama", "note": "'riječ: „naknadama“, zamjenjuje se riječju: „naknadama“': the word 12/21 prints 'na-knadama' inside a line"},
+  {"op": "replace_article", "by": "5/24 čl. 1", "article": "čl. 11", "expect": "Platni razred", "paragraphs": ["Platni razred | Radno mjesto | Koeficijent\nI | Rukovodilac samostalne uprave i samostalne upravne organizacije Rukovodilac stručne i druge službe koju obrazuje Vlada | 5,70\nII | Rukovodilac uprave i upravne organizacije koja se nalazi u sastavu organa državne službe | 5,20", "Osnovna plaća imenovanih lica utvrđuje se prema članu 6. ovog Zakona."]},
+  {"op": "replace", "by": "5/24 čl. 2", "article": "čl. 20", "paragraph": 1, "old": "I | Sekretar organa", "new": "I | Direktor Ureda za sprečavanje i borbu protiv korupcije Sekretar organa", "note": "'prije radnog mjesta „Sekretar organa državne službe“ dodaje se i radno mjesto „Direktor Ureda za sprečavanje i borbu protiv korupcije“'", "added": "„Direktor Ureda za sprečavanje i borbu protiv korupcije“"}
+]

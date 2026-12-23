@@ -156,4 +156,25 @@ Acts: `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom
   cites čl. 65 for the personal file (čl. 66); čl. 73's fine cites čl. 28 st. (6) for the finality of st. (7); čl. 61 and 62 let a suspended civil servant keep the full pay (the ŽP
   law: 85 %); čl. 55 st. (3) item а) calls lateness 'at most twice a month' a light breach and names none for more; čl. 27 st. (6) and (7) are two
   procedures for ending the same appointments, one under the disciplinary bylaw.
+- **Pay.** Čl. 25 st. (1) item д) (salary and allowances 'на начин утврђен посебним законом') and čl. 45 st. (3) (the trainee's salary) refer to a
+  special law: the Zakon o plaćama i naknadama u organima vlasti (12/21 … 5/24, MH-986, below), čl. 19–41 and čl. 42 st. (1) (80 % of the initial basic salary).
 - The law covers civil servants only; employees (namještenici) are under the FBiH Zakon o namještenicima (bylaws of the canton cite both).
+
+## Zakon o plaćama i naknadama u organima vlasti (MH-986)
+
+Acts: `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde`
+
+- **Scope.** Elected officials, holders of executive functions, advisers, appointed persons, the attorney and deputy, and the civil servants *and*
+  employees of the canton's bodies: the special law of čl. 25 st. (1) item д) and čl. 45 st. (3) of the civil service law. Police pay is not named in it.
+- **Amendments.** 13/23 (in force 5. 11. 2023) and 5/24 (in force 29. 5. 2024, applied from 1. 1. 2025, together with the civil service law's
+  amendment of the same issue): the secretaries of the Government and the Assembly left the table of appointed persons, the director of
+  the anti-corruption office entered the civil servants' grade I. A finding on pay in 2024 has to use the earlier text of čl. 11 and 20.
+- **Bylaws** under čl. 39 and the Odluka o uvjetima i načinu ostvarivanja prava (2/22, 1/24, 6/24 …) are not in the corpus.
+- **Leads, none settled here.** Against FBiH 45/10 (whose čl. 60 and 63 bind the cantons): the floor of the basic salary is 50 % of the average net
+  salary (čl. 6 st. (3); FBiH čl. 6: 70 %), seniority 0,6 % a year of *insurance* (st. (2); FBiH 0,5 % a year of pensionable service). Within the
+  law: čl. 2 d) 1), 2) still calls the two secretaries appointed persons, but čl. 11 has no grade for them since 5/24; čl. 13 st. (2) stops
+  the officials' meal allowance on sick and annual leave, čl. 25 st. (2) the civil servants' also on paid and unpaid leave; severance on
+  retirement is five own salaries (čl. 16), for civil servants five own or five average if more favourable (čl. 35); čl. 36 st. (6) forbids ending
+  employment within five years of the pension only 'bez njegove krivice'; čl. 44 st. (3), 48 and 49 all give 30 days from entry into force, so the
+  decisions were due as soon as the bylaws they rest on; čl. 47 has no fine for a late payment (čl. 44 st. (1), 30 days); severance on
+  redundancy (čl. 36) against FBiH čl. 40 and the civil service law.

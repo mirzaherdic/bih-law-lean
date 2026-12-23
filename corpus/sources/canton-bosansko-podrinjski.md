@@ -303,3 +303,21 @@ cite it with. Found: 6/20 and 5/24, applied here, and the judgment U-14/20 (7/21
 misprint (the archive's 2024 volume ends with 12/24). The work programmes for 2019, 2021 and 2025 (9/19, 2/21, 1/25)
 plan amending laws; none was published after 5/24. Not checked: issues after 15/26. Quirk: 6/20 mixes Latin look-alike
 letters into its Cyrillic; a plain search for 'ДРЖАВНОЈ' misses its text (the table of contents has it).
+
+## BPK Goražde: pay law of the authorities (MH-986)
+
+The special law the civil service law refers to (MH-934). Recipe: `scripts/corpus/canton_pay.py` (with the issue-reading functions of
+`bpk_education.py`); edit list `scripts/corpus/amendments/canton-bosansko-podrinjski-zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde.json`
+(7 edits). Whole issues from the Government's archive (`bpkg.gov.ba`), text layer, Latin; SHA-256 in the act's `meta.json`.
+
+| Act | Gazette | Source | Status |
+|---|---|---|---|
+| Zakon o plaćama i naknadama u organima vlasti BPK Goražde (Assembly, 28. 12. 2021, Broj 01-02-932/21) | 12/21 (31. 12. 2021, item 960; promulgation item 959), pp. 2293–2309 | `media/images/2011/07/novine-12-21_compressed.pdf` | **Ingested** (MH-986) |
+| Zakon o izmjenama i dopunama (18. 10. 2023, Broj 01-02-693/23) | 13/23 (28. 10. 2023, item 1067) | `media/images/2023/11/Broj-13.pdf` | **Applied** (čl. 9, 13, 25, 27, 49) |
+| Zakon o izmjenama i dopunama (17. 5. 2024, Broj 01-02-295/24; applied from 1. 1. 2025) | 5/24 (21. 5. 2024, item 536) | `media/images/2024/05/novine-05-24.pdf` | **Applied** (čl. 11, 20) |
+| Zakon o naknadama plaća poslanika i plaćama funkcionera (9/07 … 5/20) and the pay decrees 11/07 … 5/19 | 9/07 … 5/20 | the archive | Not ingested: their pay provisions ended by čl. 51 |
+| Odluka o uvjetima i načinu ostvarivanja prava (2/22, 1/24, 6/24 …) | various | the archive | Not ingested (bylaw) |
+
+Amendment check (2026-12-23): the archive's list of issues is unchanged since 2026-12-22 (to 15/26). The text of the 72 files from 12/21 to
+15/26, transliterated, was searched for amending laws, corrections, consolidated texts, interpretations, repeals and judgments: 13/23 and
+5/24 only. Not checked: issues after 15/26.

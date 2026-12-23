@@ -59,8 +59,8 @@ Acts: `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima
 
 - One law for civil servants and employees (čl. 59–72); čl. 72 extends the rules on civil servants to employees where the law has none of its
   own. The canton has its own Civil Service Commission (čl. 74) and Appeals Commission (čl. 76), not the federal Agency and Board. The pay provisions of
-  the repealed laws (7/10, 5/11) stayed in force until a special law (čl. 85 st. (1)): the pay law 9/23 (amended by 2/25), not in the corpus yet,
-  ended them (its čl. 49).
+  the repealed laws (7/10, 5/11) stayed in force until a special law (čl. 44, 85 st. (1)): the pay law 9/23 with 2/25 (MH-986, below),
+  whose čl. 49 ended them.
 - 2/14 exchanged čl. 26 (now the public competition) and čl. 27 (now the internal one) without adapting čl. 82 e).
 - **Leads, none settled here.** After 2/14 čl. 25a fills a post by public competition when čl. 23–25 fail, and čl. 27 st. (1) calls the internal
   competition when also 25a st. (1) fails, though čl. 25a st. (2) allows it only if the Government refuses its consent, and čl. 27 st. (2)
@@ -68,3 +68,22 @@ Acts: `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima
   effect for the end of employment, which čl. 48 f) includes; čl. 38 st. (6) sets no time limit; čl. 57 has no rule on pay during a disciplinary suspension (čl. 56: 85 %);
   čl. 52 st. (1) knows 'rukovoditelj' only of independent administrations; čl. 54 st. (1) cites čl. 53 st. (2) for the rules of st. (3); čl. 51
   cites itself for the breaches of čl. 50; čl. 45 st. (1), (3): at least 25, at most 30 working days.
+
+## Zakon o plaćama i naknadama u tijelima vlasti (MH-986)
+
+Acts: `canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-posavske`
+
+- **Scope.** The special law of čl. 44 and 85 st. (1) of the civil servants law: officials, advisers, cantonal and municipal attorneys, and the
+  civil servants and employees of the civil service bodies, among which čl. 2 5) counts the courts, the prosecutor's office and the municipal
+  attorney's offices. Police officers are not named.
+- **Formula.** Base × coefficient, without the 'bod' of the other pay laws: the coefficients (up to 21,00) cannot be compared with the FBiH ones
+  (45/10 čl. 9, 20, 21; at most 10,00) as numbers. The base is set by the Government with the union (čl. 8), not by the budget law.
+- **Amendment.** 2/25 (in force 1. 3. 2025) added who decides on the officials' rights (čl. 9 st. (6)–(8), 9a), rewrote čl. 17, 21, 28 st. (1) and
+  38, and gave trainees the meal and transport allowances. A finding on the time before has to use 9/23's wording.
+- **Leads, none settled here.** Against FBiH 45/10 (whose čl. 60 and 63 bind the cantons): the floor of the basic salary is 60 % (čl. 6; FBiH čl. 6: 70 %);
+  coefficients above čl. 9's although čl. 60 forbids it (see the formula). Within the law: čl. 14 st. (1) and 27 st. (1) lost 'po danu', so 1 %
+  of the average salary 'za dane nazočnosti' no longer says per day; čl. 13 st. (3) gives officials the full salary for an injury at work or
+  maternity leave, čl. 32 st. (3) civil servants only for the injury (čl. 33 for maternity); čl. 12 gives officials without employment a
+  difference and čl. 10 st. (1) all elected officials the flat payment; čl. 37 st. (4) limits only the compensation of st. (1) to one payment;
+  čl. 48 c) punishes allowances contrary to čl. 29–40, leaving out čl. 27 and 28; čl. 48 e) cites čl. 22 for the decision of čl. 24 and čl. 47 cites čl. 45
+  for the powers of čl. 46; čl. 26 speaks of 'naknada', the title over it of supplements.
