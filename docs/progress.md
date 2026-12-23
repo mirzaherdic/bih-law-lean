@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-973 · Search the Kanton 10 labour law (10/22) within itself and against the FBiH Zakon o radu: 10 candidates (BIH-1320–1329), čl. 122–136 and 150–156 deferred to MH-1003 after the ingest MH-1000; certify batches MH-1001, MH-1002
 - 2026-12-23 · MH-909 · Compared the Zeničko-dobojski kanton police pay law with the two FBiH pay laws of 45/10: the police pay law binds the canton through čl. 31–35, the law for the authorities does not name police officers in its scope; 2 candidates (BIH-1310 seniority 0,6% vs 0,5%; BIH-1311 floor vs 90% cap), BIH-1011 updated and still a candidate. Filed MH-991 (certify)
 - 2026-12-23 · MH-966 · Norms of the state Zakon o strancima (88/15, 34/21, 63/23) extracted: 1100 norms on all 148 articles, no unread or ambiguous unit; conventions for the aliens law, leads for MH-967
 - 2026-12-22 · MH-934 · Ingested the Bosansko-podrinjski kanton Zakon o državnoj službi (3/18, Cyrillic, with 6/20 and 5/24, not named in the issue, applied; 82 articles, 408 norms) and the Županija Posavska Zakon o državnim službenicima i namještenicima (9/13 with 11/13, 2/14, 6/17 applied; 88, 505), every paragraph and item linked; U-14/20 recorded; pay laws and candidate search filed (MH-986, MH-987)
