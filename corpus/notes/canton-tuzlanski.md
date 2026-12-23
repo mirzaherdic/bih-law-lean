@@ -242,7 +242,7 @@ Acts: `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu`
 - Scope: civil servants and employees (namještenici) of the Canton, city and municipalities (čl. 2); not the cantonal police (čl. 9
   st. (4)); the heads of administrations and the advisers are not civil servants but the law governs their status (čl. 9 st. (2),
   (3)). čl. 109 st. (2) says the FBiH Zakon o namještenicima (49/05) stops applying in the Canton.
-- For the candidate stage (leads read at extraction, none searched):
+- For the candidate stage (leads read at extraction; searched in MH-979, `documentation/leads/mh-979-tk-civil-service.md`):
   - References the amendments left behind (`meta.json` notes): čl. 31 st. (10) grants the objection against the decision 'из става
     (8)', the Appeals Board's final one, where st. (9) is meant; čl. 95 st. (10) item б) fines the breach of čl. 31 st. (7) (now the
     rule that an appeal does not suspend, 7/24) instead of st. (8); čl. 95 st. (10) item д) cites čl. 42 st. (8) (the acts the civil

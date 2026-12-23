@@ -1,0 +1,176 @@
+{
+ "issue": "MH-979",
+ "kind": "sweep",
+ "title": "Find candidates: the Tuzlanski kanton Zakon o državnoj službi (11/24) within itself, against the FBiH Constitution, the FBiH laws on labour, appointments, administrative procedure and administration, and the Tuzlanski kanton laws; the FBiH Zakon o namještenicima and the interior law's staff provisions are MH-936",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu",
+   "fingerprint": "fee02c8544dd7d7acfb4a791c7676fe258b4c9b27bedff2fe553dcc9204786ea",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 1–111 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Every article read in order, scope, definitions and transitional articles first, within itself and against the provisions of the FBiH Constitution and laws and of the Tuzlanski kanton laws listed in the leads file (the cantonal laws, 35/05 and the inspections law by search for civil servants, employees, inspectors and heads). BIH-1400 (acting heads, six months vs three), BIH-1401 (appeal against a Government decision), BIH-1402 (eight days vs 15), BIH-1403 (transfer upwards vs promotion). Pairs dropped, and the references left behind by the amendments, are in the leads file.",
+    "findings": [
+     "BIH-1400",
+     "BIH-1401",
+     "BIH-1402",
+     "BIH-1403"
+    ],
+    "related": [
+     "BIH-0381",
+     "BIH-0396",
+     "BIH-0933",
+     "BIH-0935",
+     "BIH-0963"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZDS čl. 69–85, 90 st. 3, 109 st. 2 against the FBiH Zakon o namještenicima",
+     "ZDS against the staff provisions of the TK Zakon o unutarnjim poslovima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Left to MH-936 by the issue.",
+    "issue": "MH-936"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDS čl. 9, 10, 24, 31, 59–62, 65, 66, 90"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Read for categories that two norms map to values: who appoints, who decides on rights, light and severe breaches, who conducts the procedure, appeals that delay. One outcome each, or an express exception; nothing for a finite-case search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDS čl. 53 st. 1, 4",
+     "ZDS čl. 53 st. 5",
+     "ZDS čl. 59 st. 3 tač. а, st. 4 tač. х, и"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Unpaid leave up to and over 30 days, its ceilings by ground, lateness counted in 'puta', absences in a row and within 30 days: scripts/discovery/run.py does not read Cyrillic, and the counts of lateness and absence have no single measure. Read by hand: complementary or single."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZDS čl. 24, 25, 30, 31, 36, 37, 41–44, 46–48, 50, 52, 60, 67, 73, 74, 76, 78–82, 84, 95"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "The other numbers are outcomes (periods, terms, fines, leave), each named by one provision, not conditions sorting cases by one measure. The periods that differ were compared by reading (BIH-1400, BIH-1402, BIH-1404)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1–111 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 47 st. 4 tač. б against st. 7 (early retirement of protected staff) depends on a special law and is not dead; four wrong references are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZDS čl. 1–111 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Every time limit read with the rules it depends on. BIH-1404: the employees' reserve list lapses before a full probation ends. The transitional periods could be met.",
+    "findings": [
+     "BIH-1404"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "9 definitions, one self-mention (čl. 2 st. 1 names its own short form; harmless), no pair of one term in one scope. Čl. 2, 33 st. 2, 42 st. 3, 93 st. 5 also read by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 1, 25, 30, 51, 56, 59"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "The express domain (čl. 1: the employment status of civil servants, employees and other persons in the bodies) read against the provisions; čl. 51 applies the Zakon o radu and other laws where the act is silent. Nothing found."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZDS čl. 96–111",
+     "the entry into force of 7/17 and its amendments (meta.json)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "7/17 in force 18. 5. 2017, last amended by 7/24 on 17. 5. 2024. The norms of every candidate are all in the text in force today, and the FBiH laws they are compared with date from before 2017. Čl. 101, 104 and 108 each govern the procedures their own law found pending; čl. 90 st. 4 orders the two appeal bodies. No pair that cannot govern at the same time."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZDS čl. 36 st. 6, 39 st. 2, 62 st. 3, 74 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-979-tk-civil-service.md"
+    ],
+    "note": "Composition rules are there; no Collective/Shares module was written, so no tool searched them. Read: each commission can be composed as asked."
+   }
+  ]
+ }
+}
