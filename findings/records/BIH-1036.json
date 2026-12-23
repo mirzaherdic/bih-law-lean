@@ -3,7 +3,7 @@
   "title": "Integral development programme in a social welfare institution for children without parental care in Bosansko-podrinjski kanton Goražde: it is compulsorily carried out there, the compulsory programme of the year before school included (Zakon o predškolskom odgoju i obrazovanju čl. 35 st. 2–3) vs the compulsory form is carried out exclusively by preschool institutions (čl. 16 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-850. Close to BIH-0674 (Tuzlanski kanton). Addressee: a social welfare institution that houses children without parental care. Čl. 35 st. 3 makes the integral programme compulsory there, and st. 2 makes 'obavezno odgojno-obrazovni program u 6-toj godini života' a part of it; čl. 16 st. 2 lets only preschool institutions carry out the compulsory form in the year before school. Witness: a children's home that is not registered as a preschool institution has a child in the year before primary school: it must carry out the programme (čl. 35 st. 3) and may not (čl. 16 st. 2). Doubts: (1) čl. 35 st. 3 can be read as naming the place, a preschool institution delivering the programme in the home, which honours both; (2) čl. 35 st. 3 is the narrower rule for such homes and could prevail as the special one, though 'isključivo' in čl. 16 st. 2 is the narrower rule for the compulsory year; (3) whether such a home exists in the canton was not checked. Text: corpus/canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju (15/09 with 7/14 applied in MH-759; not an official consolidated text, meta.json).",
   "found_in": "MH-850",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1036",
+    "theorem": "BihLaw.Findings.Bih1036.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-915): BihLaw.Findings.Bih1036.not_genuine (no_collision). Čl. 35 st. 3 is read as naming the place where the integral programme must take place ('se ostvaruje u ustanovi'), not who carries it out, which čl. 16 st. 2 does ('provode predškolske ustanove'). A preschool institution that carries the programme out in the home honours both. The act itself expects this: čl. 37 st. 2 speaks of kindergartens with integrative groups in 'ustanovama socijalne zaštite', where a programme is carried out 'uz cjeloviti razvojni program'; čl. 63 st. 3 of departments of preschool institutions in hospitals; and the integral programme is one of those used in preschool institutions (čl. 33 st. 1 tač. a). The rejection rests on this reading alone: were the home itself the performer, the pair would be a genuine conflict (performer_reading_genuine), since čl. 16 st. 2 (the compulsory year, whatever the programme) and čl. 35 st. 3 (the integral programme, at every age) cross and lex specialis would not decide, unlike in BIH-0674 (Tuzlanski kanton), whose exclusive rule covers all preschool education."
 }

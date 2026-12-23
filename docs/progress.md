@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-915 · Bosansko-podrinjski kanton Goražde preschool law (MH-850 batch 2): BIH-1034 proved once; BIH-1035 and BIH-1036 rejected with Lean theorems, each on a stated reading; cross-check filed
 - 2026-12-23 · MH-910 · Certify BPK Goražde health insurance institute (MH-844 batch): BIH-1020 and BIH-1021 proved once (GenuineConflict), on the reading of 'sastoji se od' as the whole board; federal čl. 128 read as not ending the institute's law; cross-check filed
 - 2026-12-23 · MH-1211 · Ingested the accessibility decrees of Kanton 10 (2/17, 506 norms) and Kanton Sarajevo (5/00, transcribed from a scan, 138 norms); no such act found for ŽZH and HNK (recorded in corpus/sources). Compared both with the FBiH decree 48/09: 13 candidates, BIH-1645 to 1657. check_norms.py reads references to numbered points of a text annex.
 - 2026-12-23 · MH-918 · Certify batch, Srednjobosanski kanton primary education: BIH-1060, 1061, 1062, 1063, 1064 proved against the state framework law (0 rejected); cross-check issue filed
