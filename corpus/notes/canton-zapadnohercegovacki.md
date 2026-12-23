@@ -200,3 +200,4 @@ Acts: `canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzav
   cites čl. 47 for the severance pay of čl. 46; čl. 57 e) punishes a taking over without an internal competition that čl. 22 allows
   since 14/13.
 - **Pay law.** Čl. 53 c) cites čl. 20 for the decision on pay, which for civil servants and employees is in čl. 44.
+- **Searched in MH-947** (BIH-1300 to 1308; `documentation/leads/mh-947-zzh-civil-service-pay.md`, with the pairs dropped and which FBiH laws bind).

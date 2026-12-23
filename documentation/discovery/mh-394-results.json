@@ -18634,7 +18634,14 @@
                 "point": []
               },
               "constraints_broken": [],
-              "duplicates": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1302",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
               "related": []
             }
           ]
@@ -18696,7 +18703,14 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1308",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
               "related": []
             },
             {
@@ -18728,7 +18742,14 @@
                 ]
               },
               "constraints_broken": [],
-              "duplicates": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1308",
+                  "status": "candidate",
+                  "kind": "duty_conflict",
+                  "scope": "intra_act"
+                }
+              ],
               "related": []
             }
           ]
