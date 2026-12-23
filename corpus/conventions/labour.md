@@ -58,3 +58,12 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   dangers and of measures is one norm whose `action` names every item. Value keys: `workers_min`, `workers_max`,
   `workers_per_safety_worker_max`, `service_years_min`, `ects_min`, `interval_years_max`, `validity_years`, `experts_min`, `area_m2_min`,
   `rooms_min`, `waiting_months`, `amount_km`, `deadline_date` ('01-15' for 15 January of each year).
+
+- Rulebooks on jobs with increased risk and on injury reports (MH-1092, the FBiH rulebooks 24/21 and 9/23) use the labour addressees and
+  `authorised organisation (ovlaštena organizacija)`, `minister (federal, responsible for labour)`, `ministry (federal, responsible for
+  labour)`, `applicant for the permit`, `employer (with jobs with increased risk)`, `worker (on jobs with increased risk)`, `authorised health
+  institution (ovlaštena zdravstvena ustanova)` and `occupational medicine specialist (specijalista medicine rada, odnosno medicine rada i
+  sporta)`. A passive rule that an examination is done ('vrši se', 'obavljaju se u rokovima') is the employer's obligation. The time limits of
+  Prilog III are norms on the annex entry, one per risk (two where the limit depends on age, exposure or asbestos), the risk's number in
+  `conditions` and in `refs`. Value keys: `interval_months_max`, `interval_years_max`, `validity_years`, `waiting_months`, `break_months_min`,
+  `age_years_max` of a finding, `workers_min`, `area_m2_min`, `rooms_min`, `accuracy_mg`, `deadline_date` ('01-15' for 15 January of each year).

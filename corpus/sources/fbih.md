@@ -1018,6 +1018,29 @@ each act in Croatian, Serbian (Cyrillic) and Bosnian, and the Bosnian text is ta
 - **Annexes.** Prilozi 1–3 of 42/25 are JPEG scans of 1241 × 1754 pixels inside the PDF (Bosnian from page 34 of the file), legible but
   without a text layer. 78/23 replaces both examination programmes; page 27 of the issue (the rest of the Bosnian one) was not found.
 
+## FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092)
+
+Recipe: `scripts/corpus/fbih_increased_risk.py`. Searched on 2026-12-23. The gazette files have a text layer, Bosnian text.
+
+| Act | Gazette | File | SHA-256 |
+|---|---|---|---|
+| Pravilnik o postupku skraćivanja radnog vremena … | 24/21 (26. 3. 2021) | `helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20skraC487ivanja…rizikom.pdf` | `6ac59b9f9f18472fd81fc1c3a850f8c76c5230e8569b8cdfbf2869fdbff733a4` |
+| Pravilnik o postupku raspoređivanja … i ljekarskih pregleda … | 9/23 (8. 2. 2023), from p. 85 | `helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20postupku20rasporeC491ivanja…2092023.pdf` | `2e0d39c202ec94050439cea33ff671dac7a7facf186229aacbaf422465e57cff` |
+| Pravilnik o sadržaju i načinu podnošenja izvještaja … | 9/23 | `helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravilnik20o20sadrC5BEaju20i20naC48Dinu…oboljenju.pdf` | `28fbdaa3b6e09fb88abbe982e7a3bb8f4bca0fe0eb3fbfccab22ceefcc3362a9` |
+| amendment of the second (čl. 11 st. 3) | 29/25 (18. 4. 2025) | `akta.ba/legislativa/190237/…` (HTML page, changes with the site's news lists) | — |
+
+- **Hosts.** UPFBiH is the employers' association, used because it holds facsimiles of the gazette pages. Akta.ba is a news portal that printed the whole
+  text of 29/25 (two articles) and names the gazette as its source. MH-1097 (next section) found the gazette page and read the same words.
+- **Not found: 91/26** (18. 11. 2026, Pravilnik o listi profesionalnih bolesti, act no. 1900 of the issue). The Chamber of Notaries' extract of the issue
+  (`notaribih.ba/content/9bac01f0-f1a4-498c-b344-2e53d7420c7d`, for the notaries' tariff) ends on its first page, in the Croatian text: only čl. 1 and čl. 2 can be read. They
+  repeat čl. 1 and 2 of 45/19 with the pension law cited to 6/26. Akta.ba (`/legislativa/210310/`) has it for subscribers only; not opened.
+- **The earlier list**, 45/19 (28. 6. 2019), is at UPFBiH (`Pravilnik20o20listi20profesionalnih20bolesti20452019.pdf`) and pfsa.unsa.ba, amended by 92/20
+  (18. 12. 2020). Not ingested: 91/26 has the same title and probably replaces it, but its final article was not read.
+- **Sites tried.** sluzbenilist.ba (the PDFs of 29/25 and 91/26 need a login), cms-web.emedit.ba (a copy of the Ministry's site: timed out),
+  fmrsp.gov.ba (certificate not verified, not opened), paragraf.ba (404 for the list; its consolidated text of 9/23 was not used).
+- **Amendment check.** Act lists of Službene novine FBiH 2020–2026 (`gazette_toc.py --gazette fbih`, titles with 'profesionaln', 'povećan', 'povreda',
+  'skraćivanj'): only 29/25 for these acts. 2022/004 and 005 not conclusive.
+
 ## FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097)
 
 Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik o listi profesionalnih bolesti in the table of pension bylaws above.

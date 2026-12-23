@@ -899,3 +899,20 @@ Acts: `fbih/pravila-o-procjeni-rizika`, `fbih/pravilnik-o-periodicnim-pregledima
   (83/21 čl. 4 and čl. 6 st. 1), while the work needs two (23/21 čl. 8, 9; 83/21 čl. 5 st. 1 b). 23/21 (organisations) čl. 19 st. 4:
   'na kraju svake kalendarske godine, najkasnije do 15. januara', as in čl. 64 st. 3 of the law. 42/25 čl. 8 st. 3 cites points of st. 1 that
   stand in st. 2 (LINT-00180). 42/25 čl. 4 st. 3 c) leaves out equipment of the police.
+
+## Rulebooks on jobs with increased risk and on injury reports (MH-1092)
+
+Acts: `fbih/pravilnik-o-postupku-skracivanja-radnog-vremena-na-poslovima-sa-povecanim-rizikom`, `fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika`,
+`fbih/pravilnik-o-sadrzaju-i-nacinu-podnosenja-izvjestaja-o-povredi-na-radu-i-profesionalnom-oboljenju`
+
+- **Citing.** Paragraphs are numbered '(1)', items 'a)'. Prilozi I–III of the examinations rulebook are entries after the articles, one
+  paragraph per risk (1 to 57 in I and III); they have no `tač.` form, so the norms name the entry.
+- **Text.** 29/25 replaces čl. 11 st. 3 of the examinations rulebook (its text is from a news portal and has the same words as the gazette page, MH-1097). The forms are left out.
+- **Prilog III in the norms.** The time limits and contraindications are extracted; the lists of tests of the preliminary and periodic
+  examination of each risk are only in `articles.jsonl` ('with the content printed for the risk'). Risks 8, 47, 48 and 54 refer to special regulations.
+- **Leads, not findings.** Night work: a periodic examination at least once in two years (čl. 10 st. 1), but every 12 months under Prilog III,
+  risk 56 (čl. 12). Čl. 10 st. 2 cites 'člana 10. stav (1)' for what čl. 11 st. 1 sets. Workers of 18 to 21 yearly (čl. 8 st. 9) against
+  longer limits in Prilog III. 24/21 čl. 23: 24 months for the professional examination, 48 months in 83/21 after 78/23 (MH-1087). 24/21 čl. 8
+  st. 5: a doctor or psychologist engaged by contract must meet st. 1, which asks for permanent full-time employment. 24/21 čl. 12 st. 5: 'na kraju
+  svake kalendarske godine, najkasnije do 15. januara'. Injury reports: čl. 4 st. 1 g) puts the inspector's opinion in every report, čl. 6 st. 5
+  asks for it only in severe, collective and fatal cases.

@@ -2918,5 +2918,20 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihPravilnikOUpotrebiSredstavaIOpremeLicneZastiteNaRadu.lint_00180",
   "found_in": "MH-1087"
+ },
+ {
+  "id": "LINT-00181",
+  "category": "repeated_word",
+  "act": "fbih/pravilnik-o-rasporedjivanju-na-poslove-sa-povecanim-rizikom-i-ljekarskim-pregledima-radnika",
+  "article": "Prilog III",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 18,
+  "offset": 520,
+  "evidence": "'u u' in Prilog III st. 18, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.FbihPravilnikORasporedjivanjuNaPosloveSaPovecanimRizikomILje.lint_00181",
+  "found_in": "MH-1092"
  }
 ]

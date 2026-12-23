@@ -123,4 +123,5 @@ Every section of the source records in this directory and the files that hold it
 | FBiH law on strike (MH-1077) | `fbih` |
 | FBiH law on safety at work (MH-1078) | `fbih` |
 | FBiH rulebooks under the law on safety at work (MH-1087) | `fbih` |
+| FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092) | `fbih` |
 | FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097) | `fbih` |
