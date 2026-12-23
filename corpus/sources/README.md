@@ -88,7 +88,7 @@ Every section of the source records in this directory and the files that hold it
 | ZDK: health insurance institute's founding law (MH-746) | `canton-zenicko-dobojski` |
 | FBiH planning decrees (MH-751, MH-848) | `fbih` |
 | FBiH Zakon o obrtu i srodnim djelatnostima (MH-754) | `fbih` |
-| FBiH civil service, employees and pay laws (MH-792, MH-864) | `fbih` |
+| FBiH civil service and pay laws (MH-792, MH-864, MH-896) | `fbih` |
 | FBiH pharmacy law (MH-802) | `fbih` |
 | Road traffic, identity cards, names (MH-870) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
