@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-800 · Zapadnohercegovački kanton higher education (batch 3): proved BIH-0790 (rector re-elected once only), BIH-0791 (scientific institute a legal person), BIH-0792 (university in the arts), BIH-0793 (contract term 'ako ugovorom nije drukčije određeno'), each against the framework law on a stated reading; cross-check issue filed
 - 2026-12-23 · MH-798 · Proved BIH-0781, 0782, 0783, 0784, 0785 (Zapadnohercegovački kanton primary education against the framework law: school-starting age, disciplinary transfer, enrolment outside the area, leaving religious education, the local community's seat on the board); 0 rejected; the cross-check issue filed
 - 2026-12-23 · MH-777 · Srednjobosanski kanton internal affairs, certify batch 2: BIH-0762 and BIH-0763 rejected as settled (pension law čl. 2 tač. k), BIH-0765 rejected (no collision); BIH-0764 (8 vs 15 days to appeal) stays a candidate with the BIH-0381 group.
 - 2026-12-23 · MH-793 · Hercegovačko-neretvanski kanton internal affairs, certify batch 1: BIH-0780 proved, conditional on two open terms (urgency; whether čl. 8 still applies after the Constitutional Court's decision); stays candidate until its cross-check
