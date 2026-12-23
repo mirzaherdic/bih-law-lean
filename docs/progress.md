@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-925 · Hercegovačko-neretvanski kanton primary education: BIH-1102 (disciplinary transfer) and BIH-1103 (change of school) proved on named readings; BIH-1100 (starting age: čl. 51 st. 3 limits st. 1) and BIH-1105 (school board: 'sukladno Okvirnom zakonu') rejected with theorems. Gazette pages still not found.
 - 2026-12-23 · MH-920 · Srednjobosanski kanton secondary education (MH-855 batch 1): BIH-1070, 1072, 1073 proved once; BIH-1071 rejected (school law čl. 56 st. 3 puts conditional enrolment under the recognition law).
 - 2026-12-23 · MH-923 · Proved BIH-1083, BIH-1084 (Srednjobosanski kanton preschool law: Government or Ministry adopts the standards and the financing act) and BIH-1090 (no enrolment without a recognition decision against the framework law's enrolment duty, čl. 12 st. 1 with 16 st. 2); each rests on readings named in its module; cross-check issue filed
 - 2026-12-23 · MH-922 · Srednjobosanski kanton preschool law (batch 1): BIH-1080, BIH-1081, BIH-1082 proved once against the state framework law; BIH-1085 rejected (framework čl. 18 st. 1 does not exclude playrooms, with theorem)
