@@ -1,0 +1,45 @@
+{
+  "title": "Zakon o upravnim sporovima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 9/05",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3hrv.htm"
+  ],
+  "fetched_at": "2026-12-23T03:33:36Z",
+  "consolidated": false,
+  "articles": 78,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 9/05 (16. 2. 2005), in force on the eighth day after publication and applied after 30 days from its entry into force (čl. 78). It repealed the Zakon o upravnim sporovima 2/98 and 8/00 (čl. 77).",
+    "Text: the Government of FBiH's old register of laws (fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/3bos.htm, Bosnian), its copy of the act as published, not a gazette page. The Croatian page (3hrv.htm) prints the same numbers in every one of the 78 articles. No gazette page was read: the copy search engines list on propisi.ks.gov.ba (zakon_o_upr.sporovima_9.05.pdf) returned 404.",
+    "The act lists of Službene novine FBiH 2005-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-23, MH-996) list no amending law. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "The register's pages, Bosnian and Croatian, print the items of the lists in čl. 11, 12, 25, 47, 50 and 73 with bullets ('•'), but the law cites them by number ('tač. 2) i 3) stava 1.' in čl. 11 st. 2, 'tač. 1) i 5).' in čl. 47 st. 2, 'tač. 2), 3) i 4)' in čl. 48 st. 2), so the gazette most likely numbers them 1), 2), … The bullets are kept as the source prints them; the numbers were not read.",
+    "Kept as published: 'što ako' (čl. 12, second item), 'akoj e' (čl. 12, fourth item), 'da je akt … nije' (čl. 25, second item), 'rješiti' (čl. 33), 'disiplinski' (čl. 36), 'prisutvuju' (čl. 28), 'nejavnog rje š avanja sjednice' (čl. 29), 'slobodnom primjenom' (čl. 61 st. 2), double full stop at the end of čl. 2.",
+    "Second lines of chapter titles joined to the first: ZAJAMČENIH USTAVOM FEDERACIJE.",
+    "The law numbers no paragraph and cites them by position ('stav 2. ovog člana'): each entry of 'paragraphs' is one paragraph as the page prints it, its list items joined to it (paragraphs_by_position)."
+  ],
+  "published": {
+    "issue": "9/05",
+    "date": "2005-02-16",
+    "source": "act list of Službene novine FBiH 9/05 on sluzbenilist.ba (gazette_toc.py, MH-996)"
+  },
+  "paragraphs_by_position": true,
+  "draft_refs": [
+    {
+      "article": "čl. 11",
+      "quote": "tač. 2) i 3) stava 1. ovog člana",
+      "note": "the register's page prints the items of čl. 11 st. 1 as bullets, without the numbers this citation uses; the gazette page was not read (MH-996)"
+    },
+    {
+      "article": "čl. 47",
+      "quote": "tač. 1) i 5). stav 1. ovog člana",
+      "note": "the register's page prints the items of čl. 47 st. 1 as bullets, without the numbers this citation uses; the gazette page was not read (MH-996)"
+    },
+    {
+      "article": "čl. 48",
+      "quote": "članu 47. stav 1. tač. 2), 3) i 4) ovog Zakona",
+      "note": "the register's page prints the items of čl. 47 st. 1 as bullets, without the numbers this citation uses; the gazette page was not read (MH-996)"
+    }
+  ]
+}

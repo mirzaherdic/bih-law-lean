@@ -853,3 +853,22 @@ names '<issue> <year><title>.pdf', with spaces and typing errors). Status by the
   2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive. No official consolidated text found.
 - **Earlier law**: 31/06, 37/10, repealed by čl. 113; not ingested (`…/2006/zakoni/24bos.pdf`).
 - **Bylaws seen in the act lists, not ingested**: 50/07 and 44/08 (misdemeanour records), 105/14 (form of the request to open proceedings).
+
+## FBiH laws on associations and foundations and on administrative disputes (MH-996)
+
+Built by `scripts/corpus/fbih_associations_disputes.py`. Probed on 2026-12-23.
+
+| Act | Gazette | Text used |
+|---|---|---|
+| Zakon o udruženjima i fondacijama | 45/02 (20. 9. 2002) | the Government's old register, `https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/47_bos.htm` (Croatian `47_hrv.htm`: the same numbers in every article) |
+| Authentic interpretation of its čl. 52 | 85/07 (28. 11. 2007) | read, `…/2007/zakoni/21bos.htm`; quoted in `meta.json`, not an act of its own |
+| Zakon o upravnim sporovima | 9/05 (16. 2. 2005) | the same register, `…/2005/zakoni/3bos.htm` (Croatian `3hrv.htm`: the same numbers in every article) |
+
+- **Compared**: 45/02 with `https://fmks.gov.ba/wp-content/uploads/2013/06/67.pdf` (Federal Ministry of Culture and Sports): the same words.
+  No gazette page of either law was read; `propisi.ks.gov.ba/…/zakon_o_upr.sporovima_9.05.pdf`, which search engines list, returns 404.
+- **Lost numbers**: both register pages of 9/05 print list items with '•' where the law cites 'tač. 1)', '2)', …. A numbered copy would settle it.
+- **Amendment check**: act lists of Službene novine FBiH 1996–2026 (`gazette_toc.py --gazette fbih`), no amending law of either; issues 2012/072,
+  2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
+- **Earlier laws, not ingested**: associations 6/95, foundations 16/98, humanitarian organisations 35/98 (partly kept by 45/02 čl. 56);
+  administrative disputes 2/98, 8/00.
+- **Bylaws seen in the act lists, not ingested**: 61/02, amended 8/08 (keeping the register of associations, foundations and foreign NGOs).

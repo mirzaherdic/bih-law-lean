@@ -716,3 +716,36 @@ Acts: `fbih/zakon-o-prekrsajima`
   already accepted. čl. 94 (three months from the day the decision was issued) runs from issue, not delivery.
 - čl. 3 st. 3, 18, 33 and 104 cite the criminal codes, the state traffic law and the enforcement law by gazettes to 2013; later amendments of
   those acts were not read here.
+
+## Zakon o udruženjima i fondacijama (MH-996)
+
+Acts: `fbih/zakon-o-udruzenjima-i-fondacijama`
+
+- **Text.** 45/02 as published, never amended. Paragraphs are unnumbered and cited by position (`paragraphs_by_position`). The authentic
+  interpretation 85/07 says the six months of čl. 52 are not preclusive; the norm's conditions say so.
+- **Addressees.** `association or foundation (udruženje ili fondacija)`, `association (udruženje)`, `foundation (fondacija)`, `registering body
+  (Federal Ministry of Justice or cantonal body)`, `Federal Ministry of Justice (…)` or `cantonal body competent for administration (…)` where only
+  one is meant, `assembly of the association (skupština)`, `management board of the foundation (upravni odbor)`, `foreign and international
+  non-governmental organisation (…)`. The contents of founding acts, statutes and decisions (čl. 13, 14, 21, 22, 28, 29) are one norm listing every item.
+- **Value keys**: `amount_min_km`, `amount_over_km`, `cantons`, `cantons_min`, `count_items`, `kinship_degree_max`, `residence_years_over`, `times_period`.
+- **Leads, not findings.** čl. 32 sends disputes against the Federal Ministry's decisions to the Supreme Court of the Federation; the later Zakon o
+  upravnim sporovima 9/05 čl. 5 gives administrative disputes to the cantonal courts. čl. 44 st. 1 tač. 2 and 3 cite čl. 50 for the
+  penalties of čl. 51, and čl. 48 cites čl. 46 for the supervision of čl. 47. čl. 32 does not list the termination decision of čl. 43 st. 4. čl. 50 st. 2
+  applies the Zakon o upravi 28/97. Compare the fines of čl. 51 with the limits of the Zakon o prekršajima 63/14 čl. 22.
+
+## Zakon o upravnim sporovima (MH-996)
+
+Acts: `fbih/zakon-o-upravnim-sporovima`
+
+- **Text.** 9/05 as published, never amended. The source prints the lists of čl. 11, 12, 25, 47, 50 and 73 with bullets though the law cites their
+  points by number. The bullets are kept: one norm per bullet on the paragraph, in order. The three citations of those numbers are in `meta.json`
+  `draft_refs` (here: numbers the copy lost, the gazette not read), so `scripts/lint` counts them as unresolved and not as the law's mistakes; remove
+  them once a numbered text is read.
+- **Addressees.** `court (sud)`, `competent court (nadležni sud)`, `cantonal court (kantonalni sud)`, `Supreme Court of the Federation (…)`, `panel of
+  the court (vijeće)`, `single judge (sudija pojedinac)`, `claimant (tužilac)`, `defendant authority (tužena strana)`, `competent authority (nadležni
+  organ)`, `authority competent for enforcement`, `institution with public powers (…)`, `ombudsman (ombudsmen)`.
+- **Value keys**: `count_judges`; the time limits are `deadline_*` with `deadline_from`.
+- **Leads, not findings.** čl. 10 and čl. 20 make an action for silence depend on a prior written request to the administrative inspection; čl. 20 st.
+  3 does not repeat it for the first-instance authority. čl. 36 st. 3 lets the court decide the matter in the cases of čl. 33 st. 1, which is
+  only the rule on facts. čl. 40 excludes the appeal but čl. 76 speaks of regular remedies under the earlier law. čl. 70 gives eight days for
+  the extraordinary review, čl. 42 thirty. Compare the time limits of čl. 20 with the Zakon o upravnom postupku.
