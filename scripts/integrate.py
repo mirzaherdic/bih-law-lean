@@ -15,7 +15,8 @@ Lean are inputs. A run fails when a file outside the declared outputs changed du
 when an input is not valid JSON, repeats a finding id, holds a conflict marker or is unmerged in git.
 
 `--merge` needs a clean tree. A conflict in a derived file is settled by rebuilding the file. A conflict in any other
-file is left for the session, listed, and the merge stays open: settle each by reading both sides, `git add` them, run
+file is left for the session, listed, and the merge stays open (only docs/progress.md, when both sides did nothing but add
+session lines to it, keeps the lines of both): settle each by reading both sides, `git add` them, run
 `integrate.py` again, `git add` its output and commit (or `git merge --abort`).
 
 Each rewritten file is reported with the inputs changed since the merge base with origin/main (for a merge: since the
@@ -25,6 +26,7 @@ Exit status: 0 when the derived files are current, else 1.
 import argparse
 import hashlib
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -35,6 +37,7 @@ from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
 AT_ONCE = 2     # generators run together: sessions share their host
+PROGRESS = "docs/progress.md"
 SHOWN = 6       # paths printed per list
 
 
@@ -257,6 +260,40 @@ def regenerate(repo: Repo, base: str | None = None) -> tuple[int, list[str]]:
     return 0, changed
 
 
+def combined_log(base: str, ours: str, theirs: str) -> str | None:
+    """docs/progress.md with the session lines both sides added on top of the list; None when a side did anything else."""
+    first = re.search(r"(?m)^- ", base)
+    if not first:
+        return None
+    top, rest = base[:first.start()], base[first.start():]
+    added = []
+    for side in (ours, theirs):
+        if not (side.startswith(top) and side.endswith(rest)) or len(side) < len(base):
+            return None
+        new = side[len(top):len(side) - len(rest)]
+        if not re.fullmatch(r"(?:- \d{4}-\d\d-\d\d · [A-Z]+-\d+ · [^\n]+\n)*", new):
+            return None
+        added.append(new.splitlines(keepends=True))
+    return top + "".join(dict.fromkeys(added[0] + added[1])) + rest
+
+
+def settle_log(repo: Repo) -> bool:
+    sides = [repo.git("show", f":{n}:{PROGRESS}", ok=(0, 128)) for n in (1, 2, 3)]
+    if any(s.returncode for s in sides):
+        return False
+    base, ours, theirs = (s.stdout for s in sides)
+    main = repo.rev("origin/main")
+    if main and repo.git("merge-base", "--is-ancestor", "HEAD", main, ok=(0, 1)).returncode == 0:
+        ours, theirs = theirs, ours       # main's lines go below the branch's, which are newer
+    text = combined_log(base, ours, theirs)
+    if text is None:
+        return False
+    (repo.root / PROGRESS).write_text(text, encoding="utf8")
+    repo.git("add", "--", PROGRESS)
+    print(f"{PROGRESS}: kept the lines both sides added")
+    return True
+
+
 def merge(repo: Repo, ref: str) -> int:
     if repo.rev("MERGE_HEAD"):
         print("a merge is already open: settle its conflicts, git add them and run python3 scripts/integrate.py")
@@ -273,6 +310,8 @@ def merge(repo: Repo, ref: str) -> int:
     if r.returncode and not conflicts:
         print(f"git merge failed: {(r.stderr or r.stdout).strip()}")
         return 1
+    if PROGRESS in conflicts and settle_log(repo):
+        conflicts.remove(PROGRESS)
     derived = [p for p in conflicts if is_output(p)]
     for p in derived:   # either side will do: the file is rebuilt below
         if repo.git("ls-files", "-u", "--", p).stdout.count(" 3\t"):

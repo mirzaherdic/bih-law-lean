@@ -20,3 +20,5 @@ The body has three short sections:
 - **Not verified**: anything that rests on a text you could not read officially.
 
 End the body with `Linear: MH-123`.
+
+3. Merge it with `python3 scripts/merge_queue.py land <n>` (deliver skill, step 5), never with `gh pr merge`.

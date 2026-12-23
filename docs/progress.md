@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-957 · Merge queue: `scripts/merge_queue.py land <PR>` merges PRs one at a time, each as the exact commit CI passed on the current main (documentation/merge-queue.md); CI cancels only a PR's own superseded runs; additions to this log no longer conflict
 - 2026-12-23 · MH-949 · Kanton Sarajevo textbook, scientific research and student organisation laws searched within themselves and against the canton's school and higher education laws, state and FBiH law; 10 candidates (BIH-1330–1339); certify batches MH-997, MH-998, associations law MH-996, MH-999
 - 2026-12-23 · MH-936 · Compared the employees rules of the TK, USK, Posavina, Kanton 10 and ŽZH civil service laws with the FBiH Zakon o namještenicima, and the interior laws' staff provisions with the civil service laws: 53 candidates (BIH-1340 to 1392); SBK left to MH-1007
 - 2026-12-23 · MH-974 · Ingested and extracted the Kanton 10 decree on admission to public-sector employment (4/23 as published, no amending act to 10/25; 22 articles, 95 norms, coverage complete, no lint errors); its form was printed in 5/23; candidate search filed (MH-1004)

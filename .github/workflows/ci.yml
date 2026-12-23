@@ -5,12 +5,19 @@ on:
   pull_request:
   push:
     branches: [main]
+# A newer push to a PR cancels that PR's older run. Runs on main have a group each: never cancelled (MH-957).
+concurrency:
+  group: ci-${{ github.event.pull_request.number && format('pr-{0}', github.event.pull_request.number) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # The exact commit, not GitHub's merge of it: the merge queue (scripts/merge_queue.py) puts this commit on main.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Preflight (JSON, findings, site domains, source index, records, generated files current)
         run: python3 scripts/check_all.py --preflight
       - name: Tooling tests (screening, corpus)

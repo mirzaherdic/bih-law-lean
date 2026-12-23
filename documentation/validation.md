@@ -9,6 +9,7 @@
 | `python3 scripts/integrate.py --check` | only the generated files: fails if one is not current | when only those are in doubt |
 | `python3 scripts/integrate.py --merge origin/main` | merges, rebuilds the generated files, commits the merge | when the branch is behind or conflicts with main |
 | `python3 scripts/check_all.py --preflight` | stages `json` and `fast`, no Lean | before every push (part of the push command), first in CI |
+| `python3 scripts/merge_queue.py land <PR>` | merges the PR as the exact commit CI passed (`documentation/merge-queue.md`) | when the PR is open |
 | `python3 scripts/check_all.py` | all stages: the whole of CI | before an issue's first push, and after later changes the deliver skill lists |
 | `python3 scripts/check_all.py --stage tests` (or `lean`) | one stage | CI, or repeating one stage |
 
@@ -43,7 +44,8 @@ reads and writes. `check_all.py --regenerate` runs it.
 | `scripts/ledger/ledger.py` | `documentation/ledger/{ledger,outstanding}.jsonl`, `SUMMARY.md` | corpus, screening records, seed, findings |
 
 Everything else is canonical and no generator may change it: a run fails when a file outside the declared outputs
-changed. Conflicts in canonical files are never settled by the script. Not in the list, on purpose:
+changed. Conflicts in canonical files are never settled by the script, with one exception: when both sides did nothing to
+`docs/progress.md` but add session lines on top of its list, the merge keeps the lines of both (MH-957). Not in the list, on purpose:
 
 - `corpus/INDEX.md` and `docs/progress.md` are written by hand (their notes are in no other file);
 - `scripts/discovery/answers.json` and `answer-inputs.json` are what Lean answered: only `run.py --search` writes them;

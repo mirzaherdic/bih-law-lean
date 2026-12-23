@@ -93,6 +93,8 @@ STEPS = [
 
     Step("integration tests", "tests", tests("integration"),
          "derived files after merging two branches equal a clean rebuild (MH-953)"),
+    Step("merge queue tests", "tests", tests("merging"),
+         "simulated PRs: stale, conflicting, main moving, killed worker; only commits CI passed reach main (MH-957)"),
     Step("screening tests", "tests", tests("screening"), "applicable-analysis records, with negative controls"),
     Step("corpus tests", "tests", tests("corpus"), "corpus tooling"),
 

@@ -27,7 +27,7 @@ docs/roadmap.md`), and step 4 reads the queue section.
 If `.worktrees/<issue-id-lower>` or the branch `agent/<issue-id-lower>` already exists, an
 earlier session started this issue. Reuse the worktree, branch, plan and any open PR
 (`gh pr list --head agent/<issue-id-lower>`). Read the plan and `git log origin/main..HEAD`,
-then continue from the first unfinished step. If its PR is already merged, go to step 4.
+then continue from the first unfinished step (a PR in the merge queue, `python3 scripts/merge_queue.py status`: step 5.2). If its PR is already merged, go to step 4.
 
 ## 2. Do the work
 
@@ -102,10 +102,21 @@ is how the project keeps running without its owner.
    When the branch is behind or conflicts with `main`, commit your work, then
    `git fetch origin && python3 scripts/integrate.py --merge origin/main`: it merges, rebuilds the generated files instead of
    merging them, and commits. A conflict in a canonical file (findings, corpus, progress) it lists and leaves to you.
-2. Wait for the CI checks: `gh pr checks <n> --watch`. Fix failures and push again (the same command). A failed step
-   names the command that reproduces it.
-3. Merge it yourself: `gh pr merge <n> --squash --delete-branch`. Then
-   `git worktree remove .worktrees/<issue-id-lower>`.
+2. Hand the PR to the merge queue, with the Bash tool's `timeout` at 600000:
+
+   ```bash
+   python3 scripts/merge_queue.py land <n>
+   ```
+
+   It takes the PRs one at a time, brings yours onto the latest `main`, waits for CI on that exact commit and merges it. Do
+   not watch CI, update the branch or run `gh pr merge` yourself: a merge outside the queue makes the PR in it start again.
+   Add `--after <m>` when PR `<m>` must be merged first. By exit status:
+   - **0**: merged. `git worktree remove .worktrees/<issue-id-lower>`.
+   - **75**: still in the queue. Run the same command again, nothing else in between; it keeps its place.
+   - **1**: not merged; it prints why and what to do. Settle a conflict or fix the failure as printed, run the checks of
+     step 3, push (the same push command) and land again. It refuses a PR after five unsuccessful attempts: then hand back.
+
+   How it works: `documentation/merge-queue.md`.
 
 An issue is `implemented` only when its PR is merged to `main`.
 

@@ -6,7 +6,8 @@ The agent runner (github.com/Mirza-Herdic/agent-runner, project id `bih-law`) st
 delivery every hour on its mini PC. Each delivery takes the next Linear issue in team MH with
 label `BiH-Law` in state Todo, runs one AI session following
 `.claude/skills/deliver-issue/SKILL.md`, and moves the issue to Done once the session's PR has
-merged to `main`. One issue runs at a time.
+merged to `main`. Several issues may run at once (the runner's `parallelIssues`); their PRs are merged one at a time by
+`scripts/merge_queue.py` (`documentation/merge-queue.md`: status, recovery, rollback).
 
 Pause it on the runner's settings page (project `bih-law`, "Pause delivery"), or remove the
 `BiH-Law` label from the open issues.
