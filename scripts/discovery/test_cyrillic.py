@@ -88,6 +88,22 @@ class Families(unittest.TestCase):
             self.assertEqual((v, R.endpoint_at(q, pos, "KM")), (100000, op))
             self.assertEqual([(t["kind"], t["endpoint"]) for t in T.shaped(T.thresholds(q))], [("amount", end)])
 
+    def test_exact_count_and_dashed_band(self):
+        # MH-764: a count with no endpoint word, a band printed with a dash alone, 'наставних часова'
+        q = read("има једну недовољну оцјену")
+        (v, pos), = R.counted_amounts(q, "nedovoljna ocjena")
+        self.assertEqual((v, R.endpoint_at(q, pos, "nedovoljna ocjena")), (1, None))
+        units = {"n": "nedovoljna ocjena"}
+        check = lambda text, src: R.check_atom("eq", "n", 1, src, read(text), {}, "čl. 1", units, False, "x")
+        self.assertEqual(check("има једну недовољну оцјену", {"exact": "ima"}), [])
+        self.assertTrue(check("има једну недовољну оцјену", {}))
+        self.assertTrue(check("има једну недовољну оцјену", {"exact": "nema"}))
+        self.assertTrue(check("има најмање једну недовољну оцјену", {"exact": "najmanje"}))
+        q = read("носи 85-94 бодова")
+        self.assertEqual([(v, R.endpoint_at(q, p, "bod")) for v, p in R.counted_amounts(q, "bod")], [(85, "ge"), (94, "le")])
+        q = read("има више од 25 наставних часова")
+        self.assertEqual([(v, R.endpoint_at(q, p, "sat")) for v, p in R.counted_amounts(q, "sat")], [(25, "gt")])
+
     def test_before_and_after_a_period_runs_out(self):
         q = "i prije isteka roka od 24 sata, odnosno poslije isteka roka od 48 sati"
         self.assertEqual([R.endpoint_at(q, pos, "sat") for _, pos in R.counted_amounts(q, "sat")], ["lt", "gt"])

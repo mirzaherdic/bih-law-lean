@@ -2,6 +2,164 @@
   "issue": "MH-394",
   "candidates": [
     {
+      "schedule": "bpk-zoo-28",
+      "pair": [
+        "čl. 28 st. 3",
+        "čl. 28 st. 4 clause 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {
+          "grade": "first"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZoo28",
+        "theorem": "BihLaw.Discovery.BpkZoo28.settled_c28_3_c28_4_k3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: čl. 28 st. 3 and čl. 28 st. 4 clause 3 both apply at  (grade = first)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о основном одгоју и образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+            "article": "čl. 28 st. 3",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+            "quote": "Настава у редовној и специјалној основној школи изводи се по полугодиштима и траје 185 радних дана"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о основном одгоју и образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+            "article": "čl. 28 st. 4 clause 3",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+            "quote": "настава за ученике првих разреда траје 180 радних дана"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zoo-28: at  (grade = first) both čl. 28 st. 3 and čl. 28 st. 4 clause 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 28 st. 4 clause 3 is strictly narrower): not a candidate. Readings taken as input: St. 3 is written for every grade, as its words say; st. 4 gives the final and first grades their own number and names the school of st. 3. The overlap is searched, not assumed away. 'middle' stands for grades II to VIII. Not modelled: čl. 28 st. 3 (teaching days in which the content is delivered, another measure than the working days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zoo-28",
+      "pair": [
+        "čl. 28 st. 3",
+        "čl. 28 st. 4 clause 1"
+      ],
+      "witness": {
+        "assignment": 2,
+        "features": {
+          "grade": "final"
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZoo28",
+        "theorem": "BihLaw.Discovery.BpkZoo28.settled_c28_3_c28_4_k1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: čl. 28 st. 3 and čl. 28 st. 4 clause 1 both apply at  (grade = final)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о основном одгоју и образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+            "article": "čl. 28 st. 3",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+            "quote": "Настава у редовној и специјалној основној школи изводи се по полугодиштима и траје 185 радних дана"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о основном одгоју и образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+            "article": "čl. 28 st. 4 clause 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+            "quote": "Настава у завршном разреду школе, из преТходног става овог члана, траје 175 радних дана"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zoo-28: at  (grade = final) both čl. 28 st. 3 and čl. 28 st. 4 clause 1 apply and fix different outcomes. Priority: settled by lex specialis (čl. 28 st. 4 clause 1 is strictly narrower): not a candidate. Readings taken as input: St. 3 is written for every grade, as its words say; st. 4 gives the final and first grades their own number and names the school of st. 3. The overlap is searched, not assumed away. 'middle' stands for grades II to VIII. Not modelled: čl. 28 st. 3 (teaching days in which the content is delivered, another measure than the working days).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zoo-59",
+      "pair": [
+        "čl. 59 st. 5",
+        "čl. 59 st. 8"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "grade": "g9"
+        },
+        "point": [
+          1
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZoo59",
+        "theorem": "BihLaw.Discovery.BpkZoo59.settled_c59_5_c59_8"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 59 st. 2, 5, 6, 8: čl. 59 st. 5 and čl. 59 st. 8 both apply at broj ocjena nedovoljan (1) na kraju nastavne godine = 1 nedovoljna ocjena (grade = g9)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о основном одгоју и образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+            "article": "čl. 59 st. 5",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда који на крају наставне године има једну или двије оцјене недовољан (1) упућује се на поправни испит у августовском испитном року."
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о основном одгоју и образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+            "article": "čl. 59 st. 8",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/sluzbene-novine-5-16.pdf",
+            "quote": "Ученик IX разреда који на крају наставне године има једну оцјену недовољан (1) може бити изузет од одредбе из става 5. овог члана и по властитом избору поправни испит полагати у јунском или августовском испитном року."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zoo-59: at broj ocjena nedovoljan (1) na kraju nastavne godine = 1 nedovoljna ocjena (grade = g9) both čl. 59 st. 5 and čl. 59 st. 8 apply and fix different outcomes. Priority: settled by lex specialis (čl. 59 st. 8 is strictly narrower): not a candidate. Readings taken as input: Measure: the whole number of failing final grades. 'једну или више' is at least one, 'једну или двије' one to two, 'више од двије' above two; 'има једну оцјену' (st. 8) names no endpoint and is exactly one, because st. 5 writes 'једну или двије' where it means both. St. 8 is a permission that expressly derogates from st. 5 ('може бити изузет од одредбе из става 5. овог члана'). It is written without `unless` so that the overlap is searched; its condition is strictly narrower than that of st. 5. Not modelled: čl. 59 st. 3 (how many times the condition of st. 2 was met, another count; it takes the third-time pupil out of st. 2); čl. 59 st. 4 (the parents' request; an express exception to st. 2 decided by the teachers' council); čl. 59 st. 7 (the result of the exam, a later step); čl. 59 st. 9 (the result of the June exam, a later step).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bpk-zps-112",
       "pair": [
         "čl. 112 st. 2 tač. e",
@@ -378,6 +536,331 @@
           }
         ],
         "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zpug-123: at dani korištenja od postavljanja = 91 dan (privremeni = true, do12 = true) both čl. 109 st. 1 tač. b and čl. 123 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Every situation is a montage object (the subject both rules share: 'montažnih objekata i kioska gotove konstrukcije', 'privremeni montažni objekti'), so that is the situation type, not a feature; a kiosk of finished construction is taken with the montage objects, as čl. 109 st. 1 tač. b names them together. The area is a yes/no feature, not a measure: m2 is not a unit the grid takes, and of these rules only čl. 109 st. 1 tač. b names an area, one bound ('gotove konstrukcije površine do 12 m2', read as covering both montage objects and kiosks). No unit is converted. The situation type is restricted to objects for which the conditions of čl. 109 st. 2 are met ('Radovi iz prethodnog stava mogu se izvoditi bez odobrenja za građenje jedino ako su prethodno riješeni imovinsko-pravni odnosi …'): without them čl. 109 st. 1 allows nothing. The restriction applies to every rule alike. The days are whole calendar days of intended use counted from the placing ('koji će se koristiti duže od 90 dana od njihovog postavljanja'), the only measure čl. 123 st. 1 names; čl. 109 st. 1 tač. b names no duration, so it reaches objects of any intended use. The outcomes exclude each other for one object (Outcomes.exact): čl. 109 st. 1 tač. b says the building permit is not needed (the object may be placed without one); čl. 123 st. 1 says the object may be placed only on the basis of a building permit for temporary buildings ('samo', a prohibition of placing it without one). Neither rule names the other as its exception: čl. 108 st. 1 excepts the cases of čl. 109 from the duty to have a building permit for 'Građenju nove i rekonstrukciji postojeće građevine', but čl. 123 st. 1 names no exception, and čl. 109 st. 1 tač. b names no exception for temporary objects. The urban planning consent čl. 109 st. 2 requires is not said to be valid as a building permit (unlike ZDK čl. 114 st. 2, schedule zdk-zpug-127). Not modelled: čl. 123 st. 1 (buildings for fairs and public events are another subject than montage objects (not in the situation type); read by hand against čl. 109 st. 5 tač. e (up to 90 days, no permit), see the MH-191 leads file); čl. 108 st. 1 (the general duty to have a building permit, with čl. 109 as its express exception ('osim u slučajevima iz člana 109. ovog Zakona'); its outcome is a building permit, not the permit for temporary buildings of čl. 123, so it is not a value of this schedule); čl. 109 st. 5 tač. j (advertising panels are not montage objects; čl. 123 st. 3 leaves the approval of 'postavljanje reklamnih panoa' to the local self-government units' decisions).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zso-41",
+      "pair": [
+        "čl. 41 st. 1",
+        "čl. 41 st. 4"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "religious": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZso41",
+        "theorem": "BihLaw.Discovery.BpkZso41.settled_c41_1_c41_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 41 st. 1, 4: čl. 41 st. 1 and čl. 41 st. 4 both apply at  (religious = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о средњем образовању и одгоју",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+            "article": "čl. 41 st. 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+            "quote": "специфични садржаји чији обим не може бити већи од 20% у односу на утврђени наставни план и програм"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о средњем образовању и одгоју",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+            "article": "čl. 41 st. 4",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+            "quote": "Изузетно, у вјерским школама, специфични садржаји из става (1) овог члана могу бити и већи од 25% у односу на утврђени наставни план и програм, али не већи од 35%."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zso-41: at  (religious = true) both čl. 41 st. 1 and čl. 41 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 41 st. 4 is strictly narrower): not a candidate. Readings taken as input: The outcome is the limit each paragraph sets for one school. The percentages themselves are shares of the curriculum, not whole counts, and no unit of the grid takes them. Not modelled: čl. 41 st. 4 (the band above 25 % and up to 35 % against the 20 % of st. 1: a dense share of a measure that is not an amount in KM; read by hand, a share above 20 % and up to 25 % is outside the exception's words and falls under st. 1).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zso-77",
+      "pair": [
+        "čl. 77 st. 9",
+        "čl. 78 st. 1"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "school": "umj",
+          "exempt": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZso77",
+        "theorem": "BihLaw.Discovery.BpkZso77.genuine_c77_9_c78_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-0732",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 77 st. 8–10 and čl. 78 st. 1: čl. 77 st. 9 and čl. 78 st. 1 both apply at  (school = umj, exempt = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о средњем образовању и одгоју",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+            "article": "čl. 77 st. 9",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+            "quote": "Од полагања пријемног испита ослобађају се ученици који су имали одличан успјех из свих предмета"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о средњем образовању и одгоју",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+            "article": "čl. 78 st. 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+            "quote": "У средњу умјетничку и средњу вјерску школу могу се уписати ученици који су са успјехом завршили редовно основно образовање и одгој и ако положе пријемни испит."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zso-77: at  (school = umj, exempt = true) both čl. 77 st. 9 and čl. 78 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: St. 9 names no kind of school and is written for every applicant. Čl. 78 st. 1 permits enrolment 'ако положе пријемни испит': without the exam there is none, so the exam is needed. St. 9 is read as an exception to st. 8 only. Whether it also reaches the exam of čl. 78 st. 1 is what BIH-0732 leaves open, so that pair is searched without `unless`. Only the first round is in the situation, as st. 8 says; schools for pupils with developmental difficulties, mixed schools and centres are left out for every rule alike. Exceptions read: čl. 77 st. 8 unless čl. 77 st. 9 (st. 9 releases from the exam the paragraph before it prescribes). Not modelled: čl. 77 st. 8 (the eliminatory part of the art schools' exam: whether st. 9 releases from it is the doubt written in BIH-0732); čl. 77 st. 1 (the age at enrolment, one threshold, another question).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zso-91",
+      "pair": [
+        "čl. 91 st. 1",
+        "čl. 91 st. 2"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "final": true
+        },
+        "point": [
+          1
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZso91",
+        "theorem": "BihLaw.Discovery.BpkZso91.settled_c91_1_c91_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 91 st. 1–2: čl. 91 st. 1 and čl. 91 st. 2 both apply at broj nedovoljnih ocjena na kraju drugog polugodišta = 1 nedovoljna ocjena (final = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о средњем образовању и одгоју",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+            "article": "čl. 91 st. 1",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+            "quote": "Ученик који на крају другог полугодишта односно образовања, има једну или двије недовољне оцјене упућује се на поправни испит у августовском испитном року."
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о средњем образовању и одгоју",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+            "article": "čl. 91 st. 2",
+            "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf",
+            "quote": "Изузетно, ученик завршног разреда који на крају другог полугодишта односно образовања, има једну недовољну оцјену, може полагати поправни испит 15 дана након завршетка наставне године"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zso-91: at broj nedovoljnih ocjena na kraju drugog polugodišta = 1 nedovoljna ocjena (final = true) both čl. 91 st. 1 and čl. 91 st. 2 apply and fix different outcomes. Priority: settled by lex specialis (čl. 91 st. 2 is strictly narrower): not a candidate. Readings taken as input: 'једну или двије' is one to two; 'има једну недовољну оцјену' names no endpoint and is exactly one, since st. 1 writes 'једну или двије' for both. St. 2 opens with 'Изузетно' and permits an earlier exam. Not modelled: čl. 91 st. 3 (the result of the exam, a later step); čl. 91 st. 4 (subjects failed at the exam, a later step and another measure; an express exception to st. 3); čl. 80 st. 1 (names no number of failing grades; read, it is the outcome for three or more); čl. 92 (an open condition, no count).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zvo-75",
+      "pair": [
+        "čl. 75 st. 1 tač. a",
+        "čl. 75 st. 5"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "title": "asU",
+          "extended": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZvo75",
+        "theorem": "BihLaw.Discovery.BpkZvo75.genuine_c75_1_a_c75_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o visokom obrazovanju čl. 75: čl. 75 st. 1 tač. a and čl. 75 st. 5 both apply at  (title = asU, extended = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о високом образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+            "article": "čl. 75 st. 1 tač. a",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+            "quote": "асистент на период од четири године без могућности реизбора"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о високом образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+            "article": "čl. 75 st. 5",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+            "quote": "Ако није стекао услове за избор у више звање, асистенту ће се, на његов захтјев, период на који је изабран продужити за двије године."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zvo-75: at  (title = asU, extended = true) both čl. 75 st. 1 tač. a and čl. 75 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Titles are the nine of čl. 74; 'асистент' at a university and at a high school are two values, since čl. 75 st. 1 and st. 3 treat them apart. St. 5 names the assistant without the institution and reaches both. An extension comes on top of the first period, so st. 5 and 6 answer a later question than st. 1 and 3; they are searched as different values and the overlap is read afterwards. The grid calls the assistant's pairs genuine only because st. 5 covers two kinds of institution at once; an extension of 'период на који је изабран' presupposes the first period and does not contradict it. Not modelled: čl. 78 st. 4 (one lower bound for one title; three years end before the four of čl. 75, so the early election can happen); čl. 78 st. 5 (one lower bound for another title; three years end before the five of čl. 75); čl. 75 st. 4 (no period; against the framework law it is BIH-0737).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zvo-75",
+      "pair": [
+        "čl. 75 st. 1 tač. b",
+        "čl. 75 st. 6"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "title": "vas",
+          "extended": true
+        },
+        "point": []
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZvo75",
+        "theorem": "BihLaw.Discovery.BpkZvo75.settled_c75_1_b_c75_6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o visokom obrazovanju čl. 75: čl. 75 st. 1 tač. b and čl. 75 st. 6 both apply at  (title = vas, extended = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о високом образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+            "article": "čl. 75 st. 1 tač. b",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+            "quote": "виши асистент на период од пет година с могућношћу поновног избора ако постигне степен трећег циклуса"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о високом образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+            "article": "čl. 75 st. 6",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+            "quote": "Ако није стекао услове за избор у више звање, вишем асистенту ће се, на његов захтјев, период на који је изабран продужити за пет година."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zvo-75: at  (title = vas, extended = true) both čl. 75 st. 1 tač. b and čl. 75 st. 6 apply and fix different outcomes. Priority: settled by lex specialis (čl. 75 st. 6 is strictly narrower): not a candidate. Readings taken as input: Titles are the nine of čl. 74; 'асистент' at a university and at a high school are two values, since čl. 75 st. 1 and st. 3 treat them apart. St. 5 names the assistant without the institution and reaches both. An extension comes on top of the first period, so st. 5 and 6 answer a later question than st. 1 and 3; they are searched as different values and the overlap is read afterwards. The grid calls the assistant's pairs genuine only because st. 5 covers two kinds of institution at once; an extension of 'период на који је изабран' presupposes the first period and does not contradict it. Not modelled: čl. 78 st. 4 (one lower bound for one title; three years end before the four of čl. 75, so the early election can happen); čl. 78 st. 5 (one lower bound for another title; three years end before the five of čl. 75); čl. 75 st. 4 (no period; against the framework law it is BIH-0737).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "bpk-zvo-75",
+      "pair": [
+        "čl. 75 st. 3 tač. a",
+        "čl. 75 st. 5"
+      ],
+      "witness": {
+        "assignment": 13,
+        "features": {
+          "title": "asV",
+          "extended": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkZvo75",
+        "theorem": "BihLaw.Discovery.BpkZvo75.genuine_c75_3_a_c75_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "BPK Goražde Zakon o visokom obrazovanju čl. 75: čl. 75 st. 3 tač. a and čl. 75 st. 5 both apply at  (title = asV, extended = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о високом образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+            "article": "čl. 75 st. 3 tač. a",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+            "quote": "асистент на период од четири године без могућности реизбора"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "law",
+            "act": "Закон о високом образовању",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+            "article": "čl. 75 st. 5",
+            "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+            "quote": "Ако није стекао услове за избор у више звање, асистенту ће се, на његов захтјев, период на који је изабран продужити за двије године."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-zvo-75: at  (title = asV, extended = true) both čl. 75 st. 3 tač. a and čl. 75 st. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Titles are the nine of čl. 74; 'асистент' at a university and at a high school are two values, since čl. 75 st. 1 and st. 3 treat them apart. St. 5 names the assistant without the institution and reaches both. An extension comes on top of the first period, so st. 5 and 6 answer a later question than st. 1 and 3; they are searched as different values and the overlap is read afterwards. The grid calls the assistant's pairs genuine only because st. 5 covers two kinds of institution at once; an extension of 'период на који је изабран' presupposes the first period and does not contradict it. Not modelled: čl. 78 st. 4 (one lower bound for one title; three years end before the four of čl. 75, so the early election can happen); čl. 78 st. 5 (one lower bound for another title; three years end before the five of čl. 75); čl. 75 st. 4 (no period; against the framework law it is BIH-0737).",
         "found_in": "MH-394",
         "found_at": "2026-12-16"
       }

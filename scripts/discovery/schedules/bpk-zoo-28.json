@@ -1,0 +1,133 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+  "version": "5/16 (Serbian edition, Cyrillic) with 9/20, 8/23 and 6/25 applied",
+  "id": "bpk-zoo-28",
+  "module": "BpkZoo28",
+  "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: how many working days teaching lasts, by grade",
+  "situation": {
+    "name": "ClassYear",
+    "doc": "A grade of a regular or special primary school in one school year."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "grade",
+      "kind": "enum",
+      "type": "Grade",
+      "name": "razred",
+      "evidence": {
+        "article": "čl. 28 st. 4",
+        "quote": "Настава у завршном разреду школе"
+      },
+      "values": [
+        {
+          "ctor": "first",
+          "label": "првих разреда",
+          "evidence": {
+            "article": "čl. 28 st. 4",
+            "quote": "за ученике првих разреда"
+          }
+        },
+        {
+          "ctor": "middle",
+          "label": "ученици II",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "ученици II, III и IV"
+          }
+        },
+        {
+          "ctor": "final",
+          "label": "завршном разреду",
+          "evidence": {
+            "article": "čl. 28 st. 4",
+            "quote": "Настава у завршном разреду школе"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Days",
+    "doc": "the length of teaching in working days",
+    "values": [
+      {
+        "ctor": "d185",
+        "label": "185 радних дана"
+      },
+      {
+        "ctor": "d175",
+        "label": "175 радних дана"
+      },
+      {
+        "ctor": "d180",
+        "label": "180 радних дана"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every grade of a regular or special primary school",
+    "evidence": {
+      "article": "čl. 28 st. 3",
+      "quote": "Настава у редовној и специјалној основној школи"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 28 st. 3",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-28-3",
+      "given": [],
+      "when": [],
+      "out": "d185",
+      "evidence": "Настава у редовној и специјалној основној школи изводи се по полугодиштима и траје 185 радних дана"
+    },
+    {
+      "cite": "čl. 28 st. 4 clause 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-28-4",
+      "given": [
+        [
+          "grade",
+          "final",
+          "у завршном разреду школе"
+        ]
+      ],
+      "when": [],
+      "out": "d175",
+      "evidence": "Настава у завршном разреду школе, из преТходног става овог члана, траје 175 радних дана"
+    },
+    {
+      "cite": "čl. 28 st. 4 clause 3",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-28-4.2",
+      "given": [
+        [
+          "grade",
+          "first",
+          "за ученике првих разреда"
+        ]
+      ],
+      "when": [],
+      "out": "d180",
+      "evidence": "настава за ученике првих разреда траје 180 радних дана"
+    }
+  ],
+  "readings": [
+    "St. 3 is written for every grade, as its words say; st. 4 gives the final and first grades their own number and names the school of st. 3. The overlap is searched, not assumed away. 'middle' stands for grades II to VIII."
+  ],
+  "outside": [
+    {
+      "article": "čl. 28 st. 3",
+      "quote": "у оквиру 175 наставних дана, односно 35 наставних седмица",
+      "status": "unsupported",
+      "why": "teaching days in which the content is delivered, another measure than the working days"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

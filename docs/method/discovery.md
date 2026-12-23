@@ -86,6 +86,9 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   canton's schedule names the canton (`canton_name`, 'Unsko-sanski'). Bound outcomes stay in KM. `--search --only ID…`
   (or `--act DIR…`) searches a selection; `--resume` skips a schedule whose input key
   (`scripts/discovery/answer-inputs.json`: its probe, the Lean library it imports, the toolchain) is unchanged.
+- A count with no endpoint word ('ima jednu nedovoljnu ocjenu') is exactly that count (MH-764): `["eq", measure, 1, {"exact": "ima"}]`,
+  with the words just before the count; refused when they are an endpoint word. Say in the readings why it is not 'at least'. A
+  band printed with a dash alone ('nosi 85-94 bodova') is `ge` and `le`; 'nastavnih časova' counts in 'sat'.
 - Cyrillic text (MH-732): `run.py` and `triage.py` read it in Latin letters (`scripts/cyrillic.py`, look-alike letters of the
   other alphabet inside a word included) before matching amounts, units, endpoints and stances. Copy every quote, label and
   word of a schedule from `articles.jsonl` in the act's own letters: `run.py` compares them with the published text and

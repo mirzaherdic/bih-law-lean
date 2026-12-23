@@ -1,0 +1,118 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "version": "10/11 (Serbian edition, Cyrillic) with 5/16, 9/20, 4/24 and 6/25 applied",
+  "id": "bpk-zso-118",
+  "module": "BpkZso118",
+  "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 118 st. 4 and čl. 171 st. 1 tač. 20: a teacher's weekly hours of direct work, permitted up to 30 and fined above 25",
+  "situation": {
+    "name": "Load",
+    "doc": "A secondary school teacher in one 40-hour week, by the hours of direct work and whether the exception of čl. 118 st. 4 is in place."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "sedmični časovi neposrednog obrazovno-odgojnog rada",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 118 st. 2",
+        "quote": "има 25 часова непосредног образовно-одгојног рада"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "consent",
+      "kind": "bool",
+      "name": "the director's decision with the Ministry's prior consent (čl. 118 st. 4)",
+      "evidence": {
+        "article": "čl. 118 st. 4",
+        "quote": "уз претходну сагласност Министарства"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Load118",
+    "doc": "what the act says of that number of hours",
+    "values": [
+      {
+        "ctor": "allowed",
+        "label": "може из оправданих разлога утврдити"
+      },
+      {
+        "ctor": "fined",
+        "label": "казниће се за прекршај школа"
+      }
+    ]
+  },
+  "no_domain_why": "below 25 hours neither rule speaks: čl. 118 st. 2 fixes the number, which is an outcome and not a band",
+  "rules": [
+    {
+      "cite": "čl. 118 st. 4",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-118-4",
+      "given": [
+        [
+          "consent",
+          true,
+          "уз претходну сагласност Министарства"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "hours",
+          30
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Изузетно од става (3) овог члана, директор школе може из оправданих разлога утврдити да наставник има до 30 часова непосредног образовно-одгојног рада, у периоду не дужем од једног полугодишта уз претходну сагласност Министарства."
+    },
+    {
+      "cite": "čl. 171 st. 1 tač. 20",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-171-1-t20",
+      "given": [],
+      "when": [
+        [
+          "gt",
+          "hours",
+          25
+        ]
+      ],
+      "out": "fined",
+      "evidence": "се утврди да наставник у оквиру 40-часовне радне седмице има више од 25 наставних часова свих облика непосредног одгојно-образовног рада (члан 118. став 2.);",
+      "unless": [
+        {
+          "field": "consent",
+          "is": true,
+          "cite": "čl. 118 st. 4",
+          "words": "Изузетно од става (3) овог члана, директор школе може из оправданих разлога утврдити",
+          "reading": "the offence names the breach of 'члан 118. став 2.'; a load set under st. 4 is an exception from the 25 hours, so it is no breach of st. 2. St. 4 prints 'од става (3)', which only lists what direct work is; the 25 hours it departs from stand in st. 2"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "'наставних часова свих облика непосредног одгојно-образовног рада' (tač. 20) and 'часова непосредног образовно-одгојног рада' (čl. 118) are one measure: tač. 20 cites čl. 118 st. 2. The variant without the exception shows what the exception reading removes."
+  ],
+  "outside": [
+    {
+      "article": "čl. 118 st. 2",
+      "quote": "има 25 часова непосредног образовно-одгојног рада",
+      "status": "unsupported",
+      "why": "the norm itself, a fixed number of hours whose breach upward tač. 20 fines; not a condition that sorts cases"
+    },
+    {
+      "article": "čl. 118 st. 5",
+      "quote": "не може бити дуже од 6 часова нити краће од два часа теоретске",
+      "status": "unsupported",
+      "why": "the daily load, another measure"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

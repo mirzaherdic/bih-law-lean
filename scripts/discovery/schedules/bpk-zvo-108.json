@@ -1,0 +1,197 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+  "act": "Закон о високом образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+  "version": "3/26 as published (Serbian edition, Cyrillic)",
+  "id": "bpk-zvo-108",
+  "module": "BpkZvo108",
+  "title": "BPK Goražde Zakon o visokom obrazovanju čl. 108 st. 2: the grade a student gets, by points",
+  "situation": {
+    "name": "Result",
+    "doc": "A student's final result in a subject, in whole points from 0 to 100."
+  },
+  "measures": [
+    {
+      "field": "points",
+      "name": "bodovi",
+      "unit": "bod",
+      "evidence": {
+        "article": "čl. 108 st. 2 tač. a",
+        "quote": "носи 95-100 бодова"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Grade",
+    "doc": "the grade",
+    "values": [
+      {
+        "ctor": "g10",
+        "label": "10 (А)"
+      },
+      {
+        "ctor": "g9",
+        "label": "9 (Б)"
+      },
+      {
+        "ctor": "g8",
+        "label": "8 (Ц)"
+      },
+      {
+        "ctor": "g7",
+        "label": "7 (Д)"
+      },
+      {
+        "ctor": "g6",
+        "label": "6 (Е)"
+      },
+      {
+        "ctor": "g5",
+        "label": "5 (Ф, ФХ)"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "le",
+        "points",
+        100
+      ]
+    ],
+    "doc": "every result up to the highest number of points of the scale",
+    "evidence": {
+      "article": "čl. 108 st. 1",
+      "quote": "изражава се у бодовима"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 108 st. 2 tač. a",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-108-2",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          95
+        ],
+        [
+          "le",
+          "points",
+          100
+        ]
+      ],
+      "out": "g10",
+      "evidence": "а) 10 (А) - изузетан успјех без грешака или са незнатним грешкама, носи 95-100 бодова;"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. b",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-108-2.2",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          85
+        ],
+        [
+          "le",
+          "points",
+          94
+        ]
+      ],
+      "out": "g9",
+      "evidence": "б) 9 (Б) - изнад просјека, са понеком грешком, носи 85-94 бодова;"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. c",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-108-2.3",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          75
+        ],
+        [
+          "le",
+          "points",
+          84
+        ]
+      ],
+      "out": "g8",
+      "evidence": "ц) 8 (Ц) - просјечан, са примјетним грешкама, носи 75-84 бодова;"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. d",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-108-2.4",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          65
+        ],
+        [
+          "le",
+          "points",
+          74
+        ]
+      ],
+      "out": "g7",
+      "evidence": "д) 7 (Д) - општенито добар, али са значајнијим недостацима, носи 65-74 бодова;"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. e",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-108-2.5",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "points",
+          54
+        ],
+        [
+          "le",
+          "points",
+          64
+        ]
+      ],
+      "out": "g6",
+      "evidence": "е) 6 (Е) - задовољава минималне критерије, носи 54-64 бодова;"
+    },
+    {
+      "cite": "čl. 108 st. 2 tač. f",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-108-2.6",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "points",
+          54
+        ]
+      ],
+      "out": "g5",
+      "evidence": "ф) 5 (Ф, ФХ) - не задовољава минималне критерије, мање од 54 бодова."
+    }
+  ],
+  "readings": [
+    "Whole points: every band ends one point below the next, which leaves nothing between them only if points are whole. The act does not say whether half points may be given; with them 64,5 would fall between two bands, and that is a matter of the scale the institution uses, not searched.",
+    "A band printed 'носи 85-94 бодова' includes both numbers."
+  ],
+  "outside": [
+    {
+      "article": "čl. 108 st. 4",
+      "quote": "Оцјена из става (1) тачка е) је најнижа пролазна оцјена.",
+      "status": "unsupported",
+      "why": "which grade passes; it means st. 2 (a wrong cross-reference, no measure)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

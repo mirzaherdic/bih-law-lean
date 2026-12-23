@@ -1,0 +1,288 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+  "version": "5/16 (Serbian edition, Cyrillic) with 9/20, 8/23 and 6/25 applied",
+  "id": "bpk-zoo-59",
+  "module": "BpkZoo59",
+  "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 59 st. 2, 5, 6, 8: moving up, make-up exam or repeating, by grade and number of failing grades at the end of the teaching year",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A primary school pupil at the end of the teaching year, by the band of grades čl. 59 names and the number of failing grades ('недовољан (1)')."
+  },
+  "measures": [
+    {
+      "field": "fails",
+      "name": "broj ocjena nedovoljan (1) na kraju nastavne godine",
+      "unit": "nedovoljna ocjena",
+      "evidence": {
+        "article": "čl. 59 st. 5",
+        "quote": "на крају наставне године има једну или двије оцјене недовољан (1)"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "grade",
+      "kind": "enum",
+      "type": "Grade",
+      "name": "razred",
+      "evidence": {
+        "article": "čl. 59 st. 2",
+        "quote": "Ученици I разреда"
+      },
+      "values": [
+        {
+          "ctor": "g1",
+          "label": "I разреда",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "Ученици I разреда"
+          }
+        },
+        {
+          "ctor": "g24",
+          "label": "II, III и IV",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "ученици II, III и IV"
+          }
+        },
+        {
+          "ctor": "g58",
+          "label": "V, VI, VII, VIII",
+          "evidence": {
+            "article": "čl. 59 st. 5",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда"
+          }
+        },
+        {
+          "ctor": "g9",
+          "label": "IX разреда",
+          "evidence": {
+            "article": "čl. 59 st. 8",
+            "quote": "Ученик IX разреда"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Decision",
+    "doc": "what the paragraph says happens to the pupil",
+    "values": [
+      {
+        "ctor": "prevodi",
+        "label": "преводе се у наредни разред"
+      },
+      {
+        "ctor": "avgust",
+        "label": "упућује се на поправни испит у августовском испитном року"
+      },
+      {
+        "ctor": "ponavlja",
+        "label": "понавља разред"
+      },
+      {
+        "ctor": "izbor",
+        "label": "у јунском или августовском испитном року"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "fails",
+        1
+      ]
+    ],
+    "doc": "every pupil with at least one failing grade: čl. 59 governs the pupil who does not meet the minimum standards",
+    "evidence": {
+      "article": "čl. 59 st. 1",
+      "quote": "Уколико ученик не успијева задовољити минималне стандарде"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 59 st. 2",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-59-2",
+      "given": [
+        [
+          "grade",
+          "g1",
+          "Ученици I разреда"
+        ]
+      ],
+      "when": [],
+      "out": "prevodi",
+      "evidence": "Ученици I разреда, без обзира на остварени ниво постигнућа, односно ученици II, III и IV који на крају наставне године имају једну или више оцјена недовољан (1) преводе се у наредни разред.",
+      "or": [
+        {
+          "given": [
+            [
+              "grade",
+              "g24",
+              "ученици II, III и IV"
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "fails",
+              1
+            ]
+          ],
+          "evidence": "Ученици I разреда, без обзира на остварени ниво постигнућа, односно ученици II, III и IV који на крају наставне године имају једну или више оцјена недовољан (1) преводе се у наредни разред."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 59 st. 5",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-59-5",
+      "given": [
+        [
+          "grade",
+          "g58",
+          "Ученик V, VI, VII, VIII и IX разреда"
+        ]
+      ],
+      "when": [
+        [
+          "ge",
+          "fails",
+          1
+        ],
+        [
+          "le",
+          "fails",
+          2
+        ]
+      ],
+      "out": "avgust",
+      "evidence": "Ученик V, VI, VII, VIII и IX разреда који на крају наставне године има једну или двије оцјене недовољан (1) упућује се на поправни испит у августовском испитном року.",
+      "or": [
+        {
+          "given": [
+            [
+              "grade",
+              "g9",
+              "Ученик V, VI, VII, VIII и IX разреда"
+            ]
+          ],
+          "when": [
+            [
+              "ge",
+              "fails",
+              1
+            ],
+            [
+              "le",
+              "fails",
+              2
+            ]
+          ],
+          "evidence": "Ученик V, VI, VII, VIII и IX разреда који на крају наставне године има једну или двије оцјене недовољан (1) упућује се на поправни испит у августовском испитном року."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 59 st. 6",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-59-6",
+      "given": [
+        [
+          "grade",
+          "g58",
+          "Ученик V, VI, VII, VIII и IX разреда"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "fails",
+          2
+        ]
+      ],
+      "out": "ponavlja",
+      "evidence": "Ученик V, VI, VII, VIII и IX разреда који на крају наставне године има више од двије оцјене недовољан (1) понавља разред.",
+      "or": [
+        {
+          "given": [
+            [
+              "grade",
+              "g9",
+              "Ученик V, VI, VII, VIII и IX разреда"
+            ]
+          ],
+          "when": [
+            [
+              "gt",
+              "fails",
+              2
+            ]
+          ],
+          "evidence": "Ученик V, VI, VII, VIII и IX разреда који на крају наставне године има више од двије оцјене недовољан (1) понавља разред."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 59 st. 8",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-59-8",
+      "given": [
+        [
+          "grade",
+          "g9",
+          "Ученик IX разреда"
+        ]
+      ],
+      "when": [
+        [
+          "eq",
+          "fails",
+          1,
+          {
+            "exact": "има"
+          }
+        ]
+      ],
+      "out": "izbor",
+      "evidence": "Ученик IX разреда који на крају наставне године има једну оцјену недовољан (1) може бити изузет од одредбе из става 5. овог члана и по властитом избору поправни испит полагати у јунском или августовском испитном року."
+    }
+  ],
+  "readings": [
+    "Measure: the whole number of failing final grades. 'једну или више' is at least one, 'једну или двије' one to two, 'више од двије' above two; 'има једну оцјену' (st. 8) names no endpoint and is exactly one, because st. 5 writes 'једну или двије' where it means both.",
+    "St. 8 is a permission that expressly derogates from st. 5 ('може бити изузет од одредбе из става 5. овог члана'). It is written without `unless` so that the overlap is searched; its condition is strictly narrower than that of st. 5."
+  ],
+  "outside": [
+    {
+      "article": "čl. 59 st. 3",
+      "quote": "који по трећи пут стекне услов за превођење у наредни разред понавља разред",
+      "status": "unsupported",
+      "why": "how many times the condition of st. 2 was met, another count; it takes the third-time pupil out of st. 2"
+    },
+    {
+      "article": "čl. 59 st. 4",
+      "quote": "могу захтијевати да њихово дијете понавља разред",
+      "status": "unsupported",
+      "why": "the parents' request; an express exception to st. 2 decided by the teachers' council"
+    },
+    {
+      "article": "čl. 59 st. 7",
+      "quote": "Ученик који не задовољи на поправном испиту понавља разред.",
+      "status": "unsupported",
+      "why": "the result of the exam, a later step"
+    },
+    {
+      "article": "čl. 59 st. 9",
+      "quote": "У случају да на овом поправном испиту ученик добије оцјену недовољан (1), упућује се да понови разред.",
+      "status": "unsupported",
+      "why": "the result of the June exam, a later step"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

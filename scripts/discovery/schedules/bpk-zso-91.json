@@ -1,0 +1,129 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "version": "10/11 (Serbian edition, Cyrillic) with 5/16, 9/20, 4/24 and 6/25 applied",
+  "id": "bpk-zso-91",
+  "module": "BpkZso91",
+  "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 91 st. 1–2: when a pupil sits the make-up exam, by the number of failing grades and the final grade",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A secondary school pupil at the end of the second half-year, by the number of failing grades and whether the grade is the final one."
+  },
+  "measures": [
+    {
+      "field": "fails",
+      "name": "broj nedovoljnih ocjena na kraju drugog polugodišta",
+      "unit": "nedovoljna ocjena",
+      "evidence": {
+        "article": "čl. 91 st. 1",
+        "quote": "има једну или двије недовољне оцјене"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "final",
+      "kind": "bool",
+      "name": "a pupil of the final grade",
+      "evidence": {
+        "article": "čl. 91 st. 2",
+        "quote": "ученик завршног разреда"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Exam",
+    "doc": "when the make-up exam is sat",
+    "values": [
+      {
+        "ctor": "august",
+        "label": "у августовском испитном року"
+      },
+      {
+        "ctor": "early",
+        "label": "15 дана након завршетка наставне године"
+      }
+    ]
+  },
+  "no_domain_why": "three or more failing grades are outside čl. 91; čl. 80 st. 1 (the pupil who does not complete the grade may repeat it) and čl. 92 give their outcome without a number, so a hole of the grid there would not be a gap of the act",
+  "rules": [
+    {
+      "cite": "čl. 91 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-91-1",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "fails",
+          1
+        ],
+        [
+          "le",
+          "fails",
+          2
+        ]
+      ],
+      "out": "august",
+      "evidence": "Ученик који на крају другог полугодишта односно образовања, има једну или двије недовољне оцјене упућује се на поправни испит у августовском испитном року."
+    },
+    {
+      "cite": "čl. 91 st. 2",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-91-2",
+      "given": [
+        [
+          "final",
+          true,
+          "ученик завршног разреда"
+        ]
+      ],
+      "when": [
+        [
+          "eq",
+          "fails",
+          1,
+          {
+            "exact": "има"
+          }
+        ]
+      ],
+      "out": "early",
+      "evidence": "Изузетно, ученик завршног разреда који на крају другог полугодишта односно образовања, има једну недовољну оцјену, може полагати поправни испит 15 дана након завршетка наставне године"
+    }
+  ],
+  "readings": [
+    "'једну или двије' is one to two; 'има једну недовољну оцјену' names no endpoint and is exactly one, since st. 1 writes 'једну или двије' for both. St. 2 opens with 'Изузетно' and permits an earlier exam."
+  ],
+  "outside": [
+    {
+      "article": "čl. 91 st. 3",
+      "quote": "Ученик који не положи поправни испит, упућује се да понови разред.",
+      "status": "unsupported",
+      "why": "the result of the exam, a later step"
+    },
+    {
+      "article": "čl. 91 st. 4",
+      "quote": "не положи поправни испит из једног предмета у редовном августовском року",
+      "status": "unsupported",
+      "why": "subjects failed at the exam, a later step and another measure; an express exception to st. 3"
+    },
+    {
+      "article": "čl. 80 st. 1",
+      "quote": "Редован ученик који са успјехом не заврши разред, има право да понови разред.",
+      "status": "unsupported",
+      "why": "names no number of failing grades; read, it is the outcome for three or more"
+    },
+    {
+      "article": "čl. 92",
+      "quote": "Ученик је завршио разред, односно образовање, када је успјешно завршио све обавезе",
+      "status": "unsupported",
+      "why": "an open condition, no count"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

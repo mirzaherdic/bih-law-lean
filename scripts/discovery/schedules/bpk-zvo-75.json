@@ -1,0 +1,361 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+  "act": "Закон о високом образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+  "version": "3/26 as published (Serbian edition, Cyrillic)",
+  "id": "bpk-zvo-75",
+  "module": "BpkZvo75",
+  "title": "BPK Goražde Zakon o visokom obrazovanju čl. 75: the period for which academic staff are elected, by title and whether an extension was asked for",
+  "situation": {
+    "name": "Election",
+    "doc": "A member of the academic staff elected to a title, and whether the conditions for a higher title are not met and an extension was asked for."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "title",
+      "kind": "enum",
+      "type": "Title",
+      "name": "zvanje",
+      "evidence": {
+        "article": "čl. 74 st. 1",
+        "quote": "Универзитет додјељује научно-наставна и умјетничка звања"
+      },
+      "values": [
+        {
+          "ctor": "asU",
+          "label": "асистент",
+          "evidence": {
+            "article": "čl. 74 st. 1 tač. f",
+            "quote": "асистент"
+          }
+        },
+        {
+          "ctor": "vas",
+          "label": "виши асистент",
+          "evidence": {
+            "article": "čl. 74 st. 1 tač. e",
+            "quote": "виши асистент"
+          }
+        },
+        {
+          "ctor": "lek",
+          "label": "лектор",
+          "evidence": {
+            "article": "čl. 74 st. 1 tač. d",
+            "quote": "лектор"
+          }
+        },
+        {
+          "ctor": "doc",
+          "label": "доцент",
+          "evidence": {
+            "article": "čl. 74 st. 1 tač. c",
+            "quote": "доцент"
+          }
+        },
+        {
+          "ctor": "van",
+          "label": "ванредни професор",
+          "evidence": {
+            "article": "čl. 74 st. 1 tač. b",
+            "quote": "ванредни професор"
+          }
+        },
+        {
+          "ctor": "red",
+          "label": "редовни професор",
+          "evidence": {
+            "article": "čl. 74 st. 1 tač. a",
+            "quote": "редовни професор"
+          }
+        },
+        {
+          "ctor": "asV",
+          "label": "асистент",
+          "evidence": {
+            "article": "čl. 74 st. 2 tač. c",
+            "quote": "асистент"
+          }
+        },
+        {
+          "ctor": "pre",
+          "label": "предавач високе школе",
+          "evidence": {
+            "article": "čl. 74 st. 2 tač. b",
+            "quote": "предавач високе школе"
+          }
+        },
+        {
+          "ctor": "prv",
+          "label": "професор високе школе",
+          "evidence": {
+            "article": "čl. 74 st. 2 tač. a",
+            "quote": "професор високе школе"
+          }
+        }
+      ]
+    },
+    {
+      "field": "extended",
+      "kind": "bool",
+      "name": "an extension asked for without the conditions for a higher title",
+      "evidence": {
+        "article": "čl. 75 st. 5",
+        "quote": "на његов захтјев"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Period",
+    "doc": "the period, or the extension of it",
+    "values": [
+      {
+        "ctor": "y4",
+        "label": "на период од четири године"
+      },
+      {
+        "ctor": "y5",
+        "label": "на период од пет година"
+      },
+      {
+        "ctor": "y6",
+        "label": "на период од шест година"
+      },
+      {
+        "ctor": "perm",
+        "label": "трајно"
+      },
+      {
+        "ctor": "plus2",
+        "label": "продужити за двије године"
+      },
+      {
+        "ctor": "plus5",
+        "label": "продужити за пет година"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every title of čl. 74",
+    "evidence": {
+      "article": "čl. 74 st. 1",
+      "quote": "Универзитет додјељује научно-наставна и умјетничка звања"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 75 st. 1 tač. a",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-1.2",
+      "given": [
+        [
+          "title",
+          "asU",
+          "асистент"
+        ]
+      ],
+      "when": [],
+      "out": "y4",
+      "evidence": "асистент на период од четири године без могућности реизбора"
+    },
+    {
+      "cite": "čl. 75 st. 1 tač. b",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-1.3",
+      "given": [
+        [
+          "title",
+          "vas",
+          "виши асистент"
+        ]
+      ],
+      "when": [],
+      "out": "y5",
+      "evidence": "виши асистент на период од пет година с могућношћу поновног избора ако постигне степен трећег циклуса"
+    },
+    {
+      "cite": "čl. 75 st. 1 tač. c",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-1.4",
+      "given": [
+        [
+          "title",
+          "lek",
+          "лектор"
+        ]
+      ],
+      "when": [],
+      "out": "y5",
+      "evidence": "лектор на период од пет година без могућности реизбора"
+    },
+    {
+      "cite": "čl. 75 st. 1 tač. d",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-1.5",
+      "given": [
+        [
+          "title",
+          "doc",
+          "доцент"
+        ]
+      ],
+      "when": [],
+      "out": "y5",
+      "evidence": "доцент на период од пет година с могућношћу поновног избора"
+    },
+    {
+      "cite": "čl. 75 st. 1 tač. e",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-1.6",
+      "given": [
+        [
+          "title",
+          "van",
+          "ванредни професор"
+        ]
+      ],
+      "when": [],
+      "out": "y6",
+      "evidence": "ванредни професор на период од шест година с могућношћу поновног избора"
+    },
+    {
+      "cite": "čl. 75 st. 1 tač. f",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-1.7",
+      "given": [
+        [
+          "title",
+          "red",
+          "редовни професор"
+        ]
+      ],
+      "when": [],
+      "out": "perm",
+      "evidence": "редовни професор трајно"
+    },
+    {
+      "cite": "čl. 75 st. 3 tač. a",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-3.2",
+      "given": [
+        [
+          "title",
+          "asV",
+          "асистент"
+        ]
+      ],
+      "when": [],
+      "out": "y4",
+      "evidence": "асистент на период од четири године без могућности реизбора"
+    },
+    {
+      "cite": "čl. 75 st. 3 tač. b",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-3.3",
+      "given": [
+        [
+          "title",
+          "pre",
+          "предавач високе школе"
+        ]
+      ],
+      "when": [],
+      "out": "y5",
+      "evidence": "предавач високе школе на период од пет година с могућношћу поновног избора"
+    },
+    {
+      "cite": "čl. 75 st. 3 tač. c",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-3.4",
+      "given": [
+        [
+          "title",
+          "prv",
+          "професор високе школе"
+        ]
+      ],
+      "when": [],
+      "out": "perm",
+      "evidence": "професор високе школе трајно"
+    },
+    {
+      "cite": "čl. 75 st. 5",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-5",
+      "given": [
+        [
+          "title",
+          "asU",
+          "асистенту"
+        ],
+        [
+          "extended",
+          true,
+          "на његов захтјев"
+        ]
+      ],
+      "when": [],
+      "out": "plus2",
+      "evidence": "Ако није стекао услове за избор у више звање, асистенту ће се, на његов захтјев, период на који је изабран продужити за двије године.",
+      "or": [
+        {
+          "given": [
+            [
+              "title",
+              "asV",
+              "асистенту"
+            ],
+            [
+              "extended",
+              true,
+              "на његов захтјев"
+            ]
+          ],
+          "when": [],
+          "evidence": "Ако није стекао услове за избор у више звање, асистенту ће се, на његов захтјев, период на који је изабран продужити за двије године."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 75 st. 6",
+      "norm": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju#cl-75-6",
+      "given": [
+        [
+          "title",
+          "vas",
+          "вишем асистенту"
+        ],
+        [
+          "extended",
+          true,
+          "на његов захтјев"
+        ]
+      ],
+      "when": [],
+      "out": "plus5",
+      "evidence": "Ако није стекао услове за избор у више звање, вишем асистенту ће се, на његов захтјев, период на који је изабран продужити за пет година."
+    }
+  ],
+  "readings": [
+    "Titles are the nine of čl. 74; 'асистент' at a university and at a high school are two values, since čl. 75 st. 1 and st. 3 treat them apart. St. 5 names the assistant without the institution and reaches both.",
+    "An extension comes on top of the first period, so st. 5 and 6 answer a later question than st. 1 and 3; they are searched as different values and the overlap is read afterwards. The grid calls the assistant's pairs genuine only because st. 5 covers two kinds of institution at once; an extension of 'период на који је изабран' presupposes the first period and does not contradict it."
+  ],
+  "outside": [
+    {
+      "article": "čl. 78 st. 4",
+      "quote": "уколико је провео у настави најмање три године након избора у звање асистента",
+      "status": "unsupported",
+      "why": "one lower bound for one title; three years end before the four of čl. 75, so the early election can happen"
+    },
+    {
+      "article": "čl. 78 st. 5",
+      "quote": "уколико је провео у настави најмање три године након избора у звање вишег асистента",
+      "status": "unsupported",
+      "why": "one lower bound for another title; three years end before the five of čl. 75"
+    },
+    {
+      "article": "čl. 75 st. 4",
+      "quote": "узимају се у обзир и раније испуњени услови",
+      "status": "unsupported",
+      "why": "no period; against the framework law it is BIH-0737"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

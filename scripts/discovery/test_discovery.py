@@ -938,6 +938,8 @@ class Answers(unittest.TestCase):
         ("ks-zps-97", "čl. 97 st. 2 tač. e", "čl. 97 st. 2 tač. f"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 12 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. f", "čl. 97 st. 2 tač. g"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 15 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. g", "čl. 97 st. 2 tač. h"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 20 years; recorded in its explanation, not one by one",
+        ("bpk-zvo-75", "čl. 75 st. 1 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
+        ("bpk-zvo-75", "čl. 75 st. 3 tač. a", "čl. 75 st. 5"): "MH-764: st. 5 extends 'период на који је изабран' and so presupposes the first period; genuine to the grid only because st. 5 covers assistants at both kinds of institution",
     }
 
     def test_no_new_candidates(self):

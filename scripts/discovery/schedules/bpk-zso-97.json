@@ -1,0 +1,168 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "version": "10/11 (Serbian edition, Cyrillic) with 5/16, 9/20, 4/24 and 6/25 applied",
+  "id": "bpk-zso-97",
+  "module": "BpkZso97",
+  "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 97–99: the exam at the end of schooling, by kind of school",
+  "situation": {
+    "name": "Graduate",
+    "doc": "A pupil who completes a secondary school, by the kind of school."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "school",
+      "kind": "enum",
+      "type": "School",
+      "name": "vrsta srednje škole",
+      "evidence": {
+        "article": "čl. 57 st. 1",
+        "quote": "На подручју Кантона могу се основати сљедеће школе"
+      },
+      "values": [
+        {
+          "ctor": "gim",
+          "label": "гимназија",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. a",
+            "quote": "гимназија"
+          }
+        },
+        {
+          "ctor": "teh",
+          "label": "средња техничка школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. v",
+            "quote": "средња техничка школа"
+          }
+        },
+        {
+          "ctor": "umj",
+          "label": "средња умјетничка школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. b",
+            "quote": "средња умјетничка школа"
+          }
+        },
+        {
+          "ctor": "vje",
+          "label": "средња вјерска школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. e",
+            "quote": "средња вјерска школа"
+          }
+        },
+        {
+          "ctor": "str3",
+          "label": "стручној школи за стицање III степена",
+          "evidence": {
+            "article": "čl. 99 st. 1",
+            "quote": "у стручној школи за стицање III степена стручне спреме"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Exam",
+    "doc": "the exam at the end of schooling",
+    "values": [
+      {
+        "ctor": "matura",
+        "label": "матура"
+      },
+      {
+        "ctor": "zavrsni",
+        "label": "завршни испит са практичним радом"
+      }
+    ]
+  },
+  "no_domain_why": "čl. 97–99 state no common domain; the one programme they leave out, the IV degree of a vocational school, is recorded in `outside`",
+  "rules": [
+    {
+      "cite": "čl. 97 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-97-1",
+      "given": [
+        [
+          "school",
+          "gim",
+          "у гимназији"
+        ]
+      ],
+      "when": [],
+      "out": "matura",
+      "evidence": "На завршетку образовања у гимназији и општој гимназији се полаже матура."
+    },
+    {
+      "cite": "čl. 98 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-98-1",
+      "given": [
+        [
+          "school",
+          "teh",
+          "техничкој"
+        ]
+      ],
+      "when": [],
+      "out": "matura",
+      "evidence": "На завршетку образовања у техничкој, умјетничкој и вјерској школи полаже се матура.",
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "umj",
+              "умјетничкој"
+            ]
+          ],
+          "when": [],
+          "evidence": "На завршетку образовања у техничкој, умјетничкој и вјерској школи полаже се матура."
+        },
+        {
+          "given": [
+            [
+              "school",
+              "vje",
+              "вјерској"
+            ]
+          ],
+          "when": [],
+          "evidence": "На завршетку образовања у техничкој, умјетничкој и вјерској школи полаже се матура."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 99 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-99-1",
+      "given": [
+        [
+          "school",
+          "str3",
+          "у стручној школи за стицање III степена"
+        ]
+      ],
+      "when": [],
+      "out": "zavrsni",
+      "evidence": "На завршетку образовања у стручној школи за стицање III степена стручне спреме полаже се завршни испит са практичним радом."
+    }
+  ],
+  "readings": [
+    "Each kind of school is one value; a general gymnasium is read with the gymnasium, as čl. 97 st. 1 names both."
+  ],
+  "outside": [
+    {
+      "article": "čl. 57 st. 1 tač. g",
+      "quote": "стручни програм III и IV степена стручне спреме",
+      "status": "unsupported",
+      "why": "the IV-degree programme of a vocational school: čl. 97–99 name no exam for it; left to the curriculum (MH-185 leads, section 4)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

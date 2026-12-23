@@ -1,0 +1,88 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "version": "10/11 (Serbian edition, Cyrillic) with 5/16, 9/20, 4/24 and 6/25 applied",
+  "id": "bpk-zso-41",
+  "module": "BpkZso41",
+  "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 41 st. 1, 4: the largest share of specific contents in the curriculum, by whether the school is religious",
+  "situation": {
+    "name": "Curriculum",
+    "doc": "The curriculum of a secondary school, by whether the school is a religious one."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "religious",
+      "kind": "bool",
+      "name": "a religious school",
+      "evidence": {
+        "article": "čl. 41 st. 4",
+        "quote": "у вјерским школама"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Cap",
+    "doc": "the upper limit of the specific contents",
+    "values": [
+      {
+        "ctor": "c20",
+        "label": "не може бити већи од 20%"
+      },
+      {
+        "ctor": "c35",
+        "label": "не већи од 35%"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every kind of school: st. 1 speaks of the curriculum for each",
+    "evidence": {
+      "article": "čl. 41 st. 1",
+      "quote": "за сваку врсту школе"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 41 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-41-1",
+      "given": [],
+      "when": [],
+      "out": "c20",
+      "evidence": "специфични садржаји чији обим не може бити већи од 20% у односу на утврђени наставни план и програм"
+    },
+    {
+      "cite": "čl. 41 st. 4",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-41-4",
+      "given": [
+        [
+          "religious",
+          true,
+          "у вјерским школама"
+        ]
+      ],
+      "when": [],
+      "out": "c35",
+      "evidence": "Изузетно, у вјерским школама, специфични садржаји из става (1) овог члана могу бити и већи од 25% у односу на утврђени наставни план и програм, али не већи од 35%."
+    }
+  ],
+  "readings": [
+    "The outcome is the limit each paragraph sets for one school. The percentages themselves are shares of the curriculum, not whole counts, and no unit of the grid takes them."
+  ],
+  "outside": [
+    {
+      "article": "čl. 41 st. 4",
+      "quote": "већи од 25% у односу на утврђени наставни план и програм",
+      "status": "unsupported",
+      "why": "the band above 25 % and up to 35 % against the 20 % of st. 1: a dense share of a measure that is not an amount in KM; read by hand, a share above 20 % and up to 25 % is outside the exception's words and falls under st. 1"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

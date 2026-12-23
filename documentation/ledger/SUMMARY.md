@@ -13,14 +13,14 @@ Acts: 522 (494 with extracted norms). Techniques: 10. Pairs: 5220.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 7 | 28 | 176 | 118 | 0 | 0 | 0 | 193 | 329 |
-| finite_case | 6 | 28 | 218 | 133 | 1 | 10 | 116 | 10 | 385 |
-| threshold_grid | 6 | 28 | 236 | 91 | 35 | 58 | 63 | 5 | 361 |
+| finite_case | 6 | 28 | 215 | 133 | 1 | 10 | 116 | 13 | 382 |
+| threshold_grid | 6 | 28 | 233 | 91 | 38 | 58 | 63 | 5 | 358 |
 | dead_rule | 10 | 28 | 84 | 268 | 0 | 0 | 0 | 132 | 390 |
 | impossible_duty | 10 | 28 | 84 | 272 | 0 | 0 | 0 | 128 | 394 |
-| definition_defect | 7 | 0 | 105 | 38 | 0 | 0 | 2 | 370 | 150 |
+| definition_defect | 7 | 0 | 105 | 35 | 0 | 0 | 5 | 370 | 147 |
 | gap | 10 | 28 | 88 | 287 | 0 | 0 | 0 | 109 | 413 |
-| temporal_scope | 9 | 28 | 86 | 304 | 0 | 0 | 1 | 94 | 427 |
-| joint_compliance | 6 | 28 | 234 | 128 | 0 | 34 | 92 | 0 | 396 |
+| temporal_scope | 9 | 28 | 86 | 301 | 0 | 0 | 4 | 94 | 424 |
+| joint_compliance | 6 | 28 | 234 | 125 | 0 | 34 | 95 | 0 | 393 |
 | amendment_regression | 2 | 0 | 165 | 0 | 0 | 109 | 220 | 26 | 167 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 522 (494 with extracted norms). Techniques: 10. Pairs: 5220.
 | banking | 0 | 0 | 40 | 125 | 0 | 5 | 12 | 28 | 165 |
 | company | 0 | 40 | 18 | 0 | 0 | 0 | 2 | 0 | 58 |
 | constitutions | 0 | 24 | 26 | 35 | 0 | 6 | 7 | 12 | 85 |
-| education | 10 | 0 | 137 | 280 | 8 | 53 | 102 | 370 | 427 |
+| education | 10 | 0 | 131 | 271 | 11 | 53 | 111 | 373 | 412 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 84 | 154 | 3 | 19 | 59 | 146 | 263 |
 | internal-affairs | 15 | 0 | 28 | 133 | 14 | 13 | 58 | 29 | 176 |
@@ -49,7 +49,7 @@ Acts: 522 (494 with extracted norms). Techniques: 10. Pairs: 5220.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 12 | 48 | 46 | 97 | 0 | 9 | 9 | 19 | 203 |
 | canton-10 | 5 | 0 | 8 | 43 | 5 | 10 | 37 | 72 | 56 |
-| canton-bosansko-podrinjski | 0 | 0 | 15 | 40 | 3 | 6 | 14 | 32 | 55 |
+| canton-bosansko-podrinjski | 0 | 0 | 9 | 31 | 6 | 6 | 23 | 35 | 40 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 7 | 31 | 2 | 12 | 21 | 47 | 38 |
 | canton-posavski | 0 | 0 | 12 | 18 | 3 | 4 | 39 | 104 | 30 |
 | canton-sarajevo | 0 | 0 | 9 | 44 | 5 | 12 | 22 | 48 | 53 |
@@ -105,14 +105,14 @@ Acts: 522 (494 with extracted norms). Techniques: 10. Pairs: 5220.
 | `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde` | partial | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-kantonalnom-zavodu-zdravstvenog-osiguranja` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
 | `canton-bosansko-podrinjski/zakon-o-obrazovanju-odraslih` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
-| `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-placama-i-naknadama-u-organima-vlasti-bosansko-podrinjskog-kantona-gorazde` | searched | not_applicable | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-policijskim-sluzbenicima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | limited | partial | partial | partial | partial | partial | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-bosansko-podrinjski/zakon-o-prostornom-uredjenju-i-gradjenju` | searched | partial | limited | partial | partial | searched | partial | partial | not_applicable | pending |
-| `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | pending |
+| `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | pending |
 | `canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | not_applicable |
-| `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | pending | pending | partial | partial | partial | partial | partial | partial | not_applicable |
+| `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | searched | searched | limited | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu` | partial | not_applicable | not_applicable | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-gradnji` | partial | partial | unsupported | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-hercegovacko-neretvanski/zakon-o-nostrifikaciji-i-ekvivalenciji-inozemnih-obrazovnih-isprava` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
@@ -578,6 +578,7 @@ Acts: 522 (494 with extracted norms). Techniques: 10. Pairs: 5220.
 - `documentation/screening/mh-714.json (MH-714)`
 - `documentation/screening/mh-732.json (MH-732)`
 - `documentation/screening/mh-754.json (MH-754)`
+- `documentation/screening/mh-764.json (MH-764)`
 - `documentation/screening/mh-775.json (MH-775)`
 - `documentation/screening/mh-789.json (MH-789)`
 - `documentation/screening/mh-791.json (MH-791)`

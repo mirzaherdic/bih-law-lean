@@ -1,0 +1,131 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+  "version": "5/16 (Serbian edition, Cyrillic) with 9/20, 8/23 and 6/25 applied",
+  "id": "bpk-zoo-76",
+  "module": "BpkZoo76",
+  "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 76 st. 2–3: whether a teacher may have a number of weekly hours of direct teaching work",
+  "situation": {
+    "name": "Load",
+    "doc": "A primary school teacher in one working week, by the hours of direct work and whether the exception of st. 3 is in place."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "sedmični časovi neposrednog odgojno-obrazovnog rada",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 76 st. 2",
+        "quote": "највише 25 часова свих врста и облика непосредног одгојно-образовног рада"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "consent",
+      "kind": "bool",
+      "name": "the exception of st. 3 (the Ministry's prior consent, one half-year, the school's rules)",
+      "evidence": {
+        "article": "čl. 76 st. 3",
+        "quote": "уз претходну сагласност Министарства"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Load76",
+    "doc": "whether the teacher may have that number of hours",
+    "values": [
+      {
+        "ctor": "allowed",
+        "label": "имати"
+      },
+      {
+        "ctor": "barred",
+        "label": "не може имати"
+      }
+    ]
+  },
+  "no_domain_why": "above 30 hours with the consent of st. 3 no rule of the grid speaks, only because st. 3 is not read a contrario there; 'до 30' leaves no doubt that more is not allowed, so a hole in the grid would not be a gap of the act",
+  "rules": [
+    {
+      "cite": "čl. 76 st. 2",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-76-2",
+      "given": [],
+      "when": [
+        [
+          "le",
+          "hours",
+          25
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Наставник у оквиру 40-сатне радне седмице може имати највише 25 часова свих врста и облика непосредног одгојно-образовног рада"
+    },
+    {
+      "cite": "čl. 76 st. 2 (a contrario)",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-76-2",
+      "given": [],
+      "when": [
+        [
+          "gt",
+          "hours",
+          25
+        ]
+      ],
+      "out": "barred",
+      "evidence": "Наставник у оквиру 40-сатне радне седмице може имати највише 25 часова свих врста и облика непосредног одгојно-образовног рада",
+      "contrario": {
+        "of": "allowed",
+        "words": "највише",
+        "reading": "'може имати највише 25 часова' sets a maximum: more than 25 hours is not allowed"
+      },
+      "unless": [
+        {
+          "field": "consent",
+          "is": true,
+          "cite": "čl. 76 st. 3",
+          "words": "Изузетно, наставник може",
+          "reading": "st. 3 opens with 'Изузетно' and raises the same maximum of the same teacher for one half-year"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 76 st. 3",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-76-3",
+      "given": [
+        [
+          "consent",
+          true,
+          "уз претходну сагласност Министарства"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "hours",
+          30
+        ]
+      ],
+      "out": "allowed",
+      "evidence": "Изузетно, наставник може, најдуже за једно полугодиште, под условима утврђеним правилима школе, имати до 30 часова седмично непосредног одгојно-образовног рада са ученицима, уз претходну сагласност Министарства."
+    }
+  ],
+  "readings": [
+    "Hours are whole lessons a week, all forms of direct work, as both paragraphs count them. The feature stands for all the conditions of st. 3 together."
+  ],
+  "outside": [
+    {
+      "article": "čl. 76 st. 4",
+      "quote": "не може бити дуже од шест часова, а нити краће од два часа",
+      "status": "unsupported",
+      "why": "the daily load, another measure; six hours on five days are the 30 of st. 3"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

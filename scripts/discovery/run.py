@@ -88,6 +88,9 @@ may name a list item numbered '1)' (`čl. 73 st. 1 tač. 1`).
 MH-862: the genitive 'starijeg od' / 'mlađeg od' ('polaznika mlađeg od 18 godina') likewise; before, 'mlađeg od' was
 read as a bare 'od' (ge).
 
+MH-764: a count with no endpoint word ('ima jednu nedovoljnu ocjenu') is the atom `["eq", m, 1, {"exact": "ima"}]`, the
+words just before the count; a band printed with a dash alone ('nosi 85-94 bodova') is `ge` and `le`.
+
 MH-732: Cyrillic text. The word patterns are Latin, so `validate` reads the act and the schedule in Latin letters
 (`scripts/cyrillic.py`) before matching thresholds, units, endpoints and stances. The quotes themselves stay as
 published: `check_verbatim` compares them with the act's own letters. Citations are always Latin; a list item
@@ -375,7 +378,8 @@ COUNTED_UNITS = {
     "sedmica": r"sedmic(?:a|e|u|i|ama)|nedjelj(?:a|e|u|i|ama)",
     "mjesec": r"mj?esec(?:a|i|u|e|ima)?",
     "godina": r"godin(?:a|e|u|i|ama)",
-    "sat": r"sat(?:a|i|u|ima)?|čas(?:a|ova|u|ovi|ovima)?",
+    # MH-764: also 'nastavnih časova' ('više od 25 nastavnih časova'), counted like the bare 'časova' of the same act
+    "sat": r"sat(?:a|i|u|ima)?|(?:nastavn(?:i|a|og|ih)\s+)?čas(?:a|ova|u|ovi|ovima)?",
     "radnik": r"radni(?:k|ka|ke|ku|ci|cima)|zaposlen(?:i|ih|ima|ik|ika|ike|ici)",
     "član": r"član(?:a|ova|ovi|u|om|ove)?",
     "lice": r"lic(?:e|a|u|ima)|osob(?:a|e|u|i|ama)",
@@ -563,6 +567,10 @@ def endpoint_at(text: str, pos: int, unit: str) -> str | None:
             got = "ge"  # MH-176: the lower end of a whole-count alternative 'jednu ili dvije ocjene' (1 to 2)
         elif re.search(rf"(?<![\w.,]){_NUM}\s+ili\s+$", text[:pos], re.I):
             got = "le"  # … and its upper end
+        elif m is None and re.match(rf"{NUMBER_DIGITS}\s*[-–]\s*{NUMBER_DIGITS}\s+{_QUAL}(?:{COUNTED_UNITS[unit]})\b", text[pos:], re.I):
+            got = "ge"  # MH-764: the lower end of a band printed with a dash alone ('nosi 85-94 bodova')
+        elif m and re.search(rf"(?<![\w.,])(?:{NUMBER_DIGITS})\s*[-–]\s*$", text[:pos]):
+            got = "le"  # … and its upper end
     return got
 
 
@@ -647,6 +655,11 @@ def check_atom(op: str, measure: str, k: int, src: dict, q: str, arts: dict, cit
         return [f"{label}: threshold {k} {unit} is not an amount of the quote"]
     if altered:
         return []
+    if op == "eq":  # MH-764: a count with no endpoint word ('ima jednu nedovoljnu ocjenu') is exactly that count
+        words = src.get("exact")
+        if not words or not any(norm_ws(q[:pos]).endswith(norm_ws(words)) and endpoint_at(q, pos, unit) is None for pos in hits):
+            problems.append(f"{label}: an exact count of {k} {unit} needs `exact`, the words just before a count with no endpoint word")
+        return problems
     if src.get("shared"):
         words = src["shared"]
         between = ENDPOINT_WORD if unit in UNIT_FACTOR else COUNTED_ENDPOINT_WORD
@@ -1182,7 +1195,7 @@ def check_verbatim(sch: dict, arts: dict) -> list[str]:
                 text = locate(arts, own)
                 if text is not None and norm_ws(v) not in norm_ws(text):
                     problems.append(f"{sch['id']}: the quote of {own} is not verbatim in the act's own letters")
-            elif key in ("words", "stance_words", "shared", "share_words", "header", "rows") \
+            elif key in ("words", "stance_words", "shared", "exact", "share_words", "header", "rows") \
                     or key == "label" and "ctor" in node and ("evidence" in node or node["ctor"] in stated):
                 words(v)
             elif key in ("given", "members", "all_except"):

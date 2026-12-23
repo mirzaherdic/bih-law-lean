@@ -1,0 +1,243 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+  "act": "Закон о средњем образовању и одгоју",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25",
+  "version": "10/11 (Serbian edition, Cyrillic) with 5/16, 9/20, 4/24 and 6/25 applied",
+  "id": "bpk-zso-77",
+  "module": "BpkZso77",
+  "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 77 st. 8–10 and čl. 78 st. 1: whether an applicant must take the entrance exam, by kind of school and exemption",
+  "situation": {
+    "name": "Applicant",
+    "doc": "An applicant for the first grade of a secondary school in the first round, by the kind of school and whether čl. 77 st. 9 exempts the applicant."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "school",
+      "kind": "enum",
+      "type": "School",
+      "name": "vrsta srednje škole",
+      "evidence": {
+        "article": "čl. 57 st. 1",
+        "quote": "На подручју Кантона могу се основати сљедеће школе"
+      },
+      "values": [
+        {
+          "ctor": "gim",
+          "label": "гимназија",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. a",
+            "quote": "гимназија"
+          }
+        },
+        {
+          "ctor": "teh",
+          "label": "средња техничка школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. v",
+            "quote": "средња техничка школа"
+          }
+        },
+        {
+          "ctor": "umj",
+          "label": "средња умјетничка школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. b",
+            "quote": "средња умјетничка школа"
+          }
+        },
+        {
+          "ctor": "vje",
+          "label": "средња вјерска школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. e",
+            "quote": "средња вјерска школа"
+          }
+        },
+        {
+          "ctor": "str",
+          "label": "средња стручна школа",
+          "evidence": {
+            "article": "čl. 57 st. 1 tač. g",
+            "quote": "средња стручна школа"
+          }
+        }
+      ]
+    },
+    {
+      "field": "exempt",
+      "kind": "bool",
+      "name": "an applicant of čl. 77 st. 9 (excellent in every subject and exemplary behaviour, or with developmental difficulties under an adapted curriculum)",
+      "evidence": {
+        "article": "čl. 77 st. 9",
+        "quote": "Од полагања пријемног испита ослобађају се ученици који су имали одличан успјех из свих предмета"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Exam",
+    "doc": "whether the entrance exam is needed",
+    "values": [
+      {
+        "ctor": "needed",
+        "label": "полажу пријемни испит",
+        "spellings": [
+          "положе пријемни испит"
+        ]
+      },
+      {
+        "ctor": "none",
+        "label": "не полажу пријемни испит",
+        "spellings": [
+          "Од полагања пријемног испита ослобађају се"
+        ]
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every applicant for the first grade of the five kinds of school",
+    "evidence": {
+      "article": "čl. 77 st. 1",
+      "quote": "У први разред школе уписује се лице као редовни ученик"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 77 st. 8",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-77-8",
+      "given": [
+        [
+          "school",
+          "gim",
+          "гимназије"
+        ]
+      ],
+      "when": [],
+      "out": "needed",
+      "evidence": "Ученици који конкуришу у гимназије, техничке и сродне школе и умјетничке школе у првом конкурсном року полажу пријемни испит",
+      "unless": [
+        {
+          "field": "exempt",
+          "is": true,
+          "cite": "čl. 77 st. 9",
+          "words": "Од полагања пријемног испита ослобађају се ученици",
+          "reading": "st. 9 releases from the exam the paragraph before it prescribes"
+        }
+      ],
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "teh",
+              "техничке и сродне школе"
+            ]
+          ],
+          "when": [],
+          "evidence": "Ученици који конкуришу у гимназије, техничке и сродне школе и умјетничке школе у првом конкурсном року полажу пријемни испит"
+        },
+        {
+          "given": [
+            [
+              "school",
+              "umj",
+              "умјетничке школе"
+            ]
+          ],
+          "when": [],
+          "evidence": "Ученици који конкуришу у гимназије, техничке и сродне школе и умјетничке школе у првом конкурсном року полажу пријемни испит"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 77 st. 9",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-77-9",
+      "given": [
+        [
+          "exempt",
+          true,
+          "ослобађају се ученици"
+        ]
+      ],
+      "when": [],
+      "out": "none",
+      "evidence": "Од полагања пријемног испита ослобађају се ученици који су имали одличан успјех из свих предмета"
+    },
+    {
+      "cite": "čl. 77 st. 10",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-77-10",
+      "given": [
+        [
+          "school",
+          "str",
+          "средње стручне школе"
+        ]
+      ],
+      "when": [],
+      "out": "none",
+      "evidence": "Ученици који конкуришу у средње стручне школе не полажу пријемни испит."
+    },
+    {
+      "cite": "čl. 78 st. 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju#cl-78-1",
+      "given": [
+        [
+          "school",
+          "umj",
+          "средњу умјетничку"
+        ]
+      ],
+      "when": [],
+      "out": "needed",
+      "evidence": "У средњу умјетничку и средњу вјерску школу могу се уписати ученици који су са успјехом завршили редовно основно образовање и одгој и ако положе пријемни испит.",
+      "or": [
+        {
+          "given": [
+            [
+              "school",
+              "vje",
+              "средњу вјерску школу"
+            ]
+          ],
+          "when": [],
+          "evidence": "У средњу умјетничку и средњу вјерску школу могу се уписати ученици који су са успјехом завршили редовно основно образовање и одгој и ако положе пријемни испит."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "St. 9 names no kind of school and is written for every applicant. Čl. 78 st. 1 permits enrolment 'ако положе пријемни испит': without the exam there is none, so the exam is needed.",
+    "St. 9 is read as an exception to st. 8 only. Whether it also reaches the exam of čl. 78 st. 1 is what BIH-0732 leaves open, so that pair is searched without `unless`.",
+    "Only the first round is in the situation, as st. 8 says; schools for pupils with developmental difficulties, mixed schools and centres are left out for every rule alike."
+  ],
+  "outside": [
+    {
+      "article": "čl. 77 st. 8",
+      "quote": "осим стручног дијела испита – практичног рада у умјетничким школама",
+      "status": "unsupported",
+      "why": "the eliminatory part of the art schools' exam: whether st. 9 releases from it is the doubt written in BIH-0732"
+    },
+    {
+      "article": "čl. 77 st. 1",
+      "quote": "није старије од 18 година у моменту уписа",
+      "status": "unsupported",
+      "why": "the age at enrolment, one threshold, another question"
+    }
+  ],
+  "variants": [],
+  "known": [
+    {
+      "finding": "BIH-0732",
+      "pair": [
+        "čl. 77 st. 9",
+        "čl. 78 st. 1"
+      ],
+      "role": "positive control (found by reading, MH-185)"
+    }
+  ]
+}

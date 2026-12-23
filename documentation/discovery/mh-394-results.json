@@ -2,6 +2,350 @@
   "issue": "MH-394",
   "schedules": [
     {
+      "id": "bpk-zoo-28",
+      "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 28 st. 3–4: how many working days teaching lasts, by grade",
+      "module": "BihLaw.Discovery.BpkZoo28",
+      "rules": 3,
+      "features": [
+        {
+          "field": "grade",
+          "kind": "enum",
+          "values": [
+            "first",
+            "middle",
+            "final"
+          ],
+          "article": "čl. 28 st. 4"
+        }
+      ],
+      "assignments": 3,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 28 st. 3",
+          "status": "unsupported",
+          "why": "teaching days in which the content is delivered, another measure than the working days"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 28 st. 3",
+                "čl. 28 st. 4 clause 3"
+              ],
+              "witness": {
+                "assignment": 0,
+                "features": {
+                  "grade": "first"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 28 st. 4 clause 3",
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "grade": "middle"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 28 st. 3",
+                "čl. 28 st. 4 clause 1"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "grade": "final"
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 28 st. 4 clause 1",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "grade": "first"
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zoo-29",
+      "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 29 st. 3: the largest number of regular lessons in a day, by grade",
+      "module": "BihLaw.Discovery.BpkZoo29",
+      "rules": 3,
+      "features": [
+        {
+          "field": "grade",
+          "kind": "enum",
+          "values": [
+            "g1",
+            "g2",
+            "g3",
+            "g4",
+            "g5",
+            "g6",
+            "g7",
+            "g8",
+            "g9"
+          ],
+          "article": "čl. 29 st. 3"
+        }
+      ],
+      "assignments": 9,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 29 st. 3 sentence 2",
+          "status": "unsupported",
+          "why": "the weekly caps 20, 26 and 30: the second limit of each band, not a second rule; the same bands decide"
+        },
+        {
+          "article": "čl. 105 st. 5 tač. a",
+          "status": "unsupported",
+          "why": "the offence measures the lessons against the curriculum, a computed value, not against the caps"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zoo-59",
+      "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 59 st. 2, 5, 6, 8: moving up, make-up exam or repeating, by grade and number of failing grades at the end of the teaching year",
+      "module": "BihLaw.Discovery.BpkZoo59",
+      "rules": 4,
+      "features": [
+        {
+          "field": "grade",
+          "kind": "enum",
+          "values": [
+            "g1",
+            "g24",
+            "g58",
+            "g9"
+          ],
+          "article": "čl. 59 st. 2"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 59 st. 3",
+          "status": "unsupported",
+          "why": "how many times the condition of st. 2 was met, another count; it takes the third-time pupil out of st. 2"
+        },
+        {
+          "article": "čl. 59 st. 4",
+          "status": "unsupported",
+          "why": "the parents' request; an express exception to st. 2 decided by the teachers' council"
+        },
+        {
+          "article": "čl. 59 st. 7",
+          "status": "unsupported",
+          "why": "the result of the exam, a later step"
+        },
+        {
+          "article": "čl. 59 st. 9",
+          "status": "unsupported",
+          "why": "the result of the June exam, a later step"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 59 st. 5",
+                "čl. 59 st. 8"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "grade": "g9"
+                },
+                "point": [
+                  1
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 59 st. 8",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "grade": "g58"
+                },
+                "point": [
+                  1
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zoo-76",
+      "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 76 st. 2–3: whether a teacher may have a number of weekly hours of direct teaching work",
+      "module": "BihLaw.Discovery.BpkZoo76",
+      "rules": 3,
+      "features": [
+        {
+          "field": "consent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 76 st. 3"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 76 st. 2 (a contrario)",
+          "exception": "čl. 76 st. 3",
+          "when": {
+            "consent": true
+          },
+          "reading": "st. 3 opens with 'Изузетно' and raises the same maximum of the same teacher for one half-year"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 76 st. 4",
+          "status": "unsupported",
+          "why": "the daily load, another measure; six hours on five days are the 30 of st. 3"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 76 st. 2 (a contrario)",
+                "čl. 76 st. 3"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "consent": true
+                },
+                "point": [
+                  26
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "consent": false
+                },
+                "point": [
+                  26
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "consent": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 76 st. 2 (a contrario)",
+            "čl. 76 st. 3"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "consent": true
+            },
+            "point": [
+              26
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "bpk-zps-112",
       "title": "BPK Zakon o policijskim službenicima čl. 112 st. 2 tač. e–l: the increase of a police officer's annual leave by years of service (radni staž)",
       "module": "BihLaw.Discovery.BpkZps112",
@@ -348,6 +692,601 @@
       "known": []
     },
     {
+      "id": "bpk-zso-118",
+      "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 118 st. 4 and čl. 171 st. 1 tač. 20: a teacher's weekly hours of direct work, permitted up to 30 and fined above 25",
+      "module": "BihLaw.Discovery.BpkZso118",
+      "rules": 2,
+      "features": [
+        {
+          "field": "consent",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 118 st. 4"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [
+        {
+          "rule": "čl. 171 st. 1 tač. 20",
+          "exception": "čl. 118 st. 4",
+          "when": {
+            "consent": true
+          },
+          "reading": "the offence names the breach of 'члан 118. став 2.'; a load set under st. 4 is an exception from the 25 hours, so it is no breach of st. 2. St. 4 prints 'од става (3)', which only lists what direct work is; the 25 hours it departs from stand in st. 2"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 118 st. 2",
+          "status": "unsupported",
+          "why": "the norm itself, a fixed number of hours whose breach upward tač. 20 fines; not a condition that sorts cases"
+        },
+        {
+          "article": "čl. 118 st. 5",
+          "status": "unsupported",
+          "why": "the daily load, another measure"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 118 st. 4",
+                "čl. 171 st. 1 tač. 20"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "consent": true
+                },
+                "point": [
+                  26
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "consent": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 0,
+                "features": {
+                  "consent": false
+                },
+                "point": [
+                  26
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 118 st. 4",
+            "čl. 171 st. 1 tač. 20"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "consent": true
+            },
+            "point": [
+              26
+            ]
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
+      "id": "bpk-zso-132",
+      "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 132 st. 1–3: how many of the five school board members are staff, by kind of school",
+      "module": "BihLaw.Discovery.BpkZso132",
+      "rules": 2,
+      "features": [
+        {
+          "field": "school",
+          "kind": "enum",
+          "values": [
+            "gim",
+            "teh",
+            "vje",
+            "umj",
+            "str",
+            "mix",
+            "cen"
+          ],
+          "article": "čl. 57 st. 1"
+        }
+      ],
+      "assignments": 7,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 132 st. 4",
+          "status": "unsupported",
+          "why": "a soft duty on the composition as a whole"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 5,
+              "features": {
+                "school": "mix"
+              },
+              "point": []
+            },
+            {
+              "assignment": 6,
+              "features": {
+                "school": "cen"
+              },
+              "point": []
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zso-41",
+      "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 41 st. 1, 4: the largest share of specific contents in the curriculum, by whether the school is religious",
+      "module": "BihLaw.Discovery.BpkZso41",
+      "rules": 2,
+      "features": [
+        {
+          "field": "religious",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 41 st. 4"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 41 st. 4",
+          "status": "unsupported",
+          "why": "the band above 25 % and up to 35 % against the 20 % of st. 1: a dense share of a measure that is not an amount in KM; read by hand, a share above 20 % and up to 25 % is outside the exception's words and falls under st. 1"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 41 st. 1",
+                "čl. 41 st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "religious": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 41 st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "religious": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zso-77",
+      "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 77 st. 8–10 and čl. 78 st. 1: whether an applicant must take the entrance exam, by kind of school and exemption",
+      "module": "BihLaw.Discovery.BpkZso77",
+      "rules": 4,
+      "features": [
+        {
+          "field": "school",
+          "kind": "enum",
+          "values": [
+            "gim",
+            "teh",
+            "umj",
+            "vje",
+            "str"
+          ],
+          "article": "čl. 57 st. 1"
+        },
+        {
+          "field": "exempt",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 77 st. 9"
+        }
+      ],
+      "assignments": 10,
+      "exceptions": [
+        {
+          "rule": "čl. 77 st. 8",
+          "exception": "čl. 77 st. 9",
+          "when": {
+            "exempt": true
+          },
+          "reading": "st. 9 releases from the exam the paragraph before it prescribes"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 77 st. 8",
+          "status": "unsupported",
+          "why": "the eliminatory part of the art schools' exam: whether st. 9 releases from it is the doubt written in BIH-0732"
+        },
+        {
+          "article": "čl. 77 st. 1",
+          "status": "unsupported",
+          "why": "the age at enrolment, one threshold, another question"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 77 st. 9",
+                "čl. 78 st. 1"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "school": "umj",
+                  "exempt": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "school": "gim",
+                  "exempt": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "school": "umj",
+                  "exempt": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0732",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 77 st. 8",
+                "čl. 77 st. 9"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "school": "gim",
+                  "exempt": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "school": "gim",
+                  "exempt": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 7,
+                "features": {
+                  "school": "vje",
+                  "exempt": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0732",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 77 st. 9",
+                "čl. 78 st. 1"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "school": "umj",
+                  "exempt": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "school": "gim",
+                  "exempt": true
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "school": "umj",
+                  "exempt": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-0732",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 77 st. 8",
+            "čl. 77 st. 9"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "school": "gim",
+              "exempt": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": [
+        {
+          "finding": "BIH-0732",
+          "role": "positive control (found by reading, MH-185)",
+          "found": true,
+          "verdict": "genuine"
+        }
+      ]
+    },
+    {
+      "id": "bpk-zso-91",
+      "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 91 st. 1–2: when a pupil sits the make-up exam, by the number of failing grades and the final grade",
+      "module": "BihLaw.Discovery.BpkZso91",
+      "rules": 2,
+      "features": [
+        {
+          "field": "final",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 91 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 91 st. 3",
+          "status": "unsupported",
+          "why": "the result of the exam, a later step"
+        },
+        {
+          "article": "čl. 91 st. 4",
+          "status": "unsupported",
+          "why": "subjects failed at the exam, a later step and another measure; an express exception to st. 3"
+        },
+        {
+          "article": "čl. 80 st. 1",
+          "status": "unsupported",
+          "why": "names no number of failing grades; read, it is the outcome for three or more"
+        },
+        {
+          "article": "čl. 92",
+          "status": "unsupported",
+          "why": "an open condition, no count"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 91 st. 1",
+                "čl. 91 st. 2"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "final": true
+                },
+                "point": [
+                  1
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 91 st. 2",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "final": false
+                },
+                "point": [
+                  1
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zso-97",
+      "title": "BPK Goražde Zakon o srednjem obrazovanju i odgoju čl. 97–99: the exam at the end of schooling, by kind of school",
+      "module": "BihLaw.Discovery.BpkZso97",
+      "rules": 3,
+      "features": [
+        {
+          "field": "school",
+          "kind": "enum",
+          "values": [
+            "gim",
+            "teh",
+            "umj",
+            "vje",
+            "str3"
+          ],
+          "article": "čl. 57 st. 1"
+        }
+      ],
+      "assignments": 5,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 57 st. 1 tač. g",
+          "status": "unsupported",
+          "why": "the IV-degree programme of a vocational school: čl. 97–99 name no exam for it; left to the curriculum (MH-185 leads, section 4)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-zup-34",
       "title": "BPK Zakon o unutrašnjim poslovima čl. 34 st. 3–4: whether a decision of the Independent Board is adopted, by the number of members who voted for it and whether it is a decision on the police commissioner",
       "module": "BihLaw.Discovery.BpkZup34",
@@ -458,6 +1397,199 @@
           "verdict_without": "genuine"
         }
       ],
+      "known": []
+    },
+    {
+      "id": "bpk-zvo-108",
+      "title": "BPK Goražde Zakon o visokom obrazovanju čl. 108 st. 2: the grade a student gets, by points",
+      "module": "BihLaw.Discovery.BpkZvo108",
+      "rules": 6,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 108 st. 4",
+          "status": "unsupported",
+          "why": "which grade passes; it means st. 2 (a wrong cross-reference, no measure)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "bpk-zvo-75",
+      "title": "BPK Goražde Zakon o visokom obrazovanju čl. 75: the period for which academic staff are elected, by title and whether an extension was asked for",
+      "module": "BihLaw.Discovery.BpkZvo75",
+      "rules": 11,
+      "features": [
+        {
+          "field": "title",
+          "kind": "enum",
+          "values": [
+            "asU",
+            "vas",
+            "lek",
+            "doc",
+            "van",
+            "red",
+            "asV",
+            "pre",
+            "prv"
+          ],
+          "article": "čl. 74 st. 1"
+        },
+        {
+          "field": "extended",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 75 st. 5"
+        }
+      ],
+      "assignments": 18,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 78 st. 4",
+          "status": "unsupported",
+          "why": "one lower bound for one title; three years end before the four of čl. 75, so the early election can happen"
+        },
+        {
+          "article": "čl. 78 st. 5",
+          "status": "unsupported",
+          "why": "one lower bound for another title; three years end before the five of čl. 75"
+        },
+        {
+          "article": "čl. 75 st. 4",
+          "status": "unsupported",
+          "why": "no period; against the framework law it is BIH-0737"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 75 st. 1 tač. a",
+                "čl. 75 st. 5"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "title": "asU",
+                  "extended": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "title": "asU",
+                  "extended": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 13,
+                "features": {
+                  "title": "asV",
+                  "extended": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 75 st. 1 tač. b",
+                "čl. 75 st. 6"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "title": "vas",
+                  "extended": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 75 st. 6",
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "title": "vas",
+                  "extended": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 75 st. 3 tač. a",
+                "čl. 75 st. 5"
+              ],
+              "witness": {
+                "assignment": 13,
+                "features": {
+                  "title": "asV",
+                  "extended": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 12,
+                "features": {
+                  "title": "asV",
+                  "extended": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "title": "asU",
+                  "extended": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
       "known": []
     },
     {

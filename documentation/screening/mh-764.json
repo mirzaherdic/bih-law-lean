@@ -1,0 +1,318 @@
+{
+ "issue": "MH-764",
+ "kind": "discovery",
+ "title": "Bosansko-podrinjski kanton Goražde: the primary, secondary and higher education laws (Cyrillic) searched with the finite-case and threshold tools",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "4fdb60271b62cd69cc1944ba18614d0f9223204f1a4364b9f3a2d5c6ba154ad5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju",
+   "fingerprint": "74411f6dcd69f2af3dbe03927814a898f39fc197a0cd8c3ea378c18ea40f3c7f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju",
+   "fingerprint": "f082627c9740056fe92004fd6adb3746af0438f1c081daa4a7d263b1af952e65",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 28, 29, 59, 76",
+     "Закон о средњем образовању и одгоју čl. 41, 77, 78, 91, 97–99, 118, 132, 171 st. 1 tač. 20",
+     "Закон о високом образовању čl. 74, 75, 108"
+    ],
+    "related": [
+     "BIH-0732"
+    ],
+    "evidence": [
+     "documentation/leads/mh-764-bpk-education.md"
+    ],
+    "note": "Only the articles of the schedules were reread here; the three acts were read whole in MH-185. Nothing beyond BIH-0732."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "provisions": [
+     "Закон о средњем образовању и одгоју čl. 77 st. 8–10, čl. 78 st. 1"
+    ],
+    "related": [
+     "BIH-0732"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zso-77.json",
+     "BihLaw/Discovery/BpkZso77.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search over five kinds of school and the exemption of čl. 77 st. 9: one collision, st. 9 with čl. 78 st. 1 (an exempt applicant to an art school), which is BIH-0732, the positive control. No new candidate. The grid also reaches the religious school, a doubt already written in BIH-0732. Without the exception reading, st. 8 collides with st. 9, which st. 9 exists to settle. No kind of school is left without an answer."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 28 st. 3–4; čl. 29 st. 3; čl. 59 st. 2, 5, 6, 8"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zoo-28.json",
+     "BihLaw/Discovery/BpkZoo28.lean",
+     "scripts/discovery/schedules/bpk-zoo-29.json",
+     "BihLaw/Discovery/BpkZoo29.lean",
+     "scripts/discovery/schedules/bpk-zoo-59.json",
+     "BihLaw/Discovery/BpkZoo59.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search. The three bands of čl. 29 st. 3 take each grade I to IX once. Čl. 28 st. 3 overlaps with st. 4 in the first and final grades, and čl. 59 st. 5 with st. 8 for a grade IX pupil with one failing grade: in each the second paragraph is narrower and expressly special, so settled. No gap."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "provisions": [
+     "Закон о средњем образовању и одгоју čl. 41 st. 1, 4; čl. 97–99; čl. 132 st. 1–3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zso-41.json",
+     "BihLaw/Discovery/BpkZso41.lean",
+     "scripts/discovery/schedules/bpk-zso-97.json",
+     "BihLaw/Discovery/BpkZso97.lean",
+     "scripts/discovery/schedules/bpk-zso-132.json",
+     "BihLaw/Discovery/BpkZso132.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search. Čl. 41 st. 4 is an express exception to st. 1 for religious schools (settled). No kind of school has two final exams or two board compositions. One raw gap: a mixed school and a school centre have no board composition in čl. 132 st. 2–3. Reread: st. 1 gives them a board of five and st. 5 lets the founder appoint it, so the outcome is a power to decide, not a gap (defects.md); MH-185 read it the same way."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "Закон о високом образовању čl. 74; čl. 75 st. 1, 3, 5, 6"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zvo-75.json",
+     "BihLaw/Discovery/BpkZvo75.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search over the nine titles of čl. 74 and the extension: each title has one period, none has none. The three collisions are a first period with its own extension (st. 5 and 6 prolong 'период на који је изабран'); reread, no conflict, although the grid calls two of them genuine because st. 5 covers assistants at both kinds of institution. The departures from the framework law are BIH-0735 to BIH-0737, another legal order and so not in a schedule."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 67 st. 2, 5; the other category leads of the triage",
+     "Закон о средњем образовању и одгоју čl. 171–173; the other category leads of the triage",
+     "Закон о високом образовању čl. 29–30, 34 st. 1, 81–84, 106 st. 3–4, 119"
+    ],
+    "evidence": [
+     "documentation/leads/mh-764-bpk-education.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Read again or on the triage's leads: each names categories in one rule, or lists grounds or conditions side by side, and maps no category to two outcomes. Fines name different conduct item by item. Čl. 106 st. 4 is an express exception to st. 3 for a declared disaster."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju"
+    ],
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 59 st. 2, 5, 6, 8; čl. 76 st. 2–3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zoo-59.json",
+     "BihLaw/Discovery/BpkZoo59.lean",
+     "scripts/discovery/schedules/bpk-zoo-76.json",
+     "BihLaw/Discovery/BpkZoo76.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search for every number of failing grades and of weekly hours. Failing grades: contiguous from one upward in every grade, one settled overlap (st. 5 with st. 8 at exactly one, grade IX). Hours: st. 3 allows up to 30 where st. 2 stops at 25, only as its express exception ('Изузетно'); without that reading they collide from 26 to 30. No gap search on čl. 76 (schedule)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju"
+    ],
+    "provisions": [
+     "Закон о средњем образовању и одгоју čl. 91 st. 1–2; čl. 118 st. 4 with čl. 171 st. 1 tač. 20"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zso-91.json",
+     "BihLaw/Discovery/BpkZso91.lean",
+     "scripts/discovery/schedules/bpk-zso-118.json",
+     "BihLaw/Discovery/BpkZso118.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search. Čl. 91 st. 2 is narrower than st. 1 and opens with 'Изузетно' (settled). The fine for more than 25 hours meets the permission up to 30 hours between 26 and 30, only without the exception reading: tač. 20 fines the breach of čl. 118 st. 2, and st. 4 is the exception to those hours (it prints 'од става (3)', a slip). This confirms the reading of MH-185. No gap search (schedules)."
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "provisions": [
+     "Закон о високом образовању čl. 108 st. 2"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bpk-zvo-108.json",
+     "BihLaw/Discovery/BpkZvo108.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-zoo-28 bpk-zoo-29 bpk-zoo-59 bpk-zoo-76 bpk-zso-41 bpk-zso-77 bpk-zso-91 bpk-zso-97 bpk-zso-118 bpk-zso-132 bpk-zvo-75 bpk-zvo-108"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Fresh Lean search for every whole number of points up to 100: each has exactly one grade. Fractions of a point are not searched (schedule)."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 58 st. 2; čl. 6 st. 1–2 with čl. 49 st. 2",
+     "Закон о средњем образовању и одгоју čl. 41 st. 1, 4 (the percentages); čl. 90 st. 2",
+     "Закон о високом образовању čl. 123"
+    ],
+    "evidence": [
+     "documentation/leads/mh-764-bpk-education.md"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Not searched: average grades with two decimals and shares of the curriculum are not whole measures; the start of schooling compares a birth date with a date in a year that depends on it; ECTS totals are sums over cycles. Read by hand in MH-185: the averages are floors read as the highest band reached, čl. 41 st. 1 covers 20 to 25 %, and the ages and credits against the framework laws are BIH-0726, BIH-0727 and BIH-0738."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Закон о основном одгоју и образовању the other numbers of the act",
+     "Закон о средњем образовању и одгоју čl. 46 with čl. 172 st. 1 tač. 1; čl. 77 st. 1, 3; čl. 118 st. 5; the other numbers of the act",
+     "Закон о високом образовању čl. 25 st. 2 with čl. 27 st. 2; čl. 78 st. 4–5; the other numbers of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-764-bpk-education.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju corpus/canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju corpus/canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju"
+    ],
+    "replaces": [
+     "MH-185"
+    ],
+    "note": "Triage gives six eligible groups in the three acts; three are searched above. Of the others, čl. 77 joins an age and a notice period, čl. 78 has one lower bound for each of two titles, and čl. 123 is unsupported. Čl. 172 fines the breach of the bounds of čl. 46 themselves. The remedy periods of čl. 25 and 27 are two outcomes, not conditions, and are recorded as BIH-0741. The remaining numbers stand alone or are deadlines, terms of office and fines."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 28, 29, 59, 76",
+     "Закон о средњем образовању и одгоју čl. 41, 77, 78, 91, 97–99, 118, 132, 171 st. 1 tač. 20",
+     "Закон о високом образовању čl. 74, 75, 108"
+    ],
+    "note": "Only the articles of the schedules were reread here; the three acts were read whole in MH-185. No condition of these articles excludes another; each rule of the schedules has a case (Lean lists none as unreachable)."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 28, 29, 59, 76",
+     "Закон о средњем образовању и одгоју čl. 41, 77, 78, 91, 97–99, 118, 132, 171 st. 1 tač. 20",
+     "Закон о високом образовању čl. 74, 75, 108"
+    ],
+    "note": "Only the articles of the schedules were reread here; the three acts were read whole in MH-185. Each duty can be met: the June exam of primary čl. 59 st. 8–9 falls after the end of teaching, and 30 hours a week fit six hours a day."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "note": "These articles define no term; the definitions of the three acts were run and read in MH-185."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Закон о основном одгоју и образовању čl. 28, 29, 59, 76",
+     "Закон о средњем образовању и одгоју čl. 41, 77, 78, 91, 97–99, 118, 132, 171 st. 1 tač. 20",
+     "Закон о високом образовању čl. 74, 75, 108"
+    ],
+    "note": "Only the articles of the schedules were reread here; the three acts were read whole in MH-185. The one raw gap (the board of a mixed school or centre, secondary čl. 132) is left to the founder by st. 5. The IV-degree vocational programme has no final exam in čl. 97–99, but no provision says they cover every programme."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "note": "One version of each act with its amendments applied; the dates were read in MH-185."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "These articles set no floors on parts of one whole beyond the boards, whose composition was read in MH-185."
+   }
+  ]
+ }
+}

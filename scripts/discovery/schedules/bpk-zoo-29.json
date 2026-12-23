@@ -1,0 +1,262 @@
+{
+  "act_dir": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+  "act": "Закон о основном одгоју и образовању",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "law",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 5/16, 9/20, 8/23, 6/25",
+  "version": "5/16 (Serbian edition, Cyrillic) with 9/20, 8/23 and 6/25 applied",
+  "id": "bpk-zoo-29",
+  "module": "BpkZoo29",
+  "title": "BPK Goražde Zakon o osnovnom odgoju i obrazovanju čl. 29 st. 3: the largest number of regular lessons in a day, by grade",
+  "situation": {
+    "name": "Pupil",
+    "doc": "A pupil of a primary school, by the grade attended (I to IX)."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "grade",
+      "kind": "enum",
+      "type": "Grade",
+      "name": "razred",
+      "evidence": {
+        "article": "čl. 29 st. 3",
+        "quote": "ученици од I до III разреда"
+      },
+      "values": [
+        {
+          "ctor": "g1",
+          "label": "I",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "Ученици I разреда"
+          }
+        },
+        {
+          "ctor": "g2",
+          "label": "II",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "ученици II, III и IV"
+          }
+        },
+        {
+          "ctor": "g3",
+          "label": "III",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "ученици II, III и IV"
+          }
+        },
+        {
+          "ctor": "g4",
+          "label": "IV",
+          "evidence": {
+            "article": "čl. 59 st. 2",
+            "quote": "ученици II, III и IV"
+          }
+        },
+        {
+          "ctor": "g5",
+          "label": "V",
+          "evidence": {
+            "article": "čl. 59 st. 5",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда"
+          }
+        },
+        {
+          "ctor": "g6",
+          "label": "VI",
+          "evidence": {
+            "article": "čl. 59 st. 5",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда"
+          }
+        },
+        {
+          "ctor": "g7",
+          "label": "VII",
+          "evidence": {
+            "article": "čl. 59 st. 5",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда"
+          }
+        },
+        {
+          "ctor": "g8",
+          "label": "VIII",
+          "evidence": {
+            "article": "čl. 59 st. 5",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда"
+          }
+        },
+        {
+          "ctor": "g9",
+          "label": "IX",
+          "evidence": {
+            "article": "čl. 59 st. 5",
+            "quote": "Ученик V, VI, VII, VIII и IX разреда"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Cap",
+    "doc": "the daily cap on regular lessons",
+    "values": [
+      {
+        "ctor": "four",
+        "label": "више од 4"
+      },
+      {
+        "ctor": "six",
+        "label": "више од 6 часова"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every pupil of grades I to IX",
+    "evidence": {
+      "article": "čl. 29 st. 3",
+      "quote": "у току дана ученици од I до III разреда не могу имати више од 4"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 29 st. 3 sentence 2 clause 1",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-29-3.2",
+      "given": [
+        [
+          "grade",
+          "g1",
+          "од I до III разреда"
+        ]
+      ],
+      "when": [],
+      "out": "four",
+      "evidence": "ученици од I до III разреда не могу имати више од 4",
+      "or": [
+        {
+          "given": [
+            [
+              "grade",
+              "g2",
+              "од I до III разреда"
+            ]
+          ],
+          "when": [],
+          "evidence": "ученици од I до III разреда не могу имати више од 4"
+        },
+        {
+          "given": [
+            [
+              "grade",
+              "g3",
+              "од I до III разреда"
+            ]
+          ],
+          "when": [],
+          "evidence": "ученици од I до III разреда не могу имати више од 4"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 29 st. 3 sentence 2 clause 3",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-29-3.2",
+      "given": [
+        [
+          "grade",
+          "g4",
+          "од IV до VI разреда"
+        ]
+      ],
+      "when": [],
+      "out": "six",
+      "evidence": "од IV до VI разреда више од 6 часова редовне наставе дневно",
+      "or": [
+        {
+          "given": [
+            [
+              "grade",
+              "g5",
+              "од IV до VI разреда"
+            ]
+          ],
+          "when": [],
+          "evidence": "од IV до VI разреда више од 6 часова редовне наставе дневно"
+        },
+        {
+          "given": [
+            [
+              "grade",
+              "g6",
+              "од IV до VI разреда"
+            ]
+          ],
+          "when": [],
+          "evidence": "од IV до VI разреда више од 6 часова редовне наставе дневно"
+        }
+      ]
+    },
+    {
+      "cite": "čl. 29 st. 3 sentence 2 clause 4",
+      "norm": "canton-bosansko-podrinjski/zakon-o-osnovnom-odgoju-i-obrazovanju#cl-29-3.2",
+      "given": [
+        [
+          "grade",
+          "g7",
+          "од VII до завршног разреда"
+        ]
+      ],
+      "when": [],
+      "out": "six",
+      "evidence": "од VII до завршног разреда више од 6 часова редовне наставе дневно",
+      "or": [
+        {
+          "given": [
+            [
+              "grade",
+              "g8",
+              "од VII до завршног разреда"
+            ]
+          ],
+          "when": [],
+          "evidence": "од VII до завршног разреда више од 6 часова редовне наставе дневно"
+        },
+        {
+          "given": [
+            [
+              "grade",
+              "g9",
+              "од VII до завршног разреда"
+            ]
+          ],
+          "when": [],
+          "evidence": "од VII до завршног разреда више од 6 часова редовне наставе дневно"
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "Each band is written out grade by grade, so that a grade in two bands or in none is found. 'завршног разреда' is grade IX: compulsory schooling lasts nine years (čl. 6 st. 1) and čl. 59 names grades up to IX.",
+    "The weekly caps stand in the same sentence on the same three bands (20, 26, 30 lessons), so the bands' answer holds for them too. The daily caps are the searched outcome because ', односно' splits the sentence before each weekly number."
+  ],
+  "outside": [
+    {
+      "article": "čl. 29 st. 3 sentence 2",
+      "quote": "30 часова седмично",
+      "status": "unsupported",
+      "why": "the weekly caps 20, 26 and 30: the second limit of each band, not a second rule; the same bands decide"
+    },
+    {
+      "article": "čl. 105 st. 5 tač. a",
+      "quote": "ученици имају више од наставним планом и програмом предвиђених часова",
+      "status": "unsupported",
+      "why": "the offence measures the lessons against the curriculum, a computed value, not against the caps"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
