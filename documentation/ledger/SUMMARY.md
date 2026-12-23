@@ -20,7 +20,7 @@ Acts: 440 (412 with extracted norms). Techniques: 10. Pairs: 4400.
 | definition_defect | 6 | 0 | 46 | 34 | 0 | 0 | 1 | 353 | 86 |
 | gap | 9 | 28 | 26 | 272 | 0 | 0 | 0 | 105 | 335 |
 | temporal_scope | 8 | 28 | 26 | 286 | 0 | 0 | 0 | 92 | 348 |
-| joint_compliance | 5 | 28 | 172 | 129 | 0 | 32 | 74 | 0 | 334 |
+| joint_compliance | 5 | 28 | 172 | 129 | 0 | 31 | 75 | 0 | 334 |
 | amendment_regression | 2 | 0 | 130 | 0 | 0 | 109 | 173 | 26 | 132 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -34,7 +34,7 @@ Acts: 440 (412 with extracted norms). Techniques: 10. Pairs: 4400.
 | education | 10 | 0 | 137 | 280 | 8 | 53 | 102 | 370 | 427 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
 | health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
-| internal-affairs | 15 | 0 | 17 | 127 | 13 | 12 | 57 | 29 | 159 |
+| internal-affairs | 15 | 0 | 17 | 127 | 13 | 11 | 58 | 29 | 159 |
 | labour | 2 | 24 | 64 | 78 | 0 | 8 | 9 | 25 | 168 |
 | other | 21 | 24 | 233 | 196 | 1 | 31 | 106 | 178 | 474 |
 | pensions | 0 | 0 | 16 | 47 | 0 | 4 | 3 | 10 | 63 |
@@ -52,7 +52,7 @@ Acts: 440 (412 with extracted norms). Techniques: 10. Pairs: 4400.
 | canton-bosansko-podrinjski | 0 | 0 | 14 | 42 | 2 | 5 | 14 | 23 | 56 |
 | canton-hercegovacko-neretvanski | 0 | 0 | 7 | 31 | 2 | 12 | 21 | 47 | 38 |
 | canton-posavski | 0 | 0 | 10 | 17 | 2 | 3 | 37 | 91 | 27 |
-| canton-sarajevo | 0 | 0 | 9 | 36 | 5 | 13 | 19 | 48 | 45 |
+| canton-sarajevo | 0 | 0 | 9 | 36 | 5 | 12 | 20 | 48 | 45 |
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
 | canton-tuzlanski | 0 | 0 | 16 | 34 | 3 | 9 | 28 | 80 | 50 |
 | canton-unsko-sanski | 0 | 0 | 9 | 117 | 0 | 7 | 16 | 21 | 126 |
@@ -143,7 +143,7 @@ Acts: 440 (412 with extracted norms). Techniques: 10. Pairs: 4400.
 | `canton-sarajevo/zakon-o-obrazovanju-odraslih` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-skoli-u-kantonu-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | not_applicable |
 | `canton-sarajevo/zakon-o-placama-i-naknadama-u-organima-vlasti-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
-| `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo` | partial | not_applicable | limited | partial | partial | searched | partial | partial | unsupported | pending |
+| `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo` | partial | not_applicable | limited | partial | partial | searched | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-sarajevo/zakon-o-predskolskom-odgoju-i-obrazovanju-u-kantonu-sarajevo` | searched | not_applicable | limited | searched | searched | searched | searched | searched | unsupported | pending |
 | `canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo` | searched | partial | unsupported | searched | partial | searched | searched | searched | not_applicable | unsupported |
@@ -579,5 +579,6 @@ Acts: 440 (412 with extracted norms). Techniques: 10. Pairs: 4400.
 - `documentation/screening/mh-949.json (MH-949)`
 - `documentation/screening/mh-973.json (MH-973)`
 - `documentation/screening/mh-979.json (MH-979)`
+- `documentation/screening/mh-983.json (MH-983)`
 
-Findings named by `searched` entries (new or related): 825.
+Findings named by `searched` entries (new or related): 827.

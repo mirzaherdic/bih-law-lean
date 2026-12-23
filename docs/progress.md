@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-983 · Compared the kept Kanton Sarajevo police pay provisions (25/06 čl. 84–96; 38/18 čl. 76, 92, 95, 111) with the FBiH police pay law 45/10: 2 candidates (BIH-1410 seniority 0,6% vs 0,5%; BIH-1411 no floor vs the federal 70% floor); BIH-1283 updated; the Government's pay decree (10/09) is not in corpus (MH-1028); certify MH-1027
 - 2026-12-23 · MH-979 · Searched the Tuzlanski kanton Zakon o državnoj službi (11/24) within itself and against the FBiH Constitution, the FBiH labour, appointments, administrative procedure and administration laws and the TK laws; 5 candidates (BIH-1400–1404)
 - 2026-12-23 · MH-957 · Merge queue: `scripts/merge_queue.py land <PR>` merges PRs one at a time, each as the exact commit CI passed on the current main (documentation/merge-queue.md); CI cancels only a PR's own superseded runs; additions to this log no longer conflict
 - 2026-12-23 · MH-949 · Kanton Sarajevo textbook, scientific research and student organisation laws searched within themselves and against the canton's school and higher education laws, state and FBiH law; 10 candidates (BIH-1330–1339); certify batches MH-997, MH-998, associations law MH-996, MH-999

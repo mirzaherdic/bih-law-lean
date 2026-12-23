@@ -1,0 +1,251 @@
+{
+ "issue": "MH-983",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton Sarajevo internal affairs, part 4: the kept police pay provisions (25/06, 4/08 čl. 84–96; 38/18 čl. 76, 92, 95, 111) against the FBiH police pay law (45/10)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+   "fingerprint": "2f1f9d17b80d9b6ca182e7486393874d31b8075e5024be439aba35c9ed801063",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+   "fingerprint": "305f1c584510b2a3af01988799d09253963fc23e02168ab2b5aff330a60dec12",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS police law 25/06 čl. 84–96",
+     "KS police law 38/18 čl. 45, 55 st. 3, 76–78, 92–95, 111, 118, 133",
+     "FBiH police pay law čl. 1–35 against them"
+    ],
+    "findings": [
+     "BIH-1410",
+     "BIH-1411"
+    ],
+    "related": [
+     "BIH-1283"
+    ],
+    "replaces": [
+     "MH-892"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "The federal law binds the canton through čl. 31–35 only. Two pairs collide: seniority of 0,6% against 0,5%, and a basic salary fixed as the product against the floor of 70%. The difference paid for a post of a higher rank (38/18 čl. 76 st. 4) leaves the coefficient with the rank held and was dropped; amounts of supplements and allowances are the canton's (čl. 34). Reasons in the leads file."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "KS police law 25/06 čl. 85 st. 4, 95 (the Government's decree with coefficients and amounts) against FBiH police pay law čl. 9, 33"
+    ],
+    "issue": "MH-1028",
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "The decree (KS 10/09, title read in the act lists only) is not in corpus/. MH-1028 ingests and compares it."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (within itself and against other laws)"
+    ],
+    "issue": "MH-975",
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "Only its relation to the KS police provisions was searched here, under every technique."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police law 25/06 čl. 85, 87, 90",
+     "KS police law 38/18 čl. 78",
+     "FBiH police pay law čl. 9, 10, 16"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "Between the laws the only shared category is the rank: the same ten ranks, and the KS coefficients stand in a decree outside corpus/ (MH-1028). Percentages by kind of work are amounts čl. 34 leaves to the canton."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS police law 25/06 čl. 86, 92",
+     "FBiH police pay law čl. 6 st. 3–4, 7 st. 3, 18, 33"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "Computed amounts against each other: a percentage times years of service with a ceiling, a product against a share of the average salary; severance bands in two different kinds of service. No tool takes them. Read by hand; the collisions are under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police law 25/06 čl. 84–96",
+     "KS police law 38/18 čl. 76, 92–95, 111, 133",
+     "FBiH police pay law čl. 1–4, 6–11, 31–35"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "Read whether one law empties a rule of the other: none."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police law 25/06 čl. 84–96",
+     "KS police law 38/18 čl. 76, 92–95, 111, 133",
+     "FBiH police pay law čl. 1–4, 6–11, 31–35"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "The KS provisions fix no number that makes floor and cap together impossible; the case inside the federal frame is BIH-1270 and BIH-1311. The 90 days of čl. 35 (2010) are spent."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 2, 20",
+     "KS police law 38/18 čl. 2, 2a",
+     "KS police law 25/06 čl. 84–96 (no definitions)"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06 corpus/canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "definitions.py: 10 definitions in the three acts, no pair of one term in one legal order. The circles join post, pay grade and coefficient in federal čl. 2, which mention each other's names; none needs the other for its meaning, so harmless."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police law 38/18 čl. 92, 95 st. 2, 133 st. 2",
+     "KS police law 25/06 čl. 84–96",
+     "FBiH police pay law čl. 31, 34"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "The pay law named in 38/18 čl. 92 was never adopted; čl. 133 st. 2 keeps the old chapter for that time. The missing floor is recorded as BIH-1411, not a second time as a gap."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS police law 38/18 čl. 133 st. 2",
+     "KS police law 25/06 čl. 86",
+     "FBiH police pay law čl. 35, 40, 41"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "The KS chapter is older than the federal law but was ordered in 2018 to go on applying; the federal law is in force since 30. 7. 2010 and unamended. Both govern today."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "KS police law 25/06 čl. 84–96",
+     "KS police law 38/18 čl. 76, 92–95, 111, 133",
+     "FBiH police pay law čl. 1–4, 6–11, 31–35"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06",
+     "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-983-ks-police-pay-fbih.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}
