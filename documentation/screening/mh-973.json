@@ -1,0 +1,235 @@
+{
+ "issue": "MH-973",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton 10 Zakon o radu (10/22) within itself and against the FBiH Zakon o radu",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-radu",
+   "fingerprint": "9b49464921c0ce6360b165380d05eb337002c646fb9b9cb769334cead1088493",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–121, 137–149, 157–179"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Act read whole; every paragraph compared with the FBiH Zakon o radu by a word diff and the remaining differences read. Pairs dropped, with reasons, are in the leads file.",
+    "findings": [
+     "BIH-1320",
+     "BIH-1321",
+     "BIH-1322",
+     "BIH-1323",
+     "BIH-1324",
+     "BIH-1325",
+     "BIH-1326",
+     "BIH-1327",
+     "BIH-1328",
+     "BIH-1329"
+    ],
+    "related": [
+     "BIH-0053",
+     "BIH-0054",
+     "BIH-0055",
+     "BIH-0056"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Read within the act (no clash found), not compared with higher law. They end when a special regulation is adopted (čl. 171); the FBiH laws 103/21 and 49/21 are not in corpus/ (ingest MH-1000).",
+    "issue": "MH-1003"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 38 st. 3–4"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zor-38.json",
+     "BihLaw/Discovery/K10Zor38.lean",
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Fresh Lean search over the worker's category and consent: one collision, verdict settled by lex specialis (as BIH-0055).",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-zor-38"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 22–24",
+     "čl. 27",
+     "čl. 39",
+     "čl. 41–42",
+     "čl. 60",
+     "čl. 71–74",
+     "čl. 94–99",
+     "čl. 119–136",
+     "čl. 167–168"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Categories of workers, grounds of dismissal and offences without a schedule, so no tool searched them. Read by hand for the semantic entry."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 38 st. 3–4"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zor-38.json",
+     "BihLaw/Discovery/K10Zor38.lean",
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "The same schedule, by the child's age (3 and 6 years): the only collision is settled; no gap search, the paragraphs speak of the protected categories only.",
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-zor-38"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 12",
+     "čl. 20–23",
+     "čl. 32",
+     "čl. 36–39",
+     "čl. 44–50",
+     "čl. 53",
+     "čl. 62–66",
+     "čl. 72",
+     "čl. 86–87",
+     "čl. 100",
+     "čl. 105",
+     "čl. 109–111",
+     "čl. 114–119",
+     "čl. 124–134",
+     "čl. 139–140",
+     "čl. 163",
+     "čl. 165–168",
+     "čl. 172–177"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Floors and ceilings on hours, days and leave, shares of a salary, periods from an event, ranges of fines: no schedule outcome takes them or none was written. Not searched by a tool; read only. The comparison between two acts does not fit one schedule."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–179 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Every joined condition and in-text reference read; each can hold. Čl. 23, 71, 152 and 168 items 29, 49, 67, 69, 70 cite a wrong provision: slips for the lint.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–179 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Every time limit read; each runs from the law's own entry into force or a later event and could be met. Čl. 156 st. 3 (no strike before conciliation) is a bar that can be observed.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–179 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "definitions.py: one definition, no circle, no pair of one term. By hand: čl. 5, 6, 20 st. 2, 35, 36 st. 5, 40, 42; čl. 46 st. 3 repeats čl. 42 st. 3 in the same words.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-radu"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–179 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Express domain (čl. 1) read against the provisions. Čl. 72 st. 4 without a council or union forbids the dismissal, an outcome; čl. 114 without a period to sue allows the suit (BIH-1321).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–121, 137–149, 157–179"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "One version, in force 21. 9. 2022. The FBiH provisions of the candidates are older, except čl. 166a (39/24, June 2024): each pair governs together from the later date. Čl. 169 keeps the earlier law for proceedings begun before."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "čl. 122–136",
+     "čl. 150–156"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Whether the articles have lapsed is the question. They end when a special regulation is adopted (čl. 171); the FBiH laws 103/21 and 49/21 are not in corpus/ (ingest MH-1000).",
+    "issue": "MH-1003"
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 128 st. 2",
+     "čl. 152 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-973-kanton-10-labour.md"
+    ],
+    "note": "Shares and a composition rule without a Collective or Shares module, so no tool searched them. Read: one rule each, nothing to combine."
+   }
+  ]
+ }
+}
