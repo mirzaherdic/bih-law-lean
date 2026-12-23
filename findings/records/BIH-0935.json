@@ -3,7 +3,7 @@
   "title": "Moving a civil servant to a vacant post one position higher in the same authority: by a transfer decision of the head, also without the civil servant's consent and without an advertisement (KS Zakon o državnoj službi čl. 30 st. 3) vs a promotion to a higher post, made through an internal advertisement (čl. 43 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -59,9 +59,40 @@
       "article": "čl. 30 st. 4",
       "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf",
       "quote": "Rješenje o premještaju iz stava (3) ovog člana donosi rukovodilac organa državne službe, a primjerak rješenja dostavlja se Agenciji"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+      "article": "čl. 29",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf",
+      "quote": "Popuna upražnjenog radnog mjesta državnog službenika u organu državne službe vrši se na način utvrđen u čl. 30. do 34. ovog zakona za koji se, u zavisnosti od konkretne potrebe i situacije, odluči rukovodilac organa državne službe."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o državnoj službi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 31/16, 45/19, 6/25",
+      "article": "čl. 41 st. 6",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2025-02/Zakon%20o%20dr%C5%BEavnoj%20slu%C5%BEbi%20u%20Kantonu%20Sarajevo_0.pdf",
+      "quote": "Ocjena rada iz prethodne godine uzima se u obzir prilikom unapređenja i internih premještaja."
     }
   ],
   "explanation": "Found in MH-823. Addressee: the head of a civil service body (rukovodilac organa državne službe). Situation: a post among those of čl. 10 st. 1 tač. b to k is vacant in his body and is the immediately higher post for a civil servant of that body who meets its conditions; the head judges that the needs of the service call for it to be filled. Čl. 30 st. 3 lets him transfer the civil servant there by a decision (st. 4), with or without consent; the article asks for no advertisement. Čl. 43 st. 1 calls the move of a civil servant of the body to a higher vacant post, within the same range of posts, a promotion, and st. 2 says a promotion 'se vrši putem internog oglasa' of at least ten days, open to the others, with a commission and interviews (st. 4) and an appeal (st. 6). Conduct on which they differ: appointing the civil servant to the higher vacant post without an internal advertisement: allowed by čl. 30 st. 3, contrary to čl. 43 st. 2. Priority: one act; both rules stood in 31/16 and 6/25 changed only the range of posts (čl. 7, 14: 'b) do i)' to 'b) do k)') and the length of the advertisement. Neither is plainly special: čl. 30 st. 3 also covers equal and lower posts and other bodies, čl. 43 also covers posts more than one step higher and cases without a service need. Čl. 29 lists čl. 30 to 34 as the ways to fill a vacancy and does not mention čl. 43, and no provision orders the two. Doubts: (1) the act may treat 'premještaj' and 'unapređenje' as two institutions, the head choosing which, so that a transfer upwards is not a promotion; against this, the act defines neither, and čl. 43 st. 1 describes a promotion only by the higher vacant post; (2) čl. 30 st. 3 speaks of the 'pozicija' of a post (čl. 10 st. 3: positions within the posts), so 'neposredno više pozicije' could be a step inside one post of čl. 10 st. 1 and not a higher post; but it adds 'u okviru radnih mjesta propisanih u članu 10. stav (1) tač. b) do k)', the words čl. 43 st. 1 uses for the posts themselves; (3) on a transfer limited to the immediately higher post by service need, čl. 30 st. 3 may be argued to be the special rule. The FBiH Zakon o državnoj službi, the model, has no such clash: its transfer goes only to a similar post (čl. 22a) and its promotion to the immediately higher one (čl. 35). Severity medium: the choice decides whether colleagues may compete for the post.",
   "found_in": "MH-823",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0935",
+    "theorem": "BihLaw.Findings.Bih0935.not_genuine"
+  },
+  "open_terms": [
+    {
+      "term": "ako postoji potreba službe",
+      "article": "čl. 30 st. 3",
+      "decided_by": "the head of the civil service body",
+      "why": "the article leaves it to the head's assessment and gives no criteria"
+    }
+  ],
+  "rejected_reason": "Proved in Lean (MH-891): BihLaw.Findings.Bih0935.not_genuine. The act keeps transfer ('premještaj') and promotion ('unapređenje') apart as two instruments: čl. 41 st. 6 names both side by side ('prilikom unapređenja i internih premještaja'), each has its own decision (čl. 30 st. 4, 43 st. 5) and its own limits (čl. 30 st. 3 service need, st. 6 once a year), and čl. 29 leaves the choice among the ways of čl. 30 to 34 to the head. Čl. 43 st. 2 asks an internal advertisement of a promotion, not of every filling of a higher post, and čl. 30 st. 3 names the 'neposredno više' position in terms, so a transfer upwards without an advertisement honours both. On the other reading (every move to a higher vacant post of the body is a promotion) the two collide (collide_if_every_rise_is_promotion), but the limb of čl. 30 st. 3 on the higher post in the same body is then strictly narrower than čl. 43 (one step, with a service need) in the same act and prevails as lex specialis (settled_if_every_rise_is_promotion); it would otherwise have no application. That a transfer lets the head fill a higher post without competition among colleagues is a policy choice of the act, not a contradiction."
 }
