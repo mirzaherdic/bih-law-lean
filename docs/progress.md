@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-876 · Hercegovačko-neretvanski kanton police officials law: BIH-0912 (leave), 0913 (severance), 0914 (firearm against a vessel) proved; BIH-0919 (60 points) rejected as settled by lex specialis, like BIH-0859
 - 2026-12-23 · MH-1159 · FBiH rulebook on specialisations of health workers (75/20, in force 27. 10. 2020) ingested: 51 articles, 258 norms; the special regulation of čl. 247 st. 4 was adopted, the federal minister approves (čl. 14 st. 4); BIH-0883 says so. 99/21 applied in part, 53/26 and 84/26 (annex only) not; follow-ups MH-1176, MH-1177, MH-1178
 - 2026-12-23 · MH-845 · FBiH Zakon o obrtu i srodnim djelatnostima (75/21) searched whole with every technique, within itself and against the FBiH labour, tax, contributions, registration, inspection, procedure and misdemeanour laws: candidates BIH-1597 to BIH-1600; schedules fbih-zo-7 and fbih-zo-35
 - 2026-12-23 · MH-849 · FBiH decree on the methodology of planning documents searched within itself, against the FBiH spatial planning law and the plan provisions of the ten cantonal laws; 18 candidates (BIH-1601 to 1618).
