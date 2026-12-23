@@ -1021,7 +1021,10 @@ import BihLaw.Findings.Bih0886
 import BihLaw.Findings.Bih0887
 import BihLaw.Findings.Bih0890
 import BihLaw.Findings.Bih0891
+import BihLaw.Findings.Bih0892
 import BihLaw.Findings.Bih0894
+import BihLaw.Findings.Bih0895
+import BihLaw.Findings.Bih0896
 import BihLaw.Findings.Bih0897
 import BihLaw.Findings.Bih0898
 import BihLaw.Findings.Bih0899
