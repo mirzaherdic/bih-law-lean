@@ -561,8 +561,8 @@ ACTS: dict[str, dict] = {
             "What it ends from the day it applies (čl. 57 st. (1)): čl. 31 of the Zakon o unutarnjim poslovima; the pay "
             "provisions, for the cantonal bodies, of the Zakon o državnim službenicima and of the Zakon o namještenicima (all "
             "three in corpus/, each with a note); čl. 125 st. (4) and (5) of the Zakon o organizaciji tijela uprave (in corpus/, "
-            "MH-948); and provisions of laws and decisions that are not in corpus/ (Zakon o pravima izabranih dužnosnika …, Zakon o "
-            "pravobraniteljstvu, Zakon o županijskom Zavodu za pravnu pomoć, Zakon o inspekcijama čl. 40, Zakon o zaštiti i "
+            "MH-948); čl. 40 of the Zakon o inspekcijama (in corpus/, MH-992); and provisions of laws and decisions that are not in corpus/ (Zakon o pravima izabranih dužnosnika …, Zakon o "
+            "pravobraniteljstvu, Zakon o županijskom Zavodu za pravnu pomoć, Zakon o zaštiti i "
             "spašavanju …). By čl. 57 st. (2) other provisions on the calculation of pay contrary to it end too.",
             CHECKED.format(found="the inspection administration lists the law with 14/26 alone."),
         ],

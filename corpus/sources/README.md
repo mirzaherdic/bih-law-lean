@@ -107,3 +107,4 @@ Every section of the source records in this directory and the files that hold it
 | Tuzlanski kanton: pay law of the authorities (MH-980) | `canton-tuzlanski` |
 | BPK Goražde: pay law of the authorities (MH-986) | `canton-bosansko-podrinjski` |
 | Županija Posavska: pay law of the authorities (MH-986) | `canton-posavski` |
+| ŽZH: inspections law (MH-992) | `canton-zapadnohercegovacki` |

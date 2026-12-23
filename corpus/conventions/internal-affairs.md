@@ -281,6 +281,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   per item; the dash lists (čl. 31, 59, 120) one per indent. Misdemeanours (čl. 135, 136) are `prohibition` norms. Provisions 6/20
   wrote carry 'as inserted / replaced / amended by 6/20 čl. N (in force 19. 3. 2020)', not where it only changed 'rukovodni' to 'rukovodeći'.
 
+- Zapadnohercegovački kanton inspections law (MH-992, 4/09 with 12/25; Croatian) uses the act's terms: `cantonal inspector
+  (županijski inspektor)`, `chief cantonal inspector (glavni županijski inspektor)`, `Cantonal Administration (Županijska uprava za
+  inspekcijske poslove)`, `director of the Cantonal Administration (ravnatelj Županijske uprave)`, `supervised person (subjekt
+  nadzora)`, `cantonal inspection (<the inspection's name>)` in the scope lists (čl. 54–76a), `inspection supervision
+  (inspekcijski nadzor)`, and the document or measure itself where the text rules on it (`order for inspection supervision (nalog
+  …)`, `decision on administrative measures (rješenje …)`). Every list has a norm for its lead-in and one per item. Misdemeanours
+  (čl. 177–179) are `prohibition` norms with `fine_min_km` / `fine_max_km`. Provisions 12/25 wrote carry 'as inserted / replaced /
+  amended by 12/25 čl. N (in force 11. 6. 2025)'.
+
 - Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25;
   Bosnian; one law for civil servants and employees) uses the MH-822 (KS) addressees, with `civil servant (<post>)` for the post an
   article singles out, `employee (namještenik)`, `Ministry of Justice and Administration of the canton (Ministarstvo pravosuđa)`,

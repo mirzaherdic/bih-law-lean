@@ -216,3 +216,20 @@ Acts: `canton-zapadnohercegovacki/zakon-o-organizaciji-tijela-uprave-u-zupaniji-
 - **References that miss as printed** (the norms on čl. 135 tač. 7 and čl. 136 st. 1 tač. 10 say so and carry both): čl. 42 st. 2, čl. 72 st. 1, čl. 77 st. 3, čl. 135 st. 1 tač. 7, čl. 136 st. 1 tač. 10
   (list in `meta.json`). Čl. 60 st. 2 cites items 2 to 5 of čl. 59 st. 1, which prints four dashes and a '5.'.
 - **Not in the articles.** 6/20 čl. 27 and 28 (six months for the cities' and municipalities' regulations and for the minister's rulebook on office work) are in the notes.
+
+## Zakon o inspekcijama (MH-992)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke`
+
+- **Citing.** Čl. 17, 19 and 53 number only their second paragraph, and čl. 121 has an unnumbered first one: norms on the first sit
+  on the article. Čl. 50 prints '(3)' twice and čl. 60 '(2)' twice: norms on the second sit on the article and say so.
+- **Ended provision.** Čl. 40 (the inspectors' supplements of up to 30%) ended from 1. 6. 2026 (14/26 čl. 57 st. (1) g)); the text stays
+  and its norms carry the condition.
+- **Deleted article.** 12/25 čl. 16 deletes čl. 42 (dismissal).
+- **Two rules on more than two misdemeanours.** Čl. 137 (4/09) lets the inspector ban work orally; čl. 141a (12/25) has the inspector ban it for 7,
+  30 or 60 days. Čl. 179 fines 'prekršaj iz članka 137', which is a power of the inspector, not a duty of the supervised person.
+- **References 12/25 left behind.** Čl. 177 st. (1) d) cites čl. 116 st. (1) for not naming a person to take part, a duty čl. 116 no
+  longer sets; čl. 178 still fines the person so named.
+- **Misprint read.** Čl. 177a st. (1) '20,000,00 KM' is read as 20.000,00 KM.
+- **Not in the articles.** 12/25 čl. 62–66 (90 days for the rulebook of čl. 28, 60 days for the internal organisation, pending procedures
+  under the old rules, consolidated text, entry into force) are in the notes of `meta.json`.

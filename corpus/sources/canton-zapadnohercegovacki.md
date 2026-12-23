@@ -479,7 +479,7 @@ gazette's own lists need a login and were not read.
 **Not ingested, met on the way** (named by the pay law, čl. 57; the first, the officials' rights and
 the inspections law were looked for in MH-948, below): Zakon o organizaciji tijela uprave (9/06, 6/20; ingested), Zakon o pravima
 izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika (8/07, 18/11, 5/17, 26/22), Zakon o pravobraniteljstvu (13/07, 17/11,
-21/17, 20/19), Zakon o županijskom Zavodu za pravnu pomoć (5/08, 4/09, 20/13, 10/17, 26/24), Zakon o inspekcijama (4/09, 12/25), Zakon o
+21/17, 20/19), Zakon o županijskom Zavodu za pravnu pomoć (5/08, 4/09, 20/13, 10/17, 26/24), Zakon o inspekcijama (4/09, 12/25; ingested, MH-992), Zakon o
 zaštiti i spašavanju (23/20); and the budget execution law, whose amendment (14/26 p. 831) sets the base of the salary.
 
 ## ŽZH: law on the organisation of administration bodies (MH-948)
@@ -499,7 +499,7 @@ Administration's (`https://www.mpiuzzh.gov.ba/Zakoni.aspx`) give the law with 9/
 own lists need a login and were not read. The page images of the scans were not rendered (their JBIG2 masks use symbol
 dictionaries, which `jbig2.py` does not read): the words rest on three text layers.
 
-**Found, not ingested yet** (filed: MH-992 inspections, MH-993 rights and budget execution; gazette numbers as in both lists and in 14/26 čl. 57; none of the texts was read for norms):
+**Found, not ingested then** (the inspections law since ingested, MH-992, below; filed: MH-993 rights and budget execution; gazette numbers as in both lists and in 14/26 čl. 57; none of the texts was read for norms):
 
 | Act | File | SHA-256 |
 |---|---|---|
@@ -509,3 +509,17 @@ dictionaries, which `jbig2.py` does not read): the words rest on three text laye
 | Zakon o pravima izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika (8/07, 18/11, 5/17, 26/22), 9 pages, recognised scan | `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-007-1.pdf` | `c57bcc25e4dc0c839bfc33903f448cd001fe75a32e0bd26b556243a6f13460d7` |
 | Zakon o izvršavanju proračuna ŽZH za 2026. godinu (28/25), 12 pages | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf` | `ad98fb82e58d61f5f3769e63666b9331b25cdb462e5b408c242974bbafaeac0f` |
 | its amending law 14/26, 2 pages | `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1046_zakon-o-izvrsenju-proracuna-26-14-26.pdf` | `2e8187f86be0cdac30030c98db4701fb6810979062d79104dac6fcf6d0158293` |
+
+## ŽZH: inspections law (MH-992)
+
+Recipe: `scripts/corpus/zzh_inspections.py` (`zakon-o-inspekcijama-zupanije-zapadnohercegovacke`). Files as found in MH-948; SHA-256 unchanged on 2026-12-23.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://uip-zzh.com/files/zakoni/23/4-09a.pdf` | `b98899bdb1f05730a6355b66086e9462075baa17c723f2d77153c1f7b2c82934` | 4/09, text layer (inspection administration): the base text |
+| `https://uip-zzh.com/files/zakoni/2025/12-25.pdf` | `90bd9cfeff495571ca00bf1e62c9a341782f5a105e1b6a3ab1ec59a0f649a63d` | 12/25, gazette pages with a text layer: the amending law |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf` | `5de12b121529f338b24ce8ecd016996548fa63d2d9114a211d10eb81dff95ee8` | both issues, scan with recognised text (Ministry of Justice and Administration): second witness of the words of 4/09 |
+
+**Amendment check.** Both offices' lists give the law with 4/09 and 12/25, as 14/26 čl. 57 st. (1) g) of 10. 6. 2026 does. The gazette's own
+lists need a login and were not read. The page images were not rendered: the words of 4/09 rest on two text layers. The fine of 2.000,00 KM
+in čl. 179 is illegible in the scan's recognised text and rests on the inspection administration's copy alone.
