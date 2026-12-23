@@ -1,0 +1,58 @@
+[
+ {
+  "op": "replace",
+  "by": "34/20 čl. 1",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "2020/2021.",
+  "new": "2021/2022."
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 1",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " (Prosvjetno-pedagoški zavod)",
+  "new": ""
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "33/21 čl. 1",
+  "article": "čl. 10",
+  "paragraph": 6,
+  "expect": "(6) Autor udžbenika",
+  "text": "(6) Autor udžbenika ne može biti uposlenik Agencije za predškolsko, osnovno i srednje obrazovanje i Ministarstva."
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 2",
+  "article": "čl. 36",
+  "paragraph": 1,
+  "old": "od šest mjeseci do godinu dana",
+  "new": "od tri godine"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 3",
+  "article": "čl. 37",
+  "paragraph": 1,
+  "old": "120 dana",
+  "new": "jedne godine"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 3",
+  "article": "čl. 37",
+  "paragraph": 2,
+  "old": "60 dana",
+  "new": "120 dana"
+ },
+ {
+  "op": "replace",
+  "by": "33/21 čl. 4",
+  "article": "čl. 39",
+  "paragraph": 1,
+  "old": "2021/2022.",
+  "new": "2025/2026."
+ }
+]

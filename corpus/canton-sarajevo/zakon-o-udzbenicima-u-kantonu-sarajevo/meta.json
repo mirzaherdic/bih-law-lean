@@ -1,0 +1,30 @@
+{
+  "title": "Zakon o udžbenicima u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 31/19, 34/20, 33/21",
+  "published": {
+    "issue": "31/19",
+    "date": "2019-08-01",
+    "source": "the issue's masthead and running header ('Četvrtak, 1. augusta 2019.')"
+  },
+  "source_urls": [
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_udzbenicima_u_kantonu_sarajevo_snks_31_19.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjeni_zakona_o_udzbenicima_u_kantonu_sarajevo_snks_34_20.pdf",
+    "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-06/zakon_o_izmjenama_zakona_o_udzbenicima_u_kantonu_sarajevo_snks_br_33_21.pdf"
+  ],
+  "fetched_at": "2026-12-22T20:53:25Z",
+  "consolidated": false,
+  "articles": 39,
+  "notes": [
+    "No consolidated text: the base is the law as the Assembly of Kanton Sarajevo published it in Službene novine Kantona Sarajevo 31/19 of 1. 8. 2019 (Broj 01-02-28400/19); its amending laws 34/20 (31. 8. 2020) and 33/21 (19. 8. 2021) were applied by scripts/corpus/amend.py from scripts/corpus/amendments/canton-sarajevo-zakon-o-udzbenicima-u-kantonu-sarajevo.json, each inserted text checked word for word against the amending law. 34/20 changes čl. 39; 33/21 changes čl. 10, 36, 37 and 39: the law applies from the school year 2025/2026.",
+    "Kept as printed: 'od od šest mjeseci' (čl. 12), 'obaviještene' (čl. 13), 'tesktu' (čl. 17), 'upustvo' (čl. 6), 'numerisan. uvezan' (čl. 11 tač. a)), '7. 000 KM', 'čl. 23.i 24.' and '3.000, KM' (čl. 33), '7.000. KM' (čl. 34 st. (1)). Two occurrences of 'drugihnastavnihsredstava', set without gaps in a tight line, are read as 'drugih nastavnih sredstava'. 34/20 names the law 'Zakona o udženicima'.",
+    "Source: the gazette pages posted by the Ministry for Upbringing and Education of Kanton Sarajevo (Ministarstvo za odgoj i obrazovanje) in its list 'Propisi ministarstvo' (https://mo.ks.gov.ba/propisi-ministarstvo?page=12). Read 2026-12-22. SHA-256: 31/19 e86cb079c50ce89e1057d01a67192170906abab30bb3970b9b5de412573365b6; 34/20 ea4c6a487567cc975f499a5a47a450961491c73f6e0aa294e9050ce92927dee7; 33/21 d5937e552becc6fb9aaae76a6d8a8013128a701e9f2cee4d0e0c9ce90598663f.",
+    "Text as extracted (scripts/corpus/ks_education_other.py): the files set their text in Type 3 fonts without Unicode maps, read by scripts/corpus/type3_text.py through a table of the glyph drawings (408 shapes, each labelled from its drawing); word spaces from the gaps between glyphs; running headers dropped; the enacting clause above the title and the signature are left out.",
+    "Lines rejoined where the layout step broke a paragraph (5): 'arajevo (u daljem tekstu:' / 'Kantonalni spisak) koji s'; 'lasnost vjerske zajednice' / '- osnivača osnovne i sred'; ' općeobrazovne predmete u' / 'srednjoj školi mora biti '; ' sredstava, zabranjuje se' / 'primanje svih oblika dona'; 'za prekršaje iz st. (1) i' / '(2) ovog člana.'.",
+    "Hyphens at line ends kept as the hyphen of a compound (0): ; dropped as a word division (7): multi-medijskih, odgoj-nom, osnov-ne, podsti-canje, razumije-vanja, udžbe-nik, udžbe-nika.",
+    "Article titles printed over two lines, moved to the heading: čl. 11.",
+    "Amendment check (2026-12-22, MH-874): the act lists of every issue of Službene novine Kantona Sarajevo 2010–50/26 (scripts/corpus/gazette_toc.py --gazette ks; unchecked, no act listed and no conclusive PDF: 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46 and 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21) searched for 'UDŽBENI': the law in 31/19, its amending laws 34/20 and 33/21, and no other act amending, correcting or interpreting it (the later hits are municipal decisions on buying textbooks).",
+    "Edits applied: 34/20 čl. 1: replace čl. 39; 33/21 čl. 1: replace čl. 10; 33/21 čl. 1: replace_paragraph čl. 10; 33/21 čl. 2: replace čl. 36; 33/21 čl. 3: replace čl. 37; 33/21 čl. 3: replace čl. 37; 33/21 čl. 4: replace čl. 39."
+  ]
+}

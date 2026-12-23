@@ -1,0 +1,25 @@
+{
+  "title": "Zakon o naučnoistraživačkoj djelatnosti",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 26/16",
+  "published": {
+    "issue": "26/16",
+    "date": "2016-06-30",
+    "source": "the act list of the issue on sluzbenilist.ba (30.6.2016.)"
+  },
+  "source_urls": [
+    "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2022-04/Zakon-o-naucnoistrazivackoj-djelatnosti-26-16.pdf"
+  ],
+  "fetched_at": "2026-12-22T20:53:26Z",
+  "consolidated": false,
+  "articles": 39,
+  "notes": [
+    "The law as the Assembly of Kanton Sarajevo published it in Službene novine Kantona Sarajevo 26/16 of 30. 6. 2016 (Broj 01-02-20035/16); no amending act found.",
+    "Kept as printed: 'načnoistraživačkog' (čl. 11 st. (3)), 'u skladu Strategijom' (čl. 8 st. (2)); item i) of čl. 19 st. (1) is a duty of the Ministry set in a list of the application's enclosures.",
+    "Source: posted by the Ministry for Science, Higher Education and Youth of Kanton Sarajevo (Ministarstvo za nauku, visoko obrazovanje i mlade) in its list https://mon.ks.gov.ba/propisi. Read 2026-12-22. SHA-256: 26/16 99d3e196aec2817233c4ad3359dabcb8d5bdff48b56620ad795a9a897d3a7f70.",
+    "Text as extracted (scripts/corpus/ks_education_other.py): the file is a printout of the act's page on sluzbenilist.ba, the official gazette's site, not the gazette page; read by scripts/corpus/pdf_text.py. The enacting clause above the title and the signature are left out.",
+    "Lines rejoined where the layout step broke a paragraph (3): 'ajevo (u daljnjem tekstu:' / 'Strategija za razvoj nauk'; 'ajevo (u daljnjem tekstu:' / 'Ministarstvo).'; ' (ugovori o radu; prijava' / 'PIO/MIO);'.",
+    "Amendment check (2026-12-22, MH-874): the act lists of every issue of Službene novine Kantona Sarajevo 2010–50/26 (scripts/corpus/gazette_toc.py --gazette ks; unchecked, no act listed and no conclusive PDF: 31/10, 14/13, 26–53/14, 5, 27, 36–43, 45, 46 and 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21) searched for 'NAUČN': the law in 26/16 and no act amending, correcting or interpreting it (the later hits are yearly Government decisions on research funds, consents to the founding of institutes and rulebook 22/22)."
+  ]
+}
