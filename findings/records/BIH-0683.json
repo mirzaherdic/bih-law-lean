@@ -32,9 +32,30 @@
       "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
       "article": "čl. 66 st. 3",
       "quote": "Direktora zdravstvenih ustanova čiji je osnivač odnosno suosnivač Federacija imenuje upravni odbor zdravstvene ustanove, uz prethodnu saglasnost federalnog ministra."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenoj zaštiti",
+      "gazette": "Službene novine Federacije BiH 46/10, 75/13",
+      "url": "https://fmoh.gov.ba/uploads/files/zakon_o_zdravstvenoj_zastiti_46-10%20(1).pdf",
+      "article": "čl. 57 st. 2",
+      "quote": "Ispunjenost uslova za zdravstvene ustanove iz člana 53. st. 2. i 3. ovog zakona rješenjem utvrđuje federalni ministar."
     }
   ],
-  "explanation": "Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: in a health institution the Federation co-founded with Tuzlanski kanton (TK čl. 49 st. 2, čl. 60 st. 2), a ground for dismissing the director arises (both laws list the same grounds, TK čl. 65 st. 2, FBiH čl. 69 st. 2) and the board does not dismiss him within 30 days. The federal law gives the dismissal to 'nadležni ministar zdravstva'; for an institution the Federation founds or co-founds, the federal law makes the federal minister the minister who consents to the director's appointment (čl. 66 st. 3), so on the ordinary reading he is the competent minister. The cantonal law, copied from čl. 69, replaced 'nadležni' with 'министар здравства кантона' for every institution, and omitted the federal minister's consent of čl. 66 st. 3 (TK čl. 62 st. 3-4 name only the cantonal minister and the mayor). One dismissal cannot be the rješenje of two ministers; neither law defers. As BIH-0460 (cantonal fallback body for the same dismissal, certified). Doubts: 'nadležni' is an open term the federal law does not define, so whether the federal minister is competent for a co-founded institution is a reading (it would go into open_terms if formalized); and whether any co-founded institution exists in the canton (see čl. 221 st. 2-3 and MH-731). For institutions founded by the canton alone the two laws agree. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
+  "explanation": "Proved in MH-739 (BihLaw.Findings.Bih0683.conflict, GenuineConflict, unsettled_of_order_ne), conditionally on an open term: the theorem takes as determined that 'nadležni ministar zdravstva' of FBiH čl. 69 st. 3 is, for an institution the Federation co-founded, the federal minister. Found in MH-169 (documentation/leads/mh-169-tk-health.md). Situation: in a university-clinical hospital founded by Tuzlanski kanton and the Federation together (TK čl. 49 st. 2, FBiH čl. 53 st. 3) a ground for dismissing the director arises (both laws list the same eight, TK čl. 65 st. 2, FBiH čl. 69 st. 2) and the board does not dismiss him within 30 days. The federal law gives the rješenje to 'nadležni ministar zdravstva'; the cantonal law, which copies čl. 69, to 'министар здравства кантона', for every institution. One dismissal cannot be the rješenje of two ministers. What speaks for the federal minister: čl. 57 st. 2 has him decide by rješenje on the conditions of jointly founded institutions, st. 3 the cantonal minister on the others, and st. 4 calls the minister who so decided 'nadležni ministar zdravstva', the words of čl. 69 st. 3; čl. 66 st. 3 has him consent to the appointment of the director of an institution the Federation founded or co-founded. If the term is determined otherwise nothing collides (no_collision_cantonal_competent), as for the canton's own and municipal institutions, where the two laws agree. That TK čl. 65 reaches jointly founded institutions rests on its text (no limit by founder) and on čl. 49 st. 2, 60 st. 2 and 61 st. 1, which regulate them and their boards. Two legal orders, neither article defers; no constitutional priority clause is encoded, as in BIH-0460 (the same federal article against Županija Posavska) and BIH-0463. The case is legal but not known to be actual: the founder of the UKC Tuzla is the canton (Zakon o preuzimanju prava osnivača nad JZU Klinički centar Tuzla čl. 1), and TK čl. 221 st. 3 speaks of the time 'до преузимања оснивачких права'. Not modelled: institutions of the Federation alone and private ones. Text: corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona (12/25, Serbian edition in Cyrillic, with 2/26 applied by scripts/corpus/amend.py; no official consolidated text, meta.json) and corpus/fbih/zakon-o-zdravstvenoj-zastiti (46/10 with 75/13).",
   "found_in": "MH-169",
-  "found_at": "2026-12-20"
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0683",
+    "theorem": "BihLaw.Findings.Bih0683.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "nadležni ministar zdravstva",
+      "article": "čl. 69 st. 3",
+      "decided_by": "the minister who takes up the dismissal, under review of the court in an administrative dispute (čl. 69 st. 4)",
+      "why": "the federal law does not say in čl. 69 which minister is competent for an institution of which founder; the conflict theorem takes as a hypothesis that for a jointly founded institution he is the federal minister"
+    }
+  ]
 }
