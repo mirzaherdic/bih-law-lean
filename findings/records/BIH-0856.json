@@ -3,7 +3,7 @@
   "title": "Special service (time in the defence of BiH) of a Kanton Sarajevo police officer counted, in single duration, into insurance service with his written consent (KS Zakon o policijskim službenicima čl. 123) vs special service 'ne čini staž osiguranja' and counts only into pension service (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 37, 38 st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -63,5 +63,10 @@
   ],
   "explanation": "Found in MH-225 (Kanton Sarajevo internal affairs candidate search); the Kanton Sarajevo counterpart of BIH-0808 (ŽZH), BIH-0763 (SBK), BIH-0745 (BPK), BIH-0714 (ZDK), BIH-0689 (Tuzlanski) and BIH-0605 (Posavski); read BIH-0605's explanation for the priority question, which is the same here. Text: čl. 123 of 38/18, not amended; enacted after the FBiH ZPIO 13/18. Addressee: the pension insurer and the police body, which count an officer's insurance service (staž osiguranja), among other things for the end of employment by law at 40 years of insurance service (čl. 118 st. 1 tač. d) and for the right to an old-age pension (ZPIO čl. 40). Čl. 123: the special service of the ZPIO (time in the preparations for defence or in the defence of BiH, 18. 9. 1991 – 23. 12. 1995, ZPIO čl. 36 st. 1) is counted in single duration into the insurance service of a police officer of čl. 122 st. 1, with his written consent. ZPIO čl. 37: special service 'ne čini staž osiguranja', whether or not entered in the insurer's register; čl. 38 st. 1: it counts into pension service (penzijski staž) with the person's written consent. Witness: an officer with 37 years of insurance service and three years of special service who has consented: under čl. 123 he has 40 years of insurance service (his employment ends by law and he has a right to an old-age pension regardless of age); under ZPIO čl. 37 he has 37 and neither follows. Priority: different legal orders; the canton has no competence for pension insurance, so lex superior points to the federal law and leaves the conflict genuine (BIH-0605). Doubt: 'staž osiguranja' in čl. 123 may have been meant as pension service (penzijski staž), which ZPIO čl. 38 st. 1 allows; the words say insurance service. Severity medium: a pension and the end of employment.",
   "found_in": "MH-225",
-  "found_at": "2026-12-21"
+  "found_at": "2026-12-21",
+  "rejected_reason": "Settled, proved in Lean (MH-825): BihLaw.Findings.Bih0856.settled (and not_genuine), decided as BIH-0689 (Tuzlanski), BIH-0714 (Zeničko-dobojski), BIH-0745 (Bosansko-podrinjski), BIH-0763 (Srednjobosanski) and BIH-0808 (Zapadnohercegovački). What čl. 123 counts: insurance service, as it says. The pension law already counts the time of the defence twice in pension service (čl. 36 st. 1), so counting it once there would only take from the officer and nobody would consent to it; and the ZPS itself keeps 'staž osiguranja' and 'penzijski staž' apart (čl. 118 st. 1 tač. d). The federal legislature wrote the same sentence for its own officers in the same gazette issue as the pension law (FBiH Zakon o policijskim službenicima čl. 104b, inserted by 13/18). So the norms collide (collide). The federal pension law refers a police officer's pension rights to his special law: čl. 2 tač. k defines him as 'lice koje je kao takvo definisano posebnim zakonom na osnovu kojeg prava iz penzijskog i invalidskog osiguranja ostvaruje kod nosioca osiguranja'. This is read as an express clause giving way to that law. The reasons are given in BIH-0855. Čl. 37 has no words against it: 'bez obzira na to' concerns only the entry in the insurer's records. The rejection rests on this reading: genuine_without_clause proves the pair would be genuine if čl. 2 tač. k gave way to nothing.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0856",
+    "theorem": "BihLaw.Findings.Bih0856.settled"
+  }
 }
