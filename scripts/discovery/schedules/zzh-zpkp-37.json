@@ -1,0 +1,106 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke",
+ "act": "Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 14/26",
+ "version": "the gazette text of 14/26",
+ "id": "zzh-zpkp-37",
+ "module": "ZzhZpkp37",
+ "title": "ŽZH Zakon o plaćama i naknadama korisnika Proračuna čl. 37: compensation on redundancy, by completed years of service",
+ "situation": {
+  "name": "RedundancyPay",
+  "doc": "The compensation of a civil servant or employee whose employment ends because of redundancy, by service in completed years (čl. 37)."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "radni staž",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 37 tač. a",
+    "quote": "za radni staž do 10 godina"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "NetSalaries",
+  "doc": "the number of net salaries paid",
+  "values": [
+   {
+    "ctor": "tri",
+    "label": "tri neto plaće"
+   },
+   {
+    "ctor": "sest",
+    "label": "šest neto plaća"
+   },
+   {
+    "ctor": "deset",
+    "label": "deset neto plaća"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every civil servant or employee whose employment ends because of redundancy: the lead-in gives each the right to the compensation",
+  "evidence": {
+   "article": "čl. 37",
+   "quote": "U slučaju prestanka radnog odnosa državnog službenika odnosno namještenika zbog prekobrojnosti, taj državni službenik odnosno namještenik ima pravo na naknadu"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 37 tač. a",
+   "norm": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke#cl-37-ta",
+   "when": [
+    [
+     "le",
+     "years",
+     10
+    ]
+   ],
+   "out": "tri",
+   "evidence": "za radni staž do 10 godina, naknada iznosi tri neto plaće"
+  },
+  {
+   "cite": "čl. 37 tač. b",
+   "norm": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke#cl-37-tb",
+   "when": [
+    [
+     "ge",
+     "years",
+     11
+    ],
+    [
+     "le",
+     "years",
+     30
+    ]
+   ],
+   "out": "sest",
+   "evidence": "za radni staž od 11 do 30 godina, naknada iznosi šest neto plaća"
+  },
+  {
+   "cite": "čl. 37 tač. c",
+   "norm": "canton-zapadnohercegovacki/zakon-o-placama-i-naknadama-korisnika-proracuna-zupanije-zapadnohercegovacke#cl-37-tc",
+   "when": [
+    [
+     "gt",
+     "years",
+     30
+    ]
+   ],
+   "out": "deset",
+   "evidence": "za radni staž preko 30 godina, naknada iznosi deset neto plaća"
+  }
+ ],
+ "readings": [
+  "Service is counted in completed years, as the bands 'do 10' and 'od 11' suggest: a person with ten years and some months has ten completed years and falls under a). Counted in months, the time between ten and eleven years would have no row; that count is not searched here.",
+  "One compensation is paid, so two different numbers of salaries for one person would clash (Outcomes.exact)."
+ ],
+ "outside": [],
+ "known": []
+}
