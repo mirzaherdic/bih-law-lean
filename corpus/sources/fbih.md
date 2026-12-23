@@ -1101,6 +1101,7 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
   text layer, SHA-256 `2b206e5d8f2d8df725d6913be5da012acde3b1b6ce0eea2f85178f58c5613646`), 92/20 (item 41.a, COVID-19) at
   `akta.ba/legislativa/pravilnik-o-dopuni-pravilnika-o-listi-profesionalnih-bolesti/128479`.
 - **Look again** on the Ministry's pension page above: it adds acts late (29/25 of April 2025 was posted on 27. 6. 2025).
+- **Looked again on 2026-12-23 (MH-1102):** 91/26 is not on that page (the same four files, all dated 24. 10. 2024) nor on the one on safety at work.
 - **How to open fmrsp.gov.ba** (`corpus/SOURCES.md` still says it does not answer). The server leaves out its intermediate certificate, so a client
   reports 'unable to get local issuer certificate'. Verification stays on: download the intermediate that the certificate names
   (`http://crt.sectigo.com/SectigoPublicServerAuthenticationCADVR36.crt`), check it with `openssl verify`, and give curl the system roots with it

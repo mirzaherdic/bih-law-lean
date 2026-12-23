@@ -31,6 +31,8 @@ from fetch_act import check_sequence, count_articles  # noqa: E402
 
 UP = "https://helpdesk.upfbih.ba/assets/zakonska_regulativa/"
 AKTA = ("https://www.akta.ba/legislativa/190237/prethodni-i-periodicni-ljekarski-pregledi-za-radnike-na-poslovima-sa-povecanim-rizikom")
+# the gazette page of 29/25 (a scan without a text layer, read by eye in MH-1097; not read by this script)
+SCAN = "https://api.fmrsp.gov.ba/files/d4940a49-8f22-4127-8997-1d61fe1c2193"
 DATED = "the act list of Službene novine FBiH (sluzbenilist.ba)"
 LAW = "Zakon o zaštiti na radu (79/20)"
 SOURCE = ("Source: the gazette pages on the site of the employers' association UPFBiH (helpdesk.upfbih.ba, not an official site; a facsimile with "
@@ -77,7 +79,7 @@ ACTS = {
                     ("Prilog III", "PRILOG III – SPECIFIČNI DIO PROGRAMA PRETHODNIH I PERIODIČNIH PREGLEDA RADNIKA KOJI OBAVLJAJU POSLOVE SA "
                                    "POVEĆANIM RIZIKOM")],
         "annex_fixes": [("sportaobavezno", "sporta-obavezno", 2)],
-        "amendment": {"issue": "29/25", "name": "29-25.html", "url": AKTA},
+        "amendment": {"issue": "29/25", "name": "29-25.html", "url": AKTA, "scan": SCAN},
         "notes": [f"Issued by the Federal Minister of Labour and Social Policy with the Minister of Health under čl. 60 st. 1 and čl. 71 st. 3 of the "
                   f"{LAW}. It ends the application of the rulebook of Službeni list SRBiH 2/91 on jobs with special working conditions (čl. 16). "
                   "(MH-1092)",
@@ -213,7 +215,7 @@ def build(key: str, offline: bool) -> None:
     meta = {
         "title": act["name"], "jurisdiction": "fbih", "rank": "bylaw", "gazette": f"Službene novine Federacije BiH {act['issues']}",
         "published": act["published"],
-        "source_urls": [urllib.parse.quote(u, safe=":/%") for u in [act["url"]] + ([amendment["url"]] if amendment else [])],
+        "source_urls": [urllib.parse.quote(u, safe=":/%") for u in [act["url"]] + ([amendment["url"], amendment["scan"]] if amendment else [])],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles),
         "notes": act["notes"] + ([f"Amendments applied (edits in scripts/corpus/amendments/fbih-{slug}.json): " + "; ".join(log) + "."]
