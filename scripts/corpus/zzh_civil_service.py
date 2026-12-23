@@ -548,7 +548,8 @@ ACTS: dict[str, dict] = {
             "Source: the gazette pages 831 to 846 with a text layer, posted by the canton's inspection administration "
             "(uip-zzh.com, 'Legislativa'): the end of the amendments to the budget law, this law, and the start of the police pay "
             "law (item 520). The amended budget law on p. 831 sets the base of čl. 5 at 680,00 KM gross and the point at 1,00 "
-            "(1,10 for employees) from the day this law applies; it is not in corpus/.",
+            "(1,10 for employees) from the day this law applies (čl. 29 st. (2) of the budget execution law for 2026, in corpus/, "
+            "MH-993).",
             "Text as read (scripts/corpus/zzh_civil_service.py): printed lines joined; the pay tables of čl. 10, 23, 24, 47 and "
             "48 are one line per pay grade, the cells joined by ' | ', their words checked against the page's text layer and the "
             "rows of čl. 47 on the page's image. In čl. 47 grades I and III have two cells of qualifications under each other "
@@ -561,8 +562,9 @@ ACTS: dict[str, dict] = {
             "What it ends from the day it applies (čl. 57 st. (1)): čl. 31 of the Zakon o unutarnjim poslovima; the pay "
             "provisions, for the cantonal bodies, of the Zakon o državnim službenicima and of the Zakon o namještenicima (all "
             "three in corpus/, each with a note); čl. 125 st. (4) and (5) of the Zakon o organizaciji tijela uprave (in corpus/, "
-            "MH-948); čl. 40 of the Zakon o inspekcijama (in corpus/, MH-992); and provisions of laws and decisions that are not in corpus/ (Zakon o pravima izabranih dužnosnika …, Zakon o "
-            "pravobraniteljstvu, Zakon o županijskom Zavodu za pravnu pomoć, Zakon o zaštiti i "
+            "MH-948); čl. 40 of the Zakon o inspekcijama (in corpus/, MH-992); čl. 4 to 23 of the Zakon o pravima izabranih "
+            "dužnosnika, nositelja izvršnih funkcija i savjetnika (in corpus/, MH-993); and provisions of laws and decisions "
+            "that are not in corpus/ (Zakon o pravobraniteljstvu, Zakon o županijskom Zavodu za pravnu pomoć, Zakon o zaštiti i "
             "spašavanju …). By čl. 57 st. (2) other provisions on the calculation of pay contrary to it end too.",
             CHECKED.format(found="the inspection administration lists the law with 14/26 alone."),
         ],

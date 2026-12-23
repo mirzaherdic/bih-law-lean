@@ -290,6 +290,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   (čl. 177–179) are `prohibition` norms with `fine_min_km` / `fine_max_km`. Provisions 12/25 wrote carry 'as inserted / replaced /
   amended by 12/25 čl. N (in force 11. 6. 2025)'.
 
+- Zapadnohercegovački kanton laws on the rights of elected officials (8/07 … 26/22) and on executing the 2026 budget (28/25, 14/26; MH-993;
+  Croatian) use `elected official (izabrani dužnosnik)`, `holder of an executive function (nositelj izvršne funkcije)`, `adviser
+  (savjetnik)`, `government (Vlada Županije)`; in the budget law `budget users (proračunski korisnici)`, `heads of budget users
+  (rukovoditelji proračunskih korisnika)`, `Ministry of Finance (Ministarstvo financija)`, `minister of finance (ministar financija)`,
+  `line ministries (resorna ministarstva)`. The rules on single budget items (čl. 33–41, 'Sredstva utvrđena u razdjelu …') are `competence`
+  norms of the body whose act decides the use, and `obligation` norms of the `users of the budget funds` where other rules decide it;
+  the division is in `budget_division`. Numbered sub-items (budget čl. 7 st. 1) and the coefficients (rights čl. 7) are further norms on their
+  unit. Further value keys: `coefficient`, `net_salaries`, `point`, `point_employees`, `service_percent_per_year`, `service_percent_max`,
+  `amount_km_over`, `deadline_day_of_month`, `period_days_max`, `times_per_year`.
+
 - Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25;
   Bosnian; one law for civil servants and employees) uses the MH-822 (KS) addressees, with `civil servant (<post>)` for the post an
   article singles out, `employee (namještenik)`, `Ministry of Justice and Administration of the canton (Ministarstvo pravosuđa)`,

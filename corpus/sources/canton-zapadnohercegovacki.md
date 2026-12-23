@@ -480,7 +480,8 @@ gazette's own lists need a login and were not read.
 the inspections law were looked for in MH-948, below): Zakon o organizaciji tijela uprave (9/06, 6/20; ingested), Zakon o pravima
 izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika (8/07, 18/11, 5/17, 26/22), Zakon o pravobraniteljstvu (13/07, 17/11,
 21/17, 20/19), Zakon o županijskom Zavodu za pravnu pomoć (5/08, 4/09, 20/13, 10/17, 26/24), Zakon o inspekcijama (4/09, 12/25; ingested, MH-992), Zakon o
-zaštiti i spašavanju (23/20); and the budget execution law, whose amendment (14/26 p. 831) sets the base of the salary.
+zaštiti i spašavanju (23/20); and the budget execution law, whose amendment (14/26 p. 831) sets the base of the salary. The officials' rights
+law and the budget execution law are ingested since (MH-993, below).
 
 ## ŽZH: law on the organisation of administration bodies (MH-948)
 
@@ -499,7 +500,7 @@ Administration's (`https://www.mpiuzzh.gov.ba/Zakoni.aspx`) give the law with 9/
 own lists need a login and were not read. The page images of the scans were not rendered (their JBIG2 masks use symbol
 dictionaries, which `jbig2.py` does not read): the words rest on three text layers.
 
-**Found, not ingested then** (the inspections law since ingested, MH-992, below; filed: MH-993 rights and budget execution; gazette numbers as in both lists and in 14/26 čl. 57; none of the texts was read for norms):
+**Found, not ingested then** (all ingested since, below: the inspections law, MH-992; rights and budget execution, MH-993; gazette numbers as in both lists and in 14/26 čl. 57; none of the texts was read for norms):
 
 | Act | File | SHA-256 |
 |---|---|---|
@@ -523,3 +524,25 @@ Recipe: `scripts/corpus/zzh_inspections.py` (`zakon-o-inspekcijama-zupanije-zapa
 **Amendment check.** Both offices' lists give the law with 4/09 and 12/25, as 14/26 čl. 57 st. (1) g) of 10. 6. 2026 does. The gazette's own
 lists need a login and were not read. The page images were not rendered: the words of 4/09 rest on two text layers. The fine of 2.000,00 KM
 in čl. 179 is illegible in the scan's recognised text and rests on the inspection administration's copy alone.
+
+## ŽZH: elected officials' rights and 2026 budget execution laws (MH-993)
+
+Recipe: `scripts/corpus/zzh_officials_budget.py` (`zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj`, `zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu`). Read on 2026-12-23; neither act has an official consolidated text.
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-007-1.pdf` | `c57bcc25e4dc0c839bfc33903f448cd001fe75a32e0bd26b556243a6f13460d7` | rights law: 8/07 pp. 214–217, 18/11 pp. 430–431, 5/17 p. 139, 26/22 pp. 1228–1229 (recognised scan, Ministry of Justice and Administration) |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1045_zakon-o-izvrsenju-proracuna-26-28-25.pdf` | `ad98fb82e58d61f5f3769e63666b9331b25cdb462e5b408c242974bbafaeac0f` | budget execution law: 28/25 pp. 2182–2193 (text layer, inspection administration) |
+| `https://uip-zzh.com/Datoteke/Legislativa/6_20260629_1046_zakon-o-izvrsenju-proracuna-26-14-26.pdf` | `2e8187f86be0cdac30030c98db4701fb6810979062d79104dac6fcf6d0158293` | its amending law: 14/26 pp. 830–831 (text layer) |
+
+**Amendment check.** The Ministry of Justice and Administration's list (`https://www.mpiuzzh.gov.ba/Zakoni.aspx`) gives the rights law with
+8/07, 18/11, 5/17 and 26/22, the issues 14/26 čl. 57 st. (1) c) cites; the inspection administration's list
+(`https://uip-zzh.com/zakoni-detaljno?id=6`) gives the budget execution law with 28/25 and 14/26 only. The gazette's own lists need a
+login and were not read.
+
+**Reading a JBIG2 scan `jbig2.py` cannot decode** (symbol dictionaries): the pages were rendered with Chromium's own PDF viewer over the
+DevTools protocol (new headless mode, `file.pdf#page=N&zoom=250&toolbar=0&navpanes=0`, a screenshot after about 5 s; a
+virtual-time screenshot stays blank). Pages 1 to 6 and 8 of the rights law were read so; page 7 (5/17) did not open and rests on the text layer.
+
+**Met on the way, not ingested**: the canton's Zakon o proračunima (30/20, 41/23, 12/25, 8/26), which the budget execution law refers to
+in ten places; listed on `https://uip-zzh.com/zakoni-detaljno?id=6`.

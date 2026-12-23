@@ -233,3 +233,21 @@ Acts: `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegova
 - **Misprint read.** Čl. 177a st. (1) '20,000,00 KM' is read as 20.000,00 KM.
 - **Not in the articles.** 12/25 čl. 62–66 (90 days for the rulebook of čl. 28, 60 days for the internal organisation, pending procedures
   under the old rules, consolidated text, entry into force) are in the notes of `meta.json`.
+
+## Elected officials' rights law and the 2026 budget execution law (MH-993)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj`, `canton-zapadnohercegovacki/zakon-o-izvrsavanju-proracuna-zupanije-zapadnohercegovacke-za-2026-godinu`
+
+- **Ended provisions.** 14/26 čl. 57 st. (1) c) ends, from 1. 6. 2026, the provisions of the rights law 'koje se odnose na plaće, naknade i druga
+  materijalna prava', without listing articles. The corpus reads this as chapter II, čl. 4–23 (pay, compensation, the fixed payment,
+  committee allowance, official journeys, meals, annual leave allowance, severance pay, representation, position supplement); the text stays and the norms
+  carry the condition. Čl. 1–3b (scope, definitions, advisers) and 24–30 (service, employment rights, annual leave, final provisions) are read as
+  staying; čl. 1 st. 1 still names pay. By 14/26 čl. 58 proceedings begun before 18. 6. 2026 end under the old rules.
+- **Citing the rights law.** The law of 2007 numbers no paragraph: `st. P` is the P-th. In čl. 10 and 11, where 5/17 and 26/22 wrote one numbered
+  paragraph, only that one has a `st.` form; norms on the others sit on the article.
+- **References that miss as printed.** Rights law čl. 3b and čl. 23 st. 1 cite items '1.' and '2.' of čl. 3, lettered since 26/22. Budget law
+  čl. 29 st. (9) exempts vocational and music schools from 'stavka (5) i (6)', which 14/26 renumbered (7) and (8). The norms say so.
+- **The base of the salary.** Budget law čl. 29 st. (2) (14/26) sets for 2026 680,00 KM gross and the point 1,00 (1,10 for employees), the two
+  figures čl. 5 of the budget users' pay law leaves to it. The Government still sets the meal allowance and the regres (st. (10)).
+- **One fiscal year.** The budget execution law applies to 2026 only (čl. 65); a law for 2027 will replace the base.
+- **Not in the articles**: 18/11 čl. 9 (ends the earlier rules on advisers), in `meta.json`.

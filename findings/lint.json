@@ -2717,5 +2717,81 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.FbihZakonOPolicijskimSluzbenicimaFederacijeBosneIHercegovine.lint_00169",
   "found_in": "MH-977"
+ },
+ {
+  "id": "LINT-00170",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "article": "čl. 3b",
+  "quote": "članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona",
+  "target": "čl. 3 st. 1 tač. 1",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00170",
+  "found_in": "MH-993"
+ },
+ {
+  "id": "LINT-00171",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "article": "čl. 3b",
+  "quote": "članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona",
+  "target": "čl. 3 st. 2 tač. 1",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "target_article": "čl. 3",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 2 lettered points (a, b). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00171",
+  "found_in": "MH-993"
+ },
+ {
+  "id": "LINT-00172",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "article": "čl. 3b",
+  "quote": "članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona",
+  "target": "čl. 3 st. 2 tač. 2",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "target_article": "čl. 3",
+  "target_paragraph": 2,
+  "target_item": {
+   "kind": "number",
+   "label": "2"
+  },
+  "evidence": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 2 prints no numbered points at any level, as lines or in its text, so it has no point 2; its list has 2 lettered points (a, b). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00172",
+  "found_in": "MH-993"
+ },
+ {
+  "id": "LINT-00173",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "article": "čl. 23",
+  "quote": "članka 3. stavka (1) točka 1. i članka 3. stavak (2) ovog Zakona",
+  "target": "čl. 3 st. 1 tač. 1",
+  "target_act": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj",
+  "target_article": "čl. 3",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "number",
+   "label": "1"
+  },
+  "evidence": "canton-zapadnohercegovacki/zakon-o-pravima-izabranih-duznosnika-nositelja-izvrsnih-funkcija-i-savjetnika-u-zupaniji-zapadnohercegovackoj čl. 3 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 1; its list has 4 lettered points (a, b, c, d). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiZakonOPravimaIzabranihDuznosnikaNos.lint_00173",
+  "found_in": "MH-993"
  }
 ]

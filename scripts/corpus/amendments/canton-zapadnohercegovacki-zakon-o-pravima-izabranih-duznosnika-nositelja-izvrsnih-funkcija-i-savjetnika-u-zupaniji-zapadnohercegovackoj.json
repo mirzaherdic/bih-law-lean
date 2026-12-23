@@ -1,0 +1,167 @@
+[
+ {
+  "op": "replace",
+  "by": "18/11 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 2,
+  "old": "funkcija, ako posebnim propisom nije drugačije određeno.",
+  "new": "funkcija."
+ },
+ {
+  "op": "replace",
+  "by": "18/11 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": " i Federaciji Bosne i Hercegovine",
+  "new": "",
+  "count": 2
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "18/11 čl. 3",
+  "article": "čl. 3",
+  "paragraph": 3,
+  "expect": "Savjetnicima u smislu",
+  "text": "Savjetnicima u smislu ovog Zakona smatraju se savjetnici predsjednika Skupštine, predsjednika Vlade i nositelja izvršnih funkcija."
+ },
+ {
+  "op": "insert_article",
+  "by": "18/11 čl. 4",
+  "after": "čl. 3",
+  "article": {
+   "article": "čl. 3a",
+   "paragraphs": [
+    "(1) Savjetnik iz članka 7. stavka (1) točke 3. ovog Zakona ima sljedeći radno-pravni status:\na) Nositelj funkcije iz članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. rješenjem imenuje savjetnika;\nb) Može biti razriješen dužnosti u bilo koje vrijeme od nositelja funkcije iz članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona koji ga je imenovao na radno mjesto savjetnika;\nc) Mandat savjetnika ne može biti duži od mandata nositelja funkcije čiji je savjetnik.",
+    "(2) Ukoliko državni službenik bude imenovan na položaj savjetnika, prestaje mu status državnog službenika od trenutka kada je imenovan za savjetnika o čemu se donosi rješenje.",
+    "(3) Državni službenik iz stavka 2. ovog članka, može se vratiti na isto ili slično radno mjesto u tijelo državne službe u kojem je bio do dana imenovanja za savjetnika najkasnije u roku od 30 dana od dana prestanka statusa savjetnika.",
+    "(4) Savjetniku prestaje radni odnos od trenutka kada je imenovan na položaj u bilo kojem zakonodavnom ili izvršnom tijelu na bilo kojoj razini vlasti u Bosni i Hercegovini.",
+    "(5) Vlada Županije donosi pod zakonski propis kojim se određuju posebni slučajevi nespojivosti s radim mjestom savjetnika."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "18/11 čl. 5",
+  "after": "čl. 3a",
+  "article": {
+   "article": "čl. 3b",
+   "paragraphs": [
+    "Za savjetnika se može imenovati osoba koja, pored općih uvjeta potrebnih za zasnivanje radnog odnosa, ispunjava i posebne uvjete koje nositelj funkcije iz članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona propisuje Pravilnikom o unutarnjem ustrojstvu tijela odnosno službe u kojoj se savjetnik imenuje."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "18/11 čl. 6",
+  "article": "čl. 9",
+  "paragraph": 1,
+  "old": "naknadu plaće u trajanju",
+  "new": "naknadu plaće bez položajnog dodatka u trajanju"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "18/11 čl. 7",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "expect": "Umjesto naknade plaće"
+ },
+ {
+  "op": "replace",
+  "by": "18/11 čl. 8",
+  "article": "čl. 21",
+  "paragraph": 1,
+  "old": "ostvarene kod korisnika proračuna u",
+  "new": "ostvarene u"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "5/17 čl. 1 st. (1)",
+  "article": "čl. 10",
+  "paragraph": 2,
+  "expect": "Paušal se utvrđuje",
+  "text": "(2) Iznos paušala u bruto iznosu sa pripadajućim porezom i doprinosima sukladno Zakonu o porezu na dohodak utvrditi će Administrativno - pravno Povjerenstvo posebnim zaključkom."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "5/17 čl. 1 st. (2)",
+  "article": "čl. 10",
+  "paragraph": 3,
+  "expect": "Koeficijent iz stavka 2."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "5/17 čl. 2",
+  "article": "čl. 12",
+  "paragraph": 3,
+  "expect": "Službenim putovanjem smatra se i dolazak"
+ },
+ {
+  "op": "replace",
+  "by": "5/17 čl. 3",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "iz članka 3. stavak 2. ovog",
+  "new": "iz članka 3. stavka (1) točka 1. i članka 3. stavak (2) ovog"
+ },
+ {
+  "op": "replace_article",
+  "by": "26/22 čl. 1",
+  "article": "čl. 3",
+  "expect": "Izabrani dužnosnici u smislu",
+  "paragraphs": [
+   "(1) Izabrani dužnosnici u smislu ovog Zakona su:\na) Predsjednik Skupštine Županije;\nb) Dopredsjednik,\nc) Zamjenik predsjednika Skupštine Županije, i\nd) Zastupnici u Skupštini Županije",
+   "(2) Nositelji izvršnih funkcija u smislu ovog Zakona su:\na) Predsjednik Vlade Županije;\nb) Članovi Vlade Županije - ministri",
+   "(3) Savjetnicima u smislu ovog Zakona smatraju se savjetnici, predsjednika Skupštine, zamjenika predsjednika Skupštine, predsjednika Vlade i nositelja izvršnih funkcija."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "26/22 čl. 2",
+  "article": "čl. 3a",
+  "paragraph": 1,
+  "old": "a) Nositelj funkcije iz članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. rješenjem imenuje savjetnika;",
+  "new": "a) Nositelj funkcije iz članka 3. stavka (1) točke a) i c) i članka 3. stavka (2) točke a) i b). rješenjem imenuju savjetnika;"
+ },
+ {
+  "op": "replace",
+  "by": "26/22 čl. 2",
+  "article": "čl. 3a",
+  "paragraph": 1,
+  "old": "od nositelja funkcije iz članka 3. stavka (1) točke 1. i članka 3. stavka (2) točke 1. i 2. ovog Zakona",
+  "new": "od nositelja iz članka 3. stavka (1) točke a) i c) i članka 3. stavka (2) točke a) i b). ovog Zakona"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "26/22 čl. 3",
+  "article": "čl. 10",
+  "paragraph": 3,
+  "expect": "Visina stalnog mjesečnog"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "26/22 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "expect": "Izabranim dužnosnicima, članovima",
+  "text": "(1) Izabranim dužnosnicima, tajniku povjerenstava i odbora u Skupštini, članovima povjerenstava i odbora u Skupštini, za rad, nazočnost i sudjelovanje u radu sjednica povjerenstava i odbora, pripada naknada."
+ },
+ {
+  "op": "replace_article",
+  "by": "26/22 čl. 5",
+  "article": "čl. 24",
+  "expect": "Izabranom dužnosniku",
+  "paragraphs": [
+   "(1) Izabranom dužnosniku, nositelju izvršne funkcije i savjetniku, s izuzetkom osoba iz članka 5. ovog Zakona vrijeme provedeno na radu uračunava se u radni staž ili radno iskustvo u struci, a sve sukladno opisu poslova koje obavljaju sukadno Poslovniku Skupštine."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "26/22 čl. 6",
+  "article": "čl. 25",
+  "expect": "Radi ostvarivanja prava",
+  "paragraphs": [
+   "(1) Radi ostvarivanja prava iz radnog odnosa izabrani dužnosnici, nositelji izvršnih funkcija i savjetnici dužni su ovlaštenom tijelu prilikom stupanja na dužnost predati Poreznu karticu kao i druge potrebne dokumente u roku od 5 dana od dana imenovanja.",
+   "(2) Detaljnije odredbe koje se tiču provedbe prava iz radnog odnosa i prijave izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika regulirat će se podzakonskim aktom nadležnog povjerenstva."
+  ]
+ }
+]

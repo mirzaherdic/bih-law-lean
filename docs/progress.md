@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-993 · Ingested and extracted the Zapadnohercegovački kanton laws on the rights of elected officials (8/07 … 26/22; 80 norms; čl. 4–23 ended from 1. 6. 2026 by 14/26 čl. 57) and on executing the 2026 budget (28/25, 14/26; 237 norms; čl. 29 sets the base of the budget users' pay law, whose notes and references are updated); domain "Public finance" added; 4 lint entries (LINT-00170 to 00173)
 - 2026-12-23 · MH-996 · Ingest and extract the FBiH Zakon o udruženjima i fondacijama (45/02, 57 articles, 172 norms) and Zakon o upravnim sporovima (9/05, 78 articles, 237 norms) from the Government's old register; no amending law in the act lists 1996–2026; authentic interpretation 85/07 of čl. 52 noted; new legal domain 'Associations and foundations'
 - 2026-12-23 · MH-958 · Findings storage: one canonical file per finding (findings/records/), findings/findings.json generated from them byte for byte as before; findings_store.py adds, updates and reserves ids; merges take over branches from before the split; no finding changed; lint entries: MH-1035
 - 2026-12-23 · MH-992 · Ingested the Zapadnohercegovački kanton Zakon o inspekcijama (4/09 with 12/25 applied; 207 articles, 887 norms); čl. 40 marked ended from 1. 6. 2026 by the pay law 14/26; candidate search filed
