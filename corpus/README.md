@@ -20,6 +20,13 @@ corpus/
 `<jurisdiction>` is `state`, `fbih`, `rs`, `brcko` or `canton-<name>`; `<act-slug>` is the
 lower-case ASCII title, e.g. `zakon-o-upravnom-postupku`.
 
+Every act directory also has `domains.json` (MH-955): `domains` (names of `corpus/legal-domains.json`, the main one first, then every other the act also
+belongs to), `reviewed_in` and, where the choice is not plain, `note`. Assign them when you ingest the act, from its text:
+`fetch_act.py --domain … --issue …`, or `python3 scripts/corpus/legal_domains.py set` (`suggest` shows what the title and
+the first articles say; `list` the names). The findings website files a finding under the main domain of each act it cites.
+If no name fits, add one with its `covers` to `legal-domains.json`. The preflight fails on an act without domains.
+An act a finding cites that is not in the corpus yet is listed in `corpus/external-acts.json`, with its domains and reason.
+
 Text stays in its original language and script (Latin or Cyrillic) exactly as published.
 Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font (about 1997-2010) draw letters on
 ASCII code points, and the Latin and the Cyrillic YU fonts give the same text layer ("Slu`beni glasnik"): before
@@ -349,6 +356,7 @@ file is in exactly one place.
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) uses the asylum law's addressees… | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
+| Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The state Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -372,6 +380,7 @@ file is in exactly one place.
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
 | The FBiH decrees on the building site and on technical properties of buildings (MH-912; 25a/22 … 59/25, 29/07 … 99/14) | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
+| The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
 | The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M… | `notes/rs.md` |
 | The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 č… | `notes/rs.md` |

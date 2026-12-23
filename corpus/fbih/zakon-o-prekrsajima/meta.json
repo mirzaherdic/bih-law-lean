@@ -1,0 +1,34 @@
+{
+  "title": "Zakon o prekršajima",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+  "source_urls": [
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+    "https://fbihvlada.gov.ba/bs/10-zakon-o-izmjenama-i-dopuni-zakona-o-prekrsajima",
+    "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27h.htm",
+    "https://www.ustavnisud.ba/uploads/odluke/_bs/U-12-21-1312973.pdf",
+    "https://www.ustavnisud.ba/uploads/odluke/_bs/U-16-21-1327575.pdf",
+    "https://www.ustavnisud.ba/uploads/odluke/U-18-22-1340780.pdf"
+  ],
+  "fetched_at": "2026-12-22T23:50:49Z",
+  "consolidated": false,
+  "articles": 114,
+  "notes": [
+    "Law of the Parliament of the Federation of BiH, Službene novine Federacije BiH 63/14 (6. 8. 2014), in force on the eighth day after publication (čl. 114), as amended by 19/25 (14. 3. 2025), in force on the eighth day after publication. On its entry into force the Zakon o prekršajima Federacije Bosne i Hercegovine, 31/06 and 37/10, stopped applying (čl. 113 st. 1).",
+    "Text: the Government of FBiH's registers of laws (fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm and /bs/10-zakon-o-izmjenama-i-dopuni-zakona-o-prekrsajima, Bosnian), its copies of the acts as published, not gazette pages. Consolidated here: 19/25 applied by amend.py from scripts/corpus/amendments/fbih-zakon-o-prekrsajima.json. The Croatian page of 63/14 (27h.htm) prints the same numbers in every one of the 114 articles. The Bosnian text of 19/25 was read against a copy of the gazette pages (issue 19/25 pp. 2-3, posted by the FBiH employers' association): the same words.",
+    "The act lists of Službene novine FBiH 2006-2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, read 2026-12-22, MH-939) list the Ukaz proclaiming this law (63/14) and the one proclaiming the amendments (19/25) and no other amending law. Issues whose page lists no act and whose PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005.",
+    "Decisions of the Constitutional Court of BiH, read on ustavnisud.ba and sluzbenilist.ba: U-12/21 (Službeni glasnik BiH 23/22): čl. 105 is in conformity; U-16/21 (41/22): the second sentence of čl. 75 (delivery by post presumed after five working days) is not in conformity, čl. 21 st. 2 tač. 4 is; U-18/22 (68/22): the second and third sentences of čl. 56 st. 3 (the same presumption, and the day an order is left on a vehicle) are not in conformity, čl. 56 st. 2 tač. 3 and čl. 94 are. Both decisions ordered the Parliament to amend the law; 19/25 replaced čl. 56 and 75 as a whole, without those sentences.",
+    "19/25 čl. 2 replaces čl. 56 with two paragraphs, but čl. 55 st. 1 tač. 5 still cites čl. 56 st. 3 and čl. 58 st. 3 still cites čl. 56 st. 2 tač. 3 (an order left on a vehicle), neither of which exists any more. Kept as published.",
+    "19/25 prints the titles of the new čl. 56 and 75 in parentheses; they are the titles the articles had, kept without them.",
+    "Kept as published: 'Ovog', 'Pod', 'Koji' with a capital inside sentences (čl. 18, 26, 40), 'primjenjenim' (čl. 44), 'okrivljeni i ovlašteni organ' (čl. 95 st. 1), 'ponavljana' (čl. 92), 'dugostupenom' (čl. 105 st. 4). In čl. 62 st. 4 and čl. 105 st. 7 the last sentence stands on a line of its own.",
+    "Lines the register's page breaks inside a sentence joined (115×).",
+    "Titles are printed under the article's number, without parentheses. No title: čl. 5, čl. 6, čl. 7, čl. 10, čl. 11, čl. 45, čl. 46, čl. 48, čl. 61.",
+    "Amendments applied (amend.py, edits in scripts/corpus/amendments/fbih-zakon-o-prekrsajima.json; every inserted text was found in the amending act's page): 19/25 čl. 1: replace čl. 18; 19/25 čl. 2: replace_article čl. 56; 19/25 čl. 3: replace_article čl. 75; 19/25 čl. 4: replace čl. 97."
+  ],
+  "published": {
+    "issue": "63/14",
+    "date": "2014-08-06",
+    "source": "act list of Službene novine FBiH 63/14 on sluzbenilist.ba (gazette_toc.py, MH-939)"
+  }
+}
