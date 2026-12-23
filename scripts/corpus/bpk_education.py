@@ -250,6 +250,8 @@ def act_articles(issue: str, raw: bytes, act: dict, base: bool = True) -> tuple[
     lines, hyphens, looked = issue_lines(raw, issue)
     start, end = find_act(lines, act["key"], act.get("which", 0))
     words, compounds_seen = vocabulary(lines, hyphens)
+    for w in act.get("witness_words", ()):   # words another official copy prints whole (bpk_civil_service.py, MH-934)
+        words[w] = words.get(w, 0) + 1
     body = lines[start:end]
     drop = list(act.get("drop", ()))
     for line in drop:

@@ -20,6 +20,13 @@ corpus/
 `<jurisdiction>` is `state`, `fbih`, `rs`, `brcko` or `canton-<name>`; `<act-slug>` is the
 lower-case ASCII title, e.g. `zakon-o-upravnom-postupku`.
 
+Every act directory also has `domains.json` (MH-955): `domains` (names of `corpus/legal-domains.json`, the main one first, then every other the act also
+belongs to), `reviewed_in` and, where the choice is not plain, `note`. Assign them when you ingest the act, from its text:
+`fetch_act.py --domain … --issue …`, or `python3 scripts/corpus/legal_domains.py set` (`suggest` shows what the title and
+the first articles say; `list` the names). The findings website files a finding under the main domain of each act it cites.
+If no name fits, add one with its `covers` to `legal-domains.json`. The preflight fails on an act without domains.
+An act a finding cites that is not in the corpus yet is listed in `corpus/external-acts.json`, with its domains and reason.
+
 Text stays in its original language and script (Latin or Cyrillic) exactly as published.
 Normalise only whitespace and hyphenation. Old gazette pages set in a "YU" font (about 1997-2010) draw letters on
 ASCII code points, and the Latin and the Cyrillic YU fonts give the same text layer ("Slu`beni glasnik"): before
@@ -336,6 +343,7 @@ file is in exactly one place.
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06, 6/20)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224, the Zakon o unutrašnjim poslovima Kantona Sarajevo 1/16 with 26/19, 31/19,… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo civil service law (MH-822, the Zakon o državnoj službi u Kantonu Sarajevo 31/16 with 45/19, 6/25)… | `conventions/internal-affairs.md` |
+| Bosansko-podrinjski kanton Goražde and Županija Posavska civil service laws (MH-934, the Закон о државној служби 3/18 with 6/20, 5/24; the Zakon o državnim službenicima i namještenicima 9/13 … 6/17)… | `conventions/internal-affairs.md` |
 | Unsko-sanski kanton civil service law (MH-933, the Zakon o državnoj službi u Unsko-sanskom kantonu 14/17 with 15/20, 27/25)… | `conventions/internal-affairs.md` |
 | Tuzlanski kanton civil service law (MH-932, the Zakon o državnoj službi u Tuzlanskom kantonu 11/24 – prečišćeni tekst)… | `conventions/internal-affairs.md` |
 | Acts applying the FBiH civil service law (MH-935, the Zeničko-dobojski Zakon o preuzimanju 3/12 and the Hercegovačko-neretvanski… | `conventions/internal-affairs.md` |
@@ -348,6 +356,7 @@ file is in exactly one place.
 | Kanton 10 / Hercegbosanska županija budget users' pay law (MH-885, the Zakon o plaćama i naknadama korisnika Proračuna… | `conventions/internal-affairs.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj… | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) uses… | `conventions/border-and-residence.md` |
+| Misdemeanour law (MH-939, the FBiH Zakon o prekršajima) uses these… | `conventions/misdemeanours.md` |
 | The Izborni zakon BiH numbers its articles per chapter and is cited so… | `notes/state.md` |
 | The state Zakon o ministarstvima i drugim organima uprave BiH (MH-479,… | `notes/state.md` |
 | The state Zakon o osnovama sigurnosti saobraćaja na putevima u BiH (MH-870) | `notes/state.md` |
@@ -371,6 +380,7 @@ file is in exactly one place.
 | The FBiH Zakon o ličnom imenu (MH-870) | `notes/fbih.md` |
 | The FBiH decrees on the building site and on technical properties of buildings (MH-912; 25a/22 … 59/25, 29/07 … 99/14) | `notes/fbih.md` |
 | The FBiH Zakon o matičnim knjigama (MH-890) | `notes/fbih.md` |
+| The FBiH Zakon o prekršajima (MH-939) | `notes/fbih.md` |
 | The RS Правилник о условима за избор у научно-наставна, умјетничко-нас… | `notes/rs.md` |
 | The RS Zakon o poljoprivrednom zemljištu (MH-483, Cyrillic) uses the M… | `notes/rs.md` |
 | The RS Zakon o uređenju prostora i građenju (MH-502 čl. 1–85, MH-503 č… | `notes/rs.md` |
@@ -380,6 +390,7 @@ file is in exactly one place.
 | RS Одлука о великим изложеностима (106/25) `applies_from`: čl. 22 st.… | `notes/rs.md` |
 | The Posavski health bylaws (MH-522; Croatian text: 'članak', 'stavak',… | `notes/canton-posavski.md` |
 | The Posavski Zakon o prostornom uređenju i građenju Županije Posavske (M… | `notes/canton-posavski.md` |
+| The Posavski Zakon o državnim službenicima i namještenicima (MH-934; 9/13 with 11/13, 2/14, 6/17)… | `notes/canton-posavski.md` |
 | The TK Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168; 12/25,… | `notes/canton-tuzlanski.md` |
 | The ZDK Zakon o prostornom uređenju i građenju (MH-181; 17/23, Bosnian edition, with 12/26 applied… | `notes/canton-zenicko-dobojski.md` |
 | The ZDK Zakon o unutrašnjim poslovima (MH-179; 13/18 … 8/23, `canton-… | `notes/canton-zenicko-dobojski.md` |
@@ -403,6 +414,7 @@ file is in exactly one place.
 | The BPK preschool and adult education laws (MH-759; 15/09 with 7/14, 5/15 with 12/19 and 7/26… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o prostornom uređenju i građenju (MH-190; the official consolidated text 7/13 with 16/13, 6/15, 7/17,… | `notes/canton-bosansko-podrinjski.md` |
 | The BPK Zakon o Kantonalnom zavodu zdravstvenog osiguranja (MH-758; 8/97 with 8/99 and 5/16… | `notes/canton-bosansko-podrinjski.md` |
+| The BPK Zakon o državnoj službi (MH-934; 3/18 with 6/20, 5/24, Cyrillic and Latin)… | `notes/canton-bosansko-podrinjski.md` |
 | The SBK preschool, adult education and recognition laws (MH-767; 10/17 with 11/21, 5/17 with 10/21, 8/26… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o osnovnoj školi (MH-765; 11/01 with 17/04, from scans that lack two pages: čl. 6–12 and 92–99 missing… | `notes/canton-srednjobosanski.md` |
 | The SBK Zakon o srednjoj školi (MH-766; 11/01 with 17/04, from scans; the amending law 15/12 missing, čl. 64 outdated… | `notes/canton-srednjobosanski.md` |
