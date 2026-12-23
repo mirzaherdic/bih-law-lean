@@ -13,7 +13,7 @@
 | Stage | Holds |
 |---|---|
 | `json` | every JSON and JSON Lines file parses, ids unique (`scripts/check_json.py`) |
-| `fast` | findings (schema, ids, references, quotes), site domains, source index and instructions, screening records, ledger, report and other generated files, the short test suites |
+| `fast` | findings (schema, ids, references, quotes), legal domains of the acts, source index and instructions, screening records, ledger, report and other generated files, the short test suites |
 | `tests` | the longer test suites that need no Lean: screening (negative controls), corpus tooling |
 | `lean` | `lake build`, proof audit, the audit's negative controls, the discovery tests (tampered answers must not compile) |
 
