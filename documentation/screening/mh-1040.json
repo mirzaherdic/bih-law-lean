@@ -1,0 +1,185 @@
+{
+ "issue": "MH-1040",
+ "kind": "sweep",
+ "title": "Find candidates: the Zapadnohercegovački kanton laws on the attorney's office (13/07 … 20/19) and the legal aid institute (5/08 … 26/24) within themselves and against the canton's civil service, organisation and pay laws and the FBiH and state laws in the corpus",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "fec2b1ac8600d85efd5ac3483418f6b21c75bb769287766f80c2c6ca8fe8e83c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc",
+   "fingerprint": "8d94e94469e1275a999ed3e382c95d1e1ec81384310d07cd934e7b475fbaef0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOP čl. 1–57 (all)",
+     "ZPP čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "Every article of both acts read and compared within each act, between the two and with the provisions listed in the leads file. The leads of MH-994 and the pairs dropped are there.",
+    "findings": [
+     "BIH-1538",
+     "BIH-1539",
+     "BIH-1540",
+     "BIH-1541"
+    ],
+    "related": [
+     "BIH-1185"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 14–17, 36 st. 7, 37, 47 st. 3, 52",
+     "ZPP čl. 7, 9, 16 st. 2, 24–26, 39, 40"
+    ],
+    "issue": "MH-1067",
+    "note": "Against the criminal code and the criminal and civil procedure laws, which are not in the corpus."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOP čl. 1–57 (all)",
+     "ZPP čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "The categories (canton, city or municipality; attorney, deputy; kind of proceedings) each name one competent body or outcome; the overlaps of ZOP čl. 14 st. 2 and 3 and ZPP čl. 7 and 7a are a general rule with its exception, read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZOP čl. 43"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "Sick pay by days of absence and injury at work. A schedule was tried and refused: run.py does not read 'za prvih 30 dana' as an endpoint. Compared by hand: one overlap (injury at work beyond 30 days), settled for the special st. 3. Against the federal law: BIH-1540.",
+    "acts": [
+     "canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOP čl. 19, 20, 22, 24, 25, 28, 35, 40, 44, 44a, 45",
+     "ZPP čl. 8a, 10, 14, 16, 20, 25, 43, 44"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "The other numbers are single conditions or outcomes for different posts or acts; no two provisions sort one case by one measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOP čl. 1–57 (all)",
+     "ZPP čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "Every joined condition and in-text reference read. ZOP čl. 30 st. 2 ('prije isteka mandata') still applies to attorneys and to deputies appointed before 17/11; the references of ZOP čl. 44 st. (3) a) and ZPP čl. 9 st. 1 are mechanical.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOP čl. 1–57 (all)",
+     "ZPP čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "Every time limit read with what starts it (ZOP čl. 19, 20, 24, 28, 29, 35, 36, 54, 55; ZPP čl. 8a, 25, 43, 44): each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "definitions.py: 0 definitions, 11 aliases, no circle, no pair of one term in one scope. By hand: ZPP čl. 8 st. 2 defines the poor person once.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOP čl. 1, 17, 20a, 30–35, 37",
+     "ZPP čl. 1, 6–9, 12, 40"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "The express domains read against their outcomes: representation with opposed interests (čl. 17 covers all three cases), absence, end of service and exclusion of attorneys; users, requests and exclusion in the legal aid law. The end of counsel's service is not named in the ZPP, which does not say it governs it."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZOP čl. 39–45, 53–57",
+     "ZPP čl. 20, 43–46",
+     "14/26 čl. 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "14/26 čl. 57 st. 1 d), e) ended the pay provisions for the cantonal attorney and deputy and for the institute from 1. 6. 2026, so they do not meet its čl. 8–19; for city and municipal attorneys they stay. The norms of every candidate are in force together today."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZOP čl. 1–57 (all)",
+     "ZPP čl. 1–46 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1040-zzh-attorney-legal-aid.md"
+    ],
+    "note": "One composition rule (ZOP čl. 21 st. 4, the attorneys' national structure as a whole), without numbers and without a second rule on the same whole."
+   }
+  ]
+ }
+}

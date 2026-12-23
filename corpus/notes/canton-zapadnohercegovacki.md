@@ -233,8 +233,8 @@ Acts: `canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnoh
   the service 'before the end of the term' for deputies too.
 - **References that miss as printed.** Attorney law čl. 44 st. (3) a) cites items 1 to 3 of čl. 32 st. 1, which prints dashes; legal aid law čl. 9 st. 1 cites
   item 4 of čl. 7 st. 1, now d). The norms say so.
-- **Leads, not searched.** Čl. 16 of the legal aid law asks 180 ECTS credits of the expert associate, čl. 14 asks 240 of the counsel; čl. 9 lets the counsel act in every
-  criminal case of mandatory defence while čl. 8 limits the users; čl. 36 st. (7) of the attorney law gives an immunity to compare with FBiH and state law.
+- **Searched in MH-1040** (BIH-1538 to 1541; `documentation/leads/mh-1040-zzh-attorney-legal-aid.md`, with the results of the leads of MH-994 and the pairs
+  dropped). The comparison with the criminal and civil procedure laws, the attorneys' immunity (čl. 36 st. (7)) among it, waits for those laws (MH-1067).
 - **Not in the articles.** The transitional provisions of the amending laws are in the notes of `meta.json`.
 
 ## Zakon o inspekcijama (MH-992)

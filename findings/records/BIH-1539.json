@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1539",
+  "title": "Membership of an attorney (pravobranitelj) in a municipal election commission: the state Izborni zakon lets an attorney be a member (čl. 2.12 st. 4) vs Zapadnohercegovački kanton forbids an attorney or deputy any other service or job (Zakon o pravobraniteljstvu čl. 36)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Izborni zakon Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 23/01, 7/02, 9/02, 20/02, 25/02, 4/04, 20/04, 25/05, 52/05, 65/05, 77/05, 11/06, 24/06, 32/07, 33/08, 37/08, 32/10, 18/13, 7/14, 31/16, 41/20, 38/22, 51/22, 67/22, 24/24",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=fdd4db2f-5eb7-4d48-8261-876caa441e63&langTag=bs",
+      "article": "čl. 2.12 st. 4",
+      "quote": "Član općinske izborne komisije može biti predsjednik ili sudija redovnog suda, pravobranilac, sekretar općinskog vijeća"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o pravobraniteljstvu u Županiji Zapadnohercegovačkoj",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 13/07, 17/11, 21/17, 20/19",
+      "article": "čl. 36",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-008.pdf",
+      "quote": "Pravobranitelj, odnosno njegov zamjenik, ne može obavljati drugu službu ili posao."
+    }
+  ],
+  "explanation": "Found in MH-1040. Addressee: an attorney or deputy of the canton, a city or a municipality in Zapadnohercegovački kanton, and the municipal council that appoints the commission (čl. 2.12 st. 5). The state law names the attorney among those who may be members of a municipal election commission. The cantonal law forbids an attorney or deputy to do another service or job (čl. 36, its fifth paragraph). Witness: a municipal attorney in Široki Brijeg with electoral experience and no bar under čl. 2.3 applies for the commission: allowed by the state law, forbidden by the cantonal one. The membership is work with a standing monthly payment (čl. 2.12 st. 9), which supports reading it as 'posao'. Priority: two legal orders and neither law mentions the other; the state law governs who carries out elections, the cantonal one the status of attorneys. Doubts: (1) the state provision lists who is eligible and may leave the rules of each profession on incompatibility untouched ('i druge osobe'); then nothing collides; (2) membership in an election body may be held to be a public duty, not a service or job; (3) the sixth paragraph of čl. 36 sends the list of incompatible services and jobs to a rulebook of the minister, which is not in the corpus; it may settle the case. Text of the cantonal law: 13/07 with 17/11, 21/17 and 20/19 applied in the corpus (no official consolidated text).",
+  "status": "candidate",
+  "found_in": "MH-1040",
+  "found_at": "2026-12-23"
+}
