@@ -14793,6 +14793,175 @@
       "known": []
     },
     {
+      "id": "tk-zzz-161",
+      "title": "Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 159 st. 2 and čl. 161 st. 1: whether private practice may be suspended or its right ends, by the event that befell the practitioner and the length of a prison sentence",
+      "module": "BihLaw.Discovery.TkZzz161",
+      "rules": 4,
+      "features": [
+        {
+          "field": "event",
+          "kind": "enum",
+          "values": [
+            "illness",
+            "office",
+            "consular",
+            "judgment",
+            "licence",
+            "employment"
+          ],
+          "article": "čl. 159 st. 2"
+        }
+      ],
+      "assignments": 6,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 161 st. 1 tač. a",
+          "status": "not a case",
+          "why": "death is no ground of suspension under čl. 159 st. 2; nothing to compare"
+        },
+        {
+          "article": "čl. 161 st. 1 tač. b",
+          "status": "unsupported",
+          "why": "permanent loss of working capacity against 'због болести': whether an illness is permanent is the open boundary between the two provisions, not a value of a feature; read: a suspension is temporary, so the two describe different states"
+        },
+        {
+          "article": "čl. 161 st. 1 tač. c",
+          "status": "not a case",
+          "why": "not named by čl. 159 st. 2"
+        },
+        {
+          "article": "čl. 161 st. 1 tač. g",
+          "status": "unsupported",
+          "why": "could be brought under 'због другог оправданог разлога', an open term"
+        },
+        {
+          "article": "čl. 159 st. 3",
+          "status": "unsupported",
+          "why": "the absence in working days triggers a notice to the Ministry; it does not decide the fate of the practice and is another measure than the years of st. 5"
+        },
+        {
+          "article": "čl. 159 st. 5",
+          "status": "unsupported",
+          "why": "a ceiling on the length of the suspension in years: one bound, with no second bound on the same measure in the act"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 159 st. 2",
+                "čl. 161 st. 1 tač. h"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "event": "judgment"
+                },
+                "point": [
+                  7
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 161 st. 1 tač. h",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "event": "illness"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 159 st. 2",
+                "čl. 161 st. 1 tač. d"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "event": "licence"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 161 st. 1 tač. d",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "event": "illness"
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": [
+        {
+          "finding": "BIH-0678",
+          "role": "positive control (found by reading, MH-169; it cites čl. 161 st. 1 without the item). The grid compares whole rules: item д) is narrower than čl. 159 st. 2 with all its grounds, hence 'settled'. The finding compares the ground 'одузимање лиценце', which čl. 159 st. 2 names itself, so neither provision is the more special there and the verdict does not decide it",
+          "found": true,
+          "verdict": "settled"
+        }
+      ]
+    },
+    {
+      "id": "tk-zzz-193",
+      "title": "Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 193: when a deceased person is buried, by the hours since death and the sanitary inspector's special approval",
+      "module": "BihLaw.Discovery.TkZzz193",
+      "rules": 2,
+      "features": [
+        {
+          "field": "approval",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 193 st. 2"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-pson-11",
       "title": "USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 11 st. 5: the pedagogue and psychologist posts recognised to a primary school, by the number of pupils",
       "module": "BihLaw.Discovery.UskPson11",

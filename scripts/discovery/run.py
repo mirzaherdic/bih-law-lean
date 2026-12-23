@@ -87,6 +87,11 @@ may name a list item numbered '1)' (`čl. 73 st. 1 tač. 1`).
 
 MH-862: the genitive 'starijeg od' / 'mlađeg od' ('polaznika mlađeg od 18 godina') likewise; before, 'mlađeg od' was
 read as a bare 'od' (ge).
+
+MH-732: Cyrillic text. The word patterns are Latin, so `validate` reads the act and the schedule in Latin letters
+(`scripts/cyrillic.py`) before matching thresholds, units, endpoints and stances. The quotes themselves stay as
+published: `check_verbatim` compares them with the act's own letters. Citations are always Latin; a list item
+lettered 'б)' is cited 'tač. b' and 'ц)' 'tač. c'.
 """
 import argparse
 import itertools
@@ -103,6 +108,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "scripts"))    # last: scripts/queue.py must not hide the standard module
 import findings_store  # noqa: E402
+from cyrillic import is_cyrillic, read, read_all  # noqa: E402
 SCHEDULES = ROOT / "scripts/discovery/schedules"
 ANSWERS = ROOT / "scripts/discovery/answers.json"
 RESULTS = ROOT / "documentation/discovery/mh-394-results.json"
@@ -146,8 +152,8 @@ CITE = re.compile(r"^(čl\. (?:[0-9]+(?:\.[0-9]+)*[a-z]?|[IVXLC]+))(?: st\. ([0-
                   r"(?: clause ([0-9]+))?( \(a contrario\))?(?: row ([0-9]+))?$")
 # MH-683: also ', odnosno ' where it joins two rules of one sentence (FBiH Zakon o porezu na dohodak čl. 23 st. 2:
 # the base of every winning above 100 KM, 'odnosno' of an advertising prize-game winning above 1.000 KM)
-CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti|odnosno)\s+")
-SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽ])")
+CLAUSE_SPLIT = re.compile(r",\s+(?:a|niti|odnosno|а|нити|односно)\s+")  # MH-732: also in Cyrillic
+SENTENCE_END = re.compile(r"(?<=[.;])\s+(?=[A-ZČĆŠĐŽЂЈЉЊЋЏА-Я])")
 
 
 def clauses(text: str) -> list[str]:
@@ -162,7 +168,7 @@ def sentences(text: str) -> list[str]:
     return SENTENCE_END.split(text.strip())
 
 
-LETTER_ITEM = re.compile(r"^[a-zčćšđž]\)")
+LETTER_ITEM = re.compile(r"^(?:lj|nj|dž|[a-zčćšđž])\)")
 NUMBER_ITEM = re.compile(r"^[0-9]+\)")
 
 
@@ -176,7 +182,8 @@ def item_lines(lines: list[str], item: str) -> list[str] | None:
     sub-items. MH-714: where no line starts '1)', an item numbered '1.' (the FBiH veterinary charges rulebook 51/11
     prints its tariffs so) runs to the next item numbered so, its lettered sub-items included ('1. Jaja:' / 'a) do
     1.000 kg …'); this reads only citations that found no item before."""
-    start = next((i for i, ln in enumerate(lines) if ln.startswith(f"{item})")), None)
+    heads = [read(ln[:4]) for ln in lines]  # MH-732: an item lettered 'б)' is cited 'b'
+    start = next((i for i, h in enumerate(heads) if h.startswith(f"{item})")), None)
     stops: tuple = ()
     if start is None and item.isdigit():
         start = next((i for i, ln in enumerate(lines) if ln.startswith(f"{item}. ")), None)
@@ -184,10 +191,10 @@ def item_lines(lines: list[str], item: str) -> list[str] | None:
     if start is None:
         return None
     if not stops:
-        stops = (LETTER_ITEM,) if LETTER_ITEM.match(lines[start]) else (LETTER_ITEM, NUMBER_ITEM)
+        stops = (LETTER_ITEM,) if LETTER_ITEM.match(heads[start]) else (LETTER_ITEM, NUMBER_ITEM)
     out = [lines[start]]
-    for ln in lines[start + 1:]:
-        if any(p.match(ln) for p in stops):
+    for ln, h in zip(lines[start + 1:], heads[start + 1:]):
+        if any(p.match(h if p is LETTER_ITEM else ln) for p in stops):
             break
         out.append(ln)
     return out
@@ -222,7 +229,7 @@ def lead_in(arts: dict, cite: str) -> str | None:
     for item in (LETTER_ITEM, NUMBER_ITEM):
         head = []
         for ln in lines:
-            if item.match(ln.strip()):
+            if item.match(read(ln.strip()[:4])):
                 break
             head.append(ln.strip())
         if len(head) < len(lines):
@@ -490,7 +497,7 @@ POSTFIX_ENDPOINT = re.compile(r"(?:\s+[a-zčćšđž]+){0,3}?\s+i\s+(više|duže
 
 
 def counted_endpoint(before: str) -> str | None:
-    """The endpoint the words just before a count give (MH-525): 'najmanje', 'ne manje od' (ge); 'najviše', 'ne više
+    """The endpoint the words just before a count give (MH-525): 'najmanje', 'najkraće', 'ne manje od' (ge); 'najviše', 'najduže', 'ne više
     od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
     'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge); the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri
     mjeseca', MH-167) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le), and
@@ -498,14 +505,19 @@ def counted_endpoint(before: str) -> str | None:
     w = norm_ws(before.lower())
     if re.search(r"jednak\w* ili (već|manj)\w* od$", w):
         return endpoint(before)
-    pats = [("ge", r"(^|\s)najmanje$"),
-            ("le", r"(^|\s)najviše$"),
+    pats = [("ge", r"(^|\s)(najmanje|najkraće)$"),
+            ("le", r"(^|\s)(najviše|najduže|najdulje)$"),  # MH-732: 'najduže 30 dana'
+           
             ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj(?:[iae]|em)|starij(?:[iaeu]|eg)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
             ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ(?:[iaeu]|eg)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$"),
             ("le", r"(^|\s)od \d[\d.]*\s*[-–]$")]  # MH-714: the upper end of 'od 50 - 100 t'
+    # MH-732: before or after a period runs out ('i prije isteka roka od 24 sata, odnosno poslije isteka roka od 48 sati')
+    m = re.search(r"(^|\s)(prije|poslije|nakon) isteka (roka )?od$", w)
+    if m:
+        return "lt" if m.group(2) == "prije" else "gt"
     for op, pat in pats:
         m = re.search(pat, w)
         if m:
@@ -579,7 +591,7 @@ def atom_parts(atom) -> tuple[str, str, int, dict]:
 
 ENDPOINT_WORD = re.compile(r"\b(do|od|manj\w*|već\w*|viš\w*|niž\w*|ispod|prelazi|jednak\w*|nije)\b")
 REF_PHRASE = re.compile(r"\bvrijednost\w*\s+(?:nabavke\s+)?iz\b")
-COUNTED_ENDPOINT_WORD = re.compile(r"\b(do|od|najmanje|najviše|manj\w*|već\w*|viš\w*|niž\w*|ispod|iznad|preko|duž\w*|"
+COUNTED_ENDPOINT_WORD = re.compile(r"\b(do|od|najmanje|najviše|najduže|najdulje|najkraće|manj\w*|već\w*|viš\w*|niž\w*|ispod|iznad|preko|duž\w*|"
                                    r"krać\w*|starij\w*|mlađ\w*|nakon|poslije|prije|prelazi|jednak\w*|nije)\b")
 
 
@@ -1139,11 +1151,58 @@ def lean_jurisdiction(sch: dict) -> str:
     return f".canton {lean_str(sch.get('canton_name', ''))}" if j.startswith("canton-") else f".{j}"
 
 
+def check_verbatim(sch: dict, arts: dict) -> list[str]:
+    """MH-732: the schedule's quotes against the act's own letters, for an act or a schedule with Cyrillic text (whose
+    other checks run on its Latin reading). `evidence` and `quote` must stand in the provision they cite, the words
+    picked from them (labels, stances, features, outcomes) somewhere in the act. Provisions that do not exist are
+    reported by the other checks."""
+    problems = []
+    act = norm_ws(" ".join(p for name, paras in arts.items() if name != TABLE_ROWS for p in paras))
+
+    # an outcome only an a contrario rule gives is not printed in the act ('nije donesena')
+    rules = [x for v in [sch] + sch.get("variants", []) for x in v.get("rules", [])]
+    stated = {x["out"] for x in rules if isinstance(x.get("out"), str) and not contrario(x)}
+
+    def words(w) -> None:
+        for x in w if isinstance(w, list) else [w]:
+            if isinstance(x, str) and norm_ws(x) not in act:
+                problems.append(f"{sch['id']}: '{x}' is not verbatim in the act")
+
+    def walk(node, cite: str) -> None:
+        if isinstance(node, list):
+            for x in node:
+                walk(x, cite)
+        if not isinstance(node, dict):
+            return
+        own = node.get("cite") or node.get("article") or node.get("ref") or cite
+        if isinstance(own, str) and is_cyrillic(own):
+            problems.append(f"{sch['id']}: citation {own} is not written in Latin letters")
+        for key, v in node.items():
+            if key in ("evidence", "quote") and isinstance(v, str):
+                text = locate(arts, own)
+                if text is not None and norm_ws(v) not in norm_ws(text):
+                    problems.append(f"{sch['id']}: the quote of {own} is not verbatim in the act's own letters")
+            elif key in ("words", "stance_words", "shared", "share_words", "header", "rows") \
+                    or key == "label" and "ctor" in node and ("evidence" in node or node["ctor"] in stated):
+                words(v)
+            elif key in ("given", "members", "all_except"):
+                for lit in v:
+                    words(lit[2] if key == "given" else lit[1])
+            else:
+                walk(v, own)
+
+    walk({k: v for k, v in sch.items() if k != "known"}, "")
+    return problems
+
+
 def validate(sch: dict, root: Path = ROOT) -> list[str]:
     """Every link between the schedule and the corpus, checked mechanically."""
     problems = []
     arts = articles(sch["act_dir"], root)
     problems += declare_table_rows(sch, arts)
+    cyrillic = is_cyrillic(json.dumps([arts, sch], ensure_ascii=False))
+    if cyrillic:
+        problems += check_verbatim(sch, arts)
     meta = json.loads((root / "corpus" / sch["act_dir"] / "meta.json").read_text(encoding="utf8"))
     for key in ("act", "jurisdiction", "rank", "gazette"):
         want = meta["title"] if key == "act" else meta[key]
@@ -1156,6 +1215,8 @@ def validate(sch: dict, root: Path = ROOT) -> list[str]:
         if "canton-" + folded != sch["jurisdiction"]:
             problems.append(f"{sch['id']}: a canton's schedule needs canton_name matching {sch['jurisdiction']}")
     norms = norms_index(sch["act_dir"], root)
+    if cyrillic:  # the patterns below are Latin
+        sch, arts, norms = read_all(sch), read_all(arts), read_all(norms)
     evid = [e for m in sch["measures"] for e in measure_quotes(m)] + [o for o in sch.get("outside", [])]
     if sch.get("domain"):
         evid.append(sch["domain"]["evidence"])

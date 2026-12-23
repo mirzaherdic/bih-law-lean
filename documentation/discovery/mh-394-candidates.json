@@ -9623,6 +9623,114 @@
       }
     },
     {
+      "schedule": "tk-zzz-161",
+      "pair": [
+        "čl. 159 st. 2",
+        "čl. 161 st. 1 tač. h"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "event": "judgment"
+        },
+        "point": [
+          7
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZzz161",
+        "theorem": "BihLaw.Discovery.TkZzz161.settled_c159_2_c161_1_h"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 159 st. 2 and čl. 161 st. 1: čl. 159 st. 2 and čl. 161 st. 1 tač. h both apply at kazna zatvora iz pravomoćne presude = 7 mjesec (event = judgment)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Закон о здравственој заштити Тузланског кантона",
+            "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+            "article": "čl. 159 st. 2",
+            "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Закон о здравственој заштити Тузланског кантона",
+            "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+            "article": "čl. 161 st. 1 tač. h",
+            "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+            "quote": "буде правомоћном судском пресудом осуђено на казну затвора дуже од шест мјесеци"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zzz-161: at kazna zatvora iz pravomoćne presude = 7 mjesec (event = judgment) both čl. 159 st. 2 and čl. 161 st. 1 tač. h apply and fix different outcomes. Priority: settled by lex specialis (čl. 161 st. 1 tač. h is strictly narrower): not a candidate. Readings taken as input: The act calls the licence 'одобрење за самосталан рад' (čl. 43 st. 5, čl. 134); its revocation by the chamber (čl. 135, 'одузимање лиценце') is read as one way in which the practitioner 'изгуби одобрење за самосталан рад-лиценца'. BIH-0678 records the doubt. 'Правомоћна судска одлука' (čl. 159 st. 2) includes a final judgment to a prison sentence; 'дуже од шест мјесеци' is more than six whole months (gt). 'Може привремено обуставити' and 'престаје' are read as two different fates of one practice: a right that has ended cannot be suspended and resumed. Item ф) excepts by its own words the public office and the consular or diplomatic post of čl. 159 st. 2, so its rule is the event 'employment' only, which is any other employment or activity. Not modelled: čl. 161 st. 1 tač. a (death is no ground of suspension under čl. 159 st. 2; nothing to compare); čl. 161 st. 1 tač. b (permanent loss of working capacity against 'због болести': whether an illness is permanent is the open boundary between the two provisions, not a value of a feature; read: a suspension is temporary, so the two describe different states); čl. 161 st. 1 tač. c (not named by čl. 159 st. 2); čl. 161 st. 1 tač. g (could be brought under 'због другог оправданог разлога', an open term); čl. 159 st. 3 (the absence in working days triggers a notice to the Ministry; it does not decide the fate of the practice and is another measure than the years of st. 5); čl. 159 st. 5 (a ceiling on the length of the suspension in years: one bound, with no second bound on the same measure in the act).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "tk-zzz-161",
+      "pair": [
+        "čl. 159 st. 2",
+        "čl. 161 st. 1 tač. d"
+      ],
+      "witness": {
+        "assignment": 4,
+        "features": {
+          "event": "licence"
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.TkZzz161",
+        "theorem": "BihLaw.Discovery.TkZzz161.settled_c159_2_c161_1_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 159 st. 2 and čl. 161 st. 1: čl. 159 st. 2 and čl. 161 st. 1 tač. d both apply at kazna zatvora iz pravomoćne presude = 0 mjesec (event = licence)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Закон о здравственој заштити Тузланског кантона",
+            "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+            "article": "čl. 159 st. 2",
+            "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          },
+          {
+            "jurisdiction": "canton:Tuzlanski",
+            "rank": "law",
+            "act": "Закон о здравственој заштити Тузланског кантона",
+            "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+            "article": "čl. 161 st. 1 tač. d",
+            "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_12-2025.pdf",
+            "quote": "изгуби одобрење за самосталан рад-лиценца"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on tk-zzz-161: at kazna zatvora iz pravomoćne presude = 0 mjesec (event = licence) both čl. 159 st. 2 and čl. 161 st. 1 tač. d apply and fix different outcomes. Priority: settled by lex specialis (čl. 161 st. 1 tač. d is strictly narrower): not a candidate. Readings taken as input: The act calls the licence 'одобрење за самосталан рад' (čl. 43 st. 5, čl. 134); its revocation by the chamber (čl. 135, 'одузимање лиценце') is read as one way in which the practitioner 'изгуби одобрење за самосталан рад-лиценца'. BIH-0678 records the doubt. 'Правомоћна судска одлука' (čl. 159 st. 2) includes a final judgment to a prison sentence; 'дуже од шест мјесеци' is more than six whole months (gt). 'Може привремено обуставити' and 'престаје' are read as two different fates of one practice: a right that has ended cannot be suspended and resumed. Item ф) excepts by its own words the public office and the consular or diplomatic post of čl. 159 st. 2, so its rule is the event 'employment' only, which is any other employment or activity. Not modelled: čl. 161 st. 1 tač. a (death is no ground of suspension under čl. 159 st. 2; nothing to compare); čl. 161 st. 1 tač. b (permanent loss of working capacity against 'због болести': whether an illness is permanent is the open boundary between the two provisions, not a value of a feature; read: a suspension is temporary, so the two describe different states); čl. 161 st. 1 tač. c (not named by čl. 159 st. 2); čl. 161 st. 1 tač. g (could be brought under 'због другог оправданог разлога', an open term); čl. 159 st. 3 (the absence in working days triggers a notice to the Ministry; it does not decide the fate of the practice and is another measure than the years of st. 5); čl. 159 st. 5 (a ceiling on the length of the suspension in years: one bound, with no second bound on the same measure in the act).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "usk-pson-40",
       "pair": [
         "čl. 40 st. 5 tač. a",

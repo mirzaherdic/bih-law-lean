@@ -1,0 +1,180 @@
+{
+ "issue": "MH-732",
+ "kind": "discovery",
+ "title": "Tuzlanski kanton: the Zakon o zdravstvenoj zaštiti (12/25, 2/26; Cyrillic) searched with the finite-case and threshold tools, which now read Cyrillic",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona",
+   "fingerprint": "e7fc69f84290ab78bc093d09e6ae7ffd82153c3102389bee021e2e673185d0cd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 159–162, 193"
+    ],
+    "related": [
+     "BIH-0678"
+    ],
+    "evidence": [
+     "documentation/leads/mh-169-tk-health.md"
+    ],
+    "note": "Only the articles of the two schedules were reread here; the whole act was read in MH-169. The suspension of private practice against its end by force of law is BIH-0678; its explanation already names the prison sentence of čl. 161 st. 1 item х). Čl. 193 st. 2 is an express exception to st. 1."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 159 st. 2; čl. 161 st. 1 items д), ф), х)"
+    ],
+    "related": [
+     "BIH-0678"
+    ],
+    "replaces": [
+     "MH-169"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zzz-161.json",
+     "BihLaw/Discovery/TkZzz161.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only tk-zzz-161 tk-zzz-193"
+    ],
+    "note": "Fresh Lean search over what befell the practitioner (six events) and the prison sentence in months: two raw collisions, čl. 159 st. 2 with item д) (licence revoked) and with item х) (judgment of more than six months). Both reread: both are in BIH-0678, no new candidate. The grid calls them settled because each item is narrower than čl. 159 st. 2 with all its grounds; čl. 159 st. 2 names the revoked licence itself, so that verdict does not decide BIH-0678 (schedule, `known`)."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 9 st. 5; 11 st. 2 item ц); 15; 51 st. 1 item д); 76 st. 2; 89 st. 4; 125 st. 4; 149 st. 3; 171 st. 1; 207 st. 1",
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 60 st. 2–4, 62 st. 3–4, 75 st. 2"
+    ],
+    "replaces": [
+     "MH-169"
+    ],
+    "evidence": [
+     "documentation/leads/mh-169-tk-health.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona"
+    ],
+    "note": "The ten category leads of the triage were read: each uses 'врста', 'категорија' or 'зависно од' in one rule and maps no categories to different outcomes. Boards and directors by owner of the institution (canton, JLS, joint, private) have one rule per owner, and the owners exclude each other."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 161 st. 1 items б), г)"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zzz-161.json"
+    ],
+    "note": "Whether an illness is permanent, and whether losing the premises is 'други оправдани разлог', are open terms of čl. 159 st. 2; listed in the schedule's `outside`."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 193 st. 1–2"
+    ],
+    "replaces": [
+     "MH-169"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zzz-193.json",
+     "BihLaw/Discovery/TkZzz193.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only tk-zzz-161 tk-zzz-193"
+    ],
+    "note": "Fresh Lean search over the hours since death and the inspector's approval: no overlap between the ordinary time (24 to 48 hours) and the exception (before 24, after 48). No gap search: burial outside the hours without approval is not allowed."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 159 st. 3, 5"
+    ],
+    "replaces": [
+     "MH-169"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/tk-zzz-161.json"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona"
+    ],
+    "note": "The act's only eligible triage group. Its two numbers are different measures: an absence of more than 30 working days (a notice) and a suspension of at most four years. No common grid; read by hand, nothing contrary."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 29, 62, 69, 73, 75, 129, 181 (one threshold each); the deadlines and terms of čl. 55, 60, 63, 65, 98, 100, 119, 128, 134, 147, 163, 168, 187–189, 195, 199, 200, 202; the fines of čl. 210–218"
+    ],
+    "replaces": [
+     "MH-169"
+    ],
+    "evidence": [
+     "documentation/leads/mh-169-tk-health.md"
+    ],
+    "command": [
+     "python3 scripts/bulk/triage.py corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona"
+    ],
+    "note": "Triage now reads the act: 9 groups, 26 amounts, 39 periods, 18 deadlines. Every other group holds one provision, and the remaining numbers are outcomes (time limits, terms of office, validity, fine ranges), not conditions sorting cases by one measure."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 159–162, 193"
+    ],
+    "note": "Only the articles of the two schedules were reread here; the whole act was read in MH-169. No condition of these articles excludes another."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 159–162, 193"
+    ],
+    "note": "Only the articles of the two schedules were reread here; the whole act was read in MH-169. The request of čl. 159 st. 4 is due eight days after the 30 working days of st. 3, or three days after the hindrance ends: it can be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "note": "These articles define no term; the act's definitions were run and read in MH-169."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Zakon o zdravstvenoj zaštiti Tuzlanskog kantona čl. 159–162, 193"
+    ],
+    "note": "Only the articles of the two schedules were reread here; the whole act was read in MH-169. No express domain of these articles leaves a case without an outcome: čl. 159 st. 2 ends with an open ground, čl. 162 with a discretion."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "note": "One version with one set of dates; 2/26 did not change these articles."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "These articles set no parts of one whole; the boards and committees of the act were read in MH-169."
+   }
+  ]
+ }
+}

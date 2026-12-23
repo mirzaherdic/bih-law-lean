@@ -13,14 +13,14 @@ Acts: 517 (489 with extracted norms). Techniques: 10. Pairs: 5170.
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 7 | 28 | 171 | 118 | 0 | 0 | 0 | 193 | 324 |
-| finite_case | 6 | 28 | 214 | 133 | 0 | 10 | 116 | 10 | 381 |
-| threshold_grid | 6 | 28 | 232 | 91 | 34 | 58 | 63 | 5 | 357 |
+| finite_case | 6 | 28 | 213 | 133 | 1 | 10 | 116 | 10 | 380 |
+| threshold_grid | 6 | 28 | 231 | 91 | 35 | 58 | 63 | 5 | 356 |
 | dead_rule | 10 | 28 | 79 | 268 | 0 | 0 | 0 | 132 | 385 |
 | impossible_duty | 10 | 28 | 79 | 272 | 0 | 0 | 0 | 128 | 389 |
-| definition_defect | 7 | 0 | 100 | 38 | 0 | 0 | 1 | 371 | 145 |
+| definition_defect | 7 | 0 | 100 | 38 | 0 | 0 | 2 | 370 | 145 |
 | gap | 10 | 28 | 83 | 287 | 0 | 0 | 0 | 109 | 408 |
-| temporal_scope | 9 | 28 | 81 | 304 | 0 | 0 | 0 | 95 | 422 |
-| joint_compliance | 6 | 28 | 229 | 129 | 0 | 34 | 91 | 0 | 392 |
+| temporal_scope | 9 | 28 | 81 | 304 | 0 | 0 | 1 | 94 | 422 |
+| joint_compliance | 6 | 28 | 229 | 128 | 0 | 34 | 92 | 0 | 391 |
 | amendment_regression | 2 | 0 | 163 | 0 | 0 | 109 | 217 | 26 | 165 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,7 +33,7 @@ Acts: 517 (489 with extracted norms). Techniques: 10. Pairs: 5170.
 | constitutions | 0 | 24 | 26 | 35 | 0 | 6 | 7 | 12 | 85 |
 | education | 10 | 0 | 137 | 280 | 8 | 53 | 102 | 370 | 427 |
 | elections | 0 | 0 | 1 | 6 | 0 | 1 | 0 | 2 | 7 |
-| health | 17 | 8 | 86 | 155 | 1 | 19 | 56 | 148 | 266 |
+| health | 17 | 8 | 84 | 154 | 3 | 19 | 59 | 146 | 263 |
 | internal-affairs | 15 | 0 | 28 | 133 | 14 | 13 | 58 | 29 | 176 |
 | labour | 2 | 24 | 55 | 79 | 0 | 8 | 10 | 32 | 160 |
 | other | 29 | 24 | 747 | 246 | 5 | 43 | 175 | 241 | 1046 |
@@ -54,7 +54,7 @@ Acts: 517 (489 with extracted norms). Techniques: 10. Pairs: 5170.
 | canton-posavski | 0 | 0 | 12 | 18 | 3 | 4 | 39 | 104 | 30 |
 | canton-sarajevo | 0 | 0 | 9 | 44 | 5 | 12 | 22 | 48 | 53 |
 | canton-srednjobosanski | 0 | 0 | 9 | 34 | 5 | 8 | 19 | 45 | 43 |
-| canton-tuzlanski | 0 | 0 | 16 | 35 | 3 | 9 | 31 | 86 | 51 |
+| canton-tuzlanski | 0 | 0 | 14 | 34 | 5 | 9 | 34 | 84 | 48 |
 | canton-unsko-sanski | 0 | 0 | 9 | 113 | 1 | 9 | 13 | 25 | 122 |
 | canton-zapadnohercegovacki | 24 | 0 | 28 | 54 | 2 | 22 | 56 | 114 | 106 |
 | canton-zenicko-dobojski | 0 | 0 | 10 | 39 | 4 | 8 | 25 | 64 | 49 |
@@ -186,7 +186,7 @@ Acts: 517 (489 with extracted norms). Techniques: 10. Pairs: 5170.
 | `canton-tuzlanski/zakon-o-uvjetima-i-postupku-legalizacije-bespravno-izgradjenih-gradjevina` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-tuzlanski/zakon-o-visokom-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | partial | pending |
 | `canton-tuzlanski/zakon-o-zavodu-zdravstvenog-osiguranja-tuzlanskog-kantona` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | partial | pending |
-| `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | pending | pending | searched | searched | searched | searched | searched | partial | pending |
+| `canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona` | searched | limited | limited | searched | searched | not_applicable | searched | not_applicable | not_applicable | pending |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | not_applicable |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
 | `canton-unsko-sanski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje` | partial | partial | partial | partial | partial | searched | partial | partial | partial | unsupported |
@@ -576,6 +576,7 @@ Acts: 517 (489 with extracted norms). Techniques: 10. Pairs: 5170.
 - `documentation/screening/mh-710.json (MH-710)`
 - `documentation/screening/mh-711.json (MH-711)`
 - `documentation/screening/mh-714.json (MH-714)`
+- `documentation/screening/mh-732.json (MH-732)`
 - `documentation/screening/mh-754.json (MH-754)`
 - `documentation/screening/mh-775.json (MH-775)`
 - `documentation/screening/mh-789.json (MH-789)`

@@ -25,6 +25,9 @@ can be compared on a grid. Groups an existing schedule (`scripts/discovery/sched
 `schedule` (KM amounts, percentages as shares, and counted units: days, months, years, ages, persons, hours, and dates
 as days from a stated epoch, `run.py` COUNTED_UNITS); `counted_unit` (MH-508) is no longer produced. Acts are ranked by domain impact and the number of eligible groups.
 
+Cyrillic text is read in Latin letters before matching (MH-732, `scripts/cyrillic.py`); a list item lettered 'б)' is
+reported as 'tač. b', as `run.py` cites it.
+
 **Nothing here is a schedule or a finding.** The words matched are not parsed into conditions: an eligible group
 is where a session should write a schedule from the article text (`scripts/discovery/run.py` validates it against
 the corpus) or record the provisions `unsupported`; a group is never searched because it was triaged. The
@@ -43,8 +46,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts/ledger"))
 sys.path.insert(0, str(ROOT / "scripts/screening"))
+sys.path.append(str(ROOT / "scripts"))  # last: scripts/queue.py must not hide the standard module
+from cyrillic import read  # noqa: E402
 
-VERSION = 3  # bump when the heuristics change: batch steps keyed on it rerun
+VERSION = 4  # bump when the heuristics change: batch steps keyed on it rerun
 
 # Domains first in the roadmap's sweep order and with money, deadlines and rights at stake rank higher.
 DOMAIN_WEIGHT = {"taxes": 5, "procurement": 5, "banking": 5, "labour": 4, "pensions": 4, "health": 4,
@@ -57,12 +62,13 @@ NUMWORDS = ("jedan|jednog|jednu|jedne|dva|dvije|dvaju|tri|četiri|pet|šest|seda
 NUM = rf"(?:\d[\d.]*(?:,\d+)?|(?:{NUMWORDS})(?:\s+(?:i\s+)?(?:{NUMWORDS}))?)"
 # endpoint words just before a number; group 1 is the word
 ENDPOINT = (r"(manje od|manji od|manja od|više od|veće od|veći od|veća od|ne manje od|ne više od|najmanje|najviše|"
-            r"minimalno|maksimalno|preko|iznad|ispod|do|od|kraći od|duži od|stariji od|starije od|mlađi od|mlađe od|"
+            r"najduže|najdulje|najkraće|minimalno|maksimalno|preko|iznad|ispod|do|od|kraći od|kraće od|kraćem od|duži od|duže od|dužem od|dulje od|stariji od|starije od|mlađi od|mlađe od|"
             r"jednaka ili manja od|jednaka ili veća od|jednak ili manji od|jednak ili veći od|ne prelazi|ne smije preći|"
             r"neće preći|ne može preći|ne smije prelaziti|u iznosu većem od|u iznosu od|nakon|prije)")
 LOWER = {"više od", "veće od", "veći od", "veća od", "ne manje od", "najmanje", "minimalno", "preko", "iznad", "od",
-         "duži od", "stariji od", "starije od", "jednaka ili veća od", "jednak ili veći od", "nakon"}
-UPPER = {"manje od", "manji od", "manja od", "ne više od", "najviše", "maksimalno", "ispod", "do", "kraći od",
+         "duži od", "duže od", "dužem od", "dulje od", "najkraće", "stariji od", "starije od", "jednaka ili veća od", "jednak ili veći od", "nakon"}
+UPPER = {"manje od", "manji od", "manja od", "ne više od", "najviše", "maksimalno", "ispod", "do", "kraći od", "kraće od", "kraćem od",
+         "najduže", "najdulje",
          "mlađi od", "mlađe od", "jednaka ili manja od", "jednak ili manji od", "ne prelazi", "ne smije preći",
          "neće preći", "ne može preći", "ne smije prelaziti", "u iznosu većem od", "prije"}
 MONTHS = "januara|februara|marta|aprila|maja|juna|jula|augusta|avgusta|septembra|oktobra|novembra|decembra"
@@ -122,11 +128,11 @@ def read_jsonl(p: Path) -> list[dict]:
 
 def units(articles: list[dict]):
     """(article, cite, text) for each paragraph lead and each list item; an unnumbered paragraph is cited by its
-    article (with `st. N` by position only when the article numbers its paragraphs)."""
+    article (with `st. N` by position only when the article numbers its paragraphs). The text is read in Latin letters."""
     for a in articles:
         art = a["article"]
         numbered = any(PARA.match(p) for p in a.get("paragraphs", []))
-        for i, p in enumerate(a.get("paragraphs", [])):
+        for i, p in enumerate(map(read, a.get("paragraphs", []))):
             m = PARA.match(p)
             base = f"{art} st. {m.group(1)}" if m else (art if not numbered or i == 0 else f"{art} (unnumbered {i + 1})")
             lines = [ln.strip() for ln in p.split("\n") if ln.strip()]

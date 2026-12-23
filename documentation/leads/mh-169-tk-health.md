@@ -109,6 +109,12 @@ item х); ten years as a specialist, čl. 147; one third of working hours, čl. 
 months, čl. 199–202); the categories (founders and kinds of institutions, čl. 49–50, 60, 76–101; levels, čl. 28) give one
 outcome per category except the leads proposed above.
 
+**Searched in MH-732** (record `documentation/screening/mh-732.json`), after both tools learned to read Cyrillic. The triage
+gives 9 groups, one eligible (čl. 159 st. 3 and 5: 30 working days of absence and four years of suspension, two different
+measures). Two schedules were written and searched. `tk-zzz-161` (čl. 159 st. 2 with čl. 161 st. 1 items д), ф), х)) finds
+the two collisions BIH-0678 already describes. `tk-zzz-193` (burial within 24 to 48 hours and its exception) has no overlap.
+No new candidate.
+
 ### definition_defect
 
 `python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona`: 35

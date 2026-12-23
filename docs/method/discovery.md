@@ -77,7 +77,7 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   before a word naming the unit ('navršenih'/'punih' may stand between; in a range 'od 400 do 600 učenika' the first
   number shares the unit word; digits restated in words in brackets, 'najmanje 3 (tri) godine', are the count, MH-209), or a date of the quote ('31.07.1998.', '1. januara 2011.'). Endpoint words for counts
   add 'najmanje', 'ne manje od' (ge), 'najviše', 'ne više od' (le), 'duže od', 'stariji od' (gt), 'kraće od', 'mlađi
-  od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), with the accusative 'stariju od'/'mlađu od' (MH-548) and the genitive 'starijeg od'/'mlađeg od' (MH-862) read like 'stariji od'/'mlađi od' and the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri mjeseca') like 'duže od'/'kraće od' (MH-167), and the Croatian 'dulje od' (dative 'duljem od', MH-987) like 'duže od' (MH-832; Cyrillic text is not read, so a Cyrillic provision stays `unsupported`), 'ne'/'nije' (before 'duže od'/'dulje od' also 'ne može biti'/'ne smije biti', MH-1004) just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
+  od', 'nema'/'nemaju' (lt: 'koja … nemaju 30 godina', MH-538), with the accusative 'stariju od'/'mlađu od' (MH-548) and the genitive 'starijeg od'/'mlađeg od' (MH-862) read like 'stariji od'/'mlađi od' and the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri mjeseca') like 'duže od'/'kraće od' (MH-167), and the Croatian 'dulje od' (dative 'duljem od', MH-987) like 'duže od' (MH-832), 'najduže' (le) and 'najkraće' (ge), 'prije isteka roka od' (lt) and 'poslije isteka roka od' (gt, MH-732), 'ne'/'nije' (before 'duže od'/'dulje od' also 'ne može biti'/'ne smije biti', MH-1004) just before inverting them ('nije stariji od 50 godina' is le), and an 'i više'/'i manje'
   after the count when none stands before it ('za 15 godina penzijskog staža i više' is ge). Units are never
   converted: a calendar day is not a working day, a month is not 30 days, an ordinal ('18. godine') is not a count. Mass and
   volume (MH-714) count in 'kg', 'tona' (tona/tone/t) and 'litra', each its own unit (a tonne is never 1.000 kg), in whole counts
@@ -86,6 +86,11 @@ generates `BihLaw/Discovery/<Module>.lean`, where every answer and each raw coll
   canton's schedule names the canton (`canton_name`, 'Unsko-sanski'). Bound outcomes stay in KM. `--search --only ID…`
   (or `--act DIR…`) searches a selection; `--resume` skips a schedule whose input key
   (`scripts/discovery/answer-inputs.json`: its probe, the Lean library it imports, the toolchain) is unchanged.
+- Cyrillic text (MH-732): `run.py` and `triage.py` read it in Latin letters (`scripts/cyrillic.py`, look-alike letters of the
+  other alphabet inside a word included) before matching amounts, units, endpoints and stances. Copy every quote, label and
+  word of a schedule from `articles.jsonl` in the act's own letters: `run.py` compares them with the published text and
+  refuses a transliterated quote. Citations are in Latin: item 'б)' is `tač. b`, 'ц)' is `tač. c`, 'с)' is `tač. s`. Records from
+  before MH-732 that call a Cyrillic provision `unsupported` only for its script are open to a search again.
 - A contrario (MH-538): a provision that states one outcome on one side of a threshold ('podnosi se samo za iznose
   … veće od 800 konvertibilnih maraka', 'ne može biti manji od 100') may give a second rule for the other side, cited
   with ' (a contrario)' ('čl. 94 st. 5 (a contrario)') and carrying `contrario` (`of`: the value the words state,
