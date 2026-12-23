@@ -56,7 +56,7 @@ Acts: 435 (406 with extracted norms). Techniques: 10. Pairs: 4350.
 | canton-srednjobosanski | 0 | 0 | 8 | 22 | 4 | 6 | 15 | 45 | 30 |
 | canton-tuzlanski | 0 | 0 | 25 | 31 | 3 | 7 | 27 | 77 | 56 |
 | canton-unsko-sanski | 0 | 0 | 18 | 111 | 0 | 7 | 13 | 21 | 129 |
-| canton-zapadnohercegovacki | 15 | 0 | 12 | 50 | 2 | 16 | 26 | 69 | 77 |
+| canton-zapadnohercegovacki | 15 | 0 | 22 | 50 | 2 | 16 | 26 | 69 | 87 |
 | canton-zenicko-dobojski | 0 | 0 | 19 | 33 | 4 | 8 | 22 | 64 | 52 |
 | fbih | 27 | 96 | 207 | 302 | 1 | 30 | 45 | 132 | 632 |
 | rs | 0 | 32 | 335 | 459 | 0 | 42 | 49 | 143 | 826 |
