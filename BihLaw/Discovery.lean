@@ -114,6 +114,7 @@ import BihLaw.Discovery.UskPson41Knj
 import BihLaw.Discovery.UskPson41
 import BihLaw.Discovery.UskPspo12
 import BihLaw.Discovery.UskPsso30
+import BihLaw.Discovery.UskZds52
 import BihLaw.Discovery.UskZoo167
 import BihLaw.Discovery.UskZpug161
 import BihLaw.Discovery.UskZpug64

@@ -77,3 +77,4 @@ Acts: `canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu`
   st. 1 and 2 allow by admission; čl. 62 st. 1 tač. e speaks of the 'disciplinska mjera' of the end of employment, a 'disciplinska
   kazna' in čl. 59. Time limits for appeals differ by matter: 8 days in general (čl. 28 st. 4), 15 for the end of employment, serious
   breaches and damage (čl. 53, 60, 65), 5 and 3 in the competition (čl. 39, 37), 3 for suspension (čl. 62).
+- Candidate search MH-984: BIH-1420 to 1426; every lead above has a disposition in `documentation/leads/mh-984-usk-civil-service.md`.

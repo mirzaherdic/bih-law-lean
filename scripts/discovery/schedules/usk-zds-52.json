@@ -1,0 +1,73 @@
+{
+  "act_dir": "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
+  "act": "Zakon o državnoj službi u Unsko-sanskom kantonu",
+  "jurisdiction": "canton-unsko-sanski",
+  "canton_name": "Unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 14/17, 15/20, 27/25",
+  "version": "the corpus text of 14/17 with 15/20 and 27/25 applied (čl. 52 and 64 as 14/17 published them)",
+  "id": "usk-zds-52",
+  "module": "UskZds52",
+  "title": "Unsko-sanski kanton Zakon o državnoj službi čl. 52 tač. j, čl. 64: what happens to the employment of a civil servant who serves a prison sentence, by its length",
+  "situation": {
+    "name": "PrisonSentence",
+    "doc": "A prison sentence a civil servant of Unsko-sanski kanton begins to serve, by its length in months."
+  },
+  "measures": [
+    {
+      "field": "months",
+      "name": "trajanje kazne zatvora (mjeseci)",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 64 st. 1",
+        "quote": "Državnom službeniku koji izdržava kaznu zatvora do tri mjeseca"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Employment",
+    "doc": "what happens to the employment",
+    "values": [
+      { "ctor": "prestaje", "label": "prestaje radni odnos" },
+      { "ctor": "miruje", "label": "prava iz radnog odnosa miruju" }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every prison sentence a civil servant serves: čl. 64 is titled 'Mirovanje prava iz radnog odnosa za vrijeme izdržavanja kazne zatvora', čl. 52 tač. j names the longer sentences",
+    "evidence": {
+      "article": "čl. 64 st. 1",
+      "quote": "za vrijeme trajanja izdržavanja kazne zatvora, prava iz radnog odnosa miruju"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 52 tač. j",
+      "norm": "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu#cl-52-tj",
+      "when": [["gt", "months", 3]],
+      "out": "prestaje",
+      "evidence": "danom stupanja na izdržavanje kazne zatvora u trajanju dužem od tri mjeseca"
+    },
+    {
+      "cite": "čl. 64 st. 1",
+      "norm": "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu#cl-64-1",
+      "when": [["le", "months", 3]],
+      "out": "miruje",
+      "evidence": "Državnom službeniku koji izdržava kaznu zatvora do tri mjeseca, za vrijeme trajanja izdržavanja kazne zatvora, prava iz radnog odnosa miruju."
+    }
+  ],
+  "readings": [
+    "The length of the sentence in months. 'do tri mjeseca' is up to and including three (le); 'u trajanju dužem od tri mjeseca' is above three (gt). A sentence of three months and some days is above three; the grid counts whole months, and the two endpoints meet at three.",
+    "The outcome of čl. 52 stands in its lead-in: 'Državnom službeniku prestaje radni odnos u organu državne službe u sljedećim slučajevima'."
+  ],
+  "outside": [
+    {
+      "article": "čl. 56 st. 3 tač. h",
+      "quote": "neopravdan izostanak sa posla dva dana uzastopno ili tri dana tokom jednog mjeseca",
+      "status": "unsupported",
+      "why": "two measures (consecutive days, days within a month), one rule: nothing to compare it with on this grid"
+    }
+  ],
+  "known": []
+}

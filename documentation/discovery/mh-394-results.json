@@ -14535,6 +14535,35 @@
       ]
     },
     {
+      "id": "usk-zds-52",
+      "title": "Unsko-sanski kanton Zakon o državnoj službi čl. 52 tač. j, čl. 64: what happens to the employment of a civil servant who serves a prison sentence, by its length",
+      "module": "BihLaw.Discovery.UskZds52",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 56 st. 3 tač. h",
+          "status": "unsupported",
+          "why": "two measures (consecutive days, days within a month), one rule: nothing to compare it with on this grid"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "usk-zoo-167",
       "title": "USK Zakon o osnovnom odgoju i obrazovanju čl. 167 st. 3–4: a school secretary with a IV-level qualification found in the post, by the years of experience on the day the law entered into force",
       "module": "BihLaw.Discovery.UskZoo167",
