@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1502",
+  "title": "Appeal against a decision of a Zapadnohercegovački kanton inspector that applies a federal or state law: decided by the cantonal ministry (Zakon o inspekcijama čl. 152 st. 2) vs by the director of the Federal Inspection Administration (FBiH Zakon o inspekcijama čl. 137 st. 2; see also Zakon o upravnom postupku čl. 224 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 152 st. 2",
+      "quote": "O žalbi rješava županijsko ministarstvo iz upravne oblasti na koju se odnosi inspekcijski nadzor ako zakonom nije određeno da o žalbi rješava drugo županijsko tijelo uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 137 st. 2",
+      "quote": "O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 224 st. 4",
+      "quote": "O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 60 st. 1 tač. b",
+      "quote": "provođenje federalnih zakona i drugih federalnih propisa, u dijelu koji je prenesen u nadležnost Županije, iz oblasti zaštite okoliša;"
+    }
+  ],
+  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Same family as BIH-0461 (certified), BIH-0800 and BIH-1188 (the canton's health and education inspectors); this is the general law on the canton's inspections. Addressees: the subject that appeals and the two bodies named to decide. The cantonal rule covers every decision of a cantonal inspector and its only exception is another cantonal body. The inspections also apply federal laws: čl. 60 st. 1 tač. b says so for the environment, čl. 19 st. 1 tač. r for 'drugih propisa'. Witness: the cantonal environmental inspector orders a measure under a federal environmental law; the appeal goes to the cantonal ministry under čl. 152 and to the federal director under čl. 137. For decisions under cantonal law there is no clash (ZUP čl. 224 st. 1). Doubt: the federal text names the cantonal inspector expressly, so its scope is clear; what may be argued is that supervision transferred to the canton is the canton's own to organise. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 gives the cantonal law precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-1036",
+  "found_at": "2026-12-23"
+}

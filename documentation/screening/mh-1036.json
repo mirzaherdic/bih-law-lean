@@ -1,0 +1,184 @@
+{
+ "issue": "MH-1036",
+ "kind": "sweep",
+ "title": "Find candidates: the Zapadnohercegovački kanton Zakon o inspekcijama (4/09, 12/25) within itself and against the FBiH laws on inspections, administrative procedure, misdemeanours and administration and the canton's related laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke",
+   "fingerprint": "4ec64f7564c6f327193f7c9d7eba3643423f47d4a53eb7d7abf7191151478d0e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZI čl. 1–190 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "Every article read and compared within the act and with the acts named in the leads file, the FBiH Zakon o inspekcijama whole. The issue's leads and the pairs dropped are there.",
+    "findings": [
+     "BIH-1502",
+     "BIH-1503",
+     "BIH-1504",
+     "BIH-1505",
+     "BIH-1506",
+     "BIH-1507",
+     "BIH-1508",
+     "BIH-1509",
+     "BIH-1510",
+     "BIH-1511",
+     "BIH-1512",
+     "BIH-1513"
+    ],
+    "related": [
+     "BIH-0461",
+     "BIH-0800",
+     "BIH-1188",
+     "BIH-1458"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZI čl. 152 st. 3",
+     "ZI čl. 141 st. 7 tač. a–c",
+     "ZI čl. 141a st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md",
+     "scripts/discovery/schedules/zzh-insp-152.json"
+    ],
+    "note": "Whether an appeal suspends a temporary ban, by its ground: no overlap as printed; without the exception clause of čl. 152 st. 3 the overlaps are settled. BIH-1513 is about the text of the decision (čl. 142), outside the schedule, and was found by reading.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zzh-insp-152"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZI čl. 177 st. 2, 3",
+     "ZI čl. 178"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "Persons fined by role: the outcomes are overlapping ranges, not values that exclude each other. Compared by hand: čl. 178 is special."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZI čl. 137",
+     "ZI čl. 141a"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "'više od dva prekršaja': misdemeanours are not a counted unit of the tool. Compared by hand: the same trigger, settled for the later čl. 141a."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZI čl. 29, 98, 116, 128, 129, 138, 139, 152, 153, 157, 162, 163, 170c, 177, 177a, 179"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "The other numbers are outcomes (periods, ranges of fines) or single limits; no two provisions sort cases by one measure. Those that differ from federal law were compared by reading."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZI čl. 1–190 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "Every joined condition and in-text reference read. Čl. 179 (a misdemeanour 'iz članka 137', which binds only the inspector) has readings on which it applies; čl. 177 st. 4 against the federal law is BIH-1512.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZI čl. 1–190 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "Every time limit read with what starts it: each can be met. The mandatory statement of čl. 142 st. 2 tač. e is recorded as a conflict with čl. 152 st. 3 (BIH-1513).",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the act's definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "definitions.py: 12 definitions, no circle, no pair of one term in one scope. By hand: čl. 2 and 141a st. 2 define each term once.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZI čl. 1, 2, 19, 50, 54, 71–76a, 94, 152"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "The express domains read against their outcomes. Čl. 94 fills the procedure with the ZUP; dismissal after the deletion of čl. 42 follows the civil service law, since inspectors are civil servants (čl. 2 tač. a)."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZI čl. 180–190",
+     "12/25 (in force 11. 6. 2025)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "4/09 in force 26. 3. 2009, 12/25 on 11. 6. 2025; the norms of every candidate are in force together today. Čl. 40 ended on 1. 6. 2026 (14/26) and is in no pair."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZI čl. 1–190 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1036-zzh-inspections.md"
+    ],
+    "note": "No quota, share or composition rule on parts of one whole."
+   }
+  ]
+ }
+}

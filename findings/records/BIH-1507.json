@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1507",
+  "title": "Whether a cantonal inspector in Zapadnohercegovački kanton may inspect without an order: yes, on their own assessment (Zakon o inspekcijama čl. 102 st. 1) vs only on an order of the chief inspector (FBiH Zakon o inspekcijama čl. 90 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 102 st. 1",
+      "quote": "Inspekcijski nadzor županijski inspektor obavlja na temelju naloga za inspekcijski nadzor ili procjene županijskog inspektora o opravdanosti provođenja nadzora."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 90 st. 1",
+      "quote": "Inspekcijski nadzor inspektor vrši na osnovu naloga za inspekcijski nadzor."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 90 st. 2",
+      "quote": "Nalog inspektoru izdaje glavni inspektor."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 1",
+      "quote": "Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH"
+    }
+  ],
+  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector. The cantonal paragraph was replaced by 12/25 čl. 31. Witness: a cantonal market inspector passes a known shop, judges an inspection justified and carries it out with no order. The cantonal law permits it. The federal law knows an inspection only on an order, written, or oral in urgent cases (st. 6), or signed by the inspector on the spot only when the subject cannot be determined beforehand (st. 4); none applies. Doubts: 'na osnovu naloga' prohibits the inspection without an order only by implication. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-1036",
+  "found_at": "2026-12-23"
+}

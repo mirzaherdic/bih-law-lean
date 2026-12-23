@@ -1,0 +1,184 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke",
+ "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+ "version": "the corpus text of 4/09 with 12/25 applied (in force 11. 6. 2025)",
+ "id": "zzh-insp-152",
+ "module": "ZzhInsp152",
+ "title": "ŽZH Zakon o inspekcijama čl. 152 st. 3, čl. 141 st. 7 tač. a–c and čl. 141a st. 4: whether an appeal suspends a temporary ban on work, by the ground of the ban",
+ "situation": {
+  "name": "TemporaryBanAppeal",
+  "doc": "An appeal against a cantonal inspector's decision temporarily banning work, other than those of čl. 141 st. 7 tač. d, by the three grounds of čl. 141 st. 7 tač. a to c and by whether it is the ban of čl. 141a st. 1 for more than two misdemeanours."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "opasnost",
+   "kind": "bool",
+   "name": "poslovanje dovodi u opasnost život i zdravlje ljudi ili nastanak veće materijalne štete",
+   "evidence": {
+    "article": "čl. 141 st. 7 tač. a",
+    "quote": "ako bi poslovanje i radnje subjekta nadzora dovele u opasnost život i zdravlje ljudi ili nastanak veće materijalne štete"
+   }
+  },
+  {
+   "field": "uvjeti",
+   "kind": "bool",
+   "name": "subjekt nadzora ne ispunjava uvjete ili radi bez odobrenja",
+   "evidence": {
+    "article": "čl. 141 st. 7 tač. b",
+    "quote": "ako subjekt nadzora ne ispunjava uvjete za obavljanje djelatnosti ili obavlja djelatnost bez odobrenja nadležnog tijela"
+   }
+  },
+  {
+   "field": "promet",
+   "kind": "bool",
+   "name": "nastavak rada ugrožava sigurnost prometa ili transport roba",
+   "evidence": {
+    "article": "čl. 141 st. 7 tač. c",
+    "quote": "ako bi nastavak rada ugrozio sigurnost prometa odnosno siguran transport roba"
+   }
+  },
+  {
+   "field": "viseOdDva",
+   "kind": "bool",
+   "name": "zabrana rada zbog više od dva prekršaja",
+   "evidence": {
+    "article": "čl. 141a st. 1",
+    "quote": "postojanje više od dva prekršaja, izreći će upravnu mjeru privremene zabrane rada"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "AppealEffect",
+  "doc": "the effect of the appeal on execution",
+  "values": [
+   {
+    "ctor": "odgadja",
+    "label": "odgađa izvršenje rješenja"
+   },
+   {
+    "ctor": "neOdlaze",
+    "label": "ne odlaže izvršenje rješenja",
+    "spellings": [
+     "ne odgađa izvršenje rješenja"
+    ]
+   }
+  ]
+ },
+ "no_domain_why": "čl. 152 st. 3 is the general rule for every decision on administrative measures, so every appeal has an effect by it unless an exception applies; a gap search would list no case st. 3 does not reach",
+ "rules": [
+  {
+   "cite": "čl. 152 st. 3",
+   "norm": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke#cl-152-3",
+   "given": [],
+   "when": [],
+   "out": "odgadja",
+   "evidence": "Žalba na rješenje županijskog inspektora o upravnim mjerama odgađa izvršenje rješenja ako ovim ili posebnim zakonom nije drugačije određeno.",
+   "unless": [
+    {
+     "field": "opasnost",
+     "is": true,
+     "cite": "čl. 141 st. 7 tač. a",
+     "words": "ako bi poslovanje i radnje subjekta nadzora dovele u opasnost život i zdravlje ljudi ili nastanak veće materijalne štete",
+     "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141 st. 7 does so for this ground"
+    },
+    {
+     "field": "uvjeti",
+     "is": true,
+     "cite": "čl. 141 st. 7 tač. b",
+     "words": "ako subjekt nadzora ne ispunjava uvjete za obavljanje djelatnosti ili obavlja djelatnost bez odobrenja nadležnog tijela",
+     "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141 st. 7 does so for this ground"
+    },
+    {
+     "field": "promet",
+     "is": true,
+     "cite": "čl. 141 st. 7 tač. c",
+     "words": "ako bi nastavak rada ugrozio sigurnost prometa odnosno siguran transport roba",
+     "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141 st. 7 does so for this ground"
+    },
+    {
+     "field": "viseOdDva",
+     "is": true,
+     "cite": "čl. 141a st. 4",
+     "words": "Žalba na rješenje iz stavka (1) ovog članka ne odgađa izvršenje rješenja",
+     "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141a st. 4 does so for the ban of its st. 1"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 141 st. 7 tač. a",
+   "norm": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke#cl-141-7-ta",
+   "given": [
+    [
+     "opasnost",
+     true,
+     "ako bi poslovanje i radnje subjekta nadzora dovele u opasnost život i zdravlje ljudi ili nastanak veće materijalne štete"
+    ]
+   ],
+   "when": [],
+   "out": "neOdlaze",
+   "evidence": "ako bi poslovanje i radnje subjekta nadzora dovele u opasnost život i zdravlje ljudi ili nastanak veće materijalne štete;"
+  },
+  {
+   "cite": "čl. 141 st. 7 tač. b",
+   "norm": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke#cl-141-7-tb",
+   "given": [
+    [
+     "uvjeti",
+     true,
+     "ako subjekt nadzora ne ispunjava uvjete za obavljanje djelatnosti ili obavlja djelatnost bez odobrenja nadležnog tijela"
+    ]
+   ],
+   "when": [],
+   "out": "neOdlaze",
+   "evidence": "ako subjekt nadzora ne ispunjava uvjete za obavljanje djelatnosti ili obavlja djelatnost bez odobrenja nadležnog tijela;"
+  },
+  {
+   "cite": "čl. 141 st. 7 tač. c",
+   "norm": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke#cl-141-7-tc",
+   "given": [
+    [
+     "promet",
+     true,
+     "ako bi nastavak rada ugrozio sigurnost prometa odnosno siguran transport roba"
+    ]
+   ],
+   "when": [],
+   "out": "neOdlaze",
+   "evidence": "ako bi nastavak rada ugrozio sigurnost prometa odnosno siguran transport roba;"
+  },
+  {
+   "cite": "čl. 141a st. 4",
+   "norm": "canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke#cl-141a-4",
+   "given": [
+    [
+     "viseOdDva",
+     true,
+     "iz stavka (1) ovog članka"
+    ]
+   ],
+   "when": [],
+   "out": "neOdlaze",
+   "evidence": "Žalba na rješenje iz stavka (1) ovog članka ne odgađa izvršenje rješenja."
+  }
+ ],
+ "readings": [
+  "Every situation is an appeal against a temporary ban on work. The three grounds and the ban of čl. 141a st. 1 are yes/no features in the act's own words; the grid leaves them free to occur together.",
+  "An appeal either suspends execution of the decision or does not (Outcomes.exact).",
+  "The mandatory statement of čl. 142 st. 2 tač. e is about the text of the decision, not the effect of the appeal; it is compared with čl. 152 st. 3 by reading (BIH-1513)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 141 st. 7 tač. d",
+   "quote": "i u drugim slučajevima propisanim posebnim propisima",
+   "status": "unsupported",
+   "why": "refers to unnamed special regulations"
+  }
+ ],
+ "known": []
+}

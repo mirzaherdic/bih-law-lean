@@ -19327,6 +19327,312 @@
       "known": []
     },
     {
+      "id": "zzh-insp-152",
+      "title": "ŽZH Zakon o inspekcijama čl. 152 st. 3, čl. 141 st. 7 tač. a–c and čl. 141a st. 4: whether an appeal suspends a temporary ban on work, by the ground of the ban",
+      "module": "BihLaw.Discovery.ZzhInsp152",
+      "rules": 5,
+      "features": [
+        {
+          "field": "opasnost",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 141 st. 7 tač. a"
+        },
+        {
+          "field": "uvjeti",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 141 st. 7 tač. b"
+        },
+        {
+          "field": "promet",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 141 st. 7 tač. c"
+        },
+        {
+          "field": "viseOdDva",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 141a st. 1"
+        }
+      ],
+      "assignments": 16,
+      "exceptions": [
+        {
+          "rule": "čl. 152 st. 3",
+          "exception": "čl. 141 st. 7 tač. a",
+          "when": {
+            "opasnost": true
+          },
+          "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141 st. 7 does so for this ground"
+        },
+        {
+          "rule": "čl. 152 st. 3",
+          "exception": "čl. 141 st. 7 tač. b",
+          "when": {
+            "uvjeti": true
+          },
+          "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141 st. 7 does so for this ground"
+        },
+        {
+          "rule": "čl. 152 st. 3",
+          "exception": "čl. 141 st. 7 tač. c",
+          "when": {
+            "promet": true
+          },
+          "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141 st. 7 does so for this ground"
+        },
+        {
+          "rule": "čl. 152 st. 3",
+          "exception": "čl. 141a st. 4",
+          "when": {
+            "viseOdDva": true
+          },
+          "reading": "čl. 152 st. 3 yields where 'ovim ili posebnim zakonom' provides otherwise; čl. 141a st. 4 does so for the ban of its st. 1"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 141 st. 7 tač. d",
+          "status": "unsupported",
+          "why": "refers to unnamed special regulations"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 152 st. 3",
+                "čl. 141a st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": false,
+                  "promet": false,
+                  "viseOdDva": true
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 141a st. 4",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": false,
+                  "promet": false,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 152 st. 3",
+                "čl. 141 st. 7 tač. c"
+              ],
+              "witness": {
+                "assignment": 2,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": false,
+                  "promet": true,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 141 st. 7 tač. c",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": false,
+                  "promet": false,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 152 st. 3",
+                "čl. 141 st. 7 tač. b"
+              ],
+              "witness": {
+                "assignment": 4,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": true,
+                  "promet": false,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 141 st. 7 tač. b",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": false,
+                  "promet": false,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 152 st. 3",
+                "čl. 141 st. 7 tač. a"
+              ],
+              "witness": {
+                "assignment": 8,
+                "features": {
+                  "opasnost": true,
+                  "uvjeti": false,
+                  "promet": false,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 141 st. 7 tač. a",
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "opasnost": false,
+                  "uvjeti": false,
+                  "promet": false,
+                  "viseOdDva": false
+                },
+                "point": []
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 152 st. 3",
+            "čl. 141a st. 4"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "opasnost": false,
+              "uvjeti": false,
+              "promet": false,
+              "viseOdDva": true
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 152 st. 3",
+            "čl. 141 st. 7 tač. c"
+          ],
+          "witness": {
+            "assignment": 2,
+            "features": {
+              "opasnost": false,
+              "uvjeti": false,
+              "promet": true,
+              "viseOdDva": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 152 st. 3",
+            "čl. 141 st. 7 tač. b"
+          ],
+          "witness": {
+            "assignment": 4,
+            "features": {
+              "opasnost": false,
+              "uvjeti": true,
+              "promet": false,
+              "viseOdDva": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        },
+        {
+          "pair": [
+            "čl. 152 st. 3",
+            "čl. 141 st. 7 tač. a"
+          ],
+          "witness": {
+            "assignment": 8,
+            "features": {
+              "opasnost": true,
+              "uvjeti": false,
+              "promet": false,
+              "viseOdDva": false
+            },
+            "point": []
+          },
+          "verdict_without": "settled"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "zzh-zds-65",
       "title": "ŽZH Zakon o državnim službenicima čl. 65 st. 3 a) and 65a st. 3: pay of a suspended civil servant, by the ground of the suspension",
       "module": "BihLaw.Discovery.ZzhZds65",

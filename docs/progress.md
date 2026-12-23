@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1036 · Zapadnohercegovački kanton, Zakon o inspekcijama (4/09, 12/25): searched within itself and against the FBiH laws on inspections, procedure and misdemeanours and the canton's related laws; 12 candidates (BIH-1502–1513); every lead of the issue has a result in documentation/leads/mh-1036-zzh-inspections.md; schedule zzh-insp-152 (no overlap).
 - 2026-12-23 · MH-1003 · Search the Kanton 10 labour law's čl. 122–136 and 150–156 against the FBiH laws 103/21 and 49/21: 7 candidates (BIH-1528–1534); the older FBiH laws are read as not ending the cantonal articles (čl. 171), doubt recorded; union shares agree (20 %, 15 %); certify batches filed
 - 2026-12-23 · MH-1037 · Zapadnohercegovački kanton, elected officials' rights law and 2026 budget execution law: searched within themselves and against the canton's pay and staff laws and FBiH and state acts; 3 candidates (BIH-1535 allowances, BIH-1536 first-quarter plan, BIH-1537 officials' sick pay); record mh-1037.json, leads mh-1037-zzh-officials-budget.md
 - 2026-12-23 · MH-1040 · Zapadnohercegovački kanton attorney's office and legal aid institute laws searched: 4 candidates (BIH-1538–1541), all leads of MH-994 settled or deferred, record mh-1040.json; filed MH-1065 (certify), MH-1066 (missing acts), MH-1067 (procedure laws)

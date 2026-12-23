@@ -253,6 +253,8 @@ Acts: `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegova
 - **Misprint read.** Čl. 177a st. (1) '20,000,00 KM' is read as 20.000,00 KM.
 - **Not in the articles.** 12/25 čl. 62–66 (90 days for the rulebook of čl. 28, 60 days for the internal organisation, pending procedures
   under the old rules, consolidated text, entry into force) are in the notes of `meta.json`.
+- **Searched in MH-1036** (BIH-1502 to 1513; `documentation/leads/mh-1036-zzh-inspections.md`, with the pairs dropped). Most are departures from the FBiH law
+  73/14; whether its part VII binds cantonal inspectors (čl. 1 against čl. 2 tač. 1) is their common doubt.
 
 ## Elected officials' rights law and the 2026 budget execution law (MH-993)
 

@@ -149,6 +149,7 @@ import BihLaw.Discovery.ZpZps108
 import BihLaw.Discovery.ZpZpug134
 import BihLaw.Discovery.ZpZpug175
 import BihLaw.Discovery.ZpZup21
+import BihLaw.Discovery.ZzhInsp152
 import BihLaw.Discovery.ZzhZds65
 import BihLaw.Discovery.ZzhZds78
 import BihLaw.Discovery.ZzhZg44

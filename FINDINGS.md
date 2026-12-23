@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **685** · Rejected: **230**
+Certified: **352** (cross-checked: **352**) · Candidates: **697** · Rejected: **230**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -6489,6 +6489,40 @@ Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Ad
 - **Canton Srednjobosanski**, Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine, čl. 1 (Službene novine Srednjobosanskog kantona 7/11) [source](https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e)
   > Preuzima se u Srednjobosanskom kantonu, kao kantonalni zakon, Zakon o državnoj službi u Federaciji Bosne i Hercegovine
 
+### BIH-1502 · Appeal against a decision of a Zapadnohercegovački kanton inspector that applies a federal or state law: decided by the cantonal ministry (Zakon o inspekcijama čl. 152 st. 2) vs by the director of the Federal Inspection Administration (FBiH Zakon o inspekcijama čl. 137 st. 2; see also Zakon o upravnom postupku čl. 224 st. 4)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Same family as BIH-0461 (certified), BIH-0800 and BIH-1188 (the canton's health and education inspectors); this is the general law on the canton's inspections. Addressees: the subject that appeals and the two bodies named to decide. The cantonal rule covers every decision of a cantonal inspector and its only exception is another cantonal body. The inspections also apply federal laws: čl. 60 st. 1 tač. b says so for the environment, čl. 19 st. 1 tač. r for 'drugih propisa'. Witness: the cantonal environmental inspector orders a measure under a federal environmental law; the appeal goes to the cantonal ministry under čl. 152 and to the federal director under čl. 137. For decisions under cantonal law there is no clash (ZUP čl. 224 st. 1). Doubt: the federal text names the cantonal inspector expressly, so its scope is clear; what may be argued is that supervision transferred to the canton is the canton's own to organise. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 gives the cantonal law precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 152 st. 2 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > O žalbi rješava županijsko ministarstvo iz upravne oblasti na koju se odnosi inspekcijski nadzor ako zakonom nije određeno da o žalbi rješava drugo županijsko tijelo uprave.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 137 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > O žalbi na rješenje i zaključak kantonalnog inspektora koje je doneseno po federalnim ili propisima BiH rješava direktor Federalne uprave.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 224 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > O žalbi protiv prvostepenih rješenja kantonalnih organa uprave i kantonalnih ustanova donesenih na osnovu federalnih zakona i drugih federalnih propisa rješavaju nadležni federalni organ uprave odnosno federalna ustanova iz odgovarajuće upravne oblasti.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 60 st. 1 tač. b (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > provođenje federalnih zakona i drugih federalnih propisa, u dijelu koji je prenesen u nadležnost Županije, iz oblasti zaštite okoliša;
+
+### BIH-1505 · First fine to compel performance of an inspector's measure in Zapadnohercegovački kanton: 200–1,000 KM for a natural and 1,000–10,000 KM for a legal person (Zakon o inspekcijama čl. 163 st. 3) vs at most 50 DM (FBiH Zakon o upravnom postupku čl. 283 st. 3)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the cantonal inspector. Witness: a person does not carry out a measure that only they can carry out, for the first time, and no other regulation sets the amount. The cantonal law requires a fine of at least 200 KM; the ZUP allows at most 50 DM (50 KM). No amount meets both. The ZUP binds cantonal bodies (čl. 1 st. 1), cantonal rules of procedure must conform to it (čl. 1 st. 2) and only a federal special law may depart from it (čl. 2); the federal law on inspections (čl. 151) orders such a fine but sets no amount. Doubts: (1) the ZUP yields by the cantonal law's own čl. 94, but that is the canton's rule; (2) the ZUP amount is outdated and in DM, though not amended by 48/99 or 61/22; (3) if čl. 163 is read as a sanction and not as compulsion, the ZUP limit would not apply, but st. 1 says 'radi prisiljavanja'. Priority: two legal orders, so specialis and posterior do not order the norms. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine. corpus/fbih/zakon-o-upravnom-postupku.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 163 st. 3 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Ako propisom iz stavka (2) ovog članka nije određen iznos novčane kazne koju može izreći inspektor, novčana kazna za fizičku osobu iznosi od 200,00 KM do 1.000,00 KM, a za pravnu osobu od 1.000,00 KM do 10.000,00 KM.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 163 st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Ako subjekt nadzora nije izvršio upravnu mjeru koja se sastoji u nenovčanoj obvezi, a ta se mjera ne može izvršiti ni preko druge osobe, već je mora izvršiti osobno samo subjekt nadzora, inspektor će subjektu nadzora izreći novčanu kaznu radi prisiljavanja na izvršenje upravne mjere i istodobno će mu odrediti novi rok za izvršenje uz prijetnju novom i višom novčanom kaznom.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 283 st. 3 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prisilna novčana kazna koja se na osnovu stava 2. ovog člana izriče prvi put ne može biti veća od 50 DM.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 151 st. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ako subjekt nadzora nije izvršio upravnu mjeru koja se sastoji u nenovčanoj obavezi, inspektor će mu izreći novčanu kaznu radi prisiljavanja na izvršenje upravne mjere.
+
 ### BIH-1528 · Only trade union at an employer or in a branch in Kanton 10, or one named by an agreement of all the unions: representative with no procedure (K10 Zakon o radu čl. 123 st. 1–2, 125 st. 1–2, 131 st. 1) vs the rights of a representative union only once representativeness is established (FBiH Zakon o reprezentativnosti čl. 4 st. 1, 22 st. 1)
 
 Severity: high · Kind: permission conflict · Scope: cross jurisdiction
@@ -12753,6 +12787,134 @@ Found in MH-1020, comparing the two laws; the Srednjobosanski twin of BIH-1270 (
 - **Federation of BiH**, Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine, čl. 31 st. 1 (Službene novine Federacije BiH 45/10) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html)
   > utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona.
 
+### BIH-1503 · Inspected person's remarks on the inspection record in Zapadnohercegovački kanton: three days, after which there are deemed to be none (Zakon o inspekcijama čl. 129 st. 2, 5; čl. 116 st. 2) vs five days (FBiH Zakon o inspekcijama čl. 112 st. 2; čl. 103 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspected person, and the inspector who must take or disregard the remarks. Witness: a shop's responsible person is absent, the record reaches them on Monday and they send remarks on Friday, the fourth day. Under the federal law the remarks are in time; under the cantonal law there are deemed to be none. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 129 st. 2 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Primjedbe se stavljaju istovremeno sa sačinjavanjem zapisnika, ili u slučaju iz članka 128. ovog Zakona u roku od tri dana od dana prijema zapisnika.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 129 st. 5 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Ako ovlaštena osoba ne stavi primjedbe na zapisnik u roku iz stavka (2) ovog članka, niti da pismenu izjavu da nema primjedbi, smatra se da nema primjedbi na zapisnik, a županijski inspektor tu činjenicu konstatira u zapisniku.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 116 st. 2 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Osoba sa kojom je izvršen nadzor dostavit će bez odlaganja zapisnik odgovornoj osobi u subjektu nadzora koji se ima pravo izjasniti na njega u roku tri dana.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 112 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Primjedbe se stavljaju istovremeno sa sačinjavanjem zapisnika, a u slučaju iz člana 110. st. 2) i 3) ovog zakona u roku pet dana od dana prijema zapisnika.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 103 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Lice sa kojim je izvršen nadzor dostavit će bez odgađanja zapisnik odgovornom licu u subjektu nadzora koji se ima pravo izjasniti na njega u roku pet dana.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
+
+### BIH-1504 · When a cantonal inspector's document sent by registered post in Zapadnohercegovački kanton counts as served: after eight working days (Zakon o inspekcijama čl. 170c) vs after five working days (FBiH Zakon o inspekcijama čl. 135)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector and the appeal body, who count time from service. Witness: a decision is posted to a company's registered seat; the appeal is lodged nine calendar days after the fifth working day. Counted from the federal date the eight-day appeal period has ended; counted from the cantonal date, three working days later, it is running. One act cannot be served on two dates. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 170c (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Kada se dostava pismena vrši putem operatera poštanskog prometa, smatrat će se da je dostava pismena, osim prekršajnog naloga i zahtjeva za pokretanje prekršajnog postupka, izvršena po isteku osam radnih dana od upućivanja pismena preporučeno na adresu sjedišta pravne osobe iz sudskog registra
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 135 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Kada se dostava pismena vrši putem pošte, smatrat će se da je dostavljanje izvršeno po isteku pet radnih dana po upućivanju pismena preporučeno na adresu sjedišta pravnog lica iz sudskog registra
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
+
+### BIH-1506 · Appeal against an inspector's decision to sell seized goods in Zapadnohercegovački kanton: allowed (Zakon o inspekcijama čl. 149 st. 2) vs not allowed (FBiH Zakon o inspekcijama čl. 131 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the subject whose goods were seized, and the appeal body. Witness: the court's decision is final, the cantonal inspector decides to sell the seized goods, which do not spoil quickly, and the owner appeals. The cantonal law has the appeal heard, the federal law excludes it. Both rules concern the same stage (cantonal čl. 149 st. 1, federal čl. 131 st. 1). ZUP čl. 222 st. 2 leaves the right of appeal to cantonal law for decisions made under a cantonal law, so the clash is weaker there and stands for goods seized under a federal law. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 149 st. 2 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > O prodaji privremeno oduzete robe županijski inspektor donosi rješenje protiv kojeg se može izjaviti žalba. Žalba ne odlaže izvršenje rješenja.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 131 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > O prodaji privremeno oduzetog predmeta prekršaja inspektor donosi rješenje protiv kojeg se ne može izjaviti žalba.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
+
+### BIH-1507 · Whether a cantonal inspector in Zapadnohercegovački kanton may inspect without an order: yes, on their own assessment (Zakon o inspekcijama čl. 102 st. 1) vs only on an order of the chief inspector (FBiH Zakon o inspekcijama čl. 90 st. 1, 2)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector. The cantonal paragraph was replaced by 12/25 čl. 31. Witness: a cantonal market inspector passes a known shop, judges an inspection justified and carries it out with no order. The cantonal law permits it. The federal law knows an inspection only on an order, written, or oral in urgent cases (st. 6), or signed by the inspector on the spot only when the subject cannot be determined beforehand (st. 4); none applies. Doubts: 'na osnovu naloga' prohibits the inspection without an order only by implication. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 102 st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Inspekcijski nadzor županijski inspektor obavlja na temelju naloga za inspekcijski nadzor ili procjene županijskog inspektora o opravdanosti provođenja nadzora.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 90 st. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Inspekcijski nadzor inspektor vrši na osnovu naloga za inspekcijski nadzor.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 90 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Nalog inspektoru izdaje glavni inspektor.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
+
+### BIH-1509 · Undercover checks by a cantonal inspector in Zapadnohercegovački kanton: may use a service or buy goods without showing the card and the order (Zakon o inspekcijama čl. 117a st. 1) vs must introduce themselves with the card before the inspection begins (FBiH Zakon o inspekcijama čl. 94)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector. Within the cantonal law čl. 117a is special to čl. 105. The federal law has no such exception (its articles were searched for one). Witness: an inspector suspects a café of not issuing receipts, orders a coffee, pays, and shows the card afterwards. The cantonal law permits it and itself calls it an inspection (st. 3); the federal law required the card first. Doubt: a sectoral federal law may allow test purchases; none was searched. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 117a st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Ako postoji osnovana sumnja da subjekt nadzora obavlja djelatnost u suprotnosti sa zakonom, županijski inspektor može, radi utvrđivanja činjeničnog stanja, izvršiti sve potrebne mjere i radnje, koristiti uslugu ili kupiti robu, bez prethodne najave i predočavanja subjektu nadzora službene iskaznice i naloga za obavljanje inspekcijskog nadzora.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 117a st. 3 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Nakon završenog inspekcijskog nadzora iz stavka (1) ovog članka i utvrđenog činjeničnog stanja, županijski inspektor predočava subjektu nadzora službenu iskaznicu i sačinjava zapisnik o izvršenom inspekcijskom nadzoru.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 94 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Prije početka vršenja inspekcijskog nadzora inspektor će se predstaviti subjektu nadzora uz predočenu službenu iskaznicu i značku.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
+
+### BIH-1511 · Fines for obstructing a cantonal inspector or not carrying out an inspector's measure in Zapadnohercegovački kanton: a legal person 2,000–15,000 KM, or 4,000–20,000 KM for insults, threats or force, and its responsible person from 500 KM (Zakon o inspekcijama čl. 177, 177a) vs 3,000–15,000 KM and 1,000–3,000 KM (FBiH Zakon o inspekcijama čl. 165)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Same family as BIH-1458. Addressee: the court or authority that sets the fine. Witness: a company does not let a cantonal inspector in. A fine of 2,500 KM is within the cantonal range and below the federal minimum; for its responsible person 700 KM likewise. If the inspector was threatened, 18,000 KM is within the cantonal range and above the federal maximum. Doubts: each law may punish only breaches of its own provisions, so a case under the cantonal law never meets the federal range; and the ranges overlap (3,000–15,000 or 4,000–15,000 KM), so a fine that fits both exists. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 177 st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Novčanom kaznom od 2.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravna osoba ako:
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 177 st. 1 tač. b (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > županijskom inspektoru ne omogući obavljanje inspekcijskog nadzora ili obavljanje radnje inspekcijskog postupka (članak 82.);
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 177 st. 2 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Za prekršaj iz stavka (1) ovog članka kaznit će se odgovorna fizička osoba u pravnoj osobi novčanom kaznom u iznosu od 500,00 KM do 2.000,00 KM.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 177a st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Novčanom kaznom od 4.000,00 KM do 20,000,00 KM kaznit će se pravna osoba kao subjekt nadzora, ako je prilikom inspekcijskog nadzora verbalnim vrijeđanjem, prijetnjama ili fizičkom silom prema županijskom inspektoru spriječeno ili otežano obavljanje inspekcijskog nadzora (članak 111).
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 165 st. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Novčanom kaznom u iznosu od 3.000,00 KM do 15.000,00 KM bit će kažnjeno za prekršaj pravno lice, ako:
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 165 st. 1 tač. 10 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > sprečava i otežava inspektoru vršenje nadzora (član 98. stav 1));
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 165 st. 2 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Za prekršaje iz stava 1) ovog člana bit će kažnjeno i odgovorno lice u pravnom licu novčanom kaznom u iznosu od 1.000,00 KM do 3.000,00 KM.
+
+### BIH-1512 · Reports and plans of city and municipal inspections in Zapadnohercegovački kanton: the 'legal person' that does not submit them shall be fined 2,000–15,000 KM (Zakon o inspekcijama čl. 177 st. 4) vs a city or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the court or authority that decides on the misdemeanour. The duties of čl. 173 and 173a bind only city and municipal inspection bodies, and čl. 2 tač. i defines the inspection body as the unit of local self-government itself. Witness: a municipality with an inspector sends no monthly report. The cantonal law says the legal person shall be fined; the only legal person bound is the municipality, which the federal law exempts. The fine of the responsible person (čl. 177 st. 5) is not affected. Doubts: (1) a city or municipal inspection body could be a legal person of its own, but then not under the definition of čl. 2; (2) this may be described as a rule that can never apply (dead rule) rather than as two duties. Priority: two legal orders, so specialis and posterior do not order the norms. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-prekrsajima.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 177 st. 4 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Novčanom kaznom od 2.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravna osoba ako:
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 177 st. 4 tač. a (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > ne podnosi redovita izvješća o obavljenom inspekcijskom nadzoru Županijskoj upravi (članak 173. stavak (1));
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 173 st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Gradska i općinska inspekcijska tijela dužna su Županijskoj upravi podnositi mjesečna izvješća o obavljanju inspekcijskog nadzora u provođenju županijskih zakona.
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 2 tač. i (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > inspekcijsko tijelo-Županijska uprava i jedinica lokalne samouprave unutar koje su organizirane pojedine inspekcije.
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+
+### BIH-1513 · What a cantonal inspector's decision in Zapadnohercegovački kanton must say about an appeal: always that it does not suspend execution (Zakon o inspekcijama čl. 142 st. 2 tač. e) vs an appeal suspends execution unless a law provides otherwise (čl. 152 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector who writes the decision, and the subject who must know whether to comply at once. Witness: an inspector orders a shop to remedy a minor defect within 20 days; no provision excludes the suspensive effect. Under čl. 152 st. 3 a timely appeal suspends execution; under čl. 142 st. 2 tač. e the operative part must say that it does not. The inspector must write something untrue or leave out a mandatory element. Doubts: (1) tač. e may be meant only for the cases where an appeal does not suspend, as tač. i ('kad žalba ne odlaže') suggests; its text has no such condition; (2) tač. e could itself be the 'drugačije određeno' of čl. 152 st. 3, but then st. 3 would never apply and čl. 141 st. 7 and 141a st. 4, which name the cases without suspension, would be needless. Čl. 142 sets the content and čl. 152 the effect, so neither is special. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 142 st. 2 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Rješenje mora biti u pisanom obliku i obvezno sadrži:
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 142 st. 2 tač. e (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > u dispozitivu se navodi i rok do kojeg se određena upravna mjera mora izvršiti, nalog da je subjekt nadzora obvezan županijskog inspektora obavijestiti o izvršenoj upravnoj mjeri i da izjavljena žalba na rješenje ne odlaže njegovo izvršenje;
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 142 st. 2 tač. i (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > kad žalba ne odlaže izvršenje rješenja u obrazloženju rješenja navodi se i propis kojim je to određeno;
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 152 st. 3 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Žalba na rješenje županijskog inspektora o upravnim mjerama odgađa izvršenje rješenja ako ovim ili posebnim zakonom nije drugačije određeno.
+
 ### BIH-1514 · Seniority increase of the basic salary in the Bosansko-podrinjski kanton authorities: 0,6 % for each started year of insurance service (BPK Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 2) vs the elements of the federal pay law the cantons 'će … primijeniti', 0,5 % for each started year (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 61, 6 st. 1)
 
 Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
@@ -17600,6 +17762,32 @@ Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Ad
   > Disciplinski postupak protiv državnog službenika vodi Disciplinska komisija i izriče disciplinske mjere.
 - **Canton Srednjobosanski**, Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine, čl. 1 (Službene novine Srednjobosanskog kantona 7/11) [source](https://www.adsfbih.gov.ba/Content/DownloadAttachment?id=451e4833-a9c5-4619-85e8-e87aaaffb90e)
   > Preuzima se u Srednjobosanskom kantonu, kao kantonalni zakon, Zakon o državnoj službi u Federaciji Bosne i Hercegovine
+
+### BIH-1508 · When a cantonal labour inspector in Zapadnohercegovački kanton introduces themselves with card and badge: after identifying the workers found (Zakon o inspekcijama čl. 105) vs before the inspection begins (FBiH Zakon o inspekcijama čl. 94)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the cantonal labour inspector. Witness: the inspector enters a building site. Under the cantonal law they first identify the workers and only then introduce themselves to the subject; under the federal law they must do so before the inspection begins. Identifying the persons found is itself an inspection power (federal čl. 62 st. 1 tač. 1), so the two orders cannot both be kept. Doubt: one may argue that identification precedes the inspection proper, or that the cantonal text only allows the later introduction. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 105 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > osim kod obavljanja inspekcijskih poslova radne inspekcije gdje se radni inspektor predstavlja subjektu nadzora nakon izvršene identifikacije zatečenih djelatnika kod subjekta nadzora
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 94 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Prije početka vršenja inspekcijskog nadzora inspektor će se predstaviti subjektu nadzora uz predočenu službenu iskaznicu i značku.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
+
+### BIH-1510 · Inspection outside the inspected person's working hours in Zapadnohercegovački kanton: at any time of day or night (Zakon o inspekcijama čl. 109 st. 1) vs only exceptionally, where a justified need is stated in the order (FBiH Zakon o inspekcijama čl. 96 st. 1)
+
+Severity: low · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector. Witness: a cantonal inspector comes to a closed warehouse at night with an order that says nothing about the hour. The cantonal law permits it without a condition; the federal law permits it only when the order states the justified need. Doubt: cantonal čl. 109 st. 3 also reckons with the subject's working hours, but only for finishing an inspection. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.
+
+- **Canton Zapadnohercegovački**, Zakon o inspekcijama Županije Zapadnohercegovačke, čl. 109 st. 1 (Narodne novine Županije Zapadnohercegovačke 4/09, 12/25) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf)
+  > Županijski inspektor dolazi slobodno i bez prethodne najave u bilo koje doba dana ili noći na mjesta koja su podložna inspekcijskom nadzoru.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 96 st. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Inspektor može vršiti inspekcijski nadzor kod subjekta nadzora bez prethodne najave u bilo koje doba dana i noći u toku njegovog radnog vremena, na mjestu koje je podložno inspekcijskom nadzoru, a, izuzetno, i izvan radnog vremena ukoliko postoji opravdana potreba za vršenje inspekcijskog nadzora kako je to navedeno u nalogu za inspekcijski nadzor.
+- **Federation of BiH**, Zakon o inspekcijama Federacije Bosne i Hercegovine, čl. 1 (Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm)
+  > Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH
 
 ### BIH-1518 · Coefficient of the secretary of an administrative organisation in Bosansko-podrinjski kanton: 6,20 (BPK Zakon o plaćama i naknadama u organima vlasti čl. 20 st. 1, grade I) vs the same coefficient as the federal law for the same post, 5,70 (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 60 st. 3, 20)
 

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1505",
+  "title": "First fine to compel performance of an inspector's measure in Zapadnohercegovački kanton: 200–1,000 KM for a natural and 1,000–10,000 KM for a legal person (Zakon o inspekcijama čl. 163 st. 3) vs at most 50 DM (FBiH Zakon o upravnom postupku čl. 283 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 163 st. 3",
+      "quote": "Ako propisom iz stavka (2) ovog članka nije određen iznos novčane kazne koju može izreći inspektor, novčana kazna za fizičku osobu iznosi od 200,00 KM do 1.000,00 KM, a za pravnu osobu od 1.000,00 KM do 10.000,00 KM."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 163 st. 1",
+      "quote": "Ako subjekt nadzora nije izvršio upravnu mjeru koja se sastoji u nenovčanoj obvezi, a ta se mjera ne može izvršiti ni preko druge osobe, već je mora izvršiti osobno samo subjekt nadzora, inspektor će subjektu nadzora izreći novčanu kaznu radi prisiljavanja na izvršenje upravne mjere i istodobno će mu odrediti novi rok za izvršenje uz prijetnju novom i višom novčanom kaznom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 283 st. 3",
+      "quote": "Prisilna novčana kazna koja se na osnovu stava 2. ovog člana izriče prvi put ne može biti veća od 50 DM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 1 st. 2",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 2",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 151 st. 1",
+      "quote": "Ako subjekt nadzora nije izvršio upravnu mjeru koja se sastoji u nenovčanoj obavezi, inspektor će mu izreći novčanu kaznu radi prisiljavanja na izvršenje upravne mjere."
+    }
+  ],
+  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the cantonal inspector. Witness: a person does not carry out a measure that only they can carry out, for the first time, and no other regulation sets the amount. The cantonal law requires a fine of at least 200 KM; the ZUP allows at most 50 DM (50 KM). No amount meets both. The ZUP binds cantonal bodies (čl. 1 st. 1), cantonal rules of procedure must conform to it (čl. 1 st. 2) and only a federal special law may depart from it (čl. 2); the federal law on inspections (čl. 151) orders such a fine but sets no amount. Doubts: (1) the ZUP yields by the cantonal law's own čl. 94, but that is the canton's rule; (2) the ZUP amount is outdated and in DM, though not amended by 48/99 or 61/22; (3) if čl. 163 is read as a sanction and not as compulsion, the ZUP limit would not apply, but st. 1 says 'radi prisiljavanja'. Priority: two legal orders, so specialis and posterior do not order the norms. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine. corpus/fbih/zakon-o-upravnom-postupku.",
+  "found_in": "MH-1036",
+  "found_at": "2026-12-23"
+}

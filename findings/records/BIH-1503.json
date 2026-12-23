@@ -1,0 +1,67 @@
+{
+  "id": "BIH-1503",
+  "title": "Inspected person's remarks on the inspection record in Zapadnohercegovački kanton: three days, after which there are deemed to be none (Zakon o inspekcijama čl. 129 st. 2, 5; čl. 116 st. 2) vs five days (FBiH Zakon o inspekcijama čl. 112 st. 2; čl. 103 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 129 st. 2",
+      "quote": "Primjedbe se stavljaju istovremeno sa sačinjavanjem zapisnika, ili u slučaju iz članka 128. ovog Zakona u roku od tri dana od dana prijema zapisnika."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 129 st. 5",
+      "quote": "Ako ovlaštena osoba ne stavi primjedbe na zapisnik u roku iz stavka (2) ovog članka, niti da pismenu izjavu da nema primjedbi, smatra se da nema primjedbi na zapisnik, a županijski inspektor tu činjenicu konstatira u zapisniku."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 116 st. 2",
+      "quote": "Osoba sa kojom je izvršen nadzor dostavit će bez odlaganja zapisnik odgovornoj osobi u subjektu nadzora koji se ima pravo izjasniti na njega u roku tri dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 112 st. 2",
+      "quote": "Primjedbe se stavljaju istovremeno sa sačinjavanjem zapisnika, a u slučaju iz člana 110. st. 2) i 3) ovog zakona u roku pet dana od dana prijema zapisnika."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 103 st. 2",
+      "quote": "Lice sa kojim je izvršen nadzor dostavit će bez odgađanja zapisnik odgovornom licu u subjektu nadzora koji se ima pravo izjasniti na njega u roku pet dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 1",
+      "quote": "Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH"
+    }
+  ],
+  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspected person, and the inspector who must take or disregard the remarks. Witness: a shop's responsible person is absent, the record reaches them on Monday and they send remarks on Friday, the fourth day. Under the federal law the remarks are in time; under the cantonal law there are deemed to be none. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-1036",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1504",
+  "title": "When a cantonal inspector's document sent by registered post in Zapadnohercegovački kanton counts as served: after eight working days (Zakon o inspekcijama čl. 170c) vs after five working days (FBiH Zakon o inspekcijama čl. 135)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 170c",
+      "quote": "Kada se dostava pismena vrši putem operatera poštanskog prometa, smatrat će se da je dostava pismena, osim prekršajnog naloga i zahtjeva za pokretanje prekršajnog postupka, izvršena po isteku osam radnih dana od upućivanja pismena preporučeno na adresu sjedišta pravne osobe iz sudskog registra"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 135",
+      "quote": "Kada se dostava pismena vrši putem pošte, smatrat će se da je dostavljanje izvršeno po isteku pet radnih dana po upućivanju pismena preporučeno na adresu sjedišta pravnog lica iz sudskog registra"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+      "article": "čl. 1",
+      "quote": "Ovim zakonom uređuje se vršenje inspekcijskog nadzora iz nadležnosti federalnih organa uprave, inspekcijski poslovi federalnih inspekcija i njihov djelokrug, jedinstveni postupak inspekcijskog nadzora u Federaciji BiH"
+    }
+  ],
+  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the inspector and the appeal body, who count time from service. Witness: a decision is posted to a company's registered seat; the appeal is lodged nine calendar days after the fifth working day. Counted from the federal date the eight-day appeal period has ended; counted from the cantonal date, three working days later, it is running. One act cannot be served on two dates. Main doubt, scope: the federal law regulates 'jedinstveni postupak inspekcijskog nadzora u Federaciji BiH' (čl. 1) and its part VII speaks of 'inspektor' without a level, but čl. 2 tač. 1 defines 'inspekcijski organ' as the federal one, and čl. 178 st. 3 ended only the federal laws' rules on this procedure. If part VII binds only federal inspectors, there is no clash. Priority: two legal orders, so specialis and posterior do not order the norms; čl. 188 of the cantonal law gives it precedence only over other cantonal rules. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-inspekcijama-federacije-bosne-i-hercegovine.",
+  "found_in": "MH-1036",
+  "found_at": "2026-12-23"
+}

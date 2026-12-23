@@ -1,0 +1,58 @@
+{
+  "id": "BIH-1512",
+  "title": "Reports and plans of city and municipal inspections in Zapadnohercegovački kanton: the 'legal person' that does not submit them shall be fined 2,000–15,000 KM (Zakon o inspekcijama čl. 177 st. 4) vs a city or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 177 st. 4",
+      "quote": "Novčanom kaznom od 2.000,00 KM do 15.000,00 KM kaznit će se za prekršaj pravna osoba ako:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 177 st. 4 tač. a",
+      "quote": "ne podnosi redovita izvješća o obavljenom inspekcijskom nadzoru Županijskoj upravi (članak 173. stavak (1));"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 173 st. 1",
+      "quote": "Gradska i općinska inspekcijska tijela dužna su Županijskoj upravi podnositi mjesečna izvješća o obavljanju inspekcijskog nadzora u provođenju županijskih zakona."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o inspekcijama Županije Zapadnohercegovačke",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 4/09, 12/25",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-inspekcija-4-09-12-25.pdf",
+      "article": "čl. 2 tač. i",
+      "quote": "inspekcijsko tijelo-Županijska uprava i jedinica lokalne samouprave unutar koje su organizirane pojedine inspekcije."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "article": "čl. 10",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    }
+  ],
+  "explanation": "Found in MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Addressee: the court or authority that decides on the misdemeanour. The duties of čl. 173 and 173a bind only city and municipal inspection bodies, and čl. 2 tač. i defines the inspection body as the unit of local self-government itself. Witness: a municipality with an inspector sends no monthly report. The cantonal law says the legal person shall be fined; the only legal person bound is the municipality, which the federal law exempts. The fine of the responsible person (čl. 177 st. 5) is not affected. Doubts: (1) a city or municipal inspection body could be a legal person of its own, but then not under the definition of čl. 2; (2) this may be described as a rule that can never apply (dead rule) rather than as two duties. Priority: two legal orders, so specialis and posterior do not order the norms. Text: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke; corpus/fbih/zakon-o-prekrsajima.",
+  "found_in": "MH-1036",
+  "found_at": "2026-12-23"
+}
