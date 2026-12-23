@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-736 · Tuzlanski kanton education, certify batch 4: BIH-0660 (impossible duty, literal reading of 'текуће школске године') and BIH-0672 (board of 3–5 vs parity of three groups) proved, awaiting cross-check; BIH-0674 rejected (čl. 37 st. 3 prevails over čl. 19 st. 1 by specialis within one act).
 - 2026-12-23 · MH-743 · Certify Tuzlanski kanton internal affairs (MH-171 batch 2): BIH-0688 and BIH-0689 rejected as settled (the FBiH pension law čl. 2 tač. k refers a police officer's pension rights to his special law; the federal police law čl. 104a, 104b of the same gazette issue has the same rules), BIH-0691 rejected (proposals drawn from the competition's ranked list honour both laws, as BIH-0401); each with a Lean theorem, none left to cross-check
 - 2026-12-23 · MH-747 · Zeničko-dobojski kanton education (MH-176 batch 1): BIH-0697, 0698, 0699, 0700 proved once (GenuineConflict); BIH-0699 on a stated reading of čl. 60 st. 3; cross-check filed
 - 2026-12-23 · MH-1102 · Gazette page of FBiH 29/25 (the Ministry's scan) added to the sources of the rulebook on jobs with increased risk (9/23), in the recipe too; its note and INDEX row were already corrected in MH-1092. 91/26 (list of occupational diseases) looked for again on the Ministry's pension page: not posted. 0 acts, 0 norms.
