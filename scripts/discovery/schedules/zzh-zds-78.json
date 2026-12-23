@@ -1,0 +1,135 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+ "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+ "version": "the corpus text of 16/08 with 7/09, 8/12 and 8/13 applied (not an official consolidated text)",
+ "id": "zzh-zds-78",
+ "module": "ZzhZds78",
+ "title": "ŽZH Zakon o državnim službenicima čl. 78 st. 2: coefficient of the severance pay in the revision, by years of insurance service",
+ "situation": {
+  "name": "RevisionSeverance",
+  "doc": "The severance pay of a civil servant whose employment ends in the revision of čl. 75, by total insurance service in completed years (čl. 78 st. 2)."
+ },
+ "measures": [
+  {
+   "field": "years",
+   "name": "radni staž osiguranja",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 78 st. 2 tač. a",
+    "quote": "do 5 godina 1,33"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "SeveranceCoefficient",
+  "doc": "the coefficient by which the salary of st. 1 is multiplied",
+  "values": [
+   {
+    "ctor": "k133",
+    "label": "1,33"
+   },
+   {
+    "ctor": "k200",
+    "label": "2,00"
+   },
+   {
+    "ctor": "k266",
+    "label": "2,66"
+   },
+   {
+    "ctor": "k300",
+    "label": "3,00"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every civil servant with a right to the severance pay of st. 1: st. 2 pays it for the total insurance service, whatever its length",
+  "evidence": {
+   "article": "čl. 78 st. 2",
+   "quote": "isplaćuje se državnom službeniku za ukupan radni staž osiguranja"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 78 st. 2 tač. a",
+   "norm": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj#cl-78-2-ta",
+   "when": [
+    [
+     "le",
+     "years",
+     5
+    ]
+   ],
+   "out": "k133",
+   "evidence": "do 5 godina 1,33"
+  },
+  {
+   "cite": "čl. 78 st. 2 tač. b",
+   "norm": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj#cl-78-2-tb",
+   "when": [
+    [
+     "ge",
+     "years",
+     5
+    ],
+    [
+     "le",
+     "years",
+     10
+    ]
+   ],
+   "out": "k200",
+   "evidence": "od 5 do 10 godina 2,00"
+  },
+  {
+   "cite": "čl. 78 st. 2 tač. c",
+   "norm": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj#cl-78-2-tc",
+   "when": [
+    [
+     "ge",
+     "years",
+     10
+    ],
+    [
+     "le",
+     "years",
+     20
+    ]
+   ],
+   "out": "k266",
+   "evidence": "od 10 do 20 godina 2,66"
+  },
+  {
+   "cite": "čl. 78 st. 2 tač. d",
+   "norm": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj#cl-78-2-td",
+   "when": [
+    [
+     "gt",
+     "years",
+     20
+    ]
+   ],
+   "out": "k300",
+   "evidence": "preko 20 godina 3,00"
+  }
+ ],
+ "readings": [
+  "Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only.",
+  "The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact)."
+ ],
+ "outside": [
+  {
+   "article": "čl. 52 st. 2",
+   "quote": "jedan dodatni mjesec otpremnine za svaku dodatnu godinu radnog staža",
+   "status": "unsupported",
+   "why": "a computed amount (one more month for each further year); read by hand: six salaries up to six years, twelve at twelve years and above, no clash and no hole"
+  }
+ ],
+ "known": []
+}
