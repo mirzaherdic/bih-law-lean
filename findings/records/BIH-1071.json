@@ -3,7 +3,7 @@
   "title": "Pupil educated abroad whose certificate is not yet recognised: may be enrolled conditionally in a secondary school until the end of the first half-year (Srednjobosanski kanton Zakon o srednjoj školi čl. 56 st. 2) vs schools may not enrol pupils in a secondary school 'bez konačnog rješenja o priznavanju' (Zakon o priznavanju inostranih obrazovnih isprava čl. 29 st. 1)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Found in MH-855 (documentation/leads/mh-855-sbk-secondary.md). Text: the Bosnian edition of the Zakon o srednjoj školi 11/01 with 17/04 (in force 31 December 2004) applied in MH-766, transcribed from the Ministry's scans (no consolidated text). The amending law 15/12 is missing; corpus meta.json infers that it rewrote čl. 64 only, so a change to the provisions cited here is unlikely but not excluded. The recognition law is 8/26 as published, in force 4 August 2026. Addressees: a secondary school of the canton and a pupil who comes from a school abroad. The school law lets the school enrol the pupil conditionally while the recognition runs, at most to the end of the first half-year; the recognition law forbids enrolment without a final decision and fines the school 1.000 to 2.000 KM (čl. 37 st. 1 tač. a). Witness: a pupil returns from Austria, files for recognition on Monday 5 October 2026 and asks a gymnasium in Travnik for conditional enrolment the same week. Čl. 56 st. 2 allows it; čl. 29 st. 1 forbids it until the Ministry's final decision, due in 60 days (čl. 28). Controls: a pupil with a final decision may be enrolled under both. A pupil holding the Ministry's confirmation, issued where the procedure is not finished in 60 days or by the start of the school year (čl. 26 st. 1), may continue education on it (čl. 26 st. 2), so the witness has none. Priority: both are laws of the canton. The recognition law is later (2026 against 2001) and covers pupils of primary and secondary schools and students; čl. 56 st. 2 is earlier and covers only secondary-school pupils educated abroad, conditionally: an earlier special law against a later general one, which is unsettled. The recognition law repeals only the nostrification law 10/02 (čl. 38), not čl. 56. Main doubt: čl. 56 st. 3 has the enrolment of st. 2 done 'u skladu s posebnim zakonom o nostrifikaciji i ekvivalenciji'. If that is read as a clause by which čl. 56 st. 2 yields to the recognition law, the later prohibition prevails and the candidate is to be rejected with a Settled theorem. It is read here as sending the recognition procedure to the special law, since otherwise the permission of st. 2 would have no effect. Second doubt: 'upisivati' in čl. 29 st. 1 may mean only full enrolment (st. 2 speaks of entry in the matična knjiga); then conditional enrolment stays possible.",
   "found_in": "MH-855",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih1071",
+    "theorem": "BihLaw.Findings.Bih1071.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-920): BihLaw.Findings.Bih1071.not_genuine. School law čl. 56 st. 3 says of the enrolment itself ('Upis učenika u srednju školu iz stava 2 ovoga člana') that it 'obavlja se u skladu s posebnim zakonom o nostrifikaciji i ekvivalenciji'. It cites that law by subject, without a gazette number, so it now points to the recognition law 8/26, which replaced the law 10/02 (čl. 38). Čl. 56 st. 2 therefore allows conditional enrolment only as far as the recognition law admits it, and permits nothing its čl. 29 st. 1 forbids. St. 2 is not emptied by this, as the candidate feared: a pupil with the Ministry's confirmation may continue education until the procedure ends (recognition law čl. 26 st. 2), which is the conditional enrolment of čl. 56 st. 2 (keeps_effect). The rejection rests on st. 3: if it only sent the recognition procedure to the special law, the pair would be a genuine conflict, an earlier special law against a later general one (genuine_if_procedure_only)."
 }

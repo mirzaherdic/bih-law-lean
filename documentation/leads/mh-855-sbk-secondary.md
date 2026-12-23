@@ -65,3 +65,13 @@
 
 Recognition law čl. 26 st. 2 (continue education on the confirmation) against čl. 29 st. 1 (no enrolment without a final decision); preschool law
 čl. 48 st. 1 (Government) against the primary school law's rule on assessing teachers.
+
+## 5. Certification of batch 1 (MH-920)
+
+- BIH-1070, 1072 and 1073 proved once; BIH-1071 rejected (čl. 56 st. 3 puts the conditional enrolment under the recognition law). The amending
+  law 15/12 is still not found (MH-854).
+- **Lead, not in `corpus/`, nothing rests on it:** who adopts the rulebook of BIH-1072 in practice. In the text layer of the gazette issues the Government posts,
+  7/21 (item 441) has a rulebook on assessing teachers and expert associates in primary and secondary schools, adopted by the Ministry (10 June 2021) on
+  primary school law čl. 64 and secondary school law čl. 90, without naming the preschool law. Its čl. 40 repeals the rulebook of 9/13, whose title
+  (Croatian edition) is the one preschool law čl. 48 st. 1 prints. Amendments: 4/22, 6/23, 2/25, also the Ministry's. Issue 9/13 is not posted, so who adopted that
+  rulebook is unknown. This shows the Ministry using čl. 90 after 2017; that the title matches an existing act also speaks for doubt 1 of BIH-1072.

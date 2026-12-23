@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-920 · Srednjobosanski kanton secondary education (MH-855 batch 1): BIH-1070, 1072, 1073 proved once; BIH-1071 rejected (school law čl. 56 st. 3 puts conditional enrolment under the recognition law).
 - 2026-12-23 · MH-923 · Proved BIH-1083, BIH-1084 (Srednjobosanski kanton preschool law: Government or Ministry adopts the standards and the financing act) and BIH-1090 (no enrolment without a recognition decision against the framework law's enrolment duty, čl. 12 st. 1 with 16 st. 2); each rests on readings named in its module; cross-check issue filed
 - 2026-12-23 · MH-922 · Srednjobosanski kanton preschool law (batch 1): BIH-1080, BIH-1081, BIH-1082 proved once against the state framework law; BIH-1085 rejected (framework čl. 18 st. 1 does not exclude playrooms, with theorem)
 - 2026-12-23 · MH-921 · Certify Srednjobosanski kanton secondary education (MH-855 batch 2): BIH-1075 (čl. 9a 'Danom stupanja na snagu ovoga zakona', impossible duty) proved; BIH-1074 (average of 2,50) rejected, the list being read from the top, as BIH-1066.
