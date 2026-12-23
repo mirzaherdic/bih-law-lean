@@ -1,0 +1,97 @@
+{
+ "act_dir": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+ "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+ "jurisdiction": "canton-zapadnohercegovacki",
+ "canton_name": "Zapadnohercegovački",
+ "rank": "law",
+ "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+ "version": "the corpus text of 16/08 with 7/09, 8/12 and 8/13 applied (not an official consolidated text)",
+ "id": "zzh-zds-65",
+ "module": "ZzhZds65",
+ "title": "ŽZH Zakon o državnim službenicima čl. 65 st. 3 a) and 65a st. 3: pay of a suspended civil servant, by the ground of the suspension",
+ "situation": {
+  "name": "SuspendedPay",
+  "doc": "The pay of a civil servant for a month of preventive suspension, by whether the servant is suspended because of criminal proceedings (čl. 65) and whether the servant is suspended because of disciplinary proceedings that have not ended (čl. 65a)."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "kazneni",
+   "kind": "bool",
+   "name": "preventivna suspenzija zbog kaznenog postupka (čl. 65)",
+   "evidence": {
+    "article": "čl. 65 st. 3 tač. a",
+    "quote": "državni službenik koji je suspendiran ili koji se nalazi u pritvoru"
+   }
+  },
+  {
+   "field": "stegovni",
+   "kind": "bool",
+   "name": "suspenzija na temelju stegovnog postupka (čl. 65a)",
+   "evidence": {
+    "article": "čl. 65a st. 3",
+    "quote": "Suspenzija traje do okončanja stegovnog postupka"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "SuspensionPay",
+  "doc": "the part of the salary paid during the suspension",
+  "values": [
+   {
+    "ctor": "sedamdeset",
+    "label": "70% plaće"
+   },
+   {
+    "ctor": "puna",
+    "label": "puni iznos plaće"
+   }
+  ]
+ },
+ "no_domain_why": "a servant who is not suspended has the ordinary pay, so a gap search over the two features would list only the case neither article speaks of",
+ "rules": [
+  {
+   "cite": "čl. 65 st. 3 tač. a",
+   "norm": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj#cl-65-3-ta",
+   "given": [
+    [
+     "kazneni",
+     true,
+     "državni službenik koji je suspendiran"
+    ]
+   ],
+   "when": [],
+   "out": "sedamdeset",
+   "evidence": "državni službenik koji je suspendiran ili koji se nalazi u pritvoru ima pravo na 70% plaće"
+  },
+  {
+   "cite": "čl. 65a st. 3",
+   "norm": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj#cl-65a-3",
+   "given": [
+    [
+     "stegovni",
+     true,
+     "Suspenzija traje do okončanja stegovnog postupka"
+    ]
+   ],
+   "when": [],
+   "out": "puna",
+   "evidence": "Suspenzija traje do okončanja stegovnog postupka za koje vrijeme državni službenik prima puni iznos plaće."
+  }
+ ],
+ "readings": [
+  "Čl. 65 st. 3 opens with 'U slučaju preventivne suspenzije' and stands in the article on the suspension because of criminal proceedings; it is read as governing that suspension only, although čl. 65a also bears the heading 'Preventivna suspenzija'. The wider reading would make the clash larger, not smaller.",
+  "The two features can hold together: čl. 65 st. 1 and 2 speak of criminal proceedings 'sukladno članku 64', that is on the same facts as the disciplinary proceedings, and čl. 64 st. 1 and 65 st. 3 b) only stay those proceedings, so the suspension of čl. 65a, which 'traje do okončanja stegovnog postupka', has not ended.",
+  "The outcomes exclude each other for one month: the body pays 70% or the full amount (the difference is due only on acquittal, čl. 65 st. 3 a))."
+ ],
+ "outside": [
+  {
+   "article": "čl. 65 st. 3 tač. a",
+   "quote": "ako bude oslobođen odgovornosti ima pravo na razliku do pune plaće za period u kojem je bio suspendiran",
+   "status": "unsupported",
+   "why": "a later payment that depends on the end of the criminal proceedings; it does not change what is paid during the suspension"
+  }
+ ],
+ "known": []
+}

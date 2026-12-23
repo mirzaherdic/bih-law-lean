@@ -11023,6 +11023,184 @@
       }
     },
     {
+      "schedule": "zzh-zds-65",
+      "pair": [
+        "čl. 65 st. 3 tač. a",
+        "čl. 65a st. 3"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "kazneni": true,
+          "stegovni": true
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZds65",
+        "theorem": "BihLaw.Discovery.ZzhZds65.genuine_c65_3_a_c65a_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1302",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH Zakon o državnim službenicima čl. 65 st. 3 a) and 65a st. 3: čl. 65 st. 3 tač. a and čl. 65a st. 3 both apply at  (kazneni = true, stegovni = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+            "article": "čl. 65 st. 3 tač. a",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+            "quote": "državni službenik koji je suspendiran ili koji se nalazi u pritvoru ima pravo na 70% plaće"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+            "article": "čl. 65a st. 3",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+            "quote": "Suspenzija traje do okončanja stegovnog postupka za koje vrijeme državni službenik prima puni iznos plaće."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zds-65: at  (kazneni = true, stegovni = true) both čl. 65 st. 3 tač. a and čl. 65a st. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Čl. 65 st. 3 opens with 'U slučaju preventivne suspenzije' and stands in the article on the suspension because of criminal proceedings; it is read as governing that suspension only, although čl. 65a also bears the heading 'Preventivna suspenzija'. The wider reading would make the clash larger, not smaller. The two features can hold together: čl. 65 st. 1 and 2 speak of criminal proceedings 'sukladno članku 64', that is on the same facts as the disciplinary proceedings, and čl. 64 st. 1 and 65 st. 3 b) only stay those proceedings, so the suspension of čl. 65a, which 'traje do okončanja stegovnog postupka', has not ended. The outcomes exclude each other for one month: the body pays 70% or the full amount (the difference is due only on acquittal, čl. 65 st. 3 a)). Not modelled: čl. 65 st. 3 tač. a (a later payment that depends on the end of the criminal proceedings; it does not change what is paid during the suspension).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zds-78",
+      "pair": [
+        "čl. 78 st. 2 tač. a",
+        "čl. 78 st. 2 tač. b"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZds78",
+        "theorem": "BihLaw.Discovery.ZzhZds78.genuine_c78_2_a_c78_2_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1308",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH Zakon o državnim službenicima čl. 78 st. 2: čl. 78 st. 2 tač. a and čl. 78 st. 2 tač. b both apply at radni staž osiguranja = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+            "article": "čl. 78 st. 2 tač. a",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+            "quote": "do 5 godina 1,33"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+            "article": "čl. 78 st. 2 tač. b",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+            "quote": "od 5 do 10 godina 2,00"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zds-78: at radni staž osiguranja = 5 godina both čl. 78 st. 2 tač. a and čl. 78 st. 2 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only. The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact). Not modelled: čl. 52 st. 2 (a computed amount (one more month for each further year); read by hand: six salaries up to six years, twelve at twelve years and above, no clash and no hole).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "zzh-zds-78",
+      "pair": [
+        "čl. 78 st. 2 tač. b",
+        "čl. 78 st. 2 tač. c"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.ZzhZds78",
+        "theorem": "BihLaw.Discovery.ZzhZds78.genuine_c78_2_b_c78_2_c"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1308",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "ŽZH Zakon o državnim službenicima čl. 78 st. 2: čl. 78 st. 2 tač. b and čl. 78 st. 2 tač. c both apply at radni staž osiguranja = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+            "article": "čl. 78 st. 2 tač. b",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+            "quote": "od 5 do 10 godina 2,00"
+          },
+          {
+            "jurisdiction": "canton:Zapadnohercegovački",
+            "rank": "law",
+            "act": "Zakon o državnim službenicima u tijelima državne službe u Županiji Zapadnohercegovačkoj",
+            "gazette": "Narodne novine Županije Zapadnohercegovačke 16/08, 7/09, 8/12, 8/13",
+            "article": "čl. 78 st. 2 tač. c",
+            "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-002.pdf",
+            "quote": "od 10 do 20 godina 2,66"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on zzh-zds-78: at radni staž osiguranja = 10 godina both čl. 78 st. 2 tač. b and čl. 78 st. 2 tač. c apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Insurance service in completed years. 'od' is read as from (ge) and 'do' as up to (le), both ends inclusive, as the method reads them; on that reading exactly 5 and exactly 10 years fall in two rows. The other reading, 'do' exclusive where the next row begins with the same number, removes both collisions; the text does not choose. 'preko 20' is above 20, so 20 years falls in one row only. The outcome is the one coefficient the salary is multiplied by; two different coefficients for one person clash (Outcomes.exact). Not modelled: čl. 52 st. 2 (a computed amount (one more month for each further year); read by hand: six salaries up to six years, twelve at twelve years and above, no clash and no hole).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "zzh-zg-44",
       "pair": [
         "čl. 44 st. 1 tač. i",
