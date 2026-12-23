@@ -382,3 +382,21 @@ answers 406 to a bare 'Mozilla/5.0' user agent. The last page also holds the sta
 Not ingested (outside the issue's two laws, or bylaws): the Zakon o odobravanju gradnje izvan granica nacionalnih
 spomenika … (5/08, text layer, `…/2026/04/2008-broj-5-Narodne-novine-4.pdf`), the Government's Uredba 4/05 (a scan) and the
 Odluka 9/15 on the status of buildings built without a permit.
+
+## ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935)
+
+Lead of MH-863. Recipe: `scripts/corpus/canton_civil_service_adoption.py`; transcriptions
+`scripts/corpus/transcribed/canton-hercegovacko-neretvanski-uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-1-12.txt` and
+`…-uredba-o-dopuni-uredbe-o-primjeni-zakona-o-drzavnoj-sluzbi-1-14.txt`; edit list under `scripts/corpus/amendments/` (1 edit). Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o primjeni Zakona o državnoj službi u FBiH u HNK | Službene novine HNK 1/12 (item 27, p. 18; 22. 2. 2012; Government, 15. 2. 2012, Broj: 01-1-02-243/12), Uredba o dopuni 1/14 (item 4, p. 2; 12. 2. 2014; Government, 31. 12. 2013, Broj: 01-1-02-2198/13) | **Ingested**, 1/14 applied; 4 articles, 9 norms |
+| Uredba o produženju primjene Zakona o državnoj službi u Federaciji BiH | 6/11 | Not found; repealed by 1/12 čl. 3 |
+
+- **Where:** scans of the two gazette pages on the civil servants' union's site (`https://www.sufbih.ba/zakoni-i-podzakonski-akti/`, files under
+  `/wp-content/uploads/2024/02/Uredba-o-primjeni-…pdf` and `…/Uredba-o-dopuni-…pdf`, SHA-256 in the recipe): not an official site, but copies of
+  the gazette's own pages. The canton's gazette has no free archive (MH-202 above), and the Assembly's lists do not cover the
+  Government's decrees.
+- The union's page also links civil service and pay laws of other cantons (mostly retyped); not used.
+- **No later cantonal law found:** the Assembly's lists 2012–2024 and its 68 posts of 2025–2026 name none.
