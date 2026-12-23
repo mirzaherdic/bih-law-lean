@@ -82,6 +82,7 @@ Every section of the source records in this directory and the files that hold it
 | SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773) | `canton-srednjobosanski` |
 | HNK: education, health care, internal affairs, spatial planning and construction (MH-202, MH-204, MH-206, MH-208) | `canton-hercegovacko-neretvanski` |
 | ŽZH: education, health (MH-211, MH-213) | `canton-zapadnohercegovacki` |
+| ŽZH: law on the organisation of administration bodies (MH-948) | `canton-zapadnohercegovacki` |
 | KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881) | `canton-sarajevo` |
 | Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898) | `canton-10` |
 | State framework law on scientific research (MH-730) | `state`, `fbih` |
