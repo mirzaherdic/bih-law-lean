@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-929 · Hercegovačko-neretvanski kanton preschool law (5/00): BIH-1140, 1141, 1144, 1145 proved once. BIH-1140 restated as a permission conflict with Ustav FBiH čl. I.6 (framework čl. 10 can be met jointly). No new preschool law found on 23 December 2026.
 - 2026-12-23 · MH-930 · Hercegovačko-neretvanski kanton preschool law: BIH-1142, 1143, 1146, 1147, 1148 proved once (1146 and 1148 on a stated reading, the other reading proved to give no conflict); no newer preschool law found
 - 2026-12-23 · MH-928 · Prove BIH-1130, 1131 (GenuineConflict) and BIH-1132 (DefinitionUnsatisfiable) once each (Zapadnohercegovački kanton vocational education law, 2/25); the readings that dissolve each are proved beside it; cross-check filed.
 - 2026-12-23 · MH-1216 · Ingested the BPK Goražde decree on architectural barriers (14/01, 138 norms) from the Ministry's copy and compared it with the FBiH decree 48/09. Not treated as in application: the canton's law čl. 86 and 192 apply the federal decree. No candidate; six would-be counterparts of BIH-1652 to 1657 are in the lead file.
