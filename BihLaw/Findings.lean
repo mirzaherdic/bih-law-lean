@@ -1058,6 +1058,9 @@ import BihLaw.Findings.Bih0932
 import BihLaw.Findings.Bih0933
 import BihLaw.Findings.Bih0934
 import BihLaw.Findings.Bih0935
+import BihLaw.Findings.Bih0960
+import BihLaw.Findings.Bih0961
+import BihLaw.Findings.Bih0964
 import BihLaw.Findings.Bih0970
 import BihLaw.Findings.Bih0971
 import BihLaw.Findings.Bih0972

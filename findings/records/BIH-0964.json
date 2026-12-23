@@ -32,9 +32,31 @@
       "article": "čl. 67 st. 1",
       "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2014/BROJ_1_2014.pdf",
       "quote": "Državnom službeniku prestaje radni odnos, po prethodno pribavljenom mišljenju Agencije, o čemu rukovoditelj tijela državne službe donosi rješenje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 13",
+      "quote": "Rješenje protiv koga se ne može izjaviti žalba niti pokrenuti upravni spor (pravomoćno rješenje)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "article": "čl. 267 st. 2 tač. 3",
+      "quote": "Prvostepeno rješenje postaje izvršno: … dostavom stranci, ako žalba ne odgađa izvršenje;"
     }
   ],
-  "explanation": "Found in MH-832. Addressee: the head of the state service body, who makes the decision ending the employment (čl. 67 st. 1) and must then either keep the servant at work and on pay or end the employment. Čl. 66 st. 1 tač. b fixes the day for this one ground: 'na dan dostave pravomoćnog rješenja'. Čl. 67 st. 2 says that an appeal delays execution, except in the cases of tač. b: there the decision is carried out although an appeal is pending. Witness: a servant turns 65, receives the decision on day 0 and appeals on day 10. While the appeal is undecided the decision is not 'pravomoćno', so under čl. 66 the employment runs on; under čl. 67 st. 2 the decision is executed all the same, so the employment has ended. On day 20 the servant cannot be both employed and not employed. Priority: one act and one date (both provisions as 1/14 published them); each names exactly this ground, so neither is more special; no clause decides. Doubts: 'pravomoćno' may be a slip for a decision that can be executed, which would remove the clash, though read as 'konačno' the clash with a pending appeal remains; or čl. 67 st. 2 may be read as the special rule on the effect of the appeal and čl. 66 as fixing the day only when no appeal is filed. The text says neither.",
+  "explanation": "Found in MH-832. Addressee: the head of the state service body, who makes the decision ending the employment (čl. 67 st. 1) and must then either keep the servant at work and on pay or end the employment. Čl. 66 st. 1 tač. b fixes the day for this one ground: 'na dan dostave pravomoćnog rješenja'. Čl. 67 st. 2 says that an appeal delays execution, except in the cases of tač. b: there the decision is carried out although an appeal is pending. Witness: a servant turns 65, receives the decision on day 0 and appeals on day 10. While the appeal is undecided the decision is not 'pravomoćno', so under čl. 66 the employment runs on; under čl. 67 st. 2 the decision is executed all the same, so the employment has ended. On day 20 the servant cannot be both employed and not employed. Priority: one act and one date (both provisions as 1/14 published them); each names exactly this ground, so neither is more special; no clause decides. Doubts: 'pravomoćno' may be a slip for a decision that can be executed, which would remove the clash, though read as 'konačno' the clash with a pending appeal remains; or čl. 67 st. 2 may be read as the special rule on the effect of the appeal and čl. 66 as fixing the day only when no appeal is filed. The text says neither. Formalized in MH-901 (GenuineConflict). 'Pravomoćno' is read as FBiH ZUP čl. 13 defines it (no appeal and no administrative dispute possible); the clash is also proved for 'konačno' (conflict_if_konacno). The weak point is the scope of čl. 67 st. 2. Read as governing only the cases in which an appeal is lodged, it is narrower than čl. 66 st. 1 tač. b and prevails as lex specialis (settled_if_only_on_appeal), and the finding would have to be rejected. MH-901 did not take that reading: the sentence says of all cases of tač. b that an appeal does not delay execution, and under ZUP čl. 267 st. 2 tač. 3 such a decision becomes enforceable by its delivery, appealed or not, so it settles the day in the same cases as čl. 66. Besides, whether a decision is 'pravomoćno' matters only through the remedies against it, so čl. 66 would give way in the very cases for which it has the word, and a servant who appeals would leave earlier than one who does not (appealing_would_end_it_sooner).",
   "found_in": "MH-832",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0964",
+    "theorem": "BihLaw.Findings.Bih0964.conflict"
+  }
 }
