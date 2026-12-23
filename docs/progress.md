@@ -3,6 +3,7 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-23 · MH-947 · Searched the Zapadnohercegovački kanton civil servants, employees and budget users' pay laws: 9 candidates (BIH-1300 to 1308), 3 discovery schedules; FBiH Zakon o radu yields by its čl. 1; FBiH employees and pay laws left to MH-936 and MH-941
+- 2026-12-23 · MH-948 · Ingested the Zapadnohercegovački kanton Zakon o organizaciji tijela uprave (9/06 with 6/20 applied; 143 articles, 496 norms); čl. 125 st. (4) and (5) marked ended from 1. 6. 2026; the inspections, officials' rights and 2026 budget execution laws found on official sites and filed
 - 2026-12-22 · MH-940 · Searched the Zapadnohercegovački kanton textbook law (3/09, 11/24) with every technique, inside the act and against the school, inspection, framework and procedure laws: no open candidate; one collision of fine ranges rejected with a Settled theorem (BIH-1290); every MH-865 lead has a result
 - 2026-12-22 · MH-874 · Kanton Sarajevo: ingested the textbook law (31/19 with 34/20, 33/21), the scientific research law (26/16) and the student organisation law (11/10, transcribed from a scan); 128 articles, 829 norms; g4.py decodes group 3 one-dimensional scans; 2 linter entries
 - 2026-12-22 · MH-892 · Searched the Kanton Sarajevo pay law and the kept police pay provisions against the staff laws and FBiH 45/10, and the interior law's document tasks against the state and FBiH laws; 4 candidates (BIH-1280–1283), no competence candidate; police pay against the FBiH police pay law: MH-983
