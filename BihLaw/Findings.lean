@@ -970,6 +970,10 @@ import BihLaw.Findings.Bih0819
 import BihLaw.Findings.Bih0820
 import BihLaw.Findings.Bih0821
 import BihLaw.Findings.Bih0822
+import BihLaw.Findings.Bih0823
+import BihLaw.Findings.Bih0824
+import BihLaw.Findings.Bih0825
+import BihLaw.Findings.Bih0826
 import BihLaw.Findings.Bih1290
 
 /-!
