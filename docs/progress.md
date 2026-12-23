@@ -3,6 +3,8 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2026-12-23 · MH-1097 · Found the gazette page of FBiH 29/25 on the Federal Ministry of Labour's site (its wording confirms the text used by MH-1092); 91/26 (list of occupational diseases) not found again, 45/19 with 92/20 not ingested as probably replaced; how to open fmrsp.gov.ba recorded
+- 2026-12-23 · MH-728 · Certify Posavski kanton spatial planning (batch 1): BIH-0651, 0652, 0653, 0657 proved as genuine conflicts (await cross-check); BIH-0654 rejected on the act's reading of čl. 175 st. 5
+- 2026-12-23 · MH-1087 · Ingested seven FBiH rulebooks under the Zakon o zaštiti na radu (23/21, 34/21, 83/21 with 78/23, 42/25): 139 articles, 388 norms; LINT-00179 and LINT-00180; annexes of 42/25 and the examination programmes left out
 - 2026-12-23 · MH-1078 · Ingested and extracted the FBiH Zakon o zaštiti na radu (79/20): 93 articles, 425 norms; no amending law in the act lists 2020–2026; no linter entries.
 - 2026-12-23 · MH-1038 · Ingested the Zapadnohercegovački kanton Zakon o proračunima (30/20 with 41/23, 12/25, 8/26 applied; 107 articles, 382 norms); the 2026 budget execution law's references to it checked and hold; no later amendment found; FBiH budget law and the candidate search queued
 - 2026-12-23 · MH-1071 · Searched the Kanton Sarajevo police collective agreement (13/26), parts other than pay, against the police, labour, labour dispute and representativeness laws: 3 candidates (BIH-1554 oral order for overtime, BIH-1555 officers who may not be surplus, BIH-1556 costs of arbitration); schedules ks-kup-12, ks-kup-68; filed MH-1077 (strike law), MH-1078 (safety at work law), MH-1079 (certify), MH-1080 (strike and safety articles)

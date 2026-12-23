@@ -48,3 +48,13 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   responsible person are norms of their own. Points printed '1.' sit on the paragraph (`.2`, `.3`, …). Value keys: `workers_min`,
   `workers_max` (the employer's workers), `times_per_year_min`, `hours_per_week_max`, `period_days_min`, `incapacity_days_min`,
   `validity_years`, `deadline_date`, `span_m_min`.
+
+- Rulebooks on safety at work (MH-1087, the FBiH rulebooks 23/21, 34/21, 83/21 and 42/25 under the law 79/20) use the labour addressees
+  and `authorised organisation (ovlaštena organizacija za zaštitu na radu)`, `worker for safety at work (radnik za zaštitu na radu)`,
+  `minister (federal, responsible for labour)`, `ministry (federal, responsible for labour)`; they add `employer (with jobs with increased
+  risk)`, `applicant for the permit`, `applicant for the inspection and testing (podnosilac zahtjeva)`, `candidate (kandidat)` and
+  `examination commission (komisija)`. A passive time limit for inspections ('vrše se najmanje jednom u tri godine') is the employer's
+  obligation, a passive rule on how they are done the authorised organisation's. A list of a record's or permit's content, of kinds of
+  dangers and of measures is one norm whose `action` names every item. Value keys: `workers_min`, `workers_max`,
+  `workers_per_safety_worker_max`, `service_years_min`, `ects_min`, `interval_years_max`, `validity_years`, `experts_min`, `area_m2_min`,
+  `rooms_min`, `waiting_months`, `amount_km`, `deadline_date` ('01-15' for 15 January of each year).

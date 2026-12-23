@@ -938,6 +938,39 @@ Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-c
   the rulebooks 23/21 (two), 34/21, 83/21 (two), 78/23 (two amendments), 42/25 and decisions on the examination commissions; no amending law.
   2022/004, 005 not conclusive.
 
+## FBiH rulebooks under the law on safety at work (MH-1087)
+
+Recipe: `scripts/corpus/fbih_safety_rulebooks.py`. Searched on 2026-12-23. All files are gazette pages with a text layer; the gazette prints
+each act in Croatian, Serbian (Cyrillic) and Bosnian, and the Bosnian text is taken.
+
+| Act | Gazette | File | SHA-256 |
+|---|---|---|---|
+| Pravila o procjeni rizika | 23/21 (24. 3. 2021) | `helpdesk.upfbih.ba/assets/zakonska_regulativa/Pravila20o20procjeni20rizika20FBiH.pdf` | `49b6d7e79d744072a6175b52c976530fb36054deb79d71635895e603d892d327` |
+| Pravilnik o … periodičnih pregleda i ispitivanja … | 23/21 | the same folder, `Pravilnik20o20naC48Dinu2C20postupku…FBiH.pdf` | `ee9dad72eabddf1ca49ab49ee60ee0e416a0c18a73cf71f5f3c03733658b440c` |
+| Pravilnik o uvjetima … ovlaštene organizacije … | 23/21 | the same folder, `Pravilnik20o20uvjetima20koje…ovlaC5A1tene20organizacije….pdf` | `de57ca410be3a89245b1b63119ad4a886f1012e66765b554b9f0cc439c80d5ca` |
+| Pravilnik o načinu i uvjetima obavljanja poslova … kod poslodavca | 34/21 (30. 4. 2021), pp. 11–12 | `feb.ba/wp-content/uploads/2022/06/Pravilnik-o-nacinu-i-uvjetima-….pdf` | `6efceaf5fe54f437a2d412c4d94487fe06f8e0dbd9ad57d4de3cd8e5e43ea610` |
+| Pravilnik o sadržaju, programu, načinu i troškovima … | 83/21 (15. 10. 2021) | `pravnapomoc.upfbih.ba/udocs/Pravilnik20o20sadrC5BEaju2C20programu….pdf` | `a577a0561d51a39c29ca72544820c4825e9b22ecdee716d6f1a6c48727c53eed` |
+| its amendment | 78/23 (11. 10. 2023), p. 26 | `mup.ks.gov.ba/sites/default/files/2023-11/Pravilnik o izmjenama i dopun Pravilnika o sadržaju , programu itd 78-23.pdf` | `27b45a1f95c396aee3041ae047de3798b79eaa1b229eb9956da4e73904ac5cb5` |
+| Pravilnik o uvjetima … radnici za zaštitu na radu … | 83/21 | `okfbih.com/images/preuzimanja/Pravilnik-o-uvjetima.pdf` | `6072ec9bab6c4c889ac99cdc16f0fd694a2d1c9ffbd959c8b84735d7f97029e7` |
+| its amendment | 78/23, pp. 28–29 | `mup.ks.gov.ba/sites/default/files/2023-11/Pravilnik o izmjeni id op pravilnika o uvjetima za zaštitu na radu, programu itd 78-23.pdf` | `3c3ea9b4b005e0a3c1784729ddebc22c7157a84fc634601f47a45327b3b1ea73` |
+| Pravilnik o upotrebi sredstava i opreme lične zaštite na radu | 42/25 (9. 6. 2025), from p. 55 | `mup.ks.gov.ba/sites/default/files/2025-06/Pravilnik o sredstvima zaštite na radu.pdf` | `274ba5c36077e76f79e8696f7392405b8ff2cf76312174f3fe307d7023fc760d` |
+
+- **Hosts.** Only mup.ks.gov.ba (Kanton Sarajevo ministry of the interior) is a public authority. UPFBiH is the employers' association, okfbih.com the
+  FBiH chamber of crafts, feb.ba a private site: used because they hold facsimiles of the gazette pages, not editions of their own. The
+  search results give mup.ks.gov.ba files under `/sites/mup.ks.gov.ba/files/`, which returns 404: the path is `/sites/default/files/`.
+- **Compared word for word.** 23/21 (three acts) with the copy at basic.com.ba, 34/21 with the copy at fts.ba and the copy at
+  basic.com.ba, 83/21 with a second copy of each act (ppp.dws.ba, whose file is byte-identical, and UPFBiH): no difference but hyphens at line ends and two titles cut short.
+  42/25 and 78/23 were read in one copy each.
+- **Sites tried.** fmrsp.gov.ba (the Ministry) does not answer; the Wayback Machine was offline; fuzip.gov.ba has the law and the
+  forestry rulebook of 1985 only.
+- **Amendment check.** Act lists of Službene novine FBiH 2020–2026 (`gazette_toc.py --gazette fbih --match PRAVIL --body "RADA I SOCIJALNE"`):
+  only 78/23 (two). 2022/004, 005 not conclusive.
+- **Found but not ingested.** 24/21 (shortening of working time on jobs with increased risk), 9/23 (assignment to jobs with increased risk and
+  medical examinations; reports on injuries and occupational diseases), at UPFBiH, in the folder above; 29/25 (amendment of the first
+  9/23) and 91/26 (Pravilnik o listi profesionalnih bolesti), seen in the act lists only.
+- **Annexes.** Prilozi 1–3 of 42/25 are JPEG scans of 1241 × 1754 pixels inside the PDF (Bosnian from page 34 of the file), legible but
+  without a text layer. 78/23 replaces both examination programmes; page 27 of the issue (the rest of the Bosnian one) was not found.
+
 ## FBiH list of occupational diseases (91/26) and the gazette page of 29/25 (MH-1097)
 
 Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik o listi profesionalnih bolesti in the table of pension bylaws above.
