@@ -50,6 +50,24 @@
       "article": "čl. 14 st. 2",
       "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
       "quote": "Univerzitet je visokoškolska ustanova koja se bavi nastavnim, naučnim i istraživačkim radom, koja nudi akademske stepene sva tri ciklusa"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 2 st. 1 tač. o",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "student pohađa utvrđeni studijski program prvog, drugog ili trećeg ciklusa na licenciranoj i akreditovanoj visokoškolskoj ustanovi"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 12/22, 15/24 – autentično tumačenje, 5/25, 12/26, 19/26",
+      "article": "čl. 110 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7651",
+      "quote": "Studentske predstavnike u organe visokoškolske ustanove bira i razrješava predstavnički organ."
     }
   ],
   "defect": {
@@ -57,7 +75,11 @@
     "situation": "A public college (javna visoka škola, čl. 58 st. 1) of the canton, accredited for first-cycle diplomas and degrees (čl. 14 st. 4), constitutes its senate (čl. 49 st. 2 tač. b); its student representative body, made of its own students (čl. 109 st. 3), elects the student members.",
     "why_impossible": "Čl. 55 st. 3 requires that at least 15 % of the senate be students who represent all three study cycles ('predstavnici sva tri studijska ciklusa'). The college is accredited for the first cycle (čl. 14 st. 4); the act gives all three cycles to universities (čl. 14 st. 2), and no provision lets a college run a third cycle, so it has no third-cycle students, and its student body elects only its own students (čl. 109 st. 3). No composition of its senate meets the words."
   },
-  "explanation": "Public colleges of the canton and their student representative bodies. Čl. 55 st. 3 requires at least 15 % of every senate to be students 'representing all three study cycles', elected by the student representative body; a college has a senate (čl. 49 st. 2) but is an institution accredited for first-cycle diplomas and degrees (čl. 14 st. 4), the act gives the three cycles to universities (čl. 14 st. 2), and the college's student body consists of its own students (čl. 109 st. 3). A public college can therefore have no student members who represent the third cycle (nor, on the framework's reading of 'visoka škola', čl. 10, the second): no conduct meets the duty. Other laws say 'iz svakog ciklusa' or 'sa svih ciklusa … koji se organiziraju na visokoškolskoj ustanovi'; the ZDK law alone says 'sva tri'. Doubts: the intended reading is surely 'of the cycles the institution has', and the finding rests on the words; čl. 14 st. 4 does not say 'only' (the third cycle alone makes the duty impossible); private institutions' organs are left to their statutes (čl. 50), so the witness is a public college; whether such a college exists in the canton does not bear on the scope in law.",
+  "explanation": "Formalized and proved in MH-749 on the literal words (BihLaw.Findings.Bih0707.defect, ImpossibleDuty, on Reading.literal). Situation: an institution constituting its senate (kind, public or private, theological); conduct: the senate's size and the cycle each student member attends. Complying means a possible senate (every student member attends a cycle the institution has; staff sit beside students, čl. 55 st. 1) with the 15 % share and a student of each of the three cycles. Why a college has no third-cycle student: study is attending a programme of a cycle at a licensed and accredited institution (čl. 2 st. 1 tač. o), only an accredited institution awards the degrees named in its accreditation (čl. 34 st. 1), and a college is one accredited for the first cycle (čl. 14 st. 4); the student members are the institution's own (čl. 109 st. 3, čl. 110 st. 1). On 'only': the framework law čl. 10 st. 3, whose words čl. 14 st. 4 repeats, says the term 'ograničen je na' such an institution, and no provision gives a college another cycle (čl. 133 st. 1 and čl. 56 st. 2 tač. e name the organ that adopts curricula, for universities and colleges together). On the other reading (.ownCycles: the cycles the institution has, probably what was meant) ownCycles_meetable proves the duty can always be met, and a cross-check that takes it leaves the finding a candidate or rejects it. A student member is also read as representing the cycle he or she attends; if a first-cycle student could represent the others, the duty could be met. Control: university_meetable. Exceptions encoded: private institutions (čl. 50) and theological ones (čl. 154 st. 1). Candidate's analysis (MH-176): Public colleges of the canton and their student representative bodies. Čl. 55 st. 3 requires at least 15 % of every senate to be students 'representing all three study cycles', elected by the student representative body; a college has a senate (čl. 49 st. 2) but is an institution accredited for first-cycle diplomas and degrees (čl. 14 st. 4), the act gives the three cycles to universities (čl. 14 st. 2), and the college's student body consists of its own students (čl. 109 st. 3). A public college can therefore have no student members who represent the third cycle (nor, on the framework's reading of 'visoka škola', čl. 10, the second): no conduct meets the duty. Other laws say 'iz svakog ciklusa' or 'sa svih ciklusa … koji se organiziraju na visokoškolskoj ustanovi'; the ZDK law alone says 'sva tri'. Doubts: the intended reading is surely 'of the cycles the institution has', and the finding rests on the words; čl. 14 st. 4 does not say 'only' (the third cycle alone makes the duty impossible); private institutions' organs are left to their statutes (čl. 50), so the witness is a public college; whether such a college exists in the canton does not bear on the scope in law.",
   "found_in": "MH-176",
-  "found_at": "2026-12-20"
+  "found_at": "2026-12-20",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0707",
+    "theorem": "BihLaw.Findings.Bih0707.defect"
+  }
 }
