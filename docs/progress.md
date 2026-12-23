@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-824 · Kanton Sarajevo internal affairs, certify batch 1: BIH-0853 (annual-leave items share five years; doubt on the police collective agreement's most-favourable-right clause) and BIH-0854 (firearm against a fleeing vessel; open terms on necessity and proportionality) proved, still candidates until cross-checked; BIH-0857 (8 vs 15 days to appeal) stays a candidate with the BIH-0381 group, whose precedence question is open
 - 2026-12-23 · MH-825 · Kanton Sarajevo internal affairs, certify batch 2: BIH-0855, BIH-0856 (police pensions vs the FBiH pension law) and BIH-0858 (mandatory termination vs the table of sanctions) rejected as settled, each with a Lean theorem and the reading it rests on
 - 2026-12-23 · MH-821 · Proved BIH-0851 (appeal period of an unknown investor, Kanton Sarajevo spatial planning law against the FBiH ZUP) and BIH-0852 (removal permit request without the cadastral plan copy against ZUP čl. 158 st. 4, on the reading that the Centar obtains only what čl. 134 st. 6 lists); BIH-0850 left a candidate like its twins; cross-check filed
 - 2026-12-23 · MH-238 · Maintenance round over all acts: judgment U-22/16 (32/19) of the Constitutional Court of FBiH applied to the FBiH laws on real rights, inheritance, land registers and registration of business entities (notarial-form provisions removed, norms re-extracted, validity recorded); notes on four more acts; no other amendment found in the act lists; follow-ups MH-1152, MH-1153
