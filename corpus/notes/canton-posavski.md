@@ -62,7 +62,7 @@ Acts: `canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima
   the repealed laws (7/10, 5/11) stayed in force until a special law (čl. 44, 85 st. (1)): the pay law 9/23 with 2/25 (MH-986, below),
   whose čl. 49 ended them.
 - 2/14 exchanged čl. 26 (now the public competition) and čl. 27 (now the internal one) without adapting čl. 82 e).
-- **Leads, none settled here.** After 2/14 čl. 25a fills a post by public competition when čl. 23–25 fail, and čl. 27 st. (1) calls the internal
+- **Leads, searched in MH-987** (`documentation/leads/mh-987-bpk-zp-civil-service.md`)**.** After 2/14 čl. 25a fills a post by public competition when čl. 23–25 fail, and čl. 27 st. (1) calls the internal
   competition when also 25a st. (1) fails, though čl. 25a st. (2) allows it only if the Government refuses its consent, and čl. 27 st. (2)
   asks the same consent for it; čl. 34 st. (3) b) gives 8 days to appeal and no suspensive effect, čl. 49 st. (2) 15 days with suspensive
   effect for the end of employment, which čl. 48 f) includes; čl. 38 st. (6) sets no time limit; čl. 57 has no rule on pay during a disciplinary suspension (čl. 56: 85 %);

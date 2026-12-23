@@ -18261,6 +18261,35 @@
       "known": []
     },
     {
+      "id": "zp-zds-46",
+      "title": "Županija Posavska Zakon o državnim službenicima i namještenicima čl. 46: on which grounds a civil servant's unpaid leave may be granted, by its length",
+      "module": "BihLaw.Discovery.ZpZds46",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 46 st. 4",
+          "status": "unsupported",
+          "why": "the ceilings of four, two and one year by ground: another measure (years), one ceiling for each ground"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "zp-zps-108",
       "title": "Županija Posavska Zakon o policijskim službenicima (17/25) čl. 108 st. 2 tač. a–f: the increase of a police officer's annual leave by years of insurance service of effective duration",
       "module": "BihLaw.Discovery.ZpZps108",

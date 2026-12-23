@@ -151,7 +151,7 @@ Acts: `canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom
 - **Script.** The text is Cyrillic but for the words 5/24 wrote; a search has to try both scripts.
 - **Constitutionality.** U-14/20 (7/21) upheld čl. 9 st. (2), 22, 23, 27, 75 and the provisions tied to them: a candidate about the managing posts taken
   out of the civil service has to start from that judgment.
-- **Leads, none settled here.** Čl. 42 and 43 ('б) до и)') now include the secretary; čl. 29 and 73 cite the deleted čl. 33 inside a range;
+- **Leads, searched in MH-987** (`documentation/leads/mh-987-bpk-zp-civil-service.md`)**.** Čl. 42 and 43 ('б) до и)') now include the secretary; čl. 29 and 73 cite the deleted čl. 33 inside a range;
   čl. 43 promotes through an internal notice of the authority although 6/20 deleted čl. 33's internal notice of the Agency; čl. 41 st. (7)
   cites čl. 65 for the personal file (čl. 66); čl. 73's fine cites čl. 28 st. (6) for the finality of st. (7); čl. 61 and 62 let a suspended civil servant keep the full pay (the ŽP
   law: 85 %); čl. 55 st. (3) item а) calls lateness 'at most twice a month' a light breach and names none for more; čl. 27 st. (6) and (7) are two

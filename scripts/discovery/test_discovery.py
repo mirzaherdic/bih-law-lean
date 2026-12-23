@@ -422,6 +422,8 @@ class Mh167(unittest.TestCase):
         self.assertEqual(run.counted_endpoint("kazne zatvora u trajanju dužem od "), "gt")
         self.assertEqual(run.counted_endpoint("kazne zatvora u trajanju kraćem od "), "lt")
         self.assertEqual(run.counted_endpoint("u trajanju ne dužem od "), "le")
+        self.assertEqual(run.counted_endpoint("dopust u trajanju duljem od "), "gt")  # MH-987: Croatian dative
+        self.assertEqual(run.counted_endpoint("dopust u trajanju ne duljem od "), "le")
         self.assertIsNone(run.counted_endpoint("kazne zatvora u trajanju "))
         q = "u trajanju dužem od tri mjeseca, odnosno u trajanju kraćem od tri mjeseca"
         self.assertEqual([(v, run.endpoint_at(q, p, "mjesec")) for v, p in run.counted_amounts(q, "mjesec")],

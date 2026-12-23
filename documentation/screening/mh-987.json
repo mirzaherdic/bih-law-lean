@@ -1,0 +1,234 @@
+{
+ "issue": "MH-987",
+ "kind": "sweep",
+ "title": "Find candidates: the Bosansko-podrinjski kanton Zakon o državnoj službi (3/18 … 5/24) and the Županija Posavska Zakon o državnim službenicima i namještenicima (9/13 … 6/17), each within itself, against the FBiH Constitution, the FBiH laws on labour, administrative procedure, misdemeanours, appointments and administration, and the canton's own laws; the interior laws and the FBiH Zakon o namještenicima are MH-936",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+   "fingerprint": "e79df1c8645731741341c486b7a80af3d905813c18f3a10761c80ab6046222a3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+   "fingerprint": "ec13d70467f251449d28d7ed41ebf86c1987fe374285306a0ed240783ad74795",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK ZDS čl. 1–80 (all)",
+     "ŽP ZDSN čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Every article of both acts read, within the act and against the provisions listed in the leads file (cantonal laws and 35/05 by search for civil servants, employees, inspectors and heads). No state framework act in the corpus governs these relations. Pairs dropped are in the leads file.",
+    "findings": [
+     "BIH-1440",
+     "BIH-1441",
+     "BIH-1442",
+     "BIH-1443",
+     "BIH-1444",
+     "BIH-1445",
+     "BIH-1447",
+     "BIH-1448",
+     "BIH-1449"
+    ],
+    "related": [
+     "BIH-0381",
+     "BIH-0390",
+     "BIH-0396",
+     "BIH-0748",
+     "BIH-0933",
+     "BIH-0934",
+     "BIH-0935",
+     "BIH-0963",
+     "BIH-0964",
+     "BIH-1307",
+     "BIH-1401",
+     "BIH-1402",
+     "BIH-1403"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "BPK ZDS and ŽP ZDSN against the staff provisions of the two interior laws",
+     "employees' rules against the FBiH Zakon o namještenicima"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Left to MH-936 by the issue.",
+    "issue": "MH-936"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "BPK ZDS čl. 9, 10, 10a, 22, 28, 55, 57, 61, 62",
+     "ŽP ZDSN čl. 20, 38, 48, 51, 52, 56, 57"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Read for categories that two norms map to values: who appoints, who decides, light and severe breaches, grades, when suspension is due. One outcome each, or an express exception; nothing for a finite-case search."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ŽP ZDSN čl. 46 st. 1, 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md",
+     "scripts/discovery/schedules/zp-zds-46.json"
+    ],
+    "note": "Schedule zp-zds-46: unpaid leave up to and over 30 working days; no overlap, no gap.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only zp-zds-46"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK ZDS čl. 50, 55 st. 3 tač. а",
+     "ŽP ZDSN čl. 46 st. 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "scripts/discovery/run.py does not read Cyrillic; lateness counted in 'puta' and ceilings by ground have no single measure. Read by hand: complementary or single."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other numbers of both acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Outcomes (periods, terms, fines, leave), each named by one provision, not conditions sorting cases by one measure. Periods that differ were compared by reading (BIH-1442, BIH-1446, BIH-1448)."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK ZDS čl. 1–80 (all)",
+     "ŽP ZDSN čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Every joined condition and in-text reference read; the wrong references are mechanical and listed in the leads file.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "BPK ZDS čl. 1–80 (all)",
+     "ŽP ZDSN čl. 1–86 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Every time limit read with the rules it depends on. BIH-1446: the ŽP employees' reserve list lapses before a full probation ends. The transitional periods could be met.",
+    "findings": [
+     "BIH-1446"
+    ],
+    "related": [
+     "BIH-1404"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "13 definitions, no circle, no pair of one term in one scope; BPK čl. 2, 9, 30 st. 3, 39 st. 3 and ŽP čl. 1 also by hand.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+     "python3 scripts/corpus/definitions.py corpus/canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK ZDS čl. 1, 26, 29, 48, 55",
+     "ŽP ZDSN čl. 1, 38, 41, 52"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "The express domains read against the provisions. Nothing found."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ŽP ZDSN čl. 57 (pay during a disciplinary suspension)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Čl. 44 leaves pay to the special law 9/23, ingested by MH-986 during this issue. A word search finds no rule on suspension there; MH-1031 reads that law in full and decides whether this is a gap.",
+    "issue": "MH-1031"
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "BPK ZDS čl. 74–80",
+     "ŽP ZDSN čl. 83–86",
+     "the entry into force of both acts and their amendments (meta.json)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "BPK 14. 2. 2018, amended 11. 6. 2020 and 29. 5. 2024 (applied from 1. 1. 2025); ŽP 28. 11. 2013, amended 8. 1. 2014, 23. 4. 2014, 26. 7. 2017. The norms of every candidate stand in today's text and govern together."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "BPK ZDS čl. 37 st. 2, 43 st. 4, 58 st. 3",
+     "ŽP ZDSN čl. 29 st. 2, 53 st. 2, 65 st. 1, 74, 76"
+    ],
+    "evidence": [
+     "documentation/leads/mh-987-bpk-zp-civil-service.md"
+    ],
+    "note": "Composition rules are there; no module was written, so no tool searched them. Read: each commission can be composed as asked."
+   }
+  ]
+ }
+}

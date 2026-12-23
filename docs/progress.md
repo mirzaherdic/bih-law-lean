@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-987 · Searched the Bosansko-podrinjski kanton (3/18 … 5/24) and Županija Posavska (9/13 … 6/17) civil service laws, each within itself and against the FBiH Constitution, labour, procedure and administration laws; 10 candidates (BIH-1440–1449), certify batches MH-1032, MH-1033; run.py reads 'duljem od'. Next: MH-1032
 - 2026-12-23 · MH-986 · Ingested and extracted the pay laws of the authorities of Bosansko-podrinjski kanton (12/21 with 13/23, 5/24 applied; 52 articles, 185 norms) and Županija Posavska (9/23 with 2/25 applied; 51 articles, 196 norms), coverage complete, no lint entry; the notes of both civil service laws point to them; candidate search filed
 - 2026-12-23 · MH-985 · Found and ingested the Srednjobosanski kanton Zakon o preuzimanju Zakona o državnoj službi u FBiH (7/11, item 186) from the Civil Service Agency's site, transcribed from a scan; 3 articles, 3 norms. It names the federal law to 8/06 and 77/06, not 4/12
 - 2026-12-23 · MH-984 · Searched the Unsko-sanski kanton Zakon o državnoj službi (14/17, 15/20, 27/25; all 99 articles) within itself and against the Constitutions, the FBiH labour, procedure, administration, appointments and pension laws, the state law on classified data and the USK laws: 7 candidates (BIH-1420–1426); schedule usk-zds-52 (no overlap, no gap); certify batches MH-1029, MH-1030

@@ -1,0 +1,91 @@
+{
+  "act_dir": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+  "act": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Županiji Posavskoj",
+  "jurisdiction": "canton-posavski",
+  "canton_name": "Posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 9/13, 11/13, 2/14, 6/17",
+  "version": "the corpus text of 9/13 with 11/13, 2/14 and 6/17 applied (čl. 46 as 9/13 published it)",
+  "id": "zp-zds-46",
+  "module": "ZpZds46",
+  "title": "Županija Posavska Zakon o državnim službenicima i namještenicima čl. 46: on which grounds a civil servant's unpaid leave may be granted, by its length",
+  "situation": {
+    "name": "UnpaidLeave",
+    "doc": "An unpaid leave of a civil servant of Županija Posavska, by its length in working days."
+  },
+  "measures": [
+    {
+      "field": "days",
+      "name": "trajanje neplaćenog dopusta (radnih dana)",
+      "unit": "radni dan",
+      "evidence": {
+        "article": "čl. 46 st. 1",
+        "quote": "neplaćeni dopust do 30 radnih dana u kalendarskoj godini"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Grounds",
+    "doc": "the list of grounds on which the leave may be granted",
+    "values": [
+      {
+        "ctor": "stav1",
+        "label": "može se odobriti neplaćeni dopust do 30 radnih dana"
+      },
+      {
+        "ctor": "stav3",
+        "label": "može se odobriti neplaćeni dopust u trajanju duljem od 30 radnih dana"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every unpaid leave: čl. 46 is titled 'Neplaćeni dopust' and speaks of leave up to 30 working days and of leave longer than 30 working days",
+    "evidence": {
+      "article": "čl. 46 st. 3",
+      "quote": "državnom službeniku u tijelu državne službe može se odobriti neplaćeni dopust u trajanju duljem od 30 radnih dana"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 46 st. 1",
+      "norm": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj#cl-46-1",
+      "when": [
+        [
+          "le",
+          "days",
+          30
+        ]
+      ],
+      "out": "stav1",
+      "evidence": "Državnom službeniku može se odobriti neplaćeni dopust do 30 radnih dana u kalendarskoj godini"
+    },
+    {
+      "cite": "čl. 46 st. 3",
+      "norm": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj#cl-46-3",
+      "when": [
+        [
+          "gt",
+          "days",
+          30
+        ]
+      ],
+      "out": "stav3",
+      "evidence": "Iznimno, državnom službeniku u tijelu državne službe može se odobriti neplaćeni dopust u trajanju duljem od 30 radnih dana u slijedećim slučajevima:"
+    }
+  ],
+  "readings": [
+    "The length in working days ('30 radnih dana'). 'do 30 radnih dana' is up to and including 30 (le); 'u trajanju duljem od 30 radnih dana' is above 30 (gt). St. 1 counts the days of a calendar year; both are read as the length of the leave.",
+    "The outcome is the set of grounds the leave must rest on (st. 1: the cases of the Government's regulation; st. 3: tač. a–c); two different sets are two different values (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 46 st. 4",
+      "quote": "ne može trajati duže od četiri godine",
+      "status": "unsupported",
+      "why": "the ceilings of four, two and one year by ground: another measure (years), one ceiling for each ground"
+    }
+  ],
+  "known": []
+}
