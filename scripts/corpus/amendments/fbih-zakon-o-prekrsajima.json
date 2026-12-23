@@ -1,0 +1,40 @@
+[
+ {
+  "op": "replace",
+  "by": "19/25 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 2,
+  "old": "Glava XII. pod nazivom \"Rokovi\"; ",
+  "new": "Glava XII. pod nazivom \"Rokovi\"; Glava XIV. pod nazivom \"Dostavljanje pismena\"; ",
+  "inserts": [
+   "Glava XIV. pod nazivom \"Dostavljanje pismena\""
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 2",
+  "article": "čl. 56",
+  "expect": "(1) Prekršajni nalog sastoji se",
+  "paragraphs": [
+   "(1) Prekršajni nalog sastoji se od originala i najmanje dvije kopije. Original zadržava ovlašteni organ u svojoj evidenciji. Dvije kopije uručuju se okrivljenom.",
+   "(2) Prekršajni nalog može se uručiti okrivljenom osobnim uručenjem ili uručenjem putem pošte."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "19/25 čl. 3",
+  "article": "čl. 75",
+  "expect": "Sud će uručiti kopiju",
+  "paragraphs": [
+   "Sud će uručiti kopiju rješenja o prekršaju osobnim uručenjem ili putem pošte okrivljenom i ovlaštenom organu ili oštećenom u roku od pet dana od dana donošenja rješenja o prekršaju."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "19/25 čl. 4",
+  "article": "čl. 97",
+  "paragraph": 1,
+  "old": "šest mjeseci",
+  "new": "od tri godine"
+ }
+]
