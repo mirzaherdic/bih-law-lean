@@ -1,0 +1,221 @@
+{
+ "issue": "MH-1175",
+ "kind": "sweep",
+ "title": "Find candidates: Hercegovačko-neretvanski kanton police pay provisions (police officials law čl. 84–96) against the FBiH police pay law (45/10)",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "cbcd8d11cf764b9af54b7c8b786baa58f923e56138a77e07ff0c07970cf0ff9b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine",
+   "fingerprint": "9f73d4dd90ca8f75f946918fb23ded42ad50008ca268b73c261a410911f2e85b",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "HNK police law čl. 84–97, 99, 104, 115, 132",
+     "FBiH police pay law čl. 1–35 against them"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "The federal law binds the canton through čl. 31–35 only. Two pairs collide: seniority by insurance service against years of service, and the minister against the cantonal government as the body that sets the compensation for night and weekend work. Severance and other amounts are the canton's (čl. 34). Reasons in the leads file.",
+    "findings": [
+     "BIH-1619",
+     "BIH-1620"
+    ],
+    "related": [
+     "BIH-0913"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "HNK police law čl. 85 st. 4, 86 tač. 1, 95 (the Government's decree with base, coefficients and floor) against FBiH police pay law čl. 6 st. 3–4, 9, 33"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "The decree (13/08 to 5/25) was found and read on scans but is not in corpus/. It bears on the missing 70% floor of čl. 86 tač. 1, so that lead is decided with it.",
+    "issue": "MH-1179"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "FBiH police pay law čl. 1–41 (within itself and against other laws)"
+    ],
+    "acts": [
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "Only its relation to the HNK police provisions was searched here, under every technique.",
+    "issue": "MH-975"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK police law čl. 85, 87, 90",
+     "FBiH police pay law čl. 9, 10, 16"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "Between the laws the only shared category is the rank: the same eleven ranks, and the HNK law has no coefficients (they are in the decree, MH-1179). Percentages by kind of work are amounts čl. 34 leaves to the canton."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "HNK police law čl. 86, 92, 104",
+     "FBiH police pay law čl. 6 st. 3–4, 7 st. 3, 18, 33"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "Computed amounts against each other: a percentage times years counted in two measures, with a ceiling; a product against a share of the average salary; severance bands in two kinds of service, one printed '10-15' without endpoint words. No tool takes them. Read by hand; the collision is under semantic."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK police law čl. 84–97, 99, 104, 115, 132",
+     "FBiH police pay law čl. 1–35 against them"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "Read whether one law empties a rule of the other: none."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK police law čl. 84–97, 99, 104, 115, 132",
+     "FBiH police pay law čl. 1–35 against them"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "The HNK law fixes no number that makes the federal floor and cap together impossible; the case inside the federal frame is BIH-1270 and BIH-1311. The 90 days of čl. 35 (2010) are spent."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "FBiH police pay law čl. 2, 20",
+     "HNK police law čl. 2, 38 st. 3, 105 st. 3"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "definitions.py: 9 definitions in the two acts, no pair of one term in one legal order. The circle joins post, pay grade and coefficient in federal čl. 2, which mention each other's names; none needs the other for its meaning, so harmless.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona corpus/fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK police law čl. 84–97",
+     "FBiH police pay law čl. 31, 34"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "No case of the police pay the two laws name is left without an outcome or a body that decides it. The missing floor of čl. 86 tač. 1 is a semantic lead (MH-1179), not a gap of an express domain."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK police law čl. 86 (12/25), 136",
+     "FBiH police pay law čl. 35, 40, 41"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "Both laws are in force: the federal one since 30. 7. 2010, unamended; the HNK chapter since 2007, čl. 86 tač. 2 in its present words since 14. 8. 2025. No transitional clause of either orders the two."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "HNK police law čl. 84–97, 99, 104, 115, 132",
+     "FBiH police pay law čl. 1–35 against them"
+    ],
+    "acts": [
+     "canton-hercegovacko-neretvanski/zakon-o-policijskim-sluzbenicima-hercegovacko-neretvanskog-kantona",
+     "fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-i-hercegovine"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1175-hnk-police-pay-fbih.md"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1175 · Hercegovačko-neretvanski kanton police pay provisions compared with the FBiH police pay law: 2 candidates (BIH-1619, 1620); the canton's pay decree found (ingest: MH-1179); siblings in other cantons MH-1180, certify MH-1181
 - 2026-12-23 · MH-879 · Mandatory termination at 60 points vs the table of sanctions in the police officials laws of Unsko-sanski, Tuzlanski, Zapadnohercegovački, Zeničko-dobojski and Bosansko-podrinjski kanton: no candidate for the pair (settled by lex specialis in four, as BIH-0859 and 0896 were rejected; no collision in Bosansko-podrinjski); a gap found on the way, BIH-1624 (USK, totals with a fraction have no row); dropped rows of the mh-180 and mh-216 leads corrected; record mh-879; no certify batch (a gap cannot be certified)
 - 2026-12-23 · MH-877 · Hercegovačko-neretvanski kanton internal affairs, certify batch 2: BIH-0915 (pension coefficient) and BIH-0916 (special service) rejected as settled (FBiH pension law čl. 2 tač. k, as BIH-0807/0808), BIH-0918 (police board) rejected, no collision, as BIH-0810/0894; BIH-0917 (8 vs 15 days to appeal) stays a candidate with the BIH-0381/0396 group; nothing proved, so no cross-check issue
 - 2026-12-23 · MH-876 · Hercegovačko-neretvanski kanton police officials law: BIH-0912 (leave), 0913 (severance), 0914 (firearm against a vessel) proved; BIH-0919 (60 points) rejected as settled by lex specialis, like BIH-0859

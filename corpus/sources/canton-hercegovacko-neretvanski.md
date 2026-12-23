@@ -400,3 +400,21 @@ Lead of MH-863. Recipe: `scripts/corpus/canton_civil_service_adoption.py`; trans
   Government's decrees.
 - The union's page also links civil service and pay laws of other cantons (mostly retyped); not used.
 - **No later cantonal law found:** the Assembly's lists 2012–2024 and its 68 posts of 2025–2026 name none.
+
+## HNK: the decree on police pay (MH-1175)
+
+Searched on 2026-12-23. The bylaw of čl. 95 of the police officials law is on the Ministry's page `https://mup.hnzk.ba/bs/legislative`, table 'Uredbe'
+(`https://mup.hnzk.ba/api/table/org_cmnfsvlee00ec012soqo06q84_639113349734582657?domain=https%3A%2F%2Fmup.hnzk.ba&searchTerm=&page=1&pageSize=100`), listed as 'Uredba o utvrđivanju
+osnovice plaća, platnih razreda i koeficijenata za policijske službenike MUP-a HNK … 13/08, 1/09, 6/23, 7/23, 5/25'. **Found, read on the scans, not ingested: MH-1179.** Files under
+`https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/`, one page image per gazette page:
+
+| File | Holds | SHA-256 |
+|---|---|---|
+| `20260409_12_19-asset-639113339543728016.pdf` (the same bytes as `…543725944.pdf`) | 13/08 of 31. 12. 2008, item 465, p. 10 (whole, čl. 1–6; Broj: 01-1-02-2620/08, 18. 12. 2008) and 1/09 of 16. 2. 2009, item 3, p. 67 (new čl. 3 and 5); Croatian | `8d28fd2b…b83bac6b` |
+| `20260409_12_19-asset-639113339543723461.pdf` | 6/23 of 6. 6. 2023, item 274, p. 161 (new čl. 3 with eleven pay grades, čl. 5); Croatian | `be6f3874…cd004c07d42` |
+| `20260409_12_19-asset-639113339543720658.pdf` | 7/23 of 7. 7. 2023, item 373, p. 11 (new čl. 5); Croatian | `8b8131cd…fe3599e65` |
+| `20260409_12_19-asset-639113339543717067.pdf` | 5/25 of 13. 3. 2025, item 164, p. 1 (new čl. 3 and 5); Croatian | `640b748d…a70b02df3` |
+| `20260409_12_24-asset-639113342572914159.pdf` ('…-HNK.pdf') | the Bosnian file, by its name; not read | `6e9bcb86…7a238a0f8` |
+
+Čl. 4 st. 2 of 13/08 announces a separate bylaw on allowances. It is in none of the Ministry's tables ('Uredbe', 'Pravilnici', both read whole), nor is the minister's bylaw of čl. 99 st. 5
+of the police law. One web search found no collective agreement of the canton's police.
