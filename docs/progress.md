@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-805 · Proved BIH-0804 (leave at shared table ends), BIH-0805 (severance at exactly 15 years, for dismissals before 1. 6. 2026; its end by the pay law 14/26 rests on unread gazette pages) and BIH-0806 (firearm against a fleeing vessel) in the Zapadnohercegovački kanton police officials law; cross-check filed
 - 2026-12-23 · MH-801 · Zapadnohercegovački kanton higher education (batch 4): BIH-0794, 0796, 0797 proved; BIH-0795 rejected (settled by lex specialis)
 - 2026-12-23 · MH-799 · Zapadnohercegovački kanton secondary education (MH-212 batch 2): BIH-0787 (board without a local-community member, narrowed to non-vocational schools), BIH-0788 (private founders, on the closed reading of čl. 21) and BIH-0789 (religious education) proved in Lean, awaiting cross-check; BIH-0786 already rejected in MH-862.
 - 2026-12-23 · MH-783 · Certify Hercegovačko-neretvanski kanton higher education (batch 1): BIH-0773, 0774, 0775 proved (GenuineConflict); BIH-0776 proved as an impossible duty on the literal reading of čl. 49 st. 3, with the other reading proved free of the defect; cross-check issue filed
