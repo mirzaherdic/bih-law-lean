@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-814 · Kanton Sarajevo education, certify batch 3: BIH-0828 (transfer in the last two months of teaching: struck off within seven days vs at the latest two months before the end) and BIH-0829 (all teaching of a vocational school in a foreign language vs only a part, exhaustive reading of 63/08 čl. 8 st. 5) proved, still candidates until cross-checked; BIH-0827 (3 vs 15 days to appeal) stays a candidate with the BIH-0381 group, whose precedence question is open
 - 2026-12-23 · MH-813 · Certify, Kanton Sarajevo education (MH-221 batch 2): BIH-0823, BIH-0824, BIH-0825, BIH-0826 proved (GenuineConflict, each on readings named in its module; BIH-0823 with an open term); none rejected; cross-check issue filed.
 - 2026-12-23 · MH-812 · Kanton Sarajevo education (MH-221 batch 1): BIH-0819, 0820, 0821, 0822 proved once (school-starting age, two years of earlier start, release from enrolment without the parents, enrolment outside the catchment area); BIH-0821 rests on a reading of KS čl. 63 st. 6, BIH-0822 on three open terms; cross-check issue filed
 - 2026-12-23 · MH-811 · Unknown-investor notice-board clause of the cantons' spatial planning laws against FBiH ZUP čl. 92, 227 st. 2: 6 candidates, BIH-1591 (BPK), 1592 (Posavina), 1593 (SBK), 1594 (TK), 1595 (USK), 1596 (ZDK); HNK is BIH-0928, Kanton 10 has no such clause.
