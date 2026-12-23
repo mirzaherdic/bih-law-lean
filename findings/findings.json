@@ -68890,5 +68890,112 @@
     "explanation": "Found in MH-983, comparing the two laws. Addressee: Kanton Sarajevo, which sets by its law, and pays, the basic salary of its police officers. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, a frame of principles). Its čl. 31 st. 1 orders the cantonal rule to be aligned with čl. 6, which forbids a basic salary below 70% of the average net salary in the Federation (st. 3) and orders that amount paid where base times coefficient gives less (st. 4). KS čl. 86 tač. a fixes the basic salary as the product of the base and the coefficient of the rank, and no provision of the kept chapter (čl. 84 to 96, all read) sets a floor; the Tuzlanski and Zeničko-dobojski police pay laws and the KS pay law for the authorities (čl. 6 st. 3–4) each have one. Witness: average net salary 1.000 KM, KS base 225 KM, lowest rank with a coefficient of 2,70 (the federal value for policajac, assumed here because the KS Government's bylaw with the coefficients is not in corpus/), no years of service: the product is 607,50 KM, which KS čl. 86 tač. a makes the basic salary, while the federal rule asks for 700 KM. Priority: neither law says how it stands to the other's rule, except that the federal law declares that it binds the cantons' rules; 38/18, which keeps the KS chapter applied until a cantonal police pay law, does not mention the floor. Doubts: (1) the KS law may be only silent on a floor, not against one: 38/18 čl. 92 also sends police pay to 'drugim propisima kojima je regulisana navedena oblast' and čl. 93 applies other laws on rights from employment where the police law does not provide otherwise, so the federal floor may be read in beside čl. 86; against that, čl. 86 states how the basic salary 'određuje se' and leaves no other amount. (2) The Government sets both the base and the coefficients (čl. 85 st. 1 and 4, 95) and can avoid the case by setting them high enough; the clash is for the salary calculated once they are set. (3) 'usklađen' may ask for less than each rule of čl. 6 (frame of principles). (4) Whether the product is in fact below 70% for any rank depends on the base, the coefficients and the published average, which were not looked up. (5) Where the federal salary is itself low, the cap of čl. 33 st. 1 (90% of it) stands against the same floor inside the federal frame (BIH-1270, BIH-1311); the clash here does not need that case: with a federal salary of 1.000 KM the cap is 900 KM and leaves room for 700 KM. The text of 25/06 was read from the Ministry's Word copy of the gazette text, not from the gazette page (meta.json).",
     "found_in": "MH-983",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1430",
+    "title": "Driving exams in Hercegovačko-neretvanski kanton: among the internal affairs for which the Ministry of Internal Affairs' Administration is responsible (HNK Zakon o unutrašnjim poslovima čl. 2 tač. 6, čl. 3 st. 3) vs carried out and organised by the cantonal authority for education, which appoints the examination commission (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 179 st. 1–2)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+        "article": "čl. 2 tač. 6",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+        "quote": "Unutrašnji poslovi iz nadležnosti Kantona su: … Zadaće i poslovi u vezi sa: … vozačkim ispitima i izdavanjem vozačkih dozvola"
+      },
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+        "article": "čl. 3 st. 3",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+        "quote": "Uprava za administraciju i podršku odgovorna je za poslove i zadaće navedene u članu 2. stav 1. tačka 6."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+        "article": "čl. 179 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+        "quote": "Za poslove provođenja i organiziranja polaganja vozačkog ispita odgovorni su organi entiteta, kantona i Brčko Distrikta Bosne i Hercegovine, nadležni za obrazovanje."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o osnovama sigurnosti saobraćaja na putevima u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 6/06, 75/06, 44/07, 84/09, 48/10, 18/13, 8/17, 89/17, 9/18, 46/23, 46/23, 88/23, 35/26",
+        "article": "čl. 179 st. 2",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=bb3d215f-3977-4144-b9f8-b35c4249b412&langTag=bs",
+        "quote": "Polaganje vozačkog ispita vrši se pred komisijom koju imenuju organi iz stava (1) ovog člana"
+      }
+    ],
+    "explanation": "Found in MH-880 (documentation/leads/mh-880-hnk-interior-tasks.md); counterpart of BIH-1260 (Zapadnohercegovački kanton). Text: the interior law is the Ministry's unofficial consolidation to 6/08 (Bosnian edition), with 5/22 and 12/25 applied in this project; the issues 2/98 to 6/08 were not read, so neither the wording cited here nor the issue that wrote it is checked against the gazette. 5/22 and 12/25 did not touch these provisions. The state law is read in the Parliamentary Assembly's unofficial consolidation of July 2026 (corpus meta.json); it applies since six months after its entry into force (čl. 256). Interior law: tasks 'u vezi sa … vozačkim ispitima' are internal affairs of the canton, carried out by units of the Ministry of Internal Affairs (čl. 3 st. 1), and its Administration 'odgovorna je' for them (čl. 3 st. 3). State law: the authorities 'nadležni za obrazovanje' 'odgovorni su' for carrying out and organising the exam, which is taken before a commission they appoint. Witness: a candidate who has finished training in the canton applies to take the exam. Under the interior law the Ministry of Internal Affairs answers for the exam; under the state law the education authority does, before its own commission. If the interior law means holding the exam, one exam has one organiser and no conduct honours both. Priority: a cantonal and a state law, so neither specialis nor posterior settles the pair; the state law prevails as the higher one, and its čl. 255 st. 1 told the competent bodies to bring their laws into line within six months. Doubts for the certify session: (1) 'zadaće i poslovi u vezi sa' is wide and may mean only connected tasks (checking the exam certificate before a licence is issued); this is weaker wording than 'polaganje vozačkih ispita' in BIH-1260, but the item names the issuing of licences separately; (2) čl. 2 may be read as a list of fields whose content the special laws give (čl. 2 tač. 1: carrying out the laws of BiH), as BIH-0400 was; (3) traffic law čl. 9 tač. 37 leaves the choice of the competent body to cantonal law too, but the interior law does not make the Ministry the authority for education. Decide it together with BIH-1260. Which body holds the exams in practice was not checked.",
+    "found_in": "MH-880",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1431",
+    "title": "Police control of crossing the state border: a task of the Ministry of Internal Affairs of Hercegovačko-neretvanski kanton (HNK Zakon o unutrašnjim poslovima čl. 12 tač. 17) vs border control in the competence of the Border Police of BiH, carried out by its officers (state Zakon o graničnoj kontroli čl. 7 st. 1–2)",
+    "kind": "competence",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Hercegovačko-neretvanski",
+        "rank": "law",
+        "act": "Zakon o unutrašnjim poslovima Hercegovačko-neretvanskog kantona",
+        "gazette": "Službene novine Hercegovačko-neretvanskog kantona 2/98, 4/01, 2/02, 3/02, 4/02, 1/03, 2/06, 5/08, 6/08, 5/22, 12/25",
+        "article": "čl. 12 tač. 17",
+        "url": "https://minio-t0cs4woco0wwgocowo0s8ggo.hnzk.ba/public-dev.storage.gov.cms/organizations/org_cmnfsvlee00ec012soqo06q84/assets/20260409_11_24-asset-639113306992108698.docx",
+        "quote": "U obavljanju nadležnosti iz člana 2. ovog Zakona Ministarstvo naročito: … obavlja, u skladu sa domaćim i međunarodnim pravom i standardnim operativnim postupcima primjenjivanim u graničnom pojasu, kontrolu kretanja i boravka stranaca, policijsku kontrolu prelaska preko državne granice Bosne i Hercegovine i kretanja i boravka u graničnom pojasu"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o graničnoj kontroli",
+        "gazette": "Službeni glasnik BiH 7/25",
+        "article": "čl. 7 st. 1",
+        "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+        "quote": "Obavljanje granične kontrole je u nadležnosti Granične policije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o graničnoj kontroli",
+        "gazette": "Službeni glasnik BiH 7/25",
+        "article": "čl. 7 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+        "quote": "Poslove granične kontrole obavljaju policijski službenici Granične policije."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o graničnoj kontroli",
+        "gazette": "Službeni glasnik BiH 7/25",
+        "article": "čl. 5 tač. c",
+        "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+        "quote": "granična kontrola podrazumijeva aktivnost koja se provodi na državnoj granici i koja se preduzima u slučaju namjeravanog prelaska ili neposredno nakon prelaska državne granice, a koja se sastoji od graničnih provjera i nadzora granice"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o Graničnoj policiji Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 50/04, 27/07, 59/09",
+        "article": "čl. 2 st. 1",
+        "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=afdb46f7-8970-4a0a-b9e5-1bfadc29413c&langTag=bs",
+        "quote": "GPBiH je upravna organizacija u okviru Ministarstva sigurnosti BiH (u daljem tekstu: Ministarstvo), s operativnom samostalnošću, osnovana radi obavljanja policijskih poslova vezanih za nadzor i kontrolu prelaska granice BiH"
+      }
+    ],
+    "explanation": "Kind `competence`: a candidate only, not provable in the framework. Found in MH-880 (documentation/leads/mh-880-hnk-interior-tasks.md). Text: the interior law is the Ministry's unofficial consolidation to 6/08 (Bosnian edition), with 5/22 and 12/25 applied in this project; the issues 2/98 to 6/08 were not read, so neither the wording cited here nor the issue that wrote it is checked against the gazette. 5/22 and 12/25 did not touch these provisions. The Border Police law is read in the Parliamentary Assembly's unofficial consolidation; the border control law is the 2025 one (7/25), which replaced 53/09, 54/10 and 47/14 (čl. 83). The interior law gives the cantonal Ministry of Internal Affairs 'policijsku kontrolu prelaska preko državne granice'. The state law puts border control, defined as the activity at the border on an intended crossing or right after one, in the competence of the Border Police, and its officers carry it out. The state Zakon o ministarstvima čl. 14 gives the protection of international borders to the Ministry of Security, of which the Border Police is part. Situation: a person crosses the state border within the canton and is to be checked. Unlike BIH-0400 (rejected), no higher law read gives this task to cantonal bodies. The border control law, searched for every mention of other bodies, gives other police and interior bodies only notices of emergency landings (čl. 22 st. 2, 24 st. 3), approvals for taking weapons across the border (čl. 71 st. 3, 73 st. 1), access to data for their own tasks (čl. 76 st. 3–4) and a part in joint actions under a treaty (čl. 66). Ustav FBiH čl. III.2 tač. f shares with the cantons the rules on the stay and movement of aliens, not border control. The finding is limited to the crossing of the border. The rest of item 17 agrees with the state laws: the police check aliens' identity and stay (Zakon o strancima čl. 3 st. 1 tač. g, 13 st. 1, 101 st. 2), and in the border belt other police bodies keep their own competences (Zakon o Graničnoj policiji čl. 9 st. 3). Doubts: (1) 'u skladu sa domaćim … pravom' may confine the task to what state law allows, which leaves the clause nearly empty rather than contrary to it; (2) čl. 4 of the border control law also names 'drugi organi u skladu s ovim zakonom', and čl. 7 st. 4 has the Border Police cooperate with other bodies, so help at its request would not collide; (3) čl. 7 does not say 'samo', though st. 2 names who carries the control out; (4) Ustav BiH čl. III st. 1 does not name border control among the matters of the institutions of BiH; the constitutional basis of the state laws is not examined here. Priority: the state law is the higher one. The provision looks like a remainder of older rules, but its date was not established.",
+    "found_in": "MH-880",
+    "found_at": "2026-12-23"
   }
 ]

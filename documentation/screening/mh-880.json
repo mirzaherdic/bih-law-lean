@@ -1,0 +1,140 @@
+{
+ "issue": "MH-880",
+ "kind": "sweep",
+ "title": "Find candidates: Hercegovačko-neretvanski kanton internal affairs, part 3: the tasks listed in the Zakon o unutrašnjim poslovima against the state laws on aliens, border control, the Border Police, residence, identity cards, the unique number and road traffic and the FBiH laws on names and registers",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "e2d23abb2b7c15cd53802f283751d3b47b47471f3f6bcf0022decdd972b97cc3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 12 tač. 17, 23 st. 1 against the state laws on aliens, identity cards, residence and border control (not in corpus/)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "The part MH-791 deferred; its provisions are named with the same words, but the laws are now in corpus/ and čl. 3 st. 3 was read too. Each listed task was set beside the competence provisions of the law that governs it (state: border control, Border Police, aliens, residence, identity cards, JMB, traffic; FBiH: names, registers), found by search and read. Two candidates: driving exams (BIH-1430) and police control of crossing the border (BIH-1431, competence). The other tasks agree or can stand side by side; reasons in the leads file. Those laws were not searched within themselves (MH-951, MH-967, MH-971).",
+    "findings": [
+     "BIH-1430",
+     "BIH-1431"
+    ],
+    "related": [
+     "BIH-0400",
+     "BIH-1260",
+     "BIH-1261"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "The compared provisions name one body per task; each task is a single pair, read by hand. No features sort cases."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "The four provisions hold no amount, date, count or share."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "Read for conditions that exclude each other: the provisions are lists of tasks. The words 'u skladu sa domaćim i međunarodnim pravom' in čl. 12 tač. 17 may leave the border-crossing clause little content, a doubt written in BIH-1431, not a dead rule."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "Read as duties of the Ministry: no time limit or document that cannot exist. Whether the Ministry may hold exams or control the crossing is a question of who is competent (BIH-1430, BIH-1431), not of a duty nobody can meet."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona corpus/state/zakon-o-granicnoj-kontroli corpus/state/zakon-o-granicnoj-policiji-bosne-i-hercegovine corpus/state/zakon-o-strancima corpus/state/zakon-o-prebivalistu-i-boravistu-drzavljana-bosne-i-hercegovine corpus/state/zakon-o-licnoj-karti-drzavljana-bosne-i-hercegovine corpus/state/zakon-o-jedinstvenom-maticnom-broju corpus/state/zakon-o-osnovama-sigurnosti-saobracaja-na-putevima-u-bosni-i-hercegovini corpus/fbih/zakon-o-licnom-imenu corpus/fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "138 definitions, none in ZUP. The circles are inside the state laws and were not reviewed here: they belong to MH-951, MH-967 and MH-971. The border control law's definition of 'granična kontrola' (čl. 5 tač. c) was read for BIH-1431."
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "Domain: the internal affairs of the canton (čl. 1, 2). Each task of tač. 6 has a responsible unit (čl. 3 st. 3) and a law that governs it."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "Both candidates rest on provisions in force together today: the traffic law čl. 179 and the border control law 7/25 beside ZUP as amended by 12/25. The replaced border control law 53/09 is not in corpus/ and was not read; which gazette issue wrote ZUP čl. 2 tač. 6 and 12 tač. 17 was not established."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZUP čl. 2 tač. 6, 3 st. 3, 12 tač. 17, 23 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-880-hnk-interior-tasks.md"
+    ],
+    "note": "No duties on parts of one whole in these provisions."
+   }
+  ]
+ }
+}
