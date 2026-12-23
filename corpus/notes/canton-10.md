@@ -130,4 +130,4 @@ Acts: `canton-10/zakon-o-radu`
 - Value keys besides the labour ones: `break_minutes_min`, `rest_hours_min`, `insured_years`, `insured_years_min`, `workers_min`,
   `workers_more_than`, `leave_days_more_than`, `notice_months_max_worker`, `notice_months_max_employer`, `duration_years`, `duration_max_years`,
   `duration_months_min`.
-- Leads read at ingest, not judged: `documentation/leads/mh-898-kanton-10-labour.md`.
+- Leads read at ingest: `documentation/leads/mh-898-kanton-10-labour.md`; judged, with the comparison to the FBiH law, in `documentation/leads/mh-973-kanton-10-labour.md`.
