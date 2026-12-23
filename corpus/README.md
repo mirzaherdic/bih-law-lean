@@ -345,6 +345,7 @@ file is in exactly one place.
 | Zapadnohercegovački kanton civil service laws and budget users' pay law (MH-869) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton law on the organisation of administration bodies (MH-948, 9/06, 6/20)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton laws on the attorney's office and the legal aid institute (MH-994)… | `conventions/internal-affairs.md` |
+| FBiH law on the Federal Attorney's Office; ŽZH constitution, appointments law and two rulebooks (MH-1066)… | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton inspections law (MH-992, 4/09, 12/25) | `conventions/internal-affairs.md` |
 | Zapadnohercegovački kanton elected officials' rights and 2026 budget laws (MH-993)… | `conventions/internal-affairs.md` |
 | Kanton Sarajevo internal affairs laws (MH-224)… | `conventions/internal-affairs.md` |
@@ -428,6 +429,8 @@ file is in exactly one place.
 | The ŽZH civil service laws and the budget users' pay law (MH-869)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH Zakon o organizaciji tijela uprave (MH-948; 9/06 with 6/20 applied)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH laws on the attorney's office and the legal aid institute (MH-994)… | `notes/canton-zapadnohercegovacki.md` |
+| The ŽZH constitution, appointments law and the rulebooks on incompatible work and legal aid (MH-1066)… | `notes/canton-zapadnohercegovacki.md` |
+| The FBiH law on the Federal Attorney's Office (MH-1066)… | `notes/fbih.md` |
 | The ŽZH Zakon o inspekcijama (MH-992; 4/09 with 12/25 applied)… | `notes/canton-zapadnohercegovacki.md` |
 | The ŽZH elected officials' rights and 2026 budget laws (MH-993)… | `notes/canton-zapadnohercegovacki.md` |
 | The BPK preschool and adult education laws (MH-759; 15/09 with 7/14, 5/15 with 12/19 and 7/26… | `notes/canton-bosansko-podrinjski.md` |

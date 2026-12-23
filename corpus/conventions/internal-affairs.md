@@ -292,6 +292,15 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `coefficient`, `compensation_percent`, `increase_percent_per_year` / `_max`, `severance_salaries`, `amount_max_km`,
   `kinship_degree_collateral_max`, `affinity_degree_max`.
 
+- FBiH law on the Federal Attorney's Office and four ŽZH acts (MH-1066) follow the block of MH-994. The FBiH law: `Federal Attorney's
+  Office (Federalno pravobranilaštvo)`, `federal attorney (federalni pravobranilac)`, `deputy federal attorney (zamjenik federalnog
+  pravobranioca)`, `body, organ or legal person represented (organi, tijela i pravna lica iz člana 8.)`, `minister of justice (federalni
+  ministar pravde)`, `Prime Minister (Premijer)`. The ŽZH appointments law follows the FBiH one (MH-499), with `selection committee
+  (povjerenstvo za izbor)`; its items 1.1 to 1.6 (čl. 2) are norms on the paragraph with '(item 1.N)'. The ŽZH constitution: `canton
+  (Županija)`, `Assembly (Skupština Županije)`, `government (Vlada Županije)`, `municipality (općina)`, `city (grad)`, `municipal council
+  (općinsko vijeće)`, `city council (gradsko vijeće)`; the amendment is a condition ('as replaced by Amendment XX (17/00)'); every
+  lettered item has its norm. Value keys: `amount_max_km`, `experience_years_min`, `term_years`, `period_months_max`.
+
 - Zapadnohercegovački kanton inspections law (MH-992, 4/09 with 12/25; Croatian) uses the act's terms: `cantonal inspector
   (županijski inspektor)`, `chief cantonal inspector (glavni županijski inspektor)`, `Cantonal Administration (Županijska uprava za
   inspekcijske poslove)`, `director of the Cantonal Administration (ravnatelj Županijske uprave)`, `supervised person (subjekt

@@ -237,6 +237,27 @@ Acts: `canton-zapadnohercegovacki/zakon-o-pravobraniteljstvu-u-zupaniji-zapadnoh
   dropped). The comparison with the criminal and civil procedure laws, the attorneys' immunity (čl. 36 st. (7)) among it, waits for those laws (MH-1067).
 - **Not in the articles.** The transitional provisions of the amending laws are in the notes of `meta.json`.
 
+## Constitution, appointments law and two rulebooks (MH-1066)
+
+Acts: `canton-zapadnohercegovacki/ustav-zupanije-zapadnohercegovacke`, `canton-zapadnohercegovacki/zakon-o-ministarskim-vladinim-i-drugim-imenovanjima-u-zupaniji-zapadnohercegovackoj`, `canton-zapadnohercegovacki/pravilnik-o-sluzbama-odnosno-poslovima-koji-nisu-spojivi-sa-sluzbom-pravobranitelja-i-zamjenika-pravobranitelja`, `canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci`
+
+- **Constitution, consolidated here.** The official pages print the text of 1996 and the 52 amendments after it. The readings where an amendment
+  is not exact (XXXIV, XXXV, XXXVI with XLV, XLII, LII) are in `meta.json`. Check them before a finding rests on čl. 43, 61, 63, 67 or 69.
+- **Constitution, languages.** Čl. 10: Croatian and Bosniak are official, with the Latin script; no amendment touched it.
+- **Constitution, dead text.** The office of župan went in 2003 (Amendment XXIX), but čl. 81 still speaks of it. Čl. 83 and 78 are transitional.
+  Čl. 74 names the Federation's High Judicial and Prosecutorial Council.
+- **Appointments law.** It is the FBiH law of 2003 adapted, with 17/20 applied. Čl. 18 ends the application of the FBiH law in the canton. Since
+  17/20 the responsible public official for bodies an assembly or council founded is that assembly or council itself.
+- **Rulebook on incompatible work.** Written under čl. 36 of the attorney law. It names judicial, prosecutorial, lawyer's and notary's work (čl. 2) and boards
+  (čl. 3); any other work only if it could affect independence, harm reputation or is otherwise incompatible (čl. 4). Teaching, writing and
+  similar work are free after a notice to the minister (čl. 5–7). It does not name election commissions, and not city attorneys.
+- **Rulebook on legal aid.** No čl. 3 in the gazette. 1/25 added the veterans' categories to čl. 1.
+- **Leads, not findings.** Constitution čl. 10 against FBiH Constitution čl. I.6, and against čl. 6 of the attorney law (Croatian only). Constitution čl. 26
+  g) (consent of the Federation's Parliament) against čl. 17 st. 3 (also the Parliamentary Assembly's). Čl. 21 (closed lists, one vote for
+  a party) and 66a against the Izborni zakon; čl. 53 (dismissal by consensus of judges) against čl. 74. Appointments law čl. 18 against čl. 1 st. 2 of the FBiH law; čl. 5
+  (party office) against the FBiH one. Rulebook čl. 4 (qualified) against čl. 36 of the law (every other job). Rulebook on legal aid čl. 4 (counsel decides on the
+  request) and 7a st. (4) against the legal aid law čl. 7, 8, 8a.
+
 ## Zakon o inspekcijama (MH-992)
 
 Acts: `canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke`

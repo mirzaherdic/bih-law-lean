@@ -904,3 +904,22 @@ Built by `scripts/corpus/fbih_associations_disputes.py`. Probed on 2026-12-23.
 - **Amendment check**: act lists of Službene novine FBiH 2021–2026 (`gazette_toc.py --match REPREZENTATIVNOST --match "RADNIH SPOROVA"` …): only the
   proclamations, decisions on single trade unions and the Lists of conciliators and arbitrators (76/21, 75/25); 2022/004, 005 not
   conclusive.
+
+## FBiH law on the Federal Attorney's Office (MH-1066)
+
+Recipe: `scripts/corpus/attorney_appointments.py --act fbih-attorney`. Searched on 2026-12-23. The law is on the site of the Federal
+Attorney's Office (`https://pravobranilastvofbih.gov.ba/zakoni/`), folder `/wp-content/uploads/2025/07/` (the same bytes under `2018/11/`):
+
+| File | Gazette | SHA-256 |
+|---|---|---|
+| `2-95-pravobranilastvo.pdf` | 2/95 (11. 2. 1995), gazette pages, YU font | `51208b2a3b37d7de59f0898b4b1f6f38bb9871784893827243963ce164109006` |
+| `12-98-pravobranilastvo.pdf` | 12/98 (8. 4. 1998), gazette pages, YU font | `b270789b849a4c7940603388546e1d1d26254c0c341a4e0f9384db88af730280` |
+| `18-00-pravobranilastvo-3.pdf` | 18/00 (23. 5. 2000), retyped | `8bea7c9cdad9b951da4a727bbc1c83f69e08ad7283ec5fe9b1bbcb02b37e62af` |
+| `61-06-pravobranilastvo.pdf` | 61/06 (16. 10. 2006, pp. 6466–6467), gazette pages, YU font | `b855a67820668171a01d3a04b78da6f61d2ffacd0bd5f0ed123c78d31fcbed5a` |
+
+- **Second copies.** The amending laws of 1998, 2000 and 2006 are on the Government's old register pages (`fbihvlada.gov.ba/bosanski/zakoni/…`);
+  that of 61/06 was compared. Consolidated copies on lawyers' sites are private and were not used.
+- **Amendment check.** Act lists of Službene novine FBiH (`gazette_toc.py --from 1996 --to 2026 --match PRAVOBRAN`; lists from about 2004):
+  only 61/06. The Government's registers of 1998, 2000 and 2002–2018 list 12/98, 18/00 and 61/06.
+- **Not found.** No official consolidated text. A draft of a new law (Nacrt, 2017) is known only from a search result: the Parliament's site did not
+  answer, and no act list has such a law.

@@ -806,3 +806,16 @@ Acts: `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca`, `fbih
   tač. g says the parties found the conciliation council by agreement; the minister forms it (čl. 9 st. 2) and may start it ex officio
   (čl. 15 st. 3). 49/21 čl. 28 gives leave for conciliation only, though it names the arbitrator too. 103/21 čl. 23 lets a review be
   asked only after 30 days, with no end date.
+
+## Zakon o Federalnom pravobranilaštvu - Federalnom pravobraniteljstvu (MH-1066)
+
+Acts: `fbih/zakon-o-federalnom-pravobranilastvu-federalnom-pravobraniteljstvu`
+
+- **Citing.** No paragraph is numbered: `st. P` is the P-th. The dashes of čl. 28 are further norms on the article with '(item N)'.
+- **Text.** 2/95 with 12/98, 18/00 and 61/06 applied. The quotes keep the misprints listed in `meta.json`.
+- **A reading.** 61/06 čl. 13 replaces 'zamjenik' by 'zamjenicima' in čl. 30 st. 2; applied to 'zamjeniku Premijera'.
+- **Old offices.** Čl. 21, 25, 30, 33 and 43 still name 'Premijer', his deputy and the Parliament's confirmation.
+- **Leads, not findings.** Čl. 24 (four years; deputies without a term), 26 st. 3 (no other service or job) and 26 st. 4 (immunity) beside the ŽZH attorney
+  law; čl. 26 st. 3 against Izborni zakon čl. 2.12 st. 4, as in BIH-1539. Čl. 21 (appointment by the Prime Minister) against the appointments law and the Constitution. Čl. 8 st. 1
+  (bodies without legal personality) against čl. 10 st. 2 and 15 ('pravna lica iz člana 8.'). Čl. 32 cites items 3 and 4 of čl. 28,
+  printed as dashes. Čl. 16a (binding instructions to cantonal offices) against the cantons' laws and FBiH Constitution čl. III.

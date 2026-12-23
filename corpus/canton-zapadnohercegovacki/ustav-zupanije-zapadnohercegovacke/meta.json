@@ -1,0 +1,94 @@
+{
+  "title": "Ustav Županije Zapadnohercegovačke",
+  "jurisdiction": "canton-zapadnohercegovacki",
+  "rank": "constitution",
+  "gazette": "Narodne novine Županije Zapadnohercegovačke 1/96, 2/99, 14/00, 17/00, 1/03, 10/04, 17/11",
+  "source_urls": [
+    "https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624",
+    "https://www.skupstina-zzh.ba/Default.aspx?id=6"
+  ],
+  "fetched_at": "2026-12-23T06:28:09Z",
+  "consolidated": false,
+  "paragraphs_by_position": true,
+  "articles": 96,
+  "notes": [
+    "Original text: 1/96 (adopted 26. 3. 1996, Broj:01-I-8/96; in force on adoption, čl. 78 and 86). Amendments I-XIV: 2/99 (15. 3. 1999); XV-XVI: 14/00 (29. 9. 2000); XVII-XXIII: 17/00 (9. 11. 2000); XXIV-XL: 1/03 (14. 1. 2003); XLI-XLVI: 10/04 (23. 7. 2004); XLVII-LII: 17/11 (21. 12. 2011, in force on publication). The issue numbers are those the canton's laws cite ('1/96, 2/99, 14/00, 17/00, 1/03, 10/04 i 17/11'); the dates are those of the signatures.",
+    "Source of the words: the page of the canton's Ministry of Justice and Administration, which prints the text of 1996 and after it the 52 amendments. The Assembly's page has the same words under the heading 'Neslužbeni tekst'. Neither is a consolidated text: the amendments are applied here (scripts/corpus/amend.py; every inserted word is in an amendment), and no gazette page was seen. The English text of the Office of the High Representative (to 10/04) was used to compare the result.",
+    "Readings of the amendments: Amendment XXXIV ('U članku 61. ... mijenja se i glasi') replaces the whole of čl. 61, so the paragraph on the city council (Amendment XI) goes. Amendment XXXV names 'stavak 3.' of čl. 67 for the words 'dvije godine', which stand in paragraph 4. Amendment XLII cites Amendment XIII for čl. 63, which is Amendment XI's. Amendment XXXVI deletes item g) of čl. 69 and XLV deletes it again and reletters h) and i). Amendment XXVI deletes b) and c) of čl. 26 without relettering; the new m) of XVIII moves the old one to n). Amendment LII leaves the comma before the deleted words of čl. 43 st. 2.",
+    "Official languages (čl. 10): Croatian and Bosniak ('bošnjački'), Latin script. No amendment touched it, though Amendment XLVII made the Serbs a constituent people of the canton (čl. 2).",
+    "Čl. 29a (Amendment XXVIII) stands after čl. 29, so in the chapter on the legislature, though it is about the Government. Articles deleted without renumbering (8, 9, 30-37, 52, 60, 75) are empty entries under 'repealed'. The first chapter is numbered '1.' and not 'I.'.",
+    "Kept as printed: 'bili kojoj' in čl. 21 st. 2; 'zamjenik predsjednika' in čl. 63 st. 1 b); 'obavljanje drugi poslova' in čl. 69; 'Županije zapadnohercegovačke' in the amendments; the colon at the end of čl. 58 st. 3 and čl. 58a st. 3; 'žalbe', 'stavka 3. ovog članka' and other references as they stand."
+  ],
+  "published": {
+    "issue": "1/96",
+    "date": "1996-03-26",
+    "source": "the Constitution's own date (adopted and in force 26. 3. 1996, čl. 86; Broj:01-I-8/96); the page of the gazette was not seen"
+  },
+  "repealed": {
+    "čl. 8": {
+      "by": "Amandman XVI, 14/00 (in force 2000)",
+      "footnote": "Članci 8. i 9. brišu se.",
+      "kind": "act"
+    },
+    "čl. 9": {
+      "by": "Amandman XVI, 14/00 (in force 2000)",
+      "footnote": "Članci 8. i 9. brišu se.",
+      "kind": "act"
+    },
+    "čl. 30": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 31": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 32": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 33": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 34": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 35": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 36": {
+      "by": "Amandman XXIX, 1/03 (in force 2003)",
+      "footnote": "U Glavi IV. b. podnaslov 1. Župan te članci 30. do 37. brišu se.",
+      "kind": "act"
+    },
+    "čl. 37": {
+      "by": "Amandman II, 2/99 (in force 1999)",
+      "footnote": "Članak 37. briše se.",
+      "kind": "act"
+    },
+    "čl. 52": {
+      "by": "Amandman XXXIII, 1/03 (in force 2003)",
+      "footnote": "Članak 52. briše se.",
+      "kind": "act"
+    },
+    "čl. 60": {
+      "by": "Amandman XXI, 17/00 (in force 2000)",
+      "footnote": "Članak 60. briše se.",
+      "kind": "act"
+    },
+    "čl. 75": {
+      "by": "Amandman XXXVIII, 1/03 (in force 2003)",
+      "footnote": "Članak 75. briše se.",
+      "kind": "act"
+    }
+  }
+}

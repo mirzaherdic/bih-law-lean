@@ -532,6 +532,27 @@ lists need a login and were not read.
 The site of the canton's civil protection administration (`civilnazastita-zzh.gov.ba`), the likely place, answers automated requests with 403
 and was not read. The Assembly's protection and rescue programme 2022–2028 cites the law as 23/20, as does 14/26 čl. 57 st. (1) i).
 
+## ŽZH: constitution, appointments law and two rulebooks (MH-1066)
+
+Recipe: `scripts/corpus/attorney_appointments.py`. Searched on 2026-12-23. All four are on the site of the canton's Ministry of Justice and
+Administration (lists `https://www.mpiuzzh.gov.ba/Zakoni.aspx` and the page of rulebooks).
+
+| Source | SHA-256 | Used for |
+|---|---|---|
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/13022023-zakon-006.pdf` | `c221c7f2625dfd49aa743c2de54b955fc06cbce36501944640bad770f5620c5c` | appointments law: 21/12 (item 404, pp. 502–506) and 17/20 (item 274, p. 435), recognised scan |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/14022023-pravilnik013_18_12.pdf` | `70ad2129c6e74b5f957d52ec6bd7fae0895e2ede2f105b6a54c96af711742500` | rulebook on incompatible work: 18/12 (item 370, p. 432), recognised scan |
+| `https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/pravilnik-prav-pomoc14-08-1-25.pdf` | `2b2a81be1a260823310cc20d7a7f5a55c54af2f44d0eed701df2d980a85bac52` | rulebook on legal aid: 14/08 (item 530, pp. 526–527) and 1/25 (item 31, pp. 20–21), recognised scan |
+| `https://www.mpiuzzh.gov.ba/detaljno.aspx?id=11624` | text from the first chapter title to the last signature: `9076d26e76af7303577ea48b089ed0e3464540941914f169336628a25473e202` | constitution of 1996 and, after it, Amendments I to LII |
+| `https://www.skupstina-zzh.ba/Default.aspx?id=6` | – | the same on the Assembly's page ('Neslužbeni tekst Ustava s usvojenim Amandmanima'); word for word the same, spacing apart |
+| the English text of the Office of the High Representative | `11ecb90c…` | not a source; the order in which the amendments apply was compared with it |
+
+**What is not official or not found.** No consolidated text of any of the four was found, official or not. The constitution was read on two official
+pages, not in the gazette: no page of 1/96, 2/99, 14/00, 17/00, 1/03, 10/04 or 17/11 with it was found free. The pages of the scans were
+rendered and read. The rulebook 14/08 prints no čl. 3.
+
+**Amendment check.** The Ministry's lists give the issues above and no others; neither page of the constitution has an amendment after LII, and 17/20
+(2020) cites it as '1/96, 2/99, 14/00, 17/00, 1/03, 10/04 i 17/11'. The gazette's own lists need a login and were not read.
+
 ## ŽZH: inspections law (MH-992)
 
 Recipe: `scripts/corpus/zzh_inspections.py` (`zakon-o-inspekcijama-zupanije-zapadnohercegovacke`). Files as found in MH-948; SHA-256 unchanged on 2026-12-23.

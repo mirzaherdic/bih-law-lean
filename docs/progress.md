@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1066 · Ingested and extracted the FBiH Zakon o Federalnom pravobranilaštvu (2/95 … 61/06; 113 norms) and four Zapadnohercegovački kanton acts: constitution (1/96 … 17/11; 220), appointments law (21/12, 17/20; 82), rulebooks on incompatible work (18/12; 10) and legal aid (14/08, 1/25; 33); doubts of BIH-1538 and BIH-1539 updated; candidate search MH-1075
 - 2026-12-23 · MH-1053 · Ingested the Kanton Sarajevo collective agreement for the police (13/26, 83 articles, 276 norms) and compared its pay part with the kept police pay provisions, the FBiH police pay law and the Zakon o radu; 6 candidates (BIH-1542–1547), notes on BIH-1283, 1410, 1411; decree 10/09 not found; schedule ks-kup-36
 - 2026-12-23 · MH-1055 · Ingested and extracted the remaining FBiH register bylaws: registrars' exam (83/14, 101/14, 32/17), training and technical protection (68/12, 59/13), forms (86/12 … 8/15), birth and death reports (68/12, 83/14) and prices (48/25); 100 articles, 340 norms. 101/14, 59/13 and 48/25, not found by MH-1025, were found; 103/24 still not.
 - 2026-12-23 · MH-1022 · Searched the Tuzlanski kanton pay law of the authorities (2/25) within itself, against the FBiH pay law 45/10, the canton's civil service and interior laws and the FBiH health insurance, pension and labour laws; 11 candidates (BIH-1491–1501)
