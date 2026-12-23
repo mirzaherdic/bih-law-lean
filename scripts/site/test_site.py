@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import build  # noqa: E402
-from domains import OTHER, domain_of, fold  # noqa: E402
+from legal_domains import MissingDomain, Registry  # noqa: E402  (build put scripts/corpus on the path)
 
 FINDINGS = json.loads((ROOT / "findings" / "findings.json").read_text(encoding="utf-8"))
 COMMIT = "0123456789abcdef0123456789abcdef01234567"
@@ -86,35 +86,25 @@ class Site(unittest.TestCase):
     def test_text_is_escaped(self):
         self.assertNotRegex(self.page, r"<script(?! src=\"app\.js\")")
         f = dict(FINDINGS[0], id="BIH-9999", title="<script>alert(1)</script>")
-        card, _ = build.card(f, COMMIT, {})
+        card, _ = build.card(f, COMMIT, {}, Registry())
         self.assertNotIn("<script>", card)
         self.assertIn("&lt;script&gt;", card)
 
 
 class Domains(unittest.TestCase):
-    def test_every_act_has_a_domain(self):
-        """A new kind of act needs a rule in scripts/site/domains.py (the site would file it under 'Other')."""
-        missing = sorted({n["act"] for f in FINDINGS for n in f["norms"] if domain_of(n["act"]) == OTHER})
-        self.assertEqual(missing, [], "add a rule to scripts/site/domains.py for these acts")
+    """The filter values come from the acts' metadata (scripts/corpus/test_legal_domains.py tests the metadata)."""
 
-    def test_fold_and_rules(self):
-        self.assertEqual(fold("Закон о раду"), "zakon o radu")
-        self.assertEqual(fold("Zakon o nasljeđivanju"), "zakon o nasljedjivanju")
-        cases = {
-            "Zakon o radu": "Labour",
-            "Закон о раду": "Labour",
-            "Правилник о поступку за пријем у радни однос у средњој школи": "Education",
-            "Уредба о медицинском вјештачењу у пензијском и инвалидском осигурању": "Pensions and social security",
-            "Zakon o prostornom planiranju i korištenju zemljišta": "Spatial planning and construction",
-            "Zakon o Centralnoj banci Bosne i Hercegovine": "Banking and anti-money laundering",
-            "Ustav Republike Srpske": "Constitutional law and elections",
-            "Zakon o upravnom postupku": "Administrative procedure",
-            "Uredba o šumama": "Forests",
-            "Naputak o načinu obračunavanja, rokovima i postupku plaćanja naknada za zaštitu i unaprjeđenje šuma": "Forests",
-            "Zakon o igrama na sreću": "Games of chance",
-        }
-        for title, domain in cases.items():
-            self.assertEqual(domain_of(title), domain, title)
+    def test_the_card_has_the_main_domain_of_every_cited_act(self):
+        reg = Registry()
+        for f in FINDINGS:
+            _, facets = build.card(f, COMMIT, {}, reg)
+            self.assertEqual(set(facets["domain"]), {reg.of_norm(n)[0] for n in f["norms"]}, f["id"])
+            self.assertEqual(facets["domain"], sorted(facets["domain"], key=reg.order.index), f["id"])
+
+    def test_an_act_without_a_domain_stops_the_build(self):
+        norm = dict(FINDINGS[0]["norms"][0], act="Zakon koji nije u korpusu")
+        with self.assertRaisesRegex(MissingDomain, "external-acts.json"):
+            build.card(dict(FINDINGS[0], norms=[norm]), COMMIT, {}, Registry())
 
 
 if __name__ == "__main__":

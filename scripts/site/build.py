@@ -6,7 +6,8 @@
 Writes a static site (no server, no build tool): `index.html` with every finding of findings.json as one card,
 `style.css`, `app.js` (search and filters in the browser), `findings.json` (the data as published) and `.nojekyll`.
 Nothing is added to or taken from the findings: each card is printed from its record, and
-scripts/site/test_site.py checks that the page holds exactly the ids of findings.json. The snapshot date and commit
+an act's domain is its recorded metadata (scripts/corpus/legal_domains.py, MH-955), and an act without one stops the
+build. scripts/site/test_site.py checks that the page holds exactly the ids of findings.json. The snapshot date and commit
 default to the last commit (`git log -1`); proof and corpus links point at files of that commit on GitHub.
 .github/workflows/pages.yml runs this on every push to main and deploys the result to GitHub Pages.
 """
@@ -23,8 +24,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "scripts"))
-from domains import ORDER as DOMAIN_ORDER, domain_of  # noqa: E402
+sys.path.insert(0, str(ROOT / "scripts" / "corpus"))
 from check_findings import PROOF_PREDICATE  # noqa: E402
+from legal_domains import Registry  # noqa: E402
 
 REPO = "https://github.com/mirzaherdic/bih-law-lean"
 JURISDICTIONS = {"state": "BiH (state)", "fbih": "Federation of BiH", "rs": "Republika Srpska",
@@ -189,9 +191,9 @@ def norm_html(i: int, n: dict, ref: str, dirs: dict) -> str:
             f'<blockquote lang="bs">{esc(n["quote"])}</blockquote></li>')
 
 
-def card(f: dict, ref: str, dirs: dict) -> tuple[str, dict]:
+def card(f: dict, ref: str, dirs: dict, registry: Registry) -> tuple[str, dict]:
     juris = sorted({n["jurisdiction"] for n in f["norms"]}, key=jurisdiction_order)
-    domains = sorted({domain_of(n["act"]) for n in f["norms"]}, key=DOMAIN_ORDER.index)
+    domains = sorted({registry.main_domain(n) for n in f["norms"]}, key=registry.order.index)
     kind_name, kind_def = KINDS.get(f["kind"], (f["kind"], ""))
     facets = {"jurisdiction": juris, "domain": domains, "kind": [f["kind"]], "status": [f["status"]],
               "scope": [f["scope"]]}
@@ -250,11 +252,12 @@ def options(name: str, label: str, counts: Counter, order: list, names) -> str:
 def render(findings: list[dict], snapshot: str, commit: str) -> str:
     ref = commit or "main"
     dirs = corpus_dirs()
+    registry = Registry()
     order = sorted(findings, key=lambda f: (STATUS_ORDER.index(f["status"]) if f["status"] in STATUS_ORDER else 9,
                                             f["id"]))
     cards, counts = [], {k: Counter() for k in ("jurisdiction", "domain", "kind", "status", "scope")}
     for f in order:
-        c, facets = card(f, ref, dirs)
+        c, facets = card(f, ref, dirs, registry)
         cards.append(c)
         for k, vs in facets.items():
             counts[k].update(vs)
@@ -262,7 +265,7 @@ def render(findings: list[dict], snapshot: str, commit: str) -> str:
     filters = "".join([
         options("status", "Status", counts["status"], STATUS_ORDER, lambda k: STATUS.get(k, k)),
         options("jurisdiction", "Jurisdiction", counts["jurisdiction"], list(JURISDICTIONS), where),
-        options("domain", "Domain", counts["domain"], DOMAIN_ORDER, lambda k: k),
+        options("domain", "Domain", counts["domain"], registry.order, lambda k: k),
         options("kind", "Type", counts["kind"], list(KINDS), lambda k: KINDS.get(k, (k,))[0]),
         options("scope", "Scope", counts["scope"], SCOPE_ORDER, lambda k: SCOPES.get(k, k)),
     ])
@@ -314,8 +317,8 @@ and, where proved, the Lean theorem.</p>
 <footer class="site"><div class="wrap">
 <p>{DISCLAIMER}</p>
 <p>Generated from <code>findings/findings.json</code> by <code>scripts/site/build.py</code>
-on the snapshot of {esc(snapshot)}. Status, type and scope are those of the record; the domain is derived from the
-act's title (<code>scripts/site/domains.py</code>). Every finding is listed: nothing is added or left out.</p>
+on the snapshot of {esc(snapshot)}. Status, type and scope are those of the record; the domain is the
+main legal domain recorded for each cited act (<code>corpus/legal-domains.json</code>). Every finding is listed: nothing is added or left out.</p>
 </div></footer>
 <script src="app.js"></script>
 </body>
