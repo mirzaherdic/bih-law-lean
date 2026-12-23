@@ -2027,6 +2027,13 @@ def outputs(schedules: list[dict], answers: dict) -> dict[Path, str]:
     return files
 
 
+def orphans(files: dict[Path, str]) -> list[Path]:
+    """Modules this script generated whose schedule is gone or names another module (MH-953). A hand-written module
+    (Core, the demos) lacks the generated modules' opening line and is never listed."""
+    mark = "**Generated** by `scripts/discovery/run.py` from `scripts/discovery/schedules/"
+    return sorted(p for p in LEAN_DIR.glob("*.lean") if p not in files and mark in p.read_text(encoding="utf8"))
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--search", action="store_true", help="ask Lean for the answers again (needs lake build)")
@@ -2066,13 +2073,17 @@ def main(argv=None) -> int:
     files = outputs(schedules, answers)
     if args.check:
         stale = [str(p.relative_to(ROOT)) for p, t in files.items() if not p.exists() or p.read_text(encoding="utf8") != t]
+        stale += [f"{p.relative_to(ROOT)} (its schedule is gone)" for p in orphans(files)]
         if stale:
             print("stale generated files (run scripts/discovery/run.py):\n  " + "\n  ".join(stale))
             return 1
     else:
+        for p in orphans(files):
+            p.unlink()
         for p, t in files.items():
             p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(t, encoding="utf8")
+            if not p.exists() or p.read_text(encoding="utf8") != t:
+                p.write_text(t, encoding="utf8")
     if args.time:
         timing = {"search": costs, "modules": {}}
         for s in schedules:

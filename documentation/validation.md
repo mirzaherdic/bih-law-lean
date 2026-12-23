@@ -6,6 +6,8 @@
 | Command | What it does | When |
 |---|---|---|
 | `python3 scripts/check_all.py --regenerate` | rewrites the generated files; verifies nothing; refused in CI | after the work, before committing |
+| `python3 scripts/integrate.py --check` | only the generated files: fails if one is not current | when only those are in doubt |
+| `python3 scripts/integrate.py --merge origin/main` | merges, rebuilds the generated files, commits the merge | when the branch is behind or conflicts with main |
 | `python3 scripts/check_all.py --preflight` | stages `json` and `fast`, no Lean | before every push (part of the push command), first in CI |
 | `python3 scripts/check_all.py` | all stages: the whole of CI | before an issue's first push, and after later changes the deliver skill lists |
 | `python3 scripts/check_all.py --stage tests` (or `lean`) | one stage | CI, or repeating one stage |
@@ -25,6 +27,32 @@ annotation with the command that reproduces it, and the job summary lists the du
 `scripts/telemetry/test_validation.py` fails when the workflow has a check of its own, when a stage is not run there,
 when a check CI had before MH-954 is lost, when a folder with tests has no step, or when a skill pushes without the
 preflight.
+
+## Generated files (MH-953)
+
+`scripts/integrate.py` holds the only list of generators (`GENERATORS`; print it with `--list`), each with the files it
+reads and writes. `check_all.py --regenerate` runs it.
+
+| Generator | Writes | From |
+|---|---|---|
+| `scripts/indexes.py` | `BihLaw/Findings.lean`, `BihLaw/Maintenance.lean`, `corpus/sources/README.md` | the modules in the two folders; the section headings of `corpus/sources/*.md` |
+| `scripts/lint/gen_lean.py` | `BihLaw/Lint/Generated*` | `findings/lint.json`, the acts' texts |
+| `scripts/corpus/validity_lean.py` | `BihLaw/Validity/Generated*` | the acts' `meta.json` and texts |
+| `scripts/discovery/run.py` | `BihLaw/Discovery.lean`, the schedule modules, `documentation/discovery/mh-394-{results,candidates}.json` | schedules, stored answers, findings, corpus |
+| `scripts/render_report.py` | `FINDINGS.md` | findings, lint entries |
+| `scripts/ledger/ledger.py` | `documentation/ledger/{ledger,outstanding}.jsonl`, `SUMMARY.md` | corpus, screening records, seed, findings |
+
+Everything else is canonical and no generator may change it: a run fails when a file outside the declared outputs
+changed. Conflicts in canonical files are never settled by the script. Not in the list, on purpose:
+
+- `corpus/INDEX.md` and `docs/progress.md` are written by hand (their notes are in no other file);
+- `scripts/discovery/answers.json` and `answer-inputs.json` are what Lean answered: only `run.py --search` writes them;
+- bulk batches, lawyer-review packets, maintenance reports, `docs/paper/` and `docs/releases/` are snapshots of the day
+  they were made; their own checks apply.
+
+A new generator: add it to `GENERATORS` after the ones whose output it reads, and its `--check` to `STEPS`.
+`scripts/integration/test_integrate.py` merges two branches of a small repository and compares the result with a rebuild
+from nothing.
 
 ## Measurements
 

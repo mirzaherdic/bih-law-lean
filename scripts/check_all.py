@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The repository's validation: one list of steps (`STEPS`), run by delivery sessions and by GitHub Actions (MH-954).
 
-  python3 scripts/check_all.py --regenerate   rewrite the generated files (never verifies; refused in CI)
+  python3 scripts/check_all.py --regenerate   rewrite the generated files (scripts/integrate.py; refused in CI)
   python3 scripts/check_all.py --preflight    the fast stages, no Lean build: before every push, and first in CI
   python3 scripts/check_all.py                every stage: the whole of CI
   python3 scripts/check_all.py --stage tests  one stage (json, fast, tests, lean); CI runs `tests` and `lean` so
@@ -32,6 +32,8 @@ from pathlib import Path
 from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import integrate  # noqa: E402  the generators
 
 STAGES = ("json", "fast", "tests", "lean")
 PREFLIGHT = ("json", "fast")
@@ -56,6 +58,8 @@ STEPS = [
     Step("site", "fast", tests("site"), "findings website: every finding printed once; every act has a domain (MH-656)"),
     Step("instructions", "fast", tests("telemetry"),
          "source index and records, method split and routing, blind view, telemetry, validation manifest (MH-637)"),
+    Step("indexes", "fast", "python3 scripts/indexes.py --check",
+         "import indexes and the source index are current (MH-953)"),
     Step("report", "fast", "python3 scripts/render_report.py --check", "FINDINGS.md is current"),
     Step("proof shortcuts", "fast", "python3 scripts/audit/run.py --source-only",
          "source scan for proof shortcuts (the built library is audited in the lean stage)"),
@@ -85,6 +89,8 @@ STEPS = [
     Step("ledger", "fast", "python3 scripts/ledger/ledger.py --check",
          "coverage ledger is current (MH-507; derived, not a fresh search)"),
 
+    Step("integration tests", "tests", tests("integration"),
+         "derived files after merging two branches equal a clean rebuild (MH-953)"),
     Step("screening tests", "tests", tests("screening"), "applicable-analysis records, with negative controls"),
     Step("corpus tests", "tests", tests("corpus"), "corpus tooling"),
 
@@ -94,15 +100,9 @@ STEPS = [
     Step("discovery tests", "lean", tests("discovery"), "discovery; tampered answers must not compile"),
 ]
 
-# Rewrites every file a step compares with its generator; no search and no Lean (a new or changed discovery schedule
-# needs `scripts/discovery/run.py --search` first, a bulk batch its `batch.py run`). The ledger reads the others' inputs.
-REGENERATE = [
-    ("lint lean", "python3 scripts/lint/gen_lean.py"),
-    ("validity lean", "python3 scripts/corpus/validity_lean.py"),
-    ("discovery", "python3 scripts/discovery/run.py"),
-    ("report", "python3 scripts/render_report.py"),
-    ("ledger", "python3 scripts/ledger/ledger.py"),
-]
+# What `--regenerate` runs: no search and no Lean (a new or changed discovery schedule needs `scripts/discovery/run.py
+# --search` first, a bulk batch its `batch.py run`). The list, with each generator's inputs, is in scripts/integrate.py.
+REGENERATE = [(g.name, g.write) for g in integrate.GENERATORS]
 
 
 def in_actions() -> bool:
@@ -215,17 +215,11 @@ def verify(stages: tuple[str, ...], logs: Path, build: bool = True, title: str =
     return 1 if failed else 0
 
 
-def regenerate(logs: Path) -> int:
+def regenerate() -> int:
     if in_actions():
         print("--regenerate is refused in CI: it would hide a stale file by rewriting it")
         return 2
-    for name, cmd in REGENERATE:
-        res, out = execute("regenerate " + name, cmd, False, logs)
-        report(res, cmd, out, logs)
-        if res.code:
-            return 1   # a later generator may read this one's output
-    print("generated files written; review and commit the changes, then verify")
-    return 0
+    return integrate.main([])
 
 
 def main(argv=None) -> int:
@@ -246,7 +240,7 @@ def main(argv=None) -> int:
     base.mkdir(parents=True, exist_ok=True)
     logs = Path(tempfile.mkdtemp(prefix=time.strftime("%m%d-%H%M%S-"), dir=base))   # sessions share TMPDIR
     if args.regenerate:
-        return regenerate(logs)
+        return regenerate()
     if args.preflight:
         return verify(PREFLIGHT, logs, title="Preflight")
     if args.stage:

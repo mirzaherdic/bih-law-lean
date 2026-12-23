@@ -17,7 +17,7 @@ Fetch from official sites only (gazettes, parliaments, governments). Write reusa
 site blocks automated access or needs an account, record that in `corpus/SOURCES.md` and use another official source;
 never use paid databases. Record where each act's text came from (URLs, file names, quirks of the source) under a heading
 naming the issue in `corpus/sources/<jurisdiction>.md` (a sweep's lead that covers several legal orders in
-`corpus/sources/several.md`), and add a row with the heading and its files at the end of the index, `corpus/sources/README.md` (MH-768); what
+`corpus/sources/several.md`), and regenerate the index, `corpus/sources/README.md` (`python3 scripts/integrate.py`; MH-768, MH-953); what
 applies to a whole site or gazette goes to that legal order's section of `corpus/SOURCES.md`. Then run the linter on the acts (`python3 scripts/lint/run.py --issue <ISSUE-ID>
 <jurisdiction>/<act-slug> …`), read each new entry against `articles.jsonl`, and commit the new entries with their
 generated Lean files (`mechanical-errors.md`).
