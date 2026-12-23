@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-733 · Certify batch, Tuzlanski kanton education against the state framework laws: BIH-0658 (school-starting age), 0659 (enrolment outside the area), 0661 (teaching in a foreign language), 0671 (preschool director's degree), 0673 (who announces the board competition) proved once (GenuineConflict); 0659 and 0671 rest on an open term, 0661 and 0673 on a stated reading whose alternative is proved to remove the conflict; cross-check MH-1103
 - 2026-12-23 · MH-1092 · Ingested and extracted three FBiH rulebooks under the Zakon o zaštiti na radu: shorter working time (24/21), assignment to jobs with increased risk and medical examinations (9/23 with 29/25, Prilozi I–III) and injury reports (9/23); 50 articles, 220 norms; 91/26 (list of occupational diseases) not found, only its čl. 1 and 2 readable
 - 2026-12-23 · MH-734 · Certify batch, Tuzlanski kanton higher education against the state framework law: BIH-0662, 0663, 0664, 0665, 0667 proved once (GenuineConflict); 0663 and 0667 on a stated reading, with the other reading proved to remove the collision; 0663 and 0665 each rest on an open term; cross-check filed
 - 2026-12-23 · MH-1068 · Ingested and extracted the FBiH Zakon o budžetima (102/13 with twelve later issues to 6/26, consolidated by hand and compared with the Ministry of Finance's consolidation; 119 articles, 511 norms); new conventions file public-finance.md; filed MH-1081 (debt law 45/25) and the candidate search
