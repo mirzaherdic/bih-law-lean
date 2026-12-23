@@ -330,6 +330,7 @@ file is in exactly one place.
 | FBiH internal affairs and appointments laws (MH-499, the Zakon o unutr… | `conventions/internal-affairs.md` |
 | Tuzlanski kanton internal affairs laws (MH-170, the Zakon o unutarnjim… | `conventions/internal-affairs.md` |
 | Tuzlanski kanton police salaries law (MH-737) | `conventions/internal-affairs.md` |
+| Tuzlanski kanton pay law of the authorities (MH-980) | `conventions/internal-affairs.md` |
 | Zeničko-dobojski kanton internal affairs laws (MH-179, the Zakon o unu… | `conventions/internal-affairs.md` |
 | Zeničko-dobojski kanton police salaries law (MH-750) | `conventions/internal-affairs.md` |
 | Bosansko-podrinjski kanton Goražde internal affairs laws (MH-188, the Za… | `conventions/internal-affairs.md` |
@@ -448,6 +449,7 @@ file is in exactly one place.
 | The Kanton 10 decree on admission to public-sector employment (MH-974; 4/23… | `notes/canton-10.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 … 6/25, `canton-sarajevo/zakon-o-drzavnoj-sluzbi…`… | `notes/canton-sarajevo.md` |
 | The TK Zakon o državnoj službi u Tuzlanskom kantonu (MH-932; 11/24 – prečišćeni tekst) | `notes/canton-tuzlanski.md` |
+| The TK Zakon o plaćama i naknadama u organima vlasti (MH-980) | `notes/canton-tuzlanski.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881; 5/19 … 6/25; 25/06, 4/08 čl. 84–96)… | `notes/canton-sarajevo.md` |
 | The ZDK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935; 3/12)… | `notes/canton-zenicko-dobojski.md` |
 | The HNK Uredba o primjeni Zakona o državnoj službi u FBiH (MH-935; 1/12, 1/14)… | `notes/canton-hercegovacko-neretvanski.md` |

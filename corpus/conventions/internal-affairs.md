@@ -376,6 +376,18 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   čl. 133 st. (2) …'. Further value keys: `salary_bases_max` (multiples of the base of čl. 5), `reduction_percent`,
   `reference_months` (the months averaged), `salary_percent`, `period_months_max`, `allowance_percent_min`.
 
+- Tuzlanski kanton pay law of the authorities (MH-980, the Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona 2/25;
+  Croatian) uses the MH-881 (KS) addressees and value keys above, terms in the act's words. The group of Chapter II (čl. 7, 11 to 19) is
+  `elected official (izabrani dužnosnik, poslanik) performing the duty professionally; executive office-holder (nositelj izvršne
+  funkcije); adviser to an office-holder (savjetnik); appointed person (imenovana osoba); cantonal attorney and deputy (…)`, with the
+  condition "an elected official performs the duty professionally". Further addressees: `Assembly's Administrative Commission
+  (Administrativna komisija …)`, `member of an Assembly working body from outside the Assembly (izvanskupštinski član radnog tijela)`,
+  `member of the Independent Board (član Neovisnog odbora)`, `member of the Assembly's Collegium (član Kolegija …)`, `prime minister
+  of the Canton (premijer Kantona)`, `authority paying the salaries (organ vlasti)` for duties towards both groups. The tables (čl. 9,
+  22, 23) are one `definition` norm per row after a norm for the lead-in. Further value keys: `salary_bases` (an exact multiple of the
+  'utvrđeni obračun' of čl. 5 st. (1), čl. 8; `corpus/notes/canton-tuzlanski.md`), `applies_from_date`. Severance on retirement carries
+  both alternatives, `average_net_salaries` and `severance_months`.
+
 - Kanton 10 / Hercegbosanska županija internal affairs laws (MH-233, the Zakon o unutarnjim poslovima Kantona 10 and the
   Zakon o policijskim službenicima Kantona 10, both Narodne novine Hercegbosanske županije 11/23 as published; Croatian) use
   the MH-152 addressees with the acts' terms: `ministry (Ministarstvo unutarnjih poslova Kantona 10)`, `minister (ministar

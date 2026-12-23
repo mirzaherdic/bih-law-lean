@@ -51,13 +51,13 @@ TITLE_LINES = ["О ДРЖАВНОЈ СЛУЖБИ У", "ТУЗЛАНСКОМ КА
 FIRST_PART = "ПОГЛАВЉЕ I - ОСНОВНЕ ОДРЕДБЕ"   # joined to the title by the layout step: put back on čl. 1–9
 
 
-def masthead_printed(raw: bytes) -> bool:
-    """Whether the issue's first page prints MASTHEAD (in white on a coloured bar: skip_white off)."""
+def masthead_printed(raw: bytes, masthead: str = MASTHEAD) -> bool:
+    """Whether the issue's first page prints the masthead (in white on a coloured bar: skip_white off)."""
     import io
     pdf_text = usk.pdf_text
     reader = pdf_text.pypdf.PdfReader(io.BytesIO(raw))
     page = pdf_text.PageReader(reader, None, False).page(reader.pages[0])
-    return any(MASTHEAD in " ".join(line.text.split()) for line in pdf_text.to_lines(page))
+    return any(masthead in " ".join(line.text.split()) for line in pdf_text.to_lines(page))
 
 
 def build(offline: bool) -> int:

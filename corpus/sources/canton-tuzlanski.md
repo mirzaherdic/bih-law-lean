@@ -503,3 +503,29 @@ Quirks:
   puts back as `part` of čl. 1–9.
 - The enacting clause of the next act (item 638) follows čl. 111 with no item number of its own in the lines read: the act is cut
   at 'На основу члана 61. Колективног уговора'.
+
+## Tuzlanski kanton: pay law of the authorities (MH-980)
+
+Lead of MH-737 and MH-932. Recipe: `scripts/corpus/tk_pay.py` (reads the issue with `tk_education.py`'s layout functions); no edit list (one
+gazette issue, no amendment). Searched on 2026-12-23.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona (Assembly, 28. 1. 2025, Broj: 01-02-54-5/25) | Službene novine TK 2/25 (item 166, p. 141, Croatian edition, 29. 1. 2025) | **Ingested** as published; 46 articles, 184 norms |
+| Zakon o plaćama i naknadama izabranih dužnosnika, nositelja izvršnih funkcija i savjetnika … (11/15, 4/17, 22/21, 7/24, 8/24); Zakon o plaćama i naknadama državnih službenika, namještenika i drugih osoba … (11/22, 19/22) | as named in čl. 45 | Not read: ended by čl. 45 |
+| Uredba o utvrđivanju najvišeg iznosa neto plaće (Government, under čl. 43) | 6/25 (item 355), 1/26 (item 4), 6/26 (item 400) | Not ingested (bylaw; opening articles read) |
+| The collective agreement for civil servants and employees, the laws on the execution of the cantonal budget (base and point) | various | Not ingested |
+
+File: `https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_2-2025.pdf`, downloaded from the Assembly's site on
+2026-12-23 (SHA-256 `3c466d57bd1e784ab9e9a0f9c3abaf6c2e17ee47e6d635ea1d60603a90b57213`). The site answered without its proof-of-work page.
+
+How the version was found: the chronological register 2025 (`2025/Hronoloskiregistar2025.pdf`) lists the law and nothing that amends,
+corrects or interprets it; the text of 1/25 to 18/25 and 1/26 to 14/26 was searched for the title in Latin and Cyrillic: only the three acts
+of the Government above cite it, as '2/25'. 3/25 (p. 240) corrects the issue number in the page headers of 2/25 ('Broj 1' for 'Broj 2'),
+not the law. Not read: issues after 14/26 (15/26 to 17/26 return 404).
+
+Quirks:
+- The masthead of 2/25 is drawn in white on a coloured bar: read with `skip_white` off (`tk_civil_service.masthead_printed`).
+- The text layer gives each table (čl. 9, 22, 23) as cells on lines of their own: the recipe puts one pay grade per line (`table_rows`,
+  whitespace only, the number of grades checked).
+- Five lines broken inside a sentence before '(1)', '(2)', '(3)', 'čiji' and 'Zakon' are rejoined by the layout step.

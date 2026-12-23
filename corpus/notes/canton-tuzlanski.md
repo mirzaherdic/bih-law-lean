@@ -255,3 +255,30 @@ Acts: `canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu`
   - čl. 3 st. (2) keeps the 1991 census until Annex 7 is declared implemented; čl. 44 st. (8) ('незадовољава') and čl. 56 st. (1)
     item х) ('негативне') name the same ground in different words; čl. 38 st. (1) item г) bars a candidate against whom any
     criminal proceedings are conducted, a condition čl. 77 does not set for employees.
+
+## Zakon o plaćama i naknadama u organima vlasti Tuzlanskog kantona (MH-980)
+
+Acts: `canton-tuzlanski/zakon-o-placama-i-naknadama-u-organima-vlasti-tuzlanskog-kantona`
+
+- The law (2/25, Croatian edition, as published) numbers its paragraphs '(1)' and its lists 'a)' (čl. 2 items b) and d) nest '1)', '2)':
+  in the norm of their letter). čl. 9, 22 and 23 print tables (pay grade, posts, coefficient), here one line per grade. čl. 23's
+  first paragraph has no number while the next is '(2)' and cites it as 'stavka (1)': cited `čl. 23` (ids `#cl-23`, `#cl-23.2` …; the
+  second paragraph is `#cl-23-2`). Norm conventions: `corpus/conventions/internal-affairs.md` (MH-980 block).
+- Validity: published 29. 1. 2025, in force 30. 1. 2025 (čl. 46, the next day), applied from 1. 1. 2025, before its publication.
+  Deadlines counted from entry into force (čl. 43, 44) carry `deadline_from` "entry into force of the law (30. 1. 2025)".
+- Readings: čl. 8 st. (6), (7) and (9) set the compensations at 0,7 or one 'utvrđeni obračun' of čl. 5 st. (1), a term the law does not
+  define (čl. 5 sets the base and the point): recorded as `salary_bases`. čl. 25 st. (1) tač. a) prints 'od 30% od osnovne plaće',
+  read as 30%. čl. 36 counts net salaries 'isplaćene prije oporezivanja' (paid before taxation), as printed.
+- For the candidate stage (leads read at extraction, none searched):
+  - Against the FBiH Zakon o plaćama i naknadama u organima vlasti (`fbih/`, 45/10, 111/12, 20/17), whose čl. 63 the enacting clause
+    names: seniority 0,5% a year (čl. 6 st. (2)), the 70% floor (čl. 6 st. (3)), severance (čl. 16, 35), funeral costs (čl. 34).
+  - čl. 8 st. (2) lets the Administrative Commission set the lump sum with no upper limit; čl. 8 st. (8) lets it set the amount of the
+    compensations whose amount st. (6) and (7) already fix, and leaves out st. (9).
+  - čl. 8 st. (5) names exceptions for the absence of a 'poslanik' only, not of a working body's outside member.
+  - čl. 12 st. (3) sends the persons of Chapter II to čl. 26 (paid leave by the collective agreement for civil servants and employees).
+  - čl. 27 st. (3) replaces sick pay by the pay during suspension (čl. 67 of the Zakon o državnoj službi, 11/24); čl. 11 has no such rule.
+  - čl. 34 st. (3) counts grandchildren, brothers and sisters only with a common household or a duty of support.
+  - čl. 42 fines the head of authority only; tač. c) covers čl. 27 to 39, not čl. 26 (paid leave), nor the compensations of Chapter II.
+  - The base may not exceed the federal one (čl. 5 st. (2)) only where the government sets it without an agreement.
+- Bylaw under čl. 43: the Government's Uredba o utvrđivanju najvišeg iznosa neto plaće (6/25, 1/26, 6/26), not ingested; adopted on
+  9. 4. 2025, after the 30 days of čl. 43 had ended.
