@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-809 · Certify Zapadnohercegovački kanton spatial planning (batch 1): BIH-0813 (building ban without a time limit vs two years) and BIH-0815 (temporary montage objects up to 20 m2) proved; BIH-0814 (professional exam) left a candidate as its twins, the effect of FBiH čl. 30 st. 3 being open
 - 2026-12-23 · MH-806 · Zapadnohercegovački kanton internal affairs, batch 2: BIH-0807 (pension coefficient) and BIH-0808 (special service) rejected with Settled theorems (FBiH ZPIO čl. 2 tač. k gives way to the officer's special law, as BIH-0688/0689, 0713/0714, 0744/0745); BIH-0809 (eight-day appeal vs FBiH ZUP) stays a candidate with the BIH-0381/0396 group; nothing proved, so no cross-check issue
 - 2026-12-23 · MH-807 · Zapadnohercegovački kanton internal affairs, certify batch 3: BIH-0803 (two interim decisions in a conflict of competence) and BIH-0812 (bylaws due in 2004 on articles written in 2008) proved, cross-check filed; BIH-0810 (police board) rejected with a no-collision theorem that also covers the canton's own appointments law.
 - 2026-12-23 · MH-805 · Proved BIH-0804 (leave at shared table ends), BIH-0805 (severance at exactly 15 years, for dismissals before 1. 6. 2026; its end by the pay law 14/26 rests on unread gazette pages) and BIH-0806 (firearm against a fleeing vessel) in the Zapadnohercegovački kanton police officials law; cross-check filed
