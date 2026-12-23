@@ -830,7 +830,8 @@ Act: `fbih/zakon-o-zastiti-na-radu`
   (čl. 6 st. 1), and not where it conflicts with the regulations on their service (čl. 6 st. 2). Their health is established by an
   examination the employer organises (čl. 24 st. 4). For MH-1080 (Kanton Sarajevo police collective agreement 13/26).
 - **Old rulebooks.** Six SR BiH rulebooks apply until the bylaws of čl. 89 (čl. 90), 29 older ones until new ones (čl. 91); none is in
-  the corpus. Bylaws made under this law: 23/21 (two), 34/21, 83/21 (two, amended by 78/23), 42/25, not ingested.
+  the corpus. Bylaws made under this law: 23/21 (three), 34/21, 83/21 (two, amended by 78/23), 42/25: next
+  section (MH-1087).
 - **Inspection.** Cantonal, except the activities and works of čl. 75, which are federal; appeals from the cantonal inspector go to the
   federal inspector (čl. 82 st. 1).
 - **Leads, not findings.** Work with increased risk is 'utvrđeni aktom o procjeni rizika' in čl. 3 st. 1 tač. m, but identified by the
@@ -838,3 +839,22 @@ Act: `fbih/zakon-o-zastiti-na-radu`
   godine, najkasnije do 15. januara'. Čl. 24 st. 2 asks for a medical certificate before any employment, čl. 57 st. 1 for a prior
   examination only for work with increased risk. Čl. 71 st. 2 has working time shortened in the listed cases, čl. 72 st. 2 leaves the
   decision to the ministry. Čl. 84 st. 2 fines no employer who is a natural person, unlike čl. 83, 85 and 86.
+
+## Rulebooks under the Zakon o zaštiti na radu (MH-1087)
+
+Acts: `fbih/pravila-o-procjeni-rizika`, `fbih/pravilnik-o-periodicnim-pregledima-i-ispitivanjima-iz-oblasti-zastite-na-radu`,
+`fbih/pravilnik-o-uvjetima-za-ovlastene-organizacije-iz-oblasti-zastite-na-radu`, `fbih/pravilnik-o-obavljanju-poslova-zastite-na-radu-kod-poslodavca`,
+`fbih/pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu`,
+`fbih/pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu`, `fbih/pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu`
+
+- **Citing.** Paragraphs are numbered '(1)'; lists printed '1.' (periodic inspections, čl. 6, 9, 11, 12, 16, 23, 24) have no `tač.` form.
+- **Text.** 78/23 is applied to the two rulebooks on examinations (48 months for 24 in both; three questions for five and members from
+  psychology and pedagogy in the one for authorised organisations). The act titles are shortened in the directory names.
+- **Left out.** The examination programmes, the forms, and Prilozi 1–3 of 42/25 (images), so a norm that refers to them says only that they exist.
+- **Leads, not findings.** Examination deadline of the same workers: 24 months from the rulebook on examinations in 23/21 čl. 24
+  (organisations), 48 months in 83/21 čl. 16 after 78/23. The worker who does safety work: a university degree, two
+  years and a passed examination in 83/21 čl. 5 st. 1 (employers with jobs with increased risk), secondary education with five years, or a
+  degree with one year, and no examination in 34/21 čl. 5 st. 2 (activities of st. 1, where no such jobs exist): different employers. Who may take the examination: one year of experience
+  (83/21 čl. 4 and čl. 6 st. 1), while the work needs two (23/21 čl. 8, 9; 83/21 čl. 5 st. 1 b). 23/21 (organisations) čl. 19 st. 4:
+  'na kraju svake kalendarske godine, najkasnije do 15. januara', as in čl. 64 st. 3 of the law. 42/25 čl. 8 st. 3 cites points of st. 1 that
+  stand in st. 2 (LINT-00180). 42/25 čl. 4 st. 3 c) leaves out equipment of the police.
