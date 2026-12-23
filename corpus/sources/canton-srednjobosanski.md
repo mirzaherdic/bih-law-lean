@@ -354,3 +354,24 @@ Quirks:
 - The construction law prints a blank citation '(član __stav __ ovoga zakona)' (čl. 78 st. (1) tač. e)) and the item
   '(c)' (čl. 73 st. (1)); kept as printed. Other slips and cross-references read in the extraction:
   `corpus/notes/canton-srednjobosanski.md`.
+
+## ZDK, SBK, HNK: the acts applying the FBiH civil service law (MH-935)
+
+Lead of MH-863. **Srednjobosanski kanton's law was not found; nothing ingested.** Searched on 2026-12-22.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Zakon o preuzimanju Zakona o državnoj službi u Federaciji Bosne i Hercegovine | Službene novine SBK 7/11 | **Text not found** |
+| Nacrt zakona o državnoj službi u Kantonu Središnja Bosna | a draft (the Ministry's news, archived 4. 7. 2022; a 28-page scan on `sufbih.ba`, `/wp-content/uploads/2024/02/SBK-Nacrt_Zakona_o_drzavnoj_sluzbi.pdf`) | Not read: a draft. The text of 225 issue files (2013 to 13/26) shows it only in the work programmes (8/14 to 4/26, the last a bill planned for the first quarter of 2026), never adopted: look for it in each maintenance round |
+
+- **Known only from citations.** The Ministry of Justice's page lists the FBiH law 'koji se primjenjuje kao kantonalni zakon na osnovu
+  Zakona o preuzimanju …' (7/11); acts in 9/19 say it applies 'na osnovu člana 1.' of that law, as do 2/14, 8/18 and 2/26 without the
+  article. The Civil Service Agency's page (`ekonkurs.adsfbih.gov.ba/BS/Home/Stranica/1056`) names its čl. 1 as the legal basis today.
+  The canton's acts mostly cite the federal law as '29/03 … 8/06', without 4/12 (2/14 adds it): 7/11 is older than 4/12, so whether 4/12 (with
+  its čl. 74a) applies in this canton depends on words not read.
+- **Looked for without result:** the Government's gazette list (starts in 2013; `/media/documents/sluzbene/2011/` and two guessed file names:
+  404); the Wayback Machine's URLs of `sbk-ksb.gov.ba` with '2011', 'sluzb', 'preuzim' (issues from 2016 on; the federal
+  laws only under `/images/Ured_za_EU/`); the media lists of the municipal sites of Busovača, Novi Travnik, Jajce and Donji Vakuf (empty; those of the
+  other municipalities did not answer at the addresses tried); the union's page (links the draft only); three web searches.
+- **To request:** Službene novine Srednjobosanskog kantona 7/11, the law with its Ukaz, from the Government's gazette office (Ured za zakonodavstvo),
+  the Assembly in Travnik or a library; with 11/01 pp. 466 and 482 (MH-851) and 15/12 (MH-854).
