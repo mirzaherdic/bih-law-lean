@@ -43,7 +43,31 @@
       "quote": "U školu kao javnu ustanovu može se upisati i učenik koji ima prebivalište na području druge općine/školskog područja na teritoriji Kantona, odnosno na teritoriji BiH, samo uz prethodnu saglasnost Ministarstva, pri čemu prednost upisa imaju učenici koji pripadaju školskom području škole."
     }
   ],
-  "explanation": "Candidate only, not formalized. Addressees: the cantonal Ministry giving consent and the public primary school enrolling. The body matches the framework's ('nadležno ministarstvo'); the collision is the condition: KS names none, the framework allows the exemption from the area school only 'u iznimnim slučajevima' where 'je to potrebno da bi se zaštitila prava djeteta' and it is in the child's best interest. Witness: parents resident in the catchment area of public primary school A (Novi Grad) ask that their first-grader be enrolled in school B (Centar), near their workplace; nothing threatens the child's rights; the Ministry consents and B, having places after its own area's children, enrols the child. KS čl. 62 st. 7 permits it; under the framework attendance at A is compulsory (čl. 12 st. 2) and the case is neither exceptional nor needed to protect the child's rights. Controls: consent given in an exceptional case to protect the child's rights is lawful under both; a private school (KS čl. 62 st. 6; framework čl. 12 st. 2) gives no collision. Doubts: (1) the Ministry may apply the framework's test when it consents; the KS permission is still wider; (2) as in BIH-0298 (RS, certified): framework čl. 50 leaves the organisation of schools to cantonal law, but čl. 12 states the rule and names its only exemption; (3) KS does not say 'na zahtjev roditelja'; not relied on. Mirrors BIH-0659 (TK) and BIH-0783 (ŽZH). Why the framework binds here: 18/03 čl. 1 st. 16 obliges the competent education authorities to apply its principles and norms, and čl. 59 st. 3 requires all cantonal laws on education to be harmonised with it; the KS act never names the framework law. Priority rules considered: specialis and posterior do not reach across legal orders (state law against cantonal law); neither text has a clause yielding to the other. Whether the State could bind cantonal education law is a constitutional question not decided here, as in the precedents.",
+  "explanation": "Formalized and proved in MH-812 (BihLaw.Findings.Bih0822.conflict, GenuineConflict), in the shape of BIH-0659 and the certified BIH-0298. The same ministry gives the KS consent and the framework's exemption, so the consent counts as the exemption wherever the conditions of framework čl. 12 st. 3 are met (no_collision_exempted). These conditions are open terms; the theorem takes as hypothesis that they are not all met in the witness, a case decided on the parents' convenience. Controls: the test met, no consent of the Ministry. Addressees: the cantonal Ministry giving consent and the public primary school enrolling. The body matches the framework's ('nadležno ministarstvo'); the collision is the condition: KS names none, the framework allows the exemption from the area school only 'u iznimnim slučajevima' where 'je to potrebno da bi se zaštitila prava djeteta' and it is in the child's best interest. Witness: parents resident in the catchment area of public primary school A (Novi Grad) ask that their first-grader be enrolled in school B (Centar), near their workplace; nothing threatens the child's rights; the Ministry consents and B, having places after its own area's children, enrols the child. KS čl. 62 st. 7 permits it; under the framework attendance at A is compulsory (čl. 12 st. 2) and the case is neither exceptional nor needed to protect the child's rights. Controls: consent given in an exceptional case to protect the child's rights is lawful under both; a private school (KS čl. 62 st. 6; framework čl. 12 st. 2) gives no collision. Doubts: (1) the Ministry may apply the framework's test when it consents; the KS permission is still wider; (2) as in BIH-0298 (RS, certified): framework čl. 50 leaves the organisation of schools to cantonal law, but čl. 12 states the rule and names its only exemption; (3) KS does not say 'na zahtjev roditelja'; not relied on. Mirrors BIH-0659 (TK) and BIH-0783 (ŽZH). Priority: two legal orders, so neither lex specialis nor lex posterior orders the norms, and neither act has a clause yielding to the other (unsettled_of_order_ne). The framework binds the cantons by its own words (18/03 čl. 1 st. 16, čl. 59 st. 3); the KS act never names it. Whether the State could bind cantonal education law is a constitutional question not decided here, as in the precedents.",
   "found_in": "MH-221",
-  "found_at": "2026-12-21"
+  "found_at": "2026-12-21",
+  "open_terms": [
+    {
+      "term": "u iznimnim slučajevima",
+      "article": "čl. 12 st. 3",
+      "decided_by": "the competent ministry deciding the parents' request, under court review",
+      "why": "The law gives no criterion for an exceptional case. The conflict theorem takes as hypothesis that the three assessments of čl. 12 st. 3 are not all met in the witness."
+    },
+    {
+      "term": "potrebno da bi se zaštitila prava djeteta",
+      "article": "čl. 12 st. 3",
+      "decided_by": "the competent ministry deciding the parents' request, under court review",
+      "why": "The law does not say which rights are meant or when leaving the area school is needed to protect them. The conflict theorem takes as hypothesis that the three assessments of čl. 12 st. 3 are not all met in the witness."
+    },
+    {
+      "term": "najbolje u interesu djeteta",
+      "article": "čl. 12 st. 3",
+      "decided_by": "the competent ministry deciding the parents' request, under court review",
+      "why": "What is best for the child is an assessment of the single case. The conflict theorem takes as hypothesis that the three assessments of čl. 12 st. 3 are not all met in the witness."
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih0822",
+    "theorem": "BihLaw.Findings.Bih0822.conflict"
+  }
 }
