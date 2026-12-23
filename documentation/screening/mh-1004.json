@@ -1,0 +1,192 @@
+{
+ "issue": "MH-1004",
+ "kind": "sweep",
+ "title": "Find candidates: Kanton 10 decree on admission to public-sector employment (4/23) within itself and against the cantonal and FBiH labour laws, the FBiH decree and the canton's own admission rules",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji",
+   "fingerprint": "1d463e71fc0444ea18a626a4fea753363dc24e1c5e9b30a0e37eba0a6ec4c4dd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "Decree and FBiH decree read whole; labour laws in the articles the leads file lists; other cantonal laws by a word search for admission rules. Pairs dropped, with reasons, are in the leads file.",
+    "findings": [
+     "BIH-1470",
+     "BIH-1471",
+     "BIH-1472"
+    ],
+    "related": [
+     "BIH-0050",
+     "BIH-0051",
+     "BIH-0052"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 4 st. 2–3",
+     "čl. 5 tač. b, d",
+     "čl. 16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md",
+     "scripts/discovery/schedules/k10-uredba-4.json",
+     "BihLaw/Discovery/K10Uredba4.lean"
+    ],
+    "note": "Five yes/no features (expired contract, earlier notice, trainee, once a year, disaster) in schedule k10-uredba-4. Trainee against čl. 5 b and d is BIH-1473; the other collisions are settled by the text (leads file).",
+    "findings": [
+     "BIH-1473"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-uredba-4"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. 5 tač. a, c",
+     "čl. 8 st. 2–3",
+     "čl. 11 st. 3–5"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "Comparison of two posts' conditions, a programme without a length, sets of exams by level of education: no schedule was written. Read by hand; čl. 5 a is in BIH-1472, čl. 5 c in BIH-1473."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. 4 st. 2–3",
+     "čl. 5 tač. b, d",
+     "čl. 16"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md",
+     "scripts/discovery/schedules/k10-uredba-4.json",
+     "BihLaw/Discovery/K10Uredba4.lean"
+    ],
+    "note": "The same schedule by length in months (6 and 12). No gap search: čl. 4 st. 1 governs every other admission.",
+    "findings": [
+     "BIH-1473"
+    ],
+    "command": [
+     "\"$BIH_BURST_ROOT/bin/lake\" build",
+     "python3 scripts/discovery/run.py --search --only k10-uredba-4"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 6, 8, 9, 11–14, 19, 21"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "Periods for one act each and ranges of fines: outcomes named by one provision, not conditions that sort cases. Fines compared with the FBiH Zakon o prekršajima čl. 22 by reading."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "Every joined condition and in-text reference read; each can hold. Čl. 13 st. 2 and 19 st. 1 d have slips of reference, not defects.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "Every time limit and required document read. Čl. 7 st. 1 (form printed in 5/23) and čl. 8 st. 7 with 9 are discussed in the leads file. FBiH čl. 20a st. 4 is BIH-0430.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "No definition, no circle; two short names, each used in one sense.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "Express domain (čl. 1 st. 1) read against the provisions; čl. 17 sends what is left open to the employer's work rules. Čl. 12 st. 9 without a decision on the objection is a failure to act.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "One version, in force 20. 4. 2023 (čl. 22); the cantonal labour law since 21. 9. 2022, FBiH čl. 20a since 2018: all pairs govern together. Čl. 20 keeps earlier rules for procedures begun before.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. 1–22 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1004-kanton-10-public-employment.md"
+    ],
+    "note": "No quotas or shares of one whole. The committee has one composition rule (čl. 8 st. 2, 3): three members with at least the candidate's degree.",
+    "whole_act": true
+   }
+  ]
+ }
+}

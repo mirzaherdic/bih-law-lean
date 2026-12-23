@@ -3570,6 +3570,368 @@
       }
     },
     {
+      "schedule": "k10-uredba-4",
+      "pair": [
+        "čl. 5 tač. d",
+        "čl. 16"
+      ],
+      "witness": {
+        "assignment": 5,
+        "features": {
+          "expired": false,
+          "noticed": false,
+          "trainee": true,
+          "once": false,
+          "disaster": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Uredba4",
+        "theorem": "BihLaw.Discovery.K10Uredba4.genuine_c5_d_c16"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1473",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: čl. 5 tač. d and čl. 16 both apply at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = false, noticed = false, trainee = true, once = false, disaster = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 5 tač. d",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "d) prijem u radni odnos na određeno vrijeme najdalje do dvanaest (12) mjeseci ukupno za konkretno radno mjesto, za vrijeme proglašenog stanja prirodne ili druge nesreće ili epidemije zarazne bolesti u Županiji"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 16",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "Postupak prijema u radni odnos propisan ovom uredbom, podrazumijeva i provođenje procedure obveznog javnog oglašavanja i u slučajevima prijema vježbenika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-uredba-4: at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = false, noticed = false, trainee = true, once = false, disaster = true) both čl. 5 tač. d and čl. 16 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive. The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact). Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16. Not modelled: čl. 4 st. 1 (the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it); čl. 5 tač. a (a comparison of two posts' conditions, no length; read by hand); čl. 5 tač. c (no length of its own; it meets čl. 16 as tač. b does and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-uredba-4",
+      "pair": [
+        "čl. 5 tač. b",
+        "čl. 16"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "expired": false,
+          "noticed": false,
+          "trainee": true,
+          "once": true,
+          "disaster": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Uredba4",
+        "theorem": "BihLaw.Discovery.K10Uredba4.genuine_c5_b_c16"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-1473",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: čl. 5 tač. b and čl. 16 both apply at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = false, noticed = false, trainee = true, once = true, disaster = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 5 tač. b",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "b) prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 16",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "Postupak prijema u radni odnos propisan ovom uredbom, podrazumijeva i provođenje procedure obveznog javnog oglašavanja i u slučajevima prijema vježbenika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-uredba-4: at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = false, noticed = false, trainee = true, once = true, disaster = false) both čl. 5 tač. b and čl. 16 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive. The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact). Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16. Not modelled: čl. 4 st. 1 (the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it); čl. 5 tač. a (a comparison of two posts' conditions, no length; read by hand); čl. 5 tač. c (no length of its own; it meets čl. 16 as tač. b does and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-uredba-4",
+      "pair": [
+        "čl. 4 st. 2",
+        "čl. 5 tač. d"
+      ],
+      "witness": {
+        "assignment": 17,
+        "features": {
+          "expired": true,
+          "noticed": false,
+          "trainee": false,
+          "once": false,
+          "disaster": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Uredba4",
+        "theorem": "BihLaw.Discovery.K10Uredba4.genuine_c4_2_c5_d"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: čl. 4 st. 2 and čl. 5 tač. d both apply at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = false, trainee = false, once = false, disaster = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 4 st. 2",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "Poslodavac je dužan provesti postupak javnog oglašavanja za prijem u radni odnos i u slučajevima kada dolazi do isteka ugovora o radu na određeno vrijeme"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 5 tač. d",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "d) prijem u radni odnos na određeno vrijeme najdalje do dvanaest (12) mjeseci ukupno za konkretno radno mjesto, za vrijeme proglašenog stanja prirodne ili druge nesreće ili epidemije zarazne bolesti u Županiji"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-uredba-4: at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = false, trainee = false, once = false, disaster = true) both čl. 4 st. 2 and čl. 5 tač. d apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive. The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact). Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16. Not modelled: čl. 4 st. 1 (the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it); čl. 5 tač. a (a comparison of two posts' conditions, no length; read by hand); čl. 5 tač. c (no length of its own; it meets čl. 16 as tač. b does and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-uredba-4",
+      "pair": [
+        "čl. 4 st. 2",
+        "čl. 5 tač. b"
+      ],
+      "witness": {
+        "assignment": 18,
+        "features": {
+          "expired": true,
+          "noticed": false,
+          "trainee": false,
+          "once": true,
+          "disaster": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Uredba4",
+        "theorem": "BihLaw.Discovery.K10Uredba4.genuine_c4_2_c5_b"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: čl. 4 st. 2 and čl. 5 tač. b both apply at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = false, trainee = false, once = true, disaster = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 4 st. 2",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "Poslodavac je dužan provesti postupak javnog oglašavanja za prijem u radni odnos i u slučajevima kada dolazi do isteka ugovora o radu na određeno vrijeme"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 5 tač. b",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "b) prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-uredba-4: at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = false, trainee = false, once = true, disaster = false) both čl. 4 st. 2 and čl. 5 tač. b apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive. The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact). Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16. Not modelled: čl. 4 st. 1 (the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it); čl. 5 tač. a (a comparison of two posts' conditions, no length; read by hand); čl. 5 tač. c (no length of its own; it meets čl. 16 as tač. b does and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-uredba-4",
+      "pair": [
+        "čl. 4 st. 2",
+        "čl. 4 st. 3"
+      ],
+      "witness": {
+        "assignment": 24,
+        "features": {
+          "expired": true,
+          "noticed": true,
+          "trainee": false,
+          "once": false,
+          "disaster": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Uredba4",
+        "theorem": "BihLaw.Discovery.K10Uredba4.settled_c4_2_c4_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: čl. 4 st. 2 and čl. 4 st. 3 both apply at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = true, trainee = false, once = false, disaster = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 4 st. 2",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "Poslodavac je dužan provesti postupak javnog oglašavanja za prijem u radni odnos i u slučajevima kada dolazi do isteka ugovora o radu na određeno vrijeme"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 4 st. 3",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "U slučaju isteka ugovora o radu na određeno vrijeme nakon provođenja javnog oglasa, ako kod poslodavca još uvijek postoji potreba za upošljavanje na isto radno mjesto, ugovor se može produžiti bez provođenja ponovnog javnog oglasa, s tim da ukupno trajanje ugovora koji je istekao i produženog ugovora ne može biti duže od dvanaest mjeseci."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-uredba-4: at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = true, trainee = false, once = false, disaster = false) both čl. 4 st. 2 and čl. 4 st. 3 apply and fix different outcomes. Priority: settled by lex specialis (čl. 4 st. 3 is strictly narrower): not a candidate. Readings taken as input: The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive. The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact). Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16. Not modelled: čl. 4 st. 1 (the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it); čl. 5 tač. a (a comparison of two posts' conditions, no length; read by hand); čl. 5 tač. c (no length of its own; it meets čl. 16 as tač. b does and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-uredba-4",
+      "pair": [
+        "čl. 4 st. 3",
+        "čl. 16"
+      ],
+      "witness": {
+        "assignment": 28,
+        "features": {
+          "expired": true,
+          "noticed": true,
+          "trainee": true,
+          "once": false,
+          "disaster": false
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Uredba4",
+        "theorem": "BihLaw.Discovery.K10Uredba4.genuine_c4_3_c16"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: čl. 4 st. 3 and čl. 16 both apply at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = true, trainee = true, once = false, disaster = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 4 st. 3",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "U slučaju isteka ugovora o radu na određeno vrijeme nakon provođenja javnog oglasa, ako kod poslodavca još uvijek postoji potreba za upošljavanje na isto radno mjesto, ugovor se može produžiti bez provođenja ponovnog javnog oglasa, s tim da ukupno trajanje ugovora koji je istekao i produženog ugovora ne može biti duže od dvanaest mjeseci."
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "bylaw",
+            "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+            "gazette": "Narodne novine Hercegbosanske županije 4/23",
+            "article": "čl. 16",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+            "quote": "Postupak prijema u radni odnos propisan ovom uredbom, podrazumijeva i provođenje procedure obveznog javnog oglašavanja i u slučajevima prijema vježbenika."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-uredba-4: at ukupno trajanje radnog odnosa na određeno vrijeme = 0 mjesec (expired = true, noticed = true, trainee = true, once = false, disaster = false) both čl. 4 st. 3 and čl. 16 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive. The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact). Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16. Not modelled: čl. 4 st. 1 (the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it); čl. 5 tač. a (a comparison of two posts' conditions, no length; read by hand); čl. 5 tač. c (no length of its own; it meets čl. 16 as tač. b does and was read by hand).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "k10-zg-20",
       "pair": [
         "čl. 20 st. 2",

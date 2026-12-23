@@ -1,0 +1,219 @@
+{
+  "act_dir": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji",
+  "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "bylaw",
+  "gazette": "Narodne novine Hercegbosanske županije 4/23",
+  "version": "the text as published (4/23); no amendment found (MH-974)",
+  "id": "k10-uredba-4",
+  "module": "K10Uredba4",
+  "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: whether a public notice is needed, by the length of the fixed term",
+  "situation": {
+    "name": "FixedTermAdmission",
+    "doc": "A fixed-term employment with an employer of čl. 1 st. 1, by its length in months (with the expired contract, where one is extended), whether an earlier fixed-term contract for the post has expired while the need remains, whether that contract followed a public notice, whether the person is a trainee, whether it is the only one for the post in the calendar year, and whether a disaster or epidemic is declared."
+  },
+  "measures": [
+    {
+      "field": "months",
+      "name": "ukupno trajanje radnog odnosa na određeno vrijeme",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 5 tač. b",
+        "quote": "b) prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "expired",
+      "kind": "bool",
+      "name": "istekao je ugovor o radu na određeno vrijeme, a potreba za istim radnim mjestom postoji",
+      "evidence": {
+        "article": "čl. 4 st. 2",
+        "quote": "kada dolazi do isteka ugovora o radu na određeno vrijeme"
+      }
+    },
+    {
+      "field": "noticed",
+      "kind": "bool",
+      "name": "ugovor koji je istekao zaključen je nakon javnog oglasa",
+      "evidence": {
+        "article": "čl. 4 st. 3",
+        "quote": "nakon provođenja javnog oglasa"
+      }
+    },
+    {
+      "field": "trainee",
+      "kind": "bool",
+      "name": "prima se vježbenik",
+      "evidence": {
+        "article": "čl. 16",
+        "quote": "u slučajevima prijema vježbenika"
+      }
+    },
+    {
+      "field": "once",
+      "kind": "bool",
+      "name": "jednokratni prijem u kalendarskoj godini za radno mjesto",
+      "evidence": {
+        "article": "čl. 5 tač. b",
+        "quote": "jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto"
+      }
+    },
+    {
+      "field": "disaster",
+      "kind": "bool",
+      "name": "proglašeno je stanje nesreće ili epidemije",
+      "evidence": {
+        "article": "čl. 5 tač. d",
+        "quote": "za vrijeme proglašenog stanja prirodne ili druge nesreće ili epidemije zarazne bolesti u Županiji"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Notice",
+    "doc": "whether the employment follows a (new) public notice",
+    "values": [
+      {
+        "ctor": "oglas",
+        "label": "provesti postupak javnog oglašavanja",
+        "spellings": [
+          "provesti postupak javnog oglašavanja",
+          "provođenje procedure obveznog javnog oglašavanja"
+        ]
+      },
+      {
+        "ctor": "bezOglasa",
+        "label": "bez provedene procedure obveznog javnog oglašavanja",
+        "spellings": [
+          "bez provedene procedure obveznog javnog oglašavanja",
+          "bez provođenja ponovnog javnog oglasa"
+        ]
+      }
+    ]
+  },
+  "no_domain_why": "every other admission falls under the general rule of čl. 4 st. 1, so a gap search over these special rules would list only the cases st. 1 governs",
+  "rules": [
+    {
+      "cite": "čl. 4 st. 2",
+      "norm": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji#cl-4-2",
+      "given": [
+        [
+          "expired",
+          true,
+          "kada dolazi do isteka ugovora o radu na određeno vrijeme"
+        ]
+      ],
+      "when": [],
+      "out": "oglas",
+      "evidence": "Poslodavac je dužan provesti postupak javnog oglašavanja za prijem u radni odnos i u slučajevima kada dolazi do isteka ugovora o radu na određeno vrijeme"
+    },
+    {
+      "cite": "čl. 4 st. 3",
+      "norm": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji#cl-4-3",
+      "given": [
+        [
+          "expired",
+          true,
+          "U slučaju isteka ugovora o radu na određeno vrijeme"
+        ],
+        [
+          "noticed",
+          true,
+          "nakon provođenja javnog oglasa"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "months",
+          12
+        ]
+      ],
+      "out": "bezOglasa",
+      "evidence": "U slučaju isteka ugovora o radu na određeno vrijeme nakon provođenja javnog oglasa, ako kod poslodavca još uvijek postoji potreba za upošljavanje na isto radno mjesto, ugovor se može produžiti bez provođenja ponovnog javnog oglasa, s tim da ukupno trajanje ugovora koji je istekao i produženog ugovora ne može biti duže od dvanaest mjeseci."
+    },
+    {
+      "cite": "čl. 5 tač. b",
+      "norm": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji#cl-5-tb",
+      "given": [
+        [
+          "once",
+          true,
+          "jednokratno u tijeku jedne kalendarske godine"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "months",
+          6
+        ]
+      ],
+      "out": "bezOglasa",
+      "evidence": "b) prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+    },
+    {
+      "cite": "čl. 5 tač. d",
+      "norm": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji#cl-5-td",
+      "given": [
+        [
+          "disaster",
+          true,
+          "za vrijeme proglašenog stanja prirodne ili druge nesreće ili epidemije zarazne bolesti u Županiji"
+        ]
+      ],
+      "when": [
+        [
+          "le",
+          "months",
+          12
+        ]
+      ],
+      "out": "bezOglasa",
+      "evidence": "d) prijem u radni odnos na određeno vrijeme najdalje do dvanaest (12) mjeseci ukupno za konkretno radno mjesto, za vrijeme proglašenog stanja prirodne ili druge nesreće ili epidemije zarazne bolesti u Županiji"
+    },
+    {
+      "cite": "čl. 16",
+      "norm": "canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji#cl-16",
+      "given": [
+        [
+          "trainee",
+          true,
+          "prijema vježbenika"
+        ]
+      ],
+      "when": [],
+      "out": "oglas",
+      "evidence": "Postupak prijema u radni odnos propisan ovom uredbom, podrazumijeva i provođenje procedure obveznog javnog oglašavanja i u slučajevima prijema vježbenika."
+    }
+  ],
+  "readings": [
+    "The length in months. In čl. 4 st. 3 it is the expired and the extended contract together ('ukupno trajanje ugovora koji je istekao i produženog ugovora'), in čl. 5 tač. d the total for the post; in tač. b the one contract. 'najdulje do' and 'ne može biti duže od' are inclusive.",
+    "The outcome is whether a (new) public notice must come first: the duty to hold one and the permission or rule to employ without one clash (Outcomes.exact).",
+    "Čl. 5 is an express exception to čl. 4 ('Iznimno od odredbe članka 4.'), so a raw collision of čl. 4 st. 2 with tač. b or d is settled by the act's own words, whatever the grid's verdict; the words do not name čl. 16."
+  ],
+  "outside": [
+    {
+      "article": "čl. 4 st. 1",
+      "quote": "vrši se na temelju provedene procedure obveznog javnog oglašavanja za prijem u radni odnos",
+      "status": "unsupported",
+      "why": "the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it"
+    },
+    {
+      "article": "čl. 5 tač. a",
+      "quote": "otkaza s ponudom izmijenjenog ugovora o radu za radno mjesto koje podrazumijeva iste uvjete glede stručne spreme i radnog iskustva",
+      "status": "unsupported",
+      "why": "a comparison of two posts' conditions, no length; read by hand"
+    },
+    {
+      "article": "čl. 5 tač. c",
+      "quote": "prijema u radni odnos na određeno vrijeme po programima zapošljavanja javnih službi za upošljavanje",
+      "status": "unsupported",
+      "why": "no length of its own; it meets čl. 16 as tač. b does and was read by hand"
+    }
+  ],
+  "known": []
+}

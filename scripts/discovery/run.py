@@ -493,7 +493,8 @@ def counted_endpoint(before: str) -> str | None:
     """The endpoint the words just before a count give (MH-525): 'najmanje', 'ne manje od' (ge); 'najviše', 'ne više
     od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
     'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge); the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri
-    mjeseca', MH-167) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le)."""
+    mjeseca', MH-167) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le), and
+    so does 'ne može biti'/'ne smije biti' before 'duže od'/'dulje od' ('ne može biti duže od' is le, MH-1004)."""
     w = norm_ws(before.lower())
     if re.search(r"jednak\w* ili (već|manj)\w* od$", w):
         return endpoint(before)
@@ -508,7 +509,12 @@ def counted_endpoint(before: str) -> str | None:
     for op, pat in pats:
         m = re.search(pat, w)
         if m:
-            negated = re.search(r"(^|\s)(ne|nije|nisu)$", w[:m.start()].rstrip()) is not None
+            head = w[:m.start()].rstrip()
+            negated = re.search(r"(^|\s)(ne|nije|nisu)$", head) is not None
+            # MH-1004: 'ne može biti duže od dvanaest mjeseci' is a ceiling, like 'ne duže od'. Only for a length:
+            # rs-zor-192 writes 'ne može biti kraći od' as the prohibited side (lt).
+            if re.match(r"\s?(duž|dulj)", m.group(0)):
+                negated = negated or re.search(r"(^|\s)ne (može|mogu|smije|smiju) biti$", head) is not None
             return INVERT[op] if negated else op
     return None
 
