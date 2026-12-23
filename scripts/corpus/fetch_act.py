@@ -795,6 +795,10 @@ def main() -> int:
     parser.add_argument("--gazette", required=True, help='gazette numbers of the version read, e.g. "Službeni glasnik BiH 61/23"')
     parser.add_argument("--rank", default="law", choices=["constitution", "law", "bylaw"])
     parser.add_argument("--consolidated", action="store_true", help="the source is a consolidated text")
+    parser.add_argument("--domain", action="append", default=[], metavar="NAME",
+                        help="legal domain, the main one first (repeatable; names: legal_domains.py list); needed for an act "
+                             "that has no domains.json yet, together with --issue (MH-955)")
+    parser.add_argument("--issue", default="", help="the issue that assigns the --domain values (MH-123)")
     parser.add_argument("--file", help="split this already downloaded original instead of downloading")
     parser.add_argument("--allow-irregular", action="store_true", help="accept gaps or repeats in article numbers")
     parser.add_argument("--force", action="store_true", help="overwrite an existing articles.jsonl")
@@ -843,6 +847,11 @@ def main() -> int:
     folder = ROOT / "corpus" / args.jurisdiction / args.slug
     if (folder / "articles.jsonl").exists() and not args.force:
         raise SystemExit(f"{folder / 'articles.jsonl'} exists; use --force to replace it")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import legal_domains
+    domain_problems = legal_domains.ingest_problems(folder, args.domain, args.issue)
+    if domain_problems:   # before anything is downloaded or written
+        parser.error("; ".join(domain_problems))
     if args.file:
         raw, content_type, name = Path(args.file).read_bytes(), "", Path(args.file).name
     else:
@@ -882,6 +891,8 @@ def main() -> int:
     with open(folder / "articles.jsonl", "w", encoding="utf8") as out:
         for article in articles:
             out.write(json.dumps(article, ensure_ascii=False) + "\n")
+    if args.domain:
+        legal_domains.write_domains(folder, args.domain, args.issue)
     extra = len(articles) - meta["articles"]
     print(f"{folder.relative_to(ROOT)}: {meta['articles']} articles" + (f" and {extra} other entries" if extra else ""))
     return 0
