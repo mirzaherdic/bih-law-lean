@@ -148,3 +148,20 @@ The special law of čl. 44 and 85 of the civil servants law (MH-934). Recipe: `s
 
 Amendment check (2026-12-23): the share lists issues to 15/26. The text of the 76 files of 2023 to 15/26 (registers included) was searched
 for amending laws, corrections, consolidated texts, interpretations, repeals and judgments: 2/25 only. Not checked: issues after 15/26.
+
+## Županija Posavska: law on the attorney's office (MH-1059)
+
+Recipe: `scripts/corpus/zp_attorney.py` (the layout functions of `zp_education.py`); edit list
+`scripts/corpus/amendments/canton-posavski-zakon-o-pravobraniteljstvu.json` (72 edits). The issues are in the Government's Proton Drive share; names and
+SHA-256 in the act's `meta.json`.
+
+| Act | Gazette | Source (folder in the share) | Status |
+|---|---|---|---|
+| Zakon o pravobraniteljstvu (Assembly, 16. 3. 2021, Broj 01-02-17/21) | 4/21 (19. 3. 2021), pp. 111–118 | '2021/Narodne novine ŽP br. 4_ .pdf' (text layer; fonts draw č, ž, đ wrong) | **Ingested** (MH-1059) |
+| Zakon o izmjenama i dopunama (27. 8. 2025, Broj 01-02-69/25) | 11/25 (5. 9. 2025), pp. 671–672 | '2025/Narodne novine ŽP br. 11.pdf' (text layer) | **Applied** |
+| Zakon o pravobraniteljstvu (31. 12. 2008) and its amending law | 9/08, 8/13 | the share | Not ingested: repealed by 4/21 čl. 41 |
+| Zakon o javnom pravobraniteljstvu | 1/97, 5/97, 4/01 | the share | Not ingested: repealed by 9/08 |
+| Rulebook on the attorneys' identity card (čl. 23) | 1/22 | the share | Not ingested (bylaw) |
+
+Amendment check (2026-12-23): the text of the issues of 4/21 to 15/26 in the share and the registers of 2021 to 2025 were searched for 'pravobran': 11/25
+only. Not checked: issues after 15/26.

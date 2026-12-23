@@ -94,7 +94,7 @@ Certify batches: MH-1057 (the frame of 45/10: 1514–1519, 1522, 1523) and MH-10
 | ŽP čl. 43 ('iznimno uspješno') vs ZDS čl. 38 st. 3 | the grade exists, so no counterpart of BIH-1436 |
 | ŽP čl. 45 (two and three months, 30 days after) | could be met |
 | fines of BPK čl. 47, ŽP čl. 48 vs Zakon o prekršajima | the general comparison is MH-988 |
-| ŽP čl. 3, 9 st. 8, 11 (municipal attorneys: coefficient, budget and decision of the canton) vs 45/10 čl. 58, 60 st. 1 (municipal budget and council) | **open**: whether these offices are municipal bodies is in the canton's law on the attorney's office, not in `corpus/`. Filed as an issue (ingest that law, then decide) |
+| ŽP čl. 3, 9 st. 8, 11 (municipal attorneys: coefficient, budget and decision of the canton) vs 45/10 čl. 58, 60 st. 1 (municipal budget and council) | decided in MH-1059 after that law was ingested: BIH-1548 (budget), BIH-1549 (coefficients); čl. 9 st. 8 no collision (`mh-1059-zp-attorney.md`) |
 
 ## Other techniques
 

@@ -87,3 +87,15 @@ Acts: `canton-posavski/zakon-o-placama-i-naknadama-u-tijelima-vlasti-zupanije-po
   difference and čl. 10 st. (1) all elected officials the flat payment; čl. 37 st. (4) limits only the compensation of st. (1) to one payment;
   čl. 48 c) punishes allowances contrary to čl. 29–40, leaving out čl. 27 and 28; čl. 48 e) cites čl. 22 for the decision of čl. 24 and čl. 47 cites čl. 45
   for the powers of čl. 46; čl. 26 speaks of 'naknada', the title over it of supplements.
+
+## Zakon o pravobraniteljstvu (MH-1059)
+
+Acts: `canton-posavski/zakon-o-pravobraniteljstvu`
+
+- **City beside municipality.** 11/25 čl. 1 names the paragraphs in which the city joins the municipality; the case forms are ours. Čl. 1 and 2 meet in
+  čl. 13 st. (1) and 15 st. (1), where only the words of čl. 2 are put in. Čl. 3 st. (1), 7 st. (4), 19 st. (3), 25 st. (2) and 34 st. (2) are not listed and
+  still name the municipality alone. Norms on changed paragraphs carry 'wording of 11/25'.
+- **Municipal or cantonal bodies?** The councils found the offices, appoint and dismiss the attorneys (čl. 7, 19, 27); the canton pays them (čl. 36) and its pay
+  law sets the coefficients (čl. 33 st. (2)). Against FBiH 45/10: BIH-1548, BIH-1549 (`documentation/leads/mh-1059-zp-attorney.md`, with the leads for
+  MH-1073).
+- **Items.** Čl. 6 and 9 number their items '1.', čl. 24 and 25 use dashes: norms sit on the article or paragraph (`.2`, `.3`).

@@ -1,0 +1,41 @@
+{
+  "title": "Zakon o pravobraniteljstvu",
+  "jurisdiction": "canton-posavski",
+  "rank": "law",
+  "gazette": "Narodne novine Županije Posavske 4/21, 11/25",
+  "source_urls": [
+    "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+    "https://www.zupanijaposavska.ba/"
+  ],
+  "fetched_at": "2026-12-23T06:07:31Z",
+  "consolidated": false,
+  "articles": 42,
+  "published": {
+    "issue": "4/21",
+    "date": "2021-03-19",
+    "source": "the issue's masthead ('Godina 26 Broj 4 Orašje, 19. ožujka 2021. godine')"
+  },
+  "source_files": {
+    "4/21": {
+      "folder": "2021",
+      "name": "Narodne novine ŽP br. 4_ .pdf",
+      "sha256": "7ea643956aa22dbdaee2ef214291453962330812f5abcd2d8523a26ae37c47bb"
+    },
+    "11/25": {
+      "folder": "2025",
+      "name": "Narodne novine ŽP br. 11.pdf",
+      "sha256": "92b4ea164531355f60f65ab6691bff0afbe9b62ec50f42b25b6b84d295c6138d"
+    }
+  },
+  "notes": [
+    "Not an official consolidated text: the law as published in 4/21 (19. 3. 2021, pp. 111-118; adopted 16. 3. 2021, Broj 01-02-17/21; in force on the eighth day after publication, 27. 3. 2021, čl. 42) with the amending law 11/25 (5. 9. 2025, pp. 671-672; adopted 27. 8. 2025, Broj 01-02-69/25; in force on the eighth day after publication, 13. 9. 2025, its čl. 9) applied from scripts/corpus/amendments/canton-posavski-zakon-o-pravobraniteljstvu.json.",
+    "Amendment check (2026-12-23): the text of the issues of Narodne novine Županije Posavske from 4/21 to 15/26 in the Government's share (the letters the 2021 to 2023 fonts draw wrong mapped back) and the yearly registers of 2021 to 2025 were searched for 'pravobran': amending laws, corrections, consolidated texts, repeals. Found: 11/25, applied here. Later acts cite the law as '4/21' (1/22, 11/22, 8/24, 13/24). Not checked: issues after 15/26.",
+    "11/25 čl. 1 lists the paragraphs in which 'općina', 'općinsko vijeće', 'općinsko pravobraniteljstvo', 'općinski pravobranitelj', 'općinski načelnik' and 'općinsko tijelo' become 'grad/općina', 'gradsko/općinsko vijeće' and so on 'u odgovarajućem padežu': the case forms are ours. Čl. 1 and čl. 2 (the word 'grada' after 'Županije') both reach the word 'općina' in čl. 13 st. (1) and 15 st. (1); they are read as one change and only the words of čl. 2 are put in. Čl. 2 orders no comma, so none is added ('Županije grada odnosno općina').",
+    "Paragraphs 11/25 čl. 1 does not list still name only the municipality: čl. 3 st. (1), 7 st. (4) ('zamjenika općinskog pravobranitelja'), 19 st. (3), 25 st. (2) (a commission named by 'općinsko vijeće') and 34 st. (2). Čl. 14 st. (5) and (7) are listed and changed.",
+    "Čl. 7 st. (3) as replaced by 11/25 lets two municipal councils, or a municipal and the city council, found a joint office; čl. 31 st. (3) and čl. 14 st. (4) are adapted only by the words of čl. 1.",
+    "References and words as printed: čl. 22 st. (3) 'iz stavka (2) ovog Zakona' (of this article); čl. 3 st. (2) 'stavka 1.'; čl. 21 st. (4) speaks of 'nadležno tijelo iz članka 20.'; čl. 16 st. (4) 'iz stavka (1) i (2)'; 'Članak 42' without a full stop; 'jesu :', '( u daljnjem tekstu'.",
+    "Čl. 41 repealed the Zakon o pravobraniteljstvu 9/08, 8/13 (which had replaced the Zakon o javnom pravobraniteljstvu 1/97, 5/97, 4/01); neither is ingested.",
+    "Hyphens at line ends were kept (compounds): imovinsko-pravne, imovinsko-pravnim.",
+    "Edits applied: 72."
+  ]
+}

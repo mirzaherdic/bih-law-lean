@@ -1,0 +1,124 @@
+{
+ "issue": "MH-1059",
+ "kind": "sweep",
+ "title": "Ingest of the Županija Posavska law on the attorney's office (4/21, 11/25): only the lead of MH-1031 on the municipal attorneys' pay decided",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-posavski/zakon-o-pravobraniteljstvu",
+   "fingerprint": "6a4e1052867525d32afd7c4382a3f973455787599f8a598998ba7af0f2821f95",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZOP čl. 7, 10, 19, 26, 27, 31, 33, 35, 36, 38 (pay of the municipal attorneys only)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-1059-zp-attorney.md"
+    ],
+    "note": "Compared with the canton's pay law čl. 2, 3, 8, 9, 11 and FBiH 45/10 čl. 57–63 on one question: whose budget pays the city and municipal attorneys and who sets their pay.",
+    "findings": [
+     "BIH-1548",
+     "BIH-1549"
+    ]
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "The rest of the law, within itself and against other acts, was not searched; leads seen in the extraction are in the leads file."
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "provisions": [
+     "ZOP čl. 1–42 (all)"
+    ],
+    "issue": "MH-1073",
+    "note": "Ingest issue: this technique was not searched."
+   }
+  ]
+ }
+}
