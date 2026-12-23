@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-770 · Bosansko-podrinjski kanton Goražde internal affairs, certify batch 2: BIH-0748 (staff composition by the last census vs the 1991 census of the FBiH Constitution; open term on Annex 7) proved, still a candidate until cross-checked; BIH-0747 (police board) rejected, no collision, as BIH-0716; BIH-0746 (3 vs 15 days to appeal) stays a candidate with the BIH-0381 group, whose precedence question is open
 - 2026-12-23 · MH-769 · Bosansko-podrinjski kanton Goražde internal affairs (MH-189 batch 1): BIH-0742 (leave bands sharing five years) and BIH-0743 (firearm against a fleeing vessel) proved as genuine conflicts, cross-check filed; BIH-0744 and BIH-0745 (police pensions) rejected as settled by the FBiH pension law čl. 2 tač. k, as BIH-0688/0689.
 - 2026-12-23 · MH-762 · Certify Bosansko-podrinjski kanton Goražde higher education (MH-185 batch 3): BIH-0734, 0735, 0736, 0737 proved (first formalization); 0737 is now a duty_conflict and rests on the reading that 'раније испуњени услови' includes the works; cross-check issue filed.
 - 2026-12-23 · MH-760 · Bosansko-podrinjski kanton Goražde education (MH-185 batch 1): BIH-0726, 0727, 0728, 0729 proved (0727 and 0728 with open terms; 0728 and 0729 each on a named reading, with no conflict proved on the other)

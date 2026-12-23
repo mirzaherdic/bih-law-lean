@@ -903,6 +903,8 @@ import BihLaw.Findings.Bih0742
 import BihLaw.Findings.Bih0743
 import BihLaw.Findings.Bih0744
 import BihLaw.Findings.Bih0745
+import BihLaw.Findings.Bih0747
+import BihLaw.Findings.Bih0748
 import BihLaw.Findings.Bih0786
 import BihLaw.Findings.Bih1290
 
