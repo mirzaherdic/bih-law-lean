@@ -280,6 +280,8 @@ NOTES = [
     "official must obtain ex officio, which is in čl. 73 st. 1; čl. 77 st. 3 cites čl. 78 for cooperation; čl. 126 to 130 speak "
     "of the inspector and of the inspection side by side; čl. 135 item 7) cites čl. 94 st. 1 (the media) for the data a legal "
     "person must give, which čl. 93 st. 2 regulates; čl. 136 item 10) cites čl. 91 for the ombudsmen's access, which is in čl. 90.",
+    "In all three text layers and kept, though probably misread there: čl. 62 st. 3 and čl. 99 'i si.' (read: 'i sl.'), čl. "
+    "72 st. 2 'ako utvrdi daje osnovana' (read: 'da je').",
     "Printed as published: čl. 5 st. 2 'nadležna su da obavljaju'; čl. 48 item 1) ends with a semicolon and item 2) with a full stop; čl. "
     "55 'zato ovlasti'; čl. 67 'uvijeti' and '(2)Vrsta'; čl. 90 st. 3 'ombudsmenu'; čl. 106 'inspektore,podzakonskim'; čl. 131 "
     "'organizacije,gradske' and 'člankai postupak'; čl. 139 'Gradovi i općine i dužni' and 'šest mjeseca'.",
