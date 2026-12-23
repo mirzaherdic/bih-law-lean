@@ -82,6 +82,12 @@ class Manifest(unittest.TestCase):
         writes = {cmd for _, cmd in check_all.REGENERATE}
         self.assertFalse(writes & {s.cmd for s in check_all.STEPS})
 
+    def test_every_generated_file_is_verified(self):
+        ours = {s.cmd for s in check_all.STEPS}
+        for g in check_all.integrate.GENERATORS:
+            if g.name != "lint lean":   # check_findings.py compares the lint modules (check_lint)
+                self.assertIn(g.check, ours, g.name)
+
     def test_known_expensive_or_lean_steps_are_not_in_the_preflight(self):
         late = {s.name for s in check_all.STEPS if s.stage not in check_all.PREFLIGHT}
         self.assertLessEqual({"lake build", "audit", "audit tests", "discovery tests", "corpus tests"}, late)
@@ -151,7 +157,7 @@ class Running(unittest.TestCase):
 
     def test_regenerate_is_refused_in_ci(self):
         with mock.patch.dict(os.environ, {"GITHUB_ACTIONS": "true"}), contextlib.redirect_stdout(io.StringIO()):
-            self.assertEqual(check_all.regenerate(Path("unused")), 2)
+            self.assertEqual(check_all.regenerate(), 2)
 
 
 class Json(unittest.TestCase):

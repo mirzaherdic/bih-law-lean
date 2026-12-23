@@ -14,7 +14,7 @@ finding stays `candidate` with `lean` set: file one "Cross-check: BIH-xxxx, …"
 ## Formalizing a candidate
 
 One module per finding: `BihLaw/Findings/Bih0007.lean` for `BIH-0007`, namespace
-`BihLaw.Findings.Bih0007`, imported from `BihLaw/Findings.lean`.
+`BihLaw.Findings.Bih0007`, imported from `BihLaw/Findings.lean` (generated: `python3 scripts/indexes.py`).
 
 1. Choose the smallest situation type `S` and conduct type `C` that captures both norms.
    Use `structure`s with `Bool`/`Nat` fields named after the articles' own terms.
