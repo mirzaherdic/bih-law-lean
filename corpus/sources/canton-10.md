@@ -4,7 +4,7 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898)
+## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974)
 
 ### Kanton 10: education laws (MH-229)
 
@@ -273,4 +273,23 @@ above. Read on 2026-12-22.
 - The issues of 2026 need a subscription and were not read. The Ministry of Labour's list of regulations (page as MH-231; entries to August
   2026, read on 2026-12-22) names the law as '10/22' alone and posts it as `/sadrzaj/slike/objave/2023/01/Zakon-o-radu.pdf` (not used).
   It also lists the decree on admission to employment in the public sector that čl. 20 st. (5) asks for, 4/23
-  (`/sadrzaj/slike/objave/2023/05/Uredba-o-prijemu-u-radni-odnos-u-javnom-sektoru-HBZ.pdf`; not ingested). The site refuses most repeated connections.
+  (`/sadrzaj/slike/objave/2023/05/Uredba-o-prijemu-u-radni-odnos-u-javnom-sektoru-HBZ.pdf`; ingested in MH-974, below). The site refuses most repeated connections.
+
+### Kanton 10: decree on admission to public-sector employment (MH-974)
+
+Recipe: `scripts/corpus/hbz_employment.py` (notes: `scripts/corpus/hbz_employment_notes.py`). Source: the Government's archive, as
+above. Read on 2026-12-23.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji | Narodne novine Hercegbosanske županije 4/23 of 19. 4. 2023 (item 119, pp. 304–308; Government session of 29. 3. 2023, 'Broj: 01-02-103-1/23'; in force 20. 4. 2023) | **Ingested**, as published; 22 articles, 95 norms |
+| Its application form ('Prijavni obrazac') | 5/23 of 30. 5. 2023 (item 216, p. 463, a page image) | Read, not ingested (a form; its fields are listed in `meta.json`) |
+
+- File: `/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf` (SHA-256 341b75d7…). The Ministry of Labour's copy
+  (`/sadrzaj/slike/objave/2023/05/Uredba-o-prijemu-u-radni-odnos-u-javnom-sektoru-HBZ.pdf`) is the same pages followed by the form;
+  its articles have the same letters and digits. The Ministry also posts the form alone (`…/2023/05/OBRAZAC-PRIJAVE.pdf`, not opened).
+- **Amendment check.** The 52 files of the archive from the notices of 4/23 to 10/25 were downloaded and their text layers searched for the decree's
+  title, for decrees of the Government and for corrections; the contents pages of all 27 issues are in the text layer. Only the form
+  in 5/23 concerns the decree. Scanned pages were not read; the issues of 2026 need a subscription. The Ministry's list of regulations
+  names the decree as '4/23' alone (2026-12-23).
+- The site served all these files, one connection at 20 requests a minute, without refusing any.
