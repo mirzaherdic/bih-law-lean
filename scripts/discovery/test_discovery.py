@@ -424,6 +424,8 @@ class Mh167(unittest.TestCase):
         self.assertEqual(run.counted_endpoint("u trajanju ne dužem od "), "le")
         self.assertEqual(run.counted_endpoint("dopust u trajanju duljem od "), "gt")  # MH-987: Croatian dative
         self.assertEqual(run.counted_endpoint("dopust u trajanju ne duljem od "), "le")
+        self.assertEqual(run.counted_endpoint("trajanje ugovora ne može biti duže od "), "le")  # MH-1004
+        self.assertEqual(run.counted_endpoint("rok ne može biti kraći od "), "lt")  # the prohibited side (rs-zor-192)
         self.assertIsNone(run.counted_endpoint("kazne zatvora u trajanju "))
         q = "u trajanju dužem od tri mjeseca, odnosno u trajanju kraćem od tri mjeseca"
         self.assertEqual([(v, run.endpoint_at(q, p, "mjesec")) for v, p in run.counted_amounts(q, "mjesec")],
@@ -928,6 +930,9 @@ class Answers(unittest.TestCase):
         ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 2 tač. a"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 2 tač. a took it",
         ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 4 tač. b took it",
         ("ks-zpu-48", "čl. 48 st. 2 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: works on municipalities outside the Grad are outside the Grad's area; the mayor's list of st. 3 cannot reach them",
+        ("k10-uredba-4", "čl. 4 st. 2", "čl. 5 tač. b"): "MH-1004: čl. 5 is an express exception to the whole of čl. 4 ('Iznimno od odredbe članka 4.')",
+        ("k10-uredba-4", "čl. 4 st. 2", "čl. 5 tač. d"): "MH-1004: čl. 5 is an express exception to the whole of čl. 4 ('Iznimno od odredbe članka 4.')",
+        ("k10-uredba-4", "čl. 4 st. 3", "čl. 16"): "MH-1004: the extended contract followed a notice, as čl. 16 asks of a trainee's admission; čl. 16 says nothing on extending it",
         ("ks-zps-97", "čl. 97 st. 2 tač. c", "čl. 97 st. 2 tač. d"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 7 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. d", "čl. 97 st. 2 tač. e"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 10 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. e", "čl. 97 st. 2 tač. f"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 12 years; recorded in its explanation, not one by one",

@@ -28,3 +28,13 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   paragraph, the items summarised in `action`; a list of alternative cases (exceptions, grounds, fines) gets one norm per
   item. Further value keys: `period_months` (a reference period, e.g. the twelve months an allowance is averaged over),
   `retention_years_min`, `applies_from` (an ISO date), `count_max`.
+
+- Representativeness and peaceful settlement of labour disputes (MH-1000, the FBiH laws 103/21 and 49/21) use the labour addressees and
+  add `ministry (federal, responsible for labour)`, `ministry (cantonal, responsible for labour)` (`federal or cantonal` for both), `parties
+  to an individual or collective labour dispute` (`parties to a collective labour dispute` where the text names only those), `conciliator
+  (miritelj)`, `arbitrator (arbitar)`, `conciliation council (mirovno vijeće)` and `arbitration council (arbitražno vijeće)`, with `for the area
+  of a canton` or `for the territory of the Federation` where the text separates them, and `canton` for a matter left to a cantonal
+  regulation. A condition of representativeness is a `definition`, one norm per list item, the other items as conditions. Value keys:
+  `percent_min` (share of employees), `count_min` (activities or cantons), `months_min` (registration before the request), `cantons_min`,
+  `deadline_days_max`, `service_years_min`, `ects_min`, `period_years`, `kinship_degree_max`, `affinity_degree_max`. A sentence that excludes
+  an appeal and opens an administrative dispute gives a prohibition and a permission.

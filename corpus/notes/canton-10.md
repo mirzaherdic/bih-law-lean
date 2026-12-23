@@ -144,4 +144,4 @@ Acts: `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-herc
 - Terms: `selection committee (povjerenstvo)`, `public employment service (Zavod za upošljavanje HBŽ)`. The second paragraph of čl. 6 is printed '(2 Rok'
   and is cited on the article (`čl. 6`); čl. 19 st. (1) d) cites it as 'članak 6. stavak (2)'. Value keys besides the labour ones: `duration_months_max`,
   `degree_max_kinship`, `degree_max_affinity`.
-- Leads read at ingest, not judged: `documentation/leads/mh-974-kanton-10-public-employment.md`.
+- Leads read at ingest: `documentation/leads/mh-974-kanton-10-public-employment.md`; judged in `documentation/leads/mh-1004-kanton-10-public-employment.md`.

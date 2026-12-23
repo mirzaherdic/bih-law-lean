@@ -6255,6 +6255,394 @@
       "known": []
     },
     {
+      "id": "k10-uredba-4",
+      "title": "Kanton 10 decree on admission to public-sector employment čl. 4 st. 2–3, čl. 5 tač. b, d, čl. 16: whether a public notice is needed, by the length of the fixed term",
+      "module": "BihLaw.Discovery.K10Uredba4",
+      "rules": 5,
+      "features": [
+        {
+          "field": "expired",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 4 st. 2"
+        },
+        {
+          "field": "noticed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 4 st. 3"
+        },
+        {
+          "field": "trainee",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 16"
+        },
+        {
+          "field": "once",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 tač. b"
+        },
+        {
+          "field": "disaster",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 5 tač. d"
+        }
+      ],
+      "assignments": 32,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 4 st. 1",
+          "status": "unsupported",
+          "why": "the general rule for every admission; čl. 5 is its express exception, so it would collide only with rules that name it"
+        },
+        {
+          "article": "čl. 5 tač. a",
+          "status": "unsupported",
+          "why": "a comparison of two posts' conditions, no length; read by hand"
+        },
+        {
+          "article": "čl. 5 tač. c",
+          "status": "unsupported",
+          "why": "no length of its own; it meets čl. 16 as tač. b does and was read by hand"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 5 tač. d",
+                "čl. 16"
+              ],
+              "witness": {
+                "assignment": 5,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": true,
+                  "once": false,
+                  "disaster": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 1,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": true,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1473",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 5 tač. b",
+                "čl. 16"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": true,
+                  "once": true,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": true,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": true,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-1473",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 st. 2",
+                "čl. 5 tač. d"
+              ],
+              "witness": {
+                "assignment": 17,
+                "features": {
+                  "expired": true,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "expired": true,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": true
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 st. 2",
+                "čl. 5 tač. b"
+              ],
+              "witness": {
+                "assignment": 18,
+                "features": {
+                  "expired": true,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": true,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "expired": true,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 2,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": true,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 st. 2",
+                "čl. 4 st. 3"
+              ],
+              "witness": {
+                "assignment": 24,
+                "features": {
+                  "expired": true,
+                  "noticed": true,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "settled",
+              "more_specific": "čl. 4 st. 3",
+              "x_not_y": {
+                "assignment": 16,
+                "features": {
+                  "expired": true,
+                  "noticed": false,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": null,
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 4 st. 3",
+                "čl. 16"
+              ],
+              "witness": {
+                "assignment": 28,
+                "features": {
+                  "expired": true,
+                  "noticed": true,
+                  "trainee": true,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 24,
+                "features": {
+                  "expired": true,
+                  "noticed": true,
+                  "trainee": false,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "expired": false,
+                  "noticed": false,
+                  "trainee": true,
+                  "once": false,
+                  "disaster": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-zg-20",
       "title": "Kanton 10 Zakon o građenju čl. 20 st. 2, 4 and 9: who may carry out the supervision of the building, by whether the investor is a natural person building an individual residential or residential-business building for own needs with the qualifications of st. 9, and whether the investor is also the designer and the contractor",
       "module": "BihLaw.Discovery.K10Zg20",
@@ -13292,6 +13680,38 @@
               "related": []
             }
           ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "sbk-zpnps-19",
+      "title": "SBK Zakon o plaćama i naknadama policijskih službenika čl. 19: severance of a police officer dismissed as surplus, by pensionable service and by pensionable service as a police officer",
+      "module": "BihLaw.Discovery.SbkZpnps19",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "found",
+          "gap_points": [
+            {
+              "assignment": 0,
+              "features": {},
+              "point": [
+                16,
+                0
+              ]
+            }
+          ],
+          "unreachable": [],
+          "collisions": []
         }
       ],
       "removed_by_exceptions": [],

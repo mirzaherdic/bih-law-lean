@@ -43332,7 +43332,7 @@
         "quote": "Zakon o radu Federacije Bosne i Hercegovine i ostali zakoni te kolektivni ugovori kojima se uređuju prava i obveze iz radnih odnosa primjenjuju se na policijske službenike i kadete ako nije drugačije određeno ovim zakonom."
       }
     ],
-    "explanation": "Found in MH-198 (Srednjobosanski kanton internal affairs candidate search) by reading; the SBK counterpart of BIH-0711 (ZDK) and of BIH-0392 (USK), which was rejected (MH-622) only because the USK law's čl. 97 st. 2 applies 'najpovoljnije pravo' where a right from employment is regulated differently by that law. The SBK law has no such clause: its čl. 97 (as replaced by 7/24) applies the FBiH Zakon o radu, other laws and collective agreements only 'ako nije drugačije određeno ovim zakonom'. Addressee: the police body, whose officer's employment ends for surplus (čl. 122 st. 1 tač. h, 7/24; čl. 68 for the declaration) and which pays the severance (čl. 92). Čl. 92 st. 1 gives six monthly salaries to every officer dismissed as surplus; st. 2 nine for an officer 'koji ima 10 do 15 godina radnoga staža'; st. 3 twelve for officers 'koji imaju najmanje 15 godina radnoga staža'. Witness: an officer with exactly 15 years of service is dismissed as surplus. Read '10 do 15' as both ends inclusive ('do', up to), st. 2 gives nine salaries and st. 3 twelve; one severance is paid, so no decision honours both. Priority: one act and date (čl. 92 is the 12/06 text, not amended); st. 1 against st. 2 and 3 is settled by specialis, but st. 2 and st. 3 cross at 15 years only, so neither is the more special; no clause in the ZPS decides. The FBiH Zakon o radu čl. 19 st. 3 ('najpovoljnije pravo') names differences between that law, a collective agreement, a rulebook and a contract, not within the ZPS, and reaches police officers only through čl. 97, which yields where the ZPS provides otherwise (as in BIH-0711). Doubt: '10 do 15 godina' without 'od' may be read as up to but not including 15, which removes the collision; the text does not say. The grid does not take the range (no endpoint word before '10'; unsupported in the MH-198 record). Severity low: three salaries for officers dismissed as surplus at exactly 15 years.",
+    "explanation": "Found in MH-198 (Srednjobosanski kanton internal affairs candidate search) by reading; the SBK counterpart of BIH-0711 (ZDK) and of BIH-0392 (USK), which was rejected (MH-622) only because the USK law's čl. 97 st. 2 applies 'najpovoljnije pravo' where a right from employment is regulated differently by that law. The SBK law has no such clause: its čl. 97 (as replaced by 7/24) applies the FBiH Zakon o radu, other laws and collective agreements only 'ako nije drugačije određeno ovim zakonom'. Addressee: the police body, whose officer's employment ends for surplus (čl. 122 st. 1 tač. h, 7/24; čl. 68 for the declaration) and which pays the severance (čl. 92). Čl. 92 st. 1 gives six monthly salaries to every officer dismissed as surplus; st. 2 nine for an officer 'koji ima 10 do 15 godina radnoga staža'; st. 3 twelve for officers 'koji imaju najmanje 15 godina radnoga staža'. Witness: an officer with exactly 15 years of service is dismissed as surplus. Read '10 do 15' as both ends inclusive ('do', up to), st. 2 gives nine salaries and st. 3 twelve; one severance is paid, so no decision honours both. Priority: one act and date (čl. 92 is the 12/06 text, not amended); st. 1 against st. 2 and 3 is settled by specialis, but st. 2 and st. 3 cross at 15 years only, so neither is the more special; no clause in the ZPS decides. The FBiH Zakon o radu čl. 19 st. 3 ('najpovoljnije pravo') names differences between that law, a collective agreement, a rulebook and a contract, not within the ZPS, and reaches police officers only through čl. 97, which yields where the ZPS provides otherwise (as in BIH-0711). Doubt: '10 do 15 godina' without 'od' may be read as up to but not including 15, which removes the collision; the text does not say. The grid does not take the range (no endpoint word before '10'; unsupported in the MH-198 record). Severity low: three salaries for officers dismissed as surplus at exactly 15 years. Note (MH-1020, 2026-12-23): the Zakon o plaćama i naknadama policijskih službenika SBK (11/11) regulates this severance differently in its čl. 19: five monthly salaries up to 15 years of pensionable service ('do 15 godina'), ten above 15 years as a police officer ('preko 15 godina'), so exactly 15 years falls under the first rule alone. Its čl. 35 tač. a) ended the provisions of this law on pay, supplements, allowances and other material income 'ako su drugačije uređena ovim zakonom' on the day it entered into force (25. 10. 2011), which reaches čl. 92 st. 1–3, although the Ministry's text still prints them; the later amendments 9/18 and 7/24 did not touch čl. 92, so they did not bring it back. The collision is then gone for dismissals since; only earlier ones remain. The certifying session has to decide on this first: rejection is likely (as for BIH-0711).",
     "found_in": "MH-198",
     "found_at": "2026-12-20"
   },
@@ -71025,6 +71025,292 @@
     "found_at": "2026-12-23"
   },
   {
+    "id": "BIH-1470",
+    "title": "Public-sector hiring in Kanton 10 without a public notice: for a fixed term of up to six months, under employment programmes, or in a declared disaster or epidemic (K10 Uredba o postupku prijema 4/23 čl. 5 tač. b–d) vs admission only after the mandatory public notice, with no exception (K10 Zakon o radu čl. 20 st. 4; FBiH Zakon o radu čl. 20a st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 20 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "prijem u radni odnos vrši se nakon provedene procedure obveznog javnog oglašavanja za prijem u radni odnos."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 20 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "donijeti propis kojim će propisati postupak prijema u radni odnos iz stavka (4) ovog članka"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "Iznimno od odredbe članka 4. ove Uredbe, kod poslodavaca iz članka 1. stavak (1) ove Uredbe prijem u radni odnos vrši se bez provedene procedure obveznog javnog oglašavanja u slučaju:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. b",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. c",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "prijema u radni odnos na određeno vrijeme po programima zapošljavanja javnih službi za upošljavanje"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. d",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "prijem u radni odnos na određeno vrijeme najdalje do dvanaest (12) mjeseci ukupno za konkretno radno mjesto"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 20a st. 2",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "prijem u radni odnos vrši se nakon provedene procedure obaveznog javnog oglašavanja za prijem u radni odnos."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "osim ako postupak prijema u radni odnos nije reguliran posebnim propisom."
+      }
+    ],
+    "explanation": "Found in MH-1004. The Kanton 10 counterpart of BIH-0050 (certified for the FBiH decree). Addressee: a cantonal, city or municipal institute, agency, public institution, public enterprise or majority publicly owned company of Kanton 10. Čl. 20 st. 4 of the cantonal labour law lets such an employer admit to employment only 'nakon provedene procedure obveznog javnog oglašavanja' and makes no exception; st. 5 tells the cantonal Government to prescribe the procedure ('postupak') of that admission. The decree the Government adopted exempts four cases (čl. 5). Witness: a municipal public utility in Livno employs a new person on a five-month contract, the first for that post in the year, without a notice. The decree allows it (tač. b; 'vrši se bez' may even be read as a duty), the law forbids it. Tač. c (employment programmes of the public employment services) and tač. d (up to twelve months during a declared disaster, epidemic or state of emergency) meet the law in the same way. Tač. a (dismissal with an offer of a changed contract) is probably no new admission and is left out, as in BIH-0050. The FBiH labour law has the same rule for cantonal and municipal employers (čl. 20a st. 2) and gives the cantonal governments the same power over the procedure (st. 4), so the decree clashes with both laws. Priority clauses: the cantonal labour law yields only to another law or a treaty (čl. 1), not to a bylaw; the decree yields where the admission procedure is 'reguliran posebnim propisom' (čl. 1 st. 1), read, as in BIH-0050, as a regulation other than the labour law the decree implements (čl. 20 st. 5 of that law). Lex superior names the law to apply and does not settle the clash (different ranks). Doubts: (1) if the power over the procedure included the power to exempt, there would be no clash; the law speaks of the procedure of the admission of st. 4, which is the admission after a notice; (2) tač. c and d might rest on another law, to which the labour law yields: MH-280 and MH-283 read the FBiH laws on employment mediation, disaster protection and infectious diseases for BIH-0050 and found no waiver of the notice, but cantonal regulations on employment incentives (FBiH Zakon o posredovanju čl. 22) are not in the corpus for Kanton 10. Neither doubt about other laws touches tač. b, the case to formalize. Dates: the cantonal law has been in force since 21. 9. 2022, the decree since 20. 4. 2023 (čl. 22: the day after publication on 19. 4. 2023); both govern from the later date. Text of both: the gazette as published, no amendment found (MH-898, MH-974; the issues of 2026 were not read for the decree).",
+    "found_in": "MH-1004",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1471",
+    "title": "Re-employment in the Kanton 10 public sector of a worker dismissed for economic, technical or organisational reasons: the job must be offered to that worker before others (K10 Zakon o radu čl. 96 st. 3, čl. 110 st. 3) vs admission only after a public notice and of the candidate first on the list (K10 Uredba o postupku prijema 4/23 čl. 4 st. 1, čl. 12 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 96 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "prije upošljavanja drugih osoba dužan je ponuditi uposlenje onim radnicima čiji su ugovori o radu otkazani."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 110 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "prije upošljavanja drugih osoba dužan je ponuditi uposlenje onim radnicima čiji su ugovori o radu otkazani."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 4 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "vrši se na temelju provedene procedure obveznog javnog oglašavanja za prijem u radni odnos."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 12 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "Poslodavac u radni odnos prima onog kandidata koji se nalazi prvi na listi uspješnih kandidata"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "osim ako postupak prijema u radni odnos nije reguliran posebnim propisom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+      }
+    ],
+    "explanation": "Found in MH-1004. The Kanton 10 counterpart of BIH-0051 (certified for the FBiH decree). Addressee: a public employer of Kanton 10 under čl. 1 st. 1 of the decree. Within a year of dismissing workers for economic, technical or organisational reasons (čl. 96 st. 1 a) or in a collective redundancy (čl. 109), an employer who means to employ someone with the same qualifications or on the same post must first offer the job to the dismissed workers. The decree lets the employer admit only on the basis of a public notice (čl. 4 st. 1), has no exception for re-employment (čl. 5), and obliges the employer to admit the candidate who is first on the list of successful candidates (čl. 12 st. 5). Witness: a public institution of the canton dismissed X for organisational reasons five months ago and now fills the same post; X accepts the offer but did not apply to the notice, or is second on the list. Employing X breaks the decree; employing the first on the list breaks the law. The clash is wider than in the Federation: the FBiH decree lets the employer choose any candidate from the list (čl. 12 st. 4), so there X must be off the list; here it is enough that X is not first. Priority clauses: the cantonal labour law yields only to another law or a treaty (čl. 1), not to a bylaw; the decree yields where the admission procedure is 'reguliran posebnim propisom' (čl. 1 st. 1), read, as in BIH-0050, as a regulation other than the labour law the decree implements (čl. 20 st. 5 of that law). The ranks differ, so lex superior names the law to apply without settling the clash. Doubts, as in BIH-0051: (1) if čl. 96 st. 3 were a 'poseban propis' on the admission procedure, the decree would yield and the pair would be settled; the wording here is narrower than in the FBiH decree ('nije reguliran', not 'nije drugačije određeno'), and čl. 96 st. 3 regulates no procedure; (2) an invitation to apply might count as the offer; (3) čl. 15 of the decree gives priority to candidates whom a 'poseban zakon' favours in employment; if the labour law is such a law, X who applied would go first, and the clash would be left only where X did not apply or did not pass. Čl. 20 st. 4 of the law itself also asks for a notice, but within the law the employer can publish it and still offer the job to X first. Severity low, as BIH-0051. Dates: the cantonal law has been in force since 21. 9. 2022, the decree since 20. 4. 2023 (čl. 22: the day after publication on 19. 4. 2023); both govern from the later date. Text of both: the gazette as published, no amendment found (MH-898, MH-974; the issues of 2026 were not read for the decree).",
+    "found_in": "MH-1004",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1472",
+    "title": "Kanton 10 public employer and a worker with changed working capacity: a new contract for other work the worker can do must be offered (K10 Zakon o radu čl. 73) vs employment on a post with other conditions of education or experience only after a public notice (K10 Uredba o postupku prijema 4/23 čl. 4 st. 1, čl. 5 tač. a)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 73",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "poslodavac mu je dužan u pisanoj formi ponuditi novi ugovor o radu za obavljanje poslova za koje je radnik sposoban, ako takvi poslovi postoje"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 4 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "vrši se na temelju provedene procedure obveznog javnog oglašavanja za prijem u radni odnos."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. a",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "otkaza s ponudom izmijenjenog ugovora o radu za radno mjesto koje podrazumijeva iste uvjete glede stručne spreme i radnog iskustva, ukoliko radnik za to novo radno mjesto ispunjava navedene uvjete"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 12 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "Poslodavac u radni odnos prima onog kandidata koji se nalazi prvi na listi uspješnih kandidata"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "osim ako postupak prijema u radni odnos nije reguliran posebnim propisom."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Narodne novine Hercegbosanske županije 10/22",
+        "article": "čl. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+        "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+      }
+    ],
+    "explanation": "Found in MH-1004. Addressee: a public employer of Kanton 10 under čl. 1 st. 1 of the decree. Čl. 73 of the cantonal labour law obliges the employer to offer in writing a new employment contract for work the worker can still do, if such work exists, to a worker found to have a changed working capacity (category II invalidity). The decree lets the employer admit to employment only on the basis of a public notice (čl. 4 st. 1) and exempts a changed contract only where the new post has the same conditions of education and experience and the worker meets them (čl. 5 a); by exempting that case it treats the changed contract for any other post as an admission that needs the notice. Witness: a driver of a municipal public utility may no longer drive; the only vacant work the driver can do is that of a doorkeeper, a post with a lower level of education. The law requires the new contract to be offered to the driver; under the decree the post may be filled only after a notice and by the first on the list (čl. 12 st. 5). An offer the worker accepts and the employer may not carry out does not meet the duty. The FBiH decree has no such clash: its čl. 5 a) exempts every changed contract 'u skladu sa Zakonom o radu i internim aktom poslodavca'; the condition of the same education and experience is the canton's addition. The same tension arises with čl. 96 st. 2 of the law (dismissal only if the worker cannot reasonably be employed on other work or retrained), which is not used here because it is a condition of the dismissal, not a duty to conclude a contract. Priority clauses: the cantonal labour law yields only to another law or a treaty (čl. 1), not to a bylaw; the decree yields where the admission procedure is 'reguliran posebnim propisom' (čl. 1 st. 1), read, as in BIH-0050, as a regulation other than the labour law the decree implements (čl. 20 st. 5 of that law). The ranks differ, so lex superior names the law to apply without settling the clash. Doubts: (1) the main one: whether a new contract with a worker already employed is a 'prijem u radni odnos' at all. If not, the decree does not govern it and there is no clash; BIH-0050 found this probable for the FBiH text. Against it, čl. 5 a) would then exempt what needed no exemption, and its limiting words would have no effect; (2) čl. 5 a) speaks of a dismissal with an offer of a changed contract (čl. 107 of the law), and an amendment by agreement without dismissal may lie outside the decree. The certifying session must settle doubt (1) first and reject the finding if the decree reaches only new workers. Dates: the cantonal law has been in force since 21. 9. 2022, the decree since 20. 4. 2023 (čl. 22: the day after publication on 19. 4. 2023); both govern from the later date. Text of both: the gazette as published, no amendment found (MH-898, MH-974; the issues of 2026 were not read for the decree).",
+    "found_in": "MH-1004",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1473",
+    "title": "Admission of a trainee (vježbenik) to a Kanton 10 public employer for up to six months, under an employment programme or in a declared disaster: the mandatory public notice applies to trainees too (K10 Uredba o postupku prijema 4/23 čl. 16) vs admission without a public notice (čl. 5 tač. b–d)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 16",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "Postupak prijema u radni odnos propisan ovom uredbom, podrazumijeva i provođenje procedure obveznog javnog oglašavanja i u slučajevima prijema vježbenika."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "Iznimno od odredbe članka 4. ove Uredbe, kod poslodavaca iz članka 1. stavak (1) ove Uredbe prijem u radni odnos vrši se bez provedene procedure obveznog javnog oglašavanja u slučaju:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. b",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. c",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "prijema u radni odnos na određeno vrijeme po programima zapošljavanja javnih službi za upošljavanje"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+        "gazette": "Narodne novine Hercegbosanske županije 4/23",
+        "article": "čl. 5 tač. d",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+        "quote": "prijem u radni odnos na određeno vrijeme najdalje do dvanaest (12) mjeseci ukupno za konkretno radno mjesto"
+      }
+    ],
+    "explanation": "Found in MH-1004 (schedule k10-uredba-4). Addressee: a public employer of Kanton 10 under čl. 1 st. 1. Čl. 16 says that the procedure of the decree includes the mandatory public notice also when a trainee is admitted, and names no exception. Čl. 5 lets the employer admit without a notice for a fixed term of up to six months, once in a calendar year for a post (tač. b), for a fixed term under the programmes of the public employment services (tač. c), and for up to twelve months during a declared disaster, epidemic or state of emergency (tač. d). Trainees are always employed for a fixed term, of a year at most (cantonal Zakon o radu čl. 32 st. 3), so the cases meet. Witness: a public institution of the canton employs a trainee with secondary education for a traineeship of six months, the first admission to that post in the year, without a notice; or a trainee whose employment a public service co-finances under its programme. Čl. 5 allows it, čl. 16 asks for the notice. Priority: one act, one date. Čl. 5 is an exception 'od odredbe članka 4.' only and does not name čl. 16. Neither is the more special: čl. 16 is narrower by the person, čl. 5 by the length or the programme, and each also covers cases the other does not (a year's traineeship outside any programme; a five-month contract with an experienced worker). Doubt, a serious one: čl. 16 may only extend the procedure 'propisan ovom uredbom', with its exceptions, to trainees; then čl. 5 applies to them as well and nothing clashes. Against it, čl. 4 st. 1 already covers every fixed-term admission, trainees included, so on that reading čl. 16 adds nothing beyond clarity. The FBiH decree has no counterpart of čl. 16. Severity medium: short and co-financed traineeships are common, and an admission without a notice outside čl. 5 is fined (čl. 19 st. 1 a). Text: Narodne novine HBŽ 4/23 as published, no amendment found (MH-974; the issues of 2026 were not read).",
+    "found_in": "MH-1004",
+    "found_at": "2026-12-23"
+  },
+  {
     "id": "BIH-1480",
     "title": "Taking over a civil servant from another cantonal body into the SBK Ministry of Internal Affairs: no employment without a public advertisement (SBK Zakon o unutarnjim poslovima čl. 56) vs take-over by agreement of the two bodies (FBiH Zakon o državnoj službi čl. 22b, taken over by SBK 7/11)",
     "kind": "permission_conflict",
@@ -71531,6 +71817,64 @@
     ],
     "explanation": "Found in MH-1007 (documentation/leads/mh-1007-sbk-interior-civil-service.md). Addressee: the police commissioner and the minister. Situation: a civil servant who is not a police officer works in the Police Administration and answers to the commissioner; criminal proceedings for an offence committed in office are started against him. The interior law has the commissioner decide on the suspension, as on hiring, ending employment and transfers there (čl. 19b st. 3 items III and IV), and takes these staff out of the minister's power (čl. 17 st. 3 tač. 9). The ZDS obliges the head of the civil service body to suspend at once and lets only itself and its bylaws name another decision-maker. The Police Administration is an organisational unit of the Ministry (čl. 3 st. 1), which the minister manages. Applicability: the canton made the FBiH Zakon o državnoj službi ('ZDS') its own law by 7/11 čl. 1, in the cantonal civil service bodies (čl. 2), so both rules are laws of the canton's Assembly. Police officers are outside the ZDS (čl. 5 st. 6); the situation is a civil servant of the Ministry who is not a police officer. Priority: same order and rank. The ZDS is the later law (in force in the canton as its own law from 2. 7. 2011; the interior law was last amended by 4/05). The interior law is the narrower one (one Ministry). The two rules point in opposite directions. The clauses do too: interior law čl. 55 applies the general staff laws only 'ako zakonom nije drugačije propisano', and ZDS čl. 47 applies other laws on employment only 'osim ako ovim zakonom nije drugačije utvrđeno'. Doubt common to the batch: a court could take čl. 55 as an express choice of the interior law, or ZDS čl. 47 and 76 st. 2 (contrary regulations are to be brought into line) as an express choice of the ZDS; either would settle the pair. The Zapadnohercegovački counterpart is BIH-1262. Doubts: (1) the ZDS does not define 'rukovodilac organa državne službe'; if the Police Administration were itself such a body, the commissioner would be its head and both laws would name the same person; against this, ZDS čl. 6 and 9 treat an administration within a ministry as part of it; (2) 'službenici u njegovoj mjerodavnosti' may mean police officers only; then civil servants are 'drugi zaposlenici', for whom the minister decides, and the suspension part of the pair falls; čl. 19b (IV.) speaks of 'zaposlenike … u Upravi policije', which is wider; (3) one decision signed by both would satisfy the letter of both laws. Text: the interior law is transcribed from the Ministry's scan (Croatian edition) with its amendments applied in this project. 7/11 names the federal law up to 8/06 and 77/06, not 4/12; 4/12 did not touch the ZDS provisions relied on, so the doubt on the version taken over does not matter here.",
     "found_in": "MH-1007",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1490",
+    "title": "Basic salary of a low-ranked SBK police officer when the federal salary for the same post is below 7/9 of the average net salary: never below 70% of the average net salary (SBK Zakon o plaćama i naknadama policijskih službenika čl. 6 st. 3–4) vs never above 90% of the federal salary for such a post (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 33 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+        "article": "čl. 6 st. 3",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2019/Slubene%20novine%20SBK%20br.6.pdf",
+        "quote": "Osnovna plaća policijskoga službenika ne može biti manja od 70% prosječne netoplaće isplaćene u Federaciji Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10",
+        "article": "čl. 33 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+        "quote": "osnovna plaća za ista ili slična radna mjesta u kantonu ne može prijeći 90% od plaće za takva radna mjesta na federalnom nivou"
+      },
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Srednjobosanskog kantona",
+        "gazette": "Službene novine Srednjobosanskog kantona 11/11, 5/14, 6/19, 8/26",
+        "article": "čl. 6 st. 4",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2019/Slubene%20novine%20SBK%20br.6.pdf",
+        "quote": "Ako množenjem utvrđene osnovice i boda za obračun plaće s pripadajućim koeficijentom platnog razreda osnovna plaća iznosi manje od 70% prosječne plaće iz stava (3) ovoga člana, policijskom službeniku isplatit će se plaća u iznosu iz stava (3) ovoga člana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10",
+        "article": "čl. 6 st. 3",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+        "quote": "Osnovna plaća ne može biti manja od 70 % od prosječne netoplaće isplaćene u Federaciji Bosne i Hercegovine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 45/10",
+        "article": "čl. 31 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2010/zakoni/39bos.html",
+        "quote": "utvrdit će se kantonalnim propisom koji će sadržavati načela iz člana 4. ovog zakona i biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona."
+      }
+    ],
+    "explanation": "Found in MH-1020, comparing the two laws; the Srednjobosanski twin of BIH-1270 (Tuzlanski kanton) and BIH-1311 (Zeničko-dobojski kanton). The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, 17 April 2012, as the act's corpus notes report it, a frame of principles). Addressee: the canton, which sets and pays the basic salary of its police officers. Federal čl. 33 st. 1 caps the basic salary at 90% of the federal salary for the same or a similar post; SBK čl. 6 st. 3–4 (as replaced by 6/19) forbids a basic salary below 70% of the average net salary in the Federation (A) and orders that amount paid. Both cannot be met when the federal salary F is below 7/9 of A (about 77,8%): 90% of F is then less than 70% of A. Witness: A = 1.000 KM, federal base 250 KM, cantonal base and point whose product is 225 KM, a full-time officer in the lowest rank (policajac, coefficient 2,70 in both laws) with no years of service. The federal product is 675 KM, so the federal floor (čl. 6 st. 3–4) gives F = 700 KM and the cap for the canton is 630 KM; the cantonal product is 607,50 KM, and SBK čl. 6 st. 4 orders 700 KM. The clash starts in the federal law: čl. 31 st. 1 orders the canton to align its rule with čl. 6, whose floor the SBK law repeats, and čl. 33 st. 1 makes no exception for it. Doubts, as for BIH-1270: (1) čl. 33 st. 1 sets the canton's 'osnovna plaća' against the federal 'plaća', which under čl. 7 st. 2 also holds the supplement of čl. 10 (up to 30%) and pay for overtime; read so, the clash in the witness remains only while those are below about 11% of F; (2) the cap may limit only the coefficients the canton prescribes, with the floor applied afterwards; the text says 'osnovna plaća'; (3) the floor may be read as the special rule for the lowest salaries, but neither law says that it prevails; (4) whether the federal salary of any rank is in fact so low in a given year depends on the agreed base and the published average, which were not looked up. The SBK law does not mention the cap. Its own limit on payments to the funds planned in the budget (čl. 4 tač. c) does not remove the floor: čl. 3 st. 1 orders the funds to be secured.",
+    "found_in": "MH-1020",
     "found_at": "2026-12-23"
   }
 ]

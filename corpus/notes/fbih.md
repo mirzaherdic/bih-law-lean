@@ -749,3 +749,23 @@ Acts: `fbih/zakon-o-upravnim-sporovima`
   3 does not repeat it for the first-instance authority. čl. 36 st. 3 lets the court decide the matter in the cases of čl. 33 st. 1, which is
   only the rule on facts. čl. 40 excludes the appeal but čl. 76 speaks of regular remedies under the earlier law. čl. 70 gives eight days for
   the extraordinary review, čl. 42 thirty. Compare the time limits of čl. 20 with the Zakon o upravnom postupku.
+
+## Laws on representativeness (103/21) and on the peaceful settlement of labour disputes (49/21) (MH-1000)
+
+Acts: `fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca`, `fbih/zakon-o-mirnom-rjesavanju-radnih-sporova`
+
+- **Text.** Both as adopted by the Parliament, no amendment found; in force 30. 12. 2021 and 1. 7. 2021 (eighth day after publication).
+- **What they end.** 103/21 čl. 34 ends čl. 122–136 and 49/21 čl. 32 ends čl. 150–155 of the FBiH Zakon o radu, from entry into force; pending
+  procedures are finished under the old articles, and representativeness already established is kept (103/21 čl. 35). Neither names
+  a cantonal law. Whether they are the 'poseban propis' of the Kanton 10 labour law čl. 171 is for MH-1003.
+- **Cantons.** 103/21 sets the conditions for a canton itself (čl. 7 st. 2, 8, 14 st. 2, 15) and leaves the cantonal ministry the decision, not
+  the rules. 49/21 leaves the cantonal conciliation and arbitration councils to a cantonal regulation (čl. 10, 18 st. 10) and applies
+  to them until there is one (čl. 33).
+- **Changed against the Zakon o radu.** The share for an activity and for the Federation was 30 % (čl. 124, 125); now 15 % and 20 % with
+  five activities and three cantons (103/21 čl. 7, 9). The arbitration decision had the effect of a collective agreement always (čl.
+  155 st. 4); now only where one is concluded between the parties (49/21 čl. 20 st. 4).
+- **Leads, not findings.** Zakon o radu čl. 156 st. 3 still bars a strike before the end of the conciliation 'predviđenog ovim zakonom', which
+  no longer applies. 49/21 čl. 11 st. 1 sends every proposal to the Federal Ministry, also for a canton's council (čl. 8 st. 3). 49/21 čl. 2
+  tač. g says the parties found the conciliation council by agreement; the minister forms it (čl. 9 st. 2) and may start it ex officio
+  (čl. 15 st. 3). 49/21 čl. 28 gives leave for conciliation only, though it names the arbitrator too. 103/21 čl. 23 lets a review be
+  asked only after 30 days, with no end date.

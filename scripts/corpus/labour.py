@@ -147,8 +147,8 @@ ACTS = {
             "of the Zakon o mirnom rješavanju radnih sporova (Službene novine Federacije BiH 49/21, čl. 32; text as "
             "adopted, Parliament of FBiH), and čl. 122-136 (representativeness of trade unions and employers' "
             "associations) from the entry into force of the Zakon o reprezentativnosti sindikata i udruženja "
-            "poslodavaca (103/21, čl. 34; copy published by the Federal Pension and Disability Insurance "
-            "Institute, fuzip.gov.ba). Proceedings begun under them are finished under them. Čl. 175 of this law "
+            "poslodavaca (103/21, čl. 34; copy published by the Federal Administration for Inspection "
+            "Affairs, fuzip.gov.ba). Proceedings begun under them are finished under them. Čl. 175 of this law "
             "announced both. Do not read these articles as norms in force.",
             "Legal-reading choices in applying 89/18: čl. 1 adds its words after 'pravo' at the end of čl. 19 st. 3, "
             "so the full stop moves to the end ('najpovoljnije pravo osim ako to ovim zakonom nije izričito "

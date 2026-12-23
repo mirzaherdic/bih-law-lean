@@ -1,0 +1,94 @@
+{
+  "id": "BIH-1470",
+  "title": "Public-sector hiring in Kanton 10 without a public notice: for a fixed term of up to six months, under employment programmes, or in a declared disaster or epidemic (K10 Uredba o postupku prijema 4/23 čl. 5 tač. b–d) vs admission only after the mandatory public notice, with no exception (K10 Zakon o radu čl. 20 st. 4; FBiH Zakon o radu čl. 20a st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 20 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "prijem u radni odnos vrši se nakon provedene procedure obveznog javnog oglašavanja za prijem u radni odnos."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 20 st. 5",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "donijeti propis kojim će propisati postupak prijema u radni odnos iz stavka (4) ovog članka"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 4/23",
+      "article": "čl. 5",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+      "quote": "Iznimno od odredbe članka 4. ove Uredbe, kod poslodavaca iz članka 1. stavak (1) ove Uredbe prijem u radni odnos vrši se bez provedene procedure obveznog javnog oglašavanja u slučaju:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 4/23",
+      "article": "čl. 5 tač. b",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+      "quote": "prijema u radni odnos na određeno vrijeme najdulje do šest (6) mjeseci, jednokratno u tijeku jedne kalendarske godine za konkretno radno mjesto,"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 4/23",
+      "article": "čl. 5 tač. c",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+      "quote": "prijema u radni odnos na određeno vrijeme po programima zapošljavanja javnih službi za upošljavanje"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 4/23",
+      "article": "čl. 5 tač. d",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+      "quote": "prijem u radni odnos na određeno vrijeme najdalje do dvanaest (12) mjeseci ukupno za konkretno radno mjesto"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 20a st. 2",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "prijem u radni odnos vrši se nakon provedene procedure obaveznog javnog oglašavanja za prijem u radni odnos."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "ako drugim zakonom ili međunarodnim ugovorom nije drukčije određeno"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 4/23",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2023/05/narodne-novine-4.pdf",
+      "quote": "osim ako postupak prijema u radni odnos nije reguliran posebnim propisom."
+    }
+  ],
+  "explanation": "Found in MH-1004. The Kanton 10 counterpart of BIH-0050 (certified for the FBiH decree). Addressee: a cantonal, city or municipal institute, agency, public institution, public enterprise or majority publicly owned company of Kanton 10. Čl. 20 st. 4 of the cantonal labour law lets such an employer admit to employment only 'nakon provedene procedure obveznog javnog oglašavanja' and makes no exception; st. 5 tells the cantonal Government to prescribe the procedure ('postupak') of that admission. The decree the Government adopted exempts four cases (čl. 5). Witness: a municipal public utility in Livno employs a new person on a five-month contract, the first for that post in the year, without a notice. The decree allows it (tač. b; 'vrši se bez' may even be read as a duty), the law forbids it. Tač. c (employment programmes of the public employment services) and tač. d (up to twelve months during a declared disaster, epidemic or state of emergency) meet the law in the same way. Tač. a (dismissal with an offer of a changed contract) is probably no new admission and is left out, as in BIH-0050. The FBiH labour law has the same rule for cantonal and municipal employers (čl. 20a st. 2) and gives the cantonal governments the same power over the procedure (st. 4), so the decree clashes with both laws. Priority clauses: the cantonal labour law yields only to another law or a treaty (čl. 1), not to a bylaw; the decree yields where the admission procedure is 'reguliran posebnim propisom' (čl. 1 st. 1), read, as in BIH-0050, as a regulation other than the labour law the decree implements (čl. 20 st. 5 of that law). Lex superior names the law to apply and does not settle the clash (different ranks). Doubts: (1) if the power over the procedure included the power to exempt, there would be no clash; the law speaks of the procedure of the admission of st. 4, which is the admission after a notice; (2) tač. c and d might rest on another law, to which the labour law yields: MH-280 and MH-283 read the FBiH laws on employment mediation, disaster protection and infectious diseases for BIH-0050 and found no waiver of the notice, but cantonal regulations on employment incentives (FBiH Zakon o posredovanju čl. 22) are not in the corpus for Kanton 10. Neither doubt about other laws touches tač. b, the case to formalize. Dates: the cantonal law has been in force since 21. 9. 2022, the decree since 20. 4. 2023 (čl. 22: the day after publication on 19. 4. 2023); both govern from the later date. Text of both: the gazette as published, no amendment found (MH-898, MH-974; the issues of 2026 were not read for the decree).",
+  "found_in": "MH-1004",
+  "found_at": "2026-12-23"
+}
