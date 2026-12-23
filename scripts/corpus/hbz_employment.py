@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the police pay law, the budget users' pay law, the civil servants law and the labour law of Kanton 10 / Hercegbosanska županija
-(roadmap phase 5; MH-828, MH-885, MH-898).
+"""Ingests the police pay law, the budget users' pay law, the civil servants law, the labour law and the decree on admission to
+public-sector employment of Kanton 10 / Hercegbosanska županija (roadmap phase 5; MH-828, MH-885, MH-898, MH-974).
 
   python3 scripts/corpus/hbz_employment.py [--offline] [--only SLUG] [--dump]
 
@@ -10,7 +10,9 @@
     by 9/22 (item 376, p. 875) and amended by 1/24 (item 1, pp. 5-7; MH-885);
   * Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji, 1/14 (item 4,
     pp. 4-32), amended by 5/16 (item 141), 1/22 (item 5) and 10/22 (item 378);
-  * Zakon o radu, 10/22 (item 380, pp. 881-913; MH-898), as published: no amending act was found.
+  * Zakon o radu, 10/22 (item 380, pp. 881-913; MH-898), as published: no amending act was found;
+  * Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji, 4/23 (item 119, pp. 304-308;
+    MH-974), as published: no amending act was found. Its application form, printed in 5/23 (item 216), is not ingested.
 
 No official consolidated text of any of them exists: the first publication is read from the issue and each amending law is
 applied by scripts/corpus/amend.py (edit lists scripts/corpus/amendments/canton-10-<slug>.json).
@@ -54,6 +56,7 @@ FILES = "https://www.vladahbz.com/sadrzaj/"
 ZPN = "zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10"
 ZPK = "zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije"
 ZOR = "zakon-o-radu"
+UPR = "uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji"
 ZDS = "zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji"
 
 # "pages": the act's 0-based pages in the file; "start": the first line of its title, after which the text is read;
@@ -71,6 +74,8 @@ ISSUES = {
              "dated_by": "the masthead, 'BROJ 9 LIVNO, 08. RUJNA 2022. godine'"},
     "10/22": {"url": FILES + "slike/objave/2022/10/Narodne-novine-broj-10.pdf", "date": "2022-09-13",
               "sha256": "ddda9d943a66ac7333925e6d7ddbfd6ee2c55d1de08740589cb595c2ad5aa994", "dated_by": "the masthead, 'BROJ 10 LIVNO, 13. RUJNA 2022. godine'"},
+    "4/23": {"url": FILES + "slike/objave/2023/05/narodne-novine-4.pdf", "date": "2023-04-19", "sha256": "341b75d7e741fd457caa78b41e917023d5a4625a7592f19a06a7356d8c6c3feb",
+             "dated_by": "the masthead, 'BROJ 4 LIVNO, 19. TRAVNJA 2023. godine'"},
     "1/24": {"url": FILES + "slike/objave/2024/01/narodne-novine-1.pdf", "date": "2024-01-23", "sha256": "ddb3988c3e488225e001a010ec33a1a17b6bb0b785af1eb99a5aa1ac1aea8698",
              "dated_by": "the masthead, 'BROJ 1 LIVNO, 23. SIJEČNJA 2024. godine'"},
 }
@@ -94,6 +99,12 @@ ACTS = {
           "end": "Bosna i Hercegovina", "after": "o radu", "amendments": {}, "dotted": True,
           "breaks": (("čl. 159", "Pored poslova inspekcijskog nadzora"),), "lines": (), "rows": False,
           "divisions": ("prekvali-ficira", "sposob-nu"), "compounds": ("mirovinsko-invalidskom",)},   # read in their sentences
+    UPR: {"title": "Uredba o postupku prijema u radni odnos u javnom sektoru u Hercegbosanskoj županiji", "rank": "bylaw", "base": "4/23",
+          "expected": 22, "pages": range(3, 8), "start": "UREDBU", "end": "Bosna i Hercegovina", "after": "O POSTUPKU PRIJEMA U RADNI",
+          "amendments": {},
+          "breaks": (("čl. 6", "(2 Rok za podnošenje"),), "lines": (), "rows": False,   # '(2' printed without its ')'
+          # read in their sentences; 'poslove-' / 'putem inspektora rada' is a dash set without a space, kept as printed
+          "divisions": ("pres-likama,",), "compounds": ("poslove-putem",)},
     ZDS: {"title": "Zakon o državnim službenicima i namještenicima u tijelima državne službe u Hercegbosanskoj županiji",
           "base": "1/14", "expected": 119, "pages": range(3, 32), "start": "ZAKON", "end": "Bosna i Hercegovina",
           "amendments": {"5/16": {"pages": range(1, 3), "start": "ZAKON O IZMJENI I DOPUNI",
@@ -364,7 +375,7 @@ def build(slug: str, offline: bool, dump: bool) -> None:
     meta = {
         "title": act["title"],
         "jurisdiction": JURISDICTION,
-        "rank": "law",
+        "rank": act.get("rank", "law"),
         "gazette": f"{GAZETTE_NAME} " + ", ".join(numbers),
         "published": {"issue": act["base"], "date": base["date"], "source": f"{ARCHIVE} ({base['dated_by']})"},
         "source_urls": [ISSUES[n]["url"] for n in numbers],

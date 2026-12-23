@@ -131,3 +131,17 @@ Acts: `canton-10/zakon-o-radu`
   `workers_more_than`, `leave_days_more_than`, `notice_months_max_worker`, `notice_months_max_employer`, `duration_years`, `duration_max_years`,
   `duration_months_min`.
 - Leads read at ingest: `documentation/leads/mh-898-kanton-10-labour.md`; judged, with the comparison to the FBiH law, in `documentation/leads/mh-973-kanton-10-labour.md`.
+
+## Decree on admission to public-sector employment (MH-974)
+
+Acts: `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji`
+
+- The Kanton 10 decree on admission to public-sector employment (MH-974; 4/23, as published) copies most of the FBiH decree 13/19, 9/21, 53/21
+  (`fbih/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-federaciji-bosne-i-hercegovine`), and its norms use the same words, so the two compare
+  norm by norm. The numbers shift: FBiH čl. 4 st. 2–4 are our čl. 4 st. 4–6, FBiH čl. 7 st. 1–4 our st. 3–6, FBiH čl. 12 st. 5–8 our st. 6–9, FBiH čl.
+  15–20 our čl. 17–22. New here: čl. 4 st. 2 and 3, čl. 7 st. 1, 2 and 7, čl. 8 st. 3 second sentence, čl. 10 st. 2 and 4, čl. 12 st. 5, čl. 15, čl. 16.
+  Not taken over: the FBiH exception for surplus workers (čl. 5 e)).
+- Terms: `selection committee (povjerenstvo)`, `public employment service (Zavod za upošljavanje HBŽ)`. The second paragraph of čl. 6 is printed '(2 Rok'
+  and is cited on the article (`čl. 6`); čl. 19 st. (1) d) cites it as 'članak 6. stavak (2)'. Value keys besides the labour ones: `duration_months_max`,
+  `degree_max_kinship`, `degree_max_affinity`.
+- Leads read at ingest, not judged: `documentation/leads/mh-974-kanton-10-public-employment.md`.
