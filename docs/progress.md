@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-817 · Proved BIH-0838, 0839, 0840, 0841 (Kanton Sarajevo higher education against the framework law: ECTS of the third cycle and semester, integrated studies, police entry, senate); cross-check filed
 - 2026-12-23 · MH-816 · Kanton Sarajevo higher education (MH-221 batch 5): BIH-0834, BIH-0835, BIH-0836, BIH-0837 proved (GenuineConflict) against the framework law; cross-check filed
 - 2026-12-23 · MH-815 · Kanton Sarajevo higher education (MH-221 batch 4): BIH-0830, 0831, 0832, 0833 proved against the state framework law, each on a stated reading; the witness of BIH-0831 corrected (a scientific adviser must also hold an academic title); cross-check issue filed
 - 2026-12-23 · MH-814 · Kanton Sarajevo education, certify batch 3: BIH-0828 (transfer in the last two months of teaching: struck off within seven days vs at the latest two months before the end) and BIH-0829 (all teaching of a vocational school in a foreign language vs only a part, exhaustive reading of 63/08 čl. 8 st. 5) proved, still candidates until cross-checked; BIH-0827 (3 vs 15 days to appeal) stays a candidate with the BIH-0381 group, whose precedence question is open
