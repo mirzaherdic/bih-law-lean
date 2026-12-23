@@ -1,0 +1,33 @@
+{
+  "title": "Pravilnik o obrascima matičnih knjiga i drugim aktima iz matičnih knjiga",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 86/12, 25/13, 36/13, 45/13, 66/13, 8/15",
+  "published": {
+    "issue": "86/12",
+    "date": "2012-10-10",
+    "source": "the act list of Službene novine FBiH (sluzbenelist.ba)"
+  },
+  "source_urls": [
+    "https://www.fmup.gov.ba/files/file/Pravilnik%20o%20obrascima%20maticnih%20knjiga%20dr_aktima%20iz%20maticnih%20knjiga.doc",
+    "https://www.fmup.gov.ba/files/Pravilnik%2025%20kroz%2013%281%29.pdf",
+    "https://www.fmup.gov.ba/files/Pravilnik%2036%20kroz%2013.pdf",
+    "https://www.fmup.gov.ba/files/Pravilnik%2045%20kroz%2013.pdf",
+    "https://www.fmup.gov.ba/files/Pravilnik%2066%20kroz%2013.pdf",
+    "https://www.fmup.gov.ba/files/pravilnik%208%20kroz%2015.pdf"
+  ],
+  "fetched_at": "2026-12-23T06:07:53Z",
+  "consolidated": false,
+  "articles": 27,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Issued by the Federal Minister of the Interior under čl. 79 st. 1 tač. 2) of the Zakon o matičnim knjigama (corpus/fbih/zakon-o-maticnim-knjigama). (MH-1055)",
+    "Source: the Federal Ministry of the Interior's Word copy of the gazette pages of 86/12 and its PDFs of the pages of the amendments (fmup.gov.ba/files), Bosnian text. OF 25/13 ONLY THE CROATIAN TEXT WAS FOUND (the Ministry's file and the Kanton Sarajevo ministry's copy hold the same pages): its words stand in Croatian in čl. 9, 11, 17, 21 and 24a. Published 86/12 (10. 10. 2012), 25/13 (29. 3. 2013), 36/13 (10. 5. 2013), 45/13 (12. 6. 2013), 66/13 (28. 8. 2013) and 8/15 (2. 2. 2015), each in force on the next day; the act applies from 1. 6. 2013 (čl. 26 as amended by 25/13), the change of 45/13 from 15. 6. 2013.",
+    "Later amendments: none in the act lists of Službene novine FBiH 2012–2026 (gazette_toc.py --gazette fbih, 2026-12-23); issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 list no act and are not covered.",
+    "The Word copy prints part of čl. 24 after the act's number; the ingest script puts it back, in the order of the Croatian gazette page of 86/12 (mup.ks.gov.ba), with which the division into paragraphs was compared.",
+    "The paragraphs are unnumbered and cited by position (st. N). Čl. 6 has the seven paragraphs 36/13 čl. 1 counts, so 'Dimenzije obrazaca …' belongs to st. 1 and the last two sentences are one paragraph; 'Tim ugovorom …' (a line of its own on the Croatian page, as are both sentences of čl. 6) belongs to čl. 21 st. 2, since 25/13 adds the new paragraph as st. 3 without renumbering.",
+    "45/13 čl. 1 replaces čl. 4 'stav 3.' and is applied as printed: the paragraph on numbering and certifying the pages is gone, and st. 4, on the title page, stays beside the new st. 3 on the same page. It may have meant st. 4.",
+    "Not ingested: the forms. 25/13 čl. 6, 36/13 čl. 3, 66/13 čl. 1 and 2 and 8/15 čl. 2 replace or add forms; the words of čl. 24a stay as 25/13 and 8/15 wrote them, although 36/13 čl. 3 and 66/13 čl. 2 replaced some of the same forms again. The final provisions of the amending acts are not applied.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-pravilnik-o-obrascima-maticnih-knjiga.json): 25/13 čl. 1: replace čl. 9; 25/13 čl. 1: replace čl. 9; 25/13 čl. 2: replace čl. 11; 25/13 čl. 3: replace čl. 13; 25/13 čl. 3: replace čl. 13; 25/13 čl. 3: replace čl. 13; 25/13 čl. 3: replace čl. 13; 25/13 čl. 3: replace čl. 13; 25/13 čl. 4: replace čl. 17; 25/13 čl. 4: replace čl. 17; 25/13 čl. 5: insert_paragraph čl. 21; 25/13 čl. 6: insert_article čl. 24a; 25/13 čl. 7: replace čl. 26; 36/13 čl. 1: replace čl. 6; 36/13 čl. 1: replace_paragraph čl. 6; 36/13 čl. 1: delete_paragraph čl. 6; 36/13 čl. 2: replace čl. 24; 45/13 čl. 1: replace_paragraph čl. 4; 66/13 čl. 1: insert_paragraph čl. 15; 66/13 čl. 1: replace čl. 15; 8/15 čl. 1: insert_paragraph čl. 11; 8/15 čl. 2: insert_paragraph čl. 24a."
+  ]
+}

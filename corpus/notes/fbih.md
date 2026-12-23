@@ -684,6 +684,26 @@ Acts: `fbih/pravilnik-o-inspekcijskom-nadzoru-u-oblasti-maticnih-knjiga`, `fbih/
   st. 2 cites 'stava 2. ovog člana' for the training in st. 1; čl. 6 st. 2 cites čl. 5 st. 2, which since 1/21 is another paragraph (the old one
   is st. 4); čl. 9 and 17 cite laws replaced or amended since.
 
+## Rulebooks on the registrars' exam and training, technical protection, forms and birth and death reports; prices (MH-1055)
+
+Acts: `fbih/pravilnik-o-posebnom-strucnom-ispitu-za-maticara`, `fbih/pravilnik-o-strucnoj-obuci-maticara`,
+`fbih/pravilnik-o-tehnickoj-zastiti-maticnih-knjiga`, `fbih/pravilnik-o-obrascima-maticnih-knjiga`,
+`fbih/pravilnik-o-obrascima-prijave-rodjenja-djeteta-i-potvrde-o-smrti`, `fbih/odluka-o-cijeni-maticnih-knjiga-i-izvoda`
+
+- **Text.** Unnumbered paragraphs, cited by position; the price decision's points are cited as čl. I to VI. Forms rulebook: the words of 25/13
+  stand in Croatian (čl. 9, 11, 17, 21, 24a); read the `meta.json` notes on čl. 4 and 6 before a finding rests on them. The forms
+  themselves are not in the corpus: do not report something as missing that a form may hold.
+- **Leads, not findings.** Technical protection against Zakon o matičnim knjigama: čl. 10 st. 4 lets the daily copy of the data stay in another
+  part of the same building, Law čl. 58 st. 3 forbids keeping data on a medium in the building where they are processed; čl. 10 st. 1 puts
+  the second copy of registers on the municipal server and čl. 11 st. 1 only its copy in the cantonal ministry, Law čl. 58 st. 1 has the
+  ministry keep the second copy. Reports: čl. 6 st. 1 sets 15 days to report a birth outside a health institution, Law čl. 14 st. 1 sets 30;
+  čl. 7 st. 1 sends the report only by the mother's residence, Law čl. 13 st. 1 also covers a mother without one; čl. 9 st. 1 cites čl. 7
+  st. 3 for the parents' data, which since 83/14 are in st. 4; čl. 12 st. 2 takes the form of the death certificate from 79/13, Law čl. 29 st. 1 from the
+  regulation under čl. 79 st. 2. Exam: čl. 2 st. 2 asks for one year of experience, which Law čl. 10 st. 1 does not; čl. 2 st. 3 lets the exam be passed within
+  six months of appointment and čl. 16 keeps the earlier authorisation until then, Law čl. 9 st. 2 grants the authorisation only after the exam. Forms: čl. 4 st. 3
+  (45/13) and st. 4 set two contents for the title page; čl. 6 st. 2 makes an exception from one-sided printing that is one-sided printing
+  too, while st. 3 uses both pages of a sheet. Training: čl. 3 has no item 11. Prices: point II cites 'tačke l.'.
+
 ## Pharmacy rulebooks (MH-873)
 
 Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriterijima-za-osnivanje-i-obavljanje-apotekarske-djelatnosti`, `fbih/pravilnik-o-blizim-uvjetima-prostora-opreme-i-kadra-za-specijalizirane-trgovine-za-promet-medicinskim-sredstvima-na-malo`

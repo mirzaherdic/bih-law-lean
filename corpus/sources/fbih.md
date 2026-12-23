@@ -817,22 +817,38 @@ names '<issue> <year><title>.pdf', with spaces and typing errors). Status by the
 |---|---|---|
 | Uputstvo o načinu vođenja matičnih knjiga | 51/13, 55/13, 82/13, 6/15 | **Ingested** (213 points, 607 norms), amendments applied by `scripts/corpus/fbih_register_bylaws.py`. It replaced the instruction of 63/12. Forms and the address lists of 6/15 not ingested |
 | Pravilnik on inspection of registers | 63/12, 101/13, 1/21 | **Ingested** (MH-1025; 29 articles, 75 norms), amendments applied by `scripts/corpus/fbih_register_bylaws_2.py`. 63/12 is a Word copy (`files/file/`) with part of čl. 19 and 20 out of order; forms not ingested |
-| Pravilnik on the registrars' professional exam | 83/14, 101/14, 32/17 | in force, repealed 68/12 (its amendments 101/13 and 34/14 not found); PDFs of 83/14 and 32/17 on fmup.gov.ba; under 101/14 the site has only a decision appointing the exam commission, so the **text of the amendment 101/14 was not found** (MH-1025); not ingested |
-| Pravilnik on the registrars' regular training | 68/12, 59/13 | in force; not ingested |
-| Pravilnik on technical protection of registers | 68/12, 59/13 | in force; 59/13 is in the act list, its **text was not found**, looked for again in MH-1025: the ministry's 59/13 file is the amendment of the training rulebook. 68/12 is a Word copy under `files/file/`; not ingested |
-| Forms for reporting births and deaths | 68/12, 83/14 | in force; not ingested |
+| Pravilnik on the registrars' professional exam | 83/14, 101/14, 32/17 | **Ingested** (MH-1055; 25 articles, 78 norms), amendments applied by `scripts/corpus/fbih_register_bylaws_3.py`; repealed 68/12 (its amendments 101/13 and 34/14 not found). The text of 101/14, not found by MH-1025, is act 2719 on the second page of the file named after the decision appointing the exam commission. Exam programme kept as Prilog 1, forms not ingested |
+| Pravilnik on the registrars' regular training | 68/12, 59/13 | **Ingested** (MH-1055; 12 articles, 41 norms), 59/13 applied by `scripts/corpus/fbih_register_bylaws_3.py`; forms not ingested |
+| Pravilnik on technical protection of registers | 68/12, 59/13 | **Ingested** (MH-1055; 15 articles, 69 norms), 59/13 applied by `scripts/corpus/fbih_register_bylaws_3.py`. The text of 59/13, not found by MH-1025, is a retyped copy on the Kanton Sarajevo ministry's site (below) |
+| Forms for reporting births and deaths | 68/12, 83/14 | **Ingested** (MH-1055; 15 articles, 42 norms), 83/14 applied by `scripts/corpus/fbih_register_bylaws_3.py`; forms not ingested |
 | Forms for statistics | 79/12; instruction 104/21 | in force; not ingested |
-| Forms of the registers, extracts and certificates | 86/12, 25/13, 36/13, 45/13, 66/13, 8/15 | in force; not ingested |
+| Forms of the registers, extracts and certificates | 86/12, 25/13, 36/13, 45/13, 66/13, 8/15 | **Ingested** (MH-1055; 27 articles, 88 norms), amendments applied by `scripts/corpus/fbih_register_bylaws_3.py`; of 25/13 only the Croatian text was found; forms not ingested |
 | Citizenship rulebook | 108/12 | **repealed** by 85/16 čl. 85 (28. 10. 2016); not to be ingested |
 | Entry of citizenship | 85/16, 38/22, 26/25 | **Ingested** (MH-1025; 86 articles, 251 norms), amendments applied by `scripts/corpus/fbih_register_bylaws_2.py`; 26/25 from a gazette page the Federal Ministry of Health posts; forms not ingested |
-| Electronic base of the register | 31/22, 103/24 | **Ingested as published in 31/22** (MH-1025; 98 articles, 190 norms) by `scripts/corpus/fbih_register_bylaws_2.py`; repealed 33/14 and 101/15. The **text of 103/24** (Pravilnik o dopunama, 26. 12. 2024) **was not found**: not on fmup.gov.ba, no free copy in a web search; the additions are missing |
+| Electronic base of the register | 31/22, 103/24 | **Ingested as published in 31/22** (MH-1025; 98 articles, 190 norms) by `scripts/corpus/fbih_register_bylaws_2.py`; repealed 33/14 and 101/15. The **text of 103/24** (Pravilnik o dopunama, 26. 12. 2024) **was not found**, looked for again in MH-1055 (below); the additions are missing |
 | Decision on the Day of the registry service | 55/15 | in force; no rules for citizens |
 | Examination of deceased persons (pregled umrlih) | 79/13, 9/14 | in force; health law; not ingested |
-| Yearly decisions on the price of registers and extracts | 39/13 … 74/23, 15/24, 82/24, 48/25 (27. 6. 2025, the latest) | prices; the **text of 48/25 was not found** (MH-1025: not on fmup.gov.ba, no free copy in a web search); none of 2026 in the 26 act lists of 2026 read; not ingested |
+| Yearly decisions on the price of registers and extracts | 39/13 … 74/23, 15/24, 82/24, 48/25 (27. 6. 2025, the latest) | 48/25 **ingested** (MH-1055; 6 points, 22 norms) from the Government's page, which names no gazette issue; none of 2026 in the act lists read; the earlier decisions not ingested |
 | Decisions on the costs of the exam | 104/13, 93/14, 95/22 | not ingested |
 
 "In force" means: no repealing act seen in the act lists. The state instruction on subsequent entry of data in the registers (Službeni glasnik BiH
 30/16; earlier 27/00, 57/09) is in `state.md`.
+
+### The remaining register bylaws (MH-1055)
+
+Probed on 2026-12-23; the URLs are in each act's `meta.json`.
+
+- **Found after MH-1025 had not**: 101/14 (exam) in the Federal ministry's file '101 14Rješenje o imanovanju Komisije …'; 59/13 (technical
+  protection) at `https://mup.ks.gov.ba/sites/default/files/2023-05/pravilnik_o_the._zast._objekata_59-13.pdf`, linked from
+  `mup.ks.gov.ba/propisi_svi` (the same words in the Wayback Machine's copy of `propisi.ks.gov.ba`); 48/25 (prices) at
+  `https://fbihvlada.gov.ba/bs/533-…`.
+- **Still not found: 103/24** (electronic base). Not on the Federal ministry's list of regulations (`v2/propisi.php?idkat=3`), not in
+  `mup.ks.gov.ba/propisi_svi` (which has only 33/14 and 101/15, repealed), two web searches found no free copy.
+- **Not used**: the technical protection file that Kanton Sarajevo's list calls 68/12 is a draft of January 2012. Its copies of 86/12 (`document1` … `7.pdf`)
+  have the Federal ministry's words; the Croatian gazette text of 86/12 (`document2.pdf`) settled the division into paragraphs.
+- **Not ingested**: the forms of these acts, the decisions on exam costs (104/13, 93/14, 95/22), earlier price decisions (82/24 is on
+  fbihvlada.gov.ba too).
+- **Amendment check**: no later amendment in the act lists of 2012–2026; issues 2012/072, 2018/090, 2019/059, 061, 2022/004, 005 not conclusive.
 
 ## FBiH Zakon o prekršajima (MH-939)
 

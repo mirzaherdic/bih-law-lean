@@ -43,6 +43,13 @@ from acts of this kind; notes on single acts are in `corpus/notes/` (index at th
   Government (…)`. "register system" is the matični registar (the electronic one), "register" a matična knjiga. A list of evidence is one norm
   with the letters of its items; the field tables of the electronic base (čl. 55–84) are one definition per article that lists the fields in
   Bosnian. `Law` in a condition is the act's own short name (Zakon).
+- The FBiH rulebooks on the registrars' exam, training, technical protection and forms and the price decision (MH-1055) add: `candidate
+  (kandidat)`, `exam commission (Komisija za polaganje stručnog ispita za matičara)`, `chair of the exam commission (predsjednik Komisije)`,
+  `secretary of the exam commission (sekretar Komisije)`, `members of the exam commission`, `health institution (zdravstvena ustanova)`,
+  `authorised doctor (ovlašteni ljekar)`, `death examiner (mrtvozornik)`, `expert body (stručno tijelo)`, `Government of the Federation (Vlada
+  Federacije BiH)` and `printer (JP NIO Službeni list BiH)`, also where a passive clause only says how a form is made. Value keys: `paper_grams`,
+  `sheet_count`, `copy_count`, `waiting_days`/`waiting_months` (not before), `min_experience_years`, `term_years`. Points of the decision: `čl. II st. 1
+  tač. 3`, id `#cl-II-1-t3`.
 
 - State bylaws on travel documents of 2009–2014 (MH-1023) add: `director of the Agency`, `minister (ministar civilnih poslova BiH)`, `official`,
   `proxy (punomoćnik)`, `police authority (policijski organ)`, `municipal registry authority (općinski organ)`, `authority issuing the travel
