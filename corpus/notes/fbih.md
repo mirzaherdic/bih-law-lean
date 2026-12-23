@@ -891,7 +891,13 @@ Acts: `fbih/pravila-o-procjeni-rizika`, `fbih/pravilnik-o-periodicnim-pregledima
 - **Citing.** Paragraphs are numbered '(1)'; lists printed '1.' (periodic inspections, čl. 6, 9, 11, 12, 16, 23, 24) have no `tač.` form.
 - **Text.** 78/23 is applied to the two rulebooks on examinations (48 months for 24 in both; three questions for five and members from
   psychology and pedagogy in the one for authorised organisations). The act titles are shortened in the directory names.
-- **Left out.** The examination programmes, the forms, and Prilozi 1–3 of 42/25 (images), so a norm that refers to them says only that they exist.
+- **Annexes and programmes (MH-1093).** Prilozi 1–3 of 42/25 and the two examination programmes as replaced by 78/23 are entries after the
+  articles (`Prilog 1`–`Prilog 3`; `Program`, `#program`, as it has no number), transcribed from page scans (`sources/fbih.md`, MH-1093). The tables' rows have no
+  numbers in print, so every norm cites the whole annex (`Prilog 3`, `#prilog-3.17`) and its quote starts with the risk or group the row
+  stands under. Prilog 1 is the risk-assessment form the employer fills in (`obligation`); Prilog 2 (types of equipment), Prilog 3
+  (equipment, jobs and activities by risk) and the programmes are `definition`. Prilog 3 only gives examples ('i dr.'): it orders no
+  equipment for a job by itself.
+- **Left out.** The other forms, so a norm that refers to them says only that they exist.
 - **Leads, not findings.** Examination deadline of the same workers: 24 months from the rulebook on examinations in 23/21 čl. 24
   (organisations), 48 months in 83/21 čl. 16 after 78/23. The worker who does safety work: a university degree, two
   years and a passed examination in 83/21 čl. 5 st. 1 (employers with jobs with increased risk), secondary education with five years, or a

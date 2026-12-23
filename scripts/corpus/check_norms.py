@@ -25,7 +25,7 @@ Prints one line per problem and exits 1 if there is any. Checks (corpus/README.m
   joined by " | ", corpus/README.md "Annexes printed as tables", MH-462) also by row, `Prilog 1 tač. 5.2.3` (row
   "3." under the group title "5.2."; `@2` for a row number printed again under the same title), or by note,
   `Prilog 1 napomena 1.1.2` (a paragraph printed over the table's width after the rows of 1.1.2); ids
-  `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`. A table annex any norm cites needs a norm on each
+  `#prilog-1`, `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2`; an examination programme without a number is `Program`, `#program` (MH-1093). A table annex any norm cites needs a norm on each
   row and note, in the annex's order.
 """
 import argparse
@@ -47,7 +47,7 @@ ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
 # calls a list: "Lista A" (diplomatic passports, MH-1024).
-ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+)|Lista [A-Z])(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
+ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+)|Lista [A-Z]|Program)(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
@@ -181,8 +181,8 @@ def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None,
 
 
 def annex_id(match: re.Match) -> str:
-    kind, name = match["name"].split(" ", 1)
-    base = f"{kind.lower()}-{name}"
+    kind, _, name = match["name"].partition(" ")
+    base = f"{kind.lower()}-{name}" if name else kind.lower()
     if match["kind"]:
         base += ("-t" if match["kind"] == "tač." else "-n") + match["key"]
     return base

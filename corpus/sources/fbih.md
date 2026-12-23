@@ -1008,7 +1008,7 @@ each act in Croatian, Serbian (Cyrillic) and Bosnian, and the Bosnian text is ta
 - **Compared word for word.** 23/21 (three acts) with the copy at basic.com.ba, 34/21 with the copy at fts.ba and the copy at
   basic.com.ba, 83/21 with a second copy of each act (ppp.dws.ba, whose file is byte-identical, and UPFBiH): no difference but hyphens at line ends and two titles cut short.
   42/25 and 78/23 were read in one copy each.
-- **Sites tried.** fmrsp.gov.ba (the Ministry) does not answer; the Wayback Machine was offline; fuzip.gov.ba has the law and the
+- **Sites tried.** fmrsp.gov.ba (the Ministry) did not answer (it does: MH-1093 below); the Wayback Machine was offline; fuzip.gov.ba has the law and the
   forestry rulebook of 1985 only.
 - **Amendment check.** Act lists of Službene novine FBiH 2020–2026 (`gazette_toc.py --gazette fbih --match PRAVIL --body "RADA I SOCIJALNE"`):
   only 78/23 (two). 2022/004, 005 not conclusive.
@@ -1016,7 +1016,29 @@ each act in Croatian, Serbian (Cyrillic) and Bosnian, and the Bosnian text is ta
   medical examinations; reports on injuries and occupational diseases), at UPFBiH, in the folder above; 29/25 (amendment of the first
   9/23) and 91/26 (Pravilnik o listi profesionalnih bolesti), seen in the act lists only.
 - **Annexes.** Prilozi 1–3 of 42/25 are JPEG scans of 1241 × 1754 pixels inside the PDF (Bosnian from page 34 of the file), legible but
-  without a text layer. 78/23 replaces both examination programmes; page 27 of the issue (the rest of the Bosnian one) was not found.
+  without a text layer. 78/23 replaces both examination programmes; page 27 of the issue (the rest of the Bosnian one) was not in these
+  files. Both gaps are closed in MH-1093, next section.
+
+## FBiH rulebooks on safety at work: annexes and examination programmes (MH-1093)
+
+Searched on 2026-12-23. The Ministry's page `https://fmrsp.gov.ba/zakon-o-zastiti-na-radu` links scans of the gazette pages (no text layer):
+
+| Text | Gazette | File (`https://api.fmrsp.gov.ba/files/…`) | SHA-256 |
+|---|---|---|---|
+| 42/25 with Prilozi 1–3, Bosnian | 42/25, pp. 85–112 (annexes pp. 88–112) | `69f5eb84-6591-4a45-8346-c92628032750` | `226207a5fde223e555f1466455471d332cb6bf83b86d48b5739b0ed76b1a3559` |
+| amendment of the rulebook on the examination for professional safety work, with its programme | 78/23, pp. 26–28 | `5bf25349-3551-47e7-bfe5-68b7a9a9acd7` | `f715ee1776fa6054a7acf374f27cd29e9c558eb6463a479bf948e35345e595a3` |
+| amendment of the rulebook on workers of authorised organisations, with its programme | 78/23, pp. 31–32 | `a8ff7330-34ba-40a9-94b3-002df4bcc662` | `0a3fac1c8cd1c82e6b354eea905dbe7831cc04cc98839399284e99ca24d55826` |
+
+- **No text layer.** No copy of the 42/25 annexes with one was found; the UPFBiH copy is Croatian and has them as images too. The Ministry's scan
+  (1653 × 2338 pixels a page) is sharper than the mup.ks.gov.ba one and was used.
+- **Transcribed by hand** from the page images into `scripts/corpus/transcribed/fbih-…-42-25-prilozi.txt` and two `…-78-23.txt`, which the
+  recipe reads. Misprints are kept ('elektrcitet' in Prilog 1).
+- **Checked.** Annexes: every page read against the image, and the words compared with OCR (Tesseract, `bos`) of both scans; what differed was
+  OCR noise. The turned column headers of p. 89 are garbled in both OCR texts, so they rest on reading alone. Programmes: compared with OCR of
+  the scans and with the Ministry's web text (`fmrsp.gov.ba/program-polaganja-strucnog-ispita`, Croatian wording, and
+  `…/program-polaganja-strucnog-ispita_strucna-lica-u-ovlastenim-organizacijama`): only OCR noise, 'broj'/'broj:' and Croatian word forms.
+- **fmrsp.gov.ba answers** (the row on the Parliament of FBiH in `SOURCES.md`, kept word for word, still says it does not), but leaves out the intermediate certificate, so plain `curl` fails on verification. Give curl a CA bundle
+  with the public Sectigo intermediate added (`--cacert`); do not turn verification off.
 
 ## FBiH rulebooks on jobs with increased risk and on injury reports (MH-1092)
 

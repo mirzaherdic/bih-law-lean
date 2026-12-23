@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Ingests the FBiH rulebooks made under the Zakon o zaštiti na radu (MH-1087).
+"""Ingests the FBiH rulebooks made under the Zakon o zaštiti na radu (MH-1087), with the annexes of 42/25 and the exam programmes (MH-1093).
 
   python3 scripts/corpus/fbih_safety_rulebooks.py [risk|periodic|organisations|employer|exam|officer|ppe …] [--offline]
 
 Sources: PDFs of the gazette pages with a text layer, kept by the Kanton Sarajevo ministry of the interior, the employers' association
 (UPFBiH), the FBiH chamber of crafts and feb.ba; the Federal Ministry of Labour's site does not answer. The gazette prints each act in
 three texts; the Bosnian one is taken. 78/23 is applied to the two rulebooks on examinations by amend.py from
-scripts/corpus/amendments/fbih-<slug>.json, each text an edit puts in being looked up in the amending act. The exam programmes, the
-forms and the annexes of 42/25 (images) are left out. --offline reads the files in raw/. Python 3 standard library only.
+scripts/corpus/amendments/fbih-<slug>.json, each text an edit puts in being looked up in the amending act. The annexes of 42/25
+(Prilozi 1–3) and the exam programmes as 78/23 replaces them (entry "Program") come from transcriptions of the Federal Ministry of Labour's
+scans (scripts/corpus/transcribed/); the forms are left out. --offline reads the files in raw/. Python 3 standard library only.
 """
 import argparse
 import datetime as dt
@@ -34,12 +35,16 @@ LISTS = ("Later amendments: {} in the act lists of Službene novine FBiH 2020–
          "and 005 list no act and are not covered.")
 NEXT_DAY = "in force on the day after publication"
 UPFBIH = "the gazette pages on the site of the employers' association UPFBiH (not an official site), Bosnian text (the gazette prints three)"
+FMRSP = "https://api.fmrsp.gov.ba/files/"   # the Federal Ministry of Labour's files, linked from fmrsp.gov.ba/zakon-o-zastiti-na-radu
+TRANSCRIBED = HERE / "transcribed"
 FIRST = {"issue": "23/21", "date": "2021-03-24", "source": DATED}
 EXAMS = {"issue": "83/21", "date": "2021-10-15", "source": DATED}
 AMENDED = ("78/23 (11. 10. 2023) applied, from the gazette pages on the site of the Kanton Sarajevo ministry of the interior (mup.ks.gov.ba). Its own "
            "final article is not applied.")
-PROGRAMME = ("Not ingested: the examination programme (a list of regulations; 78/23 replaces it, and its Bosnian text was found only in part) and "
-             "the forms (Obrasci 1–3).")
+PROGRAMME = ("The entry 'Program' is the examination programme, part of the act (čl. {}), as 78/23 replaces it: transcribed from the scan on the "
+             "site of the Federal Ministry of Labour and Social Policy (78/23, {}, Bosnian text) and compared with an OCR reading of the scan and with "
+             "the programme on the Ministry's website (MH-1093). The programme of 83/21 it replaced and the forms (Obrasci 1–3) are not ingested. "
+             "The programme still lists the rulebook on protective equipment of Službeni list SFRJ 35/69 (item 39), which 42/25 čl. 15 repealed.")
 
 # start: the opening words of the preamble; end: the first words after the text taken
 ACTS = {
@@ -125,7 +130,9 @@ ACTS = {
                       "url": MUP + "2023-11/Pravilnik%20o%20izmjenama%20i%20dopun%20Pravilnika%20o%20sadr%C5%BEaju%20%2C%20programu%20itd%2078-23.pdf"},
         "notes": [f"Issued by the Federal Minister of Labour and Social Policy under čl. 66 st. 3 of the {LAW}. (MH-1087)",
                   f"Source: {UPFBIH}. Published 83/21 (15. 10. 2021), {NEXT_DAY} (čl. 17). {AMENDED}",
-                  LISTS.format("only 78/23"), PROGRAMME],
+                  LISTS.format("only 78/23"), PROGRAMME.format(7, "pp. 26–28")],
+        "scan": FMRSP + "5bf25349-3551-47e7-bfe5-68b7a9a9acd7",
+        "programme": "fbih-pravilnik-o-izmjenama-i-dopunama-pravilnika-o-strucnom-ispitu-za-strucne-poslove-78-23.txt",
     },
     "officer": {
         "slug": "pravilnik-o-uvjetima-i-strucnom-ispitu-za-radnike-za-zastitu-na-radu",
@@ -142,10 +149,12 @@ ACTS = {
                                    "programu%20itd%2078-23.pdf"},
         "notes": [f"Issued by the Federal Minister of Labour and Social Policy under čl. 34 st. 6 of the {LAW}. (MH-1087)",
                   "Source: the gazette pages on the site of the FBiH chamber of crafts (okfbih.com), Bosnian text (the gazette prints three); the "
-                  f"copy of UPFBiH has the same words. Published 83/21 (15. 10. 2021), {NEXT_DAY} (čl. 21). {AMENDED} The page found prints the "
-                  "Croatian and Serbian texts of the amendment; the words it replaces ('24 mjeseca', '48 mjeseci') are the same.",
-                  LISTS.format("only 78/23"), PROGRAMME,
+                  f"copy of UPFBiH has the same words. Published 83/21 (15. 10. 2021), {NEXT_DAY} (čl. 21). {AMENDED} Those pages print the "
+                  "Croatian and Serbian texts of the amendment; the Bosnian one (p. 31) was read in the Federal Ministry's scan (MH-1093).",
+                  LISTS.format("only 78/23"), PROGRAMME.format(11, "pp. 31–32"),
                   "The gazette prints no title of part one ('DIO PRVI') before čl. 1."],
+        "scan": FMRSP + "a8ff7330-34ba-40a9-94b3-002df4bcc662",
+        "programme": "fbih-pravilnik-o-izmjeni-pravilnika-o-uvjetima-za-radnike-za-zastitu-na-radu-78-23.txt",
     },
     "ppe": {
         "slug": "pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu",
@@ -161,10 +170,15 @@ ACTS = {
                   "Source: the gazette pages on the site of the Kanton Sarajevo ministry of the interior (mup.ks.gov.ba), Bosnian text (the gazette "
                   f"prints three). Published 42/25 (9. 6. 2025), {NEXT_DAY} (čl. 16).",
                   LISTS.format("none"),
-                  "Not ingested: Prilozi 1–3 (the survey of risks, the list of equipment, the list of jobs; čl. 9 st. 2), which the pages print as "
-                  "images without a text layer.",
+                  "Prilozi 1–3 (čl. 9 st. 2), which the gazette prints as page images (pp. 88–112), were transcribed from the scan on the site of the "
+                  "Federal Ministry of Labour and Social Policy and compared word by word with OCR readings of that scan and of the images in the "
+                  "mup.ks.gov.ba copy (MH-1093). They are printed as unnumbered tables: one paragraph per table (Prilog 1), kind of protection (Prilog 2) "
+                  "or risk (Prilog 3), one line per row, cells joined by ' | '; a line that opens with '| ' has no text of its own in the first "
+                  "column. Prilog 1 is a form with empty cells. Misprints kept: the head of the transcription lists them.",
                   "Printed as they are: 'Sredstava i oprema' as a nominative (čl. 4 and others), 'u Bosni Hercegovini' (čl. 6 st. 1 b); čl. 8 st. 3 "
                   "cites 'stava (1) tačka a)', but the points are in st. 2."],
+        "scan": FMRSP + "69f5eb84-6591-4a45-8346-c92628032750",
+        "annexes": "fbih-pravilnik-o-upotrebi-sredstava-i-opreme-licne-zastite-na-radu-42-25-prilozi.txt",
     },
 }
 MATRIX = """1. Kategorije vjerovatnosti (povreda na radu, oštećenje zdravlja ili oboljenje radnika u vezi sa radom prouzrokovano štetnostima i opasnostima na radnom mjestu i mjestu rada u radnoj okolini)
@@ -234,6 +248,36 @@ def split(text: str, act: dict) -> list[dict]:
     return articles
 
 
+def transcription(name: str) -> list[str]:
+    """The lines of a transcription, without its comments and page marks."""
+    text = (TRANSCRIBED / name).read_text(encoding="utf8")
+    return [line for line in text.splitlines() if line and not line.startswith(("#", "=== str. "))]
+
+
+def annexes(name: str) -> list[dict]:
+    """Prilozi 1–3 of 42/25: '@p' opens a paragraph, whose lines are the rows of its table."""
+    entries = []
+    for line in transcription(name):
+        if found := re.fullmatch(r"Prilog broj (\d) – (.+)", line):
+            entries.append({"article": f"Prilog {found[1]}", "heading": found[2], "paragraphs": []})
+        elif line == "@p":
+            entries[-1]["paragraphs"].append("")
+        else:
+            entries[-1]["paragraphs"][-1] += ("\n" if entries[-1]["paragraphs"][-1] else "") + line
+    if [e["article"] for e in entries] != ["Prilog 1", "Prilog 2", "Prilog 3"]:
+        raise SystemExit("the annexes are not Prilog 1–3")
+    return entries
+
+
+def programme(lines: list[str]) -> dict:
+    """The exam programme printed after the amending act: its title, 49 numbered items and the recommended literature."""
+    first, last = lines.index("OPĆI I POSEBNI DIO"), lines.index("PREPORUČENA LITERATURA:")
+    items = lines[first + 1:last]
+    if [item.split(" ", 1)[0] for item in items] != [f"{n}." for n in range(1, 50)]:
+        raise SystemExit("the programme's items are not 1.–49.")
+    return {"article": "Program", "heading": lines[first - 1], "paragraphs": ["\n".join(lines[first:last]), "\n".join(lines[last:])]}
+
+
 def build(key: str, offline: bool) -> None:
     act = ACTS[key]
     slug, amendment = act["slug"], act.get("amendment")
@@ -254,11 +298,17 @@ def build(key: str, offline: bool) -> None:
         edits = json.loads((HERE / "amendments" / f"fbih-{slug}.json").read_text(encoding="utf8"))
         amending = section(raw_file(slug, amendment["name"], amendment["url"], offline), amendment["start"], amendment["end"])
         check_edits(edits, {amendment["issue"]: squeeze(amending)})
-        log = amend.apply(articles, edits)
+        lines = transcription(act["programme"])   # the Bosnian text of the whole amending act
+        check_edits(edits, {amendment["issue"]: squeeze(" ".join(lines))})
+        log = amend.apply(articles, edits) + [f"{amendment['issue']}: replace Program"]
+        articles.append(programme(lines))
+    if "annexes" in act:
+        articles += annexes(act["annexes"])
     meta = {
         "title": act["name"], "jurisdiction": "fbih", "rank": "bylaw", "gazette": f"Službene novine Federacije BiH {act['issues']}",
         "published": act["published"],
-        "source_urls": [urllib.parse.quote(u, safe=":/%") for u in [act["url"]] + ([amendment["url"]] if amendment else [])],
+        "source_urls": [urllib.parse.quote(u, safe=":/%") for u in [act["url"]] + ([amendment["url"]] if amendment else [])
+                        + ([act["scan"]] if "scan" in act else [])],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles),
         "notes": act["notes"] + ([f"Amendments applied (edits in scripts/corpus/amendments/fbih-{slug}.json): " + "; ".join(log) + "."]

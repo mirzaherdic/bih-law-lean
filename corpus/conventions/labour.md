@@ -58,6 +58,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   dangers and of measures is one norm whose `action` names every item. Value keys: `workers_min`, `workers_max`,
   `workers_per_safety_worker_max`, `service_years_min`, `ects_min`, `interval_years_max`, `validity_years`, `experts_min`, `area_m2_min`,
   `rooms_min`, `waiting_months`, `amount_km`, `deadline_date` ('01-15' for 15 January of each year).
+  Annexes and examination programmes (MH-1093): a table of types of equipment, or of equipment by risk, and a programme are
+  `definition`, one norm for each row or part, whose `action` names every item in it; the risk-assessment form is the `obligation` of the
+  employer who fills it in. A list the text closes with 'i dr.' is called not exhaustive in `action`.
 
 - Rulebooks on jobs with increased risk and on injury reports (MH-1092, the FBiH rulebooks 24/21 and 9/23) use the labour addressees and
   `authorised organisation (ovlaštena organizacija)`, `minister (federal, responsible for labour)`, `ministry (federal, responsible for

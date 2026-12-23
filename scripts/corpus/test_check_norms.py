@@ -251,6 +251,16 @@ class CheckNorms(unittest.TestCase):
         self.assertIn("#lista-A", problems)
         self.assertIn("Lista B is not an entry", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Lista B")])))
 
+    def test_annex_without_a_number(self):   # MH-1093: "Program" of the FBiH rulebooks on the safety examination
+        annex = {"article": "Program", "heading": "", "paragraphs": ["1. Ustav Federacije", "2. Zakon o radu"]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Program", "program", "Ustav Federacije"), norm("Program", "program.2", "Zakon o radu")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        self.assertIn("#program", "\n".join(self.run_check(lines[:-2] + [dict(lines[-2], id=f"{rel}#prilog-1")])))
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

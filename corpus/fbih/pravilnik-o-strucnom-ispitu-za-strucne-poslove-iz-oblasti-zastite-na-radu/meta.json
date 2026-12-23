@@ -10,16 +10,17 @@
   },
   "source_urls": [
     "https://pravnapomoc.upfbih.ba/udocs/Pravilnik20o20sadrC5BEaju2C20programu2C20naC48Dinu20i20troC5A1kovima20polaganja20struC48Dnog20ispita20radnika20koji20obavljaju20struC48Dne20poslove20iz20oblasti20zaC5A1tite20na20radu.pdf",
-    "https://mup.ks.gov.ba/sites/default/files/2023-11/Pravilnik%20o%20izmjenama%20i%20dopun%20Pravilnika%20o%20sadr%C5%BEaju%20%2C%20programu%20itd%2078-23.pdf"
+    "https://mup.ks.gov.ba/sites/default/files/2023-11/Pravilnik%20o%20izmjenama%20i%20dopun%20Pravilnika%20o%20sadr%C5%BEaju%20%2C%20programu%20itd%2078-23.pdf",
+    "https://api.fmrsp.gov.ba/files/5bf25349-3551-47e7-bfe5-68b7a9a9acd7"
   ],
-  "fetched_at": "2026-12-23T07:14:59Z",
+  "fetched_at": "2026-12-23T08:00:54Z",
   "consolidated": false,
   "articles": 17,
   "notes": [
     "Issued by the Federal Minister of Labour and Social Policy under čl. 66 st. 3 of the Zakon o zaštiti na radu (79/20; corpus/fbih/zakon-o-zastiti-na-radu, MH-1078). (MH-1087)",
     "Source: the gazette pages on the site of the employers' association UPFBiH (not an official site), Bosnian text (the gazette prints three). Published 83/21 (15. 10. 2021), in force on the day after publication (čl. 17). 78/23 (11. 10. 2023) applied, from the gazette pages on the site of the Kanton Sarajevo ministry of the interior (mup.ks.gov.ba). Its own final article is not applied.",
     "Later amendments: only 78/23 in the act lists of Službene novine FBiH 2020–2026 (gazette_toc.py --gazette fbih, 2026-12-23); issues 2022/004 and 005 list no act and are not covered.",
-    "Not ingested: the examination programme (a list of regulations; 78/23 replaces it, and its Bosnian text was found only in part) and the forms (Obrasci 1–3).",
-    "Amendments applied (edits in scripts/corpus/amendments/fbih-pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu.json): 78/23 čl. 1: replace čl. 8; 78/23 čl. 2: replace čl. 10; 78/23 čl. 3: replace čl. 16."
+    "The entry 'Program' is the examination programme, part of the act (čl. 7), as 78/23 replaces it: transcribed from the scan on the site of the Federal Ministry of Labour and Social Policy (78/23, pp. 26–28, Bosnian text) and compared with an OCR reading of the scan and with the programme on the Ministry's website (MH-1093). The programme of 83/21 it replaced and the forms (Obrasci 1–3) are not ingested. The programme still lists the rulebook on protective equipment of Službeni list SFRJ 35/69 (item 39), which 42/25 čl. 15 repealed.",
+    "Amendments applied (edits in scripts/corpus/amendments/fbih-pravilnik-o-strucnom-ispitu-za-strucne-poslove-iz-oblasti-zastite-na-radu.json): 78/23 čl. 1: replace čl. 8; 78/23 čl. 2: replace čl. 10; 78/23 čl. 3: replace čl. 16; 78/23: replace Program."
   ]
 }
