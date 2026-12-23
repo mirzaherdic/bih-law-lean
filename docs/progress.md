@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-732 · Discovery tools read Cyrillic (scripts/cyrillic.py; triage.py, run.py), quotes still checked in the act's own letters; Tuzlanski kanton health law searched with two schedules (tk-zzz-161, tk-zzz-193): BIH-0678 found again, no new candidate; record mh-732
 - 2026-12-23 · MH-729 · Posavski kanton spatial planning, batch 2: BIH-0655 (who chooses the maker of a plan the investor finances) proved, the reach of FBiH čl. 26 settled by čl. 22 st. 5, 24 st. 4 and the methodology decree; BIH-0656 (professional exam) left a candidate with BIH-0550, narrowed to doctors and masters; cross-check filed
 - 2026-12-23 · MH-728 · Certify Posavski kanton spatial planning (batch 1): BIH-0651, 0652, 0653, 0657 proved as genuine conflicts (await cross-check); BIH-0654 rejected on the act's reading of čl. 175 st. 5
 - 2026-12-23 · MH-1087 · Ingested seven FBiH rulebooks under the Zakon o zaštiti na radu (23/21, 34/21, 83/21 with 78/23, 42/25): 139 articles, 388 norms; LINT-00179 and LINT-00180; annexes of 42/25 and the examination programmes left out

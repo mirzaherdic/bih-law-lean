@@ -1,0 +1,270 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona",
+  "act": "Закон о здравственој заштити Тузланског кантона",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+  "version": "the corpus text of 12/25 (Serbian edition, Cyrillic) with 2/26 applied; 2/26 did not change these articles",
+  "id": "tk-zzz-161",
+  "module": "TkZzz161",
+  "title": "Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 159 st. 2 and čl. 161 st. 1: whether private practice may be suspended or its right ends, by the event that befell the practitioner and the length of a prison sentence",
+  "situation": {
+    "name": "PracticeEvent",
+    "doc": "One event in the life of a health worker in private practice in Tuzlanski kanton, with the prison sentence of a final judgment in whole months (0 where there is none)."
+  },
+  "measures": [
+    {
+      "field": "prison",
+      "name": "kazna zatvora iz pravomoćne presude",
+      "unit": "mjesec",
+      "evidence": {
+        "article": "čl. 161 st. 1 tač. h",
+        "quote": "осуђено на казну затвора дуже од шест мјесеци"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "event",
+      "kind": "enum",
+      "type": "PracticeEventKind",
+      "name": "what befell the practitioner",
+      "evidence": {
+        "article": "čl. 159 st. 2",
+        "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+      },
+      "values": [
+        {
+          "ctor": "illness",
+          "label": "због болести",
+          "evidence": {
+            "article": "čl. 159 st. 2",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          }
+        },
+        {
+          "ctor": "office",
+          "label": "изабран или именован на сталну дужност",
+          "evidence": {
+            "article": "čl. 159 st. 2",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          }
+        },
+        {
+          "ctor": "consular",
+          "label": "запосли у конзуларном или дипломатском представништву",
+          "evidence": {
+            "article": "čl. 159 st. 2",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          }
+        },
+        {
+          "ctor": "judgment",
+          "label": "правомоћне судске одлуке",
+          "evidence": {
+            "article": "čl. 159 st. 2",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          }
+        },
+        {
+          "ctor": "licence",
+          "label": "одузимања лиценце",
+          "evidence": {
+            "article": "čl. 159 st. 2",
+            "quote": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+          }
+        },
+        {
+          "ctor": "employment",
+          "label": "заснује радни однос",
+          "evidence": {
+            "article": "čl. 161 st. 1 tač. f",
+            "quote": "заснује радни однос, односно почне обављати другу самосталну дјелатност"
+          }
+        }
+      ]
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "PracticeFate",
+    "doc": "what happens to the private practice",
+    "values": [
+      {
+        "ctor": "suspended",
+        "label": "привремено обуставити"
+      },
+      {
+        "ctor": "ended",
+        "label": "престаје"
+      }
+    ]
+  },
+  "no_domain_why": "the two articles do not say that every event has an outcome: čl. 159 st. 2 closes with an open ground ('због другог оправданог разлога') and čl. 162 gives the Ministry a discretion, so a gap search would only report events the act leaves to them",
+  "rules": [
+    {
+      "cite": "čl. 159 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona#cl-159-2",
+      "given": [
+        [
+          "event",
+          "illness",
+          "због болести"
+        ]
+      ],
+      "when": [],
+      "out": "suspended",
+      "evidence": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога.",
+      "or": [
+        {
+          "given": [
+            [
+              "event",
+              "office",
+              "изабран или именован на сталну дужност"
+            ]
+          ],
+          "when": [],
+          "evidence": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+        },
+        {
+          "given": [
+            [
+              "event",
+              "consular",
+              "запосли у конзуларном или дипломатском представништву"
+            ]
+          ],
+          "when": [],
+          "evidence": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+        },
+        {
+          "given": [
+            [
+              "event",
+              "judgment",
+              "у случају правомоћне судске одлуке"
+            ]
+          ],
+          "when": [],
+          "evidence": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+        },
+        {
+          "given": [
+            [
+              "event",
+              "licence",
+              "у случају правомоћне судске одлуке или одузимања лиценце"
+            ]
+          ],
+          "when": [],
+          "evidence": "Рад се може привремено обуставити због болести, ако је здравствени радник изабран или именован на сталну дужност у одређеним органима власти, ако за тај рад прима плату или ако се запосли у конзуларном или дипломатском представништву, у случају правомоћне судске одлуке или одузимања лиценце или због другог оправданог разлога."
+        }
+      ]
+    },
+    {
+      "cite": "čl. 161 st. 1 tač. d",
+      "norm": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona#cl-161-1.5",
+      "given": [
+        [
+          "event",
+          "licence",
+          "изгуби одобрење за самосталан рад-лиценца"
+        ]
+      ],
+      "when": [],
+      "out": "ended",
+      "evidence": "изгуби одобрење за самосталан рад-лиценца"
+    },
+    {
+      "cite": "čl. 161 st. 1 tač. f",
+      "norm": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona#cl-161-1.6",
+      "given": [
+        [
+          "event",
+          "employment",
+          "заснује радни однос, односно почне обављати другу самосталну дјелатност"
+        ]
+      ],
+      "when": [],
+      "out": "ended",
+      "evidence": "заснује радни однос, односно почне обављати другу самосталну дјелатност"
+    },
+    {
+      "cite": "čl. 161 st. 1 tač. h",
+      "norm": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona#cl-161-1.8",
+      "given": [
+        [
+          "event",
+          "judgment",
+          "буде правомоћном судском пресудом осуђено"
+        ]
+      ],
+      "when": [
+        [
+          "gt",
+          "prison",
+          6
+        ]
+      ],
+      "out": "ended",
+      "evidence": "буде правомоћном судском пресудом осуђено на казну затвора дуже од шест мјесеци"
+    }
+  ],
+  "readings": [
+    "The act calls the licence 'одобрење за самосталан рад' (čl. 43 st. 5, čl. 134); its revocation by the chamber (čl. 135, 'одузимање лиценце') is read as one way in which the practitioner 'изгуби одобрење за самосталан рад-лиценца'. BIH-0678 records the doubt.",
+    "'Правомоћна судска одлука' (čl. 159 st. 2) includes a final judgment to a prison sentence; 'дуже од шест мјесеци' is more than six whole months (gt).",
+    "'Може привремено обуставити' and 'престаје' are read as two different fates of one practice: a right that has ended cannot be suspended and resumed.",
+    "Item ф) excepts by its own words the public office and the consular or diplomatic post of čl. 159 st. 2, so its rule is the event 'employment' only, which is any other employment or activity."
+  ],
+  "outside": [
+    {
+      "article": "čl. 161 st. 1 tač. a",
+      "quote": "умре",
+      "status": "not a case",
+      "why": "death is no ground of suspension under čl. 159 st. 2; nothing to compare"
+    },
+    {
+      "article": "čl. 161 st. 1 tač. b",
+      "quote": "изгуби трајно радну способност за обављање послова",
+      "status": "unsupported",
+      "why": "permanent loss of working capacity against 'због болести': whether an illness is permanent is the open boundary between the two provisions, not a value of a feature; read: a suspension is temporary, so the two describe different states"
+    },
+    {
+      "article": "čl. 161 st. 1 tač. c",
+      "quote": "изгуби пословну способност потпуно или дјелимично",
+      "status": "not a case",
+      "why": "not named by čl. 159 st. 2"
+    },
+    {
+      "article": "čl. 161 st. 1 tač. g",
+      "quote": "изгуби право располагања простором, односно одговарајућом медицинско-техничком опремом",
+      "status": "unsupported",
+      "why": "could be brought under 'због другог оправданог разлога', an open term"
+    },
+    {
+      "article": "čl. 159 st. 3",
+      "quote": "ако је одсутан више од 30 радних дана непрекидно у току године",
+      "status": "unsupported",
+      "why": "the absence in working days triggers a notice to the Ministry; it does not decide the fate of the practice and is another measure than the years of st. 5"
+    },
+    {
+      "article": "čl. 159 st. 5",
+      "quote": "Привремена обустава рада може трајати најдуже четири године.",
+      "status": "unsupported",
+      "why": "a ceiling on the length of the suspension in years: one bound, with no second bound on the same measure in the act"
+    }
+  ],
+  "variants": [],
+  "known": [
+    {
+      "finding": "BIH-0678",
+      "pair": [
+        "čl. 159 st. 2",
+        "čl. 161 st. 1 tač. d"
+      ],
+      "role": "positive control (found by reading, MH-169; it cites čl. 161 st. 1 without the item). The grid compares whole rules: item д) is narrower than čl. 159 st. 2 with all its grounds, hence 'settled'. The finding compares the ground 'одузимање лиценце', which čl. 159 st. 2 names itself, so neither provision is the more special there and the verdict does not decide it"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "act_dir": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona",
+  "act": "Закон о здравственој заштити Тузланског кантона",
+  "jurisdiction": "canton-tuzlanski",
+  "canton_name": "Tuzlanski",
+  "rank": "law",
+  "gazette": "Službene novine Tuzlanskog kantona 12/25, 2/26",
+  "version": "the corpus text of 12/25 (Serbian edition, Cyrillic) with 2/26 applied; 2/26 did not change these articles",
+  "id": "tk-zzz-193",
+  "module": "TkZzz193",
+  "title": "Tuzlanski kanton Zakon o zdravstvenoj zaštiti čl. 193: when a deceased person is buried, by the hours since death and the sanitary inspector's special approval",
+  "situation": {
+    "name": "BurialTime",
+    "doc": "One burial in Tuzlanski kanton, with the whole hours since death and whether the sanitary inspector gave a special approval."
+  },
+  "measures": [
+    {
+      "field": "hours",
+      "name": "vrijeme od nastupa smrti",
+      "unit": "sat",
+      "evidence": {
+        "article": "čl. 193 st. 1",
+        "quote": "од 24 до 48 сати од наступа смрти"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "approval",
+      "kind": "bool",
+      "name": "the sanitary inspector's special approval (čl. 193 st. 2)",
+      "evidence": {
+        "article": "čl. 193 st. 2",
+        "quote": "на основу посебног одобрења санитарног инспектора"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "BurialRule",
+    "doc": "the rule the burial falls under",
+    "values": [
+      {
+        "ctor": "ordinary",
+        "label": "обавља се"
+      },
+      {
+        "ctor": "exceptional",
+        "label": "се може обавити"
+      }
+    ]
+  },
+  "no_domain_why": "outside 24 to 48 hours without an approval burial is simply not allowed, which is the meaning of st. 1, not a gap",
+  "rules": [
+    {
+      "cite": "čl. 193 st. 1",
+      "norm": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona#cl-193-1",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "hours",
+          24
+        ],
+        [
+          "le",
+          "hours",
+          48
+        ]
+      ],
+      "out": "ordinary",
+      "evidence": "Покоп умрлог лица обавља се након што је смрт утврђена у времену од 24 до 48 сати од наступа смрти."
+    },
+    {
+      "cite": "čl. 193 st. 2",
+      "norm": "canton-tuzlanski/zakon-o-zdravstvenoj-zastiti-tuzlanskog-kantona#cl-193-2",
+      "given": [
+        [
+          "approval",
+          true,
+          "на основу посебног одобрења санитарног инспектора"
+        ]
+      ],
+      "when": [
+        [
+          "lt",
+          "hours",
+          24
+        ]
+      ],
+      "out": "exceptional",
+      "evidence": "Изузетно од одредбе става (1) овог члана, на основу посебног одобрења санитарног инспектора, покоп се може обавити и прије истека рока од 24 сата, односно послије истека рока од 48 сати од наступа смрти.",
+      "or": [
+        {
+          "given": [
+            [
+              "approval",
+              true,
+              "на основу посебног одобрења санитарног инспектора"
+            ]
+          ],
+          "when": [
+            [
+              "gt",
+              "hours",
+              48
+            ]
+          ],
+          "evidence": "Изузетно од одредбе става (1) овог члана, на основу посебног одобрења санитарног инспектора, покоп се може обавити и прије истека рока од 24 сата, односно послије истека рока од 48 сати од наступа смрти."
+        }
+      ]
+    }
+  ],
+  "readings": [
+    "'Од 24 до 48 сати' includes both ends; 'прије истека рока од 24 сата' is fewer than 24 hours, 'послије истека рока од 48 сати' more than 48, in whole hours. The search asks whether the exception reaches into the ordinary time."
+  ],
+  "outside": [],
+  "variants": [],
+  "known": []
+}

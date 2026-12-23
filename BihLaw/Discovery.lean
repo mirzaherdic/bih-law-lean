@@ -115,6 +115,8 @@ import BihLaw.Discovery.TkZpnps25
 import BihLaw.Discovery.TkZpug106
 import BihLaw.Discovery.TkZpug122
 import BihLaw.Discovery.TkZup32
+import BihLaw.Discovery.TkZzz161
+import BihLaw.Discovery.TkZzz193
 import BihLaw.Discovery.UskPson11
 import BihLaw.Discovery.UskPson40
 import BihLaw.Discovery.UskPson41Knj
