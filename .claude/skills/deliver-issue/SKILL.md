@@ -52,8 +52,8 @@ as new issues (step 4) and say so in the report.
 
 ## 3. Check
 
-Run in the worktree. First rewrite the generated files (Lean modules generated from data, `FINDINGS.md`, the ledger),
-and commit what changed with your work:
+Run in the worktree. First rewrite the generated files (Lean modules generated from data, `FINDINGS.md`, the ledger,
+the import and source indexes), and commit what changed with your work; never edit one by hand:
 
 ```bash
 python3 scripts/check_all.py --regenerate
@@ -99,6 +99,9 @@ is how the project keeps running without its owner.
 1. Commit with a message that names the issue (`MH-123: …`), push the branch, and open the
    PR with the create-pr skill (`.claude/skills/create-pr/SKILL.md`). Every push, also a later fix, is
    `python3 scripts/check_all.py --preflight && git push -u origin HEAD`: a failed preflight stops it.
+   When the branch is behind or conflicts with `main`, commit your work, then
+   `git fetch origin && python3 scripts/integrate.py --merge origin/main`: it merges, rebuilds the generated files instead of
+   merging them, and commits. A conflict in a canonical file (findings, corpus, progress) it lists and leaves to you.
 2. Wait for the CI checks: `gh pr checks <n> --watch`. Fix failures and push again (the same command). A failed step
    names the command that reproduces it.
 3. Merge it yourself: `gh pr merge <n> --squash --delete-branch`. Then

@@ -3690,6 +3690,61 @@
       }
     },
     {
+      "schedule": "k10-zor-38",
+      "pair": [
+        "čl. 38 st. 3",
+        "čl. 38 st. 4"
+      ],
+      "witness": {
+        "assignment": 3,
+        "features": {
+          "category": "trudnica",
+          "consent": true
+        },
+        "point": [
+          0
+        ]
+      },
+      "verdict": "settled",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zor38",
+        "theorem": "BihLaw.Discovery.K10Zor38.settled_c38_3_c38_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 Zakon o radu čl. 38 st. 3–4: čl. 38 st. 3 and čl. 38 st. 4 both apply at dob djeteta (godina života) = 0 godina (category = trudnica, consent = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o radu",
+            "gazette": "Narodne novine Hercegbosanske županije 10/22",
+            "article": "čl. 38 st. 3",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+            "quote": "Nije dozvoljen prekovremeni rad malodobnom radniku"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o radu",
+            "gazette": "Narodne novine Hercegbosanske županije 10/22",
+            "article": "čl. 38 st. 4",
+            "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+            "quote": "Trudnica, majka, odnosno usvojitelj djeteta do tri godine života, kao i samohrani roditelj, samohrani usvojitelj i osoba kojoj je na temelju rješenja mjerodavnog tijela dijete povjereno na čuvanje i odgoj, do šest godina života djeteta, može raditi prekovremeno ako da pisanu izjavu o dragovoljnom pristanku na takav rad."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zor-38: at dob djeteta (godina života) = 0 godina (category = trudnica, consent = true) both čl. 38 st. 3 and čl. 38 st. 4 apply and fix different outcomes. Priority: settled by lex specialis (čl. 38 st. 4 is strictly narrower): not a candidate. Readings taken as input: The child's age in completed years of life; 'do tri godine života' and 'do šest godina života djeteta' are read inclusively ('do', as the method reads it). st. 3 and st. 4 use the same words for the same persons, so another reading of 'do' moves both alike and cannot create or remove a collision. The categories are one enum: a worker who falls in two (a pregnant single mother) is sorted into one of them; st. 3 and st. 4 give each listed category the same treatment except the minor, whom st. 4 leaves out, so the order does not change the result. 'Majci odnosno usvojitelju' is one category, as is the list of single parents and persons the child is entrusted to. The outcome is whether the worker may work overtime: a prohibition (st. 3, 'Nije dozvoljen') and a permission (st. 4, 'može raditi prekovremeno') of the same overtime clash (Outcomes.exact). The text is that of the FBiH Zakon o radu čl. 38 (schedule fbih-zor-38); its collision, BIH-0055, was rejected as settled by lex specialis: st. 4 speaks of the same persons with one condition more. Not modelled: čl. 38 st. 1 (the duty to work overtime on the employer's request under open terms ('više sile', 'neophodne potrebe') and its weekly ceiling ('najviše do osam sati tjedno'): another measure (weekly hours) than the child's age, and a duty whose conditions the grid cannot decide; whether st. 3 is an exception to it is read by hand, not searched); čl. 38 st. 2 (a duty to inform the inspectorate after three weeks without a break or ten weeks in a year: another conduct (a notice), counted in weeks, which cannot clash with the allowance or prohibition of overtime); čl. 38 st. 5 (the inspectorate's duty to forbid overtime introduced against st. 1–4: it follows the outcome of the other paragraphs and adds no condition).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "k10-zps-101",
       "pair": [
         "čl. 101 st. 2 row 2",
