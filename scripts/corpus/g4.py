@@ -8,8 +8,9 @@ rgurs.org posts the RS Zakon o održavanju premjera i katastra zemljišta 19/96 
 13 image strips 1504 pixels wide (/CCITTFaxDecode, /K -1), and the runner has no Pillow, poppler or OCR (MH-409). This
 decodes the strips (ITU-T T.6, two-dimensional coding; the white and black run-length code tables of T.4) and stacks
 them in the order the page's content stream draws them, top to bottom. PAGE counts from 0; --crop is in image pixels
-(origin top left). It does not recognise text. Only what those pages use is supported: /K -1 without
-/EncodedByteAlign, the image placed full width, one strip under the other.
+(origin top left). It does not recognise text. Only what the pages read so far use is supported: /K -1, or
+/K 0 (T.4 one-dimensional coding: the student organisation law of Sarajevo Canton, MH-874), without /EncodedByteAlign,
+the image placed full width, one strip under the other.
 
 --place (MH-524) draws each CCITT image where the page's content stream puts it (its 'cm' matrix, unrotated) on a
 canvas of the whole page, at the resolution of the page's largest CCITT image, instead of stacking the strips. The
@@ -117,6 +118,33 @@ def decode(data: bytes, width: int, height: int) -> list[list[int]]:
     return rows
 
 
+def decode_1d(data: bytes, width: int, height: int) -> list[list[int]]:
+    """Rows of changing elements of Group 3 one-dimensional coding (/K 0, T.4): white and black runs in turn, starting
+    white, to the full width; an end-of-line code (eleven or more 0 bits and a 1) before a row is passed over."""
+    bits = Bits(data)
+    rows = []
+    for _ in range(height):
+        one = bits.s.find("1", bits.i)
+        if one - bits.i >= 11:
+            bits.i = one + 1
+        cur, at, color = [], 0, 0
+        while at < width:
+            at += run(bits, WHITE if color == 0 else BLACK)
+            cur.append(min(at, width))
+            color ^= 1
+        rows.append(cur)
+    return rows
+
+
+def image_rows(image, name: str) -> list[bytearray]:
+    """A CCITT image as rows of 0/1: /K -1 (T.6) or /K 0 (T.4, one-dimensional), without /EncodedByteAlign."""
+    parms, width, height = image["/DecodeParms"], image["/Width"], image["/Height"]
+    k = parms.get("/K", 0)
+    if k not in (-1, 0) or parms.get("/EncodedByteAlign"):
+        raise SystemExit(f"{name}: only /K -1 and /K 0 without /EncodedByteAlign are supported")
+    return pixels((decode if k == -1 else decode_1d)(image._data, width, height), width)
+
+
 def pixels(rows: list[list[int]], width: int) -> list[bytearray]:
     """Rows of 0/1 from the changing elements (1 = black: the colour a line changes to first)."""
     out = []
@@ -141,11 +169,7 @@ def page_rows(reader, index: int) -> list[bytearray]:
         image = xobjects["/" + name.decode()].get_object()
         if image.get("/Subtype") != "/Image" or image.get("/Filter") != "/CCITTFaxDecode":
             continue
-        parms = image["/DecodeParms"]
-        if parms.get("/K") != -1 or parms.get("/EncodedByteAlign"):
-            raise SystemExit(f"{name.decode()}: only /K -1 without /EncodedByteAlign is supported")
-        width, height = image["/Width"], image["/Height"]
-        rows += pixels(decode(image._data, width, height), width)
+        rows += image_rows(image, name.decode())
     return rows
 
 
@@ -207,9 +231,6 @@ def page_canvas(reader, index: int, dark: int = 224) -> list[bytearray]:
             continue
         if b or c or a <= 0 or d <= 0:
             raise SystemExit(f"{name}: only unrotated images are supported")
-        parms = image["/DecodeParms"]
-        if parms.get("/K") != -1 or parms.get("/EncodedByteAlign"):
-            raise SystemExit(f"{name}: only /K -1 without /EncodedByteAlign is supported")
         values = [float(v) for v in image.get("/Decode", [0, 1])]
         placed.append((image, (a, d, e, f), values == [1.0, 0.0]))
     if not placed:
@@ -218,7 +239,7 @@ def page_canvas(reader, index: int, dark: int = 224) -> list[bytearray]:
     box = page.mediabox
     width, height = round(float(box.width) * scale), round(float(box.height) * scale)
     canvas = [bytearray(width) for _ in range(height)]
-    layers = [(image, box_, pixels(decode(image._data, image["/Width"], image["/Height"]), image["/Width"]), inv)
+    layers = [(image, box_, image_rows(image, "image"), inv)
               for image, box_, inv in placed]
     layers += [(image, box_, jpeg_rows(image, dark), False) for image, box_ in backgrounds]
     for image, (a, d, e, f), rows, inverted in layers:
