@@ -95,3 +95,4 @@ Every section of the source records in this directory and the files that hold it
 | Travel documents, JMB, registers (MH-890) | `state`, `fbih` |
 | FBiH pharmacy rulebooks (MH-873) | `fbih` |
 | Aliens, border, residence laws (MH-878) | `state` |
+| FBiH Zakon o prekršajima (MH-939) | `fbih` |

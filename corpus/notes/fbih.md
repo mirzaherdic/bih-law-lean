@@ -634,3 +634,20 @@ Acts: `fbih/pravilnik-o-blizim-uvjetima-u-pogledu-prostora-opreme-i-kadra-kriter
   pharmacy, čl. 45–48 to the verification of branches and depots; the norms on those articles name this as a condition.
 - References kept as printed with a condition: čl. 41 st. 3 and 4, čl. 42 st. 3, čl. 43 st. 3 (items of 'stav 1.', the list is in st. 2), čl. 46
   st. 1 ('članom 46.', the procedure is in čl. 45).
+
+## Zakon o prekršajima (MH-939)
+
+Acts: `fbih/zakon-o-prekrsajima`
+
+- **Text.** 63/14 with 19/25 applied here, in force on the eighth day after 6. 8. 2014 and 14. 3. 2025. 19/25 replaced čl. 56 and 75 (delivery) after the
+  Constitutional Court of BiH held the presumptions of delivery unconstitutional (U-16/21, U-18/22; čl. 21 st. 2 tač. 4, čl. 56 st. 2 tač. 3,
+  čl. 94 and čl. 105 were upheld, čl. 105 in U-12/21), and changed čl. 18 st. 2 and čl. 97 (three years for reopening, six months before).
+- **Fines.** čl. 22 sets the limits for every regulation in the Federation, cantonal laws included (čl. 12 st. 1 and 2); čl. 113 st. 2 gives this law
+  precedence. The fines the leads files left uncompared: `documentation/leads/mh-939-cantonal-fines.md`.
+- **Leads, not findings.** čl. 55 st. 1 tač. 5 and čl. 58 st. 3 cite čl. 56 st. 3 and st. 2 tač. 3, gone since 19/25 (LINT-00161, LINT-00162), so čl.
+  58 st. 3 (notice to the owner of a vehicle) has nothing left to apply to. čl. 67 st. 1 cites čl. 55 st. 5 for the date of the hearing, which is
+  st. 6 (čl. 66 cites it rightly). čl. 23 st. 2 halves a fine paid within the time limit 'određenom na osnovu člana 57', but čl. 57 sets no time limit;
+  the order does (čl. 55 st. 1 tač. 12). čl. 36 fines both the punished person and the injured party. čl. 95 st. 3 'rejects' a proposal the court has
+  already accepted. čl. 94 (three months from the day the decision was issued) runs from issue, not delivery.
+- čl. 3 st. 3, 18, 33 and 104 cite the criminal codes, the state traffic law and the enforcement law by gazettes to 2013; later amendments of
+  those acts were not read here.

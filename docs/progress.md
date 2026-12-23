@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-22 · MH-939 · Ingested and extracted the FBiH Zakon o prekršajima (63/14 with 19/25 applied; 114 articles, 469 norms, coverage complete; LINT-00161, 00162); listed the cantonal fines the leads files left uncompared (documentation/leads/mh-939-cantonal-fines.md)
 - 2026-12-22 · MH-898 · Ingested and extracted the Kanton 10 Zakon o radu (10/22 as published, no amending act to 10/25; 179 articles, 607 norms, coverage complete, no lint errors); leads for the candidate search
 - 2026-12-22 · MH-932 · Ingest and extract the Tuzlanski kanton Zakon o državnoj službi (11/24 – prečišćeni tekst, of 7/17 … 7/24): 111 articles, 581 norms, no lint entries; four references left behind by the amendments noted for the candidate search
 - 2026-12-22 · MH-768 · Tooling: the index of the per-issue source records moved, rows unchanged (90), from the end of `corpus/SOURCES.md` to `corpus/sources/README.md`; new ingest sections add their row there. `SOURCES.md` 55,995 → 49,285 characters, its cap back at 55,000 (`scripts/telemetry/test_corpus_sources.py` checks the index in its new file and fails on a row left in `SOURCES.md`).
