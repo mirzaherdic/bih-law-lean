@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-760 · Bosansko-podrinjski kanton Goražde education (MH-185 batch 1): BIH-0726, 0727, 0728, 0729 proved (0727 and 0728 with open terms; 0728 and 0729 each on a named reading, with no conflict proved on the other)
 - 2026-12-23 · MH-761 · Certify Bosansko-podrinjski kanton Goražde education (MH-185 batch 2): BIH-0730, 0731 (dead rules) and 0733 (conflict) proved; BIH-0732 rejected (the exemption is an exception to the examination condition)
 - 2026-12-23 · MH-757 · Find candidates: shortened amendment of planning documents against FBiH čl. 23 st. 5: 2 candidates (BIH-1589 TK čl. 49 st. 2–3, BIH-1590 USK čl. 46 st. 6–7); Posavski has none (čl. 51 st. 5), emergency plans (TK čl. 48, ZP čl. 49) compatible; Sarajevo is BIH-0849 (MH-227); record mh-757.json
 - 2026-12-23 · MH-755 · Certify ZDK spatial planning (batch 1): BIH-0720 proved (fence above 1,0 m up to 1,6 m, čl. 114), BIH-0723 and BIH-0724 rejected with Settled theorems (lex specialis within the act)
