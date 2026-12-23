@@ -81665,5 +81665,445 @@
     "explanation": "Found in MH-908 while deciding BIH-1012, which claimed the same item as an impossible duty and is rejected: a penal item sanctions the duty of the article it cites and states none itself. Čl. 33 fines the police commissioner 500 to 2.000 KM if he does not adopt the rulebook on pay and allowances '(član 30.)'. Čl. 30 has the Government adopt that act, as a decree, on the proposal of the Ministry, within 60 days of the law's entry into force. The Ministry's proposals are the minister's (Zakon o unutrašnjim poslovima čl. 20 st. 2 tač. c); the commissioner heads the Police Administration, and no provision of the pay law empowers him to adopt a bylaw. Origin: 13/17 named the minister, who under čl. 30 proposes and does not adopt, so the item had no case then either (dead_since_2017); 4/22 čl. 3 put the commissioner in his place throughout čl. 33. The reading the finding rests on: an item that fines an omission needs a breach of the duty in the article it cites. For it: every item of čl. 33 names the article that holds the duty, and the project reads penal items so (BIH-0578, BIH-0625, BIH-0675). Not taken: that it is enough that the commissioner did not adopt the act, whether or not he had to; then the item has cases (live_on_words_alone) and fines him for another body's omission. The FBiH Zakon o prekršajima (63/14, 19/25), which covers offences set by cantonal laws (čl. 12 st. 1), supports the first reading: liability needs an unlawful act or omission (čl. 2 st. 2), there is no offence where unlawfulness is excluded even if all its elements are present (čl. 2 st. 3), and an omission is committed when the offender 'bio dužan raditi' (čl. 13), so not adopting an act one has no duty to adopt is no offence. 'Pravilnik' (čl. 33) and 'uredba' (čl. 30) are taken for the same act, in the item's favour. An item fining the minister who does not propose the act would be live (repaired_live). Severity low: the Government's omission is fined by nobody either way, and the other items of čl. 33 are unaffected.",
     "found_in": "MH-908",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1633",
+    "title": "Barriers in an existing public or business building in Zapadnohercegovački kanton: to be removed within five years from the entry into force of the law of 2024 (ŽZH Zakon o građenju čl. 9 st. 2) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 7/24, 23/25",
+        "article": "čl. 9 st. 2",
+        "url": "https://uip-zzh.com/files/zakoni/202410/7-24.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama sa smanjenim tjelesnim mogućnostima uklonit će se u roku od pet godina od stupanja na snagu ovog Zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Zapadnohercegovački kanton built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 30. 3. 2024 (published 22. 3. 2024 in 7/24, čl. 99: the eighth day) and ends at 30. 3. 2029. Situation: the barrier still stands on 1. 6. 2027. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 9 st. 4 has the cantonal Government prescribe the conditions of access by its own decree (čl. 96 st. 2: within a year), which is not in corpus/; the clause concerns the conditions, not the time limit of st. 2. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1634",
+    "title": "Barriers in an existing public or business building in Zeničko-dobojski kanton: to be removed within five years from the entry into force of the law of 2023 (ZDK Zakon o prostornom uređenju i građenju čl. 88 st. 3) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 17/23, 12/26",
+        "article": "čl. 88 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7715",
+        "quote": "arhitektonsko-urbanističke prepreke koje onemogućavaju pristup i kretanje licima sa umanjenim tjelesnim mogućnostima ukloniti će se u roku od pet godina od dana stupanja na snagu ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Zeničko-dobojski kanton built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 25. 11. 2023 (published 17. 11. 2023 in 17/23, čl. 194) and ends at 25. 11. 2028. Situation: the barrier still stands on 1. 6. 2027. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 88 st. 2 says that the conditions of st. 1 are those of the federal decree, so the canton takes over its standards but not its time limit. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1635",
+    "title": "Barriers in an existing public or business building in Tuzlanski kanton: to be removed within five years from the entry into force of the law of 2011 (TK Zakon o prostornom uređenju i građenju čl. 83 st. 3) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službene novine Tuzlanskog kantona 6/11, 4/13, 15/13, 3/15, 2/16, 4/17, 22/22, 20/23, 7/26",
+        "article": "čl. 83 st. 3",
+        "url": "https://web.archive.org/web/20240808005054/https://skupstinatk.gov.ba/Dokumenti/sl_novine/2011/Sluzbene_TK_broj_6.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama s umanjenim tjelesnim sposobnostima uklonit će se u roku od pet godina od dana stupanja na snagu ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Tuzlanski kanton built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 8. 5. 2011 (published 30. 4. 2011 in 6/11, čl. 185) and ends at 8. 5. 2016. Situation: the barrier still stands on 1. 6. 2013. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 83 st. 2 says that the conditions of st. 1 are those of the federal decree, which it names by the title of the replaced decree 10/04 and without a gazette number. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1636",
+    "title": "Barriers in an existing public or business building in Unsko-sanski kanton: to be removed within five years from the entry into force of the law of 2011 (USK Zakon o prostornom uređenju i građenju čl. 82 st. 3) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 8/25 – prečišćeni tekst, 8/26",
+        "article": "čl. 82 st. 3",
+        "url": "https://www.sluzbeniglasnikusk.com/files/67ef839783d9a_08.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama sa umanjenim tjelesnim sposobnostima uklonit će se u roku od 5 godina od dana stupanja na snagu ovog Zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Unsko-sanski kanton built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 5. 7. 2011 (10/11, meta.json validity; the consolidated text of 2025 keeps the wording) and ends at 5. 7. 2016. Situation: the barrier still stands on 1. 6. 2013. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 82 st. 2 says that the conditions of st. 1 are those of the federal decree 48/09, so the canton takes over its standards but not its time limit. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1637",
+    "title": "Barriers in an existing public or business building in Bosansko-podrinjski kanton: to be removed within five years from the adoption of the law of 2009 (BPK Zakon o prostornom uređenju i građenju čl. 86 st. 3) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Bosansko-podrinjski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde",
+        "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 7/13 (Prečišćeni tekst of 15/09 and 4/13), 16/13, 6/15, 7/17, 8/22, 11/24, 7/26",
+        "article": "čl. 86 st. 3",
+        "url": "https://www.bpkg.gov.ba/media/images/2011/07/novine-07-13.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama sa poteškoćama u kretanju uklonit će se u roku od 5 godina od usvajanja ovog Zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Bosansko-podrinjski kanton built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at the adoption of the law, shortly before its publication on 29. 12. 2009 in 15/09 (the day of adoption is not in meta.json) and ends at December 2014. Situation: the barrier still stands on 1. 6. 2013. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 86 st. 2 takes the conditions from the decree 10/04, which 48/09 had replaced before the cantonal law was adopted (48/09 čl. 67). If the five years are counted from the consolidated text of 2013, they end in 2018. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1638",
+    "title": "Barriers in an existing public or business building in Srednjobosanski kanton: to be removed within five years from the entry into force of the law of 2014 (SBK Zakon o građenju čl. 9 st. 2) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Srednjobosanski",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Službene novine Srednjobosanskog kantona 10/14, 1/25",
+        "article": "čl. 9 st. 2",
+        "url": "https://www.sbk-ksb.gov.ba/media/documents/sluzbene/2014/bosanski_jezik_sluzbene_novine_10_2014.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje licima s poteškoćama u kretanju uklonit će se u roku od pet godina od stupanja na snagu ovoga zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Srednjobosanski kanton built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at the eighth day after publication in 10/14 (čl. 84; signed 17. 7. 2014, the day of the issue is not printed) and ends at the summer of 2019 or later in that year. Situation: the barrier still stands on 1. 6. 2016. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 9 st. 1 refers to 'uvjetima iz važećeg propisa' for the conditions of building, without naming the decree. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1639",
+    "title": "Barriers in an existing public or business building in Kanton Sarajevo: to be removed within three years from the entry into force of the law of 2017 (KS Zakon o prostornom uređenju čl. 90 st. 2) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 24/17, 1/18",
+        "article": "čl. 90 st. 2",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/broj24.pdf",
+        "quote": "barijere koje onemogućavaju pristup i kretanje licima sa umanjenim tjelesnim sposobnostima ukloniti će se u roku od tri godine od dana stupanja na snagu ovog zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Kanton Sarajevo built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 30. 6. 2017 (published 22. 6. 2017 in 24/17, čl. 183) and ends at 30. 6. 2020. Situation: the barrier still stands on 1. 6. 2019. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. The canton applies its own decree of 5/00 on barriers (čl. 67 st. 2, čl. 180), which is not in corpus/; the clauses do not speak of the time limit for existing buildings. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1640",
+    "title": "Barriers in an existing public or business building in Kanton 10: to be removed within two years from the entry into force of the law of 2016 (K10 Zakon o građenju čl. 10 st. 3) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "article": "čl. 10 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama s poteškoćama u kretanju uklonit će se u roku od dvije godine od stupanja na snagu ovoga Zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Kanton 10 built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 17. 5. 2016 (published 9. 5. 2016 in 3/16, čl. 101) and ends at 17. 5. 2018. Situation: the barrier still stands on 1. 6. 2017. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 10 st. 6 has the cantonal Government prescribe the conditions of access, a regulation that is not in corpus/; the clause concerns the conditions, not the time limit of st. 3. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1641",
+    "title": "Barriers in an existing public or business building in Županija Posavska: to be removed within five years from the adoption of the law of 2016 (ŽP Zakon o prostornom uređenju i građenju čl. 88 st. 3) vs all accessibility conditions met within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1, fined under čl. 60 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o prostornom uređenju i građenju Županije Posavske",
+        "gazette": "Narodne novine Županije Posavske 6/16, 10/19, 9/24",
+        "article": "čl. 88 st. 3",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama sa umanjenim tjelesnim sposobnostima u kretanju ukloniti će se u roku od pet (5) godina od usvajanja ovog Zakona"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 60 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Novčanom kaznom u iznosu od 7.000,00 KM do 10.000,00 KM kaznit će se pravna osoba koja u roku iz članom 65. st. 1. i 2. ne izvrši prilagođavanje svih javnih i drugih izgrađenih površina za potrebe osoba sa umanjenim tjelesnim mogućnostima."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a legal person that owns a public or business building in Županija Posavska built before the cantonal law, whose entrance a wheelchair user cannot pass. The decree (48/09, in force 4. 8. 2009) requires every public and business building to meet its conditions within two years, so by 4. 8. 2011, and čl. 60 st. 1 fines the legal person that has not adapted it in that time. The cantonal law, later than the decree, has the barriers in the same buildings removed in a period that starts at 18. 7. 2016 (the adoption; in force 26. 7. 2016) and ends at 18. 7. 2021. Situation: the barrier still stands on 1. 6. 2019. The cantonal period is still running, so by the cantonal law the owner may still leave the removal for later; by the decree the building must already meet the conditions and the owner is liable to the fine. Čl. 88 st. 2 says that the conditions of st. 1 are those of the federal decree 48/09, so the canton takes over its standards but not its time limit. Neither text refers to the other's time limit. Reading: a period for doing something is read as leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling, and an owner who removed the barrier by 4. 8. 2011 honours both; there would then be no conflict; (2) which act prevails is not said: the decree is federal but a by-law, the cantonal act is a law of another legal order; (3) the decree rests on the FBiH Zakon o prostornom planiranju i korištenju zemljišta, whose subject is planning and building 'na nivou Federacije' (čl. 1), and its reach to buildings under cantonal permits follows from its own čl. 5 st. 1 and čl. 59 (supervision also by the cantonal inspection), not from the law; (4) the cantonal clause speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both. The same pair stands in the laws of nine cantons, one finding each; HNK sets no period (Zakon o gradnji čl. 8 st. 3).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1642",
+    "title": "Access ramp at the main entrance of a building with a centre for inclusive practice in Unsko-sanski kanton: at least 120 cm wide (USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 33 st. 3) vs a clear width of exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Unsko-sanski",
+        "rank": "bylaw",
+        "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+        "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+        "article": "čl. 33 st. 3",
+        "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+        "quote": "Širina rampe treba biti najmanje 120 cm, nagiba najviše 5% s rukohvatom na visini 60 i 90 cm."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 10 st. 2 tač. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "svijetlu širinu od tačno 90 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 1 st. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a primary school in Unsko-sanski kanton that builds a ramp over the steps of its main entrance because the building houses a centre for inclusive practice. The cantonal standards require the ramp to be at least 120 cm wide. The decree, which binds schools (čl. 5 st. 2 tač. 7) and defines the ramp ('kosina') as an element for overcoming a height difference inside or outside (čl. 10 st. 1), requires a clear width of exactly 90 cm ('tačno', not 'najmanje' as for the other widths). No width meets both. The other measures agree: slope at most 5% within at most 6%, handrails at 60 and 90 cm in both. Doubts: (1) čl. 1 st. 2 of the decree says that its provisions cannot limit conditions of a greater degree of accessibility; if a wider ramp is such a condition, the decree gives way and nothing collides. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. (2) 'Širina rampe' may be the whole width of the structure and 'svijetla širina' the free space inside it: a structure 120 cm wide around a 90 cm lane would honour both. The decree's own drawings do not settle it: figure 6 shows 90 cm, figure 7 shows 120 between the handrails (dimensions read from the images; they are not in the corpus text). (3) 'treba biti' is weaker than 'mora'; st. 3 introduces the ramp with 'mora imati'. Both acts are by-laws, of the canton's and of the Federation's Government; the cantonal one is later (19. 6. 2024).",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1643",
+    "title": "Height difference of a storey or more inside a building: a lift is mandatory (FBiH Uredba o prostornim standardima čl. 12 st. 2) vs a vertical lifting platform may be used for any difference over 120 cm when the matter is not solved by a lift (čl. 13 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 12 st. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Obavezno se primjenjuje za svladavanje visinske razlike od minimalno jedne etaže u unutrašnjem prostoru."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 13 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Vertikalno podizna platforma se koristi kao uvjet pristupačnosti za potrebe savladavanja visinske razlike veće od 120 cm u unutrašnjem ili vanjskom prostoru, kada se isto ne rješava pristupačnim liftom ili drugim uvjetima pristupačnosti propisanim ovom Uredbom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 14 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Koso podizna sklopiva platforma koristi se kao uvjet pristupačnosti za potrebe savladavanja visinske razlike veće od 120 cm u unutrašnjem ili vanjskom prostoru, kada se isto ne može riješiti liftom ili drugim uvjetom pristupačnosti propisanim ovom Uredbom."
+      }
+    ],
+    "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: the investor and designer of a two-storey public building. The storeys are 3 m apart. By čl. 12 st. 2 a lift is mandatory for a difference of at least one storey inside. By čl. 13 st. 1 a vertical lifting platform is an accessibility element for any difference over 120 cm, inside too, when it is not solved by a lift; no upper limit is set. Čl. 9 lists the elements as ones that 'mogu se koristiti'. An investor who installs a platform and no lift acts within čl. 13 and against čl. 12. Čl. 14 shows the difference: the inclined platform is allowed only where the matter 'ne može' be solved by a lift, an exception for impossibility, while čl. 13 says only 'ne rješava', which leaves the choice open. Doubts: (1) čl. 13 may be read as secondary to čl. 12: where a lift is mandatory, the difference is by law solved by a lift and the platform is left the range from 120 cm to one storey and the outdoor space; then nothing collides; (2) the subject of čl. 12 st. 2 is left out and taken from st. 1 ('Lift'); (3) čl. 7 st. 2 speaks of choosing the most favourable solution, which can be read as confirming the choice.",
+    "found_in": "MH-911",
+    "found_at": "2026-12-23"
   }
 ]

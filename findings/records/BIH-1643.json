@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1643",
+  "title": "Height difference of a storey or more inside a building: a lift is mandatory (FBiH Uredba o prostornim standardima čl. 12 st. 2) vs a vertical lifting platform may be used for any difference over 120 cm when the matter is not solved by a lift (čl. 13 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 12 st. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Obavezno se primjenjuje za svladavanje visinske razlike od minimalno jedne etaže u unutrašnjem prostoru."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 13 st. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Vertikalno podizna platforma se koristi kao uvjet pristupačnosti za potrebe savladavanja visinske razlike veće od 120 cm u unutrašnjem ili vanjskom prostoru, kada se isto ne rješava pristupačnim liftom ili drugim uvjetima pristupačnosti propisanim ovom Uredbom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 14 st. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Koso podizna sklopiva platforma koristi se kao uvjet pristupačnosti za potrebe savladavanja visinske razlike veće od 120 cm u unutrašnjem ili vanjskom prostoru, kada se isto ne može riješiti liftom ili drugim uvjetom pristupačnosti propisanim ovom Uredbom."
+    }
+  ],
+  "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: the investor and designer of a two-storey public building. The storeys are 3 m apart. By čl. 12 st. 2 a lift is mandatory for a difference of at least one storey inside. By čl. 13 st. 1 a vertical lifting platform is an accessibility element for any difference over 120 cm, inside too, when it is not solved by a lift; no upper limit is set. Čl. 9 lists the elements as ones that 'mogu se koristiti'. An investor who installs a platform and no lift acts within čl. 13 and against čl. 12. Čl. 14 shows the difference: the inclined platform is allowed only where the matter 'ne može' be solved by a lift, an exception for impossibility, while čl. 13 says only 'ne rješava', which leaves the choice open. Doubts: (1) čl. 13 may be read as secondary to čl. 12: where a lift is mandatory, the difference is by law solved by a lift and the platform is left the range from 120 cm to one storey and the outdoor space; then nothing collides; (2) the subject of čl. 12 st. 2 is left out and taken from st. 1 ('Lift'); (3) čl. 7 st. 2 speaks of choosing the most favourable solution, which can be read as confirming the choice.",
+  "found_in": "MH-911",
+  "found_at": "2026-12-23"
+}

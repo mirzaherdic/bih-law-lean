@@ -467,7 +467,8 @@ Acts: `fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-no
 - Addressees: `those who design and build a building under čl. 5 (…)` for the building conditions, `those who design and build public traffic
   areas (…)` for čl. 37–43, `designer (projekti građevina iz čl. 5)`, `person that controls the design (kontrolor/revident projekta)`, `owner
   of the building (vlasnik građevine)`. The fines of čl. 60–63 are prohibitions with `fine_min_km` / `fine_max_km`.
-- Leads for the candidate search (read, not screened; drawings are cited from the page images):
+- Leads for the candidate search (screened in MH-911, `documentation/leads/mh-911-accessibility-decree.md`; drawings are cited from
+  the page images):
   - Text against its own figure: slope of a ramp at most 6% (čl. 10 st. 2 tač. 1) and '5-8,3 %' in figures 15 and 27; parking place 375 x 500 and
     625 x 500 cm with 125 cm between (čl. 38) and 370, 150 + 220 and 590 cm with 150 between in figures 33 and 34; corridor of a flat at least 150 cm
     (čl. 22 st. 4 tač. 5) and ≥120 in figures 22 and 23; washbasin at least 60 cm wide (čl. 18 st. 1 tač. 9) and ≥50 in figure 16.

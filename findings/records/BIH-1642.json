@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1642",
+  "title": "Access ramp at the main entrance of a building with a centre for inclusive practice in Unsko-sanski kanton: at least 120 cm wide (USK Pedagoški standardi i normativi za osnovno obrazovanje čl. 33 st. 3) vs a clear width of exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "bylaw",
+      "act": "Pedagoški standardi i normativi za osnovno obrazovanje",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 20/24",
+      "article": "čl. 33 st. 3",
+      "url": "https://www.sluzbeniglasnikusk.com/files/66a38fac27bc2_20.pdf",
+      "quote": "Širina rampe treba biti najmanje 120 cm, nagiba najviše 5% s rukohvatom na visini 60 i 90 cm."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 10 st. 2 tač. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "svijetlu širinu od tačno 90 cm"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 1 st. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+    }
+  ],
+  "explanation": "Found in MH-911 (documentation/leads/mh-911-accessibility-decree.md). Who is affected: a primary school in Unsko-sanski kanton that builds a ramp over the steps of its main entrance because the building houses a centre for inclusive practice. The cantonal standards require the ramp to be at least 120 cm wide. The decree, which binds schools (čl. 5 st. 2 tač. 7) and defines the ramp ('kosina') as an element for overcoming a height difference inside or outside (čl. 10 st. 1), requires a clear width of exactly 90 cm ('tačno', not 'najmanje' as for the other widths). No width meets both. The other measures agree: slope at most 5% within at most 6%, handrails at 60 and 90 cm in both. Doubts: (1) čl. 1 st. 2 of the decree says that its provisions cannot limit conditions of a greater degree of accessibility; if a wider ramp is such a condition, the decree gives way and nothing collides. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. (2) 'Širina rampe' may be the whole width of the structure and 'svijetla širina' the free space inside it: a structure 120 cm wide around a 90 cm lane would honour both. The decree's own drawings do not settle it: figure 6 shows 90 cm, figure 7 shows 120 between the handrails (dimensions read from the images; they are not in the corpus text). (3) 'treba biti' is weaker than 'mora'; st. 3 introduces the ramp with 'mora imati'. Both acts are by-laws, of the canton's and of the Federation's Government; the cantonal one is later (19. 6. 2024).",
+  "found_in": "MH-911",
+  "found_at": "2026-12-23"
+}

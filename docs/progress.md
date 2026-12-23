@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-911 · FBiH accessibility decree (48/09, 99/14) screened within itself and against the FBiH planning law, the misdemeanours law and the ten cantonal building or planning laws: 11 candidates (BIH-1633 to 1643), nine of them cantonal periods for existing buildings against the decree's two years; all MH-847 leads answered
 - 2026-12-23 · MH-905 · Proved BIH-0983, BIH-0984, BIH-0985 (Zeničko-dobojski kanton preschool law 12/26 against the state framework preschool law 88/07: carers in educational work, associates and carers in specialised programmes, parents' council only from three groups); cross-check filed
 - 2026-12-23 · MH-907 · Certify Zeničko-dobojski kanton research law (MH-841 batch 4): BIH-0989 proved (board of a public institute, čl. 27 st. 1 vs st. 2), cross-check filed; BIH-0990, 0991, 0992 rejected with theorems (election then appointment; proofs due with the request of čl. 21 st. 4; as BIH-0716)
 - 2026-12-23 · MH-908 · Zeničko-dobojski kanton police pay law: BIH-1013 proved (who sets the police commissioner's salary), BIH-1012 rejected as an impossible duty and its penal item recorded and proved as the dead rule BIH-1632, BIH-1010 stays a candidate (two readings of čl. 17 st. 4, as BIH-0950); cross-check filed
