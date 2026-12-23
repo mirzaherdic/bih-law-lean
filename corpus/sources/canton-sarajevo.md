@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md`, which held the index until MH-768, had room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -313,3 +313,38 @@ dnevnom redu'. The Wayback Machine also holds the Ministry's preliminary draft
 
 **Amendments.** Taken from the act lists 1996–50/26 as MH-822 read them the same day (patterns `PLA[CT]`, `POLICIJSK`; unchecked
 issues above); not run again in MH-881, as sluzbenilist.ba answered too slowly.
+
+### Kanton Sarajevo: the decree on police pay (MH-1028)
+
+Searched on 2026-12-23. **Not found, not ingested**: the Uredba o plaćama i naknadama plaća policijskih službenika Ministarstva unutrašnjih
+poslova Kantona Sarajevo (10/09 of 30. 3. 2009; before it 23/07, 35/07, 39/08), the bylaw of 25/06 čl. 85 st. 4 and 95. Only its title was read.
+
+| Tried | Result |
+|---|---|
+| The Ministry of Internal Affairs' list `mup.ks.gov.ba/propisi_svi?page=0` … `14` | No entry with 10/09 and none of this title; 'Uredba o dodatku na placu 18.09.pdf' (18/09) is another decree, on the special supplement of the director of the inspection authority. Six guessed file names in `/sites/default/files/2023-05/`: 404 |
+| The same list in the Wayback Machine (`/preuzimanja/legislativa`, pages 0–5 of 2015–2018; `/preuzimanje/legislativa`, pages 0 and 2 of 2011) | Not listed. Pages 1 (2011) and 3 (2013) did not load |
+| Wayback Machine file lists (CDX) of mup, vlada, mf, propisi and skupstina.ks.gov.ba, PDF files of ks.gov.ba, sindikat-ks.org, and the Ministry's site to 2011, mupks.ba | No file of this name. mupks.ba has almost no documents, and its page 'Zakoni' (2007, 2008) names no pay decree |
+| sllist.ba (the gazette's former site) in the Wayback Machine | The canton's issues of 2009 are behind a login (401) and 10/09 is not among them; the texts on sluzbenilist.ba need a subscription |
+| Web searches by title, number and court decisions | No text and no decision quoting it |
+
+A file saved under a name that says nothing of its content could have been missed; the file lists were searched by name.
+
+**What was read about it** (none of it the decree, so nothing of it is a basis for a finding):
+
+- The Ministry's preliminary draft of a police pay law (`prednacrt_zakona_o_platama_i_naknadama_pol_sluzb_ks.pdf`, Wayback Machine, 16. 6. 2015,
+  čl. 35 tač. b) would have ended 'odredbe Uredbe o platama i naknadama plata policijskih službenika … broj: 10/09', so the Ministry still counted it in force then.
+- The Ministry's comparison table with the bill of 2012 (`mup.ks.gov.ba/sites/default/files/2023-05/Uporedne%2520tabele.pdf`; the bill was not
+  adopted) gives coefficients 'po važećim propisima': policajac 1,68, stariji policajac 1,75, narednik 1,82, stariji narednik 1,89, mlađi inspektor
+  2,22, inspektor 2,34, viši inspektor 2,58, samostalni inspektor 2,96, glavni inspektor 3,37, generalni policijski inspektor 4,22. The table does not
+  name the regulation; its net salaries give a base of about 463 KM.
+
+**Collective agreements regulate the same matters.** The act lists 2022–50/26 (`--match 'SINDIKAT.*POLICIJ'`) name agreements between the Government and the
+Sindikat policije: 6/22 with 20/22, then 4/24 (1. 2. 2024), then 13/26 (2. 4. 2026). The lists of 2009–2021 were not read again for such agreements.
+
+| Agreement | Where | Read |
+|---|---|---|
+| 4/24, ended by 13/26 čl. 82 | `mup.ks.gov.ba/sites/default/files/2024-02/kolektivni%20ugovor%20%20Vlada%20i%20sindikat%20policije.pdf`, gazette pages with a text layer | čl. 3, 22–49, 76–81 read; not ingested |
+| 13/26, applied 1. 1. 2026 to 31. 12. 2027 (čl. 81) | Its last page only (čl. 76–82), in `mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/13_26-Pravilnik-o-internim-kontrolama.pdf` | čl. 76–82; the pay articles not found |
+
+Agreement 4/24 čl. 29 has the federal law's coefficients (2,70 to 6,95) and čl. 26 st. 3–4 a floor of 70% of the average net salary. Finding 13/26 and ingesting
+it, and comparing it with the laws, is MH-1053. What it means for the findings: `documentation/leads/mh-983-ks-police-pay-fbih.md`, 'MH-1028'.

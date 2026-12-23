@@ -69,14 +69,14 @@
     "provisions": [
      "KS police law 25/06 čl. 85 st. 4, 95 (the Government's decree with coefficients and amounts) against FBiH police pay law čl. 9, 33"
     ],
-    "issue": "MH-1028",
+    "issue": "MH-1053",
     "acts": [
      "canton-sarajevo/zakon-o-policijskim-sluzbenicima-kantona-sarajevo-25-06"
     ],
     "evidence": [
      "documentation/leads/mh-983-ks-police-pay-fbih.md"
     ],
-    "note": "The decree (KS 10/09, title read in the act lists only) is not in corpus/. MH-1028 ingests and compares it."
+    "note": "The decree (KS 10/09, title read in the act lists only) is not in corpus/. MH-1028 did not find its text; MH-1053 looks for it again and ingests the collective agreement KS 13/26, whose predecessor 4/24 had the coefficients."
    },
    {
     "state": "deferred",
@@ -109,7 +109,7 @@
     "evidence": [
      "documentation/leads/mh-983-ks-police-pay-fbih.md"
     ],
-    "note": "Between the laws the only shared category is the rank: the same ten ranks, and the KS coefficients stand in a decree outside corpus/ (MH-1028). Percentages by kind of work are amounts čl. 34 leaves to the canton."
+    "note": "Between the laws the only shared category is the rank: the same ten ranks, and the KS coefficients stand in a decree outside corpus/ (MH-1053). Percentages by kind of work are amounts čl. 34 leaves to the canton."
    }
   ],
   "threshold_grid": [

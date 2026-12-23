@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1028 · Looked for the Kanton Sarajevo Government's decree on police pay (10/09): not found on the canton's sites, in the Wayback Machine or by web search; what was tried is in the sources file. Collective agreements with the police union regulate the same matters (4/24 with coefficients; 13/26 replaced it, pay articles not found); notes added to BIH-1283, 1410, 1411; follow-up MH-1053
 - 2026-12-23 · MH-1020 · Searched the Srednjobosanski kanton police pay law (11/11 … 8/26) within itself, against the FBiH police pay law and the canton's police and interior laws; 1 candidate (BIH-1490), note on BIH-0760, schedule sbk-zpnps-19
 - 2026-12-23 · MH-1004 · Searched the Kanton 10 decree on admission to public-sector employment (4/23) within itself and against the cantonal and FBiH labour laws, the FBiH decree and the canton's own admission rules; 4 candidates (BIH-1470–1473), certify batch MH-1046; schedule k10-uredba-4 (run.py reads 'ne može biti duže od' as a ceiling)
 - 2026-12-23 · MH-1000 · Ingested and extracted the FBiH Zakon o reprezentativnosti sindikata i udruženja poslodavaca (103/21; 36 articles, 133 norms) and Zakon o mirnom rješavanju radnih sporova (49/21; 34 articles, 157 norms); no amendments found 2021–2026; meta.json says how each ends čl. 122–136 and 150–155 of the Zakon o radu and what it leaves to the cantons
