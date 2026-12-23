@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1657",
+  "title": "Width of a public transport stop or platform in Kanton Sarajevo: down to 140 cm by exception (KS Uredba 5/00 Prilog tač. 2.1) vs at least 200 cm (FBiH Uredba o prostornim standardima čl. 37 st. 1 tač. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+      "gazette": "Službene novine Kantona Sarajevo 5/00",
+      "article": "Prilog tač. 2.1",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+      "quote": "Izuzetno, ukoliko postoje prostorne mogućnosti, širina stajališta može biti uža, ali ne uža od 140 cm."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 37 st. 1 tač. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "a širinu najmanje 200 cm"
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds an exception down to 140 cm; the federal one has none. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. Doubts: (1) a stop of 200 cm honours both; the clash is between a permission and a prohibition; (2) the condition of the exception is printed 'if there is room' ('ukoliko postoje prostorne mogućnosti'), which makes no sense for a narrower stop and is probably a slip for 'if there is no room'; under either reading there are stops to which it applies; (3) the federal decree is later and may be read as replacing the exception, but nothing says so.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

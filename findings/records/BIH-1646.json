@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1646",
+  "title": "Steepest ramp in Kanton 10 for a height difference up to 76 cm: 1:12, 8,3 % allowed (K10 Uredba 2/17 čl. 10 st. 4) vs at most 6 % (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 10 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Iznimno, za visinsku razliku do uključivo 76 cm, dopušteni nagib smije biti do uključivo 1:12 (8,3%)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 10 st. 2 tač. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "dopušteni nagib do max. 6%"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 67",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an access ramp over a small height difference in Kanton 10, and the wheelchair user who climbs it. The cantonal decree expressly allows a slope up to 8,3 % when the height difference is at most 76 cm. The federal decree allows at most 6 % and has no exception for small differences. A ramp of 8 % over 60 cm is allowed by one and forbidden by the other. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: a steeper ramp is less accessible. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) An investor who builds at 6 % honours both; the clash is between a permission and a prohibition. (3) The drawings in the federal annex show ramps with '5–8,3 %' (seen as images in MH-911); the drawings are examples and the text is the rule.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

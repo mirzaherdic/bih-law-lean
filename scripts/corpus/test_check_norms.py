@@ -270,6 +270,19 @@ class CheckNorms(unittest.TestCase):
             line["id"] = line["id"].replace("state/probni-zakon", rel)
         self.assertEqual(self.run_check(lines), [])   # no row is a paragraph, so the title needs no norm
 
+    def test_points_of_a_text_annex(self):   # MH-1211: the annex of the Kanton Sarajevo accessibility decree 5/00
+        annex = {"article": "Prilog", "heading": "", "paragraphs": ["1. Elementi", "1.1. Rampa je široka:\n- 130 cm;", "1.1.1. Lift."]}
+        (self.act / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in ARTICLES + [annex]))
+        rel = f"{self.tmp.name}/probni-zakon"
+        lines = self.good() + [norm("Prilog tač. 1.1", "prilog-t1-1", "130 cm"), norm("Prilog tač. 1.1", "prilog-t1-1.2", "Rampa"),
+                               norm("Prilog tač. 1.1.1", "prilog-t1-1-1", "Lift.")]
+        for line in lines:
+            line["id"] = line["id"].replace("state/probni-zakon", rel)
+        self.assertEqual(self.run_check(lines), [])
+        self.assertIn("no norm for Prilog tač. 1.1.1", "\n".join(self.run_check(lines[:-1])))
+        self.assertIn("Prilog has no tač. 1.2", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], article="Prilog tač. 1.2")])))
+        self.assertIn("quote is not verbatim", "\n".join(self.run_check(lines[:-1] + [dict(lines[-1], quote="Rampa")])))
+
     def test_corpus(self):
         """Every norms.jsonl in corpus/ passes (the same check CI relies on)."""
         problems = []

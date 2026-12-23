@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-1211 · Ingested the accessibility decrees of Kanton 10 (2/17, 506 norms) and Kanton Sarajevo (5/00, transcribed from a scan, 138 norms); no such act found for ŽZH and HNK (recorded in corpus/sources). Compared both with the FBiH decree 48/09: 13 candidates, BIH-1645 to 1657. check_norms.py reads references to numbered points of a text annex.
 - 2026-12-23 · MH-918 · Certify batch, Srednjobosanski kanton primary education: BIH-1060, 1061, 1062, 1063, 1064 proved against the state framework law (0 rejected); cross-check issue filed
 - 2026-12-23 · MH-913 · FBiH decree on the unified information system of spatial planning (33/07, 84/10) searched within itself, against the FBiH spatial planning law and the ten cantonal laws: one candidate, BIH-1644 (competence, ŽZH). The later reporting dates in HNK (20 January) and Posavina (31 January) are no conflict: the earlier date meets both. Prilog 2 not in the corpus.
 - 2026-12-23 · MH-919 · Certify Srednjobosanski kanton primary education (MH-852 batch 2): BIH-1065 (special-school enrolment May to September vs the fine for not enrolling in May) and BIH-1067 (čl. 4a 'Danom stupanja na snagu ovoga zakona', impossible duty) proved; BIH-1066 (average of 2,50) rejected, the list being read from the top.

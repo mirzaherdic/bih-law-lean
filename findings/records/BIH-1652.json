@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1652",
+  "title": "Width of an access ramp in Kanton Sarajevo: at least 130 cm (KS Uredba 5/00 Prilog tač. 1.3.1) vs a clear width of exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+      "gazette": "Službene novine Kantona Sarajevo 5/00",
+      "article": "Prilog tač. 1.3.1",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+      "quote": "čija je najmanja dopuštena širina 130 cm"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 10 st. 2 tač. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "svijetlu širinu od tačno 90 cm"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 1 st. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds a ramp to a public or larger residential building in Kanton Sarajevo. The cantonal decree sets the smallest allowed width at 130 cm, the federal one a clear width of exactly 90 cm ('tačno'). Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. No width meets both if both speak of the same width. Doubts: (1) čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails; the text does not say; (2) 'širina' in the cantonal text may be the width of the whole structure and 'svijetla širina' the free space inside it: a ramp 130 cm wide around a lane of 90 cm would honour both; (3) the federal decree is later (2009), but the cantonal law of 2017 confirms the cantonal one.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

@@ -2,7 +2,7 @@
 
 Records of the sources of particular acts of Kanton Sarajevo (`canton-sarajevo`): one section per ingest or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to fetch them: `corpus/SOURCES.md`; `corpus/sources/README.md` lists every heading and the files that hold it. (The spatial planning law, MH-226, was ingested before these records existed; its sources are in its `meta.json` and `scripts/corpus/ks_spatial.py`.)
 
-## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053)
+## KS: education, health, interior (MH-220, MH-222, MH-224, MH-808, MH-822, MH-874, MH-881, MH-1028, MH-1053, MH-1211)
 
 One section for the canton's sweeps of roadmap phase 5, as `corpus/SOURCES.md`, which held the index until MH-768, had room for few index rows (as for HNK, ŽZH and ZDK): later sweeps add a subsection and their issue to this heading and its index row.
 
@@ -369,3 +369,21 @@ to it, both in 13/26, and nothing later.
 
 **A police pay law** is still only planned: the Assembly's site has a draft (nacrt) in its programme for June 2025 (`skupstina.ks.gov.ba/node/1084739`), and the act
 lists to 50/26 name no such law, so 38/18 čl. 133 st. 2 still keeps 25/06 čl. 84–96.
+
+### Kanton Sarajevo: decree on architectural barriers (MH-1211)
+
+Recipe: `scripts/corpus/accessibility_cantons.py`; transcription `scripts/corpus/transcribed/canton-sarajevo-uredba-barijere-5-00.txt`. Searched and
+read on 2026-12-23. The Zakon o prostornom uređenju 24/17 keeps the decree in application (čl. 67 st. (2), 180).
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera … | Službene novine Kantona Sarajevo 5/00 of 11. 4. 2000 (pp. 217–233; Broj: 02-05-284/2000; in force on publication) | **Ingested**, as published; 3 articles and the annex, 138 norms |
+
+**Where the text is.** A scan of the gazette pages without a text layer, the same file at the cantonal Ministry
+(`mkipgo.ks.gov.ba/…/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf`) and the inspection authority
+(`kuip.ks.gov.ba/…/2024-06/uredba_o_urbanis_teh_uvjetima_05-00.pdf`). Transcribed by hand; second witness: the decree of Bosansko-podrinjski
+kanton Goražde of 1. 8. 2001 (Broj 03-23-1638/2001; `https://mu.bpkg.gov.ba/media/uploads_mu/2012/01/UREDBA-O-URB-TEHN-USLOVIMA-INVALIDITET.pdf`),
+which repeats it almost word for word (108 word differences, each looked up on the scan). The Goražde decree itself is not ingested.
+
+**Amendment check.** The act lists of Službene novine KS 1999–2026 (`gazette_toc.py`) name no amending or repealing act; the issues whose lists
+could not be read are named in `meta.json`.

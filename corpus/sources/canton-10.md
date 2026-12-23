@@ -4,7 +4,7 @@ Records of the sources of particular acts of Kanton 10 / Hercegbosanska županij
 or follow-up issue, with the URLs, file names and source quirks of single acts. Where official texts are and how to
 fetch them: `corpus/SOURCES.md` ("Cantons (FBiH)").
 
-## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974)
+## Kanton 10: education, health, internal affairs, spatial planning, employment (MH-229, MH-231, MH-233, MH-235, MH-828, MH-885, MH-898, MH-974, MH-1211)
 
 ### Kanton 10: education laws (MH-229)
 
@@ -295,3 +295,18 @@ above. Read on 2026-12-23.
   in 5/23 concerns the decree. Scanned pages were not read; the issues of 2026 need a subscription. The Ministry's list of regulations
   names the decree as '4/23' alone (2026-12-23).
 - The site served all these files, one connection at 20 requests a minute, without refusing any.
+
+### Kanton 10: decree on accessibility (MH-1211)
+
+Recipe: `scripts/corpus/accessibility_cantons.py`. Searched and read on 2026-12-23. The Zakon o građenju 3/16 čl. 10 st. 6 requires the decree.
+
+| Act | Gazette | Status |
+|---|---|---|
+| Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti … | Narodne novine Hercegbosanske županije 2/17 of 28. 2. 2017 (item 49, from p. 63; Government session of 23. 12. 2016, Broj: 01-02-406-1/16, Livno; in force 8. 3. 2017) | **Ingested**, as published; 68 articles and the annex, 506 norms |
+
+**Where the text is.** The Ministry of Construction's page 'Propisi ministarstva' (`https://www.vladahbz.com/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/propisi-ministarstva/`)
+links it as `uredba-1.pdf` (text layer, 51 pages); the gazette issue is in the Government's free archive (`…/narodne-novine/2017/narodne%20novine%202.pdf`).
+`--compare` compares the two: the differences are misreadings of the issue's OCR-like layer, except the session's date (23., not 26. prosinca;
+the gazette's is taken) and a stretch of čl. 44 st. (1) that the gazette's layer lacks. Drawings are not transcribed.
+
+**Amendment check.** The text layers of the free issues 3/17 to 10/25 (123 files) name no later act on the decree. 2026 needs a subscription.

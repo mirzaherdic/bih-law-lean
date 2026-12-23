@@ -150,3 +150,15 @@ Acts: `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-herc
   and is cited on the article (`čl. 6`); čl. 19 st. (1) d) cites it as 'članak 6. stavak (2)'. Value keys besides the labour ones: `duration_months_max`,
   `degree_max_kinship`, `degree_max_affinity`.
 - Leads read at ingest: `documentation/leads/mh-974-kanton-10-public-employment.md`; judged in `documentation/leads/mh-1004-kanton-10-public-employment.md`.
+
+## Decree on accessibility (MH-1211)
+
+Acts: `canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti`
+
+- The Kanton 10 decree on accessibility (MH-1211; 2/17, as published) follows the FBiH decree 48/09
+  (`fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka`) **article by
+  article with the same article numbers**, and its norms use the same words and value keys, so the two compare norm by norm. Paragraphs and
+  items shift in places, and measures differ: compare the text. čl. 67 ends the application of the federal decree to the buildings of čl. 1 st. (2).
+- čl. 5: the paragraph 'Građevine stambene i stambeno-poslovne namjene jesu:' has no number and is cited on the article (`čl. 5`). čl. 10: the
+  first of two paragraphs printed '(2)' is `st. 1`. čl. 44 st. 1 has one norm per kind of building; the items of čl. 56 and 57 are `(item a)`.
+- Leads and the comparison with the FBiH decree: `documentation/leads/mh-1211-accessibility-cantons.md`.

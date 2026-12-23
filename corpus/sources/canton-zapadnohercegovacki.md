@@ -635,3 +635,13 @@ that it is the 23/20 text is not confirmed. A person can open it in a browser.
 municipal services, and its media library); the civil protection and document pages of Široki Brijeg and Ljubuški, the civil protection pages of Posušje and Grude, and the media
 libraries of the last three; the inspection administration's lists (ids 1 to 8); the media libraries of the ministries of internal affairs, finance and economy and of the health
 insurance institute; four web searches. The gazette's archive needs a login; none was tried.
+
+## ŽZH: accessibility regulation, not found (MH-1211)
+
+Searched on 2026-12-23. The Zakon o građenju 7/24 čl. 9 st. 4 requires a cantonal regulation on access for persons with reduced mobility; čl. 96 st. 2
+gives a year for it (to 30. 3. 2025). **No such act was found, so none is ingested.** This does not prove that there is none.
+
+- The Ministry's page (`https://www.mpugzo-zzh.com/hr/propisi/prostorno-uredjenje-i-gradjenje`) lists the laws 7/24 and 23/25 and rulebooks
+  up to 5/26, no regulation on accessibility.
+- Web searches for the regulation by subject and by the law's wording: nothing.
+- Not read: the gazette's archive (`skupstina-zzh.ba/NarodneNovineApp/nn.aspx`, login) and the inspection administration's site (`uip-zzh.com`, error 522 that day).

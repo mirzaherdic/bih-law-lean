@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1651",
+  "title": "Height difference over 120 cm in Kanton 10, outdoors: lift compulsory (K10 Uredba 2/17 čl. 12 st. 1) vs ramp may be used (čl. 10 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 12 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "obvezno se primjenjuje za svladavanje visinske razlike veće od 120 cm u unutarnjem ili vanjskom prostoru"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 10 st. 5",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Iznimno od stavka 1. ovoga članka, u vanjskom prostoru, kada za to postoje uvjeti, za potrebe svladavanja visinske razlike veće od 120 cm, može se koristiti rampa uz primjenu uvjeta propisanih u stavku 2., ovoga članka."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 13 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Vertikalno podizna platforma se koristi kao element pristupačnosti za potrebe svladavanja visinske razlike veće od 120 cm u unutarnjem ili vanjskom prostoru, kada se isto ne rješava pristupačnim dizalom ili drugim elementom pristupačnosti propisanim ovom Uredbom."
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor in Kanton 10 whose public building stands more than 120 cm above the street. Čl. 12 st. 1 makes a lift compulsory ('obvezno se primjenjuje') for every height difference over 120 cm, indoors or outdoors. Čl. 10 st. 5 allows a ramp outdoors for the same difference where conditions permit, and čl. 13 st. 1 and 14 st. 1 provide platforms when the difference is 'not solved by a lift'. Situation: an outdoor difference of 150 cm with room for a ramp. One article demands the lift, the other allows the ramp instead. The federal decree avoids the outdoor case: there the lift is compulsory only for a storey indoors (čl. 12 st. 2). Doubts: (1) čl. 10 st. 5 is the narrower rule and may be read as an exception to čl. 12 too; its words except only st. 1 of its own article; (2) 'obvezno' may mean that the lift is the ordinary means and the platforms and the ramp its substitutes, otherwise čl. 13 and 14 would have no use; (3) a building with both a ramp and a lift honours all three.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

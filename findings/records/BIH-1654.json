@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1654",
+  "title": "Sockets in the public rooms of a public building in Kanton Sarajevo: at 40 cm, above a bed at 80 cm (KS Uredba 5/00 Prilog tač. 1.9) vs between 90 and 120 cm (FBiH Uredba o prostornim standardima čl. 29 st. 1 tač. 4)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+      "gazette": "Službene novine Kantona Sarajevo 5/00",
+      "article": "Prilog tač. 1.9",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+      "quote": "utičnica za svjetiljku, televizor, telefon i dr. na visini od 40 cm; … utičnica iznad kreveta na visini od 80 cm"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+      "gazette": "Službene novine Kantona Sarajevo 5/00",
+      "article": "Prilog tač. 5.1.4",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+      "quote": "U javnim prostorijama treba izvesti univerzalnu električnu instalaciju i signalizaciju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 29 st. 1 tač. 4",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "ostale utičnice postavljene u rasponu visina od 90 do 120 cm"
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who equips the public rooms of a public building in Kanton Sarajevo. Both decrees fix the height of sockets so that a person in a wheelchair can reach them. The cantonal one requires the 'universal electrical installation' in public rooms (point 5.1.4) and in some flats (6.4), with the socket for a lamp, television or telephone at 40 cm and the one above a bed at 80 cm. The federal decree puts every socket other than the one above the kitchen worktop between 90 and 120 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. The same socket cannot be at both heights. Doubts: (1) two sets of sockets, one at each height, would give each text its socket, although 'ostale utičnice' covers all; (2) the federal range may be a condition of a greater degree of accessibility, but the cantonal text has no clause that gives way to one; (3) the cantonal point defines what a universal installation is, and 'treba' in point 5.1.4 is weaker than 'mora'.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1656",
+  "title": "Alarm in the toilet and bathroom of a flat for persons with disabilities in Kanton Sarajevo: at 80 cm (KS Uredba 5/00 Prilog tač. 6.5) vs at 60 cm (FBiH Uredba o prostornim standardima čl. 18 st. 1 tač. 16, st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+      "gazette": "Službene novine Kantona Sarajevo 5/00",
+      "article": "Prilog tač. 6.5",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+      "quote": "alarmno zvono obavezno ugraditi u kupatilu, WC-u i na otvorenim portalima (balkon, terasa, lođa), na visini 80 cm od poda"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 18 st. 1 tač. 16",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "alarmni uređaj s prekidačem na pritisak ili vrpcom za povlačenje, na visini od 60 cm"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 18 st. 3",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "WC u sklopu pristupačnog stana i u okviru soba i/ili apartmana u građevinama kao na primjer: hotel, đački i studentski dom, dom za starije i nemoćne osobe i sl., mora ispunjavati uvjete iz stava 1. ovoga člana, osim uvjeta propisanih al.1., 3., 19., 20. i 21."
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds a flat for a person with a disability in Kanton Sarajevo. The cantonal decree requires an alarm bell in the bathroom and toilet at 80 cm from the floor. The federal decree, whose conditions for a toilet also cover the toilet of an accessible flat (čl. 18 st. 3 leaves out only items 1, 3, 19, 20 and 21), puts the alarm at 60 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. One device cannot be at both heights. The height matters: the alarm is for someone who has fallen. Doubts: (1) a bell with a cord, or two switches, could satisfy both; the federal item allows a press switch or a cord; (2) the cantonal decree itself has 60 cm for the public toilet (point 1.7), so 80 cm may be meant for the bell and not its cord; (3) point 6.5 calls its rules 'basic principles for design', though this one says 'obavezno'.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

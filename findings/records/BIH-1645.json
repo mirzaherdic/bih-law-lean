@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1645",
+  "title": "Accessibility of a building in Kanton 10 with a cantonal or municipal permit: the federal decree no longer applies (K10 Uredba 2/17 čl. 67) vs its duties cover all public, business and residential buildings (FBiH Uredba o prostornim standardima čl. 5 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 67",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Ova Uredba odnosi se na građevine iz stavka 1. ovog članka za koju lokacijsku dozvolu, lokacijsku informaciju odnosno građevinsku dozvolu izdaje Ministarstvo graditeljstva, obnove, prostornog uređenja i zaštite okoliša Hercegbosanske županije ili općinska služba nadležne za poslove graditeljstva na čijem se području građevina gradi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 5 st. 1",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Obaveze iz ove Uredbe odnose se na građevine javne i poslovne namjene, te na građevine stambene i stambeno-poslovne namjene."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 59",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Nadzor nad provođenjem odredaba ove Uredbe vrši nadležna federalna i kantonalna uprava za inspekcijske poslove."
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor or owner of a public, business or larger residential building in Kanton 10, and the persons with reduced mobility who use it. The federal decree puts its duties on every such building, without an exception for buildings under cantonal permits, and gives supervision to the cantonal inspection too. The cantonal decree says that from its entry into force (8. 3. 2017) the federal decree stops applying to the buildings for which the cantonal ministry or a municipal office issues the location or building permit. Situation: a school in Livno with a municipal building permit has a lift that stops 3 cm off the floor level. The federal decree (čl. 12 st. 3 tač. 5) allows 0,5 cm; the cantonal decree has no such item and declares the federal one inapplicable. By the cantonal text the investor may leave the federal condition aside, by the federal text they may not. Doubts: (1) competence: if regulating access to buildings under cantonal permits belongs to the canton, the federal decree is the one that goes too far and čl. 67 only says so; the federal decree rests on a law on planning at the level of the Federation. This finding does not decide it; (2) čl. 67 can be read as a statement about the canton's own rules (the canton no longer uses the federal decree as its conditions), leaving the federal decree to its own field; the words 'prestaje primjena' name the federal act itself; (3) for most conditions the two decrees say the same, so the clash is felt only where they differ.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

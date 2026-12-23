@@ -46,10 +46,12 @@ FIELDS = ["id", "article", "modality", "addressee", "action", "conditions", "val
 ARTICLE = re.compile(r"čl\. (?P<art>\d+(?:\.\d+)?(?:dž|lj|nj|(?P<dbl>[a-z])(?P=dbl)|[a-zčćđšž])?|[IVX]+(?:\.[A-Z])?(?:\.\d+[a-z]?)?)"
                      r"(?: st\. (?P<st>\d+))?(?: tač\. (?P<t>\d+|[a-z]))?")
 # Annex entries after the articles (MH-462): "Prilog 1", "Prilog 1 tač. 5.2.3", "Prilog 1 napomena 1.1.2"; an annex the act
-# calls a list: "Lista A" (diplomatic passports, MH-1024).
-ANNEX = re.compile(r"(?P<name>Prilog (?:\d+|[IVX]+)|Lista [A-Z]|Program)(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
+# calls a list: "Lista A" (diplomatic passports, MH-1024); the only annex, without a number: "Prilog", "Prilog tač. 1.3.1"
+# (its printed point: Kanton Sarajevo accessibility decree 5/00, MH-1211).
+ANNEX = re.compile(r"(?P<name>Prilog(?: (?:\d+|[IVX]+))?|Lista [A-Z]|Program)(?: (?P<kind>tač\.|napomena) (?P<key>\d+(?:\.\d+)*(?:@\d+)?))?")
 ANNEX_ROW = re.compile(r"(\d+)\.")                                     # first cell of a table row: "3."
 ANNEX_TITLE = re.compile(r"(\d+(?:\.\d+)*)\.?\s*[^\W\d_]")             # "5.2. Ортодонски апарат", "1.4.1 Орт…", "1.3.2.1.1.Орт…"
+ANNEX_POINT = re.compile(r"(\d+(?:\.\d+)+)\.?\s")                      # a point of an annex printed as text: "1.3.1. Rampom …"
 VALUE_KEY = re.compile(r"[a-z][a-z0-9_]*")
 # "Briše se." (a deleted article or paragraph kept in an official consolidated text: USK Zakon o prostornom uređenju
 # i građenju 8/25 čl. 71a st. (2), čl. 112; MH-154), "Član brisan …" (Brčko, MH-79) and "Član 24 brisan Zakonom o izmjenama …" (Brčko ZZO 19/20, MH-125); "(брисано)" in an
@@ -166,14 +168,22 @@ def annex_units(paragraphs: list[str]) -> list[tuple[str, int]] | None:
     return units
 
 
+def annex_points(paragraphs: list[str]) -> list[tuple[str, int]]:
+    """The numbered points ("1.3.1. …") of an annex printed as text, as (key, paragraph index) in order (MH-1211). The
+    titles over them ("1. …") are no points."""
+    return [(f"tač. {m[1]}", i) for i, p in enumerate(paragraphs) if (m := ANNEX_POINT.match(p))]
+
+
 def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None, int, str | None]:
-    """The text an annex reference names (the whole entry, a row or a note), its position among the annex's units
+    """The text an annex reference names (the whole entry, a row, a note or a numbered point), its position among the annex's units
     (-1 for the whole entry), or a reason it has none."""
     if not match["kind"]:
         return "\n".join(paragraphs), -1, None
     units = annex_units(paragraphs)
     if units is None:
-        return None, -1, f"{match['name']} is no table: cite it by its name alone"
+        units = annex_points(paragraphs)
+    if not units:
+        return None, -1, f"{match['name']} is no table and has no numbered points: cite it by its name alone"
     key = f"{match['kind']} {match['key']}"
     for pos, (k, i) in enumerate(units):
         if k == key:
@@ -181,11 +191,13 @@ def annex_provision(paragraphs: list[str], match: re.Match) -> tuple[str | None,
     return None, -1, f"{match['name']} has no {key}"
 
 
-def annex_id(match: re.Match) -> str:
+def annex_id(match: re.Match, points: bool = False) -> str:
+    """The id of an annex reference; the numbers of a point are joined by "-" ("prilog-t1-3-1"), so that the second norm
+    of point 1.3 ("prilog-t1-3.2") is not read as point 1.3.2."""
     kind, _, name = match["name"].partition(" ")
     base = f"{kind.lower()}-{name}" if name else kind.lower()
     if match["kind"]:
-        base += ("-t" if match["kind"] == "tač." else "-n") + match["key"]
+        base += ("-t" if match["kind"] == "tač." else "-n") + (match["key"].replace(".", "-") if points else match["key"])
     return base
 
 
@@ -280,7 +292,7 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
                 continue
             if pos >= 0:
                 annex_covered[index].add(pos)
-            check_id_quote(norm, f"{rel}#{annex_id(annex)}", text, article, where, seen, problems)
+            check_id_quote(norm, f"{rel}#{annex_id(annex, annex_units(articles[index]['paragraphs']) is None)}", text, article, where, seen, problems)
             continue
         match = ARTICLE.fullmatch(article)
         if not match:
@@ -318,9 +330,10 @@ def check(act_dir: Path, norms_path: Path, first: str | None = None, last: str |
     for i, a in enumerate(articles[lo:hi + 1] if not partial else [], lo):
         if a["article"].startswith("čl. ") and i not in covered and a["article"] not in repealed and not REPEALED.match(strip_quotes(norm_ws(" ".join(a["paragraphs"])))):
             problems.append(f"{label}: no norm for {a['article']}")
-    # A table annex that norms cite needs a norm on each row and note (MH-462).
+    # A table annex that norms cite needs a norm on each row and note (MH-462), a text annex whose points norms cite one on
+    # each point (MH-1211).
     for index, done in annex_covered.items():
-        units = annex_units(articles[index]["paragraphs"]) or []
+        units = annex_units(articles[index]["paragraphs"]) or (annex_points(articles[index]["paragraphs"]) if done else [])
         for pos, (key, _) in enumerate(units):
             if pos not in done:
                 problems.append(f"{label}: no norm for {articles[index]['article']} {key}")

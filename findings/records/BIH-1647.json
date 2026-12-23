@@ -1,0 +1,49 @@
+{
+  "id": "BIH-1647",
+  "title": "Clear width of an outdoor ramp in Kanton 10: at least 120 cm (K10 Uredba 2/17 čl. 10 st. 2 tač. 2) vs exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 10 st. 2 tač. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "svijetlu širinu od najmanje 120 cm u vanjskom prostoru, odnosno najmanje 90 cm u unutarnjem prostoru"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 10 st. 2 tač. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "svijetlu širinu od tačno 90 cm"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 1 st. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+      "gazette": "Narodne novine Hercegbosanske županije 2/17",
+      "article": "čl. 67",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+      "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an outdoor access ramp to a public building in Kanton 10. Both decrees measure the clear width ('svijetla širina'). The cantonal one asks for at least 120 cm outdoors, the federal one for exactly 90 cm ('tačno'), indoors and outdoors. No width meets both. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. The same federal width against another cantonal act is the candidate of MH-911 on the school ramp in Unsko-sanski kanton.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

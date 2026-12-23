@@ -1,0 +1,461 @@
+{
+  "issue": "MH-1211",
+  "kind": "sweep",
+  "title": "Cantonal decrees on accessibility (Kanton 10 2/17, Kanton Sarajevo 5/00): within themselves and against the FBiH decree 48/09, 99/14",
+  "date": "2026-12-23",
+  "acts": [
+    {
+      "dir": "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+      "fingerprint": "61f1b9f0ecb5e15b22202502d70925a458dee4f5455110a96bb5b1363ac771af",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+      "fingerprint": "3252e976178c23dd67abd5de66d72e98fe63fc1d6195b48bfc4df1f01f9b4713",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+      "fingerprint": "fa982000d6d7e44c41a3741a9ba4f19fd09decc51c3450e06a6dff5f5aecb420",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-10/zakon-o-gradjenju",
+      "fingerprint": "cdb04db4065643b318107b15c55eabe5e3455ba9cb135364ded936b46e802ab4",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    },
+    {
+      "dir": "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo",
+      "fingerprint": "3c9875bb7b0ee6a7019c61b7cb887cc534bb7057ea66a006020ccb7cbcdedaf6",
+      "coverage": {
+        "paragraphs_unread": 0,
+        "paragraphs_ambiguous": 0,
+        "items_unread": 0,
+        "items_ambiguous": 0
+      }
+    }
+  ],
+  "techniques": {
+    "semantic": [
+      {
+        "state": "found",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Every article read against the others.",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text"
+        ],
+        "whole_act": true,
+        "findings": [
+          "BIH-1651"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Every point read against the others.",
+        "provisions": [
+          "KS decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "found",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Article by article: scope, measures, exemptions, periods, fines.",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "FBiH decree čl. 1–68"
+        ],
+        "findings": [
+          "BIH-1645",
+          "BIH-1646",
+          "BIH-1647",
+          "BIH-1648",
+          "BIH-1649"
+        ]
+      },
+      {
+        "state": "found",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-10/zakon-o-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "The law's period and basis against the decree. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "K10 Zakon o građenju čl. 10, 97, 101"
+        ],
+        "findings": [
+          "BIH-1650"
+        ]
+      },
+      {
+        "state": "found",
+        "acts": [
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Element by element: ramp, stairs, lift, toilet, telephone, installations, transport, parking, pedestrian areas, buildings, flats.",
+        "provisions": [
+          "KS decree čl. 1–3 and every point of the annex",
+          "FBiH decree čl. 1–68"
+        ],
+        "findings": [
+          "BIH-1652",
+          "BIH-1653",
+          "BIH-1654",
+          "BIH-1655",
+          "BIH-1656",
+          "BIH-1657"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "The law keeps the decree in application and sets the period for existing buildings, which the decree does not. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "KS decree čl. 1–3 and every point of the annex",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "finite_case": [
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Lists that give each kind of building its articles; triage.py names čl. 5 st. 3, 44, 51, 54–56 of the K10 decree as leads. The outcome is a set of article numbers and no second norm maps the kinds otherwise except čl. 5 against čl. 44 (hotels), read by hand. No schedule was written.",
+        "provisions": [
+          "K10 decree čl. 5, 44, 51, 54–56",
+          "KS decree Prilog tač. 4.1, 5.5.1"
+        ]
+      },
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "The outcomes compared stand in acts of different legal orders, or in a law and a decree; a schedule takes one act and one legal order. Read by hand (semantic).",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "KS decree čl. 1–3 and every point of the annex",
+          "FBiH decree čl. 1–68",
+          "K10 Zakon o građenju čl. 10, 97, 101",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "threshold_grid": [
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Lengths in centimetres are no unit of the schedule, and the shares are computed from a total. The eligible groups of triage.py: čl. 23 has two minimum shares of different things; čl. 27 st. 3 has bands of seats with computed shares, read by hand: no number from 100 up is left out or covered twice. No tool searched them.",
+        "provisions": [
+          "K10 decree čl. 10, 12–14, 23, 27, 38, 49, 50",
+          "KS decree Prilog tač. 1.3.1, 2.1–2.6, 3, 4.3, 5.4, 5.6"
+        ],
+        "command": [
+          "python3 scripts/bulk/triage.py corpus/canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti corpus/canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ]
+      },
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Measures, shares and periods compared across acts. No tool searched them; read by hand (semantic).",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "KS decree čl. 1–3 and every point of the annex",
+          "FBiH decree čl. 1–68",
+          "K10 Zakon o građenju čl. 10, 97, 101",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "dead_rule": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Read for conditions that can never hold. The wrong references of K10 čl. 22, 26 and 58 leave a clear target; the odd condition of KS tač. 2.1 can hold.",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "KS decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Only the compared provisions; no condition in them that can never hold. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "FBiH decree čl. 1–68",
+          "K10 Zakon o građenju čl. 10, 97, 101",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "impossible_duty": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Each duty read for a situation in which it cannot be met. Where the terrain or the building does not allow a ramp, K10 čl. 12–14, 49 st. 4, 52, 53 and KS tač. 3.1.3, 3.1.6 give other solutions.",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "KS decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Only the compared provisions; none sets a duty that cannot be met. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "FBiH decree čl. 1–68",
+          "K10 Zakon o građenju čl. 10, 97, 101",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "definition_defect": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "definitions.py shows no circle and no term defined twice. It reads only part of the list of K10 čl. 4; the rest was read by hand, with the same result.",
+        "provisions": [
+          "K10 decree čl. 4",
+          "KS decree Prilog tač. 1.3.1, 1.4.2, 1.6–1.9"
+        ],
+        "command": [
+          "python3 scripts/corpus/definitions.py corpus/canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ]
+      },
+      {
+        "state": "not_applicable",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "No definition of these acts was compared. Their definitions belong to their own earlier records and to MH-911."
+      }
+    ],
+    "gap": [
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Read for a kind of building the decree names and leaves without a rule: in K10 garages under 300 vehicles and kinds missing from čl. 44 fall under čl. 6 st. 2. KS sets no period for existing buildings; the cantonal law does.",
+        "provisions": [
+          "K10 decree čl. 1–68, every article, and the annex text",
+          "KS decree čl. 1–3 and every point of the annex"
+        ],
+        "whole_act": true
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Only the compared provisions. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "FBiH decree čl. 1–68",
+          "K10 Zakon o građenju čl. 10, 97, 101",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "temporal_scope": [
+      {
+        "state": "found",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "The periods for existing buildings run from 4. 8. 2009, 17. 5. 2016 and 8. 3. 2017; on the witness dates one has ended and another runs. K10 čl. 67 ends the federal decree's application for its buildings; whether it can is BIH-1645. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "K10 decree čl. 65, 67, 68",
+          "FBiH decree čl. 65, 68",
+          "K10 Zakon o građenju čl. 10, 97, 101"
+        ],
+        "findings": [
+          "BIH-1645",
+          "BIH-1649",
+          "BIH-1650"
+        ]
+      },
+      {
+        "state": "searched_no_defect",
+        "acts": [
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "In force since 11. 4. 2000 and kept in application by the law of 2017, so it applies beside the federal decree since 2009. Of the two laws only the provisions named were read here; each was screened whole within itself by its own earlier issue, and the FBiH decree by MH-911.",
+        "provisions": [
+          "KS decree čl. 3",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ],
+    "joint_compliance": [
+      {
+        "state": "unsupported",
+        "acts": [
+          "canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti",
+          "canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Minimum shares of different things, computed from totals; triage.py gives no joint lead. Not searched by a tool; read by hand, all can be met together.",
+        "provisions": [
+          "K10 decree čl. 22–25, 27, 50, 55, 56",
+          "KS decree Prilog tač. 2.4–2.6, 5.6"
+        ]
+      },
+      {
+        "state": "unsupported",
+        "acts": [
+          "fbih/uredba-o-prostornim-standardima-urbanisticko-tehnickim-uvjetima-i-normativima-za-sprjecavanje-stvaranja-prepreka",
+          "canton-10/zakon-o-gradjenju",
+          "canton-sarajevo/zakon-o-prostornom-uredjenju-kantona-sarajevo"
+        ],
+        "evidence": [
+          "documentation/leads/mh-1211-accessibility-cantons.md"
+        ],
+        "note": "Minimum shares across legal orders; a joint search takes one act. Not searched by a tool; the higher minimum meets both.",
+        "provisions": [
+          "FBiH decree čl. 1–68",
+          "K10 Zakon o građenju čl. 10, 97, 101",
+          "KS Zakon o prostornom uređenju čl. 67, 90, 180"
+        ]
+      }
+    ]
+  }
+}

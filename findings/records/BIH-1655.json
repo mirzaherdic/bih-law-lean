@@ -1,0 +1,40 @@
+{
+  "id": "BIH-1655",
+  "title": "Washbasin of a public accessible toilet in Kanton Sarajevo: 30 × 50 cm (KS Uredba 5/00 Prilog tač. 1.7) vs at least 60 cm wide (FBiH Uredba o prostornim standardima čl. 18 st. 1 tač. 9)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+      "gazette": "Službene novine Kantona Sarajevo 5/00",
+      "article": "Prilog tač. 1.7",
+      "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+      "quote": "Sva tri tipa WC-a obavezno imaju: … umivaonik 30 x 50 cm na visini od 80 cm, dobro učvršćen"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 18 st. 1 tač. 9",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "inkluzivno oblikovan konzolni umivaonik najmanje širine 60 cm na visini od 80 cm"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+      "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+      "article": "čl. 1 st. 2",
+      "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+      "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+    }
+  ],
+  "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an accessible toilet in a hotel, school, health centre or other public building in Kanton Sarajevo. All three standard types of the cantonal decree must have a washbasin of 30 × 50 cm; the federal decree asks for one at least 60 cm wide. Both put it at 80 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. A basin of 30 × 50 cm is not 60 cm wide. Doubts: (1) the cantonal size may be read as a minimum, and then a basin of 60 cm meets both; the text gives it as a fixed size, while the same decree says 'najmanja' or 'minimalna' where it means a minimum; (2) a wider basin may be a condition of a greater degree of accessibility, which the federal decree (čl. 1 st. 2) protects only against its own provisions; (3) in the smallest cantonal type (155 × 225 cm) a wider basin takes room from the turning space.",
+  "found_in": "MH-1211",
+  "found_at": "2026-12-23"
+}

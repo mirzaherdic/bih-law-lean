@@ -41,3 +41,14 @@ sources in `corpus/sources/canton-sarajevo.md`.
   - čl. 27 st. (3) counts each started year ('započetu godinu') of insurance service, the laws each full year of service.
   - čl. 53 and 54 send conciliation and arbitration to the Zakon o radu; its articles on them ceased with 49/21.
   - čl. 68 st. (1) prints 'ovog ovog' (linter entry LINT-00178, read in the text layer of the gazette page).
+
+## Decree on architectural barriers (MH-1211)
+
+Acts: `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica`
+
+- The KS decree on architectural barriers (MH-1211; 5/00, as published) has three articles; its rules stand in the annex and are cited by the
+  annex's own numbers, `Prilog tač. 1.3.1` (id `#prilog-t1-3-1`; `corpus/README.md`, "Points of an annex printed as text").
+- It is older than the FBiH decree 48/09 and has its own structure: compare by element (ramp, lift, WC, parking), not by number. It sets no time
+  limit for existing buildings and no fines; those are in the KS Zakon o prostornom uređenju 24/17 (čl. 90, 164, 169).
+- The Goražde decree of 2001 repeats its text with a few changed measures (point 4.2.2: a grate opening of 15 cm where this one has 15 mm).
+- Leads and the comparison with the FBiH decree: `documentation/leads/mh-1211-accessibility-cantons.md`.

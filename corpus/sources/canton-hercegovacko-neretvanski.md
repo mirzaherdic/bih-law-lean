@@ -430,3 +430,13 @@ of the police law. Looked for again in MH-1179 (the tables 'Zakoni', 'Uredbe', '
 | 2018 | `/wp-content/uploads/2018/12/KU_SP_Final.pdf` | not opened |
 
 The civil servants' union reports the Government's agreement with both unions on the coefficients of 5/25, and a rise of the base by 5% from 1 October (`https://nsdsnhnzk.com/postignu-dogovor-o-novim-koeficijentima`, 17. 3. 2025); no act on the base was found.
+
+## HNK: accessibility regulation, not found (MH-1211)
+
+Searched on 2026-12-23. The Zakon o gradnji 4/13 čl. 8 st. 2 requires a cantonal regulation on access for persons with reduced mobility. **No such act
+was found, so none is ingested.** This does not prove that there is none.
+
+- The Ministry's page 'Propisi' (`https://www.mgpu-hnk.gov.ba/hr/propisi-hr/`) lists one decree (4/05, buildings of cantonal significance) and
+  rulebooks, no regulation on accessibility; the site's search and media library have nothing for 'barijer'.
+- Web searches for the regulation by subject and by the law's wording: nothing.
+- Not read: the gazette's issues (not free).

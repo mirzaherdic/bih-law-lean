@@ -74,6 +74,8 @@ An act with no articles that is divided into numbered chapters, each with paragr
 
 Annexes of a bylaw printed after its signature that are short and normative are entries after the articles, named as the act names them (`"Prilog I"`, with the annex's title as `heading`; FBiH Odluka o izračunavanju kapitala banke, MH-322). An annex an amending act replaced is the entry in its new version; where the earlier version is still needed (a transitional article citing the act by its first gazette number), it follows as a further entry named with that gazette number in brackets (`"Prilog 1 (69/24)"` after `"Prilog 1"`; RS rulebook on medical rehabilitation, MH-467). check_findings.py reads a bracketed note after an entry's name, so a finding citing `Prilog 1 (69/24)` is checked against both entries.
 
+Points of an annex printed as text (MH-1211): one paragraph per numbered point in `"Prilog"`, cited `Prilog tač. 1.3.1`, ids `#prilog-t1-3-1`, `#prilog-t1-3-1.2`. Once one point is cited, each needs a norm; titles ("1. …") do not.
+
 Annexes printed as tables (MH-462). An annex entry whose paragraphs are table rows, their cells joined by " | " (the RS List of medical devices, `Prilog 1`, MH-456), is cited in `norms.jsonl` by row and by note: `Prilog 1 tač. 5.2.3` is the row numbered "3." under the last group or subgroup title printed above it ("5.2. Ортодонски апарат"), and `Prilog 1 napomena 1.1.2` the paragraph printed over the table's width after the rows of 1.1.2. A row number printed again under the same title gets `@2` (`Prilog 1 tač. 1.6.1@2`: the rows the List starts again at "1." after the note under 1.6, with no title of their own). Header rows (whose first cell is no row number) and titles are not cited. Ids are `#prilog-1-t5.2.3`, `#prilog-1-n1.1.2` (further norms `.2`, …); the whole entry is `Prilog 1` (`#prilog-1`). `check_norms.annex_units` reads the rows and notes. A table annex that any norm cites needs a norm on each row and note, in the annex's order; `coverage.py` leaves annex entries out. Findings cite a row the same way (`check_findings.py`).
 
 Unnumbered rows: `notes/fbih.md`, MH-1093, MH-1177.
@@ -475,10 +477,12 @@ file is in exactly one place.
 | The Kanton 10 budget users' pay law (MH-885; 8/22 with the correction 9/22 and 1/24… | `notes/canton-10.md` |
 | The Kanton 10 labour law (MH-898; 10/22, as published… | `notes/canton-10.md` |
 | The Kanton 10 decree on admission to public-sector employment (MH-974; 4/23… | `notes/canton-10.md` |
+| The Kanton 10 decree on accessibility (MH-1211; 2/17, as published) | `notes/canton-10.md` |
 | The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822) | `notes/canton-sarajevo.md` |
 | The TK Zakon o državnoj službi u Tuzlanskom kantonu (MH-932; 11/24 – prečišćeni tekst) | `notes/canton-tuzlanski.md` |
 | The TK Zakon o plaćama i naknadama u organima vlasti (MH-980) | `notes/canton-tuzlanski.md` |
 | The KS Zakon o plaćama i naknadama u organima vlasti and the kept police pay provisions (MH-881)… | `notes/canton-sarajevo.md` |
+| The KS decree on architectural barriers (MH-1211; 5/00, as published) | `notes/canton-sarajevo.md` |
 | The ZDK Zakon o preuzimanju Zakona o državnoj službi u FBiH (MH-935; 3/12)… | `notes/canton-zenicko-dobojski.md` |
 | The HNK Uredba o primjeni Zakona o državnoj službi u FBiH (MH-935; 1/12, 1/14)… | `notes/canton-hercegovacko-neretvanski.md` |
 | The HNK decree on police pay (MH-1179; 13/08 … 5/25)… | `notes/canton-hercegovacko-neretvanski.md` |

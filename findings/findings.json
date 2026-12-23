@@ -82382,5 +82382,543 @@
     "explanation": "Found in MH-913 (documentation/leads/mh-913-information-system-decree.md). Kind `competence`: a candidate only, not provable in the framework. Situation: a municipal service in the canton that keeps spatial data must know whose decree fixes what it collects, who holds the system and how data are processed. The federal law gives these matters to the FBiH Government, whose decree covers all levels of planning in the Federation and names the cantonal ministries and municipal bodies as holders (čl. 6); the cantonal law gives the same matters, in almost the same words, to a special decree of the cantonal Government. Seven other cantonal laws order work under the federal rules instead (K10 čl. 97, BPK čl. 50, SBK čl. 95, TK čl. 51, USK čl. 52, ZDK čl. 52, ZP čl. 52, each st. 3), and HNK čl. 70 st. 3 lets its Government regulate only where the federal law does not provide otherwise. Doubts: (1) the cantonal decree may concern only the canton's own system (čl. 63 st. 1), beside the federal one; (2) it can repeat or supplement the federal decree; (3) under čl. 87 st. 4 the federal bylaws apply until it is adopted, where not contrary to the cantonal law, and whether it has been adopted was not checked; (4) spatial planning is a shared competence and the federal law regulates planning 'na nivou Federacije'. BIH-1618 is the same shape for the methodology of planning documents.",
     "found_in": "MH-913",
     "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1645",
+    "title": "Accessibility of a building in Kanton 10 with a cantonal or municipal permit: the federal decree no longer applies (K10 Uredba 2/17 čl. 67) vs its duties cover all public, business and residential buildings (FBiH Uredba o prostornim standardima čl. 5 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 67",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Ova Uredba odnosi se na građevine iz stavka 1. ovog članka za koju lokacijsku dozvolu, lokacijsku informaciju odnosno građevinsku dozvolu izdaje Ministarstvo graditeljstva, obnove, prostornog uređenja i zaštite okoliša Hercegbosanske županije ili općinska služba nadležne za poslove graditeljstva na čijem se području građevina gradi."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 5 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Obaveze iz ove Uredbe odnose se na građevine javne i poslovne namjene, te na građevine stambene i stambeno-poslovne namjene."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 59",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Nadzor nad provođenjem odredaba ove Uredbe vrši nadležna federalna i kantonalna uprava za inspekcijske poslove."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor or owner of a public, business or larger residential building in Kanton 10, and the persons with reduced mobility who use it. The federal decree puts its duties on every such building, without an exception for buildings under cantonal permits, and gives supervision to the cantonal inspection too. The cantonal decree says that from its entry into force (8. 3. 2017) the federal decree stops applying to the buildings for which the cantonal ministry or a municipal office issues the location or building permit. Situation: a school in Livno with a municipal building permit has a lift that stops 3 cm off the floor level. The federal decree (čl. 12 st. 3 tač. 5) allows 0,5 cm; the cantonal decree has no such item and declares the federal one inapplicable. By the cantonal text the investor may leave the federal condition aside, by the federal text they may not. Doubts: (1) competence: if regulating access to buildings under cantonal permits belongs to the canton, the federal decree is the one that goes too far and čl. 67 only says so; the federal decree rests on a law on planning at the level of the Federation. This finding does not decide it; (2) čl. 67 can be read as a statement about the canton's own rules (the canton no longer uses the federal decree as its conditions), leaving the federal decree to its own field; the words 'prestaje primjena' name the federal act itself; (3) for most conditions the two decrees say the same, so the clash is felt only where they differ.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1646",
+    "title": "Steepest ramp in Kanton 10 for a height difference up to 76 cm: 1:12, 8,3 % allowed (K10 Uredba 2/17 čl. 10 st. 4) vs at most 6 % (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 10 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Iznimno, za visinsku razliku do uključivo 76 cm, dopušteni nagib smije biti do uključivo 1:12 (8,3%)."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 10 st. 2 tač. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "dopušteni nagib do max. 6%"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 67",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an access ramp over a small height difference in Kanton 10, and the wheelchair user who climbs it. The cantonal decree expressly allows a slope up to 8,3 % when the height difference is at most 76 cm. The federal decree allows at most 6 % and has no exception for small differences. A ramp of 8 % over 60 cm is allowed by one and forbidden by the other. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: a steeper ramp is less accessible. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) An investor who builds at 6 % honours both; the clash is between a permission and a prohibition. (3) The drawings in the federal annex show ramps with '5–8,3 %' (seen as images in MH-911); the drawings are examples and the text is the rule.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1647",
+    "title": "Clear width of an outdoor ramp in Kanton 10: at least 120 cm (K10 Uredba 2/17 čl. 10 st. 2 tač. 2) vs exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 10 st. 2 tač. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "svijetlu širinu od najmanje 120 cm u vanjskom prostoru, odnosno najmanje 90 cm u unutarnjem prostoru"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 10 st. 2 tač. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "svijetlu širinu od tačno 90 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 1 st. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 67",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an outdoor access ramp to a public building in Kanton 10. Both decrees measure the clear width ('svijetla širina'). The cantonal one asks for at least 120 cm outdoors, the federal one for exactly 90 cm ('tačno'), indoors and outdoors. No width meets both. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails, so wider is not plainly more accessible; the text does not say. The same federal width against another cantonal act is the candidate of MH-911 on the school ramp in Unsko-sanski kanton.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1648",
+    "title": "Accessible parking place in Kanton 10: 370 × 500 cm for one car, 590 × 500 cm with 150 cm between for two (K10 Uredba 2/17 čl. 38 st. 1 tač. 1, 2) vs 375 × 500 cm and 625 × 500 cm with 125 cm between (FBiH Uredba o prostornim standardima čl. 38 st. 1 tač. 1, 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 38 st. 1 tač. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "parkirališno mjesto za jedan automobil kad se nalazi u nizu parkirališnih mjesta, okomitom, kosom, uzdužnom, u odnosu na nogostup, veličine 370 × 500 cm"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 38 st. 1 tač. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "parkirališno mjesto za dva automobila koje se nalazi u nizu parkirališnih mjesta okomitom na nogostup veličine 590 × 500 cm s međuprostorom širine 150 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 38 st. 1 tač. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "postavljenim okomito, koso ili uzdužno u odnosu na pločnik, veličine 375 x 500 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 38 st. 1 tač. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "veličine 625 x 500 cm s međuprostorom širine 125 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 1 st. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 67",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever lays out parking places for wheelchair users in Kanton 10. Each decree fixes one size, without 'at least': for one car 370 × 500 cm against 375 × 500 cm, for two cars side by side 590 × 500 cm with a strip of 150 cm between them against 625 × 500 cm with a strip of 125 cm. Read as written, no single marking is both 370 and 375 cm wide, nor has a strip both 150 and 125 cm wide. Doubts: (1) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (2) Read as minimums, a place of 375 cm meets both, and for two cars 625 cm with a strip of 150 cm does; other items of the same articles say 'najmanje' or 'najviše', these do not. (3) Under čl. 1 st. 2 of the federal decree a wider strip may be a condition of greater accessibility; the narrower places of the cantonal decree are not. The difference in practice is small.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1649",
+    "title": "Existing public or business building in Kanton 10: accessibility conditions to be met within two years of the cantonal decree, by 8 March 2019 (K10 Uredba 2/17 čl. 65 st. 1) vs within two years of the federal decree, by 4 August 2011 (FBiH Uredba o prostornim standardima čl. 65 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 65 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti primjerene ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 65 st. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti propisane ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 67",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Stupanjem na snagu ove Uredbe prestaje primjena Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprečavanje stvaranja svih barijera za osobe sa smanjenim tjelesnim mogućnostima (\"Službene novine Federacije BiH\", broj 48/09 i 99/14) na građevine iz članka 1. stavak (2) ove Uredbe."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 that a wheelchair user cannot enter. The federal decree (in force 4. 8. 2009) required such buildings to meet its conditions by 4. 8. 2011. The cantonal decree (in force 8. 3. 2017) starts a new period of two years, to 8. 3. 2019. Situation: the entrance has only steps on 1. 6. 2018. By the cantonal decree the owner still has time; by the federal decree the building should have met the conditions seven years before and the owner is liable to the fine of čl. 60. For outdoor stairs in public use the federal decree gave one year, the cantonal two (čl. 65 st. 2 of each). Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read only as an outer limit, the cantonal period is a second ceiling and the earlier date honours both; (2) the cantonal decree čl. 67 says that the federal decree no longer applies to buildings whose permit is issued by the cantonal ministry or a municipal office; if the canton may do that, only the cantonal measure applies and nothing collides (that question is a finding of its own in this issue). (3) Each decree speaks of its own conditions; where these are the same the witness fails both. Both periods have ended, so the finding matters for past conduct and for reading the cantonal fine. MH-911 records the same federal period against the cantonal law čl. 10 st. 3.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1650",
+    "title": "Existing public or business building in Kanton 10: barriers to be removed within two years of the law, by 17 May 2018 (K10 Zakon o građenju čl. 10 st. 3) vs conditions to be met within two years of the decree, by 8 March 2019 (K10 Uredba 2/17 čl. 65 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o građenju",
+        "gazette": "Narodne novine Hercegbosanske županije 3/16",
+        "article": "čl. 10 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2016/NARODNE%20NOVINE%203_2016.pdf",
+        "quote": "arhitektonske barijere koje onemogućavaju pristup i kretanje osobama s poteškoćama u kretanju uklonit će se u roku od dvije godine od stupanja na snagu ovoga Zakona"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 65 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Građevine javne i poslovne namjene moraju ispuniti uvjete pristupačnosti primjerene ovom Uredbom u roku od dvije godine od dana njenog stupanja na snagu."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: the owner of a public or business building in Kanton 10 built before the law of 2016. The law (published 9. 5. 2016, in force 17. 5. 2016) has the barriers removed within two years, by 17. 5. 2018. The decree made under čl. 10 st. 6 of that law gives the same buildings two years from its own entry into force, by 8. 3. 2019, and its čl. 60 fines only those who miss the decree's period. Situation: a barrier still stands on 1. 10. 2018. The law's period has ended, the decree's has not. Čl. 10 st. 6 lets the Government prescribe the conditions and manner of access; it does not mention the period. Reading: a period for doing something is leave to do it up to its last day (the reading of BIH-0632). Doubts: (1) read as an outer limit only, the decree's period is a second ceiling and an owner who acted by 17. 5. 2018 honours both; (2) the law speaks of barriers that prevent access and movement, the decree of all its conditions, which is wider; the witness is a barrier under both; (3) the higher act prevails if they clash, so the practical effect is on the fine. Both periods have ended.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1651",
+    "title": "Height difference over 120 cm in Kanton 10, outdoors: lift compulsory (K10 Uredba 2/17 čl. 12 st. 1) vs ramp may be used (čl. 10 st. 5)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 12 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "obvezno se primjenjuje za svladavanje visinske razlike veće od 120 cm u unutarnjem ili vanjskom prostoru"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 10 st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Iznimno od stavka 1. ovoga članka, u vanjskom prostoru, kada za to postoje uvjeti, za potrebe svladavanja visinske razlike veće od 120 cm, može se koristiti rampa uz primjenu uvjeta propisanih u stavku 2., ovoga članka."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Uredba o osiguranju uvjeta i načina nesmetanog pristupa, kretanja, boravka i rada osoba smanjenih tjelesnih mogućnosti i osobama smanjene pokretljivosti te uvjetima i načinu jednostavne prilagodbe građevina",
+        "gazette": "Narodne novine Hercegbosanske županije 2/17",
+        "article": "čl. 13 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-graditeljstva-obnove-prostornog-uredenja-i-zastite-okolisa/uredba-1.pdf",
+        "quote": "Vertikalno podizna platforma se koristi kao element pristupačnosti za potrebe svladavanja visinske razlike veće od 120 cm u unutarnjem ili vanjskom prostoru, kada se isto ne rješava pristupačnim dizalom ili drugim elementom pristupačnosti propisanim ovom Uredbom."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor in Kanton 10 whose public building stands more than 120 cm above the street. Čl. 12 st. 1 makes a lift compulsory ('obvezno se primjenjuje') for every height difference over 120 cm, indoors or outdoors. Čl. 10 st. 5 allows a ramp outdoors for the same difference where conditions permit, and čl. 13 st. 1 and 14 st. 1 provide platforms when the difference is 'not solved by a lift'. Situation: an outdoor difference of 150 cm with room for a ramp. One article demands the lift, the other allows the ramp instead. The federal decree avoids the outdoor case: there the lift is compulsory only for a storey indoors (čl. 12 st. 2). Doubts: (1) čl. 10 st. 5 is the narrower rule and may be read as an exception to čl. 12 too; its words except only st. 1 of its own article; (2) 'obvezno' may mean that the lift is the ordinary means and the platforms and the ramp its substitutes, otherwise čl. 13 and 14 would have no use; (3) a building with both a ramp and a lift honours all three.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1652",
+    "title": "Width of an access ramp in Kanton Sarajevo: at least 130 cm (KS Uredba 5/00 Prilog tač. 1.3.1) vs a clear width of exactly 90 cm (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 1.3.1",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "čija je najmanja dopuštena širina 130 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 10 st. 2 tač. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "svijetlu širinu od tačno 90 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 1 st. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds a ramp to a public or larger residential building in Kanton Sarajevo. The cantonal decree sets the smallest allowed width at 130 cm, the federal one a clear width of exactly 90 cm ('tačno'). Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. No width meets both if both speak of the same width. Doubts: (1) čl. 1 st. 2 of the federal decree does not let its provisions limit conditions of a greater degree of accessibility; if a wider ramp is one, the federal measure gives way. Against that, the exact width may serve a user who holds both handrails; the text does not say; (2) 'širina' in the cantonal text may be the width of the whole structure and 'svijetla širina' the free space inside it: a ramp 130 cm wide around a lane of 90 cm would honour both; (3) the federal decree is later (2009), but the cantonal law of 2017 confirms the cantonal one.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1653",
+    "title": "Steepest ramp in Kanton Sarajevo: 1:12, 8,3 % allowed (KS Uredba 5/00 Prilog tač. 1.3.1) vs at most 6 % (FBiH Uredba o prostornim standardima čl. 10 st. 2 tač. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 1.3.1",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "čiji je poželjni nagib 1:20 (5%), a najveći dopušteni nagib 1:12 (8,3%)"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 10 st. 2 tač. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "dopušteni nagib do max. 6%"
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an access ramp in Kanton Sarajevo, and the wheelchair user who climbs it. The cantonal decree prefers a slope of 5 % and allows up to 8,3 %, whatever the height; the federal decree allows at most 6 %. A ramp of 8 % is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. The federal clause on a greater degree of accessibility (čl. 1 st. 2) does not help: a steeper ramp is less accessible. Doubts: (1) a ramp of 6 % or less honours both; the clash is between a permission and a prohibition; (2) the federal decree is later and may be read as replacing the cantonal limit, but nothing says so and the cantonal law of 2017 applies the cantonal decree without a reservation; (3) the drawings in the federal annex show '5–8,3 %' (seen as images in MH-911); they are examples and the text is the rule.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1654",
+    "title": "Sockets in the public rooms of a public building in Kanton Sarajevo: at 40 cm, above a bed at 80 cm (KS Uredba 5/00 Prilog tač. 1.9) vs between 90 and 120 cm (FBiH Uredba o prostornim standardima čl. 29 st. 1 tač. 4)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 1.9",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "utičnica za svjetiljku, televizor, telefon i dr. na visini od 40 cm; … utičnica iznad kreveta na visini od 80 cm"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 5.1.4",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "U javnim prostorijama treba izvesti univerzalnu električnu instalaciju i signalizaciju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 29 st. 1 tač. 4",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "ostale utičnice postavljene u rasponu visina od 90 do 120 cm"
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who equips the public rooms of a public building in Kanton Sarajevo. Both decrees fix the height of sockets so that a person in a wheelchair can reach them. The cantonal one requires the 'universal electrical installation' in public rooms (point 5.1.4) and in some flats (6.4), with the socket for a lamp, television or telephone at 40 cm and the one above a bed at 80 cm. The federal decree puts every socket other than the one above the kitchen worktop between 90 and 120 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. The same socket cannot be at both heights. Doubts: (1) two sets of sockets, one at each height, would give each text its socket, although 'ostale utičnice' covers all; (2) the federal range may be a condition of a greater degree of accessibility, but the cantonal text has no clause that gives way to one; (3) the cantonal point defines what a universal installation is, and 'treba' in point 5.1.4 is weaker than 'mora'.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1655",
+    "title": "Washbasin of a public accessible toilet in Kanton Sarajevo: 30 × 50 cm (KS Uredba 5/00 Prilog tač. 1.7) vs at least 60 cm wide (FBiH Uredba o prostornim standardima čl. 18 st. 1 tač. 9)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 1.7",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "Sva tri tipa WC-a obavezno imaju: … umivaonik 30 x 50 cm na visini od 80 cm, dobro učvršćen"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 18 st. 1 tač. 9",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "inkluzivno oblikovan konzolni umivaonik najmanje širine 60 cm na visini od 80 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 1 st. 2",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "Odredbe ove Uredbe ne mogu predstavljati ograničenje za primjenu uvjeta većeg stepena pristupačnosti"
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds an accessible toilet in a hotel, school, health centre or other public building in Kanton Sarajevo. All three standard types of the cantonal decree must have a washbasin of 30 × 50 cm; the federal decree asks for one at least 60 cm wide. Both put it at 80 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. A basin of 30 × 50 cm is not 60 cm wide. Doubts: (1) the cantonal size may be read as a minimum, and then a basin of 60 cm meets both; the text gives it as a fixed size, while the same decree says 'najmanja' or 'minimalna' where it means a minimum; (2) a wider basin may be a condition of a greater degree of accessibility, which the federal decree (čl. 1 st. 2) protects only against its own provisions; (3) in the smallest cantonal type (155 × 225 cm) a wider basin takes room from the turning space.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1656",
+    "title": "Alarm in the toilet and bathroom of a flat for persons with disabilities in Kanton Sarajevo: at 80 cm (KS Uredba 5/00 Prilog tač. 6.5) vs at 60 cm (FBiH Uredba o prostornim standardima čl. 18 st. 1 tač. 16, st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 6.5",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "alarmno zvono obavezno ugraditi u kupatilu, WC-u i na otvorenim portalima (balkon, terasa, lođa), na visini 80 cm od poda"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 18 st. 1 tač. 16",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "alarmni uređaj s prekidačem na pritisak ili vrpcom za povlačenje, na visini od 60 cm"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 18 st. 3",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "WC u sklopu pristupačnog stana i u okviru soba i/ili apartmana u građevinama kao na primjer: hotel, đački i studentski dom, dom za starije i nemoćne osobe i sl., mora ispunjavati uvjete iz stava 1. ovoga člana, osim uvjeta propisanih al.1., 3., 19., 20. i 21."
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: an investor who builds a flat for a person with a disability in Kanton Sarajevo. The cantonal decree requires an alarm bell in the bathroom and toilet at 80 cm from the floor. The federal decree, whose conditions for a toilet also cover the toilet of an accessible flat (čl. 18 st. 3 leaves out only items 1, 3, 19, 20 and 21), puts the alarm at 60 cm. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. One device cannot be at both heights. The height matters: the alarm is for someone who has fallen. Doubts: (1) a bell with a cord, or two switches, could satisfy both; the federal item allows a press switch or a cord; (2) the cantonal decree itself has 60 cm for the public toilet (point 1.7), so 80 cm may be meant for the bell and not its cord; (3) point 6.5 calls its rules 'basic principles for design', though this one says 'obavezno'.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
+  },
+  {
+    "id": "BIH-1657",
+    "title": "Width of a public transport stop or platform in Kanton Sarajevo: down to 140 cm by exception (KS Uredba 5/00 Prilog tač. 2.1) vs at least 200 cm (FBiH Uredba o prostornim standardima čl. 37 st. 1 tač. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Uredba o urbanističko-tehničkim uvjetima, prostornim standardima i normativima za otklanjanje i sprječavanje stvaranja arhitektonsko-urbanističkih barijera za kretanje invalidnih lica koja koriste tehnička i ortopedska pomagala",
+        "gazette": "Službene novine Kantona Sarajevo 5/00",
+        "article": "Prilog tač. 2.1",
+        "url": "https://mkipgo.ks.gov.ba/sites/mkipgo.ks.gov.ba/files/2022-05/uredba_o_urbanis_teh_uvjetima_05-00.pdf",
+        "quote": "Izuzetno, ukoliko postoje prostorne mogućnosti, širina stajališta može biti uža, ali ne uža od 140 cm."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Uredba o prostornim standardima, urbanističko-tehničkim uvjetima i normativima za sprječavanje stvaranja arhitektonsko-urbanističkih prepreka za osobe sa umanjenim tjelesnim mogućnostima",
+        "gazette": "Službene novine Federacije BiH 48/09, 99/14",
+        "article": "čl. 37 st. 1 tač. 1",
+        "url": "https://fmpu.gov.ba/wp-content/uploads/2020/08/Uredba-o-prostornim-standardima-urbanistic%CC%8Cko-tehnic%CC%8Ckim-uslovima-i-normativima-za-sprec%CC%8Cavanje-stvaranja-arhitektonsko-urbanistic%CC%8Ckih-prepreka-za-lica-sa-umanjenim-tjelesnim-moguc%CC%81nostima-SNFBiH-br-48-09-compressed.pdf",
+        "quote": "a širinu najmanje 200 cm"
+      }
+    ],
+    "explanation": "Found in MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Who is affected: whoever builds bus, tram or trolleybus stops in Kanton Sarajevo, and the wheelchair users who wait and turn there. Both decrees ask for a width of at least 200 cm. The cantonal one adds an exception down to 140 cm; the federal one has none. A stop 150 cm wide is allowed by one and forbidden by the other. Kanton Sarajevo law 24/17 čl. 180 keeps the decree of 2000 in application, so its age alone does not end it. Doubts: (1) a stop of 200 cm honours both; the clash is between a permission and a prohibition; (2) the condition of the exception is printed 'if there is room' ('ukoliko postoje prostorne mogućnosti'), which makes no sense for a narrower stop and is probably a slip for 'if there is no room'; under either reading there are stops to which it applies; (3) the federal decree is later and may be read as replacing the exception, but nothing says so.",
+    "found_in": "MH-1211",
+    "found_at": "2026-12-23"
   }
 ]
