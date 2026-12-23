@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-936 · Compared the employees rules of the TK, USK, Posavina, Kanton 10 and ŽZH civil service laws with the FBiH Zakon o namještenicima, and the interior laws' staff provisions with the civil service laws: 53 candidates (BIH-1340 to 1392); SBK left to MH-1007
 - 2026-12-23 · MH-974 · Ingested and extracted the Kanton 10 decree on admission to public-sector employment (4/23 as published, no amending act to 10/25; 22 articles, 95 norms, coverage complete, no lint errors); its form was printed in 5/23; candidate search filed (MH-1004)
 - 2026-12-22 · MH-899 · Ingested the state Zakon o zaštiti tajnih podataka (54/05, 12/09; the Assembly's unofficial consolidation, compared with both acts) and extracted its norms: 102 articles, 460 norms, every paragraph and item read; no lint entry; candidate search filed
 - 2026-12-23 · MH-973 · Search the Kanton 10 labour law (10/22) within itself and against the FBiH Zakon o radu: 10 candidates (BIH-1320–1329), čl. 122–136 and 150–156 deferred to MH-1003 after the ingest MH-1000; certify batches MH-1001, MH-1002
