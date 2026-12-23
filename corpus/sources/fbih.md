@@ -872,3 +872,19 @@ Built by `scripts/corpus/fbih_associations_disputes.py`. Probed on 2026-12-23.
 - **Earlier laws, not ingested**: associations 6/95, foundations 16/98, humanitarian organisations 35/98 (partly kept by 45/02 čl. 56);
   administrative disputes 2/98, 8/00.
 - **Bylaws seen in the act lists, not ingested**: 61/02, amended 8/08 (keeping the register of associations, foundations and foreign NGOs).
+
+## FBiH laws on representativeness and labour disputes (MH-1000)
+
+`corpus/fbih/zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca` and `corpus/fbih/zakon-o-mirnom-rjesavanju-radnih-sporova`, built by
+`scripts/corpus/fbih_labour_relations.py`. Probed on 2026-12-23.
+
+| Act | Gazette | Text used | Compared with (`--compare`) |
+|---|---|---|---|
+| Zakon o reprezentativnosti sindikata i udruženja poslodavaca | 103/21 (22. 12. 2021) | the Parliament's PDF of the law as adopted, `https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20repre_%20sindi%20i%20udruz_%20poslod-%20bos.pdf` | the Federal Administration for Inspection Affairs' two copies (fuzip.gov.ba, `/wp-content/uploads/2022/10/Zakon_o_reprezentativnosti_…_103_21.pdf` and `…_103_21-2.pdf`): 'ocijeni' for 'ocjeni' (čl. 11), 'zahtijeva' for 'zahtjeva' (čl. 25), no other word |
+| Zakon o mirnom rješavanju radnih sporova | 49/21 (23. 6. 2021) | the same folder, `Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf` | the Government's register page, `https://fbihvlada.gov.ba/bosanski/zakoni/2021/Zakoni/14BOS.htm` (Croatian `14HRV.htm`, not used): the same words but for that page's slips |
+
+- **Government's register 2021**: lists 103/21 with no link to a text; links 49/21 on the server 80.65.161.138, the same path as above.
+- **Gazette pages**: not read (subscription).
+- **Amendment check**: act lists of Službene novine FBiH 2021–2026 (`gazette_toc.py --match REPREZENTATIVNOST --match "RADNIH SPOROVA"` …): only the
+  proclamations, decisions on single trade unions and the Lists of conciliators and arbitrators (76/21, 75/25); 2022/004, 005 not
+  conclusive.
