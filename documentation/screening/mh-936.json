@@ -1,0 +1,559 @@
+{
+ "issue": "MH-936",
+ "kind": "sweep",
+ "title": "Find candidates: the cantonal rules on employees (TK, USK, Posavina, Kanton 10, ŽZH) against the FBiH Zakon o namještenicima, and the cantonal interior laws' staff provisions against the civil service laws",
+ "date": "2026-12-23",
+ "acts": [
+  {
+   "dir": "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu",
+   "fingerprint": "fee02c8544dd7d7acfb4a791c7676fe258b4c9b27bedff2fe553dcc9204786ea",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
+   "fingerprint": "7ed8073b530f11391dd6e6007bfdcd2287c5a8fe20ee0b34b9a59c6c16c8fae8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+   "fingerprint": "ec13d70467f251449d28d7ed41ebf86c1987fe374285306a0ed240783ad74795",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+   "fingerprint": "d40e04c5d97284b167ac511d39b75cee169908c8ef183866ff655da73fe3a2af",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "650c5dcb12f6fba7d255af93acd48d5762ba67189d55e0c5f226fe572e567893",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "735cd69aa925dd744ff6bcf12b7be6efb67a90d037203a4d3ae375f00058c45f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "56f63335aefaf18a584a9a8352ff58611c3786351995375311b2f54b66380127",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu",
+   "fingerprint": "1087545d57073de51f8473792b0d5e732353c6de1e09f643e5ecbb1d3e7253ec",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+   "fingerprint": "e79df1c8645731741341c486b7a80af3d905813c18f3a10761c80ab6046222a3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "0a5b2cad6c0f58b58774137cd1494afffeecb4fb43552024bf4359f4e4c10450",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+   "fingerprint": "1e2ca061ccf7ff320f6326f78d5ed7964b5bffae877b0e985aa78a56e156ed41",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+   "fingerprint": "59303c285bf7a8a41adadbb2dade2191f5dc54a2301e91e1b7fcb108ad9e906f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+   "fingerprint": "e2d23abb2b7c15cd53802f283751d3b47b47471f3f6bcf0022decdd972b97cc3",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "66fdacd117a63920a29e37165958c87d862268d07cb8a0a579f9d5fe948b3a82",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+   "fingerprint": "4eea2438aec5919165d8325a664d45f4a67abf03266652842ee89fe10fd4583a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+   "fingerprint": "e728086c5ab539ee37a40acc022d00b68fd47fa04217c01906c9dcd580c2d0b8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+   "fingerprint": "f3992ab4d1d045d9a6cfc399fc54889961fef57e4f9177ecc2b54b7a6d17f189",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde",
+   "fingerprint": "978a6cc0448ea3ac5344d76ebda1e719a1afb143f1c404aeeb0928585df3b64a",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske",
+   "fingerprint": "627960d0a78400e1933aa9cb33522518a8f502fe2656f189f9481cd3fa80e640",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+   "fingerprint": "834f1f6b6517d8da080c94582a20870a77aa5af5f05188c266a6a9234e56678e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima",
+   "fingerprint": "514ee5ae90678ddb21fe314de935113e35a60f51c62bbc0a6d2e3818142bf404",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "Read side by side. One candidate per canton and matter against the Zakon o namještenicima, and one competence candidate on the HNK decree; dropped pairs in the leads file.",
+    "findings": [
+     "BIH-1340",
+     "BIH-1341",
+     "BIH-1342",
+     "BIH-1343",
+     "BIH-1344",
+     "BIH-1345",
+     "BIH-1346",
+     "BIH-1347",
+     "BIH-1348",
+     "BIH-1349",
+     "BIH-1350",
+     "BIH-1351",
+     "BIH-1352",
+     "BIH-1353",
+     "BIH-1354",
+     "BIH-1355",
+     "BIH-1356",
+     "BIH-1357",
+     "BIH-1358",
+     "BIH-1359",
+     "BIH-1360",
+     "BIH-1361",
+     "BIH-1362",
+     "BIH-1363",
+     "BIH-1364",
+     "BIH-1365",
+     "BIH-1366",
+     "BIH-1367",
+     "BIH-1368",
+     "BIH-1369",
+     "BIH-1370",
+     "BIH-1371",
+     "BIH-1372",
+     "BIH-1373",
+     "BIH-1374",
+     "BIH-1375",
+     "BIH-1376",
+     "BIH-1377",
+     "BIH-1378",
+     "BIH-1379",
+     "BIH-1380",
+     "BIH-1381",
+     "BIH-1382",
+     "BIH-1383",
+     "BIH-1384",
+     "BIH-1385",
+     "BIH-1386",
+     "BIH-1387",
+     "BIH-1388",
+     "BIH-1389",
+     "BIH-1390",
+     "BIH-1391",
+     "BIH-1392"
+    ],
+    "related": [
+     "BIH-0390",
+     "BIH-0748",
+     "BIH-0963",
+     "BIH-1168",
+     "BIH-1300"
+    ],
+    "acts": [
+     "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu",
+     "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
+     "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu",
+     "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-placama-i-naknadama-u-organima-vlasti-federacije-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/zakon-o-unutrasnjim-poslovima-hercegovacko-neretvanskog-kantona",
+     "canton-unsko-sanski/zakon-o-unutrasnjim-poslovima-unsko-sanskog-kantona",
+     "canton-tuzlanski/zakon-o-unutarnjim-poslovima-tuzlanskog-kantona",
+     "canton-zenicko-dobojski/zakon-o-unutrasnjim-poslovima-zenicko-dobojskog-kantona",
+     "canton-bosansko-podrinjski/zakon-o-unutrasnjim-poslovima-bosansko-podrinjskog-kantona-gorazde",
+     "canton-posavski/zakon-o-unutarnjim-poslovima-zupanije-posavske",
+     "canton-10/zakon-o-unutarnjim-poslovima-kantona-10",
+     "canton-zapadnohercegovacki/zakon-o-unutarnjim-poslovima"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "HNK, SBK, TK čl. 63; USK čl. 74; ZDK čl. 60; ŽZH čl. 31",
+     "45/10 čl. 1–3, 5, 23, 40, 63–70",
+     "FBiH Zakon o namještenicima čl. 43, 46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "Supplements up to 30 % are not reported: Zakon o namještenicima čl. 43 has another ground and ended by 45/10 čl. 69; čl. 23 of 45/10 does not reach the cantons (U-25/17, U-34/19)."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "SBK čl. 55–61, 64, 68–71 as to civil servants"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "The SBK takeover law 7/11 is not in corpus/ (MH-985).",
+    "issue": "@@SBK@@",
+    "acts": [
+     "canton-srednjobosanski/zakon-o-unutarnjim-poslovima"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "The categories that sort cases into outcomes (light and severe breaches with their measures) are single pairs read by hand (the absence and pay-cut candidates)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "The numbers compared are periods, terms, ceilings and single conditions, one per provision, not several brackets of one measure. Zakon o namještenicima čl. 46 (computed severance) is MH-863's entry; its application ended by 45/10 čl. 69."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "Read in the compared articles, not in the whole acts (MH-979, MH-984, MH-987, MH-832, MH-947 search those within themselves). No joined condition that cannot hold."
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "Read in the compared articles, not in the whole acts (MH-979, MH-984, MH-987, MH-832, MH-947 search those within themselves). No period or duty that cannot be met."
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "the acts' definitions"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "definitions.py on the civil service laws and the federal laws: no circle, no pair of one term in one scope; the interior laws were run in MH-863.",
+    "acts": [
+     "canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu",
+     "canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu",
+     "canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj",
+     "canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji",
+     "canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj",
+     "canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine",
+     "canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu",
+     "canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde",
+     "fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine",
+     "fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+    ],
+    "command": "python3 scripts/corpus/definitions.py corpus/canton-tuzlanski/zakon-o-drzavnoj-sluzbi-u-tuzlanskom-kantonu corpus/canton-unsko-sanski/zakon-o-drzavnoj-sluzbi-u-unsko-sanskom-kantonu corpus/canton-posavski/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-posavskoj corpus/canton-10/zakon-o-drzavnim-sluzbenicima-i-namjestenicima-u-tijelima-drzavne-sluzbe-u-hercegbosanskoj-zupaniji corpus/canton-zapadnohercegovacki/zakon-o-namjestenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zapadnohercegovacki/zakon-o-drzavnim-sluzbenicima-u-tijelima-drzavne-sluzbe-u-zupaniji-zapadnohercegovackoj corpus/canton-zenicko-dobojski/zakon-o-preuzimanju-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine corpus/canton-hercegovacko-neretvanski/uredba-o-primjeni-zakona-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine-u-hercegovacko-neretvanskom-kantonu corpus/canton-bosansko-podrinjski/zakon-o-drzavnoj-sluzbi-u-bosansko-podrinjskom-kantonu-gorazde corpus/fbih/zakon-o-namjestenicima-u-organima-drzavne-sluzbe-u-federaciji-bosne-i-hercegovine corpus/fbih/zakon-o-drzavnoj-sluzbi-u-federaciji-bosne-i-hercegovine"
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77",
+     "HNK, SBK, TK čl. 63; USK čl. 74; ZDK čl. 60; ŽZH čl. 31",
+     "45/10 čl. 1–3, 5, 23, 40, 63–70",
+     "FBiH Zakon o namještenicima čl. 43, 46"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "Zakon o namještenicima čl. 46 st. 1 (nothing for exactly six years) is no gap in force: 45/10 čl. 69 ended the pay provisions and its čl. 40 sets the redundancy payment with no hole there."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "All acts are in force together. TK čl. 109 st. 2 and ŽZH čl. 62, which end the federal law in the canton, are recorded as candidates (semantic); 45/10 čl. 69 is read for the pay provisions."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "TK Zakon o državnoj službi čl. 1, 3, 4, 31, 47, 56–61, 65–67, 71–85, 90, 109",
+     "USK Zakon o državnoj službi čl. 1, 4, 28, 42, 52–63, 67–84, 90, 93–98",
+     "Posavina Zakon o državnim službenicima i namještenicima čl. 1–3, 17–20, 34–41, 44–72, 76–86",
+     "Kanton 10 Zakon o državnim službenicima i namještenicima čl. 1, 4, 25–28, 44, 49, 53–60, 63, 66–119",
+     "ŽZH Zakon o namještenicima čl. 1–65; ŽZH Zakon o državnim službenicima čl. 59, 61, 63, 65",
+     "FBiH Zakon o namještenicima čl. 1–81",
+     "HNK čl. 55–61, 63, 67–70 and the decree čl. 1–4",
+     "USK čl. 5, 24, 73, 74",
+     "TK čl. 14, 19, 21, 62, 63, 65",
+     "ZDK čl. 15, 20, 22, 60, 62 and Zakon o preuzimanju 3/12 čl. 1–4",
+     "BPK čl. 4, 15, 21, 22, 63, 64 and Zakon o državnoj službi čl. 1–5, 28–34",
+     "Posavina čl. 3, 20, 24, 63–68",
+     "ŽZH čl. 30, 31, 33",
+     "FBiH Zakon o državnoj službi čl. 1, 16–31, 37–59, 65, 73–77"
+    ],
+    "evidence": [
+     "documentation/leads/mh-936-employees-cantonal.md"
+    ],
+    "note": "No shares or quotas on parts of one whole beyond proportional representation, whose census bases are candidates."
+   }
+  ]
+ }
+}
