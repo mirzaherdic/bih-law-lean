@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-807 · Zapadnohercegovački kanton internal affairs, certify batch 3: BIH-0803 (two interim decisions in a conflict of competence) and BIH-0812 (bylaws due in 2004 on articles written in 2008) proved, cross-check filed; BIH-0810 (police board) rejected with a no-collision theorem that also covers the canton's own appointments law.
 - 2026-12-23 · MH-805 · Proved BIH-0804 (leave at shared table ends), BIH-0805 (severance at exactly 15 years, for dismissals before 1. 6. 2026; its end by the pay law 14/26 rests on unread gazette pages) and BIH-0806 (firearm against a fleeing vessel) in the Zapadnohercegovački kanton police officials law; cross-check filed
 - 2026-12-23 · MH-801 · Zapadnohercegovački kanton higher education (batch 4): BIH-0794, 0796, 0797 proved; BIH-0795 rejected (settled by lex specialis)
 - 2026-12-23 · MH-799 · Zapadnohercegovački kanton secondary education (MH-212 batch 2): BIH-0787 (board without a local-community member, narrowed to non-vocational schools), BIH-0788 (private founders, on the closed reading of čl. 21) and BIH-0789 (religious education) proved in Lean, awaiting cross-check; BIH-0786 already rejected in MH-862.
