@@ -3,7 +3,7 @@
   "title": "End of compulsory primary education: compulsory for all children from six to eighteen (Hercegovačko-neretvanski kanton Zakon o osnovnom odgoju i obrazovanju čl. 5 st. 2) vs the obligation of a pupil who turns fifteen ends, as a rule, with the current school year (čl. 56 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,18 @@
   ],
   "explanation": "Found in MH-858 (documentation/leads/mh-858-hnk-primary.md). Text: UNOFFICIAL. The corpus holds the Zavod za školstvo Mostar's consolidation to 7/16 (7/22 applied from the Assembly's minutes); no gazette page was read, so the cited provisions must be compared with the gazette before certification. Both provisions are the same in the second consolidation as far as corpus meta.json records. Which amending act wrote čl. 5 st. 2 is not known; its upper limit follows the framework law's definition of a child (18/03 čl. 16 st. 6), while čl. 56 st. 2 has the limit of the older school laws. Addressees: the pupil and the parents, who must see that the child attends (čl. 52), and the school. Reading: čl. 56 st. 2 ends the obligation, so the pupil may stop attending; čl. 5 st. 2 keeps primary education compulsory until eighteen for a child who has not finished it. Witness: a pupil who repeated one grade turns fifteen in February 2026 and finishes the eighth grade in June 2026. For 2026/27 čl. 56 st. 2 says the obligation ended on 31 August 2026; čl. 5 st. 2 says primary education is compulsory for this child, who is fifteen and has not finished it. Controls: a pupil who finishes the ninth grade in the school year of the fifteenth birthday; a fourteen-year-old (both: compulsory). Priority: one act, and neither provision refers to the other. Lex specialis does not settle it plainly: čl. 56 st. 2 speaks of every pupil who reaches fifteen, so as an exception it would leave the words 'do navršenih osamnaest (18) godina' of čl. 5 st. 2 without effect for pupils. Doubts: (1) 'u pravilu' in čl. 56 st. 2 may be read as leaving room for čl. 5 st. 2 in the case of a pupil who has not finished; then nothing collides, but the text does not say when the rule yields; (2) čl. 56 st. 2 may be read as the special rule on pupils, with čl. 5 st. 2 as the general age range; (3) the canton's adult education law (4/18 čl. 4 tač. e) treats persons over fifteen without primary education as adults, which speaks for čl. 56 st. 2. Not claimed against the framework law: with the eight years of 18/03 čl. 16 st. 2, even a child whose start was deferred by a year has eight school years behind it at the end of the school year in which it turns fifteen (as MH-146 found for the RS).",
   "found_in": "MH-858",
-  "found_at": "2026-12-22"
+  "found_at": "2026-12-22",
+  "rejected_reason": "Proved in Lean (MH-926): BihLaw.Findings.Bih1101.settled (Settled čl. 56 st. 2 over čl. 5 st. 2 by lex specialis) and not_genuine. Čl. 5 st. 2 gives the general age range of compulsory primary education; čl. 56 st. 2 says when the obligation of a pupil who turns fifteen ends. An obligation can end only while it runs ('prestaje obveza'), so every case of čl. 56 st. 2 is a case of čl. 5 st. 2, which also covers younger children, and both stand in one act with no clause on priority. The upper limit of eighteen is not left without effect: 'u pravilu' leaves cases outside the rule, and in them čl. 5 st. 2 applies alone (no_collision_outside_rule). On the other reading of 'u pravilu', that a pupil who has not finished school is always such a case, nothing collides at all, so no reading gives a genuine conflict. The canton's later adult education law agrees: persons over fifteen without primary education are adults (4/18 čl. 4 tač. e). What the result rests on: if čl. 56 st. 2 were taken to govern persons over eighteen too, it would not be strictly narrower (literal_unsettled), but they have no obligation left and nothing collides there (no_collision_adult). Text: unofficial; no gazette page was found, but both known consolidations have the two provisions with the same content. Reopen if the gazette words them otherwise.",
+  "open_terms": [
+    {
+      "term": "u pravilu",
+      "article": "čl. 56 st. 2",
+      "decided_by": "the school and the canton's education authorities, under court review",
+      "why": "the law gives no criteria for the cases in which the obligation does not end"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih1101",
+    "theorem": "BihLaw.Findings.Bih1101.settled"
+  }
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-926 · HNK primary school law: BIH-1101 (compulsory to eighteen / ends at fifteen) rejected, settled by lex specialis in Lean; BIH-1104 (who sets enrolment areas) stays a candidate, gazette pages 5/04 item 424, 4/04 item 383 and 5/00 čl. 22 missing
 - 2026-12-23 · MH-924 · Srednjobosanski kanton adult education law, batch 3: BIH-1087 proved once (impossible duty, literal reading); BIH-1086, 1088, 1089 rejected with Lean proofs of no collision
 - 2026-12-23 · MH-1225 · Srednjobosanski kanton rulebook on assessing teachers (7/21) searched against the canton's school laws: 5 candidates (BIH-1658 to 1662); schedule sbk-poc-14 (no defect); bands 'N do M' read by run.py
 - 2026-12-23 · MH-1222 · Srednjobosanski kanton rulebook on assessing teachers ingested and extracted (7/21 with 4/22, 6/23, 2/25; 41 articles, 154 norms); the repealed 9/13 found in the Wayback Machine (adopted by the minister), not ingested; candidate search filed
