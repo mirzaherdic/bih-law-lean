@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-643 · Token telemetry after the method split: 287 successful first attempts compared with the baseline by type and model; routing measured by the text shown (0 blind-order breaches in 63 findings); show.py pages by bytes, so Cyrillic acts fit inline
 - 2026-12-23 · MH-1073 · Searched the Županija Posavska law on the attorney's office (4/21, 11/25) within itself and against the canton's pay and civil service laws and the FBiH and state laws; 4 candidates (BIH-1550–1553), schedule zp-zop-16
 - 2026-12-23 · MH-1066 · Ingested and extracted the FBiH Zakon o Federalnom pravobranilaštvu (2/95 … 61/06; 113 norms) and four Zapadnohercegovački kanton acts: constitution (1/96 … 17/11; 220), appointments law (21/12, 17/20; 82), rulebooks on incompatible work (18/12; 10) and legal aid (14/08, 1/25; 33); doubts of BIH-1538 and BIH-1539 updated; candidate search MH-1075
 - 2026-12-23 · MH-1053 · Ingested the Kanton Sarajevo collective agreement for the police (13/26, 83 articles, 276 norms) and compared its pay part with the kept police pay provisions, the FBiH police pay law and the Zakon o radu; 6 candidates (BIH-1542–1547), notes on BIH-1283, 1410, 1411; decree 10/09 not found; schedule ks-kup-36

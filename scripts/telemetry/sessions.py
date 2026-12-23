@@ -21,6 +21,7 @@ Fields per attempt:
   instr_chars  characters of instruction files read by tools (method, roadmap,
                guidance, skills, CLAUDE.md/AGENTS.md)
   tool_chars   characters of all tool results
+  model        the model id of the session (--model keeps one: compare like with like)
   turns, minutes, status (success / error subtype / incomplete when no result line),
   attempt      1 for the first log of an issue, 2.. for retries and resumes
   kind         issue type from the title (the prompt in the session transcript)
@@ -33,9 +34,9 @@ Fields per attempt:
 with the start time in the log's name (UTC), so `--since <merge time>` leaves out sessions begun earlier.
 
 --routing prints, per session, the method modules the skill's step 2 table makes its type read (before the
-first ';' of its row) and how much of each the session's reads showed (Read with or without offset/limit,
-cat, head -N, sed -n 'A,Bp'; a cat saved to a file counts nothing): `full` when they cover every line of the
-module as it is in this checkout, `part NN%`, or `-` (not read); other modules read are listed after `+`. For cross-check sessions it lists, by file name only, reads
+first ';' of its row) and how much of each the session's tool results showed, compared line by line with
+every committed version of the module, however it was read (Read, cat, git show, a saved output read back):
+`full`, `part NN%`, or `-` (not read); other modules read are listed after `+`. For cross-check sessions it lists, by file name only, reads
 before the session committed its own `Bih<NNNN>CrossCheck.lean`: of the first module `Bih<NNNN>.lean`
 (a breach of the blind rule) and leads for a reader to check: commands on files that may show the first
 formalization (FINDINGS.md, findings.json, `show.py finding` without --blind) that name this finding or no
@@ -46,14 +47,17 @@ transcripts in ~/.claude/projects/<cwd with / as ->/ (for titles only).
 """
 
 import argparse
+import functools
 import json
 import os
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent.parent
 DEFAULT_LOGS = Path(os.environ.get(
     "AGENT_RUNNER_LOGS", Path.home() / ".local/state/agent-runner/bih-law/logs"))
 DEFAULT_TRANSCRIPTS = Path.home() / ".claude/projects/-home-hermes-agent-bih-law-deliver"
@@ -179,13 +183,14 @@ def read_log(path, transcripts, want_tools=False, want_routing=False):
            + " " + m.group("ts")[11:16].replace("-", ":"),
            "status": "incomplete", "turns": None, "minutes": None,
            "input": 0, "cache_create": 0, "cache_read": 0, "output": 0, "cost_usd": None,
-           "first_ctx": None, "instr_chars": 0, "tool_chars": 0, "session": None}
+           "first_ctx": None, "instr_chars": 0, "tool_chars": 0, "session": None, "model": None}
     calls = {}
     inputs = {}
     tools = defaultdict(lambda: [0, 0])
     persisted = defaultdict(lambda: [0, 0.0, 0, 0])   # category -> saved count, KB, read-backs, read-back chars
     saved = {}                                        # saved file name -> category
-    events = []                                       # (tool name, input, result chars, was saved)
+    events = []                                       # (tool name, input)
+    shown = set()                                     # lines the results showed, for module coverage
     with path.open(encoding="utf-8", errors="replace") as f:
         for line in f:
             try:
@@ -195,6 +200,7 @@ def read_log(path, transcripts, want_tools=False, want_routing=False):
             t = d.get("type")
             if t == "system" and d.get("subtype") == "init":
                 row["session"] = d.get("session_id")
+                row["model"] = d.get("model")
             elif t == "assistant":
                 msg = d.get("message", {})
                 u = msg.get("usage") or {}
@@ -231,7 +237,9 @@ def read_log(path, transcripts, want_tools=False, want_routing=False):
                                 persisted[cat][2] += 1
                                 persisted[cat][3] += n
                     if want_routing:
-                        events.append((name, inp, n, bool(m)))
+                        events.append((name, inp))
+                        if name not in ("Write", "Edit", "NotebookEdit"):
+                            shown.update(NUMBERED_RE.sub("", x).strip() for x in body.splitlines())
                     row["tool_chars"] += n
                     if INSTRUCTION_RE.search(label) or label.startswith("Skill"):
                         row["instr_chars"] += n
@@ -255,11 +263,10 @@ def read_log(path, transcripts, want_tools=False, want_routing=False):
     if want_tools:
         row["tools"] = sorted(([k, v[0], v[1]] for k, v in tools.items()), key=lambda x: -x[2])
     if want_routing:
-        row["routing"] = routing_of(row, events)
+        row["routing"] = routing_of(row, events, shown)
     return row
 
 
-MODULE_RE = re.compile(r"docs/method/([a-z-]+\.md)")
 TYPE_ROWS = {"ingest": "Sources / ingest", "extract": "Extract norms", "candidates": "Find candidates",
              "bulk": "Bulk and retrospective runs", "certify": "Certify", "cross-check": "Cross-check: BIH-…",
              "maintenance": "Maintenance", "plan": "Plan", "other": "Bootstrap / tooling / anything else"}
@@ -272,58 +279,34 @@ def required_modules(kind):
     return [Path(m).name for m in rows.get(TYPE_ROWS.get(kind, ""), ([], []))[0] if m.startswith("docs/method/")]
 
 
-ALL = (1, 10 ** 9)
+NUMBERED_RE = re.compile(r"^\s*\d+(?:\t|→)")   # the Read tool's line numbers
 
 
-def lines_read(name, inp, saved, mod):
-    """Line ranges of docs/method/<mod> one tool call showed: Read (offset/limit), cat (whole, unless the
-    output was saved to a file), head -N, sed -n 'A,Bp'; grep and others show none counted here."""
-    if name == "Read":
-        if not str(inp.get("file_path", "")).endswith("docs/method/" + mod):
-            return []
-        start = int(inp.get("offset") or 1)
-        return [(start, start + int(inp["limit"]) - 1) if inp.get("limit") else (start, ALL[1])]
-    if name != "Bash" or saved:
-        return []
-    out = []
-    for seg in re.split(r"&&|\|\||[;\n]", inp.get("command") or ""):
-        if "docs/method/" + mod not in seg:
-            continue
-        head = re.search(r"\bhead\s+(?:-n\s*)?-?(\d+)", seg)
-        sed = re.search(r"\bsed\s+-n\s+['\"]?(\d+),(\d+|\$)p", seg)
-        if sed:
-            out.append((int(sed.group(1)), ALL[1] if sed.group(2) == "$" else int(sed.group(2))))
-        elif head:
-            out.append((1, int(head.group(1))))
-        elif re.search(r"\bcat\b", seg) and not re.search(r"\|\s*(?:grep|tail|cut|awk|wc)\b", seg):
-            out.append(ALL)
-    return out
+@functools.lru_cache(maxsize=None)
+def module_versions(mod):
+    """The non-empty lines of docs/method/<mod>, per version: this checkout's and every committed one."""
+    def git(*args):
+        return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True).stdout
+    path = f"docs/method/{mod}"
+    texts = [(ROOT / path).read_text(encoding="utf8")] if (ROOT / path).exists() else []
+    texts += [git("show", f"{h}:{path}") for h in git("log", "--format=%H", "--", path).split()]
+    versions = [[x.strip() for x in text.splitlines() if x.strip()] for text in texts]
+    return [v for v in versions if v]
 
 
-def coverage(ranges, mod):
-    """'full' when the ranges cover every line of the module as it is now, else 'part NN%'."""
-    path = Path(__file__).resolve().parent.parent.parent / "docs/method" / mod
-    n = len(path.read_text(encoding="utf8").splitlines()) if path.exists() else None
-    if n is None:
-        return "full" if ALL in ranges else "part"
-    seen = set()
-    for a, b in ranges:
-        seen.update(range(max(1, a), min(n, b) + 1))
-    return "full" if len(seen) >= n else f"part {100 * len(seen) // n}%"
+def coverage(shown, mod):
+    """How much of a module the session's tool results showed, by its text and not by the command that read it:
+    'full' (99% of the lines of some version of it), 'part NN%', or '-' under 10% (lines modules share)."""
+    share = max((sum(x in shown for x in v) / len(v) for v in module_versions(mod)), default=0)
+    return "full" if share >= 0.99 else f"part {share:.0%}" if share >= 0.1 else "-"
 
 
-def routing_of(row, events):
-    ranges = defaultdict(list)
-    for name, inp, _, was_saved in events:
-        if name not in ("Read", "Bash", "Grep"):
-            continue
-        text = inp.get("file_path") or inp.get("command") or inp.get("path") or ""
-        for mod in set(MODULE_RE.findall(text)):
-            ranges[mod] += lines_read(name, inp, was_saved, mod)
-    reads = {mod: coverage(r, mod) for mod, r in ranges.items()}
+def routing_of(row, events, shown):
+    reads = {p.name: coverage(shown, p.name) for p in sorted((ROOT / "docs/method").glob("*.md"))
+             if p.name != "README.md"}
     req = required_modules(row["kind"])
     out = {"required": {m: reads.get(m, "-") for m in req},
-           "other": sorted(m for m in reads if m not in req)}
+           "other": [m for m, how in reads.items() if m not in req and how != "-"]}
     if row["kind"] == "cross-check":
         ids = re.findall(r"BIH-(\d{4})", row.get("title") or "")
         out["blind"] = {f"BIH-{i}": blind_order(i, events) for i in ids}
@@ -337,17 +320,22 @@ WRITTEN_TEXT_RE = re.compile(
 
 
 # Commands that name a file without showing its text: listing it, testing it, its commit titles, staging it.
-NAME_ONLY_RE = re.compile(r"^\s*(?:ls|test|\[|stat|git\s+(?:status|add|rm|mv)\b|git\s+log\b(?!.*\s(?:-p|--patch)\b))")
+NAME_ONLY_RE = re.compile(r"^\s*(?:ls|grep\s+(?:-\S+\s+)*-[a-zA-Z]*[lL][a-zA-Z]*\s|test|\[|stat|git\s+(?:status|add|rm|mv)\b|git\s+log\b(?!.*\s(?:-p|--patch)\b))")
+
+
+# "| grep -v PATTERN" with no file after it: the pattern names what the pipe leaves out.
+FILTER_OUT_RE = re.compile(r"\|\s*grep\s+(?:-\S+\s+)*-[a-zA-Z]*v[a-zA-Z]*\s+(?:-\S+\s+)*"
+                           r"(?:\"[^\"]*\"|'[^']*'|[^\s'\"|;&]+)(?=\s*(?:[|;&\n]|$))")
 
 
 def read_part(name, inp):
     """The part of a tool call that can show a file's text: its path, or the commands of a shell line that
     name it, less the text the line writes (heredocs to cat/tee, commit and PR messages) and less commands
-    that only list, test, stage or log it."""
+    that only list, test, stage or log it, or filter it out."""
     if name in ("Write", "Edit", "NotebookEdit"):
         return ""
     if name == "Bash":
-        cmd = WRITTEN_TEXT_RE.sub(" ", inp.get("command") or "")
+        cmd = FILTER_OUT_RE.sub(" ", WRITTEN_TEXT_RE.sub(" ", inp.get("command") or ""))
         parts = re.split(r"(\bgit\s+commit\b)", cmd)   # keep the commit, which blind_order looks for
         out = []
         for part in parts:
@@ -365,7 +353,7 @@ def blind_order(num, events):
     first = re.compile(rf"\bBih{num}\.lean\b")
     wrote = False
     found = {"first_module": 0, "may_show": 0, "committed": False}
-    for name, inp, _, _ in events:
+    for name, inp in events:
         if own in json.dumps(inp, ensure_ascii=False):   # written, built or staged: it exists from here on
             wrote = True
         text = read_part(name, inp)
@@ -400,6 +388,8 @@ def collect(args):
     for r in rows:
         seen[r["issue"]] += 1
         r["attempt"] = seen[r["issue"]]
+    if args.model:   # after numbering: an issue's attempts may run on different models
+        rows = [r for r in rows if r["model"] == args.model]
     return rows
 
 
@@ -496,6 +486,7 @@ def main(argv=None):
                     help="Claude transcripts directory, read only for issue titles ('' to skip)")
     ap.add_argument("--issue", nargs="*", help="only these issues")
     ap.add_argument("--since", help="only logs started on or after YYYY-MM-DD or YYYY-MM-DDTHH:MM[Z|+HH:MM]")
+    ap.add_argument("--model", help="only sessions on this model (the id in the log, e.g. claude-opus-5-5)")
     ap.add_argument("--by-kind", action="store_true", help="medians per issue kind")
     ap.add_argument("--tools", action="store_true", help="list tool results by size per session")
     ap.add_argument("--routing", action="store_true",

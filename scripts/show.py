@@ -23,14 +23,15 @@ them whole costs a session most of its context. This prints only what was asked 
                                                  whole entries ("12" means "čl. 12"), in the order given
   show.py articles corpus/fbih/zakon-o-radu [--from 12] [--to 40]
                                                  whole entries in file order (all of them without --from/--to)
-  show.py toc corpus/fbih/zakon-o-radu           one line per entry: name, paragraphs, characters, part, heading
+  show.py toc corpus/fbih/zakon-o-radu           one line per entry: name, paragraphs, characters, heading;
+                                                 each part once, on a "# " line above its entries
   show.py search "otkaz|otkaže" corpus/fbih/zakon-o-radu [more act dirs] [--case] [--width 400]
                                                  the paragraphs matching a regular expression (case-insensitive
                                                  unless --case), each with its act, entry and paragraph number
 
-`articles` and `search` print at most --max-chars characters (default 24,000: the CLI saves a tool result
-over about 30,000 characters to a file and shows a 2,000-character preview, which then has to be read
-again). When more is left they end with the command that prints the next page; nothing is cut inside an
+`articles` and `search` print at most --max-bytes bytes (default 27,000: the CLI saves a tool result over about
+30,000 bytes, only some 17,000 characters of a Cyrillic act, to a file and shows a 2,000-character preview, which then
+has to be read again). When more is left they end with the command that prints the next page; nothing is cut inside an
 entry, so an entry longer than the page is printed whole on a page of its own.
 """
 import argparse
@@ -153,7 +154,7 @@ def cmd_article(args) -> int:
     return 0
 
 
-PAGE_CHARS = 24000
+PAGE_BYTES = 27000
 
 
 def load_articles(act: Path) -> list[dict]:
@@ -180,15 +181,15 @@ def shell_quote(arg: str) -> str:
     return arg if all(c.isalnum() or c in "/._-" for c in arg) else "'" + arg.replace("'", "'\\''") + "'"
 
 
-def print_paged(blocks: list[tuple[str, str]], max_chars: int, next_cmd) -> None:
-    """Print blocks until the next would pass max_chars (the first is always printed); then the next command."""
+def print_paged(blocks: list[tuple[str, str]], max_bytes: int, next_cmd) -> None:
+    """Print blocks until the next would pass max_bytes (the first is always printed); then the next command."""
     used = 0
     for i, (key, text) in enumerate(blocks):
-        if i and used + len(text) > max_chars:
+        if i and used + len(text.encode("utf8")) > max_bytes:
             print(f"… {len(blocks) - i} more; next page: {next_cmd(key)}")
             return
         sys.stdout.write(text)
-        used += len(text)
+        used += len(text.encode("utf8"))
 
 
 def rel(act: Path) -> str:
@@ -233,16 +234,19 @@ def cmd_articles(args) -> int:
             rest = [shell_quote(e) for e in args.entries[[entry_name(e) for e in args.entries].index(key):]]
             return base + " ".join(rest)
         return base + f"--from {shell_quote(key)}" + (f" --to {shell_quote(entry_name(args.end))}" if args.end else "")
-    print_paged(blocks, args.max_chars, next_cmd)
+    print_paged(blocks, args.max_bytes, next_cmd)
     return 0
 
 
 def cmd_toc(args) -> int:
     act = act_dir(args.act)
+    part = None
     for a in load_articles(act):
+        if a.get("part") != part:   # once, above its entries: on every line it doubled a long act's list
+            part = a.get("part")
+            print(f"# {part or '(no part)'}")
         paras = a.get("paragraphs", [])
-        head = " · ".join(x for x in (a.get("part"), a.get("heading")) if x)
-        print(f"{a['article']:12} {len(paras):>3} ¶ {sum(map(len, paras)):>6} ch  {head}")
+        print(f"{a['article']:12} {len(paras):>3} ¶ {sum(map(len, paras)):>6} ch  {a.get('heading') or ''}".rstrip())
     return 0
 
 
@@ -271,7 +275,7 @@ def cmd_search(args) -> int:
 
     def next_cmd(key):
         return f"(narrow the pattern or the acts; {len(blocks) - key} of {len(blocks)} matches not shown)"
-    print_paged(blocks, args.max_chars, next_cmd)
+    print_paged(blocks, args.max_bytes, next_cmd)
     return 0
 
 
@@ -300,7 +304,7 @@ def main(argv=None) -> int:
     p.add_argument("entries", nargs="*", help='"12" (= "čl. 12"), "čl. 12a", "Prilog 1", …')
     p.add_argument("--from", dest="start", help="first entry, in file order")
     p.add_argument("--to", dest="end", help="last entry, in file order")
-    p.add_argument("--max-chars", type=int, default=PAGE_CHARS)
+    p.add_argument("--max-bytes", "--max-chars", type=int, default=PAGE_BYTES)
     p.set_defaults(run=cmd_articles)
     p = sub.add_parser("toc", help="an act's entries: name, paragraphs, characters, part and heading")
     p.add_argument("act", help="corpus/<jurisdiction>/<slug>")
@@ -310,7 +314,7 @@ def main(argv=None) -> int:
     p.add_argument("acts", nargs="+", help="corpus/<jurisdiction>/<slug> …")
     p.add_argument("--case", action="store_true", help="case-sensitive")
     p.add_argument("--width", type=int, default=400, help="characters of each paragraph shown around the match")
-    p.add_argument("--max-chars", type=int, default=PAGE_CHARS)
+    p.add_argument("--max-bytes", "--max-chars", type=int, default=PAGE_BYTES)
     p.set_defaults(run=cmd_search)
     args = ap.parse_args(argv)
     return args.run(args)

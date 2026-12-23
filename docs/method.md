@@ -60,8 +60,10 @@ build logs.
 - `python3 scripts/show.py articles <act dir> 12 13 "Prilog 1"` or `--from 12 --to 40` (all entries without
   either): whole entries, in pages under the CLI's inline limit, each page ending with the command for the next;
   `show.py toc <act dir>`: names, sizes and headings; `show.py search "<regex>" <act dir> …`: matching paragraphs.
-  Use them instead of ad-hoc `articles.jsonl` scripts; an output over about 30,000 characters is saved to a file
-  and has to be read a second time.
+  Use them instead of ad-hoc `articles.jsonl` scripts; an output over about 30,000 bytes (some 17,000 characters
+  of a Cyrillic act) is saved to a file and has to be read a second time.
+- A file to be read whole that is longer than that (`corpus/README.md`, `corpus/SOURCES.md`, the education and
+  internal-affairs conventions: `wc -c`), or several modules together: the Read tool, one file per call, not `cat`.
 - `python3 scripts/show.py findings --act <act dir>` / `--status candidate`: ids and titles only;
   `show.py finding BIH-0123 BIH-0124 --fields status,lean`: several findings at once.
 - `python3 scripts/check_all.py`: all of CI, one line per passing step and the full output of a failing one

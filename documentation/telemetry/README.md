@@ -9,7 +9,7 @@ place ("Rule map" below; `scripts/telemetry/test_instructions.py` keeps it so).
 
 ## Tools
 
-- `python3 scripts/telemetry/sessions.py [--since DATE|TIME] [--issue MH-…] [--by-kind] [--tools] [--routing] [--jsonl]`: one row per
+- `python3 scripts/telemetry/sessions.py [--since DATE|TIME] [--issue MH-…] [--model ID] [--by-kind] [--tools] [--routing] [--jsonl]`: one row per
   runner session attempt from the runner's own logs (`~/.local/state/agent-runner/bih-law/logs/<ISSUE>-<ts>-claude.jsonl`;
   `--logs` or `AGENT_RUNNER_LOGS` elsewhere): raw API tokens (input, cache creation, cache read, output), turns,
   minutes, status (success, error, or incomplete when the log has no result line), attempt number (retries and
@@ -98,10 +98,8 @@ candidates 81k to 50.7k, extract 31k to 21.3k; ingest rises from 30k to 38.1k, b
 ingest sessions mostly skipped, is now read in full. Estimated per-session effect: a certify session that loads about
 5k fewer instruction tokens early saves about 5k × 60 turns ≈ 0.3M cache-read tokens (about 3% of its 9.7M); a
 candidate search about 13k × 70 ≈ 0.9M (about 9%). The bigger lever is the ad-hoc querying (105k characters per
-session) that `scripts/show.py` replaces, and the 41k of oversized outputs re-read per session. **None of this is
-measured yet**: after-numbers need sessions run on the merged instructions. Rerun
-`python3 scripts/telemetry/sessions.py --since <merge date> --by-kind` after about 30 sessions and compare with the
-baseline table (follow-up issue).
+session) that `scripts/show.py` replaces, and the 41k of oversized outputs re-read per session. These are
+estimates; the after-numbers are in "After MH-637" below.
 
 ## Rule map
 
@@ -182,11 +180,116 @@ by file name. 93 findings have leads (a command on `findings.json` or `FINDINGS.
 before the commit); the ones sampled were ad-hoc `findings.json` scripts written before `show.py finding --blind`
 existed, some printing whole findings. They were not read one by one here. MH-643 reads the leads of the sessions after the split.
 
+## After MH-637 (MH-643)
+
+`sessions.py --since 2026-12-19T08:02Z` on 2026-12-23: 307 attempts started 2026-12-19 08:04 to 2026-12-23 06:39 UTC,
+287 successful first attempts; left out of the medians: 5 successful retries/resumes and 15 incomplete or failed
+attempts (several incomplete ones were still running, this session among them).
+
+**Read this first: the comparison is not of the split alone.**
+
+- **Model.** Every baseline session ran on `claude-opus-5-5`. So did the 162 attempts up to 2026-12-21; the 145 from
+  2026-12-22 ran on `claude-opus-5-6`. `sessions.py --model` (new) keeps one model; only the Opus 5.5 rows are compared
+  with the baseline.
+- **Work.** "extract" was 21 of 39 "Ingest and extract" issues in the baseline and 96 of 103 after, so it now includes an
+  ingest; "candidates" was 9 of 28 cantonal searches and is now 83 of 93. The corpus also grew. Certify, cross-check
+  and "other" are the types whose work changed least by title.
+- **Checks.** The validation and merge steps changed during the period (MH-954, the merge queue), which moves minutes.
+
+Medians, successful first attempts; change against the baseline in brackets.
+
+| Type (Opus 5.5) | n | Turns | Minutes | cc | cr | out | instr ch | tool ch |
+|---|---|---|---|---|---|---|---|---|
+| candidates | 43 | 93 (+33%) | 51.2 (+67%) | 314k (+32%) | 19.7M (+91%) | 91k (+52%) | 79k (−2%) | 529k (+28%) |
+| certify | 22 | 60 (−9%) | 36.3 (+46%) | 165k (−20%) | 7.4M (−24%) | 45k (−25%) | 48k (−13%) | 213k (−25%) |
+| cross-check | 22 | 57 (−10%) | 32.0 (+34%) | 175k (−5%) | 7.8M (−5%) | 49k (−4%) | 49k (+14%) | 214k (−17%) |
+| extract | 41 | 151 (+40%) | 68.2 (+96%) | 381k (+51%) | 37.3M (+121%) | 110k (+49%) | 41k (+32%) | 866k (+14%) |
+| ingest | 12 | 138 (−1%) | 73.1 (+68%) | 353k (+19%) | 33.1M (+24%) | 113k (+36%) | 59k (+97%) | 519k (+30%) |
+| maintenance | 1 | 93 | 42.2 | 235k | 15.3M | 49k | 42k | 354k |
+| other | 20 | 68 (−16%) | 38.9 (+60%) | 162k (−14%) | 8.3M (−21%) | 51k (−16%) | 51k (+65%) | 260k (+10%) |
+
+No bulk session ran. The Opus 5.6 sessions, for a later comparison (there is no baseline on that model):
+
+| Type (Opus 5.6) | n | Turns | Minutes | cc | cr | out | instr ch | tool ch |
+|---|---|---|---|---|---|---|---|---|
+| candidates | 50 | 72 | 67.8 | 356k | 7.4M | 53k | 109k | 574k |
+| extract | 62 | 91 | 77.3 | 427k | 10.5M | 80k | 70k | 602k |
+| ingest | 2 | 134 | 101.8 | 431k | 14.8M | 96k | 63k | 342k |
+| maintenance | 1 | 39 | 35.5 | 201k | 3.2M | 21k | 75k | 296k |
+| other | 11 | 48 | 63.9 | 212k | 5.6M | 46k | 59k | 278k |
+
+What it shows:
+
+- Certify and "other" sessions used fewer raw tokens after the split (cache reads −24% and −21%), more than the 3%
+  estimated for certify; cross-checks about the same (−5%). These are differences between periods, not a measured
+  effect of the split.
+- Candidates, extract and ingest used more. The change of work above can explain it, and these numbers cannot separate it
+  from the split.
+- Minutes rose in every type, also where turns and tokens fell. The logs do not say why (waits for builds, CI and
+  merges are included).
+- Instruction characters did not fall across the board: sessions now read their modules in full (below), where before
+  they got a preview of a file too long to print. `instr ch` counts by the command's path, so a
+  `cd docs/method; cat candidates.md` is missed.
+
+**Outputs saved to a file.** 933 in 307 attempts (3.0 per attempt; 2.4 in the MH-639 table), 41.0 MB; 13.4M characters read
+back (44k per attempt; 41k). Per attempt 2.2 on Opus 5.5 and 4.0 on Opus 5.6, which joins more reads in one command.
+
+| Command or file | MH-639: saved (364 attempts) | After: saved (307) | After: chars read back | Now |
+|---|---|---|---|---|
+| `scripts/show.py` | not listed | 157 | 2,635,436 | fixed here, see below |
+| source texts (pdf, html, txt) | 106 | 128 | 736,846 | one-off per source; read in slices |
+| `corpus/README.md` | 79 | 116 | 2,158,203 | grown to 49,437 characters: `cat` cannot show it, the Read tool can (`docs/method.md`) |
+| instruction files | 240 | 83 | 1,667,254 | mostly several modules in one `cat`: one Read per file (`docs/method.md`) |
+| `corpus/SOURCES.md` | 29 | 74 | 1,578,140 | as `corpus/README.md` |
+| ad-hoc `norms.jsonl` | 19 | 47 | 337,466 | `show.py article … --norms` exists |
+| ad-hoc `findings.json` | 52 | 38 | 740,790 | `show.py finding … --fields` exists |
+| ad-hoc `articles.jsonl` | 195 | 26 | 693,418 | replaced by `show.py articles` |
+| `docs/progress.md` | 28 | 13 | 124,436 | compound commands that also name the file |
+
+`show.py articles` overflowed although it pages: **the CLI's limit is in bytes, not characters**. A 24,000-character page
+of a Cyrillic act was 41 KB, so it was saved and read again. Pages of `articles` and `search` are now at most 27,000
+bytes (`--max-bytes`; `--max-chars` still works as its old name): that page is now 24 KB. `show.py toc` printed the part's
+title on every line; it now prints each part once, above its entries (the Tuzlanski kanton health care act: 37 KB to 23 KB).
+Nothing is left out. `show.py finding` is not paged, because scripts parse its JSON: use `--fields` for several findings. Several
+`show.py` commands in one call can still pass the limit together. No check was changed.
+
+**Routing.** The old test guessed from the command what a session had read and missed `git show origin/main:docs/method/…`,
+`cd docs/method; cat …` and saved outputs read back, so it reported many full reads as `part 0%`. `--routing` now
+compares the text of the results with every committed version of the module. Of the 292 successful attempts, 31 are of type
+"other" (no fixed modules); of the 261 with a row, 242
+read every module of their row in full. The other 19:
+
+- 5 certify: `cross-check.md` not read (MH-646, 648, 698) or in part (MH-641 84%, also `findings.md` 94%; MH-684 31%).
+- 2 cross-check: `conflicts.md` not read (MH-652, 654). 1 ingest: `mechanical-errors.md` 36% (MH-653).
+- 3 candidate searches read only `candidates.md` (MH-187, 205; MH-223 48% of it): health care in cantons, where the
+  other modules were not opened. 1 more is a rounding case (MH-940, `findings.md` 99%).
+- 5 are second attempts that did not read again (MH-745, 780, 866, 874, 900).
+- 2 "maintenance" by title only (MH-741, 854: finding or applying single amendments): `temporal.md` not read, in
+  MH-741 also not `maintenance.md`.
+
+**Blind order: 0 breaches** in 22 cross-check sessions (63 findings). The tool first reported 2 (MH-666, BIH-0261 and
+BIH-0391): a `grep -ln … | grep -v "Bih0391.lean\|Bih0261.lean"`, which prints file names and leaves these out;
+the tool now tells such commands apart. All 20 "may show it" leads (7 sessions), read by hand:
+
+| Session | Findings | What the command showed | Explanation or first module? |
+|---|---|---|---|
+| MH-645 | BIH-0274, 0280, 0284, 0285 | `grep … findings.json \| head -0`: nothing (the same line counted the `.canton "…"` strings over all modules) | no |
+| MH-672 | BIH-0587 | file names; `finding BIH-0310 --fields title,status`; titles matching a word, own finding skipped; the file's type | no |
+| MH-682 | BIH-0595 | ids, statuses and titles of the `impossible_duty` findings | no |
+| MH-686 | BIH-0596 to 0598 | file names, own finding excluded; ids, statuses, titles and cross-check issue of the `impossible_duty` findings | no |
+| MH-708 | BIH-0617 | `show.py finding BIH-0617`: the whole finding, with its explanation | explanation, allowed: MH-702 had already merged the blind module, and this issue only finished the finding |
+| MH-723 | BIH-0634 to 0638 | `findings --act`: ids, statuses, kinds, titles | no |
+| MH-725 | BIH-0640 to 0644 | the same | no |
+
+As a check that does not depend on commands, every result before the commit was also compared with the text of the
+first module and of the explanation: only MH-708 showed a substantial part of either. Smaller overlaps were
+quotes both share with the corpus, the issue text or other modules.
+
 ## Not done here (follow-ups)
 
 - `corpus/README.md` (133k characters, mostly per-act notes): split by MH-638 (below). `corpus/SOURCES.md` (319k) split by
   MH-642 (below).
-- After-measurement once about 30 sessions have run on the merged instructions: MH-643 (blocked by MH-167).
+- After-measurement once about 30 sessions have run on the merged instructions: done by MH-643 ("After MH-637" above).
 - The runner prompt (agent-runner repository, `src/prompts.ts`) carries a visual self-check and screenshot clause that
   this project never uses; it is small (about 100 tokens) and outside this repository.
 - Batch sizes were not changed: there is no quality or throughput evidence for another size yet.

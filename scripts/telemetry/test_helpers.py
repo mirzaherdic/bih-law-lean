@@ -59,6 +59,20 @@ class ShowActs(unittest.TestCase):
         self.assertEqual([line for line in out.splitlines() if line.startswith("== ")],
                          ["== čl. 38  (Naslov 38)", "== čl. 39  (Naslov 39)", "== čl. 40  (Naslov 40)", "== Prilog 1"])
 
+    def test_pages_count_bytes(self):
+        # The CLI's inline limit is in bytes: a Cyrillic page of as many characters is almost twice as long.
+        act = Path(self.tmp.name) / "corpus/x/cyr"
+        act.mkdir()
+        (act / "articles.jsonl").write_text("\n".join(json.dumps(
+            {"article": f"čl. {i}", "part": "I ДИО" if i < 100 else "II ДИО", "heading": "Наслов",
+             "paragraphs": ["закон " * 60]}, ensure_ascii=False) for i in range(1, 201)) + "\n", encoding="utf8")
+        code, out = run_show("articles", str(act))
+        self.assertLess(len(out.encode("utf8")), 28000)
+        self.assertIn("next page:", out.splitlines()[-1])
+        code, out = run_show("toc", str(act))              # each part once, above its entries
+        self.assertEqual([line for line in out.splitlines() if line.startswith("# ")], ["# I ДИО", "# II ДИО"])
+        self.assertEqual(len(out.splitlines()), 202)
+
     def test_missing_entry_fails(self):
         self.assertEqual(run_show("articles", str(self.act), "99")[0], 1)
         self.assertEqual(run_show("articles", str(self.act), "--from", "99")[0], 1)
@@ -103,7 +117,7 @@ class Persisted(unittest.TestCase):
 
 class Routing(unittest.TestCase):
     def test_blind_order(self):
-        ev = lambda name, **inp: (name, inp, 0, False)
+        ev = lambda name, **inp: (name, inp)
         events = [
             ev("Bash", command="git log --oneline -- BihLaw/Findings/Bih0001.lean; ls BihLaw/Findings"),
             ev("Bash", command="cat > plan.md <<'EOF'\nDo not open Bih0001.lean before the commit.\nEOF"),
@@ -119,19 +133,20 @@ class Routing(unittest.TestCase):
                  ev("Bash", command="grep -c x FINDINGS.md")] + events
         self.assertEqual(sessions.blind_order("0001", early),
                          {"first_module": 1, "may_show": 1, "committed": True})
+        names = [ev("Bash", command="grep -ln 1991 BihLaw/Findings/*.lean | grep -v 'x\\|Bih0001.lean' | head"),
+                 ev("Bash", command="grep -ln 1991 BihLaw/Findings/Bih0001.lean")]
+        self.assertEqual(sessions.blind_order("0001", names + events)["first_module"], 0)   # names only
+        shows = [ev("Bash", command="grep -v '^$' BihLaw/Findings/Bih0001.lean"),
+                 ev("Bash", command="grep -n theorem BihLaw/Findings/Bih0001.lean")]
+        self.assertEqual(sessions.blind_order("0001", shows + events)["first_module"], 2)
 
     def test_module_coverage(self):
-        n = len((ROOT / "docs/method/corpus-work.md").read_text(encoding="utf8").splitlines())
-        whole = sessions.lines_read("Bash", {"command": "cat docs/method/corpus-work.md | head -5"}, False,
-                                    "corpus-work.md")
-        rest = sessions.lines_read("Bash", {"command": f"sed -n 6,{n}p docs/method/corpus-work.md"}, False,
-                                   "corpus-work.md")
-        self.assertEqual(sessions.coverage(whole, "corpus-work.md"), f"part {100 * 5 // n}%")
-        self.assertEqual(sessions.coverage(whole + rest, "corpus-work.md"), "full")
-        self.assertEqual(sessions.lines_read("Bash", {"command": "cat docs/method/corpus-work.md"}, True,
-                                             "corpus-work.md"), [])
-        self.assertEqual(sessions.coverage(sessions.lines_read("Read", {"file_path": "/w/docs/method/corpus-work.md"},
-                                                               False, "corpus-work.md"), "corpus-work.md"), "full")
+        lines = [x.strip() for x in (ROOT / "docs/method/corpus-work.md").read_text(encoding="utf8").splitlines()
+                 if x.strip()]
+        self.assertEqual(sessions.coverage(set(lines), "corpus-work.md"), "full")
+        self.assertRegex(sessions.coverage(set(lines[:len(lines) // 2]), "corpus-work.md"), r"^part \d+%$")
+        self.assertEqual(sessions.coverage(set(), "corpus-work.md"), "-")
+        self.assertEqual(sessions.NUMBERED_RE.sub("", "    12\t- a rule"), "- a rule")
 
 
 if __name__ == "__main__":
