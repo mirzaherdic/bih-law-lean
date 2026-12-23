@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-23 · MH-756 · Zeničko-dobojski kanton spatial planning (batch 2): BIH-0722 and BIH-0725 proved (GenuineConflict; reach of the FBiH law settled from the methodology decree), BIH-0721 left a candidate with BIH-0550 (reach of FBiH čl. 30); cross-check filed
 - 2026-12-23 · MH-752 · Zeničko-dobojski kanton internal affairs, certify batch 1: BIH-0710 (leave bands), BIH-0712 (firearm against a vessel) and BIH-0717 (police commissioner's sanction) proved, to be cross-checked; BIH-0711 (severance) rejected, the paragraphs ceased with the pay law 13/17; BIH-0718 (cash-fund rulebook) rejected, the duty could be met before 6/19 deferred it
 - 2026-12-23 · MH-749 · BIH-0702, 0706, 0707, 0708 (Zeničko-dobojski kanton higher education) proved, each on a stated reading with the other reading's result proved too; cross-check filed.
 - 2026-12-23 · MH-753 · Zeničko-dobojski kanton internal affairs, certify batch 2: BIH-0719 (rulebooks due within three months that ended before 14/13 wrote the duty) proved, still a candidate until cross-checked; BIH-0713 and BIH-0714 rejected as settled (pension law čl. 2 tač. k), BIH-0716 rejected (no collision); BIH-0715 (8 vs 15 days to appeal) stays a candidate with the BIH-0381 group.
