@@ -1170,7 +1170,15 @@ Second search, after MH-1092; on 2026-12-23. It updates the row of the Pravilnik
   psychotherapy); they are not the text and nothing here rests on them. Next search: MH-1184.
 - **Where listed**: the Ministry's page `https://fmoh.gov.ba/stranica/13/specijalizacija`; its list of regulations of 20. 7. 2023 cites 75/20 and 99/21.
 - **First page of 75/20**: drawn in overlapping tiles that cut letters at their edges; the recipe reads it letter by letter.
-- **Not ingested**: Prilozi 1–9 (plans and programmes, the training booklets and forms), on the same page.
+- **Prilog 1–3 (MH-1177)**: branches and duration only, read by `fbih_specialisations_annexes.py` from the text layer of the gazette pages on the same
+  page (fetched 2026-12-23): `Prilog 1.1. - Specijalizacije za doktore medicine.pdf` (`a1a6a8d9dd6a5c74cb7fede0909d7583439f236a3d98163a0055cfa2b4e0345b`),
+  `Prilog 1.2. - Specijalizacije za doktore stomatologije.pdf` (`73e6af3aab51246a9e2efe3463d88ca7fc1b45b0faf9f9f195e99ced8cafce00`),
+  `Prilog 1.3. - Specijalizacije za magistre farmacije.pdf` (`dfe8ab5d75d4a4edc178fd2759df91f6c8a82d90b2e5cd2eaedd444c5c983228`),
+  `Prilog 1.4. - Specijalizacije za ing. med. biohemije.pdf` (`0ae11300e863b0076de36052058a30e6896270a1d16ee6a8150a271cb5039a13`),
+  `Prilog 2. - Subspecijalizacije za dr. medicine.pdf` (`9cd916cd7e8a0855f49098c3e2cef0cd6972f4d605ed35bf0a75b4f7e2dfba0f`),
+  `Prilog 3. - Specijalizacije za zdravstvene saradnike.pdf` (`185a27535322081c190f97338e24ec248d015527e3fbba805bb82a9ee96ceeb1`); 53/26 and 84/26 as above.
+  Each file begins and ends on a page it shares with the next annex.
+- **Not ingested**: the teaching programmes of Prilog 1–3 and Prilozi 4–9 (the training booklets and forms), on the same page.
 - **99/21, third search (MH-1184), on 2026-12-23 from 18:38 to 18:46 UTC:** uip-zzh.com answered 503 once more, then 429 (too many requests; again 429 after
   seven minutes, when the requests stopped). The Internet Archive's availability service knows no capture of the file; its index was offline. The Ministry's
   page `/stranica/13/specijalizacija` links 75/20, 53/26 and 84/26, not 99/21. Two web searches found no other copy. Next search: MH-1186.

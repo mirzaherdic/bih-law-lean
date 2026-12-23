@@ -1,4 +1,4 @@
-"""Notes of meta.json for fbih_specialisations.py (MH-1159)."""
+"""Notes of meta.json for fbih_specialisations.py (MH-1159, annexes MH-1177)."""
 
 NOTES = [
     "Issued by the Federal Minister of Health under čl. 153 st. 2, čl. 155 st. 2 and čl. 157 st. 3 of the Zakon o zdravstvenoj zaštiti (46/10, 75/13); Službene "
@@ -12,8 +12,16 @@ NOTES = [
     "gazette p. 45, which the Ministry posts with the next act of the issue, the rulebook on internship. Its čl. 1 (what it changes is not known) and "
     "the beginning of čl. 2 with čl. 45a were not read: the only copy found, on uip-zzh.com, was not available on 2026-12-23. That 99/21 inserts čl. 45b and "
     "45c by its čl. 2 follows from its next article, čl. 3 (entry into force).",
-    "53/26 (15. 7. 2026) and 84/26 (23. 10. 2026) were read whole: they change only Prilog 2 (subspecialisations of clinical radiology), so no article here.",
-    "Prilozi 1–9 (plans and programmes with the branches and their duration, the training booklets and forms) are not ingested.",
+    "53/26 (15. 7. 2026, in force 23. 7. 2026) and 84/26 (23. 10. 2026, in force 31. 10. 2026) were read whole: they change only Prilog 2, no article. 53/26 čl. 1 adds the "
+    "words 'SUBSPECIJALIZACIJE KLINIČKE RADIOLOGIJE' after the name 'DERMATOLOŠKE SUBSPECIJALIZACIJE', with an annex of six subspecialisations; 84/26 adds a seventh. "
+    "They are applied as a group after the two dermatological subspecialisations. Both annexes are printed once, in Croatian, and stand here so.",
+    "Prilog 1 to 3 (MH-1177) hold the branches and their duration only: one row per branch, its heading and the parts of its table head (name, title earned, duration, "
+    "conditions), each with its printed label, joined by ' | '. LEFT OUT: the teaching programmes, i.e. the tables of areas, places and months, the competences and the "
+    "conditions for institutions and examiners, and the lists of contents that open the annexes. Prilozi 4–9 (forms and training booklets) are not ingested. "
+    "Every branch of the lists has its row and every table head of the pages belongs to a listed branch (checked on each build).",
+    "Annexes, kept as published: the headings of Prilog 1.2 in small letters; 'polaganjem stručnog ispita' (Farmaceutska zdravstvena zaštita); '2 godina' (Nefrologija, "
+    "Medicinska onkologija); 'ETC bodova'; the heading 'OTORINOLARINGOLOGIJA I HIRURGIJA GLAVE I VRATA' over the name 'Otorinolaringologija'. Porodična medicina has two "
+    "tables, 48 months and '36 mjeseci (3 godine)*', the second after a sentence on candidates with earlier training; the asterisk is explained nowhere in the annex.",
     "Kept as published: čl. 2 st. 1 'Zdravsteni'; čl. 3 st. 2 'godine godine'; čl. 17 st. 4 'vreme'; čl. 32 st. 2 f) 'polaže … staž'; čl. 38 st. 1 begins with b); čl. 35 "
     "st. 4 and čl. 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). A Cyrillic 'а' in 'subspecijalističkog' (čl. 5 st. 4) is written in Latin.",
     "The act lists of Službene novine FBiH 2009–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih, matches SPECIJALIZ and SPECIJALIST, read 2026-12-23) list no "

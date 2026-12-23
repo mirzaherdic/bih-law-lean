@@ -1020,6 +1020,14 @@ Act: `fbih/pravilnik-o-specijalizacijama-i-subspecijalizacijama-zdravstvenih-rad
   st. 4 cites čl. 3, the Croatian čl. 3 and 4; its st. 6 and 8 cite 'alineja četiri', the Croatian 'alineja tri' (the form is in the fourth). Čl. 21 st. 6
   cites čl. 38 st. (2), the Croatian čl. 37.
 - **Transitional.** The 48 months of čl. 43 st. 2, 44 and 45 ran out on 27. 10. 2024.
+- **Annexes (MH-1177).** Prilog 1–3 hold one row per branch (name, title, duration, conditions as printed); the rows have no numbers, so the norms cite the
+  annex (`Prilog 2`, `#prilog-2.17`) and the quote is the row. `definition`, the trainee as addressee, `duration_months`; two norms where a row prints two
+  durations (family medicine 48 and 36, intensive care medicine 24 and 18). The branches of clinical radiology carry `applies_from` (53/26, 84/26). They are
+  written by `scripts/corpus/fbih_specialisations_annex_norms.py`: rerun it after a rebuild. The teaching programmes are left out.
+- **Leads in the annexes, not findings.** Prilog 2 keeps 'Interventna radiologija' (26 months, neurosurgeons or radiologists; title for radiologists
+  'interventne neuroradiologije') beside 'Intervencijska neuroradiologija' and 'Intervencijska radiologija' (24 months, radiologists) of 53/26. The 36 months of
+  family medicine do not say for whom ('*' unexplained). Abdominal, thoracic, cardiac and vascular surgery, endocrinology, haematology, cardiology, nephrology,
+  rheumatology and pulmonology are both a specialisation (60 months) and a subspecialisation (24).
 - **Leads, not findings.** Čl. 25 st. 2 lets the minister approve a part of the training abroad, while st. 1 and 3 a) and čl. 32 st. 2 d) speak of the whole.
   Čl. 35 st. 4 and 39 st. 2 cite the applicant 'iz člana 12.' (the application is in čl. 14). Who sets the plan and who approves in the cantonal laws:
   Posavina čl. 84, Zapadnohercegovački čl. 131 st. 2, Kanton 10 čl. 88 (BIH-0883).

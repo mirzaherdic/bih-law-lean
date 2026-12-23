@@ -6,7 +6,8 @@
 Source: the gazette pages the Federal Ministry of Health posts (fmoh.gov.ba/stranica/13/specijalizacija), Bosnian text, with a text layer.
 Its first page is drawn in overlapping tiles, each clipping the letters at its edge, and the letters on an edge are drawn in both tiles:
 first_page() drops the second drawing and reads each column from its letters. The amending acts are applied from
-scripts/corpus/amendments/fbih-<slug>.json (amend.py); of 99/21 only čl. 45b and 45c could be read (notes). --offline reads the files in raw/. Python 3 standard library and the vendored pypdf.
+scripts/corpus/amendments/fbih-<slug>.json (amend.py); of 99/21 only čl. 45b and 45c could be read (notes). Prilog 1 to 3 (branches and
+their duration, MH-1177) are read by fbih_specialisations_annexes.py, their norms written by fbih_specialisations_annex_norms.py. --offline reads the files in raw/. Python 3 standard library and the vendored pypdf.
 """
 import argparse
 import datetime as dt
@@ -19,6 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import amend  # noqa: E402
+import fbih_specialisations_annexes as annexes  # noqa: E402
 import pdf_text  # noqa: E402
 from fbih_register_bylaws_2 import folder, raw_file  # noqa: E402
 from fbih_register_bylaws_3 import fixed  # noqa: E402
@@ -163,11 +165,12 @@ def build(offline: bool) -> None:
         raise SystemExit(f"irregular sequence: {problems} ({count_articles(articles)})")
     compare(articles, raw)
     amend.apply(articles, json.loads(EDITS.read_text(encoding="utf8")))
+    articles += annexes.entries({name: raw_file(SLUG, name, url, offline) for name, url in annexes.FILES.items()})
     meta = {
         "title": TITLE, "jurisdiction": "fbih", "rank": "bylaw", "gazette": "Službene novine Federacije BiH 75/20, 99/21, 53/26, 84/26",
         "published": {"issue": "75/20", "date": "2020-10-19", "source": "the act list of Službene novine FBiH (sluzbenilist.ba)"},
         "source_urls": [URL, FMOH + "Pravilnik o pripravnickom stazu i strucnom ispitu zdravstvenih radnika 99_21.pdf",
-                        FMOH + "53-26.pdf", FMOH + "84-26.pdf"],
+                        *annexes.FILES.values()],
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles), "notes": NOTES,
     }
