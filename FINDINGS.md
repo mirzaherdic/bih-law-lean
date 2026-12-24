@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **352** (cross-checked: **352**) · Candidates: **802** · Rejected: **329**
+Certified: **352** (cross-checked: **352**) · Candidates: **819** · Rejected: **329**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -14208,6 +14208,100 @@ Addressees: a scientific association applying for entry in the register and the 
 - **Canton Tuzlanski**, Pravilnik o uslovima i postupku upisa naučnoistraživačkih organizacija u Registar naučnoistraživačkih organizacija, čl. 4 st. 3 (Službene novine Tuzlanskog kantona 15/18, 18/22) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/Slu%C5%BEbene%20novineTK%20BR.%2018-2022%20(1).pdf)
   > dokaz da naučnoistraživačka organizacija u radnom odnosu sa punim radnim vremenom ima potreban broj naučnih radnika u skladu sa članom 3. stav (2) tačka c), odnosno stav (3) ovog pravilnika
 
+### BIH-1725 · Price of travel documents: set by the Council of Ministers on the Agency's proposal (state Zakon o putnim ispravama čl. 28 st. 4) vs defined by the Ministry of Civil Affairs in its own act (čl. 28 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+The price of the passport is to be changed. Under st. 4 the Council of Ministers sets it, on the proposal of the Agency for identification documents; under st. 5 the Ministry of Civil Affairs defines the prices in an act of its own. One price has one deciding body, so a decision of either leaves the other paragraph unmet (as in BIH-0266). The cause is the amending law 60/13 (čl. 12), which gave the power to the Council by replacing another paragraph of čl. 28 and left the Ministry's paragraph standing. Both paragraphs have the same scope and stand in one act, so neither specialis nor posterior decides. Practice shows that st. 5 is alive: the Ministry's rulebook on the price of travel documents (Službeni glasnik BiH 86/14) was issued after the amendment. Doubt: the two can be reconciled if the Council fixes the price and the Ministry only publishes it in its act, but 'definirati cijene' does not say so. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 28 st. 4 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon%20o%20izmjenama%20i%20dopunama%20zakona%20o%20putnim%20ispravama%20bih_60-13_bos.pdf)
+  > Na prijedlog Agencije, Vijeće ministara Bosne i Hercegovine utvrđuje cijenu putnih isprava.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 28 st. 5 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Ministarstvo civilnih poslova BiH će posebnim aktom definirati cijene putnih isprava.
+
+### BIH-1727 · Passport of a displaced child: valid for three or five years by age (state Zakon o putnim ispravama čl. 29 st. 1) vs two years for a displaced person (čl. 29 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A child of ten with the status of displaced person and a registered temporary residence asks for a passport. By age it is issued for five years, by status for two; a child under three gets three years or two. One passport has one period of validity. The two rules cross: not every child is displaced and not every displaced person is a child, so neither is the special one, and they stand in one act. (Against the ten years of the first sentence of st. 1, st. 3 is special and there is no conflict.) Doubt: st. 3 may be meant as the exception for every displaced person, whatever the age, but the text does not say so. Found with the search schedule bih-zpi-29. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 29 st. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Državljaninu koji nije navršio tri godine starosti pasoš se izdaje s rokom važenja od tri godine, a državljaninu u dobi od tri godine do osamnaest godina starosti s rokom važenja od pet godina.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 29 st. 3 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište pasoš se izdaje sa rokom važenja od dvije godine.
+
+### BIH-1728 · Incomplete application for a travel document: refused (state Zakon o putnim ispravama čl. 21 st. 1 tač. 1) vs may not be rejected for that alone, a time limit for correction is set (state Zakon o upravnom postupku čl. 60 st. 1)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+A person applies for a passport and does not enclose the proof of payment. The travel documents law says the application 'odbiće se' in that case; the procedure law says the body must first set a time limit for correction. The travel documents law is the special and older law (4/97), the procedure law the general and later one (29/02), so specialis and posterior point apart. čl. 2 of the procedure law allows a special law to differ only exceptionally. Doubts: (1) 'odbiti' is a refusal on the merits and 'odbaciti' a rejection on formal grounds, and both can be met if the body sets the time limit first and refuses only after it has passed; the travel documents law mentions no such step; (2) the special earlier rule is commonly held to survive a later general one; (3) passports are issued by cantonal and entity bodies, which may apply the entity procedure law; the FBiH law (čl. 67) has the same rule. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 21 st. 1 tač. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Zahtjev za izdavanje putne isprave odbiće se podnosiocu zahtjeva u slijedećim slučajevima: … ako podnosilac ne dostavi ispravno popunjen zahtjev sa priloženim dokumentima propisanim članom 19. Ovog zakona;
+- **BiH (state)**, Zakon o upravnom postupku, čl. 60 st. 1 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Ako podnesak sadrži koji formalni nedostatak koji sprečava postupanje po podnesku, ili je podnesak nerazumljiv ili nepotpun, ne može se samo zbog toga odbaciti. Organ koji je primio takav podnesak dužan je učiniti one radnje koje će osigurati da se nedostaci otklone i odredit će podnosiocu rok u kome je dužan to učiniti.
+
+### BIH-1733 · Appeal against a second-instance decision on the unique personal number: allowed, to the Ministry of Civil Affairs (state Zakon o jedinstvenom matičnom broju čl. 3 st. 4) vs not allowed (state Zakon o upravnom postupku čl. 15 st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: law vs law
+
+A cantonal ministry of the interior refuses to replace a person's number and refuses the appeal as the second-instance body (čl. 3 st. 3). st. 4 lets the party appeal once more, to the state ministry; the procedure law allows no appeal against a second-instance decision. Lex specialis would normally favour the number law, but čl. 2 of the procedure law lets a special law depart only exceptionally and not against its principles, and čl. 15 is one of them. The number law (32/01) is also the earlier one. The identity card law has the same three steps (BIH-1695). Doubts: (1) the first two decisions are made by cantonal or entity bodies, which may apply the entity procedure law; FBiH Zakon o upravnom postupku čl. 11 has the same rule; (2) whether one law can bind another by its principles is open. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 3 st. 4 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Stranka nezadovoljna odlukom drugostepenog organa može uložiti žalbu Ministarstvu civilnih poslova BiH – MCP.
+- **BiH (state)**, Zakon o upravnom postupku, čl. 15 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Protiv rješenja donesenog u drugom stepenu, žalba nije dopuštena.
+- **BiH (state)**, Zakon o upravnom postupku, čl. 2 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > s tim da ne mogu biti protivna načelima ovog zakona.
+
+### BIH-1736 · Death in a traffic accident with burial outside the Federation: entered in the register of the place of burial (FBiH Zakon o matičnim knjigama čl. 27 st. 4) vs of the place of death (čl. 27 st. 5)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+A person dies in a traffic accident near Jablanica and is buried in Banja Luka. st. 4 has the death entered in the register kept for the place of burial; st. 5 in the register kept for the place of death. A death is entered once. The two paragraphs cross (not every traffic death is buried elsewhere, not every burial elsewhere follows a traffic death), neither names the other, and they stand in one act, so no priority rule decides. The Federation law cannot in fact order an entry in a register of Republika Srpska or of another state, which speaks for reading st. 5 as the exception, but the text does not say so. The FBiH instruction on keeping the registers (t. 113a) repeats both rules without joining them. Found with the search schedule fbih-zmk-27. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 27 st. 4 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Činjenica smrti koja je nastupila u saobraćajnom sredstvu u toku prijevoza kao i smrt koja je nastupila zbog saobraćajne nezgode, upisuje se u matičnu knjigu umrlih koja se vodi za mjesto gdje se umrli sahranjuje.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 27 st. 5 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Ako se lice koje je umrlo na teritoriji Federacije sahranjuje u inozemstvu ili u drugom entitetu ili Brčko Distriku činjenica smrti prijavljuje se matičaru matičnog područja u kojem je smrt nastupila i upisuje se u matičnu knjigu umrlih koja se vodi za to mjesto.
+
+### BIH-1738 · Establishing the identity and name of a deceased person: rules apply without a condition (FBiH Zakon o matičnim knjigama čl. 50 st. 4) vs only for an inheritance or other legal interest of relatives (čl. 50a st. 3)
+
+Severity: medium · Kind: permission conflict · Scope: amendment
+
+A family historian asks the cantonal ministry to settle the differently written names of a dead person, with no inheritance or other legal interest. čl. 50 st. 4 applies the procedure of st. 2 and 3 to the deceased without a condition; čl. 50a st. 3, inserted by 80/14, allows it only for a legal interest of relatives and without harm to third parties. The amendment kept čl. 50 st. 2–4, so two regimes stand in one act for the same procedure; the framework does not order provisions of one act by date. Doubts: (1) čl. 50a can be read as the full and special rule that tells how čl. 50 is applied; (2) the general procedure law asks every applicant for a legal interest, which narrows čl. 50 in practice, though not to relatives. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 50 st. 4 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Odredbe st. 2. i 3. ovog člana primjenjuju se i na umrlo lice.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 50 st. 2 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Utvrđivanje identiteta lica za koja su lična imena različito upisana u matičnim knjigama i identifikacionim dokumentima vrši kantonalno ministarstvo u skladu sa propisima o ličnom imenu o čemu se donosi rješenje
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 50a st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/41.htm)
+  > Utvrđivanje ličnog imena prema uvjetima iz stava 1. ovog člana može se vršiti i za umrlo lice, što se čini samo u slučaju ako su određeni nasljednopravni ili drugi na zakonu zasnovani pravni interesi srodnika vezani uz lično ime umrlog lica, s tim da u tom postupku ne smiju biti povrijeđena prava trećih lica
+
+### BIH-1739 · Registrar who does not give data for the renewal of the registers: fine of 200–2.500 KM as a responsible person (FBiH Zakon o matičnim knjigama čl. 74 st. 1 tač. 14) vs 50–300 KM as an official (čl. 75 st. 1 tač. 11)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+A registrar has a document needed to renew a destroyed register and does not hand it over. By čl. 74 st. 2 the registrar is a 'responsible person' and is fined 200–2.500 KM; the registrar is also an 'official of an administrative body' and is fined 50–300 KM for the same omission of the same duty (čl. 70 st. 3). 100 KM is allowed by čl. 75 and forbidden by čl. 74, 1.000 KM the reverse. Doubts: (1) a fine of 200–300 KM meets both (as in BIH-1688); (2) the responsible person can be read as the special category, which would leave čl. 75 for other officials; (3) MH-1161 examines whether the misdemeanour law settles such pairs. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 74 st. 1 tač. 14 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Novčanom kaznom u iznosu od 200,00 KM do 2.500,00 KM bit će kažnjeno za prekršaj odgovorno lice u organu uprave ako: … ne da podatke potrebne za obnavljanje matičnih knjiga koji su im poznati ili njima raspolaže ili posjeduje ispravu o tim činjenicama (član 70. stav 3.);
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 74 st. 2 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Odgovorno lice iz stava 1. ovog člana je općinski načelnik ili gradonačelnik, odnosno lice koje neposredno rukovodi organom uprave općine i grada nadležnim za matične knjige ili matičar, ako on nije izvršio obaveze iz svoje nadležnosti utvrđene ovim zakonom.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 75 st. 1 tač. 11 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Novčanom kaznom u iznosu od 50,00 KM do 300,00 KM bit će kažnjen za prekršaj građanin ili službeno lice organa uprave ako: … ne da podatke potrebne za obnavljanje matičnih knjiga koji su mu poznati ili njima raspolaže ili posjeduje ispravu o tim činjenicama (član 70. stav 3.).
+
+### BIH-1740 · Birth-register extracts for a marriage: enclosed by the couple (Porodični zakon FBiH čl. 17 st. 2) vs register data obtained by the body ex officio (FBiH Zakon o matičnim knjigama čl. 6 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+A couple gives notice of marriage in Tuzla without birth-register extracts; the bride was born in Mostar. The family law makes them enclose the extracts; the registers law makes the body obtain the data from the registers itself. The family law is the special and earlier law (35/05), the registers law the later one (37/12), so specialis and posterior point apart. Compare BIH-1701 (change of name). Doubts: (1) both can be met if the couple encloses the extract and the registrar also obtains the data, so the clash lies in whether the notice can be refused for lack of the extract; (2) the special earlier rule is commonly held to survive a later general one; (3) 'prilažu se' does not say by whom, so the registrar could add the extracts to the notice; (4) whether the registrar 'decides on rights' of the couple when taking the notice can be disputed. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **Federation of BiH**, Porodični zakon Federacije Bosne i Hercegovine, čl. 17 st. 2 (Službene novine Federacije BiH 35/05, 41/05 (ispravka), 31/14, 32/19 (presuda Ustavnog suda FBiH)) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/25bos.pdf)
+  > Uz prijavu iz stava 1. ovog člana prilažu se izvodi iz matične knjige rođenih, a kada je to potrebno i druge isprave.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 6 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Kada organi uprave i drugi organi ili pravna lica rješavaju po zahtjevu građana ili po službenoj dužnosti o određenim pravima i dužnostima građana, a za rješavanje tih zahtjeva potrebne su činjenice ili podaci iz matičnih knjiga, dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige
+
 ### BIH-1742 · Basic salary a canton must set for its lowest-ranked police officers when the federal salary for the same post is below 7/9 of the average net salary: at least 70% of the average net salary (FBiH Zakon o plaćama i naknadama policijskih službenika čl. 31 st. 1 with čl. 6 st. 3–4) vs at most 90% of the federal salary for such a post (čl. 33 st. 1)
 
 Severity: medium · Kind: duty conflict · Scope: intra act
@@ -19693,6 +19787,113 @@ Addressees: a research institute (naučnoistraživački institut) in the natural
   > naučno-informativnu dokumentaciju ili bibliotečko-informativni centar
 - **Canton Tuzlanski**, Pravilnik o uslovima i postupku upisa naučnoistraživačkih organizacija u Registar naučnoistraživačkih organizacija, čl. 3 st. 3 (Službene novine Tuzlanskog kantona 15/18, 18/22) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/Slu%C5%BEbene%20novineTK%20BR.%2018-2022%20(1).pdf)
   > pored uslova utvrđenih u stavu (1) i stavu (2) tačke a), b), d) i e) ovog člana
+
+### BIH-1726 · Form and content of the travel certificate (putni list): prescribed by the Ministry of Civil Affairs (state Zakon o putnim ispravama čl. 12 st. 2) vs by the Ministry of Foreign Affairs (čl. 12 st. 4)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+The form of the travel certificate for citizens abroad has to be prescribed or changed. st. 2 gives this to the Ministry of Civil Affairs, st. 4 in the same words to the Ministry of Foreign Affairs. One form has one author; an act of one ministry leaves the other's duty unmet, and two acts may differ. The scope is the same and the act is one, so no priority rule decides. Doubts: (1) the Ministries can agree on the same text, which would meet both paragraphs in substance; (2) one of the paragraphs may be a remainder of an amendment. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 12 st. 2 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Oblik i sadržaj putnog lista propisat će Ministarstvo civilnih poslova BiH
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 12 st. 4 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Oblik i sadržaj putnog lista će propisati Ministarstvo inostranih poslova Bosne i Hercegovine.
+
+### BIH-1729 · Proof of citizenship with an application for a travel document: the applicant shows it (state Zakon o putnim ispravama čl. 19 st. 1) vs the body obtains data from official records ex officio (state Zakon o upravnom postupku čl. 127 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+An applicant for a passport does not bring the certificate of citizenship. Citizenship is recorded in the registers of births, an official record. The travel documents law makes the applicant show the proof and has the application refused without it; the procedure law makes the official obtain the data. The special law is the earlier one (4/97), the general law the later one (29/02), so the priority rules point apart. In the Federation, Zakon o matičnim knjigama čl. 6 st. 3 repeats the ex officio duty for register data (compare BIH-1701). Doubts: (1) both can be met if the applicant shows the proof and the official also checks the record, so the clash lies in whether the applicant can be refused for not showing it; (2) the special earlier rule is commonly held to survive; (3) the last sentence of čl. 19 st. 1 foresees electronic checks of the data. The unique number law čl. 10 st. 3 and 6 puts the same burden on parents of a child born abroad. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 19 st. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Uz zahtjev za izdavanje putne isprave podnosilac zahtjeva daje na uvid ličnu kartu ili drugu javnu ispravu iz koje se može utvrditi identitet, prebivalište ili boravište za raseljeno lice, dokaz o plaćenoj cijeni putne isprave i dokaz o državljanstvu.
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 21 st. 1 tač. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Zahtjev za izdavanje putne isprave odbiće se podnosiocu zahtjeva u slijedećim slučajevima: … ako podnosilac ne dostavi ispravno popunjen zahtjev sa priloženim dokumentima propisanim članom 19. Ovog zakona;
+- **BiH (state)**, Zakon o upravnom postupku, čl. 127 st. 3 (Službeni glasnik BiH 29/02, 12/04, 88/07, 93/09, 41/13, 53/16) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=02926fc3-28aa-4c11-82e2-574b548e00c5&langTag=bs)
+  > Službena osoba koja vodi postupak obavezna je pribaviti po službenoj dužnosti podatke o činjenicama o kojima službenu evidenciju vodi organ nadležan za rješavanje. Na isti način postupit će službena osoba u pogledu činjenica o kojima službenu evidenciju vodi drugi organ, odnosno preduzeće (društvo), ustanova ili druga pravna osoba.
+
+### BIH-1730 · Crossing the border with an invalid travel document: fine of 100–400 KM (state Zakon o putnim ispravama čl. 25a st. 1 tač. 1) vs 100–500 KM (state Zakon o graničnoj kontroli čl. 80 st. 3)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+A traveller tries to cross with an expired passport. A fine of 450 KM is allowed by the border control law and forbidden by the travel documents law. The travel documents law is narrower (an invalid document; the other also covers having none) and older, the border control law later (7/25), so specialis and posterior point apart. Doubts: (1) a fine of 100–400 KM meets both; the clash is only between the permission to go up to 500 KM and the ceiling of 400 KM (as in BIH-1688); (2) the later law may be read as replacing the older rule, though it does not repeal it; (3) MH-1161 examines whether the misdemeanour law's rules on joined offences settle such pairs. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 25a st. 1 tač. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Novčanom kaznom u iznosu od 100 KM do 400 KM kaznit će se za prekršaj. … Ko pređe ili pokuša da pređe preko granice Bosne i Hercegovine s nevažećom putnom ispravom.
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 80 st. 3 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > Novčanom kaznom u iznosu od 100,00 KM do 500,00 KM kaznit će se za prekršaj fizičko lice ako pređe ili pokuša preći državnu granicu bez važeće putne isprave izdate na njegovo ime (član 9. stav (2)).
+
+### BIH-1731 · Using another person's travel document at the border: fine of 300–500 KM (state Zakon o putnim ispravama čl. 25b st. 1 tač. 1) vs 100–500 KM (state Zakon o graničnoj kontroli čl. 80 st. 3)
+
+Severity: low · Kind: permission conflict · Scope: law vs law
+
+A person tries to cross the border with a relative's passport. The border control law punishes crossing without a valid document 'izdate na njegovo ime' and allows a fine of 150 KM; the travel documents law allows no less than 300 KM. The scopes cross: another's passport can be used elsewhere than at the border, and a person can cross with no passport at all. The border control law is later (7/25), so posterior would favour it, but the earlier rule is the more exact one for this act. Doubts: (1) a fine of 300–500 KM meets both (as in BIH-1688); (2) the two may be separate offences, fined together; MH-1161 examines that; (3) if the scopes merely cross, posterior alone may settle the pair for the later law, which the formalization must decide. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 25b st. 1 tač. 1 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Novčanom kaznom od 300 KM do 500 KM kaznit će se za prekršaj: … Ko svoju putnu ispravu da drugome da se njome posluži ili se tuđom putnom ispravom posluži kao svojom (član 23.);
+- **BiH (state)**, Zakon o graničnoj kontroli, čl. 80 st. 3 (Službeni glasnik BiH 7/25) [source](https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=)
+  > Novčanom kaznom u iznosu od 100,00 KM do 500,00 KM kaznit će se za prekršaj fizičko lice ako pređe ili pokuša preći državnu granicu bez važeće putne isprave izdate na njegovo ime (član 9. stav (2)).
+
+### BIH-1732 · Copy of a travel document: may be asked for only in citizenship proceedings or where a law expressly prescribes it (state Zakon o putnim ispravama čl. 2 st. 3) vs required by the FBiH rulebook on tax identification numbers (čl. 41 st. 3)
+
+Severity: low · Kind: permission conflict · Scope: entity vs state
+
+A citizen of BiH who lives in Austria and is not a tax resident has a bank account in the Federation. The rulebook makes that person deliver a copy of the travel document to the Tax Administration. The state law allows such a copy to be asked for only in citizenship proceedings or where a law expressly prescribes it, and čl. 25b st. 1 tač. 3 fines whoever asks a citizen for a copy otherwise. A rulebook is not a law. The same rulebook asks for the copy also in čl. 16 st. 5 tač. b. Compare BIH-1699 (identity cards). Doubts: (1) most non-residents are foreigners with foreign passports, to whom the state law does not apply; the clash is confined to citizens of BiH living abroad; (2) only the rulebook was read as the source of the duty; a law that expressly prescribes the copy would remove the clash. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o putnim ispravama Bosne i Hercegovine, čl. 2 st. 3 (Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13) [source](https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf)
+  > Kopija putne isprave može se tražiti samo u postupku revizije državljanstva, prestanka državljanstva i u drugim slučajevima kada je to izričito zakonom propisano.
+- **Federation of BiH**, Pravilnik o dodjeljivanju identifikacionih brojeva, registraciji i identifikaciji i evidencijama poreznih obveznika na teritoriji Federacije Bosne i Hercegovine, čl. 41 st. 3 (Službene novine Federacije BiH 69/17, 17/18, 32/20, 89/22, 36/24, 27/25, 79/25, 19/26, 35/26) [source](https://pufbih.ba/v1/public/upload/zakoni/15052026PRAVILNIK%20O%20DODJELJIVANJU%20ID.pdf)
+  > Nerezidento fizičko lice iz stava (1) ovog člana dostavlja nadležnoj organizacionoj jedinici Porezne uprave Obrazac EB – 506 i kopija putne isprave.
+
+### BIH-1734 · Unique personal number of a person who lost citizenship: kept in the records as annulled (state Zakon o jedinstvenom matičnom broju čl. 24 st. 1) vs deleted within 15 days (čl. 24 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+A person renounces the citizenship of BiH and the decision reaches the authority that issued the number. st. 1 has the personal data deleted but the number itself kept in the central and local records, marked as annulled; st. 2 has the same authority delete the number within 15 days. A deleted number is not kept. The paragraphs concern the same case ('U slučaju iz prethodnog stava'), so nothing gives one of them priority. Doubt: 'briše JMB' may be shorthand for the operation of st. 1 (delete the data, annul the number); read so, the paragraphs agree. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 24 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > s tim što se JMB i dalje vodi u centralnoj i lokalnim evidencijama kao poništen.
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 24 st. 2 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Nadležni organ briše JMB u roku od 15 dana od dana prijema rješenja i odmah o tome obavještava organ koji je izdao rješenje i lice čiji se JMB briše.
+
+### BIH-1735 · Unique personal number of a foreigner who had none before the law: assigned by the authority of the place of residence (state Zakon o jedinstvenom matičnom broju čl. 46 st. 1) vs by the Ministry of Civil Affairs (čl. 31)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+A foreigner with permanent residence in Zenica has never had a number. čl. 31 has the Ministry of Civil Affairs assign it, within 15 days of the request (čl. 32 st. 5); čl. 46 has the competent authority of the place of residence assign it, within three months (st. 3), and that authority is by čl. 3 st. 1 a cantonal or entity ministry or the Brčko authority. One number is assigned by one body. čl. 40 st. 3 sends foreigners without a document showing their number to čl. 46 too. Doubts: (1) čl. 46 is a transitional rule with a six-month limit for the request, so it may be read as the special rule for persons present when the law began; the words of st. 1 have no such limit; (2) 'nadležni organ' may be read for foreigners as the Ministry. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 46 st. 1 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > Državljaninu BiH ili strancu kojem prije stupanja na snagu ovog zakona nije dodijeljen JMB u skladu sa ranijim propisima JMB dodijeljuje nadležni organ u mjestu prebivališta.
+- **BiH (state)**, Zakon o jedinstvenom matičnom broju, čl. 31 (Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15) [source](https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs)
+  > JMB za strane državljane određuje i dodjeljuje Ministarstvo civilnih poslova BiH – MCP.
+
+### BIH-1737 · Death in a means of transport at an unknown place: entered in the register of the place where the body was found (FBiH Zakon o matičnim knjigama čl. 27 st. 3) vs of the place of burial (čl. 27 st. 4)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+A passenger is found dead when the night bus from Bihać arrives in Sarajevo and is buried in Zenica. It is known that death came during the journey but not where. st. 3 points to the register of Sarajevo, where the body was found, st. 4 to that of Zenica, the place of burial. A death is entered once. The paragraphs cross and stand in one act. Doubt: st. 4 may be meant exactly for this uncertainty and so be the special rule for deaths on a journey; but it also covers deaths in a traffic accident at a known place, so it is not narrower than st. 3. Found with the search schedule fbih-zmk-27. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 27 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Ako se ne zna gdje je smrt nastupila činjenica smrti upisat će se u matičnu knjigu umrlih koja se vodi za mjesto gdje je nađeno tijelo umrlog lica.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 27 st. 4 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Činjenica smrti koja je nastupila u saobraćajnom sredstvu u toku prijevoza kao i smrt koja je nastupila zbog saobraćajne nezgode, upisuje se u matičnu knjigu umrlih koja se vodi za mjesto gdje se umrli sahranjuje.
+
+### BIH-1741 · Adoption of a child whose birth was entered at the mother's residence: entered in the register of the place of birth, where the earlier entry is annulled at the same time (FBiH Zakon o matičnim knjigama čl. 19 st. 3 and 4), though that register has no such entry (čl. 13 st. 1)
+
+Severity: low · Kind: impossible duty · Scope: amendment
+
+A mother resident in Konjic gives birth in a Sarajevo hospital. Since 80/14 the birth is entered in Konjic (čl. 13 st. 1). The child is later fully adopted. čl. 19, not changed by 80/14, has the adoption entered in the register kept for the place of birth, Sarajevo, and the earlier entry annulled by the registrar at the same time; the Sarajevo register holds no earlier entry. Before 80/14 births were entered where the child was born, and the two paragraphs worked together. Doubts: (1) the registrar of Konjic can annul the entry on the basis of the same decision, so the duty of st. 4 can be met by two registrars together; (2) the FBiH instruction on keeping the registers (t. 86) and čl. 77a may be read as organizing this; (3) 'mjesto gdje je dijete rođeno' may be read loosely as the place where the birth is entered. Text: 37/12 with 80/14 applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).
+
+- Duty: Zakon o matičnim knjigama, čl. 19 st. 4
+- Situation in its scope: full adoption of a child born outside the municipality of the mother's registered residence, after 80/14
+- Why it cannot be met: the registrar who enters the adoption (register of the place of birth, čl. 19 st. 3) has no earlier birth entry to annul: it stands in the register of the mother's residence (čl. 13 st. 1)
+
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 19 st. 3 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Upis usvojenja iz stava 1. ovog člana, kao i raskida usvojenja vrši se u matičnu knjigu rođenih koja se vodi za mjesto gdje je dijete rođeno.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 19 st. 4 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html)
+  > Prilikom upisa usvojenja iz stava 2. ovog člana u matičnu knjigu rođenih, istovremeno se poništava raniji upis činjenice rođenja djeteta - usvojenika koje matičar vrši zabilješkom na osnovu rješenja iz stava 1. ovog člana.
+- **Federation of BiH**, Zakon o matičnim knjigama, čl. 13 st. 1 (Službene novine Federacije BiH 37/12, 80/14) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/41.htm)
+  > Upis rođenja djeteta u matičnu knjigu rođenih obavlja matičar službe za matične knjige općine i grada u kojoj majka djeteta ima prijavljeno prebivalište
 
 ### BIH-1747 · Withdrawn authorisations in the registers of designers and contractors: the register covers those whose authorisation was withdrawn (Uredba o uređenju gradilišta čl. 58 st. 1, 70 st. 1) vs the Ministry must delete withdrawn authorisations from the register (čl. 74 st. 8)
 

@@ -1,0 +1,479 @@
+{
+ "issue": "MH-971",
+ "kind": "sweep",
+ "title": "State laws on travel documents and the unique personal number and the FBiH law on registers: within themselves, with each other, and against the procedure, border control and family laws and a rulebook that demands a copy of the passport",
+ "date": "2026-12-24",
+ "acts": [
+  {
+   "dir": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+   "fingerprint": "032b56f2e1847c118d5351b33a1cfa77b1e4dc2d7720d779d959b3b2023fe7fd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-jedinstvenom-maticnom-broju",
+   "fingerprint": "12e6081647b0dda50ec8412e05cec0b10987a76756133496a3f3dd1a3a818030",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/zakon-o-maticnim-knjigama",
+   "fingerprint": "5e0a9a9323e0a12a0ee062f685f5a8662de6e8744dbcbaa2315f90f4af42b379",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-upravnom-postupku",
+   "fingerprint": "0ede23b57d039b3bb3cd7e6f8838a061adb7f61aaf90148bc098bd076bb44fc6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "state/zakon-o-granicnoj-kontroli",
+   "fingerprint": "d52843c4e447757775f3baacecb85126cd1818145d4e87da58c8c9bfe825e879",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/porodicni-zakon-federacije-bosne-i-hercegovine",
+   "fingerprint": "db66b43227a8fd88927d7ecbba9bf7c470c862b5341d48e8c2bd7c750c1ca11c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine",
+   "fingerprint": "521b18260c66355b61fff43a41c02f15a1550fd8023ed9ea979595c807d66b3c",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Travel law čl. 1–48 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine"
+    ],
+    "note": "Read whole within itself.",
+    "findings": [
+     "BIH-1725",
+     "BIH-1726"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Number law čl. 1–59 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-jedinstvenom-maticnom-broju"
+    ],
+    "note": "Read whole within itself.",
+    "findings": [
+     "BIH-1734",
+     "BIH-1735"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Read whole within itself; every fine compared with the duty it cites.",
+    "findings": [
+     "BIH-1738",
+     "BIH-1739"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Travel law čl. 19, 21, 22",
+     "Number law čl. 3",
+     "ZUP čl. 2, 15, 60, 127, 197, 200, 214"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "state/zakon-o-upravnom-postupku"
+    ],
+    "note": "Applications, refusals, evidence and appeals.",
+    "findings": [
+     "BIH-1728",
+     "BIH-1729",
+     "BIH-1733"
+    ],
+    "related": [
+     "BIH-1695",
+     "BIH-1701"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Travel law čl. 25a, 25b",
+     "Border control law čl. 80"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-granicnoj-kontroli"
+    ],
+    "note": "Fines for the same conduct at the border.",
+    "findings": [
+     "BIH-1730",
+     "BIH-1731"
+    ],
+    "related": [
+     "BIH-1688"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Travel law čl. 2 st. 3",
+     "FBiH tax number rulebook čl. 16, 41"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "fbih/pravilnik-o-dodjeljivanju-identifikacionih-brojeva-registraciji-i-identifikaciji-i-evidencijama-poreznih-obveznika-na-teritoriji-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Acts that ask for a copy of a passport, found by search; the others are dropped in the leads file.",
+    "findings": [
+     "BIH-1732"
+    ],
+    "related": [
+     "BIH-1699"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Registers law čl. 6, 48, 71",
+     "Family law čl. 17, 111, 123, 154, 159, 170"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama",
+     "fbih/porodicni-zakon-federacije-bosne-i-hercegovine"
+    ],
+    "note": "Register data and notices between the two laws.",
+    "findings": [
+     "BIH-1740"
+    ],
+    "related": [
+     "BIH-1701"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Number law čl. 3, 8–12, 29–32",
+     "Registers law čl. 12, 13, 35, 40, 42, 48",
+     "Travel law čl. 19"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "The three laws against each other."
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Travel law and number law against the state bylaws under them"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju"
+    ],
+    "note": "The bylaws have their own issue; MH-1026 and MH-1052 take the rest.",
+    "issue": "MH-1054"
+   },
+   {
+    "state": "deferred",
+    "provisions": [
+     "Registers law against the FBiH bylaws under it"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "The instruction on keeping registers was read only to interpret čl. 13, 19 and 27; MH-1056 and MH-1072 take the other bylaws.",
+    "issue": "MH-1026"
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "Registers law čl. 27 st. 2–5"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/fbih-zmk-27.json",
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Where a death is entered, by unknown place, traffic death and burial outside the Federation; collisions with st. 2 are settled by specialis.",
+    "findings": [
+     "BIH-1736",
+     "BIH-1737"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Travel law čl. 1–28, 30–48",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–26, 28–92"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "No further list of cases with one outcome each; read by hand."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "Travel law čl. 29 st. 1, 3"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/bih-zpi-29.json",
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine"
+    ],
+    "note": "Validity of a passport by age and displaced status; no gap by age.",
+    "findings": [
+     "BIH-1727"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Travel law čl. 1–28, 30–48",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "No further rules sorted by amounts; single time limits and fine ranges were compared by hand."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Every condition read; none is unsatisfiable by the text of its law. Travel law čl. 24a expired on 30. 6. 2008 by its own words.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Every duty and period read.",
+    "findings": [
+     "BIH-1741"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju"
+    ],
+    "note": "Every duty and period read; each can be met.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "definitions.py: 3 definitions, no circle, no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/state/zakon-o-putnim-ispravama-bosne-i-hercegovine corpus/state/zakon-o-jedinstvenom-maticnom-broju corpus/fbih/zakon-o-maticnim-knjigama"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "Express domains read: who issues documents, assigns numbers and enters births and deaths, and validity by age. The procedure laws give the residual venue."
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "All acts compared are in force together. The transitional rules of the number law and of 80/14 were read; the order of enactment is named in the candidates where it may matter."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Travel law čl. 1–48 (all)",
+     "Number law čl. 1–59 (all)",
+     "Registers law čl. 1–92 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-971-travel-documents-jmb-registers.md"
+    ],
+    "acts": [
+     "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+     "state/zakon-o-jedinstvenom-maticnom-broju",
+     "fbih/zakon-o-maticnim-knjigama"
+    ],
+    "note": "No several duties on parts of one whole."
+   }
+  ]
+ }
+}

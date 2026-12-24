@@ -508,6 +508,19 @@ class Mh230(unittest.TestCase):
         self.assertTrue(run.check_stance({"stance": "duty", "stance_words": "na popravni"}, q, "x"))
 
 
+class Mh971(unittest.TestCase):
+    """MH-971: a reached age, 'nije navršio tri godine' (below three), with negative controls."""
+
+    def test_reached_age(self):
+        self.assertEqual(run.counted_endpoint("Državljaninu koji nije navršio "), "lt")
+        self.assertEqual(run.counted_endpoint("lice koje je navršilo "), "ge")
+        self.assertIsNone(run.counted_endpoint("lice koje navršava "))
+        self.assertEqual(run.validate(schedule("bih-zpi-29")), [])
+        t = copy.deepcopy(schedule("bih-zpi-29"))
+        rule(t, "čl. 29 st. 1 sentence 2 clause 1")["when"] = [["le", "age", 3]]
+        self.assertTrue(any("not what the words say" in p for p in run.validate(t)))
+
+
 class Mh221(unittest.TestCase):
     """MH-221: students counted in the genitive plural ('za preko 100 studenata'), with a negative control."""
 
@@ -932,6 +945,7 @@ class Answers(unittest.TestCase):
         ("fbih-vet-naknade-16", "čl. 16 tač. 2", "čl. 16 tač. 3"): "MH-714: the end-point question of BIH-0640 at 50 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-16", "čl. 16 tač. 3", "čl. 16 tač. 4"): "MH-714: the end-point question of BIH-0640 at 100 t; recorded in its explanation, not one by one",
         ("fbih-vet-naknade-18", "čl. 18 tač. 2", "čl. 18 tač. 3"): "MH-714: the end-point question of BIH-0641 at 25 t; recorded in its explanation, not one by one",
+        ("fbih-zmk-27", "čl. 27 st. 3", "čl. 27 st. 5"): "MH-971: st. 5 enters the death in the register of the place where it happened and so presupposes a known place; st. 3 is written for an unknown one",
         ("zzh-zpu-50", "čl. 50 st. 2", "čl. 50 st. 3 tač. a"): "MH-218: recorded as BIH-0817, which also cites the Zakon o građenju čl. 46–47 (another act), so it is matched as related, not as a duplicate",
         ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 2 tač. a"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 2 tač. a took it",
         ("ks-zpu-48", "čl. 48 st. 1 tač. b", "čl. 48 st. 4 tač. b"): "MH-227: the second limb of st. 1 tač. b ('dio infrastrukture koji se odnosi na područje općine') is written for infrastructure crossing municipal boundaries and would have no case if st. 4 tač. b took it",

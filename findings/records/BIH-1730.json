@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1730",
+  "title": "Crossing the border with an invalid travel document: fine of 100–400 KM (state Zakon o putnim ispravama čl. 25a st. 1 tač. 1) vs 100–500 KM (state Zakon o graničnoj kontroli čl. 80 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+      "article": "čl. 25a st. 1 tač. 1",
+      "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/1/zakon_o_putnim_ispravama_bosne_i_hercegovine_4_97_bos.pdf",
+      "quote": "Novčanom kaznom u iznosu od 100 KM do 400 KM kaznit će se za prekršaj. … Ko pređe ili pokuša da pređe preko granice Bosne i Hercegovine s nevažećom putnom ispravom."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o graničnoj kontroli",
+      "gazette": "Službeni glasnik BiH 7/25",
+      "article": "čl. 80 st. 3",
+      "url": "https://www.sluzbenilist.ba/page/akt/Xj3WJohz4nh78h77Vs38U=",
+      "quote": "Novčanom kaznom u iznosu od 100,00 KM do 500,00 KM kaznit će se za prekršaj fizičko lice ako pređe ili pokuša preći državnu granicu bez važeće putne isprave izdate na njegovo ime (član 9. stav (2))."
+    }
+  ],
+  "explanation": "A traveller tries to cross with an expired passport. A fine of 450 KM is allowed by the border control law and forbidden by the travel documents law. The travel documents law is narrower (an invalid document; the other also covers having none) and older, the border control law later (7/25), so specialis and posterior point apart. Doubts: (1) a fine of 100–400 KM meets both; the clash is only between the permission to go up to 500 KM and the ceiling of 400 KM (as in BIH-1688); (2) the later law may be read as replacing the older rule, though it does not repeal it; (3) MH-1161 examines whether the misdemeanour law's rules on joined offences settle such pairs. Text: 4/97 with its amendments applied in the corpus (no official consolidation); paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "found_in": "MH-971",
+  "found_at": "2026-12-24"
+}

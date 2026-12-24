@@ -1,0 +1,31 @@
+{
+  "id": "BIH-1734",
+  "title": "Unique personal number of a person who lost citizenship: kept in the records as annulled (state Zakon o jedinstvenom matičnom broju čl. 24 st. 1) vs deleted within 15 days (čl. 24 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "s tim što se JMB i dalje vodi u centralnoj i lokalnim evidencijama kao poništen."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o jedinstvenom matičnom broju",
+      "gazette": "Službeni glasnik BiH 32/01, 63/08, 103/11, 87/13, 84/15",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.parlament.ba/law/DownloadDocument?lawDocumentId=2c35d62c-7a60-407a-9dc5-9dd364e05978&langTag=bs",
+      "quote": "Nadležni organ briše JMB u roku od 15 dana od dana prijema rješenja i odmah o tome obavještava organ koji je izdao rješenje i lice čiji se JMB briše."
+    }
+  ],
+  "explanation": "A person renounces the citizenship of BiH and the decision reaches the authority that issued the number. st. 1 has the personal data deleted but the number itself kept in the central and local records, marked as annulled; st. 2 has the same authority delete the number within 15 days. A deleted number is not kept. The paragraphs concern the same case ('U slučaju iz prethodnog stava'), so nothing gives one of them priority. Doubt: 'briše JMB' may be shorthand for the operation of st. 1 (delete the data, annul the number); read so, the paragraphs agree. Text: the Parliamentary Assembly's unofficial consolidation; paragraphs are counted by position. Found in MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "found_in": "MH-971",
+  "found_at": "2026-12-24"
+}

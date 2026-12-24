@@ -1,0 +1,138 @@
+{
+  "act_dir": "fbih/zakon-o-maticnim-knjigama",
+  "act": "Zakon o matičnim knjigama",
+  "jurisdiction": "fbih",
+  "rank": "law",
+  "gazette": "Službene novine Federacije BiH 37/12, 80/14",
+  "version": "37/12 with 80/14 applied here (no official consolidated text)",
+  "id": "fbih-zmk-27",
+  "module": "FbihZmk27",
+  "title": "FBiH Zakon o matičnim knjigama čl. 27 st. 2–5: the register of deaths in which a death is entered",
+  "situation": {
+    "name": "Death",
+    "doc": "A death on the territory of the Federation of a person whose last registered residence was in the Federation, by whether the place of death is unknown, whether it happened in a means of transport or because of a traffic accident, and whether the burial is outside the Federation."
+  },
+  "measures": [],
+  "features": [
+    {
+      "field": "unknownPlace",
+      "kind": "bool",
+      "name": "ne zna se gdje je smrt nastupila",
+      "evidence": {
+        "article": "čl. 27 st. 3",
+        "quote": "Ako se ne zna gdje je smrt nastupila"
+      }
+    },
+    {
+      "field": "traffic",
+      "kind": "bool",
+      "name": "smrt u saobraćajnom sredstvu ili zbog saobraćajne nezgode",
+      "evidence": {
+        "article": "čl. 27 st. 4",
+        "quote": "Činjenica smrti koja je nastupila u saobraćajnom sredstvu u toku prijevoza kao i smrt koja je nastupila zbog saobraćajne nezgode"
+      }
+    },
+    {
+      "field": "buriedOutside",
+      "kind": "bool",
+      "name": "sahrana u inozemstvu, drugom entitetu ili Brčko Distriktu",
+      "evidence": {
+        "article": "čl. 27 st. 5",
+        "quote": "Ako se lice koje je umrlo na teritoriji Federacije sahranjuje u inozemstvu ili u drugom entitetu ili Brčko Distriku"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Register",
+    "doc": "the place whose register of deaths takes the entry",
+    "values": [
+      {
+        "ctor": "residence",
+        "label": "posljednje prijavljeno prebivalište"
+      },
+      {
+        "ctor": "found",
+        "label": "mjesto gdje je nađeno tijelo umrlog lica"
+      },
+      {
+        "ctor": "burial",
+        "label": "mjesto gdje se umrli sahranjuje"
+      },
+      {
+        "ctor": "death",
+        "label": "matičnog područja u kojem je smrt nastupila"
+      }
+    ]
+  },
+  "no_domain_why": "st. 2 is the general rule for every death, so each situation has a register; a gap search over the three features would list nothing",
+  "rules": [
+    {
+      "cite": "čl. 27 st. 2",
+      "norm": "fbih/zakon-o-maticnim-knjigama#cl-27-2",
+      "given": [],
+      "when": [],
+      "out": "residence",
+      "evidence": "Činjenica smrti prijavljuje se pisano na propisanom obrascu radi upisa u matičnu knjigu umrlih matičaru matičnog područja u kojem je bilo posljednje prijavljeno prebivalište, a ako nema prijavljeno prebivalište, onda posljednje poznato boravište umrlog lica, a ako nema prijavljeno ni prebivalište niti se zna boravište, u tom slučaju upis smrti lica obavlja se u matičnu knjigu umrlih u mjestu sahrane tog lica u Federaciji u roku od 30 dana od dana kad je smrt nastupila, odnosno od dana nalaska tijela umrlog lica."
+    },
+    {
+      "cite": "čl. 27 st. 3",
+      "norm": "fbih/zakon-o-maticnim-knjigama#cl-27-3",
+      "given": [
+        [
+          "unknownPlace",
+          true,
+          "Ako se ne zna gdje je smrt nastupila"
+        ]
+      ],
+      "when": [],
+      "out": "found",
+      "evidence": "Ako se ne zna gdje je smrt nastupila činjenica smrti upisat će se u matičnu knjigu umrlih koja se vodi za mjesto gdje je nađeno tijelo umrlog lica."
+    },
+    {
+      "cite": "čl. 27 st. 4",
+      "norm": "fbih/zakon-o-maticnim-knjigama#cl-27-4",
+      "given": [
+        [
+          "traffic",
+          true,
+          "Činjenica smrti koja je nastupila u saobraćajnom sredstvu u toku prijevoza kao i smrt koja je nastupila zbog saobraćajne nezgode"
+        ]
+      ],
+      "when": [],
+      "out": "burial",
+      "evidence": "Činjenica smrti koja je nastupila u saobraćajnom sredstvu u toku prijevoza kao i smrt koja je nastupila zbog saobraćajne nezgode, upisuje se u matičnu knjigu umrlih koja se vodi za mjesto gdje se umrli sahranjuje."
+    },
+    {
+      "cite": "čl. 27 st. 5",
+      "norm": "fbih/zakon-o-maticnim-knjigama#cl-27-5",
+      "given": [
+        [
+          "buriedOutside",
+          true,
+          "Ako se lice koje je umrlo na teritoriji Federacije sahranjuje u inozemstvu ili u drugom entitetu ili Brčko Distriku"
+        ]
+      ],
+      "when": [],
+      "out": "death",
+      "evidence": "Ako se lice koje je umrlo na teritoriji Federacije sahranjuje u inozemstvu ili u drugom entitetu ili Brčko Distriku činjenica smrti prijavljuje se matičaru matičnog područja u kojem je smrt nastupila i upisuje se u matičnu knjigu umrlih koja se vodi za to mjesto."
+    }
+  ],
+  "readings": [
+    "Every situation is the death of a person whose last registered residence was in the Federation, so only the first alternative of st. 2 is used; the restriction applies to every rule alike.",
+    "st. 3, 4 and 5 each name a special case of the deaths of st. 2, so their collisions with st. 2 are settled by lex specialis; the FBiH instruction on keeping the registers (čl. 113a) sorts the cases the same way.",
+    "st. 3, 4 and 5 cross each other: a person may die in a traffic accident in the Federation and be buried in Republika Srpska (st. 4, 5), or be found dead after a journey with the place of death unknown (st. 3, 4). No paragraph refers to another.",
+    "st. 3 with st. 5: the register of the place of death cannot be named when that place is unknown, so st. 5 is read as presupposing a known place; the raw collision of the two is not a finding.",
+    "A death is entered in one register of deaths, so two different places exclude each other (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 27 st. 1",
+      "quote": "najkasnije u roku od 24 sata od momenta smrti zdravstvenoj ustanovi",
+      "status": "unsupported",
+      "why": "a time limit for another report, to the health institution"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

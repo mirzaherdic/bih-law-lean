@@ -506,7 +506,7 @@ POSTFIX_ENDPOINT = re.compile(r"(?:\s+[a-zčćšđž]+){0,3}?\s+i\s+(više|duže
 def counted_endpoint(before: str) -> str | None:
     """The endpoint the words just before a count give (MH-525): 'najmanje', 'najkraće', 'ne manje od' (ge); 'najviše', 'najduže', 'ne više
     od', 'do' (le); 'više od', 'duže od', 'stariji od', 'preko', 'nakon' (gt); 'manje od', 'kraće od', 'mlađi od',
-    'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge); the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri
+    'prije', 'nema'/'nemaju' (lt, MH-538); 'od' (ge); 'navršio'/'napunio' (ge, and lt after 'nije', MH-971); the dative 'dužem od'/'kraćem od' ('u trajanju dužem od tri
     mjeseca', MH-167) like 'duže od'/'kraće od'; the Croatian 'dulje od' (MH-832) like 'duže od', with its dative 'duljem od' (MH-987). 'ne' or 'nije' just before the word inverts it ('nije stariji od' is le), and
     so does 'ne može biti'/'ne smije biti' before 'duže od'/'dulje od' ('ne može biti duže od' is le, MH-1004)."""
     w = norm_ws(before.lower())
@@ -518,6 +518,8 @@ def counted_endpoint(before: str) -> str | None:
             ("gt", r"(^|\s)(duž(?:[iae]|em)|dulj(?:[iae]|em)|starij(?:[iaeu]|eg)|više|već[iae]|većem|preko|iznad|nakon|poslije)( od)?$"),
             ("lt", r"(^|\s)(krać(?:[iae]|em)|mlađ(?:[iaeu]|eg)|manj[iae]|manjem|niž[iae]|ispod|prije)( od)?$"),
             ("lt", r"(^|\s)nema(ju)?$"),  # MH-538: 'koja … nemaju 30 godina radnog iskustva' (fewer than 30)
+            # MH-971: a reached age: 'nije navršio tri godine starosti' is below three (inverted by 'nije' below)
+            ("ge", r"(^|\s)(navrši|napuni)(o|la|lo|li)$"),
             ("ge", r"(^|\s)od$"),
             ("le", r"(^|\s)do$"),
             ("le", r"(^|\s)od \d[\d.]*\s*[-–]$")]  # MH-714: the upper end of 'od 50 - 100 t'

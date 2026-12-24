@@ -1,0 +1,147 @@
+{
+  "act_dir": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine",
+  "act": "Zakon o putnim ispravama Bosne i Hercegovine",
+  "jurisdiction": "state",
+  "rank": "law",
+  "gazette": "Službeni glasnik BiH 4/97, 1/99, 9/99, 27/00, 32/00, 19/01, 47/04, 53/07, 15/08, 33/08, 39/08, 60/13",
+  "version": "4/97 with the amendments to 60/13 applied here (no official consolidated text)",
+  "id": "bih-zpi-29",
+  "module": "BihZpi29",
+  "title": "State Zakon o putnim ispravama čl. 29 st. 1 and 3: validity of an ordinary passport, by the holder's age and the status of displaced person",
+  "situation": {
+    "name": "PassportHolder",
+    "doc": "A citizen of BiH to whom an ordinary passport is issued and whose fingerprints can be taken, by completed years of age and by the status of displaced person with a registered temporary residence."
+  },
+  "measures": [
+    {
+      "field": "age",
+      "name": "navršene godine života",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 29 st. 1",
+        "quote": "Državljaninu koji nije navršio tri godine starosti pasoš se izdaje s rokom važenja od tri godine"
+      }
+    }
+  ],
+  "features": [
+    {
+      "field": "displaced",
+      "kind": "bool",
+      "name": "status raseljenog lica s prijavljenim boravištem",
+      "evidence": {
+        "article": "čl. 29 st. 3",
+        "quote": "Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Validity",
+    "doc": "the period of validity with which the passport is issued",
+    "values": [
+      {
+        "ctor": "ten",
+        "label": "deset godina"
+      },
+      {
+        "ctor": "three",
+        "label": "rokom važenja od tri godine"
+      },
+      {
+        "ctor": "five",
+        "label": "pet godina"
+      },
+      {
+        "ctor": "two",
+        "label": "dvije godine"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every citizen to whom an ordinary passport is issued",
+    "evidence": {
+      "article": "čl. 29 st. 1",
+      "quote": "Pasoš za državljane Bosne i Hercegovine izdaje se sa rokom važenja od deset godina."
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 29 st. 1 sentence 1",
+      "norm": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine#cl-29-1",
+      "given": [],
+      "when": [],
+      "out": "ten",
+      "evidence": "Pasoš za državljane Bosne i Hercegovine izdaje se sa rokom važenja od deset godina."
+    },
+    {
+      "cite": "čl. 29 st. 1 sentence 2 clause 1",
+      "norm": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine#cl-29-1.2",
+      "given": [],
+      "when": [
+        [
+          "lt",
+          "age",
+          3
+        ]
+      ],
+      "out": "three",
+      "evidence": "Državljaninu koji nije navršio tri godine starosti pasoš se izdaje s rokom važenja od tri godine"
+    },
+    {
+      "cite": "čl. 29 st. 1 sentence 2 clause 2",
+      "norm": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine#cl-29-1.3",
+      "given": [],
+      "when": [
+        [
+          "ge",
+          "age",
+          3
+        ],
+        [
+          "le",
+          "age",
+          18
+        ]
+      ],
+      "out": "five",
+      "evidence": "državljaninu u dobi od tri godine do osamnaest godina starosti s rokom važenja od pet godina."
+    },
+    {
+      "cite": "čl. 29 st. 3",
+      "norm": "state/zakon-o-putnim-ispravama-bosne-i-hercegovine#cl-29-3",
+      "given": [
+        [
+          "displaced",
+          true,
+          "Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište"
+        ]
+      ],
+      "when": [],
+      "out": "two",
+      "evidence": "Državljaninu koji ima status raseljenog lica i ima prijavljeno boravište pasoš se izdaje sa rokom važenja od dvije godine."
+    }
+  ],
+  "readings": [
+    "Ages are completed years. 'Do osamnaest godina' is written with the endpoint its words give; whether a person who has just turned eighteen gets five or ten years is a question of that endpoint alone and is not claimed as a defect.",
+    "The first sentence is the general rule for every citizen; the two age groups and st. 3 are each narrower than it, so its collisions with them are settled by lex specialis.",
+    "The age groups of st. 1 and the status of st. 3 cross: a displaced person may be a child or an adult, and a child may be displaced or not. Neither rule refers to the other.",
+    "One passport has one period of validity, so two different periods exclude each other (Outcomes.exact)."
+  ],
+  "outside": [
+    {
+      "article": "čl. 29 st. 4",
+      "quote": "Državljaninu kojem se privremeno ne mogu uzeti otisci prstiju izdat će se pasoš s kraćim rokom važenja",
+      "status": "unsupported",
+      "why": "no period is named ('kraćim'); the Agency's instruction fixes it"
+    },
+    {
+      "article": "čl. 29 st. 2",
+      "quote": "Diplomatski i službeni pasoši izdaju se s rokom važenja od pet godina.",
+      "status": "unsupported",
+      "why": "other documents; not in the situation type"
+    }
+  ],
+  "variants": [],
+  "known": []
+}
