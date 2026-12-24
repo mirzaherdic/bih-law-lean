@@ -78,3 +78,15 @@ savjetnik R42 + 8 × R53 = 13 of 55; re-election as suradnik 3 × R53 = 3 of 8 (
 - Points and papers: different measures joined by a computed value, which no schedule takes. Read by hand.
 - `definitions.py` on the seven acts: 14 definitions, two circles (USK čl. 7 st. 1, ZDK čl. 8 st. 1: 'naučnoistraživačka djelatnost' mentioned in its own
   description), no same-scope pair.
+
+## 5. Certification (MH-1267)
+
+| Finding | Result | Ground |
+|---|---|---|
+| BIH-1717, BIH-1718 | proved once | Two rules on one file, as BIH-1265 (MH-1266). A further reading: the check before the start of work, on whose decision the entry follows (USK čl. 19 st. 7, ZDK čl. 23 st. 6), is the entry procedure of ACT čl. 2. Control: `no_collision_if_separate` |
+| BIH-1719 | still a candidate | K10 has no rule on the file, only the condition 'ima zaposlena'. Open: does ACT make a secured number of researchers enough for the entry, or only say what may be filed? The rules of K10 čl. 13 st. 2 would help |
+| BIH-1720 | rejected, `Bih1720.not_genuine` | Conditions add up, as BIH-1264 and BIH-1336. The statute (čl. 24 st. 5) takes the place of the rulebook; the result does not depend on what it asks |
+| BIH-1721 | rejected, `Bih1721.not_genuine` | The same; the law's silence on an earlier title is no permission |
+
+- BIH-1336 was rejected (MH-998), so the pair USK čl. 31 st. 1 d–f vs TIT čl. 6, 9 stays dropped.
+- BIH-1337 (Kanton Sarajevo, čl. 19, the wording of USK) is with MH-1290; reading (2) of BIH-1717 is the one to test there against the rulebook 22/22.

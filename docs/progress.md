@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2026-12-24 · MH-1267 · Unsko-sanski, Zeničko-dobojski and Kanton 10 research laws against the state instructions: BIH-1717, 1718 proved once (statements of intent vs proof of employees); BIH-1720, 1721 rejected (conditions of election add up); BIH-1719 stays a candidate with its open question named
 - 2026-12-24 · MH-1268 · Certify: BIH-1722, 1723, 1724 (Tuzlanski kanton register of research organisations vs the research law) proved once as GenuineConflict; rulebook čl. 3 st. 2 c) and f) read as conditions for every research organisation, with controls for the other readings; čl. 17 st. 1 added to BIH-1723; cross-check filed
 - 2026-12-24 · MH-1520 · Ingested the Kanton Sarajevo decree on subsidising kindergarten places (9/20 with 16/21, 22/22, 46/22, 46/23 applied; 17 articles, 40 norms) and the programme co-financing private kindergartens in 2026/27 (16/26; one entry, 48 norms). All four amending decrees were found on the Ministry for Labour's list. Leads noted; filed MH-1528 (candidate search) and MH-1529 (social protection law).
 - 2026-12-24 · MH-1521 · Norms of the state Zakon o državnoj službi u institucijama BiH (19/02 to 18/24): 461 norms, all 68 articles with text, every paragraph and item linked; leads in the notes; candidate search filed.
