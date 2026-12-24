@@ -833,6 +833,7 @@ import BihLaw.Findings.Bih0653
 import BihLaw.Findings.Bih0653CrossCheck
 import BihLaw.Findings.Bih0654
 import BihLaw.Findings.Bih0655
+import BihLaw.Findings.Bih0655CrossCheck
 import BihLaw.Findings.Bih0657
 import BihLaw.Findings.Bih0657CrossCheck
 import BihLaw.Findings.Bih0658
