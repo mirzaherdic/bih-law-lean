@@ -166,6 +166,11 @@ ACTS = {
             "although the text here still prints it.",
             "Amendment check (2026-12-24, MH-1360): the act lists of Službene novine KS 1997 to 2026 (sluzbenilist.ba, free) name 19/97, an authentic interpretation of čl. 27 st. 2 in 22/97 (12. 12. 1997; not read) and "
             "14/00, and no later amendment, repeal or new law. The list for 22/00 names only a correction and not this text. Issues whose list is empty and could not be checked: among others 6/00, 25/01, 9/03, 21/03, 12/05, 15/06, 14/13, 26/14 to 53/14, 8/19, 3/21.",
+            "Norms ended by 49/06 (read in MH-1378; the extraction covers the whole printed text, and the norms concerned say so in their conditions). Read as contrary and ended on 7."
+            " 9. 2006 by its čl. 58 st. 4: the threshold of ten percent of voters for a citizens' initiative (čl. 16 st. 2; 49/06 čl. 45 st. 3: at most 5%) and the two-thirds majority"
+            " for the budget (čl. 25 st. 2; 49/06 čl. 18 st. 1: a majority of all councillors). Possibly contrary, not settled: čl. 29 items 12 and 14, čl. 31 st. 3 and čl. 43 st. 4. "
+            "No `validity` is recorded: its provision groups take the act's end and cannot end single provisions, and the consolidated text does not print when 19/97 entered into "
+            "force.",
             "Kept as printed in the copy: 'odluživanja' (čl. 13), 'nadzoronog' (čl. 50), 'izgubljenje zarade' (čl. 27), two parts numbered X (čl. 54 and čl. 55 to 57) and none numbered IX. "
             "Čl. 42 st. 3 lists the revenues on lines without labels. Paragraphs are not numbered and are cited by position. The preamble and the signature are left out.",
         ],

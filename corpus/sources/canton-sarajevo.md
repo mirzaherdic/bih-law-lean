@@ -223,4 +223,4 @@ Recipe: `scripts/corpus/cantonal_local_self_government.py`. All ten cantons: `se
 Source: Općina Centar Sarajevo's copy, https://www.centar.ba/upload/modules/documents/2023/b657e1d509a6da8e5172cf95d010e7e4.pdf (12 pages, text layer, SHA-256
 351ffa1cb58192315f03e659249ac32f5253786a6ad33dbe6824bbbac2cb9c7a). It does not print the number 22/00, which the two bills and the association of municipalities cite.
 Amendment check (2026-12-24): the act lists 1997 to 2026 (`gazette_toc.py --gazette ks`) name no other act on the law; issues with an empty list are named in the act's `meta.json`. The Constitutional Court of the
-FBiH found (U-14/09, U-21/09) that the canton had not adapted its law to 49/06.
+FBiH found (U-14/09, U-21/09) that the canton had not adapted its law to 49/06. **Norms**: extracted in MH-1378 (`corpus/notes/canton-sarajevo.md`).

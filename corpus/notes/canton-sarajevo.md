@@ -52,3 +52,21 @@ Acts: `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-a
   limit for existing buildings and no fines; those are in the KS Zakon o prostornom uređenju 24/17 (čl. 90, 164, 169).
 - The Goražde decree of 2001 repeats its text with a few changed measures (point 4.2.2: a grate opening of 15 cm where this one has 15 mm).
 - Leads and the comparison with the FBiH decree: `documentation/leads/mh-1211-accessibility-cantons.md`.
+
+## Zakon o lokalnoj samoupravi (MH-1378)
+
+Acts: `canton-sarajevo/zakon-o-lokalnoj-samoupravi`
+
+- **Model.** Addressees and value keys of the FBiH law 49/06 (`notes/fbih.md`, MH-1354), but the text speaks of the municipality only, so the norms name the municipal council and
+  mayor; čl. 54 applies them to Grad Sarajevo by analogy unless the canton's Constitution, the law or the City's Statute provides otherwise. Added keys: `signatures_min_percent`
+  (čl. 16 st. 2), `local_communities_share_min` (čl. 13 st. 2), `temporary_financing_months_max` (čl. 43 st. 4), `budget_period_years` (čl. 43 st. 2).
+- **Citing.** `st. P` is the P-th paragraph. The lists '1.' (čl. 9, 29, 30, 40, 53) and the unlabelled lines of čl. 42 st. 3 have one norm per item, `(item N)` in `action`.
+- **Ended by 49/06.** Its čl. 58 st. 4 ended contrary provisions of cantonal laws on local self-government on 7 September 2006; the text still prints them. The norms concerned say so in
+  `conditions`. Read as contrary: čl. 16 st. 2 (ten percent of voters; čl. 45 st. 3: at most 5%) and čl. 25 st. 2 for the budget (two thirds; čl. 18 st. 1: majority of all councillors). Not settled:
+  čl. 29 item 12 and 31 st. 3 (organisation of the administration; čl. 15 st. 1 indents 7 and 8), čl. 29 item 14 (street names; čl. 13 st. 2 indent 9), čl. 43 st. 4 (three months; čl. 18 st. 2 and 3).
+  An ended provision governs nothing, so a pair of it with 49/06 is not a conflict of two norms in force.
+- **Not in the text**: arbitration over the budget, review of decisions between council and mayor, a time limit for answering complaints (49/06 čl. 19 to 21, 46 st. 2).
+- **Gaps**: no start of the 30 days in čl. 33 st. 1; no addressee or legislature named in čl. 3, 11 st. 1, 16 st. 3, 21 st. 1, 42 st. 4, 50 st. 2, 52 (said in the norm). Čl. 55 to 56 are spent.
+- **Leads, not findings** (for MH-1380): čl. 28 st. 1, 29 item 5 and 33 st. 1 (the council elects the mayor) against the FBiH Constitution čl. VI.3 st. 3 (voters elect the mayor directly); 49/06
+  itself does not say who elects the mayor. Čl. 28 st. 2 and 29 item 5 (the council dismisses the mayor) belong to the same question. The law on electing and recalling mayors (19/08, named by the USK law
+  čl. 26) is not in the corpus. Čl. 27 st. 2 has an authentic interpretation (22/97), not read.
